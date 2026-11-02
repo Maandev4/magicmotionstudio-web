@@ -1,10 +1,10 @@
 # Redirect changes for owner approval
 
-Generated 2026-11-02 by `scripts/build-redirects.ts`. 916 rules total: 376 unchanged from live, **540 changed or new** (below). All 301s are single-hop to a page that returns 200 on the new site.
+Generated 2026-11-02 by `scripts/build-redirects.ts`. 916 rules total: 373 unchanged from live, **543 changed or new** (below). All 301s are single-hop to a page that returns 200 on the new site.
 
 | Group | Rules |
 |---|---|
-| SEO-AUDIT §6.2: redirect-to-home → relevant page | 5 |
+| SEO-AUDIT §6.2: redirect-to-home → relevant page | 8 |
 | 404 with impressions | 9 |
 | SEO-AUDIT §6.2: matching explainer city page | 12 |
 | dead internal link → closest live page | 3 |
@@ -18,7 +18,7 @@ Generated 2026-11-02 by `scripts/build-redirects.ts`. 916 rules total: 376 uncha
 | owner-approved 410 (WP/WooCommerce/Events junk) | 396 |
 | owner: /portfolio/* → case study else /animation-portfolio/ | 7 |
 
-## SEO-AUDIT §6.2: redirect-to-home → relevant page (5)
+## SEO-AUDIT §6.2: redirect-to-home → relevant page (8)
 
 | Source | Live today | New |
 |---|---|---|
@@ -26,7 +26,10 @@ Generated 2026-11-02 by `scripts/build-redirects.ts`. 916 rules total: 376 uncha
 | `/a-beginners-guide-to-2d-animation-with-magic-motion-studio/` | 301 → `/` | 301 → `/2d-animation-studio/` |
 | `/anime/` | 301 → `/` | 301 → `/anime-animation-studio/` |
 | `/blog-classic/` | 301 → `/` | 301 → `/blogs/` |
+| `/category/animation/` | 301 → `/` | 301 → `/blogs/` |
+| `/faqs/` | 301 → `/` | 301 → `/explainer-video-pricing/` |
 | `/nft/` | 301 → `/` | 301 → `/anime-animation-studio/` |
+| `/top-animation-services-for-your-business/` | 301 → `/` | 301 → `/2d-animation-studio/` |
 
 ## 404 with impressions (9)
 

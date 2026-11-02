@@ -25,3 +25,23 @@ Placeholders on the site stay `[bracketed]` until these are answered. Never inve
 | 19 | US working hours (ET/PT) | `[hours ET/PT]` |
 | 20 | Client logos with permission | None shown |
 | 21 | Google Business Profile: only with a real US address | Not created |
+| 22 | **Security:** ask Hostinger for a malware scan of the whole account; delete `ALFA_DATA/` and `345461/` in magicmotionstudio.com, reputical.com and homelink.pk; remove the old helper `check_lscache.php` and `public_html/public_html/` (nested old scripts) | I changed nothing on the server |
+| 23 | **Change the SSH password** (it was pasted in chat) and add the read-only key below in hPanel → SSH Access, then I stop using the password: `ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO8QalZUv/CWQAXKEuABhjBM66SCYe+Taypx7O1g5z6B mms-migration-readonly` | Password still used |
+| 24 | Rotate WP admin + database passwords; turn on 2FA (SEO-AUDIT §7) | – |
+| 25 | ~~Approve redirect changes~~ approved 2026-11-02, PR #4 merged | Done |
+| 26 | Video/media CDN pick (Mux / Bunny Stream / Cloudflare Stream) also hosts the full `/wp-content/uploads/` library (1.2 GB) at the same paths | 59 MB of referenced images in repo |
+| 27 | Rename weak YouTube titles used as alt text ("Video 01 Final Version", "1min Animation", "DongMan", "Patchy") | Alt uses current titles |
+| 28 | `Meme4_Animation` videos (uploads 2025/12, 2026/06): the meme clip from C5c? | Excluded from new pages |
+
+## Owner to-do list (SEO-MASTER OWNER items)
+
+| When | To-do |
+|---|---|
+| Before staging review | Approve redirect changes (#25) · answer INVENTORY.md (permissions, FK, Hyper, Portal HD) · confirm testimonials + claims (#1, #2) · US phone + hours (#4, #19) · GA4 ID (#11) |
+| Before staging review | Vercel env vars + staging domain + DNS + protection bypass (postponed by owner) |
+| E-E-A-T | Team bios + photos (director, lead animator), LinkedIn URLs for Person schema (#10) |
+| E-E-A-T | Client permissions in writing for logos, names, quotes, metrics (#13, #20) |
+| Reviews | Clutch US profile; Google + Clutch review requests after each delivery (template to come) |
+| Security | #22, #23, #24 |
+| Off-page | Upload disavow (#18) |
+| Launch day | Vercel Pro (#17) · GSC DNS TXT check · Bing Webmaster Tools (import from GSC) · IndexNow key · GBP only with a real US address (#21) · final sign-off |
