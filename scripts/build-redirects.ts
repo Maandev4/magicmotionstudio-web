@@ -48,6 +48,9 @@ function retarget(src: string, liveTo: string): { to: string | null; status: 301
     "/a-beginners-guide-to-2d-animation-with-magic-motion-studio/": "/2d-animation-studio/",
     "/2d-animation/": "/2d-animation-studio/",
     "/blog-classic/": "/blogs/",
+    "/category/animation/": "/blogs/",
+    "/faqs/": "/explainer-video-pricing/",
+    "/top-animation-services-for-your-business/": "/2d-animation-studio/",
   };
   if (home[src] && liveTo === "/") return { to: home[src], status: 301, why: "SEO-AUDIT §6.2: redirect-to-home → relevant page" };
   return null;
