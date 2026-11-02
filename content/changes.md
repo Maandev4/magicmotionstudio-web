@@ -23,5 +23,15 @@ Every rewrite: before/after title, H1, meta. Status: DRAFT (owner reviewing) · 
 | Sentences containing held claims removed at render time: "one of the only US…", "only ever 5-star", "1000+ brands", "96% of people…", "3-minute watch time" | every page that renders live copy (`lib/render.ts` `stripHeldClaims`), incl. homepage FAQ | yes: delete the pattern from `HELD` once confirmed |
 | Hidden form success/error messages from the old site no longer render as text | service + location pages | – |
 
-## /explainer-video-pricing/ · PENDING owner decision
-Live copy says "Pro is $5,000" / "Pro explainer video plan $5,000 USD"; current owner pricing is Pro **$4,950**. Proposed fact fix: $5,000 → $4,950 in those lines (top-20 page; title/meta unchanged). Also shows "2M+ Views on client platforms" (related to the held "2M+ views" claim).
+## /explainer-video-pricing/ + /explainer-video-production/ · 2026-11-03 · APPROVED fact fix (owner)
+
+| Field | Before | After |
+|---|---|---|
+| Title / meta / canonical / H1 | unchanged | unchanged |
+| Pricing copy | "Pro is $5,000" · "Pro explainer video plan $5,000 USD" · "the Pro plan at $5,000?" | "Pro is $4,950" · "… $4,950 USD" · "… at $4,950?" |
+| Production copy | "Pro production plan $5,000 USD" | "Pro production plan $4,950 USD" |
+| Schema (schemaLive) | Offer "Pro Plan" price 5000 · Offer "Pro Explainer Video" price "5000" · 3 FAQ/description texts "$5,000" | 4950 / "4950" / "$4,950" |
+| Market-rate ranges ($5,000 to $20,000 etc.) | unchanged | unchanged |
+
+## Sitewide · 2026-11-03 · held claim added
+"2M+" (e.g. "2M+ Views on client platforms") joins the held list: sentences and stat tiles containing it no longer render.

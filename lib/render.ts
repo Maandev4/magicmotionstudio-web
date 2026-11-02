@@ -77,7 +77,7 @@ export function formHead(html: string): string {
 }
 
 // Owner-held claims (2026-11-02, SEO-AUDIT C5): drop any sentence that makes them until the owner confirms.
-const HELD = [/one of the only US/i, /only ever 5-star/i, /1,?000\+ brands/i, /96% of people/i, /3-minute watch time/i];
+const HELD = [/one of the only US/i, /only ever 5-star/i, /1,?000\+ brands/i, /96% of people/i, /3-minute watch time/i, /2M\+/];
 const STATUS = /^(You['’]re all set!|Got it\b|Something went wrong)/i;
 
 export function stripHeldClaims(html: string): string {
@@ -96,6 +96,11 @@ export function stripHeldClaims(html: string): string {
   // Sentences split across inline tags: remove the smallest block that still contains a held claim.
   $("p, li").each((_, el) => {
     if (HELD.some((r) => r.test($(el).text()))) $(el).remove();
+  });
+  // Stat tiles ("2M+" / "Views on client platforms") are short blocks, not sentences.
+  $("div").each((_, el) => {
+    const t = $(el).text().trim();
+    if (t.length < 90 && HELD.some((r) => r.test(t)) && !$(el).find("div").filter((_, c) => HELD.some((r) => r.test($(c).text()))).length) $(el).remove();
   });
   // Hidden form success/error states from the old site.
   $("div, p, span").each((_, el) => {
