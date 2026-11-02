@@ -20,3 +20,8 @@ Placeholders on the site stay `[bracketed]` until these are answered. Never inve
 | 14 | Wordfence + GSC "vizebet" check results | **Blocks Phase 2 import** |
 | 15 | GitHub Pro branch protection | Optional later; free safeguards in DEPLOYMENT §6 |
 | 16 | Staging basic-auth credentials | Owner sets them in Vercel env vars |
+| 17 | **Upgrade Vercel Hobby → Pro before launch** (Hobby is non-commercial only) | Reminder at cutover |
+| 18 | Disavow upload: review `baseline/disavow-draft.txt` (A + B) and `baseline/disavow-keep.txt` | Not uploaded |
+| 19 | US working hours (ET/PT) | `[hours ET/PT]` |
+| 20 | Client logos with permission | None shown |
+| 21 | Google Business Profile: only with a real US address | Not created |
