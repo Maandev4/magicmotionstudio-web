@@ -7,7 +7,7 @@ Status: ✅ ready · 🔒 owner decision · ⛔ do not publish · ❓ missing fi
 |---|---|---|---|
 | 2024/03/EP-01.mp4 | 9:03 · 360p | ✅ | Low resolution (640×360); fine for a watch page, not for hero tiles |
 | 2024/03/Japan-Style-Anime.mp4 | 1:08 · 1080p | ✅ | |
-| 2026/04/SAAS4.mp4 | 0:57 · 562p | ✅ | Poster is a text frame; pick a better frame later |
+| 2026/04/SAAS4.mp4 | 0:57 | ⛔ | Owner hold: possible white-label work; removed everywhere until written permission |
 | 2026/06/Video-05_Software-Development_V3.mp4 | 0:45 · 1080p | ✅ | |
 | 2026/06/beebot-session1-animation.mp4 | 0:51 · 1080p | ✅ | |
 | 2026/06/bitbrawl-retake-10s-1.mp4 | 0:13 · 1080p | ✅ | |

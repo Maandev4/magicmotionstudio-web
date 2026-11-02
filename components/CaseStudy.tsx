@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Doc } from "@/lib/content";
 import { allDocs } from "@/lib/content";
-import { dedupeClones, stripH1Marker } from "@/lib/render";
+import { dedupeClones, stripBlocked, stripH1Marker } from "@/lib/render";
 import { allWork, type Work } from "@/lib/work";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { PreviewVideo } from "@/components/PreviewVideo";
@@ -19,7 +19,7 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
   const works = allWork();
   const yt = work.video.youtube;
   const sameVideo = yt ? new RegExp(`<iframe[^>]*${yt}[^>]*>\\s*</iframe>`, "g") : null;
-  const live = doc ? doc.sections.map((s) => dedupeClones(stripH1Marker(s.html)).html.replace(sameVideo ?? /$^/, "")) : [];
+  const live = doc ? doc.sections.map((s) => dedupeClones(stripBlocked(stripH1Marker(s.html))).html.replace(sameVideo ?? /$^/, "")) : [];
   const related = work.related
     .map((p) => works.find((w) => w.path === p) ?? (docs.get(p) ? { path: p, title: docs.get(p)!.h1, video: { poster: docs.get(p)!.featuredImage?.src ?? "" } } : null))
     .filter(Boolean) as { path: string; title: string; video: { poster: string } }[];

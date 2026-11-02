@@ -34,7 +34,7 @@ Status: ✅ built · 🟡 ready to build · 🔒 needs owner input first · ⛔ 
 | 18 | Character Animator Promo | `/work/character-animator-promo/` | PORT `2025-11_Learning-Roots…zip` (REv.mp4, 9:16) | Motion graphics · Education | client OK (live review "Azhar M.") | 🟡 |
 | 19 | Storytime Channel Animation | `/work/storytime-channel-animation/` | PORT `2025-07_Fantasy-Storytime…zip` (8 MB) | 2D · YouTube | HD master | 🔒 HD |
 | 20 | Parody Music Video | `/work/parody-music-video/` | PORT `2024-10_Space-Zambonie…zip` | Music video | third-party characters/music check | 🔒 IP check |
-| 21 | SaaS Product Explainer | `/work/saas-product-explainer/` | `uploads/2026/04/SAAS4.mp4` (0:57) | Explainer · SaaS/Tech | client, metrics | 🟡 |
+| 21 | SaaS explainer | – | uploads/2026/04/SAAS4.mp4 | Explainer · SaaS | owner hold: possible white-label work, written permission needed | ⛔ removed |
 | 22 | Japanese-Style Anime | `/work/japanese-style-anime/` | `uploads/2024/03/Japan-Style-Anime.mp4` + PORT2 `Japanese-Style-Animation_2.mp4` | Anime | project/client name | 🟡 |
 | 23 | 3D Character Animation Reel | `/work/3d-character-animation-reel/` | `3D-Animation-clean.mp4` (slate cropped) + `videoplayback*.mp4` | 3D | – | 🟡 |
 | 24 | FK (4K) | `/work/[fk-project]/` | PORT2 `FK_10.9 / 10.13 / 10.15` (4K + vertical, 1:02) | ? | **what is FK?** client, format | 🔒 |

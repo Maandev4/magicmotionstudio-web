@@ -62,4 +62,4 @@ Placeholders on the site stay `[bracketed]` until these are answered. Never inve
 | 38 | **Trust row answer still a template:** "[I confirm both are true / remove them]" for "1,000+ videos delivered" + "5.0 on Google" | Hero + reviews header (DEMO-marked; production build fails until answered) | DEMO |
 | 39 | Upload the 6 new /work/ films to YouTube (content/youtube-uploads.md) and send the IDs | /work/* pages (DEMO "full film on YouTube soon"; production build fails until set) | preview loop |
 | 40 | `Japan-Style-Anime.mp4`: characters resemble Mo Dao Zu Shi (white-robed swordsman, long-haired figure in black). Commission/original? | Removed from hero + /work/japanese-style-anime/ until confirmed | excluded |
-| 41 | Product name "Supahub" is visible in the SaaS explainer: OK to name the client? | /work/saas-product-explainer/ (not named) | not named |
+| 41 | SaaS explainer (white-label?): removed from build, portfolio, homepage and sitemaps until written permission | Removed |

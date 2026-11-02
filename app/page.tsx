@@ -89,7 +89,6 @@ export default function Home() {
     { title: "Japanese-style anime", tag: "Anime", href: "/work/japanese-style-anime/", img: "/work-assets/japanese-style-anime/still-2.jpg", alt: "Japanese-style anime character with a magic portal" },
     { title: "3D character reel", tag: "3D", href: "/work/3d-character-animation-reel/", img: "/work-assets/3d-character-animation-reel/still-3.jpg", alt: "Stylized 3D general at his desk" },
     { title: "Noir action short", tag: "2D", href: "/work/noir-action-animation/", img: "/video/noir-action-animation-poster.jpg", alt: "Noir action animation: muscle car at dusk" },
-    { title: "SaaS product explainer", tag: "Explainer", href: "/work/saas-product-explainer/", img: "/work-assets/saas-product-explainer/still-3.jpg", alt: "SaaS product UI animation" },
   ];
   // Held claim (owner, 2026-11-02): drop the FAQ paragraph citing "96%" until a source is confirmed.
   const faq = h.faq.items.map((f) => ({ ...f, a: f.a.replace(/<p>[^]*?96%[^]*?<\/p>/, "") }));

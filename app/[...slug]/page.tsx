@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { allDocs, getDoc } from "@/lib/content";
 import { toMetadata } from "@/lib/seo";
-import { stripH1Marker } from "@/lib/render";
+import { stripBlocked, stripH1Marker } from "@/lib/render";
 import { CaseStudy } from "@/components/CaseStudy";
 import { workByPath } from "@/lib/work";
 import { PortfolioGrid } from "@/components/PortfolioGrid";
@@ -57,7 +57,7 @@ export default async function Page({
           <div
             key={i}
             className="prose-live mt-8 text-[17px] leading-relaxed text-muted"
-            dangerouslySetInnerHTML={{ __html: stripH1Marker(s.html) }}
+            dangerouslySetInnerHTML={{ __html: stripBlocked(stripH1Marker(s.html)) }}
           />
         ))}
       </article>
