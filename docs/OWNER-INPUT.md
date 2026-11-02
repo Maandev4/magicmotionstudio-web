@@ -28,7 +28,7 @@ Placeholders on the site stay `[bracketed]` until these are answered. Never inve
 | 22 | **Security:** ask Hostinger for a malware scan of the whole account; delete `ALFA_DATA/` and `345461/` in magicmotionstudio.com, reputical.com and homelink.pk; remove the old helper `check_lscache.php` and `public_html/public_html/` (nested old scripts) | I changed nothing on the server |
 | 23 | **Change the SSH password** (it was pasted in chat) and add the read-only key below in hPanel → SSH Access, then I stop using the password: `ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO8QalZUv/CWQAXKEuABhjBM66SCYe+Taypx7O1g5z6B mms-migration-readonly` | Password still used |
 | 24 | Rotate WP admin + database passwords; turn on 2FA (SEO-AUDIT §7) | – |
-| 25 | Approve `content/redirects-changes.md` (540 changed/new rules incl. 410s; choose exact matches for `/vtuber-animation-studio/` and `/anime-pilot-production/`) | PR #4 held |
+| 25 | ~~Approve redirect changes~~ approved 2026-11-02, PR #4 merged | Done |
 | 26 | Video/media CDN pick (Mux / Bunny Stream / Cloudflare Stream) also hosts the full `/wp-content/uploads/` library (1.2 GB) at the same paths | 59 MB of referenced images in repo |
 | 27 | Rename weak YouTube titles used as alt text ("Video 01 Final Version", "1min Animation", "DongMan", "Patchy") | Alt uses current titles |
 | 28 | `Meme4_Animation` videos (uploads 2025/12, 2026/06): the meme clip from C5c? | Excluded from new pages |
