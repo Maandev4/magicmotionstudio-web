@@ -20,7 +20,7 @@
     "overflow": "tsx scripts/check-overflow.ts",
     "postbuild": "tsx scripts/check-placeholders.ts",
     "placeholders": "tsx scripts/check-placeholders.ts",
-    "shot:stack": "tsx scripts/shot-stack.ts"
+    "shot:spotlight": "tsx scripts/shot-spotlight.ts"
   },
   "dependencies": {
     "next": "^16.4.4",

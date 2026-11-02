@@ -5,9 +5,8 @@ import { toMetadata } from "@/lib/seo";
 import site from "@/content/site.json";
 import copy from "@/content/copy/home.json";
 import { PreviewVideo } from "@/components/PreviewVideo";
+import { ResultsSpotlight, type SpotlightItem } from "@/components/home/ResultsSpotlight";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
-import { ResultsStack, type StackItem } from "@/components/home/ResultsStack";
-import { WorkTile } from "@/components/home/WorkTile";
 import { allWork } from "@/lib/work";
 import { QuotePanel } from "@/components/QuotePanel";
 import { StickyCta } from "@/components/StickyCta";
@@ -82,27 +81,34 @@ export default function Home() {
   // Stack order (owner): BitBrawl, Larry, Bitzer, Bee-Bot, then the rest. 3D reel goes in the strip.
   const order = ["bitbrawl", "larry-n-leonard", "bitzer-ag", "bee-bot", "enter-tech", "homes-by-westbay", "noir-action-animation", "young-lyre-animated-series", "character-animator-promo", "japanese-style-anime"];
   const rows = Object.fromEntries(copy.results.rows.map((r) => [r.href, r]));
-  const stack: StackItem[] = order
+  // Short result headlines from verified facts (owner copy covers the first four rows).
+  const SHORT: Record<string, string> = {
+    "enter-tech": "Seven episodes. One IT career each.",
+    "homes-by-westbay": "Mortgage tips, made clear.",
+    "noir-action-animation": "62 seconds of noir action.",
+    "young-lyre-animated-series": "A 5-minute adventure episode.",
+    "character-animator-promo": "A 31-second vertical promo.",
+    "japanese-style-anime": "Two anime pieces, 1080p.",
+  };
+  // Headline + story per row: owner copy for the first rows, case-study summary for the rest. Only real quotes/facts.
+  const spotlight: SpotlightItem[] = order
     .map((slug) => allWork().find((w) => w.slug === slug))
     .filter((w) => w !== undefined)
-    .map((w) => ({
-      path: w.path,
-      title: w.title,
-      tag: rows[w.path]?.tag ?? w.tags.join(" · "),
-      headline: rows[w.path]?.headline ?? w.summary,
-      story: rows[w.path]?.story ?? w.approach ?? "",
-      poster: w.video.poster,
-      preview: w.video.preview,
-      metrics: w.metrics,
-      quote: w.quote,
-      facts: w.facts,
-    }));
-  const strip = [
-    { title: "3D character reel", href: "/work/3d-character-animation-reel/", img: "/work-assets/3d-character-animation-reel/still-3.jpg", alt: "Stylized 3D general at his desk", preview: "/video/3d-reel-final-preview.mp4", tag: "3D" },
-    { title: "Lobee Learning designs", href: "/animation-portfolio/", img: "/work-assets/lobee-learning/characters.jpg", alt: "Lobee Learning kids series character line-up", tag: "Style frames" },
-    { title: "Anime character design", href: "/anime-animation-studio/", img: `${U}/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg`, alt: "Anime female warrior character design", tag: "Anime" },
-    { title: "Young Lyre cast", href: "/work/young-lyre-animated-series/", img: "/work-assets/young-lyre-animated-series/h2-lion-character-design-color-2.jpg", alt: "Young Lyre lion character design", tag: "Character design" },
-  ];
+    .map((w) => {
+      const r = rows[w.path] as (typeof copy.results.rows)[number] & { metrics?: { value: string; label: string }[] } | undefined;
+      return {
+        path: w.path,
+        title: w.title,
+        headline: w.slug === "bitbrawl" ? "210K+ views. Two launch videos." : (r?.headline ?? SHORT[w.slug] ?? w.title),
+        story: r?.story ?? w.summary,
+        metrics: w.slug === "bitbrawl" ? [{ value: "210K+", label: "views on X" }, { value: "2", label: "launch videos" }] : w.metrics,
+        poster: w.video.poster,
+        preview: w.video.preview,
+        youtube: w.video.youtube,
+        quote: w.quote,
+        facts: w.facts,
+      };
+    });
   // Held claim (owner, 2026-11-02): drop the FAQ paragraph citing "96%" until a source is confirmed.
   const faq = h.faq.items.map((f) => ({ ...f, a: stripHeldClaims(f.a) }));
   return (
@@ -168,37 +174,22 @@ export default function Home() {
         </ul>
       </section>
 
-      {/* 3. Results: stacked sticky cards (all approved case studies, most impressive first) */}
-      <Wrap>
-        <div className="text-center">
-          <H2 a={copy.results.h2} b={copy.results.h2Accent} />
-          <Sub className="mx-auto">{copy.results.sub}</Sub>
-        </div>
+      {/* 3. Results: Zelios-pattern rows with a scroll spotlight; ends with the reel (once) + See all work. */}
+      <Wrap id="work">
+        <H2 a={copy.results.h2} b={copy.results.h2Accent} />
+        <Sub>{copy.results.sub}</Sub>
         <div className="mt-14">
-          <ResultsStack items={stack} />
+          <ResultsSpotlight items={spotlight} />
         </div>
-      </Wrap>
-
-      {/* 4. More work: slim strip (reel once) + See all work */}
-      <section id="reel" className="mx-auto max-w-[1360px] px-4 pt-24 sm:px-8 lg:pt-32">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <H2 a="More" b="work." />
-          <Link href="/animation-portfolio/" className="inline-flex min-h-12 items-center rounded-full border border-line-3 px-6 font-semibold hover:border-ink">
+        <div id="reel" className="mx-auto mt-20 max-w-[760px]">
+          <YouTubeFacade embed={h.work.reel} title={h.work.reelTitle} />
+        </div>
+        <p className="mt-10 text-center">
+          <Link href="/animation-portfolio/" className="inline-flex min-h-14 items-center rounded-full bg-ink px-8 text-lg font-semibold text-paper hover:bg-ink-2">
             See all work →
           </Link>
-        </div>
-        <ul className="-mx-4 mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 sm:-mx-8 sm:px-8 [scrollbar-width:thin]">
-          <li className="w-[78vw] shrink-0 snap-start sm:w-[420px]">
-            <YouTubeFacade embed={h.work.reel} title={h.work.reelTitle} />
-            <p className="mt-3 font-semibold">Studio reel</p>
-          </li>
-          {strip.map((w) => (
-            <li key={w.title} className="w-[60vw] shrink-0 snap-start sm:w-[280px]">
-              <WorkTile {...w} />
-            </li>
-          ))}
-        </ul>
-      </section>
+        </p>
+      </Wrap>
 
       {/* 5. Why us */}
       <Wrap>
