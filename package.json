@@ -1,5 +1,5 @@
 {
-  "name": "scaf",
+  "name": "magicmotionstudio-web",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -13,19 +13,18 @@
     "validate": "tsx scripts/validate-content.ts"
   },
   "dependencies": {
-    "next": "15.5.4",
-    "react": "19.1.0",
-    "react-dom": "19.1.0"
+    "next": "^16.4.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
     "cheerio": "^1.0.0",
     "eslint": "^9",
-    "eslint-config-next": "15.5.4",
+    "eslint-config-next": "^16.4.4",
     "husky": "^9.1.7",
     "p-limit": "^6.2.0",
     "tailwindcss": "^4",
