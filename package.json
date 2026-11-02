@@ -14,7 +14,8 @@
     "import:wp": "tsx scripts/import-wp.ts",
     "redirects:build": "tsx scripts/build-redirects.ts",
     "redirects:check": "tsx scripts/check-redirects.ts",
-    "urls:check": "tsx scripts/check-redirects.ts"
+    "urls:check": "tsx scripts/check-redirects.ts",
+    "keywords": "tsx scripts/keyword-map.ts"
   },
   "dependencies": {
     "next": "^16.4.4",
