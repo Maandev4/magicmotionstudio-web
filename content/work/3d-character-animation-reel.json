@@ -1,0 +1,79 @@
+{
+  "slug": "3d-character-animation-reel",
+  "path": "/work/3d-character-animation-reel/",
+  "title": "3D Character Animation Reel",
+  "industry": "entertainment",
+  "format": "3d",
+  "tags": [
+    "3D"
+  ],
+  "year": 2024,
+  "duration": "5 shots",
+  "source": "3D-Animation-clean.mp4 + uploads/2024/03/videoplayback*.mp4",
+  "seo": {
+    "title": "3D Character Animation Reel | Magic Motion Studio",
+    "description": "3D character animation shots from series and short-form work: an animation pass, stylized characters and a creature blocking pass."
+  },
+  "summary": "3D character animation shots from series and short-form work, from a blocking pass to finished, lit scenes.",
+  "approach": "Character animation in passes: blocking, splining and polish, then lighting and render.",
+  "metrics": [
+    {
+      "value": "5",
+      "label": "3D shots"
+    },
+    {
+      "value": "Blocking → final",
+      "label": "animation passes"
+    }
+  ],
+  "facts": [
+    "Stylized and realistic characters",
+    "Creature animation",
+    "Series production pipeline"
+  ],
+  "video": {
+    "preview": "/video/3D-Animation-preview.mp4",
+    "poster": "/work-assets/3d-character-animation-reel/still-3.jpg",
+    "durationISO": "PT6S",
+    "aspect": "16/9"
+  },
+  "frames": {
+    "Shots": [
+      {
+        "src": "/work-assets/3d-character-animation-reel/still-1.jpg",
+        "alt": "Animation pass: character in a ship interior",
+        "w": 1904,
+        "h": 772
+      },
+      {
+        "src": "/work-assets/3d-character-animation-reel/still-2.jpg",
+        "alt": "Stylized character on a boat with a rotary phone",
+        "w": 640,
+        "h": 360
+      },
+      {
+        "src": "/work-assets/3d-character-animation-reel/still-3.jpg",
+        "alt": "Stylized general at his desk",
+        "w": 640,
+        "h": 360
+      },
+      {
+        "src": "/work-assets/3d-character-animation-reel/still-4.jpg",
+        "alt": "Creature blocking pass, grey render",
+        "w": 640,
+        "h": 360
+      }
+    ]
+  },
+  "credits": [
+    "3D animation: Magic Motion Studio"
+  ],
+  "services": [
+    "/3d-animation/"
+  ],
+  "related": [
+    "/bitbrawl/",
+    "/work/noir-action-animation/",
+    "/work/japanese-style-anime/"
+  ]
+}

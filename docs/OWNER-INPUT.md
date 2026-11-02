@@ -50,12 +50,16 @@ Placeholders on the site stay `[bracketed]` until these are answered. Never inve
 
 | # | Needed | Where it shows | Default |
 |---|---|---|---|
-| 29 | Approve homepage copy deck (`content/copy/home-deck.md`), incl. new H1 on a top-20 page | Homepage | DRAFT live on PR #6 |
+| 29 | ~~Approve homepage copy deck~~ APPROVED 2026-11-02 (ship at launch, 14-day monitoring) (`content/copy/home-deck.md`), incl. new H1 on a top-20 page | Homepage | DRAFT live on PR #6 |
 | 30 | 8 client logos + written permission | Homepage logo strip | `[CLIENT LOGO]` |
 | 31 | 2 metrics + approved quote + client name/title for Larry N' Leonard, BitBrawl, Bitzer AG, Bee-Bot | Homepage results rows, case studies | `[0] [metric]`, `[approved client quote]` |
 | 32 | Confirm "1,000+ videos delivered" and "5.0 on Google" | Hero trust row | shown (on live today) |
 | 33 | Confirm the 8 reviews may be shown (Luis S., Kole S., Angelo C., J M., Tiny Pixel Creative, Azhar M., Par J., Ulmeken N.) | Testimonials | shown verbatim |
 | 34 | Challenge + result text for each case study, in the client's words | Case studies | `[placeholder]` |
-| 35 | **D-4 Dolan:** keep URL unlinked (recommended) / 301 / 410 | `/dolan-christmas-animation/` | kept, unlinked |
+| 35 | ~~D-4 Dolan~~ DECIDED: 301 → /2d-animation-studio/ at launch; retired from build | Done |
 | 36 | Project names + permission for PORTFOLIO-PLAN rows 8–28 (FK, Hyper, pilots, EP-01, white-label work) | Portfolio + /work/ pages | 🔒 not built |
 | 37 | Bee-Bot real client name (index says "John Smith") | Bee-Bot case study | `[client]` |
+| 38 | **Trust row answer still a template:** "[I confirm both are true / remove them]" for "1,000+ videos delivered" + "5.0 on Google" | Hero + reviews header (DEMO-marked; production build fails until answered) | DEMO |
+| 39 | Upload the 6 new /work/ films to YouTube (content/youtube-uploads.md) and send the IDs | /work/* pages (DEMO "full film on YouTube soon"; production build fails until set) | preview loop |
+| 40 | `Japan-Style-Anime.mp4`: characters resemble Mo Dao Zu Shi (white-robed swordsman, long-haired figure in black). Commission/original? | Removed from hero + /work/japanese-style-anime/ until confirmed | excluded |
+| 41 | Product name "Supahub" is visible in the SaaS explainer: OK to name the client? | /work/saas-product-explainer/ (not named) | not named |

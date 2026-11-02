@@ -2,11 +2,7 @@
   "slug": "larry-n-leonard",
   "path": "/larry-n-leonard-adult-animated-comedy-pilot/",
   "title": "Larry N' Leonard",
-  "client": "Angelo Ciani",
-  "clientConfirmed": false,
-  "creator": "Written by Michael Lovasco",
   "industry": "entertainment",
-  "format": "2d",
   "tags": [
     "2D",
     "Entertainment"
@@ -15,35 +11,15 @@
   "year": 2024,
   "duration": "1:06",
   "source": "PORT/2024-07_Angelo-Ciani_1-Minute-Animated-Show.zip",
-  "challenge": "[Challenge: what the creator needed, in their words. Owner to confirm.]",
   "approach": "Character design and full turnarounds for the cast, script alignment, storyboard and animatic, then a finished 1-minute pilot episode with 7 location backgrounds.",
-  "result": "[Result: what the pilot was used for (network submission, pitch, festival). Owner to confirm.]",
-  "metrics": [
-    {
-      "label": "[metric]",
-      "value": "[0]",
-      "source": ""
-    },
-    {
-      "label": "[metric]",
-      "value": "[0]",
-      "source": ""
-    }
+  "credits": [
+    "Writer: Michael Lovasco",
+    "Character design, backgrounds, animation: Magic Motion Studio"
   ],
-  "quote": {
-    "text": "[approved client quote]",
-    "name": "Angelo C.",
-    "title": "Creator, Larry N' Leonard",
-    "permission": false
-  },
-  "video": {
-    "youtube": "tF6wMh8M2Bw",
-    "preview": "/video/larry-n-leonard-preview.mp4",
-    "poster": "/video/larry-n-leonard-poster.jpg",
-    "durationISO": "PT1M6S",
-    "uploadDate": "2026-05-31T13:39:47+00:00",
-    "note": "Duration from the master file Larry 0726.mp4 (1:06); confirm it matches the YouTube upload."
-  },
+  "services": [
+    "/2d-animation-studio/",
+    "/anime-pilot-production-studio/"
+  ],
   "frames": {
     "Character designs": [
       {
@@ -110,17 +86,36 @@
       }
     ]
   },
-  "credits": [
-    "Writer: Michael Lovasco",
-    "Character design, backgrounds, animation: Magic Motion Studio"
+  "format": "2d",
+  "summary": "An irreverent adult animated comedy pilot set in modern California, built from the writer's script to a finished episode.",
+  "challenge": "Turn a writer's script into a pilot ready to pitch to networks, streaming platforms and investors.",
+  "result": "A finished 1:06 pilot episode with full cast turnarounds, a character size lineup and a pitch deck.",
+  "metrics": [
+    {
+      "value": "1:06",
+      "label": "pilot episode"
+    },
+    {
+      "value": "7 + 7",
+      "label": "characters · backgrounds"
+    }
   ],
-  "services": [
-    "/2d-animation-studio/",
-    "/anime-pilot-production-studio/"
-  ],
+  "quote": {
+    "text": "“This was by far my best experience. Communicative, professional, and more importantly efficient with A grade skill.”",
+    "who": "Angelo C., Creator, Larry N’ Leonard · Tampa, FL",
+    "source": "Google review"
+  },
+  "video": {
+    "youtube": "tF6wMh8M2Bw",
+    "preview": "/video/larry-n-leonard-preview.mp4",
+    "poster": "/video/larry-n-leonard-poster.jpg",
+    "durationISO": "PT1M6S",
+    "uploadDate": "2026-05-31T13:39:47+00:00",
+    "aspect": "16/9"
+  },
   "related": [
     "/bitbrawl/",
-    "/bee-bot-educational-animation/",
-    "/bitzer-ag-animated-explainer-video/"
+    "/work/noir-action-animation/",
+    "/bee-bot-educational-animation/"
   ]
 }

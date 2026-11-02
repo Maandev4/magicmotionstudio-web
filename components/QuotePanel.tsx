@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 
 const NEEDS = ["Explainer", "Anime", "SaaS demo", "Healthcare", "Not sure"];
 
@@ -10,6 +10,15 @@ const NEEDS = ["Explainer", "Anime", "SaaS demo", "Healthcare", "Not sure"];
 export function QuotePanel({ calendly, preselect = "Explainer" }: { calendly: string; preselect?: string }) {
   const [need, setNeed] = useState(preselect);
   const [cal, setCal] = useState(false);
+  const calBox = useRef<HTMLDivElement>(null);
+  // Load the Calendly embed only when the booking card is about to scroll into view.
+  useEffect(() => {
+    const el = calBox.current;
+    if (!el) return;
+    const io = new IntersectionObserver(([e]) => e.isIntersecting && (setCal(true), io.disconnect()), { rootMargin: "300px" });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
   return (
     <div className="mt-11 grid gap-5 md:grid-cols-2">
       <form action="/api/contact" method="post" className="flex flex-col gap-4 rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] sm:p-8">
@@ -47,13 +56,11 @@ export function QuotePanel({ calendly, preselect = "Explainer" }: { calendly: st
       <div className="flex flex-col gap-3 rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] sm:p-8">
         <h3 className="text-xl font-semibold">Or book a 30-min call</h3>
         <p className="text-sm text-faint">Google Meet or Zoom · pick a time in your time zone</p>
-        {cal ? (
-          <iframe src={`${calendly}?hide_gdpr_banner=1&primary_color=ff3d8b`} title="Book a 30-minute call" loading="lazy" className="mt-2 h-[620px] w-full rounded-xl border-0" />
-        ) : (
-          <button type="button" onClick={() => setCal(true)} className="mt-auto min-h-12 rounded-full bg-ink px-6 font-semibold text-paper hover:bg-ink-2">
-            Show available times
-          </button>
-        )}
+        <div ref={calBox} className="relative mt-2 min-h-[620px] overflow-hidden rounded-xl border border-line bg-paper">
+          {/* Calendar preview (current month, no invented availability) sits under the live embed until it loads. */}
+          <CalendarPreview calendly={calendly} />
+          {cal && <iframe src={`${calendly}?hide_gdpr_banner=1&hide_event_type_details=1&primary_color=ff3d8b`} title="Book a 30-minute call" className="absolute inset-0 h-full w-full border-0 bg-transparent" />}
+        </div>
         <a href={calendly} className="text-center text-sm text-faint underline">
           Open Calendly in a new tab
         </a>
@@ -61,3 +68,39 @@ export function QuotePanel({ calendly, preselect = "Explainer" }: { calendly: st
     </div>
   );
 }
+
+function CalendarPreview({ calendly }: { calendly: string }) {
+  // Server snapshot is null, browser snapshot is today: static HTML and hydration never disagree about the date.
+  const now = useSyncExternalStore(noop, todaySnapshot, nullSnapshot);
+  if (!now) return <div aria-hidden className="h-full min-h-[620px] animate-pulse bg-panel" />;
+  const first = new Date(now.getFullYear(), now.getMonth(), 1);
+  const days = new Date(now.getFullYear(), now.getMonth() + 1, 0).getDate();
+  const cells = [...Array(first.getDay()).fill(null), ...Array.from({ length: days }, (_, i) => i + 1)];
+  return (
+    <div aria-hidden className="p-5">
+      <p className="text-sm font-semibold">{now.toLocaleString("en-US", { month: "long", year: "numeric" })}</p>
+      <div className="mt-3 grid grid-cols-7 gap-1.5 text-center text-xs text-faint">
+        {["S", "M", "T", "W", "T", "F", "S"].map((d, i) => (
+          <span key={i}>{d}</span>
+        ))}
+        {cells.map((d, i) => {
+          const wk = i % 7 !== 0 && i % 7 !== 6;
+          const past = d !== null && d < now.getDate();
+          return (
+            <span key={i} className={`rounded-lg py-2 ${d && wk && !past ? "bg-pink-tint font-semibold text-pink-ink" : ""}`}>
+              {d ?? ""}
+            </span>
+          );
+        })}
+      </div>
+      <a href={calendly} tabIndex={-1} className="mt-5 flex min-h-11 items-center justify-center rounded-full bg-ink text-sm font-semibold text-paper">
+        Pick a time
+      </a>
+    </div>
+  );
+}
+
+const TODAY = typeof window === "undefined" ? null : new Date();
+const noop = () => () => {};
+const todaySnapshot = () => TODAY;
+const nullSnapshot = () => null;

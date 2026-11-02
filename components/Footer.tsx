@@ -29,7 +29,8 @@ export function Footer() {
           <a href={`mailto:${site.email}`} className="mt-2 hover:text-yellow">
             {site.email}
           </a>
-          <span>{site.phone}</span>
+          {/* US phone shows only once the owner supplies a real number (OWNER-INPUT #4). */}
+          {!/^\[/.test(site.phone) && <a href={`tel:${site.phone.replace(/[^\d+]/g, "")}`}>{site.phone}</a>}
           <a href={site.calendly} className="hover:text-yellow">
             Book a Call
           </a>

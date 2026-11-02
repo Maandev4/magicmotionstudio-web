@@ -1,5 +1,5 @@
 {
-  "_status": "DRAFT copy deck (content/copy/home-deck.md), pending owner approval",
+  "_status": "APPROVED 2026-11-02 (content/copy/home-deck.md)",
   "hero": {
     "badge": "Animation studio for US brands",
     "h1": "Animated explainer videos",
@@ -9,8 +9,39 @@
     "secondary": "Watch the reel"
   },
   "logos": {
-    "headline": "Trusted by founders, studios and brand teams.",
-    "count": 8
+    "headline": "Recent projects, from pilots to product launches.",
+    "pills": [
+      {
+        "name": "Larry N' Leonard",
+        "format": "Adult 2D pilot",
+        "href": "/larry-n-leonard-adult-animated-comedy-pilot/"
+      },
+      {
+        "name": "BitBrawl",
+        "format": "Anime game trailer",
+        "href": "/bitbrawl/"
+      },
+      {
+        "name": "Bitzer AG",
+        "format": "2D explainer",
+        "href": "/bitzer-ag-animated-explainer-video/"
+      },
+      {
+        "name": "Bee-Bot",
+        "format": "Kids coding series",
+        "href": "/bee-bot-educational-animation/"
+      },
+      {
+        "name": "Enter Tech",
+        "format": "Education series",
+        "href": "/educational-animation-series/"
+      },
+      {
+        "name": "Homes by WestBay",
+        "format": "Real estate explainer",
+        "href": "/homes-by-westbay-real-estate-explainer-video/"
+      }
+    ]
   },
   "results": {
     "h2": "Work that",
@@ -24,8 +55,22 @@
         "story": "Character design, 7 backgrounds and a finished 1-minute episode for an indie creator.",
         "video": "larry-n-leonard",
         "href": "/larry-n-leonard-adult-animated-comedy-pilot/",
-        "who": "Angelo C., Creator",
-        "tint": "pink"
+        "tint": "pink",
+        "metrics": [
+          {
+            "value": "1:06",
+            "label": "pilot episode"
+          },
+          {
+            "value": "7 + 7",
+            "label": "characters · backgrounds"
+          }
+        ],
+        "quote": {
+          "text": "This was by far my best experience. Communicative, professional, and more importantly efficient with A grade skill.",
+          "who": "Angelo C., Creator, Larry N' Leonard · Tampa, FL",
+          "source": "Google review"
+        }
       },
       {
         "client": "BitBrawl",
@@ -34,9 +79,23 @@
         "story": "Frame-by-frame fight animation and teasers for a game launch.",
         "video": "bitbrawl-retake-10s-1",
         "href": "/bitbrawl/",
-        "who": "[client name, title]",
         "tint": "yellow",
-        "poster": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg"
+        "poster": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+        "metrics": [
+          {
+            "value": "1 min",
+            "label": "trailer + 10s and 15s teasers"
+          },
+          {
+            "value": "3",
+            "label": "character turnarounds"
+          }
+        ],
+        "facts": [
+          "Frame-by-frame 2D fight animation",
+          "Female warrior vs. alien adversary in a full arena environment",
+          "Cinematic sound design"
+        ]
       },
       {
         "client": "Bitzer AG",
@@ -45,8 +104,22 @@
         "story": "A 2D explainer with German voiceover and subtitles for a Swiss bathroom and plumbing company.",
         "video": "bitzer-ag-animated-explainer-video-final-magic-motion-studio",
         "href": "/bitzer-ag-animated-explainer-video/",
-        "who": "[client name, title]",
-        "tint": "panel"
+        "tint": "panel",
+        "metrics": [
+          {
+            "value": "8",
+            "label": "scenes"
+          },
+          {
+            "value": "German",
+            "label": "voiceover + subtitles"
+          }
+        ],
+        "facts": [
+          "Character-led 2D explainer",
+          "Bathroom renovation, start to finish",
+          "Home services brand"
+        ]
       },
       {
         "client": "Bee-Bot",
@@ -55,14 +128,29 @@
         "story": "A mascot-led 2D series that teaches kids to code through adventure.",
         "video": "beebot-session1-animation",
         "href": "/bee-bot-educational-animation/",
-        "who": "[client name, title]",
-        "tint": "pink"
+        "tint": "pink",
+        "metrics": [
+          {
+            "value": "6",
+            "label": "sessions"
+          },
+          {
+            "value": "Ages 3–7",
+            "label": "early childhood"
+          }
+        ],
+        "facts": [
+          "Educational coding series",
+          "Treasure Island adventure format",
+          "Pacing tuned for young viewers"
+        ]
       }
     ]
   },
   "work": {
     "h2": "Pick a style.",
-    "h2Accent": "See it moving."
+    "h2Accent": "See it moving.",
+    "lead": "Explainers, anime, 2D and 3D. Filter by style, then watch the reel."
   },
   "why": {
     "h2": "Why teams",

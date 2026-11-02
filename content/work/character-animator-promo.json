@@ -1,0 +1,63 @@
+{
+  "slug": "character-animator-promo",
+  "path": "/work/character-animator-promo/",
+  "title": "Zayd & Friends Promo",
+  "industry": "education",
+  "format": "motion",
+  "tags": [
+    "Motion graphics",
+    "Education"
+  ],
+  "year": 2025,
+  "duration": "0:31",
+  "source": "PORT/2025-11_Learning-Roots_Character-Animator-Promo.zip",
+  "seo": {
+    "title": "Zayd & Friends Vertical Promo Case Study | Magic Motion Studio",
+    "description": "A 31-second vertical promo for a kids' learning brand, animated with Adobe Character Animator and After Effects, with lip sync to the final voiceover."
+  },
+  "summary": "A 31-second vertical promo for a kids' learning brand, animated in Adobe Character Animator and After Effects.",
+  "approach": "A rigged character with a full mouth chart for lip sync to the final voiceover, cut as a 9:16 social promo.",
+  "metrics": [
+    {
+      "value": "0:31",
+      "label": "vertical 9:16 promo"
+    },
+    {
+      "value": "Character Animator",
+      "label": "+ After Effects"
+    }
+  ],
+  "quote": {
+    "text": "“Professional and courteous; we were very happy with Magic Motion Studio's work and their ability to make required adjustments.”",
+    "who": "Azhar M., Learning Roots",
+    "source": "Google review"
+  },
+  "video": {
+    "preview": "/video/character-animator-promo-preview.mp4",
+    "poster": "/video/character-animator-promo-poster.jpg",
+    "durationISO": "PT31S",
+    "aspect": "9/16"
+  },
+  "frames": {
+    "Character rig": [
+      {
+        "src": "/work-assets/character-animator-promo/33be2340-08cf-46e8-a2ae-e41e679dddf5.jpg",
+        "alt": "Mouth chart for lip sync and the lead character",
+        "w": 635,
+        "h": 350
+      }
+    ]
+  },
+  "credits": [
+    "Rigging, animation, edit: Magic Motion Studio"
+  ],
+  "services": [
+    "/motion-graphics-services/",
+    "/explainer-video-production/"
+  ],
+  "related": [
+    "/bee-bot-educational-animation/",
+    "/work/young-lyre-animated-series/",
+    "/work/saas-product-explainer/"
+  ]
+}

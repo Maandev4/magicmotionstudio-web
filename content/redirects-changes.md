@@ -1,6 +1,6 @@
 # Redirect changes for owner approval
 
-Generated 2026-11-02 by `scripts/build-redirects.ts`. 916 rules total: 373 unchanged from live, **543 changed or new** (below). All 301s are single-hop to a page that returns 200 on the new site.
+Generated 2026-11-02 by `scripts/build-redirects.ts`. 917 rules total: 373 unchanged from live, **544 changed or new** (below). All 301s are single-hop to a page that returns 200 on the new site.
 
 | Group | Rules |
 |---|---|
@@ -14,6 +14,7 @@ Generated 2026-11-02 by `scripts/build-redirects.ts`. 916 rules total: 373 uncha
 | SEO-AUDIT §6.2 / CLAUDE.md 3.4 | 2 |
 | dead internal link → same post | 2 |
 | CLAUDE.md Phase 3.4 | 1 |
+| owner D-4: Dolan retired → 2D studio | 1 |
 | owner: dead internal link | 1 |
 | owner-approved 410 (WP/WooCommerce/Events junk) | 396 |
 | owner: /portfolio/* → case study else /animation-portfolio/ | 7 |
@@ -206,6 +207,12 @@ Generated 2026-11-02 by `scripts/build-redirects.ts`. 916 rules total: 373 uncha
 | Source | Live today | New |
 |---|---|---|
 | `/comments/feed/` | 301 → `/` | 301 → `/feed/` |
+
+## owner D-4: Dolan retired → 2D studio (1)
+
+| Source | Live today | New |
+|---|---|---|
+| `/dolan-christmas-animation/` | 200 (noindex) | 301 → `/2d-animation-studio/` |
 
 ## owner: dead internal link (1)
 

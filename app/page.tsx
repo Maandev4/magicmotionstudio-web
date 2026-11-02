@@ -9,6 +9,8 @@ import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { WorkFilter, type WorkItem } from "@/components/home/WorkFilter";
 import { QuotePanel } from "@/components/QuotePanel";
 import { StickyCta } from "@/components/StickyCta";
+import { Demo } from "@/components/Demo";
+import { ReviewCard } from "@/components/home/ReviewCard";
 
 export const dynamic = "force-static";
 export function generateMetadata() {
@@ -28,7 +30,7 @@ const cols: Tile[][] = [
   [
     { kind: "video", name: "larry-n-leonard", alt: "Larry N' Leonard adult animated pilot preview" },
     { kind: "img", src: `${U}/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg`, alt: "Anime-style driving scene animation" },
-    { kind: "video", name: "Japan-Style-Anime", alt: "Japanese-style anime animation preview" },
+    { kind: "video", name: "Japanese-Style-Animation_2", alt: "Japanese-style anime animation preview" },
   ],
   [
     { kind: "video", name: "Video-05_Software-Development_V3", alt: "Enter Tech software development explainer preview" },
@@ -78,9 +80,16 @@ export default function Home() {
   const work: WorkItem[] = [
     { title: "Larry N' Leonard", tag: "2D", href: "/larry-n-leonard-adult-animated-comedy-pilot/", img: `${U}/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg`, alt: "Larry N' Leonard adult animated sitcom characters" },
     { title: "BitBrawl", tag: "Anime", href: "/bitbrawl/", img: `${U}/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg`, alt: "BitBrawl anime fight scene" },
-    ...h.work.items.map((w) => ({ ...w, tag: /bee-?bot/i.test(w.title) ? "2D" : "Explainer" })),
-    { title: "Japanese-style anime", tag: "Anime", href: "/anime-animation-studio/", img: `${U}/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg`, alt: "Anime female warrior character design" },
-    { title: "3D character shot", tag: "3D", href: "/3d-animation/", img: "/video/3D-Animation-poster.jpg", alt: "3D character animation shot" },
+    ...h.work.items.map((w) => ({
+      ...w,
+      tag: /bee-?bot/i.test(w.title) ? "2D" : "Explainer",
+      // US visitors: Bitzer still without the burned-in German subtitles.
+      img: /bitzer/i.test(w.title) ? "/video/bitzer-ag-animated-explainer-video-final-magic-motion-studio-poster.jpg" : w.img,
+    })),
+    { title: "Japanese-style anime", tag: "Anime", href: "/work/japanese-style-anime/", img: "/work-assets/japanese-style-anime/still-2.jpg", alt: "Japanese-style anime character with a magic portal" },
+    { title: "3D character reel", tag: "3D", href: "/work/3d-character-animation-reel/", img: "/work-assets/3d-character-animation-reel/still-3.jpg", alt: "Stylized 3D general at his desk" },
+    { title: "Noir action short", tag: "2D", href: "/work/noir-action-animation/", img: "/video/noir-action-animation-poster.jpg", alt: "Noir action animation: muscle car at dusk" },
+    { title: "SaaS product explainer", tag: "Explainer", href: "/work/saas-product-explainer/", img: "/work-assets/saas-product-explainer/still-3.jpg", alt: "SaaS product UI animation" },
   ];
   // Held claim (owner, 2026-11-02): drop the FAQ paragraph citing "96%" until a source is confirmed.
   const faq = h.faq.items.map((f) => ({ ...f, a: f.a.replace(/<p>[^]*?96%[^]*?<\/p>/, "") }));
@@ -105,11 +114,15 @@ export default function Home() {
           <ul className="flex flex-wrap items-center gap-x-3.5 gap-y-2 text-sm text-muted">
             <li>
               <span aria-hidden className="mr-1.5 tracking-[2px] text-star">★★★★★</span>
-              <strong className="text-ink">5.0</strong> on Google
+              <Demo note="owner to confirm: 5.0 on Google">
+                <strong className="text-ink">5.0</strong> on Google
+              </Demo>
             </li>
             <li aria-hidden className="text-line-3">|</li>
             <li>
-              <strong className="text-ink">1,000+</strong> videos delivered
+              <Demo note="owner to confirm: 1,000+ videos delivered">
+                <strong className="text-ink">1,000+</strong> videos delivered
+              </Demo>
             </li>
             <li aria-hidden className="text-line-3">|</li>
             <li>
@@ -135,10 +148,13 @@ export default function Home() {
       {/* 2. Logo strip */}
       <section className="mx-auto max-w-[1360px] px-4 pt-16 text-center sm:px-8 lg:pt-20">
         <p className="text-[clamp(20px,2vw,26px)] tracking-[-0.02em] text-ink-2">{copy.logos.headline}</p>
-        <ul className="mt-8 grid grid-cols-2 border-y border-line sm:grid-cols-4 lg:grid-cols-8">
-          {Array.from({ length: copy.logos.count }, (_, i) => (
-            <li key={i} className="flex h-24 items-center justify-center border-line text-sm font-semibold tracking-wide text-faint [&:not(:last-child)]:border-r">
-              [CLIENT LOGO]
+        <ul className="mt-8 flex flex-wrap justify-center gap-3">
+          {copy.logos.pills.map((p) => (
+            <li key={p.href}>
+              <Link href={p.href} className="inline-flex min-h-11 items-center gap-2 rounded-full border border-line-2 bg-paper px-5 text-sm hover:border-ink">
+                <span className="font-semibold">{p.name}</span>
+                <span className="text-faint">{p.format}</span>
+              </Link>
             </li>
           ))}
         </ul>
@@ -152,19 +168,11 @@ export default function Home() {
         </div>
         <div className="mt-14 flex flex-col gap-6">
           {copy.results.rows.map((r) => (
-            <article key={r.client} className="grid gap-5 lg:grid-cols-[300px_minmax(0,1fr)_300px]">
+            <article key={r.client} className="grid gap-5 items-center lg:grid-cols-[280px_minmax(0,1fr)_320px]">
               <div className="flex flex-col gap-3.5 py-2">
                 <span className="text-[13px] text-faint">{r.tag}</span>
                 <h3 className="text-[22px] font-semibold leading-snug tracking-[-0.02em]">{r.headline}</h3>
                 <p className="text-[15px] leading-relaxed text-muted">{r.story}</p>
-                <dl className="mt-auto grid grid-cols-2 gap-2.5">
-                  {[0, 1].map((k) => (
-                    <div key={k} className="rounded-2xl border border-line-2 bg-panel p-3.5 text-center">
-                      <dt className="text-[22px] font-semibold">[0]</dt>
-                      <dd className="text-xs text-faint">[metric]</dd>
-                    </div>
-                  ))}
-                </dl>
               </div>
               <Link href={r.href} aria-label={`${r.client} case study`} className="relative block aspect-video overflow-hidden rounded-[20px] border border-line">
                 <PreviewVideo src={`/video/${r.video}-preview.mp4`} poster={"poster" in r && r.poster ? r.poster : `/video/${r.video}-poster.jpg`} label={`${r.client} video preview`} className="absolute inset-0 size-full object-cover" />
@@ -174,9 +182,30 @@ export default function Home() {
               </Link>
               <div className={`flex flex-col gap-4 rounded-[20px] border border-line p-6 ${r.tint === "pink" ? "bg-pink-tint" : r.tint === "yellow" ? "bg-yellow-tint" : "bg-panel-2"}`}>
                 <span className="text-xl font-semibold">{r.client}</span>
-                <p className="text-[17px] leading-snug">“[approved client quote]”</p>
-                <span className="text-[13px] text-muted">{r.who}</span>
-                <Link href={r.href} className="mt-auto rounded-full bg-ink px-5 py-3.5 text-center text-[15px] font-semibold text-paper hover:bg-ink-2">
+                {"quote" in r && r.quote ? (
+                  <figure>
+                    <blockquote className="text-[16px] leading-snug">“{r.quote.text}”</blockquote>
+                    <figcaption className="mt-2 text-[13px] text-muted">
+                      {r.quote.who} · {r.quote.source}
+                    </figcaption>
+                  </figure>
+                ) : (
+                  <div>
+                    <p className="text-sm font-semibold">▶ Watch the film</p>
+                    <ul className="mt-2 flex flex-col gap-1 text-[14px] text-muted">
+                      {"facts" in r && r.facts?.map((f) => <li key={f}>· {f}</li>)}
+                    </ul>
+                  </div>
+                )}
+                <dl className="grid grid-cols-2 gap-2.5">
+                  {r.metrics.map((m) => (
+                    <div key={m.label} className="rounded-2xl border border-line-2 bg-paper/70 p-3 text-center">
+                      <dt className="text-xl font-semibold leading-tight">{m.value}</dt>
+                      <dd className="mt-0.5 text-xs leading-snug text-faint">{m.label}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <Link href={r.href} className="rounded-full bg-ink px-5 py-3 text-center text-[15px] font-semibold text-paper hover:bg-ink-2">
                   Read case study
                 </Link>
               </div>
@@ -187,8 +216,19 @@ export default function Home() {
 
       {/* 4. Filterable work + reel */}
       <Wrap id="reel">
-        <div className="grid items-end gap-8 lg:grid-cols-2">
-          <H2 a={copy.work.h2} b={copy.work.h2Accent} />
+        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+          <div>
+            <H2 a={copy.work.h2} b={copy.work.h2Accent} />
+            <Sub>{copy.work.lead}</Sub>
+            <div className="mt-7 flex flex-wrap gap-3">
+              <a href="#book" className="inline-flex min-h-12 items-center rounded-full bg-yellow px-6 font-semibold text-ink hover:brightness-95">
+                Get a price in 24h
+              </a>
+              <Link href="/animation-portfolio/" className="inline-flex min-h-12 items-center rounded-full border border-line-3 px-6 font-medium hover:border-ink">
+                See all work
+              </Link>
+            </div>
+          </div>
           <YouTubeFacade embed={h.work.reel} title={h.work.reelTitle} />
         </div>
         <div className="mt-10">
@@ -198,9 +238,10 @@ export default function Home() {
 
       {/* 5. Why us */}
       <Wrap>
-        <div className="grid gap-12 lg:grid-cols-2">
+        <div className="grid items-center gap-12 lg:grid-cols-2">
           <div>
             <H2 a={copy.why.h2} b={copy.why.h2Accent} />
+            <Sub>One studio for script, art, voice, animation and sound. Fixed price, fixed timeline.</Sub>
             <dl className="mt-8 grid grid-cols-3 gap-3">
               {copy.why.stats.map((s) => (
                 <div key={s.value} className="rounded-2xl border border-line-2 bg-panel p-4">
@@ -282,19 +323,16 @@ export default function Home() {
         <div className="flex flex-wrap items-end justify-between gap-4">
           <H2 a={copy.reviews.h2} b={copy.reviews.h2Accent} />
           <p className="text-sm text-muted">
-            <span aria-hidden className="mr-1.5 tracking-[2px] text-star">★★★★★</span>
-            <strong className="text-ink">5.0</strong> Google reviews
+            <Demo note="owner to confirm: 5.0 on Google">
+              <span aria-hidden className="mr-1.5 tracking-[2px] text-star">★★★★★</span>
+              <strong className="text-ink">5.0</strong> Google reviews
+            </Demo>
           </p>
         </div>
-        <ul className="mt-10 gap-4 md:columns-2 lg:columns-3">
+        <ul className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
           {h.reviews.items.map((r) => (
-            <li key={r.name} className="mb-4 flex break-inside-avoid flex-col gap-4 rounded-[20px] border border-line bg-panel p-6">
-              <span aria-label="5 out of 5 stars" className="tracking-[2px] text-star">★★★★★</span>
-              <p className="text-[15px] leading-relaxed">{r.text}</p>
-              <p className="text-sm">
-                <strong className="font-semibold">{r.name}</strong>
-                <span className="block text-faint">{r.role}</span>
-              </p>
+            <li key={r.name} className="flex">
+              <ReviewCard {...r} />
             </li>
           ))}
         </ul>

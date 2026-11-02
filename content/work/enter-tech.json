@@ -1,0 +1,51 @@
+{
+  "slug": "enter-tech",
+  "path": "/educational-animation-series/",
+  "title": "Enter Tech",
+  "client": "INCO Academy",
+  "industry": "education",
+  "format": "explainer",
+  "tags": [
+    "Explainer",
+    "Education"
+  ],
+  "year": 2026,
+  "duration": "7 episodes",
+  "source": "uploads/2026/06/Video-05_Software-Development_V3.mp4 (1 of 7)",
+  "summary": "A 7-episode educational animation series for INCO Academy: each episode introduces a complete IT career.",
+  "approach": "A recurring presenter, one IT career per episode, and a consistent visual system across the series.",
+  "metrics": [
+    {
+      "value": "7",
+      "label": "episodes"
+    },
+    {
+      "value": "1 career",
+      "label": "per episode"
+    }
+  ],
+  "facts": [
+    "Series built for adult learners",
+    "Software development, UX design, cybersecurity and more",
+    "Consistent presenter and look across episodes"
+  ],
+  "video": {
+    "youtube": "qxxNJQgj1L8",
+    "preview": "/video/Video-05_Software-Development_V3-preview.mp4",
+    "poster": "/video/Video-05_Software-Development_V3-poster.jpg",
+    "durationISO": "PT45S",
+    "uploadDate": "2026-06-14T10:16:52+00:00",
+    "aspect": "16/9"
+  },
+  "credits": [
+    "Script, character design, animation: Magic Motion Studio"
+  ],
+  "services": [
+    "/explainer-video-production/"
+  ],
+  "related": [
+    "/bee-bot-educational-animation/",
+    "/bitzer-ag-animated-explainer-video/",
+    "/work/saas-product-explainer/"
+  ]
+}

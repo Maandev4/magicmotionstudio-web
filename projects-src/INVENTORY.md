@@ -45,7 +45,7 @@ Not found in any folder: **Dolan** zip (master `Dolan.mp4` is in PORT2), **Homes
 | Group | Files (resolution, length) | Likely project | Status |
 |---|---|---|---|
 | Dolan | `Dolan.mp4` 1080p 19 s | Live case study `/dolan-…/` | ASK |
-| FK | `FK_10.9` 3840×2160 62 s, `…fk_10.15__3840x2160` 4K 62 s, `…fk_10.13__1080x1920` vertical 62 s | Unknown client "FK". **Only 4K masters in the set: ideal hero material** | ASK |
+| FK | `FK_10.9` 3840×2160 62 s, `…fk_10.15__3840x2160` 4K 62 s, `…fk_10.13__1080x1920` vertical 62 s | **= Par Johansson noir project (row 9)**: same 62.3 s length, dates match the zip's `FINAL_4K_2024-10-15` / `FINAL_1080_2024-10-13` ("FK" = Frank-Miller-style). Identified 2026-11-02 | → row 9 |
 | Hyper Ep02 | `Hyper Ep02_Animatic` 1080p 88 s, `hyper_720p`, `hyper.mp4`, `-8270…mp4` 720p 88 s; + Project Files: backgrounds (23 stills), `retas` (10 clips) | Anime/2D series episode | ASK |
 | 5-minute piece, 3 cuts | `First Cut`, `Second Cut`, `Third-Cut`, `Final Video` (all 1080p, 5:15) | Unknown | ASK |
 | Case study 2 | `casestudy2 (1).mp4` (+ duplicate) 1080p 5:05 | Unknown, maybe the Armorteria video | ASK |

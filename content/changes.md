@@ -2,7 +2,7 @@
 
 Every rewrite: before/after title, H1, meta. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
-## / (homepage) · 2026-11-02 · DRAFT (copy deck: content/copy/home-deck.md)
+## / (homepage) · 2026-11-02 · APPROVED by owner (ships with launch; daily US monitoring for 14 days, partial-revert rule)
 
 | Field | Before (live) | After |
 |---|---|---|
