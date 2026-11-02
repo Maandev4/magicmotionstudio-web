@@ -9,7 +9,7 @@ Generated 2026-11-02 by `scripts/build-redirects.ts`. 916 rules total: 376 uncha
 | SEO-AUDIT §6.2: matching explainer city page | 12 |
 | dead internal link → closest live page | 3 |
 | SEO-AUDIT §6.2: anime intent → anime page | 96 |
-| owner: dead internal link (recommend /anime-pilot-production-studio/) | 1 |
+| owner-approved: dead internal link → exact match | 2 |
 | CLAUDE.md 3.4: noindex author archive → /about-us/ | 4 |
 | SEO-AUDIT §6.2 / CLAUDE.md 3.4 | 2 |
 | dead internal link → same post | 2 |
@@ -17,7 +17,6 @@ Generated 2026-11-02 by `scripts/build-redirects.ts`. 916 rules total: 376 uncha
 | owner: dead internal link | 1 |
 | owner-approved 410 (WP/WooCommerce/Events junk) | 396 |
 | owner: /portfolio/* → case study else /animation-portfolio/ | 7 |
-| owner: dead internal link (recommend /vtuber-animation-studio-usa/) | 1 |
 
 ## SEO-AUDIT §6.2: redirect-to-home → relevant page (5)
 
@@ -169,11 +168,12 @@ Generated 2026-11-02 by `scripts/build-redirects.ts`. 916 rules total: 376 uncha
 | `/anime-animation-services-in-wichita-ks/` | 301 → `/2d-animation-studio/` | 301 → `/anime-animation-studio/` |
 | `/anime-animation-services-in-winston-salem-nc/` | 301 → `/2d-animation-studio/` | 301 → `/anime-animation-studio/` |
 
-## owner: dead internal link (recommend /anime-pilot-production-studio/) (1)
+## owner-approved: dead internal link → exact match (2)
 
 | Source | Live today | New |
 |---|---|---|
-| `/anime-pilot-production/` | 404 | 301 → `/anime-animation-studio/` |
+| `/anime-pilot-production/` | 404 | 301 → `/anime-pilot-production-studio/` |
+| `/vtuber-animation-studio/` | 404 | 301 → `/vtuber-animation-studio-usa/` |
 
 ## CLAUDE.md 3.4: noindex author archive → /about-us/ (4)
 
@@ -623,16 +623,3 @@ Generated 2026-11-02 by `scripts/build-redirects.ts`. 916 rules total: 376 uncha
 | `/portfolio/selection-project/` | 301 → `/` | 301 → `/animation-portfolio/` |
 | `/portfolio/under-the-clouds/` | 301 → `/` | 301 → `/animation-portfolio/` |
 
-## owner: dead internal link (recommend /vtuber-animation-studio-usa/) (1)
-
-| Source | Live today | New |
-|---|---|---|
-| `/vtuber-animation-studio/` | 404 | 301 → `/anime-animation-studio/` |
-
-## Behavior changes (not per-URL)
-
-| Case | Live today | New |
-|---|---|---|
-| Uppercase path, e.g. `/2D-Animation-Studio/` | 200 (duplicate of the lowercase page) | 301 → lowercase (SEO-MASTER §1: lowercase) |
-| Missing trailing slash | 301 → slash | 301 → slash, or straight to the final target if it's a legacy URL (one hop) |
-| Query strings (`?utm_…`) on redirects | kept | kept |
