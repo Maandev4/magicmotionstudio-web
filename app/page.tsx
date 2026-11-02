@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getHome } from "@/lib/home";
 import { toMetadata } from "@/lib/seo";
 import site from "@/content/site.json";
+import copy from "@/content/copy/home.json";
 import { PreviewVideo } from "@/components/PreviewVideo";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { WorkFilter, type WorkItem } from "@/components/home/WorkFilter";
@@ -15,82 +16,91 @@ export function generateMetadata() {
 }
 
 const U = "/wp-content/uploads";
-type Tile = { kind: "img"; src: string; alt: string; ratio: string } | { kind: "video"; name: string; alt: string; ratio: string } | { kind: "stat"; big: string; label: string; tone: "yellow" | "pink" | "panel" | "cream"; ratio: string };
+type Tile = { kind: "img"; src: string; alt: string } | { kind: "video"; name: string; alt: string } | { kind: "stat"; big: string; label: string; tone: "yellow" | "pink" };
 
-// Hero work tiles: real frames + preview loops + live stats (no invented numbers).
+// Calmer hero: three equal columns, all tiles 4:5, two stat tiles total, slow drift.
 const cols: Tile[][] = [
   [
-    { kind: "img", src: `${U}/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg`, alt: "Anime female warrior character design by Magic Motion Studio", ratio: "4/5" },
-    { kind: "stat", big: "1,000+", label: "videos delivered", tone: "yellow", ratio: "1/1" },
-    { kind: "video", name: "bitzer-ag-animated-explainer-video-final-magic-motion-studio", alt: "Bitzer AG 2D explainer video preview", ratio: "4/5" },
-    { kind: "img", src: `${U}/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg`, alt: "Educational explainer video animation frame", ratio: "1/1" },
+    { kind: "img", src: `${U}/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg`, alt: "Anime female warrior character design by Magic Motion Studio" },
+    { kind: "video", name: "bitzer-ag-animated-explainer-video-final-magic-motion-studio", alt: "Bitzer AG 2D explainer video preview" },
+    { kind: "stat", big: "$2,500", label: "starting price", tone: "yellow" },
   ],
   [
-    { kind: "img", src: `${U}/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg`, alt: "Anime-style driving scene animation", ratio: "3/4" },
-    { kind: "stat", big: "3-4wk", label: "average delivery", tone: "panel", ratio: "1/1" },
-    { kind: "video", name: "Japan-Style-Anime", alt: "Japanese-style anime animation preview", ratio: "4/5" },
-    { kind: "stat", big: "5.0 ★", label: "Google rating", tone: "pink", ratio: "1/1" },
+    { kind: "video", name: "larry-n-leonard", alt: "Larry N' Leonard adult animated pilot preview" },
+    { kind: "img", src: `${U}/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg`, alt: "Anime-style driving scene animation" },
+    { kind: "video", name: "Japan-Style-Anime", alt: "Japanese-style anime animation preview" },
   ],
   [
-    { kind: "video", name: "Video-05_Software-Development_V3", alt: "Software development explainer animation preview", ratio: "4/5" },
-    { kind: "img", src: `${U}/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg`, alt: "Anime action fight scene animation", ratio: "1/1" },
-    { kind: "stat", big: "$2,500", label: "starting price", tone: "cream", ratio: "1/1" },
-    { kind: "video", name: "beebot-session1-animation", alt: "Bee Bot educational animation preview", ratio: "3/4" },
+    { kind: "video", name: "Video-05_Software-Development_V3", alt: "Enter Tech software development explainer preview" },
+    { kind: "stat", big: "3–4 wks", label: "brief to final cut", tone: "pink" },
+    { kind: "img", src: `${U}/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg`, alt: "BitBrawl anime action fight scene" },
   ],
 ];
-const tone = { yellow: "bg-yellow text-ink", pink: "bg-pink text-paper", panel: "bg-panel-2 text-ink", cream: "bg-yellow-tint text-ink" } as const;
+const speeds = ["90s", "110s", "100s"];
 
 function TileView({ t, eager }: { t: Tile; eager: boolean }) {
-  const box = "relative overflow-hidden rounded-[18px] border border-line";
+  const box = "relative aspect-[4/5] overflow-hidden rounded-[20px] border border-line";
   if (t.kind === "stat")
     return (
-      <div className={`${box} flex flex-col justify-end p-3 sm:p-[18px] ${tone[t.tone]}`} style={{ aspectRatio: t.ratio }}>
-        <span className="text-[22px] font-semibold leading-none tracking-[-0.03em] sm:text-[40px]">{t.big}</span>
-        <span className="mt-1.5 text-[11px] leading-tight opacity-80 sm:text-[13px]">{t.label}</span>
+      <div className={`${box} flex flex-col justify-end p-4 sm:p-5 ${t.tone === "yellow" ? "bg-yellow text-ink" : "bg-pink text-paper"}`}>
+        <span className="text-[24px] font-semibold leading-none tracking-[-0.03em] sm:text-[40px]">{t.big}</span>
+        <span className="mt-2 text-xs opacity-85 sm:text-sm">{t.label}</span>
       </div>
     );
   if (t.kind === "video")
     return (
-      <div className={box} style={{ aspectRatio: t.ratio }}>
+      <div className={box}>
         <PreviewVideo src={`/video/${t.name}-preview.mp4`} poster={`/video/${t.name}-poster.jpg`} label={t.alt} className="absolute inset-0 size-full object-cover" />
       </div>
     );
   return (
-    <div className={box} style={{ aspectRatio: t.ratio }}>
+    <div className={box}>
       <Image src={t.src} alt={t.alt} fill priority={eager} sizes="(min-width: 1024px) 15vw, 30vw" className="object-cover" />
     </div>
   );
 }
 
-const Eyebrow = ({ children }: { children: React.ReactNode }) => <p className="text-[13px] font-medium uppercase tracking-[0.08em] text-faint">{children}</p>;
-const H2 = ({ html, className = "" }: { html: string; className?: string }) => (
-  <h2 className={`h-live text-[clamp(34px,3.6vw,54px)] font-semibold leading-[1.05] tracking-[-0.035em] ${className}`} dangerouslySetInnerHTML={{ __html: html }} />
+const Accent = ({ children }: { children: React.ReactNode }) => <span className="font-serif font-normal italic text-pink">{children}</span>;
+const H2 = ({ a, b, className = "" }: { a: string; b?: string; className?: string }) => (
+  <h2 className={`text-[clamp(34px,3.8vw,56px)] font-semibold leading-[1.04] tracking-[-0.035em] ${className}`}>
+    {a} {b && <Accent>{b}</Accent>}
+  </h2>
+);
+const Sub = ({ children, className = "" }: { children: React.ReactNode; className?: string }) => <p className={`mt-4 max-w-[56ch] text-lg leading-relaxed text-muted ${className}`}>{children}</p>;
+const Wrap = ({ id, children, className = "" }: { id?: string; children: React.ReactNode; className?: string }) => (
+  <section id={id} className={`mx-auto max-w-[1360px] px-4 pt-24 sm:px-8 lg:pt-32 ${className}`}>
+    {children}
+  </section>
 );
 
 export default function Home() {
   const h = getHome();
   const work: WorkItem[] = [
-    ...h.work.items.map((w) => ({ ...w, tag: /anime|bitbrawl/i.test(w.title) ? "Anime" : /bee-?bot/i.test(w.title) ? "2D" : /educational|explainer|corporate/i.test(w.title) ? "Explainer" : "2D" })),
-    { title: "BitBrawl: game trailer", tag: "Anime", href: "/bitbrawl/", img: `${U}/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg`, alt: "BitBrawl anime fight scene" },
-    { title: "Larry N' Leonard: adult pilot", tag: "2D", href: "/larry-n-leonard-adult-animated-comedy-pilot/", img: `${U}/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg`, alt: "Adult animated sitcom characters" },
+    { title: "Larry N' Leonard", tag: "2D", href: "/larry-n-leonard-adult-animated-comedy-pilot/", img: `${U}/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg`, alt: "Larry N' Leonard adult animated sitcom characters" },
+    { title: "BitBrawl", tag: "Anime", href: "/bitbrawl/", img: `${U}/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg`, alt: "BitBrawl anime fight scene" },
+    ...h.work.items.map((w) => ({ ...w, tag: /bee-?bot/i.test(w.title) ? "2D" : "Explainer" })),
+    { title: "Japanese-style anime", tag: "Anime", href: "/anime-animation-studio/", img: `${U}/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg`, alt: "Anime female warrior character design" },
+    { title: "3D character shot", tag: "3D", href: "/3d-animation/", img: "/video/3D-Animation-poster.jpg", alt: "3D character animation shot" },
   ];
+  // Held claim (owner, 2026-11-02): drop the FAQ paragraph citing "96%" until a source is confirmed.
+  const faq = h.faq.items.map((f) => ({ ...f, a: f.a.replace(/<p>[^]*?96%[^]*?<\/p>/, "") }));
   return (
     <>
-      {/* 1. Split hero */}
-      <section className="mx-auto flex max-w-[1400px] flex-col gap-8 px-4 pt-6 sm:px-8 lg:min-h-[760px] lg:flex-row">
-        <div className="glow relative flex flex-col justify-center gap-7 rounded-[28px] border border-line px-6 py-12 sm:px-14 sm:py-16 lg:flex-[1_1_520px]">
-          <span className="self-start rounded-full border border-line-2 bg-paper px-3.5 py-1.5 text-[13px] font-medium text-[#4a4850]">Explainer &amp; anime studio · serving US brands</span>
-          <h1 className="text-[clamp(44px,5vw,76px)] font-semibold leading-none tracking-[-0.04em] [&_.acc-pink]:text-pink [&_.row1]:block [&_.row2]:block [&_.row3]:block [&_.row3]:font-serif [&_.row3]:font-normal [&_.row3]:italic">
-            <span dangerouslySetInnerHTML={{ __html: h.hero.h1Html }} />
+      {/* 1. Hero */}
+      <section className="mx-auto grid max-w-[1360px] gap-6 px-4 pt-4 sm:px-8 lg:grid-cols-2 lg:gap-8">
+        <div className="glow flex flex-col justify-center gap-7 rounded-[28px] border border-line px-6 py-12 sm:px-12 sm:py-14 lg:min-h-[640px]">
+          <span className="self-start rounded-full border border-line-2 bg-paper px-3.5 py-1.5 text-[13px] font-medium text-ink-2">{copy.hero.badge}</span>
+          <h1 className="text-[clamp(44px,5.2vw,80px)] font-semibold leading-[0.98] tracking-[-0.04em]">
+            {copy.hero.h1} <Accent>{copy.hero.h1Accent}</Accent>
           </h1>
-          <p className="max-w-[46ch] text-lg leading-relaxed text-muted">{h.hero.sub}</p>
+          <p className="max-w-[44ch] text-lg leading-relaxed text-muted">{copy.hero.sub}</p>
           <div className="flex flex-wrap gap-3">
             <a href="#book" className="inline-flex min-h-12 items-center rounded-full bg-yellow px-6 font-semibold text-ink hover:brightness-95">
-              Get a price in 24h
+              {copy.hero.primary}
             </a>
-            <Link href={h.hero.ctas[0]?.href ?? "/animation-portfolio/"} className="inline-flex min-h-12 items-center rounded-full border border-line-3 bg-paper px-6 font-medium hover:border-ink">
-              ▶ {h.hero.ctas[0]?.label.replace(/\s*→$/, "") ?? "See Our Work"}
-            </Link>
+            <a href="#reel" className="inline-flex min-h-12 items-center rounded-full border border-line-3 bg-paper px-6 font-medium hover:border-ink">
+              ▶ {copy.hero.secondary}
+            </a>
           </div>
           <ul className="flex flex-wrap items-center gap-x-3.5 gap-y-2 text-sm text-muted">
             <li>
@@ -107,10 +117,10 @@ export default function Home() {
             </li>
           </ul>
         </div>
-        <div aria-label="Recent work" role="region" className="grid h-[520px] grid-cols-3 gap-3 overflow-hidden rounded-[28px] sm:h-[760px] sm:gap-3.5 lg:flex-[1_1_560px]">
+        <div aria-label="Recent work" role="region" className="grid h-[460px] grid-cols-3 gap-3 overflow-hidden rounded-[28px] sm:h-[640px] sm:gap-4">
           {cols.map((col, i) => (
             <div key={i} className="overflow-hidden">
-              <div className={`flex flex-col gap-3 sm:gap-3.5 ${i === 1 ? "col-down" : "col-up"}`} style={i === 2 ? { animationDuration: "52s" } : undefined}>
+              <div className={`flex flex-col gap-3 sm:gap-4 ${i === 1 ? "col-down" : "col-up"}`} style={{ animationDuration: speeds[i] }}>
                 {[...col, ...col].map((t, j) => (
                   <div key={j} aria-hidden={j >= col.length || undefined}>
                     <TileView t={t} eager={j === 0 && i === 0} />
@@ -122,67 +132,106 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 2. Work we're proud of: reel + live intro */}
-      <section id="work" className="mx-auto max-w-[1400px] px-4 pt-28 sm:px-8 lg:pt-36">
-        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-          <div>
-            <H2 html={h.work.h2Html} />
-            <div className="prose-live mt-6 text-[17px] leading-relaxed text-muted [&_span]:text-star" dangerouslySetInnerHTML={{ __html: h.work.intro }} />
-          </div>
+      {/* 2. Logo strip */}
+      <section className="mx-auto max-w-[1360px] px-4 pt-16 text-center sm:px-8 lg:pt-20">
+        <p className="text-[clamp(20px,2vw,26px)] tracking-[-0.02em] text-ink-2">{copy.logos.headline}</p>
+        <ul className="mt-8 grid grid-cols-2 border-y border-line sm:grid-cols-4 lg:grid-cols-8">
+          {Array.from({ length: copy.logos.count }, (_, i) => (
+            <li key={i} className="flex h-24 items-center justify-center border-line text-sm font-semibold tracking-wide text-faint [&:not(:last-child)]:border-r">
+              [CLIENT LOGO]
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {/* 3. Results rows */}
+      <Wrap>
+        <div className="text-center">
+          <H2 a={copy.results.h2} b={copy.results.h2Accent} />
+          <Sub className="mx-auto">{copy.results.sub}</Sub>
+        </div>
+        <div className="mt-14 flex flex-col gap-6">
+          {copy.results.rows.map((r) => (
+            <article key={r.client} className="grid gap-5 lg:grid-cols-[300px_minmax(0,1fr)_300px]">
+              <div className="flex flex-col gap-3.5 py-2">
+                <span className="text-[13px] text-faint">{r.tag}</span>
+                <h3 className="text-[22px] font-semibold leading-snug tracking-[-0.02em]">{r.headline}</h3>
+                <p className="text-[15px] leading-relaxed text-muted">{r.story}</p>
+                <dl className="mt-auto grid grid-cols-2 gap-2.5">
+                  {[0, 1].map((k) => (
+                    <div key={k} className="rounded-2xl border border-line-2 bg-panel p-3.5 text-center">
+                      <dt className="text-[22px] font-semibold">[0]</dt>
+                      <dd className="text-xs text-faint">[metric]</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+              <Link href={r.href} aria-label={`${r.client} case study`} className="relative block aspect-video overflow-hidden rounded-[20px] border border-line">
+                <PreviewVideo src={`/video/${r.video}-preview.mp4`} poster={"poster" in r && r.poster ? r.poster : `/video/${r.video}-poster.jpg`} label={`${r.client} video preview`} className="absolute inset-0 size-full object-cover" />
+                <span aria-hidden className="absolute left-1/2 top-1/2 flex size-[72px] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-paper/95 text-xl shadow-[0_10px_30px_rgb(0_0_0/0.15)]">
+                  ▶
+                </span>
+              </Link>
+              <div className={`flex flex-col gap-4 rounded-[20px] border border-line p-6 ${r.tint === "pink" ? "bg-pink-tint" : r.tint === "yellow" ? "bg-yellow-tint" : "bg-panel-2"}`}>
+                <span className="text-xl font-semibold">{r.client}</span>
+                <p className="text-[17px] leading-snug">“[approved client quote]”</p>
+                <span className="text-[13px] text-muted">{r.who}</span>
+                <Link href={r.href} className="mt-auto rounded-full bg-ink px-5 py-3.5 text-center text-[15px] font-semibold text-paper hover:bg-ink-2">
+                  Read case study
+                </Link>
+              </div>
+            </article>
+          ))}
+        </div>
+      </Wrap>
+
+      {/* 4. Filterable work + reel */}
+      <Wrap id="reel">
+        <div className="grid items-end gap-8 lg:grid-cols-2">
+          <H2 a={copy.work.h2} b={copy.work.h2Accent} />
           <YouTubeFacade embed={h.work.reel} title={h.work.reelTitle} />
         </div>
-      </section>
-
-      {/* 3. Pick a style */}
-      <section className="mx-auto max-w-[1400px] px-4 pt-28 sm:px-8 lg:pt-36">
-        <div className="mb-2 flex flex-wrap items-end justify-between gap-6">
-          <h2 className="text-[clamp(34px,3.6vw,54px)] font-semibold tracking-[-0.035em]">
-            Pick a style. <span className="accent text-pink">See it moving.</span>
-          </h2>
+        <div className="mt-10">
+          <WorkFilter items={work} tags={["Explainer", "Anime", "2D", "3D"]} />
         </div>
-        <WorkFilter items={work} tags={["Explainer", "Anime", "2D"]} />
-      </section>
+      </Wrap>
 
-      {/* 4. Why us + comparison */}
-      <section className="mx-auto max-w-[1400px] px-4 pt-28 sm:px-8 lg:pt-36">
+      {/* 5. Why us */}
+      <Wrap>
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
-            <Eyebrow>{h.why.eyebrow}</Eyebrow>
-            <H2 html={h.why.h2Html} className="mt-3" />
-            <div className="prose-live mt-6 text-[17px] leading-relaxed text-muted" dangerouslySetInnerHTML={{ __html: h.why.intro }} />
-            <dl className="mt-8 grid gap-3 sm:grid-cols-3">
-              {h.why.stats.map((s) => (
+            <H2 a={copy.why.h2} b={copy.why.h2Accent} />
+            <dl className="mt-8 grid grid-cols-3 gap-3">
+              {copy.why.stats.map((s) => (
                 <div key={s.value} className="rounded-2xl border border-line-2 bg-panel p-4">
-                  <dt className="text-2xl font-semibold">{s.value}</dt>
-                  <dd className="mt-1 text-[13px] leading-snug text-faint">{s.label}</dd>
+                  <dt className="text-xl font-semibold sm:text-2xl">{s.value}</dt>
+                  <dd className="mt-1 text-[13px] text-faint">{s.label}</dd>
                 </div>
               ))}
             </dl>
-            <Link href={h.why.cta.href} className="mt-8 inline-flex min-h-12 items-center rounded-full bg-ink px-6 font-semibold text-paper hover:bg-ink-2">
-              {h.why.cta.label}
-            </Link>
           </div>
-          <ul className="flex flex-col divide-y divide-line">
-            {h.why.points.map((p, i) => (
-              <li key={p.title} className="flex gap-5 py-5 first:pt-0">
-                <span className="mt-1 text-[13px] font-medium text-faint">{String(i + 1).padStart(2, "0")}</span>
-                <div>
-                  <h3 className="text-lg font-semibold">{p.title}</h3>
-                  <p className="mt-1.5 text-[15px] leading-relaxed text-muted">{p.body}</p>
-                </div>
+          <ul className="grid gap-4 sm:grid-cols-2">
+            {copy.why.points.map((p) => (
+              <li key={p.title} className="rounded-[20px] border border-line p-6">
+                <h3 className="text-lg font-semibold leading-snug">{p.title}</h3>
+                <p className="mt-2 text-[15px] text-muted">{p.body}</p>
               </li>
             ))}
           </ul>
         </div>
-        <h2 className="mt-28 text-center text-[clamp(30px,3vw,46px)] font-semibold leading-[1.05] tracking-[-0.035em]">
-          Need animation?
+      </Wrap>
+
+      {/* 6. Comparison */}
+      <Wrap>
+        <h2 className="text-center text-[clamp(34px,3.8vw,56px)] font-semibold leading-[1.04] tracking-[-0.035em]">
+          {copy.compare.h2}
           <br />
-          <span className="accent text-pink">Don&apos;t build a team.</span>
+          <Accent>{copy.compare.h2Accent}</Accent>
         </h2>
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <div className="flex flex-col gap-3.5 rounded-[20px] border-2 border-ink p-7" style={{ background: "radial-gradient(120% 70% at 50% 120%, rgb(255 197 49 / .55), rgb(255 61 139 / .15) 45%, rgb(255 255 255 / 0) 75%), #fff" }}>
             <Image src="/brand/logo-ink.png" alt="Magic Motion Studio" width={120} height={30} className="h-[30px] w-auto self-start" />
-            {["Script, art, voice, animation, sound in house", "Fixed, published pricing", "3-4 week delivery", "Anime + explainer specialists", "You own every file"].map((p) => (
+            {["Script, art, voice, animation, sound in house", "Fixed, published pricing", "3–4 week delivery", "Anime + explainer specialists", "You own every file"].map((p) => (
               <p key={p} className="flex gap-2.5 text-[15px]">
                 <span aria-hidden className="font-bold text-pink-ink">✓</span>
                 {p}
@@ -209,29 +258,29 @@ export default function Home() {
             </div>
           ))}
         </div>
-      </section>
+      </Wrap>
 
-      {/* 5. Process */}
-      <section className="mx-auto max-w-[1400px] px-4 pt-28 sm:px-8 lg:pt-36">
-        <Eyebrow>{h.process.eyebrow}</Eyebrow>
-        <H2 html={h.process.h2Html} className="mt-3" />
-        <p className="mt-4 max-w-[60ch] text-[17px] text-muted">{h.process.intro}</p>
+      {/* 7. Process */}
+      <Wrap>
+        <H2 a={copy.process.h2} b={copy.process.h2Accent} />
         <ol className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {h.process.steps.map((s, i) => (
+          {copy.process.steps.map((s, i) => (
             <li key={s.n} className={`rounded-[20px] border border-line p-6 ${i % 2 ? "bg-pink-tint" : "bg-yellow-tint"}`}>
-              <span className="text-[13px] text-muted">{s.n}</span>
+              <div className="flex justify-between text-[13px] text-muted">
+                <span>{s.n}</span>
+                <span>{s.time}</span>
+              </div>
               <h3 className="mt-10 text-[22px] font-semibold">{s.title}</h3>
               <p className="mt-2.5 text-[15px] leading-relaxed text-muted">{s.body}</p>
             </li>
           ))}
         </ol>
-      </section>
+      </Wrap>
 
-      {/* 6. Reviews */}
-      <section className="mx-auto max-w-[1400px] px-4 pt-28 sm:px-8 lg:pt-36">
-        <Eyebrow>{h.reviews.eyebrow}</Eyebrow>
-        <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
-          <H2 html={h.reviews.h2Html} />
+      {/* 8. Testimonials (live reviews, verbatim) */}
+      <Wrap>
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <H2 a={copy.reviews.h2} b={copy.reviews.h2Accent} />
           <p className="text-sm text-muted">
             <span aria-hidden className="mr-1.5 tracking-[2px] text-star">★★★★★</span>
             <strong className="text-ink">5.0</strong> Google reviews
@@ -242,56 +291,62 @@ export default function Home() {
             <li key={r.name} className="mb-4 flex break-inside-avoid flex-col gap-4 rounded-[20px] border border-line bg-panel p-6">
               <span aria-label="5 out of 5 stars" className="tracking-[2px] text-star">★★★★★</span>
               <p className="text-[15px] leading-relaxed">{r.text}</p>
-              <p className="mt-auto text-sm">
+              <p className="text-sm">
                 <strong className="font-semibold">{r.name}</strong>
                 <span className="block text-faint">{r.role}</span>
               </p>
             </li>
           ))}
         </ul>
-      </section>
+      </Wrap>
 
-      {/* 7. Industries */}
-      <section className="mx-auto max-w-[1400px] px-4 pt-28 sm:px-8 lg:pt-36">
-        <Eyebrow>{h.industries.eyebrow}</Eyebrow>
-        <H2 html={h.industries.h2Html} className="mt-3" />
-        <div className="prose-live mt-5 max-w-[70ch] text-[17px] leading-relaxed text-muted" dangerouslySetInnerHTML={{ __html: h.industries.intro }} />
-        <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {/* 9. Booking panel */}
+      <Wrap id="book">
+        <div className="glow-center rounded-[32px] border border-line px-5 py-14 sm:p-16 lg:p-20">
+          <h2 className="text-center text-[clamp(38px,4.4vw,64px)] font-semibold tracking-[-0.04em]">
+            {copy.book.h2} <Accent>{copy.book.h2Accent}</Accent>
+          </h2>
+          <p className="mx-auto mt-4 max-w-[60ch] text-center text-[17px] text-muted">{copy.book.sub}</p>
+          <QuotePanel calendly={site.calendly} />
+        </div>
+      </Wrap>
+
+      {/* 10. What we do (condensed SEO + industry links) */}
+      <Wrap>
+        <H2 a={copy.whatWeDo.h2} />
+        <ul className="mt-10 grid gap-x-10 gap-y-6 md:grid-cols-2 lg:grid-cols-3">
+          {copy.whatWeDo.items.map((i) => (
+            <li key={i.href} className="border-t border-line pt-5">
+              <Link href={i.href} className="group">
+                <h3 className="text-lg font-semibold group-hover:text-pink-ink">{i.title} →</h3>
+              </Link>
+              <p className="mt-1.5 text-[15px] text-muted">{i.body}</p>
+            </li>
+          ))}
+        </ul>
+        <h3 className="mt-12 text-sm font-semibold uppercase tracking-[0.08em] text-faint">Industries</h3>
+        <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {h.industries.items.map((c) => (
             <li key={c.title}>
-              <Link href={c.href!} className="group flex h-full flex-col gap-3 rounded-[20px] border border-line p-6 transition hover:border-ink">
-                <span aria-hidden className="text-2xl">{c.icon}</span>
-                <h3 className="text-lg font-semibold">{c.title}</h3>
-                <p className="text-[15px] leading-relaxed text-muted">{c.body}</p>
-                <span className="mt-auto text-sm font-semibold text-pink-ink">{c.cta}</span>
+              <Link href={c.href!} className="flex h-full items-start gap-3 rounded-2xl border border-line p-4 hover:border-ink">
+                <span aria-hidden className="text-xl">{c.icon}</span>
+                <span>
+                  <span className="block font-semibold">{c.title}</span>
+                  <span className="block text-sm text-muted">{c.cta}</span>
+                </span>
               </Link>
             </li>
           ))}
         </ul>
-      </section>
+      </Wrap>
 
-      {/* 8. Conversion panel */}
-      <section id="book" className="mx-auto max-w-[1400px] px-4 pt-28 sm:px-8 lg:pt-36">
-        <div className="glow-center rounded-[28px] border border-line px-5 py-12 sm:p-16">
-          <H2 html={h.closing.h2Html} className="text-center" />
-          <p className="prose-live mx-auto mt-4 max-w-[60ch] text-center text-[17px] text-muted" dangerouslySetInnerHTML={{ __html: h.closing.body }} />
-          <QuotePanel calendly={site.calendly} />
-          <p className="mt-6 text-center">
-            <Link href={h.closing.cta.href} className="text-sm font-semibold underline underline-offset-4">
-              {h.closing.cta.label}: full quote form
-            </Link>
-          </p>
-        </div>
-      </section>
-
-      {/* 9. FAQ (all answers in the DOM) */}
-      <section className="mx-auto max-w-[1000px] px-4 pt-28 sm:px-8 lg:pt-36">
-        <Eyebrow>{h.faq.eyebrow}</Eyebrow>
-        <H2 html={h.faq.h2Html} className="mt-3" />
+      {/* 11. FAQ (answers in the DOM) + blog links */}
+      <section className="mx-auto max-w-[960px] px-4 pt-24 sm:px-8 lg:pt-32">
+        <H2 a={copy.faq.h2} b={copy.faq.h2Accent} className="text-center" />
         <div className="mt-10 flex flex-col gap-3">
-          {h.faq.items.map((f) => (
+          {faq.map((f) => (
             <details key={f.q} className="group rounded-2xl border border-line bg-panel px-6 py-5">
-              <summary className="flex cursor-pointer list-none justify-between gap-5 text-[19px] font-medium [&::-webkit-details-marker]:hidden">
+              <summary className="flex cursor-pointer list-none justify-between gap-5 text-lg font-medium [&::-webkit-details-marker]:hidden">
                 <h3>{f.q}</h3>
                 <span aria-hidden className="text-faint transition group-open:rotate-45">+</span>
               </summary>
@@ -299,29 +354,23 @@ export default function Home() {
             </details>
           ))}
         </div>
-      </section>
-
-      {/* 10. Blog */}
-      <section className="mx-auto max-w-[1400px] px-4 pt-28 sm:px-8 lg:pt-36">
-        <Eyebrow>{h.blog.eyebrow}</Eyebrow>
-        <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
-          <H2 html={h.blog.h2Html} />
-          <Link href={h.blog.all.href} className="font-semibold underline underline-offset-4">
-            {h.blog.all.label}
-          </Link>
-        </div>
-        <ul className="mt-10 grid gap-4 md:grid-cols-3">
-          {h.blog.items.map((b) => (
-            <li key={b.href}>
-              <Link href={b.href} className="flex h-full flex-col gap-3 rounded-[20px] border border-line p-6 transition hover:border-ink">
-                <span className="self-start rounded-full bg-yellow-tint px-3 py-1 text-xs font-semibold">{b.tag}</span>
-                <h3 className="text-lg font-semibold leading-snug">{b.title}</h3>
-                <p className="text-[15px] leading-relaxed text-muted">{b.body}</p>
-                <span className="mt-auto text-sm font-semibold text-pink-ink">{b.cta}</span>
+        <div className="mt-10 rounded-2xl border border-line p-6">
+          <p className="text-sm font-semibold uppercase tracking-[0.08em] text-faint">Learn before you buy</p>
+          <ul className="mt-3 flex flex-col gap-2">
+            {h.blog.items.map((b) => (
+              <li key={b.href}>
+                <Link href={b.href} className="font-medium underline-offset-4 hover:underline">
+                  {b.title} →
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link href={h.blog.all.href} className="text-sm text-muted underline underline-offset-4">
+                {h.blog.all.label}
               </Link>
             </li>
-          ))}
-        </ul>
+          </ul>
+        </div>
       </section>
       <StickyCta />
     </>

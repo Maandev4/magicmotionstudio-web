@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 
 const NEEDS = ["Explainer", "Anime", "SaaS demo", "Healthcare", "Not sure"];
@@ -40,7 +41,7 @@ export function QuotePanel({ calendly, preselect = "Explainer" }: { calendly: st
           Send: get my price
         </button>
         <p className="text-xs text-faint">
-          Reply within 1 business day (US hours). We never share your details. <a href="/privacy-policy/" className="underline">Privacy policy</a>
+          Reply within 1 business day (US hours). We never share your details. <Link href="/privacy-policy/" className="underline">Privacy policy</Link>
         </p>
       </form>
       <div className="flex flex-col gap-3 rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] sm:p-8">

@@ -16,7 +16,8 @@
     "redirects:check": "tsx scripts/check-redirects.ts",
     "urls:check": "tsx scripts/check-redirects.ts",
     "keywords": "tsx scripts/keyword-map.ts",
-    "shot": "tsx scripts/screenshot.ts"
+    "shot": "tsx scripts/screenshot.ts",
+    "overflow": "tsx scripts/check-overflow.ts"
   },
   "dependencies": {
     "next": "^16.4.4",

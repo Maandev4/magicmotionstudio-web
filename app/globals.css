@@ -103,3 +103,15 @@
   .col-up, .col-down { animation: none; }
   * { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
 }
+
+/* Imported live copy inside templates: semantic HTML only, styled here. */
+.cs-live { color: var(--color-muted); font-size: 17px; line-height: 1.65; }
+.cs-live h2 { margin: 64px 0 16px; color: var(--color-ink); font-size: clamp(28px, 3vw, 42px); font-weight: 600; line-height: 1.08; letter-spacing: -0.03em; max-width: 26ch; }
+.cs-live h3 { margin: 28px 0 8px; color: var(--color-ink); font-size: 20px; font-weight: 600; }
+.cs-live p { max-width: 72ch; margin-top: 0.75em; }
+.cs-live img { max-width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--color-line); background: var(--color-panel); }
+.cs-live ul, .cs-live ol { margin: 0.75em 0 0 1.2em; list-style: disc; }
+/* Any block holding 3+ image cards becomes a responsive grid. */
+.cs-live div:has(> :nth-child(3) img):not(:has(h2)) { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 16px; margin-top: 16px; }
+.cs-live iframe { width: 100%; aspect-ratio: 16 / 9; height: auto; border-radius: 20px; border: 0; }
+.cs-live svg, .prose-live svg { max-width: 100%; height: auto; }

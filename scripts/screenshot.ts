@@ -14,6 +14,11 @@ const run = async () => {
     });
     await page.waitForTimeout(500);
     await page.screenshot({ path: `${out}-${w}.png`, fullPage: true });
+    // Mid-scroll viewport shot: shows the collapsed nav over content.
+    await page.mouse.wheel(0, 2600);
+    await page.waitForTimeout(800);
+    await page.screenshot({ path: `${out}-${w}-mid.png` });
+    await page.evaluate(() => window.scrollTo(0, 0));
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     console.log(`${w}px: height ${await page.evaluate(() => document.body.scrollHeight)}px, horizontal overflow ${overflow}px`);
     await page.close();

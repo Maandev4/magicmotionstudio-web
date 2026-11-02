@@ -45,3 +45,17 @@ Placeholders on the site stay `[bracketed]` until these are answered. Never inve
 | Security | #22, #23, #24 |
 | Off-page | Upload disavow (#18) |
 | Launch day | Vercel Pro (#17) · GSC DNS TXT check · Bing Webmaster Tools (import from GSC) · IndexNow key · GBP only with a real US address (#21) · final sign-off |
+
+## Homepage + portfolio inputs (2026-11-02)
+
+| # | Needed | Where it shows | Default |
+|---|---|---|---|
+| 29 | Approve homepage copy deck (`content/copy/home-deck.md`), incl. new H1 on a top-20 page | Homepage | DRAFT live on PR #6 |
+| 30 | 8 client logos + written permission | Homepage logo strip | `[CLIENT LOGO]` |
+| 31 | 2 metrics + approved quote + client name/title for Larry N' Leonard, BitBrawl, Bitzer AG, Bee-Bot | Homepage results rows, case studies | `[0] [metric]`, `[approved client quote]` |
+| 32 | Confirm "1,000+ videos delivered" and "5.0 on Google" | Hero trust row | shown (on live today) |
+| 33 | Confirm the 8 reviews may be shown (Luis S., Kole S., Angelo C., J M., Tiny Pixel Creative, Azhar M., Par J., Ulmeken N.) | Testimonials | shown verbatim |
+| 34 | Challenge + result text for each case study, in the client's words | Case studies | `[placeholder]` |
+| 35 | **D-4 Dolan:** keep URL unlinked (recommended) / 301 / 410 | `/dolan-christmas-animation/` | kept, unlinked |
+| 36 | Project names + permission for PORTFOLIO-PLAN rows 8–28 (FK, Hyper, pilots, EP-01, white-label work) | Portfolio + /work/ pages | 🔒 not built |
+| 37 | Bee-Bot real client name (index says "John Smith") | Bee-Bot case study | `[client]` |

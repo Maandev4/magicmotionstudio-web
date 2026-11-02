@@ -1,0 +1,126 @@
+{
+  "slug": "larry-n-leonard",
+  "path": "/larry-n-leonard-adult-animated-comedy-pilot/",
+  "title": "Larry N' Leonard",
+  "client": "Angelo Ciani",
+  "clientConfirmed": false,
+  "creator": "Written by Michael Lovasco",
+  "industry": "entertainment",
+  "format": "2d",
+  "tags": [
+    "2D",
+    "Entertainment"
+  ],
+  "location": "Tampa, FL",
+  "year": 2024,
+  "duration": "1:06",
+  "source": "PORT/2024-07_Angelo-Ciani_1-Minute-Animated-Show.zip",
+  "challenge": "[Challenge: what the creator needed, in their words. Owner to confirm.]",
+  "approach": "Character design and full turnarounds for the cast, script alignment, storyboard and animatic, then a finished 1-minute pilot episode with 7 location backgrounds.",
+  "result": "[Result: what the pilot was used for (network submission, pitch, festival). Owner to confirm.]",
+  "metrics": [
+    {
+      "label": "[metric]",
+      "value": "[0]",
+      "source": ""
+    },
+    {
+      "label": "[metric]",
+      "value": "[0]",
+      "source": ""
+    }
+  ],
+  "quote": {
+    "text": "[approved client quote]",
+    "name": "Angelo C.",
+    "title": "Creator, Larry N' Leonard",
+    "permission": false
+  },
+  "video": {
+    "youtube": "tF6wMh8M2Bw",
+    "preview": "/video/larry-n-leonard-preview.mp4",
+    "poster": "/video/larry-n-leonard-poster.jpg",
+    "durationISO": "PT1M6S",
+    "uploadDate": "2026-05-31T13:39:47+00:00",
+    "note": "Duration from the master file Larry 0726.mp4 (1:06); confirm it matches the YouTube upload."
+  },
+  "frames": {
+    "Character designs": [
+      {
+        "src": "/work-assets/larry-n-leonard/larry-leonard-boy.jpg",
+        "alt": "Larry, Leonard and the boy: character design sheet",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "/work-assets/larry-n-leonard/criminal.jpg",
+        "alt": "The criminal: character design sheet",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "/work-assets/larry-n-leonard/grapes-winery.jpg",
+        "alt": "A man offering wine to a woman on a wicker throne",
+        "w": 1920,
+        "h": 1080
+      }
+    ],
+    "Backgrounds": [
+      {
+        "src": "/work-assets/larry-n-leonard/open-assemble-city-dump-2.jpg",
+        "alt": "City dump entrance with a \"Poop Pays!\" sign",
+        "w": 2000,
+        "h": 1125
+      },
+      {
+        "src": "/work-assets/larry-n-leonard/junkyard-interior.jpg",
+        "alt": "Junkyard with trash heaps under a city skyline",
+        "w": 2000,
+        "h": 979
+      },
+      {
+        "src": "/work-assets/larry-n-leonard/forest-eagle-01-version-2.jpg",
+        "alt": "Gavin's Grapes winery gate with a throne and red carpet",
+        "w": 2000,
+        "h": 1125
+      },
+      {
+        "src": "/work-assets/larry-n-leonard/forest-eagle-top.jpg",
+        "alt": "Forest canopy seen from above",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "/work-assets/larry-n-leonard/burning-forest-side-view-01.jpg",
+        "alt": "Pine forest, side view",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "/work-assets/larry-n-leonard/burning-forest-side-view-02.jpg",
+        "alt": "Burnt forest with charred trees",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "/work-assets/larry-n-leonard/burning-forest-side-view-03.jpg",
+        "alt": "Scorched ground after the forest fire",
+        "w": 1920,
+        "h": 1080
+      }
+    ]
+  },
+  "credits": [
+    "Writer: Michael Lovasco",
+    "Character design, backgrounds, animation: Magic Motion Studio"
+  ],
+  "services": [
+    "/2d-animation-studio/",
+    "/anime-pilot-production-studio/"
+  ],
+  "related": [
+    "/bitbrawl/",
+    "/bee-bot-educational-animation/",
+    "/bitzer-ag-animated-explainer-video/"
+  ]
+}

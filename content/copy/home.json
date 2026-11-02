@@ -1,0 +1,181 @@
+{
+  "_status": "DRAFT copy deck (content/copy/home-deck.md), pending owner approval",
+  "hero": {
+    "badge": "Animation studio for US brands",
+    "h1": "Animated explainer videos",
+    "h1Accent": "that convert.",
+    "sub": "Magic Motion Studio is the video animation studio for SaaS, fintech and healthcare teams: explainers, anime and 2D, from $2,500, in 3–4 weeks.",
+    "primary": "Get a price in 24h",
+    "secondary": "Watch the reel"
+  },
+  "logos": {
+    "headline": "Trusted by founders, studios and brand teams.",
+    "count": 8
+  },
+  "results": {
+    "h2": "Work that",
+    "h2Accent": "did a job.",
+    "sub": "Real briefs, real deliverables. Here's what we made and what it did.",
+    "rows": [
+      {
+        "client": "Larry N' Leonard",
+        "tag": "2D · Adult comedy pilot",
+        "headline": "A pilot episode, built from a script.",
+        "story": "Character design, 7 backgrounds and a finished 1-minute episode for an indie creator.",
+        "video": "larry-n-leonard",
+        "href": "/larry-n-leonard-adult-animated-comedy-pilot/",
+        "who": "Angelo C., Creator",
+        "tint": "pink"
+      },
+      {
+        "client": "BitBrawl",
+        "tag": "Anime · Gaming",
+        "headline": "A game trailer with real anime action.",
+        "story": "Frame-by-frame fight animation and teasers for a game launch.",
+        "video": "bitbrawl-retake-10s-1",
+        "href": "/bitbrawl/",
+        "who": "[client name, title]",
+        "tint": "yellow",
+        "poster": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg"
+      },
+      {
+        "client": "Bitzer AG",
+        "tag": "Explainer · Home services",
+        "headline": "A product story in 66 seconds.",
+        "story": "A 2D explainer with German voiceover and subtitles for a Swiss bathroom and plumbing company.",
+        "video": "bitzer-ag-animated-explainer-video-final-magic-motion-studio",
+        "href": "/bitzer-ag-animated-explainer-video/",
+        "who": "[client name, title]",
+        "tint": "panel"
+      },
+      {
+        "client": "Bee-Bot",
+        "tag": "2D · Kids education",
+        "headline": "Coding lessons kids actually watch.",
+        "story": "A mascot-led 2D series that teaches kids to code through adventure.",
+        "video": "beebot-session1-animation",
+        "href": "/bee-bot-educational-animation/",
+        "who": "[client name, title]",
+        "tint": "pink"
+      }
+    ]
+  },
+  "work": {
+    "h2": "Pick a style.",
+    "h2Accent": "See it moving."
+  },
+  "why": {
+    "h2": "Why teams",
+    "h2Accent": "pick us.",
+    "stats": [
+      {
+        "value": "3–4 wks",
+        "label": "average delivery"
+      },
+      {
+        "value": "$2,500",
+        "label": "starting price"
+      },
+      {
+        "value": "100%",
+        "label": "file ownership"
+      }
+    ],
+    "points": [
+      {
+        "title": "Toon Boom Harmony + After Effects pipeline.",
+        "body": "Broadcast-grade tools on every project."
+      },
+      {
+        "title": "You own every file.",
+        "body": "Source files, rigs and stems. No licensing fees."
+      },
+      {
+        "title": "Revisions at every stage.",
+        "body": "Script, storyboard, animation, final."
+      },
+      {
+        "title": "Scripts built for one action.",
+        "body": "One audience, one message, one next step."
+      }
+    ]
+  },
+  "compare": {
+    "h2": "Need animation?",
+    "h2Accent": "Don't build a team."
+  },
+  "process": {
+    "h2": "Brief to final cut",
+    "h2Accent": "in 3–4 weeks.",
+    "steps": [
+      {
+        "n": "01",
+        "time": "Week 1",
+        "title": "Strategy call",
+        "body": "Free 30-minute call, fixed-fee quote, full timeline."
+      },
+      {
+        "n": "02",
+        "time": "Week 1–2",
+        "title": "Script + storyboard",
+        "body": "One message, one action. You approve every scene."
+      },
+      {
+        "n": "03",
+        "time": "Week 2–3",
+        "title": "Animation + voice",
+        "body": "Pro US voice, original sound, scene-by-scene reviews."
+      },
+      {
+        "n": "04",
+        "time": "Week 3–4",
+        "title": "Delivery",
+        "body": "MP4, MOV, GIF, 16:9 / 1:1 / 9:16. Source files are yours."
+      }
+    ]
+  },
+  "reviews": {
+    "h2": "What clients say",
+    "h2Accent": "after we deliver."
+  },
+  "book": {
+    "h2": "Let's make",
+    "h2Accent": "yours.",
+    "sub": "Two ways in. Both free. Reply within 1 business day (US hours)."
+  },
+  "whatWeDo": {
+    "h2": "What we do",
+    "items": [
+      {
+        "title": "Animated explainer videos",
+        "body": "One idea, explained in 60–90 seconds, built to move a viewer to one action.",
+        "href": "/explainer-video-production/"
+      },
+      {
+        "title": "Anime animation",
+        "body": "Frame-by-frame anime for brands, pilots, openings and music videos.",
+        "href": "/anime-animation-studio/"
+      },
+      {
+        "title": "2D animation",
+        "body": "Characters, series and story-driven video.",
+        "href": "/2d-animation-studio/"
+      },
+      {
+        "title": "Motion graphics",
+        "body": "Product UI, data and brand motion.",
+        "href": "/motion-graphics-services/"
+      },
+      {
+        "title": "3D animation",
+        "body": "Characters, products and environments.",
+        "href": "/3d-animation/"
+      }
+    ]
+  },
+  "faq": {
+    "h2": "Questions,",
+    "h2Accent": "answered.",
+    "heldSentence": "96%"
+  }
+}

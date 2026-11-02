@@ -15,8 +15,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-US" className={`${hanken.variable} ${newsreader.variable}`}>
-      <body>
+    <html lang="en-US" className={`${hanken.variable} ${newsreader.variable}`} suppressHydrationWarning>
+      <body suppressHydrationWarning>
         <Header />
         <main id="main">{children}</main>
         <Footer />
