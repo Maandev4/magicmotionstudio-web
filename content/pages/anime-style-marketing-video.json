@@ -1,0 +1,791 @@
+{
+  "path": "/anime-style-marketing-video/",
+  "wpId": 31058,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Anime Style Marketing Video | Magic Motion Studio",
+    "description": "Frame-by-frame anime style marketing videos for brands, product launches, and social campaigns. Full production from brief to final composite. Written quote in 24 hours.",
+    "canonical": "https://magicmotionstudio.com/anime-style-marketing-video/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Anime Style Marketing Video",
+      "og:description": " Your brand has a story. Tell it in anime people actually watch. A specialist anime style marketing video studio producing frame-by-frame animated videos for brands, game studios, and creators. Brand awareness spots, social media ads, product launch films, character mascot videos, and branded series. Six formats. Full",
+      "og:url": "https://magicmotionstudio.com/anime-style-marketing-video/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-09-13T10:27:10+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "article:published_time": "2026-09-13T10:23:28+00:00",
+      "article:modified_time": "2026-09-13T10:27:10+00:00",
+      "og:video": "https://www.youtube.com/embed/8AusteXObgw",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Anime Style Marketing Video | Magic Motion Studio",
+      "twitter:description": "Frame-by-frame anime style marketing videos for brands, product launches, and social campaigns. Full production from brief to final composite. Written quote in 24 hours.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "21 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#webpage",
+          "url": "https://magicmotionstudio.com/anime-style-marketing-video/",
+          "name": "Anime Style Marketing Video | Magic Motion Studio",
+          "datePublished": "2026-09-13T10:23:28+00:00",
+          "dateModified": "2026-09-13T10:27:10+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Anime Style Marketing Video | Magic Motion Studio",
+          "description": "Frame-by-frame anime style marketing videos for brands, product launches, and social campaigns. Full production from brief to final composite. Written quote in 24 hours.",
+          "datePublished": "2026-09-13T10:23:28+00:00",
+          "dateModified": "2026-09-13T10:27:10+00:00",
+          "keywords": "Anime Style Marketing Video",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Anime Style Marketing Video | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#schema-329324",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Style Marketing Video | Magic Motion Studio",
+          "description": "Frame-by-frame anime style marketing videos for brands, product launches, and social campaigns. Full production from brief to final composite. Written quote in 24 hours.",
+          "uploadDate": "2026-09-13T10:23:28+00:00",
+          "embedUrl": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#schema-329326",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Style Marketing Video | Magic Motion Studio",
+          "description": "Frame-by-frame anime style marketing videos for brands, product launches, and social campaigns. Full production from brief to final composite. Written quote in 24 hours.",
+          "uploadDate": "2026-09-13T10:23:28+00:00",
+          "embedUrl": "https://www.youtube.com/embed/ryG9mj3Wn9g",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#schema-329443",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Style Marketing Video | Magic Motion Studio",
+          "description": "Frame-by-frame anime style marketing videos for brands, product launches, and social campaigns. Full production from brief to final composite. Written quote in 24 hours.",
+          "uploadDate": "2026-09-13T10:23:28+00:00",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#schema-329444",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Style Marketing Video | Magic Motion Studio",
+          "description": "Frame-by-frame anime style marketing videos for brands, product launches, and social campaigns. Full production from brief to final composite. Written quote in 24 hours.",
+          "uploadDate": "2026-09-13T10:23:28+00:00",
+          "embedUrl": "https://www.youtube.com/embed/8AusteXObgw",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#schema-329445",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
+          },
+          "sameAs": [
+            "https://www.instagram.com/magicmotionstudio",
+            "https://www.youtube.com/@magicmotionstudio"
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#service",
+          "name": "Anime Style Marketing Video",
+          "serviceType": "Anime Style Marketing Video Production",
+          "description": "Magic Motion Studio produces frame-by-frame anime style marketing videos for brands, game studios, and creators, including brand awareness spots, social media ads, product launch films, character mascot videos, event announcement trailers, and branded anime series.",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "United States"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Anime Style Marketing Video Formats",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Brand Awareness Spot"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Social Media Ad"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Product Launch Film"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Character Mascot Video"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Event Announcement Trailer"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Branded Anime Series"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/anime-style-marketing-video/",
+          "url": "https://magicmotionstudio.com/anime-style-marketing-video/",
+          "name": "Anime Style Marketing Video Studio | Magic Motion Studio",
+          "description": "Frame-by-frame anime style marketing video production for brands and game studios. Brand awareness spots, social media ads, product launch films, and branded anime series. Full IP ownership on delivery.",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "about": {
+            "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#service"
+          },
+          "breadcrumb": {
+            "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Anime Animation Studio",
+              "item": "https://magicmotionstudio.com/anime-animation-studio/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Anime Style Marketing Video",
+              "item": "https://magicmotionstudio.com/anime-style-marketing-video/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://magicmotionstudio.com/anime-style-marketing-video/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is an anime style marketing video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An anime style marketing video is a brand or advertising video produced using the visual language and production techniques of Japanese anime: frame-by-frame hand-drawn animation, expressive character design, dynamic motion, and cinematic compositing. Unlike generic animated explainer videos, anime style marketing videos use the specific aesthetic that anime audiences worldwide recognize and respond to, including on-twos animation timing, secondary action on hair and clothing, and the emotional character acting that defines the anime medium."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What types of anime style marketing videos does Magic Motion Studio produce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magic Motion Studio produces six types of anime style marketing videos: Brand Awareness Spots (30-60 seconds for broadcast and digital), Social Media Ads (6-30 seconds optimized for TikTok, Instagram Reels, and YouTube pre-roll), Product Launch Films (60-120 seconds for product reveals and campaign hero content), Character and Mascot Introduction Videos (introducing original anime characters as brand ambassadors), Event and Convention Announcement Trailers (for game launches, convention appearances, and crowdfunding campaigns), and Branded Anime Series (multi-episode serialized content building ongoing audience engagement)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which brands have used anime style videos in their marketing campaigns?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Several major global brands have used anime style video in their marketing. McDonald's launched the WcDonald's anime-inspired campaign across 30 global markets in 2024. Taco Bell released the Fry Force anime ad on Crunchyroll, which circulated widely through anime fan communities. ASOS collaborated with D'ART Shtajio on an Instagram anime segment that generated 2.5 times higher engagement than standard posts. GungHo Online Entertainment partnered with Studio Colorido to produce two 37-second anime spots for Puzzles and Dragons. KFC has run multiple anime campaigns including a Dragon Ball Z commercial for the European market."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does an anime style marketing video take to produce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Production timelines depend on runtime, animation complexity, and character count. A 15-30 second social media anime ad takes 2 to 4 weeks. A 30-60 second brand awareness spot takes 3 to 6 weeks. A 60-120 second product launch film takes 4 to 8 weeks. Rush delivery is available for fixed campaign launch dates and convention deadlines. All production timelines include storyboard review, animatic approval, and key animation review checkpoints before final delivery."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why are anime style marketing videos more effective for reaching Gen Z audiences?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "39 percent of consumers aged 16 to 24 watch anime regularly, compared to just 10 percent of those aged 35 to 74. Anime content generates 12 billion monthly views on TikTok, and anime Instagram posts achieve an average engagement rate of 4.2 percent, more than double the platform average. Gen Z consumers identify rigged or AI-generated animation as not-anime immediately, which means an anime style marketing video must be produced with the frame-by-frame technique that the audience recognizes as authentic. A video that looks like an anime is received as brand content by anime fans; a video that looks like it was made with an animation tool is ignored."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who owns the copyright to the anime style marketing video you produce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You do. Full intellectual property ownership transfers to the client on final payment. No licensing agreements, usage fees, royalty clauses, or credit requirements are attached. You may broadcast, distribute through streaming platforms, use across all digital advertising channels, or sublicense the video without restriction. Working source files are transferred on request."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Your brand has a story. Tell it in anime people actually watch.",
+  "h1Html": "Your brand has a story. Tell it in <span class=\"acc_pink\">anime</span> people actually <span class=\"acc_gold\">watch.</span>",
+  "title": "Anime Style Marketing Video",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div></div><p>A specialist anime style marketing video studio producing frame-by-frame animated videos for brands, game studios, and creators. Brand awareness spots, social media ads, product launch films, character mascot videos, and branded series. Six formats. Full IP transfer on delivery.</p><div><a href=\"/anime-animation-studio/\">See Our Work →</a><a href=\"/contact/\">Get a Free Quote →</a></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Style Marketing Video 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Watch our anime animation studio work.",
+      "html": "<div><section><div><div><div>Anime Animation Portfolio</div><h2>Watch our <span>anime animation</span> studio work.</h2><p>Frame-by-frame anime animation, motion manga PVs, and character animation produced at Magic Motion Studio. Every project hand-drawn. No AI. No shortcuts.</p></div><div><div><div><iframe src=\"https://www.youtube.com/embed/ryG9mj3Wn9g?start=6\" title=\"Sweden Rock Festival 2025 — Anime Animation by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Motion Animation</div><div>Sweden Rock Festival 2025</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/qD6y6GNG0Dk\" title=\"BitBrawl Animation Teaser — Frame-by-Frame Anime by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Anime Trailer</div><div>BitBrawl Animation Teaser</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/SRclhWbuwIM\" title=\"Patchy Meme Coin — Anime Character Animation by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Character Animation</div><div>Patchy — Meme Coin Anime</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/8AusteXObgw\" title=\"Japanese Style 2D Anime Animation — Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Japanese Style Anime</div><div>Japanese Style 2D Animation</div></div></div></div><div><div>These are four examples from our anime animation studio. The full portfolio has more.</div><a href=\"/animation-portfolio/\"> View Full Anime Portfolio <svg><path></path></svg></a></div></div></section></div>",
+      "media": [
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/ryG9mj3Wn9g?start=6",
+          "title": "Sweden Rock Festival 2025 — Anime Animation by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "title": "BitBrawl Animation Teaser — Frame-by-Frame Anime by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "title": "Patchy Meme Coin — Anime Character Animation by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/8AusteXObgw",
+          "title": "Japanese Style 2D Anime Animation — Magic Motion Studio"
+        }
+      ],
+      "eyebrow": "Anime Animation Portfolio"
+    },
+    {
+      "kind": "prose",
+      "heading": "The only video format Gen Z audiences actually trust.",
+      "html": "<div><section><div><div><div>What Is an Anime Style Marketing Video</div><h2>The only video format Gen Z audiences <span>actually trust.</span></h2><div><div>Quick Answer</div><p>An anime style marketing video is a brand or advertising video produced using the visual language and production techniques of Japanese anime: frame-by-frame hand-drawn animation, expressive character design, dynamic motion, and cinematic compositing, specifically created to market a product, service, game, or brand to audiences who watch and love anime.</p></div><p>An anime style marketing video is not a generic animated explainer video with anime-inspired art. It is a video produced using the same production method that professional Japanese anime studios use: genga (key animation) drawn frame by frame in Clip Studio Paint, in-betweening at 12 frames per second (animating on twos), secondary action on hair and clothing drawn on separate layers, and final compositing in Toon Boom Harmony. The result moves, feels, and reads as authentic anime, because it is produced exactly the same way.</p><p>This distinction is what separates anime style marketing videos that work from ones that get ignored. 39 percent of consumers aged 16 to 24 watch anime regularly. They recognize the difference between frame-by-frame animation and a rigged puppet system moving pre-built character art along programmed paths. A brand video that looks like real anime circulates through anime fan communities and reaches the target audience organically. A brand video that looks like it was made with an online animation tool stays in paid media distribution and goes nowhere.</p><p>Major global brands including McDonald's, Taco Bell, ASOS, and KFC have used anime style marketing videos precisely because the authenticity gap is commercially significant. A video that passes the visual standard of anime fandom earns organic distribution in communities that brands cannot buy their way into with conventional advertising. An anime style marketing video produced with frame-by-frame technique is the only path to that distribution.</p><h3>Anime style marketing video formats and production specifications</h3><div><table><thead><tr><th>Format</th><th>Runtime</th><th>Production time</th><th>Best used for</th></tr></thead><tbody><tr><td>Brand Awareness Spot</td><td>30–60 seconds</td><td>3–6 weeks</td><td>Broadcast, YouTube, paid digital campaigns with character-driven storytelling</td></tr><tr><td>Social Media Ad</td><td>6–30 seconds</td><td>2–4 weeks</td><td>TikTok, Instagram Reels, YouTube pre-roll, optimized for platform aspect ratios and file specs</td></tr><tr><td>Product Launch Film</td><td>60–120 seconds</td><td>4–8 weeks</td><td>Campaign hero video, product reveal, game announcement, crowdfunding campaign page</td></tr><tr><td>Character Mascot Video</td><td>15–60 seconds</td><td>3–6 weeks</td><td>Introducing an original anime mascot or brand ambassador character with personality</td></tr><tr><td>Event Announcement Trailer</td><td>30–90 seconds</td><td>2–6 weeks</td><td>Convention appearances, game launches, Kickstarter/Indiegogo campaigns</td></tr><tr><td>Branded Anime Series</td><td>2–10 min per episode</td><td>8–20 weeks</td><td>Multi-episode brand storytelling, YouTube channel content, community building</td></tr></tbody></table></div></div><div><div><div>Anime marketing industry data</div><div><div>$2.59B <span>2024</span></div><div>US anime market value, growing at 13% CAGR through 2033</div></div><div><div>39%</div><div>of consumers aged 16–24 watch anime regularly (vs 10% of those aged 35–74)</div></div><div><div>12B</div><div>monthly anime-related views on TikTok; 60% of Gen Z anime fans discover new series there</div></div><div><div>4.2%</div><div>average engagement rate for anime Instagram posts, more than double the platform average</div></div></div></div></div></section></div>",
+      "eyebrow": "What Is an Anime Style Marketing Video"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "What anime style marketing video does for major brands.",
+      "html": "<div><section><div><div>Real Brand Case Studies</div><h2>What anime style marketing video <span>does for major brands.</span></h2><p>Global brands do not produce anime style marketing videos for novelty. They produce them because anime audiences respond to authentic animated content at engagement rates conventional advertising cannot reach. These four campaigns show what is possible when the production quality passes the visual standard anime fans actually hold.</p><div><div><div><span>McDonald's</span><span></span><span>2024</span></div><h3>WcDonald's: Anime-Inspired Global Campaign</h3><span>Brand Awareness Campaign</span><p>McDonald's launched the WcDonald's campaign built around the fictional in-anime version of the restaurant that appears throughout manga and anime history. Rather than overlaying the McDonald's brand onto anime content, the campaign adopted the in-world fictional name WcDonald's and produced an original anime series around it. The campaign was structured as a multi-episode anime style marketing video series, not a commercial. It reached over 30 global markets and circulated through anime communities online with minimal paid amplification, the content earned its distribution because it was indistinguishable from genuine anime production.</p><div><span>↗</span><span><strong>30 global markets</strong> reached. Organic distribution through anime communities without paid social amplification, earned reach conventional advertising cannot achieve.</span></div><div></div></div><div><div><span>Taco Bell</span><span></span><span>2022</span></div><h3>Fry Force: Anime Ad on Crunchyroll</h3><span>Social Media Ad + Streaming Placement</span><p>Taco Bell produced Fry Force as a short anime style marketing video to announce the return of Nacho Fries. The ad was placed directly on Crunchyroll, the streaming platform where anime audiences are most concentrated, and combined with a manga tie-in. The animation featured an action anime visual style with original characters in a world where the Nacho Fries are treated as a legendary artifact. By distributing through Crunchyroll rather than only through traditional advertising channels, the campaign reached an anime audience in a context where they were actively consuming anime content, not in a context where they were being marketed to.</p><div><span>↗</span><span><strong>Placed on Crunchyroll</strong> to reach anime audiences in their native viewing environment, not as an ad break interruption but as contextual anime content.</span></div><div></div></div><div><div><span>ASOS x D'ART Shtajio</span><span></span><span>2021</span></div><h3>Instagram Anime Collaboration: 2.5x Engagement</h3><span>Social Media Anime Style Marketing Video</span><p>British fashion brand ASOS collaborated with D'ART Shtajio, a Tokyo-based anime production studio founded by Black American animators who worked on major anime productions, to produce an anime segment for an Instagram campaign featuring model @uglyworldwide. The animated segment was produced frame-by-frame in the visual style of contemporary anime. On Instagram, the anime style marketing video generated engagement rates 2.5 times higher than ASOS's standard content. The campaign demonstrated that anime style marketing video works in fashion and lifestyle verticals, not just gaming and entertainment, when produced with authentic frame-by-frame technique.</p><div><span>↗</span><span><strong>2.5x higher engagement</strong> than standard ASOS Instagram content. Fashion brand proof that anime style marketing video transcends gaming and entertainment verticals.</span></div><div></div></div><div><div><span>GungHo x Studio Colorido</span><span></span><span>2020</span></div><h3>Puzzles and Dragons: Two Anime Marketing Spots</h3><span>Game Anime Style Marketing Video</span><p>Japanese game publisher GungHo Online Entertainment partnered with Studio Colorido, best known for the theatrical anime film Penguin Highway, to produce two 37-second anime style marketing videos promoting the mobile game Puzzles and Dragons. Rather than using existing game character assets with motion graphics treatment, GungHo commissioned original frame-by-frame anime animation in Studio Colorido's distinctive visual style. The two spots were produced at theatrical anime quality to show the game's characters in a context that existed completely outside the game's visual language, drawing in an anime audience that had no prior connection to the mobile title.</p><div><span>↗</span><span><strong>Two 37-second anime spots</strong> by a theatrical studio. Game marketing that reached an anime audience with no prior connection to the title.</span></div><div></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "WcDonald's: Anime-Inspired Global Campaign",
+          "html": "<span>Brand Awareness Campaign</span><p>McDonald's launched the WcDonald's campaign built around the fictional in-anime version of the restaurant that appears throughout manga and anime history. Rather than overlaying the McDonald's brand onto anime content, the campaign adopted the in-world fictional name WcDonald's and produced an original anime series around it. The campaign was structured as a multi-episode anime style marketing video series, not a commercial. It reached over 30 global markets and circulated through anime communities online with minimal paid amplification, the content earned its distribution because it was indistinguishable from genuine anime production.</p><div><span>↗</span><span><strong>30 global markets</strong> reached. Organic distribution through anime communities without paid social amplification, earned reach conventional advertising cannot achieve.</span></div><div></div>"
+        },
+        {
+          "title": "Fry Force: Anime Ad on Crunchyroll",
+          "html": "<span>Social Media Ad + Streaming Placement</span><p>Taco Bell produced Fry Force as a short anime style marketing video to announce the return of Nacho Fries. The ad was placed directly on Crunchyroll, the streaming platform where anime audiences are most concentrated, and combined with a manga tie-in. The animation featured an action anime visual style with original characters in a world where the Nacho Fries are treated as a legendary artifact. By distributing through Crunchyroll rather than only through traditional advertising channels, the campaign reached an anime audience in a context where they were actively consuming anime content, not in a context where they were being marketed to.</p><div><span>↗</span><span><strong>Placed on Crunchyroll</strong> to reach anime audiences in their native viewing environment, not as an ad break interruption but as contextual anime content.</span></div><div></div>"
+        },
+        {
+          "title": "Instagram Anime Collaboration: 2.5x Engagement",
+          "html": "<span>Social Media Anime Style Marketing Video</span><p>British fashion brand ASOS collaborated with D'ART Shtajio, a Tokyo-based anime production studio founded by Black American animators who worked on major anime productions, to produce an anime segment for an Instagram campaign featuring model @uglyworldwide. The animated segment was produced frame-by-frame in the visual style of contemporary anime. On Instagram, the anime style marketing video generated engagement rates 2.5 times higher than ASOS's standard content. The campaign demonstrated that anime style marketing video works in fashion and lifestyle verticals, not just gaming and entertainment, when produced with authentic frame-by-frame technique.</p><div><span>↗</span><span><strong>2.5x higher engagement</strong> than standard ASOS Instagram content. Fashion brand proof that anime style marketing video transcends gaming and entertainment verticals.</span></div><div></div>"
+        },
+        {
+          "title": "Puzzles and Dragons: Two Anime Marketing Spots",
+          "html": "<span>Game Anime Style Marketing Video</span><p>Japanese game publisher GungHo Online Entertainment partnered with Studio Colorido, best known for the theatrical anime film Penguin Highway, to produce two 37-second anime style marketing videos promoting the mobile game Puzzles and Dragons. Rather than using existing game character assets with motion graphics treatment, GungHo commissioned original frame-by-frame anime animation in Studio Colorido's distinctive visual style. The two spots were produced at theatrical anime quality to show the game's characters in a context that existed completely outside the game's visual language, drawing in an anime audience that had no prior connection to the mobile title.</p><div><span>↗</span><span><strong>Two 37-second anime spots</strong> by a theatrical studio. Game marketing that reached an anime audience with no prior connection to the title.</span></div><div></div>"
+        }
+      ],
+      "eyebrow": "Real Brand Case Studies"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Every brand targeting audiences who watch anime.",
+      "html": "<div><section><div><div>Who Needs an Anime Style Marketing Video</div><h2>Every brand targeting audiences who <span>watch anime.</span></h2><p>An anime style marketing video is the right choice whenever the target audience includes Gen Z consumers, anime fans, gaming communities, or any group that will immediately recognize authentic anime visual quality versus animation tools and rigged puppets.</p><div><div><div><svg><path></path></svg></div><h3>Brand Awareness Campaigns</h3><p>A brand awareness anime style marketing video introduces your brand to an anime audience through original character-driven storytelling rather than a product feature list. Anime audiences reward brands that invest in authentic production quality with organic sharing, fan-created commentary, and community discussion that conventional advertising cannot buy. A 30 to 60 second anime style marketing video distributed through YouTube, paid social, and anime-aligned streaming platforms reaches the target demographic in a context where they are actively engaged with animation content. See the <a href=\"/frame-by-frame-anime-animation/\">frame-by-frame anime animation</a> pipeline for production method details.</p><div><span>30–60 sec</span><span>YouTube</span><span>Paid social</span></div><div></div></div><div><div><svg><polygon></polygon></svg></div><h3>Product Launch Films</h3><p>A product launch anime style marketing video presents a new product or service within an anime narrative rather than a conventional demonstration format. A game launch, fashion collection reveal, tech product announcement, or crowdfunding campaign hero video produced in anime style signals to the target audience that the brand understands and respects the visual culture they care about. Product launch anime style marketing videos work especially well for campaigns that run concurrently with a crowdfunding campaign page, convention appearance, or streaming platform placement where anime audiences are concentrated. Related: <a href=\"/anime-trailer-production/\">anime trailer production</a> for game-specific formats.</p><div><span>60–120 sec</span><span>Crowdfunding</span><span>Convention</span></div><div></div></div><div><div><svg><path></path><polygon></polygon></svg></div><h3>Social Media Ads (TikTok, Instagram, YouTube)</h3><p>Short-form anime style marketing videos optimized for TikTok, Instagram Reels, and YouTube pre-roll capture scroll-stopping attention in a feed where generic motion graphics compete with anime content that the audience actively chose to watch. A 6 to 30 second anime style marketing video produced with frame-by-frame technique and cut to platform-specific dimensions performs in the native visual environment of the anime-watching audience. TikTok reports 12 billion monthly anime-related views; anime Instagram posts achieve 4.2 percent average engagement, more than double the platform average. Delivery includes platform-specific aspect ratios (9:16, 1:1, 16:9) and file specifications.</p><div><span>6–30 sec</span><span>TikTok</span><span>Instagram</span><span>Pre-roll</span></div><div></div></div><div><div><svg><path></path><circle></circle><path></path><path></path></svg></div><h3>Character and Mascot Introduction Videos</h3><p>An anime style marketing video is the most effective format for introducing an original brand mascot or ambassador character to an anime-literate audience. An original anime character introduced through frame-by-frame animation carries the visual authenticity that anime audiences associate with characters they care about. A mascot introduced through a rigged animation tool is immediately perceived as a brand asset; a mascot introduced through an anime style marketing video can become a character the audience follows, discusses, and shares. This format is especially relevant for VTuber agencies, game studios, and any brand building a character-led content strategy. See <a href=\"/vtuber-animation-studio/\">VTuber animation studio</a> for character-specific production scope.</p><div><span>Brand mascot</span><span>VTuber debut</span><span>IP character</span></div><div></div></div><div><div><svg><rect width=\"20\" height=\"14\"></rect><path></path></svg></div><h3>Event and Convention Announcement Trailers</h3><p>Convention appearances, game launch announcements, and crowdfunding campaign launches targeting anime audiences perform significantly better when the announcement video is produced in anime style rather than presented through a conventional corporate reveal format. An anime style marketing video for an event announcement positions the brand as a participant in anime culture rather than an advertiser approaching it from outside. Convention audiences at Anime Expo, Crunchyroll Expo, and PAX share and discuss animated announcement trailers the same way they share genuine anime promotional videos. Production timelines of 2 to 6 weeks accommodate typical convention and campaign lead times. See <a href=\"/anime-trailer-production/\">anime trailer production</a> for event-specific delivery formats.</p><div><span>Convention reveal</span><span>Kickstarter</span><span>30–90 sec</span></div><div></div></div><div><div><svg><circle></circle><path></path></svg></div><h3>Branded Anime Series</h3><p>A branded anime series is the highest-investment format for anime style marketing video and the one with the longest-duration audience relationship. Rather than a single promotional video, a branded anime series produces two to six or more episodes of original anime content in which the brand's world, characters, or products appear as part of the narrative. McDonald's WcDonald's and GungHo x Studio Colorido both demonstrate the model: the animation is produced at a quality that earns viewers independent of brand awareness; the brand association comes with that viewership rather than preceding it. A branded anime series is distributed through YouTube, streaming platforms, and branded social channels. See <a href=\"/anime-pilot-production/\">anime pilot production</a> for full-episode scope and delivery.</p><div><span>Multi-episode</span><span>YouTube series</span><span>Brand storytelling</span></div><div></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Brand Awareness Campaigns",
+          "html": "<p>A brand awareness anime style marketing video introduces your brand to an anime audience through original character-driven storytelling rather than a product feature list. Anime audiences reward brands that invest in authentic production quality with organic sharing, fan-created commentary, and community discussion that conventional advertising cannot buy. A 30 to 60 second anime style marketing video distributed through YouTube, paid social, and anime-aligned streaming platforms reaches the target demographic in a context where they are actively engaged with animation content. See the <a href=\"/frame-by-frame-anime-animation/\">frame-by-frame anime animation</a> pipeline for production method details.</p><div><span>30–60 sec</span><span>YouTube</span><span>Paid social</span></div><div></div>"
+        },
+        {
+          "title": "Product Launch Films",
+          "html": "<p>A product launch anime style marketing video presents a new product or service within an anime narrative rather than a conventional demonstration format. A game launch, fashion collection reveal, tech product announcement, or crowdfunding campaign hero video produced in anime style signals to the target audience that the brand understands and respects the visual culture they care about. Product launch anime style marketing videos work especially well for campaigns that run concurrently with a crowdfunding campaign page, convention appearance, or streaming platform placement where anime audiences are concentrated. Related: <a href=\"/anime-trailer-production/\">anime trailer production</a> for game-specific formats.</p><div><span>60–120 sec</span><span>Crowdfunding</span><span>Convention</span></div><div></div>"
+        },
+        {
+          "title": "Social Media Ads (TikTok, Instagram, YouTube)",
+          "html": "<p>Short-form anime style marketing videos optimized for TikTok, Instagram Reels, and YouTube pre-roll capture scroll-stopping attention in a feed where generic motion graphics compete with anime content that the audience actively chose to watch. A 6 to 30 second anime style marketing video produced with frame-by-frame technique and cut to platform-specific dimensions performs in the native visual environment of the anime-watching audience. TikTok reports 12 billion monthly anime-related views; anime Instagram posts achieve 4.2 percent average engagement, more than double the platform average. Delivery includes platform-specific aspect ratios (9:16, 1:1, 16:9) and file specifications.</p><div><span>6–30 sec</span><span>TikTok</span><span>Instagram</span><span>Pre-roll</span></div><div></div>"
+        },
+        {
+          "title": "Character and Mascot Introduction Videos",
+          "html": "<p>An anime style marketing video is the most effective format for introducing an original brand mascot or ambassador character to an anime-literate audience. An original anime character introduced through frame-by-frame animation carries the visual authenticity that anime audiences associate with characters they care about. A mascot introduced through a rigged animation tool is immediately perceived as a brand asset; a mascot introduced through an anime style marketing video can become a character the audience follows, discusses, and shares. This format is especially relevant for VTuber agencies, game studios, and any brand building a character-led content strategy. See <a href=\"/vtuber-animation-studio/\">VTuber animation studio</a> for character-specific production scope.</p><div><span>Brand mascot</span><span>VTuber debut</span><span>IP character</span></div><div></div>"
+        },
+        {
+          "title": "Event and Convention Announcement Trailers",
+          "html": "<p>Convention appearances, game launch announcements, and crowdfunding campaign launches targeting anime audiences perform significantly better when the announcement video is produced in anime style rather than presented through a conventional corporate reveal format. An anime style marketing video for an event announcement positions the brand as a participant in anime culture rather than an advertiser approaching it from outside. Convention audiences at Anime Expo, Crunchyroll Expo, and PAX share and discuss animated announcement trailers the same way they share genuine anime promotional videos. Production timelines of 2 to 6 weeks accommodate typical convention and campaign lead times. See <a href=\"/anime-trailer-production/\">anime trailer production</a> for event-specific delivery formats.</p><div><span>Convention reveal</span><span>Kickstarter</span><span>30–90 sec</span></div><div></div>"
+        },
+        {
+          "title": "Branded Anime Series",
+          "html": "<p>A branded anime series is the highest-investment format for anime style marketing video and the one with the longest-duration audience relationship. Rather than a single promotional video, a branded anime series produces two to six or more episodes of original anime content in which the brand's world, characters, or products appear as part of the narrative. McDonald's WcDonald's and GungHo x Studio Colorido both demonstrate the model: the animation is produced at a quality that earns viewers independent of brand awareness; the brand association comes with that viewership rather than preceding it. A branded anime series is distributed through YouTube, streaming platforms, and branded social channels. See <a href=\"/anime-pilot-production/\">anime pilot production</a> for full-episode scope and delivery.</p><div><span>Multi-episode</span><span>YouTube series</span><span>Brand storytelling</span></div><div></div>"
+        }
+      ]
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Professional-grade anime tools. No shortcuts.",
+      "html": "<div><section><div><div>Tools and Studio Approach</div><h2>Professional-grade anime tools. <span>No shortcuts.</span></h2><div><div>Production software used on every project:</div><div><div><span></span> Toon Boom Harmony</div><div><span></span> Clip Studio Paint</div><div><span></span> Moho Pro</div><div><span></span> Procreate</div><div><span></span> Adobe After Effects</div><div><span></span> Adobe Premiere Pro</div></div></div><div><div><div>01</div><h3>Dedicated Anime Studio, Not a Chicago Generalist</h3><p>Every competitor ranking for Chicago animation searches is a generalist studio. Richter Studios in Highland Park, Hatch Studios, Ajax Creative, and Calabash Animation (founded 1985) all produce commercial and corporate animation across multiple styles. Anime appears in none of their portfolios. Magic Motion Studio produces only anime and anime-adjacent work. That focus is what separates a studio that understands the style from one that approximates its surface appearance.</p><div></div></div><div><div>02</div><h3>No AI Generation. No Puppet Shortcuts.</h3><p>No AI shortcuts, no motion design templates, no rigged puppet systems marketed as anime. Frame-by-frame means every keyframe is hand-drawn in Clip Studio Paint and composited in Toon Boom Harmony. Chicago gaming studios committing to an anime-style game or promotional trailer cannot afford animation that reads as a cheap imitation to the Anime Central and C2E2 audiences they are targeting.</p><div></div></div><div><div>03</div><h3>Full IP Transfer on Delivery</h3><p>Every Chicago client receives full intellectual property ownership on final payment. No licensing clauses, no royalty agreements, no usage restrictions. The animation is yours to use commercially, sublicense, or pitch to distributors. For IP owners building a franchise, this is not an optional clause. It is the standard delivery agreement on every project we produce.</p><div></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Dedicated Anime Studio, Not a Chicago Generalist",
+          "html": "<p>Every competitor ranking for Chicago animation searches is a generalist studio. Richter Studios in Highland Park, Hatch Studios, Ajax Creative, and Calabash Animation (founded 1985) all produce commercial and corporate animation across multiple styles. Anime appears in none of their portfolios. Magic Motion Studio produces only anime and anime-adjacent work. That focus is what separates a studio that understands the style from one that approximates its surface appearance.</p><div></div>"
+        },
+        {
+          "title": "No AI Generation. No Puppet Shortcuts.",
+          "html": "<p>No AI shortcuts, no motion design templates, no rigged puppet systems marketed as anime. Frame-by-frame means every keyframe is hand-drawn in Clip Studio Paint and composited in Toon Boom Harmony. Chicago gaming studios committing to an anime-style game or promotional trailer cannot afford animation that reads as a cheap imitation to the Anime Central and C2E2 audiences they are targeting.</p><div></div>"
+        },
+        {
+          "title": "Full IP Transfer on Delivery",
+          "html": "<p>Every Chicago client receives full intellectual property ownership on final payment. No licensing clauses, no royalty agreements, no usage restrictions. The animation is yours to use commercially, sublicense, or pitch to distributors. For IP owners building a franchise, this is not an optional clause. It is the standard delivery agreement on every project we produce.</p><div></div>"
+        }
+      ],
+      "eyebrow": "Tools and Studio Approach"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "6 stages. Brand-accurate. Ships on campaign deadline.",
+      "html": "<div><section><div><div>Anime Style Marketing Video Production Pipeline</div><h2>6 stages. Brand-accurate. <span>Ships on campaign deadline.</span></h2><p>Every anime style marketing video at Magic Motion Studio follows the Japanese key animation production pipeline adapted for brand deliverables, adding a brand guide integration stage and a multi-format export stage that pure anime production pipelines do not include. Fully async. No calls required.</p><div><div><div>01</div><h3>Brief, Brand Guide, and Format Selection</h3><div>Day 1</div><p>You submit a project brief covering your brand identity, target platform, runtime requirement, campaign objective, and launch date. Brand guide assets (logo, color palette, typography, existing character designs or mascots) are required before character design begins. If you are commissioning an original character as part of the anime style marketing video, that design phase is handled here before animation production begins. Format selection (Brand Awareness Spot, Social Media Ad, Product Launch Film, Character Mascot Video, Event Announcement Trailer, or Branded Anime Series) is confirmed at this stage. A written quote with full production scope, timeline, and deliverables is returned within 24 hours of brief receipt.</p><span>Written quote within 24 hours.</span></div><div><div>02</div><h3>Style Direction and Character Design</h3><div>Week 1</div><p>Style frames are produced showing the visual direction of the anime style marketing video (color palette, character design language, background art style, and lighting approach) before any animation is drawn. If the video requires original characters, full character design turnarounds (front, side, back views) are produced and approved before the storyboard stage. Style frames establish that the video's visual identity is both authentically anime in production technique and consistent with the brand's existing visual language. Written style frame approval is required before the storyboard stage begins. Changes to visual direction are free at this stage.</p></div><div><div>03</div><h3>Storyboard and Animatic</h3><div>Week 1–2</div><p>A shot-by-shot storyboard is produced showing every camera angle, character position, and action across the full video runtime. For anime style marketing videos with a music track or voiceover, the storyboard is assembled into a timed animatic against that audio immediately; this is the last structural checkpoint before frame-by-frame animation begins. Cut timing, shot sequence, and scene structure are reviewed and locked at the animatic stage. Additions or reordering of scenes after animatic approval require a scope change. Written animatic approval initiates frame-by-frame animation production.</p><span>Last checkpoint for structural changes before animation begins.</span></div><div><div>04</div><h3>Frame-by-Frame Key Animation</h3><div>Week 2–5</div><p>All key animation is drawn in Clip Studio Paint using the frame-by-frame technique: no puppet rigs, no AI generation, no interpolated motion. Key animation is produced at the frame rate specified for each cut: on ones (24 unique drawings per second) for high-action sequences, on twos (12 drawings per second) for standard character movement and acting, and on threes (8 drawings per second) for slow or atmospheric shots. Smear frames, impact frames, and secondary action on hair and clothing are added at the key animation stage. In-betweening fills the motion between approved keys. A key animation review is delivered for written approval before color and compositing begin.</p></div><div><div>05</div><h3>Color, Brand Elements, and Effects</h3><div>Week 4–7</div><p>Color is applied across all animation frames using the approved palette, including flat colors, gradient layers, and shadow tones consistent with the character design sheets. Brand elements (logos, typography, product appearances, color-accurate asset integration) are added to all frames where they appear, checked against the brand guide for accuracy and compliance. Background environments are painted in Clip Studio Paint and Procreate. Motion graphic text and UI elements that appear alongside the anime animation are produced in Adobe After Effects and integrated as separate layers for compositing. Atmospheric effects (speed lines, particle effects, light flares, impact effects) are added on separate compositing layers.</p></div><div><div>06</div><h3>Compositing, Multi-Format Export, and IP Transfer</h3><div>Final Delivery</div><p>All animation, background, effects, and brand element layers are composited in Toon Boom Harmony. Music, voiceover, or sound design is synced to the final composite. The completed anime style marketing video is reviewed against the approved animatic for timing accuracy and brand consistency. Multi-format delivery includes 1080p and 4K renders in H.264 MP4 and ProRes formats. Platform-specific exports for TikTok (9:16), Instagram (1:1 and 4:5), YouTube (16:9), and streaming platforms are included without additional cost. Full intellectual property ownership transfers to the client on final payment. Source files are transferred on request.</p><span>Rush delivery available for fixed campaign and convention deadlines.</span></div></div><div><div> Ready to start your anime style marketing video? <span>Written quote within 24 hours. No calls required. Full IP transfer on delivery.</span></div><a href=\"/contact/\">Get a Free Quote</a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Brief, Brand Guide, and Format Selection",
+          "html": "<div>Day 1</div><p>You submit a project brief covering your brand identity, target platform, runtime requirement, campaign objective, and launch date. Brand guide assets (logo, color palette, typography, existing character designs or mascots) are required before character design begins. If you are commissioning an original character as part of the anime style marketing video, that design phase is handled here before animation production begins. Format selection (Brand Awareness Spot, Social Media Ad, Product Launch Film, Character Mascot Video, Event Announcement Trailer, or Branded Anime Series) is confirmed at this stage. A written quote with full production scope, timeline, and deliverables is returned within 24 hours of brief receipt.</p><span>Written quote within 24 hours.</span>"
+        },
+        {
+          "title": "Style Direction and Character Design",
+          "html": "<div>Week 1</div><p>Style frames are produced showing the visual direction of the anime style marketing video (color palette, character design language, background art style, and lighting approach) before any animation is drawn. If the video requires original characters, full character design turnarounds (front, side, back views) are produced and approved before the storyboard stage. Style frames establish that the video's visual identity is both authentically anime in production technique and consistent with the brand's existing visual language. Written style frame approval is required before the storyboard stage begins. Changes to visual direction are free at this stage.</p>"
+        },
+        {
+          "title": "Storyboard and Animatic",
+          "html": "<div>Week 1–2</div><p>A shot-by-shot storyboard is produced showing every camera angle, character position, and action across the full video runtime. For anime style marketing videos with a music track or voiceover, the storyboard is assembled into a timed animatic against that audio immediately; this is the last structural checkpoint before frame-by-frame animation begins. Cut timing, shot sequence, and scene structure are reviewed and locked at the animatic stage. Additions or reordering of scenes after animatic approval require a scope change. Written animatic approval initiates frame-by-frame animation production.</p><span>Last checkpoint for structural changes before animation begins.</span>"
+        },
+        {
+          "title": "Frame-by-Frame Key Animation",
+          "html": "<div>Week 2–5</div><p>All key animation is drawn in Clip Studio Paint using the frame-by-frame technique: no puppet rigs, no AI generation, no interpolated motion. Key animation is produced at the frame rate specified for each cut: on ones (24 unique drawings per second) for high-action sequences, on twos (12 drawings per second) for standard character movement and acting, and on threes (8 drawings per second) for slow or atmospheric shots. Smear frames, impact frames, and secondary action on hair and clothing are added at the key animation stage. In-betweening fills the motion between approved keys. A key animation review is delivered for written approval before color and compositing begin.</p>"
+        },
+        {
+          "title": "Color, Brand Elements, and Effects",
+          "html": "<div>Week 4–7</div><p>Color is applied across all animation frames using the approved palette, including flat colors, gradient layers, and shadow tones consistent with the character design sheets. Brand elements (logos, typography, product appearances, color-accurate asset integration) are added to all frames where they appear, checked against the brand guide for accuracy and compliance. Background environments are painted in Clip Studio Paint and Procreate. Motion graphic text and UI elements that appear alongside the anime animation are produced in Adobe After Effects and integrated as separate layers for compositing. Atmospheric effects (speed lines, particle effects, light flares, impact effects) are added on separate compositing layers.</p>"
+        },
+        {
+          "title": "Compositing, Multi-Format Export, and IP Transfer",
+          "html": "<div>Final Delivery</div><p>All animation, background, effects, and brand element layers are composited in Toon Boom Harmony. Music, voiceover, or sound design is synced to the final composite. The completed anime style marketing video is reviewed against the approved animatic for timing accuracy and brand consistency. Multi-format delivery includes 1080p and 4K renders in H.264 MP4 and ProRes formats. Platform-specific exports for TikTok (9:16), Instagram (1:1 and 4:5), YouTube (16:9), and streaming platforms are included without additional cost. Full intellectual property ownership transfers to the client on final payment. Source files are transferred on request.</p><span>Rush delivery available for fixed campaign and convention deadlines.</span>"
+        }
+      ]
+    },
+    {
+      "kind": "card-grid",
+      "heading": "The only anime style marketing video studio that only does anime.",
+      "html": "<div><section><div><div>Why Magic Motion Studio</div><h2>The only anime style marketing video studio <span>that only does anime.</span></h2><div><div>Software used in the anime style marketing video pipeline:</div><div><div><span></span> Clip Studio Paint</div><div><span></span> Toon Boom Harmony</div><div><span></span> Adobe After Effects</div><div><span></span> Adobe Premiere Pro</div><div><span></span> Procreate</div><div><span></span> Moho Pro</div></div></div><div><div><div>01</div><h3>Dedicated Anime Pipeline: Not a Generalist Studio Offering Anime as an Option</h3><p>Every competitor ranking for anime style marketing video searches is a generalist commercial animation studio. CATACI is a Japan-based broker connecting global brands with Japanese illustrators; it does not operate its own frame-by-frame animation pipeline. Pixune Studios is a Poland-based studio producing 3D animation, kids animation, game art, and anime-style video under one roof, with anime being one menu option among many. Advids, Vidico, and Superside produce animated marketing videos in any style a client requests, with no dedicated anime production capability. Magic Motion Studio produces only anime. Every tool, every process, and every production decision is built for the specific output quality that anime audiences and anime-literate brands require.</p><div></div></div><div><div>02</div><h3>Frame-by-Frame Quality That Passes the Anime Audience's Visual Standard</h3><p>An anime style marketing video produced with a rigged animation tool or an online video maker does not pass the visual standard that anime audiences apply to animation content in their feed. Anime audiences recognize smear frames, impact frames, and secondary action on hair and clothing as markers of authentic production quality, and they recognize the absence of these things as markers that a brand did not invest in real anime production. Magic Motion Studio produces every anime style marketing video frame by frame in Clip Studio Paint using the key animation (genga) and in-betweening (douga) technique that professional anime studios use. The output passes the visual standard because it is produced the same way.</p><div></div></div><div><div>03</div><h3>Full IP Ownership. Every Format. Every Platform.</h3><p>Full intellectual property ownership of every anime style marketing video transfers to the client on final payment. No licensing agreements, usage restrictions, royalty arrangements, or attribution clauses of any kind. The video is yours to broadcast across every platform, use in every market, sublicense to distribution partners, or modify for future campaigns without further engagement with this studio. Multi-format delivery (TikTok, Instagram, YouTube, streaming platform, and broadcast specs) is included in every project. Working source files (Toon Boom Harmony and Clip Studio Paint project files) are transferred on request.</p><div></div></div></div><div><div><div>Anime style marketing video and related production services:</div><div><a href=\"/anime-animation-studio/\">Anime Animation Studio</a><a href=\"/frame-by-frame-anime-animation/\">Frame-by-Frame Animation</a><a href=\"/anime-trailer-production/\">Anime Trailer Production</a><a href=\"/anime-opening-animation-studio/\">Anime Opening Animation</a><a href=\"/anime-music-video-production/\">Anime Music Video</a><a href=\"/anime-pilot-production/\">Anime Pilot Production</a><a href=\"/manga-animation-studio/\">Manga Animation Studio</a><a href=\"/vtuber-animation-studio/\">VTuber Animation</a></div></div><div><div>Serving anime style marketing video clients across the US:</div><div><a href=\"/anime-animation-studio-los-angeles/\">Los Angeles</a><a href=\"/anime-animation-studio-new-york/\">New York</a><a href=\"/anime-animation-studio-san-francisco/\">San Francisco</a><a href=\"/anime-animation-studio-texas/\">Texas</a><a href=\"/anime-animation-studio-chicago/\">Chicago</a><a href=\"/anime-animation-studio-seattle/\">Seattle</a></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Dedicated Anime Pipeline: Not a Generalist Studio Offering Anime as an Option",
+          "html": "<p>Every competitor ranking for anime style marketing video searches is a generalist commercial animation studio. CATACI is a Japan-based broker connecting global brands with Japanese illustrators; it does not operate its own frame-by-frame animation pipeline. Pixune Studios is a Poland-based studio producing 3D animation, kids animation, game art, and anime-style video under one roof, with anime being one menu option among many. Advids, Vidico, and Superside produce animated marketing videos in any style a client requests, with no dedicated anime production capability. Magic Motion Studio produces only anime. Every tool, every process, and every production decision is built for the specific output quality that anime audiences and anime-literate brands require.</p><div></div>"
+        },
+        {
+          "title": "Frame-by-Frame Quality That Passes the Anime Audience's Visual Standard",
+          "html": "<p>An anime style marketing video produced with a rigged animation tool or an online video maker does not pass the visual standard that anime audiences apply to animation content in their feed. Anime audiences recognize smear frames, impact frames, and secondary action on hair and clothing as markers of authentic production quality, and they recognize the absence of these things as markers that a brand did not invest in real anime production. Magic Motion Studio produces every anime style marketing video frame by frame in Clip Studio Paint using the key animation (genga) and in-betweening (douga) technique that professional anime studios use. The output passes the visual standard because it is produced the same way.</p><div></div>"
+        },
+        {
+          "title": "Full IP Ownership. Every Format. Every Platform.",
+          "html": "<p>Full intellectual property ownership of every anime style marketing video transfers to the client on final payment. No licensing agreements, usage restrictions, royalty arrangements, or attribution clauses of any kind. The video is yours to broadcast across every platform, use in every market, sublicense to distribution partners, or modify for future campaigns without further engagement with this studio. Multi-format delivery (TikTok, Instagram, YouTube, streaming platform, and broadcast specs) is included in every project. Working source files (Toon Boom Harmony and Clip Studio Paint project files) are transferred on request.</p><div></div>"
+        }
+      ],
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "prose",
+      "heading": "Anime style marketing video questions answered.",
+      "html": "<div><section><div><div>Frequently Asked Questions</div><h2>Anime style marketing video <span>questions answered.</span></h2><div><div><div><span>What is an anime style marketing video?</span><span><svg><path></path></svg></span></div><div><div>An anime style marketing video is a brand or advertising video produced using the visual language and production techniques of Japanese anime: frame-by-frame hand-drawn animation, expressive character design, dynamic motion, and cinematic compositing. Unlike generic animated explainer videos, anime style marketing videos use the specific aesthetic that anime audiences worldwide recognize and respond to, including on-twos animation timing, secondary action on hair and clothing, and the emotional character acting that defines the anime medium. The result is a video that earns engagement and organic sharing from anime-watching audiences rather than only reaching them through paid advertising placement.</div></div></div><div><div><span>What types of anime style marketing videos does Magic Motion Studio produce?</span><span><svg><path></path></svg></span></div><div><div>Magic Motion Studio produces six types of anime style marketing video: Brand Awareness Spots (30–60 seconds for broadcast and digital campaigns), Social Media Ads (6–30 seconds for TikTok, Instagram Reels, and YouTube pre-roll), Product Launch Films (60–120 seconds for product reveals and campaign hero content), Character and Mascot Introduction Videos (introducing original anime characters as brand ambassadors), Event and Convention Announcement Trailers (for game launches, convention appearances, and crowdfunding campaigns), and Branded Anime Series (multi-episode serialized content building ongoing audience engagement). Each format is produced using the full frame-by-frame anime animation pipeline with Clip Studio Paint for key animation and Toon Boom Harmony for compositing.</div></div></div><div><div><span>Which brands have used anime style videos in their marketing campaigns?</span><span><svg><path></path></svg></span></div><div><div>Several major global brands have used anime style video in their marketing. McDonald's launched the WcDonald's anime-inspired campaign across 30 global markets in 2024. Taco Bell released the Fry Force anime style marketing video on Crunchyroll with a manga tie-in. ASOS collaborated with D'ART Shtajio on an Instagram anime segment that generated 2.5 times higher engagement than standard posts. GungHo Online Entertainment partnered with Studio Colorido to produce two 37-second anime spots for Puzzles and Dragons. KFC has run multiple anime style marketing campaigns including a Dragon Ball Z commercial for the European market. Nike collaborated with Yu-Gi-Oh! on apparel and media. These campaigns succeeded because the production quality was authentic enough to earn organic distribution through anime fan communities.</div></div></div><div><div><span>How long does an anime style marketing video take to produce?</span><span><svg><path></path></svg></span></div><div><div>Production timelines depend on the format and runtime. A 15–30 second social media anime style marketing video takes 2 to 4 weeks. A 30–60 second brand awareness spot takes 3 to 6 weeks. A 60–120 second product launch film takes 4 to 8 weeks. An event announcement trailer (30–90 seconds) takes 2 to 6 weeks. A character mascot introduction video takes 3 to 6 weeks. A branded anime series episode (2–10 minutes) takes 8 to 20 weeks depending on runtime and complexity. Rush delivery is available for fixed campaign launch dates and convention deadlines. All production timelines include storyboard review, animatic approval, and key animation review checkpoints. For longer-format projects, see our <a href=\"/anime-pilot-production/\">anime pilot production</a> service.</div></div></div><div><div><span>Why are anime style marketing videos more effective for reaching Gen Z audiences?</span><span><svg><path></path></svg></span></div><div><div>39 percent of consumers aged 16 to 24 watch anime regularly, compared to just 10 percent of those aged 35 to 74. Anime content generates 12 billion monthly views on TikTok, and anime Instagram posts achieve an average engagement rate of 4.2 percent, more than double the platform average. These audiences do not respond equally to all animated content: Gen Z anime fans identify rigged or AI-generated animation as not-anime immediately, and a video that fails that visual test is perceived as a brand trying to capitalize on the aesthetic without investing in its production quality. An anime style marketing video produced with frame-by-frame technique passes the visual standard that this audience holds, which is what earns organic sharing, fan commentary, and community circulation that paid-only advertising cannot achieve. The engagement gap between authentic and inauthentic anime style marketing video is commercially significant; the ASOS x D'ART Shtajio collaboration recorded 2.5 times the engagement of their standard content.</div></div></div><div><div><span>Who owns the copyright to the anime style marketing video you produce?</span><span><svg><path></path></svg></span></div><div><div>You do. Full intellectual property ownership of the anime style marketing video transfers to the client on final payment. No licensing agreements, usage fees, royalty clauses, platform restrictions, or credit requirements are attached. You may broadcast the video across every platform, use it in every market, sublicense it to distribution partners, or modify it for future campaigns without any further engagement with Magic Motion Studio. Multi-format delivery files (TikTok, Instagram, YouTube, streaming platforms, broadcast spec) are included in every project. Working source files (Toon Boom Harmony and Clip Studio Paint project files) are transferred on request.</div></div></div></div></div></section></div>",
+      "eyebrow": "Frequently Asked Questions"
+    },
+    {
+      "kind": "cta",
+      "heading": "Start your anime style marketing video today.",
+      "html": "<div><section><div><div>Start Your Project</div><h2>Start your anime style marketing video <span>today.</span></h2><p>Frame-by-frame anime production for brands targeting Gen Z and anime audiences. Full IP ownership. Written quote within 24 hours.</p><div><a href=\"/contact/\">Get a Free Quote</a><a href=\"/anime-animation-studio/\">View All Anime Services</a></div></div></section></div>",
+      "eyebrow": "Start Your Project"
+    }
+  ],
+  "date": "2026-09-13T10:23:28Z",
+  "modified": "2026-09-13T10:27:10Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}

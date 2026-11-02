@@ -1,0 +1,435 @@
+{
+  "path": "/explainer-video-production-brisbane/",
+  "wpId": 29762,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Explainer Video Production Brisbane| Proven 14-Day Delivery",
+    "description": "Explainer Video Production Brisbane startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 14 business days.",
+    "canonical": "https://magicmotionstudio.com/explainer-video-production-brisbane/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Explainer Video Production Brisbane",
+      "og:description": " Brisbane Explainer Video Studio Animated Explainer Videos for Brisbane Businesses Custom 2D animated explainer videos for Brisbane companies in construction, resources, tourism, tech, and professional services. Delivered in 14 business days. ",
+      "og:url": "https://magicmotionstudio.com/explainer-video-production-brisbane/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-07-22T18:23:26+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Explainer Video Production Brisbane",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-07-21T12:03:53+00:00",
+      "article:modified_time": "2026-07-22T18:23:26+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Explainer Video Production Brisbane| Proven 14-Day Delivery",
+      "twitter:description": "Explainer Video Production Brisbane startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 14 business days.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "8 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/explainer-video-production-brisbane/#webpage",
+          "url": "https://magicmotionstudio.com/explainer-video-production-brisbane/",
+          "name": "Explainer Video Production Brisbane| Proven 14-Day Delivery",
+          "datePublished": "2026-07-21T12:03:53+00:00",
+          "dateModified": "2026-07-22T18:23:26+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Explainer Video Production Brisbane| Proven 14-Day Delivery",
+          "keywords": "Explainer Video Production Brisbane",
+          "datePublished": "2026-07-21T12:03:53+00:00",
+          "dateModified": "2026-07-22T18:23:26+00:00",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Explainer Video Production Brisbane startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 14 business days.",
+          "name": "Explainer Video Production Brisbane| Proven 14-Day Delivery",
+          "@id": "https://magicmotionstudio.com/explainer-video-production-brisbane/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production-brisbane/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production-brisbane/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "name": "Magic Motion Studio",
+          "description": "Explainer Video Production Sydney. Magic Motion Studio produces custom 2D animated explainer videos for Sydney startups, fintech companies, SaaS brands, and enterprise clients across NSW and Australia. Delivery in 14 business days with pricing published at magicmotionstudio.com/explainer-video-pricing/.",
+          "url": "https://magicmotionstudio.com/explainer-video-production-sydney/",
+          "logo": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+          "email": "info@magicmotionstudio.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "New York",
+            "addressRegion": "NY",
+            "addressCountry": "US"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Sydney"
+            },
+            {
+              "@type": "Place",
+              "name": "Barangaroo"
+            },
+            {
+              "@type": "Place",
+              "name": "Surry Hills"
+            },
+            {
+              "@type": "Place",
+              "name": "Tech Central"
+            },
+            {
+              "@type": "Place",
+              "name": "Pyrmont"
+            },
+            {
+              "@type": "Place",
+              "name": "North Sydney"
+            },
+            {
+              "@type": "Place",
+              "name": "Parramatta"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "New South Wales"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "priceRange": "$$",
+          "openingHours": "Mo-Fr 09:00-18:00",
+          "sameAs": [
+            "https://www.linkedin.com/company/magic-motion-studio",
+            "https://www.youtube.com/@magicmotionstudio"
+          ]
+        },
+        {
+          "@type": "Service",
+          "name": "Explainer Video Production Sydney",
+          "provider": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com"
+          },
+          "serviceType": "Animated Explainer Video Production",
+          "areaServed": {
+            "@type": "City",
+            "name": "Sydney"
+          },
+          "description": "Custom 2D animated explainer video production for Sydney businesses. Script, voiceover, animation, and all-format cuts delivered in 14 business days with pricing published at magicmotionstudio.com/explainer-video-pricing/.",
+          "offers": {
+            "@type": "Offer",
+            "priceCurrency": "AUD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "AUD"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does an explainer video cost in Sydney?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most explainer video production Sydney studios charge between $5,000 and $25,000 for a 60-second animated video. Magic Motion Studio produces custom 2D animated explainer videos with full delivery in 14 business days. Pricing is published at magicmotionstudio.com/explainer-video-pricing/ with no quote wall."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does it take to produce an explainer video in Sydney?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A typical Sydney explainer video studio takes 6 to 8 weeks. Magic Motion Studio delivers in 14 business days from brief to final file, including script, voiceover, animation, and all-format cuts, faster than any Sydney-based studio quotes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need a Sydney-based studio to make an explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Explainer video production is fully remote. Magic Motion Studio works with Sydney clients across Barangaroo, Surry Hills, Tech Central, Pyrmont, and all of NSW entirely online, with no in-person meetings required at any stage of production."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can a studio outside Australia produce my explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Animation quality has nothing to do with studio location. Magic Motion Studio has produced 1,000+ explainer videos for clients across Australia, the US, and globally since 2014. Lower overhead compared to a Sydney CBD studio means more of your budget goes into the video."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between 2D and 3D animation for explainer videos?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "2D animation uses flat illustrated characters and environments. It is faster to produce, more cost-effective, and easier to revise. 3D animation uses rendered three-dimensional models, which is more cinematic but takes significantly longer and costs more. For most Sydney startups and tech companies, 2D animation delivers better value."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long should a Sydney explainer video be?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "60 to 90 seconds is the standard. At 150 words per minute, a 60-second video covers one clear concept effectively. For investor pitch videos, keep it to 60 seconds. For SaaS product demos or enterprise onboarding flows, 90 to 120 seconds is acceptable without losing viewer attention."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What industries in Sydney use explainer videos most?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The top industries for explainer video production Sydney serves are fintech and payments (Barangaroo, Stone and Chalk), SaaS and B2B software (Tech Central, Surry Hills), HealthTech (Macquarie Park, Randwick), EdTech (Ultimo), PropTech (Pyrmont), crypto and Web3, enterprise and corporate, and GovTech."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are explainer videos effective for Sydney startups and tech companies?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. According to Wyzowl's 2026 State of Video Marketing report, 96% of people have watched an explainer video to learn about a product or service, and 82% of marketers report positive ROI from video. Sydney is home to globally recognised companies like Atlassian, Canva, and Afterpay, all built on clear product communication."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is Tech Central Sydney and why does it matter for explainer videos?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tech Central is a government-backed innovation precinct anchored around Central Station in Sydney, with Atlassian Tower as its anchor tenant. It targets 25,000 tech workers and is Sydney's primary innovation district. Startups and scaleups in Tech Central use explainer videos for investor pitches, product demos, and enterprise sales."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I choose the right explainer video company in Sydney?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "When evaluating explainer video production Sydney options, look for four things: published pricing, a stated delivery timeline, a portfolio with work relevant to your industry, and clear revision policies. Most Sydney studios hide pricing and give no delivery guarantee. Magic Motion Studio publishes pricing upfront and guarantees 14-day delivery."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Animated Explainer Videos forBrisbane Businesses",
+  "h1Html": " Animated Explainer Videos for<br><span class=\"pac\">Brisbane Businesses</span>",
+  "title": "Explainer Video Production Brisbane",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><span></span>Brisbane Explainer Video Studio</div><div></div><p>Custom 2D animated explainer videos for Brisbane companies in construction, resources, tourism, tech, and professional services. Delivered in 14 business days.</p><div><div><div><svg><path></path></svg></div><span><strong>Transparent pricing.</strong> Published upfront at <a href=\"/explainer-video-pricing/\">our pricing page</a>.</span></div><div><div><svg><path></path></svg></div><span><strong>14-day turnaround.</strong> Script to final delivery, fixed timeline.</span></div><div><div><svg><path></path></svg></div><span><strong>100% ownership.</strong> All files transferred on delivery.</span></div></div><div><a href=\"#brb-contact\">Get a Free Quote</a><a href=\"/animation-portfolio/\">View Portfolio</a></div><div><div><div>1,000<span>+</span></div><div>Videos Delivered</div></div><div><div>10<span>+</span></div><div>Years Operating</div></div><div><div>30<span>+</span></div><div>Countries Served</div></div><div><div>4.9<span>/5</span></div><div>Client Rating</div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Explainer Video Production for Brisbane's Key Sectors",
+      "html": "<div><section><div><p>Brisbane Industries We Serve</p><h2>Explainer Video Production for Brisbane's Key Sectors</h2><p>Brisbane explainer video production tailored to the industries driving Queensland's economy. From Olympics 2032 infrastructure projects to Fortitude Valley tech startups, we know the sectors that matter in South East Queensland. See our full <a href=\"/animation-portfolio/\">animation portfolio</a> for examples across each industry.</p><div><div><div>🏗️</div><div>Construction &amp; Infrastructure</div><div>Brisbane is in the middle of the largest infrastructure build in Australian history ahead of the 2032 Olympics. Animated explainer videos help construction companies, engineering consultancies, and project developers communicate complex infrastructure proposals to government procurement panels, community stakeholders, and investment partners. Our explainer videos have supported successful tender submissions for major state and federal infrastructure projects.</div></div><div><div>🌊</div><div>Tourism &amp; Hospitality</div><div>Queensland is Australia's tourism capital, and Brisbane is the gateway to the Great Barrier Reef, the Whitsundays, and the Gold Coast hinterland. Tourism operators, resort groups, and hospitality brands use animated explainer videos to drive bookings, explain package inclusions, and create content for airport screens, in-flight entertainment, and social media campaigns reaching domestic and international travellers.</div></div><div><div>⛏️</div><div>Mining &amp; Resources</div><div>Queensland's coal seam gas, coal, and metals sectors headquarter major operations in Brisbane CBD. Resources companies use our animated explainer videos for investor relations, regulatory submissions, community engagement programs, and safety training content. Our team has produced animated explainer videos for ASX-listed resources companies communicating technical extraction processes to non-technical audiences.</div></div><div><div>🏠</div><div>Property &amp; Real Estate</div><div>Brisbane's property market is one of the fastest growing in Australia. Developers, real estate agencies, and property investment platforms use animated explainer videos to launch off-the-plan developments, explain investment structures, and generate buyer leads before a single sod is turned. Our <a href=\"/real-estate-explainer-video/\">real estate explainer video</a> production service is built specifically for property marketing.</div></div><div><div>🎓</div><div>Education &amp; Training</div><div>QUT, the University of Queensland, and Griffith University are headquartered in Brisbane, alongside a large vocational training sector. Universities, RTOs, and corporate learning departments use animated explainer videos to promote courses, explain enrolment processes, and create e-learning content for domestic and international student audiences. Animated training videos increase knowledge retention compared to written materials alone.</div></div><div><div>💻</div><div>Tech Startups &amp; SaaS</div><div>Brisbane's tech startup ecosystem is anchored around Fortitude Valley, Newstead, and the River City Labs accelerator. Software companies, fintech platforms, and SaaS startups use animated explainer videos for product launches, investor pitch decks, and website homepage conversion. A 60-second Brisbane explainer video communicates your product value proposition faster than any text-based landing page.</div></div></div></div></section></div>",
+      "eyebrow": "Brisbane Industries We Serve"
+    },
+    {
+      "kind": "cta",
+      "html": "<div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "The Brisbane Explainer Video Company Built for Business Results",
+      "html": "<div><section><div><p>Why Brisbane businesses choose Magic Motion Studio</p><h2>The Brisbane Explainer Video Company Built for Business Results</h2><p>Brisbane businesses need an explainer video production partner who delivers on time, communicates clearly, and produces work that converts. Here is why 1,000+ companies have chosen <a href=\"/explainer-video-production/\">Magic Motion Studio</a>.</p><div><div><div><svg><rect width=\"16\" height=\"16\"></rect><path></path></svg></div><h3>Fixed 14-Day Production Timeline</h3><p>Script approved Day 3. Storyboard signed off Day 6. Animation complete Day 12. Final delivery Day 14. Structured, consistent, and built for Brisbane businesses on tender deadlines and launch schedules.</p></div><div><div><svg><circle></circle><path></path></svg></div><h3>Transparent Pricing, Published Upfront</h3><p>All pricing tiers, inclusions, and add-ons are published at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a> before you contact us. No discovery call required to see a number. Fixed price, fixed deliverables, no mid-project surprises.</p></div><div><div><svg><polygon></polygon><line></line></svg></div><h3>Custom Animation, Not Templates</h3><p>Every Brisbane explainer video is built from scratch to match your brand, industry context, and target audience. No stock character libraries, no whiteboard templates, no recycled motion paths. Your video will not look like a competitor's.</p></div><div><div><svg><path></path><path></path></svg></div><h3>Script-First Production Process</h3><p>Our script team researches your product, your customer, and your competitor landscape before writing a single word. Every script is written for a 60-second attention window and includes a specific call to action aligned to your business objective.</p></div><div><div><svg><rect width=\"7\" height=\"7\"></rect><rect width=\"7\" height=\"7\"></rect><rect width=\"7\" height=\"7\"></rect><rect width=\"7\" height=\"7\"></rect></svg></div><h3>Three Aspect Ratios, One Production Run</h3><p>Every production includes 16:9 for your website and YouTube, 1:1 for LinkedIn and Facebook, and 9:16 for Instagram Reels. All three delivered on Day 14. No resizing fee, no separate production pass.</p></div><div><div><svg><circle></circle><path></path></svg></div><h3>Remote-First, QLD-Market Aware</h3><p>Fully online production with structured approval stages and AEST business hours communication for Queensland clients. No in-person meetings required. Same process that serves clients in New York, London, and Singapore.</p></div></div><div><div><span>Pricing</span><h3>Explainer Video Pricing for Brisbane Businesses</h3><p>Complete pricing tiers, inclusions, and add-ons for 60-second, 90-second, and 2-minute packages published upfront. View everything at our pricing page before you contact us.</p><a href=\"/explainer-video-pricing/\"> View Pricing <svg><path></path></svg></a></div><div><div><svg><path></path></svg></div><h3>10+ Years Producing Animated Explainer Videos</h3><p>Founded in New York in 2014, Magic Motion Studio has delivered animated explainer videos to companies in Australia, the US, the UK, Europe, and Asia. Brisbane clients get the benefit of 1,000+ projects and 30+ countries of production depth at a fixed, transparent price point designed for the Australian market.</p></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Fixed 14-Day Production Timeline",
+          "html": "<p>Script approved Day 3. Storyboard signed off Day 6. Animation complete Day 12. Final delivery Day 14. Structured, consistent, and built for Brisbane businesses on tender deadlines and launch schedules.</p>"
+        },
+        {
+          "title": "Transparent Pricing, Published Upfront",
+          "html": "<p>All pricing tiers, inclusions, and add-ons are published at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a> before you contact us. No discovery call required to see a number. Fixed price, fixed deliverables, no mid-project surprises.</p>"
+        },
+        {
+          "title": "Custom Animation, Not Templates",
+          "html": "<p>Every Brisbane explainer video is built from scratch to match your brand, industry context, and target audience. No stock character libraries, no whiteboard templates, no recycled motion paths. Your video will not look like a competitor's.</p>"
+        },
+        {
+          "title": "Script-First Production Process",
+          "html": "<p>Our script team researches your product, your customer, and your competitor landscape before writing a single word. Every script is written for a 60-second attention window and includes a specific call to action aligned to your business objective.</p>"
+        },
+        {
+          "title": "Three Aspect Ratios, One Production Run",
+          "html": "<p>Every production includes 16:9 for your website and YouTube, 1:1 for LinkedIn and Facebook, and 9:16 for Instagram Reels. All three delivered on Day 14. No resizing fee, no separate production pass.</p>"
+        },
+        {
+          "title": "Remote-First, QLD-Market Aware",
+          "html": "<p>Fully online production with structured approval stages and AEST business hours communication for Queensland clients. No in-person meetings required. Same process that serves clients in New York, London, and Singapore.</p>"
+        },
+        {
+          "title": "Explainer Video Pricing for Brisbane Businesses",
+          "html": "<p>Complete pricing tiers, inclusions, and add-ons for 60-second, 90-second, and 2-minute packages published upfront. View everything at our pricing page before you contact us.</p><a href=\"/explainer-video-pricing/\"> View Pricing <svg><path></path></svg></a>"
+        },
+        {
+          "title": "10+ Years Producing Animated Explainer Videos",
+          "html": "<p>Founded in New York in 2014, Magic Motion Studio has delivered animated explainer videos to companies in Australia, the US, the UK, Europe, and Asia. Brisbane clients get the benefit of 1,000+ projects and 30+ countries of production depth at a fixed, transparent price point designed for the Australian market.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "faq",
+      "heading": "Frequently Asked Questions About Brisbane Explainer Video Production",
+      "html": "<div><section><div><p>Brisbane Explainer Video FAQ</p><h2>Frequently Asked Questions About Brisbane Explainer Video Production</h2><div><button> How much does a Brisbane explainer video cost? <span>+</span></button><div>Brisbane explainer video production starts at AU$1,500 for a 60-second custom 2D animated video. All pricing is published upfront at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>, so you can see the full cost breakdown before contacting us. No discovery call required to access our pricing page. Brisbane businesses pay the same published rates as our Sydney, Melbourne, New York, and international clients. The final cost depends on video length, animation complexity, and additional format requirements. There are no hidden fees or mid-project pricing changes on any production.</div></div><div><button> Do you have a Brisbane office or do you work remotely? <span>+</span></button><div>Magic Motion Studio is a remote-first explainer video production company. We do not have a physical Brisbane office, and we do not require in-person meetings at any stage of production. Our entire Brisbane explainer video production process runs online through structured approval stages: brief submission, script review, storyboard review, and final delivery. Brisbane clients communicate with the production team during AEST business hours throughout the project. This remote model is what allows us to deliver a professional explainer video in 14 business days at a price point that studio-based local Brisbane video production companies cannot match.</div></div><div><button> How long does Brisbane explainer video production take? <span>+</span></button><div>Our standard Brisbane explainer video production runs over 14 business days from the date your brief is approved. The timeline is structured as follows: brief review and script writing in Days 1 to 3; script revisions and sign-off in Days 3 to 4; storyboard design in Days 4 to 6; storyboard approval in Days 6 to 7; animation production in Days 7 to 12; final audio mix and colour grade in Days 12 to 13; and final delivery on Day 14. This timeline is fixed and included in every contract. Rush delivery in 7 business days is available as an add-on. See full production timeline details at <a href=\"/explainer-video-production/\">/explainer-video-production/</a>.</div></div><div><button> What Brisbane industries do you produce explainer videos for? <span>+</span></button><div>We produce Brisbane explainer video content for construction and infrastructure companies, tourism and hospitality operators, mining and resources businesses, property developers and real estate agencies, universities and training providers, SaaS and technology startups, government agencies and councils, professional services firms, and healthcare providers. Brisbane's pre-Olympics infrastructure boom has generated strong demand from construction companies, project developers, and engineering consultancies needing animated explainer videos for government tender submissions and community consultation processes. We are experienced across all of Queensland's key economic sectors.</div></div><div><button> Do you produce explainer videos for the 2032 Brisbane Olympics infrastructure projects? <span>+</span></button><div>Yes. Magic Motion Studio has produced animated explainer videos for infrastructure and construction companies working on major government and commercial projects in Queensland. Animated explainer videos are particularly effective for communicating complex infrastructure proposals to non-technical government procurement panels, community stakeholders, and project investors. If your business is bidding on Olympics-related infrastructure, transport, urban development, or community projects in the lead-up to Brisbane 2032, an animated explainer video can communicate your proposal more effectively than a written submission alone. Contact us to discuss a tailored brief for your submission or project communication needs.</div></div><div><button> What is included in a Brisbane explainer video package? <span>+</span></button><div>Every Brisbane explainer video production package includes a custom script written and revised by our team; professional voiceover recording in your preferred voice profile and accent including Australian English; fully custom 2D animation built to your brand guidelines; licensed background music and professional sound design; revision rounds at each production milestone; and final delivery in three aspect ratios: 16:9 for website and presentations, 1:1 for social media feed, and 9:16 for Instagram Stories and TikTok. All files are delivered with 100% ownership transferred to your business on completion. See full inclusions at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>.</div></div><div><button> Can you produce a Brisbane explainer video in Australian English with a local accent? <span>+</span></button><div>Yes. We work with a network of professional voiceover artists globally, including Australian English voice talent with both general Australian and Queensland-specific regional accent profiles. When you brief your Brisbane explainer video, you can specify your preferred voiceover gender, accent, tone, and delivery style. We provide three voiceover samples for your review before recording commences. Australian English voiceover is included as standard in all packages at no additional cost. We have produced Australian-accented explainer videos for Brisbane, Sydney, Melbourne, and Perth-based clients.</div></div></div></section></div>",
+      "eyebrow": "Brisbane Explainer Video FAQ"
+    },
+    {
+      "kind": "prose",
+      "heading": "Tell us about yourBrisbane project.",
+      "html": "<div><section><div><span>Start Your Brisbane Project</span><h2>Tell us about your<br>Brisbane <span>project.</span></h2><p>Submit a brief and we will reply within 24 hours with a format recommendation, creative approach, and fixed-price quote. No calls required to get a price.</p><div><div><div></div>Response within 24 hours. No obligation.</div><div><div></div>Fixed-price quote before any work begins.</div><div><div></div>14-day delivery from approved brief.</div><div><div></div>Pricing published upfront at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a></div><div><div></div>100% file ownership on delivery. No meetings required.</div></div><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a></div></section></div>",
+      "eyebrow": "Start Your Brisbane Project"
+    }
+  ],
+  "date": "2026-07-21T12:03:53Z",
+  "modified": "2026-07-22T18:23:26Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Explainer Video Production Brisbane"
+  }
+}

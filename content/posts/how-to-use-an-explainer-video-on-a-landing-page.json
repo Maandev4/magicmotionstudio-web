@@ -1,0 +1,495 @@
+{
+  "path": "/how-to-use-an-explainer-video-on-a-landing-page/",
+  "wpId": 31234,
+  "type": "post",
+  "template": "post",
+  "seo": {
+    "title": "Explainer Video on a Landing Page: 7 Proven Placement Rules",
+    "description": "Learn how to use an explainer video on a landing page to boost conversions: placement, autoplay vs click-to-play, script structure, and what actually works.",
+    "canonical": "https://magicmotionstudio.com/how-to-use-an-explainer-video-on-a-landing-page/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "How to Use an Explainer Video on a Landing Page",
+      "og:description": " How to Use an Explainer Video on a Landing Page Quick Answer To get an explainer video on a landing page working properly, you need to get four things right: placement (above fold, mid-page, or lightbox), playback behaviour (click-to-play with a strong",
+      "og:url": "https://magicmotionstudio.com/how-to-use-an-explainer-video-on-a-landing-page/",
+      "og:site_name": "Magic Motion Studio",
+      "article:section": "Explainer",
+      "og:updated_time": "2026-10-25T11:02:06+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/08/explainer-video-sequence-connected-campaign.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/08/explainer-video-sequence-connected-campaign.png",
+      "og:image:width": "1536",
+      "og:image:height": "1024",
+      "og:image:alt": "explainer video on a landing page",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-09-25T10:46:46+00:00",
+      "article:modified_time": "2026-10-25T11:02:06+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Explainer Video on a Landing Page: 7 Proven Placement Rules",
+      "twitter:description": "Learn how to use an explainer video on a landing page to boost conversions: placement, autoplay vs click-to-play, script structure, and what actually works.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/08/explainer-video-sequence-connected-campaign.png",
+      "twitter:label1": "Written by",
+      "twitter:data1": "magicmotionstudio.com",
+      "twitter:label2": "Time to read",
+      "twitter:data2": "23 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/08/explainer-video-sequence-connected-campaign.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2026/08/explainer-video-sequence-connected-campaign.png",
+          "width": "1536",
+          "height": "1024",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/how-to-use-an-explainer-video-on-a-landing-page/#webpage",
+          "url": "https://magicmotionstudio.com/how-to-use-an-explainer-video-on-a-landing-page/",
+          "name": "Explainer Video on a Landing Page: 7 Proven Placement Rules",
+          "datePublished": "2026-09-25T10:46:46+00:00",
+          "dateModified": "2026-10-25T11:02:06+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/08/explainer-video-sequence-connected-campaign.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Explainer Video on a Landing Page: 7 Proven Placement Rules",
+          "keywords": "explainer video on a landing page",
+          "datePublished": "2026-09-25T10:46:46+00:00",
+          "dateModified": "2026-10-25T11:02:06+00:00",
+          "articleSection": "Explainer",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Learn how to use an explainer video on a landing page to boost conversions: placement, autoplay vs click-to-play, script structure, and what actually works.",
+          "name": "Explainer Video on a Landing Page: 7 Proven Placement Rules",
+          "@id": "https://magicmotionstudio.com/how-to-use-an-explainer-video-on-a-landing-page/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/how-to-use-an-explainer-video-on-a-landing-page/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/08/explainer-video-sequence-connected-campaign.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/how-to-use-an-explainer-video-on-a-landing-page/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "How to Use an Explainer Video on a Landing Page",
+      "url": "https://magicmotionstudio.com/how-to-use-an-explainer-video-on-a-landing-page/",
+      "datePublished": "2026-09-25T10:46:46+00:00",
+      "dateModified": "2026-10-25T11:02:06+00:00",
+      "description": "How to Use an Explainer Video on a Landing Page Quick Answer To get an explainer video on a landing page working properly, you need to get four things right:&hellip;",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://magicmotionstudio.com/how-to-use-an-explainer-video-on-a-landing-page/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://magicmotionstudio.com/wp-content/uploads/2026/08/explainer-video-sequence-connected-campaign-1024x683.png",
+        "width": 1024,
+        "height": 683
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://magicmotionstudio.com/how-to-use-explainer-video-on-a-landing-page/",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://magicmotionstudio.com/how-to-use-explainer-video-on-a-landing-page/"
+          },
+          "headline": "How to Use an Explainer Video on a Landing Page",
+          "description": "Learn how to use an explainer video on a landing page to boost conversions: placement, autoplay vs click-to-play, script structure, and what actually works.",
+          "image": "https://magicmotionstudio.com/wp-content/uploads/2026/08/explainer-video-sequence-connected-campaign.png",
+          "author": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png"
+            }
+          },
+          "datePublished": "2026-09-24",
+          "dateModified": "2026-09-24",
+          "keywords": "explainer video on a landing page, landing page explainer video, video on landing page, explainer video conversion rate, landing page video best practices",
+          "articleSection": "Explainer Video Strategy",
+          "wordCount": "4300",
+          "inLanguage": "en-AU"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://magicmotionstudio.com/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "How to Use an Explainer Video on a Landing Page",
+              "item": "https://magicmotionstudio.com/how-to-use-explainer-video-on-a-landing-page/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does adding an explainer video always increase landing page conversions?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not automatically. An explainer video on a landing page increases conversions when the video message aligns with the page offer, the placement matches the visitor's intent, and the length fits the complexity of the product. Research from Aberdeen Group shows pages with video convert at 4.8% versus 2.9% without, but the range swings from a negative impact to over 100% lift depending on implementation. The video type, thumbnail quality, autoplay settings, and CTA alignment each affect the outcome. A video that autoplays with sound, runs for five minutes, or ends with a different call to action than the page will hurt conversions rather than help them."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where should I place an explainer video on a landing page?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The three main placement options are above the fold alongside the headline, mid-page next to the conversion form, and in a lightbox modal triggered by a button. For complex products that need explanation before anything else makes sense, above-the-fold placement works well. For lead generation pages where the visitor needs a final nudge to fill out the form, mid-page beside the form is strongest. Lightbox modals triggered by a click produce the highest measured conversion lift in controlled studies, including a documented case where one page went from 6.5% to 13% conversion after adding a lightbox video. The right placement depends on the page type and what the visitor needs at that moment."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long should a landing page explainer video be?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For a video placed above the fold on a landing page, 60 to 90 seconds is the standard. This is enough time to cover the problem, the solution, and a clear call to action without losing viewers before they reach the end. For a video placed mid-page or in a lightbox, up to two minutes is acceptable because the visitor actively chose to watch it. For product demo landing pages targeting buyers in the evaluation stage, two to three minutes works because that audience wants detail. Scripts run at 130 to 150 words per minute of finished video, so a 90-second video needs around 200 words."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should a landing page explainer video autoplay?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Explainer videos should be click-to-play with a strong custom thumbnail on most landing pages. A controlled test comparing autoplay with sound versus click-to-play with a thumbnail found the click-to-play version converted at 41.2% versus 9.7% for autoplay, a result that reflects the common experience of autoplaying audio startling visitors, particularly on mobile. If you want the video to start immediately, muted autoplay with subtitles is the acceptable middle ground. Unmuted autoplay on a landing page reliably increases bounce rates and should be avoided."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use the same explainer video on multiple landing pages?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can, but it will underperform compared to a page-specific video in most cases. The closer a video's message aligns with the specific offer on the page, the headline, the form ask, the CTA, the higher the conversion rate. A generic brand explainer video that introduces your company will perform poorly on a landing page asking visitors to sign up for a specific product trial, because the visitor already understands enough about your company to be on a product page and needs different information. If budget constraints mean using one video across multiple pages, choose the video that best matches the highest-value page and treat the others as temporary."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "How to Use an Explainer Video on a Landing Page",
+  "h1Html": "How to Use an Explainer Video on a Landing Page",
+  "title": "How to Use an Explainer Video on a Landing Page",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><div></div><div><div>Quick Answer</div><p>To get an explainer video on a <a href=\"https://en.wikipedia.org/wiki/Landing_page\" target=\"_blank\" rel=\"noopener noreferrer\">landing page</a> working properly, you need to get four things right: placement (above fold, mid-page, or lightbox), playback behaviour (click-to-play with a strong thumbnail wins over autoplay in almost every test), length (60 to 90 seconds for hero placement, up to 2 minutes for mid-page), and CTA alignment (the explainer video on a landing page must end with the exact same action your page is asking for). Get any one of these wrong and the explainer video on a landing page can hurt your conversion rate instead of helping it. This guide covers all four in detail, plus the script structure, A/B testing approach, and the five mistakes that quietly kill landing page video performance.</p><p>Need a video made? Magic Motion Studio is an <a href=\"/explainer-video-production/\"><strong>explainer video production company</strong></a> with published pricing and 3 to 4 week delivery.</p></div><p>Landing pages have one job. They exist to convert a visitor into a lead, a trial user, a booking, or a sale. Every element on the page either supports that outcome or gets in the way of it. An <a href=\"/explainer-video-production/\">explainer video on a landing page</a> sits in the first category when it is used correctly and the second when it is not.</p><p>The common guidance is blunt: add video and conversions go up. That is true often enough to be worth acting on. But it glosses over the significant gap between an explainer video on a landing page that lifts a page and an explainer video on a landing page that tanks it. A five-minute explainer that autoplays with sound on a lead generation page will send visitors straight to the back button. A 90-second, click-to-play video with a strong thumbnail placed beside the form will likely close that gap between interest and action.</p><p>The difference is not the explainer video on a landing page itself. It is how the explainer video on a landing page is deployed. This guide is about deployment: where to put it, how to set it up, how long to make it, and how to make sure it is pulling in the same direction as every other element on the page.</p><div><div><div>4.8<span>%</span></div><div>Avg conversion rate on pages with video (vs 2.9% without)</div></div><div><div>41<span>%</span></div><div>Conversion rate for click-to-play vs 9.7% for autoplay (Vmaker A/B test)</div></div><div><div>2<span>x</span></div><div>Conversion lift from lightbox video modal (6.5% to 13%, Unbounce/Vidyard)</div></div><div><div>100<span>%</span></div><div>More video views generated by adding a visible play button to your thumbnail</div></div></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Why an Explainer Video on a Landing Page Works",
+      "html": "<div><h2>Why an Explainer Video on a Landing Page Works</h2><p>Visitors make a decision about your landing page in roughly five to seven seconds. That is not enough time to read a headline, scan three paragraphs of copy, absorb a feature list, and arrive at a confident conclusion. It is, however, enough time to register a well-designed video thumbnail and understand what the page is offering.</p><p>The human brain processes visual information approximately 60,000 times faster than written text. This is not a reason to strip out your copy and replace everything with a video. Copy does critical work that video cannot, including indexability, scanability, and precision of language. But it is a reason to use video to handle the initial explanation burden, freeing your copy to deepen and convert.</p><p>Research from Aberdeen Group found that product and service pages with video convert at an average of 4.8% versus 2.9% for pages without. That is a 65% relative improvement in conversion rate from adding one element. The median dedicated landing page across all industries in 2026 converts at approximately 4.02%, which means pages with well-implemented video are already sitting above the median.</p><p>A survey of video marketers found that 38.6% cited video as the single biggest driver of landing page conversion rate improvement, more than any other single page element including copy, social proof, or form design. That is a plurality, not a fringe opinion.</p><p>The reason video works so well here comes down to what <a href=\"/what-is-an-explainer-video/\">explainer videos</a> are built to do. They take a complex product or service and translate it into a clear, visual narrative that a new visitor can absorb in under two minutes. That is exactly the job that a landing page needs done. A visitor who arrives with no prior context needs to understand what you do, why it matters to them, and what to do next. A good explainer video covers all three before the visitor has even finished reading your headline.</p></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "The 4 Landing Page Types That Benefit Most",
+      "html": "<div><h2>The 4 Landing Page Types That Benefit Most</h2><p>Not every landing page gains equally from an explainer video. The lift is highest when there is an explanation gap between what the visitor already knows and what they need to understand in order to convert. The four page types below have the widest explanation gaps and respond best to video.</p><div><div><span>Highest Impact</span><h3>SaaS Trial and Demo Pages</h3><p>The product is invisible until someone uses it. Animation closes the imagination gap by showing what using the product looks and feels like before the visitor commits to signing up.</p><div><strong>Key role:</strong> Replace UI screenshots with a dynamic walkthrough that shows outcomes, not interface</div></div><div><span>High Impact</span><h3>Lead Generation Pages</h3><p>High-friction asks (name, email, company, phone) need to justify the exchange. An explainer video builds trust and clarity fast enough that filling out the form feels reasonable.</p><div><strong>Key role:</strong> Build enough trust before the form ask that the visitor feels the exchange is worth it</div></div><div><span>High Impact</span><h3>Product Launch Pages</h3><p>First impressions are sticky. A video on launch day gives your audience a complete understanding of the product in 60 to 90 seconds, faster and more memorably than copy alone.</p><div><strong>Key role:</strong> Establish instant clarity on a product visitors have never seen before</div></div></div><p>The fourth page type worth calling out separately is the <strong>webinar and event sign-up page</strong>. If your video previews the value of attending (a clip of the speaker, a teaser of the content, a quick summary of what attendees will leave with), it reduces the decision to register from a vague \"this might be good\" to a clear \"I want that specific thing.\" Sign-up pages with preview video consistently outperform static pages on registration rate.</p><p>If your landing page falls outside these four categories, video can still help, but the lift will be smaller and harder to predict. For a simple, familiar offer where the visitor already understands exactly what they are getting, additional explanation can introduce friction rather than remove it. The video needs to add information, not repeat what the headline already covered.</p></div>",
+      "items": [
+        {
+          "title": "SaaS Trial and Demo Pages",
+          "html": "<p>The product is invisible until someone uses it. Animation closes the imagination gap by showing what using the product looks and feels like before the visitor commits to signing up.</p><div><strong>Key role:</strong> Replace UI screenshots with a dynamic walkthrough that shows outcomes, not interface</div>"
+        },
+        {
+          "title": "Lead Generation Pages",
+          "html": "<p>High-friction asks (name, email, company, phone) need to justify the exchange. An explainer video builds trust and clarity fast enough that filling out the form feels reasonable.</p><div><strong>Key role:</strong> Build enough trust before the form ask that the visitor feels the exchange is worth it</div>"
+        },
+        {
+          "title": "Product Launch Pages",
+          "html": "<p>First impressions are sticky. A video on launch day gives your audience a complete understanding of the product in 60 to 90 seconds, faster and more memorably than copy alone.</p><div><strong>Key role:</strong> Establish instant clarity on a product visitors have never seen before</div>"
+        }
+      ]
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Where to Place an Explainer Video on a Landing Page",
+      "html": "<div><h2>Where to Place an Explainer Video on a Landing Page</h2><p>There are three places a landing page explainer video can live. Each has a different conversion profile, different strengths, and different failure modes. The right choice depends on your page type and what the visitor needs at the moment they first arrive.</p><div><table><thead><tr><th>Placement</th><th>Best For</th><th>Conversion Data</th><th>Risk</th></tr></thead><tbody><tr><td>Hero / Above Fold</td><td>Complex products needing upfront explanation</td><td><span>Strong</span> when headline stays dominant</td><td>Competes with headline for first attention</td></tr><tr><td>Mid-page beside form</td><td>Lead gen pages, high-intent traffic</td><td><span>Strong</span> for conversion-closest placement</td><td>Missed by visitors who bounce before scrolling</td></tr><tr><td>Lightbox modal</td><td>Clean pages, high-intent landing pages</td><td><span>Highest measured lift</span> (100% in Unbounce/Vidyard study)</td><td>Lower organic view count (only motivated visitors click)</td></tr></tbody></table></div><h3>Hero placement: visible but supporting</h3><p>Placing your explainer video above the fold means it is the first thing a visitor sees without scrolling. This works best when your product is genuinely hard to grasp from a headline alone, such as a software platform with multiple use cases or a service with an unusual delivery model. The video does the initial explanation work so the copy can go straight into specifics.</p><p>The risk is that a large video player can visually compete with your headline. The headline must still be the dominant element on the page. The video sits beside it or below it, as a supporting asset, not a replacement for your primary message. Keep hero placement videos to 60 to 90 seconds maximum.</p><h3>Mid-page beside the form: conversion-closest placement</h3><p>This is the placement that most consistently closes the gap between interest and action. By the time a visitor has scrolled to your form, they are already engaged. The video at this point is not explaining from scratch; it is handling the final objection, the last hesitation before someone fills in their details. Placing it directly beside the form means the explainer video on a landing page and the conversion action are competing for the same eyeline.</p><h3>Lightbox modal: highest measured lift</h3><p>A lightbox is triggered by a button, typically something like \"Watch how it works\" or \"See it in action.\" The visitor who clicks that button has actively expressed interest in more information. They are already warmer than someone who simply landed on the page.</p><p>A documented Unbounce and Vidyard case study tracked a page that went from 6.5% to 13% conversion after adding a lightbox video modal, a 100% lift. The lightbox keeps the page visually clean for visitors who do not need more convincing, and delivers depth to the visitors who do. For a well-optimised landing page that already has strong copy and clear social proof, a lightbox is frequently the highest-leverage place to add an explainer video.</p></div>",
+      "items": [
+        {
+          "title": "Hero placement: visible but supporting",
+          "html": "<p>Placing your explainer video above the fold means it is the first thing a visitor sees without scrolling. This works best when your product is genuinely hard to grasp from a headline alone, such as a software platform with multiple use cases or a service with an unusual delivery model. The video does the initial explanation work so the copy can go straight into specifics.</p><p>The risk is that a large video player can visually compete with your headline. The headline must still be the dominant element on the page. The video sits beside it or below it, as a supporting asset, not a replacement for your primary message. Keep hero placement videos to 60 to 90 seconds maximum.</p>"
+        },
+        {
+          "title": "Mid-page beside the form: conversion-closest placement",
+          "html": "<p>This is the placement that most consistently closes the gap between interest and action. By the time a visitor has scrolled to your form, they are already engaged. The video at this point is not explaining from scratch; it is handling the final objection, the last hesitation before someone fills in their details. Placing it directly beside the form means the explainer video on a landing page and the conversion action are competing for the same eyeline.</p>"
+        },
+        {
+          "title": "Lightbox modal: highest measured lift",
+          "html": "<p>A lightbox is triggered by a button, typically something like \"Watch how it works\" or \"See it in action.\" The visitor who clicks that button has actively expressed interest in more information. They are already warmer than someone who simply landed on the page.</p><p>A documented Unbounce and Vidyard case study tracked a page that went from 6.5% to 13% conversion after adding a lightbox video modal, a 100% lift. The lightbox keeps the page visually clean for visitors who do not need more convincing, and delivers depth to the visitors who do. For a well-optimised landing page that already has strong copy and clear social proof, a lightbox is frequently the highest-leverage place to add an explainer video.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Autoplay vs Click-to-Play: What the Data Actually Shows",
+      "html": "<div><h2>Autoplay vs Click-to-Play: What the Data Actually Shows</h2><p>This is where most landing page video advice is quietly misleading. The received wisdom is that autoplay grabs attention and increases view time. The data on conversion, as opposed to view time, tells a different story.</p><p>A controlled A/B test by Vmaker compared the same explainer video in two conditions: autoplay with sound and click-to-play with a custom thumbnail. The results were not marginal.</p><div><div><span>Click-to-Play + Thumbnail</span><div>41.2%</div><div>Conversion rate</div></div><div><span>Autoplay with Sound</span><div>9.7%</div><div>Conversion rate</div></div></div><p>Source: Vmaker A/B test on landing page explainer video playback behaviour</p><p>The gap exists because autoplay with sound startles visitors who are not expecting it. Someone browsing in a quiet office, on a mobile device with a sleeping partner nearby, or simply in a state of calm consideration gets jolted by audio they did not choose. The immediate instinct is to find the mute button or close the tab, not to keep reading. The page has broken trust before it has had a chance to build it.</p><div><div>The Three Rules</div><p><strong>Click-to-play with a custom thumbnail</strong> is the right default for almost all landing page <a href=\"/explainer-video-production/\" title=\"explainer videos\">explainer videos</a>. <strong>Muted autoplay with subtitles</strong> is acceptable for short, visually-driven brand intros under 15 seconds where the visuals carry the message. <strong>Autoplay with sound</strong> should not appear on a landing page under any circumstances.</p></div><p>One more data point worth knowing: adding a visible play button icon to your video thumbnail increases click rate by up to 100% compared to a thumbnail with no icon, according to research from Wistia. The thumbnail is doing conversion work before the explainer video on a landing page even starts. It is the ad for the ad. A blurry auto-captured frame with no play icon is a missed opportunity at exactly the moment when the visitor is deciding whether to engage.</p><p>For examples of well-structured video assets that convert, see <a href=\"/explainer-video-examples-that-convert/\">our explainer video examples</a>.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "How Long Should an Explainer Video on a Landing Page Be",
+      "html": "<div><h2>How Long Should an Explainer Video on a Landing Page Be</h2><p>Length is the variable that production teams most often get wrong, usually by running too long. The right length is not the length that lets you say everything. It is the length that holds attention through to the end and delivers a visitor who is ready to convert.</p><div><div><div>Hero / Above Fold</div><div>60–<span>90s</span></div><div>Long enough for problem, solution, and CTA. Short enough to finish before patience runs out on a first visit.</div></div><div><div>Mid-page or Lightbox</div><div>Up to <span>2 min</span></div><div>Visitors who triggered the explainer video on a landing page have already self-selected for depth. They want more information, not less.</div></div><div><div>Product Demo Page</div><div>2–<span>3 min</span></div><div>Evaluation-stage buyers want to see the product in detail. The deeper they go, the closer they are to a decision.</div></div></div><p>For scripting, the standard rule is 130 to 150 words per minute of finished video. A 90-second script needs roughly 200 words. A 2-minute script needs roughly 270 words. Those are short scripts. Every word needs to earn its place because there is no room for filler, hedging, or extended context-setting.</p><p>The <a href=\"/explainer-video-storyboard/\">storyboarding process</a> is where length discipline is enforced. If a storyboard cannot communicate the core message in the target word count, the problem is usually that the brief contains too many messages rather than that the explainer video on a landing page needs to be longer. One video, one message.</p></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "5-Part Script Structure for an Explainer Video on a Landing Page",
+      "html": "<div><h2>5-Part Script Structure for an Explainer Video on a Landing Page</h2><p>Every effective landing page explainer video follows the same structure regardless of industry, style, or length. The part names vary between studios but the skeleton is consistent because it mirrors the decision-making journey of a visitor who arrives without context and needs to reach a point of confident action.</p><div><div><div>1</div><div></div><div><div>Seconds 0–8</div><h3>The Hook</h3><p>Name a specific pain point the audience recognises immediately. Not a generic one like \"running a business is complex\" but a precise one that makes the viewer think \"that is exactly my situation.\" Miss the hook and nothing else in the explainer video on a landing page matters. Example: \"Most SaaS onboarding flows lose 60% of new users in the first week before they ever discover the feature that makes them stay.\"</p></div></div><div><div>2</div><div></div><div><div>Seconds 8–20</div><h3>The Problem</h3><p>Expand on the pain. Show the viewer you understand their situation in detail. This is where emotional recognition happens. A visitor who feels genuinely understood will trust your solution more readily than one who is simply told what your product does. Be specific to your audience's actual context, not a generic version of it.</p></div></div><div><div>3</div><div></div><div><div>Seconds 20–45</div><h3>The Solution</h3><p>Introduce your product or service as the specific answer to the specific problem you just named. Show it working rather than describing it in abstract terms. Animation is particularly effective here because you can visualise the before and after transition in a way that live action or copy cannot match on a small screen in limited time.</p></div></div><div><div>4</div><div></div><div><div>Seconds 45–65</div><h3>The Proof</h3><p>One or two credibility signals. A client name, a specific result, a number. Keep this tight. You are not writing a case study. You are building just enough trust that the CTA feels safe. \"We have helped 400 SaaS companies cut first-week churn by 30% in the first 30 days\" does the job in one sentence.</p></div></div><div><div>5</div><div></div><div><div>Final 10–15 seconds</div><h3>The Call to Action</h3><p>Mirror the page's primary CTA exactly. If the page says \"Start your free trial,\" the explainer video on a landing page ends with \"Start your free trial.\" If the page says \"Book a demo,\" the explainer video on a landing page ends with \"Book a demo.\" This is covered in detail in the next section because misalignment between the explainer video on a landing page CTA and the page CTA is one of the most consistently damaging conversion mistakes we see.</p></div></div></div><div><div><h3>Need a landing page explainer video built to this structure?</h3><p>We produce <a href=\"/explainer-video-production/\" title=\"animated explainer\">animated explainer</a> videos for landing pages, product pages, and lead gen campaigns across Australia and the USA.</p></div><a href=\"/explainer-video-production/\">See Our Work</a></div></div>",
+      "items": [
+        {
+          "title": "The Hook",
+          "html": "<p>Name a specific pain point the audience recognises immediately. Not a generic one like \"running a business is complex\" but a precise one that makes the viewer think \"that is exactly my situation.\" Miss the hook and nothing else in the explainer video on a landing page matters. Example: \"Most SaaS onboarding flows lose 60% of new users in the first week before they ever discover the feature that makes them stay.\"</p>"
+        },
+        {
+          "title": "The Problem",
+          "html": "<p>Expand on the pain. Show the viewer you understand their situation in detail. This is where emotional recognition happens. A visitor who feels genuinely understood will trust your solution more readily than one who is simply told what your product does. Be specific to your audience's actual context, not a generic version of it.</p>"
+        },
+        {
+          "title": "The Solution",
+          "html": "<p>Introduce your product or service as the specific answer to the specific problem you just named. Show it working rather than describing it in abstract terms. Animation is particularly effective here because you can visualise the before and after transition in a way that live action or copy cannot match on a small screen in limited time.</p>"
+        },
+        {
+          "title": "The Proof",
+          "html": "<p>One or two credibility signals. A client name, a specific result, a number. Keep this tight. You are not writing a case study. You are building just enough trust that the CTA feels safe. \"We have helped 400 SaaS companies cut first-week churn by 30% in the first 30 days\" does the job in one sentence.</p>"
+        },
+        {
+          "title": "The Call to Action",
+          "html": "<p>Mirror the page's primary CTA exactly. If the page says \"Start your free trial,\" the explainer video on a landing page ends with \"Start your free trial.\" If the page says \"Book a demo,\" the explainer video on a landing page ends with \"Book a demo.\" This is covered in detail in the next section because misalignment between the explainer video on a landing page CTA and the page CTA is one of the most consistently damaging conversion mistakes we see.</p>"
+        },
+        {
+          "title": "Need a landing page explainer video built to this structure?",
+          "html": "<p>We produce <a href=\"/explainer-video-production/\" title=\"animated explainer\">animated explainer</a> videos for landing pages, product pages, and lead gen campaigns across Australia and the USA.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Aligning Your Video CTA with Your Page CTA",
+      "html": "<div><h2>Aligning Your Video CTA with Your Page CTA</h2><p>This section exists because well-produced explainer videos fail here more often than anywhere else. A landing page has one job: get the visitor to take one specific action. Every element on the page, including the explainer video, must drive toward the same single action.</p><p>When the explainer video on a landing page ends with \"Sign up for free\" and the page button says \"Request a demo,\" you have introduced a decision problem. The visitor is now uncertain which path is appropriate for them. That moment of uncertainty costs conversions because uncertainty, at the point of action, is enough to prompt a pause, and a paused visitor is a visitor who might not convert.</p><div><div>Rule</div><p>Use the exact same language in the explainer video on a landing page outro as on the primary page button. If the button says \"Get started free,\" the voiceover ends with \"get started free.\" Not \"sign up today,\" not \"try it now.\" The same phrase, word for word.</p></div><p>Three practical rules for CTA alignment:</p><ol><li>Use the exact same wording in the explainer video on a landing page CTA as your primary button copy</li><li>If possible, time the explainer video on a landing page to end at the same moment the visitor's eye naturally reaches the form or button</li><li>Never introduce a secondary offer in the explainer video on a landing page that does not appear on the page</li></ol><p>For a fuller picture of how video CTAs work across the buyer journey, not just on landing pages, see our guide on <a href=\"/how-to-use-explainer-videos-in-a-sales-funnel/\">using explainer videos in a sales funnel</a> and our detailed breakdown of <a href=\"/how-to-measure-explainer-video-roi/\">measuring explainer video ROI</a>.</p></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Thumbnail, Hosting and Mobile: The Technical Setup",
+      "html": "<div><h2>Thumbnail, Hosting and Mobile: The Technical Setup</h2><h3>The thumbnail is doing conversion work before the explainer video on a landing page starts</h3><p>Your video thumbnail is the first impression your video makes, and it needs to do a specific job: make the visitor want to press play. A strong thumbnail does three things. It includes a human face or character (human faces consistently increase click rates across video platforms). It creates visual curiosity about what happens when play is pressed. And it includes a prominent, visible play button icon placed where the eye naturally falls.</p><p>Do not use an auto-captured frame from the explainer video on a landing page as your thumbnail. Auto-captured frames are almost always mid-animation with awkward framing. Design the thumbnail specifically. Treat it like an ad creative for a 30-second campaign because that is effectively what it is.</p><h3>Where to host the video</h3><p>Host your landing page explainer video on a professional video platform rather than embedding directly from YouTube. A YouTube embed on a landing page will show related videos from other channels after playback ends, pulling the visitor off your page at the moment they have finished watching and are closest to converting. Professional hosting platforms give you complete control over the end screen, the player appearance, and the post-play behaviour. You can configure the explainer video on a landing page to loop, display a CTA overlay, or simply pause on the final frame with your thumbnail visible.</p><h3>Mobile is not optional</h3><p>More than 60% of landing page traffic arrives on mobile devices. Your video implementation needs to account for this as a primary scenario, not an afterthought. A landing page explainer video on mobile should be fully responsive and fill the width of the screen rather than appearing as a small embedded box. Subtitles or captions should be on by default because mobile viewers frequently watch video without sound, particularly in the first few seconds before they decide whether to unmute. And autoplay should be disabled on mobile data connections. iOS restricts autoplay video on cellular data regardless of your settings, and attempting to force it creates broken player states that undermine the credibility of the entire page.</p></div>",
+      "items": [
+        {
+          "title": "The thumbnail is doing conversion work before the explainer video on a landing page starts",
+          "html": "<p>Your video thumbnail is the first impression your video makes, and it needs to do a specific job: make the visitor want to press play. A strong thumbnail does three things. It includes a human face or character (human faces consistently increase click rates across video platforms). It creates visual curiosity about what happens when play is pressed. And it includes a prominent, visible play button icon placed where the eye naturally falls.</p><p>Do not use an auto-captured frame from the explainer video on a landing page as your thumbnail. Auto-captured frames are almost always mid-animation with awkward framing. Design the thumbnail specifically. Treat it like an ad creative for a 30-second campaign because that is effectively what it is.</p>"
+        },
+        {
+          "title": "Where to host the video",
+          "html": "<p>Host your landing page explainer video on a professional video platform rather than embedding directly from YouTube. A YouTube embed on a landing page will show related videos from other channels after playback ends, pulling the visitor off your page at the moment they have finished watching and are closest to converting. Professional hosting platforms give you complete control over the end screen, the player appearance, and the post-play behaviour. You can configure the explainer video on a landing page to loop, display a CTA overlay, or simply pause on the final frame with your thumbnail visible.</p>"
+        },
+        {
+          "title": "Mobile is not optional",
+          "html": "<p>More than 60% of landing page traffic arrives on mobile devices. Your video implementation needs to account for this as a primary scenario, not an afterthought. A landing page explainer video on mobile should be fully responsive and fill the width of the screen rather than appearing as a small embedded box. Subtitles or captions should be on by default because mobile viewers frequently watch video without sound, particularly in the first few seconds before they decide whether to unmute. And autoplay should be disabled on mobile data connections. iOS restricts autoplay video on cellular data regardless of your settings, and attempting to force it creates broken player states that undermine the credibility of the entire page.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "A/B Testing an Explainer Video on a Landing Page",
+      "html": "<div><h2>A/B Testing an Explainer Video on a Landing Page</h2><p>Adding an explainer video on a landing page to a landing page is not the end of the process. It is the beginning of an optimisation loop. A video that was built thoughtfully and placed correctly is still a hypothesis until traffic confirms it.</p><p>Test one variable at a time. Each test needs enough traffic to reach statistical confidence before you draw conclusions, typically a minimum of 1,000 visitors per variation. Testing two variables simultaneously makes it impossible to know which change caused any observed difference in conversion rate.</p><p>The variables worth testing, in order of expected impact on conversion rate:</p><ol><li><strong>With video vs without video.</strong> Establish whether adding an explainer video on a landing page to this specific page helps at all. Do not assume the Aberdeen Group averages apply to your page without data.</li><li><strong>Placement.</strong> Hero position versus mid-page versus lightbox modal. Placement differences frequently produce the largest conversion swings of any variable.</li><li><strong>Thumbnail.</strong> A custom-designed thumbnail versus an auto-captured frame. A well-designed thumbnail can double click rates on the same video.</li><li><strong>Length.</strong> A 60-second version versus a 90-second version of the same video, or a 90-second versus 2-minute version for mid-page placements.</li><li><strong>Muted autoplay vs click-to-play.</strong> On pages with very high-intent, warm traffic, muted autoplay occasionally outperforms click-to-play because the visitor arrived already primed to engage. This is context-specific and should be tested, not assumed.</li></ol><p>For the metrics to track beyond conversion rate, including play rate, completion rate, and the correlation between video completion and form submission, see our full guide to <a href=\"/how-to-measure-explainer-video-roi/\">measuring explainer video ROI</a>.</p></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "5 Mistakes With an Explainer Video on a Landing Page",
+      "html": "<div><h2>5 Mistakes With an Explainer Video on a Landing Page</h2><ul><li><div>Mistake 01</div><h3>Making the explainer video on a landing page too long</h3><p>A four-minute explainer on a landing page is a conversion barrier. Every second you add beyond the appropriate length is a second more of the visitor's attention you are asking for before they can take action. Most visitors will not finish a long video. They will scroll past it, or stop watching and bounce.</p><div>Fix</div><p>Match length to placement and intent. 60 to 90 seconds above the fold. Up to 2 minutes mid-page or in a lightbox. If the brief requires more time to cover, the brief has too many messages.</p></li><li><div>Mistake 02</div><h3>No custom thumbnail</h3><p>A black rectangle or a blurry auto-captured frame with no play button icon tells the visitor the explainer video on a landing page was an afterthought. It removes the curiosity trigger that makes someone want to press play. A thumbnail with no play icon is invisible to a fast-scanning visitor.</p><div>Fix</div><p>Design a thumbnail specifically. Include a face or character, a visual that creates curiosity, and a prominent play button icon. Treat it as a creative asset, not a technical requirement.</p></li><li><div>Mistake 03</div><h3>Autoplay with sound</h3><p>The data on this is clear and consistent. Autoplay with sound causes immediate bounces across virtually every page type and audience segment. The visitor experience of unexpected audio is almost universally negative.</p><div>Fix</div><p>Use click-to-play with a thumbnail as the default. If you want immediate playback, use muted autoplay with subtitles. Never autoplay with sound on a landing page.</p></li><li><div>Mistake 04</div><h3>The video replaces the headline</h3><p>Some landing pages remove all copy above the fold and use only a full-width video. This occasionally works for brand-heavy campaigns where the audience already knows the product well. For a cold landing page receiving traffic from paid ads or organic search, the headline must anchor the page. A visitor who lands on a blank page with an explainer video on a landing page player has no immediate context for what they are about to watch or whether it is relevant to their search intent.</p><div>Fix</div><p>Keep your headline as the dominant above-fold element. The video supports and extends it. A visitor who reads the headline should already understand what the page is offering before they choose whether to watch the video.</p></li><li><div>Mistake 05</div><h3>CTA mismatch between video and page</h3><p>When the explainer video on a landing page ends with a different <a href=\"https://en.wikipedia.org/wiki/Call_to_action_(marketing)\" target=\"_blank\" rel=\"noopener noreferrer\">call to action</a> than the page is asking for, the visitor is presented with two different paths at the moment they are closest to converting. Uncertainty at the point of action is the most expensive kind.</p><div>Fix</div><p>The video outro must use the exact same language as the primary page button. If the button says \"Book a free consultation,\" the explainer video on a landing page voiceover ends with \"book your free consultation.\" Word for word, same offer, same action.</p></li></ul></div>",
+      "items": [
+        {
+          "title": "Making the explainer video on a landing page too long",
+          "html": "<p>A four-minute explainer on a landing page is a conversion barrier. Every second you add beyond the appropriate length is a second more of the visitor's attention you are asking for before they can take action. Most visitors will not finish a long video. They will scroll past it, or stop watching and bounce.</p><div>Fix</div><p>Match length to placement and intent. 60 to 90 seconds above the fold. Up to 2 minutes mid-page or in a lightbox. If the brief requires more time to cover, the brief has too many messages.</p>"
+        },
+        {
+          "title": "No custom thumbnail",
+          "html": "<p>A black rectangle or a blurry auto-captured frame with no play button icon tells the visitor the explainer video on a landing page was an afterthought. It removes the curiosity trigger that makes someone want to press play. A thumbnail with no play icon is invisible to a fast-scanning visitor.</p><div>Fix</div><p>Design a thumbnail specifically. Include a face or character, a visual that creates curiosity, and a prominent play button icon. Treat it as a creative asset, not a technical requirement.</p>"
+        },
+        {
+          "title": "Autoplay with sound",
+          "html": "<p>The data on this is clear and consistent. Autoplay with sound causes immediate bounces across virtually every page type and audience segment. The visitor experience of unexpected audio is almost universally negative.</p><div>Fix</div><p>Use click-to-play with a thumbnail as the default. If you want immediate playback, use muted autoplay with subtitles. Never autoplay with sound on a landing page.</p>"
+        },
+        {
+          "title": "The video replaces the headline",
+          "html": "<p>Some landing pages remove all copy above the fold and use only a full-width video. This occasionally works for brand-heavy campaigns where the audience already knows the product well. For a cold landing page receiving traffic from paid ads or organic search, the headline must anchor the page. A visitor who lands on a blank page with an explainer video on a landing page player has no immediate context for what they are about to watch or whether it is relevant to their search intent.</p><div>Fix</div><p>Keep your headline as the dominant above-fold element. The video supports and extends it. A visitor who reads the headline should already understand what the page is offering before they choose whether to watch the video.</p>"
+        },
+        {
+          "title": "CTA mismatch between video and page",
+          "html": "<p>When the explainer video on a landing page ends with a different <a href=\"https://en.wikipedia.org/wiki/Call_to_action_(marketing)\" target=\"_blank\" rel=\"noopener noreferrer\">call to action</a> than the page is asking for, the visitor is presented with two different paths at the moment they are closest to converting. Uncertainty at the point of action is the most expensive kind.</p><div>Fix</div><p>The video outro must use the exact same language as the primary page button. If the button says \"Book a free consultation,\" the explainer video on a landing page voiceover ends with \"book your free consultation.\" Word for word, same offer, same action.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Putting It Together: The Explainer Video on a Landing Page Checklist",
+      "html": "<div><h2>Putting It Together: The Explainer Video on a Landing Page Checklist</h2><p>Before a landing page video goes live, it should satisfy each of these criteria. If any are missing, the explainer video on a landing page is more likely to hurt the page than help it.</p><ul><li><strong>Placement chosen</strong> based on the page type and what the visitor needs at arrival (hero, mid-page, or lightbox)</li><li><strong>Length within target</strong> for the placement (60 to 90 seconds above fold, up to 2 minutes elsewhere)</li><li><strong>Click-to-play</strong> with a custom-designed thumbnail that includes a visible play button icon</li><li><strong>Script follows the 5-part structure:</strong> hook, problem, solution, proof, CTA</li><li><strong>Video CTA matches page CTA</strong> word for word</li><li><strong>Hosted on a professional platform</strong> with post-play behaviour controlled</li><li><strong>Subtitles enabled</strong> and player responsive at mobile width</li><li><strong>A/B test queued</strong> to confirm the placement assumption with your actual traffic</li></ul><p>An <a href=\"/explainer-video-production/\">explainer video</a> is one of the highest-leverage assets you can add to a landing page. The conversion data supports it across page types and industries. But the data also shows that a poorly deployed video can cut conversion rate below what the page would achieve with no video at all. The checklist above is the dividing line between the two outcomes.</p><p>For a broader view of how explainer videos work beyond the landing page, including top-of-funnel awareness, email nurture sequences, and bottom-of-funnel proof content, the <a href=\"/how-to-use-explainer-videos-in-a-sales-funnel/\">sales funnel guide</a> covers each stage in detail. For understanding what separates high-performing explainer videos from average ones, the <a href=\"/explainer-video-examples-that-convert/\">examples and case studies page</a> is the best starting point. And if you are at the stage of briefing a production studio, the <a href=\"/explainer-video-cost-australia/\">Australia cost guide</a> and the <a href=\"/explainer-video-cost-usa/\">USA cost guide</a> set accurate expectations before any conversations start.</p></div>"
+    },
+    {
+      "kind": "faq",
+      "heading": "Frequently Asked Questions",
+      "html": "<div><h2>Frequently Asked Questions</h2><div><div><div>Does adding an explainer video on a landing page always increase landing page conversions?</div><p>Not automatically. An explainer video on a landing page increases conversions when the message aligns with the page offer, the placement fits the visitor's intent, and the length suits the product complexity. Research from Aberdeen Group shows pages with video convert at 4.8% versus 2.9% without, but the range swings from negative impact to over 100% lift depending on how the explainer video on a landing page is deployed. The four variables that determine outcome are placement, playback behaviour, length, and CTA alignment.</p></div><div><div>Where should I place an explainer video on a landing page?</div><p>The three main placement options for an explainer video on a landing page are above the fold alongside the headline, mid-page beside the conversion form, and in a lightbox modal triggered by a button. Lightbox modals produce the highest documented conversion lift, including a case where one page doubled from 6.5% to 13% after adding one. The right placement depends on your page type: hero position works for complex products, mid-page works for lead gen, and lightbox works when the page already has strong copy and social proof.</p></div><div><div>How long should a landing page explainer video be?</div><p>For above-the-fold hero placement, 60 to 90 seconds is the standard. Mid-page and lightbox videos can run up to 2 minutes because the visitor actively chose to engage. Product demo landing pages targeting evaluation-stage buyers can extend to 3 minutes. Scripts run at 130 to 150 words per minute, so a 90-second video needs roughly 200 words. Every word needs to earn its place as there is no room for extended context-setting in these formats.</p></div><div><div>Should a landing page explainer video autoplay?</div><p>Explainer videos should use click-to-play with a custom thumbnail as the default. A controlled A/B test found click-to-play with a thumbnail converted at 41.2% versus 9.7% for autoplay with sound. Muted autoplay with subtitles is an acceptable middle ground when you want immediate visual engagement without the audio intrusion that causes bounces. Unmuted autoplay on a landing page reliably increases bounce rates and should not be used.</p></div><div><div>Can I use the same explainer video on multiple landing pages?</div><p>Technically yes, but it will underperform compared to a page-specific video. The closer the explainer video on a landing page message aligns to the specific offer on the page, the headline, the form ask, and the CTA, the higher the conversion rate. A generic brand explainer that introduces the company will perform poorly on a product trial page where the visitor already understands enough to be there and needs a different kind of reassurance. Use one video across multiple pages only when budget constraints require it, and prioritise the highest-value page for the closest message match.</p></div></div><div><div>Explainer Video Production</div><h2>Ready to put an <span>explainer video</span> on your landing page?</h2><p>We build animated explainer videos for landing pages, product pages, and lead generation campaigns, for companies across Australia and the United States.</p><a href=\"/explainer-video-production/\">See Our Explainer Video Work</a><div>No obligation. View our portfolio and production process first.</div></div></div>"
+    }
+  ],
+  "date": "2026-09-25T10:46:46Z",
+  "modified": "2026-10-25T11:02:06Z",
+  "author": "1",
+  "categories": [
+    "explainer"
+  ],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/08/explainer-video-sequence-connected-campaign.png",
+    "alt": "explainer video on a landing page"
+  }
+}

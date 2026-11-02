@@ -1,0 +1,430 @@
+{
+  "path": "/explainer-video-pricing/",
+  "wpId": 29038,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Explainer Video Pricing 2026: Honest Rates From $2,500",
+    "description": "Explainer video pricing from $2,500. Script, voiceover, animation and revisions included. No hidden fees, every price published upfront.",
+    "canonical": "https://magicmotionstudio.com/explainer-video-pricing/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Pricing",
+      "og:description": " Explainer Video Pricing Animated explainer video pricing.Fair, fixed, transparent. Full script, professional voiceover, custom 2D animation and unlimited revisions, starting at $2,500. No hourly rates, no surprise invoices, no licensing fees of any kind. Every price on this page is the",
+      "og:url": "https://magicmotionstudio.com/explainer-video-pricing/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-25T11:46:57+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Explainer Video Pricing",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-06-27T14:43:59+00:00",
+      "article:modified_time": "2026-10-25T11:46:57+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Explainer Video Pricing 2026: Honest Rates From $2,500",
+      "twitter:description": "Explainer video pricing from $2,500. Script, voiceover, animation and revisions included. No hidden fees, every price published upfront.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "18 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/explainer-video-pricing/#webpage",
+          "url": "https://magicmotionstudio.com/explainer-video-pricing/",
+          "name": "Explainer Video Pricing 2026: Honest Rates From $2,500",
+          "datePublished": "2026-06-27T14:43:59+00:00",
+          "dateModified": "2026-10-25T11:46:57+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Explainer Video Pricing 2026: Honest Rates From $2,500",
+          "description": "Explainer video pricing from $2,500. Script, voiceover, animation and revisions included. No hidden fees, every price published upfront.",
+          "datePublished": "2026-06-27T14:43:59+00:00",
+          "dateModified": "2026-10-25T11:46:57+00:00",
+          "keywords": "Explainer Video Pricing",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Explainer Video Pricing 2026: Honest Rates From $2,500",
+          "@id": "https://magicmotionstudio.com/explainer-video-pricing/#schema-298165",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/explainer-video-pricing/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/explainer-video-pricing/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/explainer-video-pricing/#webpage",
+          "url": "https://magicmotionstudio.com/explainer-video-pricing/",
+          "name": "Explainer Video Pricing | From $2,500 | Magic Motion Studio",
+          "description": "Transparent explainer video pricing starting at $2,500. Standard and Pro plans include script, voiceover, custom animation, unlimited revisions, and full file ownership. Delivered in 3 to 4 weeks.",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "about": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Pricing",
+              "item": "https://magicmotionstudio.com/explainer-video-pricing/"
+            }
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/explainer-video-pricing/#standard",
+          "name": "Standard Animated Explainer Video",
+          "description": "A complete 60-second animated explainer video including custom script writing, visual storyboard, professional voiceover, custom illustrations, 2D animation, original sound design, unlimited revisions, HD delivery in MP4 and MOV, marketing strategy advice, and full file ownership. Delivered in 3 to 4 weeks.",
+          "url": "https://magicmotionstudio.com/explainer-video-pricing/",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": {
+            "@type": "GeoShape",
+            "name": "Worldwide"
+          },
+          "offers": {
+            "@type": "Offer",
+            "name": "Standard Plan",
+            "priceCurrency": "USD",
+            "price": 2500,
+            "description": "Complete 60-second animated explainer video. Everything included. No hidden fees.",
+            "availability": "https://schema.org/InStock",
+            "eligibleRegion": {
+              "@type": "GeoShape",
+              "name": "Worldwide"
+            }
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/explainer-video-pricing/#pro",
+          "name": "Pro Animated Explainer Video Package",
+          "description": "A complete 60 to 90 second animated explainer video including all Standard plan deliverables plus animated GIFs for email and web, still images for social media posts, social media resizes in square and vertical formats, 15-second and 30-second cutdowns for paid advertising, and full source project files in the native animation format.",
+          "url": "https://magicmotionstudio.com/explainer-video-pricing/",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": {
+            "@type": "GeoShape",
+            "name": "Worldwide"
+          },
+          "offers": {
+            "@type": "Offer",
+            "name": "Pro Plan",
+            "priceCurrency": "USD",
+            "price": 5000,
+            "description": "Complete 60 to 90 second animated explainer video suite. Everything included plus social assets and source files.",
+            "availability": "https://schema.org/InStock",
+            "eligibleRegion": {
+              "@type": "GeoShape",
+              "name": "Worldwide"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does an explainer video cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An animated explainer video from Magic Motion Studio starts at $2,500 for a complete 60-second video. The Standard plan at $2,500 includes custom script writing, professional voiceover, custom illustrations, 2D animation, sound design, unlimited revisions, and HD delivery. The Pro plan at $5,000 includes everything in Standard plus a 90-second video, animated GIFs, still images, social media resizes, 15 and 30 second cutdowns, and source project files. Most animation studios charge $5,000 to $20,000 for the same quality output."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is included in the Standard plan?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The Standard plan at $2,500 includes everything needed for a complete animated explainer video: custom script writing, visual storyboard, professional voiceover recording, custom illustrations and character design, 2D animation, original sound design and music, unlimited revisions at every production stage, HD delivery in MP4 and MOV format, marketing strategy advice, and full file ownership. Delivered in 3 to 4 weeks."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What does the Pro plan include that Standard does not?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The Pro plan at $5,000 includes everything in the Standard plan plus: a longer video up to 90 seconds, animated GIF versions for email and web, still images optimized for social media posts, social media resizes in square and vertical formats for Instagram, TikTok and YouTube Shorts, 15-second and 30-second cutdowns for paid advertising campaigns, and the full source project files in the native animation format. Pro is the right choice for brands that need a complete asset suite for multi-channel campaigns."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does it take to produce an explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magic Motion Studio delivers completed animated explainer videos in 3 to 4 weeks from project kickoff. Week 1 covers the strategy call, script writing, and your written approval. Weeks 1 to 2 cover storyboard creation and your approval before animation begins. Weeks 2 to 4 cover full animation production, professional voiceover recording, sound design, and final delivery. We have never missed a project deadline."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I own the video files after completion?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Full file ownership transfers to you on final payment. You receive the final MP4, MOV, and all delivery formats. Pro plan clients also receive the full source project files in the native animation format. There are no licensing fees, no usage restrictions, and no ongoing costs of any kind. The video is completely yours to use on any platform, forever."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How many revisions are included?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Both the Standard and Pro plans include unlimited revisions at every stage of production. We do not move forward from script to storyboard, or from storyboard to animation, without your written approval. If you want changes to the script, the storyboard, or the final animation, we revise until you are completely satisfied at no additional charge."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What animation styles are available at these prices?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Both plans cover 2D animation, motion graphics, and character animation in all styles shown in the Magic Motion Studio portfolio. Anime-style animation is available on both plans. 3D animation is available on a custom quote basis due to its separate production pipeline. You can view examples of all styles at magicmotionstudio.com/portfolio/."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I get a custom quote for a longer or more complex video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. If you need a video longer than 90 seconds, a 3D animation, a series of videos at a bundled rate, or a style not covered by the Standard or Pro plans, contact us at info@magicmotionstudio.com for a custom quote. Series discounts are available for three or more videos booked at the same time."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Animated explainer video pricing.Fair, fixed, transparent.",
+  "h1Html": "Animated explainer video pricing.<br><span class=\"acc\">Fair</span>, fixed, transparent.",
+  "title": "Pricing",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><span></span>Explainer Video Pricing</div><div></div><p>Full script, professional voiceover, custom 2D animation and unlimited revisions, <strong>starting at $2,500</strong>. No hourly rates, no surprise invoices, no licensing fees of any kind.</p><p>Every price on this page is the price you pay. Nothing is held back for a sales call. Pricing does not change by location. The same rates apply whether you are hiring an animation studio in <a href=\"/animation-studio-boston/\">Boston</a>, <a href=\"/animation-studio-seattle/\">Seattle</a>, or <a href=\"/animation-studio-dallas/\">Dallas</a>.</p><div><button type=\"button\"> Get my free quote <svg><path></path></svg></button><a href=\"/animation-portfolio/\">See our portfolio</a></div></div><div><span><svg><path></path></svg> 1,000+ videos delivered </span><span><svg><path></path></svg> 10+ years in production </span><span><svg><path></path></svg> Revisions included </span><span><svg><path></path></svg> You own every file </span></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Get your free quote",
+      "html": "<div><div><div><button type=\"button\"><svg><line></line><line></line></svg></button><div><div><svg><polyline></polyline></svg></div><div>You're all set!</div><p>We've received your details and will send your Calendly booking link within a few minutes. Check your inbox, we'll be in touch shortly.</p></div><div data-form=\"prcModalForm\"><h2>Get your free quote</h2><p>Fill in your details and we'll send your Calendly booking link straight to your inbox.</p><p>Something went wrong. Please email us at <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a></p></div></div></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "How much does an animated explainer video cost?",
+      "html": "<div><section><div><div><div>Explainer Video Pricing</div><h2>How much does an animated explainer video <span>cost?</span></h2><p>Two fixed plans, both published in full. <strong>Standard is $2,500</strong> for a complete 60-second animated explainer video. <strong>Pro is $5,000</strong> and adds the longer runtime, extra revision rounds and the full campaign asset suite. Script, design, animation, voiceover and sound design are included in both. There are no hourly rates, no licensing fees and nothing held back for a sales call.</p><div><div><div>1,000<span>+</span></div><div>Animated videos<br>produced</div></div><div><div>10<span>+</span></div><div>Years running<br>the studio</div></div><div><div>2M<span>+</span></div><div>Views on client<br>platforms</div></div></div><div><button type=\"button\"><span><span>Book a free strategy call</span><span>Walk away with a scope, timeline and fixed-price quote. No obligations, no hourly rates.</span></span><span><svg><line></line><polyline></polyline></svg></span></button><div><p><strong>Need something custom?</strong> 3D animation, longer videos, or a series. We quote everything.</p><button type=\"button\">Get a custom quote</button></div></div></div><div><div><div>Choose your plan</div><div><button type=\"button\">Standard</button><button type=\"button\">Pro</button></div><div><h3>Standard explainer video plan</h3><div>$2,500 USD</div><p>One complete animated explainer video for your marketing strategy.</p><div></div><div>What's included</div><div><div><div>60 seconds</div><div>Scriptwriting</div><div>Design</div><div>Animation</div></div><div><div>Sound design</div><div>Voiceover</div><div>2 revision rounds</div><div>Marketing advice</div></div></div><div> Running this as a campaign? <strong>Pro</strong> adds the cutdowns, social resizes and source files you need to use the video in more than one place. <button type=\"button\">See what Pro adds</button></div></div><div><div><span></span>Most chosen plan</div><h3>Pro explainer video plan</h3><div>$5,000 USD</div><p>The main video and complete asset suite for maximum campaign impact.</p><div></div><div>Everything in Standard</div><div><span>Scriptwriting</span><span>Design</span><span>Animation</span><span>Sound design</span><span>Voiceover</span><span>Marketing advice</span></div><div><span>+7</span>Only on Pro</div><div><div><div>60 to 90 seconds <span>was 60</span></div><div>5 revision rounds <span>was 2</span></div><div>Social media resizes</div><div>Cutdowns</div></div><div><div>Animated GIFs</div><div>Still images</div><div>Source files</div></div></div></div><button type=\"button\">Get started</button><a href=\"https://calendly.com/masoodusman04/30min\" target=\"_blank\" rel=\"noopener\">or book a call</a></div></div></div></section></div>",
+      "eyebrow": "Explainer Video Pricing"
+    },
+    {
+      "kind": "testimonials",
+      "heading": "What clients say after we deliver.",
+      "html": "<div><section><div><p>Client reviews</p><h2>What clients say after we deliver.</h2><div><div><b>5.0</b><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span><span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span> reviews</span></div><div><button type=\"button\"><svg width=\"20\" height=\"20\"><path></path></svg></button><button type=\"button\"><svg width=\"20\" height=\"20\"><path></path></svg></button></div></div><div><article><div><div></div><div><div>Luis S.</div><div>Founder &amp; Creative Director, Coat Studio · Bronx, NY</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Sep 2023</span></div><div>“Samsara” anime short film teaser</div><p>“I had the privilege of working with Magic Motion Studio on a 2D animation project, and I must say, they surpassed all expectations. From the outset, their commitment to understanding the vision and nuances of the anime style I was looking for was evident. Communication is key in any project, and with this team, it was nothing short of stellar. They kept me in the loop at every stage, welcomed feedback with grace, and ensured that every detail was in alignment with my vision. It's rare to find a team that not only listens but also anticipates potential challenges and proactively addresses them. What truly stands out about Magic Motion Studio is the confidence they exude in their craft. And it's not just talk, they delivered in every sense of the word. The final product was a testament to their skill, dedication, and passion for animation. For anyone looking to bring their vision to life through animation, I wholeheartedly recommend Magic Motion Studio. Their expertise in the anime style is unparalleled, and their professionalism is unmatched. Thank you for an outstanding job. I look forward to our next collaboration!”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Kole S.</div><div>Client</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Aug 2025</span></div><div>Anime-style cinematic fantasy short (60 sec)</div><p>“Magic Motion Studio was a pleasure to work with. They communicated clearly, responded quickly to feedback, and brought real creativity to the animation process. From storyboards to backgrounds to final animation, they kept everything organized and delivered on time. The final result captured the vision perfectly, and I appreciated their dedication to making adjustments along the way. I'd highly recommend them to anyone looking for high-quality animation and would be happy to work with them again in the future.”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Angelo C.</div><div>Creator, Larry N’ Leonard · Tampa, FL</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Aug 2024</span></div><div>Animated series, 1-minute episodes</div><p>“This was by far my best experience. Communicative, professional, and more importantly efficient with A grade skill.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>J M.</div><div>Client · London, UK</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Apr 2024</span></div><div>1 to 2 minute story animation</div><p>“Amazing work and amazing experience working with Magic Motion Studio. The work and efforts are unmatched and truly admirable. Loyal, hardworking team who will get the job done to a professional level and ensure you as a client are happy. Wouldn't hire any one else. Amazing team who I cannot credit enough!”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Tiny Pixel Creative</div><div>Animation studio</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Nov 2023</span></div><div>2D animation, recurring work</div><p>“Incredibly talented animator with access to an equally talented team. Highly recommend Magic Motion Studio's services to anyone in need of quality animation work. I will definitely be hiring again in the future!”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Azhar M.</div><div>Learning Roots</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Nov 2025</span></div><div>Promotional video (Character Animator + After Effects)</div><p>“Professional and courteous; we were very happy with Magic Motion Studio's work and their ability to make required adjustments.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Par J.</div><div>Client</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Oct 2024</span></div><div>Animations in Frank Miller style</div><p>“Fast communication and really good animators.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Ulmeken N.</div><div>Horizon Holdings · Dubai, UAE</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Jul 2023</span></div><div>YouTube video editing</div><p>“Great team for your video editing needs! Good communication skills and great attention to detail. Recommended!”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article></div><div></div></div></section></div>",
+      "eyebrow": "Client reviews"
+    },
+    {
+      "kind": "prose",
+      "heading": "Turn Viewers into Customers with Explainer Videos",
+      "html": "<div><section><div><div><h2>Turn Viewers into Customers with <span>Explainer Videos</span></h2><p>Most brands struggle to explain what they do in a way that converts. The right animated explainer video fixes that instantly.</p></div><div><div><div><span><svg width=\"8\" height=\"8\"><line></line><line></line></svg></span> Before Magic Motion Studio </div><div>Unclear process, missed deadlines</div><ul><li><span><svg width=\"8\" height=\"8\"><line></line><line></line></svg></span><span>No clear production process or timeline</span></li><li><span><svg width=\"8\" height=\"8\"><line></line><line></line></svg></span><span>No professional script or creative direction</span></li><li><span><svg width=\"8\" height=\"8\"><line></line><line></line></svg></span><span>Revision caps and unexpected extra charges</span></li><li><span><svg width=\"8\" height=\"8\"><line></line><line></line></svg></span><span>Videos that failed to convert viewers to customers</span></li><li><span><svg width=\"8\" height=\"8\"><line></line><line></line></svg></span><span>Missed deadlines and rushed production</span></li><li><span><svg width=\"8\" height=\"8\"><line></line><line></line></svg></span><span>Paying hourly or losing ownership of your files</span></li><li><span><svg width=\"8\" height=\"8\"><line></line><line></line></svg></span><span>Inconsistent quality across projects</span></li></ul></div><div><div><span><svg width=\"9\" height=\"9\"><polyline></polyline></svg></span> The Magic Motion Way </div><div>84% of people say video convinced them to buy.</div><ul><li><span><svg width=\"9\" height=\"9\"><polyline></polyline></svg></span><span>Clear 5-step process with milestone approvals</span></li><li><span><svg width=\"9\" height=\"9\"><polyline></polyline></svg></span><span>Expert scriptwriting included in every plan</span></li><li><span><svg width=\"9\" height=\"9\"><polyline></polyline></svg></span><span>Unlimited revisions, no surprise fees, ever</span></li><li><span><svg width=\"9\" height=\"9\"><polyline></polyline></svg></span><span>Conversion-focused animation that drives real action</span></li><li><span><svg width=\"9\" height=\"9\"><polyline></polyline></svg></span><span>3 to 4 week delivery, never missed a deadline</span></li><li><span><svg width=\"9\" height=\"9\"><polyline></polyline></svg></span><span>Full file ownership from day one, no licensing fees</span></li><li><span><svg width=\"9\" height=\"9\"><polyline></polyline></svg></span><span>1,000+ videos produced, consistently 5-star results</span></li></ul></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Our work process",
+      "html": "<div><section><div><div><div>Process</div><h2>Our <span>work</span> process</h2><p>Straightforward and transparent. Much easier than you might think.</p></div><div><div><div><div><div>01</div><div>Script &amp; Storyboard</div><p>We craft a conversion-focused script built around your audience and call to action. Then we map every scene in a full storyboard you approve before animation begins.</p></div><div><div></div><div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div><div>✦</div></div></div><div><div><div>02</div><div>Voiceover</div><p>Professional voiceover artists bring your script to life. You choose from multiple voice options across tone, gender, and accent until the delivery feels exactly right.</p></div><div><div><div><div></div><div></div><div></div><div></div></div><div><div></div></div></div></div></div><div><div><div>03</div><div>Illustrations &amp; Design</div><p>We create every character, background, and scene asset from scratch, custom-designed to your brand guidelines. Nothing generic, nothing templated.</p></div><div><div><svg width=\"36\" height=\"36\"><polygon></polygon></svg></div><div><svg width=\"32\" height=\"32\"><circle></circle><circle></circle><circle></circle></svg></div><div><svg width=\"36\" height=\"36\"><rect width=\"16\" height=\"16\"></rect><rect width=\"10\" height=\"10\"></rect></svg></div><div><svg width=\"28\" height=\"28\"><polygon></polygon></svg></div></div></div><div><div><div>04</div><div>Animation</div><p>Our animators produce the final video in Toon Boom Harmony and After Effects — the same pipeline used by Warner Bros and Disney. Full broadcast quality output.</p></div><div><div><div><div></div><div></div><div></div><div></div><div></div></div><div><div></div><div></div><div></div></div><div><div></div><div></div><div></div></div></div></div></div><div><div><div>05</div><div>Sound Design &amp; Delivery</div><p>We compose original music and add professional sound effects and final audio mix. Your completed video is delivered in all formats within 3 to 4 weeks from kickoff.</p></div><div><div><div></div><div></div><div></div><div><svg width=\"14\" height=\"14\"><polyline></polyline></svg></div></div><div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div></div></div></div></div><div><button><svg><polyline></polyline></svg></button><div><div></div><div></div><div></div><div></div><div></div></div><button><svg><polyline></polyline></svg></button></div></div></section></div>",
+      "eyebrow": "Process"
+    },
+    {
+      "kind": "pricing",
+      "heading": "What actually drives explainer video pricing",
+      "html": "<div><div><div><div><p>Explainer Video Cost Guide</p><h2>What actually drives <span>explainer video pricing</span></h2></div><div> Most studios will not tell you why one animated explainer video costs $2,000 and another costs $20,000. The honest answer is that six variables account for almost all of it. Here is each one, what it does to the price, and where we sit against the rest of the market. </div></div></div></div>",
+      "eyebrow": "Explainer Video Cost Guide"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>01</div><div><h3>The six variables behind every explainer video quote</h3><p>When two studios quote the same brief and the numbers are thousands of dollars apart, it is almost never because one of them is greedy. It is because they scoped different things. Every animated explainer video price is built from the same six inputs, and each one moves the number in a predictable direction.</p><div><div><div>Runtime</div><div>The single biggest factor. More seconds means more frames to animate, more script to write and more voiceover to record. It does not scale in a straight line, which we cover in section four.</div></div><div><div>Animation style</div><div>Motion graphics is the fastest to produce. Frame-by-frame character work is the slowest. The gap between them can be three or four times the production hours for the same runtime.</div></div><div><div>Character work</div><div>Every original character needs designing, turnaround views and rigging before a single second is animated. One character is a modest cost. Six characters in multiple outfits is a different project.</div></div><div><div>Script complexity</div><div>A product with one clear benefit writes quickly. A regulated financial product with compliance review, three audiences and technical accuracy requirements takes several rounds before animation can start.</div></div><div><div>Voiceover and audio</div><div>Casting, direction, studio recording, original sound design and music. Studios that quote low often use text-to-speech or stock music, and it is audible.</div></div><div><div>Revision policy</div><div>Two rounds versus five rounds is a real cost difference, because animation changes after approval mean re-rendering and re-timing. A studio offering unlimited revisions has either priced them in or will push back when you use them.</div></div></div><p>If you only remember one thing from this page, make it this: <strong>ask any studio which of these six they have included before you compare their number to anyone else's.</strong> A quote that excludes script, voiceover and sound design is not a cheaper video. It is a partial video.</p></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>02</div><div><h3>What $2,500 covers, line by line</h3><p>Our Standard plan is a complete 60-second animated explainer video. Complete means it is finished, delivered and yours. Here is every stage that price includes, along with what studios commonly bill separately for the same work.</p><div><div><div>Discovery and messaging</div><div>We establish the single message the video has to land, the audience, and the action you want at the end. Skipping this is why many explainer videos describe a product without ever giving a reason to care.</div></div><div><div>Scriptwriting</div><div>A full script written for the runtime, not trimmed to fit afterwards. Commonly a separate line item elsewhere, or handed back to you to write yourself.</div></div><div><div>Storyboard and style frames</div><div>You see the visual direction and the shot order before animation starts, so changes happen while they are still cheap. Some studios charge for storyboards as a standalone deliverable.</div></div><div><div>Original design</div><div>Characters, environments and props built for your brand. No stock character libraries, no template packs that appear in other companies' videos.</div></div><div><div>Animation</div><div>Produced in Toon Boom Harmony, the same package used by Netflix, Disney, Cartoon Network and Nickelodeon.</div></div><div><div>Voiceover</div><div>Professional casting, direction and studio recording. Many studios charge $300 to $800 for voiceover as a separate item, or quietly substitute synthetic narration.</div></div><div><div>Sound design and music</div><div>Original audio rather than a stock library track dropped underneath. Sound is roughly half the perceived quality of a finished video and the first thing budget productions cut.</div></div><div><div>Revisions</div><div>Two structured rounds on Standard, five on Pro, at defined stages so feedback arrives when it can still be acted on cheaply.</div></div><div><div>Delivery and ownership</div><div>Final files in the formats you need, and full ownership. No licensing fees, no annual renewal, no usage restrictions by platform or territory.</div></div></div><p>That last row matters more than people expect. <strong>Some studios license the video to you rather than sell it</strong>, which means a recurring fee, or restrictions on using it in paid advertising. Always ask who owns the finished file and the project source.</p></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>03</div><div><h3>Freelancer, studio or agency: what each tier really costs</h3><p>The animated explainer video market splits into four tiers, and the price gaps between them are large. Knowing which tier a quote comes from tells you more than the number itself.</p><div><div><div>Freelancer, $1,000 to $3,000</div><div>One person covering script, design, animation and audio. Genuinely the right choice for a simple social clip or an internal video. The risk is capacity: if they get sick, take other work or disappear, your project stops, and one generalist rarely has equal strength across four disciplines.</div></div><div><div>Boutique studio, $3,000 to $7,000 per finished minute</div><div>A small specialist team with a producer, a writer, designers and animators. You get discipline specialists and a process that survives one person being unavailable, without agency overhead. This is where we sit.</div></div><div><div>Established studio, $5,000 to $15,000 per finished minute</div><div>Larger teams, deeper art direction, longer timelines. Worth it when the video is a flagship brand asset rather than one piece of a campaign.</div></div><div><div>Agency or broadcast, $15,000 to $30,000 and up</div><div>Full creative strategy, named directors, broadcast compliance. A substantial share of the budget goes to account management and strategy rather than to the animation itself.</div></div></div><p>Industry surveys put the average cost of a 90-second animated explainer video at a little under $12,000. At $2,500 for a complete 60-second video, our Standard plan works out around $2,500 to $3,300 per finished minute, which sits at the bottom of the boutique band and below most single experienced freelancers.</p><p><strong>We are not the cheapest option and we do not try to be.</strong> If a quote comes in under $1,000 for a custom animated explainer video, something has been removed: the script, the voiceover, the original design, or the ownership. Ask which one.</p></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>04</div><div><h3>How video length changes the price</h3><p>Explainer video cost does not scale evenly with runtime, and understanding why can save you a significant amount. A large part of any production is fixed: discovery, scriptwriting, character design, rigging and establishing the visual style all happen once, whether the final video runs thirty seconds or three minutes.</p><p>That front-loaded work means <strong>the first thirty seconds are the most expensive thirty seconds you will buy.</strong> Every additional block of time after that costs less per second, because the characters already exist, the style is already set and the pipeline is already running.</p><div><div><div>30 seconds</div><div>Social ads, pre-roll and app store listings. Rarely much cheaper than 60 seconds, because the fixed setup costs are identical. If you are considering 30, compare the 60-second price before deciding.</div></div><div><div>60 seconds</div><div>The sweet spot for homepages, product explainers and paid campaigns. Long enough for problem, solution and call to action. Short enough to hold attention. This is what Standard covers.</div></div><div><div>90 seconds</div><div>Room for a second use case or a more involved product walkthrough. Covered by Pro, along with the full campaign asset suite.</div></div><div><div>2 minutes and beyond</div><div>Training, onboarding, investor and technical explainers. Quoted individually, and the per-minute rate falls as length increases.</div></div></div><p>The same logic applies across multiple videos. Once your characters, style and assets exist, a second and third video in the same world cost meaningfully less than the first. If you know a series is coming, say so at the quoting stage and we will build the assets to be reused.</p></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>05</div><div><h3>How animation style changes the price</h3><p>Style is the second largest cost lever after runtime, and it is the one clients most often choose for the wrong reasons. The right question is not which style looks best in a showreel. It is which style communicates your message to your audience, at a production cost that matches what the video has to achieve.</p><div><div><div>Motion graphics</div><div>Animated icons, typography, charts and interface walkthroughs. The fastest style to produce and the most cost-efficient, because shapes are moved rather than redrawn. Strongest for SaaS, fintech and anything data-led.</div></div><div><div>Flat and vector design</div><div>Clean geometric artwork with simple characters. Slightly more involved than pure motion graphics, still efficient, and the most common look for corporate explainers because it reads clearly at any size.</div></div><div><div>Cut-out character animation</div><div>Characters built as layered, rigged puppets. Higher setup cost for the rig, then efficient to animate, which makes it the economical choice for series work and ongoing content.</div></div><div><div>Frame-by-frame and anime</div><div>Every frame drawn individually. The most expensive style by a wide margin and the most striking, with motion that rigging cannot reproduce. Worth it when the visual itself is the statement.</div></div></div><p>A practical note on budget: <strong>if the money is tight, cut the style before you cut the script or the audio.</strong> A sharp script delivered in clean motion graphics outperforms a weak script in beautiful frame-by-frame animation every time. Audiences forgive simple visuals. They do not forgive being confused about what you do.</p></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>06</div><div><h3>Why quotes vary so much, and what to check before you sign</h3><p>Two quotes for the same brief can differ by a factor of five. Before you assume the cheaper studio is better value, work through this list. Every one of these is a real difference we have seen clients discover after signing somewhere else.</p><div><div><div>Is the script included?</div><div>A surprising number of low quotes assume you supply a finished, timed script. If you do not have one, that is a separate cost and a separate skill.</div></div><div><div>Is the voiceover a real person?</div><div>Synthetic narration is now good enough to pass a quick listen and still sound wrong across a full minute. Ask directly, and ask whether the recording is licensed for paid advertising.</div></div><div><div>Are the characters original?</div><div>Stock character libraries appear across hundreds of brands. If your audience has seen the same character selling something else, your video is working against recall rather than building it.</div></div><div><div>How many revisions, and when?</div><div>Unlimited revisions with no defined stages usually means feedback arrives too late to act on. Structured rounds at script, storyboard and animation are worth more than an open-ended promise.</div></div><div><div>Who owns the final video?</div><div>Ownership, source files and any licensing or renewal fees. Get this in writing before work starts, not when you want to run the video as an ad.</div></div><div><div>What happens if scope changes?</div><div>Ask how additional characters, a longer runtime or a new requirement mid-project are priced. A studio with a clear answer has thought about it. One without an answer will improvise, in their favour.</div></div></div><p>Our position on all six is published on this page because we would rather you arrive already knowing whether the numbers work for you. <strong>If the answer is no, that is a useful outcome too.</strong> Nobody benefits from a discovery call that exists to reveal a price.</p><button type=\"button\"> Get a fixed quote for your project <svg><path></path></svg></button></div></div></section></div>"
+    },
+    {
+      "kind": "pricing",
+      "heading": "Common questions about explainer video pricing",
+      "html": "<div><section><div><div>FAQ</div><h2>Common questions about explainer video <span>pricing</span></h2><p>Answers to the questions we hear most often. If yours is not here, email us at <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a> and we will respond within one business day.</p><div><div><button><span>How much does an animated explainer video cost in 2026?</span><span><svg><line></line><line></line></svg></span></button><div><p>An animated explainer video from Magic Motion Studio starts at <strong>$2,500</strong> for a complete 60-second video. The market range in 2026 runs from $1,000 for a freelancer on the low end to $50,000 or more for a premium production house. Most brands producing a quality 60-second animated explainer video through a reliable boutique studio spend between $2,000 and $10,000. At $2,500, Magic Motion Studio delivers broadcast-quality output with 1,000+ completed videos and a 10-year track record at the most competitive price point in its quality tier.</p></div></div><div><button><span>What is included in the Standard plan at $2,500?</span><span><svg><line></line><line></line></svg></span></button><div><p>The Standard plan at $2,500 is a complete end-to-end production package. It includes <strong>custom script writing</strong>, a full visual storyboard, professional voiceover casting and recording, custom illustrations and character design, 2D animation, original sound design and music composition, 2 revision rounds at every production stage, HD delivery in MP4 and MOV format, marketing strategy advice, and full file ownership. There are no add-ons required. The video is delivered in 3 to 4 weeks.</p></div></div><div><button><span>What extra do I get with the Pro plan at $5,000?</span><span><svg><line></line><line></line></svg></span></button><div><p>The Pro plan includes everything in Standard plus five additional deliverables designed for multi-channel distribution: <strong>animated GIFs</strong> for email campaigns and web embeds, <strong>still images</strong> optimized for social media posts, <strong>social media resizes</strong> in square and vertical formats for Instagram, TikTok, and YouTube Shorts, <strong>15-second and 30-second cutdowns</strong> ready for paid advertising on Meta and Google, and the <strong>full source project files</strong> in the native animation format so you can make future edits independently. Pro is the right choice for brands running multi-channel launch campaigns.</p></div></div><div><button><span>How long does it take to produce an explainer video?</span><span><svg><line></line><line></line></svg></span></button><div><p>Magic Motion Studio delivers completed animated explainer videos in <strong>3 to 4 weeks</strong> from project kickoff. The production timeline breaks into four phases. Week 1 covers the discovery call, script writing, and your written approval. Weeks 1 to 2 cover storyboard creation and your approval before animation begins. Weeks 2 to 4 cover full animation production, professional voiceover recording, and sound design. Week 4 is final delivery. We have never missed a project deadline. Compare this to the 6 to 12 week timelines typical of most mid-market studios.</p></div></div><div><button><span>Do I own the video files after it's complete?</span><span><svg><line></line><line></line></svg></span></button><div><p>Yes. <strong>Full file ownership transfers to you on final payment</strong>. You receive the completed MP4, MOV, and all delivery formats. Pro plan clients also receive the full source project files in the native Toon Boom Harmony or After Effects format. There are no licensing fees, no usage restrictions, no platform limitations, and no ongoing costs of any kind. The video is completely yours to use on your website, social media, paid ads, trade shows, or any other channel forever.</p></div></div><div><button><span>How many revisions are included?</span><span><svg><line></line><line></line></svg></span></button><div><p>The <strong>Standard plan includes 2 revision rounds</strong> and the <strong>Pro plan includes 5 revision rounds</strong>. Each revision round covers feedback across the current production stage. We do not move forward from script to storyboard, or from storyboard to animation, without your written approval at each milestone. Additional revision rounds beyond your plan limit can be added at a flat rate. Most projects are completed well within the included rounds.</p></div></div><div><button><span>What animation styles are available at these prices?</span><span><svg><line></line><line></line></svg></span></button><div><p>Both the Standard and Pro plans cover <strong>2D animation, motion graphics, and character animation</strong> across all the styles shown in the Magic Motion Studio portfolio. Anime-style animation is available on both plans. We are one of the only US animation studios producing genuine anime-style video for commercial brands at this price point. 3D animation is available on a custom quote basis due to its separate rendering pipeline and higher production costs. You can view examples of all styles at <a href=\"/animation-portfolio/\">magicmotionstudio.com/animation-portfolio/</a>.</p></div></div><div><button><span>Can I get a custom quote for a longer or more complex project?</span><span><svg><line></line><line></line></svg></span></button><div><p>Yes. If you need a video longer than 90 seconds, a 3D animation, a full <strong>series of videos at a bundled rate</strong>, a custom anime-style production, or anything not covered by the Standard or Pro plans, contact us at <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a> or <a href=\"/contact/\">book a free strategy call</a> for a custom quote. Series discounts are available for three or more videos booked at the same time. We quote every project type.</p></div></div></div></div></section></div>",
+      "eyebrow": "FAQ"
+    },
+    {
+      "kind": "prose",
+      "heading": "Ready to get your video produced?",
+      "html": "<div><section><div><div>Free Strategy Call</div><h2>Ready to get your <span>video</span> produced?</h2><p>Book a free 30-minute strategy call. We will review your brief, recommend Standard or Pro, and deliver a fixed-price quote before any work begins. No obligations, no hourly rates, no surprises.</p><div><a href=\"/contact/\">Book a Free Strategy Call</a><a href=\"/animation-portfolio/\">View Our Portfolio</a></div><div><div><svg><polyline></polyline></svg> No obligations </div><div><svg><polyline></polyline></svg> Fixed price before we start </div><div><svg><polyline></polyline></svg> Revisions included </div><div><svg><polyline></polyline></svg> You own all files </div></div></div></section></div>",
+      "eyebrow": "Free Strategy Call"
+    }
+  ],
+  "date": "2026-06-27T14:43:59Z",
+  "modified": "2026-10-25T11:46:57Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Explainer Video Pricing"
+  }
+}

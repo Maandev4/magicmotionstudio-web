@@ -1,0 +1,749 @@
+{
+  "path": "/anime-trailer-production/",
+  "wpId": 31057,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Anime Trailer Production | Magic Motion Studio",
+    "description": "Professional anime trailer production for series launches, game reveals, crowdfunding, and conventions. Frame-by-frame animation. Full IP ownership on delivery.",
+    "canonical": "https://magicmotionstudio.com/anime-trailer-production/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Anime Trailer Production",
+      "og:description": " Your project deserves a trailer that hits like an anime reveal. A specialist anime trailer production studio producing frame-by-frame animated trailers for crowdfunding campaigns, game launches, streaming pitches, and series announcements. Teaser PV to full 90-second animated trailer. Five formats. Full IP ownership on delivery. ",
+      "og:url": "https://magicmotionstudio.com/anime-trailer-production/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-09-13T10:38:59+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "article:published_time": "2026-09-13T10:35:24+00:00",
+      "article:modified_time": "2026-09-13T10:38:59+00:00",
+      "og:video": "https://www.youtube.com/embed/8AusteXObgw",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Anime Trailer Production | Magic Motion Studio",
+      "twitter:description": "Professional anime trailer production for series launches, game reveals, crowdfunding, and conventions. Frame-by-frame animation. Full IP ownership on delivery.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "19 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/anime-trailer-production/#webpage",
+          "url": "https://magicmotionstudio.com/anime-trailer-production/",
+          "name": "Anime Trailer Production | Magic Motion Studio",
+          "datePublished": "2026-09-13T10:35:24+00:00",
+          "dateModified": "2026-09-13T10:38:59+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Anime Trailer Production | Magic Motion Studio",
+          "description": "Professional anime trailer production for series launches, game reveals, crowdfunding, and conventions. Frame-by-frame animation. Full IP ownership on delivery.",
+          "datePublished": "2026-09-13T10:35:24+00:00",
+          "dateModified": "2026-09-13T10:38:59+00:00",
+          "keywords": "Anime Trailer Production",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Anime Trailer Production | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/anime-trailer-production/#schema-329295",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-trailer-production/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/anime-trailer-production/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Trailer Production | Magic Motion Studio",
+          "description": "Professional anime trailer production for series launches, game reveals, crowdfunding, and conventions. Frame-by-frame animation. Full IP ownership on delivery.",
+          "uploadDate": "2026-09-13T10:35:24+00:00",
+          "embedUrl": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-trailer-production/#schema-329297",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-trailer-production/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Trailer Production | Magic Motion Studio",
+          "description": "Professional anime trailer production for series launches, game reveals, crowdfunding, and conventions. Frame-by-frame animation. Full IP ownership on delivery.",
+          "uploadDate": "2026-09-13T10:35:24+00:00",
+          "embedUrl": "https://www.youtube.com/embed/ryG9mj3Wn9g",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-trailer-production/#schema-329488",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-trailer-production/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Trailer Production | Magic Motion Studio",
+          "description": "Professional anime trailer production for series launches, game reveals, crowdfunding, and conventions. Frame-by-frame animation. Full IP ownership on delivery.",
+          "uploadDate": "2026-09-13T10:35:24+00:00",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-trailer-production/#schema-329489",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-trailer-production/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Trailer Production | Magic Motion Studio",
+          "description": "Professional anime trailer production for series launches, game reveals, crowdfunding, and conventions. Frame-by-frame animation. Full IP ownership on delivery.",
+          "uploadDate": "2026-09-13T10:35:24+00:00",
+          "embedUrl": "https://www.youtube.com/embed/8AusteXObgw",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-trailer-production/#schema-329490",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-trailer-production/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png"
+          },
+          "description": "Magic Motion Studio is a dedicated anime trailer production studio producing frame-by-frame Teaser PVs, Main PVs, Character PVs, Motion Manga PVs, and Game Anime Announcement Trailers for original IP owners, game studios, VTubers, and crowdfunding campaigns."
+        },
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/anime-trailer-production/#service",
+          "name": "Anime Trailer Production",
+          "description": "Professional anime trailer production for crowdfunding campaigns, game launches, streaming platform pitches, VTuber debuts, and series announcements. Full pipeline from storyboard to final delivery: Teaser PV, Main PV, Character PV, Motion Manga PV, and Game Anime Announcement Trailers. Toon Boom Harmony and Clip Studio Paint. Full IP ownership transferred on delivery.",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "serviceType": "Anime Trailer Production",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Anime Trailer Production Services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Teaser PV Production (15-30 seconds)"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Main PV / Full Anime Trailer (60-90 seconds)"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Character PV Production (30-60 seconds)"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Motion Manga PV Production"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Game Anime Announcement Trailer (60-120 seconds)"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Crowdfunding Anime Trailer (Kickstarter and campaign launch)"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/anime-trailer-production/",
+          "url": "https://magicmotionstudio.com/anime-trailer-production/",
+          "name": "Anime Trailer Production Studio | Magic Motion Studio",
+          "description": "Anime trailer production for crowdfunding, game launches, and streaming pitches. Teaser PV to full animated trailer. Toon Boom Harmony. Full IP transfer.",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@type": "WebSite",
+            "@id": "https://magicmotionstudio.com/#website",
+            "url": "https://magicmotionstudio.com"
+          },
+          "about": {
+            "@id": "https://magicmotionstudio.com/anime-trailer-production/#service"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Anime Animation Studio",
+              "item": "https://magicmotionstudio.com/anime-animation-studio/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Anime Trailer Production",
+              "item": "https://magicmotionstudio.com/anime-trailer-production/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is anime trailer production (PV)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Anime trailer production, known in the industry as PV (Promotional Video) production, is the process of creating a short animated video that introduces an anime series, game, or original IP to its target audience. PVs are the standard promotional format in the anime industry and range from 15-second teaser clips to 90-second full trailers. A professional anime trailer production studio handles the complete pipeline: storyboard, animatic, key animation, compositing, music sync, and final delivery."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What types of anime trailers does Magic Motion Studio produce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magic Motion Studio produces five types of anime trailers: Teaser PV (15-30 seconds, minimal footage, hype-first); Main PV or Full PV (60-90 seconds, character introductions, action and emotional beats); Character PV (30-60 seconds, single character focus for game and series campaigns); Motion Manga PV (animates existing manga panels with parallax, camera movement, and speed lines, without drawing new character animation); and Game Anime Announcement Trailer (60-120 seconds, full cinematic anime-style sequence for game launches)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does anime trailer production take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Production timelines vary by trailer type. A Teaser PV (15-30 seconds) takes 2 to 4 weeks. A Main PV or full anime trailer (60-90 seconds) takes 4 to 8 weeks. A Character PV (30-60 seconds) takes 3 to 5 weeks. A Motion Manga PV takes 1 to 3 weeks depending on panel count and complexity. A Game Anime Announcement Trailer (60-120 seconds) takes 5 to 10 weeks. Rush delivery is available for fixed launch dates, crowdfunding campaigns, and convention deadlines."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need a finished script before commissioning an anime trailer?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. A full script is not required before commissioning an anime trailer production. What is required is a project brief covering your characters, world, tone, target audience, and intended use (crowdfunding, game launch, streaming pitch, etc.). For Teaser PVs, a mood board and reference anime trailers are often sufficient. For Main PVs and Game Announcement Trailers, a shot list or rough storyboard concept accelerates the production timeline."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What files are delivered with an anime trailer?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "All clients receive the final rendered anime trailer at 1080p or 4K in H.264 MP4 and ProRes formats, optimized for their target platform. Platform-specific exports for YouTube, Kickstarter, streaming services, and convention screens are included. Toon Boom Harmony and Clip Studio Paint source files are transferred on request. Full intellectual property ownership transfers on final payment with no licensing clauses or usage restrictions."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who owns the copyright to the anime trailer you produce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You do. Full intellectual property ownership transfers to the client on final payment. No licensing agreements, usage fees, royalty clauses, or credit requirements are attached. You may use the anime trailer commercially in crowdfunding campaigns, game marketing, streaming platform pitches, or social media without restriction."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Your project deserves a trailer that hits like an animereveal.",
+  "h1Html": "Your project deserves a trailer that hits like an <span class=\"acc_pink\">anime</span><span class=\"acc_gold\">reveal.</span>",
+  "title": "Anime Trailer Production",
+  "sections": [
+    {
+      "kind": "cta",
+      "html": "<div><section><div><div></div><p>A specialist anime trailer production studio producing frame-by-frame animated trailers for crowdfunding campaigns, game launches, streaming pitches, and series announcements. Teaser PV to full 90-second animated trailer. Five formats. Full IP ownership on delivery.</p><div><a href=\"/anime-animation-studio/\">See Our Work →</a><a href=\"/contact/\">Get a Free Quote →</a></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Trailer Production 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Watch our anime animation studio work.",
+      "html": "<div><section><div><div><div>Anime Animation Portfolio</div><h2>Watch our <span>anime animation</span> studio work.</h2><p>Frame-by-frame anime animation, motion manga PVs, and character animation produced at Magic Motion Studio. Every project hand-drawn. No AI. No shortcuts.</p></div><div><div><div><iframe src=\"https://www.youtube.com/embed/ryG9mj3Wn9g?start=6\" title=\"Sweden Rock Festival 2025 — Anime Animation by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Motion Animation</div><div>Sweden Rock Festival 2025</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/qD6y6GNG0Dk\" title=\"BitBrawl Animation Teaser — Frame-by-Frame Anime by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Anime Trailer</div><div>BitBrawl Animation Teaser</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/SRclhWbuwIM\" title=\"Patchy Meme Coin — Anime Character Animation by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Character Animation</div><div>Patchy — Meme Coin Anime</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/8AusteXObgw\" title=\"Japanese Style 2D Anime Animation — Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Japanese Style Anime</div><div>Japanese Style 2D Animation</div></div></div></div><div><div>These are four examples from our anime animation studio. The full portfolio has more.</div><a href=\"/animation-portfolio/\"> View Full Anime Portfolio <svg><path></path></svg></a></div></div></section></div>",
+      "media": [
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/ryG9mj3Wn9g?start=6",
+          "title": "Sweden Rock Festival 2025 — Anime Animation by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "title": "BitBrawl Animation Teaser — Frame-by-Frame Anime by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "title": "Patchy Meme Coin — Anime Character Animation by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/8AusteXObgw",
+          "title": "Japanese Style 2D Anime Animation — Magic Motion Studio"
+        }
+      ],
+      "eyebrow": "Anime Animation Portfolio"
+    },
+    {
+      "kind": "prose",
+      "heading": "Five anime trailer types. One studio for all of them.",
+      "html": "<div><section><div><div>Anime Trailer Formats Explained</div><h2>Five anime trailer types. <span>One studio for all of them.</span></h2><div><div>Quick Answer</div><div>Anime trailer production, called PV (Promotional Video) production in the industry, covers five distinct formats used across series marketing, game launches, crowdfunding campaigns, and VTuber debuts. Each format serves a different purpose: a Teaser PV builds hype with minimal content; a Main PV introduces characters and tone; a Character PV spotlights a single cast member; a Motion Manga PV animates existing artwork without drawing new animation; and a Game Anime Announcement Trailer delivers a full cinematic sequence for game reveals. A professional anime trailer production studio chooses the right format for your campaign stage and budget, then executes it with frame-by-frame animation rather than motion graphics or AI generation.</div></div><div><div><div><div>Teaser PV</div><span>15-30 sec</span></div><p>The shortest and earliest-stage anime trailer format. Released at initial announcement to signal that a project exists and build an audience before production is complete. Shows the visual style, tone, and at most one or two characters. Dialogue is rare. Music drives the entire piece. Used in early Kickstarter campaigns, Twitter/X announcements, and convention reveal panels. A Teaser PV does not need a finished script. A visual identity and a music track or sound design concept are sufficient to begin production.</p><div><span>First announcement</span><span>Crowdfunding launch</span><span>Convention reveal</span></div><div></div></div><div><div><div>Main PV / Full PV</div><span>60-90 sec</span></div><p>The full-length anime promotional trailer that introduces the cast, setting, conflict, and emotional stakes. Structured like a condensed anime opening: character reveals, world shots, action beat, emotional beat, and a final title card. Released 4 to 8 weeks before a series launch or crowdfunding campaign close. This is the format most anime audiences share on social media and the one that drives the most pre-orders and subscriptions. A Main PV requires approved character designs and a music track or detailed music brief before storyboarding begins.</p><div><span>Series launch</span><span>Streaming pitch</span><span>Crowdfunding close</span></div><div></div></div><div><div><div>Character PV</div><span>30-60 sec</span></div><p>A single-character focus trailer introduced one at a time across a marketing campaign. Used extensively in game marketing to spotlight playable characters, and in series marketing to build individual character audiences before premiere. Each Character PV reuses the same animation style and music theme with character-specific motifs. For game clients, Character PVs are often produced as a series, typically 4 to 8 per campaign, with consistent production design across every release, making per-unit cost lower than standalone trailers.</p><div><span>Game character reveal</span><span>Series cast spotlight</span><span>Social media campaign</span></div><div></div></div><div><div><div>Motion Manga PV</div><span>60-120 sec</span></div><p>The most cost-effective anime trailer production format. Existing manga or webtoon panels are animated using kinetic camera movement, parallax depth, speed lines, impact effects, and panel transition effects, without drawing new character animation. The result is a professional promotional video that uses your existing art as its visual base. Sound design, voice clips, and music are added in post. Motion Manga PVs are the standard promotional format for manga and webtoon crowdfunding campaigns. See our full <a href=\"/manga-animation-studio/\">manga animation studio</a> service for extended manga production options.</p><div><span>Manga campaign</span><span>Webtoon promo</span><span>IP announcement</span></div><div></div></div><div><div><div>Game Anime Announcement Trailer</div><span>60-120 sec</span></div><p>A full cinematic anime-style animated sequence for game reveals and launch campaigns. Distinct from in-game cutscenes: the announcement trailer is a standalone piece produced to the quality standard of a professionally produced anime opening. Used in game showcase events, Steam page headers, and convention reveal panels. Game anime announcement trailers are the highest-visibility format for reaching anime audiences at launch. Delivered in formats compatible with all major game store pages, streaming platforms, and YouTube.</p><div><span>Game reveal</span><span>Steam launch</span><span>Console announcement</span></div><div></div></div><div><div><div>Not sure which format?</div></div><p>The right anime trailer type depends on your campaign stage, existing assets, and budget. A Teaser PV costs less and moves faster. A Main PV converts more viewers into supporters. A Motion Manga PV requires no new character animation. We advise on format selection as part of the written quote process. No calls required.</p><a href=\"/contact/\">Get a Free Quote</a><div></div></div></div><div><div>Anime trailer format comparison</div><table><thead><tr><th>Format</th><th>Runtime</th><th>Production time</th><th>New animation?</th><th>Best used for</th></tr></thead><tbody><tr><td>Teaser PV</td><td><span>15-30s</span></td><td>2-4 weeks</td><td><span>Yes</span></td><td>First announcement, Kickstarter launch</td></tr><tr><td>Main PV / Full PV</td><td><span>60-90s</span></td><td>4-8 weeks</td><td><span>Yes</span></td><td>Series premiere, streaming pitch</td></tr><tr><td>Character PV</td><td><span>30-60s</span></td><td>3-5 weeks</td><td><span>Yes</span></td><td>Game campaign, cast reveal series</td></tr><tr><td>Motion Manga PV</td><td><span>60-120s</span></td><td>1-3 weeks</td><td><span>No</span></td><td>Manga/webtoon crowdfunding</td></tr><tr><td>Game Anime Trailer</td><td><span>60-120s</span></td><td>5-10 weeks</td><td><span>Yes</span></td><td>Game reveal, launch campaign</td></tr></tbody></table></div></div></section></div>",
+      "eyebrow": "Anime Trailer Formats Explained"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Every campaign that needs an anime trailer.",
+      "html": "<div><section><div><div>Who We Produce Anime Trailers For</div><h2>Every campaign that needs an <span>anime trailer.</span></h2><p>Anime trailer production is not limited to broadcast series with studio backing. Any project with anime-style characters, a defined world, and an audience launch date is a candidate for a professionally produced PV.</p><div><div><div><svg><path></path><path></path><path></path></svg></div><h3>Crowdfunding Campaigns</h3><p>A professionally produced anime trailer is the single highest-converting asset in a Kickstarter or Indiegogo campaign for anime, manga, and game projects. Crowdfunding campaigns with an animated Teaser PV or Motion Manga PV launch with a visible audience artifact rather than a pitch deck. The trailer communicates production quality, artistic vision, and commitment to the project before a single backer pledges. A Teaser PV can be produced and delivered in 2 to 4 weeks, fast enough for pre-launch planning. See <a href=\"/manga-animation-studio/\">manga animation studio</a> for manga-specific campaign options.</p><div><span>Kickstarter</span><span>Indiegogo</span><span>Anime campaign</span></div><div></div></div><div><div><svg><rect width=\"20\" height=\"14\"></rect><path></path></svg></div><h3>Game Launches and Reveals</h3><p>Anime-style games, including visual novels, JRPGs, action games, and mobile titles, use anime trailer production to reach the anime audience on Steam, console storefronts, and social media. A Game Anime Announcement Trailer converts immediately on game store pages where thumbnail-level visibility is driven by the quality of the launch trailer. Character PV series build ongoing audience engagement through a game's marketing window. We produce game anime trailers at a quality standard recognizable to audiences who compare them to professional studio output.</p><div><span>Visual novel</span><span>JRPG</span><span>Steam launch</span></div><div></div></div><div><div><svg><path></path><polygon></polygon></svg></div><h3>Streaming Platform Pitches</h3><p>A professionally produced Main PV is the standard submission asset for independent anime pitches to streaming platforms and distribution partners. Pitching an original anime series requires demonstrating production quality in motion. Static key visual art is not sufficient. A 60-to-90-second fully animated Main PV showing your characters, world, and tone is the minimum production proof required for serious acquisition conversations. We produce pitch PVs to broadcast standard: 1080p or 4K, ProRes delivery, full IP ownership transferred to the client.</p><div><span>Platform pitch</span><span>Distribution deal</span><span>Original IP</span></div><div></div></div><div><div><svg><path></path><circle></circle><path></path><path></path></svg></div><h3>VTuber Debut and Milestone Trailers</h3><p>VTubers use anime trailer production for debut reveals, milestone celebrations, and lore-expansion campaigns. A debut Teaser PV builds audience before the first stream. A Main PV released at a subscriber milestone introduces extended lore and character backstory to an established audience. A Character PV campaign reveals a group of VTubers across a coordinated launch. See our dedicated <a href=\"/vtuber-animation-studio/\">VTuber animation studio</a> page for full VTuber-specific production scope and delivery options.</p><div><span>VTuber debut</span><span>Lore campaign</span><span>Agency launch</span></div><div></div></div><div><div><svg><path></path><path></path></svg></div><h3>Manga and Webtoon IP Proof-of-Concept</h3><p>A Motion Manga PV or fully animated Teaser PV transforms a static manga or webtoon into a moving proof-of-concept that demonstrates adaptation potential to publishers, licensing partners, and streaming platforms. A moving trailer based on your manga panels functions as an adaptation pitch without requiring full episode-length animation. This is the fastest route from existing artwork to a professional promotional asset, and using your panels as source material reduces production scope significantly compared to animation drawn from scratch.</p><div><span>Manga adaptation</span><span>Webtoon pitch</span><span>Licensing pitch</span></div><div></div></div><div><div><svg><polygon></polygon><rect width=\"15\" height=\"14\"></rect></svg></div><h3>Series Announcements and Season Reveals</h3><p>Original anime series running on YouTube, streaming platforms, or convention circuits use anime trailer production to announce new seasons, new arcs, and major character reveals. A new-season Main PV reactivates an existing audience and acquires new viewers through the shared clip economy on Twitter/X, Reddit, and YouTube. For established series, a Teaser PV released at a convention panel generates immediate clip traffic before the full trailer arrives. We produce series continuation trailers matching the visual language of your existing production.</p><div><span>Season 2 reveal</span><span>Convention announcement</span><span>YouTube series</span></div><div></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Crowdfunding Campaigns",
+          "html": "<p>A professionally produced anime trailer is the single highest-converting asset in a Kickstarter or Indiegogo campaign for anime, manga, and game projects. Crowdfunding campaigns with an animated Teaser PV or Motion Manga PV launch with a visible audience artifact rather than a pitch deck. The trailer communicates production quality, artistic vision, and commitment to the project before a single backer pledges. A Teaser PV can be produced and delivered in 2 to 4 weeks, fast enough for pre-launch planning. See <a href=\"/manga-animation-studio/\">manga animation studio</a> for manga-specific campaign options.</p><div><span>Kickstarter</span><span>Indiegogo</span><span>Anime campaign</span></div><div></div>"
+        },
+        {
+          "title": "Game Launches and Reveals",
+          "html": "<p>Anime-style games, including visual novels, JRPGs, action games, and mobile titles, use anime trailer production to reach the anime audience on Steam, console storefronts, and social media. A Game Anime Announcement Trailer converts immediately on game store pages where thumbnail-level visibility is driven by the quality of the launch trailer. Character PV series build ongoing audience engagement through a game's marketing window. We produce game anime trailers at a quality standard recognizable to audiences who compare them to professional studio output.</p><div><span>Visual novel</span><span>JRPG</span><span>Steam launch</span></div><div></div>"
+        },
+        {
+          "title": "Streaming Platform Pitches",
+          "html": "<p>A professionally produced Main PV is the standard submission asset for independent anime pitches to streaming platforms and distribution partners. Pitching an original anime series requires demonstrating production quality in motion. Static key visual art is not sufficient. A 60-to-90-second fully animated Main PV showing your characters, world, and tone is the minimum production proof required for serious acquisition conversations. We produce pitch PVs to broadcast standard: 1080p or 4K, ProRes delivery, full IP ownership transferred to the client.</p><div><span>Platform pitch</span><span>Distribution deal</span><span>Original IP</span></div><div></div>"
+        },
+        {
+          "title": "VTuber Debut and Milestone Trailers",
+          "html": "<p>VTubers use anime trailer production for debut reveals, milestone celebrations, and lore-expansion campaigns. A debut Teaser PV builds audience before the first stream. A Main PV released at a subscriber milestone introduces extended lore and character backstory to an established audience. A Character PV campaign reveals a group of VTubers across a coordinated launch. See our dedicated <a href=\"/vtuber-animation-studio/\">VTuber animation studio</a> page for full VTuber-specific production scope and delivery options.</p><div><span>VTuber debut</span><span>Lore campaign</span><span>Agency launch</span></div><div></div>"
+        },
+        {
+          "title": "Manga and Webtoon IP Proof-of-Concept",
+          "html": "<p>A Motion Manga PV or fully animated Teaser PV transforms a static manga or webtoon into a moving proof-of-concept that demonstrates adaptation potential to publishers, licensing partners, and streaming platforms. A moving trailer based on your manga panels functions as an adaptation pitch without requiring full episode-length animation. This is the fastest route from existing artwork to a professional promotional asset, and using your panels as source material reduces production scope significantly compared to animation drawn from scratch.</p><div><span>Manga adaptation</span><span>Webtoon pitch</span><span>Licensing pitch</span></div><div></div>"
+        },
+        {
+          "title": "Series Announcements and Season Reveals",
+          "html": "<p>Original anime series running on YouTube, streaming platforms, or convention circuits use anime trailer production to announce new seasons, new arcs, and major character reveals. A new-season Main PV reactivates an existing audience and acquires new viewers through the shared clip economy on Twitter/X, Reddit, and YouTube. For established series, a Teaser PV released at a convention panel generates immediate clip traffic before the full trailer arrives. We produce series continuation trailers matching the visual language of your existing production.</p><div><span>Season 2 reveal</span><span>Convention announcement</span><span>YouTube series</span></div><div></div>"
+        }
+      ],
+      "eyebrow": "Who We Produce Anime Trailers For"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "6 stages. Fully async. Ships on deadline.",
+      "html": "<div><section><div><div>How We Produce Anime Trailers</div><h2>6 stages. Fully async. <span>Ships on deadline.</span></h2><p>The anime trailer production pipeline at Magic Motion Studio runs from brief to delivery without calls. Every format, including Teaser PV, Main PV, Character PV, Motion Manga PV, and Game Anime Trailer, follows the same 6-stage structure adapted to trailer type and runtime.</p><div><div><div>01</div><h3>Brief, Format Selection, and Reference</h3><div>Day 1</div><p>Submit your project brief covering: campaign type (crowdfunding, game launch, series announcement, etc.), characters and world, target platform, hard deadlines, and existing assets (character art, manga panels, or existing animation). If you are unsure which trailer format fits your campaign stage and budget, format recommendation is included in the written quote. We advise based on your deadline, asset availability, and intended use. No calls required. A written quote is returned within 24 hours.</p><span>Written quote returned within 24 hours.</span></div><div><div>02</div><h3>Music and Sound Decision</h3><div>Day 1-3</div><p>Music drives anime trailer production timing at the frame level. Before storyboarding begins, we establish whether you have a finished track, a rough demo, a reference track, or will use sound design only (for Teaser PVs). Trailers storyboarded without a music reference risk timing drift across 30 to 90 seconds of cuts. For Motion Manga PVs, sound design alone, including atmospheric music, impact effects, and voice clips, is often sufficient. We do not produce or license music. Music provision or direction is the client's responsibility.</p></div><div><div>03</div><h3>Storyboard and Shot List</h3><div>Week 1-2</div><p>A complete storyboard is produced for all frame-by-frame formats (Teaser PV, Main PV, Character PV, Game Anime Trailer). Every shot is planned against the music timeline, annotated with camera direction and character action, and delivered as a PDF for written approval before animation begins. Motion Manga PV production uses a shot list rather than a drawn storyboard, showing panel selection, camera movement paths, and transition effects. Changes at this stage carry no additional cost and do not delay the production timeline.</p><span>Structural changes after storyboard approval may affect scope and timeline.</span></div><div><div>04</div><h3>Animatic Review</h3><div>Week 1-2</div><p>The approved storyboard is assembled into a timed animatic with your music or sound reference. The animatic shows exact cut timing, pacing, and scene flow. For short Teaser PVs, the animatic and storyboard stages may be compressed into a single review cycle. For Main PVs and Game Anime Trailers, a full animatic review is mandatory before key animation begins. This is the last checkpoint for structural changes at zero cost. Motion Manga PV production skips the animatic and proceeds directly to the motion compositing stage after shot list approval.</p></div><div><div>05</div><h3>Key Animation, Motion, and Compositing</h3><div>Week 2 onwards</div><p>For frame-by-frame formats, key animation is produced in Clip Studio Paint and composited in Toon Boom Harmony. Background art is painted to match the animation. For Motion Manga PVs, the approved manga or webtoon panels are composited in After Effects and Premiere Pro with parallax depth layers, kinetic camera movement, speed lines, and impact effects. No new character animation is drawn. Color grading, title card animation, and credit overlays are added in the compositing stage for all formats.</p></div><div><div>06</div><h3>Music Sync, Final Export, and IP Transfer</h3><div>Final Delivery</div><p>Final delivery is at 1080p or 4K in H.264 MP4 and ProRes formats. Platform-specific exports for YouTube, Kickstarter, Steam, and streaming platforms are included. Audio is synced to the final music or sound design track and exported at platform-standard loudness normalization. Source files (Toon Boom Harmony, Clip Studio Paint, After Effects) are transferred on request. Full intellectual property ownership transfers to the client on final payment. No licensing clauses, royalty agreements, or usage restrictions.</p><span>Rush delivery available for crowdfunding launch dates and convention deadlines.</span></div></div><div><div> Ready to start your anime trailer production? <span>Written quote within 24 hours. No calls required. Full IP transfer on delivery.</span></div><a href=\"/contact/\">Get a Free Quote</a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Brief, Format Selection, and Reference",
+          "html": "<div>Day 1</div><p>Submit your project brief covering: campaign type (crowdfunding, game launch, series announcement, etc.), characters and world, target platform, hard deadlines, and existing assets (character art, manga panels, or existing animation). If you are unsure which trailer format fits your campaign stage and budget, format recommendation is included in the written quote. We advise based on your deadline, asset availability, and intended use. No calls required. A written quote is returned within 24 hours.</p><span>Written quote returned within 24 hours.</span>"
+        },
+        {
+          "title": "Music and Sound Decision",
+          "html": "<div>Day 1-3</div><p>Music drives anime trailer production timing at the frame level. Before storyboarding begins, we establish whether you have a finished track, a rough demo, a reference track, or will use sound design only (for Teaser PVs). Trailers storyboarded without a music reference risk timing drift across 30 to 90 seconds of cuts. For Motion Manga PVs, sound design alone, including atmospheric music, impact effects, and voice clips, is often sufficient. We do not produce or license music. Music provision or direction is the client's responsibility.</p>"
+        },
+        {
+          "title": "Storyboard and Shot List",
+          "html": "<div>Week 1-2</div><p>A complete storyboard is produced for all frame-by-frame formats (Teaser PV, Main PV, Character PV, Game Anime Trailer). Every shot is planned against the music timeline, annotated with camera direction and character action, and delivered as a PDF for written approval before animation begins. Motion Manga PV production uses a shot list rather than a drawn storyboard, showing panel selection, camera movement paths, and transition effects. Changes at this stage carry no additional cost and do not delay the production timeline.</p><span>Structural changes after storyboard approval may affect scope and timeline.</span>"
+        },
+        {
+          "title": "Animatic Review",
+          "html": "<div>Week 1-2</div><p>The approved storyboard is assembled into a timed animatic with your music or sound reference. The animatic shows exact cut timing, pacing, and scene flow. For short Teaser PVs, the animatic and storyboard stages may be compressed into a single review cycle. For Main PVs and Game Anime Trailers, a full animatic review is mandatory before key animation begins. This is the last checkpoint for structural changes at zero cost. Motion Manga PV production skips the animatic and proceeds directly to the motion compositing stage after shot list approval.</p>"
+        },
+        {
+          "title": "Key Animation, Motion, and Compositing",
+          "html": "<div>Week 2 onwards</div><p>For frame-by-frame formats, key animation is produced in Clip Studio Paint and composited in Toon Boom Harmony. Background art is painted to match the animation. For Motion Manga PVs, the approved manga or webtoon panels are composited in After Effects and Premiere Pro with parallax depth layers, kinetic camera movement, speed lines, and impact effects. No new character animation is drawn. Color grading, title card animation, and credit overlays are added in the compositing stage for all formats.</p>"
+        },
+        {
+          "title": "Music Sync, Final Export, and IP Transfer",
+          "html": "<div>Final Delivery</div><p>Final delivery is at 1080p or 4K in H.264 MP4 and ProRes formats. Platform-specific exports for YouTube, Kickstarter, Steam, and streaming platforms are included. Audio is synced to the final music or sound design track and exported at platform-standard loudness normalization. Source files (Toon Boom Harmony, Clip Studio Paint, After Effects) are transferred on request. Full intellectual property ownership transfers to the client on final payment. No licensing clauses, royalty agreements, or usage restrictions.</p><span>Rush delivery available for crowdfunding launch dates and convention deadlines.</span>"
+        }
+      ],
+      "eyebrow": "How We Produce Anime Trailers"
+    },
+    {
+      "kind": "prose",
+      "heading": "Four anime trailers and what they prove about production.",
+      "html": "<div><section><div><div>What Great Anime Trailers Teach Us</div><h2>Four anime trailers and what they <span>prove about production.</span></h2><p>The most effective anime trailers in the industry are each case studies in a specific production decision. What worked, why it worked, and what it means for the anime trailer you commission.</p><div><div><div><div><div>Violet Evergarden</div><div>PV1: Kyoto Animation, 2018</div></div><span>Emotional tone first</span></div><div></div><div><a href=\"https://en.wikipedia.org/wiki/Violet_Evergarden\" target=\"_blank\" rel=\"noopener\">Violet Evergarden</a>'s first PV, produced by Kyoto Animation, contained almost no plot information. In under two minutes, it showed light through windows, a letter being written, and a character's mechanical hands. No antagonist was revealed. No conflict was named. The PV communicated tone, visual quality, and emotional register, and it was enough to generate significant pre-release audience interest and industry attention. This is the model for Main PVs designed to reach audiences who have not read the source material. When your IP is original or unknown, a trailer that communicates mood and production quality converts better than one that over-explains plot. The anime audience evaluates trailers on visual fidelity and emotional resonance before story. A 60-second PV that looks and feels like quality professional anime production outperforms a 90-second plot summary with lower production quality. </div><div>Production lesson</div><div><strong>Communicate tone before plot.</strong> For original IP, a Main PV brief should define how the audience should feel at the end of 60 seconds, not what story information they should have received. Magic Motion Studio's storyboard process is built around emotional arc, not information delivery.</div><div><span></span><span>Studio: Kyoto Animation, Format: Main PV (60-90 sec)</span></div></div><div><div><div><div>Solo Leveling</div><div>Anime announcement PV: A-1 Pictures, 2024</div></div><span>Manhwa to anime adaptation</span></div><div></div><div><a href=\"https://en.wikipedia.org/wiki/Solo_Leveling_(TV_series)\" target=\"_blank\" rel=\"noopener\">Solo Leveling</a>'s anime announcement PV, released before the A-1 Pictures series premiered, faced a unique challenge: it was adapting a manhwa (Korean webtoon) with an existing global audience who had strong visual associations with the source art. The announcement PV had to deliver the manhwa's aesthetic in a new animated form without alienating readers while acquiring new anime-only viewers. The PV succeeded by leading with the most recognizable visual signature of the source, Sung Jinwoo's design and the dungeon blue-glow palette, before revealing any new animation techniques. The first 10 seconds contained nothing new audiences hadn't seen in the manhwa. This established trust before demonstrating production expansion. For any manga or webtoon adaptation, the first trailer must serve the existing fanbase first and new audiences second. Losing the source audience in a trailer is a production failure regardless of animation quality. </div><div>Production lesson</div><div><strong>For manga and webtoon adaptations, the existing fanbase is the trailer's primary audience.</strong> At Magic Motion Studio, Motion Manga PVs deliberately feature recognizable panels before introducing new animated sequences. Trust before expansion. The same principle applies to full animated adaptation trailers.</div><div><span></span><span>Studio: A-1 Pictures, Format: Anime Announcement PV</span></div></div><div><div><div><div>Kimi no Na wa (Your Name)</div><div>Theatrical teaser: CoMix Wave Films, 2016</div></div><span>Music-only teaser architecture</span></div><div></div><div> The theatrical teaser for Your Name (Kimi no Na wa), directed by Makoto Shinkai and produced by CoMix Wave Films, was structured around music and environment rather than character or plot. The teaser showed Japanese landscapes, trains, light through leaves, and the two leads in brief glimpses, with no dialogue, no conflict introduction, and no plot explanation. The music by RADWIMPS carried the entire emotional argument for the film. The teaser worked because it communicated what the film felt like, not what it was about. This is the definitive example of a music-first teaser production approach: the music track was selected and the entire visual content of the teaser was built to serve it. No image in the trailer competed with the music. Every cut either reinforced the musical mood or gave the audience visual breathing room. For clients producing a Teaser PV, this is the benchmark: 30 seconds, no dialogue, music doing all the narrative work. </div><div>Production lesson</div><div><strong>For Teaser PVs, the music is the trailer.</strong> The visuals serve the track, not the other way around. Magic Motion Studio's teaser production requires a music reference or track before storyboarding, not as an optional input, but because without it the storyboard cannot be built correctly.</div><div><span></span><span>Studio: CoMix Wave Films, Format: Theatrical Teaser PV</span></div></div><div><div><div><div>Demon Slayer: Hinokami Chronicles</div><div>Game anime announcement trailer: CyberConnect2 / Aniplex, 2021</div></div><span>Game anime trailer benchmark</span></div><div></div><div> The announcement trailer for Demon Slayer: Kimetsu no Yaiba, The Hinokami Chronicles is the clearest benchmark for what a Game Anime Announcement Trailer can achieve when the animation quality matches the source IP. The trailer, produced to the same animation quality standard as ufotable's television series, was shared more widely than any gameplay footage because it functioned as a standalone piece of Demon Slayer content rather than a game advertisement. This is the distinction between a game anime trailer that converts anime audiences and one that does not. Anime audiences do not share game trailers. They share anime content. A game announcement trailer that achieves anime production quality circulates through anime fandom channels before it circulates through gaming channels. For indie game studios producing anime-style titles without the Demon Slayer license, the production lesson is identical: the trailer must be worth watching as an anime clip, not just as game marketing. </div><div>Production lesson</div><div><strong>A game anime trailer must be worth watching as anime, not just as advertising.</strong> At Magic Motion Studio, game anime announcement trailers are produced to the same frame-by-frame standard as a series PV, not to a lower commercial production standard. The target audience evaluates the trailer as anime content first, game content second.</div><div><span></span><span>Developer: CyberConnect2, Publisher: Aniplex, Format: Game Anime Announcement Trailer</span></div></div></div></div></section></div>",
+      "eyebrow": "What Great Anime Trailers Teach Us"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Five trailer formats. One anime specialist.",
+      "html": "<div><section><div><div>Why Magic Motion Studio</div><h2>Five trailer formats. <span>One anime specialist.</span></h2><div><div>Production software used on every anime trailer:</div><div><div><span></span> Toon Boom Harmony</div><div><span></span> Clip Studio Paint</div><div><span></span> Adobe After Effects</div><div><span></span> Adobe Premiere Pro</div><div><span></span> Moho Pro</div><div><span></span> Procreate</div></div></div><div><div><div>01</div><h3>A Dedicated Anime Trailer Production Studio: Not a Generalist</h3><p>Every competitor ranking for anime trailer production searches is a generalist studio. Pixune Studios, Prolific Studio, and Elderwood Animation produce commercial and corporate animation, game trailers, explainer videos, and motion graphics across multiple styles. Anime-specific trailer production, including PV format expertise, frame-by-frame quality, and music-sync storyboarding, appears in none of their portfolios as a named specialization. Magic Motion Studio produces only anime and anime-adjacent work. The five PV formats covered on this page are not a menu item alongside corporate video. They are the only thing we produce.</p><div></div></div><div><div>02</div><h3>Frame-by-Frame for the Formats That Need It. Motion for the Formats That Don't.</h3><p>Not every anime trailer format requires frame-by-frame animation. A Motion Manga PV does not draw new character animation. It animates existing panels. A Teaser PV at 15 seconds may prioritize atmosphere over character movement. A game trailer may use a single extended action cut. Understanding which production approach serves which trailer type is expertise that generalist studios don't have and don't need. At Magic Motion Studio, format selection and production approach are advised as part of the written quote, not upcharged as consultation fees.</p><div></div></div><div><div>03</div><h3>Full IP Ownership. No Licensing on Campaign Assets.</h3><p>Every client who commissions anime trailer production from Magic Motion Studio receives full intellectual property ownership on final payment. This matters especially for crowdfunding campaigns: a Kickstarter trailer used commercially, shared virally, or sublicensed to a distribution partner cannot carry licensing clauses from the production studio. The trailer belongs to the campaign. No attribution requirements, royalty agreements, or usage restrictions of any kind are attached to any project this studio delivers.</p><div></div></div></div><div><div><div>Related anime animation services:</div><div><a href=\"/anime-animation-studio/\">Anime Animation Studio</a><a href=\"/anime-opening-animation-studio/\">Anime Opening Animation</a><a href=\"/frame-by-frame-anime-animation/\">Frame-by-Frame Animation</a><a href=\"/anime-pilot-production/\">Anime Pilot Production</a><a href=\"/anime-music-video-production/\">Anime Music Video</a><a href=\"/vtuber-animation-studio/\">VTuber Animation</a><a href=\"/manga-animation-studio/\">Manga Animation Studio</a></div></div><div><div>Serving clients across all US cities:</div><div><a href=\"/anime-animation-studio-los-angeles/\">Los Angeles</a><a href=\"/anime-animation-studio-new-york/\">New York</a><a href=\"/anime-animation-studio-san-francisco/\">San Francisco</a><a href=\"/anime-animation-studio-texas/\">Texas</a><a href=\"/anime-animation-studio-chicago/\">Chicago</a><a href=\"/anime-animation-studio-seattle/\">Seattle</a></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "A Dedicated Anime Trailer Production Studio: Not a Generalist",
+          "html": "<p>Every competitor ranking for anime trailer production searches is a generalist studio. Pixune Studios, Prolific Studio, and Elderwood Animation produce commercial and corporate animation, game trailers, explainer videos, and motion graphics across multiple styles. Anime-specific trailer production, including PV format expertise, frame-by-frame quality, and music-sync storyboarding, appears in none of their portfolios as a named specialization. Magic Motion Studio produces only anime and anime-adjacent work. The five PV formats covered on this page are not a menu item alongside corporate video. They are the only thing we produce.</p><div></div>"
+        },
+        {
+          "title": "Frame-by-Frame for the Formats That Need It. Motion for the Formats That Don't.",
+          "html": "<p>Not every anime trailer format requires frame-by-frame animation. A Motion Manga PV does not draw new character animation. It animates existing panels. A Teaser PV at 15 seconds may prioritize atmosphere over character movement. A game trailer may use a single extended action cut. Understanding which production approach serves which trailer type is expertise that generalist studios don't have and don't need. At Magic Motion Studio, format selection and production approach are advised as part of the written quote, not upcharged as consultation fees.</p><div></div>"
+        },
+        {
+          "title": "Full IP Ownership. No Licensing on Campaign Assets.",
+          "html": "<p>Every client who commissions anime trailer production from Magic Motion Studio receives full intellectual property ownership on final payment. This matters especially for crowdfunding campaigns: a Kickstarter trailer used commercially, shared virally, or sublicensed to a distribution partner cannot carry licensing clauses from the production studio. The trailer belongs to the campaign. No attribution requirements, royalty agreements, or usage restrictions of any kind are attached to any project this studio delivers.</p><div></div>"
+        }
+      ],
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "prose",
+      "heading": "Anime trailer production questions answered.",
+      "html": "<div><section><div><div>Frequently Asked Questions</div><h2>Anime trailer production <span>questions answered.</span></h2><div><div><div><span>What is anime trailer production (PV)?</span><span><svg><path></path></svg></span></div><div><div>Anime trailer production, known in the industry as PV (Promotional Video) production, is the process of creating a short animated video that introduces an anime series, game, or original IP to its target audience. PVs are the standard promotional format in the anime industry and range from 15-second teaser clips to 90-second full trailers. A professional anime trailer production studio handles the complete pipeline: storyboard, animatic, key animation, compositing, music sync, and final delivery.</div></div></div><div><div><span>What types of anime trailers does Magic Motion Studio produce?</span><span><svg><path></path></svg></span></div><div><div>Magic Motion Studio produces five types of anime trailers: Teaser PV (15-30 seconds, minimal footage, hype-first); Main PV or Full PV (60-90 seconds, character introductions, action and emotional beats); Character PV (30-60 seconds, single character focus for game and series campaigns); Motion Manga PV (animates existing manga panels with parallax, camera movement, and speed lines, without drawing new character animation); and Game Anime Announcement Trailer (60-120 seconds, full cinematic anime-style sequence for game launches). Format selection is advised as part of the written quote at no additional cost.</div></div></div><div><div><span>How long does anime trailer production take?</span><span><svg><path></path></svg></span></div><div><div>Production timelines vary by trailer type. A Teaser PV (15-30 seconds) takes 2 to 4 weeks. A Main PV or full anime trailer (60-90 seconds) takes 4 to 8 weeks. A Character PV (30-60 seconds) takes 3 to 5 weeks. A Motion Manga PV takes 1 to 3 weeks depending on panel count and complexity. A Game Anime Announcement Trailer (60-120 seconds) takes 5 to 10 weeks. Rush delivery is available for fixed launch dates, crowdfunding campaigns, and convention deadlines. For full production cost context see our <a href=\"/anime-animation-studio-pricing-breakdown/\">anime animation pricing breakdown</a> and our <a href=\"/how-much-does-anime-animation-cost/\">anime animation cost guide</a>.</div></div></div><div><div><span>Do I need a finished script before commissioning an anime trailer?</span><span><svg><path></path></svg></span></div><div><div>No. A full script is not required before commissioning an anime trailer production. What is required is a project brief covering your characters, world, tone, target audience, and intended use (crowdfunding, game launch, streaming pitch, etc.). For Teaser PVs, a mood board and reference anime trailers are often sufficient. For Main PVs and Game Announcement Trailers, a shot list or rough storyboard concept accelerates the production timeline. We provide storyboarding as part of the production pipeline, not as a separate service.</div></div></div><div><div><span>What files are delivered with an anime trailer?</span><span><svg><path></path></svg></span></div><div><div>All clients receive the final rendered anime trailer at 1080p or 4K in H.264 MP4 and ProRes formats, optimized for their target platform. Platform-specific exports for YouTube, Kickstarter, Steam, streaming services, and convention screens are included. Toon Boom Harmony and Clip Studio Paint source files are transferred on request. Full intellectual property ownership transfers on final payment with no licensing clauses or usage restrictions. An <a href=\"/anime-opening-animation-studio/\">anime opening animation</a> can be commissioned alongside a trailer as part of a combined production package.</div></div></div><div><div><span>Who owns the copyright to the anime trailer you produce?</span><span><svg><path></path></svg></span></div><div><div>You do. Full intellectual property ownership transfers to the client on final payment. No licensing agreements, usage fees, royalty clauses, or credit requirements are attached. You may use the anime trailer commercially in crowdfunding campaigns, game marketing, streaming platform pitches, or social media without restriction.</div></div></div></div></div></section></div>",
+      "eyebrow": "Frequently Asked Questions"
+    },
+    {
+      "kind": "prose",
+      "heading": "Start your anime trailerproduction today.",
+      "html": "<div><section><div><div>Magic Motion Studio</div><h2>Start your anime trailer<br><span>production today.</span></h2><p>Dedicated anime trailer production studio for crowdfunding campaigns, game launches, streaming pitches, and series announcements. Teaser PV to full Game Anime Trailer. Toon Boom Harmony studio. Written quote within 24 hours. Full IP transfer. Serving all US clients and internationally.</p><div><a href=\"/contact/\">Get a Free Quote</a><a href=\"/anime-animation-studio/\">View Anime Portfolio</a></div></div></section></div>",
+      "eyebrow": "Magic Motion Studio"
+    }
+  ],
+  "date": "2026-09-13T10:35:24Z",
+  "modified": "2026-09-13T10:38:59Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}

@@ -1,0 +1,622 @@
+{
+  "path": "/animation-studio-austin/",
+  "wpId": 32079,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Animation Studio Austin | Magic Motion Studio",
+    "description": "Animation studio Austin tech, game and consumer brands hire for 2D, motion graphics, 3D and explainers. Explainer pricing published.",
+    "canonical": "https://magicmotionstudio.com/animation-studio-austin/",
+    "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Animation Studio Austin",
+      "og:description": " Serving Austin, Texas\nThe animation studio Austin teams hire to explain what ships next.\nMagic Motion Studio is an animation studio Austin companies hire remotely for 2D animation, motion graphics, 3D, anime and explainer video. Austin buys animation the way it ships software and games: against a date that will not move. Whether you are a",
+      "og:url": "https://magicmotionstudio.com/animation-studio-austin/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-24T19:43:03+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "og:video": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Animation Studio Austin | Magic Motion Studio",
+      "twitter:description": "Animation studio Austin tech, game and consumer brands hire for 2D, motion graphics, 3D and explainers. Explainer pricing published.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "21 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/animation-studio-austin/#webpage",
+          "url": "https://magicmotionstudio.com/animation-studio-austin/",
+          "name": "Animation Studio Austin | Magic Motion Studio",
+          "datePublished": "2026-10-24T19:40:20+00:00",
+          "dateModified": "2026-10-24T19:43:03+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Animation Studio Austin | Magic Motion Studio",
+          "description": "Animation studio Austin tech, game and consumer brands hire for 2D, motion graphics, 3D and explainers. Explainer pricing published.",
+          "uploadDate": "2026-10-24T19:40:20+00:00",
+          "thumbnailUrl": "https://img.youtube.com/vi/qD6y6GNG0Dk/maxresdefault.jpg",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-studio-austin/#schema-356797",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-studio-austin/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://magicmotionstudio.com/animation-studio-austin/#service",
+      "name": "Animation Studio Services for Austin Businesses",
+      "serviceType": "Animation production",
+      "description": "2D animation, motion graphics, explainer video, anime animation and 3D animation produced remotely for Austin companies in enterprise technology and hardware, video games and interactive entertainment, consumer and lifestyle brands, and government, universities and public agencies.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Austin"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Travis County"
+        },
+        {
+          "@type": "State",
+          "name": "Texas"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Animation services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "2D animation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Anime animation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Explainer video production"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Motion graphics"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "3D animation"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "The animation studio Austin teams hire to explain what ships next.",
+  "h1Html": "The animation studio Austin teams hire to explain what ships <span class=\"acc\">next</span>.",
+  "title": "Animation Studio Austin",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><span></span>Serving Austin, Texas</div><div></div><p>Magic Motion Studio is an animation studio Austin companies hire remotely for 2D animation, motion graphics, 3D, anime and explainer video. Austin buys animation the way it ships software and games: against a date that will not move. Whether you are a Silicon Hills product team, a game developer, a consumer brand or a state agency, every project includes script, design, animation, voiceover and sound design, <strong>with explainer video pricing published upfront</strong>.</p><p>Explainer pricing published in full. Everything else quoted within 24 hours. No discovery call required to find out whether this animation studio Austin teams shortlist is in range. 1,000+ videos delivered, 10+ years in production.</p><div><button type=\"button\">\nGet a free quote\n<svg><path></path></svg></button><a href=\"/explainer-video-pricing/\">\nSee pricing\n<svg><path></path></svg></a></div><div><span><svg><path></path></svg>1,000+ videos delivered</span><span><svg><path></path></svg>10+ years in production</span><span><svg><path></path></svg>Fixed price, agreed upfront</span><span><svg><path></path></svg>You own every file</span></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Get your free quote",
+      "html": "<div><div><div><button type=\"button\"><svg><line></line><line></line></svg></button><div><div><svg><polyline></polyline></svg></div><div>You're all set!</div><p>We've received your details and will send your Calendly booking link within a few minutes. Check your inbox, we'll be in touch shortly.</p></div><div data-form=\"atxModalForm\"><h2>Get your free quote</h2><p>Fill in your details and we'll send your Calendly booking link straight to your inbox.</p><p>Something went wrong. Please email us at <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a></p></div></div></div></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style by Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Austin 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu by Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style by Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "The work behind the animation studio Austin teams book for launch day.",
+      "html": "<div><section><div><div><p>Our Work</p><h2>The work behind the animation studio Austin teams <span>book for launch day.</span></h2><p>Every frame from this animation studio Austin product, game and brand teams brief is drawn for that brief. No stock assets, no recycled characters, no template packs that turn up in a competitor's launch video. Below is a selection of corporate, educational and character work, the same craft we bring to software launches, game marketing and public information films. For work and advice written specifically for the city, read our guide to <a href=\"/2d-animation-services-in-austin/\">2D animation services in Austin</a>, see our <a href=\"/explainer-video-production-austin/\">Austin explainer video production</a> page, or use our notes on <a href=\"/explainer-video-company-in-austin/\">choosing an explainer video company in Austin</a>.</p></div><div><div><img src=\"https://i.ytimg.com/vi/qD6y6GNG0Dk/hqdefault.jpg\" loading=\"lazy\" alt=\"Play video\"><div><svg height=\"100%\" width=\"100%\"><path></path><path></path></svg></div></div></div><div><div><a href=\"/bitzer-ag-animated-explainer-video/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video produced for Bitzer AG, an industrial refrigeration manufacturer\" title=\"Animation Studio Austin 35\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Bitzer AG, industrial corporate explainer</p></div><div><a href=\"/educational-animation-series/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png\" alt=\"Educational animation series produced for Enter Tech\" title=\"Animation Studio Austin 36\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Enter Tech, educational series</p></div><div><a href=\"/bee-bot-educational-animation/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/beebot-character.png\" alt=\"Bee-Bot character design from an educational animation series\" title=\"Animation Studio Austin 37\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Bee-Bot, character animation series</p></div></div><div><button type=\"button\">\nGet a free quote\n<svg><path></path></svg></button><a href=\"/animation-portfolio/\">\nSee all projects\n<svg><path></path></svg></a></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://i.ytimg.com/vi/qD6y6GNG0Dk/hqdefault.jpg",
+          "title": "Play video"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video produced for Bitzer AG, an industrial refrigeration manufacturer"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png",
+          "title": "Educational animation series produced for Enter Tech"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/beebot-character.png",
+          "title": "Bee-Bot character design from an educational animation series"
+        }
+      ],
+      "eyebrow": "Our Work"
+    },
+    {
+      "kind": "prose",
+      "heading": "Four kinds of Austin buyer, four different briefs",
+      "html": "<div><div><div><div><p>Industries We Serve</p><h2>Four kinds of Austin buyer, four <span>different briefs</span></h2></div><div>Austin is the capital of Texas and the seat of Travis County, and its largest employers include the State of Texas and the City of Austin. Thousands of engineering and computer science graduates leave UT Austin every year, which is a big part of why the region took the nickname Silicon Hills in the 1990s. So an animation studio Austin buyers hire is rarely briefed by one kind of client. Software and hardware teams, game developers, consumer brands and public agencies all commission animation here, and each briefs an animation studio Austin side in its own language.</div></div></div></div>",
+      "eyebrow": "Industries We Serve"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>01</div><div><h3>Enterprise tech and hardware</h3><p><strong>Dell</strong> started in 1984 in a UT Austin student's off-campus dorm room and is now headquartered in Round Rock. <strong>Tesla</strong> moved its headquarters to Gigafactory Texas, just outside the city in Travis County, on December 1, 2021. <strong>Apple, Google, IBM and Intel</strong> all run major Austin operations, alongside the software companies that grew up around them.</p><p>The work these teams send an animation studio Austin product marketers trust is launch films, feature explainers, partner and channel enablement, and investor material. The hard part is not the animation, it is the moving target. <strong>Product teams change scope weekly</strong>, so we lock the script against a release, not a feature list, and build scenes in modules that can be swapped when a feature slips. Interface work usually lands in <a href=\"/motion-graphics-services/\">motion graphics</a>, and devices that cannot be filmed before launch go to <a href=\"/3d-animation/\">3D product animation</a>.</p><div><span>Product launch</span><span>Sales enablement</span><span>Partner onboarding</span><span>Investor updates</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>02</div><div><h3>Video games and interactive entertainment</h3><p>Austin has made games for decades. Austin-based <strong>Origin Systems</strong> built the Ultima and Wing Commander series. <strong>Aspyr</strong> was founded in Austin in 1996, <strong>Certain Affinity</strong> was founded here in 2006 and went on to co-develop Halo Infinite, and <strong>Blizzard Entertainment and Electronic Arts</strong> both have Austin operations.</p><p>Game developers keep their core art in house, so what reaches an animation studio Austin developers use is the marketing around the game: reveal trailers, animated openings, crowdfunding pitch videos, store page loops and community promos. Players judge these against the game itself, so <strong>the style has to match the key art frame for frame</strong>. For anime-styled titles we run a dedicated hand-drawn pipeline, covered on our <a href=\"/anime-animation-studio-texas/\">anime animation studio Texas</a> page and our main <a href=\"/anime-animation-studio/\">anime animation studio</a> page.</p><div><span>Reveal trailer</span><span>Anime opening</span><span>Crowdfunding</span><span>Store page loops</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>03</div><div><h3>Consumer, food and lifestyle brands</h3><p><strong>Whole Foods Market</strong> is headquartered in Austin, with roots in a small Austin store that opened in 1978. <strong>YETI</strong>, founded in 2006, and <strong>Tito's Handmade Vodka</strong>, founded in 1997 and distilled in southeast Austin, are Austin brands too.</p><p>Consumer briefs to an animation studio Austin lifestyle brands hire split three ways. Brand characters and origin stories need warmth and personality. Sourcing and sustainability explainers need to be credible without sounding like a report. Retail and social cutdowns need to work in every aspect ratio, often with the sound off. <strong>We design the character and the asset library once</strong> and cut all three from it, so the brand looks the same on a shelf screen as it does in a feed.</p><div><span>Brand character</span><span>Origin story</span><span>Retail screens</span><span>Social cutdowns</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>04</div><div><h3>Government, universities and public agencies</h3><p>As the state capital, Austin is home to the agencies of the <strong>State of Texas</strong>, the <strong>City of Austin</strong> and the <strong>University of Texas at Austin</strong>, all among the region's largest employers. Their animation needs look nothing like a product launch.</p><p>Public sector work that comes to an animation studio Austin agencies brief is public information campaigns, benefits and program explainers, staff training and research communication. It has to be read by everyone, at every reading level, and it has to make sense with captions on and sound off. <strong>We write in plain language from the first draft</strong> and can deliver caption files, voiceover and transcripts with the finished video. Tell us your accessibility standard in the brief so the deliverables are scoped to it from the start.</p><div><span>Public information</span><span>Program explainers</span><span>Staff training</span><span>Research communication</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Five formats from one animation studio Austin teams can brief once",
+      "html": "<div><section><div><div><div><p>What We Produce</p><h2>Five formats from one animation studio Austin teams can <span>brief once</span></h2></div><div>\nA launch in Austin rarely needs one video. It needs a hero film, an interface walkthrough, social cutdowns and sometimes a trailer, all due the same week. An animation studio Austin teams can brief once should produce every one of those formats in house, from one script and one asset library. That is how we work, and it means the format is chosen on what your message needs rather than on what a studio happens to be good at.\n</div></div><div><div>01 / 05</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><article><div>01</div><h3>2D animation</h3><p>Custom characters, environments and fluid motion, drawn for your brand and nobody else's. The most versatile format, because it carries a story and a product at the same time: a consumer brand mascot, a public information film or a launch story. Nothing comes from stock libraries. See our <a href=\"/2d-animation-studio/\">2D animation studio</a> and our guide to <a href=\"/2d-animation-services-in-austin/\">2D animation for Austin companies</a>.</p><span><span></span>Most requested</span></article><article><div>02</div><h3>Motion graphics</h3><p>Animated icons, kinetic typography, charts and interface walkthroughs. The right choice for software dashboards, release notes, program data and any subject where clarity beats character. It also suits the short loops and cutdowns a launch needs in every aspect ratio. More on <a href=\"/motion-graphics-services/\">motion graphics services</a>.</p><span><span></span>Best for interfaces</span></article><article><div>03</div><h3>Explainer video</h3><p>A complete 60 to 90 second piece built to make a product understood in one viewing. Script, voiceover, animation and sound design included, with the price published rather than quoted, and three to four weeks from approved brief to final file. See the <a href=\"/explainer-video-pricing/\">explainer pricing page</a> for every plan, and our <a href=\"/explainer-video-production/\">explainer video production</a> page for how it is made.</p><span><span></span>Published pricing</span></article><article><div>04</div><h3>Anime animation</h3><p>Japanese anime visual language, drawn frame by frame. Dramatic composition, expressive characters and cinematic camera work, produced for commercial briefs such as game openings, reveal trailers and brand campaigns rather than fan projects. Quoted per finished minute. See our <a href=\"/anime-animation-studio/\">anime animation studio</a>.</p><span><span></span>Specialist work</span></article><article><div>05</div><h3>3D animation</h3><p>Product visualisation, technical assemblies and photorealistic rendering. This is the format hardware teams ask an animation studio Austin side for when the device is not finished, cannot be opened up on camera, or has to be shown before launch. A separate production pipeline, so it is always quoted individually. See our <a href=\"/3d-animation/\">3D animation</a> page.</p><span><span></span>Custom quote</span></article></div><div></div></div></section></div>",
+      "items": [
+        {
+          "title": "2D animation",
+          "html": "<p>Custom characters, environments and fluid motion, drawn for your brand and nobody else's. The most versatile format, because it carries a story and a product at the same time: a consumer brand mascot, a public information film or a launch story. Nothing comes from stock libraries. See our <a href=\"/2d-animation-studio/\">2D animation studio</a> and our guide to <a href=\"/2d-animation-services-in-austin/\">2D animation for Austin companies</a>.</p><span><span></span>Most requested</span>"
+        },
+        {
+          "title": "Motion graphics",
+          "html": "<p>Animated icons, kinetic typography, charts and interface walkthroughs. The right choice for software dashboards, release notes, program data and any subject where clarity beats character. It also suits the short loops and cutdowns a launch needs in every aspect ratio. More on <a href=\"/motion-graphics-services/\">motion graphics services</a>.</p><span><span></span>Best for interfaces</span>"
+        },
+        {
+          "title": "Explainer video",
+          "html": "<p>A complete 60 to 90 second piece built to make a product understood in one viewing. Script, voiceover, animation and sound design included, with the price published rather than quoted, and three to four weeks from approved brief to final file. See the <a href=\"/explainer-video-pricing/\">explainer pricing page</a> for every plan, and our <a href=\"/explainer-video-production/\">explainer video production</a> page for how it is made.</p><span><span></span>Published pricing</span>"
+        },
+        {
+          "title": "Anime animation",
+          "html": "<p>Japanese anime visual language, drawn frame by frame. Dramatic composition, expressive characters and cinematic camera work, produced for commercial briefs such as game openings, reveal trailers and brand campaigns rather than fan projects. Quoted per finished minute. See our <a href=\"/anime-animation-studio/\">anime animation studio</a>.</p><span><span></span>Specialist work</span>"
+        },
+        {
+          "title": "3D animation",
+          "html": "<p>Product visualisation, technical assemblies and photorealistic rendering. This is the format hardware teams ask an animation studio Austin side for when the device is not finished, cannot be opened up on camera, or has to be shown before launch. A separate production pipeline, so it is always quoted individually. See our <a href=\"/3d-animation/\">3D animation</a> page.</p><span><span></span>Custom quote</span>"
+        }
+      ],
+      "eyebrow": "What We Produce"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "What we do differently from other animation studios",
+      "html": "<div><section><div><div><div><p>Why Magic Motion Studio</p><h2>What we do differently from other <span>animation studios</span></h2></div><div>\nWe are not based in Austin and we do not pretend to be. Here is each difference between this animation studio Austin teams can hire remotely and the usual call-first agency, and why it shows up in the finished video.\n</div></div><div></div></div><div><div><article><div><svg width=\"24\" height=\"24\"><rect width=\"18\" height=\"14\"></rect><path></path></svg></div><h3>Explainer pricing published, no quote wall</h3><p>Every plan and every inclusion is listed on the <a href=\"/explainer-video-pricing/\">pricing page</a>. You find out whether we are in range before you spend half an hour on a call discovering we are not.</p><div><strong>Most studios</strong>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range</div></article><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>100% original assets, no templates</h3><p>Every character, environment and prop is built from scratch for your brand. Austin audiences grew up on hand-crafted animation from local films and games, and a reused stock character is the fastest way to lose them.</p><div><strong>Most studios</strong>Stock character libraries and template packs reused across dozens of clients</div></article><article><div><svg width=\"24\" height=\"24\"><circle></circle><path></path></svg></div><h3>A specialist team, not one generalist</h3><p>A strategist writes the script, an art director sets the visual language, animators handle the motion and a sound designer mixes original audio. Any animation studio Austin teams hire should staff all four. Four disciplines, four people who do only that.</p><div><strong>Most studios</strong>One or two people covering script, design, animation and audio between them</div></article></div></div><div><div><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>Anime for commercial briefs</h3><p>Genuine hand drawn anime production with a dedicated pipeline behind it, not a filter applied to vector artwork. This animation studio Austin game teams brief scopes it for commercial work such as a game opening, a reveal trailer or a brand campaign, on a fixed scope with full rights transferred on delivery.</p><div><strong>Series studios</strong>Built around long-form episodic production, with schedules and minimums to match</div></article><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>You own everything on delivery</h3><p>Full ownership transfers on final payment. No licensing fees, no annual renewal, no restriction on running it as a paid ad or in any territory. Ask for this in writing from anyone you hire, not just us.</p><div><strong>Some studios</strong>License the video to you rather than sell it, with a recurring fee or usage limits</div></article><article><div><svg width=\"24\" height=\"24\"><circle></circle><path></path></svg></div><h3>Remote, which is the point</h3><p>Animation is produced on screens, reviewed on screens and delivered as files. Being down the road changes nothing, and no Downtown or Domain office lease is built into the quote.</p><div><strong>What this means for you</strong>Every review happens on a shared screen with the work in front of you, so feedback lands on the frame rather than in a meeting room</div></article></div></div></section></div>",
+      "items": [
+        {
+          "title": "Explainer pricing published, no quote wall",
+          "html": "<p>Every plan and every inclusion is listed on the <a href=\"/explainer-video-pricing/\">pricing page</a>. You find out whether we are in range before you spend half an hour on a call discovering we are not.</p><div><strong>Most studios</strong>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range</div>"
+        },
+        {
+          "title": "100% original assets, no templates",
+          "html": "<p>Every character, environment and prop is built from scratch for your brand. Austin audiences grew up on hand-crafted animation from local films and games, and a reused stock character is the fastest way to lose them.</p><div><strong>Most studios</strong>Stock character libraries and template packs reused across dozens of clients</div>"
+        },
+        {
+          "title": "A specialist team, not one generalist",
+          "html": "<p>A strategist writes the script, an art director sets the visual language, animators handle the motion and a sound designer mixes original audio. Any animation studio Austin teams hire should staff all four. Four disciplines, four people who do only that.</p><div><strong>Most studios</strong>One or two people covering script, design, animation and audio between them</div>"
+        },
+        {
+          "title": "Anime for commercial briefs",
+          "html": "<p>Genuine hand drawn anime production with a dedicated pipeline behind it, not a filter applied to vector artwork. This animation studio Austin game teams brief scopes it for commercial work such as a game opening, a reveal trailer or a brand campaign, on a fixed scope with full rights transferred on delivery.</p><div><strong>Series studios</strong>Built around long-form episodic production, with schedules and minimums to match</div>"
+        },
+        {
+          "title": "You own everything on delivery",
+          "html": "<p>Full ownership transfers on final payment. No licensing fees, no annual renewal, no restriction on running it as a paid ad or in any territory. Ask for this in writing from anyone you hire, not just us.</p><div><strong>Some studios</strong>License the video to you rather than sell it, with a recurring fee or usage limits</div>"
+        },
+        {
+          "title": "Remote, which is the point",
+          "html": "<p>Animation is produced on screens, reviewed on screens and delivered as files. Being down the road changes nothing, and no Downtown or Domain office lease is built into the quote.</p><div><strong>What this means for you</strong>Every review happens on a shared screen with the work in front of you, so feedback lands on the frame rather than in a meeting room</div>"
+        }
+      ],
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "steps",
+      "heading": "From brief to broadcast-ready in 5 steps.",
+      "html": "<div><section><div><div><span>Our Process</span><h2>From brief to <span>broadcast-ready</span> in 5 steps.</h2><p>Every project follows a structured five-phase workflow developed over 10+ years of production. Each phase has defined deliverables and a client approval gate, so you are never left waiting or guessing. It is also why a remote animation studio Austin teams hire feels no different from one down the road, even when the release date is fixed and the feature list is not.</p></div><div><div>01 / 05</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><article><div><div>01</div><h3>Strategy and Script</h3><p>We define the messaging first: your audience, the one message that drives action, the tone, and the call to action. Then we write the full production script. A weak script produces a weak video regardless of animation quality.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"62\" height=\"80\"></rect><rect width=\"40\" height=\"5\"></rect><rect width=\"30\" height=\"4\"></rect><rect width=\"38\" height=\"4\"></rect><rect width=\"24\" height=\"4\"></rect><rect width=\"36\" height=\"48\"></rect><rect width=\"22\" height=\"3.5\"></rect><rect width=\"16\" height=\"3.5\"></rect><circle></circle></svg></div></article><article><div><div>02</div><h3>Art Direction and Storyboard</h3><p>Our art director sets the visual style guide, then produces a full storyboard showing every scene, camera angle and transition. You approve the visual story before any animation begins, which removes expensive revisions later.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><circle></circle><rect width=\"28\" height=\"3\"></rect><rect width=\"28\" height=\"3\"></rect><rect width=\"20\" height=\"3\"></rect><rect width=\"28\" height=\"3\"></rect><rect width=\"18\" height=\"3\"></rect><path></path></svg></div></article><article><div><div>03</div><h3>Voiceover Recording</h3><p>Runs in parallel with art direction, not after it. You choose from three to five professional voice samples matched to your brief. Recorded in a treated studio and delivered as a broadcast-quality WAV that becomes the timing track.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"20\" height=\"38\"></rect><path></path><path></path><rect width=\"4\" height=\"12\"></rect><rect width=\"4\" height=\"28\"></rect><rect width=\"4\" height=\"16\"></rect><rect width=\"4\" height=\"22\"></rect><rect width=\"4\" height=\"16\"></rect><rect width=\"4\" height=\"28\"></rect><rect width=\"4\" height=\"12\"></rect><rect width=\"4\" height=\"20\"></rect></svg></div></article><article><div><div>04</div><h3>Animation Production</h3><p>Every scene built from scratch, frame by frame or rigged depending on the style. Lip sync on every speaking character and motion curves adjusted by hand. A senior animator checks each scene against the storyboard.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"88\" height=\"54\"></rect><path></path><rect width=\"88\" height=\"6\"></rect><rect width=\"46\" height=\"6\"></rect><circle></circle><rect width=\"10\" height=\"5\"></rect><rect width=\"10\" height=\"5\"></rect><rect width=\"10\" height=\"5\"></rect></svg></div></article><article><div><div>05</div><h3>Sound Design and Final Delivery</h3><p>Licensed music, sound effects timed to motion, and mastering to broadcast loudness. You receive four cuts on the same day: 16:9 MP4, 16:9 MOV, 1:1 square and 9:16 vertical. Full commercial rights transfer on payment.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"52\" height=\"66\"></rect><rect width=\"28\" height=\"4\"></rect><rect width=\"20\" height=\"4\"></rect><rect width=\"24\" height=\"4\"></rect><rect width=\"7\" height=\"14\"></rect><rect width=\"7\" height=\"20\"></rect><rect width=\"7\" height=\"10\"></rect><circle></circle><path></path></svg></div></article></div><div><button type=\"button\">\nStart your project\n<svg><path></path></svg></button></div></div></section></div>",
+      "items": [
+        {
+          "title": "Strategy and Script",
+          "html": "<p>We define the messaging first: your audience, the one message that drives action, the tone, and the call to action. Then we write the full production script. A weak script produces a weak video regardless of animation quality.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Art Direction and Storyboard",
+          "html": "<p>Our art director sets the visual style guide, then produces a full storyboard showing every scene, camera angle and transition. You approve the visual story before any animation begins, which removes expensive revisions later.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Voiceover Recording",
+          "html": "<p>Runs in parallel with art direction, not after it. You choose from three to five professional voice samples matched to your brief. Recorded in a treated studio and delivered as a broadcast-quality WAV that becomes the timing track.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Animation Production",
+          "html": "<p>Every scene built from scratch, frame by frame or rigged depending on the style. Lip sync on every speaking character and motion curves adjusted by hand. A senior animator checks each scene against the storyboard.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Sound Design and Final Delivery",
+          "html": "<p>Licensed music, sound effects timed to motion, and mastering to broadcast loudness. You receive four cuts on the same day: 16:9 MP4, 16:9 MOV, 1:1 square and 9:16 vertical. Full commercial rights transfer on payment.</p><button type=\"button\">Read more</button>"
+        }
+      ],
+      "eyebrow": "Our Process"
+    },
+    {
+      "kind": "prose",
+      "heading": "What an animation studio Austin teams hire actually costs",
+      "html": "<div><div><div><p>Pricing</p><h2>What an animation studio Austin teams hire actually <span>costs</span></h2><p>Most studios will not give you a number without a discovery call. Finding out what an animation studio Austin teams hire will charge should not require a meeting. Both explainer video plans are listed in full, factor by factor, on our pricing page, so you can budget before you speak to anyone. Everything else is quoted on the brief and we come back within 24 hours. The same rates apply in Downtown Austin, Round Rock, Cedar Park and everywhere else in Central Texas.</p><div><table><thead><tr><th>Plan</th><th>What is included</th></tr></thead><tbody><tr><td>Standard</td><td>One complete 60 second animated video. Script, storyboard, custom animation, professional voiceover, sound design and revisions, all included.</td></tr><tr><td>Pro</td><td>Everything in Standard, plus 60 to 90 second runtime, five revision rounds, social resizes, cutdowns, animated GIFs, still images and source files.</td></tr><tr><td>3D animation</td><td>Quoted per project because 3D runs on a separate rendering pipeline with different cost drivers.</td></tr><tr><td>Series and longer runtimes</td><td>Per minute cost falls once characters and environments are built, because those assets carry across every episode.</td></tr></tbody></table></div><p><strong>Nothing is added later.</strong> No licensing fees, no renewal fees, no charge for the files you already paid to have made. Anime work for Texas game and brand teams is quoted the same way and covered on our <a href=\"/anime-animation-studio-texas/\">anime animation in Texas</a> page. The full factor by factor breakdown is on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>.</p><a href=\"/explainer-video-pricing/\">See the full pricing breakdown</a></div><div><div><p>Know your number? Get it scoped.</p><p>Send us the brief and we come back with a fixed price and a timeline, usually within 24 hours.</p></div><button type=\"button\">Get a free quote<svg><path></path></svg></button></div></div></div>",
+      "eyebrow": "Pricing"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Six questions for animation studios in Austin, including us",
+      "html": "<div><section><div><p>Buyer's Guide</p><h2>Six questions for animation studios in Austin, <span>including us</span></h2><p>Ask every animation studio Austin has on your shortlist the same six, whether it is a local shop on East Cesar Chavez or a remote team like ours. <strong>Compare the answers, not the showreels.</strong> A showreel is selected highlights and tells you almost nothing about what your project will actually be like.</p><div><button type=\"button\"><i>01</i>Price before a call</button><button type=\"button\"><i>02</i>File ownership</button><button type=\"button\"><i>03</i>Audio included</button><button type=\"button\"><i>04</i>Revisions</button><button type=\"button\"><i>05</i>Sector experience</button><button type=\"button\"><i>06</i>Storyboard approval</button></div><div><div><h3>Will you show me the price before a call?</h3><p>A studio that will not state a range until it has qualified your budget is pricing you, not the project. The same sixty second video should not cost two companies two different amounts because one of them looked wealthier on a call.</p><div><div><p>Red flag</p><p>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range.</p></div><div><p>Where we stand</p><p><strong>Both plans published in full.</strong> You can budget tonight without speaking to anyone.</p></div></div></div><div><h3>Who owns the files when it is finished?</h3><p>Ask directly, and ask specifically whether editable source files are included. Plenty of studios retain the project files and charge an export fee later if you want the video changed. Others license the video rather than sell it, with a recurring fee or a usage limit you only discover at renewal.</p><div><div><p>Red flag</p><p>Ownership is not mentioned in the proposal, or source files appear as an upsell.</p></div><div><p>Where we stand</p><p><strong>Full ownership on delivery.</strong> No licensing or renewal fees. Source files on the Pro plan.</p></div></div></div><div><h3>Is voiceover and sound design inside the price?</h3><p>This is where cheap quotes hide. Professional voiceover casting, direction and recording, plus sound design and an original music mix, commonly appears as a separate line item added after the first quote. A quote without them is not a cheaper video, it is an incomplete one.</p><div><div><p>Red flag</p><p>Audio listed as \"optional\" or \"client supplied\" anywhere in the scope.</p></div><div><p>Where we stand</p><p><strong>Included at both plan levels.</strong> Script, voiceover, sound design and music.</p></div></div></div><div><h3>How many revision rounds, and what happens after?</h3><p>Unlimited revisions is either untrue or priced in somewhere you cannot see. A fixed number of rounds at each stage, with a stated rate beyond them, is the honest structure. Ask what specifically triggers a change order, because that definition is where disputes start.</p><div><div><p>Red flag</p><p>\"Unlimited revisions\" with no definition anywhere of what counts as one.</p></div><div><p>Where we stand</p><p><strong>Fixed rounds at every stage.</strong> Scope changes are flagged before they are billed, never after.</p></div></div></div><div><h3>Have you worked in my sector before?</h3><p>It also decides which kind of studio you need. <strong>If you are producing a TV series, hire a series studio. If you need a business explainer, a product launch film or a game marketing asset on a fixed scope, hire a commercial studio with published pricing.</strong> Animation studios in Austin cover both ends, so match the studio to the job before you compare reels. Ask to see two projects from your own industry, not the general reel. The reel is the best work. You want the typical work.</p><div><div><p>Red flag</p><p>Every example shown is from a different industry to yours.</p></div><div><p>Where we stand</p><p><strong>1,000+ videos</strong> across finance, healthcare, logistics, software and manufacturing.</p></div></div></div><div><h3>Can I see the script and storyboard before animation?</h3><p>Any animation studio Austin companies hire that animates before you approve a storyboard is setting up an expensive argument. Approval gates protect you far more than they protect the studio, because they are the only point in the process where changes are still cheap. Changing words costs nothing. Changing finished frames costs weeks.</p><div><div><p>Red flag</p><p>The first thing you are shown is a near-finished animation.</p></div><div><p>Where we stand</p><p><strong>Script, then storyboard and style frames</strong>, both approved before a single frame is animated.</p></div></div></div><div><span>Question 01 of 06</span><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Will you show me the price before a call?",
+          "html": "<p>A studio that will not state a range until it has qualified your budget is pricing you, not the project. The same sixty second video should not cost two companies two different amounts because one of them looked wealthier on a call.</p><div><div><p>Red flag</p><p>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range.</p></div><div><p>Where we stand</p><p><strong>Both plans published in full.</strong> You can budget tonight without speaking to anyone.</p></div></div>"
+        },
+        {
+          "title": "Who owns the files when it is finished?",
+          "html": "<p>Ask directly, and ask specifically whether editable source files are included. Plenty of studios retain the project files and charge an export fee later if you want the video changed. Others license the video rather than sell it, with a recurring fee or a usage limit you only discover at renewal.</p><div><div><p>Red flag</p><p>Ownership is not mentioned in the proposal, or source files appear as an upsell.</p></div><div><p>Where we stand</p><p><strong>Full ownership on delivery.</strong> No licensing or renewal fees. Source files on the Pro plan.</p></div></div>"
+        },
+        {
+          "title": "Is voiceover and sound design inside the price?",
+          "html": "<p>This is where cheap quotes hide. Professional voiceover casting, direction and recording, plus sound design and an original music mix, commonly appears as a separate line item added after the first quote. A quote without them is not a cheaper video, it is an incomplete one.</p><div><div><p>Red flag</p><p>Audio listed as \"optional\" or \"client supplied\" anywhere in the scope.</p></div><div><p>Where we stand</p><p><strong>Included at both plan levels.</strong> Script, voiceover, sound design and music.</p></div></div>"
+        },
+        {
+          "title": "How many revision rounds, and what happens after?",
+          "html": "<p>Unlimited revisions is either untrue or priced in somewhere you cannot see. A fixed number of rounds at each stage, with a stated rate beyond them, is the honest structure. Ask what specifically triggers a change order, because that definition is where disputes start.</p><div><div><p>Red flag</p><p>\"Unlimited revisions\" with no definition anywhere of what counts as one.</p></div><div><p>Where we stand</p><p><strong>Fixed rounds at every stage.</strong> Scope changes are flagged before they are billed, never after.</p></div></div>"
+        },
+        {
+          "title": "Have you worked in my sector before?",
+          "html": "<p>It also decides which kind of studio you need. <strong>If you are producing a TV series, hire a series studio. If you need a business explainer, a product launch film or a game marketing asset on a fixed scope, hire a commercial studio with published pricing.</strong> Animation studios in Austin cover both ends, so match the studio to the job before you compare reels. Ask to see two projects from your own industry, not the general reel. The reel is the best work. You want the typical work.</p><div><div><p>Red flag</p><p>Every example shown is from a different industry to yours.</p></div><div><p>Where we stand</p><p><strong>1,000+ videos</strong> across finance, healthcare, logistics, software and manufacturing.</p></div></div>"
+        },
+        {
+          "title": "Can I see the script and storyboard before animation?",
+          "html": "<p>Any animation studio Austin companies hire that animates before you approve a storyboard is setting up an expensive argument. Approval gates protect you far more than they protect the studio, because they are the only point in the process where changes are still cheap. Changing words costs nothing. Changing finished frames costs weeks.</p><div><div><p>Red flag</p><p>The first thing you are shown is a near-finished animation.</p></div><div><p>Where we stand</p><p><strong>Script, then storyboard and style frames</strong>, both approved before a single frame is animated.</p></div></div>"
+        }
+      ],
+      "eyebrow": "Buyer's Guide"
+    },
+    {
+      "kind": "prose",
+      "heading": "Austin learned animation from film and games, not cereal boxes",
+      "html": "<div><section><div><div><div><p>Austin Animation Heritage</p><h2>Austin learned animation from film and games, <span>not cereal boxes</span></h2></div><div>Most American animation cities grew up on advertising characters. <strong>Austin did not.</strong> Its animation history runs through independent film, web series and decades of game development, and anyone hiring an animation studio Austin side should know it, because it shapes what local audiences expect from moving pictures.</div></div><div><div><p>1985</p><p>Richard Linklater creates the Austin Film Society</p></div><div><p>1987</p><p>SXSW begins, held every March in Austin ever since</p></div><div><p>About 30</p><p>Austin animators who hand-traced Waking Life in 2001</p></div></div><div><h3>Animation and games made in Austin</h3><p>Six titles that tie the city to animation, from rotoscoped features to web series and game worlds.</p><div><div><p>Ultima</p><p>Austin-based Origin Systems, 1983 onward</p></div><div><p>Waking Life</p><p>Richard Linklater, 2001</p></div><div><p>Red vs. Blue</p><p>Austin web series, 2003</p></div><div><p>A Scanner Darkly</p><p>Richard Linklater, 2006</p></div><div><p>Castlevania</p><p>Netflix, 2017, animated in Austin</p></div><div><p>Apollo 10½</p><p>Premiered at SXSW, 2022</p></div></div></div><p><a href=\"https://en.wikipedia.org/wiki/Waking_Life\" target=\"_blank\" rel=\"noopener\">Waking Life</a> was shot mostly in Austin and rotoscoped with Rotoshop, software designed by Bob Sabiston, by a team of about 30 local animators. Five years later most of the animators on <a href=\"https://en.wikipedia.org/wiki/A_Scanner_Darkly_(film)\" target=\"_blank\" rel=\"noopener\">A Scanner Darkly</a> were hired locally too. In 2003 <a href=\"https://en.wikipedia.org/wiki/Red_vs._Blue\" target=\"_blank\" rel=\"noopener\">Red vs. Blue</a> launched from Austin as a web series, with RWBY following in 2013. In 2000 the <a href=\"https://en.wikipedia.org/wiki/Austin_Film_Society\" target=\"_blank\" rel=\"noopener\">Austin Film Society</a> opened Austin Studios in the hangars of the former Robert Mueller Municipal Airport, and Apollo 10½ was finished partly in Austin before its SXSW premiere. We do not make feature films, and we do not claim this history as ours. We mention it because it is the context every animation studio Austin teams hire is judged against.</p><div><p>Austin audiences have seen what hand-crafted animation looks like, on festival screens and in the games they play. Any brief to an animation studio Austin audiences will judge should ask for performance, timing and craft, not a logo that moves.</p></div></div></section></div>",
+      "eyebrow": "Austin Animation Heritage"
+    },
+    {
+      "kind": "prose",
+      "heading": "An animation studio Austin wide, and across Central Texas",
+      "html": "<div><section><div><div><div><p>Areas We Serve</p><h2>An animation studio Austin wide, and across <span>Central Texas</span></h2></div><div>Animation is produced digitally and reviewed on a shared screen, so an animation studio Austin businesses engage remotely can serve a Downtown startup and a Round Rock hardware team on identical terms, in the same week. We have no Austin office and never claim one. <strong>Pricing never changes by neighbourhood, suburb or zip code.</strong> Our <a href=\"/3d-animation/\">3D animation</a> and <a href=\"/anime-animation-studio-texas/\">anime animation for Texas</a> services cover the same area.</div></div><div></div></div><p>Austin neighbourhoods</p><div><div><span>Downtown</span><span>East Austin</span><span>South Congress</span><span>Zilker</span><span>Rainey Street</span><span>The Domain</span><span>Mueller</span><span>Hyde Park</span><span>Clarksville</span><span>Tarrytown</span><span>North Central Austin</span><span>Barton Hills</span><span>Downtown</span><span>East Austin</span><span>South Congress</span><span>Zilker</span><span>Rainey Street</span><span>The Domain</span><span>Mueller</span><span>Hyde Park</span><span>Clarksville</span><span>Tarrytown</span><span>North Central Austin</span><span>Barton Hills</span></div></div><p>Greater Austin and Central Texas</p><div><div><span>Round Rock</span><span>Cedar Park</span><span>Georgetown</span><span>Pflugerville</span><span>Leander</span><span>Hutto</span><span>Taylor</span><span>San Marcos</span><span>Kyle</span><span>Buda</span><span>Lakeway</span><span>Bee Cave</span><span>Bastrop</span><span>Round Rock</span><span>Cedar Park</span><span>Georgetown</span><span>Pflugerville</span><span>Leander</span><span>Hutto</span><span>Taylor</span><span>San Marcos</span><span>Kyle</span><span>Buda</span><span>Lakeway</span><span>Bee Cave</span><span>Bastrop</span></div></div><div><p><strong>Elsewhere in Texas:</strong> see our <a href=\"/animation-studio-houston/\">animation studio for Houston companies</a> and our <a href=\"/animation-studio-dallas/\">animation studio for Dallas companies</a>, each written for that city's own industries.</p></div></section></div>",
+      "eyebrow": "Areas We Serve"
+    },
+    {
+      "kind": "prose",
+      "heading": "Hiring animation studios in Austin, answered",
+      "html": "<div><section><div><p>Common Questions</p><h2>Hiring animation studios in <span>Austin</span>, answered</h2><p>Still have a question after this? Email <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a> and we reply within 24 hours.</p><div><button type=\"button\">\nDo you have an office in Austin?\n<svg><path></path></svg></button><div><p>No, and we will not pretend otherwise. Animation is produced on screens, reviewed on screens and delivered as files, so for animated work an Austin address adds rent to your quote without adding anything to the video. We work as a remote animation studio Austin companies hire for 2D animation, motion graphics, 3D, anime and explainer video. If your brief needs a camera crew on site in Austin, a local live-action company is the better choice, and we will tell you so.</p></div></div><div><button type=\"button\">\nHow much does an animation studio in Austin cost?\n<svg><path></path></svg></button><div><p>Explainer video pricing is published in full on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>, both plans, factor by factor, so you can budget without a call. Every other format, 2D character work, motion graphics, 3D and anime, is quoted on the brief and we come back within 24 hours. We do not put figures on this page, so the pricing page is always the current source.</p></div></div><div><button type=\"button\">\nWhich Austin industries do you work with?\n<svg><path></path></svg></button><div><p>Four kinds of buyer cover most of the work an animation studio Austin side receives: enterprise tech and hardware, video games and interactive entertainment, consumer and lifestyle brands, and government, universities and public agencies. Each briefs differently. A hardware team wants the product understood before launch, a game studio wants its key art to move, and an agency wants every resident to follow the message.</p></div></div><div><button type=\"button\">\nCan you deliver in time for SXSW or a product launch?\n<svg><path></path></svg></button><div><p>Yes, when the schedule is agreed at kickoff. An explainer video takes three to four weeks from approved brief to final file. Every other format is scheduled per project, because the timeline depends on length and complexity, and that schedule comes with your quote in writing before work starts. March is Austin's busiest launch window because of SXSW, so brief early and we will plan backwards from your date.</p></div></div><div><button type=\"button\">\nCan you make game trailers or anime-style animation for an Austin game studio?\n<svg><path></path></svg></button><div><p>Yes. We run a dedicated anime pipeline with hand-drawn production, used for game openings, reveal trailers and store page loops. Austin already has studios built for long-form series work. Our role is different: commercial scope, a fixed price agreed before work starts, and full rights transferred on delivery. More on our <a href=\"/anime-animation-studio-texas/\">anime animation in Texas</a> page.</p></div></div><div><button type=\"button\">\nCan you work from our existing brand or game art?\n<svg><path></path></svg></button><div><p>Yes. We style-match to the characters, key art, colour palettes and brand guidelines you supply, You receive the finished files, and editable source files on the Pro explainer plan, so your own team can keep using the assets after launch.</p></div></div><div><button type=\"button\">\nCan you produce captioned, plain-language video for a Texas agency?\n<svg><path></path></svg></button><div><p>Yes. As an animation studio Austin agencies can brief directly, we write public information and program explainers in plain language from the first draft, and we can deliver caption files, voiceover and transcripts with the finished video. Tell us the accessibility standard your agency works to in the brief, so the deliverables are scoped against it from the start.</p></div></div><div><button type=\"button\">\nDo rates change between Downtown Austin and Round Rock, Cedar Park or Georgetown?\n<svg><path></path></svg></button><div><p>No. Whether you are Downtown, in East Austin, at The Domain, or in Round Rock, Cedar Park, Georgetown or San Marcos, the work costs the same. Location does not change what it takes to produce animation, so it does not change what this animation studio Austin teams hire will charge.</p></div></div><div><button type=\"button\">\nDo I own the video when it is finished?\n<svg><path></path></svg></button><div><p>Yes, in full, on delivery. No licensing fees, no annual renewal, no restriction on running it as a paid ad, at a festival booth or in any territory. Editable source files are included on the Pro explainer plan. Ask for this in writing from any animation studio Austin teams are considering, not just us.</p></div></div></div></section></div>",
+      "eyebrow": "Common Questions"
+    },
+    {
+      "kind": "prose",
+      "heading": "Ready to brief an animation studio Austin teams trust?",
+      "html": "<div><section><div><div><p>Free quote, no obligation</p><h2>Ready to brief an animation studio Austin <span>teams trust?</span></h2><p>Whether it is a launch film, a game trailer, a brand character or a public information video, tell us what you are making and the date it has to be ready. This animation studio Austin teams brief comes back within 24 hours with a scope, a timeline and a fixed price. If we are not the right fit for your project, we will tell you that instead.</p><div><button type=\"button\">\nGet your free quote\n<svg><path></path></svg></button><a href=\"/explainer-video-pricing/\">See pricing first</a></div><div><span><svg><path></path></svg>Fixed price, always</span><span><svg><path></path></svg>You own all files</span><span><svg><path></path></svg>1,000+ videos delivered</span><span><svg><path></path></svg>Reply within 24 hours</span></div></div></div></section></div>",
+      "eyebrow": "Free quote, no obligation"
+    }
+  ],
+  "date": "2026-10-24T19:40:20Z",
+  "modified": "2026-10-24T19:43:03Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}

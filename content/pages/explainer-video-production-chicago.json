@@ -1,0 +1,494 @@
+{
+  "path": "/explainer-video-production-chicago/",
+  "wpId": 29317,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Explainer Video Production Company in Chicago | From $2,500",
+    "description": "Explainer video production Chicago businesses, Fulton Market startups, and enterprise brands. Pricing upfront. Delivered in 14 business days.",
+    "canonical": "https://magicmotionstudio.com/explainer-video-production-chicago/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Explainer Video Production Chicago",
+      "og:description": " Explainer Video Production Chicago · Fulton Market Chicago explainer video studio. ",
+      "og:url": "https://magicmotionstudio.com/explainer-video-production-chicago/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-25T11:56:45+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Explainer Video Production Chicago",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-07-11T09:04:12+00:00",
+      "article:modified_time": "2026-10-25T11:56:45+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Explainer Video Production Company in Chicago | From $2,500",
+      "twitter:description": "Explainer video production Chicago businesses, Fulton Market startups, and enterprise brands. Pricing upfront. Delivered in 14 business days.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "15 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/explainer-video-production-chicago/#webpage",
+          "url": "https://magicmotionstudio.com/explainer-video-production-chicago/",
+          "name": "Explainer Video Production Company in Chicago | From $2,500",
+          "datePublished": "2026-07-11T09:04:12+00:00",
+          "dateModified": "2026-10-25T11:56:45+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Explainer Video Production Company in Chicago | From $2,500",
+          "keywords": "Explainer Video Production Chicago",
+          "datePublished": "2026-07-11T09:04:12+00:00",
+          "dateModified": "2026-10-25T11:56:45+00:00",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Explainer video production Chicago businesses, Fulton Market startups, and enterprise brands. Pricing upfront. Delivered in 14 business days.",
+          "name": "Explainer Video Production Company in Chicago | From $2,500",
+          "@id": "https://magicmotionstudio.com/explainer-video-production-chicago/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production-chicago/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production-chicago/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": [
+            "LocalBusiness",
+            "ProfessionalService"
+          ],
+          "@id": "https://magicmotionstudio.com/#business-chicago",
+          "name": "Magic Motion Studio",
+          "alternateName": "Explainer Video Production Chicago",
+          "description": "Custom 2D animated explainer video production for Chicago businesses. Serving Fulton Market startups, West Loop SaaS companies, Loop fintech firms, and Chicago brands since 2014. 14-day delivery with pricing published at magicmotionstudio.com/explainer-video-pricing/.",
+          "url": "https://magicmotionstudio.com/explainer-video-production-chicago/",
+          "email": "info@magicmotionstudio.com",
+          "foundingDate": "2014",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "New York",
+            "addressRegion": "NY",
+            "addressCountry": "US"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Chicago"
+            },
+            {
+              "@type": "Place",
+              "name": "Fulton Market"
+            },
+            {
+              "@type": "Place",
+              "name": "West Loop"
+            },
+            {
+              "@type": "Place",
+              "name": "River North"
+            },
+            {
+              "@type": "Place",
+              "name": "The Loop"
+            },
+            {
+              "@type": "Place",
+              "name": "South Loop"
+            },
+            {
+              "@type": "City",
+              "name": "Evanston"
+            },
+            {
+              "@type": "City",
+              "name": "Oak Park"
+            },
+            {
+              "@type": "City",
+              "name": "Naperville"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Illinois"
+            },
+            {
+              "@type": "Country",
+              "name": "United States"
+            }
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Explainer Video Production Services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Starter Explainer Video",
+                "description": "60-second custom 2D animated explainer video with script, voiceover, and social format cuts."
+              },
+              {
+                "@type": "Offer",
+                "name": "Professional Explainer Video",
+                "description": "90-second custom 2D animated explainer video with advanced character animation and multiple revisions."
+              },
+              {
+                "@type": "Offer",
+                "name": "Enterprise Explainer Video",
+                "description": "120-second custom 2D animated explainer video with full commercial rights, source files, and priority delivery."
+              }
+            ]
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "5.0",
+            "reviewCount": "47",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/magic-motion-studio"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does an explainer video cost in Chicago?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most explainer video production Chicago studios charge between $5,000 and $30,000 for a 60-second animated video, with production taking 6 to 8 weeks. Magic Motion Studio produces custom 2D animated explainer videos with full delivery in 14 business days. See the full pricing breakdown at magicmotionstudio.com/explainer-video-pricing/ before your first conversation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does it take to produce an explainer video in Chicago?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The standard production timeline at a Chicago explainer video studio is 6 to 8 weeks. Magic Motion Studio delivers in 14 business days from brief to final file, including script, voiceover, animation, and all-format cuts. For Fulton Market startups on sprint cycles or approaching a Demo Day deadline, the 14-day guarantee matters."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to meet in person with the studio to make an explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Magic Motion Studio operates a fully remote, async production process. Every stage (briefing, script review, storyboard approval, voiceover selection, and animation revisions) happens online. Chicago clients in Fulton Market, West Loop, River North, the Loop, or anywhere in Chicagoland work with us entirely remotely."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can a studio outside Chicago make my explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Animation is a remote medium. The quality of the script, character design, motion, and voiceover has nothing to do with where the studio is located. Magic Motion Studio has produced 1,000+ explainer videos for US clients since 2014, including companies across Illinois. Lower overhead compared to a Fulton Market studio means more of your budget goes into the video itself."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between 2D and 3D animation for explainer videos?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "2D animation uses flat illustrated characters and environments, making it faster to produce, more cost-effective, and easier to revise. 3D animation uses rendered three-dimensional models, which creates a more cinematic look but takes significantly longer and costs more. For most explainer videos (startup pitches, SaaS demos, product launches), 2D animation delivers better value."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long should a Chicago explainer video be?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "60 to 90 seconds is the standard for explainer videos. At an average speaking pace of 150 words per minute, a 60-second video covers one clear concept effectively. For investor pitch videos or Demo Day presentations, keep it to 60 seconds. For SaaS product demos or enterprise onboarding flows, 90 to 120 seconds is acceptable."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What industries use explainer videos most in Chicago?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The top industries for explainer video production Chicago serves are fintech and payments (Loop, Fulton Market), B2B SaaS and software (West Loop, River North), HealthTech and life sciences, logistics and supply chain technology, enterprise and Fortune 500 companies, food tech, and consumer brands. We produce explainer videos across all of these sectors."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are explainer videos effective for Chicago startups?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. According to Wyzowl's 2026 State of Video Marketing report, 96% of people have watched an explainer video to learn more about a product or service, and 82% of marketers report positive ROI from video. For Chicago startups competing for investor attention, a clear 60-second explainer video is one of the highest-ROI content assets a founder can commission."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What should I include in an explainer video brief?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A complete brief should cover: the product or service being explained, the primary audience (investor, customer, or internal team), the single problem your product solves, the key benefit or outcome, any brand guidelines (logo, colours, fonts), preferred tone (professional, friendly, urgent), voiceover preference (male, female, accent), and target length."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I choose the right explainer video company in Chicago?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "When evaluating explainer video production Chicago options, look for four things: published pricing (not just get a quote), a stated delivery timeline, a portfolio with work similar to your industry, and clear revision policies. Most Chicago studios hide pricing and give vague timelines. Magic Motion Studio publishes pricing upfront, guarantees 14-day delivery, and shows a full portfolio before you commit."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Chicagoexplainervideo studio.",
+  "h1Html": " Chicago<br><span class=\"acc\">explainer</span><span class=\"acc2\">video</span> studio. ",
+  "title": "Explainer Video Production Chicago",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><span></span><span>Explainer Video Production Chicago · Fulton Market</span></div><div></div><p>Magic Motion Studio is an explainer video production Chicago businesses use for custom 2D animation. We serve <a href=\"/fintech-explainer-video/\">Fulton Market fintech</a>, West Loop SaaS, Loop enterprise, and Chicago startups across the metro. 14-day delivery. <a href=\"/explainer-video-pricing/\">See our pricing →</a></p><div><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a><a href=\"/animation-portfolio/\">View Our Work</a></div><div><div><div>1,000<span>+</span></div><div>Videos delivered</div></div><div><div>Since <span>'14</span></div><div>In business</div></div><div><div>5.0<span>★</span></div><div>Client rating</div></div><div><div>14<span>-day</span></div><div>Turnaround</div></div></div></div><div><div>What you get</div><div>A Chicago explainer video that works on every channel.</div><ul><li><span><svg><path></path></svg></span> Custom 2D animation, no templates </li><li><span><svg><path></path></svg></span> Professional scriptwriting included </li><li><span><svg><path></path></svg></span> Voiceover in 20+ languages </li><li><span><svg><path></path></svg></span> Social cuts: 1:1 and 9:16 included </li><li><span><svg><path></path></svg></span> Full commercial rights transferred </li><li><span><svg><path></path></svg></span> Delivered in 14 business days </li></ul><a href=\"/explainer-video-pricing/\">View Pricing →</a><div><div><svg><rect width=\"11\" height=\"8\"></rect><path></path></svg> info@magicmotionstudio.com </div><div><svg><circle></circle><path></path></svg> Mon to Fri, 9 AM to 6 PM EST </div></div></div></div></section></div>"
+    },
+    {
+      "kind": "testimonials",
+      "heading": "What clients say after we deliver.",
+      "html": "<div><section><div><p>Client reviews</p><h2>What clients say after we deliver.</h2><div><div><b>5.0</b><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span><span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span> reviews</span></div><div><button type=\"button\"><svg width=\"20\" height=\"20\"><path></path></svg></button><button type=\"button\"><svg width=\"20\" height=\"20\"><path></path></svg></button></div></div><div><article><div><div></div><div><div>Luis S.</div><div>Founder &amp; Creative Director, Coat Studio · Bronx, NY</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Sep 2023</span></div><div>“Samsara” anime short film teaser</div><p>“I had the privilege of working with Magic Motion Studio on a 2D animation project, and I must say, they surpassed all expectations. From the outset, their commitment to understanding the vision and nuances of the anime style I was looking for was evident. Communication is key in any project, and with this team, it was nothing short of stellar. They kept me in the loop at every stage, welcomed feedback with grace, and ensured that every detail was in alignment with my vision. It's rare to find a team that not only listens but also anticipates potential challenges and proactively addresses them. What truly stands out about Magic Motion Studio is the confidence they exude in their craft. And it's not just talk, they delivered in every sense of the word. The final product was a testament to their skill, dedication, and passion for animation. For anyone looking to bring their vision to life through animation, I wholeheartedly recommend Magic Motion Studio. Their expertise in the anime style is unparalleled, and their professionalism is unmatched. Thank you for an outstanding job. I look forward to our next collaboration!”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Kole S.</div><div>Client</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Aug 2025</span></div><div>Anime-style cinematic fantasy short (60 sec)</div><p>“Magic Motion Studio was a pleasure to work with. They communicated clearly, responded quickly to feedback, and brought real creativity to the animation process. From storyboards to backgrounds to final animation, they kept everything organized and delivered on time. The final result captured the vision perfectly, and I appreciated their dedication to making adjustments along the way. I'd highly recommend them to anyone looking for high-quality animation and would be happy to work with them again in the future.”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Angelo C.</div><div>Creator, Larry N’ Leonard · Tampa, FL</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Aug 2024</span></div><div>Animated series, 1-minute episodes</div><p>“This was by far my best experience. Communicative, professional, and more importantly efficient with A grade skill.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>J M.</div><div>Client · London, UK</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Apr 2024</span></div><div>1 to 2 minute story animation</div><p>“Amazing work and amazing experience working with Magic Motion Studio. The work and efforts are unmatched and truly admirable. Loyal, hardworking team who will get the job done to a professional level and ensure you as a client are happy. Wouldn't hire any one else. Amazing team who I cannot credit enough!”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Tiny Pixel Creative</div><div>Animation studio</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Nov 2023</span></div><div>2D animation, recurring work</div><p>“Incredibly talented animator with access to an equally talented team. Highly recommend Magic Motion Studio's services to anyone in need of quality animation work. I will definitely be hiring again in the future!”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Azhar M.</div><div>Learning Roots</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Nov 2025</span></div><div>Promotional video (Character Animator + After Effects)</div><p>“Professional and courteous; we were very happy with Magic Motion Studio's work and their ability to make required adjustments.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Par J.</div><div>Client</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Oct 2024</span></div><div>Animations in Frank Miller style</div><p>“Fast communication and really good animators.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Ulmeken N.</div><div>Horizon Holdings · Dubai, UAE</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Jul 2023</span></div><div>YouTube video editing</div><p>“Great team for your video editing needs! Good communication skills and great attention to detail. Recommended!”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article></div><div></div></div></section></div>",
+      "eyebrow": "Client reviews"
+    },
+    {
+      "kind": "prose",
+      "heading": "What is explainer video production Chicago companies actually need?",
+      "html": "<div><section><div><div><div>Quick Answer</div><h2>What is explainer video production Chicago companies actually need?</h2><div><div>Direct answer</div><p>An explainer video production company in Chicago creates short animated videos that explain a product, service, or idea clearly to investors, customers, or users. Magic Motion Studio produces custom 2D animated explainer videos for Chicago startups and brands, delivering the complete package (script, voiceover, animation, and all-format cuts) in 14 business days. <a href=\"/explainer-video-pricing/\">Check our pricing →</a></p></div><div><p>Chicago is one of the most competitive markets in the United States for enterprise and startup attention. The city is home to <a href=\"https://gotechchicago.com/why-chicago/\" target=\"_blank\" rel=\"noopener\">6,151 tech companies across the metro</a>, a $12 billion fintech ecosystem with 723 active companies (Tracxn 2026), and 15 Fortune 500 companies headquartered in the city. When your company is competing for investor attention in the Loop, pitching enterprise buyers in the West Loop, or launching a SaaS product in Fulton Market, a clear animated explainer video is not a nice-to-have. It is the difference between a prospect who understands your product and one who closes the tab in ten seconds.</p><p>Every Chicago competitor is fighting for the same slice of attention: the Series A pitch meeting, the Fortune 500 procurement shortlist, the enterprise sales demo, the Demo Day slot. <a href=\"/startup-explainer-video/\">Startup explainer videos</a> and <a href=\"/saas-explainer-video/\">SaaS product demos</a> give Chicago companies the clearest possible entry point into any of those conversations. According to Wyzowl's 2026 State of Video Marketing report, 96% of people have watched an explainer video to learn more about a product or service, and 82% of marketers say video has given them a positive return on investment.</p><p>Magic Motion Studio has been producing explainer videos for US businesses since 2014. We work remotely with Chicago clients across Fulton Market, West Loop, River North, the Loop, South Loop, and every neighbourhood across Chicagoland. No commute, no in-person meetings required, and delivery in 14 business days, faster than any local Chicago studio quotes.</p></div></div><div><div><div>6,151<span>+</span></div><div>Tech companies in the Chicago metro competing for attention</div><div>TechChicago 2026</div></div><div><div>$12<span>B</span></div><div>Total fintech funding in Chicago across 723 active companies</div><div>Tracxn 2026</div></div><div><div>96<span>%</span></div><div>Of people have watched an explainer video to learn about a product</div><div>Wyzowl 2026</div></div><div><div>14<span> days</span></div><div>MMS delivery guarantee vs. 6 to 8 weeks at a typical Chicago studio</div><div>Magic Motion Studio</div></div></div></div></section></div>",
+      "eyebrow": "Quick Answer"
+    },
+    {
+      "kind": "cta",
+      "html": "<div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Every Chicago tech sector, one studio.",
+      "html": "<div><section><div><div><div>Industries We Serve in Chicago</div><h2>Every Chicago tech sector, <span>one studio.</span></h2><p>From Fulton Market SaaS to Loop fintech, from West Loop B2B software to Illinois HealthTech and life sciences. We produce explainer videos for every sector driving the Chicago economy.</p></div><div><div><div>🏦</div><h3>Fintech and Payments</h3><div>Loop · Fulton Market · DTLA</div><p>723 active fintech companies with $12B in total funding. Chicago is the Midwest fintech capital. <a href=\"/fintech-explainer-video/\">Fintech explainer videos</a> translate complex lending, payments, and investment platforms into clear narratives for retail and institutional audiences.</p></div><div><div>💻</div><h3>B2B SaaS and Software</h3><div>West Loop · River North · Fulton Market</div><p>6,151 tech companies competing for enterprise buyers and VC attention. <a href=\"/saas-explainer-video/\">SaaS explainer videos</a> communicate abstract software products clearly without a live demo, for investor pitches, sales decks, and onboarding flows.</p></div><div><div>🏥</div><h3>HealthTech and Life Sciences</h3><div>Medical District · Illinois Medical</div><p>$350M in VC invested in Illinois life sciences in 2024, a 55% year-on-year increase. <a href=\"/healthcare-explainer-video/\">HealthTech explainer videos</a> communicate clinical AI, patient engagement platforms, and digital health products to providers, payers, and hospital buyers.</p></div><div><div>🚂</div><h3>Logistics and Supply Chain Tech</h3><div>Chicago Freight Hub · Rail Corridor</div><p>Chicago is the freight and rail hub of North America, making it the natural home for logistics software, supply chain intelligence, and fleet management platforms. Logistics tech explainer videos communicate complex operational systems to non-technical enterprise buyers.</p></div><div><div>🚀</div><h3>Startups and Venture-backed Companies</h3><div>Pre-seed · Seed · Series A</div><p>3,000+ startups with $4B in total funding competing for investor attention. <a href=\"/startup-explainer-video/\">Investor explainer videos</a> for pitch decks, Demo Day, and YC applications. 2D animation works before your product is even finished.</p></div><div><div>🏢</div><h3>Enterprise and Fortune 500</h3><div>The Loop · Wacker Drive · Michigan Ave</div><p>15 Fortune 500 companies headquartered in Chicago and 37 across Illinois. Enterprise explainer videos for internal communications, sales enablement, compliance training, and product launches at companies where the procurement cycle and the audience are both enormous.</p></div><div><div>🍔</div><h3>Food Tech and Consumer Brands</h3><div>West Loop · Lincoln Park · River North</div><p>Home to Grubhub, McDonald's global tech HQ, and a dense cluster of food delivery, restaurant software, and consumer DTC brands. Food tech and consumer brand explainer videos work across homepage heroes, paid social, and retail buyer presentations from a single production run.</p></div><div><div>🏗️</div><h3>Industrial Tech and PropTech</h3><div>South Loop · Motor Row · Near West</div><p>Chicago's manufacturing heritage drives a strong cluster of industrial software, asset management platforms, and PropTech companies serving the commercial real estate sector. Industrial and PropTech explainer videos bridge complex operational technology with non-technical decision-makers.</p></div></div><div><div>Don't see your industry? <span>Our explainer video production Chicago service covers 50+ sectors. Get in touch and we will show you relevant examples.</span></div><a href=\"/contact/\"> Ask About Your Industry <svg><path></path></svg></a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Fintech and Payments",
+          "html": "<div>Loop · Fulton Market · DTLA</div><p>723 active fintech companies with $12B in total funding. Chicago is the Midwest fintech capital. <a href=\"/fintech-explainer-video/\">Fintech explainer videos</a> translate complex lending, payments, and investment platforms into clear narratives for retail and institutional audiences.</p>"
+        },
+        {
+          "title": "B2B SaaS and Software",
+          "html": "<div>West Loop · River North · Fulton Market</div><p>6,151 tech companies competing for enterprise buyers and VC attention. <a href=\"/saas-explainer-video/\">SaaS explainer videos</a> communicate abstract software products clearly without a live demo, for investor pitches, sales decks, and onboarding flows.</p>"
+        },
+        {
+          "title": "HealthTech and Life Sciences",
+          "html": "<div>Medical District · Illinois Medical</div><p>$350M in VC invested in Illinois life sciences in 2024, a 55% year-on-year increase. <a href=\"/healthcare-explainer-video/\">HealthTech explainer videos</a> communicate clinical AI, patient engagement platforms, and digital health products to providers, payers, and hospital buyers.</p>"
+        },
+        {
+          "title": "Logistics and Supply Chain Tech",
+          "html": "<div>Chicago Freight Hub · Rail Corridor</div><p>Chicago is the freight and rail hub of North America, making it the natural home for logistics software, supply chain intelligence, and fleet management platforms. Logistics tech explainer videos communicate complex operational systems to non-technical enterprise buyers.</p>"
+        },
+        {
+          "title": "Startups and Venture-backed Companies",
+          "html": "<div>Pre-seed · Seed · Series A</div><p>3,000+ startups with $4B in total funding competing for investor attention. <a href=\"/startup-explainer-video/\">Investor explainer videos</a> for pitch decks, Demo Day, and YC applications. 2D animation works before your product is even finished.</p>"
+        },
+        {
+          "title": "Enterprise and Fortune 500",
+          "html": "<div>The Loop · Wacker Drive · Michigan Ave</div><p>15 Fortune 500 companies headquartered in Chicago and 37 across Illinois. Enterprise explainer videos for internal communications, sales enablement, compliance training, and product launches at companies where the procurement cycle and the audience are both enormous.</p>"
+        },
+        {
+          "title": "Food Tech and Consumer Brands",
+          "html": "<div>West Loop · Lincoln Park · River North</div><p>Home to Grubhub, McDonald's global tech HQ, and a dense cluster of food delivery, restaurant software, and consumer DTC brands. Food tech and consumer brand explainer videos work across homepage heroes, paid social, and retail buyer presentations from a single production run.</p>"
+        },
+        {
+          "title": "Industrial Tech and PropTech",
+          "html": "<div>South Loop · Motor Row · Near West</div><p>Chicago's manufacturing heritage drives a strong cluster of industrial software, asset management platforms, and PropTech companies serving the commercial real estate sector. Industrial and PropTech explainer videos bridge complex operational technology with non-technical decision-makers.</p>"
+        }
+      ],
+      "eyebrow": "Industries We Serve in Chicago"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Why Chicago businesses choose Magic Motion Studio.",
+      "html": "<div><section><div><div><div>Magic Motion Studio vs Typical Chicago Studio</div><h2>Why Chicago businesses choose <span>Magic Motion Studio.</span></h2><p>Every agency offering explainer video production Chicago hides their pricing and quotes 6 to 8 weeks. Magic Motion Studio publishes pricing with <a href=\"/explainer-video-pricing/\">published pricing</a> and delivers in 14 business days. For Fulton Market startups running on sprint cycles and investor deadlines, that difference is not a small detail. It is the entire decision.</p></div><div><table><thead><tr><th>What matters to you</th><th>Magic Motion Studio</th><th>Typical Chicago Studio</th><th>Chicago Freelancer</th></tr></thead><tbody><tr><td>Delivery timeline</td><td><span>14 business days</span></td><td>6 to 8 weeks standard</td><td>4 to 8 weeks, often slips</td></tr><tr><td>Starting price</td><td><span><a href=\"/explainer-video-pricing/\">View pricing →</a></span></td><td>$5,000 to $30,000+</td><td>$800 to $3,000 (re-costs)</td></tr><tr><td>Pricing visible</td><td><span>Published at /pricing/</span></td><td>Hidden, quote only</td><td>Varies, rarely published</td></tr><tr><td>Custom animation</td><td><span>100% custom, no templates</span></td><td>Yes (at premium price)</td><td>Often template-based</td></tr><tr><td>Script included</td><td><span>Always included</span></td><td>Usually included</td><td>Usually extra fee</td></tr><tr><td>Social cuts 1:1 + 9:16</td><td><span>Included in every package</span></td><td>Usually charged extra</td><td>Usually charged extra</td></tr><tr><td>In-person meetings required</td><td><span>100% remote, always</span></td><td>Often expected</td><td>Sometimes required</td></tr><tr><td>Source files</td><td><span>Enterprise package includes all</span></td><td>Often $500 to $2,000 extra</td><td>Rarely transferred</td></tr></tbody></table></div><div><div><div>01</div><h3>12 years producing for US tech brands</h3><p>Magic Motion Studio has been producing explainer videos for US technology companies since 2014. We have worked across every sector Chicago produces (fintech, SaaS, HealthTech, logistics tech, food tech, and enterprise) and we understand what Chicago investors, enterprise buyers, and startup customers respond to.</p></div><div><div>02</div><h3>14-day delivery fits your sprint cycle</h3><p>Chicago startups run on two-week sprints. Your product launch, Demo Day presentation, or investor update is not waiting eight weeks for a <a href=\"/explainer-video/\">video production</a> cycle. Our structured 14-day pipeline delivers from brief to final file without cutting corners on quality or revision rounds.</p></div><div><div>03</div><h3>Published pricing, no quote wall</h3><p>Every Chicago studio (Demo Duck, LANE Media, Explainly) asks you to contact them before revealing a single number. We publish our pricing at <a href=\"/explainer-video-pricing/\">magicmotionstudio.com/explainer-video-pricing/</a>. You know what you are getting into before the first conversation. Starting from <a href=\"/explainer-video-pricing/\">view our pricing</a> for a complete 60-second explainer with script, voiceover, and social cuts.</p></div><div><div>04</div><h3>No Chicago office overhead passed to you</h3><p>Demo Duck is in West Town. Explainly is at the John Hancock Center. LANE Media has Chicago office costs. All of that overhead lands on client invoices. Magic Motion Studio operates leaner, which means your budget goes into the animation itself, not into someone else's West Loop rent. Same custom quality, lower cost structure.</p></div><div><div>05</div><h3>Fully remote, async, and frictionless</h3><p>Every production stage (brief, script, storyboard, voiceover, animation, revisions) happens online. Chicago clients in Fulton Market, West Loop, River North, the Loop, or anywhere in Chicagoland never need to commute, schedule in-person reviews, or fit our timezone. The process works around you, not the other way around.</p></div><div><div>06</div><h3>One brief, every channel covered</h3><p>Chicago companies do not have time to commission separate videos for each platform. Every production run delivers your homepage hero, investor pitch MP4, 1:1 square for LinkedIn, and 9:16 vertical for Instagram Reels, all from a single brief and budget. See our <a href=\"/animation-portfolio/\">full portfolio</a> to see what one production run covers.</p></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "12 years producing for US tech brands",
+          "html": "<p>Magic Motion Studio has been producing explainer videos for US technology companies since 2014. We have worked across every sector Chicago produces (fintech, SaaS, HealthTech, logistics tech, food tech, and enterprise) and we understand what Chicago investors, enterprise buyers, and startup customers respond to.</p>"
+        },
+        {
+          "title": "14-day delivery fits your sprint cycle",
+          "html": "<p>Chicago startups run on two-week sprints. Your product launch, Demo Day presentation, or investor update is not waiting eight weeks for a <a href=\"/explainer-video/\">video production</a> cycle. Our structured 14-day pipeline delivers from brief to final file without cutting corners on quality or revision rounds.</p>"
+        },
+        {
+          "title": "Published pricing, no quote wall",
+          "html": "<p>Every Chicago studio (Demo Duck, LANE Media, Explainly) asks you to contact them before revealing a single number. We publish our pricing at <a href=\"/explainer-video-pricing/\">magicmotionstudio.com/explainer-video-pricing/</a>. You know what you are getting into before the first conversation. Starting from <a href=\"/explainer-video-pricing/\">view our pricing</a> for a complete 60-second explainer with script, voiceover, and social cuts.</p>"
+        },
+        {
+          "title": "No Chicago office overhead passed to you",
+          "html": "<p>Demo Duck is in West Town. Explainly is at the John Hancock Center. LANE Media has Chicago office costs. All of that overhead lands on client invoices. Magic Motion Studio operates leaner, which means your budget goes into the animation itself, not into someone else's West Loop rent. Same custom quality, lower cost structure.</p>"
+        },
+        {
+          "title": "Fully remote, async, and frictionless",
+          "html": "<p>Every production stage (brief, script, storyboard, voiceover, animation, revisions) happens online. Chicago clients in Fulton Market, West Loop, River North, the Loop, or anywhere in Chicagoland never need to commute, schedule in-person reviews, or fit our timezone. The process works around you, not the other way around.</p>"
+        },
+        {
+          "title": "One brief, every channel covered",
+          "html": "<p>Chicago companies do not have time to commission separate videos for each platform. Every production run delivers your homepage hero, investor pitch MP4, 1:1 square for LinkedIn, and 9:16 vertical for Instagram Reels, all from a single brief and budget. See our <a href=\"/animation-portfolio/\">full portfolio</a> to see what one production run covers.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Serving Fulton Market and all of Chicagoland.",
+      "html": "<div><section><div><div><div>Service Area</div><h2>Serving Fulton Market and <span>all of Chicagoland.</span></h2><p>Magic Motion Studio provides explainer video production Chicago companies can access entirely remotely, serving the full metro from Fulton Market and the West Loop to River North, the Loop financial district, South Loop, and suburban Chicagoland. Your location within the city is never a limitation.</p></div><div><div><div>Chicago Tech Hub</div><div>Fulton Market</div><div>Google Midwest HQ · 1K Fulton · Randolph St</div><div>The core of Chicago's tech scene. Google moved its Midwest HQ here in 2015, triggering a 27% property value increase. Now home to Dyson, tastytrade, Instacart, and hundreds of SaaS and fintech startups. The lowest office vacancy rate in Chicago at 9.9%.</div></div><div><div>B2B Software Belt</div><div>West Loop</div><div>Randolph St · Madison St · Ogilvie</div><div>Tech firms account for 45.2% of all West Loop office leasing, the highest tech concentration in the Chicago CBD. Home to Salesforce, Cisco, and the densest cluster of enterprise B2B software companies in the region.</div></div><div><div>Traditional Tech District</div><div>River North</div><div>Grand Ave · Chicago Ave · State St</div><div>Chicago's original tech corridor with over 10 million square feet of office inventory. Home to marketing technology companies, creative agencies, and a mix of established software firms that predate the Fulton Market migration.</div></div><div><div>Fintech and Finance</div><div>The Loop</div><div>Wacker Dr · LaSalle St · Michigan Ave</div><div>Headquarters of CME Group (world's largest derivatives exchange), Morningstar, TransUnion, and the majority of Chicago's 723 fintech companies. The Loop is where financial services, trading technology, and credit data platforms are concentrated.</div></div><div><div>Emerging Startup Scene</div><div>South Loop and Motor Row</div><div>Cermak Rd · Michigan Ave · Wabash Ave</div><div>A growing startup and creative technology district south of the Loop. PropTech companies, industrial software startups, and arts-adjacent technology firms are establishing a presence here as Fulton Market rents push newer companies south.</div></div><div><div>Enterprise and University</div><div>Suburban Chicagoland</div><div>Evanston · Oak Park · Naperville · Schaumburg</div><div>Enterprise clients, university spinouts (Northwestern, UChicago), and established corporations in the outer ring. Suburban Chicagoland clients work with us identically to downtown clients, fully remotely with no commute or in-person requirement.</div></div></div><div><div><div>Not in Chicago? We still work with you.</div><div>All production is remote-first. We serve clients across <strong>all 50 US states</strong>, the UK, Australia, Canada, and the Middle East. Chicago is one of our primary markets, but the work goes everywhere.</div></div><a href=\"/contact/\"> Start a Project <svg><path></path></svg></a></div></div></section></div>",
+      "eyebrow": "Service Area"
+    },
+    {
+      "kind": "prose",
+      "heading": "Questions from Chicago businesses.",
+      "html": "<div><section><div><div><div>FAQ</div><h2>Questions from <span>Chicago businesses.</span></h2><p>The most common questions we hear from Fulton Market founders, West Loop product teams, and Chicago brands before starting a project.</p><a href=\"/contact/\">Ask Us Anything</a></div><div><div><button><span>How much does an explainer video cost in Chicago?</span><span><svg><path></path></svg></span></button><div>Most explainer video production Chicago studios charge between $5,000 and $30,000 for a 60-second animated video, with production taking 6 to 8 weeks. Magic Motion Studio produces custom 2D animated explainer videos with <a href=\"/explainer-video-pricing/\">transparent, published pricing</a> and full delivery in 14 business days. See our full <a href=\"/explainer-video-pricing/\">pricing breakdown</a> before your first conversation. No quote wall.</div></div><div><button><span>How long does it take to produce an explainer video in Chicago?</span><span><svg><path></path></svg></span></button><div>The standard production timeline at a Chicago explainer video studio is 6 to 8 weeks. Magic Motion Studio delivers in 14 business days from brief to final file, including script, voiceover, animation, and all-format cuts. For Fulton Market startups on sprint cycles or approaching a Demo Day deadline, the 14-day guarantee is the practical difference between hitting your launch window and missing it.</div></div><div><button><span>Do I need to meet in person with the studio to make an explainer video?</span><span><svg><path></path></svg></span></button><div>No. Magic Motion Studio operates a fully remote, async production process. Every stage (briefing, script review, storyboard approval, voiceover selection, and animation revisions) happens online. Chicago clients in Fulton Market, West Loop, River North, the Loop, or anywhere across Chicagoland work with us entirely remotely, with no commute or in-person meetings required.</div></div><div><button><span>Can a studio outside Chicago make my explainer video?</span><span><svg><path></path></svg></span></button><div>Yes. Animation is a remote medium. The quality of the script, character design, motion, and voiceover has nothing to do with where the studio is located. Magic Motion Studio has produced 1,000+ explainer videos for US clients since 2014, including companies across Illinois. Our lower overhead compared to a Fulton Market or West Loop studio means more of your budget goes into the video itself, not into someone else's Chicago office lease.</div></div><div><button><span>What is the difference between 2D and 3D animation for explainer videos?</span><span><svg><path></path></svg></span></button><div>2D animation uses flat illustrated characters and environments, making it faster to produce, more cost-effective, and easier to revise. 3D animation uses rendered three-dimensional models, which creates a more cinematic look but takes significantly longer and costs more. For most explainer videos (startup pitches, SaaS demos, and product launches), <a href=\"/2d-animation/\">2D animation</a> delivers better value and a cleaner, more focused result.</div></div><div><button><span>How long should a Chicago explainer video be?</span><span><svg><path></path></svg></span></button><div>60 to 90 seconds is the standard for explainer videos. At an average speaking pace of 150 words per minute, a 60-second video covers one clear concept effectively. For Chicago startup pitch videos or investor demo videos, keep it to 60 seconds. For SaaS product demos or enterprise onboarding flows where more detail is needed, 90 to 120 seconds is acceptable without losing viewer attention.</div></div><div><button><span>What industries use explainer videos most in Chicago?</span><span><svg><path></path></svg></span></button><div>The top industries for explainer video production Chicago serves are fintech and payments (Loop, Fulton Market), B2B SaaS and software (West Loop, River North), HealthTech and life sciences, logistics and supply chain technology, enterprise and Fortune 500 companies, food tech, and consumer brands. We produce <a href=\"/explainer-video/\">explainer videos</a> across all of these sectors.</div></div><div><button><span>Are explainer videos effective for Chicago startups?</span><span><svg><path></path></svg></span></button><div>Yes. According to Wyzowl's 2026 State of Video Marketing report, 96% of people have watched an explainer video to learn more about a product or service, and 82% of marketers report positive ROI from video. For Chicago startups competing for investor attention in one of the world's top 20 startup ecosystems (Startup Genome 2026), a clear 60-second explainer video is one of the highest-ROI content assets a founder can commission.</div></div><div><button><span>What should I include in an explainer video brief?</span><span><svg><path></path></svg></span></button><div>A complete brief should cover: the product or service being explained, the primary audience (investor, customer, or internal team), the single problem your product solves, the key benefit or outcome, any brand guidelines (logo, colours, fonts), preferred tone (professional, friendly, urgent), voiceover preference (male, female, accent), and target length. The more specific the brief, the faster and smoother the production process.</div></div><div><button><span>How do I choose the right explainer video company in Chicago?</span><span><svg><path></path></svg></span></button><div>When evaluating explainer video production Chicago options, look for four things: published pricing (not just \"get a quote\"), a stated delivery timeline, a portfolio with work similar to your industry, and clear revision policies. Most Chicago studios hide pricing and give vague timelines. Magic Motion Studio <a href=\"/explainer-video-pricing/\">publishes full pricing upfront</a>, guarantees 14-day delivery, and shows a full <a href=\"/animation-portfolio/\">portfolio</a> before you commit to anything. Compare at least three studios before deciding.</div></div></div></div></section></div>",
+      "eyebrow": "FAQ"
+    },
+    {
+      "kind": "prose",
+      "heading": "Your Chicago explainervideo in 14 days.",
+      "html": "<div><section><div><div>Start Your Chicago Project</div><h2>Your Chicago explainer<br>video in <span>14 days.</span></h2><p>Brief us today and your explainer video production Chicago project is in production by Monday. Script, voiceover, animation, and all-format delivery from brief to final file in 14 business days, at a fraction of what any Chicago studio quotes.</p><div><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a><a href=\"/explainer-video-pricing/\">View Pricing</a></div><div><div>14-day turnaround</div><div>1,000+ videos delivered</div><div>5.0 client rating</div><div>Serving Chicago since 2014</div><div>Full commercial rights</div></div></div></section></div>",
+      "eyebrow": "Start Your Chicago Project"
+    }
+  ],
+  "date": "2026-07-11T09:04:12Z",
+  "modified": "2026-10-25T11:56:45Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Explainer Video Production Chicago"
+  }
+}

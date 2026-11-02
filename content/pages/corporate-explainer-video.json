@@ -1,0 +1,846 @@
+{
+  "path": "/corporate-explainer-video/",
+  "wpId": 29869,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Animated Corporate Videos | Corporate Explainer Video Production",
+    "description": "Animated corporate video and corporate explainer production. Internal comms, training, compliance. 1,000+ delivered, animated in house.",
+    "canonical": "https://magicmotionstudio.com/corporate-explainer-video/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Corporate Explainer Video",
+      "og:description": " Animated Corporate Video Production Animated corporate video your whole company actually understands Magic Motion Studio produces corporate animation for enterprise communications, training, compliance, and brand storytelling. Ten years of production, more than 1,000 delivered videos, every frame animated",
+      "og:url": "https://magicmotionstudio.com/corporate-explainer-video/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-07T14:45:38+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "article:published_time": "2026-07-22T21:08:15+00:00",
+      "article:modified_time": "2026-10-07T14:45:38+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Animated Corporate Videos | Corporate Explainer Video Production",
+      "twitter:description": "Animated corporate video and corporate explainer production. Internal comms, training, compliance. 1,000+ delivered, animated in house.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "20 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/corporate-explainer-video/#webpage",
+          "url": "https://magicmotionstudio.com/corporate-explainer-video/",
+          "name": "Animated Corporate Videos | Corporate Explainer Video Production",
+          "datePublished": "2026-07-22T21:08:15+00:00",
+          "dateModified": "2026-10-07T14:45:38+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Animated Corporate Videos | Corporate Explainer Video Production",
+          "description": "Animated corporate video and corporate explainer production. Internal comms, training, compliance. 1,000+ delivered, animated in house.",
+          "datePublished": "2026-07-22T21:08:15+00:00",
+          "dateModified": "2026-10-07T14:45:38+00:00",
+          "keywords": "animated corporate video",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Animated Corporate Videos | Corporate Explainer Video Production",
+          "@id": "https://magicmotionstudio.com/corporate-explainer-video/#schema-344707",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/corporate-explainer-video/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/corporate-explainer-video/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/corporate-explainer-video/#service",
+          "name": "Animated Corporate Video Production",
+          "serviceType": "Animated corporate video production",
+          "description": "Animated corporate video production for enterprise brands, internal communications teams, and B2B companies. 2D animation, motion graphics, and explainer production handled in house.",
+          "provider": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com",
+            "sameAs": [
+              "https://magicmotionstudio.com/about-us/",
+              "https://magicmotionstudio.com/animation-portfolio/"
+            ]
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "United States"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Animated corporate video formats",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Corporate explainer video"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Internal communications animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Corporate training animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Brand story film"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Compliance and policy animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Animated corporate infographic"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://magicmotionstudio.com/corporate-explainer-video/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Animated Corporate Video",
+              "item": "https://magicmotionstudio.com/corporate-explainer-video/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://magicmotionstudio.com/corporate-explainer-video/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is an animated corporate video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An animated corporate video is a short film produced with animation rather than filmed footage, made for a business audience rather than a consumer one. It covers internal communications, training, onboarding, compliance, brand storytelling, investor material, and product explanation. Because nothing is filmed, an animated corporate video can show processes, data, abstract concepts, and internal systems that a camera cannot reach."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long should an animated corporate video be?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most animated corporate videos land between 60 and 120 seconds. Internal communications and compliance pieces often run longer, between two and four minutes, because the audience is required to watch rather than choosing to. Brand films sit around 90 seconds. The right length is set by how much the audience already knows, not by a fixed rule."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is animation better than live action for corporate video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Animation is better when the subject is a process, a system, data, a future state, or anything abstract, and when the video needs to be updated or translated later. Live action is better when the point is real people, real premises, or genuine testimony. Many corporate programmes use both, with animation handling the explanatory work and live action carrying the human element."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What does an animated corporate video cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cost is driven by complexity rather than length. The main factors are animation style, the number of unique characters and environments, whether custom illustration is required, voiceover and language count, and how many review rounds the approval chain needs. A motion graphics piece built from existing brand assets sits at one end of the range, and a fully illustrated character-animated film at the other."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can an animated corporate video be produced in multiple languages?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, and this is one of the strongest practical arguments for animation over live action in a corporate setting. Because the visuals carry no lip-synced on-camera speech, a single animated corporate video can be re-voiced into additional languages without reshooting. On-screen text is rebuilt per language and the animation itself is reused."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who owns the animated corporate video once it is delivered?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "At Magic Motion Studio the client owns the finished animated corporate video and the delivered master files outright. Project files and source assets are handed over on request so the work can be updated in future, either by the studio or by an internal team."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What do you need from us to start an animated corporate video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A clear statement of what the audience should understand or do after watching, brand guidelines including fonts and colour, any existing script or source material, and a named approver who can sign off at each stage. Projects move fastest when one person holds the decision rather than feedback arriving from several directions."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you write the script for an animated corporate video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Scriptwriting is part of the production and begins from a discovery conversation about the audience and the goal. Clients who already have approved internal copy can supply it, and the studio adapts it for voiceover timing, which is a different discipline from writing for the page."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Animated corporate video your whole company actually understands",
+  "h1Html": "Animated corporate video your <span class=\"acc\">whole company</span> actually understands",
+  "title": "Corporate Explainer Video",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><span></span><span>Animated Corporate Video Production</span></div><div></div><p>Magic Motion Studio produces corporate animation for enterprise communications, training, compliance, and brand storytelling. Ten years of production, more than 1,000 delivered videos, every frame animated in house.</p><p>Most corporate video never gets watched to the end because it was built to fill a slot rather than to answer a question. The work here starts from what your audience currently misunderstands, and ends when that gap is closed. If an animated corporate video is the wrong tool for your brief, we will tell you that before you spend anything.</p><div><a href=\"/animation-portfolio/\">See the Work <svg><path></path></svg></a><span>1,000+ videos · 10+ years</span></div></div><div><div><h3>Get a scoping call</h3><p>Tell us what needs explaining and who needs to understand it. You will hear back within one business day.</p><div></div><div data-form=\"acv-f\"></div><div>No sales sequence. One reply from the team that would do the work.</div></div><div><div>🎬</div><h3>Brief received</h3><p>You will hear back within one business day, from the people who would actually build it.</p></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Corporate Explainer Video 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "html": "<div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Ten years of animation for business audiences",
+      "html": "<div><section><div><div><div><div>Production record</div><h2>Ten years of animation for <span>business audiences</span></h2><p>Not a reseller and not an agency layer. Magic Motion Studio draws, animates, and composites every frame in house, which is why the work holds together across a whole corporate programme rather than a single piece.</p></div><div><div><div>1,000+</div><div>Videos delivered across corporate, B2B, and consumer brands</div></div><div><div>10+</div><div>Years producing animation for business audiences</div></div><div><div>100%</div><div>Animated in house, never brokered to a third party</div></div><div><div>6</div><div>Animation disciplines under one production roof</div></div></div></div><div><div>Corporate and brand work</div><div><div><span>Bitzer AG</span><span>Industrial refrigeration</span></div><div><span>Bee-Bot</span><span>Educational series</span></div><div><span>Homes by Westbay</span><span>Property development</span></div><div><span>Dolan</span><span>Brand animation</span></div></div><a href=\"/bitzer-ag-animated-explainer-video/\">Read the Bitzer AG case study <svg><path></path></svg></a></div></div></section></div>",
+      "eyebrow": "Production record"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Every type of animated corporate video, produced under one roof",
+      "html": "<div><section><div><span>Formats</span><h2>Every type of animated corporate video, produced <span>under one roof</span></h2><p>Corporate communication is not one job. A corporate explainer video, a compliance briefing, and an investor film have different audiences, different constraints, and different definitions of success. Magic Motion Studio produces each type of animated corporate video with the same in-house pipeline, which is why tone and brand treatment stay consistent across an entire programme rather than drifting between vendors.</p><div><div><div>01</div><div><h3>Corporate explainer video</h3><p>The core format. Takes a product, service, or internal system and makes it understandable in ninety seconds to someone who has never encountered it.</p></div><svg><path></path></svg></div><div><div>02</div><div><h3>Internal communications</h3><p>Strategy rollouts, restructure announcements, benefits changes. Animation removes the awkwardness of filming executives and makes the message repeatable.</p></div><svg><path></path></svg></div><div><div>03</div><div><h3>Training and onboarding</h3><p>Process-heavy material where the learner needs to see a sequence, not hear it described. Animation shows steps a camera cannot reach.</p></div><svg><path></path></svg></div><div><div>04</div><div><h3>Compliance and policy</h3><p>Mandatory viewing that people actually finish. Animated corporate video carries dry regulatory content far better than a slide deck or a talking head.</p></div><svg><path></path></svg></div><div><div>05</div><div><h3>Brand story film</h3><p>Who the company is and why it exists. Used at conferences, on careers pages, and in the first B2B meeting with a prospective enterprise client.</p></div><svg><path></path></svg></div><div><div>06</div><div><h3>Animated infographic</h3><p>Figures, market position, and performance data turned into motion so a board or an investor audience can absorb them in one pass.</p></div><svg><path></path></svg></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Corporate explainer video",
+          "html": "<p>The core format. Takes a product, service, or internal system and makes it understandable in ninety seconds to someone who has never encountered it.</p>"
+        },
+        {
+          "title": "Internal communications",
+          "html": "<p>Strategy rollouts, restructure announcements, benefits changes. Animation removes the awkwardness of filming executives and makes the message repeatable.</p>"
+        },
+        {
+          "title": "Training and onboarding",
+          "html": "<p>Process-heavy material where the learner needs to see a sequence, not hear it described. Animation shows steps a camera cannot reach.</p>"
+        },
+        {
+          "title": "Compliance and policy",
+          "html": "<p>Mandatory viewing that people actually finish. Animated corporate video carries dry regulatory content far better than a slide deck or a talking head.</p>"
+        },
+        {
+          "title": "Brand story film",
+          "html": "<p>Who the company is and why it exists. Used at conferences, on careers pages, and in the first B2B meeting with a prospective enterprise client.</p>"
+        },
+        {
+          "title": "Animated infographic",
+          "html": "<p>Figures, market position, and performance data turned into motion so a board or an investor audience can absorb them in one pass.</p>"
+        }
+      ],
+      "eyebrow": "Formats"
+    },
+    {
+      "kind": "prose",
+      "heading": "Animated corporate video versus live action: choosing correctly",
+      "html": "<div><section><div><span>The format decision</span><h2>Animated corporate video versus live action: choosing correctly</h2><p>This is the decision most corporate teams get wrong, usually by defaulting to whichever format they used last time. The two are not interchangeable, and the choice should follow the subject rather than the budget. An animated corporate video wins on anything abstract, procedural, or internal. Live action wins when the point is a real person in a real place.</p><div><table><thead><tr><th>Consideration</th><th>Animated corporate video</th><th>Live action</th></tr></thead><tbody><tr><td>Abstract concepts</td><td>Shows processes, data, and systems directly</td><td>Needs metaphor or voiceover to carry the idea</td></tr><tr><td>Internal systems</td><td>Can visualise software, workflows, and infrastructure</td><td>Limited to screen recordings or staged shots</td></tr><tr><td>Updating later</td><td>Scenes rebuilt without reassembling anything</td><td>Requires a reshoot with the same cast and location</td></tr><tr><td>Multiple languages</td><td>Re-voiced and re-captioned using the same animation</td><td>Dubbing fights visible lip sync</td></tr><tr><td>Brand control</td><td>Every colour, font, and frame matches guidelines exactly</td><td>Constrained by location, lighting, and wardrobe</td></tr><tr><td>Staff turnover</td><td>Unaffected, nobody is on camera</td><td>Dates quickly when featured employees leave</td></tr><tr><td>Genuine testimony</td><td>Not the right tool</td><td>The strongest option, real faces carry trust</td></tr><tr><td>Real premises</td><td>Not the right tool</td><td>The strongest option, shows the actual facility</td></tr></tbody></table></div><div><p><strong>The practical rule.</strong> If the video will need to change within two years, or exist in more than one language, or explain something that cannot be photographed, animation is the correct format. Many corporate programmes run both: an animated corporate video for the explanatory work, live action for leadership and customer testimony.</p></div></div></section></div>",
+      "eyebrow": "The format decision"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "The right animation style for the corporate message",
+      "html": "<div><section><div><span>Style</span><h2>The right animation style for the <span>corporate message</span></h2><p>Style is not decoration, it signals tone before a word is spoken. A compliance briefing animated like a consumer advert undermines its own authority, and a recruitment film built from flat corporate iconography fails to make anyone want the job. Choosing the style of an animated corporate video is a strategic decision made at the brief stage, not a preference picked at the end.</p><div><div><div>01</div><h3>Motion graphics</h3><div><span></span>Fastest · Most on-brand</div><p>Typography, iconography, and data in motion. Built from existing brand assets, so it is the fastest route to a finished animated corporate video and the most tightly on brand. See <a href=\"/motion-graphics-services/\">motion graphics services</a>.</p></div><div><div>02</div><h3>2D character animation</h3><div><span></span>Empathy · Recognition</div><p>Illustrated people moving through a situation. Carries empathy, which matters for onboarding, culture, benefits, and recruitment where the viewer needs to see themselves in the story. See <a href=\"/2d-animation-studio/\">2D animation studio</a>.</p></div><div><div>03</div><h3>Whiteboard and line art</h3><div><span></span>Reasoning · Training</div><p>A drawn argument that builds step by step. Strong for training and for complex reasoning where the audience benefits from watching an idea assemble rather than arriving finished.</p></div><div><div>04</div><h3>3D and product visualisation</h3><div><span></span>Mechanism · Realism</div><p>Machinery, components, and physical products shown from angles a camera cannot achieve, including cutaways and exploded views. See <a href=\"/3d-animation/\">3D animation</a>.</p></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Motion graphics",
+          "html": "<div><span></span>Fastest · Most on-brand</div><p>Typography, iconography, and data in motion. Built from existing brand assets, so it is the fastest route to a finished animated corporate video and the most tightly on brand. See <a href=\"/motion-graphics-services/\">motion graphics services</a>.</p>"
+        },
+        {
+          "title": "2D character animation",
+          "html": "<div><span></span>Empathy · Recognition</div><p>Illustrated people moving through a situation. Carries empathy, which matters for onboarding, culture, benefits, and recruitment where the viewer needs to see themselves in the story. See <a href=\"/2d-animation-studio/\">2D animation studio</a>.</p>"
+        },
+        {
+          "title": "Whiteboard and line art",
+          "html": "<div><span></span>Reasoning · Training</div><p>A drawn argument that builds step by step. Strong for training and for complex reasoning where the audience benefits from watching an idea assemble rather than arriving finished.</p>"
+        },
+        {
+          "title": "3D and product visualisation",
+          "html": "<div><span></span>Mechanism · Realism</div><p>Machinery, components, and physical products shown from angles a camera cannot achieve, including cutaways and exploded views. See <a href=\"/3d-animation/\">3D animation</a>.</p>"
+        }
+      ],
+      "eyebrow": "Style"
+    },
+    {
+      "kind": "prose",
+      "heading": "Animated corporate video use cases by industry",
+      "html": "<div><section><div><span>Sectors</span><h2>Animated corporate video use cases <span>by industry</span></h2><p>The format stays constant and the constraints change. Every one of these is a B2B purchase, made by a committee rather than an individual. A regulated financial institution and a logistics operator both need a corporate explainer video, but what can be shown, who must approve it, and what counts as success differ completely.</p><div><table><thead><tr><th>Sector</th><th>Industry</th><th>The constraint</th><th>What animation solves</th><th>Our work</th></tr></thead><tbody><tr><td>Manufacturing</td><td>Industrial and engineering</td><td>Equipment too large, too dangerous, or too enclosed to film</td><td>Cutaways through a housing showing the mechanism running</td><td>Bitzer AG</td></tr><tr><td>Software</td><td>Enterprise SaaS and technology</td><td>Long B2B sales cycles, technical buyers, procurement gatekeepers</td><td>Architecture explained before procurement will engage · <a href=\"/saas-explainer-video/\">SaaS explainer video</a></td><td>—</td></tr><tr><td>Regulated</td><td>Financial services</td><td>Every claim checked, legal review inside the schedule</td><td>Compliance-aware production · <a href=\"/fintech-explainer-video/\">fintech explainer video</a></td><td>—</td></tr><tr><td>Clinical</td><td>Healthcare and medical</td><td>Accuracy requirements, patient sensitivity</td><td>Mechanisms of action without clinical footage · <a href=\"/healthcare-explainer-video/\">healthcare explainer video</a></td><td>—</td></tr><tr><td>Property</td><td>Real estate and development</td><td>Selling something that does not exist yet</td><td>Developments shown before ground is broken · <a href=\"/real-estate-explainer-video/\">real estate explainer video</a></td><td>Homes by Westbay</td></tr><tr><td>Public</td><td>Education and government</td><td>Broad audience, varied reading level, accessibility rules</td><td>Public information work built for comprehension</td><td>Bee-Bot series</td></tr></tbody></table></div></div></section></div>",
+      "eyebrow": "Sectors"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Why companies choose Magic Motion Studio for animated corporate video",
+      "html": "<div><section><div><span>Why us</span><h2>Why companies choose Magic Motion Studio for <span>animated corporate video</span></h2><p>Most animated corporate video is not made by the company you hire. The industry runs heavily on brokerage: an agency wins the account, then subcontracts the animation to a studio you never meet, and quality depends on whoever was available that month. Magic Motion Studio animates in house. The person drawing your frames works for the studio you briefed.</p><div><div><div>One team across the whole programme</div><p>Corporate video rarely arrives as a single piece. It arrives as a programme: an explainer this quarter, three training modules next, a compliance refresh after that. Spread across vendors, the brand drifts and each new piece needs the context explained again. One studio keeps the visual system intact and removes the re-briefing tax.</p></div><div><div>Built on a professional pipeline</div><p>Production runs on Toon Boom Harmony, Adobe After Effects, Blender, and Clip Studio Paint, the same tools used in broadcast and series animation. The pipeline matters most on revisions, because a properly built project file can be changed without rebuilding the scene from scratch.</p></div></div><h3>The disciplines on your project</h3><p>Corporate animation is not one skill. Four distinct disciplines sit on every project, and all four are in house. You deal with the practitioners directly rather than through an account layer.</p><div><div><div>Direction</div><h3>Animation direction</h3><p>Sets the visual approach for each animated corporate video, builds the storyboard, and holds the through-line across a multi-piece enterprise programme.</p></div><div><div>Character</div><h3>2D character animation</h3><p>Builds the illustrated people and environments that carry onboarding, culture, and recruitment work, where the viewer needs to recognise themselves.</p></div><div><div>Motion</div><h3>Motion graphics and compositing</h3><p>Turns data, typography, and brand systems into motion, then assembles the final picture with lighting, grade, and effects passes.</p></div><div><div>Delivery</div><h3>Production management</h3><p>Runs the schedule, the approval chain, and the asset handover so nothing stalls inside a corporate review cycle. The most underrated role on a B2B project.</p></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "The disciplines on your project",
+          "html": "<p>Corporate animation is not one skill. Four distinct disciplines sit on every project, and all four are in house. You deal with the practitioners directly rather than through an account layer.</p><div><div><div>Direction</div><h3>Animation direction</h3><p>Sets the visual approach for each animated corporate video, builds the storyboard, and holds the through-line across a multi-piece enterprise programme.</p></div><div><div>Character</div><h3>2D character animation</h3><p>Builds the illustrated people and environments that carry onboarding, culture, and recruitment work, where the viewer needs to recognise themselves.</p></div><div><div>Motion</div><h3>Motion graphics and compositing</h3><p>Turns data, typography, and brand systems into motion, then assembles the final picture with lighting, grade, and effects passes.</p></div><div><div>Delivery</div><h3>Production management</h3><p>Runs the schedule, the approval chain, and the asset handover so nothing stalls inside a corporate review cycle. The most underrated role on a B2B project.</p></div></div>"
+        },
+        {
+          "title": "Animation direction",
+          "html": "<p>Sets the visual approach for each animated corporate video, builds the storyboard, and holds the through-line across a multi-piece enterprise programme.</p>"
+        },
+        {
+          "title": "2D character animation",
+          "html": "<p>Builds the illustrated people and environments that carry onboarding, culture, and recruitment work, where the viewer needs to recognise themselves.</p>"
+        },
+        {
+          "title": "Motion graphics and compositing",
+          "html": "<p>Turns data, typography, and brand systems into motion, then assembles the final picture with lighting, grade, and effects passes.</p>"
+        },
+        {
+          "title": "Production management",
+          "html": "<p>Runs the schedule, the approval chain, and the asset handover so nothing stalls inside a corporate review cycle. The most underrated role on a B2B project.</p>"
+        }
+      ],
+      "eyebrow": "Why us"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Why companies choose Magic Motion Studio for animated corporate video",
+      "html": "<div><section><div><span>Why us</span><h2>Why companies choose Magic Motion Studio for <span>animated corporate video</span></h2><p>Most animated corporate video is not made by the company you hire. The industry runs heavily on brokerage: an agency wins the account, then subcontracts the animation to a studio you never meet, and quality depends on whoever was available that month. Magic Motion Studio animates in house. The person drawing your frames works for the studio you briefed.</p><div><div><div>One team across the whole programme</div><p>Corporate video rarely arrives as a single piece. It arrives as a programme: an explainer this quarter, three training modules next, a compliance refresh after that. Spread across vendors, the brand drifts and each new piece needs the context explained again. One studio keeps the visual system intact and removes the re-briefing tax.</p></div><div><div>Built on a professional pipeline</div><p>Production runs on Toon Boom Harmony, Adobe After Effects, Blender, and Clip Studio Paint, the same tools used in broadcast and series animation. The pipeline matters most on revisions, because a properly built project file can be changed without rebuilding the scene from scratch.</p></div></div><h3>The disciplines on your project</h3><p>Corporate animation is not one skill. Four distinct disciplines sit on every project, and all four are in house. You deal with the practitioners directly rather than through an account layer.</p><div><div><div>Direction</div><h3>Animation direction</h3><p>Sets the visual approach for each animated corporate video, builds the storyboard, and holds the through-line across a multi-piece enterprise programme.</p></div><div><div>Character</div><h3>2D character animation</h3><p>Builds the illustrated people and environments that carry onboarding, culture, and recruitment work, where the viewer needs to recognise themselves.</p></div><div><div>Motion</div><h3>Motion graphics and compositing</h3><p>Turns data, typography, and brand systems into motion, then assembles the final picture with lighting, grade, and effects passes.</p></div><div><div>Delivery</div><h3>Production management</h3><p>Runs the schedule, the approval chain, and the asset handover so nothing stalls inside a corporate review cycle. The most underrated role on a B2B project.</p></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "The disciplines on your project",
+          "html": "<p>Corporate animation is not one skill. Four distinct disciplines sit on every project, and all four are in house. You deal with the practitioners directly rather than through an account layer.</p><div><div><div>Direction</div><h3>Animation direction</h3><p>Sets the visual approach for each animated corporate video, builds the storyboard, and holds the through-line across a multi-piece enterprise programme.</p></div><div><div>Character</div><h3>2D character animation</h3><p>Builds the illustrated people and environments that carry onboarding, culture, and recruitment work, where the viewer needs to recognise themselves.</p></div><div><div>Motion</div><h3>Motion graphics and compositing</h3><p>Turns data, typography, and brand systems into motion, then assembles the final picture with lighting, grade, and effects passes.</p></div><div><div>Delivery</div><h3>Production management</h3><p>Runs the schedule, the approval chain, and the asset handover so nothing stalls inside a corporate review cycle. The most underrated role on a B2B project.</p></div></div>"
+        },
+        {
+          "title": "Animation direction",
+          "html": "<p>Sets the visual approach for each animated corporate video, builds the storyboard, and holds the through-line across a multi-piece enterprise programme.</p>"
+        },
+        {
+          "title": "2D character animation",
+          "html": "<p>Builds the illustrated people and environments that carry onboarding, culture, and recruitment work, where the viewer needs to recognise themselves.</p>"
+        },
+        {
+          "title": "Motion graphics and compositing",
+          "html": "<p>Turns data, typography, and brand systems into motion, then assembles the final picture with lighting, grade, and effects passes.</p>"
+        },
+        {
+          "title": "Production management",
+          "html": "<p>Runs the schedule, the approval chain, and the asset handover so nothing stalls inside a corporate review cycle. The most underrated role on a B2B project.</p>"
+        }
+      ],
+      "eyebrow": "Why us"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "How an animated corporate video gets made",
+      "html": "<div><section><div><span>Process</span><h2>How an animated corporate video <span>gets made</span></h2><p>Corporate projects fail on approvals far more often than on craft. The process below is structured so the expensive decisions happen while they are still cheap to change, which is the single biggest determinant of whether an animated corporate video ships on time.</p><div><div><div><div></div><div></div></div><div><div>Stage 01</div><h3>Discovery</h3><p>Who the audience is, what they currently believe, and what they should do differently after watching. Brand guidelines, existing assets, and the approval chain are mapped here.</p></div></div><div><div><div></div><div></div></div><div><div>Stage 02</div><h3>Script</h3><p>Written for voiceover timing rather than for the page. Signed off before anything is drawn, because script changes after animation begins are the costliest revision in the process.</p></div></div><div><div><div></div><div></div></div><div><div>Stage 03</div><h3>Storyboard</h3><p>Every scene drawn as a frame. This is the stage to be genuinely critical, since changes here cost minutes and the same change after animation costs days.</p></div></div><div><div><div></div><div></div></div><div><div>Stage 04</div><h3>Style frames</h3><p>Two or three fully finished frames showing exactly how the animated corporate video will look. Approval locks the visual direction for the whole piece.</p></div></div><div><div><div></div><div></div></div><div><div>Stage 05</div><h3>Animation</h3><p>The build. Character work, motion graphics, transitions, and effects, produced in house against the approved boards and style frames.</p></div></div><div><div><div></div><div></div></div><div><div>Stage 06</div><h3>Sound and delivery</h3><p>Voiceover, music, sound design, captions, and export in every aspect ratio the campaign needs. Masters and source files handed over.</p></div></div></div><div><p><strong>What slows corporate projects down.</strong> Not animation time. The delays come from feedback arriving from several stakeholders at once with no single approver, from brand guidelines appearing after the style frames are built, and from script changes requested once animation is already underway. Naming one decision-maker at the start removes most of this.</p></div></div></section></div>",
+      "items": [
+        {
+          "title": "Discovery",
+          "html": "<p>Who the audience is, what they currently believe, and what they should do differently after watching. Brand guidelines, existing assets, and the approval chain are mapped here.</p>"
+        },
+        {
+          "title": "Script",
+          "html": "<p>Written for voiceover timing rather than for the page. Signed off before anything is drawn, because script changes after animation begins are the costliest revision in the process.</p>"
+        },
+        {
+          "title": "Storyboard",
+          "html": "<p>Every scene drawn as a frame. This is the stage to be genuinely critical, since changes here cost minutes and the same change after animation costs days.</p>"
+        },
+        {
+          "title": "Style frames",
+          "html": "<p>Two or three fully finished frames showing exactly how the animated corporate video will look. Approval locks the visual direction for the whole piece.</p>"
+        },
+        {
+          "title": "Animation",
+          "html": "<p>The build. Character work, motion graphics, transitions, and effects, produced in house against the approved boards and style frames.</p>"
+        },
+        {
+          "title": "Sound and delivery",
+          "html": "<p>Voiceover, music, sound design, captions, and export in every aspect ratio the campaign needs. Masters and source files handed over.</p>"
+        }
+      ],
+      "eyebrow": "Process"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "What an animated corporate video is, and how it actually works",
+      "html": "<div><section><div><span>Explained</span><h2>What an animated corporate video is, and <span>how it actually works</span></h2><div><div>Definition</div><p>An animated corporate video is a short film produced through animation rather than filmed footage, made for a B2B or internal enterprise audience rather than a consumer one. The distinction between a corporate explainer video and a marketing explainer is the audience and the stakes. A consumer explainer is trying to win attention in a feed. An animated corporate video is often watched by people who are required to watch it, inside an organisation, where the cost of being misunderstood is operational rather than commercial.</p></div><div><div><div>Reason one</div><h3>Two channels that reinforce rather than compete</h3><p>When a viewer hears a process described while simultaneously watching it happen, the two channels reinforce each other. A slide deck forces the audience to read and listen at once, which splits attention. Animation synchronises them. This is why the format outperforms a recorded presentation on the same material, even when the words are identical.</p></div><div><div>Reason two</div><h3>It survives the company changing around it</h3><p>A filmed corporate video is a snapshot of a particular office, a particular set of employees, and a particular brand treatment. Within two years the office has moved, half the people on screen have left, and the brand has been refreshed. An animated corporate video built in a proper pipeline can be revised scene by scene, re-voiced into a new language, or re-coloured to a new brand system without reassembling anything.</p></div></div><h3>Where it sits against adjacent formats</h3><p>The format overlaps with several things it is not. Most corporate programmes end up using more than one, which is the argument for keeping them with a single studio.</p><div><div><div><a href=\"/explainer-video-production/\">Explainer video</a><span>Different audience</span></div><div>Usually consumer or prospect facing, built to convert on a landing page. The corporate equivalent is watched internally, often under obligation, and judged on comprehension rather than clicks.</div></div><div><div><a href=\"/what-are-motion-graphics/\">Motion graphics</a><span>Technique, not format</span></div><div>A method rather than a category, and frequently the method used to build a corporate piece. Asking for motion graphics describes how it will be made, not what job it does.</div></div><div><div>Brand film<span>Persuade, not explain</span></div><div>A sibling format with a persuasive rather than explanatory job. It builds feeling about the company; an animated corporate video builds understanding of something specific.</div></div></div><div><p>Animation has a long industrial history outside entertainment. Instructional and training animation was used at scale in the twentieth century precisely because it could show mechanisms and procedures that film could not reach, a lineage documented in the broader history of <a href=\"https://en.wikipedia.org/wiki/Animation\" target=\"_blank\" rel=\"noopener noreferrer\">animation</a>. The corporate application today is the same principle applied to software, logistics, compliance, and organisational process.</p></div></div></section></div>",
+      "items": [
+        {
+          "title": "Two channels that reinforce rather than compete",
+          "html": "<p>When a viewer hears a process described while simultaneously watching it happen, the two channels reinforce each other. A slide deck forces the audience to read and listen at once, which splits attention. Animation synchronises them. This is why the format outperforms a recorded presentation on the same material, even when the words are identical.</p>"
+        },
+        {
+          "title": "It survives the company changing around it",
+          "html": "<p>A filmed corporate video is a snapshot of a particular office, a particular set of employees, and a particular brand treatment. Within two years the office has moved, half the people on screen have left, and the brand has been refreshed. An animated corporate video built in a proper pipeline can be revised scene by scene, re-voiced into a new language, or re-coloured to a new brand system without reassembling anything.</p>"
+        },
+        {
+          "title": "Where it sits against adjacent formats",
+          "html": "<p>The format overlaps with several things it is not. Most corporate programmes end up using more than one, which is the argument for keeping them with a single studio.</p><div><div><div><a href=\"/explainer-video-production/\">Explainer video</a><span>Different audience</span></div><div>Usually consumer or prospect facing, built to convert on a landing page. The corporate equivalent is watched internally, often under obligation, and judged on comprehension rather than clicks.</div></div><div><div><a href=\"/what-are-motion-graphics/\">Motion graphics</a><span>Technique, not format</span></div><div>A method rather than a category, and frequently the method used to build a corporate piece. Asking for motion graphics describes how it will be made, not what job it does.</div></div><div><div>Brand film<span>Persuade, not explain</span></div><div>A sibling format with a persuasive rather than explanatory job. It builds feeling about the company; an animated corporate video builds understanding of something specific.</div></div></div><div><p>Animation has a long industrial history outside entertainment. Instructional and training animation was used at scale in the twentieth century precisely because it could show mechanisms and procedures that film could not reach, a lineage documented in the broader history of <a href=\"https://en.wikipedia.org/wiki/Animation\" target=\"_blank\" rel=\"noopener noreferrer\">animation</a>. The corporate application today is the same principle applied to software, logistics, compliance, and organisational process.</p></div>"
+        }
+      ],
+      "eyebrow": "Explained"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "What drives the cost of an animated corporate video",
+      "html": "<div><section><div><span>Budget</span><h2>What drives the cost of an <span>animated corporate video</span></h2><p>The cost of an animated corporate video follows complexity, not duration. A two-minute motion graphics piece built from an existing brand system can be considerably less involved than a forty-five second film with custom character illustration. Rather than quoting a number against a runtime, it is more useful to understand which variables actually move the figure. The bars below show relative impact, not price.</p><div><div><div><h3>Animation style</h3><span>Largest</span></div><div><span></span></div><p>Motion graphics assembled from existing brand assets sits at one end. Frame-by-frame character animation with bespoke illustration sits at the other, because every element is drawn rather than composed.</p></div><div><div><h3>Characters and environments</h3><span>Scales fast</span></div><div><span></span></div><p>Each unique character needs design, turnarounds, and an expression set. Each new environment needs building. Reusing a cast across a programme is the most effective way to control this.</p></div><div><div><h3>Languages and versions</h3><span>Often missed</span></div><div><span></span></div><p>Additional languages are far cheaper in animation than in live action, but they are not free. Each needs voiceover, on-screen text rebuilt, and a timing pass.</p></div><div><div><h3>Review rounds</h3><span>Controllable</span></div><div><span></span></div><p>The variable most within your control. A project with one named approver and structured sign-off at each stage costs less than the identical project with feedback arriving from six directions.</p></div></div><p>For published ranges across formats, see the <a href=\"/explainer-video-pricing/\">explainer video pricing</a> guide or the broader <a href=\"/animation-video-cost/\">animation video cost</a> breakdown. For a figure against your actual brief rather than a bracket, send the brief.</p></div></section></div>",
+      "items": [
+        {
+          "title": "Animation style",
+          "html": "<span>Largest</span>"
+        },
+        {
+          "title": "Characters and environments",
+          "html": "<span>Scales fast</span>"
+        },
+        {
+          "title": "Languages and versions",
+          "html": "<span>Often missed</span>"
+        },
+        {
+          "title": "Review rounds",
+          "html": "<span>Controllable</span>"
+        }
+      ],
+      "eyebrow": "Budget"
+    },
+    {
+      "kind": "prose",
+      "heading": "Measuring whether it actually worked",
+      "html": "<div><section><div><span>Results</span><h2>Measuring whether it <span>actually worked</span></h2><p>An animated corporate video is frequently commissioned without any agreed definition of success, which is why it is also frequently the first line cut when budgets tighten. The measure depends entirely on where the piece sits, and the obvious metric is usually the wrong one.</p><div><div><div>External and top of funnel</div><div><div><span>Not</span><span>Watch time alone</span></div><svg><path></path></svg><div><span>Measure</span><span>Completion rate, then the next action</span></div></div><p>A ninety-second animated corporate video holding above sixty percent completion is doing its job. More telling is whether viewers take the following step, whether that is a demo request, a pricing page visit, or simply more time on site. Watch time alone flatters a video that nobody acts on.</p></div><div><div>Internal communications</div><div><div><span>Not</span><span>View count</span></div><svg><path></path></svg><div><span>Measure</span><span>Comprehension, before and after</span></div></div><p>The audience is often required to watch, so attention is not the question. A short pulse survey before and after a rollout, asking three questions about what people believe the change means, will tell you more than any view count. Support ticket volume is another honest proxy: if a process video works, questions about that process should drop.</p></div><div><div>Training and onboarding</div><div><div><span>Not</span><span>Modules completed</span></div><svg><path></path></svg><div><span>Measure</span><span>Time to competence</span></div></div><p>If a new starter reaches productive work faster after the material is animated than they did from documentation alone, the production paid for itself. Several clients track this as days-to-first-independent-task, which is blunt but difficult to argue with.</p></div><div><div>Compliance and policy</div><div><div><span>Not</span><span>Completion rate</span></div><svg><path></path></svg><div><span>Measure</span><span>Retention at three months</span></div></div><p>Completion is a legal requirement rather than a success metric. Spot-checking understanding three months later reveals whether the content was absorbed or merely played in a background tab. This is where format choice matters most, because a recorded slide presentation and an animated corporate video produce very different retention curves on identical material.</p></div></div><div><h3>Set the measure before the script</h3><p>Each of these implies a different script. A piece optimised for completion opens differently from one optimised for comprehension. A video that must survive a compliance audit carries different content from one designed to generate demo requests. Deciding what you are measuring is therefore part of the brief, not a reporting exercise bolted on afterwards, and it is one of the first questions asked during discovery.</p></div></div></section></div>",
+      "eyebrow": "Results"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "What happens after you send the brief",
+      "html": "<div><section><div><span>No obligation</span><h2>What happens after you <span>send the brief</span></h2><p>The most common reason a corporate team delays contacting a studio is not budget, it is uncertainty about what they are committing to. So here is the whole sequence, with no step that obliges you to anything.</p><div><div><svg><path></path></svg><div><h3>One reply, within a business day</h3><p>From the team that would build it, not an account manager reading from a template. If we are not right for the brief, that reply says so.</p></div></div><div><svg><path></path></svg><div><h3>A scoping conversation</h3><p>Thirty minutes on the audience, the message, and the constraints. You leave knowing which format fits and roughly what the production involves, whether or not you proceed.</p></div></div><div><svg><path></path></svg><div><h3>A written proposal</h3><p>Scope, stages, deliverables, and a fixed figure against your actual brief. Nothing starts until you approve it.</p></div></div></div><p>There is no retainer requirement and no minimum programme. Companies frequently start with a single animated corporate video to see how the studio works before committing to a wider programme, and that is a sensible way to begin.</p></div></section></div>",
+      "items": [
+        {
+          "title": "One reply, within a business day",
+          "html": "<p>From the team that would build it, not an account manager reading from a template. If we are not right for the brief, that reply says so.</p>"
+        },
+        {
+          "title": "A scoping conversation",
+          "html": "<p>Thirty minutes on the audience, the message, and the constraints. You leave knowing which format fits and roughly what the production involves, whether or not you proceed.</p>"
+        },
+        {
+          "title": "A written proposal",
+          "html": "<p>Scope, stages, deliverables, and a fixed figure against your actual brief. Nothing starts until you approve it.</p>"
+        }
+      ],
+      "eyebrow": "No obligation"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Common objections, answered honestly",
+      "html": "<div><section><div><span>Straight answers</span><h2>Common objections, answered honestly</h2><h3>\"We have an internal team that could do this\"</h3><p>Often true, and sometimes the right answer. Internal teams win on brand knowledge and on speed for small updates. External studios win when the piece needs character animation, when the internal team is already at capacity, or when the work has to clear a quality bar a generalist marketing designer cannot reach. If your internal team can produce it well, keep it internal.</p><h3>\"Animation feels too playful for our sector\"</h3><p>That is a style problem, not a format problem. Animated corporate video spans everything from restrained motion graphics with no characters at all to fully illustrated narrative work. Regulated industries, industrial manufacturers, and financial institutions all use animation routinely, in registers that look nothing like a consumer advert. The style section above exists precisely because this choice determines perceived tone.</p><h3>\"We tried video before and nobody watched it\"</h3><p>Usually a brief problem. An animated corporate video that fails almost always failed at the first ten seconds, because it opened with company history rather than the viewer's problem. The discovery stage exists to find what the audience actually needs answered, which is a different question from what the organisation wants to say.</p><h3>\"Our approval process will make this painful\"</h3><p>It is the single most common cause of delay, and it is manageable. Naming one approver, locking the script before anything is drawn, and signing off style frames early removes most of the friction. A corporate approval chain is a known constraint, not a surprise, and the production schedule is built around it rather than in spite of it.</p></div></section></div>",
+      "items": [
+        {
+          "title": "\"We have an internal team that could do this\"",
+          "html": "<p>Often true, and sometimes the right answer. Internal teams win on brand knowledge and on speed for small updates. External studios win when the piece needs character animation, when the internal team is already at capacity, or when the work has to clear a quality bar a generalist marketing designer cannot reach. If your internal team can produce it well, keep it internal.</p>"
+        },
+        {
+          "title": "\"Animation feels too playful for our sector\"",
+          "html": "<p>That is a style problem, not a format problem. Animated corporate video spans everything from restrained motion graphics with no characters at all to fully illustrated narrative work. Regulated industries, industrial manufacturers, and financial institutions all use animation routinely, in registers that look nothing like a consumer advert. The style section above exists precisely because this choice determines perceived tone.</p>"
+        },
+        {
+          "title": "\"We tried video before and nobody watched it\"",
+          "html": "<p>Usually a brief problem. An animated corporate video that fails almost always failed at the first ten seconds, because it opened with company history rather than the viewer's problem. The discovery stage exists to find what the audience actually needs answered, which is a different question from what the organisation wants to say.</p>"
+        },
+        {
+          "title": "\"Our approval process will make this painful\"",
+          "html": "<p>It is the single most common cause of delay, and it is manageable. Naming one approver, locking the script before anything is drawn, and signing off style frames early removes most of the friction. A corporate approval chain is a known constraint, not a surprise, and the production schedule is built around it rather than in spite of it.</p>"
+        }
+      ],
+      "eyebrow": "Straight answers"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Animated corporate video questions, answered",
+      "html": "<div><section><div><span>FAQ</span><h2>Animated corporate video questions, <span>answered</span></h2><div><div><div><span>?</span><h3>What is an animated corporate video?</h3></div><p>A short film produced with animation rather than filmed footage, made for a business audience. It covers internal communications, training, onboarding, compliance, brand storytelling, investor material, and product explanation. Because nothing is filmed, it can show processes, data, abstract concepts, and internal systems that a camera cannot reach.</p></div><div><div><span>?</span><h3>How long should an animated corporate video be?</h3></div><p>Most land between 60 and 120 seconds. Internal communications and compliance pieces often run longer, between two and four minutes, because the audience is required to watch rather than choosing to. Brand films sit around 90 seconds. The right length is set by how much the audience already knows, not by a fixed rule.</p></div><div><div><span>?</span><h3>Is animation better than live action for corporate video?</h3></div><p>Animation is better when the subject is a process, a system, data, a future state, or anything abstract, and when the video needs updating or translating later. Live action is better when the point is real people, real premises, or genuine testimony. Many corporate programmes use both.</p></div><div><div><span>?</span><h3>What does an animated corporate video cost?</h3></div><p>Cost is driven by complexity rather than length. The main factors are animation style, the number of unique characters and environments, whether custom illustration is required, voiceover and language count, and how many review rounds the approval chain needs.</p></div><div><div><span>?</span><h3>Can it be produced in multiple languages?</h3></div><p>Yes, and this is one of the strongest practical arguments for animation in a corporate setting. Because the visuals carry no lip-synced on-camera speech, a single animated corporate video can be re-voiced into additional languages without reshooting. On-screen text is rebuilt per language and the animation itself is reused.</p></div><div><div><span>?</span><h3>Who owns the video once it is delivered?</h3></div><p>You do. The client owns the finished animated corporate video and the delivered master files outright. Project files and source assets are handed over on request so the work can be updated in future, either by the studio or by an internal team.</p></div><div><div><span>?</span><h3>What do you need from us to start?</h3></div><p>A clear statement of what the audience should understand or do after watching, brand guidelines including fonts and colour, any existing script or source material, and a named approver who can sign off at each stage. Projects move fastest when one person holds the decision.</p></div><div><div><span>?</span><h3>Do you write the script?</h3></div><p>Yes. Scriptwriting is part of the production and begins from a discovery conversation about the audience and the goal. Clients with approved internal copy can supply it, and the studio adapts it for voiceover timing, which is a different discipline from writing for the page.</p></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "What is an animated corporate video?",
+          "html": ""
+        },
+        {
+          "title": "How long should an animated corporate video be?",
+          "html": ""
+        },
+        {
+          "title": "Is animation better than live action for corporate video?",
+          "html": ""
+        },
+        {
+          "title": "What does an animated corporate video cost?",
+          "html": ""
+        },
+        {
+          "title": "Can it be produced in multiple languages?",
+          "html": ""
+        },
+        {
+          "title": "Who owns the video once it is delivered?",
+          "html": ""
+        },
+        {
+          "title": "What do you need from us to start?",
+          "html": ""
+        },
+        {
+          "title": "Do you write the script?",
+          "html": ""
+        }
+      ],
+      "eyebrow": "FAQ"
+    },
+    {
+      "kind": "prose",
+      "heading": "Tell us what your company needs explained",
+      "html": "<div><section><div><div>Start here</div><h2>Tell us what your company <span>needs explained</span></h2><p>Send the brief and the audience. We will tell you which format fits, which style suits the message, and what the production involves. If animation is the wrong answer for your project, we will say so.</p><div><a href=\"/contact/\">Brief Our Team <svg><path></path></svg></a><a href=\"/animation-portfolio/\">See the Work</a></div><div><div><svg><path></path></svg>1,000+ videos delivered</div><div><svg><path></path></svg>Animated in house</div><div><svg><path></path></svg>You own the master files</div></div><div></div><div>Related: <a href=\"/explainer-video-production/\">Explainer Video Production</a> · <a href=\"/2d-animation-studio/\">2D Animation Studio</a> · <a href=\"/motion-graphics-services/\">Motion Graphics Services</a> · <a href=\"/saas-explainer-video/\">SaaS Explainer Video</a> · <a href=\"/3d-animation/\">3D Animation</a></div></div></section></div>",
+      "eyebrow": "Start here"
+    }
+  ],
+  "date": "2026-07-22T21:08:15Z",
+  "modified": "2026-10-07T14:45:38Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}

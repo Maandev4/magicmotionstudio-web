@@ -1,0 +1,634 @@
+{
+  "path": "/animation-studio-los-angeles/",
+  "wpId": 32078,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Animation Studio Los Angeles | Magic Motion Studio",
+    "description": "Animation studio Los Angeles brands hire for 2D, motion graphics, 3D and anime. Explainer pricing published. You own every file.",
+    "canonical": "https://magicmotionstudio.com/animation-studio-los-angeles/",
+    "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Animation Studio Los Angeles",
+      "og:description": " Serving Los Angeles, California\nThe animation studio Los Angeles brands hire when the video has to sell, not premiere.\nLos Angeles premiered the first American animated feature in 1937 and still sets the standard for the craft. Your customers watch that standard every night. As an animation studio Los Angeles companies brief remotely, we bring it",
+      "og:url": "https://magicmotionstudio.com/animation-studio-los-angeles/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-25T08:18:18+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "og:video": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Animation Studio Los Angeles | Magic Motion Studio",
+      "twitter:description": "Animation studio Los Angeles brands hire for 2D, motion graphics, 3D and anime. Explainer pricing published. You own every file.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "21 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/animation-studio-los-angeles/#webpage",
+          "url": "https://magicmotionstudio.com/animation-studio-los-angeles/",
+          "name": "Animation Studio Los Angeles | Magic Motion Studio",
+          "datePublished": "2026-10-24T19:40:15+00:00",
+          "dateModified": "2026-10-25T08:18:18+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Animation Studio Los Angeles | Magic Motion Studio",
+          "description": "Animation studio Los Angeles brands hire for 2D, motion graphics, 3D and anime. Explainer pricing published. You own every file.",
+          "uploadDate": "2026-10-24T19:40:15+00:00",
+          "thumbnailUrl": "https://img.youtube.com/vi/qD6y6GNG0Dk/maxresdefault.jpg",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-studio-los-angeles/#schema-356768",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-studio-los-angeles/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://magicmotionstudio.com/animation-studio-los-angeles/#service",
+      "name": "Animation Studio Services for Los Angeles Businesses",
+      "serviceType": "Animation production",
+      "description": "2D animation, motion graphics, explainer video, anime animation and 3D animation produced remotely for Los Angeles companies in entertainment and games marketing, ports and logistics, aerospace and space technology, and fashion, beauty and consumer brands.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Los Angeles"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Los Angeles County"
+        },
+        {
+          "@type": "State",
+          "name": "California"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Animation services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "2D animation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Anime animation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Explainer video production"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Motion graphics"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "3D animation"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "The animation studio Los Angeles brands hire when the video has to sell, not premiere.",
+  "h1Html": "The animation studio Los Angeles brands hire when the video has to sell, not <span class=\"acc\">premiere</span>.",
+  "title": "Animation Studio Los Angeles",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><span></span>Serving Los Angeles, California</div><div></div><p>Los Angeles premiered the first American animated feature in 1937 and still sets the standard for the craft. Your customers watch that standard every night. As an animation studio Los Angeles companies brief remotely, we bring it to the videos that have to explain, sell and convert: 2D animation, motion graphics, 3D, anime and explainer video, scripted, voiced and scored in-house, <strong>with explainer video pricing published upfront</strong>.</p><p>Explainer pricing published in full. Everything else quoted within 24 hours. No Burbank rent in your quote. 1,000+ videos delivered, 10+ years in production.</p><div><button type=\"button\">\nGet a free quote\n<svg><path></path></svg></button><a href=\"/explainer-video-pricing/\">\nSee pricing\n<svg><path></path></svg></a></div><div><span><svg><path></path></svg>1,000+ videos delivered</span><span><svg><path></path></svg>10+ years in production</span><span><svg><path></path></svg>Fixed price, agreed upfront</span><span><svg><path></path></svg>You own every file</span></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Get your free quote",
+      "html": "<div><div><div><button type=\"button\"><svg><line></line><line></line></svg></button><div><div><svg><polyline></polyline></svg></div><div>You're all set!</div><p>We've received your details and will send your Calendly booking link within a few minutes. Check your inbox, we'll be in touch shortly.</p></div><div data-form=\"laModalForm\"><h2>Get your free quote</h2><p>Fill in your details and we'll send your Calendly booking link straight to your inbox.</p><p>Something went wrong. Please email us at <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a></p></div></div></div></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Los Angeles 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style, Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "testimonials",
+      "heading": "Work from an animation studio Los Angeles teams can review frame by frame.",
+      "html": "<div><section><div><div><p>Our Work</p><h2>Work from an animation studio Los Angeles teams can review <span>frame by frame.</span></h2><p>In a city where so much of your audience works in film, television or games, a reused stock character gets noticed in seconds. Every frame from this animation studio Los Angeles marketers brief is drawn, designed and animated for that one client. No stock assets, no recycled characters, no template packs that turn up in another brand's video. For city-specific detail, see our <a href=\"/2d-animation-services-in-los-angeles/\">2D animation services in Los Angeles</a> guide and our page on <a href=\"/explainer-video-production-los-angeles/\">explainer video production for Los Angeles startups</a>.</p></div><div><div><img src=\"https://i.ytimg.com/vi/qD6y6GNG0Dk/hqdefault.jpg\" loading=\"lazy\" alt=\"Play video\"><div><svg height=\"100%\" width=\"100%\"><path></path><path></path></svg></div></div></div><div><div><a href=\"/bitzer-ag-animated-explainer-video/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video produced for Bitzer AG, an industrial refrigeration manufacturer\" title=\"Animation Studio Los Angeles 35\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Bitzer AG, industrial corporate explainer</p></div><div><a href=\"/educational-animation-series/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png\" alt=\"Educational animation series produced for Enter Tech\" title=\"Animation Studio Los Angeles 36\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Enter Tech, educational series</p></div><div><a href=\"/bee-bot-educational-animation/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/beebot-character.png\" alt=\"Bee-Bot character design from an educational animation series\" title=\"Animation Studio Los Angeles 37\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Bee-Bot, character animation series</p></div></div><div><button type=\"button\">\nGet a free quote\n<svg><path></path></svg></button><a href=\"/animation-portfolio/\">\nSee all projects\n<svg><path></path></svg></a></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://i.ytimg.com/vi/qD6y6GNG0Dk/hqdefault.jpg",
+          "title": "Play video"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video produced for Bitzer AG, an industrial refrigeration manufacturer"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png",
+          "title": "Educational animation series produced for Enter Tech"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/beebot-character.png",
+          "title": "Bee-Bot character design from an educational animation series"
+        }
+      ],
+      "eyebrow": "Our Work"
+    },
+    {
+      "kind": "prose",
+      "heading": "Los Angeles makes more than movies",
+      "html": "<div><div><div><div><p>Industries We Serve</p><h2>Los Angeles makes more than <span>movies</span></h2></div><div>Everyone knows the entertainment economy. Fewer people outside the city notice that Los Angeles also runs the busiest container port in the country, the headquarters of the US Space Force's acquisition command and a downtown fashion district of more than a hundred blocks. Each of the four sectors below briefs an animation studio Los Angeles side differently, with its own audience, vocabulary and final reviewer. An animation studio Los Angeles buyers can trust has to switch between all four without sending every brief down the same visual path. Explainer briefs for SaaS and fintech have their own home on our <a href=\"/explainer-video-production-los-angeles/\">Los Angeles explainer video production</a> page.</div></div></div></div>",
+      "eyebrow": "Industries We Serve"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>01</div><div><h3>Entertainment, streaming and games marketing</h3><p>The feature and television studios that make the content sit in Burbank, Glendale and Culver City. The marketing around that content is a separate brief with a separate budget: key art brought to life, title sequences, social cut-downs, launch trailers and patch-note explainers for live games. <strong>Riot Games, founded in Santa Monica in 2006 and headquartered in West Los Angeles</strong>, is one example of a games publisher that grew up here.</p><p>This is the hardest audience any animation studio Los Angeles entertainment marketers hire will face, because the viewers work in the same craft. They notice a lazy in-between or a character drifting off model. We cast the format to the property: hand-drawn 2D or motion graphics for trailers and title work, and our <a href=\"/anime-animation-studio-los-angeles/\">anime for Los Angeles game and streaming brands</a> when the audience grew up on Japanese animation.</p><div><span>Launch trailers</span><span>Social cut-downs</span><span>Title design</span><span>Anime</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>02</div><div><h3>Ports, trade and logistics</h3><p>The <a href=\"https://en.wikipedia.org/wiki/Port_of_Los_Angeles\" target=\"_blank\" rel=\"noopener\">Port of Los Angeles</a> is the busiest port in the United States by container volume. It sits in San Pedro Bay, in the San Pedro and Wilmington neighbourhoods, about 20 miles south of downtown, and together with the neighbouring Port of Long Beach it forms the 10th-busiest port complex in the world.</p><p>Logistics briefs reaching an animation studio Los Angeles shippers use are almost always about movement through a system nobody can film in one shot: a container moving from vessel to rail, or a customs declaration clearing. Animation compresses a week of movement into fifteen seconds and shows the whole network at once. We build these in <a href=\"/3d-animation/\">3D animation</a> when the equipment matters and in motion graphics when the data does.</p><div><span>Freight tech</span><span>Safety training</span><span>3D logistics</span><span>Customs and compliance</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>03</div><div><h3>Aerospace, space and defence technology</h3><p>El Segundo is home to Los Angeles Air Force Base, <strong>headquarters of the US Space Force's Space Systems Command</strong>, which runs research, development and acquisition of military space systems.</p><p>The brief here is translation. A satellite constellation, a launch sequence or a ground station architecture has to make sense to an investor, a recruit or a non-technical buyer in under two minutes. Briefs sent to an animation studio Los Angeles aerospace teams commission also come with an extra reader: the client's own legal and export-control reviewers. We set every script up for that review from the first draft.</p><div><span>Space systems</span><span>Investor films</span><span>Recruiting</span><span>Programme overviews</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>04</div><div><h3>Fashion, beauty and DTC consumer brands</h3><p>The Fashion District is a 107-block district in downtown Los Angeles with more than 4,000 independently owned retail and wholesale businesses.</p><p>Consumer briefs move fast and live on paid social. One launch usually needs a hero film plus six, fifteen and thirty second cuts in vertical and square, an ingredient or fabric explainer that does not sound like a lab report, and sometimes a mascot that can carry a whole campaign. An animation studio Los Angeles consumer brands hire has to keep the look consistent across every one of those cuts. Character-led work runs through our <a href=\"/2d-animation-services-in-los-angeles/\">2D animation services in Los Angeles</a>; product-led work usually runs through motion graphics or 3D.</p><div><span>Paid social</span><span>Product launch</span><span>Character mascots</span><span>Ingredient explainers</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Five formats, one Los Angeles animation partner",
+      "html": "<div><section><div><div><div><p>What We Produce</p><h2>Five formats, one <span>Los Angeles</span> animation partner</h2></div><div>\nPlenty of animation studios in Los Angeles excel at one thing, whether feature character work, broadcast design or 3D, and steer every brief toward it. An animation studio Los Angeles companies can brief across all five formats lets the message choose, so a trailer, a port software demo and a skincare launch each get the treatment that fits.\n</div></div><div><div>01 / 05</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><article><div>01</div><h3>2D animation</h3><p>Custom characters, environments and fluid motion, for audiences who know what good character animation looks like. It carries a story and a product at once, which is why it is the format an animation studio Los Angeles consumer and entertainment clients ask for first. See our <a href=\"/2d-animation-studio/\">2D animation studio</a>, or the <a href=\"/2d-animation-services-in-los-angeles/\">Los Angeles 2D animation guide</a>.</p><span><span></span>Most requested</span></article><article><div>02</div><h3>Motion graphics</h3><p>Animated icons, kinetic typography, charts, title cards and interface walkthroughs. The right choice for freight data, satellite orbits, app features and launch countdowns, and for any subject where clarity beats character. More on our <a href=\"/motion-graphics-services/\">motion graphics services</a>.</p><span><span></span>Best for data</span></article><article><div>03</div><h3>Explainer video</h3><p>A complete 60 to 90 second piece built to make a product understood in one viewing. Script, voiceover, animation and sound design included, with the price published rather than quoted; see <a href=\"/explainer-video-pricing/\">explainer video pricing</a> for both plans. An explainer takes 3 to 4 weeks from approved brief to final file. Read about our <a href=\"/explainer-video-production/\">explainer video production</a> process, or the <a href=\"/explainer-video-production-los-angeles/\">Los Angeles explainer page</a> for SaaS and fintech teams.</p><span><span></span>Published pricing</span></article><article><div>04</div><h3>Anime animation</h3><p>Genuine Japanese anime visual language, drawn frame by frame: dramatic composition, expressive characters, cinematic camera work. It is what games publishers and streaming marketers ask an animation studio Los Angeles side for when the audience will spot a filter instantly. Quoted per finished minute on the brief. See our <a href=\"/anime-animation-studio/\">anime animation studio</a> and the <a href=\"/anime-animation-studio-los-angeles/\">Los Angeles anime page</a>.</p><span><span></span>Specialist work</span></article><article><div>05</div><h3>3D animation</h3><p>Product visualisation, technical assemblies and photorealistic rendering. This is the format aerospace teams, terminal technology firms and beauty brands ask an animation studio Los Angeles side for most, because it shows the inside of things a camera cannot reach. A separate production pipeline, so it is always quoted individually and scheduled per project. See <a href=\"/3d-animation/\">3D animation</a>.</p><span><span></span>Custom quote</span></article></div><div></div></div></section></div>",
+      "items": [
+        {
+          "title": "2D animation",
+          "html": "<p>Custom characters, environments and fluid motion, for audiences who know what good character animation looks like. It carries a story and a product at once, which is why it is the format an animation studio Los Angeles consumer and entertainment clients ask for first. See our <a href=\"/2d-animation-studio/\">2D animation studio</a>, or the <a href=\"/2d-animation-services-in-los-angeles/\">Los Angeles 2D animation guide</a>.</p><span><span></span>Most requested</span>"
+        },
+        {
+          "title": "Motion graphics",
+          "html": "<p>Animated icons, kinetic typography, charts, title cards and interface walkthroughs. The right choice for freight data, satellite orbits, app features and launch countdowns, and for any subject where clarity beats character. More on our <a href=\"/motion-graphics-services/\">motion graphics services</a>.</p><span><span></span>Best for data</span>"
+        },
+        {
+          "title": "Explainer video",
+          "html": "<p>A complete 60 to 90 second piece built to make a product understood in one viewing. Script, voiceover, animation and sound design included, with the price published rather than quoted; see <a href=\"/explainer-video-pricing/\">explainer video pricing</a> for both plans. An explainer takes 3 to 4 weeks from approved brief to final file. Read about our <a href=\"/explainer-video-production/\">explainer video production</a> process, or the <a href=\"/explainer-video-production-los-angeles/\">Los Angeles explainer page</a> for SaaS and fintech teams.</p><span><span></span>Published pricing</span>"
+        },
+        {
+          "title": "Anime animation",
+          "html": "<p>Genuine Japanese anime visual language, drawn frame by frame: dramatic composition, expressive characters, cinematic camera work. It is what games publishers and streaming marketers ask an animation studio Los Angeles side for when the audience will spot a filter instantly. Quoted per finished minute on the brief. See our <a href=\"/anime-animation-studio/\">anime animation studio</a> and the <a href=\"/anime-animation-studio-los-angeles/\">Los Angeles anime page</a>.</p><span><span></span>Specialist work</span>"
+        },
+        {
+          "title": "3D animation",
+          "html": "<p>Product visualisation, technical assemblies and photorealistic rendering. This is the format aerospace teams, terminal technology firms and beauty brands ask an animation studio Los Angeles side for most, because it shows the inside of things a camera cannot reach. A separate production pipeline, so it is always quoted individually and scheduled per project. See <a href=\"/3d-animation/\">3D animation</a>.</p><span><span></span>Custom quote</span>"
+        }
+      ],
+      "eyebrow": "What We Produce"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Why brands pick a remote Los Angeles animation studio partner",
+      "html": "<div><section><div><div><div><p>Why Magic Motion Studio</p><h2>Why brands pick a remote <span>Los Angeles animation studio</span> partner</h2></div><div>\nWe are not based in Los Angeles and we do not pretend to be. What separates this animation studio Los Angeles option from the usual shortlist has nothing to do with a Hollywood address. Here is each difference.\n</div></div><div></div></div><div><div><article><div><svg width=\"24\" height=\"24\"><rect width=\"18\" height=\"14\"></rect><path></path></svg></div><h3>Explainer pricing published, no quote wall</h3><p>Both explainer plans and every inclusion are listed on the <a href=\"/explainer-video-pricing/\">explainer pricing page</a>. Everything else is quoted on the brief within 24 hours, so you know whether we are in range before a call.</p><div><strong>Most studios</strong>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range</div></article><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>Commercial animation is the whole job</h3><p>Your project should not fill the gap between two bigger entertainment contracts. As an animation studio Los Angeles brands book for commercial work only, we never bump your video for a show.</p><div><strong>Some studios</strong>Take commercial work between entertainment contracts, and reschedule it when a series lands</div></article><article><div><svg width=\"24\" height=\"24\"><circle></circle><path></path></svg></div><h3>A specialist team, not one generalist</h3><p>A strategist writes the script, an art director sets the visual language, animators handle the motion and a sound designer mixes original audio. Four disciplines, four specialists.</p><div><strong>Most studios</strong>One or two people covering script, design, animation and audio between them</div></article></div></div><div><div><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>No Los Angeles rent in your quote</h3><p>We have no office in Los Angeles, and we say so on the page. A studio paying for space in Burbank, Culver City or Santa Monica has to carry that cost somewhere, and it is usually inside your number. As an animation studio Los Angeles clients reach remotely, we put that money into the frames instead.</p><div><strong>What this means for you</strong>The same price for a Hollywood agency, a San Pedro freight firm or a Pasadena start-up</div></article><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>You own everything on delivery</h3><p>Full ownership transfers on final payment, with no licensing or renewal fees and no limit on where it runs. Editable source files are included on the Pro explainer plan.</p><div><strong>Some studios</strong>License the video to you rather than sell it, with a recurring fee or usage limits</div></article><article><div><svg width=\"24\" height=\"24\"><circle></circle><path></path></svg></div><h3>Reviews that fit a Pacific time day</h3><p>Every stage is shared as a review link with written feedback rounds, so your team reviews when it suits Los Angeles hours rather than ours. Nobody has to cross the 405 for a meeting about a storyboard.</p><div><strong>What this means for you</strong>Feedback lands on the frame, in writing, with a record of every decision</div></article></div></div></section></div>",
+      "items": [
+        {
+          "title": "Explainer pricing published, no quote wall",
+          "html": "<p>Both explainer plans and every inclusion are listed on the <a href=\"/explainer-video-pricing/\">explainer pricing page</a>. Everything else is quoted on the brief within 24 hours, so you know whether we are in range before a call.</p><div><strong>Most studios</strong>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range</div>"
+        },
+        {
+          "title": "Commercial animation is the whole job",
+          "html": "<p>Your project should not fill the gap between two bigger entertainment contracts. As an animation studio Los Angeles brands book for commercial work only, we never bump your video for a show.</p><div><strong>Some studios</strong>Take commercial work between entertainment contracts, and reschedule it when a series lands</div>"
+        },
+        {
+          "title": "A specialist team, not one generalist",
+          "html": "<p>A strategist writes the script, an art director sets the visual language, animators handle the motion and a sound designer mixes original audio. Four disciplines, four specialists.</p><div><strong>Most studios</strong>One or two people covering script, design, animation and audio between them</div>"
+        },
+        {
+          "title": "No Los Angeles rent in your quote",
+          "html": "<p>We have no office in Los Angeles, and we say so on the page. A studio paying for space in Burbank, Culver City or Santa Monica has to carry that cost somewhere, and it is usually inside your number. As an animation studio Los Angeles clients reach remotely, we put that money into the frames instead.</p><div><strong>What this means for you</strong>The same price for a Hollywood agency, a San Pedro freight firm or a Pasadena start-up</div>"
+        },
+        {
+          "title": "You own everything on delivery",
+          "html": "<p>Full ownership transfers on final payment, with no licensing or renewal fees and no limit on where it runs. Editable source files are included on the Pro explainer plan.</p><div><strong>Some studios</strong>License the video to you rather than sell it, with a recurring fee or usage limits</div>"
+        },
+        {
+          "title": "Reviews that fit a Pacific time day",
+          "html": "<p>Every stage is shared as a review link with written feedback rounds, so your team reviews when it suits Los Angeles hours rather than ours. Nobody has to cross the 405 for a meeting about a storyboard.</p><div><strong>What this means for you</strong>Feedback lands on the frame, in writing, with a record of every decision</div>"
+        }
+      ],
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "steps",
+      "heading": "From brief to broadcast-ready in 5 steps.",
+      "html": "<div><section><div><div><span>Our Process</span><h2>From brief to <span>broadcast-ready</span> in 5 steps.</h2><p>Every project follows a structured five-phase workflow developed over 10+ years of production. Each phase has defined deliverables and a client approval gate, so you are never left waiting or guessing. It is also why working with an animation studio Los Angeles teams never meet in person feels no different from working with one on the next block.</p></div><div><div>01 / 05</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><article><div><div>01</div><h3>Strategy and Script</h3><p>We define the messaging first: your audience, the one message that drives action, the tone, and the call to action. Then we write the full production script. A weak script produces a weak video regardless of animation quality.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"62\" height=\"80\"></rect><rect width=\"40\" height=\"5\"></rect><rect width=\"30\" height=\"4\"></rect><rect width=\"38\" height=\"4\"></rect><rect width=\"24\" height=\"4\"></rect><rect width=\"36\" height=\"48\"></rect><rect width=\"22\" height=\"3.5\"></rect><rect width=\"16\" height=\"3.5\"></rect><circle></circle></svg></div></article><article><div><div>02</div><h3>Art Direction and Storyboard</h3><p>Our art director sets the visual style guide, then produces a full storyboard showing every scene, camera angle and transition. You approve the visual story before any animation begins, which removes expensive revisions later.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><circle></circle><rect width=\"28\" height=\"3\"></rect><rect width=\"28\" height=\"3\"></rect><rect width=\"20\" height=\"3\"></rect><rect width=\"28\" height=\"3\"></rect><rect width=\"18\" height=\"3\"></rect><path></path></svg></div></article><article><div><div>03</div><h3>Voiceover Recording</h3><p>Runs in parallel with art direction, not after it. You choose from three to five professional voice samples matched to your brief. Recorded in a treated studio and delivered as a broadcast-quality WAV that becomes the timing track.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"20\" height=\"38\"></rect><path></path><path></path><rect width=\"4\" height=\"12\"></rect><rect width=\"4\" height=\"28\"></rect><rect width=\"4\" height=\"16\"></rect><rect width=\"4\" height=\"22\"></rect><rect width=\"4\" height=\"16\"></rect><rect width=\"4\" height=\"28\"></rect><rect width=\"4\" height=\"12\"></rect><rect width=\"4\" height=\"20\"></rect></svg></div></article><article><div><div>04</div><h3>Animation Production</h3><p>Every scene built from scratch, frame by frame or rigged depending on the style. Lip sync on every speaking character and motion curves adjusted by hand. A senior animator checks each scene against the storyboard.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"88\" height=\"54\"></rect><path></path><rect width=\"88\" height=\"6\"></rect><rect width=\"46\" height=\"6\"></rect><circle></circle><rect width=\"10\" height=\"5\"></rect><rect width=\"10\" height=\"5\"></rect><rect width=\"10\" height=\"5\"></rect></svg></div></article><article><div><div>05</div><h3>Sound Design and Final Delivery</h3><p>Licensed music, sound effects timed to motion, and mastering to broadcast loudness. You receive four cuts on the same day: 16:9 MP4, 16:9 MOV, 1:1 square and 9:16 vertical. Full commercial rights transfer on payment.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"52\" height=\"66\"></rect><rect width=\"28\" height=\"4\"></rect><rect width=\"20\" height=\"4\"></rect><rect width=\"24\" height=\"4\"></rect><rect width=\"7\" height=\"14\"></rect><rect width=\"7\" height=\"20\"></rect><rect width=\"7\" height=\"10\"></rect><circle></circle><path></path></svg></div></article></div><div><button type=\"button\">\nStart your project\n<svg><path></path></svg></button></div></div></section></div>",
+      "items": [
+        {
+          "title": "Strategy and Script",
+          "html": "<p>We define the messaging first: your audience, the one message that drives action, the tone, and the call to action. Then we write the full production script. A weak script produces a weak video regardless of animation quality.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Art Direction and Storyboard",
+          "html": "<p>Our art director sets the visual style guide, then produces a full storyboard showing every scene, camera angle and transition. You approve the visual story before any animation begins, which removes expensive revisions later.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Voiceover Recording",
+          "html": "<p>Runs in parallel with art direction, not after it. You choose from three to five professional voice samples matched to your brief. Recorded in a treated studio and delivered as a broadcast-quality WAV that becomes the timing track.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Animation Production",
+          "html": "<p>Every scene built from scratch, frame by frame or rigged depending on the style. Lip sync on every speaking character and motion curves adjusted by hand. A senior animator checks each scene against the storyboard.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Sound Design and Final Delivery",
+          "html": "<p>Licensed music, sound effects timed to motion, and mastering to broadcast loudness. You receive four cuts on the same day: 16:9 MP4, 16:9 MOV, 1:1 square and 9:16 vertical. Full commercial rights transfer on payment.</p><button type=\"button\">Read more</button>"
+        }
+      ],
+      "eyebrow": "Our Process"
+    },
+    {
+      "kind": "prose",
+      "heading": "What animation in Los Angeles actually costs",
+      "html": "<div><div><div><p>Pricing</p><h2>What animation in Los Angeles actually <span>costs</span></h2><p>Most studios will not give you a number without a discovery call. Asking an animation studio Los Angeles side what a video costs should not require a meeting. Explainer video pricing is published in full, both plans, factor by factor, so you can budget before you speak to anyone. 2D character work, motion graphics, 3D and anime are quoted on the brief within 24 hours.</p><div><table><thead><tr><th>Option</th><th>What is included</th></tr></thead><tbody><tr><td>Explainer, Standard</td><td>One complete 60 second animated explainer. Script, storyboard, custom animation, professional voiceover, sound design and revisions, all included.</td></tr><tr><td>Explainer, Pro</td><td>Everything in Standard, plus 60 to 90 second runtime, five revision rounds, social resizes, cutdowns, animated GIFs, still images and source files.</td></tr><tr><td>2D, motion graphics and anime</td><td>Quoted on the brief within 24 hours. Anime is quoted per finished minute. The schedule comes with the quote.</td></tr><tr><td>3D animation</td><td>Quoted per project because 3D runs on a separate rendering pipeline with different cost drivers.</td></tr></tbody></table></div><p><strong>Nothing is added later.</strong> No licensing fees, no renewal fees, no charge for the files you already paid to have made. The full factor by factor breakdown is on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>.</p><a href=\"/explainer-video-pricing/\">See explainer pricing</a></div><div><div><p>Have a brief already? Get it scoped.</p><p>Send it to the animation studio Los Angeles teams brief remotely and get a fixed price and a schedule, usually within 24 hours.</p></div><button type=\"button\">Get a free quote<svg><path></path></svg></button></div></div></div>",
+      "eyebrow": "Pricing"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "How to choose an animation studio in Los Angeles, including us",
+      "html": "<div><section><div><p>Buyer's Guide</p><h2>How to choose an animation studio in Los Angeles, <span>including us</span></h2><p>Search for an animation studio Los Angeles wide and you will find three very different kinds of business on the same results page.</p><div><div><h3>Feature and TV studios</h3><p>The names in the map pack, in Burbank, Glendale and Culver City. Built for series and films, with schedules to match. Brand briefs are not their focus.</p></div><div><h3>Commercial boutiques</h3><p>Design-led shops serving agencies and national campaigns. Excellent work, priced for it, and rarely willing to state a number before a call.</p></div><div><h3>Remote production studios</h3><p>Teams like ours, producing for Los Angeles without an office there. Feature-level craft on a brand budget, with explainer prices you can check first.</p></div></div><p>Whichever kind you shortlist, ask every candidate for the same six things before you sign. <strong>Compare the answers, not the showreels.</strong></p><ul><li><strong>Two or three examples from your own industry</strong>, not the general reel.</li><li><strong>A fixed-price proposal</strong> in writing, with every inclusion listed.</li><li><strong>A written schedule</strong>, stage by stage.</li><li><strong>Revision rounds per stage</strong>, and what counts as a change order.</li><li><strong>Ownership of the final video and the source files</strong>, stated in the contract.</li><li><strong>Who is assigned</strong>: the names and roles doing the work.</li></ul><p>For explainer briefs, <a href=\"/explainer-video-company-in-los-angeles/\">our Los Angeles explainer video buyer's guide</a> goes deeper.</p><div><button type=\"button\"><i>01</i>Price before a call</button><button type=\"button\"><i>02</i>File ownership</button><button type=\"button\"><i>03</i>Audio included</button><button type=\"button\"><i>04</i>Revisions</button><button type=\"button\"><i>05</i>Sector experience</button><button type=\"button\"><i>06</i>Storyboard approval</button></div><div><div><h3>Will you show me the price before a call?</h3><p>An animation studio Los Angeles buyers approach that will not state a range until it has qualified your budget is pricing you, not the project.</p><div><div><p>Red flag</p><p>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range.</p></div><div><p>Where we stand</p><p><strong>Both explainer plans published in full.</strong> Every other format quoted on the brief within 24 hours.</p></div></div></div><div><h3>Who owns the files when it is finished?</h3><p>Ask directly, and ask specifically whether editable source files are included. Plenty of studios retain the project files and charge an export fee later if you want the video changed.</p><div><div><p>Red flag</p><p>Ownership is not mentioned in the proposal, or source files appear as an upsell.</p></div><div><p>Where we stand</p><p><strong>Full ownership on delivery.</strong> No licensing or renewal fees. Source files on the Pro plan.</p></div></div></div><div><h3>Is voiceover and sound design inside the price?</h3><p>This is where cheap quotes hide. Professional voiceover casting, direction and recording, plus sound design and a music mix, often appear later as separate line items. A quote without them is not a cheaper video, it is an incomplete one.</p><div><div><p>Red flag</p><p>Audio listed as \"optional\" or \"client supplied\" anywhere in the scope.</p></div><div><p>Where we stand</p><p><strong>Included at both plan levels.</strong> Script, voiceover, sound design and music.</p></div></div></div><div><h3>How many revision rounds, and what happens after?</h3><p>Unlimited revisions is either untrue or priced in somewhere you cannot see. A fixed number of rounds at each stage, with a stated rate beyond them, is the honest structure.</p><div><div><p>Red flag</p><p>\"Unlimited revisions\" with no definition anywhere of what counts as one.</p></div><div><p>Where we stand</p><p><strong>Fixed rounds at every stage.</strong> Scope changes are flagged before they are billed, never after.</p></div></div></div><div><h3>Have you worked in my sector before?</h3><p>This matters in Los Angeles because the sectors are so far apart. A games publisher, a port software company, an aerospace start-up and a skincare brand each carry their own vocabulary, audience expectations and review process. An animation studio Los Angeles side learning your sector on your budget will take longer and get it wrong more often. <strong>Ask to see two projects from your own industry</strong>, not the general reel.</p><div><div><p>Red flag</p><p>Every example shown is from a different industry to yours.</p></div><div><p>Where we stand</p><p><strong>1,000+ videos</strong> delivered across entertainment, logistics, technology, consumer brands and more.</p></div></div></div><div><h3>Can I see the script and storyboard before animation?</h3><p>Any animation studio Los Angeles companies hire that animates before you approve a storyboard is setting up an expensive argument. Approval gates protect you far more than they protect the studio, because they are the only point in the process where changes are still cheap.</p><div><div><p>Red flag</p><p>The first thing you are shown is a near-finished animation.</p></div><div><p>Where we stand</p><p><strong>Script, then storyboard and style frames</strong>, both approved before a single frame is animated.</p></div></div></div><div><span>Question 01 of 06</span><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Feature and TV studios",
+          "html": "<p>The names in the map pack, in Burbank, Glendale and Culver City. Built for series and films, with schedules to match. Brand briefs are not their focus.</p>"
+        },
+        {
+          "title": "Commercial boutiques",
+          "html": "<p>Design-led shops serving agencies and national campaigns. Excellent work, priced for it, and rarely willing to state a number before a call.</p>"
+        },
+        {
+          "title": "Remote production studios",
+          "html": "<p>Teams like ours, producing for Los Angeles without an office there. Feature-level craft on a brand budget, with explainer prices you can check first.</p>"
+        },
+        {
+          "title": "Will you show me the price before a call?",
+          "html": "<p>An animation studio Los Angeles buyers approach that will not state a range until it has qualified your budget is pricing you, not the project.</p><div><div><p>Red flag</p><p>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range.</p></div><div><p>Where we stand</p><p><strong>Both explainer plans published in full.</strong> Every other format quoted on the brief within 24 hours.</p></div></div>"
+        },
+        {
+          "title": "Who owns the files when it is finished?",
+          "html": "<p>Ask directly, and ask specifically whether editable source files are included. Plenty of studios retain the project files and charge an export fee later if you want the video changed.</p><div><div><p>Red flag</p><p>Ownership is not mentioned in the proposal, or source files appear as an upsell.</p></div><div><p>Where we stand</p><p><strong>Full ownership on delivery.</strong> No licensing or renewal fees. Source files on the Pro plan.</p></div></div>"
+        },
+        {
+          "title": "Is voiceover and sound design inside the price?",
+          "html": "<p>This is where cheap quotes hide. Professional voiceover casting, direction and recording, plus sound design and a music mix, often appear later as separate line items. A quote without them is not a cheaper video, it is an incomplete one.</p><div><div><p>Red flag</p><p>Audio listed as \"optional\" or \"client supplied\" anywhere in the scope.</p></div><div><p>Where we stand</p><p><strong>Included at both plan levels.</strong> Script, voiceover, sound design and music.</p></div></div>"
+        },
+        {
+          "title": "How many revision rounds, and what happens after?",
+          "html": "<p>Unlimited revisions is either untrue or priced in somewhere you cannot see. A fixed number of rounds at each stage, with a stated rate beyond them, is the honest structure.</p><div><div><p>Red flag</p><p>\"Unlimited revisions\" with no definition anywhere of what counts as one.</p></div><div><p>Where we stand</p><p><strong>Fixed rounds at every stage.</strong> Scope changes are flagged before they are billed, never after.</p></div></div>"
+        },
+        {
+          "title": "Have you worked in my sector before?",
+          "html": "<p>This matters in Los Angeles because the sectors are so far apart. A games publisher, a port software company, an aerospace start-up and a skincare brand each carry their own vocabulary, audience expectations and review process. An animation studio Los Angeles side learning your sector on your budget will take longer and get it wrong more often. <strong>Ask to see two projects from your own industry</strong>, not the general reel.</p><div><div><p>Red flag</p><p>Every example shown is from a different industry to yours.</p></div><div><p>Where we stand</p><p><strong>1,000+ videos</strong> delivered across entertainment, logistics, technology, consumer brands and more.</p></div></div>"
+        },
+        {
+          "title": "Can I see the script and storyboard before animation?",
+          "html": "<p>Any animation studio Los Angeles companies hire that animates before you approve a storyboard is setting up an expensive argument. Approval gates protect you far more than they protect the studio, because they are the only point in the process where changes are still cheap.</p><div><div><p>Red flag</p><p>The first thing you are shown is a near-finished animation.</p></div><div><p>Where we stand</p><p><strong>Script, then storyboard and style frames</strong>, both approved before a single frame is animated.</p></div></div>"
+        }
+      ],
+      "eyebrow": "Buyer's Guide"
+    },
+    {
+      "kind": "prose",
+      "heading": "A century of American animation, made in Los Angeles",
+      "html": "<div><section><div><div><div><p>Los Angeles Animation Heritage</p><h2>A century of American animation, made in <span>Los Angeles</span></h2></div><div>Few cities have shaped what audiences expect from animation as much as Los Angeles. <strong>That history is the reason LA buyers are hard to impress</strong>, and why any animation studio Los Angeles companies hire is judged against a high bar.</div></div><div><div><p>1923</p><p>Disney Brothers Cartoon Studio founded, working from a garage in Los Feliz</p></div><div><p>1937</p><p>Snow White premieres at the Carthay Circle Theatre, the first cel animated feature film</p></div><div><p>1960</p><p>The Flintstones, the first animated series in prime time, from a Los Angeles studio</p></div></div><div><h3>Animation history made in Los Angeles</h3><p>Six milestones that explain why an animation studio Los Angeles buyers hire is held to a higher bar.</p><div><div><p>Snow White and the Seven Dwarfs</p><p>Disney, 1937</p></div><div><p>Bugs Bunny and Daffy Duck</p><p>Warner Bros., Termite Terrace era</p></div><div><p>The Flintstones</p><p>Hanna-Barbera, 1960</p></div><div><p>CalArts and classroom A113</p><p>Incorporated 1961</p></div><div><p>The Animation Guild</p><p>IATSE Local 839, since 1952</p></div><div><p>The Annie Awards</p><p>ASIFA-Hollywood, since 1972</p></div></div></div><p>On 16 October 1923, Walt and Roy Disney founded the Disney Brothers Cartoon Studio in Los Angeles, working at first out of a garage on Kingswell Avenue in Los Feliz. In 1940 the studio, today <a href=\"https://en.wikipedia.org/wiki/Walt_Disney_Animation_Studios\" target=\"_blank\" rel=\"noopener\">Walt Disney Animation Studios</a>, moved to a purpose-built lot on Buena Vista Street in Burbank. Between those dates, <a href=\"https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)\" target=\"_blank\" rel=\"noopener\">Snow White and the Seven Dwarfs</a> premiered at the Carthay Circle Theatre on 21 December 1937, the first animated feature film produced in the United States and the first cel animated feature film.</p><p>In the 1930s, a small building on the Warner Bros. Sunset lot in Hollywood, nicknamed <a href=\"https://en.wikipedia.org/wiki/Termite_Terrace\" target=\"_blank\" rel=\"noopener\">Termite Terrace</a>, housed Tex Avery's unit with Bob Clampett and Chuck Jones, and the creators of that era introduced Daffy Duck, Elmer Fudd, Bugs Bunny and Tweety. In 1957 William Hanna and Joseph Barbera founded <a href=\"https://en.wikipedia.org/wiki/Hanna-Barbera\" target=\"_blank\" rel=\"noopener\">Hanna-Barbera</a> in Los Angeles, and The Flintstones premiered on ABC in 1960 as the first animated series airing in prime time.</p><p>The craft also trains here. <a href=\"https://en.wikipedia.org/wiki/California_Institute_of_the_Arts\" target=\"_blank\" rel=\"noopener\">CalArts</a> was incorporated in 1961, with Walt and Roy O. Disney among its founders, and its character animation programme was founded in classroom A113. The Animation Guild, now headquartered in Burbank, has represented animation workers since 1952, and ASIFA-Hollywood has presented the Annie Awards since 1972. California's Film and Television Tax Credit now covers animated features for the first time in the programme's history, and the Governor's office announced the first animated awards in April 2026.</p><div><p>LA audiences grew up on feature animation. That is the bar your brand video is judged against, whether you are a port software company or a skincare launch.</p></div></div></section></div>",
+      "eyebrow": "Los Angeles Animation Heritage"
+    },
+    {
+      "kind": "prose",
+      "heading": "An animation studio Los Angeles wide, and across Southern California",
+      "html": "<div><section><div><div><div><p>Areas We Serve</p><h2>An animation studio Los Angeles wide, and across <span>Southern California</span></h2></div><div>Animation is produced digitally and reviewed through shared links, so an animation studio Los Angeles businesses work with remotely can serve a Playa Vista app team and a Long Beach terminal operator on identical terms, in the same week. <strong>Pricing never changes by neighbourhood, city or freeway exit.</strong> Santa Monica pays what Santa Clarita pays. Our <a href=\"/3d-animation/\">3D animation</a> and <a href=\"/anime-animation-studio-los-angeles/\">Los Angeles anime animation</a> services cover the same area. On the West Coast we also run a hub for <a href=\"/animation-studio-san-francisco/\">animation in San Francisco</a>.</div></div><div></div></div><p>Los Angeles neighbourhoods</p><div><div><span>Downtown LA</span><span>Arts District</span><span>Hollywood</span><span>Silver Lake</span><span>Echo Park</span><span>Los Feliz</span><span>Koreatown</span><span>Mid-Wilshire</span><span>Century City</span><span>Westwood</span><span>Venice</span><span>Playa Vista</span><span>San Pedro</span><span>Wilmington</span><span>Studio City</span><span>North Hollywood</span><span>Sherman Oaks</span><span>Downtown LA</span><span>Arts District</span><span>Hollywood</span><span>Silver Lake</span><span>Echo Park</span><span>Los Feliz</span><span>Koreatown</span><span>Mid-Wilshire</span><span>Century City</span><span>Westwood</span><span>Venice</span><span>Playa Vista</span><span>San Pedro</span><span>Wilmington</span><span>Studio City</span><span>North Hollywood</span><span>Sherman Oaks</span></div></div><p>Greater Los Angeles and Southern California</p><div><div><span>Santa Monica</span><span>Culver City</span><span>Burbank</span><span>Glendale</span><span>Pasadena</span><span>Beverly Hills</span><span>West Hollywood</span><span>El Segundo</span><span>Hawthorne</span><span>Torrance</span><span>Long Beach</span><span>Santa Clarita</span><span>Thousand Oaks</span><span>Irvine</span><span>Anaheim</span><span>Ontario</span><span>Santa Monica</span><span>Culver City</span><span>Burbank</span><span>Glendale</span><span>Pasadena</span><span>Beverly Hills</span><span>West Hollywood</span><span>El Segundo</span><span>Hawthorne</span><span>Torrance</span><span>Long Beach</span><span>Santa Clarita</span><span>Thousand Oaks</span><span>Irvine</span><span>Anaheim</span><span>Ontario</span></div></div></section></div>",
+      "eyebrow": "Areas We Serve"
+    },
+    {
+      "kind": "prose",
+      "heading": "Hiring an animation studio in Los Angeles, answered",
+      "html": "<div><section><div><p>Common Questions</p><h2>Hiring an animation studio in <span>Los Angeles</span>, answered</h2><p>Still have a question after this? Email <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a> and we reply within 24 hours.</p><div><button type=\"button\">\nHow much does an animation studio in Los Angeles cost?\n<svg><path></path></svg></button><div><p>Explainer video pricing is published in full on our <a href=\"/explainer-video-pricing/\">explainer video pricing</a> page, both plans, factor by factor, so you can budget without a call. Every other format, 2D, motion graphics, 3D and anime, is quoted on the brief within 24 hours.</p><p>A studio with a lot in Burbank or an office in Culver City carries that rent in every number it sends. An animation studio Los Angeles brands hire remotely does not, so more of the budget ends up on screen.</p></div></div><div><button type=\"button\">\nDo you have an office in Los Angeles?\n<svg><path></path></svg></button><div><p>No, and we will not pretend otherwise. Animation is made, reviewed and delivered on screens, so a Los Angeles address adds rent to your quote without adding anything to the video. As an animation studio Los Angeles brands work with remotely, we produce every format on the same terms as a local studio.</p></div></div><div><button type=\"button\">\nWhy not hire one of the big studios in Burbank or Glendale?\n<svg><path></path></svg></button><div><p>Because most of the famous animation studios in Los Angeles are built for series and films, and brand work is not their focus. The pull toward entertainment is getting stronger: California's Film and Television Tax Credit was expanded to include animated features for the first time in its history, and the Governor's office announced the first animated awards in April 2026. That gives senior animation talent in the region more feature work to choose from.</p><p>A product launch, a port software demo or a satellite explainer needs an animation studio Los Angeles marketers can book for commercial work alone, not one filling a gap between seasons.</p></div></div><div><button type=\"button\">\nWhich Los Angeles industries do you work with?\n<svg><path></path></svg></button><div><p>Four sectors shape most of the briefs an animation studio Los Angeles side receives: entertainment, streaming and games marketing; ports, trade and logistics around San Pedro, Wilmington and Long Beach; aerospace and space technology in El Segundo and the South Bay; and fashion, beauty and direct-to-consumer brands. Each briefs very differently. SaaS and fintech explainer work is covered on our <a href=\"/explainer-video-production-los-angeles/\">Los Angeles explainer video production</a> page.</p></div></div><div><button type=\"button\">\nCan you produce anime-style animation for an LA game or streaming brand?\n<svg><path></path></svg></button><div><p>Yes. We run a dedicated anime pipeline with genuine hand-drawn production, not a filter applied to vector artwork, and it is quoted per finished minute on the brief. It suits LA games and streaming audiences raised on Japanese animation. The full detail is on our <a href=\"/anime-animation-studio-los-angeles/\">anime for Los Angeles game and streaming brands</a> page.</p></div></div><div><button type=\"button\">\nCan the script survive an aerospace or defence review?\n<svg><path></path></svg></button><div><p>We write expecting one. Every aerospace or defence script is set up for the client's own legal and export-control reviewers: diagrams stay at the level of detail the client has already approved for public release, and anything that reads like a performance claim is flagged while it is still words on a page, when changing it costs nothing.</p><p>Your reviewers make the decisions. We do not offer compliance advice; we hand them a clean, clearly marked script so their review is quick.</p></div></div><div><button type=\"button\">\nWhat happens between brief and final file?\n<svg><path></path></svg></button><div><p>Discovery and script come first, then storyboard and style frames, then animation with voiceover and sound design, then revisions and delivery. Clients of this animation studio Los Angeles side approve each stage before the next begins, which is how the price stays fixed. An explainer video takes 3 to 4 weeks from approved brief to final file. 2D character work, motion graphics, 3D and anime are scheduled per project, and the schedule comes with your quote.</p></div></div><div><button type=\"button\">\nDo I own the video, and does pricing change between Santa Monica and the Valley?\n<svg><path></path></svg></button><div><p>You own the video in full on delivery. No licensing fees, no annual renewal, no restriction on running it as a paid ad or in any territory. Editable source files are included on the Pro explainer plan.</p><p>Pricing does not change by location. Santa Monica, Downtown, Pasadena, Long Beach or Sherman Oaks, anywhere in LA County or Southern California, the work costs the same. This animation studio Los Angeles clients brief from the Westside or the Valley charges every one of them identically.</p></div></div></div></section></div>",
+      "eyebrow": "Common Questions"
+    },
+    {
+      "kind": "prose",
+      "heading": "Book a Los Angeles animation studio call without the LA overhead",
+      "html": "<div><section><div><div><p>Free quote, no obligation</p><h2>Book a Los Angeles animation studio call without the <span>LA overhead</span></h2><p>If you are weighing a studio with a Burbank or Culver City address against a remote team, send us the brief first. This animation studio Los Angeles brands brief from Hollywood to Long Beach comes back within 24 hours with a scope, a schedule and a fixed price. If we are not the right fit for your project, we will tell you that instead.</p><div><button type=\"button\">\nGet your free quote\n<svg><path></path></svg></button><a href=\"/explainer-video-pricing/\">See pricing first</a></div><div><span><svg><path></path></svg>Fixed price, always</span><span><svg><path></path></svg>You own all files</span><span><svg><path></path></svg>1,000+ videos delivered</span><span><svg><path></path></svg>Reply within 24 hours</span></div></div></div></section></div>",
+      "eyebrow": "Free quote, no obligation"
+    }
+  ],
+  "date": "2026-10-24T19:40:15Z",
+  "modified": "2026-10-25T08:18:18Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}

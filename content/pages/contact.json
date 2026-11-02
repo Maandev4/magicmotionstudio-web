@@ -1,0 +1,293 @@
+{
+  "path": "/contact/",
+  "wpId": 1453,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Start a Project | Magic Motion Studio",
+    "description": "Tell us about your project. We reply within 24 hours with a scope and fixed price. No obligations, no quote wall. Free 30-min strategy call available.",
+    "canonical": "https://magicmotionstudio.com/contact/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Contact",
+      "og:description": " Get in Touch Start your animation project today. Tell us about your project and we will get back to you within 24 hours with a scope, timeline, and fixed price. No obligations, no hourly",
+      "og:url": "https://magicmotionstudio.com/contact/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-02T11:52:44+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Contact",
+      "og:image:type": "image/png",
+      "article:published_time": "2020-04-30T11:12:41+00:00",
+      "article:modified_time": "2026-10-02T11:52:44+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Start a Project | Magic Motion Studio",
+      "twitter:description": "Tell us about your project. We reply within 24 hours with a scope and fixed price. No obligations, no quote wall. Free 30-min strategy call available.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "Less than a minute"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/contact/#webpage",
+          "url": "https://magicmotionstudio.com/contact/",
+          "name": "Start a Project | Magic Motion Studio",
+          "datePublished": "2020-04-30T11:12:41+00:00",
+          "dateModified": "2026-10-02T11:52:44+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Start a Project | Magic Motion Studio",
+          "datePublished": "2020-04-30T11:12:41+00:00",
+          "dateModified": "2026-10-02T11:52:44+00:00",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Tell us about your project. We reply within 24 hours with a scope and fixed price. No obligations, no quote wall. Free 30-min strategy call available.",
+          "name": "Start a Project | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/contact/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/contact/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/contact/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "name": "Contact Magic Motion Studio",
+      "url": "https://magicmotionstudio.com/contact/",
+      "description": "Get in touch with Magic Motion Studio for a free quote on your animation or explainer video project.",
+      "mainEntity": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com",
+        "email": "info@magicmotionstudio.com",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "info@magicmotionstudio.com",
+          "availableLanguage": "English"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com/",
+          "logo": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png",
+          "email": "info@magicmotionstudio.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Jamaica Ave",
+            "addressLocality": "Woodhaven",
+            "addressRegion": "NY",
+            "postalCode": "11421",
+            "addressCountry": "US"
+          },
+          "areaServed": {
+            "@type": "GeoShape",
+            "name": "Worldwide"
+          },
+          "description": "Magic Motion Studio is an animated explainer video production company based in Woodhaven, New York. We produce 2D animation, motion graphics, anime-style video, and corporate explainer videos for brands worldwide. Starting at $1,500 with a 3 to 4 week delivery timeline.",
+          "priceRange": "$1,500 – $3,000",
+          "currenciesAccepted": "USD",
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "sameAs": []
+        },
+        {
+          "@type": "ContactPage",
+          "@id": "https://magicmotionstudio.com/contact/#webpage",
+          "url": "https://magicmotionstudio.com/contact/",
+          "name": "Contact Magic Motion Studio | Get a Free Animation Quote",
+          "description": "Get a fixed-price quote for your animated explainer video. Tell us about your project and we will respond within 24 hours. No obligations, no hourly rates.",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "about": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Contact",
+              "item": "https://magicmotionstudio.com/contact/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Start your animation project today.",
+  "h1Html": "Start your <span class=\"acc\">animation</span> project today.",
+  "title": "Contact",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div>Get in Touch</div><div></div><p>Tell us about your project and we will get back to you within 24 hours with a scope, timeline, and fixed price. No obligations, no hourly rates.</p><div><div><div><svg><rect width=\"12\" height=\"10\"></rect><polyline></polyline></svg> Our email </div><a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a><p>We reply within 24 hours</p></div><div><div><svg><rect width=\"10\" height=\"12\"></rect><line></line></svg> Book a call </div><a href=\"https://calendly.com/masoodusman04/30min\" target=\"_blank\" rel=\"noopener\">Free 30-min strategy call</a><p>Pick a time that works for you</p></div><div><div><svg><circle></circle><polyline></polyline></svg> Response time </div><span>Within 24 hours</span><p>Monday to Friday, 9am to 6pm EST</p></div><div><div><svg><path></path><circle></circle></svg> Our location </div><span>Woodhaven, New York</span><p>Jamaica Ave, Woodhaven, NY 11421, US</p></div></div></div><div><div><div><div><svg><polyline></polyline></svg></div><h3>Message sent!</h3><p>Thanks for reaching out. We will review your brief and get back to you within 24 hours with a scope and fixed-price quote.</p></div><div data-form=\"cntForm\"><p>Please tell us a little about your project so we can quote accurately.</p><p>We will get back to you within 24 hours</p><p>Something went wrong. Please email us at info@magicmotionstudio.com</p></div></div></div></div></section></div>"
+    }
+  ],
+  "date": "2020-04-30T11:12:41Z",
+  "modified": "2026-10-02T11:52:44Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Contact"
+  }
+}

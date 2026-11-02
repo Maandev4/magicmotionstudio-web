@@ -1,0 +1,432 @@
+{
+  "path": "/how-to-brief-an-anime-studio/",
+  "wpId": 31221,
+  "type": "post",
+  "template": "post",
+  "seo": {
+    "title": "How to Brief an Anime Studio: What Studios Need to Start",
+    "description": "How to brief an anime studio: the 8 required elements, artstyle direction, character design requirements, common mistakes, and a ready-to-use brief template.",
+    "canonical": "https://magicmotionstudio.com/how-to-brief-an-anime-studio/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "How to Brief an Anime Studio",
+      "og:description": " Anime Production Guide How to Brief an Anime Studio:Everything the Studio Needs Before Production Starts Knowing how to brief an anime studio correctly is the single most important thing a client can do before a project begins. The brief is not a formality. It",
+      "og:url": "https://magicmotionstudio.com/how-to-brief-an-anime-studio/",
+      "og:site_name": "Magic Motion Studio",
+      "article:section": "Anime",
+      "og:updated_time": "2026-09-23T22:16:53+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/09/how-to-brief-an-anime-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/09/how-to-brief-an-anime-studio.jpg",
+      "og:image:width": "1536",
+      "og:image:height": "1024",
+      "og:image:alt": "How to Brief an Anime Studio",
+      "og:image:type": "image/jpeg",
+      "article:published_time": "2026-09-23T22:16:29+00:00",
+      "article:modified_time": "2026-09-23T22:16:53+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "How to Brief an Anime Studio: What Studios Need to Start",
+      "twitter:description": "How to brief an anime studio: the 8 required elements, artstyle direction, character design requirements, common mistakes, and a ready-to-use brief template.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/09/how-to-brief-an-anime-studio.jpg",
+      "twitter:label1": "Written by",
+      "twitter:data1": "magicmotionstudio.com",
+      "twitter:label2": "Time to read",
+      "twitter:data2": "27 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/how-to-brief-an-anime-studio/#webpage",
+          "url": "https://magicmotionstudio.com/how-to-brief-an-anime-studio/",
+          "name": "How to Brief an Anime Studio: What Studios Need to Start",
+          "datePublished": "2026-09-23T22:16:29+00:00",
+          "dateModified": "2026-09-23T22:16:53+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "How to Brief an Anime Studio: What Studios Need to Start",
+          "keywords": "How to Brief an Anime Studio",
+          "datePublished": "2026-09-23T22:16:29+00:00",
+          "dateModified": "2026-09-23T22:16:53+00:00",
+          "articleSection": "Anime",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "How to brief an anime studio: the 8 required elements, artstyle direction, character design requirements, common mistakes, and a ready-to-use brief template.",
+          "name": "How to Brief an Anime Studio: What Studios Need to Start",
+          "@id": "https://magicmotionstudio.com/how-to-brief-an-anime-studio/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/how-to-brief-an-anime-studio/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/how-to-brief-an-anime-studio/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "How to Brief an Anime Studio",
+      "url": "https://magicmotionstudio.com/how-to-brief-an-anime-studio/",
+      "datePublished": "2026-09-23T22:16:29+00:00",
+      "dateModified": "2026-09-23T22:16:53+00:00",
+      "description": "Anime Production Guide How to Brief an Anime Studio:Everything the Studio Needs Before Production Starts Knowing how to brief an anime studio correctly is the single most important thing a&hellip;",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://magicmotionstudio.com/how-to-brief-an-anime-studio/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "How to Brief an Anime Studio: Everything the Studio Needs Before Production Starts",
+          "description": "A complete guide to how to brief an anime studio: the 8 required brief elements, anime-specific artstyle direction, character design requirements, the brief information hierarchy, common mistakes, and a ready-to-use brief template.",
+          "datePublished": "2026-09-23",
+          "dateModified": "2026-09-23",
+          "author": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://magicmotionstudio.com/wp-content/uploads/2024/01/magic-motion-studio-logo.png"
+            }
+          },
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://magicmotionstudio.com/how-to-brief-an-anime-studio/"
+          },
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2026/09/how-to-brief-an-anime-studio.jpg",
+            "width": 1200,
+            "height": 628
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How long should an anime studio brief be?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An anime studio brief should be long enough to answer all eight required elements clearly and short enough that a producer can read it in under ten minutes. In practice, that means one to three pages of written content plus any attached visual references, scripts, or existing character art. A brief that runs longer than three pages of prose is usually a sign that internal alignment has not yet been reached. The brief is where you communicate a decision already made, not where you figure out what you want. Separate your brief document from your reference folder and attach references as a supporting package, not embedded throughout the brief text."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should I include my budget in the anime brief?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Withholding your budget from an anime studio wastes everyone's time. Studios pitch creative solutions based on what is achievable within your budget. Without that number, a studio either produces a proposal for a project you cannot afford, or produces a conservative proposal that undersells what your budget could actually achieve. Neither outcome serves you. Sharing your budget does not mean the studio will spend every dollar of it. It means the studio can tell you immediately whether your goals are achievable in your budget range, and where tradeoffs would need to be made if they are not."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What style references work best for an anime brief?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The most useful style references for an anime brief are specific: name the studio, director, or series whose aesthetic you are pointing at, and explain which specific quality you want the studio to draw from. For example, 'the colour palette approach of Studio Ghibli's forest environments' is a precise reference. 'Something like anime' is not. Strong anime style references use established studios and directors such as Ufotable for cinematic compositing and particle effects, Studio Trigger for bold line work and dynamic staging, Kyoto Animation for soft colour palettes and expressive face acting, or Masaaki Yuasa for loose fluid movement and colour expressionism. Annotate each reference with a short note explaining what specifically you want from it, so the studio knows what to interpret and what to replicate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need a finished script before sending an anime brief?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. A finished script is not required to send an initial brief, but the brief must include at minimum a clear story summary covering the premise, key characters, tone, and intended outcome of the animation. Studios can begin concept development, character design discussions, and timeline scoping from a strong summary. However, if you are commissioning a short film, a music video, or a pilot, the full script should be finalized and locked before the storyboard phase begins. Changes to the script after storyboard or animatic approval trigger reshoots that are expensive in both time and budget. The brief gets the project started. The locked script is what production runs from."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I brief a studio specifically for an anime pilot?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Briefing a studio for an anime pilot requires everything in a standard anime brief plus three additional elements: a complete series bible covering world-building, character arcs, and episode outlines for three to five future episodes beyond the pilot; the intended pilot runtime and format (proof-of-concept clip, short independent pilot, or broadcast-length pilot); and the intended distribution path, meaning whether the pilot is for a streaming platform pitch, a crowdfunding campaign, festival submission, or internal development use. The distribution path affects production quality targets, delivery formats, and timeline. A pilot brief without a series bible tells the studio what the first episode is but not why it matters as the opening of a larger series."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What happens if I change the brief after production has started?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Changes to a brief after production has started are the most common cause of cost overruns and schedule delays in anime production. In a frame-by-frame animation pipeline, work is sequential: key animation depends on approved character designs, in-betweening depends on approved key animation, compositing depends on approved backgrounds. A change that reaches back to character design after in-betweening has begun invalidates every drawing done since the change point. Most studios price change requests separately from the original brief and issue change orders. These are time and cost additions, not included in the original agreement. The most effective way to avoid change costs is to lock every element of the brief, especially script and character designs, before the production phase begins."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Anime Animation Studio",
+              "item": "https://magicmotionstudio.com/anime-animation-studio/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "How to Brief an Anime Studio",
+              "item": "https://magicmotionstudio.com/how-to-brief-an-anime-studio/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "How to Brief an Anime Studio:Everything the Studio Needs Before Production Starts",
+  "h1Html": "How to Brief an <span class=\"pac\">Anime Studio:</span><br>Everything the Studio Needs Before Production Starts",
+  "title": "How to Brief an Anime Studio",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><p>Anime Production Guide</p><div></div><p>Knowing how to brief an anime studio correctly is the single most important thing a client can do before a project begins. The brief is not a formality. It is the document that determines whether your production runs on schedule or goes through six rounds of revisions trying to recover what should have been decided before work started.</p><div><p>Quick Answer</p><p><strong>To brief an anime studio correctly, your document needs eight elements: project purpose and primary goal, target audience, story summary or script, visual style direction using anime-specific references, character design requirements, disclosed budget, specific timeline with delivery milestones, and technical deliverable formats.</strong> Every element on that list is required. Missing any one of them forces the studio to make assumptions during production, and correcting those assumptions after animation has started costs more than writing the brief properly at the start. This guide covers how to brief an anime studio on each element, what makes anime briefs different from general animation briefs, and what to expect from the studio after the brief is sent.</p></div><div><div><div><span>8</span></div><div>required elements in every complete anime studio brief</div></div><div><div>3-6</div><div>extra revision rounds triggered by a vague or incomplete brief</div></div><div><div><span>4-6</span></div><div>weeks minimum from script sign-off to production start</div></div><div><div>5</div><div>brief mistakes responsible for most anime production delays</div></div></div><nav><p>Contents</p><ol><li><a href=\"#why-different\">Why Anime Briefs Are Different</a></li><li><a href=\"#eight-elements\">The 8 Required Brief Elements</a></li><li><a href=\"#style-direction\">How to Give Artstyle Direction</a></li><li><a href=\"#character-design\">Character Design Requirements</a></li><li><a href=\"#info-hierarchy\">The Brief Information Hierarchy</a></li><li><a href=\"#mistakes\">5 Brief Mistakes That Cause Delays</a></li><li><a href=\"#template\">Anime Studio Brief Template</a></li><li><a href=\"#after-brief\">What Happens After You Send the Brief</a></li><li><a href=\"#faq\">FAQ</a></li></ol></nav><div><img src=\"/wp-content/uploads/2026/09/how-to-brief-an-anime-studio.jpg\" alt=\"how to brief an anime studio showing a client brief document with style references character design notes and production timeline\" loading=\"eager\" title=\"How to Brief an Anime Studio 2\"></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/how-to-brief-an-anime-studio.jpg",
+          "title": "how to brief an anime studio showing a client brief document with style references character design notes and production timeline"
+        }
+      ]
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Why Anime Briefs Are Different from General Animation Briefs",
+      "html": "<div><section><div><p>Foundations</p><h2>Why Anime Briefs Are Different from General Animation Briefs</h2><p>Most guides on how to brief an <a href=\"/2d-animation-studio/\" title=\"animation studio\">animation studio</a> are written for general commercial animation: <a href=\"/explainer-video-production/\" title=\"explainer videos\">explainer videos</a>, <a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a>, 3D product renders. That content is not useless, but it misses the specific requirements of anime production. When you need to know how to brief an anime studio specifically, you are entering a <a href=\"/what-is-frame-by-frame-animation/\" rel=\"noopener\">frame-by-frame animation</a> pipeline with very different production parameters, and a brief that works for a motion graphics studio will leave an anime studio with critical gaps.</p><h3>The Frame-by-Frame Production Difference</h3><p>In a frame-by-frame anime pipeline, work is sequential and irreversible in a way that rig-based or motion graphics production is not. Character designs must be locked before key animation begins. Key animation must be approved before in-betweening begins. In-betweening must be completed before cleanup and color begins. A change request that reaches back two stages costs every hour of work done since the change point. This makes the brief more critical in anime than in other animation formats because the cost of a late decision is directly proportional to how far through the pipeline the project has already moved.</p><h3>Artstyle Direction Requires Anime-Specific Language</h3><p>A general animation brief typically asks for a mood board or a reference reel. In anime production, that approach produces ambiguous results because the word \"anime\" covers dozens of distinct visual traditions. The brief needs to point at specific studios, directors, series, or eras rather than the broad category. A client who says \"make it look like anime\" has told the studio almost nothing. A client who says \"the colour palette approach of Kyoto Animation with the linework weight of Studio Trigger\" has communicated a precise and actionable direction.</p><h3>Character Design Is a Deliverable, Not a Preference</h3><p>In general commercial animation, character design is often handled as part of the studio's creative development. In anime production, character design sheets (settei) are production-critical documents that every animator on the project references throughout. A brief that does not clearly define what character design information is being provided, what is being commissioned, and what proportion and style parameters apply forces the studio to develop these specifications independently, then revise them once the client sees the output. The brief should eliminate that cycle before it starts.</p><div><p>Industry Reality</p><p>Multiple studio producers cite the same root cause for most problem productions: \"Most animation projects that go wrong do not go wrong in production. They go wrong in the brief.\" A clear, complete brief is not administrative overhead. It is the single most cost-effective thing a client can produce before the first invoice is paid.</p></div></div></section></div>",
+      "items": [
+        {
+          "title": "The Frame-by-Frame Production Difference",
+          "html": "<p>In a frame-by-frame anime pipeline, work is sequential and irreversible in a way that rig-based or motion graphics production is not. Character designs must be locked before key animation begins. Key animation must be approved before in-betweening begins. In-betweening must be completed before cleanup and color begins. A change request that reaches back two stages costs every hour of work done since the change point. This makes the brief more critical in anime than in other animation formats because the cost of a late decision is directly proportional to how far through the pipeline the project has already moved.</p>"
+        },
+        {
+          "title": "Artstyle Direction Requires Anime-Specific Language",
+          "html": "<p>A general animation brief typically asks for a mood board or a reference reel. In anime production, that approach produces ambiguous results because the word \"anime\" covers dozens of distinct visual traditions. The brief needs to point at specific studios, directors, series, or eras rather than the broad category. A client who says \"make it look like anime\" has told the studio almost nothing. A client who says \"the colour palette approach of Kyoto Animation with the linework weight of Studio Trigger\" has communicated a precise and actionable direction.</p>"
+        },
+        {
+          "title": "Character Design Is a Deliverable, Not a Preference",
+          "html": "<p>In general commercial animation, character design is often handled as part of the studio's creative development. In anime production, character design sheets (settei) are production-critical documents that every animator on the project references throughout. A brief that does not clearly define what character design information is being provided, what is being commissioned, and what proportion and style parameters apply forces the studio to develop these specifications independently, then revise them once the client sees the output. The brief should eliminate that cycle before it starts.</p><div><p>Industry Reality</p><p>Multiple studio producers cite the same root cause for most problem productions: \"Most animation projects that go wrong do not go wrong in production. They go wrong in the brief.\" A clear, complete brief is not administrative overhead. It is the single most cost-effective thing a client can produce before the first invoice is paid.</p></div>"
+        }
+      ],
+      "eyebrow": "Foundations"
+    },
+    {
+      "kind": "prose",
+      "heading": "The 8 Elements Every Anime Studio Brief Must Include",
+      "html": "<div><section><div><p>The Core Brief</p><h2>The 8 Elements Every Anime Studio Brief Must Include</h2><p>When you brief an anime studio for the first time or the tenth, these eight elements are not optional. A brief that omits any one of them is an incomplete brief, regardless of how long or detailed the rest of it is. Each element is listed here with a description of what it must contain and why it matters to the production.</p><div><div><div><span>01</span></div><div><span>Required</span><h4>Project Purpose and Primary Goal</h4><p>State what the animation is for and establish one primary goal. The project may have secondary goals, but the brief must name a single primary outcome. Is this a brand awareness video for social media? A pilot episode intended for streaming platform acquisition? A product explainer for a SaaS onboarding sequence? An internal training video? The primary goal informs every creative decision the studio makes, including tone, pacing, level of animation detail, and the structure of the call to action at the end. A brief with three equally weighted goals is a brief with no goal.</p></div></div><div><div><span>02</span></div><div><span>Required</span><h4>Target Audience</h4><p>Define the audience with specificity: age range, platform context (the person watching at home on a streaming platform versus the person watching at their desk in a software product have different attention spans and visual expectations), existing familiarity with anime as a format, and any demographic detail relevant to the message. Audience definition informs animation style, pacing, dialogue density, and visual complexity. A 90-second anime-style brand video aimed at 25 to 34 year old tech professionals is produced differently from a 10-minute anime pilot aimed at 16 to 22 year old genre enthusiasts.</p></div></div><div><div><span>03</span></div><div><span>Required</span><h4>Story Summary or Script</h4><p>The brief must include at minimum a clear story summary covering premise, key characters, tone, and the intended arc of the animation. If you have a complete script, include it. If the script is still in development, include the most detailed summary you have and note the script's expected completion date. The studio needs this to scope the project accurately: number of scenes, character count, location count, action complexity, and dialogue volume all feed directly into production timeline and cost estimates. A brief without any story information cannot produce an accurate proposal.</p></div></div><div><div><span>04</span></div><div><span>Required</span><h4>Visual Style Direction</h4><p>This is the element most clients get wrong. Visual style direction for an anime brief must be specific to anime production. Include named studio or director references, specific series that represent the aesthetic you are targeting, and annotations on each reference explaining what quality you want from it. See the full section on artstyle direction below for exactly how to do this. Submitting a general mood board of live-action cinematography, illustration, or photography without any anime-specific reference leaves the studio with too much interpretive latitude and too little creative guidance.</p></div></div><div><div><span>05</span></div><div><span>Required</span><h4>Character Design Requirements</h4><p>State the number of main characters and secondary characters, their age range and gender presentation, personality archetype, and any specific physical descriptors (hair colour and length, build, signature accessories, clothing style). If characters already exist as concept art or finished designs, include those files. If the studio is designing from scratch, note whether existing character art from a different artist is being used as a starting point. State the proportion and style target: realistic, shonen, josei, moe, chibi, or a specific series as reference. See the full section on character design requirements below.</p></div></div><div><div><span>06</span></div><div><span>Required</span><h4>Budget (Disclosed)</h4><p>Share your budget. Withholding it on the assumption that it gives you negotiating advantage is the most common brief mistake clients make, and it costs time on both sides. A studio that knows your budget can immediately tell you whether your goals are achievable within it, where tradeoffs would need to be made if they are not, and what the production would look like at the budget you have. A studio working from an undisclosed budget has to present a proposal that may be completely misaligned with your financial reality, then renegotiate from scratch. That process costs weeks and produces frustration rather than production.</p></div></div><div><div><span>07</span></div><div><span>Required</span><h4>Timeline and Delivery Milestones</h4><p>\"As soon as possible\" is not a timeline. Professional anime studios require four to six weeks from script sign-off as a minimum for a short-format production, and 12 to 24 months for a full pilot episode. Your brief must include a specific delivery date and any fixed milestones, such as a product launch date, a conference, a streaming release window, or a crowdfunding campaign launch. If the deadline is fixed, state it clearly so the studio can tell you whether it is achievable. If the deadline is flexible, state that too, because it may allow for a phased approach that produces better creative output than a compressed timeline.</p></div></div><div><div><span>08</span></div><div><span>Required</span><h4>Deliverables and Technical Formats</h4><p>State the final deliverable formats required for your intended distribution path. Social media platforms, streaming services, television broadcast, cinema, web embedding, and app integration all have different technical specifications. Include aspect ratio (16:9, 9:16, 1:1), resolution (1080p, 4K), frame rate, audio specification (stereo, 5.1), subtitle or caption requirements, and whether you need multiple aspect ratio versions of the same production. Missing deliverable specifications discovered after production is complete require re-render and re-export work that adds time and cost to the project close-out.</p></div></div></div></div></section></div>",
+      "eyebrow": "The Core Brief"
+    },
+    {
+      "kind": "prose",
+      "heading": "How to Give Artstyle Direction That Actually Works",
+      "html": "<div><section><div><p>Artstyle Guidance</p><h2>How to Give Artstyle Direction That Actually Works</h2><p>Artstyle direction is the element where most clients who need to brief an anime studio for the first time underperform. Getting this right is what separates a brief that produces one concept round from one that produces six. The problem is not a lack of vision. It is a lack of shared vocabulary. The brief needs to use reference points the studio can act on, and in anime production, the most actionable references are specific studios, directors, series, and eras rather than general descriptors like \"clean\" or \"dynamic.\"</p><p>The anime tradition spans decades and dozens of distinct visual signatures. Understanding which one applies to your project is the core task of artstyle direction. Below are the most commonly referenced production signatures and what they communicate to an anime studio.</p><div><div><span>Ufotable</span><h4>Cinematic Compositing and Particle Effects</h4><p>Ufotable productions such as Demon Slayer and Fate/Zero are defined by seamless blending of 2D character art with dynamic 3D environments, digital particle effects, cinematic lighting, and high-contrast shadow volumes. Referencing Ufotable tells a studio you want a visually dense, effects-heavy aesthetic with a cinematic colour grade.</p><p><strong>Best used for:</strong> action sequences, fantasy properties, brand content targeting mature anime audiences</p></div><div><span>Studio Trigger</span><h4>Bold Linework, Dynamic Staging, Speed</h4><p>Studio Trigger productions such as Gurren Lagann and Kill la Kill are defined by exaggerated proportions, thick bold outlines, extreme action poses, speed lines, and a deliberately graphic quality. Trigger animation prizes kinetic energy over anatomical realism. Referencing Trigger tells a studio you want expressiveness and impact over polish.</p><p><strong>Best used for:</strong> action trailers, game marketing, high-energy brand videos, youth-targeted content</p></div><div><span>Kyoto Animation</span><h4>Soft Palettes, Detail, Expressive Face Acting</h4><p>Kyoto Animation productions such as A Silent Voice and Violet Evergarden are defined by gentle colour palettes with high internal detail, exceptionally expressive facial animation, smooth fluid movement, and carefully composed backgrounds with natural lighting. Referencing KyoAni tells a studio you want emotional depth and visual refinement over spectacle.</p><p><strong>Best used for:</strong> character-driven stories, emotional brand narratives, healthcare and education content</p></div><div><span>Studio Ghibli</span><h4>Watercolour Backgrounds, Natural Warmth</h4><p>Studio Ghibli productions such as Spirited Away and My Neighbour Totoro are defined by hand-painted watercolour backgrounds, naturalistic environmental detail, warm colour temperatures, and gentle, observational character movement. Ghibli animation prioritises atmosphere and emotional honesty over technical complexity. Referencing Ghibli tells a studio you want warmth, craft, and naturalism.</p><p><strong>Best used for:</strong> children's content, environmental messaging, lifestyle brands, food and travel</p></div></div><h3>How to Annotate Style References in the Brief</h3><p>Including reference images or series names without annotation produces ambiguous results. The studio cannot know which specific quality in a reference you want them to draw from. Add a short note to each reference that states precisely what you want from it. The format that works is: \"Reference: [Series name or studio]. I want: [specific quality]. I do not want: [adjacent quality to avoid].\"</p><p>For example: \"Reference: Kyoto Animation, A Silent Voice. I want the soft colour palette and the detail level of the background art. I do not want the same emotional register or the watercolour wash technique. We need a more graphic, contemporary look at the same quality level.\" That annotation takes thirty seconds to write and eliminates two rounds of concept revisions.</p><p>For further context on what authentic <a href=\"/what-is-anime-animation/\" rel=\"noopener\">anime animation</a> production looks like across different styles and formats, our guide to <a href=\"/anime-animation-studio/\" title=\"anime animation\">anime animation</a> covers the major production categories in detail.</p></div></section></div>",
+      "eyebrow": "Artstyle Guidance"
+    },
+    {
+      "kind": "prose",
+      "heading": "Character Design Requirements in the Anime Brief",
+      "html": "<div><section><div><p>Character Requirements</p><h2>Character Design Requirements in the Anime Brief</h2><p>Character design is the most production-critical visual element when you brief an anime studio. It is the element that most directly determines production timeline and cost after the budget itself. Every animator on the project works from the character design sheets (settei) throughout production. Incomplete character design information in the brief means the studio either commissions full character development without knowing your expectations, or begins production on a character design that does not match what you had in mind and must be revised mid-pipeline.</p><h3>What Character Information the Brief Needs</h3><div><div><h4>Character Inventory</h4><p>State the total number of main characters, supporting characters, and background or incidental characters that appear in the animation. Each unique character requires a design pass. More characters means more pre-production time and a higher cost for the design phase. If characters are already designed, specify whether you are providing finalized turnaround sheets (settei) or concept art that still requires production-standard model sheet development.</p></div><div><h4>Proportion and Style Target</h4><p>Specify the proportion style: realistic (closer to 7 to 8 head heights), shonen or action (5 to 6 head heights, muscular), josei or drama (slim proportions, detailed facial features), moe (large eyes, small features, 4 to 5 head heights), or chibi (2 to 3 head heights, exaggerated cuteness). Each requires a different design approach. Reference a specific series or character type if the terminology is unfamiliar, such as \"proportions similar to Naruto characters\" or \"more realistic, like Vinland Saga.\"</p></div><div><h4>Physical Descriptors</h4><p>For each main character, include the essential physical details the designer needs to begin work: age range, gender presentation, approximate height or build, hair colour and length, eye colour, distinguishing features (scars, accessories, unusual physical traits), and clothing style. These do not need to be exhaustive. They need to be specific enough that two designers given the same brief would produce designs that share the same character identity.</p></div><div><h4>Existing Assets and IP Considerations</h4><p>If characters originate from an existing IP, manga, game, or prior production, include all available reference art and note what degree of faithfulness to the original design is required. If the brief is for an original character with no prior visual development, note that clearly. If brand characters or mascots are being adapted into <a href=\"/anime-animation-studio/\" title=\"anime style\">anime style</a>, include the original brand guidelines and state whether the character's proportions or colour palette can be adjusted to suit the anime aesthetic.</p></div></div><p>For context on how studios in the US approach original anime character development and what standards they hold character design work to, see our analysis of the <a href=\"/best-anime-animation-studios-usa/\" rel=\"noopener\">best anime animation studios in the USA</a>.</p></div></section></div>",
+      "eyebrow": "Character Requirements"
+    },
+    {
+      "kind": "prose",
+      "heading": "The Brief Information Hierarchy: Critical, Helpful, and Harmful",
+      "html": "<div><section><div><p>Brief Structure</p><h2>The Brief Information Hierarchy: Critical, Helpful, and Harmful</h2><p>Not all information in a brief carries equal value. Knowing how to brief an anime studio means knowing what the studio cannot work without, what makes their job easier when you include it, and what actually impedes the creative process when over-specified. The hierarchy below separates these three categories.</p><div><div><span>Critical</span><h4>Production cannot start without these</h4><ul><li>Project purpose and single primary goal</li><li>Target audience with platform context</li><li>Story summary or locked script</li><li>Visual style direction with anime references</li><li>Character count and core descriptors</li><li>Disclosed budget range</li><li>Delivery date and fixed milestones</li><li>Final deliverable formats and specs</li></ul></div><div><span>Helpful</span><h4>Reduces revision rounds when included</h4><ul><li>Annotated mood board with anime references</li><li>Existing brand guidelines or colour palette</li><li>Voice direction notes (tone, accent, energy)</li><li>Music direction (tempo, genre, mood)</li><li>Competitor or comparable productions to avoid</li><li>Intended distribution platform (YouTube, streaming, social)</li><li>Series bible if this is a pilot project</li><li>Internal stakeholder approval chain</li></ul></div><div><span>Harmful</span><h4>Over-specification that slows production</h4><ul><li>Shot-by-shot direction before storyboard phase</li><li>Prescriptive colour codes before concept art</li><li>Mandated software or toolchain requirements</li><li>Scene-level timing locked before animatic</li><li>Dialogue scripted to exact frame timing</li><li>Style references with zero annotation</li><li>Multiple conflicting internal visions in one document</li><li>Brand guidelines that override creative judgment entirely</li></ul></div></div><p>The \"Harmful\" category requires context. None of those items is wrong to think about or discuss with the studio once the relationship is established. They become a problem specifically in the initial brief document. The reason to understand how to brief an anime studio at this level of precision is to avoid spending production budget on misalignments that a better brief would have prevented. They become harmful when they arrive in the brief as locked requirements before the studio has had the opportunity to apply their creative judgment. The brief describes the what and the why. It leaves the how to the studio. Over-specifying the how produces a video that was always going to look exactly like the brief, with all of the brief's limitations built in.</p></div></section></div>",
+      "eyebrow": "Brief Structure"
+    },
+    {
+      "kind": "prose",
+      "heading": "5 Brief Mistakes That Slow Every Anime Production Down",
+      "html": "<div><section><div><p>What Goes Wrong</p><h2>5 Brief Mistakes That Slow Every Anime Production Down</h2><p>These five mistakes appear repeatedly across anime commissions of all sizes. Each one is preventable when you know how to brief an anime studio using the structured approach in this guide. Each one, when it occurs, adds weeks to the production timeline and cost to the final invoice. Each one, when it occurs, adds weeks to the production timeline and cost to the final invoice.</p><div><div><div><span>01</span></div><div><h4>\"Make It Look Like Anime\" as the Entire Style Direction</h4><p>This is the most common mistake in anime briefs from clients who are commissioning anime animation for the first time. Anime is not a single aesthetic. It encompasses several decades of distinct visual traditions across hundreds of studios and directors. A studio that receives this direction must either ask for clarification (adding time) or make an assumption (adding revision risk). Replace this phrase with a named studio reference and an annotation. One specific reference with a short note is more actionable than three pages of general adjectives.</p></div></div><div><div><span>02</span></div><div><h4>Withholding the Budget</h4><p>Clients sometimes believe that not disclosing a budget gives them negotiating leverage. In practice, it forces the studio to guess at a budget tier and produce a proposal that may be completely misaligned with what the project actually needs or what the client can afford. When the misalignment surfaces, the proposal process restarts. Sharing the budget does not mean you accept the first price offered. It means you get a proposal that reflects your actual financial parameters, and any negotiation starts from a realistic baseline rather than a mismatch.</p></div></div><div><div><span>03</span></div><div><h4>\"As Soon as Possible\" as the Deadline</h4><p>Anime production has physical time minimums driven by the number of frames that must be hand-drawn, reviewed, revised, cleaned up, coloured, and composited. Those minimums exist regardless of budget. A 60-second anime piece with four characters and three locations cannot be produced in two weeks by any professional studio without compromising quality visibly. When you brief an anime studio with an ASAP timeline, you are either going to receive a lower-quality output or you are going to receive a quote that assumes night-shift rates and rush fees. A specific, realistic deadline produces neither of those outcomes.</p></div></div><div><div><span>04</span></div><div><h4>Script Changes After Storyboard Approval</h4><p>The storyboard is the visual adaptation of the script. Every shot in the storyboard is designed around the scripted content of that scene. A script change after storyboard approval invalidates some or all of that work. In a frame-by-frame pipeline, if key animation has already begun based on the approved storyboard, a script change can invalidate completed animation drawings. Most studios issue change orders for script changes after storyboard approval, with costs reflecting the rework required. Lock the script before the storyboard phase begins, not after.</p></div></div><div><div><span>05</span></div><div><h4>Multiple Stakeholders Providing Contradictory Feedback</h4><p>A brief is a document that represents a decision already made, not a document that helps you make a decision. When the brief goes out before internal alignment has been reached, the studio becomes the venue for resolving the client's internal disagreements. This is the most expensive way to resolve those disagreements, because it happens during production time. The brief should be signed off by the final decision-maker before it goes to the studio. Designate one named contact person with authority to approve revisions at each stage of production. Studios that receive conflicting feedback from multiple contacts simultaneously cannot progress efficiently.</p></div></div></div></div></section></div>",
+      "eyebrow": "What Goes Wrong"
+    },
+    {
+      "kind": "prose",
+      "heading": "Anime Studio Brief Template",
+      "html": "<div><section><div><p>Ready to Use</p><h2>Anime Studio Brief Template</h2><p>Use the template below as the structure for your brief every time you need to brief an anime studio. Each field is labelled with a prompt that explains what the studio needs in that section. Copy, complete, and send this alongside your reference folder as a separate attachment.</p><div><div><span>Anime Production Brief</span><span>Template</span></div><div><p>01 · Project Overview</p><div><p>Project title</p><p>The working title of the project. Can be changed later.</p></div><div><p>Primary goal (one sentence)</p><p>State the single outcome this animation must achieve. e.g. \"Drive sign-ups to our platform during the product launch window\" or \"Prove the series concept to Crunchyroll acquisition.\"</p></div><div><p>Format and runtime</p><p>e.g. \"60-second social video, 16:9 and 9:16 versions\" or \"10-minute anime pilot episode, broadcast format.\"</p></div></div><div><p>02 · Audience</p><div><p>Target audience</p><p>Age range, platform context (streaming at home, watching on mobile, in-product onboarding), existing familiarity with anime, and any demographic detail relevant to the message.</p></div><div><p>Distribution platform</p><p>Where the animation will appear: YouTube, Instagram Reels, TikTok, a streaming platform, a conference, inside a software product, or broadcast television.</p></div></div><div><p>03 · Story and Script</p><div><p>Story summary or full script</p><p>At minimum: a paragraph-length summary of premise, characters, tone, and arc. Attach the full script as a separate file if available. Note the script's lock date if it is still in development.</p></div><div><p>Core message (one sentence)</p><p>What should a viewer think, feel, or do immediately after watching? This is not the tagline. It is the internal brief for the script's emotional outcome.</p></div></div><div><p>04 · Visual Style</p><div><p>Style references (anime-specific)</p><p>Name at least one studio or series. Add an annotation explaining what specific quality you want from each reference. e.g. \"Studio Trigger: linework weight and action pose energy. Not the exaggerated proportions.\" Attach a reference folder with screenshots separately.</p></div><div><p>Style to avoid</p><p>Name any aesthetic directions the studio should not go. Avoiding bad directions saves as much time as providing good ones.</p></div><div><p>Brand assets</p><p>If applicable, attach brand colour palette, typography, logo files, and any existing moving image guidelines.</p></div></div><div><p>05 · Characters</p><div><p>Character list</p><p>Main characters (named, with key physical descriptors and personality note). Supporting characters (count and brief description). Background characters (count only). Attach any existing character art, concept sketches, or reference images.</p></div><div><p>Proportion and design style</p><p>e.g. \"Shonen proportions, similar to My Hero Academia\" or \"Realistic, adult proportions closer to Vinland Saga.\" This tells the character designer where to begin.</p></div></div><div><p>06 · Budget and Timeline</p><div><p>Budget</p><p>State your budget range. This is required for an accurate proposal. Include whether the budget covers all phases (design through delivery) or whether separate budgets are allocated to pre-production and production.</p></div><div><p>Delivery date</p><p>The specific date by which you need the final delivery. Note any intermediate milestones (script lock, character design approval, animatic review, rough animation review) if known.</p></div><div><p>Fixed vs flexible deadline</p><p>State whether the delivery date is tied to an external event (product launch, conference, release window) or whether it has flexibility if the studio requires more time for quality.</p></div></div><div><p>07 · Deliverables</p><div><p>Final formats required</p><p>Aspect ratios, resolution (1080p or 4K), frame rate, audio specification (stereo or 5.1), subtitle files, and whether multiple versions are required (e.g. with and without voiceover, different language captions).</p></div><div><p>Approval contact</p><p>One named person with decision-making authority to approve revisions at each stage of production. This is the contact the studio will come to for sign-offs. Multiple approvers slow production significantly.</p></div></div></div></div></section></div>",
+      "eyebrow": "Ready to Use"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><div><div><div><h3>Ready to Brief Magic Motion Studio?</h3><p>Send us your brief using the template above and we will respond with a production proposal and timeline within five business days.</p></div><a href=\"/anime-pilot-production-studio/\">Start Your Project</a></div></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "What Happens After You Send the Brief",
+      "html": "<div><section><div><p>Next Steps</p><h2>What Happens After You Send the Brief</h2><p>Knowing how to brief an anime studio means knowing what to expect once the brief lands. The days after a brief is sent are often a source of confusion for first-time clients unfamiliar with the studio intake process. Here is what a professional studio's typical response cycle looks like after you brief an anime studio using the template and guidance in this guide.</p><div><div><p>Days 1 to 3</p><h4>Brief Review and Acknowledgement</h4><p>The studio's producer reviews the brief for completeness. If any required element is missing (typically budget disclosure, artstyle reference, or character information), they will contact you to fill the gap before the proposal process begins. A brief that arrives with all eight required elements skips this round of back-and-forth and moves directly to proposal development.</p></div><div><p>Days 3 to 7</p><h4>Discovery Call or Written Clarification</h4><p>Most studios request a 30 to 60 minute discovery call to clarify ambiguities in the brief before producing a proposal. This is not a sales call. It is a production conversation. The studio will ask specific questions about the brief elements that require more detail. Having a named decision-maker available for this call reduces the back-and-forth significantly. If a call is not possible, the studio will submit written questions.</p></div><div><p>Days 5 to 10</p><h4>Production Proposal and Timeline</h4><p>The studio produces a written proposal covering their understanding of the project scope, a production timeline with named milestones, a fee structure, and a description of what each phase includes and who is responsible for what. Evaluate whether the proposal reflects the brief accurately. A proposal that omits elements you specified, or that reinterprets your goals significantly, is a sign of a poor brief read. This is the time to clarify, not after the contract is signed.</p></div><div><p>Contract to Production Start</p><h4>Contract, Deposit, and Pre-Production</h4><p>Once the proposal is agreed, the studio issues a contract that covers scope, payment schedule, revision allowances, IP ownership, and delivery terms. Pre-production typically begins after an initial deposit is received. The first pre-production deliverable is usually a style concept or character design sketch that confirms the visual direction before the full character sheet development begins. This is the final checkpoint before production commits to a direction.</p></div></div><h3>How to Evaluate Whether a Studio Understood Your Brief</h3><p>The quality of a studio's response to your brief tells you a great deal about how they will handle your project throughout production. This is one of the most useful filters when you learn how to brief an anime studio and compare responses from multiple studios at once. A strong brief response directly references the specific elements you provided, asks precise and informed questions about anything that needs clarification, and produces a proposal that reflects your stated goals rather than a generic scope of work template.</p><p>A weak brief response treats your project as a category (anime video) rather than a specific commission (your project with your characters and your goals), asks questions that are already answered in the brief, or produces a timeline that does not account for the complexity stated in your story summary. Use the brief response as a quality indicator before committing to a contract.</p><p>Using this guide to brief an anime studio correctly means you arrive at every production stage with the decisions already made and the studio focused on execution rather than clarification. For more detail on the full commissioning process from brief to final delivery, see our guide to <a href=\"/how-to-commission-anime-animation/\" rel=\"noopener\">commissioning anime animation</a>. If your brief is for a pilot episode specifically, see our complete guide to <a href=\"/how-to-make-an-anime-pilot/\" rel=\"noopener\">how to make an anime pilot</a>, which covers the series bible and pre-production requirements in full detail.</p></div></section></div>",
+      "eyebrow": "Next Steps"
+    },
+    {
+      "kind": "faq",
+      "heading": "FAQ: How to Brief an Anime Studio Correctly",
+      "html": "<div><section><div><p>Common Questions</p><h2>FAQ: How to Brief an Anime Studio Correctly</h2><div><div><button><span>How long should an anime studio brief be?</span><div>+</div></button><div>An anime studio brief should be long enough to answer all eight required elements clearly and short enough that a producer can read it in under ten minutes. In practice, that means one to three pages of written content plus any attached visual references, scripts, or existing character art. A brief that runs longer than three pages of prose is usually a sign that internal alignment has not yet been reached. The brief is where you communicate a decision already made, not where you figure out what you want. Separate your brief document from your reference folder and attach references as a supporting package rather than embedding them throughout the brief text.</div></div><div><button><span>Should I include my budget in the anime brief?</span><div>+</div></button><div>Yes. Withholding your budget from an anime studio wastes everyone's time. Studios pitch creative solutions based on what is achievable within your budget. Without that number, a studio either produces a proposal for a project you cannot afford, or produces a conservative proposal that undersells what your budget could actually achieve. Sharing your budget does not mean the studio will spend every dollar of it. It means the studio can tell you immediately whether your goals are achievable in your budget range, and where tradeoffs would need to be made if they are not.</div></div><div><button><span>What style references work best for an anime brief?</span><div>+</div></button><div>The most useful style references for an anime brief are specific: name the studio, director, or series whose aesthetic you are pointing at, and explain which specific quality you want the studio to draw from. For example, \"the colour palette approach of Studio Ghibli's forest environments\" is a precise reference. \"Something like anime\" is not. Strong anime style references use established studios and directors such as Ufotable for cinematic compositing and particle effects, Studio Trigger for bold line work and dynamic staging, Kyoto Animation for soft colour palettes and expressive face acting, or Masaaki Yuasa for loose fluid movement and colour expressionism. Annotate each reference with a short note explaining what specifically you want from it.</div></div><div><button><span>Do I need a finished script before sending an anime brief?</span><div>+</div></button><div>No. A finished script is not required to send an initial brief, but the brief must include at minimum a clear story summary covering the premise, key characters, tone, and intended outcome of the animation. Studios can begin concept development, character design discussions, and timeline scoping from a strong summary. However, the full script should be finalized and locked before the storyboard phase begins. Changes to the script after storyboard or animatic approval trigger rework that is expensive in both time and budget. The brief gets the project started. The locked script is what production runs from.</div></div><div><button><span>How do I brief a studio specifically for an anime pilot?</span><div>+</div></button><div>Briefing a studio for an anime pilot requires everything in a standard anime brief plus three additional elements: a complete series bible covering world-building, character arcs, and episode outlines for three to five future episodes beyond the pilot; the intended pilot runtime and format; and the intended distribution path, meaning whether the pilot is for a streaming platform pitch, a crowdfunding campaign, festival submission, or internal development. The distribution path affects production quality targets, delivery formats, and timeline. A pilot brief without a series bible tells the studio what the first episode is but not why it matters as the opening of a larger series.</div></div><div><button><span>What happens if I change the brief after production has started?</span><div>+</div></button><div>Changes to a brief after production has started are the most common cause of cost overruns and schedule delays in anime production. In a frame-by-frame animation pipeline, work is sequential: key animation depends on approved character designs, in-betweening depends on approved key animation, compositing depends on approved backgrounds. A change that reaches back to character design after in-betweening has begun invalidates every drawing done since the change point. Most studios price change requests separately from the original brief and issue change orders. The most effective way to avoid change costs is to lock every element of the brief, especially script and character designs, before the production phase begins.</div></div></div></div></section></div>",
+      "eyebrow": "Common Questions"
+    },
+    {
+      "kind": "prose",
+      "heading": "Brief Magic Motion Studio on Your Next Anime Project",
+      "html": "<div><div><div><h2>Brief Magic Motion Studio on Your Next Anime Project</h2><p>When you are ready to brief an anime studio, use the template in this guide and send it directly to the Magic Motion Studio anime animation team. We review every brief within two business days and respond with a production proposal and timeline.</p><a href=\"/anime-animation-studio/\">Send Your Brief</a></div></div></div>"
+    }
+  ],
+  "date": "2026-09-23T22:16:29Z",
+  "modified": "2026-09-23T22:16:53Z",
+  "author": "1",
+  "categories": [
+    "anime"
+  ],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/09/how-to-brief-an-anime-studio.jpg",
+    "alt": "How to Brief an Anime Studio"
+  }
+}

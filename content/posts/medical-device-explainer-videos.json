@@ -1,0 +1,515 @@
+{
+  "path": "/medical-device-explainer-videos/",
+  "wpId": 31306,
+  "type": "post",
+  "template": "post",
+  "seo": {
+    "title": "Medical Device Explainer Videos: 6 Essential Rules",
+    "description": "How to plan medical device explainer videos that clear regulatory review, covering FDA cleared vs approved language, off-label risk, TGA rules and the six audiences.",
+    "canonical": "https://magicmotionstudio.com/medical-device-explainer-videos/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Medical Device Explainer Videos",
+      "og:description": " Medical Device Explainer Videos: The Compliance-First Guide Quick Answer Medical device explainer videos differ from every other kind of marketing video in one decisive respect: the script is a regulated document. What the video claims, what it shows, and even which single word it uses to",
+      "og:url": "https://magicmotionstudio.com/medical-device-explainer-videos/",
+      "og:site_name": "Magic Motion Studio",
+      "article:section": "Explainer",
+      "og:updated_time": "2026-10-25T11:01:54+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/09/medical-device-explainer-video-compliance-workflow.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/09/medical-device-explainer-video-compliance-workflow.jpg",
+      "og:image:width": "1200",
+      "og:image:height": "800",
+      "og:image:alt": "Medical Device Explainer Videos",
+      "og:image:type": "image/jpeg",
+      "article:published_time": "2026-09-27T08:16:51+00:00",
+      "article:modified_time": "2026-10-25T11:01:54+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Medical Device Explainer Videos: 6 Essential Rules",
+      "twitter:description": "How to plan medical device explainer videos that clear regulatory review, covering FDA cleared vs approved language, off-label risk, TGA rules and the six audiences.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/09/medical-device-explainer-video-compliance-workflow.jpg",
+      "twitter:label1": "Written by",
+      "twitter:data1": "magicmotionstudio.com",
+      "twitter:label2": "Time to read",
+      "twitter:data2": "24 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/09/medical-device-explainer-video-compliance-workflow.jpg",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2026/09/medical-device-explainer-video-compliance-workflow.jpg",
+          "width": "1200",
+          "height": "800",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/medical-device-explainer-videos/#webpage",
+          "url": "https://magicmotionstudio.com/medical-device-explainer-videos/",
+          "name": "Medical Device Explainer Videos: 6 Essential Rules",
+          "datePublished": "2026-09-27T08:16:51+00:00",
+          "dateModified": "2026-10-25T11:01:54+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/09/medical-device-explainer-video-compliance-workflow.jpg"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Medical Device Explainer Videos: 6 Essential Rules",
+          "keywords": "Medical Device Explainer Videos",
+          "datePublished": "2026-09-27T08:16:51+00:00",
+          "dateModified": "2026-10-25T11:01:54+00:00",
+          "articleSection": "Explainer",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "How to plan medical device explainer videos that clear regulatory review, covering FDA cleared vs approved language, off-label risk, TGA rules and the six audiences.",
+          "name": "Medical Device Explainer Videos: 6 Essential Rules",
+          "@id": "https://magicmotionstudio.com/medical-device-explainer-videos/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/medical-device-explainer-videos/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/09/medical-device-explainer-video-compliance-workflow.jpg"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/medical-device-explainer-videos/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Medical Device Explainer Videos",
+      "url": "https://magicmotionstudio.com/medical-device-explainer-videos/",
+      "datePublished": "2026-09-27T08:16:51+00:00",
+      "dateModified": "2026-10-25T11:01:54+00:00",
+      "description": "Medical Device Explainer Videos: The Compliance-First Guide Quick Answer Medical device explainer videos differ from every other kind of marketing video in one decisive respect: the script is a regulated&hellip;",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://magicmotionstudio.com/medical-device-explainer-videos/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://magicmotionstudio.com/wp-content/uploads/2026/09/medical-device-explainer-video-compliance-workflow-1024x683.jpg",
+        "width": 1024,
+        "height": 683
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://magicmotionstudio.com/medical-device-explainer-videos/",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://magicmotionstudio.com/medical-device-explainer-videos/"
+          },
+          "headline": "Medical Device Explainer Videos: The Compliance-First Guide",
+          "description": "How to plan medical device explainer videos that clear regulatory review, covering FDA cleared vs approved language, off-label risk, TGA rules and the six audiences.",
+          "image": "https://magicmotionstudio.com/wp-content/uploads/2026/09/medical-device-explainer-video-compliance-workflow.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png"
+            }
+          },
+          "datePublished": "2026-09-24",
+          "dateModified": "2026-09-24",
+          "keywords": "medical device explainer videos, medical device animation, medical device video production, medical device marketing video",
+          "articleSection": "Healthcare",
+          "wordCount": "5200",
+          "inLanguage": "en-AU"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://magicmotionstudio.com/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Medical Device Explainer Videos",
+              "item": "https://magicmotionstudio.com/medical-device-explainer-videos/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can a medical device explainer video say FDA approved?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Only if the device actually went through premarket approval. Most devices reach the United States market through the 510(k) premarket notification pathway, which demonstrates substantial equivalence to a legally marketed predicate device. Devices that complete that pathway are FDA cleared, not FDA approved. Premarket approval is a separate and more stringent pathway, generally required for high risk Class III devices such as pacemakers, in which the manufacturer must demonstrate a reasonable assurance of safety and effectiveness. Describing a 510(k) cleared device as FDA approved in a video script misstates its regulatory status. This is one of the most common and most avoidable errors in medical device marketing content."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is off-label promotion in a medical device video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Off-label promotion occurs when a manufacturer markets a device for a use, indication, or patient population outside what regulators have cleared or approved. The asymmetry catches teams out: a clinician may use a device off-label at their own clinical discretion, but the manufacturer cannot encourage, suggest, or promote that use in any promotional material. In video this risk is often visual rather than verbal. A script may be entirely compliant while an animated sequence shows the device being used in an anatomical location or patient group outside the cleared indication, which can itself constitute promotion of that use."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who are medical device explainer videos actually made for?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "There are six distinct audiences and they need materially different videos. Clinicians want mechanism, evidence, and procedural detail. Patients need plain language and reassurance. Hospital value analysis committees evaluate cost, workflow impact, and comparative value rather than clinical elegance. Sales teams need concise assets usable in a short meeting. Investors want market and differentiation framing rather than clinical depth. Training audiences need procedural accuracy and repeatability. Producing one general video for all six is the most common structural mistake in device marketing, because content pitched at everyone persuades no one."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When should regulatory review happen in medical device video production?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "At script stage and again at storyboard, never first at picture lock. Regulatory and legal review after animation is complete is the most expensive possible sequence, because a required change to a claim frequently invalidates the visual sequence built around it, turning a wording amendment into a rebuild. Treat both the script sign-off and the storyboard sign-off as formal gates with named approvers from regulatory affairs, medical affairs, and legal. Building those gates into the schedule from the outset usually shortens the overall timeline, even though it adds steps, because it prevents late rework."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do Australian rules differ from the United States for device advertising?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, and in ways that frequently surprise teams working from a United States master script. The Therapeutic Goods Administration operates a system of restricted and prohibited representations. Restricted representations refer to serious conditions requiring a health professional to diagnose, follow up, or treat, and they must not be used in advertising directed at the public without prior approval or permission from the TGA. Published examples of restricted representations include references to diabetes, foot nervous system damage, and amputation. Approval is granted only where the representation is accurate, balanced, and not misleading, and it must be in place before the advertisement runs."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should medical device explainer videos use animation or live action?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most device programmes need both, and many need 3D specifically. Animation, particularly 3D, is the only practical way to show internal mechanism: what a device does once implanted, how an energy source interacts with tissue, or how a component moves inside a closed system. Live action is stronger for demonstrating physical handling, setup, and technique that a clinician will need to replicate, and for the facility and workflow context that a hospital committee wants to see. A common structure opens with live action establishing the clinical setting, moves into 3D for the mechanism, and returns to live action for handling."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Medical Device Explainer Videos: The Compliance-First Guide",
+  "h1Html": "Medical Device Explainer Videos: The Compliance-First Guide",
+  "title": "Medical Device Explainer Videos",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><div></div><div><div>Quick Answer</div><p>Medical device explainer videos differ from every other kind of marketing video in one decisive respect: the script is a regulated document. What the video claims, what it shows, and even which single word it uses to describe regulatory status can put a manufacturer in breach. Most device marketing content fails not because the animation was weak but because the claim was not substantiated, the visual depicted an unapproved use, or the voiceover said FDA approved when the device was FDA cleared. Get the compliance layer right at script stage, segment for the six real audiences, and the production itself becomes straightforward.</p><p>Need a video made? Magic Motion Studio is an <a href=\"/explainer-video-production/\"><strong>explainer video production company</strong></a> with published pricing and 3 to 4 week delivery.</p></div><div><p><strong>Note on scope.</strong> This article is general guidance for marketing and communications teams planning medical device explainer videos. It is not legal or regulatory advice. Regulatory requirements vary by device classification, by market, and by the specific claims made. Confirm any claim strategy with your own regulatory affairs and legal teams before production begins.</p></div><div><div>Key Takeaways</div><p><strong>Cleared is not approved.</strong> Most devices reach the United States market through 510(k) clearance, not premarket approval. Saying FDA approved about a cleared device misstates its regulatory status.</p><p><strong>Visuals can promote off-label, even when the script does not.</strong> An animation showing use outside the cleared indication is itself promotional content.</p><p><strong>Six audiences, not one.</strong> Clinicians, patients, hospital value analysis committees, sales teams, investors and trainees need materially different medical device explainer videos.</p><p><strong>Regulatory review belongs at script and storyboard.</strong> Review at picture lock turns a wording change into a rebuild.</p><p><strong>A United States master script rarely clears in Australia unchanged.</strong> TGA restricted representations require approval before the advertisement runs.</p></div><p>Almost every guide to medical device explainer videos treats them as ordinary explainer videos with clinical subject matter. They are not. A consumer software explainer that overstates a benefit produces a disappointed customer. A device video that overstates a benefit can render the product misbranded.</p><p>That difference should shape every decision in medical device explainer videos, and in most published guidance it shapes nothing. The two most substantial pages currently ranking for this topic devote a single passing mention to regulatory status between them. For a marketing manager whose script has to survive review by regulatory affairs, medical affairs and legal, that is the part that actually determines whether the project ships.</p><p>This guide to medical device explainer videos starts with the compliance layer, then covers audience segmentation, format selection, the review workflow, and measurement. For the broader category see our overview of <a href=\"/explainer-videos-for-healthcare/\">explainer videos for healthcare</a>, and for patient-facing work specifically, our comparison of <a href=\"/patient-education-videos-animated-vs-live-action/\">animated and live-action patient education videos</a>.</p></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "The Compliance Layer in Medical Device Explainer Videos",
+      "html": "<div><h2>The Compliance Layer in Medical Device Explainer Videos</h2><p>This is the section on medical device explainer videos that does not exist anywhere else in the search results for this topic, and it is the one that determines whether a project reaches release. Four issues account for most regulatory problems in device video.</p><h3>1. Cleared is not approved, and the distinction is not cosmetic</h3><p>There are two principal routes to the United States market, and they confer different regulatory statuses with different permitted language.</p><div><table><thead><tr><th>Pathway</th><th>What it demonstrates</th><th>Correct term</th><th>Typical devices</th></tr></thead><tbody><tr><td>510(k) premarket notification</td><td>Substantial equivalence to a legally marketed predicate device</td><td><span>Cleared</span></td><td>Most Class II devices, such as MRI scanners and intravenous infusion pumps</td></tr><tr><td>Premarket approval (PMA)</td><td>Reasonable assurance of safety and effectiveness, generally supported by clinical trials</td><td><span>Approved</span></td><td>High risk Class III devices, such as pacemakers</td></tr><tr><td>Class I general controls</td><td>Compliance with general controls, many devices exempt from premarket notification</td><td><span>Neither term applies</span></td><td>Low risk devices, such as bandages and nonelectric wheelchairs</td></tr></tbody></table></div><p>Classification and pathway per the United States Food and Drug Administration. Sources listed at the end of this article.</p><p>The practical consequence for medical device explainer videos is specific. A 510(k) pathway device is <strong>cleared</strong>. Describing it as FDA approved in a voiceover, an on-screen caption, or a video description misstates its regulatory status. It is among the most frequent errors in device marketing content and among the easiest to avoid, because it is a single word.</p><p>It also appears in places teams forget to review. The script goes through regulatory affairs. The YouTube description, the thumbnail text, the social caption and the landing page headline frequently do not.</p><h3>2. Intended use and off-label promotion</h3><p>Regulators determine a device's intended use from a broad body of evidence, and medical device explainer videos sit squarely inside it. That evidence includes including labelling claims, advertising material, and written or spoken statements by the manufacturer. A promotional video is squarely within that body of evidence.</p><p>The asymmetry that catches teams out is this. A clinician may use a device <a href=\"https://en.wikipedia.org/wiki/Off-label_use\" target=\"_blank\" rel=\"noopener\">off-label</a> at their own clinical discretion. The manufacturer may not encourage, suggest or promote that use. So a practice that is common, clinically reasonable, and widely discussed at conferences can still be something your video cannot depict.</p><div><div>The Risk Specific to Animation</div><p>In written material, off-label risk lives in the claims. In medical device explainer videos it frequently lives in the visuals, where nobody is looking for it.</p><p>A script can be entirely compliant while an animated sequence shows the device deployed in an anatomical location outside the cleared indication, used in a patient population it was not cleared for, or positioned alongside a step that implies a broader workflow than the labelling supports. The animator was working from a clinical reference image and had no way to know the distinction mattered.</p><p>This is why storyboard review by regulatory affairs matters as much as script review. The script is not the only thing making claims.</p></div><h3>3. Claim substantiation in medical device explainer videos</h3><p>Claims made in medical device explainer videos must be supported by scientifically valid evidence at the time the claim is made. In practice this means every comparative or performance statement in a device video needs a source attached before it reaches a storyboard.</p><p>Statements that require substantiation include anything about speed, accuracy, durability, patient outcomes, complication rates, or comparison against alternatives. Marketing language that would pass without comment in another sector, such as describing something as the most advanced or the safest option available, becomes a substantiation problem here. If there is no study behind it, it cannot go in.</p><p>A useful discipline is to build a claims matrix before scripting: every claim in one column, its evidentiary source in the next, and the reviewer who signed it off in the third. Scripts written from an approved claims matrix move through review far faster than scripts written first and evidenced afterwards.</p><h3>4. Medical device explainer videos for products not yet cleared</h3><p>Pre-clearance communication is tightly constrained, and medical device explainer videos made at this stage carry specific obligations. Display of a device under a pending 510(k) notification at a trade show is permitted for the intended use that is the subject of that pending notification, and must carry a clear statement that the device is pending 510(k) and not available for sale within the United States.</p><p>For video this means a pre-clearance asset needs that statement designed into it rather than added as a caption afterwards, and it means the asset has a defined expiry: once clearance arrives, the disclaimer has to be removed, which is a scheduled edit that somebody must own.</p><h3>5. Australia and the TGA</h3><p>Teams localising medical device explainer videos from a United States master script routinely assume Australian release is a formality. It is not. The Therapeutic Goods Administration operates a system of restricted and prohibited representations that has no direct United States equivalent.</p><p>Restricted representations refer to serious conditions, defined as those requiring a health professional to diagnose, follow up or treat. They must not be used in advertising directed at the public unless approval or permission is in place <em>before</em> the advertisement runs. Published examples of restricted representations include references to <strong>diabetes</strong>, <strong>foot nervous system damage</strong> and <strong>amputation</strong>. Approval is granted only where the representation is accurate, balanced and not misleading.</p><p>The practical implication for medical device explainer videos is that a script written for a United States audience may name a condition that cannot be named in Australian public-facing advertising without prior approval. That is a scripting decision, not a localisation decision, and it needs to be identified before production rather than during Australian release.</p><div><div>Words That Trigger Review</div><p>Build a house list and circulate it to whoever writes scripts. At minimum it should flag: <strong>approved</strong> (correct only for PMA devices), <strong>proven</strong>, <strong>safe</strong>, <strong>painless</strong>, <strong>cure</strong>, <strong>eliminates</strong>, <strong>guaranteed</strong>, <strong>best</strong>, <strong>most advanced</strong>, <strong>first</strong>, <strong>only</strong>, and any unqualified comparative such as <strong>better than</strong> or <strong>faster than</strong>.</p><p>None of these are automatically prohibited. Each is a point where a writer must be able to name the evidence or accept that the word comes out. Flagging them at draft stage costs minutes. Discovering them at legal review costs weeks.</p></div></div>",
+      "items": [
+        {
+          "title": "1. Cleared is not approved, and the distinction is not cosmetic",
+          "html": "<p>There are two principal routes to the United States market, and they confer different regulatory statuses with different permitted language.</p><div><table><thead><tr><th>Pathway</th><th>What it demonstrates</th><th>Correct term</th><th>Typical devices</th></tr></thead><tbody><tr><td>510(k) premarket notification</td><td>Substantial equivalence to a legally marketed predicate device</td><td><span>Cleared</span></td><td>Most Class II devices, such as MRI scanners and intravenous infusion pumps</td></tr><tr><td>Premarket approval (PMA)</td><td>Reasonable assurance of safety and effectiveness, generally supported by clinical trials</td><td><span>Approved</span></td><td>High risk Class III devices, such as pacemakers</td></tr><tr><td>Class I general controls</td><td>Compliance with general controls, many devices exempt from premarket notification</td><td><span>Neither term applies</span></td><td>Low risk devices, such as bandages and nonelectric wheelchairs</td></tr></tbody></table></div><p>Classification and pathway per the United States Food and Drug Administration. Sources listed at the end of this article.</p><p>The practical consequence for medical device explainer videos is specific. A 510(k) pathway device is <strong>cleared</strong>. Describing it as FDA approved in a voiceover, an on-screen caption, or a video description misstates its regulatory status. It is among the most frequent errors in device marketing content and among the easiest to avoid, because it is a single word.</p><p>It also appears in places teams forget to review. The script goes through regulatory affairs. The YouTube description, the thumbnail text, the social caption and the landing page headline frequently do not.</p>"
+        },
+        {
+          "title": "2. Intended use and off-label promotion",
+          "html": "<p>Regulators determine a device's intended use from a broad body of evidence, and medical device explainer videos sit squarely inside it. That evidence includes including labelling claims, advertising material, and written or spoken statements by the manufacturer. A promotional video is squarely within that body of evidence.</p><p>The asymmetry that catches teams out is this. A clinician may use a device <a href=\"https://en.wikipedia.org/wiki/Off-label_use\" target=\"_blank\" rel=\"noopener\">off-label</a> at their own clinical discretion. The manufacturer may not encourage, suggest or promote that use. So a practice that is common, clinically reasonable, and widely discussed at conferences can still be something your video cannot depict.</p><div><div>The Risk Specific to Animation</div><p>In written material, off-label risk lives in the claims. In medical device explainer videos it frequently lives in the visuals, where nobody is looking for it.</p><p>A script can be entirely compliant while an animated sequence shows the device deployed in an anatomical location outside the cleared indication, used in a patient population it was not cleared for, or positioned alongside a step that implies a broader workflow than the labelling supports. The animator was working from a clinical reference image and had no way to know the distinction mattered.</p><p>This is why storyboard review by regulatory affairs matters as much as script review. The script is not the only thing making claims.</p></div>"
+        },
+        {
+          "title": "3. Claim substantiation in medical device explainer videos",
+          "html": "<p>Claims made in medical device explainer videos must be supported by scientifically valid evidence at the time the claim is made. In practice this means every comparative or performance statement in a device video needs a source attached before it reaches a storyboard.</p><p>Statements that require substantiation include anything about speed, accuracy, durability, patient outcomes, complication rates, or comparison against alternatives. Marketing language that would pass without comment in another sector, such as describing something as the most advanced or the safest option available, becomes a substantiation problem here. If there is no study behind it, it cannot go in.</p><p>A useful discipline is to build a claims matrix before scripting: every claim in one column, its evidentiary source in the next, and the reviewer who signed it off in the third. Scripts written from an approved claims matrix move through review far faster than scripts written first and evidenced afterwards.</p>"
+        },
+        {
+          "title": "4. Medical device explainer videos for products not yet cleared",
+          "html": "<p>Pre-clearance communication is tightly constrained, and medical device explainer videos made at this stage carry specific obligations. Display of a device under a pending 510(k) notification at a trade show is permitted for the intended use that is the subject of that pending notification, and must carry a clear statement that the device is pending 510(k) and not available for sale within the United States.</p><p>For video this means a pre-clearance asset needs that statement designed into it rather than added as a caption afterwards, and it means the asset has a defined expiry: once clearance arrives, the disclaimer has to be removed, which is a scheduled edit that somebody must own.</p>"
+        },
+        {
+          "title": "5. Australia and the TGA",
+          "html": "<p>Teams localising medical device explainer videos from a United States master script routinely assume Australian release is a formality. It is not. The Therapeutic Goods Administration operates a system of restricted and prohibited representations that has no direct United States equivalent.</p><p>Restricted representations refer to serious conditions, defined as those requiring a health professional to diagnose, follow up or treat. They must not be used in advertising directed at the public unless approval or permission is in place <em>before</em> the advertisement runs. Published examples of restricted representations include references to <strong>diabetes</strong>, <strong>foot nervous system damage</strong> and <strong>amputation</strong>. Approval is granted only where the representation is accurate, balanced and not misleading.</p><p>The practical implication for medical device explainer videos is that a script written for a United States audience may name a condition that cannot be named in Australian public-facing advertising without prior approval. That is a scripting decision, not a localisation decision, and it needs to be identified before production rather than during Australian release.</p><div><div>Words That Trigger Review</div><p>Build a house list and circulate it to whoever writes scripts. At minimum it should flag: <strong>approved</strong> (correct only for PMA devices), <strong>proven</strong>, <strong>safe</strong>, <strong>painless</strong>, <strong>cure</strong>, <strong>eliminates</strong>, <strong>guaranteed</strong>, <strong>best</strong>, <strong>most advanced</strong>, <strong>first</strong>, <strong>only</strong>, and any unqualified comparative such as <strong>better than</strong> or <strong>faster than</strong>.</p><p>None of these are automatically prohibited. Each is a point where a writer must be able to name the evidence or accept that the word comes out. Flagging them at draft stage costs minutes. Discovering them at legal review costs weeks.</p></div>"
+        }
+      ]
+    },
+    {
+      "kind": "card-grid",
+      "heading": "The Six Audiences for Medical Device Explainer Videos",
+      "html": "<div><h2>The Six Audiences for Medical Device Explainer Videos</h2><p>The second structural failure in medical device explainer videos, after compliance, is producing one general asset for an audience that is really six audiences with incompatible needs. Content pitched at all of them persuades none of them.</p><div><div><span>Audience 1</span><h3>Clinicians and specialists</h3><p>They want mechanism, evidence, and procedural specifics. They are sceptical by training and will disengage from anything that reads as promotional rather than informational. Clinical terminology is appropriate here and simplification is counterproductive.</p><p><strong>Needs:</strong> mechanism of action, technique, published evidence. <strong>Length:</strong> 2 to 5 minutes.</p></div><div><span>Audience 2</span><h3>Patients and carers</h3><p>Usually anxious, frequently encountering the device for the first time, and reading well below their usual comprehension level because of stress. Needs plain language, reassurance, and a clear account of what will actually happen to them.</p><p><strong>Needs:</strong> what it is, what it does, what to expect. <strong>Length:</strong> 90 seconds to 3 minutes.</p></div><div><span>Audience 3</span><h3>Hospital value analysis committees</h3><p>The audience that actually authorises purchase in most health systems, and the one device marketing most consistently ignores. They are not evaluating clinical elegance. They are evaluating total cost, workflow disruption, training burden, supply reliability, and comparative value against what they already own.</p><p><strong>Needs:</strong> workflow impact, integration, comparative value. <strong>Length:</strong> 3 to 5 minutes.</p></div><div><span>Audience 4</span><h3>Field sales and clinical specialists</h3><p>They need assets usable inside a short meeting, often on a tablet in a corridor, sometimes without audio. Short, modular, and segmented by objection rather than by feature, so a representative can play the one section that answers the question just asked.</p><p><strong>Needs:</strong> modular segments, silent legibility. <strong>Length:</strong> 30 to 90 seconds per module.</p></div><div><span>Audience 5</span><h3>Investors and partners</h3><p>Market size, differentiation, regulatory milestones and commercial trajectory, with clinical detail only insofar as it supports the commercial case. The register is closer to corporate communication than to clinical education.</p><p><strong>Needs:</strong> market, differentiation, milestones. <strong>Length:</strong> 90 seconds to 3 minutes.</p></div><div><span>Audience 6</span><h3>Training and in-service education</h3><p>Nurses, technicians and theatre staff who must operate the device correctly and repeatedly. This audience needs procedural accuracy above everything, delivered in a sequence that matches the real workflow step by step, with the failure modes and error states included rather than edited out. Training content is where medical device explainer videos most often need live action, because staff are learning physical handling they will have to replicate exactly.</p><p><strong>Needs:</strong> step-by-step procedure, error states, repeatability. <strong>Length:</strong> 3 to 8 minutes, or modular by task. <strong>Note:</strong> frequently subject to quality system documentation requirements, so version control matters more here than anywhere else.</p></div></div><p>The efficient approach to medical device explainer videos is not six separate productions. It is one production planned from the outset to yield several audience cuts, sharing a 3D asset library, a design system and an approved claims matrix, with the script and edit varying per audience. That structure also simplifies review, because the underlying claims have already been cleared once.</p><div><div><h3>Planning a device launch video programme?</h3><p>Magic Motion Studio produces medical device explainer videos for manufacturers across Australia and the USA.</p></div><a href=\"/healthcare-explainer-video/\">See Healthcare Video Work</a></div></div>",
+      "items": [
+        {
+          "title": "Clinicians and specialists",
+          "html": "<p>They want mechanism, evidence, and procedural specifics. They are sceptical by training and will disengage from anything that reads as promotional rather than informational. Clinical terminology is appropriate here and simplification is counterproductive.</p><p><strong>Needs:</strong> mechanism of action, technique, published evidence. <strong>Length:</strong> 2 to 5 minutes.</p>"
+        },
+        {
+          "title": "Patients and carers",
+          "html": "<p>Usually anxious, frequently encountering the device for the first time, and reading well below their usual comprehension level because of stress. Needs plain language, reassurance, and a clear account of what will actually happen to them.</p><p><strong>Needs:</strong> what it is, what it does, what to expect. <strong>Length:</strong> 90 seconds to 3 minutes.</p>"
+        },
+        {
+          "title": "Hospital value analysis committees",
+          "html": "<p>The audience that actually authorises purchase in most health systems, and the one device marketing most consistently ignores. They are not evaluating clinical elegance. They are evaluating total cost, workflow disruption, training burden, supply reliability, and comparative value against what they already own.</p><p><strong>Needs:</strong> workflow impact, integration, comparative value. <strong>Length:</strong> 3 to 5 minutes.</p>"
+        },
+        {
+          "title": "Field sales and clinical specialists",
+          "html": "<p>They need assets usable inside a short meeting, often on a tablet in a corridor, sometimes without audio. Short, modular, and segmented by objection rather than by feature, so a representative can play the one section that answers the question just asked.</p><p><strong>Needs:</strong> modular segments, silent legibility. <strong>Length:</strong> 30 to 90 seconds per module.</p>"
+        },
+        {
+          "title": "Investors and partners",
+          "html": "<p>Market size, differentiation, regulatory milestones and commercial trajectory, with clinical detail only insofar as it supports the commercial case. The register is closer to corporate communication than to clinical education.</p><p><strong>Needs:</strong> market, differentiation, milestones. <strong>Length:</strong> 90 seconds to 3 minutes.</p>"
+        },
+        {
+          "title": "Training and in-service education",
+          "html": "<p>Nurses, technicians and theatre staff who must operate the device correctly and repeatedly. This audience needs procedural accuracy above everything, delivered in a sequence that matches the real workflow step by step, with the failure modes and error states included rather than edited out. Training content is where medical device explainer videos most often need live action, because staff are learning physical handling they will have to replicate exactly.</p><p><strong>Needs:</strong> step-by-step procedure, error states, repeatability. <strong>Length:</strong> 3 to 8 minutes, or modular by task. <strong>Note:</strong> frequently subject to quality system documentation requirements, so version control matters more here than anywhere else.</p>"
+        },
+        {
+          "title": "Planning a device launch video programme?",
+          "html": "<p>Magic Motion Studio produces medical device explainer videos for manufacturers across Australia and the USA.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Medical Device Explainer Videos Across the Product Lifecycle",
+      "html": "<div><h2>Medical Device Explainer Videos Across the Product Lifecycle</h2><p>Medical device explainer videos run on a longer and more structured timeline than most sectors, and different assets belong at different points. Planning the full sequence up front allows a shared asset library rather than five unrelated commissions.</p><img src=\"/wp-content/uploads/2026/09/medical-device-explainer-video-compliance-workflow.jpg\" alt=\"Medical device explainer video compliance workflow showing regulatory review gates at script and storyboard stages before animation\" loading=\"lazy\" title=\"Medical Device Explainer Videos 2\"><div><h3>Pre-clearance</h3><p>Investor communication, internal alignment, and constrained trade show presence. Claims are at their most restricted here and the required disclaimers are specific. Assets built at this stage should be designed with the expectation that disclaimers will later be removed, which means not baking them into artwork that would need rebuilding.</p></div><div><h3>Launch</h3><p>The core asset set. Clinician-facing mechanism content, a patient-facing explainer, a value analysis version for procurement, and sales modules. This is the point at which building one 3D asset library to serve all four pays for itself, because the device model is the expensive component and it is identical across every audience.</p></div><div><h3>Adoption</h3><p>Content addressing the specific objections that emerged in the first months of selling, which are rarely the ones anticipated at launch. Short, targeted pieces answering a single question outperform revisiting the general overview, and they can usually reuse existing approved assets, which keeps review light.</p></div><div><h3>Training and in-service</h3><p>Procedural content for staff who will operate the device. Often the longest-lived asset in the set and the one most tied to quality system documentation, so it needs explicit version control and a defined review trigger whenever instructions for use change.</p></div><div><h3>Post-market</h3><p>Updates following labelling changes, expanded indications, new evidence, or field safety notices. This is where the update economics of animation matter most: an expanded indication is an asset and script revision, where the live-action equivalent means reassembling a clinical shoot.</p></div></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/medical-device-explainer-video-compliance-workflow.jpg",
+          "title": "Medical device explainer video compliance workflow showing regulatory review gates at script and storyboard stages before animation"
+        }
+      ],
+      "items": [
+        {
+          "title": "Pre-clearance",
+          "html": "<p>Investor communication, internal alignment, and constrained trade show presence. Claims are at their most restricted here and the required disclaimers are specific. Assets built at this stage should be designed with the expectation that disclaimers will later be removed, which means not baking them into artwork that would need rebuilding.</p>"
+        },
+        {
+          "title": "Launch",
+          "html": "<p>The core asset set. Clinician-facing mechanism content, a patient-facing explainer, a value analysis version for procurement, and sales modules. This is the point at which building one 3D asset library to serve all four pays for itself, because the device model is the expensive component and it is identical across every audience.</p>"
+        },
+        {
+          "title": "Adoption",
+          "html": "<p>Content addressing the specific objections that emerged in the first months of selling, which are rarely the ones anticipated at launch. Short, targeted pieces answering a single question outperform revisiting the general overview, and they can usually reuse existing approved assets, which keeps review light.</p>"
+        },
+        {
+          "title": "Training and in-service",
+          "html": "<p>Procedural content for staff who will operate the device. Often the longest-lived asset in the set and the one most tied to quality system documentation, so it needs explicit version control and a defined review trigger whenever instructions for use change.</p>"
+        },
+        {
+          "title": "Post-market",
+          "html": "<p>Updates following labelling changes, expanded indications, new evidence, or field safety notices. This is where the update economics of animation matter most: an expanded indication is an asset and script revision, where the live-action equivalent means reassembling a clinical shoot.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Animation, 3D, or Live Action for Medical Device Explainer Videos",
+      "html": "<div><h2>Animation, 3D, or Live Action for Medical Device Explainer Videos</h2><p>Medical device explainer videos lean on 3D more heavily than any other vertical, for a straightforward reason: most of what makes a device interesting happens inside something, where no camera can go.</p><div><table><thead><tr><th>Content</th><th>Best format</th><th>Why</th></tr></thead><tbody><tr><td>Internal mechanism once implanted or inserted</td><td>3D animation</td><td>No camera position exists, and the geometry needs to be understood in three dimensions</td></tr><tr><td>Interaction with tissue or anatomy</td><td>3D animation</td><td>Requires cutaway views and anatomical context that cannot be filmed</td></tr><tr><td>Data, algorithms, and connected software</td><td>2D motion graphics</td><td>Abstract information, better served by diagrammatic clarity than by realism</td></tr><tr><td>Physical handling, setup, assembly</td><td>Live action</td><td>Staff must replicate real movement, and stylisation loses the detail that matters</td></tr><tr><td>Clinical environment and workflow context</td><td>Live action</td><td>Procurement audiences want to see the real setting the device sits in</td></tr><tr><td>Patient experience and reassurance</td><td>2D animation</td><td>Allows control of emotional intensity, and avoids patient consent obligations</td></tr><tr><td>Full procedure, start to finish</td><td>Hybrid</td><td>Contains filmable handling and unfilmable internal stages in sequence</td></tr></tbody></table></div><p>Format guidance for scoping. Regulatory constraints on what may be depicted apply regardless of the format chosen.</p><p>A common and effective structure for medical device explainer videos opens in live action to establish the clinical setting, transitions into 3D for the mechanism, and returns to live action for handling and workflow. The transition itself carries meaning: it signals to the viewer that they are now seeing something the camera could not show, which is useful rather than jarring when handled deliberately. Our overview of <a href=\"/2d-animation-styles/\">2D animation styles</a> covers the range available for the diagrammatic and patient-facing portions.</p></div>"
+    },
+    {
+      "kind": "testimonials",
+      "heading": "A Review Workflow for Medical Device Explainer Videos That Does Not Blow Up",
+      "html": "<div><h2>A Review Workflow for Medical Device Explainer Videos That Does Not Blow Up</h2><p>The single largest avoidable cost in medical device explainer videos is regulatory review arriving too late. A wording change requested at script stage costs an afternoon. The same change requested at picture lock can invalidate every visual built around the claim.</p><div><div><div>Stage 1</div><h3>Claims matrix</h3><p>Every claim listed with its evidentiary source, approved before a script exists.</p></div><div><div>Gate 1</div><h3>Script sign-off</h3><p>Regulatory, medical and legal approve the words. Named approvers, formal sign-off.</p></div><div><div>Gate 2</div><h3>Storyboard sign-off</h3><p>The same reviewers approve what is shown, catching off-label depiction before animation.</p></div><div><div>Stage 4</div><h3>Animatic</h3><p>Timing and sequence confirmed. Changes here are still comparatively cheap.</p></div><div><div>Stage 5</div><h3>Final review</h3><p>Confirmation only, not first review. Nothing new should surface at this point.</p></div></div><p>Two gates for every medical device explainer video, both before animation begins. The reason for a separate storyboard gate is the point made earlier: the script is not the only thing making claims. Reviewers who approved wording have not yet seen what will be depicted, and depiction is where off-label risk concentrates in video.</p><h3>What makes the medical device explainer video review process work</h3><ul><li><strong>Name the approvers, not the departments.</strong> Sign-off from a named individual in regulatory affairs, medical affairs and legal. Sending a script to a function and hoping produces delay without accountability.</li><li><strong>Give reviewers the claims matrix with the script.</strong> Reviewing a claim without its evidence attached forces the reviewer to go and find it, which is where weeks disappear.</li><li><strong>Consolidate feedback into one round per gate.</strong> Sequential individual comments from five reviewers produce contradictions that the production team cannot resolve on their own.</li><li><strong>Build review time into the schedule honestly.</strong> If your regulatory process realistically takes three weeks, a timeline assuming five days is not a schedule, it is a wish.</li><li><strong>Version everything, especially training content.</strong> Where video forms part of quality system documentation, the reviewed version must be traceable and the superseded version must be withdrawn.</li></ul></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Global Rollout of Medical Device Explainer Videos",
+      "html": "<div><h2>Global Rollout of Medical Device Explainer Videos</h2><p>Manufacturers commissioning medical device explainer videos rarely sell in one market, and a master asset that cannot be adapted per market creates a recurring problem. Three things change across borders and all three should be anticipated at script stage.</p><p><strong>Regulatory status differs.</strong> A device may be cleared in one market, approved in another under a different framework, and still under assessment in a third. Any on-screen statement of regulatory status therefore has to be a swappable element rather than baked into artwork.</p><p><strong>Permitted claims differ.</strong> The Australian restricted representation rules described earlier are the clearest example, but indications themselves can differ between markets, meaning a use depicted legitimately in one country constitutes off-label promotion in another. This is a scripting and storyboarding constraint, not a translation issue.</p><p><strong>Language and length differ.</strong> Translated text commonly runs longer than English, so layouts need slack. Keeping on-screen text as live editable text rather than flattened artwork is what separates a straightforward localisation from a rebuild, and it costs nothing if specified at the start.</p><p>The practical approach for multi-market medical device explainer videos is a market-neutral master: mechanism, anatomy and workflow that hold everywhere, with regulatory status, indication-specific sequences, and claims built as modular inserts. Each market then assembles from approved components rather than commissioning fresh work.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Why the 3D Asset Library Is the Real Investment in Medical Device Explainer Videos",
+      "html": "<div><h2>Why the 3D Asset Library Is the Real Investment in Medical Device Explainer Videos</h2><p>There is an economic structure specific to medical device explainer videos that teams commissioning their first one rarely anticipate, and understanding it changes how a programme should be scoped.</p><p>In most animation work, cost scales with the number of scenes. In device work, a disproportionate share of the effort sits in one place: building an accurate 3D model of the device and the relevant anatomy. That model has to be dimensionally correct, it usually has to be derived from or checked against engineering data, and it frequently needs internal geometry that never appears in any marketing photograph. It is the expensive component, and it is built once.</p><p>Everything after that is comparatively cheap. A second video reusing the same model needs new camera moves, new sequencing and a new script, but not a new device. This is why commissioning medical device explainer videos one at a time is the most expensive possible approach, and why a programme scoped as a set is frequently cheaper in total than two separately commissioned pieces.</p><h3>What this means when scoping medical device explainer videos</h3><p><strong>Scope the set, not the first video.</strong> Tell the studio at briefing that clinician, patient, procurement and training versions are all coming, even if only the first is funded now. A model built with that knowledge is built to a specification that supports the rest. A model built for one 90 second overview may not hold up under the closer scrutiny a training video demands.</p><p><strong>Establish who owns the model.</strong> This matters more here than in general animation, because the asset is expensive and durable. If the manufacturer owns the 3D assets, a future supplier can build on them. If the studio retains them, the manufacturer is committed to that studio for the life of the product, or paying to rebuild. This belongs in the agreement, not in a conversation two years later.</p><p><strong>Plan for the device to change.</strong> Products get revised. A model built in modular components, where a housing or a connector can be swapped without rebuilding the assembly, absorbs a product revision far more cheaply than a single fused mesh. Ask for it explicitly.</p><p><strong>Treat anatomy as reusable too.</strong> Manufacturers usually operate within one anatomical region across a product family. Anatomy built once for a cardiac device serves the next cardiac device, which compounds the advantage across a portfolio rather than a single product.</p><p>The result is that the second and third medical device explainer videos in a well-scoped programme cost meaningfully less than the first. That is only true if the first was commissioned with the others in mind, which is a briefing decision rather than a production one.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Measuring Medical Device Explainer Videos",
+      "html": "<div><h2>Measuring Medical Device Explainer Videos</h2><p>Device sales cycles are long, involve committees rather than individuals, and rarely attribute a decision to one asset, which makes measuring medical device explainer videos genuinely difficult. Sales cycles and rarely attribute cleanly to a single asset. View counts are close to meaningless.</p><div><table><thead><tr><th>Audience</th><th>Meaningful measure</th><th>How to capture it</th></tr></thead><tbody><tr><td>Clinicians</td><td>Completion rate and repeat viewing</td><td>A sceptical specialist watching to the end is a genuine signal</td></tr><tr><td>Patients</td><td>Comprehension and reduced pre-procedure queries</td><td>Short knowledge check, plus clinic query volume before and after</td></tr><tr><td>Value analysis committees</td><td>Progression to next evaluation stage</td><td>Track whether submissions including the video advance more often</td></tr><tr><td>Sales teams</td><td>Usage rate in the field</td><td>An asset representatives do not play has failed, regardless of quality</td></tr><tr><td>Training</td><td>Competency assessment and error rate</td><td>Compare assessment pass rates and in-service support calls</td></tr><tr><td>All audiences</td><td>Sales team time saved per explanation</td><td>Often the most measurable return, and the easiest to evidence internally</td></tr></tbody></table></div><p>Sales asset usage rate is frequently the most revealing metric available, because it reflects whether the people closest to the customer find the asset useful.</p><p>For a fuller treatment of measurement design, see our guide on <a href=\"/how-to-measure-explainer-video-roi/\">measuring explainer video ROI</a>, and for examples of structure that converts, <a href=\"/explainer-video-examples-that-convert/\">explainer videos that convert</a>.</p></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Six Mistakes in Medical Device Explainer Videos",
+      "html": "<div><h2>Six Mistakes in Medical Device Explainer Videos</h2><div><h3>1. Saying approved when the device is cleared</h3><p>A single word that misstates regulatory status, and it appears in voiceovers, captions, video descriptions and social posts, several of which never reach regulatory review.</p><p><strong>Fix:</strong> include every piece of surrounding copy in the review scope, not just the script.</p></div><div><h3>2. Reviewing words but not pictures</h3><p>Approving a compliant script and then animating a sequence that depicts use outside the cleared indication. The animator worked from a clinical reference and had no way to know the boundary existed.</p><p><strong>Fix:</strong> make storyboard sign-off a formal gate with the same reviewers as the script.</p></div><div><h3>3. One video for six audiences</h3><p>A general overview that gives clinicians too little mechanism, patients too much jargon, and procurement nothing about workflow or cost at all.</p><p><strong>Fix:</strong> plan audience cuts from one production sharing an asset library and approved claims.</p></div><div><h3>4. Ignoring the value analysis committee</h3><p>Marketing exclusively to clinicians in health systems where a committee makes the purchasing decision. The clinician may want the device and still be unable to authorise it.</p><p><strong>Fix:</strong> produce a version addressing workflow impact, training burden and comparative value explicitly.</p></div><div><h3>5. Treating international release as translation</h3><p>Assuming a cleared United States master will run in Australia or Europe with a new voiceover. Regulatory status, permitted claims and named conditions can all differ.</p><p><strong>Fix:</strong> build a market-neutral master with status and claims as swappable modules.</p></div><div><h3>6. Scheduling regulatory review as a final step</h3><p>Booking legal and regulatory review after animation is complete, then discovering a claim needs qualifying in a way the visuals cannot accommodate.</p><p><strong>Fix:</strong> two gates before animation begins, with honest review durations in the schedule.</p></div></div>",
+      "items": [
+        {
+          "title": "1. Saying approved when the device is cleared",
+          "html": "<p>A single word that misstates regulatory status, and it appears in voiceovers, captions, video descriptions and social posts, several of which never reach regulatory review.</p><p><strong>Fix:</strong> include every piece of surrounding copy in the review scope, not just the script.</p>"
+        },
+        {
+          "title": "2. Reviewing words but not pictures",
+          "html": "<p>Approving a compliant script and then animating a sequence that depicts use outside the cleared indication. The animator worked from a clinical reference and had no way to know the boundary existed.</p><p><strong>Fix:</strong> make storyboard sign-off a formal gate with the same reviewers as the script.</p>"
+        },
+        {
+          "title": "3. One video for six audiences",
+          "html": "<p>A general overview that gives clinicians too little mechanism, patients too much jargon, and procurement nothing about workflow or cost at all.</p><p><strong>Fix:</strong> plan audience cuts from one production sharing an asset library and approved claims.</p>"
+        },
+        {
+          "title": "4. Ignoring the value analysis committee",
+          "html": "<p>Marketing exclusively to clinicians in health systems where a committee makes the purchasing decision. The clinician may want the device and still be unable to authorise it.</p><p><strong>Fix:</strong> produce a version addressing workflow impact, training burden and comparative value explicitly.</p>"
+        },
+        {
+          "title": "5. Treating international release as translation",
+          "html": "<p>Assuming a cleared United States master will run in Australia or Europe with a new voiceover. Regulatory status, permitted claims and named conditions can all differ.</p><p><strong>Fix:</strong> build a market-neutral master with status and claims as swappable modules.</p>"
+        },
+        {
+          "title": "6. Scheduling regulatory review as a final step",
+          "html": "<p>Booking legal and regulatory review after animation is complete, then discovering a claim needs qualifying in a way the visuals cannot accommodate.</p><p><strong>Fix:</strong> two gates before animation begins, with honest review durations in the schedule.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Bringing It Together",
+      "html": "<div><h2>Bringing It Together</h2><p>Medical device explainer videos are a regulated communication problem before they are a production problem. The studio question of whether to use 2D, 3D or live action is real, but it is downstream of the questions that actually determine whether the project ships: what may be claimed, what may be shown, who is being addressed, and who signs it off.</p><p>Teams that handle medical device explainer videos well tend to do three unglamorous things. They approve a claims matrix before anyone writes a script. They put regulatory reviewers in front of the storyboard as well as the words, because depiction carries claims too. And they plan the full audience set at the outset so one asset library serves clinician, patient, procurement, sales and training versions rather than five disconnected commissions.</p><p>For related work see our <a href=\"/explainer-videos-for-healthcare/\">healthcare explainer video overview</a>, the comparison of <a href=\"/patient-education-videos-animated-vs-live-action/\">animated versus live-action patient education</a>, <a href=\"/what-is-an-explainer-video/\">what an explainer video is</a>, and our <a href=\"/explainer-video-production/\">explainer video production</a> process.</p></div>"
+    },
+    {
+      "kind": "faq",
+      "heading": "Frequently Asked Questions",
+      "html": "<div><h2>Frequently Asked Questions</h2><div><div><div>Can a medical device explainer video say FDA approved?</div><p>Only if the device went through premarket approval. Most devices reach the United States market through the 510(k) premarket notification pathway, which demonstrates substantial equivalence to a legally marketed predicate device, and those devices are FDA cleared rather than approved. Premarket approval is a separate, more stringent pathway generally required for high risk Class III devices such as pacemakers, where the manufacturer must demonstrate a reasonable assurance of safety and effectiveness. Describing a cleared device as approved misstates its regulatory status.</p></div><div><div>What is off-label promotion in a medical device video?</div><p>It occurs when a manufacturer markets a device for a use, indication or patient population outside what regulators cleared or approved. The asymmetry catches teams out: a clinician may use a device off-label at their own discretion, but the manufacturer cannot encourage or promote that use. In video the risk is often visual rather than verbal. A compliant script can sit alongside an animated sequence showing the device used in an anatomical location or patient group outside the cleared indication, which can itself constitute promotion.</p></div><div><div>Who are medical device explainer videos actually made for?</div><p>Six distinct audiences needing materially different content. Clinicians want mechanism, evidence and procedural detail. Patients need plain language and reassurance. Hospital value analysis committees evaluate cost, workflow impact and comparative value rather than clinical elegance. Sales teams need short modular assets usable in a brief meeting. Investors want market and differentiation framing. Training audiences need procedural accuracy and repeatability. One general video for all six is the most common structural mistake in device marketing.</p></div><div><div>When should regulatory review happen in medical device video production?</div><p>At script stage and again at storyboard, never first at picture lock. Review after animation is complete is the most expensive sequence possible, because a required change to a claim frequently invalidates the visuals built around it, turning a wording amendment into a rebuild. Treat script and storyboard sign-off as formal gates with named approvers from regulatory affairs, medical affairs and legal. Adding those gates usually shortens the overall timeline despite adding steps, because it prevents late rework.</p></div><div><div>Do Australian rules differ from the United States for device advertising?</div><p>Yes, in ways that surprise teams working from a United States master. The Therapeutic Goods Administration operates a system of restricted and prohibited representations. Restricted representations refer to serious conditions requiring a health professional to diagnose, follow up or treat, and must not be used in advertising to the public without prior approval or permission from the TGA. Published examples include references to diabetes, foot nervous system damage and amputation. Approval is granted only where the representation is accurate, balanced and not misleading, and must be in place before the advertisement runs.</p></div><div><div>Should medical device explainer videos use animation or live action?</div><p>Most programmes need both, and many need 3D specifically. Animation, particularly 3D, is the only practical way to show internal mechanism: what a device does once implanted, how it interacts with tissue, or how components move inside a closed system. Live action is stronger for physical handling, setup and technique a clinician must replicate, and for the workflow context procurement audiences want to see. A common structure opens in live action to establish the setting, moves into 3D for mechanism, then returns to live action for handling.</p></div></div><div><h3>Sources</h3><ol><li>Premarket Notification 510(k). United States Food and Drug Administration. <a href=\"https://www.fda.gov/medical-devices/premarket-submissions-selecting-and-preparing-correct-submission/premarket-notification-510k\" target=\"_blank\" rel=\"noopener noreferrer\">fda.gov</a></li><li>Premarket Approval (PMA). United States Food and Drug Administration. <a href=\"https://www.fda.gov/medical-devices/premarket-submissions-selecting-and-preparing-correct-submission/premarket-approval-pma\" target=\"_blank\" rel=\"noopener noreferrer\">fda.gov</a></li><li>Device Approvals and Clearances. United States Food and Drug Administration. <a href=\"https://www.fda.gov/medical-devices/products-and-medical-procedures/device-approvals-and-clearances\" target=\"_blank\" rel=\"noopener noreferrer\">fda.gov</a></li><li>Restricted and prohibited representations in advertising. Therapeutic Goods Administration, Australia. <a href=\"https://www.tga.gov.au/products/regulations-all-products/advertising/applying-advertising-code/restricted-and-prohibited-representations-advertising\" target=\"_blank\" rel=\"noopener noreferrer\">tga.gov.au</a></li></ol></div><div><div><h3>Medical device explainer videos built to clear review</h3><p>Magic Motion Studio produces 2D, 3D and hybrid medical device explainer videos for manufacturers across Australia and the USA.</p></div><a href=\"/healthcare-explainer-video/\">See Healthcare Video Work</a></div></div>"
+    }
+  ],
+  "date": "2026-09-27T08:16:51Z",
+  "modified": "2026-10-25T11:01:54Z",
+  "author": "1",
+  "categories": [
+    "explainer"
+  ],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/09/medical-device-explainer-video-compliance-workflow.jpg",
+    "alt": "Medical Device Explainer Videos"
+  }
+}

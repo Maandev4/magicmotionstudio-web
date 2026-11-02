@@ -1,0 +1,697 @@
+{
+  "path": "/animation-studio-new-york/",
+  "wpId": 31955,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Animation Studio New York | 2D, Motion Graphics & Anime",
+    "description": "Animation studio New York teams brief for finance, media and fashion. 2D, motion graphics, 3D and anime, at a fixed price agreed upfront.",
+    "canonical": "https://magicmotionstudio.com/animation-studio-new-york/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Animation Studio New York",
+      "og:description": " Serving New York, NY The animation studio New York brands hire when the deck is already sold and the deadline is Friday. New York is headquarters to 43 Fortune 500 companies, more than any other American city. Its biggest sectors, finance, advertising, media, fashion",
+      "og:url": "https://magicmotionstudio.com/animation-studio-new-york/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-24T20:00:35+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "article:published_time": "2026-10-21T09:16:55+00:00",
+      "article:modified_time": "2026-10-24T20:00:35+00:00",
+      "og:video": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Animation Studio New York | 2D, Motion Graphics & Anime",
+      "twitter:description": "Animation studio New York teams brief for finance, media and fashion. 2D, motion graphics, 3D and anime, at a fixed price agreed upfront.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "20 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/animation-studio-new-york/#webpage",
+          "url": "https://magicmotionstudio.com/animation-studio-new-york/",
+          "name": "Animation Studio New York | 2D, Motion Graphics &amp; Anime",
+          "datePublished": "2026-10-21T09:16:55+00:00",
+          "dateModified": "2026-10-24T20:00:35+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Animation Studio New York | 2D, Motion Graphics &amp; Anime",
+          "description": "Animation studio New York teams brief for finance, media and fashion. 2D, motion graphics, 3D and anime, at a fixed price agreed upfront.",
+          "datePublished": "2026-10-21T09:16:55+00:00",
+          "dateModified": "2026-10-24T20:00:35+00:00",
+          "keywords": "Animation Studio New York",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Animation Studio New York | 2D, Motion Graphics &amp; Anime",
+          "@id": "https://magicmotionstudio.com/animation-studio-new-york/#schema-354113",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-studio-new-york/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/animation-studio-new-york/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Animation Studio New York | 2D, Motion Graphics &amp; Anime",
+          "description": "Animation studio New York teams brief for finance, media and fashion. 2D, motion graphics, 3D and anime, at a fixed price agreed upfront.",
+          "uploadDate": "2026-10-21T09:16:55+00:00",
+          "thumbnailUrl": "https://img.youtube.com/vi/qD6y6GNG0Dk/maxresdefault.jpg",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-studio-new-york/#schema-354114",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-studio-new-york/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/animation-studio-new-york/#service",
+          "name": "Animation Studio Services for New York Businesses",
+          "serviceType": "Animation production",
+          "description": "Magic Motion Studio is an animation studio New York businesses hire for 2D animation, motion graphics, 3D animation, character animation and explainer video, with explainer video pricing published upfront and every other format quoted on the brief.",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "New York"
+            },
+            {
+              "@type": "State",
+              "name": "New York"
+            }
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Animation services for New York businesses",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "2D animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Motion graphics"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "3D animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Character animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Explainer video production"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Anime style animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Whiteboard animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Product animation"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "The animation studio New York brands hire when the deck is already sold and the deadline is Friday.",
+  "h1Html": "The animation studio New York brands hire when the deck is already sold and the <span class=\"acc\">deadline is Friday</span>.",
+  "title": "Animation Studio New York",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div> --&gt;</div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><span></span>Serving New York, NY</div><div></div><p>New York is headquarters to 43 Fortune 500 companies, more than any other American city. Its biggest sectors, finance, advertising, media, fashion and real estate, sell things that are abstract, confidential or not yet built. Animation is how they get shown. Script, design, animation, voiceover and sound design included, <strong>with explainer video pricing published upfront</strong>.</p><p>Agency overflow welcome. Explainer pricing published in full, every other format quoted within 24 hours of the brief. 1,000+ videos delivered, ten years in production.</p><div><button type=\"button\"> Get a free quote <svg><path></path></svg></button><a href=\"/explainer-video-pricing/\"> See pricing <svg><path></path></svg></a></div><div><span><svg><path></path></svg>1,000+ videos delivered</span><span><svg><path></path></svg>10+ years in production</span><span><svg><path></path></svg>Fixed price, agreed upfront</span><span><svg><path></path></svg>You own every file</span></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Get your free quote",
+      "html": "<div><div><div><button type=\"button\"><svg><line></line><line></line></svg></button><div><div><svg><polyline></polyline></svg></div><div>You're all set!</div><p>We've received your details and will send your Calendly booking link within a few minutes. Check your inbox, we'll be in touch shortly.</p></div><div data-form=\"nycModalForm\"><h2>Get your free quote</h2><p>Fill in your details and we'll send your Calendly booking link straight to your inbox.</p><p>Something went wrong. Please email us at <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a></p></div></div></div></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio New York 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "The work behind the animation studio New York brands come back to.",
+      "html": "<div><section><div><div><p>Our Work</p><h2>The work behind the animation studio New York brands <span>come back to.</span></h2><p>Every frame from this animation studio New York teams brief is original. No stock assets, no recycled characters, no template packs that turn up in another company's video. Below is a selection across the industries New York runs on. Every animation studio New York brands shortlist will show a reel; ask instead for two projects from your own sector. For work produced specifically for the city, see our <a href=\"/2d-animation-services-in-new-york/\">2D animation services in New York</a>, our <a href=\"/explainer-video-production-new-york/\">New York explainer video production</a> page and our <a href=\"/explainer-video-company-in-new-york/\">New York explainer video company</a> page.</p></div><div><div><img src=\"https://i.ytimg.com/vi/qD6y6GNG0Dk/hqdefault.jpg\" loading=\"lazy\" alt=\"Play video\"><div><svg height=\"100%\" width=\"100%\"><path></path><path></path></svg></div></div></div><div><div><a href=\"/bitzer-ag-animated-explainer-video/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video produced for Bitzer AG, an industrial refrigeration manufacturer\" title=\"Animation Studio New York 35\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Bitzer AG, industrial corporate explainer</p></div><div><a href=\"/educational-animation-series/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png\" alt=\"Educational animation series produced for Enter Tech\" title=\"Animation Studio New York 36\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Enter Tech, educational series</p></div><div><a href=\"/bee-bot-educational-animation/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/beebot-character.png\" alt=\"Bee-Bot character design from an educational animation series\" title=\"Animation Studio New York 37\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Bee-Bot, character animation series</p></div></div><div><button type=\"button\"> Get a free quote <svg><path></path></svg></button><a href=\"/animation-portfolio/\"> See all projects <svg><path></path></svg></a></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://i.ytimg.com/vi/qD6y6GNG0Dk/hqdefault.jpg",
+          "title": "Play video"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video produced for Bitzer AG, an industrial refrigeration manufacturer"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png",
+          "title": "Educational animation series produced for Enter Tech"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/beebot-character.png",
+          "title": "Bee-Bot character design from an educational animation series"
+        }
+      ],
+      "eyebrow": "Our Work"
+    },
+    {
+      "kind": "prose",
+      "heading": "Five industries, and almost none of them can be filmed",
+      "html": "<div><div><div><div><p>Industries We Serve</p><h2>Five industries, and almost none of them can be <span>filmed</span></h2></div><div>New York is headquarters to <strong>43 Fortune 500 companies</strong>, more than any other American city. The sectors that dominate it, finance, advertising, media, fashion and real estate, sell things that are either abstract, confidential or not yet built. That is the exact gap animation closes, and it is why an animation studio New York firms hire is briefed differently from one anywhere else. Each of the five below asks something distinct of an animation studio New York side.</div></div></div></div>",
+      "eyebrow": "Industries We Serve"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>01</div><div><h3>Finance, securities and fintech</h3><p>Finance generates roughly <strong>17% of all economic activity in New York City</strong>, and the securities industry alone employs more than <strong>201,500 people</strong>. Around Wall Street sits the investment banks, asset managers, clearing firms, insurers and fintech platforms that make up the densest financial ecosystem on earth.</p><p>This is the most demanding brief any animation studio New York institutions commission will receive, and not because the subject is hard to draw. <strong>It is because every frame goes through compliance.</strong> A claim about returns, a simplified risk model, an implied guarantee: each one is a legal exposure. We build these scripts expecting legal review, which means fewer rounds, fewer rewrites and a video that actually ships.</p><div><span>Product explanation</span><span>Compliance training</span><span>Investor relations</span><span>Platform onboarding</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>02</div><div><h3>Advertising and brand</h3><p>New York is the global centre of advertising, the industry so associated with the city that it is still called <strong>Madison Avenue</strong>. Around <strong>47,600 people</strong> work in it here, across holding companies, independents and the in-house studios that have quietly taken a great deal of the work back.</p><p>Work reaching an animation studio New York agencies use is the opposite of a finance brief. The concept is already strong, the deck is already approved, and what is needed is execution that does not flatten the idea. <strong>The usual failure is a studio that follows the storyboard and loses the joke.</strong> We work as production partner rather than creative lead here, which is a different job and we price it as one.</p><div><span>Campaign production</span><span>Agency overflow</span><span>Pitch material</span><span>Social cutdowns</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>03</div><div><h3>Media, publishing and entertainment</h3><p>New York is the most important media centre in the United States. Film and television employ more than <strong>76,500 people</strong> here and publishing around <strong>31,900</strong>, alongside the streaming platforms, news organisations and podcast networks that have grown up beside them.</p><p>Media clients briefing an animation studio New York side arrive knowing exactly what good looks like, which raises the bar and shortens the conversation. The work is title sequences, promotional animation, explainer content for subscription products and series development. <strong>This is also where anime requests come from</strong>, and they are the one brief most New York studios cannot take.</p><div><span>Title sequences</span><span>Promo and trailers</span><span>Series development</span><span>Subscriber onboarding</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>04</div><div><h3>Fashion, retail and ecommerce</h3><p>The Garment District, Fashion Week and the headquarters of a significant part of American retail all sit inside a few square miles. It is an industry built entirely on how things look, which makes it the least forgiving audience an animation studio New York brands hire will ever present to.</p><p>Fashion work is rarely explanatory. It is atmosphere, motion and identity, closer to a title sequence than a product demo. <strong>The brief is usually a feeling rather than a message</strong>, and the measure of success is whether it looks like it belongs to the brand. Ecommerce work sitting underneath it is the opposite again: product motion built to convert on a page.</p><div><span>Brand films</span><span>Lookbook motion</span><span>Product animation</span><span>Campaign assets</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>05</div><div><h3>Real estate, legal and professional services</h3><p>New York holds the largest commercial real estate market and the largest legal market in the country, along with the consultancies and accounting firms built around them. Between them they sell buildings that do not exist yet and expertise that cannot be photographed.</p><p>For an animation studio New York developers commission, this is animation's oldest commercial use: showing a tower, a floorplate or a neighbourhood years before anyone can stand in it. Professional services is the harder half. <strong>The product is judgement, and judgement has no visual form</strong>, so the work becomes about process, outcome and trust rather than the thing itself.</p><div><span>Development visualisation</span><span>Leasing and sales</span><span>Practice explainers</span><span>Client onboarding</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Five formats, one New York animation partner",
+      "html": "<div><section><div><div><div><p>What We Produce</p><h2>Five formats, one <span>New York</span> animation partner</h2></div><div> Most animation studios in New York specialise in one format and quietly push every brief toward it. An animation studio New York companies can brief across formats is rarer than it should be. An animation studio New York companies can brief across formats is rarer than it should be. We produce all five in house, which is rare among animation studios in New York and means the format gets chosen on what your message needs rather than on what we happen to be good at. </div></div><div><div>01 / 05</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><article><div>01</div><h3>2D animation</h3><p>Custom characters, environments and fluid motion, and the format most animation studios in New York are asked for first. The most versatile format and the one most briefs sent to animation studios in New York end up using, because it carries a story and a product at the same time. Nothing is built from stock libraries. See our <a href=\"/2d-animation-studio/\">2D animation studio</a>.</p><span><span></span>Most requested</span></article><article><div>02</div><h3>Motion graphics</h3><p>Animated icons, kinetic typography, charts and interface walkthroughs. The right choice for financial products, platform mechanics, market data and any subject where clarity beats character. It is also the fastest format to produce, which makes it the most cost efficient. More on <a href=\"/motion-graphics-services/\">motion graphics</a>.</p><span><span></span>Best for data</span></article><article><div>03</div><h3>Explainer video</h3><p>A complete 60 to 90 second piece built to make a complex product understood in one viewing, and the single most requested deliverable from animation studios in New York. Script, voiceover, animation and sound design included, with the price published rather than quoted. See the <a href=\"/explainer-video-pricing/\">pricing page</a> for the figures. This is the format most New York software and hardware teams arrive at animation studios asking for by name. See <a href=\"/explainer-video-production/\">explainer video production</a>.</p><span><span></span>Published pricing</span></article><article><div>04</div><h3>Anime animation</h3><p>Genuine Japanese anime visual language, frame by frame. Dramatic composition, expressive characters, cinematic camera work. We are one of very few studios producing authentic anime style work for commercial clients rather than fan projects. Quoted per finished minute. See our <a href=\"/anime-animation-studio/\">anime animation studio</a>.</p><span><span></span>Specialist work</span></article><article><div>05</div><h3>3D animation</h3><p>Product visualisation, technical assemblies and photorealistic rendering. This is the format New York developers, product brands and medical device companies need most, and the one fewest animation studios in New York produce in house, because it shows the inside of things that cannot be filmed. A separate production pipeline, so it is always quoted individually.</p><span><span></span>Custom quote</span></article></div><div></div></div></section></div>",
+      "items": [
+        {
+          "title": "2D animation",
+          "html": "<p>Custom characters, environments and fluid motion, and the format most animation studios in New York are asked for first. The most versatile format and the one most briefs sent to animation studios in New York end up using, because it carries a story and a product at the same time. Nothing is built from stock libraries. See our <a href=\"/2d-animation-studio/\">2D animation studio</a>.</p><span><span></span>Most requested</span>"
+        },
+        {
+          "title": "Motion graphics",
+          "html": "<p>Animated icons, kinetic typography, charts and interface walkthroughs. The right choice for financial products, platform mechanics, market data and any subject where clarity beats character. It is also the fastest format to produce, which makes it the most cost efficient. More on <a href=\"/motion-graphics-services/\">motion graphics</a>.</p><span><span></span>Best for data</span>"
+        },
+        {
+          "title": "Explainer video",
+          "html": "<p>A complete 60 to 90 second piece built to make a complex product understood in one viewing, and the single most requested deliverable from animation studios in New York. Script, voiceover, animation and sound design included, with the price published rather than quoted. See the <a href=\"/explainer-video-pricing/\">pricing page</a> for the figures. This is the format most New York software and hardware teams arrive at animation studios asking for by name. See <a href=\"/explainer-video-production/\">explainer video production</a>.</p><span><span></span>Published pricing</span>"
+        },
+        {
+          "title": "Anime animation",
+          "html": "<p>Genuine Japanese anime visual language, frame by frame. Dramatic composition, expressive characters, cinematic camera work. We are one of very few studios producing authentic anime style work for commercial clients rather than fan projects. Quoted per finished minute. See our <a href=\"/anime-animation-studio/\">anime animation studio</a>.</p><span><span></span>Specialist work</span>"
+        },
+        {
+          "title": "3D animation",
+          "html": "<p>Product visualisation, technical assemblies and photorealistic rendering. This is the format New York developers, product brands and medical device companies need most, and the one fewest animation studios in New York produce in house, because it shows the inside of things that cannot be filmed. A separate production pipeline, so it is always quoted individually.</p><span><span></span>Custom quote</span>"
+        }
+      ],
+      "eyebrow": "What We Produce"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "What we do differently from other animation studios",
+      "html": "<div><section><div><div><div><p>Why Magic Motion Studio</p><h2>What we do differently from other <span>animation studios</span></h2></div><div> We are not based in New York and we do not pretend to be. What separates us from the animation studios New York companies usually shortlist is simpler than geography. Here is each difference between this animation studio New York option and the usual shortlist, and why it shows up in the finished video. </div></div><div></div></div><div><div><article><div><svg width=\"24\" height=\"24\"><rect width=\"18\" height=\"14\"></rect><path></path></svg></div><h3>Explainer pricing published, no quote wall</h3><p>Every plan and every inclusion is listed on the <a href=\"/explainer-video-pricing/\">pricing page</a>. You find out whether we are in range before you spend half an hour on a call discovering we are not.</p><div><strong>Most studios</strong>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range</div></article><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>100% original assets, no templates</h3><p>Every character, environment and prop is built from scratch for your brand, which is not true of every animation studio in New York quoting you. Spotting a reused stock character is the fastest way to tell cheap animation studios in New York from serious ones.</p><div><strong>Most studios</strong>Stock character libraries and template packs reused across dozens of clients</div></article><article><div><svg width=\"24\" height=\"24\"><circle></circle><path></path></svg></div><h3>A specialist team, not one generalist</h3><p>A strategist writes the script, an art director sets the visual language, animators handle the motion and a sound designer mixes original audio. Few animation studios in New York at this price point staff all four. Four disciplines, four people who do only that.</p><div><strong>Most studios</strong>One or two people covering script, design, animation and audio between them</div></article></div></div><div><div><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>Anime, which nobody local offers</h3><p>Genuine hand drawn anime production with a dedicated pipeline behind it, not a filter applied to vector artwork. New York studios lean heavily toward live action, agency work and motion design, so anime is the one brief that usually has to leave the city.</p><div><strong>Most studios</strong>Send anime briefs out of state, or decline them</div></article><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>You own everything on delivery</h3><p>Full ownership transfers on final payment. No licensing fees, no annual renewal, no restriction on running it as a paid ad or in any territory. Ask for this in writing from anyone you hire, not just us.</p><div><strong>Some studios</strong>License the video to you rather than sell it, with a recurring fee or usage limits</div></article><article><div><svg width=\"24\" height=\"24\"><circle></circle><path></path></svg></div><h3>Remote, which is the point</h3><p>Animation is produced on screens, reviewed on screens and delivered as files. Being down the road changes nothing, which is why New York companies increasingly look past a Manhattan address without losing anything.</p><div><strong>What this means for you</strong>Every review happens on a shared screen with the work in front of you, so feedback lands on the frame rather than in a meeting room</div></article></div></div></section></div>",
+      "items": [
+        {
+          "title": "Explainer pricing published, no quote wall",
+          "html": "<p>Every plan and every inclusion is listed on the <a href=\"/explainer-video-pricing/\">pricing page</a>. You find out whether we are in range before you spend half an hour on a call discovering we are not.</p><div><strong>Most studios</strong>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range</div>"
+        },
+        {
+          "title": "100% original assets, no templates",
+          "html": "<p>Every character, environment and prop is built from scratch for your brand, which is not true of every animation studio in New York quoting you. Spotting a reused stock character is the fastest way to tell cheap animation studios in New York from serious ones.</p><div><strong>Most studios</strong>Stock character libraries and template packs reused across dozens of clients</div>"
+        },
+        {
+          "title": "A specialist team, not one generalist",
+          "html": "<p>A strategist writes the script, an art director sets the visual language, animators handle the motion and a sound designer mixes original audio. Few animation studios in New York at this price point staff all four. Four disciplines, four people who do only that.</p><div><strong>Most studios</strong>One or two people covering script, design, animation and audio between them</div>"
+        },
+        {
+          "title": "Anime, which nobody local offers",
+          "html": "<p>Genuine hand drawn anime production with a dedicated pipeline behind it, not a filter applied to vector artwork. New York studios lean heavily toward live action, agency work and motion design, so anime is the one brief that usually has to leave the city.</p><div><strong>Most studios</strong>Send anime briefs out of state, or decline them</div>"
+        },
+        {
+          "title": "You own everything on delivery",
+          "html": "<p>Full ownership transfers on final payment. No licensing fees, no annual renewal, no restriction on running it as a paid ad or in any territory. Ask for this in writing from anyone you hire, not just us.</p><div><strong>Some studios</strong>License the video to you rather than sell it, with a recurring fee or usage limits</div>"
+        },
+        {
+          "title": "Remote, which is the point",
+          "html": "<p>Animation is produced on screens, reviewed on screens and delivered as files. Being down the road changes nothing, which is why New York companies increasingly look past a Manhattan address without losing anything.</p><div><strong>What this means for you</strong>Every review happens on a shared screen with the work in front of you, so feedback lands on the frame rather than in a meeting room</div>"
+        }
+      ],
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "steps",
+      "heading": "From brief to broadcast-ready in 5 steps.",
+      "html": "<div><section><div><div><span>Our Process</span><h2>From brief to <span>broadcast-ready</span> in 5 steps.</h2><p>Every project follows a structured five-phase workflow developed over ten years of production. Each phase has defined deliverables and a client approval gate, so you are never left waiting or guessing. It is also why working with an animation studio in New York remotely feels no different from working with one down the road.</p></div><div><div>01 / 05</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><article><div><div>01</div><h3>Strategy and Script</h3><p>We define the messaging first: your audience, the one message that drives action, the tone, and the call to action. Then we write the full production script. A weak script produces a weak video regardless of animation quality.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"62\" height=\"80\"></rect><rect width=\"40\" height=\"5\"></rect><rect width=\"30\" height=\"4\"></rect><rect width=\"38\" height=\"4\"></rect><rect width=\"24\" height=\"4\"></rect><rect width=\"36\" height=\"48\"></rect><rect width=\"22\" height=\"3.5\"></rect><rect width=\"16\" height=\"3.5\"></rect><circle></circle></svg></div></article><article><div><div>02</div><h3>Art Direction and Storyboard</h3><p>Our art director sets the visual style guide, then produces a full storyboard showing every scene, camera angle and transition. You approve the visual story before any animation begins, which removes expensive revisions later.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><circle></circle><rect width=\"28\" height=\"3\"></rect><rect width=\"28\" height=\"3\"></rect><rect width=\"20\" height=\"3\"></rect><rect width=\"28\" height=\"3\"></rect><rect width=\"18\" height=\"3\"></rect><path></path></svg></div></article><article><div><div>03</div><h3>Voiceover Recording</h3><p>Runs in parallel with art direction, not after it. You choose from three to five professional voice samples matched to your brief. Recorded in a treated studio and delivered as a broadcast-quality WAV that becomes the timing track.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"20\" height=\"38\"></rect><path></path><path></path><rect width=\"4\" height=\"12\"></rect><rect width=\"4\" height=\"28\"></rect><rect width=\"4\" height=\"16\"></rect><rect width=\"4\" height=\"22\"></rect><rect width=\"4\" height=\"16\"></rect><rect width=\"4\" height=\"28\"></rect><rect width=\"4\" height=\"12\"></rect><rect width=\"4\" height=\"20\"></rect></svg></div></article><article><div><div>04</div><h3>Animation Production</h3><p>Every scene built from scratch, frame by frame or rigged depending on the style. Lip sync on every speaking character and motion curves adjusted by hand. A senior animator checks each scene against the storyboard.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"88\" height=\"54\"></rect><path></path><rect width=\"88\" height=\"6\"></rect><rect width=\"46\" height=\"6\"></rect><circle></circle><rect width=\"10\" height=\"5\"></rect><rect width=\"10\" height=\"5\"></rect><rect width=\"10\" height=\"5\"></rect></svg></div></article><article><div><div>05</div><h3>Sound Design and Final Delivery</h3><p>Licensed music, sound effects timed to motion, and mastering to broadcast loudness. You receive four cuts on the same day: 16:9 MP4, 16:9 MOV, 1:1 square and 9:16 vertical. Full commercial rights transfer on payment.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"52\" height=\"66\"></rect><rect width=\"28\" height=\"4\"></rect><rect width=\"20\" height=\"4\"></rect><rect width=\"24\" height=\"4\"></rect><rect width=\"7\" height=\"14\"></rect><rect width=\"7\" height=\"20\"></rect><rect width=\"7\" height=\"10\"></rect><circle></circle><path></path></svg></div></article></div><div><button type=\"button\"> Start your project <svg><path></path></svg></button></div></div></section></div>",
+      "items": [
+        {
+          "title": "Strategy and Script",
+          "html": "<p>We define the messaging first: your audience, the one message that drives action, the tone, and the call to action. Then we write the full production script. A weak script produces a weak video regardless of animation quality.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Art Direction and Storyboard",
+          "html": "<p>Our art director sets the visual style guide, then produces a full storyboard showing every scene, camera angle and transition. You approve the visual story before any animation begins, which removes expensive revisions later.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Voiceover Recording",
+          "html": "<p>Runs in parallel with art direction, not after it. You choose from three to five professional voice samples matched to your brief. Recorded in a treated studio and delivered as a broadcast-quality WAV that becomes the timing track.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Animation Production",
+          "html": "<p>Every scene built from scratch, frame by frame or rigged depending on the style. Lip sync on every speaking character and motion curves adjusted by hand. A senior animator checks each scene against the storyboard.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Sound Design and Final Delivery",
+          "html": "<p>Licensed music, sound effects timed to motion, and mastering to broadcast loudness. You receive four cuts on the same day: 16:9 MP4, 16:9 MOV, 1:1 square and 9:16 vertical. Full commercial rights transfer on payment.</p><button type=\"button\">Read more</button>"
+        }
+      ],
+      "eyebrow": "Our Process"
+    },
+    {
+      "kind": "prose",
+      "heading": "What animation actually costs in New York costs",
+      "html": "<div><div><div><p>Pricing</p><h2>What animation actually costs in New York <span>costs</span></h2><p>Most New York studios will not give you a number without a discovery call. Asking an animation studio New York side what a video costs should not require a meeting. We publish both production plans in full on our pricing page, so you can budget before you talk to anyone. The same fixed rates apply across all five boroughs, so hiring an animation studio New York side costs the same wherever your office is.</p><div><table><thead><tr><th>Plan</th><th>Price</th><th>What is included</th></tr></thead><tbody><tr><td>Standard</td><td>Published</td><td>One complete 60 second animated video. Script, storyboard, custom animation, professional voiceover, sound design and revisions, all included.</td></tr><tr><td>Pro</td><td>Published</td><td>Everything in Standard, plus 60 to 90 second runtime, five revision rounds, social resizes, cutdowns, animated GIFs, still images and source files.</td></tr><tr><td>3D animation</td><td>Custom</td><td>Quoted per project because 3D runs on a separate rendering pipeline with different cost drivers.</td></tr><tr><td>Series and longer runtimes</td><td>Lower rate</td><td>Per minute cost falls once characters and environments are built, because those assets carry across every episode.</td></tr></tbody></table></div><p><strong>Nothing is added later.</strong> No licensing fees, no renewal fees, no charge for the files you already paid to have made. Anime work for the city is quoted the same way and covered on our <a href=\"/anime-animation-studio-new-york/\">anime animation studio New York</a> page. The full factor by factor breakdown is on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>.</p><a href=\"/explainer-video-pricing/\">See the full pricing breakdown</a></div><div><div><p>Know your number? Get it scoped.</p><p>Send us the brief and we come back with a fixed price and a timeline, usually within 24 hours.</p></div><button type=\"button\">Get a free quote<svg><path></path></svg></button></div></div></div>",
+      "eyebrow": "Pricing"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Six questions for any animation studio in New York, including us",
+      "html": "<div><section><div><p>Buyer's Guide</p><h2>Six questions for any animation studio in New York, <span>including us</span></h2><p>Ask every animation studio New York has on your shortlist the same six. <strong>Compare the answers, not the showreels. Any animation studio New York buyers shortlist should be willing to answer all six in writing.</strong> A showreel is selected highlights and tells you almost nothing about what your project will actually be like.</p><div><button type=\"button\"><i>01</i>Price before a call</button><button type=\"button\"><i>02</i>File ownership</button><button type=\"button\"><i>03</i>Audio included</button><button type=\"button\"><i>04</i>Revisions</button><button type=\"button\"><i>05</i>Sector experience</button><button type=\"button\"><i>06</i>Storyboard approval</button></div><div><div><h3>Will you show me the price before a call?</h3><p>An animation studio New York buyers approach that will not state a range until it has qualified your budget is pricing you, not the project. The same sixty second video should not cost two companies two different amounts because one of them looked wealthier on a call.</p><div><div><p>Red flag</p><p>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range.</p></div><div><p>Where we stand</p><p><strong>Both plans published in full.</strong> You can budget tonight without speaking to anyone.</p></div></div></div><div><h3>Who owns the files when it is finished?</h3><p>Ask directly, and ask specifically whether editable source files are included. Plenty of studios retain the project files and charge an export fee later if you want the video changed. Others license the video rather than sell it, with a recurring fee or a usage limit you only discover at renewal.</p><div><div><p>Red flag</p><p>Ownership is not mentioned in the proposal, or source files appear as an upsell.</p></div><div><p>Where we stand</p><p><strong>Full ownership on delivery.</strong> No licensing or renewal fees. Source files on the Pro plan.</p></div></div></div><div><h3>Is voiceover and sound design inside the price?</h3><p>This is where cheap quotes hide. Professional voiceover casting, direction and recording, plus sound design and an original music mix, commonly runs several hundred dollars as a separate line item. A quote without them is not a cheaper video, it is an incomplete one.</p><div><div><p>Red flag</p><p>Audio listed as \"optional\" or \"client supplied\" anywhere in the scope.</p></div><div><p>Where we stand</p><p><strong>Included at both plan levels.</strong> Script, voiceover, sound design and music.</p></div></div></div><div><h3>How many revision rounds, and what happens after?</h3><p>Unlimited revisions is either untrue or priced in somewhere you cannot see. A fixed number of rounds at each stage, with a stated rate beyond them, is the honest structure. Ask what specifically triggers a change order, because that definition is where disputes start.</p><div><div><p>Red flag</p><p>\"Unlimited revisions\" with no definition anywhere of what counts as one.</p></div><div><p>Where we stand</p><p><strong>Fixed rounds at every stage.</strong> Scope changes are flagged before they are billed, never after.</p></div></div></div><div><h3>Have you worked in my sector before?</h3><p>This matters more in New York than in most cities. Finance, advertising, media, fashion and real estate each carry their own vocabulary, audience expectations and compliance constraints. An animation studio New York side learning your sector on your budget will take longer and get it wrong more often. <strong>Ask to see two projects from your own industry</strong>, not the general reel. The reel is the best work. You want the typical work.</p><div><div><p>Red flag</p><p>Every example shown is from a different industry to yours.</p></div><div><p>Where we stand</p><p><strong>1,000+ videos</strong> across finance, healthcare, logistics, software and manufacturing.</p></div></div></div><div><h3>Can I see the script and storyboard before animation?</h3><p>Any animation studio New York companies hire that animates before you approve a storyboard is setting up an expensive argument. Approval gates protect you far more than they protect the studio, because they are the only point in the process where changes are still cheap. Changing words costs nothing. Changing finished frames costs weeks.</p><div><div><p>Red flag</p><p>The first thing you are shown is a near-finished animation.</p></div><div><p>Where we stand</p><p><strong>Script, then storyboard and style frames</strong>, both approved before a single frame is animated.</p></div></div></div><div><span>Question 01 of 06</span><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Will you show me the price before a call?",
+          "html": "<p>An animation studio New York buyers approach that will not state a range until it has qualified your budget is pricing you, not the project. The same sixty second video should not cost two companies two different amounts because one of them looked wealthier on a call.</p><div><div><p>Red flag</p><p>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range.</p></div><div><p>Where we stand</p><p><strong>Both plans published in full.</strong> You can budget tonight without speaking to anyone.</p></div></div>"
+        },
+        {
+          "title": "Who owns the files when it is finished?",
+          "html": "<p>Ask directly, and ask specifically whether editable source files are included. Plenty of studios retain the project files and charge an export fee later if you want the video changed. Others license the video rather than sell it, with a recurring fee or a usage limit you only discover at renewal.</p><div><div><p>Red flag</p><p>Ownership is not mentioned in the proposal, or source files appear as an upsell.</p></div><div><p>Where we stand</p><p><strong>Full ownership on delivery.</strong> No licensing or renewal fees. Source files on the Pro plan.</p></div></div>"
+        },
+        {
+          "title": "Is voiceover and sound design inside the price?",
+          "html": "<p>This is where cheap quotes hide. Professional voiceover casting, direction and recording, plus sound design and an original music mix, commonly runs several hundred dollars as a separate line item. A quote without them is not a cheaper video, it is an incomplete one.</p><div><div><p>Red flag</p><p>Audio listed as \"optional\" or \"client supplied\" anywhere in the scope.</p></div><div><p>Where we stand</p><p><strong>Included at both plan levels.</strong> Script, voiceover, sound design and music.</p></div></div>"
+        },
+        {
+          "title": "How many revision rounds, and what happens after?",
+          "html": "<p>Unlimited revisions is either untrue or priced in somewhere you cannot see. A fixed number of rounds at each stage, with a stated rate beyond them, is the honest structure. Ask what specifically triggers a change order, because that definition is where disputes start.</p><div><div><p>Red flag</p><p>\"Unlimited revisions\" with no definition anywhere of what counts as one.</p></div><div><p>Where we stand</p><p><strong>Fixed rounds at every stage.</strong> Scope changes are flagged before they are billed, never after.</p></div></div>"
+        },
+        {
+          "title": "Have you worked in my sector before?",
+          "html": "<p>This matters more in New York than in most cities. Finance, advertising, media, fashion and real estate each carry their own vocabulary, audience expectations and compliance constraints. An animation studio New York side learning your sector on your budget will take longer and get it wrong more often. <strong>Ask to see two projects from your own industry</strong>, not the general reel. The reel is the best work. You want the typical work.</p><div><div><p>Red flag</p><p>Every example shown is from a different industry to yours.</p></div><div><p>Where we stand</p><p><strong>1,000+ videos</strong> across finance, healthcare, logistics, software and manufacturing.</p></div></div>"
+        },
+        {
+          "title": "Can I see the script and storyboard before animation?",
+          "html": "<p>Any animation studio New York companies hire that animates before you approve a storyboard is setting up an expensive argument. Approval gates protect you far more than they protect the studio, because they are the only point in the process where changes are still cheap. Changing words costs nothing. Changing finished frames costs weeks.</p><div><div><p>Red flag</p><p>The first thing you are shown is a near-finished animation.</p></div><div><p>Where we stand</p><p><strong>Script, then storyboard and style frames</strong>, both approved before a single frame is animated.</p></div></div>"
+        }
+      ],
+      "eyebrow": "Buyer's Guide"
+    },
+    {
+      "kind": "prose",
+      "heading": "American animation was invented here, not in California",
+      "html": "<div><section><div><div><div><p>New York Animation Heritage</p><h2>American animation was <span>invented here</span>, not in California</h2></div><div>Everyone assumes American animation started on the West Coast. <strong>It started on Broadway.</strong> The techniques, the characters and the commercial model were all built in New York first, and the city's animation has carried a particular quality ever since: urban, adult, and far less interested in fairy tales than its California rival.</div></div><div><div><p>1929</p><p>Fleischer Studios founded by Max and Dave Fleischer</p></div><div><p>9</p><p>Years headquartered on Broadway before the move south, 1929 to 1938</p></div><div><p>1</p><p>Invention that changed animation permanently: Max Fleischer's rotoscope</p></div></div><div><h3>Characters created by a New York studio</h3><p>All of these came out of a building on Broadway, years before most of the famous California work existed.</p><div><div><p>Betty Boop</p><p>Fleischer Studios</p></div><div><p>Popeye the Sailor</p><p>Fleischer Studios</p></div><div><p>Superman</p><p>Fleischer Studios</p></div><div><p>Koko the Clown</p><p>Out of the Inkwell</p></div><div><p>Bimbo</p><p>Fleischer Studios</p></div><div><p>Mighty Mouse</p><p>Terrytoons, New Rochelle</p></div></div></div><p><strong>Max Fleischer invented the rotoscope</strong>, the technique of tracing live action to produce lifelike movement, and it is still in use a century later. His brother Dave dressed as a clown and was filmed so animators could trace him, which is how Koko the Clown came to exist. The studio was acquired by Paramount in 1942, but its influence never left the city.</p><p>New York's animation history did not stop there. <a href=\"https://en.wikipedia.org/wiki/Terrytoons\" target=\"_blank\" rel=\"noopener\">Terrytoons</a> ran in New Rochelle from 1929 until 1972. <a href=\"https://en.wikipedia.org/wiki/Nickelodeon_Animation_Studio\" target=\"_blank\" rel=\"noopener\">Nickelodeon</a> opened a New York animation studio in 1999. Brooklyn has been quietly producing adult animation for networks for over two decades.</p><div><p>Fleischer's work was described as deliberately urban and grittier than its West Coast competition. That difference is still the reason New York briefs ask for personality and edge where other cities ask for polish.</p></div></div></section></div>",
+      "eyebrow": "New York Animation Heritage"
+    },
+    {
+      "kind": "prose",
+      "heading": "An animation studio New York wide, and across the boroughs",
+      "html": "<div><section><div><div><div><p>Areas We Serve</p><h2>An animation studio New York wide, and across <span>the boroughs</span></h2></div><div>Animation is produced digitally and reviewed on a shared screen, so an animation studio New York businesses engage remotely can serve a Financial District bank and a Brooklyn media brand on identical terms, in the same week. <strong>Pricing never changes by borough or neighbourhood. An animation studio New York wide is what you are hiring, not a postcode.</strong> Our <a href=\"/3d-animation/\">3D animation</a> and <a href=\"/anime-animation-studio-new-york/\">New York anime animation</a> services cover the same area. Along the Northeast Corridor we also run hubs for <a href=\"/animation-studio-boston/\">animation in Boston</a>, <a href=\"/animation-studio-philadelphia/\">animation in Philadelphia</a> and <a href=\"/animation-studio-washington-dc/\">animation in Washington DC</a>.</div></div><div></div></div><p>Manhattan and Brooklyn</p><div><div><span>Midtown</span><span>Financial District</span><span>SoHo</span><span>Tribeca</span><span>Chelsea</span><span>Flatiron</span><span>Hudson Yards</span><span>Upper East Side</span><span>Williamsburg</span><span>DUMBO</span><span>Greenpoint</span><span>Bushwick</span><span>Midtown</span><span>Financial District</span><span>SoHo</span><span>Tribeca</span><span>Chelsea</span><span>Flatiron</span><span>Hudson Yards</span><span>Upper East Side</span><span>Williamsburg</span><span>DUMBO</span><span>Greenpoint</span><span>Bushwick</span></div></div><p>All five boroughs and greater New York</p><div><div><span>Manhattan</span><span>Brooklyn</span><span>Queens</span><span>The Bronx</span><span>Staten Island</span><span>Long Island City</span><span>Astoria</span><span>Harlem</span><span>Jersey City</span><span>Hoboken</span><span>Westchester</span><span>Stamford</span><span>Manhattan</span><span>Brooklyn</span><span>Queens</span><span>The Bronx</span><span>Staten Island</span><span>Long Island City</span><span>Astoria</span><span>Harlem</span><span>Jersey City</span><span>Hoboken</span><span>Westchester</span><span>Stamford</span></div></div></section></div>",
+      "eyebrow": "Areas We Serve"
+    },
+    {
+      "kind": "prose",
+      "heading": "Hiring animation studios in New York, answered",
+      "html": "<div><section><div><p>Common Questions</p><h2>Hiring animation studios in <span>New York</span>, answered</h2><p>Still have a question after this? Email <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a> and we reply within 24 hours.</p><div><button type=\"button\"> How much does an animation studio in New York cost? <svg><path></path></svg></button><div><p>Explainer video pricing is published in full on our pricing page, both plans, factor by factor, so you can budget tonight without a call. Every other format, 2D character work, motion graphics, 3D and anime, is quoted on the brief and we come back within 24 hours. Manhattan studios carrying Midtown or Flatiron office costs typically quote considerably higher for comparable work.</p></div></div><div><button type=\"button\"> Do you have a New York office? <svg><path></path></svg></button><div><p>No, and we will not pretend otherwise. Animation is produced on screens, reviewed on screens and delivered as files, so for animated work a Manhattan address adds rent to your quote without adding anything to the video. We cover 2D animation, motion graphics, 3D, character animation, anime and explainer video for New York brands on exactly the same terms as a Midtown studio.</p></div></div><div><button type=\"button\"> Which New York industries do you work with? <svg><path></path></svg></button><div><p>Five sectors cover most of our New York work: finance and securities, advertising and brand, media and publishing, fashion and retail, and real estate and professional services. They brief almost nothing alike. A Financial District compliance video and a Garment District brand film are opposite jobs and should not arrive looking similar.</p></div></div><div><button type=\"button\"> Can you work as overflow for an agency? <svg><path></path></svg></button><div><p>Yes, and a good share of our New York work arrives this way. When the concept is already approved and the deck is already sold, you do not need a creative lead, you need execution that does not flatten the idea. We work to your storyboard, under your brand guidelines, and we do not put our name on the result unless you want us to.</p></div></div><div><button type=\"button\"> Will the script survive legal and compliance review? <svg><path></path></svg></button><div><p>Usually, because we write expecting one. New York finance, insurance and pharma work goes through legal before it ships, and the common failure is a studio writing a strong claim that compliance then strips out, which collapses the script. We flag anything reading as a guarantee, a projection or an implied return while it is still words on a page.</p></div></div><div><button type=\"button\"> Can you produce anime for a New York brand? <svg><path></path></svg></button><div><p>Yes, and it is a format most New York studios do not offer. The city leans heavily toward live action, agency production and motion design, so genuine hand drawn anime is the brief that usually has to leave town. We run a dedicated anime pipeline, not a filter applied to vector artwork.</p></div></div><div><button type=\"button\"> Do you cover all five boroughs? <svg><path></path></svg></button><div><p>Yes, and the surrounding area. Manhattan, Brooklyn, Queens, the Bronx and Staten Island, plus Long Island City, Jersey City, Hoboken and Westchester. Because the work is produced and reviewed remotely, a Financial District bank and a Bushwick studio get identical terms in the same week.</p></div></div><div><button type=\"button\"> Do I own the video when it is finished? <svg><path></path></svg></button><div><p>Yes, in full, on delivery. No licensing fees, no annual renewal, no restriction on running it as a paid ad or in any territory. Editable source files are included on the Pro explainer plan. Ask for this in writing from anyone you hire, not just us.</p></div></div></div></section></div>",
+      "eyebrow": "Common Questions"
+    },
+    {
+      "kind": "prose",
+      "heading": "Ready to brief an animation studio?",
+      "html": "<div><section><div><div><p>Free quote, no obligation</p><h2>Ready to brief an <span>animation studio?</span></h2><p>If you are comparing an animation studio New York side with a remote team, tell us what you are making and this animation studio New York brands trust comes back within 24 hours with a scope, a timeline and a fixed price. If we are not the right fit for your project, we will tell you that instead.</p><div><button type=\"button\"> Get your free quote <svg><path></path></svg></button><a href=\"/explainer-video-pricing/\">See pricing first</a></div><div><span><svg><path></path></svg>Fixed price, always</span><span><svg><path></path></svg>You own all files</span><span><svg><path></path></svg>1,000+ videos delivered</span><span><svg><path></path></svg>Reply within 24 hours</span></div></div></div></section></div>",
+      "eyebrow": "Free quote, no obligation"
+    }
+  ],
+  "date": "2026-10-21T09:16:55Z",
+  "modified": "2026-10-24T20:00:35Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}

@@ -1,0 +1,763 @@
+{
+  "path": "/anime-pilot-production-studio/",
+  "wpId": 31059,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Anime Pilot Production Studio | Magic Motion Studio",
+    "description": "Frame-by-frame anime pilot production studio for creators, crowdfunding campaigns, and streaming pitches. Full Japanese pipeline from kikaku to shiage.",
+    "canonical": "https://magicmotionstudio.com/anime-pilot-production-studio/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Anime Pilot Production Studio",
+      "og:description": " Your story deserves a pilot that gets you funded. A specialist anime pilot production studio producing frame-by-frame pilots for independent creators, IP owners, and crowdfunding campaigns. Series pilots, OVA-style pilots, crowdfunding proofs of concept, and festival entries. Four formats. Full IP ownership on delivery. ",
+      "og:url": "https://magicmotionstudio.com/anime-pilot-production-studio/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-09-13T10:21:46+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "article:published_time": "2026-09-13T10:16:04+00:00",
+      "article:modified_time": "2026-09-13T10:21:46+00:00",
+      "og:video": "https://www.youtube.com/embed/8AusteXObgw",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Anime Pilot Production Studio | Magic Motion Studio",
+      "twitter:description": "Frame-by-frame anime pilot production studio for creators, crowdfunding campaigns, and streaming pitches. Full Japanese pipeline from kikaku to shiage.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "22 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/anime-pilot-production-studio/#webpage",
+          "url": "https://magicmotionstudio.com/anime-pilot-production-studio/",
+          "name": "Anime Pilot Production Studio | Magic Motion Studio",
+          "datePublished": "2026-09-13T10:16:04+00:00",
+          "dateModified": "2026-09-13T10:21:46+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Anime Pilot Production Studio | Magic Motion Studio",
+          "description": "Frame-by-frame anime pilot production studio for creators, crowdfunding campaigns, and streaming pitches. Full Japanese pipeline from kikaku to shiage.",
+          "datePublished": "2026-09-13T10:16:04+00:00",
+          "dateModified": "2026-09-13T10:21:46+00:00",
+          "keywords": "Anime Pilot Production Studio",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Anime Pilot Production Studio | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/anime-pilot-production-studio/#schema-329353",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-pilot-production-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/anime-pilot-production-studio/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Pilot Production Studio | Magic Motion Studio",
+          "description": "Frame-by-frame anime pilot production studio for creators, crowdfunding campaigns, and streaming pitches. Full Japanese pipeline from kikaku to shiage.",
+          "uploadDate": "2026-09-13T10:16:04+00:00",
+          "embedUrl": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-pilot-production-studio/#schema-329355",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-pilot-production-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Pilot Production Studio | Magic Motion Studio",
+          "description": "Frame-by-frame anime pilot production studio for creators, crowdfunding campaigns, and streaming pitches. Full Japanese pipeline from kikaku to shiage.",
+          "uploadDate": "2026-09-13T10:16:04+00:00",
+          "embedUrl": "https://www.youtube.com/embed/ryG9mj3Wn9g",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-pilot-production-studio/#schema-329366",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-pilot-production-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Pilot Production Studio | Magic Motion Studio",
+          "description": "Frame-by-frame anime pilot production studio for creators, crowdfunding campaigns, and streaming pitches. Full Japanese pipeline from kikaku to shiage.",
+          "uploadDate": "2026-09-13T10:16:04+00:00",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-pilot-production-studio/#schema-329367",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-pilot-production-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Pilot Production Studio | Magic Motion Studio",
+          "description": "Frame-by-frame anime pilot production studio for creators, crowdfunding campaigns, and streaming pitches. Full Japanese pipeline from kikaku to shiage.",
+          "uploadDate": "2026-09-13T10:16:04+00:00",
+          "embedUrl": "https://www.youtube.com/embed/8AusteXObgw",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-pilot-production-studio/#schema-329368",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-pilot-production-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
+          },
+          "sameAs": [
+            "https://www.instagram.com/magicmotionstudio",
+            "https://www.youtube.com/@magicmotionstudio"
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/anime-pilot-production/#service",
+          "name": "Anime Pilot Production",
+          "serviceType": "Anime Pilot Production",
+          "description": "Magic Motion Studio produces frame-by-frame anime pilots for independent creators, manga and webtoon IP owners, game studios, and crowdfunding campaigns, including series pilots, OVA-style pilots, crowdfunding pilots, and festival pilots. Full production from script to final composite. 100% IP ownership on delivery.",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "United States"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Anime Pilot Production Formats",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Series Pilot (5–12 min)"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "OVA-Style Pilot (24 min)"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Crowdfunding Pilot (2–5 min)"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Festival Pilot (5–15 min)"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/anime-pilot-production/",
+          "url": "https://magicmotionstudio.com/anime-pilot-production/",
+          "name": "Anime Pilot Production Studio | Magic Motion Studio",
+          "description": "Frame-by-frame anime pilot production for independent creators, IP owners, and crowdfunding campaigns. Series pilots, OVA-style pilots, crowdfunding pilots, and festival submissions. Full Japanese production pipeline. 100% IP ownership.",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "about": {
+            "@id": "https://magicmotionstudio.com/anime-pilot-production/#service"
+          },
+          "breadcrumb": {
+            "@id": "https://magicmotionstudio.com/anime-pilot-production/#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://magicmotionstudio.com/anime-pilot-production/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Anime Animation Studio",
+              "item": "https://magicmotionstudio.com/anime-animation-studio/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Anime Pilot Production",
+              "item": "https://magicmotionstudio.com/anime-pilot-production/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://magicmotionstudio.com/anime-pilot-production/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is anime pilot production?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Anime pilot production is the process of producing a single finished anime episode or short segment used as a proof of concept for a series: to pitch to streaming platforms, secure investor or publisher backing, launch a crowdfunding campaign, or self-distribute as a web anime premiere. A completed anime pilot demonstrates the visual quality, character design, animation style, and narrative tone of the series in a form that streaming platforms, distributors, and crowdfunding backers can evaluate before committing to full series production."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between an anime pilot and an OVA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An anime pilot is a proof-of-concept episode produced to pitch or fund a series: it exists to demonstrate what the full series will look, sound, and feel like, and is typically used in pitches to streaming platforms, crowdfunding campaigns, or investor presentations. An OVA (Original Video Animation) is a standalone animated work released directly to the video market, not designed as a pitch tool and not dependent on a series greenlight. A pilot may be produced at OVA quality, but its purpose is series development rather than standalone release. Magic Motion Studio produces anime pilots that function as standalone viewable works, so they can serve as both a pitch document and a self-contained distribution piece."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What runtime should an anime pilot be?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Runtime depends on the pilot's purpose. A crowdfunding pilot used as a Kickstarter or Indiegogo campaign video is most effective at 2 to 5 minutes: long enough to demonstrate quality and world, short enough to hold viewer attention on a campaign page. A series pilot for streaming platform pitches or self-distribution should be 5 to 12 minutes: the minimum runtime that demonstrates full episode pacing, character dynamics, and visual quality. A full OVA-style pilot for distributor or production committee pitches should be 20 to 24 minutes: a complete episode at broadcast standard. Magic Motion Studio produces all three runtime formats."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does anime pilot production take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Production timelines depend on runtime and complexity. A 2 to 5 minute crowdfunding pilot takes 6 to 10 weeks. A 5 to 12 minute series pilot takes 10 to 18 weeks. A 20 to 24 minute OVA-style pilot takes 16 to 28 weeks. All timelines include pre-production (script, character design, settei sheets, storyboard), animatic, key animation review, in-betweening, color, background art, and final compositing. Rush timelines are available for fixed crowdfunding launch dates and convention deadlines."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can an anime pilot be used for crowdfunding and streaming platform pitches?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. An anime pilot produced at professional frame-by-frame quality is the most effective asset for both Kickstarter and Indiegogo crowdfunding campaigns and streaming platform pitches. Under the Dog raised over $878,000 on Kickstarter in 2014 using an anime pilot to demonstrate production quality before a single frame of the final episode was animated. For streaming platform pitches to Netflix, Crunchyroll, and other distributors, a completed anime pilot demonstrates that the creator can execute the concept at the quality level the platform requires: a pitch document and a written script cannot do this on their own. Magic Motion Studio produces anime pilots with this dual purpose built into the production scope."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who owns the copyright to the anime pilot you produce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You do. Full intellectual property ownership of every anime pilot produced by Magic Motion Studio transfers to the client on final payment. No licensing agreements, usage fees, royalty clauses, co-ownership arrangements, or production committee structures are attached. You retain full control over your series, your characters, and your world: you may pitch to streaming platforms, run crowdfunding campaigns, self-distribute, or license the IP to publishers without restriction. Working source files (Toon Boom Harmony and Clip Studio Paint project files) are transferred on request."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Your story deserves a pilot that gets you funded.",
+  "h1Html": "Your story deserves a <span class=\"acc_pink\">pilot</span> that gets you <span class=\"acc_gold\">funded.</span>",
+  "title": "Anime Pilot Production Studio",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div></div><p>A specialist anime pilot production studio producing frame-by-frame pilots for independent creators, IP owners, and crowdfunding campaigns. Series pilots, OVA-style pilots, crowdfunding proofs of concept, and festival entries. Four formats. Full IP ownership on delivery.</p><div><a href=\"/anime-animation-studio/\">See Our Work →</a><a href=\"/contact/\">Get a Free Quote →</a></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Pilot Production Studio 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Watch our anime animation studio work.",
+      "html": "<div><section><div><div><div>Anime Animation Portfolio</div><h2>Watch our <span>anime animation</span> studio work.</h2><p>Frame-by-frame anime animation, motion manga PVs, and character animation produced at Magic Motion Studio. Every project hand-drawn. No AI. No shortcuts.</p></div><div><div><div><iframe src=\"https://www.youtube.com/embed/ryG9mj3Wn9g?start=6\" title=\"Sweden Rock Festival 2025 — Anime Animation by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Motion Animation</div><div>Sweden Rock Festival 2025</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/qD6y6GNG0Dk\" title=\"BitBrawl Animation Teaser — Frame-by-Frame Anime by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Anime Trailer</div><div>BitBrawl Animation Teaser</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/SRclhWbuwIM\" title=\"Patchy Meme Coin — Anime Character Animation by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Character Animation</div><div>Patchy — Meme Coin Anime</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/8AusteXObgw\" title=\"Japanese Style 2D Anime Animation — Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Japanese Style Anime</div><div>Japanese Style 2D Animation</div></div></div></div><div><div>These are four examples from our anime animation studio. The full portfolio has more.</div><a href=\"/animation-portfolio/\"> View Full Anime Portfolio <svg><path></path></svg></a></div></div></section></div>",
+      "media": [
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/ryG9mj3Wn9g?start=6",
+          "title": "Sweden Rock Festival 2025 — Anime Animation by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "title": "BitBrawl Animation Teaser — Frame-by-Frame Anime by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "title": "Patchy Meme Coin — Anime Character Animation by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/8AusteXObgw",
+          "title": "Japanese Style 2D Anime Animation — Magic Motion Studio"
+        }
+      ],
+      "eyebrow": "Anime Animation Portfolio"
+    },
+    {
+      "kind": "prose",
+      "heading": "The proof of concept that turns your series into a fundable reality.",
+      "html": "<div><section><div><div><div>What Is Anime Pilot Production</div><h2>The proof of concept that turns your series into <span>a fundable reality.</span></h2><div><div>Quick Answer</div><p>Anime pilot production is the process of producing a single finished anime episode or short segment used as a proof of concept for a series: to pitch to streaming platforms, secure investor or publisher backing, launch a crowdfunding campaign, or self-distribute as a web anime premiere. A completed anime pilot demonstrates visual quality, animation style, character design, and narrative tone in a form that platforms, distributors, and backers can evaluate before committing to full series production.</p></div><p>Anime pilot production serves a fundamentally different purpose from a trailer, promo video, or animated short. A trailer shows edited highlights. A promo video sells a concept. An anime pilot demonstrates execution. It proves that the creator can produce the series at the quality level they are claiming, with the characters moving, speaking, and behaving as designed, the world looking and feeling as described, and the narrative tone landing as intended. No pitch document, concept art package, or written treatment can do what a completed anime pilot does.</p><p>The history of independent anime validates this. Under the Dog raised over $878,000 on Kickstarter in 2014 by showing backers exactly what the final anime pilot production would look like, and what it would feel like to watch the finished episode. Bee and PuppyCat launched as a single pilot episode and grew into a full series. RWBY began as an indie-style pilot in 2013 and has produced over 100 episodes. In every case, the anime pilot production was the asset that converted interest into investment.</p><p>The difference between an anime pilot and an OVA is purpose: an <a href=\"https://www.animenewsnetwork.com/encyclopedia/lexicon.php?id=35\" target=\"_blank\" rel=\"noopener\">OVA (Original Video Animation)</a> is a standalone work released directly to the video market, existing independently of a series development process. An anime pilot is a proof of concept. It exists to demonstrate what the full series will be. Magic Motion Studio produces anime pilots that function as both: standalone watchable works and pitch-ready series demonstrations. Every anime pilot produced here can be self-distributed as a web premiere while simultaneously functioning as a pitch asset for streaming platforms and crowdfunding campaigns.</p><h3>Anime pilot production formats and specifications</h3><div><table><thead><tr><th scope=\"col\">Format</th><th scope=\"col\">Runtime</th><th scope=\"col\">Production time</th><th scope=\"col\">Best used for</th></tr></thead><tbody><tr><td>Crowdfunding Pilot</td><td>2–5 min</td><td>6–10 weeks</td><td>Kickstarter and Indiegogo campaign hero video, demonstrates quality and world in the attention span of a campaign page visitor</td></tr><tr><td>Series Pilot</td><td>5–12 min</td><td>10–18 weeks</td><td>Streaming platform pitches, YouTube web anime premiere, self-distribution, full episode pacing and character dynamics demonstrated</td></tr><tr><td>Festival Pilot</td><td>5–15 min</td><td>10–20 weeks</td><td>Anime Expo, film festival submissions, convention screenings, self-contained narrative at short-film runtime</td></tr><tr><td>OVA-Style Pilot</td><td>20–24 min</td><td>16–28 weeks</td><td>Distributor pitches, publisher presentations, production committee approaches, full broadcast episode quality</td></tr></tbody></table></div></div><div><div><div>Independent anime pilot benchmarks</div><div><div>$878K+</div><div>raised by Under the Dog on Kickstarter (2014), the highest crowdfunded independent anime pilot at the time, without government or corporate backing</div></div><div><div>100+ <span>episodes</span></div><div>RWBY, started as an indie-style pilot in 2013, still producing new episodes today</div></div><div><div>18M</div><div>Crunchyroll paid subscribers (Q1 2025), the primary streaming distribution target for independent anime pilot pitches</div></div><div><div>24%</div><div>of all successful Kickstarter film campaigns in 2024 were short films and pilots, the most fundable film format on the platform</div></div></div><div><div>Industry references</div><a href=\"https://www.animenewsnetwork.com/encyclopedia/lexicon.php?id=102\" target=\"_blank\" rel=\"noopener\"><span></span><span>Anime pilot episode: Anime News Network encyclopedia</span></a><a href=\"https://en.wikipedia.org/wiki/Under_the_Dog\" target=\"_blank\" rel=\"noopener\"><span></span><span>Under the Dog: crowdfunded anime pilot production history</span></a></div></div></div></section></div>",
+      "eyebrow": "What Is Anime Pilot Production"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "What anime pilot production makes possible.",
+      "html": "<div><section><div><div>Real Anime Pilot Production Examples</div><h2>What anime pilot production <span>makes possible.</span></h2><p>The most successful independent anime series, crowdfunded productions, and creator-owned IP all began with a single completed pilot. These four examples show what a finished anime pilot production achieves, in funding, in distribution, and in audience reach, when the production quality earns the attention it asks for.</p><div><div><div></div><div>01</div><div><div><span>Under the Dog</span><span></span><span>2014–2016</span></div><h3>The First Crowdfunded Anime Pilot Without Government or Corporate Backing</h3><span>OVA-Style Anime Pilot Production</span><p>Under the Dog was directed by Masahiro Ando, director of Sword of the Stranger and Blast of Tempest, and produced in collaboration with Kinema Citrus. The team launched a Kickstarter for a single 24-minute anime pilot production to demonstrate what the series could be, bypassing the traditional production committee funding model that typically requires ceding creative control to investors. The goal was $580,000. The campaign reached $878,000, the highest crowdfunded independent anime pilot at the time. Its success was built entirely on the strength of what the team showed backers: completed animation, character design, and a clear visual identity that the written pitch alone could not have communicated. The completed OVA was released in 2016 through Kickstarter and Crunchyroll.</p><div><span>↗</span><span><strong>$878,000+ raised</strong> on Kickstarter, 51% over goal. First independent anime pilot production to bypass production committee funding and retain full creator ownership.</span></div></div></div><div><div></div><div>02</div><div><div><span>Bee and PuppyCat</span><span></span><span>2013–2022</span></div><h3>Single Pilot to Full Series: The Kickstarter Anime Pilot Model</h3><span>Series Anime Pilot Production</span><p>Natasha Allegri released the Bee and PuppyCat pilot in two parts on Cartoon Hangover in July and August 2013. What began as a standalone animated pilot became the foundation for a Kickstarter campaign that funded a full web series. The pilot's combination of slice-of-life narrative, anime visual aesthetic, and original character design gave backers a complete picture of the tone, humor, and visual quality of the series they were funding, not a description of a series, but a finished example of one. The Kickstarter raised funds for additional episodes, and in 2022 Netflix acquired and released a full new season. The entire path from pilot to Netflix was driven by a single original anime pilot production demonstrating its own quality.</p><div><span>↗</span><span>YouTube pilot to Kickstarter series to <strong>Netflix acquisition</strong>. The entire distribution arc was enabled by a single completed anime pilot production.</span></div></div></div><div><div></div><div>03</div><div><div><span>RWBY</span><span></span><span>2013–present</span></div><h3>Indie Anime Pilot to 100+ Episodes: The Self-Distribution Model</h3><span>Web Anime Pilot Production</span><p>Monty Oum created RWBY at Rooster Teeth in 2013 as a self-funded anime-style pilot production released directly to YouTube. Without traditional distribution infrastructure, production committee backing, or a network greenlight, RWBY grew from a single pilot into a long-running series of over 100 episodes, solely on the strength of what the pilot demonstrated. The anime pilot production established the visual style, fight choreography, character dynamics, and world-building of the series in a form that audiences could immediately respond to and share. RWBY is the most widely cited example of self-distributed indie anime pilot production proving a series concept through direct audience engagement rather than industry gatekeepers.</p><div><span>↗</span><span>Self-distributed pilot to <strong>100+ episodes</strong> across multiple volumes. No network, no production committee, no distributor required to start.</span></div></div></div><div><div></div><div>04</div><div><div><span>Shelter: Porter Robinson x A-1 Pictures</span><span></span><span>2016</span></div><h3>Creator-Commissioned Anime Short: The Independent Funding Model</h3><span>Creator-Funded Anime Production</span><p>Porter Robinson commissioned A-1 Pictures, the studio behind Sword Art Online, Your Lie in April, and Anohana, to produce a 6-minute anime short as a music video for his track Shelter. The project was independently funded by Robinson and Madeon, with Robinson working directly with A-1 Pictures outside of any production committee structure. The resulting anime short was produced at full theatrical studio quality: character design, background art, and frame-by-frame animation indistinguishable from A-1 Pictures' mainstream productions. Shelter has been viewed hundreds of millions of times and remains one of the most shared pieces of creator-commissioned anime production. It demonstrates that a single, independently funded, creator-owned anime production can achieve mainstream cultural reach without label or studio infrastructure behind it.</p><div><span>↗</span><span><strong>Hundreds of millions of views</strong>. Creator-funded at A-1 Pictures studio quality. No production committee, no label infrastructure required.</span></div></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "The First Crowdfunded Anime Pilot Without Government or Corporate Backing",
+          "html": "<span>OVA-Style Anime Pilot Production</span><p>Under the Dog was directed by Masahiro Ando, director of Sword of the Stranger and Blast of Tempest, and produced in collaboration with Kinema Citrus. The team launched a Kickstarter for a single 24-minute anime pilot production to demonstrate what the series could be, bypassing the traditional production committee funding model that typically requires ceding creative control to investors. The goal was $580,000. The campaign reached $878,000, the highest crowdfunded independent anime pilot at the time. Its success was built entirely on the strength of what the team showed backers: completed animation, character design, and a clear visual identity that the written pitch alone could not have communicated. The completed OVA was released in 2016 through Kickstarter and Crunchyroll.</p><div><span>↗</span><span><strong>$878,000+ raised</strong> on Kickstarter, 51% over goal. First independent anime pilot production to bypass production committee funding and retain full creator ownership.</span></div>"
+        },
+        {
+          "title": "Single Pilot to Full Series: The Kickstarter Anime Pilot Model",
+          "html": "<span>Series Anime Pilot Production</span><p>Natasha Allegri released the Bee and PuppyCat pilot in two parts on Cartoon Hangover in July and August 2013. What began as a standalone animated pilot became the foundation for a Kickstarter campaign that funded a full web series. The pilot's combination of slice-of-life narrative, anime visual aesthetic, and original character design gave backers a complete picture of the tone, humor, and visual quality of the series they were funding, not a description of a series, but a finished example of one. The Kickstarter raised funds for additional episodes, and in 2022 Netflix acquired and released a full new season. The entire path from pilot to Netflix was driven by a single original anime pilot production demonstrating its own quality.</p><div><span>↗</span><span>YouTube pilot to Kickstarter series to <strong>Netflix acquisition</strong>. The entire distribution arc was enabled by a single completed anime pilot production.</span></div>"
+        },
+        {
+          "title": "Indie Anime Pilot to 100+ Episodes: The Self-Distribution Model",
+          "html": "<span>Web Anime Pilot Production</span><p>Monty Oum created RWBY at Rooster Teeth in 2013 as a self-funded anime-style pilot production released directly to YouTube. Without traditional distribution infrastructure, production committee backing, or a network greenlight, RWBY grew from a single pilot into a long-running series of over 100 episodes, solely on the strength of what the pilot demonstrated. The anime pilot production established the visual style, fight choreography, character dynamics, and world-building of the series in a form that audiences could immediately respond to and share. RWBY is the most widely cited example of self-distributed indie anime pilot production proving a series concept through direct audience engagement rather than industry gatekeepers.</p><div><span>↗</span><span>Self-distributed pilot to <strong>100+ episodes</strong> across multiple volumes. No network, no production committee, no distributor required to start.</span></div>"
+        },
+        {
+          "title": "Creator-Commissioned Anime Short: The Independent Funding Model",
+          "html": "<span>Creator-Funded Anime Production</span><p>Porter Robinson commissioned A-1 Pictures, the studio behind Sword Art Online, Your Lie in April, and Anohana, to produce a 6-minute anime short as a music video for his track Shelter. The project was independently funded by Robinson and Madeon, with Robinson working directly with A-1 Pictures outside of any production committee structure. The resulting anime short was produced at full theatrical studio quality: character design, background art, and frame-by-frame animation indistinguishable from A-1 Pictures' mainstream productions. Shelter has been viewed hundreds of millions of times and remains one of the most shared pieces of creator-commissioned anime production. It demonstrates that a single, independently funded, creator-owned anime production can achieve mainstream cultural reach without label or studio infrastructure behind it.</p><div><span>↗</span><span><strong>Hundreds of millions of views</strong>. Creator-funded at A-1 Pictures studio quality. No production committee, no label infrastructure required.</span></div>"
+        }
+      ],
+      "eyebrow": "Real Anime Pilot Production Examples"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Every creator who needs a series to prove itself first.",
+      "html": "<div><section><div><div>Who Needs Anime Pilot Production</div><h2>Every creator who needs a series to <span>prove itself first.</span></h2><p>Anime pilot production is the right path for any creator, IP owner, or studio whose series concept requires demonstrated execution quality before a full production commitment, whether that commitment comes from backers, a platform, a publisher, or themselves.</p><div><div><div><svg><circle></circle><polygon></polygon></svg></div><h3>Original Series Creators</h3><p>An original anime series with no existing IP recognition needs a completed anime pilot to demonstrate that the concept translates from script to screen at the quality level that audiences and platforms expect. A 5 to 12 minute series pilot produced with frame-by-frame technique shows the series' visual identity, character animation quality, and narrative tone in one watchable piece. It can be self-distributed on YouTube to build an audience before approaching platforms, or held back as a pitch asset for streaming platform submissions. The <a href=\"/frame-by-frame-anime-animation/\">frame-by-frame animation pipeline</a> used in every MMS pilot matches the production method of professional Japanese anime studios.</p><div><span>5–12 min pilot</span><span>Original IP</span><span>YouTube premiere</span></div><div></div></div><div><div><svg><path></path><path></path></svg></div><h3>Manga and Webtoon Adaptation</h3><p>A manga or webtoon IP owner approaching publishers, streaming platforms, or investors with an adaptation pitch needs an anime pilot production to prove the source material translates to animation at professional quality. Written pitches and static art packages cannot show how characters move, how action sequences feel in motion, or how the page-level pacing of the source material converts to screen time. A completed anime pilot for a manga or webtoon IP demonstrates adaptation quality and creative direction to exactly the audiences who need to see it. See our <a href=\"/manga-animation-studio/\">manga animation studio</a> page for source material adaptation scope and options.</p><div><span>Manga adaptation</span><span>Webtoon IP</span><span>Publisher pitch</span></div><div></div></div><div><div><svg><path></path><path></path><path></path></svg></div><h3>Crowdfunding Campaigns</h3><p>A Kickstarter or Indiegogo campaign for an anime series performs substantially better when the campaign page includes a completed anime pilot production rather than concept art, written descriptions, or a promotional trailer. Under the Dog raised $878,000, 51 percent over its goal, because backers could watch and evaluate exactly what they were funding, not imagine it from a pitch. A 2 to 5 minute crowdfunding pilot is the most effective conversion asset on a campaign page: short enough to hold attention in a browsing session, long enough to demonstrate the quality, world, and character design of the full series. Rush timelines are available for campaigns with fixed launch dates.</p><div><span>2–5 min pilot</span><span>Kickstarter</span><span>Indiegogo</span></div><div></div></div><div><div><svg><rect width=\"20\" height=\"14\"></rect><path></path></svg></div><h3>Streaming Platform Pitches</h3><p>Netflix, Crunchyroll, and Amazon Prime Video all acquire and co-produce anime originals, but a written pitch, treatment, or series bible cannot demonstrate execution quality to a platform's acquisitions team the way a completed anime pilot production can. A 5 to 12 minute series pilot or a 20 to 24 minute OVA-style pilot provides exactly what streaming platforms need to evaluate a series: visual quality, animation production standard, character dynamics, and narrative pacing demonstrated across a complete piece. Crunchyroll had 18 million paid subscribers in Q1 2025. Netflix reported more anime revenue than Crunchyroll and Hulu combined in 2024. Both platforms are actively acquiring independent anime originals.</p><div><span>Netflix pitch</span><span>Crunchyroll original</span><span>Acquisitions</span></div><div></div></div><div><div><svg><polygon></polygon></svg></div><h3>Festival and Convention Submissions</h3><p>An anime pilot produced at 5 to 15 minutes qualifies as a short film for anime and independent film festival submissions, including Anime Expo, SXSW, and animation-focused short film programs. Festival acceptance builds distribution credibility and creator visibility in a way that neither social media presence nor written press can replicate. A festival-format anime pilot is produced with the same full frame-by-frame pipeline as any other MMS anime pilot production, with additional attention to color grading, sound design, and a self-contained narrative arc that functions as a standalone short film. Convention screenings at Anime Expo and similar events also provide direct exposure to the core anime audience.</p><div><span>5–15 min</span><span>Festival submission</span><span>Anime Expo</span></div><div></div></div><div><div><svg><path></path><polygon></polygon></svg></div><h3>Web Anime Self-Distribution</h3><p>Not every anime pilot production is produced to pitch a third party: some creators produce and self-distribute an anime pilot directly to YouTube, building an audience before approaching platforms or launching crowdfunding. RWBY is the canonical example: a self-funded indie anime pilot released to YouTube that grew into one of the longest-running independent anime series without network backing. A self-distributed anime pilot can function simultaneously as an audience-building piece and a pitch asset. When the pilot finds an audience, the audience becomes evidence for the platform or investor pitch. See our <a href=\"/anime-style-marketing-video/\">anime style marketing video</a> service for short-form brand content that complements self-distributed series launches.</p><div><span>YouTube premiere</span><span>Web series</span><span>Self-distribution</span></div><div></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Original Series Creators",
+          "html": "<p>An original anime series with no existing IP recognition needs a completed anime pilot to demonstrate that the concept translates from script to screen at the quality level that audiences and platforms expect. A 5 to 12 minute series pilot produced with frame-by-frame technique shows the series' visual identity, character animation quality, and narrative tone in one watchable piece. It can be self-distributed on YouTube to build an audience before approaching platforms, or held back as a pitch asset for streaming platform submissions. The <a href=\"/frame-by-frame-anime-animation/\">frame-by-frame animation pipeline</a> used in every MMS pilot matches the production method of professional Japanese anime studios.</p><div><span>5–12 min pilot</span><span>Original IP</span><span>YouTube premiere</span></div><div></div>"
+        },
+        {
+          "title": "Manga and Webtoon Adaptation",
+          "html": "<p>A manga or webtoon IP owner approaching publishers, streaming platforms, or investors with an adaptation pitch needs an anime pilot production to prove the source material translates to animation at professional quality. Written pitches and static art packages cannot show how characters move, how action sequences feel in motion, or how the page-level pacing of the source material converts to screen time. A completed anime pilot for a manga or webtoon IP demonstrates adaptation quality and creative direction to exactly the audiences who need to see it. See our <a href=\"/manga-animation-studio/\">manga animation studio</a> page for source material adaptation scope and options.</p><div><span>Manga adaptation</span><span>Webtoon IP</span><span>Publisher pitch</span></div><div></div>"
+        },
+        {
+          "title": "Crowdfunding Campaigns",
+          "html": "<p>A Kickstarter or Indiegogo campaign for an anime series performs substantially better when the campaign page includes a completed anime pilot production rather than concept art, written descriptions, or a promotional trailer. Under the Dog raised $878,000, 51 percent over its goal, because backers could watch and evaluate exactly what they were funding, not imagine it from a pitch. A 2 to 5 minute crowdfunding pilot is the most effective conversion asset on a campaign page: short enough to hold attention in a browsing session, long enough to demonstrate the quality, world, and character design of the full series. Rush timelines are available for campaigns with fixed launch dates.</p><div><span>2–5 min pilot</span><span>Kickstarter</span><span>Indiegogo</span></div><div></div>"
+        },
+        {
+          "title": "Streaming Platform Pitches",
+          "html": "<p>Netflix, Crunchyroll, and Amazon Prime Video all acquire and co-produce anime originals, but a written pitch, treatment, or series bible cannot demonstrate execution quality to a platform's acquisitions team the way a completed anime pilot production can. A 5 to 12 minute series pilot or a 20 to 24 minute OVA-style pilot provides exactly what streaming platforms need to evaluate a series: visual quality, animation production standard, character dynamics, and narrative pacing demonstrated across a complete piece. Crunchyroll had 18 million paid subscribers in Q1 2025. Netflix reported more anime revenue than Crunchyroll and Hulu combined in 2024. Both platforms are actively acquiring independent anime originals.</p><div><span>Netflix pitch</span><span>Crunchyroll original</span><span>Acquisitions</span></div><div></div>"
+        },
+        {
+          "title": "Festival and Convention Submissions",
+          "html": "<p>An anime pilot produced at 5 to 15 minutes qualifies as a short film for anime and independent film festival submissions, including Anime Expo, SXSW, and animation-focused short film programs. Festival acceptance builds distribution credibility and creator visibility in a way that neither social media presence nor written press can replicate. A festival-format anime pilot is produced with the same full frame-by-frame pipeline as any other MMS anime pilot production, with additional attention to color grading, sound design, and a self-contained narrative arc that functions as a standalone short film. Convention screenings at Anime Expo and similar events also provide direct exposure to the core anime audience.</p><div><span>5–15 min</span><span>Festival submission</span><span>Anime Expo</span></div><div></div>"
+        },
+        {
+          "title": "Web Anime Self-Distribution",
+          "html": "<p>Not every anime pilot production is produced to pitch a third party: some creators produce and self-distribute an anime pilot directly to YouTube, building an audience before approaching platforms or launching crowdfunding. RWBY is the canonical example: a self-funded indie anime pilot released to YouTube that grew into one of the longest-running independent anime series without network backing. A self-distributed anime pilot can function simultaneously as an audience-building piece and a pitch asset. When the pilot finds an audience, the audience becomes evidence for the platform or investor pitch. See our <a href=\"/anime-style-marketing-video/\">anime style marketing video</a> service for short-form brand content that complements self-distributed series launches.</p><div><span>YouTube premiere</span><span>Web series</span><span>Self-distribution</span></div><div></div>"
+        }
+      ],
+      "eyebrow": "Who Needs Anime Pilot Production"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "7 stages. Every frame drawn by hand. Your IP. Your series.",
+      "html": "<div><section><div><div>Anime Pilot Production Pipeline</div><h2>7 stages. Every frame drawn by hand. <span>Your IP. Your series.</span></h2><p>The anime pilot production pipeline at Magic Motion Studio follows the same pre-production and production stages used by professional Japanese anime studios, from kikaku (concept planning) through shiage (final cleanup), adapted for independent creators who retain full ownership of their work from first script to final composite.</p><div><div><div>01</div><h3>Kikaku: Concept, Script, and World Bible</h3><div>企画 Kikaku (planning)</div><div>Day 1</div><p>Kikaku (企画) is the planning stage where the anime pilot's creative foundation is established. You provide your series concept, script or story outline, existing character designs (if any), world-building notes, visual reference, target runtime, and pilot format: crowdfunding, series, festival, or OVA-style. If you have only a concept and no script, script development is offered as a preceding step. A world bible covering setting, character relationships, tone, and visual direction is confirmed at this stage before any design work begins. A written production quote covering scope, milestone timeline, and deliverables is returned within 24 hours of brief receipt.</p><span>Written quote within 24 hours.</span></div><div><div>02</div><h3>Settei: Character Design and World Design Sheets</h3><div>設定 Settei (settings/design)</div><div>Week 1–2</div><p>Settei (設定) produces all character design sheets and world design documents required before key animation can begin. Character settei includes full turnarounds (front, three-quarter, side, and back views), expression sheets covering the emotional range required by the pilot script, and costume detail sheets for any secondary outfit or accessory variations. World settei covers the environments that appear in the pilot: interior and exterior locations, prop designs, and architectural references used by background artists. For manga and webtoon adaptations, settei translates the source material's character designs into animation-ready model sheets that key animators can follow consistently across every frame. Settei approval is required before the storyboard stage begins.</p></div><div><div>03</div><h3>E-conte: Storyboard</h3><div>絵コンテ E-conte (storyboard)</div><div>Week 2–3</div><p>The e-conte (絵コンテ) is the visual script for the anime pilot: a shot-by-shot storyboard showing every camera angle, character position, action, and cut transition for the full runtime. Professional anime e-conte follows a standardized format that includes frame sketches, scene numbers, character labels, action notes, and dialogue timing markers. The e-conte for an anime pilot production is the document from which every subsequent production decision flows: background composition, key animation poses, cut timing, and compositing layer structure are all derived from it. Two rounds of storyboard revisions are included before the animatic stage begins. Structural changes after animatic approval require a scope adjustment.</p></div><div><div>04</div><h3>Animatic: Timed Storyboard Against Audio</h3><div>Week 3–4</div><p>The animatic assembles the approved e-conte frames into a timed sequence against your music track, voiceover, or sound reference, producing a moving storyboard that shows every cut at its exact intended duration. The animatic is the last checkpoint for structural changes before frame-by-frame key animation begins. Cut additions, scene reordering, or timing adjustments are free at this stage. After written animatic approval, the anime pilot production moves into animation. Changes at that point affect timeline and scope. For crowdfunding pilots, the animatic is also used to verify that the final runtime lands within the 2 to 5 minute window most effective for campaign page conversion.</p><span>Last structural checkpoint before animation begins.</span></div><div><div>05</div><h3>Genga: Rough Key Animation</h3><div>原画 Genga (key animation)</div><div>Week 3–16</div><p>Genga (原画) is the key animation stage where the core creative drawings of every cut are produced in Clip Studio Paint. The key animator draws the most expressive and important frames in each cut: starting position, peak action, and ending position of every movement, determining the character's weight, personality, and physical behavior for each scene. Key animation in anime pilot production is drawn at the frame rate specified for each cut: on ones (24 drawings per second) for action sequences requiring maximum detail and speed, on twos (12 drawings per second) for standard character movement and acting, and on threes (8 drawings per second) for slow or atmospheric shots. Rough genga is delivered for written client review before in-betweening begins. For an OVA-style 24-minute anime pilot, this stage is the longest in the production timeline.</p></div><div><div>06</div><h3>Douga and Shiage: In-betweening, Cleanup, and Color</h3><div>動画 Douga + 仕上げ Shiage</div><div>Week 6–22</div><p>Douga (動画) produces the in-between drawings that fill the frames between the approved rough genga keys. In-betweens follow the key animator's arc exactly, completing the motion curve rather than reinterpreting it. After in-betweening, shiage (仕上げ) performs cleanup: rough construction lines are removed, line weight is finalized, and character model consistency is verified against the approved settei sheets. Smear frames, impact frames, and secondary action on hair and clothing are added at the cleanup stage. Color is applied across all animation frames using the approved palette, including flat colors, shadow layers, and gradient tones. A quality pass confirms frame count, frame rate accuracy, and visual consistency across the full pilot runtime before background art production begins.</p></div><div><div>07</div><h3>Background Art, Compositing, Sound, and IP Transfer</h3><div>Final Delivery</div><p>Background environments are painted in Clip Studio Paint and Procreate, matching the perspective, lighting, and color temperature of each scene's animation. All animation, background, and effects layers are composited in Toon Boom Harmony. Music, voiceover, and sound design are synced to the final composite and reviewed against the animatic for timing accuracy. The completed anime pilot is delivered at 1080p and 4K in H.264 MP4 and ProRes formats. Platform-specific exports for YouTube, Crunchyroll submission specs, Kickstarter campaign video requirements, and festival submission formats are included. Full intellectual property ownership transfers to the client on final payment: no production committee structure, no co-ownership, no usage restrictions. Source files are transferred on request.</p><span>Rush delivery available for campaign launch and convention deadlines.</span></div></div><div><div> Ready to start your anime pilot production? <span>Written quote within 24 hours. No calls required. Full IP on delivery.</span></div><a href=\"/contact/\">Get a Free Quote</a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Kikaku: Concept, Script, and World Bible",
+          "html": "<div>企画 Kikaku (planning)</div><div>Day 1</div><p>Kikaku (企画) is the planning stage where the anime pilot's creative foundation is established. You provide your series concept, script or story outline, existing character designs (if any), world-building notes, visual reference, target runtime, and pilot format: crowdfunding, series, festival, or OVA-style. If you have only a concept and no script, script development is offered as a preceding step. A world bible covering setting, character relationships, tone, and visual direction is confirmed at this stage before any design work begins. A written production quote covering scope, milestone timeline, and deliverables is returned within 24 hours of brief receipt.</p><span>Written quote within 24 hours.</span>"
+        },
+        {
+          "title": "Settei: Character Design and World Design Sheets",
+          "html": "<div>設定 Settei (settings/design)</div><div>Week 1–2</div><p>Settei (設定) produces all character design sheets and world design documents required before key animation can begin. Character settei includes full turnarounds (front, three-quarter, side, and back views), expression sheets covering the emotional range required by the pilot script, and costume detail sheets for any secondary outfit or accessory variations. World settei covers the environments that appear in the pilot: interior and exterior locations, prop designs, and architectural references used by background artists. For manga and webtoon adaptations, settei translates the source material's character designs into animation-ready model sheets that key animators can follow consistently across every frame. Settei approval is required before the storyboard stage begins.</p>"
+        },
+        {
+          "title": "E-conte: Storyboard",
+          "html": "<div>絵コンテ E-conte (storyboard)</div><div>Week 2–3</div><p>The e-conte (絵コンテ) is the visual script for the anime pilot: a shot-by-shot storyboard showing every camera angle, character position, action, and cut transition for the full runtime. Professional anime e-conte follows a standardized format that includes frame sketches, scene numbers, character labels, action notes, and dialogue timing markers. The e-conte for an anime pilot production is the document from which every subsequent production decision flows: background composition, key animation poses, cut timing, and compositing layer structure are all derived from it. Two rounds of storyboard revisions are included before the animatic stage begins. Structural changes after animatic approval require a scope adjustment.</p>"
+        },
+        {
+          "title": "Animatic: Timed Storyboard Against Audio",
+          "html": "<div>Week 3–4</div><p>The animatic assembles the approved e-conte frames into a timed sequence against your music track, voiceover, or sound reference, producing a moving storyboard that shows every cut at its exact intended duration. The animatic is the last checkpoint for structural changes before frame-by-frame key animation begins. Cut additions, scene reordering, or timing adjustments are free at this stage. After written animatic approval, the anime pilot production moves into animation. Changes at that point affect timeline and scope. For crowdfunding pilots, the animatic is also used to verify that the final runtime lands within the 2 to 5 minute window most effective for campaign page conversion.</p><span>Last structural checkpoint before animation begins.</span>"
+        },
+        {
+          "title": "Genga: Rough Key Animation",
+          "html": "<div>原画 Genga (key animation)</div><div>Week 3–16</div><p>Genga (原画) is the key animation stage where the core creative drawings of every cut are produced in Clip Studio Paint. The key animator draws the most expressive and important frames in each cut: starting position, peak action, and ending position of every movement, determining the character's weight, personality, and physical behavior for each scene. Key animation in anime pilot production is drawn at the frame rate specified for each cut: on ones (24 drawings per second) for action sequences requiring maximum detail and speed, on twos (12 drawings per second) for standard character movement and acting, and on threes (8 drawings per second) for slow or atmospheric shots. Rough genga is delivered for written client review before in-betweening begins. For an OVA-style 24-minute anime pilot, this stage is the longest in the production timeline.</p>"
+        },
+        {
+          "title": "Douga and Shiage: In-betweening, Cleanup, and Color",
+          "html": "<div>動画 Douga + 仕上げ Shiage</div><div>Week 6–22</div><p>Douga (動画) produces the in-between drawings that fill the frames between the approved rough genga keys. In-betweens follow the key animator's arc exactly, completing the motion curve rather than reinterpreting it. After in-betweening, shiage (仕上げ) performs cleanup: rough construction lines are removed, line weight is finalized, and character model consistency is verified against the approved settei sheets. Smear frames, impact frames, and secondary action on hair and clothing are added at the cleanup stage. Color is applied across all animation frames using the approved palette, including flat colors, shadow layers, and gradient tones. A quality pass confirms frame count, frame rate accuracy, and visual consistency across the full pilot runtime before background art production begins.</p>"
+        },
+        {
+          "title": "Background Art, Compositing, Sound, and IP Transfer",
+          "html": "<div>Final Delivery</div><p>Background environments are painted in Clip Studio Paint and Procreate, matching the perspective, lighting, and color temperature of each scene's animation. All animation, background, and effects layers are composited in Toon Boom Harmony. Music, voiceover, and sound design are synced to the final composite and reviewed against the animatic for timing accuracy. The completed anime pilot is delivered at 1080p and 4K in H.264 MP4 and ProRes formats. Platform-specific exports for YouTube, Crunchyroll submission specs, Kickstarter campaign video requirements, and festival submission formats are included. Full intellectual property ownership transfers to the client on final payment: no production committee structure, no co-ownership, no usage restrictions. Source files are transferred on request.</p><span>Rush delivery available for campaign launch and convention deadlines.</span>"
+        }
+      ],
+      "eyebrow": "Anime Pilot Production Pipeline"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Your anime pilot production studio. Your IP. Always.",
+      "html": "<div><section><div><div>Why Magic Motion Studio</div><h2>Your anime pilot production studio. <span>Your IP. Always.</span></h2><div><div>Software used in the anime pilot production pipeline:</div><div><div><span></span> Clip Studio Paint</div><div><span></span> Toon Boom Harmony</div><div><span></span> Procreate</div><div><span></span> Adobe After Effects</div><div><span></span> Adobe Premiere Pro</div><div><span></span> Moho Pro</div></div></div><div><div><div></div><div>01</div><div><h3>A Dedicated Anime Studio: Not a Generalist That Lists Anime as a Service</h3><p>Every competitor ranking for anime pilot production searches is a generalist animation studio that lists anime among many other styles. Austin Visuals is a commercial animation studio serving broadcast, corporate, and government clients: anime pilot production is one of dozens of services listed. Pixune Studios is a Poland-based studio producing 3D animation, kids animation, game art, and 2D anime under the same roof: anime is a style option, not a specialized pipeline. Upwork freelancers offer individual production skills without the full pipeline coordination that a complete anime pilot production requires. Magic Motion Studio operates a dedicated anime production pipeline: every tool, every process, and every production decision is built exclusively for anime output. The result is the consistency of execution that an anime pilot requires across every stage from kikaku to compositing.</p></div></div><div><div></div><div>02</div><div><h3>The Full Japanese Production Pipeline: From Settei to Shiage</h3><p>Anime pilot production requires the complete production structure used by professional Japanese anime studios: character settei sheets that key animators draw to consistently, e-conte storyboards that function as production documents rather than loose sketches, genga drawn at the correct frame rates for each cut type, douga in-betweening that follows the key animator's arcs rather than approximating them, and shiage cleanup that removes construction lines while preserving line weight intention. Magic Motion Studio runs this full pipeline for every anime pilot production, regardless of runtime format. A 3-minute crowdfunding pilot and a 24-minute OVA-style pilot both go through every stage: no shortcuts taken on shorter formats, no pipeline steps skipped to save time.</p></div></div><div><div></div><div>03</div><div><h3>No Production Committee. Full IP Ownership. Your Series.</h3><p>Traditional Japanese anime production requires a production committee: a consortium of publishers, toy companies, and distribution partners who co-fund production and collectively own the IP. Under the Dog raised $878,000 on Kickstarter specifically to bypass this system and retain full creative control. Magic Motion Studio operates outside the production committee structure by design. Every anime pilot produced here transfers full intellectual property ownership to the client on final payment: the series, the characters, the world, the animation, and all source files. No co-ownership, no licensing arrangement, no usage restrictions. You can pitch to Netflix, launch on Kickstarter, self-distribute on YouTube, or license your IP to a publisher, without consulting this studio or paying further fees. Your series is yours from the first frame.</p></div></div></div><div><div><div>Anime pilot production and related services:</div><div><a href=\"/anime-animation-studio/\">Anime Animation Studio</a><a href=\"/frame-by-frame-anime-animation/\">Frame-by-Frame Animation</a><a href=\"/anime-opening-animation-studio/\">Anime Opening Animation</a><a href=\"/anime-trailer-production/\">Anime Trailer Production</a><a href=\"/anime-music-video-production/\">Anime Music Video</a><a href=\"/manga-animation-studio/\">Manga Animation Studio</a><a href=\"/anime-style-marketing-video/\">Anime Style Marketing Video</a><a href=\"/vtuber-animation-studio/\">VTuber Animation</a></div></div><div><div>Serving anime pilot production clients across the US:</div><div><a href=\"/anime-animation-studio-los-angeles/\">Los Angeles</a><a href=\"/anime-animation-studio-new-york/\">New York</a><a href=\"/anime-animation-studio-san-francisco/\">San Francisco</a><a href=\"/anime-animation-studio-texas/\">Texas</a><a href=\"/anime-animation-studio-chicago/\">Chicago</a><a href=\"/anime-animation-studio-seattle/\">Seattle</a></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "A Dedicated Anime Studio: Not a Generalist That Lists Anime as a Service",
+          "html": "<p>Every competitor ranking for anime pilot production searches is a generalist animation studio that lists anime among many other styles. Austin Visuals is a commercial animation studio serving broadcast, corporate, and government clients: anime pilot production is one of dozens of services listed. Pixune Studios is a Poland-based studio producing 3D animation, kids animation, game art, and 2D anime under the same roof: anime is a style option, not a specialized pipeline. Upwork freelancers offer individual production skills without the full pipeline coordination that a complete anime pilot production requires. Magic Motion Studio operates a dedicated anime production pipeline: every tool, every process, and every production decision is built exclusively for anime output. The result is the consistency of execution that an anime pilot requires across every stage from kikaku to compositing.</p>"
+        },
+        {
+          "title": "The Full Japanese Production Pipeline: From Settei to Shiage",
+          "html": "<p>Anime pilot production requires the complete production structure used by professional Japanese anime studios: character settei sheets that key animators draw to consistently, e-conte storyboards that function as production documents rather than loose sketches, genga drawn at the correct frame rates for each cut type, douga in-betweening that follows the key animator's arcs rather than approximating them, and shiage cleanup that removes construction lines while preserving line weight intention. Magic Motion Studio runs this full pipeline for every anime pilot production, regardless of runtime format. A 3-minute crowdfunding pilot and a 24-minute OVA-style pilot both go through every stage: no shortcuts taken on shorter formats, no pipeline steps skipped to save time.</p>"
+        },
+        {
+          "title": "No Production Committee. Full IP Ownership. Your Series.",
+          "html": "<p>Traditional Japanese anime production requires a production committee: a consortium of publishers, toy companies, and distribution partners who co-fund production and collectively own the IP. Under the Dog raised $878,000 on Kickstarter specifically to bypass this system and retain full creative control. Magic Motion Studio operates outside the production committee structure by design. Every anime pilot produced here transfers full intellectual property ownership to the client on final payment: the series, the characters, the world, the animation, and all source files. No co-ownership, no licensing arrangement, no usage restrictions. You can pitch to Netflix, launch on Kickstarter, self-distribute on YouTube, or license your IP to a publisher, without consulting this studio or paying further fees. Your series is yours from the first frame.</p>"
+        }
+      ],
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "prose",
+      "heading": "Anime pilot production questions answered.",
+      "html": "<div><section><div><div>Frequently Asked Questions</div><h2>Anime pilot production <span>questions answered.</span></h2><div><div><div><span>What is anime pilot production?</span><span><svg><path></path></svg></span></div><div><div>Anime pilot production is the process of producing a single finished anime episode or short segment used as a proof of concept for a series: to pitch to streaming platforms, secure investor or publisher backing, launch a crowdfunding campaign, or self-distribute as a web anime premiere. A completed anime pilot demonstrates visual quality, character design, animation style, and narrative tone in a form that platforms, distributors, and backers can evaluate before committing to full series production. Magic Motion Studio produces four anime pilot formats: Crowdfunding Pilots (2–5 min), Series Pilots (5–12 min), Festival Pilots (5–15 min), and OVA-Style Pilots (20–24 min).</div></div></div><div><div><span>What is the difference between an anime pilot and an OVA?</span><span><svg><path></path></svg></span></div><div><div>An anime pilot is a proof-of-concept episode produced to pitch or fund a series: it exists to demonstrate what the full series will look, sound, and feel like. An OVA (Original Video Animation) is a standalone animated work released directly to the video market, not designed as a pitch tool and not dependent on a series greenlight. A pilot may be produced at OVA quality, but its purpose is series development rather than standalone release. Magic Motion Studio produces anime pilots that function as both: standalone watchable works and pitch-ready series demonstrations. The anime pilot production pipeline is identical regardless of which purpose the client prioritizes: full settei, e-conte, genga, douga, shiage, background art, and compositing across the entire runtime.</div></div></div><div><div><span>What runtime should an anime pilot be?</span><span><svg><path></path></svg></span></div><div><div>Runtime depends on the anime pilot's purpose. A crowdfunding pilot for Kickstarter or Indiegogo is most effective at 2 to 5 minutes: long enough to demonstrate quality and world, short enough to hold visitor attention on a campaign page. A series pilot for streaming platform pitches or YouTube self-distribution should be 5 to 12 minutes: the minimum that demonstrates full episode pacing, character dynamics, and visual quality. A festival pilot for Anime Expo or short film programs should be 5 to 15 minutes: a self-contained narrative that functions as a standalone short film. A full OVA-style pilot for distributor or production committee pitches should be 20 to 24 minutes: a complete episode at broadcast standard. Magic Motion Studio produces all four formats.</div></div></div><div><div><span>How long does anime pilot production take?</span><span><svg><path></path></svg></span></div><div><div>Production timelines depend on runtime and complexity. A 2 to 5 minute crowdfunding anime pilot takes 6 to 10 weeks from brief to delivery. A 5 to 12 minute series pilot takes 10 to 18 weeks. A 5 to 15 minute festival pilot takes 10 to 20 weeks. A 20 to 24 minute OVA-style pilot takes 16 to 28 weeks. All timelines include the complete pre-production pipeline (kikaku, settei, e-conte, animatic) and full production pipeline (genga, douga, shiage, background art, compositing, and sound sync). Rush timelines are available for fixed crowdfunding launch dates and convention deadlines. For shorter formats like <a href=\"/anime-opening-animation-studio/\">anime opening animations</a> (90 seconds, 6–10 weeks) or <a href=\"/anime-trailer-production/\">anime trailers</a> (15–120 seconds, 2–8 weeks), see the dedicated service pages.</div></div></div><div><div><span>Can an anime pilot be used for crowdfunding and streaming platform pitches?</span><span><svg><path></path></svg></span></div><div><div>Yes. A completed anime pilot produced at professional frame-by-frame quality is the most effective asset for both crowdfunding campaigns and streaming platform pitches. Under the Dog raised over $878,000 on Kickstarter in 2014 using a completed anime pilot to demonstrate production quality before a single frame of the final OVA was animated. For streaming platform pitches to Netflix, Crunchyroll, and other distributors, a completed anime pilot demonstrates that the creator can execute the concept at the quality level the platform requires: a pitch document and a written script cannot do this on their own. Magic Motion Studio produces anime pilots with this dual purpose built into the production scope: every pilot is simultaneously a standalone viewable work and a pitch-ready asset formatted for the specific submission requirements of crowdfunding platforms and streaming acquisitions teams.</div></div></div><div><div><span>Who owns the copyright to the anime pilot you produce?</span><span><svg><path></path></svg></span></div><div><div>You do. Full intellectual property ownership of every anime pilot produced by Magic Motion Studio transfers to the client on final payment. No licensing agreements, usage fees, royalty clauses, co-ownership arrangements, or production committee structures are attached. You retain full control over your series, your characters, and your world: you may pitch to streaming platforms, run crowdfunding campaigns, self-distribute on YouTube, sublicense to publishers, or license your IP to merchandise partners without restriction or further fees. Working source files (Toon Boom Harmony and Clip Studio Paint project files) are transferred on request. This is a fundamental structural difference from the traditional Japanese production committee model, which requires ceding partial IP ownership in exchange for co-production funding.</div></div></div></div></div></section></div>",
+      "eyebrow": "Frequently Asked Questions"
+    },
+    {
+      "kind": "cta",
+      "heading": "Start your anime pilot production today.",
+      "html": "<div><section><div><div>Start Your Project</div><h2>Start your anime pilot production <span>today.</span></h2><p>Frame-by-frame anime pilot production for crowdfunding campaigns, streaming platform pitches, festival submissions, and web distribution. Full IP ownership. Written quote within 24 hours.</p><div><a href=\"/contact/\">Get a Free Quote</a><a href=\"/anime-animation-studio/\">View All Anime Services</a></div></div></section></div>",
+      "eyebrow": "Start Your Project"
+    }
+  ],
+  "date": "2026-09-13T10:16:04Z",
+  "modified": "2026-09-13T10:21:46Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}

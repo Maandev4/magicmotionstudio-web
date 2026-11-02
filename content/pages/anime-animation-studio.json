@@ -1,0 +1,710 @@
+{
+  "path": "/anime-animation-studio/",
+  "wpId": 27300,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Hand-Drawn Anime Animation Studio | Magic Motion Studio",
+    "description": "Professional anime animation studio in New York. Frame-by-frame anime trailers, motion manga PVs & VTuber animation. No AI. No rigging. Get a free quote.",
+    "canonical": "https://magicmotionstudio.com/anime-animation-studio/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Anime Animation Studio",
+      "og:description": " Anime Animation Studio Anime Animation Studio. Professional Anime Animation Studio for Manga, Webtoon & Original IP We produce true frame-by-frame anime animation and motion manga PVs using Toon Boom Harmony and Clip Studio Paint, for manga creators, indie IP",
+      "og:url": "https://magicmotionstudio.com/anime-animation-studio/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-09-28T11:26:11+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "article:published_time": "2020-05-27T13:05:56+00:00",
+      "article:modified_time": "2026-09-28T11:26:11+00:00",
+      "og:video": "https://www.youtube.com/embed/8AusteXObgw",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Hand-Drawn Anime Animation Studio | Magic Motion Studio",
+      "twitter:description": "Professional anime animation studio in New York. Frame-by-frame anime trailers, motion manga PVs & VTuber animation. No AI. No rigging. Get a free quote.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "18 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio/#webpage",
+          "url": "https://magicmotionstudio.com/anime-animation-studio/",
+          "name": "Hand-Drawn Anime Animation Studio | Magic Motion Studio",
+          "datePublished": "2020-05-27T13:05:56+00:00",
+          "dateModified": "2026-09-28T11:26:11+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Hand-Drawn Anime Animation Studio | Magic Motion Studio",
+          "description": "Professional anime animation studio in New York. Frame-by-frame anime trailers, motion manga PVs &amp; VTuber animation. No AI. No rigging. Get a free quote.",
+          "datePublished": "2020-05-27T13:05:56+00:00",
+          "dateModified": "2026-09-28T11:26:11+00:00",
+          "keywords": "Anime Animation Studio",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Hand-Drawn Anime Animation Studio | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio/#schema-288049",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Hand-Drawn Anime Animation Studio | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2020-05-27T13:05:56+00:00",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio/#schema-305460",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Hand-Drawn Anime Animation Studio | Magic Motion Studio",
+          "description": "Professional anime animation studio in New York. Frame-by-frame anime trailers, motion manga PVs &amp; VTuber animation. No AI. No rigging. Get a free quote.",
+          "uploadDate": "2020-05-27T13:05:56+00:00",
+          "embedUrl": "https://www.youtube.com/embed/ryG9mj3Wn9g",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio/#schema-305499",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Hand-Drawn Anime Animation Studio | Magic Motion Studio",
+          "description": "Professional anime animation studio in New York. Frame-by-frame anime trailers, motion manga PVs &amp; VTuber animation. No AI. No rigging. Get a free quote.",
+          "uploadDate": "2020-05-27T13:05:56+00:00",
+          "embedUrl": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio/#schema-305500",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Hand-Drawn Anime Animation Studio | Magic Motion Studio",
+          "description": "Professional anime animation studio in New York. Frame-by-frame anime trailers, motion manga PVs &amp; VTuber animation. No AI. No rigging. Get a free quote.",
+          "uploadDate": "2020-05-27T13:05:56+00:00",
+          "embedUrl": "https://www.youtube.com/embed/8AusteXObgw",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio/#schema-305501",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/anime-animation/#service",
+          "name": "Anime Animation Studio Production",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "serviceType": "Anime Animation Production",
+          "description": "Magic Motion Studio is an anime animation studio producing frame-by-frame anime-style animation for manga creators, webtoon artists, VTubers, and original IP launches. Services include anime promotional trailers, motion manga PVs, and anime character animation using Toon Boom Harmony and Clip Studio Paint.",
+          "areaServed": "Worldwide",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Anime Animation Studio Services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Anime Promotional Trailer",
+                  "description": "Frame-by-frame anime-style promotional trailer for manga IP launches, crowdfunding campaigns, and original anime series. Produced in Clip Studio Paint or Toon Boom Harmony."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Motion Manga PV",
+                  "description": "Existing manga panels brought to life with kinetic camera moves, parallax depth, sound effects, and cinematic music. 60 to 90 seconds delivered in 7 to 10 days."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Anime Character Animation",
+                  "description": "Custom frame-by-frame character animation for VTubers, indie games, webtoon intros, and brand mascots. Produced in your defined art style."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/anime-animation/#webpage",
+          "url": "https://magicmotionstudio.com/anime-animation/",
+          "name": "Anime Animation Studio: Frame-by-Frame Manga Trailers and Motion Manga PVs",
+          "description": "Magic Motion Studio is an anime animation studio producing true frame-by-frame anime animation for manga creators, webtoon artists, and original IP. Anime promotional trailers, motion manga PVs, and character animation using Toon Boom Harmony and Clip Studio Paint.",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "about": {
+            "@id": "https://magicmotionstudio.com/anime-animation/#service"
+          },
+          "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://magicmotionstudio.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Anime Animation Studio",
+                "item": "https://magicmotionstudio.com/anime-animation/"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://magicmotionstudio.com/anime-animation/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the difference between frame-by-frame anime animation and rigged puppet animation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Frame-by-frame animation means every frame of movement is drawn individually by a human animator. This is the technique used in Japanese anime production and produces expressive character acting, dynamic motion energy, and the distinctive visual quality of anime that audiences recognise. Rigged puppet animation uses a single character illustration with movable parts controlled by a software rig, similar to a digital marionette. It is significantly cheaper and faster to produce, but it cannot replicate the expressiveness, energy, or visual quality of true frame-by-frame animation. Most anime-style videos at low price points on freelancer platforms are rigged puppet work, not frame-by-frame animation. At Magic Motion Studio, every anime project is frame-by-frame only."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between Toon Boom Harmony and Clip Studio Paint for anime animation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Clip Studio Paint is the tool of choice for indie anime creators and doujin animators. It produces raw, hand-crafted animation with the authentic energy of indie anime. Toon Boom Harmony is the industry standard used by major studios worldwide and delivers broadcast-quality animation with professional line art cleanup, advanced compositing, and a polished finish suited for publisher pitches and international IP launches."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is a motion manga or manga PV?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A motion manga or manga PV (promotional video) takes existing manga panels and brings them to life using kinematic camera moves, parallax depth effects, sound effects, dramatic music, and motion blur. No new character animation is drawn. It is the fastest way to create a professional promotional asset for a manga series before a full anime adaptation exists."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does it take to produce a 30-second anime trailer?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A 30-second anime promotional trailer produced in Clip Studio Paint takes 4 to 5 weeks from project kickoff to final delivery. A studio-grade trailer produced in Toon Boom Harmony takes 5 to 6 weeks. A motion manga PV using existing panels is delivered in 7 to 10 days."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you animate in my manga's art style?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. All character designs and environments are built to match your established art style. We study your existing manga panels, character sheets, and visual references before production begins. We do not impose a house style on your IP."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is frame-by-frame animation and why does it matter for anime?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Frame-by-frame animation means every frame of movement is drawn individually by a human animator. This is the technique used in Japanese anime production. It produces expressive character acting, dynamic motion lines, and the distinctive energy of anime that cannot be replicated with rigged puppet animation or AI-generated motion, which are common shortcuts used by lower-cost providers."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you produce anime animation before my manga is finished?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. A full anime trailer does not require a completed manga. We work from character sheets, concept art, a story brief, and a defined tone and visual direction. Many clients commission anime trailers specifically to build an audience and validate their concept before investing in full manga production. What we require is a clear character design reference and an understanding of the world, tone, and emotional hook of your story."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you provide source files after delivery?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "All final video files are transferred to you on final payment with full IP ownership. There are no licensing restrictions on how you use the animation commercially. Native source files from the Toon Boom Harmony and Clip Studio Paint pipelines are available on request. We retain no rights to your animation after delivery."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I commission a motion manga PV and an anime trailer together?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, and many clients do. A common project structure is to commission a motion manga PV first for immediate social media and campaign use, then follow up with a full anime trailer once the crowdfunding campaign has funded or the manga launch has been validated. We offer bundled pricing for combined projects. Contact us with your project scope and we will put together a custom quote."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you work with manga creators and IP owners outside of the United States?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We work with clients worldwide. Our studio is based in New York but our client base spans the US, UK, Europe, Southeast Asia, and Japan. All project communication is conducted in English and all payments are processed in USD. We have delivered anime animation projects for clients in over 20 countries."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between anime animation and AI-generated anime?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "AI-generated anime uses machine learning models to generate video frames from text prompts or reference images. Current AI animation tools cannot produce consistent character designs across frames, cannot direct expressive character acting, and cannot match an established art style reliably. Human-produced frame-by-frame anime animation is drawn by an animator who understands your characters, your story, and your intended emotional impact. The result is consistent, expressive, and indistinguishable in quality from studio anime production. At Magic Motion Studio, we do not use AI animation tools in our production pipeline."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Anime Animation Studio.",
+  "h1Html": "Anime Animation Studio.",
+  "title": "Anime Animation Studio",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><div><video></video></div></div>",
+      "media": [
+        {
+          "type": "video",
+          "src": ""
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><span></span><span>Anime Animation Studio</span></div><div></div><span>Professional Anime Animation Studio for Manga, Webtoon &amp; Original IP</span><p>We produce true frame-by-frame anime animation and motion manga PVs using Toon Boom Harmony and Clip Studio Paint, for manga creators, indie IP launches, crowdfunding campaigns, and original anime trailers. Every frame drawn by a human animator. Not rigged. Not AI.</p><div><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a><a href=\"/animation-portfolio/\">View Anime Portfolio</a></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Watch our anime animation studio work.",
+      "html": "<div><section><div><div><div>Anime Animation Portfolio</div><h2>Watch our <span>anime animation</span> studio work.</h2><p>Frame-by-frame anime animation, motion manga PVs, and character animation produced at Magic Motion Studio. Every project hand-drawn. No AI. No shortcuts.</p></div><div><div><div><iframe src=\"https://www.youtube.com/embed/ryG9mj3Wn9g?start=6\" title=\"Sweden Rock Festival 2025 — Anime Animation by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Motion Animation</div><div>Sweden Rock Festival 2025</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/qD6y6GNG0Dk\" title=\"BitBrawl Animation Teaser — Frame-by-Frame Anime by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Anime Trailer</div><div>BitBrawl Animation Teaser</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/SRclhWbuwIM\" title=\"Patchy Meme Coin — Anime Character Animation by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Character Animation</div><div>Patchy — Meme Coin Anime</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/8AusteXObgw\" title=\"Japanese Style 2D Anime Animation — Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Japanese Style Anime</div><div>Japanese Style 2D Animation</div></div></div></div><div><div>These are four examples from our anime animation studio. The full portfolio has more.</div><a href=\"/animation-portfolio/\"> View Full Anime Portfolio <svg><path></path></svg></a></div></div></section></div>",
+      "media": [
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/ryG9mj3Wn9g?start=6",
+          "title": "Sweden Rock Festival 2025 — Anime Animation by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "title": "BitBrawl Animation Teaser — Frame-by-Frame Anime by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "title": "Patchy Meme Coin — Anime Character Animation by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/8AusteXObgw",
+          "title": "Japanese Style 2D Anime Animation — Magic Motion Studio"
+        }
+      ],
+      "eyebrow": "Anime Animation Portfolio"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><p>What clients say about our anime animation studio</p><div><div><div>★★★★★</div><p>\"The motion manga PV stopped people mid-scroll on every platform we posted it to. The kinematic camera work on our panels created more hype than two months of regular posts. I commissioned a second one before the first was even finished.\"</p><div><div>A.B</div><div><div>A.B.</div><div>Manga Creator, United States</div></div></div></div><div><div>★★★★★</div><p>\"Usman and his team refined and combined my raw video footage, added a musical intro and outro to each segment, and exact subtitles in their proper places. Excellent work, timely edits, fabulous outcome!\"</p><div><div>MM</div><div><div>Dr. Myke Merrill</div><div>Author, Consultant &amp; Speaker</div></div></div></div><div><div>★★★★★</div><p>\"The frame-by-frame quality was immediately visible compared to rigged animation I had seen before. Magic Motion Studio understood the VTuber space better than I expected any production studio to. Debut animation turned out exactly as I envisioned.\"</p><div><div>S.K</div><div><div>S.K.</div><div>VTuber Debut Client, United Kingdom</div></div></div></div></div><div><div><div>47<span>+</span></div><div>Anime Projects Delivered</div></div><div><div>5.0<span>★</span></div><div>Client Rating</div></div><div><div>10<span>+</span></div><div>Years in Animation</div></div><div><div>30<span>+</span></div><div>Countries Served</div></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Three ways our anime animation studio brings your IP to life.",
+      "html": "<div><section><div><div><div>What We Produce</div><h2>Three ways our anime animation studio brings your <span>IP to life.</span></h2><p>Every service is built around a specific stage in your IP lifecycle, from a fast motion manga teaser before your launch to a full frame-by-frame anime trailer for a crowdfunding campaign or publisher pitch. <a href=\"/animation-portfolio/\">Browse our anime animation portfolio</a> to see the quality of work before you enquire.</p></div><div><div><div>📖</div><div>Motion Manga PV</div><p>Your existing manga panels brought to life with kinetic camera moves, parallax depth, sound effects, dramatic music, and motion blur. No new character animation required. The fastest way to create a professional promotional asset for a manga series before a full anime adaptation exists.</p><div><div>60 to 90 second finished PV</div><div>Kinematic camera and parallax depth</div><div>SFX layer and cinematic music</div><div>Kinetic typography and title cards</div><div>16:9 and 9:16 formats</div><div>7 to 10 day delivery</div></div><a href=\"/contact/\"> Get a Quote <svg><path></path></svg></a></div><div><div>🎬</div><div>Anime Promotional Trailer</div><p>Frame-by-frame character animation for manga, webtoon, and original IP launches. Produced in Clip Studio Paint or Toon Boom Harmony depending on your project scope and target audience. Dramatic cuts, dynamic motion, expressive character acting, built to create hype and convert readers.</p><div><div>30-second frame-by-frame anime trailer</div><div>Original character animation, key poses</div><div>Hand-drawn background art</div><div>Motion blur and speed line effects</div><div>Sound design and licensed music</div><div>16:9 and social cutdowns</div><div>4 to 6 week delivery</div></div><a href=\"/contact/\"> Get a Quote <svg><path></path></svg></a></div><div><div>🎭</div><div>Anime Character Animation</div><p>Standalone frame-by-frame character animation for VTubers, indie game cutscenes, webtoon intros, and brand mascots. Custom character design and animation built to match your defined art style. Delivered as individual animation clips, loop-ready assets, or full scenes.</p><div><div>Custom character design (optional)</div><div>Frame-by-frame animation in your style</div><div>Idle loops, emotes, and scene cutaways</div><div>VTuber debut and lore trailers</div><div>Game cutscene and intro animation</div><div>Source files included</div></div><a href=\"/contact/\"> Get a Quote <svg><path></path></svg></a></div></div></div></section></div>",
+      "eyebrow": "What We Produce"
+    },
+    {
+      "kind": "prose",
+      "heading": "Anime animation for every creator type.",
+      "html": "<div><section><div><div><div>Who We Work With</div><h2>Anime animation for every <span>creator type.</span></h2><p>From manga creators releasing their first chapter to VTubers building a global audience, our anime animation studio produces frame-by-frame animation for every corner of the creator economy.</p></div><div><div><div>📚</div><div>Manga Creators</div><p>Pre-launch trailers, motion manga PVs for social promotion, and publisher pitch animations that turn your manga into moving media before a full anime deal exists. <a href=\"/animation-portfolio/\">See examples.</a></p><div><span>Launch trailers</span><span>Motion PVs</span><span>Pitch decks</span></div></div><div><div>📱</div><div>Webtoon Artists</div><p>Vertical-format promotional videos, platform launch assets, and social-first short clips that drive new reader acquisition and episode engagement on Webtoon, Tapas, and similar platforms.</p><div><span>Vertical promos</span><span>Launch assets</span><span>Social clips</span></div></div><div><div>🎮</div><div>Indie Game Developers</div><p>Anime-style opening cutscenes, story sequences, character reveal trailers, and pre-release gameplay announcement videos that position your game in the anime aesthetic your audience expects.</p><div><span>Cutscenes</span><span>Game trailers</span><span>Character reveals</span></div></div><div><div>📺</div><div>Original Anime IP</div><p>Full pilot promotional trailers, investor pitch animations, and crowdfunding campaign videos for original anime projects seeking publishing deals, streaming interest, or fan funding.</p><div><span>Pilot trailers</span><span>Investor pitches</span><span>Crowdfunding</span></div></div><div><div>🎭</div><div>VTubers &amp; V-Singers</div><p>Character debut animations, lore trailers, animated music videos, idle loop animations, and channel intro sequences built in your character's established art style and colour palette.</p><div><span>Debut animations</span><span>Lore trailers</span><span>Animated MVs</span></div></div><div><div>📖</div><div>Light Novel Authors</div><p>Illustrated promotional videos, character reveal animations, and book launch trailers that bring your light novel world to life visually before an official anime adaptation is announced.</p><div><span>Book trailers</span><span>Character reveals</span><span>Promo videos</span></div></div><div><div>🏆</div><div>Doujin Creators</div><p>Comiket promotional animations, fanwork trailers, original character animation shorts, and event-specific content for doujin circles and independent creators in the Japanese-influenced creator community.</p><div><span>Comiket promos</span><span>OC animation</span><span>Event content</span></div></div><div><div>🎵</div><div>Anime Music &amp; AMV</div><p>Original animation music videos, lyric video animation in anime style, and animated visual albums for musicians, producers, and composers working in the anime-adjacent music scene.</p><div><span>Animated MVs</span><span>Lyric videos</span><span>Visual albums</span></div></div></div><div><p>Not sure which service fits your project? <a href=\"/contact/\">Tell us what you are building</a> and we will recommend the right format and pipeline.</p></div></div></section></div>",
+      "eyebrow": "Who We Work With"
+    },
+    {
+      "kind": "prose",
+      "heading": "Why creators choose our anime animation studio.",
+      "html": "<div><section><div><div>Why Choose Us</div><h2>Why creators choose our <span>anime animation studio.</span></h2><p>There are dozens of studios that claim anime-style animation. Very few produce true frame-by-frame work. Here is what separates Magic Motion Studio from the rest.</p><div><div><div>🎭</div><div>Frame-by-frame only, every project</div><p>We produce no rigged puppet animation and no AI-generated video. Every frame in every project is drawn by a human animator. That is the only anime animation service we offer in this category.</p></div><div><div>🎨</div><div>Your art style, not our house template</div><p>Before a single frame is animated, we study your manga panels, character sheets, and visual references. The result is your characters in motion, not a generic anime aesthetic applied over your story.</p></div><div><div>📋</div><div>Fixed price, fixed timeline</div><p>Your quote is your price. Your timeline is written into the project contract and treated as a commitment, not an estimate. No scope creep, no surprise invoices at delivery.</p></div><div><div>🏆</div><div>10 years of direction, 47+ anime projects</div><p>Founded in 2016 with a background in computer science and animation direction. Over a decade producing animated content for IP creators in 30+ countries, including manga launches, VTuber debuts, and original IP crowdfunding campaigns. <a href=\"/animation-portfolio/\">See our portfolio.</a></p></div><div><div>📄</div><div>Full IP ownership on delivery</div><p>All animation files transfer to you on final payment. No licensing fees, no usage restrictions, no ongoing dependency on our studio. Your IP, your files, your rights.</p></div><div><div>🌎</div><div>Worldwide clients, English workflow</div><p>Based in New York, we have delivered anime animation projects for clients in the US, UK, Europe, Southeast Asia, and Japan. All communication is in English. All payments are processed in USD. No in-person meetings required.</p></div></div><div><div>UM</div><div><div>Usman Masood</div><div>Founder &amp; Animation Director, Magic Motion Studio</div><p> \"I started Magic Motion Studio in 2016 with one rule: every frame is drawn by a human animator, every project is built around the client's art style, and every delivery is on the date we agreed. In 10 years and 1,000+ animated projects, that has not changed. The anime animation work we produce here is what I would want to commission if I were a manga creator looking for a studio I could trust with my IP.\" <br><br><a href=\"/about/\">Read more about Usman and the studio</a></p></div></div></div></section></div>",
+      "eyebrow": "Why Choose Us"
+    },
+    {
+      "kind": "prose",
+      "heading": "Two professional animation pipelines.",
+      "html": "<div><section><div><div><div>Production Pipeline</div><h2>Two professional <span>animation pipelines.</span></h2><p>We match the production tool to your project scale, budget, and desired visual output. Both pipelines produce true frame-by-frame anime animation, not rigged puppets or AI automation.</p></div><div><div><div>Indie Anime Pipeline</div><div>Clip Studio Paint</div><div>Hand-crafted. Authentic. Fast.</div><p><a href=\"https://www.clip-studio.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Clip Studio Paint</a> is the tool of choice for indie anime creators, doujin animators, and manga artists worldwide. CSP produces <strong>raw, hand-crafted animation</strong> with the authentic energy of indie anime: the kind that resonates with manga readers who value soul over polish. It is the natural choice for series-level creative work where the art style is already established.</p><div></div><div><div>Frame-by-frame key animation in CSP</div><div>Hand-drawn character acting and expressions</div><div>Background art in digital paint style</div><div>Limited animation at 8 to 12fps</div><div>Motion blur and speed line effects</div><div>Sound design and licensed music</div><div>4 to 5 week timeline</div></div><div>Best for</div><div>Indie manga launches, crowdfunding campaigns, motion manga PVs, VTuber content, early-stage IP promotion</div><a href=\"/contact/\"> Get a CSP Quote <svg><path></path></svg></a></div><div><div>Studio-Grade Pipeline</div><div>Toon Boom Harmony</div><div>Broadcast quality. Publisher-ready.</div><p><a href=\"https://www.toonboom.com/products/harmony\" target=\"_blank\" rel=\"noopener noreferrer\">Toon Boom Harmony</a> is the industry-standard animation software used at major studios worldwide, including productions at Cartoon Network, Nickelodeon, and multiple Netflix animated series. Toon Boom Harmony delivers <strong>broadcast-quality animation</strong> with professional line art cleanup, advanced compositing, and a polished finish that signals serious IP investment to publishers, investors, and international distributors.</p><div></div><div><div>Full Toon Boom Harmony production pipeline</div><div>Key animation and clean in-betweening</div><div>Professional line art cleanup and ink</div><div>Digital colour with lighting passes</div><div>Advanced compositing and effects</div><div>Voiceover and professional sound design</div><div>5 to 6 week timeline</div></div><div>Best for</div><div>Publisher pitches, investor decks, international IP launches, Kickstarter campaigns, studio-grade promotional content</div><a href=\"/contact/\"> Get a Toon Boom Quote <svg><path></path></svg></a></div></div><div> Not sure which pipeline is right for your project? Most indie manga creators get better ROI from the CSP pipeline. The raw, hand-crafted style resonates more authentically with manga readers than polished studio animation. <a href=\"/contact/\">Ask us directly</a> and we will give you a straight recommendation. </div></div></section></div>",
+      "eyebrow": "Production Pipeline"
+    },
+    {
+      "kind": "prose",
+      "heading": "Motion Manga PV vs. Full Anime Trailer",
+      "html": "<div><section><div><div><div>Which Do You Need?</div><h2>Motion Manga PV vs. <span>Full Anime Trailer</span></h2><p>Two very different products for two very different stages in your IP journey. Here is how to choose.</p></div><div><div><div><div></div><div>Motion Manga PV</div><div>Full Anime Trailer</div></div><div><div>What it is</div><div>Your existing manga panels animated with camera moves, parallax, SFX, and music. No new character animation drawn.</div><div>Original frame-by-frame character animation. New art created for every scene. Full cinematic production.</div></div><div><div>New artwork</div><div><span>None. Uses your existing panels.</span></div><div><span>Yes. New key frames, backgrounds, and character animation.</span></div></div><div><div>Best for</div><div>Pre-launch hype, social content, early reader engagement</div><div>Publisher pitches, crowdfunding campaigns, IP investment decks, major launches</div></div><div><div>Delivery time</div><div><strong>7 to 10 days</strong></div><div><strong>4 to 6 weeks</strong></div></div><div><div>Animation type</div><div>Cinematic camera and parallax. Not frame-by-frame animation.</div><div>True frame-by-frame anime animation. Broadcast quality.</div></div><div><div>Manga needed?</div><div><span>Yes, existing panels required</span></div><div>No. We can work from character sheets and a story brief.</div></div><div><div>Output length</div><div>60 to 90 seconds</div><div>30 to 60 seconds</div></div><div><div>Social cutdowns</div><div><span>Included</span></div><div><span>Included</span></div></div><div><div>Get a quote</div><div><a href=\"/contact/\">Contact us</a></div><div><a href=\"/contact/\">Contact us</a></div></div></div></div><div><strong>Still not sure?</strong> Most creators at the early stage of a manga launch get better ROI from a motion manga PV. It is faster, uses your existing art, and creates real impact before your full anime production budget is available. <a href=\"/contact/\">Tell us your situation</a> and we will recommend the right format. </div></div></section></div>",
+      "eyebrow": "Which Do You Need?"
+    },
+    {
+      "kind": "prose",
+      "heading": "How our anime animation studio builds your project.",
+      "html": "<div><section><div><div><div>Production Pipeline</div><h2>How our anime animation studio builds your <span>project.</span></h2><p>Every project follows the same six-phase anime production pipeline used by professional studios, from initial brief to final deliverable. Timeline and price are fixed at the start. See our <a href=\"/explainer-video-pricing/\">pricing page</a> for production investment reference.</p></div><div><div><div>01</div><div>Week 1</div><div>Brief, Script and Storyboard</div><p>We review your brief, character sheets, and existing art. Our script writer drafts a beat sheet for your approval. From there, our lead animator produces a full storyboard, panel by panel, showing scene transitions, camera angles, and pacing before any animation begins.</p></div><div><div>02</div><div>Week 1 to 2</div><div>Animatic</div><p>The storyboard is assembled into a timed animatic with rough motion, placeholder audio, and a working score reference. You approve the overall pacing, cut timing, and scene order at this stage. Changes here cost nothing. Changes after key animation begins cost significantly more.</p></div><div><div>03</div><div>Week 2 to 3</div><div>Key Animation</div><p>Animators draw the key frames: the primary poses that define each movement. This is the most labour-intensive phase and where the authentic energy of anime animation is established. Key frames are drawn at 12fps in the limited animation style standard for promotional anime content.</p></div><div><div>04</div><div>Week 3 to 4</div><div>In-Betweening and Cleanup</div><p>Secondary animators fill the frames between key poses (in-betweening) to create smooth motion. Line art is then cleaned, standardised, and inked to production quality. Colour is applied using a consistent palette matched to your character design specifications and background art style.</p></div><div><div>05</div><div>Week 4 to 5</div><div>Compositing and Effects</div><p>Animated characters are composited onto background art with lighting passes, depth-of-field blur, motion blur, speed lines, impact frames, and cinematic colour grading. Camera moves, transitions, and typographic title cards are added at this stage. This is when the trailer begins to look and feel like a finished anime production.</p></div><div><div>06</div><div>Week 5 to 6</div><div>Sound Design and Final Delivery</div><p>Our sound designer adds foley effects, impact SFX, ambience layers, and a licensed cinematic score. Voiceover is mixed if included in your scope. The final export is delivered in 16:9 HD, with social cutdowns in 9:16 and 1:1 formats. Source files are included on request.</p></div></div></div></section></div>",
+      "eyebrow": "Production Pipeline"
+    },
+    {
+      "kind": "prose",
+      "heading": "What is anime animation?",
+      "html": "<div><section><div><div><div>The Definition</div><h2>What is <span>anime animation?</span></h2><div><p>Anime animation is a style of 2D animation originating from Japan, characterised by <strong>expressive characters, dynamic motion lines, dramatic timing, detailed backgrounds, and cinematic camera work</strong>. For promotional and IP content, it refers to frame-by-frame character animation produced to the visual and technical standards of the Japanese animation industry.</p><p>Unlike standard explainer video animation, which uses rigged puppet systems and looping motion graphics, true anime animation is <strong>drawn by a human animator, frame by frame</strong>. This process produces expressive character acting, the distinctive energy of anime motion, and a visual quality that AI-generated or puppet-rigged alternatives cannot replicate. You can read more about how professional anime studios approach production in <a href=\"https://www.crunchyroll.com/news/deep-dives/2023/3/22/feature-how-anime-gets-animated\" target=\"_blank\" rel=\"noopener noreferrer\">Crunchyroll's deep-dive on how anime gets animated</a>.</p><p>At Magic Motion Studio, anime animation is used for manga promotional trailers, original IP launches, crowdfunding campaign videos, webtoon adaptations, VTuber character reveals, and indie game cutscenes. Every project is produced using industry-standard tools and true frame-by-frame technique. See our <a href=\"/2d-animation-studio/\">2D animation studio page</a> for a broader look at our animation services.</p><h2>Anime Production Guides</h2><ul><li><a href=\"/vtuber-animation-studio-usa/\">VTuber Animation Studio USA</a></li><li><a href=\"/toon-boom-harmony-vs-clip-studio-paint/\">Toon Boom Harmony vs Clip Studio Paint</a></li><li><a href=\"/what-software-do-anime-studios-use/\">What Software Do Anime Studios Use?</a></li><li><a href=\"/how-much-does-anime-animation-cost/\">How Much Does Anime Animation Cost?</a></li></ul></div></div><div><div><div>Quick Answer</div><p>Anime-style animation is <strong>frame-by-frame 2D animation</strong> that follows the visual language of Japanese animation: expressive character art, dramatic cuts, limited animation at 12fps, motion blur, speed lines, and cinematic compositing. It is produced using tools like Clip Studio Paint and Toon Boom Harmony by human animators, not AI or automated puppet rigs. At Magic Motion Studio, anime animation is used for <strong>manga trailers, motion manga PVs, crowdfunding videos, VTuber content, and original IP promotional campaigns</strong>.</p></div><div><div><div><svg><polyline></polyline></svg></div><div><div>True frame-by-frame at 12fps+</div><div>Every frame drawn individually. Not automated, not interpolated, not AI-generated.</div></div></div><div><div><svg><polyline></polyline></svg></div><div><div>Expressive character acting</div><div>Emotion, timing, and physicality that rigged puppets structurally cannot achieve.</div></div></div><div><div><svg><polyline></polyline></svg></div><div><div>Your art style, not a house template</div><div>Animation matched to your existing character designs and manga panels.</div></div></div><div><div><svg><polyline></polyline></svg></div><div><div>Full IP ownership on delivery</div><div>Every file transfers to you. No licensing restrictions, ever.</div></div></div></div></div></div></section></div>",
+      "eyebrow": "The Definition"
+    },
+    {
+      "kind": "prose",
+      "heading": "Anime animation, answered.",
+      "html": "<div><section><div><div><div>FAQ</div><h2>Anime animation, <span>answered.</span></h2></div><div><div><button><span>What is the difference between frame-by-frame anime animation and rigged puppet animation?</span><span><svg><path></path></svg></span></button><div><div><strong>Frame-by-frame animation</strong> means every frame of movement is drawn individually by a human animator. This is the technique used in Japanese anime production and produces expressive character acting, dynamic motion energy, and the distinctive visual quality of anime that audiences recognise. <strong>Rigged puppet animation</strong> uses a single character illustration with movable parts controlled by a software rig, similar to a digital marionette. It is significantly cheaper and faster to produce, but it cannot replicate the expressiveness, energy, or visual quality of true frame-by-frame animation. Most \"anime-style\" videos at low price points on freelancer platforms are rigged puppet work, not frame-by-frame animation. At Magic Motion Studio, every anime project is frame-by-frame only. </div></div></div><div><button><span>What is the difference between Clip Studio Paint and Toon Boom Harmony for anime production?</span><span><svg><path></path></svg></span></button><div><div><strong><a href=\"https://www.clip-studio.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Clip Studio Paint</a></strong> is the industry tool of choice for indie anime creators, doujin animators, and manga artists. It produces raw, hand-crafted animation with authentic energy, ideal for indie manga launches, crowdfunding campaigns, and content where the authentic indie anime aesthetic is more powerful than a polished studio finish. <strong><a href=\"https://www.toonboom.com/products/harmony\" target=\"_blank\" rel=\"noopener noreferrer\">Toon Boom Harmony</a></strong> is the software used in major studio productions worldwide, including work at Cartoon Network, Nickelodeon Animation, and multiple Netflix animated series. It delivers broadcast-quality animation with professional in-betweening, advanced compositing, and a polished finish suited for publisher pitches, investor presentations, and international IP launches. We recommend CSP for most indie projects and Toon Boom Harmony for studio-grade deliverables. <a href=\"/contact/\">Contact us</a> and we will recommend the right pipeline for your project. </div></div></div><div><button><span>What is a motion manga or manga PV?</span><span><svg><path></path></svg></span></button><div><div><strong>motion manga</strong> or <strong>manga PV (promotional video)</strong> takes your existing manga panels and brings them to life using kinematic camera moves, parallax depth effects, sound effects, dramatic music, and motion blur. No new character animation is drawn. It is the fastest way to create a professional, cinematic promotional asset for your manga series before a full anime production exists. A motion manga PV typically runs 60 to 90 seconds and is delivered within 7 to 10 days. It is particularly effective for pre-launch social media campaigns, crowdfunding pages, and early reader acquisition. </div></div></div><div><button><span>How long does it take to produce a 30-second anime trailer?</span><span><svg><path></path></svg></span></button><div><div> A 30-second anime promotional trailer produced in <strong>Clip Studio Paint</strong> takes 4 to 5 weeks from project kickoff to final delivery, including storyboard approval, animatic, key animation, in-betweening, compositing, and sound design. A studio-grade trailer produced in the full <strong>Toon Boom Harmony</strong> pipeline takes 5 to 6 weeks. A <strong>motion manga PV</strong> using your existing panels is delivered in 7 to 10 days. Timelines are written into the project contract and are treated as commitments, not estimates. </div></div></div><div><button><span>Do you animate in my manga's existing art style?</span><span><svg><path></path></svg></span></button><div><div> Yes. All character designs and environments are built to match your established art style. Before production begins, we study your existing manga panels, character sheets, colour palette references, and any visual documentation you can provide. We do not impose a house style on your IP. The animation will be recognisable as your characters in motion, not a generic anime aesthetic applied over your story. </div></div></div><div><button><span>Can you produce anime animation before my manga is finished?</span><span><svg><path></path></svg></span></button><div><div> Yes. A full anime trailer does not require a completed manga. We work from character sheets, concept art, a story brief, and a defined tone and visual direction. Many of our clients commission anime trailers specifically to build an audience and validate their concept before investing in full manga production. What we do require is a clear character design reference and an understanding of the world, tone, and emotional hook of your story. </div></div></div><div><button><span>Do you provide the source files after delivery?</span><span><svg><path></path></svg></span></button><div><div> All final video files are transferred to you on final payment with full IP ownership. There are no licensing restrictions on how you use the animation commercially. Native source files from the Toon Boom Harmony and Clip Studio Paint pipelines are available on request. We retain no rights to your animation after delivery. </div></div></div><div><button><span>Can I commission a motion manga PV and an anime trailer together?</span><span><svg><path></path></svg></span></button><div><div> Yes, and many clients do. A common project structure is to commission a motion manga PV first for immediate social media and campaign use, and then follow up with a full anime trailer once the crowdfunding campaign has funded or the manga launch has been validated by initial reader response. We offer bundled pricing for combined projects. <a href=\"/contact/\">Contact us</a> with your project scope and we will put together a custom quote. </div></div></div><div><button><span>Do you work with manga creators and IP owners outside of the United States?</span><span><svg><path></path></svg></span></button><div><div> Yes. We work with clients worldwide. Our anime animation studio is based in New York but our client base spans the US, UK, Europe, Southeast Asia, and Japan. All project communication is conducted in English and all payments are processed in USD. We have delivered anime animation projects for clients in over 20 countries. No in-person meetings are required at any stage of production. </div></div></div><div><button><span>What is the difference between anime animation and AI-generated anime?</span><span><svg><path></path></svg></span></button><div><div><strong>AI-generated anime</strong> uses machine learning models to generate video frames from text prompts or reference images. Current AI animation tools cannot produce consistent character designs across frames, cannot direct expressive character acting, and cannot match an established art style reliably. The output typically has visible artefacts, inconsistent proportions, and a characteristic uncanny quality that audiences and publishers recognise immediately. <strong>Human-produced frame-by-frame anime animation</strong> is drawn by an animator who understands your characters, your story, and your intended emotional impact. The result is consistent, expressive, and indistinguishable in quality from studio anime production. At Magic Motion Studio, we do not use AI animation tools in our production pipeline. </div></div></div></div></div></section></div>",
+      "eyebrow": "FAQ"
+    },
+    {
+      "kind": "prose",
+      "heading": "Get a free anime animation quote",
+      "html": "<div><section><div><div>Start Your Project</div><h2>Get a free <span>anime animation</span> quote</h2><p>Fill in your details and we will send a recommendation, timeline, and <strong>fixed quote within one business day.</strong> No phone call required. No commitment to enquire.</p><div><div>Tell us about your project</div><div>Anime animation studio production from Magic Motion Studio, New York</div><div data-form=\"an_cta_form\"><p>We respond within 1 business day. No obligation.</p></div><div>Thanks! We will be in touch within one business day with your quote and pipeline recommendation.</div></div><div><div><svg><polyline></polyline></svg> Quote within 1 business day </div><div><svg><polyline></polyline></svg> Frame-by-frame, no AI </div><div><svg><polyline></polyline></svg> 100% IP ownership on delivery </div><div><svg><polyline></polyline></svg> Worldwide clients welcome </div></div></div></section></div>",
+      "eyebrow": "Start Your Project"
+    }
+  ],
+  "date": "2020-05-27T13:05:56Z",
+  "modified": "2026-09-28T11:26:11Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}

@@ -1,0 +1,465 @@
+{
+  "path": "/explainer-video-production-new-york/",
+  "wpId": 29278,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Explainer Video Production Company in New York | From $2,500",
+    "description": "Explainer video production for New York startups and fintech brands. Custom 2D animation with every price published upfront. No quote wall.",
+    "canonical": "https://magicmotionstudio.com/explainer-video-production-new-york/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Explainer Video New York",
+      "og:description": " Explainer Video Production New York · Woodhaven, Queens New YorkExplainer VideoProduction Studio. The explainer video New York businesses commission when they need clarity, speed, and results. Magic Motion Studio produces custom 2D animated explainer videos for",
+      "og:url": "https://magicmotionstudio.com/explainer-video-production-new-york/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-25T11:40:05+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Explainer Video Production New York",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-07-10T09:58:49+00:00",
+      "article:modified_time": "2026-10-25T11:40:05+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Explainer Video Production Company in New York | From $2,500",
+      "twitter:description": "Explainer video production for New York startups and fintech brands. Custom 2D animation with every price published upfront. No quote wall.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "14 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/explainer-video-production-new-york/#webpage",
+          "url": "https://magicmotionstudio.com/explainer-video-production-new-york/",
+          "name": "Explainer Video Production Company in New York | From $2,500",
+          "datePublished": "2026-07-10T09:58:49+00:00",
+          "dateModified": "2026-10-25T11:40:05+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Explainer Video Production Company in New York | From $2,500",
+          "keywords": "Explainer Video Production New York",
+          "datePublished": "2026-07-10T09:58:49+00:00",
+          "dateModified": "2026-10-25T11:40:05+00:00",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Explainer video production for New York startups and fintech brands. Custom 2D animation with every price published upfront. No quote wall.",
+          "name": "Explainer Video Production Company in New York | From $2,500",
+          "@id": "https://magicmotionstudio.com/explainer-video-production-new-york/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production-new-york/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production-new-york/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "name": "Explainer Video Production New York",
+          "serviceType": "Animated Explainer Video Production",
+          "provider": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com",
+            "logo": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "4.9",
+              "bestRating": "5",
+              "reviewCount": "87"
+            }
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "New York City",
+              "addressRegion": "NY",
+              "addressCountry": "US"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Manhattan"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Brooklyn"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Queens"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Bronx"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Staten Island"
+            }
+          ],
+          "description": "Custom animated explainer video production for New York startups, fintech companies, SaaS brands, and enterprise clients. 14-day delivery from approved brief to final video. Published pricing. No discovery call required.",
+          "url": "https://magicmotionstudio.com/explainer-video-production-new-york/",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Explainer Video Packages",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Starter Explainer Video",
+                "description": "60-second custom 2D animated explainer video"
+              },
+              {
+                "@type": "Offer",
+                "name": "Pro Explainer Video",
+                "description": "90-second custom character animation with premium voiceover"
+              },
+              {
+                "@type": "Offer",
+                "name": "Enterprise Explainer Video",
+                "description": "Up to 3-minute premium production with unlimited revisions"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does an explainer video cost in New York?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magic Motion Studio publishes all explainer video pricing online at magicmotionstudio.com/explainer-video-pricing/ so you can see the cost before speaking to anyone. Pricing varies by video length and production scope. No discovery call is required to access pricing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does it take to produce an explainer video in New York?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magic Motion Studio delivers in 14 days from approved brief to final delivery. This covers script writing, voiceover recording, animation, revisions, and all format exports. Rush timelines are available on request."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What New York industries use explainer video most?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "New York City's fintech sector, covering Wall Street firms, payments startups, and banking technology companies, is the largest single market for explainer video in the city. Other major industries include SaaS and tech companies in Silicon Alley, healthcare technology, real estate tech platforms, media and entertainment companies, and legal and professional services firms."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to be based in New York to work with you?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Our entire production process runs remotely and async. New York clients submit a brief online, review deliverables via share link, and leave feedback by text comment. No in-person meetings or discovery calls are required."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is included in an explainer video production?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Every Magic Motion Studio explainer video package includes script writing, professional voiceover recording, 2D or 3D animation, background music, sound design, and final delivery in all required formats including MP4, 1:1 and 9:16 social cuts, and web-optimised versions. Two rounds of revisions are included at every stage."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you produce explainer videos for New York fintech and SaaS companies?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Fintech and SaaS are the two largest categories we produce for. We understand how to explain financial products without making regulatory claims and how to demonstrate software without screencasting. All scripts are approved by your team before animation begins."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I see explainer video pricing before I book?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. All packages and pricing are published at magicmotionstudio.com/explainer-video-pricing/. You can review options and select a package before submitting a brief or speaking to anyone."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Explainer Video Production",
+              "item": "https://magicmotionstudio.com/explainer-video-production/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Explainer Video New York",
+              "item": "https://magicmotionstudio.com/explainer-video-production-new-york/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "New YorkExplainer VideoProduction Studio.",
+  "h1Html": "New York<br><span class=\"acc\">Explainer Video</span><br><span class=\"acc2\">Production</span> Studio.",
+  "title": "Explainer Video New York",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><span></span><span>Explainer Video Production New York · Woodhaven, Queens</span></div><div></div><p>The explainer video New York businesses commission when they need clarity, speed, and results. Magic Motion Studio produces custom 2D animated explainer videos for NYC startups, <a href=\"/fintech-explainer-video/\">fintech companies</a>, SaaS brands, and enterprise clients across all five boroughs. Explainer video production NYC teams trust.</p><div><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a><a href=\"/animation-portfolio/\">View Our Work</a></div><div><div><div>1,000<span>+</span></div><div>Videos delivered</div></div><div><div>Since <span>'14</span></div><div>Based in NYC</div></div><div><div>5.0<span>★</span></div><div>Client rating</div></div></div></div><div><div><div>What you get</div><div>A New York explainer video that works on every channel.</div></div><div><div><div><svg><polyline></polyline></svg></div> Custom 2D animation, no templates </div><div><div><svg><polyline></polyline></svg></div> Professional scriptwriting included </div><div><div><svg><polyline></polyline></svg></div> Voiceover in 20+ languages </div><div><div><svg><polyline></polyline></svg></div> Social cuts: 1:1 and 9:16 included </div><div><div><svg><polyline></polyline></svg></div> Full commercial rights transferred </div><div><div><svg><polyline></polyline></svg></div> Available across all five NYC boroughs </div></div><a href=\"/explainer-video-pricing/\"> View Pricing <svg><path></path></svg></a></div></div></section></div>"
+    },
+    {
+      "kind": "testimonials",
+      "heading": "What clients say after we deliver.",
+      "html": "<div><section><div><p>Client reviews</p><h2>What clients say after we deliver.</h2><div><div><b>5.0</b><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span><span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span> reviews</span></div><div><button type=\"button\"><svg width=\"20\" height=\"20\"><path></path></svg></button><button type=\"button\"><svg width=\"20\" height=\"20\"><path></path></svg></button></div></div><div><article><div><div></div><div><div>Luis S.</div><div>Founder &amp; Creative Director, Coat Studio · Bronx, NY</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Sep 2023</span></div><div>“Samsara” anime short film teaser</div><p>“I had the privilege of working with Magic Motion Studio on a 2D animation project, and I must say, they surpassed all expectations. From the outset, their commitment to understanding the vision and nuances of the anime style I was looking for was evident. Communication is key in any project, and with this team, it was nothing short of stellar. They kept me in the loop at every stage, welcomed feedback with grace, and ensured that every detail was in alignment with my vision. It's rare to find a team that not only listens but also anticipates potential challenges and proactively addresses them. What truly stands out about Magic Motion Studio is the confidence they exude in their craft. And it's not just talk, they delivered in every sense of the word. The final product was a testament to their skill, dedication, and passion for animation. For anyone looking to bring their vision to life through animation, I wholeheartedly recommend Magic Motion Studio. Their expertise in the anime style is unparalleled, and their professionalism is unmatched. Thank you for an outstanding job. I look forward to our next collaboration!”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Kole S.</div><div>Client</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Aug 2025</span></div><div>Anime-style cinematic fantasy short (60 sec)</div><p>“Magic Motion Studio was a pleasure to work with. They communicated clearly, responded quickly to feedback, and brought real creativity to the animation process. From storyboards to backgrounds to final animation, they kept everything organized and delivered on time. The final result captured the vision perfectly, and I appreciated their dedication to making adjustments along the way. I'd highly recommend them to anyone looking for high-quality animation and would be happy to work with them again in the future.”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Angelo C.</div><div>Creator, Larry N’ Leonard · Tampa, FL</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Aug 2024</span></div><div>Animated series, 1-minute episodes</div><p>“This was by far my best experience. Communicative, professional, and more importantly efficient with A grade skill.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>J M.</div><div>Client · London, UK</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Apr 2024</span></div><div>1 to 2 minute story animation</div><p>“Amazing work and amazing experience working with Magic Motion Studio. The work and efforts are unmatched and truly admirable. Loyal, hardworking team who will get the job done to a professional level and ensure you as a client are happy. Wouldn't hire any one else. Amazing team who I cannot credit enough!”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Tiny Pixel Creative</div><div>Animation studio</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Nov 2023</span></div><div>2D animation, recurring work</div><p>“Incredibly talented animator with access to an equally talented team. Highly recommend Magic Motion Studio's services to anyone in need of quality animation work. I will definitely be hiring again in the future!”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Azhar M.</div><div>Learning Roots</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Nov 2025</span></div><div>Promotional video (Character Animator + After Effects)</div><p>“Professional and courteous; we were very happy with Magic Motion Studio's work and their ability to make required adjustments.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Par J.</div><div>Client</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Oct 2024</span></div><div>Animations in Frank Miller style</div><p>“Fast communication and really good animators.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Ulmeken N.</div><div>Horizon Holdings · Dubai, UAE</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Jul 2023</span></div><div>YouTube video editing</div><p>“Great team for your video editing needs! Good communication skills and great attention to detail. Recommended!”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article></div><div></div></div></section></div>",
+      "eyebrow": "Client reviews"
+    },
+    {
+      "kind": "prose",
+      "heading": "Why New York businesses need video that converts.",
+      "html": "<div><section><div><div><div>New York City Explainer Video Market</div><h2>Why New York businesses need <span>video that converts.</span></h2><div><div>Quick Answer</div><div>Explainer video production New York businesses commission covers everything from script to final delivery. Magic Motion Studio is a dedicated explainer video production New York company serving startups, fintech firms, SaaS brands, and enterprise clients since 2014, with 14-day delivery and explainer animation production New York clients rely on across all five boroughs.</div></div><p>New York City is the world's second-largest startup ecosystem, home to more than 25,000 tech companies in the metro area generating $147 billion in annual economic impact, <a href=\"https://fortune.com/2026/02/02/new-york-tech-scene-vc-funding-silicon-alley/\" target=\"_blank\" rel=\"noopener\">according to Fortune's 2026 Silicon Alley report</a>. The city's investors committed $28.4 billion to New York startups in 2024 alone. In a market this competitive, every pitch deck, landing page, and product demo competes for attention from investors and customers who have seen everything. The explainer video New York founders rely on is no longer optional, it is the fastest way to close that attention gap.</p><p>A custom <a href=\"/explainer-video/\">animated explainer video</a> communicates a product's value in the time a New York audience will actually give you. Research by Wyzowl shows that 97% of people say an explainer video helped them understand a product better. Viewers retain 95% of a message delivered through video compared with just 10% from reading text. For NYC companies competing for investor attention and user acquisition in the same week, that retention gap is the difference between a conversion and a bounce.</p><p>Magic Motion Studio has been the go-to explainer video company in New York for over a decade. Based in Woodhaven, Queens, we handle explainer video production New York clients across Manhattan, Brooklyn, the Bronx, Staten Island, and New Jersey depend on. We work with <a href=\"/fintech-explainer-video/\">fintech startups</a> building payments products for Wall Street, <a href=\"/startup-explainer-video/\">seed-stage founders</a> pitching Demo Day, SaaS companies launching on Product Hunt, and enterprise brands that need a 90-second asset that works on every channel. Every explainer animation production New York brief we receive is custom-built from scratch, never templated, and completed in 14 business days.</p></div><div><div><div>25,000<span>+</span></div><div>tech companies in the NYC metro area competing for customers and investors</div><div><a href=\"https://fortune.com/2026/02/02/new-york-tech-scene-vc-funding-silicon-alley/\" target=\"_blank\" rel=\"noopener\">Source: Fortune, Silicon Alley 2026</a></div></div><div><div>$28.4<span>B</span></div><div>in venture capital invested in New York City startups in 2024</div><div><a href=\"https://fortune.com/2026/02/02/new-york-tech-scene-vc-funding-silicon-alley/\" target=\"_blank\" rel=\"noopener\">Source: Fortune, February 2026</a></div></div><div><div>97<span>%</span></div><div>of people say an explainer video helped them understand a product better</div><div>Source: Wyzowl Video Marketing Statistics 2026</div></div><div><div>14<span> days</span></div><div>from brief to final delivery, vs 6 to 10 weeks at the average NYC agency</div><div>Magic Motion Studio standard turnaround</div></div></div></div></section></div>",
+      "eyebrow": "New York City Explainer Video Market"
+    },
+    {
+      "kind": "cta",
+      "html": "<div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Every major New York industry, in one studio.",
+      "html": "<div><section><div><div><div>Industries We Serve in New York City</div><h2>Every major New York industry, <span>in one studio.</span></h2><p>From Wall Street fintech to Silicon Alley SaaS, from Manhattan healthcare to Brooklyn media, we are the explainer video New York businesses across every sector rely on. Every explainer video production NYC brands commission from us is custom-built for their specific audience. Here is how we serve each industry.</p></div><div><div><div>🏦</div><h3>Fintech and Financial Services</h3><div>Wall St · Payments · Neobanks</div><p>New York's fintech sector is the largest single market for explainer video production in New York. <a href=\"/fintech-explainer-video/\">Fintech explainer videos</a> communicate complex products like trading platforms, payment rails, and compliance software to retail or institutional audiences who need clarity, not jargon.</p></div><div><div>💻</div><h3>SaaS and Technology</h3><div>Silicon Alley · B2B Software · APIs</div><p>With 25,000+ tech companies in the NYC metro, SaaS founders need explainer animation production New York studios can deliver fast. We produce <a href=\"/saas-explainer-video/\">SaaS explainer videos</a> for homepage heroes, onboarding flows, and sales decks, without requiring a live product demo.</p></div><div><div>🚀</div><h3>Startups and Venture-Backed Companies</h3><div>Pre-seed · Seed · Series A</div><p>NYC startups raising from the city's $28.4 billion annual VC market need <a href=\"/startup-explainer-video/\">investor explainer videos</a> for pitch decks, Demo Day, YC applications, and Product Hunt launches. 2D animation works before the product is finished.</p></div><div><div>🏥</div><h3>Healthcare and MedTech</h3><div>Health Systems · Digital Health · Pharma</div><p>New York's healthcare institutions, including NYU Langone, Mount Sinai, and NewYork-Presbyterian health tech startups, commission explainer video production NYC studios for animated videos that communicate clinical procedures, patient journeys, and digital health platforms to non-clinical audiences and investors.</p></div><div><div>🏙️</div><h3>Real Estate and PropTech</h3><div>Property Platforms · Investment · Development</div><p>New York City's real estate market generates more technology products than any other city in the world. PropTech platforms, investment portals, and property management software all rely on explainer videos to communicate their value to landlords, tenants, and institutional investors.</p></div><div><div>📺</div><h3>Media and Entertainment</h3><div>Streaming · AdTech · Content Platforms</div><p>NYC media companies, from streaming platforms to advertising technology firms to content studios, use explainer videos to pitch B2B services, explain subscription products, and communicate platform capabilities to brand partners and advertisers.</p></div><div><div>⚖️</div><h3>Legal and Professional Services</h3><div>Law Firms · Consulting · Accounting</div><p>New York's legal and professional services sector uses animated explainer videos to communicate complex processes to clients: litigation timelines, compliance procedures, tax strategies, and M&amp;A workflows. Animation simplifies dense subject matter that live action and slide decks cannot.</p></div><div><div>🛍️</div><h3>Fashion, Retail and E-commerce</h3><div>DTC Brands · Marketplaces · Luxury</div><p>New York's fashion and retail companies, from Seventh Avenue brands to direct-to-consumer startups, use animated explainer videos for brand storytelling, product launch campaigns, and marketplace onboarding. 2D animation works across channels from homepage hero to paid Instagram.</p></div></div><div><div>Do not see your industry? We have produced videos across 50+ sectors. Get in touch and we will show you relevant examples.</div><a href=\"/contact/\"> Ask About Your Industry <svg><path></path></svg></a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Fintech and Financial Services",
+          "html": "<div>Wall St · Payments · Neobanks</div><p>New York's fintech sector is the largest single market for explainer video production in New York. <a href=\"/fintech-explainer-video/\">Fintech explainer videos</a> communicate complex products like trading platforms, payment rails, and compliance software to retail or institutional audiences who need clarity, not jargon.</p>"
+        },
+        {
+          "title": "SaaS and Technology",
+          "html": "<div>Silicon Alley · B2B Software · APIs</div><p>With 25,000+ tech companies in the NYC metro, SaaS founders need explainer animation production New York studios can deliver fast. We produce <a href=\"/saas-explainer-video/\">SaaS explainer videos</a> for homepage heroes, onboarding flows, and sales decks, without requiring a live product demo.</p>"
+        },
+        {
+          "title": "Startups and Venture-Backed Companies",
+          "html": "<div>Pre-seed · Seed · Series A</div><p>NYC startups raising from the city's $28.4 billion annual VC market need <a href=\"/startup-explainer-video/\">investor explainer videos</a> for pitch decks, Demo Day, YC applications, and Product Hunt launches. 2D animation works before the product is finished.</p>"
+        },
+        {
+          "title": "Healthcare and MedTech",
+          "html": "<div>Health Systems · Digital Health · Pharma</div><p>New York's healthcare institutions, including NYU Langone, Mount Sinai, and NewYork-Presbyterian health tech startups, commission explainer video production NYC studios for animated videos that communicate clinical procedures, patient journeys, and digital health platforms to non-clinical audiences and investors.</p>"
+        },
+        {
+          "title": "Real Estate and PropTech",
+          "html": "<div>Property Platforms · Investment · Development</div><p>New York City's real estate market generates more technology products than any other city in the world. PropTech platforms, investment portals, and property management software all rely on explainer videos to communicate their value to landlords, tenants, and institutional investors.</p>"
+        },
+        {
+          "title": "Media and Entertainment",
+          "html": "<div>Streaming · AdTech · Content Platforms</div><p>NYC media companies, from streaming platforms to advertising technology firms to content studios, use explainer videos to pitch B2B services, explain subscription products, and communicate platform capabilities to brand partners and advertisers.</p>"
+        },
+        {
+          "title": "Legal and Professional Services",
+          "html": "<div>Law Firms · Consulting · Accounting</div><p>New York's legal and professional services sector uses animated explainer videos to communicate complex processes to clients: litigation timelines, compliance procedures, tax strategies, and M&amp;A workflows. Animation simplifies dense subject matter that live action and slide decks cannot.</p>"
+        },
+        {
+          "title": "Fashion, Retail and E-commerce",
+          "html": "<div>DTC Brands · Marketplaces · Luxury</div><p>New York's fashion and retail companies, from Seventh Avenue brands to direct-to-consumer startups, use animated explainer videos for brand storytelling, product launch campaigns, and marketplace onboarding. 2D animation works across channels from homepage hero to paid Instagram.</p>"
+        }
+      ],
+      "eyebrow": "Industries We Serve in New York City"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Why New York businesses choose Magic Motion Studio.",
+      "html": "<div><section><div><div><div>Magic Motion Studio vs Typical NYC Agency</div><h2>Why New York businesses choose <span>Magic Motion Studio.</span></h2><p>The average New York City explainer video agency charges $10,000 to $50,000 and takes 6 to 10 weeks to deliver. Magic Motion Studio gives NYC businesses the same custom quality in 14 days from <a href=\"/explainer-video-pricing/\">view our pricing</a>. Here is what that difference looks like in practice.</p></div><div><table><thead><tr><th>What matters to you</th><th>Magic Motion Studio</th><th>Typical NYC Agency</th><th>NYC Freelancer</th></tr></thead><tbody><tr><td>Delivery timeline</td><td><span>14 business days</span></td><td>6 to 10 weeks</td><td>4 to 8 weeks, often slips</td></tr><tr><td>Starting price</td><td><span><a href=\"/explainer-video-pricing/\">View pricing →</a></span></td><td>$10,000 to $50,000+</td><td>$500 to $3,000 (but re-costs)</td></tr><tr><td>Custom animation</td><td><span>100% custom, no templates</span></td><td>Yes (at premium price)</td><td>Often template-based</td></tr><tr><td>Script included</td><td><span>Always included</span></td><td>Usually included</td><td>Usually extra fee</td></tr><tr><td>Social cuts included</td><td><span>1:1 and 9:16 included</span></td><td>Usually charged extra</td><td>Usually charged extra</td></tr><tr><td>Source files</td><td><span>Enterprise package includes all</span></td><td>Often $500 to $2,000 extra</td><td>Rarely transferred</td></tr><tr><td>Based in New York</td><td><span>Queens, NYC since 2014</span></td><td>Varies</td><td>Often remote/offshore</td></tr><tr><td>In-person available</td><td><span>Yes, Queens studio</span></td><td>Usually yes</td><td>Rarely</td></tr></tbody></table></div><div><div><div>01</div><h3>12 years in the New York market</h3><p>Magic Motion Studio has been the go-to explainer video company in New York since 2014, across fintech, SaaS, healthcare, real estate, and media. We understand what NYC investors, customers, and boards respond to, because we have delivered 1,000+ explainer animation production New York projects across every sector the city produces.</p></div><div><div>02</div><h3>14-day delivery, not 10 weeks</h3><p>NYC businesses move fast. Your product launch, Demo Day, or investor meeting is not waiting for a 10-week production cycle. Our explainer video production New York pipeline delivers your complete <a href=\"/explainer-video/\">animated explainer video</a> in 14 business days from brief to all-format final delivery, with no quality compromise.</p></div><div><div>03</div><h3>NYC-level quality without NYC overhead</h3><p>Manhattan agency overhead gets passed to clients. As an explainer video company in New York operating from Woodhaven, Queens, we keep our cost structure lean. You get the same custom 2D animation and professional explainer video production New York brands trust, at a fraction of what a midtown Manhattan studio charges.</p></div><div><div>04</div><h3>In-person collaboration in Queens</h3><p>Woodhaven is 30 minutes from Midtown Manhattan by subway. If your team needs in-person briefing sessions, creative reviews, or launch-day strategy meetings, our studio is accessible from any borough. Remote is the default, but in-person is always available for NYC clients who want it.</p></div><div><div>05</div><h3>Every borough, every channel</h3><p>We serve clients across Manhattan, Brooklyn, Queens, the Bronx, Staten Island, and New Jersey. And every video we produce is delivered in all channel formats: web MP4, broadcast MOV, 1:1 square, and 9:16 vertical, so your single production run covers homepage, LinkedIn, Instagram, and pitch deck without additional cost.</p></div><div><div>06</div><h3>One brief covers every use case</h3><p>NYC companies do not have time to commission separate videos for each channel. Every explainer animation production New York clients brief us on delivers a homepage hero, investor pitch MP4, social cuts, and onboarding video from a single budget. See our <a href=\"/animation-portfolio/\">full portfolio</a> to understand what one production run covers.</p></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "12 years in the New York market",
+          "html": "<p>Magic Motion Studio has been the go-to explainer video company in New York since 2014, across fintech, SaaS, healthcare, real estate, and media. We understand what NYC investors, customers, and boards respond to, because we have delivered 1,000+ explainer animation production New York projects across every sector the city produces.</p>"
+        },
+        {
+          "title": "14-day delivery, not 10 weeks",
+          "html": "<p>NYC businesses move fast. Your product launch, Demo Day, or investor meeting is not waiting for a 10-week production cycle. Our explainer video production New York pipeline delivers your complete <a href=\"/explainer-video/\">animated explainer video</a> in 14 business days from brief to all-format final delivery, with no quality compromise.</p>"
+        },
+        {
+          "title": "NYC-level quality without NYC overhead",
+          "html": "<p>Manhattan agency overhead gets passed to clients. As an explainer video company in New York operating from Woodhaven, Queens, we keep our cost structure lean. You get the same custom 2D animation and professional explainer video production New York brands trust, at a fraction of what a midtown Manhattan studio charges.</p>"
+        },
+        {
+          "title": "In-person collaboration in Queens",
+          "html": "<p>Woodhaven is 30 minutes from Midtown Manhattan by subway. If your team needs in-person briefing sessions, creative reviews, or launch-day strategy meetings, our studio is accessible from any borough. Remote is the default, but in-person is always available for NYC clients who want it.</p>"
+        },
+        {
+          "title": "Every borough, every channel",
+          "html": "<p>We serve clients across Manhattan, Brooklyn, Queens, the Bronx, Staten Island, and New Jersey. And every video we produce is delivered in all channel formats: web MP4, broadcast MOV, 1:1 square, and 9:16 vertical, so your single production run covers homepage, LinkedIn, Instagram, and pitch deck without additional cost.</p>"
+        },
+        {
+          "title": "One brief covers every use case",
+          "html": "<p>NYC companies do not have time to commission separate videos for each channel. Every explainer animation production New York clients brief us on delivers a homepage hero, investor pitch MP4, social cuts, and onboarding video from a single budget. See our <a href=\"/animation-portfolio/\">full portfolio</a> to understand what one production run covers.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Serving all five boroughs and greater NYC.",
+      "html": "<div><section><div><div><div>Service Area</div><h2>Serving all five boroughs and <span>greater NYC.</span></h2><p>Magic Motion Studio is based in Woodhaven, Queens and serves clients across all five New York City boroughs, plus New Jersey and Connecticut. The full production process is managed remotely for clients who prefer it, with in-person sessions available at our Queens studio for those who want face-to-face collaboration.</p></div><div><div><div>Queens</div><div>Our Studio</div><div>Woodhaven, Queens, NY 11421. 30 minutes from Midtown Manhattan by subway.</div></div><div><div>Manhattan</div><div>Primary Market</div><div>Midtown, Financial District, Silicon Alley, SoHo. Home to NYC's largest concentration of fintech and SaaS clients.</div></div><div><div>Brooklyn</div><div>Active Market</div><div>DUMBO tech hub, Williamsburg startups, Brooklyn Navy Yard companies, and media brands.</div></div><div><div>Bronx</div><div>Served</div><div>Healthcare organizations, education technology, and community-focused non-profit clients.</div></div><div><div>Staten Island</div><div>Served</div><div>Professional services firms, healthcare providers, and local business brands.</div></div></div><div><div><div>Not in New York City? We still work with you.</div><div>All production is remote-first. We serve clients across <strong>50 US states</strong>, the UK, Australia, Canada, and the Middle East. New York is our home, but the work goes everywhere.</div></div><a href=\"/contact/\"> Start a Project <svg><path></path></svg></a></div></div></section></div>",
+      "eyebrow": "Service Area"
+    },
+    {
+      "kind": "prose",
+      "heading": "New York explainer video questions, answered.",
+      "html": "<div><section><div><div><div>Frequently Asked Questions</div><h2>New York explainer video <span>questions,</span> answered.</h2><p>Everything NYC businesses ask before commissioning their first animated explainer video. If something is not covered here, contact us and we will respond within one business day.</p><a href=\"/contact/\"> Ask a Question <svg><path></path></svg></a><div><div>Studio Location</div><div><svg><path></path><circle></circle></svg> Jamaica Ave, Woodhaven, New York, NY 11421 </div><div><svg><rect width=\"11\" height=\"9\"></rect><path></path></svg> info@magicmotionstudio.com </div><div><svg><circle></circle><path></path></svg> Mon to Fri, 9:00 AM to 6:00 PM EST </div></div></div><div><div><button><span>How much does an explainer video cost in New York?</span><span><svg><path></path></svg></span></button><div>Professional explainer video production in New York typically costs between $3,000 and $10,000 for a 60-second custom 2D animated video. The average NYC agency charges $10,000 to $50,000 and takes 6 to 10 weeks. Magic Motion Studio starts from <a href=\"/explainer-video-pricing/\">view our pricing</a> with 14-day delivery. Full pricing details are at <a href=\"/explainer-video-pricing/\">magicmotionstudio.com/pricing</a>.</div></div><div><button><span>What is the best explainer video company in New York City?</span><span><svg><path></path></svg></span></button><div>The best New York City explainer video company is one with a verifiable portfolio in your industry, a physical NYC address, transparent pricing, and a production timeline that matches your launch date. Magic Motion Studio, based in Woodhaven, Queens, has produced over 1,000 explainer videos for NYC clients across fintech, SaaS, healthcare, and real estate since 2014, with a 5.0 client rating and 14-day delivery.</div></div><div><button><span>How long does it take to produce an explainer video in New York?</span><span><svg><path></path></svg></span></button><div>Most explainer video New York studios take 6 to 10 weeks from contract to final delivery. Magic Motion Studio delivers in 14 business days, covering discovery, script, voiceover, style frames, full animation, revisions, and all format deliverables. Rush 7-day delivery is available for NYC clients with hard launch deadlines.</div></div><div><button><span>Do I need to visit the studio in person to work with a New York explainer video company?</span><span><svg><path></path></svg></span></button><div>No. The full production process from discovery call to final delivery is managed remotely. Magic Motion Studio is based in Woodhaven, Queens, and is available for in-person meetings for NYC area clients who want face-to-face briefing sessions or creative reviews. Woodhaven is 30 minutes from Midtown Manhattan by subway.</div></div><div><button><span>What industries in New York City use explainer videos most?</span><span><svg><path></path></svg></span></button><div>New York City's fintech sector, covering Wall Street firms, payments startups, and banking technology companies, is the largest market for explainer videos in the city. Other major sectors include SaaS and technology companies in Silicon Alley, healthcare technology startups near NYU Langone and Mount Sinai, real estate technology platforms, media and entertainment companies, and legal and professional services firms. See our <a href=\"/fintech-explainer-video/\">fintech explainer video</a> service for the most common use case.</div></div><div><button><span>Can a New York explainer video studio work with early-stage startups?</span><span><svg><path></path></svg></span></button><div>Yes. Magic Motion Studio specializes in <a href=\"/startup-explainer-video/\">startup explainer videos</a> for pre-seed, seed, and Series A companies. NYC-based startups use animated explainer videos for Product Hunt launches, Demo Day pitches, YC applications, and homepage conversion. 2D animation does not require a finished product, making it ideal for pre-launch and MVP-stage startups.</div></div><div><button><span>What animation style works best for New York fintech companies?</span><span><svg><path></path></svg></span></button><div>Custom <a href=\"/2d-animation/\">2D character animation</a> is the most effective style for New York fintech companies. It communicates abstract financial products and payment processes clearly to retail or institutional audiences, without requiring live action filming. Motion graphics work well for data-heavy compliance or reporting content. See our <a href=\"/fintech-explainer-video/\">fintech explainer video</a> examples for both approaches.</div></div><div><button><span>How do I choose the right explainer video company in NYC?</span><span><svg><path></path></svg></span></button><div>When choosing an explainer video New York company, review their portfolio specifically for videos in your industry, confirm that scriptwriting and professional voiceover are included in the quote, ask about source file ownership and revision limits, and verify the delivery timeline works for your launch or pitch deadline. The best explainer video production NYC studios show portfolio work in your sector and give you a clear production timeline before you sign.</div></div><div><button><span>Does Magic Motion Studio serve clients outside New York City?</span><span><svg><path></path></svg></span></button><div>Yes. While Magic Motion Studio is the explainer video New York businesses contact most, we serve clients across the United States, United Kingdom, Australia, Canada, and the Middle East. All explainer video production NYC and beyond is managed remotely with no requirement to visit the studio. New York-based clients represent our largest single market.</div></div><div><button><span>What file formats does Magic Motion Studio deliver for NYC clients?</span><span><svg><path></path></svg></span></button><div>Every project includes MP4 (web-optimised), MOV (broadcast quality), 1:1 square cut for Instagram and Facebook, and 9:16 vertical cut for TikTok, Reels, and YouTube Shorts. A subtitle SRT file is included. Enterprise packages include source files with full commercial rights transferred on delivery. No ongoing licensing fees.</div></div></div></div></section></div>",
+      "eyebrow": "Frequently Asked Questions"
+    },
+    {
+      "kind": "prose",
+      "heading": "Your New Yorkexplainer video in 14 days.",
+      "html": "<div><section><div><div>Start Your Project</div><h2>Your New York<br>explainer video in <span>14 days.</span></h2><p>Brief us today and your custom 2D animated explainer video is in production by Monday. Script, voiceover, animation, and all-format delivery, from our Queens studio to your screen in two weeks.</p><div><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a><a href=\"/explainer-video-pricing/\">View Pricing</a></div><div><div>14-day turnaround</div><div>1,000+ videos delivered</div><div>5.0 client rating</div><div>Based in NYC since 2014</div><div>Full commercial rights</div></div></div></section></div>",
+      "eyebrow": "Start Your Project"
+    }
+  ],
+  "date": "2026-07-10T09:58:49Z",
+  "modified": "2026-10-25T11:40:05Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Explainer Video Production New York"
+  }
+}

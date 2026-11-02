@@ -1,0 +1,772 @@
+{
+ "checkedAt": "2026-11-02T16:15:02.115Z",
+ "count": 153,
+ "failing": 0,
+ "report": [
+  {
+   "path": "/animation-portfolio/",
+   "overlap": 0.9841269841269841,
+   "missingHeadings": []
+  },
+  {
+   "path": "/contact/",
+   "overlap": 0.9902912621359223,
+   "missingHeadings": []
+  },
+  {
+   "path": "/case-studies/",
+   "overlap": 0.9919028340080972,
+   "missingHeadings": []
+  },
+  {
+   "path": "/about-us/",
+   "overlap": 0.9951259138911455,
+   "missingHeadings": []
+  },
+  {
+   "path": "/",
+   "overlap": 0.99528706083976,
+   "missingHeadings": []
+  },
+  {
+   "path": "/startup-explainer-video/",
+   "overlap": 0.9958320928847871,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-production-new-york/",
+   "overlap": 0.9959906448379552,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-production/",
+   "overlap": 0.9960432603534688,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-production-chicago/",
+   "overlap": 0.9961526130169926,
+   "missingHeadings": []
+  },
+  {
+   "path": "/motion-graphics-services/",
+   "overlap": 0.9962663347853142,
+   "missingHeadings": []
+  },
+  {
+   "path": "/animation-studio-chicago/",
+   "overlap": 0.9962904080551139,
+   "missingHeadings": []
+  },
+  {
+   "path": "/animation-studio-new-york/",
+   "overlap": 0.9964556962025316,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "overlap": 0.9964701729615248,
+   "missingHeadings": []
+  },
+  {
+   "path": "/privacy-policy/",
+   "overlap": 0.9965373961218836,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-pricing/",
+   "overlap": 0.9965581149060101,
+   "missingHeadings": []
+  },
+  {
+   "path": "/animation-studio-houston/",
+   "overlap": 0.9965743648301456,
+   "missingHeadings": []
+  },
+  {
+   "path": "/animation-studio-dallas/",
+   "overlap": 0.9966163456533056,
+   "missingHeadings": []
+  },
+  {
+   "path": "/animation-studio-boston/",
+   "overlap": 0.9966198647945917,
+   "missingHeadings": []
+  },
+  {
+   "path": "/animation-studio-atlanta/",
+   "overlap": 0.9966268811624286,
+   "missingHeadings": []
+  },
+  {
+   "path": "/animation-studio-seattle/",
+   "overlap": 0.9966819806023481,
+   "missingHeadings": []
+  },
+  {
+   "path": "/animation-studio-portland/",
+   "overlap": 0.9966988318943626,
+   "missingHeadings": []
+  },
+  {
+   "path": "/animation-studio-washington-dc/",
+   "overlap": 0.9968854815524677,
+   "missingHeadings": []
+  },
+  {
+   "path": "/animation-studio-san-francisco/",
+   "overlap": 0.9969604863221885,
+   "missingHeadings": []
+  },
+  {
+   "path": "/animation-studio-austin/",
+   "overlap": 0.9970824215900802,
+   "missingHeadings": []
+  },
+  {
+   "path": "/animation-studio-philadelphia/",
+   "overlap": 0.9971305595408895,
+   "missingHeadings": []
+  },
+  {
+   "path": "/animation-studio-los-angeles/",
+   "overlap": 0.9971837596808261,
+   "missingHeadings": []
+  },
+  {
+   "path": "/vtuber-animation-studio-usa/",
+   "overlap": 0.9974895397489539,
+   "missingHeadings": []
+  },
+  {
+   "path": "/saas-explainer-video/",
+   "overlap": 0.9975,
+   "missingHeadings": []
+  },
+  {
+   "path": "/anime-animation-studio/",
+   "overlap": 0.997737556561086,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-production-canberra/",
+   "overlap": 0.9978483055406132,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-production-melbourne/",
+   "overlap": 0.9978991596638656,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-services-in-new-york/",
+   "overlap": 0.998012916045703,
+   "missingHeadings": []
+  },
+  {
+   "path": "/animation-video-cost/",
+   "overlap": 0.9980988593155894,
+   "missingHeadings": []
+  },
+  {
+   "path": "/3d-animation/",
+   "overlap": 0.9981577008106116,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-production-brisbane/",
+   "overlap": 0.9981992797118847,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-production-san-francisco/",
+   "overlap": 0.9983288770053476,
+   "missingHeadings": []
+  },
+  {
+   "path": "/saas-onboarding-vs-explainer-video/",
+   "overlap": 0.9983617300131061,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-services-in-los-angeles/",
+   "overlap": 0.9984118581259925,
+   "missingHeadings": []
+  },
+  {
+   "path": "/best-anime-animation-studios-usa/",
+   "overlap": 0.9984293193717277,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-long-should-an-explainer-video-be/",
+   "overlap": 0.9984350547730829,
+   "missingHeadings": []
+  },
+  {
+   "path": "/anime-animation-studio-seattle/",
+   "overlap": 0.9984399375975039,
+   "missingHeadings": []
+  },
+  {
+   "path": "/anime-trailer-production/",
+   "overlap": 0.9984623270117888,
+   "missingHeadings": []
+  },
+  {
+   "path": "/anime-opening-animation-studio/",
+   "overlap": 0.9984834698210494,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-cost-australia/",
+   "overlap": 0.9984899962249906,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-production-adelaide/",
+   "overlap": 0.9985693848354793,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-production-sydney/",
+   "overlap": 0.9986139986139986,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-production-perth/",
+   "overlap": 0.9986168741355463,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-production-austin/",
+   "overlap": 0.9986194201564658,
+   "missingHeadings": []
+  },
+  {
+   "path": "/healthcare-explainer-video/",
+   "overlap": 0.9986406887177164,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-much-does-an-anime-opening-cost/",
+   "overlap": 0.998643936458737,
+   "missingHeadings": []
+  },
+  {
+   "path": "/larry-n-leonard-adult-animated-comedy-pilot/",
+   "overlap": 0.9986622073578595,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-services-in-adelaide/",
+   "overlap": 0.9986625055728935,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-videos-for-startups-and-investors/",
+   "overlap": 0.9986876640419947,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-services-in-chicago/",
+   "overlap": 0.9986887395508933,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-company-in-chicago/",
+   "overlap": 0.9986915887850467,
+   "missingHeadings": []
+  },
+  {
+   "path": "/fintech-explainer-video/",
+   "overlap": 0.9987146529562982,
+   "missingHeadings": []
+  },
+  {
+   "path": "/bee-bot-educational-animation/",
+   "overlap": 0.9987187700192185,
+   "missingHeadings": []
+  },
+  {
+   "path": "/homes-by-westbay-real-estate-explainer-video/",
+   "overlap": 0.9987244897959183,
+   "missingHeadings": []
+  },
+  {
+   "path": "/anime-animation-studio-los-angeles/",
+   "overlap": 0.9987357774968394,
+   "missingHeadings": []
+  },
+  {
+   "path": "/terms/",
+   "overlap": 0.9987737584304108,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-vs-motion-graphics/",
+   "overlap": 0.9987745098039216,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-company-in-austin/",
+   "overlap": 0.9988062077198567,
+   "missingHeadings": []
+  },
+  {
+   "path": "/anime-animation-studio-chicago/",
+   "overlap": 0.9988071570576541,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-production-los-angeles/",
+   "overlap": 0.99880810488677,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-to-write-an-explainer-video-script/",
+   "overlap": 0.9988109393579072,
+   "missingHeadings": []
+  },
+  {
+   "path": "/anime-style-marketing-video/",
+   "overlap": 0.9988117870722434,
+   "missingHeadings": []
+  },
+  {
+   "path": "/real-estate-explainer-video/",
+   "overlap": 0.9988132911392406,
+   "missingHeadings": []
+  },
+  {
+   "path": "/anime-animation-studio-new-york/",
+   "overlap": 0.9988372093023256,
+   "missingHeadings": []
+  },
+  {
+   "path": "/manga-animation-studio/",
+   "overlap": 0.9988649262202043,
+   "missingHeadings": []
+  },
+  {
+   "path": "/anime-pilot-production-studio/",
+   "overlap": 0.9988659559990928,
+   "missingHeadings": []
+  },
+  {
+   "path": "/best-explainer-video-examples-2026/",
+   "overlap": 0.9988700564971752,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-cost-usa/",
+   "overlap": 0.9988713318284425,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-long-does-2d-animation-take/",
+   "overlap": 0.9988881476539916,
+   "missingHeadings": []
+  },
+  {
+   "path": "/anime-animation-studio-san-francisco/",
+   "overlap": 0.998900293255132,
+   "missingHeadings": []
+  },
+  {
+   "path": "/anime-music-video-production/",
+   "overlap": 0.9989168110918544,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-production-miami/",
+   "overlap": 0.9989403037795832,
+   "missingHeadings": []
+  },
+  {
+   "path": "/corporate-explainer-video/",
+   "overlap": 0.9989834815756036,
+   "missingHeadings": []
+  },
+  {
+   "path": "/frame-by-frame-anime-animation/",
+   "overlap": 0.99900174694285,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-long-does-anime-animation-take/",
+   "overlap": 0.9990574929311969,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-to-measure-explainer-video-roi/",
+   "overlap": 0.9990796134376438,
+   "missingHeadings": []
+  },
+  {
+   "path": "/vtuber-animation-cost/",
+   "overlap": 0.9991154356479434,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-company-in-los-angeles/",
+   "overlap": 0.9991181657848325,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-company-in-canberra/",
+   "overlap": 0.9991199119911991,
+   "missingHeadings": []
+  },
+  {
+   "path": "/anime-vs-cartoon-animation/",
+   "overlap": 0.9991260651081495,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-vs-3d-animation/",
+   "overlap": 0.9991340116908421,
+   "missingHeadings": []
+  },
+  {
+   "path": "/anime-vs-2d-animation/",
+   "overlap": 0.9991520033919864,
+   "missingHeadings": []
+  },
+  {
+   "path": "/bitzer-ag-animated-explainer-video/",
+   "overlap": 0.9991704686851929,
+   "missingHeadings": []
+  },
+  {
+   "path": "/what-is-anime-animation/",
+   "overlap": 0.9991733829303575,
+   "missingHeadings": []
+  },
+  {
+   "path": "/what-is-an-explainer-video/",
+   "overlap": 0.9991757335970985,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-company-in-new-york/",
+   "overlap": 0.9991777668146686,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-videos-for-healthcare/",
+   "overlap": 0.9991894630192503,
+   "missingHeadings": []
+  },
+  {
+   "path": "/anime-animation-studio-texas/",
+   "overlap": 0.9991974317817014,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-to-explain-a-complex-saas-product/",
+   "overlap": 0.9991975605841759,
+   "missingHeadings": []
+  },
+  {
+   "path": "/what-is-frame-by-frame-animation/",
+   "overlap": 0.9992119779353822,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-company-in-perth/",
+   "overlap": 0.9992152246419462,
+   "missingHeadings": []
+  },
+  {
+   "path": "/bitbrawl/",
+   "overlap": 0.9992163009404389,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-services-in-austin/",
+   "overlap": 0.9992376596150181,
+   "missingHeadings": []
+  },
+  {
+   "path": "/best-explainer-video-companies-in-australia/",
+   "overlap": 0.9992412746585736,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-to-brief-an-anime-studio/",
+   "overlap": 0.9992580226303098,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-company-in-adelaide/",
+   "overlap": 0.9992862241256245,
+   "missingHeadings": []
+  },
+  {
+   "path": "/motion-manga-pv-vs-full-anime-trailer-cost/",
+   "overlap": 0.999291031549096,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-services-in-miami/",
+   "overlap": 0.9993175614194723,
+   "missingHeadings": []
+  },
+  {
+   "path": "/toon-boom-harmony-vs-clip-studio-paint/",
+   "overlap": 0.9993183367416496,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-for-marketing/",
+   "overlap": 0.9993279569892473,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-services-in-perth/",
+   "overlap": 0.999341816586222,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-to-use-an-explainer-video-on-a-landing-page/",
+   "overlap": 0.9993704092339979,
+   "missingHeadings": []
+  },
+  {
+   "path": "/dolan-christmas-animation/",
+   "overlap": 0.9993894993894994,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-videos-for-saas-companies/",
+   "overlap": 0.9994197011460902,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-company-in-miami/",
+   "overlap": 0.9994244604316547,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-to-commission-anime-animation/",
+   "overlap": 0.9994309559939302,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-videos-for-fintech-and-financial-services/",
+   "overlap": 0.9994317105512408,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-videos-for-government-and-education/",
+   "overlap": 0.9994340690435767,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-services-in-canberra/",
+   "overlap": 0.9994341757827235,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-cost/",
+   "overlap": 0.9994345490528697,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-services-in-san-francisco/",
+   "overlap": 0.9994433104472072,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-services-in-sydney/",
+   "overlap": 0.9994473102431835,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-to-make-an-anime-pilot/",
+   "overlap": 0.9994542477715117,
+   "missingHeadings": []
+  },
+  {
+   "path": "/anime-style-video-for-brands/",
+   "overlap": 0.999455485978764,
+   "missingHeadings": []
+  },
+  {
+   "path": "/motion-graphics-for-corporate-communication/",
+   "overlap": 0.9994713656387665,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-services-in-brisbane/",
+   "overlap": 0.9994731296101159,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-company-in-san-francisco/",
+   "overlap": 0.9994897959183674,
+   "missingHeadings": []
+  },
+  {
+   "path": "/internal-comms-video-animated-vs-talking-head/",
+   "overlap": 0.9994900560938297,
+   "missingHeadings": []
+  },
+  {
+   "path": "/what-software-do-anime-studios-use/",
+   "overlap": 0.9995221027479092,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-videos-for-property-developers/",
+   "overlap": 0.9995234691446271,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-examples-that-convert/",
+   "overlap": 0.9995252413356543,
+   "missingHeadings": []
+  },
+  {
+   "path": "/animated-real-estate-video/",
+   "overlap": 0.9995265151515151,
+   "missingHeadings": []
+  },
+  {
+   "path": "/investor-relations-video/",
+   "overlap": 0.9995279679018173,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-services-in-melbourne/",
+   "overlap": 0.9995305164319249,
+   "missingHeadings": []
+  },
+  {
+   "path": "/residential-vs-commercial-real-estate-video/",
+   "overlap": 0.9995346672871103,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-to-get-a-vtuber-model-made/",
+   "overlap": 0.999537144179588,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-videos-for-employee-onboarding/",
+   "overlap": 0.9995404411764706,
+   "missingHeadings": []
+  },
+  {
+   "path": "/motion-graphics-vs-animation/",
+   "overlap": 0.9995457642516467,
+   "missingHeadings": []
+  },
+  {
+   "path": "/voiceover-for-explainer-videos/",
+   "overlap": 0.999552071668533,
+   "missingHeadings": []
+  },
+  {
+   "path": "/patient-education-videos-animated-vs-live-action/",
+   "overlap": 0.9995737425404945,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-to-get-your-manga-animated/",
+   "overlap": 0.9995748299319728,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-storyboard/",
+   "overlap": 0.9995770776062592,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-company-in-melbourne/",
+   "overlap": 0.999578947368421,
+   "missingHeadings": []
+  },
+  {
+   "path": "/medical-device-explainer-videos/",
+   "overlap": 0.9995813271927988,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-to-use-explainer-videos-in-a-sales-funnel/",
+   "overlap": 0.9995839400873726,
+   "missingHeadings": []
+  },
+  {
+   "path": "/educational-animation-series/",
+   "overlap": 0.9996039603960396,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-company-in-sydney/",
+   "overlap": 0.9996133771505896,
+   "missingHeadings": []
+  },
+  {
+   "path": "/motion-graphics-for-social-media/",
+   "overlap": 0.9996167113836719,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-much-do-motion-graphics-cost/",
+   "overlap": 0.999618829807509,
+   "missingHeadings": []
+  },
+  {
+   "path": "/what-are-motion-graphics/",
+   "overlap": 0.9996296982040362,
+   "missingHeadings": []
+  },
+  {
+   "path": "/anime-animation-studio-pricing-breakdown/",
+   "overlap": 0.9996433666191156,
+   "missingHeadings": []
+  },
+  {
+   "path": "/explainer-video-company-in-brisbane/",
+   "overlap": 0.9996483207314929,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-much-does-an-explainer-video-really-cost-in-2026/",
+   "overlap": 0.9996675531914894,
+   "missingHeadings": []
+  },
+  {
+   "path": "/healthcare-explainer-video-examples/",
+   "overlap": 0.9997608227696724,
+   "missingHeadings": []
+  },
+  {
+   "path": "/2d-animation-styles/",
+   "overlap": 0.9998250524842547,
+   "missingHeadings": []
+  },
+  {
+   "path": "/startup-explainer-video-examples/",
+   "overlap": 1,
+   "missingHeadings": []
+  },
+  {
+   "path": "/what-is-2d-animation/",
+   "overlap": 1,
+   "missingHeadings": []
+  },
+  {
+   "path": "/how-much-does-anime-animation-cost/",
+   "overlap": 1,
+   "missingHeadings": []
+  },
+  {
+   "path": "/blogs/",
+   "overlap": 1,
+   "missingHeadings": []
+  }
+ ]
+}

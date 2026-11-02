@@ -1,0 +1,795 @@
+{
+  "path": "/manga-animation-studio/",
+  "wpId": 31085,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Manga Animation Studio | Magic Motion Studio",
+    "description": "Manga animation studio for webtoon and manga adaptation into frame-by-frame anime. Full settei, genga, and douga pipeline. Series pilots, shorts, full episodes.",
+    "canonical": "https://magicmotionstudio.com/manga-animation-studio/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Manga Animation Studio",
+      "og:description": " Your manga has a world. We bring it to life frame by frame. A specialist manga animation studio producing Motion Manga PVs, manga opening animations, announcement trailers, full manga-to-anime adaptations, and webtoon adaptation pilots. Two production tracks. Full IP ownership on delivery. ",
+      "og:url": "https://magicmotionstudio.com/manga-animation-studio/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-09-13T10:56:16+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "article:published_time": "2026-09-13T10:54:57+00:00",
+      "article:modified_time": "2026-09-13T10:56:16+00:00",
+      "og:video": "https://www.youtube.com/embed/SRclhWbuwIM",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Manga Animation Studio | Magic Motion Studio",
+      "twitter:description": "Manga animation studio for webtoon and manga adaptation into frame-by-frame anime. Full settei, genga, and douga pipeline. Series pilots, shorts, full episodes.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "22 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/manga-animation-studio/#webpage",
+          "url": "https://magicmotionstudio.com/manga-animation-studio/",
+          "name": "Manga Animation Studio | Magic Motion Studio",
+          "datePublished": "2026-09-13T10:54:57+00:00",
+          "dateModified": "2026-09-13T10:56:16+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Manga Animation Studio | Magic Motion Studio",
+          "description": "Manga animation studio for webtoon and manga adaptation into frame-by-frame anime. Full settei, genga, and douga pipeline. Series pilots, shorts, full episodes.",
+          "datePublished": "2026-09-13T10:54:57+00:00",
+          "dateModified": "2026-09-13T10:56:16+00:00",
+          "keywords": "Manga Animation Studio",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Manga Animation Studio | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/manga-animation-studio/#schema-329658",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/manga-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/manga-animation-studio/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Manga Animation Studio | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-09-13T10:54:57+00:00",
+          "embedUrl": "https://www.youtube.com/embed/8AusteXObgw",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/manga-animation-studio/#schema-329660",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/manga-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Manga Animation Studio | Magic Motion Studio",
+          "description": "Manga animation studio for webtoon and manga adaptation into frame-by-frame anime. Full settei, genga, and douga pipeline. Series pilots, shorts, full episodes.",
+          "uploadDate": "2026-09-13T10:54:57+00:00",
+          "embedUrl": "https://www.youtube.com/embed/ryG9mj3Wn9g",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/manga-animation-studio/#schema-329671",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/manga-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Manga Animation Studio | Magic Motion Studio",
+          "description": "Manga animation studio for webtoon and manga adaptation into frame-by-frame anime. Full settei, genga, and douga pipeline. Series pilots, shorts, full episodes.",
+          "uploadDate": "2026-09-13T10:54:57+00:00",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/manga-animation-studio/#schema-329672",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/manga-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Manga Animation Studio | Magic Motion Studio",
+          "description": "Manga animation studio for webtoon and manga adaptation into frame-by-frame anime. Full settei, genga, and douga pipeline. Series pilots, shorts, full episodes.",
+          "uploadDate": "2026-09-13T10:54:57+00:00",
+          "embedUrl": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/manga-animation-studio/#schema-329673",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/manga-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
+          },
+          "sameAs": [
+            "https://www.instagram.com/magicmotionstudio",
+            "https://www.youtube.com/@magicmotionstudio"
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/manga-animation-studio/#service",
+          "name": "Manga Animation Studio",
+          "serviceType": "Manga Animation Production",
+          "description": "Magic Motion Studio is a manga animation studio producing Motion Manga PVs, Manga Opening Animations, Manga Announcement Trailers, Full Manga-to-Anime Adaptations, and Webtoon Adaptation Pilots for manga publishers, webtoon creators, and IP owners. Two production tracks: motion manga panel animation and full frame-by-frame anime adaptation.",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "United States"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Manga Animation Studio Services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Motion Manga PV"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Manga Opening Animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Manga Announcement Trailer"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Full Manga-to-Anime Adaptation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Webtoon Adaptation Pilot"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/manga-animation-studio/",
+          "url": "https://magicmotionstudio.com/manga-animation-studio/",
+          "name": "Manga Animation Studio | Magic Motion Studio",
+          "description": "Manga animation studio producing Motion Manga PVs, manga opening animations, announcement trailers, full manga-to-anime adaptations, and webtoon adaptation pilots. Two production tracks: motion manga panel animation and full frame-by-frame anime adaptation. 100% IP ownership.",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "about": {
+            "@id": "https://magicmotionstudio.com/manga-animation-studio/#service"
+          },
+          "breadcrumb": {
+            "@id": "https://magicmotionstudio.com/manga-animation-studio/#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://magicmotionstudio.com/manga-animation-studio/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Anime Animation Studio",
+              "item": "https://magicmotionstudio.com/anime-animation-studio/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Manga Animation Studio",
+              "item": "https://magicmotionstudio.com/manga-animation-studio/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://magicmotionstudio.com/manga-animation-studio/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What does a manga animation studio produce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A manga animation studio produces animated video content derived from manga or webtoon source material. This includes Motion Manga PVs (promotional videos that animate existing manga panels using camera moves, zoom, and limited character motion without redrawing them), Manga Opening Animations (frame-by-frame anime-style opening sequences for a manga or webtoon series), Manga Announcement Trailers (new volume or series launch trailers), Full Manga-to-Anime Adaptations (redrawn as complete frame-by-frame anime animation), and Webtoon Adaptation Pilots (series pilots produced from webtoon or manhwa source material for streaming platform pitches and crowdfunding campaigns)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between motion manga animation and full anime adaptation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Motion manga animation works with the existing manga or webtoon panel artwork, applying camera moves, zooms, parallax depth effects, limited character motion, sound effects, and music to the static panels without redrawing them. It is faster and more cost-effective, with a 60 to 90 second Motion Manga PV typically taking 4 to 6 weeks. Full anime adaptation redraws the manga content as new frame-by-frame animation: characters, backgrounds, effects, and environments are all recreated from scratch using the genga, douga, and shiage pipeline. The output is indistinguishable from original anime production. Full adaptations take 10 to 28 weeks depending on runtime."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can a manga animation studio animate a webtoon or manhwa?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Magic Motion Studio animates manga, webtoon, and manhwa source material across both production tracks. Motion Manga PV animation works with any vertical-scroll webtoon panel format or traditional right-to-left manga panel format. Full anime adaptation from webtoon or manhwa source material follows the same frame-by-frame pipeline as any other adaptation: character settei sheets are derived from the source designs, and the world design is adapted from the panels' visual language into animation-ready backgrounds and props. Solo Leveling, Tower of God, and Lookism are all webtoon or manhwa titles that were successfully adapted to anime by professional Japanese studios."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does manga animation take to produce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Production timelines depend on the format and production track. A Motion Manga PV (60–90 seconds, Track A) takes 4 to 6 weeks. A Manga Announcement Trailer (30–60 seconds, Track A or B) takes 3 to 8 weeks. A Manga Opening Animation (90 seconds, full frame-by-frame) takes 6 to 10 weeks. A Webtoon Adaptation Pilot (5–12 minutes, full frame-by-frame) takes 10 to 18 weeks. A Full Manga-to-Anime Adaptation episode (20–24 minutes) takes 16 to 28 weeks. Rush timelines are available for fixed volume release dates, crowdfunding launch dates, and convention deadlines."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need the original manga source files to commission manga animation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For a Motion Manga PV, high-resolution scans or digital exports of the manga panels are sufficient; original layered source files are not required. For a Full Manga-to-Anime Adaptation, source files are not used at all: the adaptation redraws the content from scratch using the manga as visual reference, producing new original animation assets. Character designs from the manga are translated into animation-ready settei sheets, and backgrounds are painted freshly from the panel art's visual language. A manga IP owner only needs to provide the manga itself, in print, scan, or digital format, to commission either production track."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who owns the copyright to the manga animation you produce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You do. Full intellectual property ownership of every manga animation produced by Magic Motion Studio transfers to the client on final payment. For a Motion Manga PV, this includes ownership of all animation, motion effects, sound design, and compositing produced from your source panels. For a Full Manga-to-Anime Adaptation, this includes ownership of all new animation drawings, background art, and composited output; the original manga IP remains yours throughout. No licensing agreements, usage fees, royalty clauses, or co-ownership arrangements are attached. Working source files are transferred on request."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Your manga has a world. We bring it to life frame by frame.",
+  "h1Html": "Your manga has a world. We bring it to <span class=\"acc_pink\">life</span> frame by <span class=\"acc_gold\">frame.</span>",
+  "title": "Manga Animation Studio",
+  "sections": [
+    {
+      "kind": "cta",
+      "html": "<div><section><div><div></div><p>A specialist manga animation studio producing Motion Manga PVs, manga opening animations, announcement trailers, full manga-to-anime adaptations, and webtoon adaptation pilots. Two production tracks. Full IP ownership on delivery.</p><div><a href=\"/anime-animation-studio/\">See Our Work →</a><a href=\"/contact/\">Get a Free Quote →</a></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Manga Animation Studio 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Watch our anime animation studio work.",
+      "html": "<div><section><div><div><div>Anime Animation Portfolio</div><h2>Watch our <span>anime animation</span> studio work.</h2><p>Frame-by-frame anime animation, motion manga PVs, and character animation produced at Magic Motion Studio. Every project hand-drawn. No AI. No shortcuts.</p></div><div><div><div><iframe src=\"https://www.youtube.com/embed/ryG9mj3Wn9g?start=6\" title=\"Sweden Rock Festival 2025 — Anime Animation by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Motion Animation</div><div>Sweden Rock Festival 2025</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/qD6y6GNG0Dk\" title=\"BitBrawl Animation Teaser — Frame-by-Frame Anime by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Anime Trailer</div><div>BitBrawl Animation Teaser</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/SRclhWbuwIM\" title=\"Patchy Meme Coin — Anime Character Animation by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Character Animation</div><div>Patchy — Meme Coin Anime</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/8AusteXObgw\" title=\"Japanese Style 2D Anime Animation — Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Japanese Style Anime</div><div>Japanese Style 2D Animation</div></div></div></div><div><div>These are four examples from our anime animation studio. The full portfolio has more.</div><a href=\"/animation-portfolio/\"> View Full Anime Portfolio <svg><path></path></svg></a></div></div></section></div>",
+      "media": [
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/ryG9mj3Wn9g?start=6",
+          "title": "Sweden Rock Festival 2025 — Anime Animation by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "title": "BitBrawl Animation Teaser — Frame-by-Frame Anime by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "title": "Patchy Meme Coin — Anime Character Animation by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/8AusteXObgw",
+          "title": "Japanese Style 2D Anime Animation — Magic Motion Studio"
+        }
+      ],
+      "eyebrow": "Anime Animation Portfolio"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Two production tracks. One manga animation studio.",
+      "html": "<div><section><div><div>What Is Manga Animation</div><h2>Two production tracks. One manga animation <span>studio.</span></h2><div><div>Quick Answer</div><div>A manga animation studio produces animated video content from manga, webtoon, or manhwa source material. Two distinct production tracks exist: Track A animates existing manga panels using camera motion, zoom, parallax effects, sound design, and music without redrawing them (Motion Manga PV, 4–6 weeks). Track B redraws the source material as new frame-by-frame anime animation through the full genga, douga, and shiage pipeline (Full Manga-to-Anime Adaptation, 10–28 weeks). Magic Motion Studio operates both tracks as a specialist manga animation studio serving manga publishers, webtoon creators, and IP owners across the United States.</div></div><div><div><div><div><div>Track A</div><h3>Motion Manga PV: Animate the Panels</h3><p>Track A works with the existing manga or webtoon panel artwork. Using Clip Studio Paint and Adobe After Effects, each panel is prepared for motion: layers are separated, depth is added, and camera moves are choreographed. The result is a cinematic promotional video that brings the page to life with zoom, parallax motion, limited character animation, sound effects, and a music sync, without redrawing a single line. Track A is the fastest route from manga to screen, and the most cost-effective format for volume release trailers, crowdfunding campaign videos, convention announcements, and social media content. High-resolution scans or digital exports of the source panels are sufficient to commission Track A; original layered source files are not required.</p><div><div>Runtime: <span>30–120 sec</span></div><div>Timeline: <span>4–8 weeks</span></div></div></div><div><div>Track B</div><h3>Full Anime Adaptation: Redraw Frame by Frame</h3><p>Track B redraws the manga content as entirely new frame-by-frame animation. Characters, backgrounds, effects, and environments are recreated from scratch through the same production pipeline used by professional Japanese anime studios: settei (character design sheets), e-conte (storyboard), animatic, genga (key animation), douga (in-betweening), and shiage (cleanup and color). The output is indistinguishable from original anime production, because it is original anime production, derived from the manga as visual and narrative source material. Track B is the path for streaming platform pitches, crowdfunding campaigns seeking broadcast-quality proof-of-concept, and manga-to-anime full episode production. Source files are not used and not required: the manga is visual reference for new animation assets produced from scratch.</p><div><div>Runtime: <span>5–24 min</span></div><div>Timeline: <span>10–28 weeks</span></div></div></div></div><h3>Manga animation studio format comparison</h3><div><table><thead><tr><th>Format</th><th>Track</th><th>Runtime</th><th>Timeline</th><th>Best for</th></tr></thead><tbody><tr><td>Motion Manga PV<div>Track A</div></td><td>Panel animation</td><td>60–90 sec</td><td>4–6 wk</td><td>Volume release, social media, crowdfunding</td></tr><tr><td>Manga Announcement Trailer<div>Track A</div></td><td>Panel animation</td><td>30–60 sec</td><td>3–8 wk</td><td>Series launch, convention reveal</td></tr><tr><td>Manga Opening Animation<div>Track B</div></td><td>Frame-by-frame</td><td>90 sec</td><td>6–10 wk</td><td>Anime-style series opener with full animation</td></tr><tr><td>Webtoon Adaptation Pilot<div>Track B</div></td><td>Frame-by-frame</td><td>5–12 min</td><td>10–18 wk</td><td>Streaming pitch, crowdfunding proof-of-concept</td></tr><tr><td>Full Manga-to-Anime Adaptation<div>Track B</div></td><td>Frame-by-frame</td><td>20–24 min</td><td>16–28 wk</td><td>Complete episode for distribution or series pitch</td></tr></tbody></table></div></div><div><div><div>20+</div><div>Webtoon adaptations in active production at major Japanese studios in 2024–2025</div><div>Variety, 2025</div></div><div><div>20</div><div>Series committed to animation under LINE Manga's webtoon-to-anime initiative with Japanese production partners</div><div>LINE Manga x Japanese studio initiative, 2024</div></div><div><div>10+</div><div>Anime series in development from WEBTOON source material under the Warner Bros. x WEBTOON partnership</div><div>Warner Bros. x WEBTOON, 2024</div></div><div><div>#1</div><div>Solo Leveling ranked as the most-watched premiere on Crunchyroll in January 2024, adapted from a Korean manhwa</div><div><a href=\"https://en.wikipedia.org/wiki/Solo_Leveling_(TV_series)\" target=\"_blank\" rel=\"noopener noreferrer\">Wikipedia: Solo Leveling</a></div></div><div>Related anime services:</div><a href=\"/frame-by-frame-anime-animation/\">Frame-by-Frame Anime Animation</a><a href=\"/anime-pilot-production/\">Anime Pilot Production</a><a href=\"/anime-trailer-production/\">Anime Trailer Production</a><a href=\"/anime-opening-animation-studio/\">Anime Opening Animation</a><a href=\"/anime-animation-studio/\">All Anime Services</a></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Motion Manga PV: Animate the Panels",
+          "html": "<p>Track A works with the existing manga or webtoon panel artwork. Using Clip Studio Paint and Adobe After Effects, each panel is prepared for motion: layers are separated, depth is added, and camera moves are choreographed. The result is a cinematic promotional video that brings the page to life with zoom, parallax motion, limited character animation, sound effects, and a music sync, without redrawing a single line. Track A is the fastest route from manga to screen, and the most cost-effective format for volume release trailers, crowdfunding campaign videos, convention announcements, and social media content. High-resolution scans or digital exports of the source panels are sufficient to commission Track A; original layered source files are not required.</p><div><div>Runtime: <span>30–120 sec</span></div><div>Timeline: <span>4–8 weeks</span></div></div>"
+        },
+        {
+          "title": "Full Anime Adaptation: Redraw Frame by Frame",
+          "html": "<p>Track B redraws the manga content as entirely new frame-by-frame animation. Characters, backgrounds, effects, and environments are recreated from scratch through the same production pipeline used by professional Japanese anime studios: settei (character design sheets), e-conte (storyboard), animatic, genga (key animation), douga (in-betweening), and shiage (cleanup and color). The output is indistinguishable from original anime production, because it is original anime production, derived from the manga as visual and narrative source material. Track B is the path for streaming platform pitches, crowdfunding campaigns seeking broadcast-quality proof-of-concept, and manga-to-anime full episode production. Source files are not used and not required: the manga is visual reference for new animation assets produced from scratch.</p><div><div>Runtime: <span>5–24 min</span></div><div>Timeline: <span>10–28 weeks</span></div></div>"
+        },
+        {
+          "title": "Manga animation studio format comparison",
+          "html": "<div><table><thead><tr><th>Format</th><th>Track</th><th>Runtime</th><th>Timeline</th><th>Best for</th></tr></thead><tbody><tr><td>Motion Manga PV<div>Track A</div></td><td>Panel animation</td><td>60–90 sec</td><td>4–6 wk</td><td>Volume release, social media, crowdfunding</td></tr><tr><td>Manga Announcement Trailer<div>Track A</div></td><td>Panel animation</td><td>30–60 sec</td><td>3–8 wk</td><td>Series launch, convention reveal</td></tr><tr><td>Manga Opening Animation<div>Track B</div></td><td>Frame-by-frame</td><td>90 sec</td><td>6–10 wk</td><td>Anime-style series opener with full animation</td></tr><tr><td>Webtoon Adaptation Pilot<div>Track B</div></td><td>Frame-by-frame</td><td>5–12 min</td><td>10–18 wk</td><td>Streaming pitch, crowdfunding proof-of-concept</td></tr><tr><td>Full Manga-to-Anime Adaptation<div>Track B</div></td><td>Frame-by-frame</td><td>20–24 min</td><td>16–28 wk</td><td>Complete episode for distribution or series pitch</td></tr></tbody></table></div>"
+        }
+      ],
+      "eyebrow": "What Is Manga Animation"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Webtoon and manga adaptation is now mainstream.",
+      "html": "<div><section><div><div>Manga-to-Anime Adaptations</div><h2>Webtoon and manga adaptation <span>is now mainstream.</span></h2><p>The largest streaming platforms in the world are actively commissioning manga and webtoon animation adaptations. These four case studies demonstrate what professional manga-to-anime adaptation produces, and why independent manga creators and IP owners are pursuing adaptation now rather than waiting.</p><div><div><div></div><div>Webtoon to Anime</div><h3>Solo Leveling</h3><div>Chugong / Redice Studio (Naver Webtoon), Adapted by A-1 Pictures, Crunchyroll worldwide, 2024–2025</div><p><a href=\"https://en.wikipedia.org/wiki/Solo_Leveling_(TV_series)\" target=\"_blank\" rel=\"noopener noreferrer\">Solo Leveling</a> is a Korean manhwa (originally published as a web novel by Chugong, adapted to manhwa by Dubu at Redice Studio on Naver Webtoon) adapted to anime by A-1 Pictures for worldwide distribution on Crunchyroll. Season 1 premiered January 2024 and broke Crunchyroll premiere records, ranking as the platform's most-watched debut episode of that quarter. Season 2 (Arise from the Shadow) aired January 2025. The adaptation is the clearest recent proof that Korean webtoon and manhwa source material can generate mainstream anime audience scale, and that the visual language of webtoon panels translates directly into broadcast-quality frame-by-frame animation when produced by a specialist studio.</p><div><div><div>#1</div><div>Crunchyroll premiere</div></div><div><div>2</div><div>Seasons aired</div></div><div><div>2024–25</div><div>Broadcast years</div></div></div></div><div><div></div><div>Manhwa to Anime</div><h3>Tower of God</h3><div>SIU / Naver Webtoon, Adapted by Telecom Animation Film, Crunchyroll Original, 2020 + Season 2, 2024</div><p>Tower of God (SIU / Naver Webtoon) was one of the first Korean manhwa titles adapted to full frame-by-frame anime by a Japanese studio (Telecom Animation Film) for Crunchyroll's original programming slate in 2020. The production established that manhwa source material, with its long-form vertical scroll panels and detailed world-building and character design, could be adapted to the anime format without loss of visual identity. Season 2 aired in 2024, confirming the adaptation's audience viability. Tower of God's success helped open the pipeline for subsequent manhwa adaptations at Crunchyroll and other platforms, and directly contributed to the platform-level investment in webtoon adaptation deals that followed.</p><div><div><div>2020</div><div>Original premiere</div></div><div><div>2024</div><div>Season 2 aired</div></div><div><div>Crunchyroll</div><div>Platform</div></div></div></div><div><div></div><div>Manhwa to Anime</div><h3>Lookism</h3><div>Park Tae-jun / Naver Webtoon, Adapted by Studio Mir, Netflix global, 2022</div><p>Lookism (Park Tae-jun / Naver Webtoon) was adapted to anime by Studio Mir, the Korean studio behind The Legend of Korra and Voltron: Legendary Defender, for Netflix global distribution in 2022. The adaptation demonstrates two things relevant to independent manga and webtoon creators pursuing animation: first, that social-commentary manhwa with realistic character art adapts effectively to the anime format; second, that Korean studios with anime-pipeline capability are now part of the production landscape for webtoon IP owners alongside Japanese animation studios. For independent manga creators, Lookism represents a precedent for social-realist manga content reaching global streaming audiences through full anime adaptation.</p><div><div><div>2022</div><div>Netflix premiere</div></div><div><div>Studio Mir</div><div>Production studio</div></div><div><div>Global</div><div>Distribution</div></div></div></div><div><div></div><div>Platform Initiative</div><h3>LINE Manga x Japanese Studios: 20-Series Initiative</h3><div>LINE Digital Frontier, Partnership with Japanese anime production studios, Japan and international, 2024–ongoing</div><p>In 2024, LINE Manga (LINE Digital Frontier) announced a platform-level commitment to produce 20 anime series from its webtoon catalog in partnership with Japanese anime production studios. This represents the largest single institutional investment in manga-to-anime adaptation by a digital manga platform. The initiative signals that the pipeline from webtoon publication to anime production has shifted from exceptional deal-making to a structured, repeatable investment category. For independent manga and webtoon creators, this context matters: streaming platforms and major manga publishers are now actively seeking anime-ready IP. A completed Motion Manga PV or full manga animation adaptation pilot produced at professional quality positions an independent creator's IP for this market. See the <a href=\"https://variety.com/2025/tv/news/webtoon-japan-success-anime-studio-partnership-1236462204/\" target=\"_blank\" rel=\"noopener noreferrer\">Variety report on webtoon-to-anime studio partnerships</a> for full detail.</p><div><div><div>20</div><div>Series committed</div></div><div><div>2024</div><div>Initiative announced</div></div><div><div>LINE Manga</div><div>Platform</div></div></div></div></div><div><div>Sources and further reading</div><div><a href=\"https://en.wikipedia.org/wiki/Solo_Leveling_(TV_series)\" target=\"_blank\" rel=\"noopener noreferrer\">Wikipedia: Solo Leveling (TV series)</a><a href=\"https://variety.com/2025/tv/news/webtoon-japan-success-anime-studio-partnership-1236462204/\" target=\"_blank\" rel=\"noopener noreferrer\">Variety: Webtoon-to-Anime Studio Partnerships</a></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Solo Leveling",
+          "html": "<div>Chugong / Redice Studio (Naver Webtoon), Adapted by A-1 Pictures, Crunchyroll worldwide, 2024–2025</div><p><a href=\"https://en.wikipedia.org/wiki/Solo_Leveling_(TV_series)\" target=\"_blank\" rel=\"noopener noreferrer\">Solo Leveling</a> is a Korean manhwa (originally published as a web novel by Chugong, adapted to manhwa by Dubu at Redice Studio on Naver Webtoon) adapted to anime by A-1 Pictures for worldwide distribution on Crunchyroll. Season 1 premiered January 2024 and broke Crunchyroll premiere records, ranking as the platform's most-watched debut episode of that quarter. Season 2 (Arise from the Shadow) aired January 2025. The adaptation is the clearest recent proof that Korean webtoon and manhwa source material can generate mainstream anime audience scale, and that the visual language of webtoon panels translates directly into broadcast-quality frame-by-frame animation when produced by a specialist studio.</p><div><div><div>#1</div><div>Crunchyroll premiere</div></div><div><div>2</div><div>Seasons aired</div></div><div><div>2024–25</div><div>Broadcast years</div></div></div>"
+        },
+        {
+          "title": "Tower of God",
+          "html": "<div>SIU / Naver Webtoon, Adapted by Telecom Animation Film, Crunchyroll Original, 2020 + Season 2, 2024</div><p>Tower of God (SIU / Naver Webtoon) was one of the first Korean manhwa titles adapted to full frame-by-frame anime by a Japanese studio (Telecom Animation Film) for Crunchyroll's original programming slate in 2020. The production established that manhwa source material, with its long-form vertical scroll panels and detailed world-building and character design, could be adapted to the anime format without loss of visual identity. Season 2 aired in 2024, confirming the adaptation's audience viability. Tower of God's success helped open the pipeline for subsequent manhwa adaptations at Crunchyroll and other platforms, and directly contributed to the platform-level investment in webtoon adaptation deals that followed.</p><div><div><div>2020</div><div>Original premiere</div></div><div><div>2024</div><div>Season 2 aired</div></div><div><div>Crunchyroll</div><div>Platform</div></div></div>"
+        },
+        {
+          "title": "Lookism",
+          "html": "<div>Park Tae-jun / Naver Webtoon, Adapted by Studio Mir, Netflix global, 2022</div><p>Lookism (Park Tae-jun / Naver Webtoon) was adapted to anime by Studio Mir, the Korean studio behind The Legend of Korra and Voltron: Legendary Defender, for Netflix global distribution in 2022. The adaptation demonstrates two things relevant to independent manga and webtoon creators pursuing animation: first, that social-commentary manhwa with realistic character art adapts effectively to the anime format; second, that Korean studios with anime-pipeline capability are now part of the production landscape for webtoon IP owners alongside Japanese animation studios. For independent manga creators, Lookism represents a precedent for social-realist manga content reaching global streaming audiences through full anime adaptation.</p><div><div><div>2022</div><div>Netflix premiere</div></div><div><div>Studio Mir</div><div>Production studio</div></div><div><div>Global</div><div>Distribution</div></div></div>"
+        },
+        {
+          "title": "LINE Manga x Japanese Studios: 20-Series Initiative",
+          "html": "<div>LINE Digital Frontier, Partnership with Japanese anime production studios, Japan and international, 2024–ongoing</div><p>In 2024, LINE Manga (LINE Digital Frontier) announced a platform-level commitment to produce 20 anime series from its webtoon catalog in partnership with Japanese anime production studios. This represents the largest single institutional investment in manga-to-anime adaptation by a digital manga platform. The initiative signals that the pipeline from webtoon publication to anime production has shifted from exceptional deal-making to a structured, repeatable investment category. For independent manga and webtoon creators, this context matters: streaming platforms and major manga publishers are now actively seeking anime-ready IP. A completed Motion Manga PV or full manga animation adaptation pilot produced at professional quality positions an independent creator's IP for this market. See the <a href=\"https://variety.com/2025/tv/news/webtoon-japan-success-anime-studio-partnership-1236462204/\" target=\"_blank\" rel=\"noopener noreferrer\">Variety report on webtoon-to-anime studio partnerships</a> for full detail.</p><div><div><div>20</div><div>Series committed</div></div><div><div>2024</div><div>Initiative announced</div></div><div><div>LINE Manga</div><div>Platform</div></div></div>"
+        }
+      ],
+      "eyebrow": "Manga-to-Anime Adaptations"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "The manga animation studio for creators, publishers, and IP owners.",
+      "html": "<div><section><div><div>Who Commissions Manga Animation</div><h2>The manga animation studio for creators, publishers, <span>and IP owners.</span></h2><p>Every client who commissions a manga animation studio has a specific output goal. These are the six most common use cases for manga animation at Magic Motion Studio, with the production track and related services that apply to each.</p><div><div><div>📚</div><h3>Manga Publishers: Volume Release Trailers</h3><p>Manga publishers releasing new volumes need animated promotional content for YouTube, social media, and retailer pages. A Motion Manga PV uses existing panel artwork from the new volume to produce a 60–90 second animated trailer with camera moves, character motion, sound design, and music, delivered within 4 to 6 weeks to meet a fixed release date. No redrawing required; the publisher provides high-resolution exports of the volume's key pages.</p><div></div><div><span></span>Track A: Motion Manga PV</div><a href=\"/anime-trailer-production/\">Anime Trailer Production →</a><div></div></div><div><div>🌐</div><h3>Webtoon Creators: Series Announcement PV</h3><p>Webtoon and manhwa creators building an audience for a new series use a Motion Manga PV as their series announcement. The PV animates the most visually striking panels from the first arc to give new readers an immediate sense of the series' visual identity and story tone. For vertical-scroll webtoon format, the panel animation is adapted for horizontal video output (16:9 and 9:16 for Shorts/Reels) without cropping key composition. Suitable for both Naver Webtoon and WEBTOON platform creators.</p><div></div><div><span></span>Track A: Motion Manga PV</div><a href=\"/anime-style-marketing-video/\">Anime Style Marketing Video →</a><div></div></div><div><div>🎬</div><h3>IP Owners: Full Anime Adaptation Pilot</h3><p>Manga and webtoon IP owners pursuing a streaming platform deal need a completed anime adaptation pilot, not a pitch document or script, but a fully produced episode or short that demonstrates visual quality, character animation, and production consistency at the level platforms evaluate. Magic Motion Studio produces Webtoon Adaptation Pilots (5–12 min, 10–18 weeks) and Full Manga-to-Anime Adaptation episodes (20–24 min, 16–28 weeks) from the same frame-by-frame pipeline used for original anime pilot production. Full IP ownership transfers on final payment.</p><div></div><div><span></span>Track B: Full Adaptation</div><a href=\"/anime-pilot-production/\">Anime Pilot Production →</a><div></div></div><div><div>🚀</div><h3>Crowdfunding Campaigns: Manga PV as Campaign Hero</h3><p>Kickstarter and Indiegogo campaigns for manga volumes, manga box sets, or manga-based products use a Motion Manga PV as the campaign's lead video. A professionally animated PV signals production quality and creator seriousness at the top of the campaign page, where conversion decisions are made. For campaigns pitching a full manga-to-anime adaptation, a short frame-by-frame pilot (2–5 min, Track B) functions as campaign proof-of-concept, the equivalent of what Under the Dog used to raise $878,000 on Kickstarter for anime pilot production in 2014.</p><div></div><div><span></span>Track A or Track B</div><a href=\"/anime-pilot-production/\">Crowdfunding Pilot Production →</a><div></div></div><div><div>🎨</div><h3>Indie Manga Artists: Portfolio Animation</h3><p>Independent manga artists building a portfolio or applying for publication deals use a Motion Manga PV to demonstrate their world and characters in motion, giving publishers and agents a richer understanding of the IP than static panel pages alone convey. A 60-second Motion Manga PV from the most characterful chapter of your manga, produced within 4 to 6 weeks, is the most time-efficient format for this purpose. It can also serve as a YouTube or TikTok video to build audience before or during a crowdfunding campaign.</p><div></div><div><span></span>Track A: Motion Manga PV</div><a href=\"/frame-by-frame-anime-animation/\">Frame-by-Frame Animation →</a><div></div></div><div><div>🎮</div><h3>Game Studios: Manga-Style Promotional Video</h3><p>Game studios releasing manga-adjacent or anime-style titles use manga animation to promote the game's world to anime audiences before and during launch. A Motion Manga PV in the art style of the game's manga tie-in or visual novel reaches manga and webtoon audiences on YouTube, Crunchyroll pre-roll, and social media. For game studios with an existing manga tie-in or manga-style art direction, the PV uses the manga panels as source material, with no additional art production required from the game studio. Delivery formats include 16:9, 9:16, and 1:1 for all major platform placements.</p><div></div><div><span></span>Track A: Motion Manga PV</div><a href=\"/anime-style-marketing-video/\">Anime Style Marketing Video →</a><div></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Manga Publishers: Volume Release Trailers",
+          "html": "<p>Manga publishers releasing new volumes need animated promotional content for YouTube, social media, and retailer pages. A Motion Manga PV uses existing panel artwork from the new volume to produce a 60–90 second animated trailer with camera moves, character motion, sound design, and music, delivered within 4 to 6 weeks to meet a fixed release date. No redrawing required; the publisher provides high-resolution exports of the volume's key pages.</p><div></div><div><span></span>Track A: Motion Manga PV</div><a href=\"/anime-trailer-production/\">Anime Trailer Production →</a><div></div>"
+        },
+        {
+          "title": "Webtoon Creators: Series Announcement PV",
+          "html": "<p>Webtoon and manhwa creators building an audience for a new series use a Motion Manga PV as their series announcement. The PV animates the most visually striking panels from the first arc to give new readers an immediate sense of the series' visual identity and story tone. For vertical-scroll webtoon format, the panel animation is adapted for horizontal video output (16:9 and 9:16 for Shorts/Reels) without cropping key composition. Suitable for both Naver Webtoon and WEBTOON platform creators.</p><div></div><div><span></span>Track A: Motion Manga PV</div><a href=\"/anime-style-marketing-video/\">Anime Style Marketing Video →</a><div></div>"
+        },
+        {
+          "title": "IP Owners: Full Anime Adaptation Pilot",
+          "html": "<p>Manga and webtoon IP owners pursuing a streaming platform deal need a completed anime adaptation pilot, not a pitch document or script, but a fully produced episode or short that demonstrates visual quality, character animation, and production consistency at the level platforms evaluate. Magic Motion Studio produces Webtoon Adaptation Pilots (5–12 min, 10–18 weeks) and Full Manga-to-Anime Adaptation episodes (20–24 min, 16–28 weeks) from the same frame-by-frame pipeline used for original anime pilot production. Full IP ownership transfers on final payment.</p><div></div><div><span></span>Track B: Full Adaptation</div><a href=\"/anime-pilot-production/\">Anime Pilot Production →</a><div></div>"
+        },
+        {
+          "title": "Crowdfunding Campaigns: Manga PV as Campaign Hero",
+          "html": "<p>Kickstarter and Indiegogo campaigns for manga volumes, manga box sets, or manga-based products use a Motion Manga PV as the campaign's lead video. A professionally animated PV signals production quality and creator seriousness at the top of the campaign page, where conversion decisions are made. For campaigns pitching a full manga-to-anime adaptation, a short frame-by-frame pilot (2–5 min, Track B) functions as campaign proof-of-concept, the equivalent of what Under the Dog used to raise $878,000 on Kickstarter for anime pilot production in 2014.</p><div></div><div><span></span>Track A or Track B</div><a href=\"/anime-pilot-production/\">Crowdfunding Pilot Production →</a><div></div>"
+        },
+        {
+          "title": "Indie Manga Artists: Portfolio Animation",
+          "html": "<p>Independent manga artists building a portfolio or applying for publication deals use a Motion Manga PV to demonstrate their world and characters in motion, giving publishers and agents a richer understanding of the IP than static panel pages alone convey. A 60-second Motion Manga PV from the most characterful chapter of your manga, produced within 4 to 6 weeks, is the most time-efficient format for this purpose. It can also serve as a YouTube or TikTok video to build audience before or during a crowdfunding campaign.</p><div></div><div><span></span>Track A: Motion Manga PV</div><a href=\"/frame-by-frame-anime-animation/\">Frame-by-Frame Animation →</a><div></div>"
+        },
+        {
+          "title": "Game Studios: Manga-Style Promotional Video",
+          "html": "<p>Game studios releasing manga-adjacent or anime-style titles use manga animation to promote the game's world to anime audiences before and during launch. A Motion Manga PV in the art style of the game's manga tie-in or visual novel reaches manga and webtoon audiences on YouTube, Crunchyroll pre-roll, and social media. For game studios with an existing manga tie-in or manga-style art direction, the PV uses the manga panels as source material, with no additional art production required from the game studio. Delivery formats include 16:9, 9:16, and 1:1 for all major platform placements.</p><div></div><div><span></span>Track A: Motion Manga PV</div><a href=\"/anime-style-marketing-video/\">Anime Style Marketing Video →</a><div></div>"
+        }
+      ],
+      "eyebrow": "Who Commissions Manga Animation"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Two production tracks. Every manga animation built to spec.",
+      "html": "<div><section><div><div>Manga Animation Studio Production Process</div><h2>Two production tracks. Every manga animation <span>built to spec.</span></h2><p>Magic Motion Studio operates two distinct production pipelines for manga animation. Track A is the motion manga pipeline for animating existing panels. Track B is the full frame-by-frame anime pipeline for complete manga-to-anime adaptation. Both tracks result in 100% IP transfer on final delivery.</p><div><div><div>Track A</div><div>Motion Manga PV Pipeline</div><div>60–120 sec &nbsp;|&nbsp; 3–8 weeks</div></div><div><div><div>01</div><h3>Brief and Source Art</h3><div>Day 1</div><p>You provide the project brief (target audience, distribution platform, deadline, creative direction) and the source manga panels in high-resolution scan or digital export format. Layered source files are not required; high-resolution exports from Clip Studio Paint, ComicStudio, or scanned print pages at 600dpi are sufficient. Panel selection is confirmed at this stage: which pages or chapters will be animated, which characters will receive limited motion work, and which panels are reserved for title card or transition use. A written production quote is returned within 24 hours covering scope, timeline, and deliverables.</p></div><div><div>02</div><h3>Panel Selection and Sequence Layout</h3><div>Week 1</div><p>The selected manga panels are prepared for animation in Clip Studio Paint and Adobe After Effects. Each panel is separated into foreground, midground, and background layers to enable parallax depth. Characters and objects that will receive limited animation motion (blinking eyes, hair movement, breath cycle, speed lines) are isolated on their own layers. The sequence is laid out in After Effects as a rough cut timed to the music or sound reference, establishing camera move durations, pan speed, cut timing, and the PV's overall pacing before any final rendering work begins. This layout is presented for written client review before animation and compositing proceed.</p></div><div><div>03</div><h3>Motion Design and Sound Effects</h3><div>Week 1–3</div><p>Camera moves, zooms, and parallax animations are applied to each panel based on the approved layout. Limited character animation (isolated to eyes, hair, cloth, and secondary motion) is drawn frame by frame in Clip Studio Paint and imported as animation layers. Speed lines, impact effects, and atmospheric overlays (dust, light rays, rain) are produced as compositing elements in After Effects. Sound effects are sourced and sync-edited to match action beats: impact sounds, atmospheric ambience, character motion sounds. All motion elements are composited with the approved panel layers in After Effects.</p></div><div><div>04</div><h3>Color Grading, Music Sync, and IP Transfer</h3><div>Final Delivery</div><p>The final composite is color graded to match the manga's tonal palette, adjusting contrast, shadow depth, and highlight intensity to ensure the animated output feels continuous with the source panel art. The music track is mixed with sound effects and any voiceover or title card audio. The completed Motion Manga PV is delivered at 1080p and 4K in H.264 MP4 format, with platform-specific exports for YouTube (16:9), Instagram Reels (9:16), and square format (1:1) included. Full IP ownership of all animation, motion effects, and compositing transfers to the client on final payment. Source After Effects project files are transferred on request.</p></div></div></div><div><div><div>Track B</div><div>Full Manga-to-Anime Adaptation Pipeline</div><div>5–24 min &nbsp;|&nbsp; 10–28 weeks</div></div><div><div><div>01</div><h3>Brief and Settei</h3><div>設定 Settei (character and world design)</div><div>Week 1–2</div><p>The manga is reviewed for character design, world-building, and visual language. Settei sheets are produced for every character appearing in the adaptation: front, three-quarter, side, and back turnarounds; expression sheets; and costume detail sheets. World settei covers key environments and props. Character designs from the manga are translated into animation-ready model sheets that key animators can draw to consistently across every frame. Settei approval is required before storyboard begins.</p></div><div><div>02</div><h3>E-conte: Storyboard</h3><div>絵コンテ E-conte (storyboard)</div><div>Week 2–3</div><p>The e-conte adapts the manga's panel sequence into a shot-by-shot storyboard for animation, converting static page composition into camera angles, character positioning, and cut pacing. Where the manga's panel composition translates directly to an effective camera angle, it is used as-is. Where the page composition does not work in motion (close-up text-heavy panels, wide establishing shots that require environment detail beyond the panel), new shots are designed. Two rounds of storyboard revisions are included before animatic begins.</p></div><div><div>03</div><h3>Animatic</h3><div>Week 3–4</div><p>The e-conte is assembled as a timed sequence against the music and voiceover reference, producing a moving storyboard at the exact runtime of the final adaptation. The animatic confirms cut timing, runtime accuracy, and structural pacing before any frame-by-frame animation begins. Structural changes (scene additions, sequence reordering, timing adjustments) are free at this stage. After written animatic approval, the manga animation adaptation moves into production. Changes after this point affect timeline and scope.</p></div><div><div>04</div><h3>Genga: Key Animation</h3><div>原画 Genga (key animation)</div><div>Week 3–16</div><p>Genga is the key animation stage, the core drawings of every cut, produced in Clip Studio Paint. Key animators draw the most expressive and important frames: starting position, peak action, and ending position of every movement. Animation is drawn on ones (24fps) for action sequences, on twos (12fps) for standard character movement, and on threes (8fps) for atmospheric shots, matching the frame rate mix used in professional Japanese anime production. Rough genga is delivered for written client review before in-betweening begins.</p></div><div><div>05</div><h3>Douga and Shiage</h3><div>動画 Douga + 仕上げ Shiage</div><div>Week 6–22</div><p>Douga produces in-between drawings filling the frames between approved rough genga keys. In-betweens follow the key animator's arc exactly. After in-betweening, shiage performs cleanup: rough construction lines are removed, line weight is finalized, and character consistency is verified against the settei sheets. Smear frames, impact frames, and secondary action on hair and clothing are added. Color is applied across all animation frames using the approved palette: flat colors, shadow layers, and gradient tones matching the manga's visual style.</p></div><div><div>06</div><h3>Backgrounds, Compositing, Sound, and IP Transfer</h3><div>Final Delivery</div><p>Background environments are painted in Clip Studio Paint and Procreate, maintaining the manga's original visual language in the transition from static panels to painted animation backgrounds. All animation, background, and effects layers are composited in Toon Boom Harmony. Sound design, voiceover, and music are synced to the final composite. Delivered at 1080p and 4K in H.264 and ProRes. Platform exports for Crunchyroll, Netflix, YouTube, Kickstarter, and festival submission formats are included. Full IP ownership transfers on final payment.</p></div></div></div><div><div> Ready to start your manga animation studio project? <span>Written quote within 24 hours. No calls required. Both tracks available.</span></div><a href=\"/contact/\">Get a Free Quote</a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Brief and Source Art",
+          "html": "<div>Day 1</div><p>You provide the project brief (target audience, distribution platform, deadline, creative direction) and the source manga panels in high-resolution scan or digital export format. Layered source files are not required; high-resolution exports from Clip Studio Paint, ComicStudio, or scanned print pages at 600dpi are sufficient. Panel selection is confirmed at this stage: which pages or chapters will be animated, which characters will receive limited motion work, and which panels are reserved for title card or transition use. A written production quote is returned within 24 hours covering scope, timeline, and deliverables.</p>"
+        },
+        {
+          "title": "Panel Selection and Sequence Layout",
+          "html": "<div>Week 1</div><p>The selected manga panels are prepared for animation in Clip Studio Paint and Adobe After Effects. Each panel is separated into foreground, midground, and background layers to enable parallax depth. Characters and objects that will receive limited animation motion (blinking eyes, hair movement, breath cycle, speed lines) are isolated on their own layers. The sequence is laid out in After Effects as a rough cut timed to the music or sound reference, establishing camera move durations, pan speed, cut timing, and the PV's overall pacing before any final rendering work begins. This layout is presented for written client review before animation and compositing proceed.</p>"
+        },
+        {
+          "title": "Motion Design and Sound Effects",
+          "html": "<div>Week 1–3</div><p>Camera moves, zooms, and parallax animations are applied to each panel based on the approved layout. Limited character animation (isolated to eyes, hair, cloth, and secondary motion) is drawn frame by frame in Clip Studio Paint and imported as animation layers. Speed lines, impact effects, and atmospheric overlays (dust, light rays, rain) are produced as compositing elements in After Effects. Sound effects are sourced and sync-edited to match action beats: impact sounds, atmospheric ambience, character motion sounds. All motion elements are composited with the approved panel layers in After Effects.</p>"
+        },
+        {
+          "title": "Color Grading, Music Sync, and IP Transfer",
+          "html": "<div>Final Delivery</div><p>The final composite is color graded to match the manga's tonal palette, adjusting contrast, shadow depth, and highlight intensity to ensure the animated output feels continuous with the source panel art. The music track is mixed with sound effects and any voiceover or title card audio. The completed Motion Manga PV is delivered at 1080p and 4K in H.264 MP4 format, with platform-specific exports for YouTube (16:9), Instagram Reels (9:16), and square format (1:1) included. Full IP ownership of all animation, motion effects, and compositing transfers to the client on final payment. Source After Effects project files are transferred on request.</p>"
+        },
+        {
+          "title": "Brief and Settei",
+          "html": "<div>設定 Settei (character and world design)</div><div>Week 1–2</div><p>The manga is reviewed for character design, world-building, and visual language. Settei sheets are produced for every character appearing in the adaptation: front, three-quarter, side, and back turnarounds; expression sheets; and costume detail sheets. World settei covers key environments and props. Character designs from the manga are translated into animation-ready model sheets that key animators can draw to consistently across every frame. Settei approval is required before storyboard begins.</p>"
+        },
+        {
+          "title": "E-conte: Storyboard",
+          "html": "<div>絵コンテ E-conte (storyboard)</div><div>Week 2–3</div><p>The e-conte adapts the manga's panel sequence into a shot-by-shot storyboard for animation, converting static page composition into camera angles, character positioning, and cut pacing. Where the manga's panel composition translates directly to an effective camera angle, it is used as-is. Where the page composition does not work in motion (close-up text-heavy panels, wide establishing shots that require environment detail beyond the panel), new shots are designed. Two rounds of storyboard revisions are included before animatic begins.</p>"
+        },
+        {
+          "title": "Animatic",
+          "html": "<div>Week 3–4</div><p>The e-conte is assembled as a timed sequence against the music and voiceover reference, producing a moving storyboard at the exact runtime of the final adaptation. The animatic confirms cut timing, runtime accuracy, and structural pacing before any frame-by-frame animation begins. Structural changes (scene additions, sequence reordering, timing adjustments) are free at this stage. After written animatic approval, the manga animation adaptation moves into production. Changes after this point affect timeline and scope.</p>"
+        },
+        {
+          "title": "Genga: Key Animation",
+          "html": "<div>原画 Genga (key animation)</div><div>Week 3–16</div><p>Genga is the key animation stage, the core drawings of every cut, produced in Clip Studio Paint. Key animators draw the most expressive and important frames: starting position, peak action, and ending position of every movement. Animation is drawn on ones (24fps) for action sequences, on twos (12fps) for standard character movement, and on threes (8fps) for atmospheric shots, matching the frame rate mix used in professional Japanese anime production. Rough genga is delivered for written client review before in-betweening begins.</p>"
+        },
+        {
+          "title": "Douga and Shiage",
+          "html": "<div>動画 Douga + 仕上げ Shiage</div><div>Week 6–22</div><p>Douga produces in-between drawings filling the frames between approved rough genga keys. In-betweens follow the key animator's arc exactly. After in-betweening, shiage performs cleanup: rough construction lines are removed, line weight is finalized, and character consistency is verified against the settei sheets. Smear frames, impact frames, and secondary action on hair and clothing are added. Color is applied across all animation frames using the approved palette: flat colors, shadow layers, and gradient tones matching the manga's visual style.</p>"
+        },
+        {
+          "title": "Backgrounds, Compositing, Sound, and IP Transfer",
+          "html": "<div>Final Delivery</div><p>Background environments are painted in Clip Studio Paint and Procreate, maintaining the manga's original visual language in the transition from static panels to painted animation backgrounds. All animation, background, and effects layers are composited in Toon Boom Harmony. Sound design, voiceover, and music are synced to the final composite. Delivered at 1080p and 4K in H.264 and ProRes. Platform exports for Crunchyroll, Netflix, YouTube, Kickstarter, and festival submission formats are included. Full IP ownership transfers on final payment.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "card-grid",
+      "heading": "The manga animation studio built for two tracks. One specialist pipeline.",
+      "html": "<div><section><div><div>Why Magic Motion Studio</div><h2>The manga animation studio built for <span>two tracks. One specialist pipeline.</span></h2><div><div>Software used in the manga animation studio pipeline:</div><div><div><span></span> Clip Studio Paint</div><div><span></span> Toon Boom Harmony</div><div><span></span> Adobe After Effects</div><div><span></span> Procreate</div><div><span></span> Moho Pro</div><div><span></span> Adobe Premiere Pro</div></div></div><div><div><div>01</div><h3>A Specialist Manga Animation Studio: Not a Generalist With Manga Listed</h3><p>Zozrus Studio is a generalist animation studio that lists manga animation among commercial, educational, and whiteboard animation services. Manga is one of many styles available, not a dedicated pipeline. CATACI is a Japan-based brokerage that connects clients with existing Japanese animation studios; it does not operate its own manga animation production pipeline and cannot commission work directly without routing through a third-party studio. Pixune Studios is a Poland-based studio specializing in 3D game art and character design with anime-style output; it does not operate a manga source material pipeline or a two-track motion manga and frame-by-frame adaptation system. Magic Motion Studio is purpose-built for manga animation: both Track A (panel animation) and Track B (full frame-by-frame adaptation) are supported by the same dedicated production infrastructure. Manga creators and IP owners are the primary client, not one use case among many.</p><div></div></div><div><div>02</div><h3>Both Production Tracks Under One Roof: Motion Manga and Full Adaptation</h3><p>No other studio competing for manga animation studio searches operates both Track A (Motion Manga PV, animating existing panels) and Track B (Full Manga-to-Anime Adaptation, redrawing frame by frame) as a unified pipeline for the same client and IP. The practical consequence: a manga creator who starts with a Motion Manga PV for a crowdfunding campaign can scale to a full frame-by-frame adaptation pilot with the same studio, the same team already familiar with the source IP, the same character design language, and no handoff cost between pipeline stages. Most studios operate one track or the other, and not as a designed progression for a single creator's IP. Magic Motion Studio operates both tracks by design, because both production formats are tools for the same underlying goal: turning a manga or webtoon IP into a professional-quality animated asset.</p><div></div></div><div><div>03</div><h3>Full IP Ownership: No Co-Production, No Licensing, No Production Committee</h3><p>The traditional Japanese production committee (seisaku iinkai) model requires manga IP owners to cede partial ownership of their IP to co-production partners: publishers, toy companies, streaming platforms, and animation studios collectively, in exchange for production funding. Independent manga creators and webtoon IP owners who work with Magic Motion Studio retain 100% of their intellectual property throughout and after production. Every manga animation delivered here, whether a Motion Manga PV or full frame-by-frame adaptation, transfers complete IP ownership to the client on final payment. No licensing agreements, no royalty clauses, no co-ownership arrangements, no usage restrictions. You own the manga. You own the animation. You own everything produced from the animation. Your series pitch to Netflix, your Kickstarter campaign, your YouTube channel, your merchandise licensing. All of it remains entirely yours without further engagement with this studio.</p><div></div></div></div><div><div><div>Manga animation studio and related anime services:</div><div><a href=\"/anime-animation-studio/\">Anime Animation Studio</a><a href=\"/frame-by-frame-anime-animation/\">Frame-by-Frame Animation</a><a href=\"/anime-opening-animation-studio/\">Anime Opening Animation</a><a href=\"/anime-trailer-production/\">Anime Trailer Production</a><a href=\"/anime-pilot-production/\">Anime Pilot Production</a><a href=\"/anime-music-video-production/\">Anime Music Video</a><a href=\"/anime-style-marketing-video/\">Anime Style Marketing Video</a></div></div><div><div>Serving manga animation studio clients across the US:</div><div><a href=\"/anime-animation-studio-los-angeles/\">Los Angeles</a><a href=\"/anime-animation-studio-new-york/\">New York</a><a href=\"/anime-animation-studio-san-francisco/\">San Francisco</a><a href=\"/anime-animation-studio-texas/\">Texas</a><a href=\"/anime-animation-studio-chicago/\">Chicago</a><a href=\"/anime-animation-studio-seattle/\">Seattle</a></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "A Specialist Manga Animation Studio: Not a Generalist With Manga Listed",
+          "html": "<p>Zozrus Studio is a generalist animation studio that lists manga animation among commercial, educational, and whiteboard animation services. Manga is one of many styles available, not a dedicated pipeline. CATACI is a Japan-based brokerage that connects clients with existing Japanese animation studios; it does not operate its own manga animation production pipeline and cannot commission work directly without routing through a third-party studio. Pixune Studios is a Poland-based studio specializing in 3D game art and character design with anime-style output; it does not operate a manga source material pipeline or a two-track motion manga and frame-by-frame adaptation system. Magic Motion Studio is purpose-built for manga animation: both Track A (panel animation) and Track B (full frame-by-frame adaptation) are supported by the same dedicated production infrastructure. Manga creators and IP owners are the primary client, not one use case among many.</p><div></div>"
+        },
+        {
+          "title": "Both Production Tracks Under One Roof: Motion Manga and Full Adaptation",
+          "html": "<p>No other studio competing for manga animation studio searches operates both Track A (Motion Manga PV, animating existing panels) and Track B (Full Manga-to-Anime Adaptation, redrawing frame by frame) as a unified pipeline for the same client and IP. The practical consequence: a manga creator who starts with a Motion Manga PV for a crowdfunding campaign can scale to a full frame-by-frame adaptation pilot with the same studio, the same team already familiar with the source IP, the same character design language, and no handoff cost between pipeline stages. Most studios operate one track or the other, and not as a designed progression for a single creator's IP. Magic Motion Studio operates both tracks by design, because both production formats are tools for the same underlying goal: turning a manga or webtoon IP into a professional-quality animated asset.</p><div></div>"
+        },
+        {
+          "title": "Full IP Ownership: No Co-Production, No Licensing, No Production Committee",
+          "html": "<p>The traditional Japanese production committee (seisaku iinkai) model requires manga IP owners to cede partial ownership of their IP to co-production partners: publishers, toy companies, streaming platforms, and animation studios collectively, in exchange for production funding. Independent manga creators and webtoon IP owners who work with Magic Motion Studio retain 100% of their intellectual property throughout and after production. Every manga animation delivered here, whether a Motion Manga PV or full frame-by-frame adaptation, transfers complete IP ownership to the client on final payment. No licensing agreements, no royalty clauses, no co-ownership arrangements, no usage restrictions. You own the manga. You own the animation. You own everything produced from the animation. Your series pitch to Netflix, your Kickstarter campaign, your YouTube channel, your merchandise licensing. All of it remains entirely yours without further engagement with this studio.</p><div></div>"
+        }
+      ],
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "prose",
+      "heading": "Manga animation studio questions answered.",
+      "html": "<div><section><div><div>Frequently Asked Questions</div><h2>Manga animation studio <span>questions answered.</span></h2><div><div><div><span>What does a manga animation studio produce?</span><span><svg><path></path></svg></span></div><div><div>A manga animation studio produces animated video content derived from manga or webtoon source material. This includes Motion Manga PVs (promotional videos that animate existing manga panels using camera moves, zoom, and limited character motion without redrawing them), Manga Opening Animations (frame-by-frame anime-style opening sequences for a manga or webtoon series), Manga Announcement Trailers (new volume or series launch trailers), Full Manga-to-Anime Adaptations (redrawn as complete frame-by-frame anime animation), and Webtoon Adaptation Pilots (series pilots produced from webtoon or manhwa source material for streaming platform pitches and crowdfunding campaigns). Magic Motion Studio operates as a specialist manga animation studio serving manga publishers, webtoon creators, and IP owners across the United States.</div></div></div><div><div><span>What is the difference between motion manga animation and full anime adaptation?</span><span><svg><path></path></svg></span></div><div><div>Motion manga animation works with the existing manga or webtoon panel artwork, applying camera moves, zooms, parallax depth effects, limited character motion, sound effects, and music to the static panels without redrawing them. It is faster and more cost-effective, with a 60 to 90 second Motion Manga PV typically taking 4 to 6 weeks. Full anime adaptation redraws the manga content as new frame-by-frame animation, with characters, backgrounds, effects, and environments all recreated from scratch using the genga, douga, and shiage pipeline. The output is indistinguishable from original anime production. Full adaptations take 10 to 28 weeks depending on runtime. At Magic Motion Studio, both production tracks are available from the same manga animation studio pipeline, and a creator can begin with a Motion Manga PV and scale to a full adaptation using the same studio and character design language.</div></div></div><div><div><span>Can a manga animation studio animate a webtoon or manhwa?</span><span><svg><path></path></svg></span></div><div><div>Yes. Magic Motion Studio animates manga, webtoon, and manhwa source material across both production tracks. Motion Manga PV animation works with any vertical-scroll webtoon panel format or traditional right-to-left manga panel format. The vertical webtoon scroll format is converted to horizontal video output (16:9 and 9:16) without cropping key composition. Full anime adaptation from webtoon or manhwa source material follows the same frame-by-frame pipeline as any other adaptation: character settei sheets are derived from the source designs, and the world design is adapted from the panels into animation-ready backgrounds and props. <a href=\"https://en.wikipedia.org/wiki/Solo_Leveling_(TV_series)\" target=\"_blank\" rel=\"noopener noreferrer\">Solo Leveling</a>, Tower of God, and Lookism are all webtoon or manhwa titles successfully adapted to anime by professional studios. Webtoon and manhwa IP is fully eligible for both production tracks at this manga animation studio.</div></div></div><div><div><span>How long does manga animation take to produce?</span><span><svg><path></path></svg></span></div><div><div>Production timelines depend on the format and production track. A Motion Manga PV (60 to 90 seconds, Track A) takes 4 to 6 weeks. A Manga Announcement Trailer (30 to 60 seconds, Track A or B) takes 3 to 8 weeks. A Manga Opening Animation (90 seconds, full frame-by-frame) takes 6 to 10 weeks. A Webtoon Adaptation Pilot (5 to 12 minutes, full frame-by-frame) takes 10 to 18 weeks. A Full Manga-to-Anime Adaptation episode (20 to 24 minutes) takes 16 to 28 weeks. Rush timelines are available for fixed volume release dates, crowdfunding launch dates, and convention deadlines. For a <a href=\"/anime-trailer-production/\">short anime trailer</a> (15 to 120 seconds) or an <a href=\"/anime-opening-animation-studio/\">anime opening animation</a> (90 seconds), see the dedicated service pages for those specific formats.</div></div></div><div><div><span>Do I need the original manga source files to commission manga animation?</span><span><svg><path></path></svg></span></div><div><div>For a Motion Manga PV (Track A), high-resolution scans or digital exports of the manga panels are sufficient. Original layered source files are not required. For a Full Manga-to-Anime Adaptation (Track B), source files are not used at all: the adaptation redraws the content from scratch using the manga as visual reference, producing new original animation assets. Character designs from the manga are translated into animation-ready settei sheets, and backgrounds are painted freshly from the panel art's visual language. A manga IP owner only needs to provide the manga itself, in print, scan, or digital format, to commission either production track at this manga animation studio.</div></div></div><div><div><span>Who owns the copyright to the manga animation you produce?</span><span><svg><path></path></svg></span></div><div><div>You do. Full intellectual property ownership of every manga animation produced by Magic Motion Studio transfers to the client on final payment. For a Motion Manga PV (Track A), this includes ownership of all animation, motion effects, sound design, and compositing produced from your source panels. For a Full Manga-to-Anime Adaptation (Track B), this includes ownership of all new animation drawings, background art, and composited output. The original manga IP remains yours throughout. No licensing agreements, usage fees, royalty clauses, or co-ownership arrangements are attached. Working source files are transferred on request. This is a structural difference from the traditional Japanese production committee model, in which IP ownership is shared with co-production partners. At this manga animation studio, your IP is yours from the first frame to the last.</div></div></div></div></div></section></div>",
+      "eyebrow": "Frequently Asked Questions"
+    },
+    {
+      "kind": "cta",
+      "heading": "Start your manga animation studio project today.",
+      "html": "<div><section><div><div>Start Your Project</div><h2>Start your manga animation studio project <span>today.</span></h2><p>Motion Manga PVs, full manga-to-anime adaptations, and webtoon adaptation pilots. Both production tracks. 100% IP ownership. Written quote within 24 hours.</p><div><a href=\"/contact/\">Get a Free Quote</a><a href=\"/anime-animation-studio/\">View All Anime Services</a></div></div></section></div>",
+      "eyebrow": "Start Your Project"
+    }
+  ],
+  "date": "2026-09-13T10:54:57Z",
+  "modified": "2026-09-13T10:56:16Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}

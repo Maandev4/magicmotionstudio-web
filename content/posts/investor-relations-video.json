@@ -1,0 +1,489 @@
+{
+  "path": "/investor-relations-video/",
+  "wpId": 31354,
+  "type": "post",
+  "template": "post",
+  "seo": {
+    "title": "Investor Relations Video: 6 Essential Compliance Rules",
+    "description": "An investor relations video is a disclosure document. What Regulation FD, safe harbor and Reg G mean for IR video, and the statistic the industry invented.",
+    "canonical": "https://magicmotionstudio.com/investor-relations-video/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Investor Relations Video: 6 Essential Compliance Rules",
+      "og:description": " Corporate Explainer Video for Investor Relations Quick Answer An investor relations video is not marketing content with a financial subject. It is a disclosure document, and it sits inside the same regulatory framework as every other communication a listed company makes to the market. That changes",
+      "og:url": "https://magicmotionstudio.com/investor-relations-video/",
+      "og:site_name": "Magic Motion Studio",
+      "article:section": "Explainer",
+      "og:updated_time": "2026-10-25T09:14:00+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation corporate explainer video – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "article:published_time": "2026-09-27T09:16:22+00:00",
+      "article:modified_time": "2026-10-25T09:14:00+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Investor Relations Video: 6 Essential Compliance Rules",
+      "twitter:description": "An investor relations video is a disclosure document. What Regulation FD, safe harbor and Reg G mean for IR video, and the statistic the industry invented.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Written by",
+      "twitter:data1": "magicmotionstudio.com",
+      "twitter:label2": "Time to read",
+      "twitter:data2": "21 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "width": "1280",
+          "height": "718",
+          "caption": "2D animation corporate explainer video – Magic Motion Studio",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/investor-relations-video/#webpage",
+          "url": "https://magicmotionstudio.com/investor-relations-video/",
+          "name": "Investor Relations Video: 6 Essential Compliance Rules",
+          "datePublished": "2026-09-27T09:16:22+00:00",
+          "dateModified": "2026-10-25T09:14:00+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Investor Relations Video: 6 Essential Compliance Rules",
+          "keywords": "investor relations video",
+          "datePublished": "2026-09-27T09:16:22+00:00",
+          "dateModified": "2026-10-25T09:14:00+00:00",
+          "articleSection": "Explainer",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "An investor relations video is a disclosure document. What Regulation FD, safe harbor and Reg G mean for IR video, and the statistic the industry invented.",
+          "name": "Investor Relations Video: 6 Essential Compliance Rules",
+          "@id": "https://magicmotionstudio.com/investor-relations-video/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/investor-relations-video/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/investor-relations-video/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Investor Relations Video: 6 Essential Compliance Rules",
+      "url": "https://magicmotionstudio.com/investor-relations-video/",
+      "datePublished": "2026-09-27T09:16:22+00:00",
+      "dateModified": "2026-10-25T09:14:00+00:00",
+      "description": "Corporate Explainer Video for Investor Relations Quick Answer An investor relations video is not marketing content with a financial subject. It is a disclosure document, and it sits inside the&hellip;",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://magicmotionstudio.com/investor-relations-video/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://magicmotionstudio.com/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio-1024x574.jpg",
+        "width": 1024,
+        "height": 574
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://magicmotionstudio.com/investor-relations-explainer-video/",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://magicmotionstudio.com/investor-relations-explainer-video/"
+          },
+          "headline": "Corporate Explainer Video for Investor Relations",
+          "description": "An investor relations video is a disclosure document. What Regulation FD, safe harbor and Reg G mean for IR video, and the statistic the industry invented.",
+          "image": "https://magicmotionstudio.com/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png"
+            }
+          },
+          "datePublished": "2026-09-24",
+          "dateModified": "2026-09-24",
+          "keywords": "investor relations video, IR video, investor relations explainer, annual report video, earnings video",
+          "articleSection": "Corporate Communication",
+          "wordCount": "5000",
+          "inLanguage": "en-AU"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://magicmotionstudio.com/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Investor Relations Explainer Video",
+              "item": "https://magicmotionstudio.com/investor-relations-explainer-video/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does Regulation FD apply to an investor relations video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Regulation FD provides that when an issuer discloses material non-public information to securities market professionals or to holders of its securities who may trade on the basis of that information, it must also make public disclosure of the same information. Nothing in that framing depends on the format, so a video is treated the same as a briefing, a call or a document. The Securities and Exchange Commission confirmed in 2013 that Regulation FD applies to social media and emerging communication channels the same way it applies to company websites, and that such channels may be used to disseminate information only where investors have been alerted that those channels will be used for that purpose."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can distributing an IR video selectively breach securities rules?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It can, and there is a recent enforcement action directly on the point. In 2024 the Securities and Exchange Commission charged DraftKings with selectively disclosing material non-public information to investors who followed or otherwise viewed the company chief executive's social media accounts, without disclosing that same information to all investors, in violation of Regulation FD. The pattern is instructive for video because it concerns channel rather than content. An investor relations video published where only part of the investor base will see it, containing anything material and not yet public, presents the same structural problem."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What makes information material and non-public?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Information is non-public if it has not been disseminated in a manner making it available to investors generally. Materiality turns on whether a reasonable investor would consider the information important in making an investment decision, which is a judgement rather than a threshold and should be made by counsel rather than by a communications team. Under Regulation FD, a selective disclosure is treated as intentional where the issuer, or a person acting on its behalf, knows or is reckless in not knowing that the information disclosed is both material and non-public. The practical implication is that not knowing is not a defence."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How should forward-looking statements be handled in an IR video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Forward-looking statements in an investor relations video need the same treatment they receive in any other investor communication, which generally means identifying them as forward-looking and accompanying them with meaningful cautionary language about factors that could cause actual results to differ. In video this creates a design problem rather than only a legal one, because a cautionary statement flashed illegibly for two seconds at the end is unlikely to satisfy anyone. Plan where that language appears, how long it holds, and whether it is also delivered in the accompanying page, before the piece is animated rather than afterwards."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What does Regulation G mean for financial figures on screen?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Regulation G governs the use of non-GAAP financial measures in public disclosures and generally requires that a non-GAAP measure be presented with the most directly comparable GAAP measure and a reconciliation between them. For an investor relations video this matters because non-GAAP metrics such as adjusted earnings are exactly the figures marketing teams like to animate, and a reconciliation is not something that fits comfortably in a motion graphic. The workable approach is to show the measure on screen while carrying the comparable GAAP figure and reconciliation in the accompanying page or document, with the video pointing to it explicitly."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is an IR video the same as a startup pitch video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No, and conflating them is a meaningful error. A startup raising private capital is communicating with a small number of sophisticated investors under negotiated confidentiality, with wide latitude over what is said and to whom. A listed company producing an investor relations video is operating inside a disclosure regime that governs what may be said, when, and to whom, with regulatory consequences for getting distribution wrong. Advice written for pitch videos frequently recommends exactly the things a public company must not do, particularly around selective sharing and forward-looking claims."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Corporate Explainer Video for Investor Relations",
+  "h1Html": "Corporate <a href=\"https://magicmotionstudio.com/explainer-video-production/\" title=\"explainer video\">Explainer Video</a> for Investor Relations",
+  "title": "Investor Relations Video: 6 Essential Compliance Rules",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><div></div><div><div>Quick Answer</div><p>An investor relations video is not marketing content with a financial subject. It is a disclosure document, and it sits inside the same regulatory framework as every other communication a listed company makes to the market. That changes what may be said, when it may be released, and critically where it may be distributed, because Regulation FD is concerned with who receives information as much as with what the information says. Most published guidance on this topic does not name a single securities regulation, which is a remarkable omission in a category where the wrong distribution choice is an enforcement matter rather than a marketing one.</p></div><div><p><strong>Note on scope.</strong> This article is general information for investor relations and communications teams planning video content. It is not legal, securities or financial advice. Obligations vary by jurisdiction, listing venue and the specific facts, and materiality judgements in particular should be made by counsel. Confirm any disclosure approach with your own legal advisers before release.</p></div><div><div>Key Takeaways</div><p><strong>The format does not change the obligation.</strong> Regulation FD concerns disclosure of material non-public information, and nothing in it depends on whether the disclosure is a document, a call or a video.</p><p><strong>Distribution is the exposure.</strong> The SEC charged DraftKings in 2024 over information reaching only part of the investor base through the chief executive's social accounts.</p><p><strong>The industry's headline statistic is fabricated.</strong> The widely quoted claim that 76 percent of investors prefer video to written reports misattributes a consumer marketing study.</p><p><strong>Review belongs at script, not at picture lock.</strong> A required change to a claim invalidates the visuals built around it.</p><p><strong>A pitch video is not an IR video.</strong> Advice written for private fundraising frequently recommends what a listed company must not do.</p></div><p>Search for guidance on producing an investor relations video and you will find advice about narrative clarity, executive coaching and data visualisation. It is reasonable advice. It is also written almost entirely without reference to the rules that determine whether the finished piece can be released at all.</p><p>This guide starts there instead. For the wider category see our overview of <a href=\"/motion-graphics-for-corporate-communication/\">motion graphics for corporate communication</a>, and for the format question underneath it, our comparison of <a href=\"/internal-comms-video-animated-vs-talking-head/\">animated and talking head internal video</a>.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "First, a Statistic That Does Not Exist",
+      "html": "<div><h2>First, a Statistic That Does Not Exist</h2><p>One figure dominates vendor content in this category: that 76 percent of investors prefer to watch a video rather than read a written report, attributed to Brightcove.</p><p>We attempted to locate the study. Brightcove has published research reporting that 76 percent of <strong>consumers</strong> cite video as their preferred content source when consuming brand information, drawn from a survey of 2,000 consumers conducted in 2014, and separately that 76 percent of consumers reported purchasing a product or service after viewing a video, from a 2018 marketing survey.</p><p>Neither study concerns investors. We could not locate any Brightcove research measuring investor preferences between video and written reporting.</p><div><div>Why This Particular Misattribution Matters</div><p>A consumer marketing statistic from 2014 has been relabelled as an investor preference finding and is being used to sell video programmes to listed companies.</p><p>That matters more here than it would in most categories, because the audience for this claim is an investor relations function accustomed to sourced figures. An IR officer who checks the citation and finds a decade-old consumer survey will reasonably discount everything else in the proposal.</p><p>There are legitimate arguments for an investor relations video. None of them require an invented number.</p></div><p>What can be said about investor relations video without inventing anything: complex financial narratives benefit from visual sequencing, management credibility is communicated more directly on camera than in print, and an annual report that nobody reads in full is an argument for a summary in some form. Those are defensible claims about format. They do not need a survey that was never conducted.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "An Investor Relations Video Is a Disclosure Document",
+      "html": "<div><h2>An Investor Relations Video Is a Disclosure Document</h2><p>The single most useful reframe available here is to stop treating the investor relations video as communications output and start treating it as <a href=\"https://en.wikipedia.org/wiki/Corporate_transparency\" target=\"_blank\" rel=\"noopener\">corporate disclosure</a>.</p><p><a href=\"https://www.investor.gov/introduction-investing/investing-basics/glossary/fair-disclosure-regulation-fd\" target=\"_blank\" rel=\"noopener noreferrer\">Regulation FD</a> provides that when an issuer discloses material non-public information to certain individuals or entities, generally securities market professionals such as analysts, or holders of the issuer's securities who may well trade on the basis of the information, the issuer must also make public disclosure of that information.</p><p>Nothing in that framing turns on format. A briefing, a phone call, a slide deck and an investor relations video are treated alike. What matters is whether the information is material, whether it is non-public, and who received it.</p><h3>What counts as non-public in an investor relations video</h3><p>Information is non-public if it has not been disseminated in a manner making it available to investors generally. That is a distribution test rather than a secrecy test, which is the part communications teams most often misread. Material posted somewhere technically accessible, but not in a manner reaching investors generally, has not necessarily been made public.</p><h3>The recklessness standard</h3><p>Under Regulation FD, a selective disclosure is treated as intentional where the issuer, or a person acting on its behalf, knows or is reckless in not knowing that the information disclosed is both material and non-public.</p><p>The practical consequence for anyone producing an investor relations video is that not having considered the question is not a defence. A production team that never asked whether a figure was material, and released it on a channel reaching part of the shareholder base, does not improve its position by having been unaware.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Regulation FD and the Investor Relations Video Distribution Problem",
+      "html": "<div><h2>Regulation FD and the Investor Relations Video Distribution Problem</h2><p>Content review gets attention in investor relations video production. Distribution usually does not, and distribution is where the enforcement risk concentrates.</p><h3>The 2013 guidance on channels</h3><p>In 2013 the Securities and Exchange Commission confirmed that Regulation FD applies to social media and other emerging means of communication used by public companies the same way it applies to company websites. Companies may use such channels to announce key information in compliance with Regulation FD, provided investors have been alerted about which channels will be used to disseminate that information.</p><p>The conditional clause is the whole point for an investor relations video. A channel is an acceptable disclosure venue when investors have been told to watch it. A channel nobody was told about is not made acceptable by being public.</p><h3>The 2024 enforcement action</h3><p>In 2024 the Securities and Exchange Commission charged DraftKings with selectively disclosing material non-public information to investors who followed or otherwise viewed the company chief executive's social media accounts, without disclosing that same information to all investors, in violation of Regulation FD.</p><p>What makes this instructive for an investor relations video is that the issue was structural rather than editorial. The concern was that information reached some investors and not others through a channel that was not an established disclosure venue.</p><div><div>Translating That Into Video Practice</div><p><strong>Name your disclosure channels and tell investors.</strong> If video is part of how you communicate material information, the venue should be identified in your filings and on your IR site, in the same way other disclosure channels are.</p><p><strong>Release simultaneously.</strong> A video going live before the accompanying release, or to a subscriber list ahead of the public page, creates a window in which some holders have information others do not.</p><p><strong>Executive channels are not corporate channels.</strong> A chief executive sharing an investor video from a personal account, particularly with added commentary, is precisely the pattern the 2024 action concerned.</p><p><strong>Gated access deserves scrutiny.</strong> A video behind a registration wall is available to those who registered. Whether that constitutes availability to investors generally is a question for counsel, not for a marketing platform's default settings.</p></div></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "The Other Regulatory Layers on an Investor Relations Video",
+      "html": "<div><h2>The Other Regulatory Layers on an Investor Relations Video</h2><p>Regulation FD governs who receives an investor relations video and when. Three further constraints govern what the investor relations video may actually say and show.</p><h3>Forward-looking statements</h3><p>Statements about future performance, guidance, strategy and expected outcomes are forward-looking, and the conventional treatment is to identify them as such and accompany them with meaningful cautionary language about factors that could cause actual results to differ materially.</p><p>In video this is a design problem as much as a legal one. Cautionary language compressed into two seconds of illegible six-point type at the end of a film is a box-ticking gesture that serves nobody. Decide at script stage where the language appears, how long it holds on screen, whether it is also narrated, and whether the accompanying page carries the full text.</p><h3>Non-GAAP measures</h3><p>Regulation G governs the use of non-GAAP financial measures in public disclosures, and generally requires presentation of the most directly comparable GAAP measure together with a reconciliation between the two.</p><p>This collides directly with video production, because non-GAAP metrics such as adjusted earnings are exactly the figures that animate well, while a reconciliation table is exactly the content that does not. The workable pattern is to show the measure on screen, carry the comparable GAAP figure and the reconciliation in the accompanying page or document, and have the video point to that explicitly rather than leaving the viewer to find it.</p><h3>Quiet periods and blackout windows</h3><p>Investor relations video schedules and disclosure calendars are not naturally aligned. An investor relations video is frequently in production during a period when the company is constrained in what it may communicate, and the asset may be ready before it may be released.</p><p>The practical discipline is to build the disclosure calendar into the production schedule from the outset, rather than discovering at delivery that the piece cannot go out for three weeks and that by then the figures in it will have been superseded.</p><h3>A note on Australia</h3><p>Listed entities in Australia operate under a continuous disclosure regime administered through the ASX listing rules alongside obligations under the Corporations Act, and the broad principle that price sensitive information must be disclosed to the market rather than selectively is comparable. We have verified the United States position described above directly and have not examined the Australian requirements to the same depth here, so Australian issuers should treat this article as a framework and take local advice on the specifics.</p></div>",
+      "items": [
+        {
+          "title": "Forward-looking statements",
+          "html": "<p>Statements about future performance, guidance, strategy and expected outcomes are forward-looking, and the conventional treatment is to identify them as such and accompany them with meaningful cautionary language about factors that could cause actual results to differ materially.</p><p>In video this is a design problem as much as a legal one. Cautionary language compressed into two seconds of illegible six-point type at the end of a film is a box-ticking gesture that serves nobody. Decide at script stage where the language appears, how long it holds on screen, whether it is also narrated, and whether the accompanying page carries the full text.</p>"
+        },
+        {
+          "title": "Non-GAAP measures",
+          "html": "<p>Regulation G governs the use of non-GAAP financial measures in public disclosures, and generally requires presentation of the most directly comparable GAAP measure together with a reconciliation between the two.</p><p>This collides directly with video production, because non-GAAP metrics such as adjusted earnings are exactly the figures that animate well, while a reconciliation table is exactly the content that does not. The workable pattern is to show the measure on screen, carry the comparable GAAP figure and the reconciliation in the accompanying page or document, and have the video point to that explicitly rather than leaving the viewer to find it.</p>"
+        },
+        {
+          "title": "Quiet periods and blackout windows",
+          "html": "<p>Investor relations video schedules and disclosure calendars are not naturally aligned. An investor relations video is frequently in production during a period when the company is constrained in what it may communicate, and the asset may be ready before it may be released.</p><p>The practical discipline is to build the disclosure calendar into the production schedule from the outset, rather than discovering at delivery that the piece cannot go out for three weeks and that by then the figures in it will have been superseded.</p>"
+        },
+        {
+          "title": "A note on Australia",
+          "html": "<p>Listed entities in Australia operate under a continuous disclosure regime administered through the ASX listing rules alongside obligations under the Corporations Act, and the broad principle that price sensitive information must be disclosed to the market rather than selectively is comparable. We have verified the United States position described above directly and have not examined the Australian requirements to the same depth here, so Australian issuers should treat this article as a framework and take local advice on the specifics.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Five Investor Relations Video Types, Ranked by Disclosure Risk",
+      "html": "<div><h2>Five Investor Relations Video Types, Ranked by Disclosure Risk</h2><p>Not every investor relations video carries the same exposure. Sorting the asset set by risk lets review effort concentrate where it matters.</p><div><div><div>Highest risk</div></div><div><h3>Results and earnings summary</h3><p>Financial results presented in video form, typically alongside the formal release. Contains material information by definition, is time-critical, and frequently includes non-GAAP measures and forward-looking commentary in the same two minutes.</p><p><strong>Controls:</strong> simultaneous release with the formal announcement, figures locked against the approved release, reconciliation carried on the accompanying page, and no distribution ahead of the market.</p></div></div><div><div><div>Highest risk</div></div><div><h3>Strategy and guidance updates</h3><p>Forward-looking by nature, which is exactly the category requiring the most careful treatment. Often produced for investor days, where the video is shown to a room before it is public.</p><p><strong>Controls:</strong> cautionary language designed into the piece rather than appended, and a distribution plan that addresses the gap between the room and the market.</p></div></div><div><div><div>Moderate</div></div><div><h3>Annual report summary</h3><p>Draws on already-published material, which lowers the risk considerably, but summarising is itself an editorial act. Emphasis, omission and framing can create an impression the full document does not support.</p><p><strong>Controls:</strong> every figure traceable to the published report, and review of the overall impression rather than only the individual claims.</p></div></div><div><div><div>Moderate</div></div><div><h3>Business explainer for investors</h3><p>Explaining how the company actually makes money, its operating model, or a segment the market misunderstands. Frequently the most genuinely useful investor relations video a company can produce, and the least time-critical.</p><p><strong>Controls:</strong> watch for operational detail that is not yet public, and for competitive information the business would rather not volunteer.</p></div></div><div><div><div>Lower</div></div><div><h3>Management and governance introductions</h3><p>Introducing leadership, board composition or governance approach. Low disclosure risk, and one of the few categories where the talking head format is clearly correct, because the identity of the speaker is the content.</p><p><strong>Controls:</strong> standard review, plus awareness that the asset is tied to individuals and will date when they move on.</p></div></div><div><div><h3>Planning an IR video programme?</h3><p>Magic Motion Studio produces investor relations video for listed companies across Australia and the USA.</p></div><a href=\"/motion-graphics-for-corporate-communication/\">See Corporate Video Work</a></div></div>",
+      "items": [
+        {
+          "title": "Results and earnings summary",
+          "html": "<p>Financial results presented in video form, typically alongside the formal release. Contains material information by definition, is time-critical, and frequently includes non-GAAP measures and forward-looking commentary in the same two minutes.</p><p><strong>Controls:</strong> simultaneous release with the formal announcement, figures locked against the approved release, reconciliation carried on the accompanying page, and no distribution ahead of the market.</p>"
+        },
+        {
+          "title": "Strategy and guidance updates",
+          "html": "<p>Forward-looking by nature, which is exactly the category requiring the most careful treatment. Often produced for investor days, where the video is shown to a room before it is public.</p><p><strong>Controls:</strong> cautionary language designed into the piece rather than appended, and a distribution plan that addresses the gap between the room and the market.</p>"
+        },
+        {
+          "title": "Annual report summary",
+          "html": "<p>Draws on already-published material, which lowers the risk considerably, but summarising is itself an editorial act. Emphasis, omission and framing can create an impression the full document does not support.</p><p><strong>Controls:</strong> every figure traceable to the published report, and review of the overall impression rather than only the individual claims.</p>"
+        },
+        {
+          "title": "Business explainer for investors",
+          "html": "<p>Explaining how the company actually makes money, its operating model, or a segment the market misunderstands. Frequently the most genuinely useful investor relations video a company can produce, and the least time-critical.</p><p><strong>Controls:</strong> watch for operational detail that is not yet public, and for competitive information the business would rather not volunteer.</p>"
+        },
+        {
+          "title": "Management and governance introductions",
+          "html": "<p>Introducing leadership, board composition or governance approach. Low disclosure risk, and one of the few categories where the talking head format is clearly correct, because the identity of the speaker is the content.</p><p><strong>Controls:</strong> standard review, plus awareness that the asset is tied to individuals and will date when they move on.</p>"
+        },
+        {
+          "title": "Planning an IR video programme?",
+          "html": "<p>Magic Motion Studio produces investor relations video for listed companies across Australia and the USA.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "What Belongs On Camera in an Investor Relations Video",
+      "html": "<div><h2>What Belongs On Camera in an Investor Relations Video</h2><p>The format question in an investor relations video resolves the same way it does elsewhere in corporate communication: by asking whether the identity of the speaker is part of the message.</p><div><table><thead><tr><th>Content</th><th>Format</th><th>Reasoning</th></tr></thead><tbody><tr><td>Chief executive on strategy or results</td><td><span>On camera</span></td><td>Management credibility is assessed by watching the person deliver it. Analysts read delivery as well as content</td></tr><tr><td>Accountability for a difficult period</td><td><span>On camera</span></td><td>An animated treatment reads as avoidance, and the market notices</td></tr><tr><td>Board and governance</td><td><span>On camera</span></td><td>The people are the subject</td></tr><tr><td>Financial performance over time</td><td><span>Animated</span></td><td>Direction and trend are visual, and speech is a poor medium for a five-year series</td></tr><tr><td>Operating model and revenue mechanics</td><td><span>Animated</span></td><td>Flows and relationships have a shape that narration cannot convey</td></tr><tr><td>Segment breakdowns and geography</td><td><span>Animated</span></td><td>Proportion and composition are diagrammatic by nature</td></tr><tr><td>Capital allocation</td><td><span>Animated</span></td><td>Where money goes is a flow diagram, not a sentence</td></tr><tr><td>Full results package</td><td><span>Both</span></td><td>Management framing, animated substance, management close</td></tr></tbody></table></div><p>The same sender-versus-subject test discussed in our guide to internal video applies here, with one addition: analysts are an unusually attentive audience for delivery as well as content.</p><p>One consideration in an investor relations video is specific to this audience. Institutional investors and analysts watch management for signals beyond the words, and an investor relations video that substitutes animation for a chief executive on a difficult result removes the very thing that audience was assessing. Animation is the right choice for the numbers. It is the wrong choice for accountability.</p></div>"
+    },
+    {
+      "kind": "testimonials",
+      "heading": "The Investor Relations Video Review Workflow",
+      "html": "<div><h2>The Investor Relations Video Review Workflow</h2><p>An investor relations video needs a review sequence closer to a regulatory filing than to a marketing asset, and building it correctly usually shortens the overall timeline despite adding steps.</p><div><div><div>Stage 1</div><h3>Source lock</h3><p>Every figure traced to an approved source document before scripting begins.</p></div><div><div>Gate 1</div><h3>Script sign-off</h3><p>Legal, IR and finance approve wording, claims and cautionary language.</p></div><div><div>Gate 2</div><h3>Storyboard sign-off</h3><p>The same reviewers approve what is shown, including how figures are framed.</p></div><div><div>Stage 4</div><h3>Production</h3><p>Restricted access, controlled distribution of cuts, no external sharing.</p></div><div><div>Stage 5</div><h3>Release control</h3><p>Timed to the disclosure calendar, simultaneous with the formal announcement.</p></div></div><h3>Practices that make investor relations video review work</h3><ul><li><strong>Treat the figures as a locked data set.</strong> Approve the numbers once, before production, and require re-approval for any change. Every amendment restarts reconciliation.</li><li><strong>Include the visual framing in review.</strong> A compliant script can sit alongside a chart whose axis treatment overstates a trend. Reviewers who approved words have not yet seen the graph.</li><li><strong>Control the cuts.</strong> Work in progress containing unreleased results is material non-public information. Review copies should not circulate through consumer file-sharing links.</li><li><strong>Name the approvers.</strong> Sign-off from individuals in legal, IR and finance, not from functions.</li><li><strong>Put the disclosure calendar in the schedule.</strong> Not the marketing calendar.</li></ul></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Who Owns the Investor Relations Video",
+      "html": "<div><h2>Who Owns the Investor Relations Video</h2><p>An organisational question that determines more about investor relations video compliance than any process document. Investor relations video sits awkwardly between functions, and where it lands decides whether the disclosure considerations above are addressed or assumed.</p><div><table><thead><tr><th>Owner</th><th>What tends to go well</th><th>What tends to go wrong</th></tr></thead><tbody><tr><td>Investor relations</td><td>Disclosure considerations are native. Release timing aligns with the calendar. Figures reconcile</td><td>Production quality can suffer without creative support, and the asset may never reach an audience beyond the IR page</td></tr><tr><td>Corporate communications</td><td>Message discipline and brand consistency. Comfortable with multi-stakeholder review</td><td>Distribution instincts are built for reach, which is the opposite of what disclosure control requires</td></tr><tr><td>Marketing</td><td>Strongest production capability and channel execution</td><td>Highest risk. Optimising for engagement, teasers and staggered release is precisely the wrong behaviour here</td></tr><tr><td>Shared, IR accountable</td><td>Creative capability with disclosure accountability sitting in one named place</td><td>Requires explicit agreement that IR holds a veto on timing and channel</td></tr></tbody></table></div><p>Structures vary. The point is not which function produces the work but which one is accountable for release.</p><h3>The teaser problem in investor relations video</h3><p>One pattern illustrates why investor relations video ownership matters. Marketing teams routinely build anticipation by releasing a short teaser ahead of a main asset. It is standard practice and it works.</p><p>Applied to a results video, it means publishing content derived from unreleased financial information before the formal announcement. Even a teaser containing no figures can carry tone, and a confident teaser preceding a results release communicates something to anyone paying attention.</p><p>Nobody involved in the investor relations video intends a disclosure problem. The practice simply arrives from a discipline where it is unremarkable, into one where it is not. That is the argument for IR holding release authority regardless of who produces the work.</p><h3>Getting the investor relations video arrangement right</h3><ul><li><strong>Name one accountable owner for release.</strong> Production can be shared. Authority to publish cannot be ambiguous.</li><li><strong>Give IR an explicit veto on channel and timing</strong>, written down rather than assumed.</li><li><strong>Brief the production team on the constraints,</strong> including the studio. A supplier who does not know an asset is disclosure-controlled will handle files and review copies accordingly.</li><li><strong>Keep IR video outside consumer marketing platforms</strong> where scheduling, analytics and sharing defaults were designed for a different purpose.</li></ul></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Archiving and Retaining Investor Relations Video",
+      "html": "<div><h2>Archiving and Retaining Investor Relations Video</h2><p>A point routinely missed: an investor relations video that formed part of a disclosure does not stop mattering once the campaign ends.</p><p>If a video accompanied a results release, it is part of the record of what the company told the market on that date. Quietly removing it, or replacing it with an updated version at the same address, alters that record. Where figures are later restated or guidance is revised, the question of what was said and when becomes material.</p><p>The workable approach is to treat IR video the way the rest of the disclosure record is treated. Retain the released version rather than overwriting it, keep the approval trail and the source documents each version was built from, date the material visibly, and archive superseded pieces rather than deleting them. If your organisation has a document retention policy covering investor communications, video should sit inside it rather than on a marketing platform outside it.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "An Investor Relations Video Is Not a Pitch Video",
+      "html": "<div><h2>An Investor Relations Video Is Not a Pitch Video</h2><p>A distinction worth stating plainly about investor relations video, because advice intended for one context circulates freely into the other.</p><div><table><thead><tr><th>Factor</th><th>Startup pitch video</th><th>Listed company IR video</th></tr></thead><tbody><tr><td>Audience</td><td>A small number of targeted investors</td><td>The market, including holders you cannot identify</td></tr><tr><td>Distribution</td><td>Selective by design</td><td>Selective distribution is the risk</td></tr><tr><td>Forward-looking claims</td><td>Expected, projections are the product</td><td>Constrained, requires cautionary treatment</td></tr><tr><td>Confidentiality</td><td>Negotiated, often under agreement</td><td>Disclosure obligations run the other way</td></tr><tr><td>Review</td><td>Founders, sometimes counsel</td><td>Legal, IR, finance, sometimes the board</td></tr><tr><td>Consequence of error</td><td>Commercial</td><td>Regulatory</td></tr></tbody></table></div><p>For private fundraising specifically, see our guides to <a href=\"/explainer-videos-for-startups-and-investors/\">explainer videos for startups and investors</a> and <a href=\"/explainer-videos-for-pitch-decks/\">explainer videos for pitch decks</a>, which address that context on its own terms.</p><p>The risk of importing pitch advice into an investor relations video is concrete. Guidance to share a video with a shortlist of interested parties, or to lead with an ambitious growth projection, is sound for a private raise and describes conduct a listed company should not engage in without considerable care.</p></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Six Mistakes in Investor Relations Video Programmes",
+      "html": "<div><h2>Six Mistakes in Investor Relations Video Programmes</h2><div><h3>1. Treating distribution as a marketing decision</h3><p>Choosing release channels and timing for reach rather than for disclosure compliance. This is where the enforcement risk concentrates, and it is usually decided by whoever runs the publishing platform.</p><p><strong>Fix:</strong> put release channel and timing in front of legal alongside the script.</p></div><div><h3>2. Legal review at picture lock</h3><p>Sending a finished animation for approval, then discovering a claim needs qualifying in a way the visuals cannot accommodate.</p><p><strong>Fix:</strong> two gates before production, at script and storyboard.</p></div><div><h3>3. Cautionary language as an afterthought</h3><p>Forward-looking statement language compressed into an illegible end card. It signals the obligation was treated as a formality.</p><p><strong>Fix:</strong> design the language into the piece with real legibility and hold time.</p></div><div><h3>4. Non-GAAP figures with nowhere to reconcile</h3><p>Animating adjusted metrics because they visualise well, with no comparable GAAP figure or reconciliation accessible to the viewer.</p><p><strong>Fix:</strong> carry the reconciliation on the accompanying page and point to it in the video.</p></div><div><h3>5. Executives sharing from personal accounts</h3><p>A chief executive posting the investor video with added commentary to followers. The 2024 enforcement action concerned this pattern.</p><p><strong>Fix:</strong> agree in advance what executives may share, from where, and with what wording.</p></div><div><h3>6. Overwriting the record</h3><p>Replacing a released video at the same address with a corrected version, altering what the company appears to have told the market.</p><p><strong>Fix:</strong> archive released versions and publish corrections as new, dated material.</p></div></div>",
+      "items": [
+        {
+          "title": "1. Treating distribution as a marketing decision",
+          "html": "<p>Choosing release channels and timing for reach rather than for disclosure compliance. This is where the enforcement risk concentrates, and it is usually decided by whoever runs the publishing platform.</p><p><strong>Fix:</strong> put release channel and timing in front of legal alongside the script.</p>"
+        },
+        {
+          "title": "2. Legal review at picture lock",
+          "html": "<p>Sending a finished animation for approval, then discovering a claim needs qualifying in a way the visuals cannot accommodate.</p><p><strong>Fix:</strong> two gates before production, at script and storyboard.</p>"
+        },
+        {
+          "title": "3. Cautionary language as an afterthought",
+          "html": "<p>Forward-looking statement language compressed into an illegible end card. It signals the obligation was treated as a formality.</p><p><strong>Fix:</strong> design the language into the piece with real legibility and hold time.</p>"
+        },
+        {
+          "title": "4. Non-GAAP figures with nowhere to reconcile",
+          "html": "<p>Animating adjusted metrics because they visualise well, with no comparable GAAP figure or reconciliation accessible to the viewer.</p><p><strong>Fix:</strong> carry the reconciliation on the accompanying page and point to it in the video.</p>"
+        },
+        {
+          "title": "5. Executives sharing from personal accounts",
+          "html": "<p>A chief executive posting the investor video with added commentary to followers. The 2024 enforcement action concerned this pattern.</p><p><strong>Fix:</strong> agree in advance what executives may share, from where, and with what wording.</p>"
+        },
+        {
+          "title": "6. Overwriting the record",
+          "html": "<p>Replacing a released video at the same address with a corrected version, altering what the company appears to have told the market.</p><p><strong>Fix:</strong> archive released versions and publish corrections as new, dated material.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Bringing It Together",
+      "html": "<div><h2>Bringing It Together</h2><p>The useful mental shift is to stop asking what makes a good investor relations video and start asking what makes a compliant one, because the second question constrains the first in ways that are not obvious until something goes wrong.</p><p>Three things follow. Put distribution in front of legal, not just content, because channel and timing are where the regulatory exposure actually sits. Review at script and storyboard rather than at delivery, since a required change to a claim invalidates everything built on it. And treat the released asset as part of the disclosure record rather than as marketing material that can be quietly updated.</p><p>For related guidance see our overview of <a href=\"/motion-graphics-for-corporate-communication/\">motion graphics for corporate communication</a>, the <a href=\"/corporate-explainer-video/\">corporate explainer video</a> page, <a href=\"/what-is-an-explainer-video/\">what an explainer video is</a>, and our <a href=\"/explainer-video-production/\">production process</a>.</p></div>"
+    },
+    {
+      "kind": "faq",
+      "heading": "Frequently Asked Questions",
+      "html": "<div><h2>Frequently Asked Questions</h2><div><div><div>Does Regulation FD apply to an investor relations video?</div><p>Yes. Regulation FD provides that when an issuer discloses material non-public information to securities market professionals or to holders who may trade on the basis of it, the issuer must also make public disclosure of the same information. Nothing in that depends on format, so a video is treated like a briefing, a call or a document. The SEC confirmed in 2013 that Regulation FD applies to social media and emerging channels the same way it applies to company websites, and that such channels may be used only where investors have been alerted that they will carry that information.</p></div><div><div>Can distributing an IR video selectively breach securities rules?</div><p>It can, and there is a recent action on the point. In 2024 the SEC charged DraftKings with selectively disclosing material non-public information to investors who followed or viewed the company chief executive's social media accounts, without disclosing the same information to all investors, in violation of Regulation FD. The pattern is instructive because it concerned channel rather than content. A video published where only part of the investor base will see it, containing anything material and not yet public, presents the same structural problem.</p></div><div><div>What makes information material and non-public?</div><p>Information is non-public if it has not been disseminated in a manner making it available to investors generally, which is a distribution test rather than a secrecy test. Materiality turns on whether a reasonable investor would consider it important to an investment decision, and that judgement belongs to counsel rather than a communications team. Under Regulation FD a selective disclosure is treated as intentional where the issuer, or someone acting on its behalf, knows or is reckless in not knowing that the information is both material and non-public, so not having considered the question is not a defence.</p></div><div><div>How should forward-looking statements be handled in an IR video?</div><p>The same way they are handled in any investor communication, which generally means identifying them as forward-looking and accompanying them with meaningful cautionary language about factors that could cause actual results to differ. In video this is a design problem as well as a legal one, because cautionary language compressed into two seconds of illegible type satisfies nobody. Decide at script stage where it appears, how long it holds, whether it is narrated, and whether the accompanying page carries the full text.</p></div><div><div>What does Regulation G mean for financial figures on screen?</div><p>Regulation G governs non-GAAP financial measures in public disclosures and generally requires presentation of the most directly comparable GAAP measure together with a reconciliation. This collides with video production because non-GAAP metrics such as adjusted earnings are exactly what animates well, while a reconciliation table is exactly what does not. The workable pattern is to show the measure on screen, carry the comparable GAAP figure and reconciliation in the accompanying page, and have the video point to it explicitly.</p></div><div><div>Is an IR video the same as a startup pitch video?</div><p>No, and conflating them is a meaningful error. A startup raising private capital communicates with a small number of investors under negotiated confidentiality, with wide latitude over what is said and to whom. A listed company operates inside a disclosure regime governing what may be said, when and to whom, with regulatory consequences for getting distribution wrong. Advice written for pitch videos frequently recommends exactly what a public company must approach with caution, particularly selective sharing and ambitious forward-looking claims.</p></div></div><div><h3>Sources</h3><ol><li>Fair Disclosure, Regulation FD. US Securities and Exchange Commission investor education. <a href=\"https://www.investor.gov/introduction-investing/investing-basics/glossary/fair-disclosure-regulation-fd\" target=\"_blank\" rel=\"noopener noreferrer\">investor.gov</a></li><li>SEC Says Social Media OK for Company Announcements if Investors Are Alerted. US Securities and Exchange Commission, Press Release 2013-51, 2013.</li><li>SEC Charges DraftKings with Selectively Disclosing Nonpublic Information Via CEO's Social Media Accounts. US Securities and Exchange Commission, Press Release 2024-149, 2024.</li><li>Brightcove consumer video research, 2014 and 2018. Cited here only to note that these studies measured consumers rather than investors.</li></ol></div><div><div><h3>Investor relations video, built to clear disclosure review</h3><p>Magic Motion Studio produces investor relations video and annual report animation for listed companies across Australia and the USA.</p></div><a href=\"/motion-graphics-for-corporate-communication/\">See Corporate Video Work</a></div></div>"
+    }
+  ],
+  "date": "2026-09-27T09:16:22Z",
+  "modified": "2026-10-25T09:14:00Z",
+  "author": "1",
+  "categories": [
+    "explainer"
+  ],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+    "alt": "2D animation corporate explainer video – Magic Motion Studio"
+  }
+}

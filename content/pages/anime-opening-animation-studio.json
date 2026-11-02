@@ -1,0 +1,752 @@
+{
+  "path": "/anime-opening-animation-studio/",
+  "wpId": 31051,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Anime Opening Animation Studio | Magic Motion Studio",
+    "description": "Frame-by-frame anime opening animation studio. 90-second OP sequences, approximately 1,080 hand-drawn frames. Original series, games, and VTubers. Full IP on delivery.",
+    "canonical": "https://magicmotionstudio.com/anime-opening-animation-studio/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Anime Opening Animation Studio",
+      "og:description": " Your series has a world. We open it in anime. Frame by frame. A specialist anime opening animation studio producing 90-second frame-by-frame OP sequences for original series, games, VTubers, and YouTube shows. Approximately 1,080 hand-drawn frames per opening. Toon Boom Harmony pipeline. Full IP transfer on delivery.\n",
+      "og:url": "https://magicmotionstudio.com/anime-opening-animation-studio/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-09-12T13:49:03+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "article:published_time": "2026-09-12T13:46:52+00:00",
+      "article:modified_time": "2026-09-12T13:49:03+00:00",
+      "og:video": "https://www.youtube.com/embed/SRclhWbuwIM",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Anime Opening Animation Studio | Magic Motion Studio",
+      "twitter:description": "Frame-by-frame anime opening animation studio. 90-second OP sequences, approximately 1,080 hand-drawn frames. Original series, games, and VTubers. Full IP on delivery.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "16 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/anime-opening-animation-studio/#webpage",
+          "url": "https://magicmotionstudio.com/anime-opening-animation-studio/",
+          "name": "Anime Opening Animation Studio | Magic Motion Studio",
+          "datePublished": "2026-09-12T13:46:52+00:00",
+          "dateModified": "2026-09-12T13:49:03+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Anime Opening Animation Studio | Magic Motion Studio",
+          "description": "Frame-by-frame anime opening animation studio. 90-second OP sequences, approximately 1,080 hand-drawn frames. Original series, games, and VTubers. Full IP on delivery.",
+          "datePublished": "2026-09-12T13:46:52+00:00",
+          "dateModified": "2026-09-12T13:49:03+00:00",
+          "keywords": "Anime Opening Animation Studio",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Anime Opening Animation Studio | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/anime-opening-animation-studio/#schema-328960",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-opening-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/anime-opening-animation-studio/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Opening Animation Studio | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-09-12T13:46:52+00:00",
+          "embedUrl": "https://www.youtube.com/embed/8AusteXObgw",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-opening-animation-studio/#schema-328962",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-opening-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Opening Animation Studio | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-09-12T13:46:52+00:00",
+          "embedUrl": "https://www.youtube.com/embed/ryG9mj3Wn9g",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-opening-animation-studio/#schema-328977",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-opening-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Opening Animation Studio | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-09-12T13:46:52+00:00",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-opening-animation-studio/#schema-328978",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-opening-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Opening Animation Studio | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-09-12T13:46:52+00:00",
+          "embedUrl": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-opening-animation-studio/#schema-328979",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-opening-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
+          },
+          "sameAs": [
+            "https://www.instagram.com/magicmotionstudio",
+            "https://www.youtube.com/@magicmotionstudio"
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/anime-music-video-production/#service",
+          "name": "Anime Music Video Production",
+          "serviceType": "Anime Music Video Production",
+          "description": "Magic Motion Studio is an anime music video production studio producing Original Character Anime MVs, Concept and Narrative Anime MVs, Anime Style Lyric Videos, Anime Opening-Style MVs, and Performance and Vocaloid-Style MVs for independent musicians, K-pop and J-pop artists, indie game developers, virtual artists, and record labels. Frame-by-frame anime animation. 100% IP ownership.",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "United States"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Anime Music Video Production Services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Original Character Anime MV"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Concept and Narrative Anime MV"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Anime Style Lyric Video"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Anime Opening-Style MV"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Performance and Vocaloid-Style MV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/anime-music-video-production/",
+          "url": "https://magicmotionstudio.com/anime-music-video-production/",
+          "name": "Anime Music Video Production Studio | Magic Motion Studio",
+          "description": "Anime music video production studio specializing in Original Character MVs, Concept Narrative MVs, Anime Style Lyric Videos, Anime Opening-Style MVs, and Performance MVs. Frame-by-frame animation for independent musicians, K-pop and J-pop artists, game developers, and record labels. 100% IP ownership.",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "about": {
+            "@id": "https://magicmotionstudio.com/anime-music-video-production/#service"
+          },
+          "breadcrumb": {
+            "@id": "https://magicmotionstudio.com/anime-music-video-production/#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://magicmotionstudio.com/anime-music-video-production/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Anime Animation Studio",
+              "item": "https://magicmotionstudio.com/anime-animation-studio/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Anime Music Video Production",
+              "item": "https://magicmotionstudio.com/anime-music-video-production/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://magicmotionstudio.com/anime-music-video-production/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is an anime music video production service?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An anime music video production service produces original frame-by-frame animated music videos in the anime visual style for a music release. This is distinct from AMV (Anime Music Video) fan editing, which uses existing anime footage from licensed series. A professionally produced anime music video is entirely new original animation created specifically for the song: new characters, new environments, new visual narrative, and new animation assets that belong entirely to the artist commissioning the work. Magic Motion Studio produces five anime music video formats: Original Character Anime MV, Concept and Narrative Anime MV, Anime Style Lyric Video, Anime Opening-Style MV, and Performance and Vocaloid-Style MV."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between an AMV and a professional anime music video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An AMV (Anime Music Video) is a fan-edited video created by synchronizing existing footage from licensed anime series to a music track. AMVs use animation that already exists and is owned by the anime studio and its rights holders — the creator of an AMV does not own any of the visual content. A professional anime music video is entirely original animation created from scratch for a specific music release: original characters, original environments, original visual narrative, and original animation drawn frame by frame. The artist commissioning the work owns 100% of the animation on delivery. Porter Robinson and Madeon's Shelter (2016), produced by A-1 Pictures, is the defining example of a professional anime music video: original story, original characters, original animation, and full creative control by the artist."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What anime music video formats does Magic Motion Studio produce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magic Motion Studio produces five anime music video formats. An Original Character Anime MV creates new original characters and a visual world built around the song's concept, animated frame by frame through the full production pipeline. A Concept and Narrative Anime MV tells a story across the song's runtime using original characters and environments, structured as a short film synchronized to the music. An Anime Style Lyric Video combines kinetic typography, anime illustration, and beat-synced motion design to display the song's lyrics in an animated visual environment. An Anime Opening-Style MV is produced at the format and visual grammar of a Japanese anime opening sequence — 90 seconds, character reveals, action escalation, title card — adapted as a standalone music video release. A Performance and Vocaloid-Style MV features an original anime character or virtual artist performing the song, synchronized to the music."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does anime music video production take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Production timelines depend on the format and runtime. An Anime Style Lyric Video (1–3 minutes) takes 3 to 6 weeks. An Anime Opening-Style MV (90 seconds, full frame-by-frame) takes 6 to 10 weeks. A Performance and Vocaloid-Style MV (2–4 minutes) takes 6 to 12 weeks. An Original Character Anime MV (2–5 minutes, full narrative animation) takes 8 to 16 weeks. A Concept and Narrative Anime MV (3–5 minutes, short film format) takes 10 to 16 weeks. Rush timelines are available for fixed release dates, album drops, and tour announcement windows. All timelines include the full production pipeline: concept, character design or style direction, storyboard, animatic, key animation, in-betweening and cleanup, color, compositing, and final audio sync."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I commission an anime music video for a K-pop or J-pop release?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Magic Motion Studio produces anime music videos for K-pop artists, J-pop artists, and any musician whose visual identity or audience is aligned with the anime aesthetic. Anime-style animated music videos are an established release format in both the K-pop and J-pop markets. Ado, one of the highest-profile anonymous J-pop artists, built her entire visual identity on anime-aesthetic animated music videos — her 2024 releases including Mirror, RuLe, and Shoka are all anime-style animated MVs directed by KZM. For K-pop, animated MVs are an effective format for international fan engagement, concept storytelling, and platform-native content designed to perform on YouTube and social media. All anime music video production at Magic Motion Studio delivers full IP ownership to the artist on final payment."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who owns the copyright to the anime music video you produce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You do. Full intellectual property ownership of every anime music video produced by Magic Motion Studio transfers to the artist or label on final payment. This includes all original characters, environments, animation drawings, background art, composited video, and working source files. No licensing agreements, usage fees, royalty clauses, sync licensing arrangements, or co-ownership structures are attached. You may release the music video on YouTube, streaming platforms, social media, broadcast, live screens, physical media, and any future distribution format without further fees or permissions from this studio. Working Toon Boom Harmony and Clip Studio Paint project files are transferred on request."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Your series has a world. We open it in anime. Frame by frame.",
+  "h1Html": "Your series has a world. We open it in <span class=\"acc_pink\">anime.</span> Frame by <span class=\"acc_gold\">frame.</span>",
+  "title": "Anime Opening Animation Studio",
+  "sections": [
+    {
+      "kind": "cta",
+      "html": "<div><section><div><div></div><p>A specialist anime opening animation studio producing 90-second frame-by-frame OP sequences for original series, games, VTubers, and YouTube shows. Approximately 1,080 hand-drawn frames per opening. Toon Boom Harmony pipeline. Full IP transfer on delivery.</p><div><a href=\"/anime-animation-studio/\">See Our Work →</a><a href=\"/contact/\">Get a Free Quote →</a></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Opening Animation Studio 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Watch our anime animation studio work.",
+      "html": "<div><section><div><div><div>Anime Animation Portfolio</div><h2>Watch our <span>anime animation</span> studio work.</h2><p>Frame-by-frame anime animation, motion manga PVs, and character animation produced at Magic Motion Studio. Every project hand-drawn. No AI. No shortcuts.</p></div><div><div><div><iframe src=\"https://www.youtube.com/embed/ryG9mj3Wn9g?start=6\" title=\"Sweden Rock Festival 2025 — Anime Animation by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Motion Animation</div><div>Sweden Rock Festival 2025</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/qD6y6GNG0Dk\" title=\"BitBrawl Animation Teaser — Frame-by-Frame Anime by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Anime Trailer</div><div>BitBrawl Animation Teaser</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/SRclhWbuwIM\" title=\"Patchy Meme Coin — Anime Character Animation by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Character Animation</div><div>Patchy — Meme Coin Anime</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/8AusteXObgw\" title=\"Japanese Style 2D Anime Animation — Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Japanese Style Anime</div><div>Japanese Style 2D Animation</div></div></div></div><div><div>These are four examples from our anime animation studio. The full portfolio has more.</div><a href=\"/animation-portfolio/\"> View Full Anime Portfolio <svg><path></path></svg></a></div></div></section></div>",
+      "media": [
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/ryG9mj3Wn9g?start=6",
+          "title": "Sweden Rock Festival 2025 — Anime Animation by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "title": "BitBrawl Animation Teaser — Frame-by-Frame Anime by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "title": "Patchy Meme Coin — Anime Character Animation by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/8AusteXObgw",
+          "title": "Japanese Style 2D Anime Animation — Magic Motion Studio"
+        }
+      ],
+      "eyebrow": "Anime Animation Portfolio"
+    },
+    {
+      "kind": "prose",
+      "heading": "90 seconds. ~1,080 frames. An entire world.",
+      "html": "<div><section><div><div>What Is an Anime Opening</div><h2>90 seconds. ~1,080 frames. <span>An entire world.</span></h2><div><div>Quick Answer</div><div>An anime opening animation is a 60-to-90-second title sequence produced with frame-by-frame hand-drawn animation, original music, and a structured 7-beat narrative arc that introduces the series, its characters, and its emotional stakes. The industry standard runtime is 90 seconds. At 12 unique drawings per second (\"on twos\"), a 90-second anime opening requires approximately 1,080 individual hand-drawn frames. A professionally produced anime opening animation studio delivers the complete sequence: storyboard, animatic, key animation, in-betweening, background art, color, compositing, and sound sync.</div></div><div><div><h3>Why anime openings are a distinct production discipline</h3><p>Anime openings are not trailers. They are not title cards with motion graphics layered over them. A genuine anime opening animation is a complete piece of frame-by-frame animation designed to be experienced as a standalone creative work. Audiences rewatch them independently of the show. They become cultural artifacts: Cowboy Bebop's \"Tank!\", Fullmetal Alchemist Brotherhood's \"again\", Demon Slayer's \"Gurenge\", Jujutsu Kaisen's \"Kaikai Kitan\" are all as iconic as the series themselves.</p><p>The production discipline for an anime opening differs from episodic animation because the sequence carries full expressive weight in 90 seconds, without dialogue. Every cut is choreographed to music. Shot timing is measured in frames, not seconds. <a href=\"/frame-by-frame-anime-animation/\">Frame-by-frame animation</a> is non-negotiable: puppet rigs and motion graphics read immediately as non-anime to anyone who has seen three episodes of any series.</p><p>Magic Motion Studio produces anime opening animation for <a href=\"/anime-animation-studio/\">original IP owners</a>, gaming studios, VTubers, YouTube show creators, and indie film producers using Toon Boom Harmony and Clip Studio Paint. The process is the same as a professional animation studio pipeline, scaled for independent and small-team IP owners.</p><h3>What the 7-beat anime OP structure means for your project</h3><p>The 7-beat structure is not a formula. It is the pacing architecture that trained anime audiences expect and that creates emotional payoff within 90 seconds. Deviating from it is a creative choice, not a production shortcut. The beats on the right represent the conventional architecture. Your opening will be storyboarded against your music track and may adapt any of them.</p></div><div><div><div><span>~1,080</span></div><div>unique hand-drawn frames in a 90-second anime opening at \"on twos\" (12 drawings per second)</div></div><div><div><span>90s</span></div><div>industry-standard anime OP runtime. Shorter variants (60s) exist but 90s is the dominant broadcast format.</div></div><div><div>The 7-beat anime OP structure</div><ul><li><span>1</span><span><strong>Cold open / musical hook</strong> · 0-6s. Title card or abstract image over the opening bar. Sets tone before anything is shown.</span></li><li><span>2</span><span><strong>Title card sequence</strong> · 6-12s. Series title animated to the first vocal hit or musical peak.</span></li><li><span>3</span><span><strong>Character reveals</strong> · 12-45s. Main cast introduced with motion, pose, or action signature.</span></li><li><span>4</span><span><strong>World and setting</strong> · 30-55s. Environment, tone, and scale of the story's world.</span></li><li><span>5</span><span><strong>Action beat</strong> · 50-75s. High-energy cut sequence or signature fight / power reveal.</span></li><li><span>6</span><span><strong>Emotional beat</strong> · 68-82s. Slower cut showing relationship or stakes. Contrast to action.</span></li><li><span>7</span><span><strong>End freeze</strong> · 82-90s. Final pose or image held over last bar. Leads into episode cold open.</span></li></ul></div></div></div></div></section></div>",
+      "eyebrow": "What Is an Anime Opening"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Every format that needs an anime opening.",
+      "html": "<div><section><div><div>Who We Produce Anime Openings For</div><h2>Every format that needs an <span>anime opening.</span></h2><p>Anime opening animation production is not limited to traditional broadcast series. Any project with a named cast, a fictional world, and an audience that watches anime is a candidate for a fully produced OP.</p><div><div><div><svg><circle></circle><polygon></polygon></svg></div><h3>Original Anime Series</h3><p>Self-produced or crowdfunded anime series at any stage, from pitch pilot to second season launch. We produce the full OP to broadcast standard: 90-second runtime, 1080p or 4K delivery, music sync included. Used for YouTube series, streaming submissions, and festival pitches.</p><div><span>90-sec OP</span><span>Crowdfunded anime</span><span>Festival pitch</span></div><div></div></div><div><div><svg><rect width=\"20\" height=\"14\"></rect><path></path></svg></div><h3>Game Anime Openings</h3><p>Anime-style game titles routinely use full anime opening sequences as their title screens. We produce game anime openings for indie titles, visual novels, RPGs, and mobile games. Delivered in formats compatible with Unity, Unreal, and web players. See our <a href=\"/anime-animation-studio/\">anime animation studio</a> for game project examples.</p><div><span>Visual novel</span><span>Indie game</span><span>Mobile game</span></div><div></div></div><div><div><svg><path></path><circle></circle><path></path><path></path></svg></div><h3>VTuber Opening Animations</h3><p>VTubers use anime openings as debut trailers, channel intros, and anniversary releases. A frame-by-frame VTuber OP introduces your lore, model, and persona to a new audience in the exact visual language they expect. See our dedicated <a href=\"/vtuber-animation-studio/\">VTuber animation studio</a> page for scope and examples.</p><div><span>Debut animation</span><span>Channel intro</span><span>Anniversary OP</span></div><div></div></div><div><div><svg><path></path><polygon></polygon></svg></div><h3>YouTube Anime Shows</h3><p>YouTube original anime series increasingly open with full anime opening animation sequences. A produced OP signals production quality before a single line of dialogue, increases watch time, and drives rewatch behavior. Produced for recurring YouTube shows with 2 or more episodes per season.</p><div><span>YouTube anime</span><span>Original series</span><span>Creator collab</span></div><div></div></div><div><div><svg><path></path><path></path></svg></div><h3>Manga and Webtoon Adaptations</h3><p>An anime opening animation is the fastest way to demonstrate that your manga or webtoon is worth adapting. A 90-second OP showing moving characters, voiced action, and music functions as a pitch reel for distributors, licensing partners, and publishing deals. We handle character adaptation from static panel art to animation-ready models.</p><div><span>Pitch reel</span><span>Manga adaptation</span><span>IP proof-of-concept</span></div><div></div></div><div><div><svg><polygon></polygon><rect width=\"15\" height=\"14\"></rect></svg></div><h3>Indie Film and Short Series</h3><p>Indie anime films and short series (2-6 episodes) use opening animations to establish visual identity, signal production values, and create a branded moment that audiences remember. An <a href=\"/anime-trailer-production/\">anime trailer</a> serves the marketing function; the OP serves the audience experience. Both can be produced for the same project.</p><div><span>Indie film</span><span>Short series</span><span>Festival submission</span></div><div></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Original Anime Series",
+          "html": "<p>Self-produced or crowdfunded anime series at any stage, from pitch pilot to second season launch. We produce the full OP to broadcast standard: 90-second runtime, 1080p or 4K delivery, music sync included. Used for YouTube series, streaming submissions, and festival pitches.</p><div><span>90-sec OP</span><span>Crowdfunded anime</span><span>Festival pitch</span></div><div></div>"
+        },
+        {
+          "title": "Game Anime Openings",
+          "html": "<p>Anime-style game titles routinely use full anime opening sequences as their title screens. We produce game anime openings for indie titles, visual novels, RPGs, and mobile games. Delivered in formats compatible with Unity, Unreal, and web players. See our <a href=\"/anime-animation-studio/\">anime animation studio</a> for game project examples.</p><div><span>Visual novel</span><span>Indie game</span><span>Mobile game</span></div><div></div>"
+        },
+        {
+          "title": "VTuber Opening Animations",
+          "html": "<p>VTubers use anime openings as debut trailers, channel intros, and anniversary releases. A frame-by-frame VTuber OP introduces your lore, model, and persona to a new audience in the exact visual language they expect. See our dedicated <a href=\"/vtuber-animation-studio/\">VTuber animation studio</a> page for scope and examples.</p><div><span>Debut animation</span><span>Channel intro</span><span>Anniversary OP</span></div><div></div>"
+        },
+        {
+          "title": "YouTube Anime Shows",
+          "html": "<p>YouTube original anime series increasingly open with full anime opening animation sequences. A produced OP signals production quality before a single line of dialogue, increases watch time, and drives rewatch behavior. Produced for recurring YouTube shows with 2 or more episodes per season.</p><div><span>YouTube anime</span><span>Original series</span><span>Creator collab</span></div><div></div>"
+        },
+        {
+          "title": "Manga and Webtoon Adaptations",
+          "html": "<p>An anime opening animation is the fastest way to demonstrate that your manga or webtoon is worth adapting. A 90-second OP showing moving characters, voiced action, and music functions as a pitch reel for distributors, licensing partners, and publishing deals. We handle character adaptation from static panel art to animation-ready models.</p><div><span>Pitch reel</span><span>Manga adaptation</span><span>IP proof-of-concept</span></div><div></div>"
+        },
+        {
+          "title": "Indie Film and Short Series",
+          "html": "<p>Indie anime films and short series (2-6 episodes) use opening animations to establish visual identity, signal production values, and create a branded moment that audiences remember. An <a href=\"/anime-trailer-production/\">anime trailer</a> serves the marketing function; the OP serves the audience experience. Both can be produced for the same project.</p><div><span>Indie film</span><span>Short series</span><span>Festival submission</span></div><div></div>"
+        }
+      ],
+      "eyebrow": "Who We Produce Anime Openings For"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "7 stages. 6 to 10 weeks. One complete OP.",
+      "html": "<div><section><div><div>Production Pipeline</div><h2>7 stages. 6 to 10 weeks. <span>One complete OP.</span></h2><p>The anime opening animation studio pipeline at Magic Motion Studio follows the same 7-stage production structure used by professional Japanese animation studios, adapted for independent and small-team IP owners. Everything is async. No calls required.</p><div><div><div><div></div></div><div><div><h3>Stage 1: Brief, Music, and Reference</h3><span>Day 1</span></div><p>You submit your project brief covering: series or project title, cast of characters, setting and tone, target platform, and your approved or in-progress music track. A music track or detailed music brief is required before storyboarding begins because all shot timing is locked to the track. Reference anime openings are requested to calibrate style, pacing, and camera language. We do not produce or license music.</p><span>Written quote returned within 24 hours of brief receipt.</span></div></div><div><div><div></div></div><div><div><h3>Stage 2: Character Design and Style Frames</h3><span>Weeks 1-2</span></div><p>Character turnaround sheets and key expression references are produced in Clip Studio Paint. Manga and webtoon clients receive characters adapted from panel art to animation-ready designs with simplified line weights and consistent construction. Style frames are produced for 2-3 representative scenes before full storyboarding begins. Written approval is required to advance to Stage 3. Revision rounds at this stage do not impact the timeline.</p></div></div><div><div><div></div></div><div><div><h3>Stage 3: Storyboard</h3><span>Week 2</span></div><p>A full shot-by-shot storyboard is drawn against the 7-beat OP structure. Every cut is planned, timed to the music track in frames, and annotated with camera direction, character action, and transition style. The storyboard is the contract between design intent and production. Changes requested after storyboard approval may affect scope and timeline. The storyboard is delivered as a PDF with timestamps for each scene.</p></div></div><div><div><div></div></div><div><div><h3>Stage 4: Animatic</h3><span>Week 2-3</span></div><p>The approved storyboard is assembled into a timed animatic with the music track. The animatic shows exact cut timing, pacing, and scene flow before a single production frame is drawn. This is the most important revision checkpoint: structural changes to shot order, scene additions, or timing adjustments are made here at zero cost. After animatic approval, production animation is locked to this structure.</p><span>Last checkpoint for structural changes before key animation begins.</span></div></div><div><div><div></div></div><div><div><h3>Stage 5: Key Animation</h3><span>Weeks 3-6</span></div><p>Frame-by-frame key animation is produced in Clip Studio Paint. At \"on twos\" (12 unique drawings per second), a 90-second anime opening requires approximately 1,080 key and near-key frames. Held frames and limited action sequences reduce this count; complex action sequences with multi-character fight choreography increase it. Key animation is the longest stage in the pipeline and drives the overall project timeline.</p></div></div><div><div><div></div></div><div><div><h3>Stage 6: In-betweening, Cleanup, Color, Background Art, and Compositing</h3><span>Weeks 6-9</span></div><p>In-between frames are drawn to complete motion arcs, then cleaned to final line quality. Color is applied against the approved color design. Background environments are painted to match the animation's perspective and lighting. All layers are composited in Toon Boom Harmony with effects, overlays, and any typographic elements including the title card. The composite is reviewed against the animatic for timing accuracy before export.</p></div></div><div><div><div></div></div><div><div><h3>Stage 7: Final Export, Sound Sync, and IP Transfer</h3><span>Week 9-10</span></div><p>Final delivery is at 1080p or 4K in H.264 MP4 and ProRes formats. Platform-specific exports for YouTube, streaming platforms, and convention screens are included. Sound is synced to the final music track and exported at -14 LUFS normalized to streaming platform standards. Toon Boom Harmony and Clip Studio Paint source files are transferred on request. Full intellectual property ownership transfers to the client on final payment. No licensing clauses, royalties, or attribution requirements.</p><span>Rush delivery available for fixed launch dates and convention deadlines.</span></div></div></div><div><div> Ready to start production on your anime opening? <span>Written quote within 24 hours. No calls. Full IP transfer on delivery.</span></div><a href=\"/contact/\">Get a Free Quote</a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Stage 1: Brief, Music, and Reference",
+          "html": "<span>Day 1</span>"
+        },
+        {
+          "title": "Stage 2: Character Design and Style Frames",
+          "html": "<span>Weeks 1-2</span>"
+        },
+        {
+          "title": "Stage 3: Storyboard",
+          "html": "<span>Week 2</span>"
+        },
+        {
+          "title": "Stage 4: Animatic",
+          "html": "<span>Week 2-3</span>"
+        },
+        {
+          "title": "Stage 5: Key Animation",
+          "html": "<span>Weeks 3-6</span>"
+        },
+        {
+          "title": "Stage 6: In-betweening, Cleanup, Color, Background Art, and Compositing",
+          "html": "<span>Weeks 6-9</span>"
+        },
+        {
+          "title": "Stage 7: Final Export, Sound Sync, and IP Transfer",
+          "html": "<span>Week 9-10</span>"
+        }
+      ],
+      "eyebrow": "Production Pipeline"
+    },
+    {
+      "kind": "prose",
+      "heading": "Four anime openings and what they prove about production.",
+      "html": "<div><section><div><div>What the Best OPs Teach Us</div><h2>Four anime openings and what they <span>prove about production.</span></h2><p>Every famous anime opening animation is a case study in a specific production decision. Understanding why these sequences work, technically and aesthetically, is what separates a studio that can produce yours from one that can only reference it.</p><div><div><div></div><div>01</div><div><div><div><div>Cowboy Bebop</div><div>\"Tank!\" · Yoko Kanno / The Seatbelts, 1998</div></div><span>Music-first production</span></div><div></div><div><a href=\"https://en.wikipedia.org/wiki/Cowboy_Bebop\" target=\"_blank\" rel=\"noopener\">Cowboy Bebop</a>'s opening, produced by Sunrise, was built around \"Tank!\" before any visual storyboarding began. Director Shinichiro Watanabe approved the music track and then built every shot to the specific rhythmic and tonal events in the composition. The result is a 90-second sequence where each visual cut, from silhouetted poses to falling playing cards to rotating gun barrels, lands on a specific musical beat rather than approximating the rhythm in post-production. This is the correct production order for any anime opening animation: music first, storyboard second, animation third. Storyboarding against a reference track rather than the finished music produces animation that drifts off beat by 2-4 frames across a 90-second cut, a mistake that is visible to trained eyes and expensive to fix in compositing. </div><div>Production lesson</div><div><strong>Approve your music track before storyboarding begins.</strong> Every Magic Motion Studio OP is storyboarded against the locked music track to prevent frame-level drift. We require an approved track or a detailed music brief with reference examples before Stage 3 begins.</div><div><span></span><span>Studio: Sunrise</span></div></div></div><div><div></div><div>02</div><div><div><div><div>Demon Slayer: Kimetsu no Yaiba</div><div>\"Gurenge\" · LiSA, 2019</div></div><span>2D / 3D hybrid compositing</span></div><div></div><div><a href=\"https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba\" target=\"_blank\" rel=\"noopener\">Demon Slayer</a>'s Season 1 opening, produced by ufotable, is the most technically cited example of 2D/3D hybrid animation in the medium. The Hashira rotation sequence and the water breathing effect sequences use 3D geometry to generate baseline motion paths, which are then redrawn in 2D in a process ufotable calls \"digital-cel animation.\" The 3D base provides consistent perspective under extreme camera movement that would be prohibitively expensive to achieve in pure 2D. The result does not look like CG. It looks like hand-drawn animation because it is: the 3D pass is the underdrawing. Every frame you see was redrawn by hand. This technique is distinct from standard 2.5D compositing where 3D elements are combined with 2D in post-production without being redrawn. </div><div>Production lesson</div><div><strong>Hybrid 2D/3D production is not a shortcut. It is more labor-intensive than pure 2D for complex action.</strong> Inform your studio what camera movement and action complexity you want before production begins. At Magic Motion Studio, scope is costed against actual frame count and complexity, not runtime alone.</div><div><span></span><span>Studio: ufotable</span></div></div></div><div><div></div><div>03</div><div><div><div><div>Jujutsu Kaisen</div><div>\"Kaikai Kitan\" · Eve, 2020</div></div><span>3D base modeling + OP direction</span></div><div></div><div><a href=\"https://en.wikipedia.org/wiki/Jujutsu_Kaisen\" target=\"_blank\" rel=\"noopener\">Jujutsu Kaisen</a>'s Season 1 opening was directed by Shingo Yamashita, one of the most respected anime opening directors working today. The sequence is notable for its use of rough, expressive line work that deliberately breaks from the clean production of the main series, creating a visual contrast that signals the OP as a distinct artistic statement. The Gojo reveal sequence in particular uses 3D model-based blocking for camera tracking before the 2D redraw pass. Yamashita's approach demonstrates a key production principle: the OP director's vision is distinct from the series' main animation director. An anime opening animation is a separate creative brief, not a compressed episode preview. The shots chosen for an OP do not need to be literal scenes from the story. They are the emotional argument for why the audience should watch. </div><div>Production lesson</div><div><strong>An anime OP is a creative statement, not a trailer.</strong> At Magic Motion Studio, the storyboard phase treats the OP as a standalone piece with its own visual logic, not a compressed version of your pilot episode. The brief you submit should describe how you want audiences to feel, not just what plot points to preview.</div><div><span></span><span>Studio: MAPPA · OP Director: Shingo Yamashita</span></div></div></div><div><div></div><div>04</div><div><div><div><div>Fullmetal Alchemist: Brotherhood</div><div>\"again\" · YUI, 2009</div></div><span>Character reveal architecture</span></div><div></div><div> FMA Brotherhood's first opening, produced by Bones, is the most studied example of character reveal architecture in the medium. In 90 seconds, the sequence introduces 14 named characters with distinct poses and personality signatures without dialogue or text labels. Audiences leave knowing exactly who is ally and who is antagonist from visual language alone. The opening was storyboarded to deliberately withhold certain characters until later in the season, replacing them in OP 2, 3, and 4 as the story progressed. This is the model for how an original series anime opening should communicate worldbuilding: through character composition, color coding, staging, and motion signature rather than exposition. The OP's character lineup is a cast introduction with zero words. This technique works only if the character design is strong enough to carry it, which is why character style frames precede storyboarding in the Magic Motion Studio pipeline. </div><div>Production lesson</div><div><strong>Character design must be locked before storyboarding begins.</strong> The power of a well-produced anime OP depends entirely on the visual distinctiveness of each character. Magic Motion Studio's Stage 2 character design and style frames are mandatory approval checkpoints before Stage 3 storyboarding, not optional steps.</div><div><span></span><span>Studio: Bones</span></div></div></div></div></div></section></div>",
+      "eyebrow": "What the Best OPs Teach Us"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Frame-by-frame only. No shortcuts.",
+      "html": "<div><section><div><div>Why Magic Motion Studio</div><h2>Frame-by-frame only. <span>No shortcuts.</span></h2><div><div>Production software used on every anime opening:</div><div><div><span></span> Toon Boom Harmony</div><div><span></span> Clip Studio Paint</div><div><span></span> Moho Pro</div><div><span></span> Procreate</div><div><span></span> Adobe After Effects</div><div><span></span> Adobe Premiere Pro</div></div></div><div><div><div>01</div><h3>An Anime Opening Animation Studio, Not a Generalist</h3><p>Every competitor ranking for \"anime opening animation studio\" searches is a generalist video production company. Animotions Studio and Zozrus Studio produce commercial explainer videos and motion graphics in multiple styles. Anime is listed as a style option among dozens of others. No anime opening credits appear in their portfolios. Magic Motion Studio produces only anime and anime-adjacent work. The difference is visible in the production pipeline, the tool selection, and in every frame of output.</p><div></div></div><div><div>02</div><h3>No AI Generation. No Rigged Puppets Marketed as Anime.</h3><p>Anime opening animation produced with AI generation tools or rigged puppet systems is immediately recognizable to any audience that has watched more than one episode of any series. The movement quality is different at a structural level: a rigged puppet cannot produce the overlapping action, the weight, or the squash-and-stretch that frame-by-frame drawing generates. Magic Motion Studio uses no AI generation tools and no puppet rigs on any anime opening project. Every frame is drawn by hand.</p><div></div></div><div><div>03</div><h3>Full IP Ownership. No Licensing Surprises.</h3><p>Every client who commissions an anime opening animation from Magic Motion Studio receives full intellectual property ownership on final payment. This means no licensing agreements, no royalty clauses, no attribution requirements, and no usage restrictions of any kind. You may broadcast it on streaming platforms, exhibit it at anime conventions, submit it to distributors, or sublicense it as part of a larger IP deal without any further engagement with this studio. IP ownership is not an upgrade. It is the standard delivery agreement.</p><div></div></div></div><div><div>Serving anime clients across all US cities and internationally:</div><div><a href=\"/anime-animation-studio-los-angeles/\">Los Angeles</a><a href=\"/anime-animation-studio-new-york/\">New York</a><a href=\"/anime-animation-studio-san-francisco/\">San Francisco</a><a href=\"/anime-animation-studio-texas/\">Texas</a><a href=\"/anime-animation-studio-chicago/\">Chicago</a><a href=\"/anime-animation-studio-seattle/\">Seattle</a></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "An Anime Opening Animation Studio, Not a Generalist",
+          "html": "<p>Every competitor ranking for \"anime opening animation studio\" searches is a generalist video production company. Animotions Studio and Zozrus Studio produce commercial explainer videos and motion graphics in multiple styles. Anime is listed as a style option among dozens of others. No anime opening credits appear in their portfolios. Magic Motion Studio produces only anime and anime-adjacent work. The difference is visible in the production pipeline, the tool selection, and in every frame of output.</p><div></div>"
+        },
+        {
+          "title": "No AI Generation. No Rigged Puppets Marketed as Anime.",
+          "html": "<p>Anime opening animation produced with AI generation tools or rigged puppet systems is immediately recognizable to any audience that has watched more than one episode of any series. The movement quality is different at a structural level: a rigged puppet cannot produce the overlapping action, the weight, or the squash-and-stretch that frame-by-frame drawing generates. Magic Motion Studio uses no AI generation tools and no puppet rigs on any anime opening project. Every frame is drawn by hand.</p><div></div>"
+        },
+        {
+          "title": "Full IP Ownership. No Licensing Surprises.",
+          "html": "<p>Every client who commissions an anime opening animation from Magic Motion Studio receives full intellectual property ownership on final payment. This means no licensing agreements, no royalty clauses, no attribution requirements, and no usage restrictions of any kind. You may broadcast it on streaming platforms, exhibit it at anime conventions, submit it to distributors, or sublicense it as part of a larger IP deal without any further engagement with this studio. IP ownership is not an upgrade. It is the standard delivery agreement.</p><div></div>"
+        }
+      ],
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "prose",
+      "heading": "Anime opening production questions answered.",
+      "html": "<div><section><div><div>Frequently Asked Questions</div><h2>Anime opening production <span>questions answered.</span></h2><div><div><div><span>What is included in an anime opening animation?</span><span><svg><path></path></svg></span></div><div><div>A complete anime opening animation from Magic Motion Studio includes storyboard, animatic timed to your music, key animation drawn on 2s and 3s in Clip Studio Paint, in-betweening and cleanup, background art, color design, compositing in Toon Boom Harmony, and final delivery at 1080p or 4K. Full IP ownership transfers to the client on final payment.</div></div></div><div><div><span>How long does it take to produce a 90-second anime opening?</span><span><svg><path></path></svg></span></div><div><div>A professionally produced 90-second anime opening animation takes 6 to 10 weeks from approved brief to final delivery. This covers storyboard and animatic review (1 to 2 weeks), key animation (2 to 4 weeks), in-betweening, cleanup, color, and compositing (2 to 3 weeks), and final export and delivery (3 to 5 days). Rush delivery is available for fixed launch or convention deadlines.</div></div></div><div><div><span>What is the difference between anime OP animation and regular 2D animation?</span><span><svg><path></path></svg></span></div><div><div>Anime opening animation uses frame-by-frame key animation drawn on 2s — 12 unique drawings per second — producing approximately 1,080 individual hand-drawn frames for a 90-second OP. Regular 2D animation at comparable cost often uses rigged puppet systems where pre-built character parts are moved rather than redrawn. The difference is visible and immediately recognizable to any anime audience. See our <a href=\"/frame-by-frame-anime-animation/\">frame-by-frame anime animation</a> service for a detailed breakdown of the technique.</div></div></div><div><div><span>Do I need to provide music for my anime opening?</span><span><svg><path></path></svg></span></div><div><div>Yes. An approved music track or detailed music brief must be provided before animatic production begins, as all shot timing and music sync is built around the track. We can work with a finished track, a rough demo, or a reference track if the final music is still in production. We do not produce or license music as part of the animation service.</div></div></div><div><div><span>What files do clients receive on delivery?</span><span><svg><path></path></svg></span></div><div><div>All clients receive the final rendered animation at 1080p or 4K in H.264 MP4 and ProRes formats, exported for their target platform. Working source files (Toon Boom Harmony project files, Clip Studio Paint files) are transferred on request. Full intellectual property ownership transfers on final payment with no licensing clauses or usage restrictions. For production cost context see our <a href=\"/anime-animation-studio-pricing-breakdown/\">anime animation pricing breakdown</a> and our <a href=\"/how-much-does-anime-animation-cost/\">anime animation cost guide</a>.</div></div></div><div><div><span>Who owns the copyright to the anime opening animation you produce?</span><span><svg><path></path></svg></span></div><div><div>You do. Full intellectual property ownership transfers to the client on final payment. No licensing agreements, usage fees, royalty clauses, or credit requirements are attached. You may use the animation commercially, sublicense it, pitch it to distributors, or modify it without restriction.</div></div></div></div></div></section></div>",
+      "eyebrow": "Frequently Asked Questions"
+    },
+    {
+      "kind": "prose",
+      "heading": "Start your anime openinganimation today.",
+      "html": "<div><section><div><div>Magic Motion Studio</div><h2>Start your anime opening<br><span>animation today.</span></h2><p>Frame-by-frame anime opening animation studio for original series, games, VTubers, and YouTube shows. Toon Boom Harmony studio. Full IP transfer. Written quote within 24 hours. Serving all US clients and internationally.</p><div><a href=\"/contact/\">Get a Free Quote</a><a href=\"/anime-animation-studio/\">View Anime Portfolio</a></div></div></section></div>",
+      "eyebrow": "Magic Motion Studio"
+    }
+  ],
+  "date": "2026-09-12T13:46:52Z",
+  "modified": "2026-09-12T13:49:03Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}
