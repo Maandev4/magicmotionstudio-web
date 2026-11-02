@@ -18,5 +18,7 @@ Status: ✅ ready · 🔒 owner decision · ⛔ do not publish · ❓ missing fi
 | 2025/12 + 2026/06 Meme4_Animation / Meme4_Animatic | 0:19 | ⛔ | C5c (meme characters) |
 | 2026/06/bitzer-ag-…-final-magic-motion-studio.mp4 | 1:06 · 1080p | ✅ | From PORT2 `Bitzer Final Cut_2.mp4` (fixes broken live embed) |
 | 2026/06/dolan-christmas-animation-final-magic-motion-studio.mp4 | 0:19 · 1080p | ✅ / ⚠️ | From PORT2 `Dolan.mp4`. Character resembles Disney's Donald Duck ("Dolan" meme): keep off hero/ads/OG unless owner OKs |
-| 2026/06/enter-tech-*.mp4 (8 episodes) | – | ❓ | Missing: pages use stills + case-study text, no players, until the owner sends files |
+| 2026/06/enter-tech-software-development-… | 0:45 · 1080p | ✅ | = `2026/06/Video-05_Software-Development_V3.mp4` (identified 2026-11-02) |
+| 2026/06/enter-tech-*.mp4 (7 other episodes) | – | ❓ | Missing: stills + case-study text, no players, until found |
+| Larry N' Leonard final (`Larry 0726.mp4`, PORT Angelo Ciani zip) | 1:06 · 1080p | ✅ | For `/larry-n-leonard-adult-animated-comedy-pilot/` |
 | 2024/03/Japanese-Style-Animation_2.mp4 | 0:43 · 1080p | ✅ | From PORT2 (fixes broken live embed) |

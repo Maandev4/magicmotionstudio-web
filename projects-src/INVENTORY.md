@@ -1,4 +1,4 @@
-# Portfolio inventory (read-only scan, 2026-11-02)
+# Portfolio inventory (read-only scan, 2026-11-02; rechecked 2026-11-02 for Larry N' Leonard and Enter Tech)
 
 Sources: `~/Desktop/PORT` (= "port1" in the docs, 20 zips + `00_Portfolio-Index.csv`), `~/Desktop/PORT2` (90 loose videos + source folders),
 `~/Desktop/PORT3` (Portal Masters assets). Nothing was moved, renamed, extracted or modified. Zips were listed, not unpacked.
@@ -13,14 +13,14 @@ client location (US-first ranking), and confirmation of category.
 
 | # | Project (zip) | Client (per index) | Format / industry (detected) | Files in zip (video / stills / docs) | Matching masters elsewhere | Existing live URL? | Notes / what's missing | Status |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 2022-11 Lobee Learning, Animaker kids educational series | John Moye (Lobee Learning) | 2D, education | 0 / 1 / 12 | none found | maybe `/educational-animation-series/` | **No final video in zip.** Need the finished episodes. | ASK |
+| 1 | 2022-11 Lobee Learning, Animaker kids educational series | John Moye (Lobee Learning) | 2D, education (fairy-tale gnome/dwarf characters) | 0 / 1 / 12 (scripts for 6 videos, 11 storyboards) | none found | **Not** `/educational-animation-series/` (checked 2026-11-02: no Enter Tech material here) | **No final video in zip.** Need the finished episodes | ASK |
 | 2 | 2023-04 J Mae, storyline animation | J Mae | 2D storytelling | 1 / 0 / 22 | – | – | Need client type, permission | ASK |
 | 3 | 2023-10 Tiny Pixel Creative, 2D/flash | Tiny Pixel Creative (studio) | 2D, subcontract | 3 / 0 / 1 | – | – | Studio-to-studio work: may be white-label, confirm we may show it | ASK |
 | 4 | 2023-11 Valerie Giuili, adult animation series test | Valerie Giuili | 2D series test | 2 / 0 / 1 | – | – | Test footage; check content is brand-safe | ASK |
 | 5 | 2023-12 Bitbrawl, game trailer + teasers | Efe Elmacioglu | Anime/2D, gaming | 6 / 0 / 1 | PORT2 `bitbrawl-animation-final.mp4` 1920×1080, 75 s | **`/bitbrawl/`** (keep URL) | Strong candidate. Need metrics, quote permission | ASK |
 | 6 | 2024-02 Melting Forest, energy drink ad | Sean McDonald (Melting Forest) | Motion/2D ad, beverage | 2 / 0 / 1 (3 MB) | – | – | Zip is tiny: likely low-res. Need master | ASK |
 | 7 | 2024-04 Snio Productions, sketch-to-vector cleanup | Kasper Kristiansen (Snio) | Cleanup service | 1 / 0 / 2 | – | – | Service work on someone else's art: confirm rights | ASK |
-| 8 | 2024-07 Angelo Ciani, 1-minute animated show | Angelo Ciani | 2D/anime short | 1 / 10 / 1 | – | – | Good stills for a "sketch → final" gallery | ASK |
+| 8 | 2024-07 Angelo Ciani, 1-minute animated show = **Larry N' Leonard** (confirmed 2026-11-02) | Angelo Ciani (creator; live review "Angelo C., Creator, Larry N' Leonard · Tampa, FL") | 2D adult animated comedy pilot | 1 / 10 / 1: `Larry 0726.mp4` (1920×1080, 1:06), character designs (Larry+Leonard+Boy, Criminal), 8 backgrounds | – | **`/larry-n-leonard-adult-animated-comedy-pilot/`** (keep URL) | Use for that case study: final + character designs + backgrounds as the "sketch → final" gallery. Need: client OK to name (already named on live), metrics, quote permission | ASK (strong) |
 | 9 | 2024-07 Par Johansson, "Frank Miller style" animation | Par Johansson | 2D noir style | 2 / 15 / 3 | – | – | Don't use the artist's name in marketing copy/alt text | ASK |
 | 10 | 2024-08 Bee Bot, animation series | "John Smith" (per index) | 2D/3D kids series | 1 / 3 / 2 | PORT2 `Bee Bot - 0906.mp4` / `…bee_bot_-_0908.mp4` 1080p, 51 s | **`/bee-bot-…/`** (keep URL) | Client name looks like a placeholder: confirm real name | ASK |
 | 11 | 2024-09 Young Lyre, animated series | Tina Tatum | 2D series | 1 / 14 / 2 | – | – | Upwork rating 3.8: don't feature a quote | ASK |
@@ -31,10 +31,14 @@ client location (US-first ranking), and confirmation of category.
 | 16 | 2025-07 Portal Masters, anime fantasy short | Kole Schapker (Portal Masters) | **Anime short** | 2 / 4 / 3 | PORT2 + PORT3: animatic, 27+27 backgrounds, character sheets (Malach, Miles, Ravok), script PDF | – | **Strongest anime "process" story** (script → animatic → BGs → final). But final is only **856×480 / 960×540**: too small for hero tiles (need ≥ 2× display). Need HD master | ASK |
 | 17 | 2025-08 Carolina Zambrano, animated story videos | Carolina Zambrano-Abbott | 2D story | 4 / 7 / 3 | – | – | **Index says NDA: "ask client before posting."** | DNP until written OK |
 | 18 | 2025-08 Renford Alexander, inbetween/cleanup/ink & paint | Renford Alexander | Anime production service | 2 / 4 / 1 (8 MB) | – | – | Service on client's IP: confirm rights | ASK |
-| 19 | 2025-11 Learning Roots, Character Animator promo | Azhar Majothi (Learning Roots) | Promo, education | 1 / 1 / 1 | – | – | – | ASK |
+| 19 | 2025-11 Learning Roots, Character Animator promo | Azhar Majothi (Learning Roots) | Promo, education (Adobe Character Animator) | 1 / 1 / 1: `REv.mp4` (1080×1920 vertical, 0:31), VO mp3, design | – | **Not** Enter Tech (different style, checked 2026-11-02) | Vertical social promo; good for a 9:16 example | ASK |
 | 20 | 2026-04 Armorteria, Bromiley medical case study | Gregory Francois (Armorteria) | **Explainer, healthcare** | 2 / 3 / 2 (496 MB) | – | – | Second healthcare candidate | ASK |
 
-Not found in any folder: **Dolan** zip, **Larry N Leonard**, **Homes by Westbay**, **CDPH** (no files yet; per CONTENT-STRATEGY §6, nothing CDPH is published until written approval).
+Not found in any folder: **Dolan** zip (master `Dolan.mp4` is in PORT2), **Homes by Westbay** (owner looking), **CDPH** (owner sends only after written approval; CONTENT-STRATEGY §6). Larry N' Leonard = row 8.
+
+**Enter Tech (`/educational-animation-series/`)**: not in any PORT zip (all 20 checked by file name; Lobee and Learning Roots checked visually). One episode exists: `wp-content/uploads/2026/06/Video-05_Software-Development_V3.mp4` (1080p, 0:45) is the Software Development episode (same presenter, background and code panels as the live Enter Tech still). The other 7 episodes (AI, coding, cybersecurity, data analytics, game design, UX design, series intro) are still missing: pages use stills + case-study text until found.
+
+**Portal Masters HD master:** owner is looking elsewhere (zip has 480p/540p only).
 
 ## B. Loose videos in PORT2/Videos, grouped by likely project (guesses, please confirm)
 

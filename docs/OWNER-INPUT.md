@@ -25,8 +25,8 @@ Placeholders on the site stay `[bracketed]` until these are answered. Never inve
 | 19 | US working hours (ET/PT) | `[hours ET/PT]` |
 | 20 | Client logos with permission | None shown |
 | 21 | Google Business Profile: only with a real US address | Not created |
-| 22 | **Security:** ask Hostinger for a malware scan of the whole account; delete `ALFA_DATA/` and `345461/` in magicmotionstudio.com, reputical.com and homelink.pk; remove the old helper `check_lscache.php` and `public_html/public_html/` (nested old scripts) | I changed nothing on the server |
-| 23 | **Change the SSH password** (it was pasted in chat) and add the read-only key below in hPanel → SSH Access, then I stop using the password: `ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO8QalZUv/CWQAXKEuABhjBM66SCYe+Taypx7O1g5z6B mms-migration-readonly` | Password still used |
+| 22 | **Security:** DONE 2026-11-02 on magicmotionstudio.com: `ALFA_DATA/`, `345461/`, `check_lscache.php` copied to `wp-export/quarantine/` (SHA-256 verified) and removed; site checked (200). Remaining: Hostinger full-account scan (owner), reputical.com + homelink.pk (Hostinger), old nested `public_html/public_html/` scripts (owner call) | Owner + Hostinger |
+| 23 | SSH: RSA key `mms-migration-readonly-rsa` active; password no longer used | Done |
 | 24 | Rotate WP admin + database passwords; turn on 2FA (SEO-AUDIT §7) | – |
 | 25 | ~~Approve redirect changes~~ approved 2026-11-02, PR #4 merged | Done |
 | 26 | Video/media CDN pick (Mux / Bunny Stream / Cloudflare Stream) also hosts the full `/wp-content/uploads/` library (1.2 GB) at the same paths | 59 MB of referenced images in repo |
