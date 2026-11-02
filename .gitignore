@@ -50,3 +50,4 @@ projects-src/*
 *.sql.gz
 baseline/*.raw/
 baseline/_originals/
+shots/

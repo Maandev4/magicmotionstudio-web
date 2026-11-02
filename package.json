@@ -15,12 +15,14 @@
     "redirects:build": "tsx scripts/build-redirects.ts",
     "redirects:check": "tsx scripts/check-redirects.ts",
     "urls:check": "tsx scripts/check-redirects.ts",
-    "keywords": "tsx scripts/keyword-map.ts"
+    "keywords": "tsx scripts/keyword-map.ts",
+    "shot": "tsx scripts/screenshot.ts"
   },
   "dependencies": {
     "next": "^16.4.4",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -32,6 +34,7 @@
     "eslint-config-next": "^16.4.4",
     "husky": "^9.1.7",
     "p-limit": "^6.2.0",
+    "playwright": "^1.49.1",
     "tailwindcss": "^4",
     "tsx": "^4.19.2",
     "typescript": "^5"
