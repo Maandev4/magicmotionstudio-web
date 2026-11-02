@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pricing and estimator</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@1,6..72,400&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;background:#0B0B0C}a{color:#EDEBE6}a:hover{color:#FFC531}</style>
+</helmet>
+<div style="background: #0B0B0C; color: #EDEBE6; font-family: 'Hanken Grotesk', system-ui, sans-serif;">
+
+  <header style="max-width: 1360px; margin: 0 auto; padding: 28px 48px; display: flex; align-items: center; gap: 40px; flex-wrap: wrap;">
+    <a href="#" aria-label="Magic Motion Studio home" style="flex-grow: 1;"><img src="/_blob/d81e431eb85bc27be8d8d3e139c8e7c0" alt="Magic Motion Studio" style="height: 40px; width: auto; display: block;"></a>
+    <nav aria-label="Main" style="display: flex; gap: 32px; font-size: 15px; flex-wrap: wrap;"><a href="#" style="text-decoration: none;">Work</a><a href="#" style="text-decoration: none;">Services</a><a href="#" style="text-decoration: none; color: #FFC531;">Pricing</a><a href="#" style="text-decoration: none;">Studio</a></nav>
+    <a href="#" style="text-decoration: none; font-size: 15px; font-weight: 500; padding: 12px 22px; border-radius: 999px; background: #EDEBE6; color: #0B0B0C;">Start a project</a>
+  </header>
+
+  <section style="max-width: 1360px; margin: 0 auto; padding: 56px 48px 0;">
+    <h1 style="margin: 0; font-weight: 500; font-size: clamp(52px, 7vw, 108px); line-height: 0.92; letter-spacing: -0.045em; max-width: 14ch;">Explainer video pricing, <span style="font-family: Newsreader, serif; font-style: italic; font-weight: 400; color: #FFC531;">published.</span></h1>
+    <p style="margin: 28px 0 0; max-width: 560px; font-size: 18px; line-height: 1.55; color: #C9C6BF;">No quote wall. Packages start at $2,500 and include script, voiceover, music, all aspect ratios and full commercial rights.</p>
+  </section>
+
+  <section style="max-width: 1360px; margin: 0 auto; padding: 80px 48px 0;">
+    <div style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; border: 1px solid #26262A; border-radius: 10px; overflow: hidden;">
+      <div style="grid-column: span 7; padding: 40px; display: flex; flex-direction: column; gap: 28px;">
+        <h2 style="margin: 0; font-weight: 500; font-size: 26px; letter-spacing: -0.02em;">Estimate your video</h2>
+        <div>
+          <p style="margin: 0 0 10px; font-size: 14px; color: #A9A6A0;">Format</p>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <sc-for list="{{formats}}" as="o" hint-placeholder-count="5">
+              <button type="button" onClick="{{o.pick}}" style="padding: 12px 18px; border-radius: 999px; background: {{o.bg}}; border: 1px solid {{o.border}}; color: {{o.color}}; font: inherit; font-size: 15px; font-weight: 500; cursor: pointer; min-height: 46px;">{{o.label}}</button>
+            </sc-for>
+          </div>
+        </div>
+        <div>
+          <p style="margin: 0 0 10px; font-size: 14px; color: #A9A6A0;">Length</p>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <sc-for list="{{lengths}}" as="o" hint-placeholder-count="4">
+              <button type="button" onClick="{{o.pick}}" style="padding: 12px 18px; border-radius: 999px; background: {{o.bg}}; border: 1px solid {{o.border}}; color: {{o.color}}; font: inherit; font-size: 15px; font-weight: 500; cursor: pointer; min-height: 46px;">{{o.label}}</button>
+            </sc-for>
+          </div>
+        </div>
+        <div>
+          <p style="margin: 0 0 10px; font-size: 14px; color: #A9A6A0;">Add-ons</p>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <sc-for list="{{addons}}" as="o" hint-placeholder-count="3">
+              <button type="button" onClick="{{o.pick}}" style="padding: 12px 18px; border-radius: 999px; background: {{o.bg}}; border: 1px solid {{o.border}}; color: {{o.color}}; font: inherit; font-size: 15px; font-weight: 500; cursor: pointer; min-height: 46px;">{{o.label}}</button>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+      <div style="grid-column: span 5; padding: 40px; background: #141416; display: flex; flex-direction: column; gap: 16px; justify-content: center;">
+        <p style="margin: 0; font-size: 14px; color: #A9A6A0;">Estimated investment</p>
+        <div style="font-size: clamp(44px, 5vw, 72px); font-weight: 500; letter-spacing: -0.04em; line-height: 1;">{{estimate}}</div>
+        <p style="margin: 0; font-size: 15px; color: #A9A6A0;">{{summary}} · delivered in {{weeks}}</p>
+        <a href="#" style="margin-top: 12px; text-decoration: none; text-align: center; font-weight: 600; padding: 18px; border-radius: 999px; background: #FFC531; color: #0B0B0C;">Lock this price — get my quote</a>
+        <p style="margin: 0; font-size: 12px; color: #77746E;">Estimate only. Your final, fixed price comes with your quote.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1360px; margin: 0 auto; padding: 120px 48px 0;">
+    <h2 style="margin: 0 0 32px; font-weight: 500; font-size: 22px;">Packages</h2>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;">
+      <sc-for list="{{tiers}}" as="t" hint-placeholder-count="3">
+        <div style="padding: 36px; border-radius: 10px; border: 1px solid {{t.border}}; background: {{t.bg}}; display: flex; flex-direction: column; gap: 14px;">
+          <div style="display: flex; justify-content: space-between; font-size: 15px;"><span>{{t.name}}</span><span style="color: #FFC531;">{{t.tag}}</span></div>
+          <div style="font-size: 52px; font-weight: 500; letter-spacing: -0.04em;">{{t.price}}</div>
+          <div style="font-size: 15px; line-height: 1.6; color: #A9A6A0;">{{t.desc}}</div>
+          <a href="#" style="margin-top: 10px; text-decoration: none; text-align: center; padding: 14px; border-radius: 999px; border: 1px solid #4A4A4F;">Choose {{t.name}}</a>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="max-width: 1360px; margin: 0 auto; padding: 120px 48px 140px;">
+    <h2 style="margin: 0 0 24px; font-weight: 500; font-size: 22px;">Us vs. the alternatives</h2>
+    <div style="overflow-x: auto; border-top: 1px solid #26262A;">
+      <table style="width: 100%; border-collapse: collapse; font-size: 16px; min-width: 720px;">
+        <thead><tr style="color: #A9A6A0; text-align: left;"><th style="padding: 18px 0; font-weight: 500;"></th><th style="padding: 18px 0; font-weight: 500; color: #EDEBE6;">Magic Motion Studio</th><th style="padding: 18px 0; font-weight: 500;">Freelancer</th><th style="padding: 18px 0; font-weight: 500;">Large agency</th></tr></thead>
+        <tbody>
+          <tr style="border-top: 1px solid #26262A;"><td style="padding: 18px 0; color: #A9A6A0;">Price published</td><td>Yes</td><td>Varies</td><td>Rarely</td></tr>
+          <tr style="border-top: 1px solid #26262A;"><td style="padding: 18px 0; color: #A9A6A0;">Script, art, voice, sound in house</td><td>Yes</td><td>Usually no</td><td>Yes</td></tr>
+          <tr style="border-top: 1px solid #26262A;"><td style="padding: 18px 0; color: #A9A6A0;">Typical timeline (60s)</td><td>3–4 weeks</td><td>Varies</td><td>6–12 weeks</td></tr>
+          <tr style="border-top: 1px solid #26262A;"><td style="padding: 18px 0; color: #A9A6A0;">Full commercial rights</td><td>Yes</td><td>Varies</td><td>Yes</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"rateExplainer":{"editor":"int","default":2500,"section":"Rates per 60s (USD)"},"rateMotion":{"editor":"int","default":0,"section":"Rates per 60s (USD)"},"rate2d":{"editor":"int","default":0,"section":"Rates per 60s (USD)"},"rateAnime":{"editor":"int","default":0,"section":"Rates per 60s (USD)"},"rate3d":{"editor":"int","default":0,"section":"Rates per 60s (USD)"},"$preview":{"width":1440,"height":3000}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { format: 'Explainer', length: '60s', addons: [] }; }
+  chip(label, on, pick) { return { label, bg: on ? '#EDEBE6' : 'transparent', border: on ? '#EDEBE6' : '#3A3A3F', color: on ? '#0B0B0C' : '#EDEBE6', pick }; }
+  renderVals() {
+    const p = this.props;
+    const rates = { 'Explainer': p.rateExplainer ?? 2500, 'Motion graphics': p.rateMotion ?? 0, '2D character': p.rate2d ?? 0, 'Anime': p.rateAnime ?? 0, '3D': p.rate3d ?? 0 };
+    const mult = { '30s': 0.6, '60s': 1, '90s': 1.4, '2 min': 1.8 };
+    const weeksMap = { '30s': '2–3 weeks', '60s': '3–4 weeks', '90s': '4–5 weeks', '2 min': '5–6 weeks' };
+    const addonList = ['Extra language', 'Social cut-downs', 'Rush delivery'];
+    const addonPct = { 'Extra language': 0.1, 'Social cut-downs': 0.08, 'Rush delivery': 0.25 };
+    const s = this.state;
+    const base = rates[s.format];
+    let estimate = '[set rate]';
+    if (base > 0) {
+      const total = base * mult[s.length] * (1 + s.addons.reduce((a, k) => a + addonPct[k], 0));
+      const lo = Math.round(total / 100) * 100, hi = Math.round(total * 1.3 / 100) * 100;
+      estimate = '$' + lo.toLocaleString('en-US') + '–' + hi.toLocaleString('en-US');
+    }
+    const toggle = (k) => this.setState({ addons: s.addons.includes(k) ? s.addons.filter((x) => x !== k) : s.addons.concat(k) });
+    return {
+      formats: Object.keys(rates).map((k) => this.chip(k, s.format === k, () => this.setState({ format: k }))),
+      lengths: Object.keys(mult).map((k) => this.chip(k, s.length === k, () => this.setState({ length: k }))),
+      addons: addonList.map((k) => this.chip(k, s.addons.includes(k), () => toggle(k))),
+      estimate, weeks: weeksMap[s.length],
+      summary: s.format + ', ' + s.length + (s.addons.length ? ' + ' + s.addons.join(', ') : ''),
+      tiers: [
+        { name: 'Starter', tag: '', price: '$2,500', desc: '[What Starter includes: length, style, revisions]', bg: 'transparent', border: '#26262A' },
+        { name: 'Growth', tag: 'Most chosen', price: '[$X,XXX]', desc: '[What Growth includes]', bg: '#141416', border: '#FFC531' },
+        { name: 'Premium', tag: '', price: '[$X,XXX]', desc: '[What Premium includes]', bg: 'transparent', border: '#26262A' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

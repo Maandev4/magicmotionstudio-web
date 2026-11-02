@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Quote form — 3 steps</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@1,6..72,400&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:#EDEBE6}a:hover{color:#FFC531}</style>
+</helmet>
+<div style="width: 880px; height: 760px; box-sizing: border-box; background: #0B0B0C; color: #EDEBE6; font-family: 'Hanken Grotesk', system-ui, sans-serif; display: grid; grid-template-columns: 330px 1fr;">
+  <aside style="position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 36px;">
+    <img src="/_blob/3f25d96c597271ea638af9d709bff1f1" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 72% 50%;">
+    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,11,12,0.2) 0%, rgba(11,11,12,0.92) 70%);"></div>
+    <div style="position: relative; display: flex; flex-direction: column; gap: 14px;">
+      <h2 style="margin: 0; font-weight: 500; font-size: 34px; line-height: 1; letter-spacing: -0.035em;">Your quote, <span style="font-family: Newsreader, serif; font-style: italic; font-weight: 400; color: #FFC531;">in 24 hours.</span></h2>
+      <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #C9C6BF;">A real answer from the team that would animate it.</p>
+      <div style="margin-top: 10px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #C9C6BF;">
+        <span>— Free, no obligation</span>
+        <span>— Reply in 1 business day, US hours</span>
+        <span>— NDA on request · you own every file</span>
+        <span>— <strong style="color: #EDEBE6;">★ 5.0</strong> Google · 1,000+ films</span>
+      </div>
+    </div>
+  </aside>
+  <div style="padding: 44px; display: flex; flex-direction: column; border-left: 1px solid #26262A;">
+    <div style="display: flex; gap: 6px;">
+      <sc-for list="{{bars}}" as="b" hint-placeholder-count="3">
+        <div style="flex-grow: 1; height: 2px; background: {{b.color}};"></div>
+      </sc-for>
+    </div>
+    <p style="margin: 14px 0 0; font-size: 13px; color: #A9A6A0;">Step {{stepNo}} of 3</p>
+
+    <sc-if value="{{isStep1}}" hint-placeholder-val="{{ true }}">
+      <h3 style="margin: 12px 0 24px; font-size: 30px; font-weight: 500; letter-spacing: -0.03em;">What are we making?</h3>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;">
+        <sc-for list="{{services}}" as="s" hint-placeholder-count="6">
+          <button type="button" onClick="{{s.pick}}" style="text-align: left; padding: 18px 20px; border-radius: 10px; background: {{s.bg}}; border: 1px solid {{s.border}}; color: {{s.color}}; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; min-height: 58px;">{{s.label}}</button>
+        </sc-for>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isStep2}}" hint-placeholder-val="{{ false }}">
+      <h3 style="margin: 12px 0 24px; font-size: 30px; font-weight: 500; letter-spacing: -0.03em;">Length and budget</h3>
+      <p style="margin: 0 0 10px; font-size: 14px; color: #A9A6A0;">Film length</p>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+        <sc-for list="{{lengths}}" as="l" hint-placeholder-count="4">
+          <button type="button" onClick="{{l.pick}}" style="padding: 12px 18px; border-radius: 999px; background: {{l.bg}}; border: 1px solid {{l.border}}; color: {{l.color}}; font: inherit; font-size: 15px; font-weight: 500; cursor: pointer; min-height: 46px;">{{l.label}}</button>
+        </sc-for>
+      </div>
+      <p style="margin: 24px 0 10px; font-size: 14px; color: #A9A6A0;">Budget (USD)</p>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+        <sc-for list="{{budgets}}" as="bu" hint-placeholder-count="5">
+          <button type="button" onClick="{{bu.pick}}" style="padding: 12px 18px; border-radius: 999px; background: {{bu.bg}}; border: 1px solid {{bu.border}}; color: {{bu.color}}; font: inherit; font-size: 15px; font-weight: 500; cursor: pointer; min-height: 46px;">{{bu.label}}</button>
+        </sc-for>
+      </div>
+      <label for="deadline" style="display: block; margin: 24px 0 10px; font-size: 14px; color: #A9A6A0;">Deadline (optional)</label>
+      <input id="deadline" type="text" placeholder="e.g. mid-December launch" style="width: 100%; box-sizing: border-box; padding: 14px 0; border: none; border-bottom: 1px solid #4A4A4F; background: transparent; color: #EDEBE6; font: inherit; font-size: 16px;">
+    </sc-if>
+
+    <sc-if value="{{isStep3}}" hint-placeholder-val="{{ false }}">
+      <h3 style="margin: 12px 0 24px; font-size: 30px; font-weight: 500; letter-spacing: -0.03em;">Where should we send it?</h3>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px;">
+        <div><label for="n" style="display: block; font-size: 13px; color: #A9A6A0;">Name</label><input id="n" type="text" style="width: 100%; box-sizing: border-box; padding: 12px 0; border: none; border-bottom: 1px solid #4A4A4F; background: transparent; color: #EDEBE6; font: inherit; font-size: 16px;"></div>
+        <div><label for="e" style="display: block; font-size: 13px; color: #A9A6A0;">Work email</label><input id="e" type="email" style="width: 100%; box-sizing: border-box; padding: 12px 0; border: none; border-bottom: 1px solid #4A4A4F; background: transparent; color: #EDEBE6; font: inherit; font-size: 16px;"></div>
+        <div><label for="c" style="display: block; font-size: 13px; color: #A9A6A0;">Company</label><input id="c" type="text" style="width: 100%; box-sizing: border-box; padding: 12px 0; border: none; border-bottom: 1px solid #4A4A4F; background: transparent; color: #EDEBE6; font: inherit; font-size: 16px;"></div>
+        <div><label for="p" style="display: block; font-size: 13px; color: #A9A6A0;">Phone (optional)</label><input id="p" type="tel" style="width: 100%; box-sizing: border-box; padding: 12px 0; border: none; border-bottom: 1px solid #4A4A4F; background: transparent; color: #EDEBE6; font: inherit; font-size: 16px;"></div>
+      </div>
+      <label for="m" style="display: block; margin-top: 24px; font-size: 13px; color: #A9A6A0;">Tell us about the story (optional)</label>
+      <textarea id="m" rows="2" style="width: 100%; box-sizing: border-box; padding: 12px 0; border: none; border-bottom: 1px solid #4A4A4F; background: transparent; color: #EDEBE6; font: inherit; font-size: 16px; resize: none;"></textarea>
+    </sc-if>
+
+    <sc-if value="{{isDone}}" hint-placeholder-val="{{ false }}">
+      <h3 style="margin: 12px 0 12px; font-size: 34px; font-weight: 500; letter-spacing: -0.03em;">Thank you. <span style="font-family: Newsreader, serif; font-style: italic; font-weight: 400; color: #FFC531;">It's on its way.</span></h3>
+      <p style="margin: 0 0 22px; font-size: 16px; line-height: 1.6; color: #A9A6A0;">Want it faster? Pick a time and walk the team through your story.</p>
+      <div style="height: 250px; border-radius: 10px; border: 1px dashed #4A4A4F; display: flex; align-items: center; justify-content: center; color: #77746E; font-size: 14px;">[Calendly booking embed]</div>
+    </sc-if>
+
+    <div style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 16px;">
+      <sc-if value="{{showBack}}" hint-placeholder-val="{{ false }}">
+        <button type="button" onClick="{{back}}" style="padding: 14px 22px; border-radius: 999px; border: 1px solid #4A4A4F; background: transparent; color: #EDEBE6; font: inherit; cursor: pointer; min-height: 48px;">Back</button>
+      </sc-if>
+      <span style="flex-grow: 1; font-size: 12px; color: #77746E;">Spam-protected · <a href="#">Privacy</a></span>
+      <sc-if value="{{showNext}}" hint-placeholder-val="{{ true }}">
+        <button type="button" onClick="{{next}}" style="padding: 15px 28px; border-radius: 999px; border: none; background: #FFC531; color: #0B0B0C; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer; min-height: 48px;">{{nextLabel}}</button>
+      </sc-if>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":880,"height":760}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { step: 1, service: 'Anime animation', length: '60s', budget: '$5–10k' }; }
+  chips(list, key) {
+    return list.map((label) => {
+      const on = this.state[key] === label;
+      return { label, bg: on ? '#EDEBE6' : 'transparent', border: on ? '#EDEBE6' : '#3A3A3F', color: on ? '#0B0B0C' : '#EDEBE6', pick: () => this.setState({ [key]: label }) };
+    });
+  }
+  renderVals() {
+    const s = this.state.step;
+    return {
+      stepNo: Math.min(s, 3),
+      isStep1: s === 1, isStep2: s === 2, isStep3: s === 3, isDone: s === 4,
+      bars: [1, 2, 3].map((i) => ({ color: i <= s ? '#FFC531' : '#2E2E33' })),
+      services: this.chips(['Anime animation', 'Explainer video', 'SaaS product film', 'Healthcare film', '2D / motion graphics', 'Not sure yet'], 'service'),
+      lengths: this.chips(['30s', '60s', '90s', '2 min+'], 'length'),
+      budgets: this.chips(['Under $2.5k', '$2.5–5k', '$5–10k', '$10–25k', '$25k+'], 'budget'),
+      showBack: s > 1 && s < 4, showNext: s < 4,
+      nextLabel: s === 3 ? 'Get my quote' : 'Continue',
+      next: () => this.setState({ step: s + 1 }),
+      back: () => this.setState({ step: s - 1 })
+    };
+  }
+}
+</script>
+</body>
+</html>

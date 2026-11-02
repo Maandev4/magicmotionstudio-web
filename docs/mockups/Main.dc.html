@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Magic Motion Studio — Homepage</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@1,6..72,400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#121214}a:hover{color:#D81B6A}
+@keyframes mmsUp{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+@keyframes mmsDown{from{transform:translateY(-50%)}to{transform:translateY(0)}}
+@keyframes mmsLeft{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.mms-col-up{animation:mmsUp 38s linear infinite}
+.mms-col-down{animation:mmsDown 44s linear infinite}
+.mms-marquee{animation:mmsLeft 40s linear infinite}
+.mms-col-up:hover,.mms-col-down:hover,.mms-marquee:hover{animation-play-state:paused}
+@media (prefers-reduced-motion: reduce){.mms-col-up,.mms-col-down,.mms-marquee{animation:none}}
+</style>
+</helmet>
+<div style="background: #FFFFFF; color: #121214; font-family: 'Hanken Grotesk', system-ui, sans-serif; overflow: hidden;">
+
+  <div style="position: sticky; top: 16px; z-index: 10; display: flex; justify-content: center; padding: 16px 16px 0;">
+    <nav aria-label="Main" style="display: flex; align-items: center; gap: 8px; padding: 8px 8px 8px 20px; border-radius: 999px; background: rgba(255,255,255,0.9); border: 1px solid #E7E5E0; box-shadow: 0 8px 30px rgba(18,18,20,0.08); flex-wrap: wrap;">
+      <a href="#" aria-label="Magic Motion Studio home" style="margin-right: 16px;"><img src="/_blob/089a096886043c50b21b47acd495046b" alt="Magic Motion Studio" style="height: 26px; width: auto; display: block;"></a>
+      <a href="#work" style="text-decoration: none; font-size: 14px; padding: 10px 12px;">Work</a>
+      <a href="#" style="text-decoration: none; font-size: 14px; padding: 10px 12px;">Explainers</a>
+      <a href="#" style="text-decoration: none; font-size: 14px; padding: 10px 12px;">Anime</a>
+      <a href="#" style="text-decoration: none; font-size: 14px; padding: 10px 12px;">Industries</a>
+      <a href="#" style="text-decoration: none; font-size: 14px; padding: 10px 12px;">Pricing</a>
+      <a href="#book" style="text-decoration: none; font-size: 14px; font-weight: 600; padding: 11px 18px; border-radius: 999px; background: #121214; color: #FFFFFF; margin-left: 8px;">Book a call</a>
+    </nav>
+  </div>
+
+  <section style="position: relative; max-width: 1400px; margin: 0 auto; padding: 24px 32px 0; display: flex; flex-wrap: wrap; gap: 32px; align-items: stretch; min-height: 760px;">
+    <div style="position: relative; flex: 1 1 520px; min-width: 0; border-radius: 28px; padding: 64px 56px; display: flex; flex-direction: column; justify-content: center; gap: 28px; background: radial-gradient(110% 75% at 15% 115%, rgba(255,197,49,0.45) 0%, rgba(255,61,139,0.22) 38%, rgba(255,255,255,0) 72%), #FAF9F7; border: 1px solid #EEECE7;">
+      <span style="align-self: flex-start; font-size: 13px; font-weight: 500; padding: 7px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E7E5E0; color: #4A4850;">Explainer &amp; anime studio · serving US brands</span>
+      <h1 style="margin: 0; font-weight: 600; font-size: clamp(46px, 5vw, 76px); line-height: 1; letter-spacing: -0.04em;">We create <span style="color: #FF3D8B;">motion</span> and animation <span style="font-family: Newsreader, serif; font-style: italic; font-weight: 400;">that converts.</span></h1>
+      <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #55535B; max-width: 46ch;">Explainer videos, anime and product films that turn SaaS, fintech, healthcare and public-sector audiences into sign-ups and sales.</p>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+        <a href="#book" style="text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 26px; border-radius: 999px; background: #FFC531; color: #121214;">Get a price in 24h</a>
+        <a href="#work" style="text-decoration: none; font-weight: 500; font-size: 16px; padding: 15px 24px; border-radius: 999px; background: #FFFFFF; border: 1px solid #D9D6D0;">▶ Watch the reel</a>
+      </div>
+      <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 14px; color: #55535B;">
+        <span style="color: #E8A600; letter-spacing: 2px;">★★★★★</span><span><strong style="color: #121214;">5.0</strong> on Google</span><span style="color: #D9D6D0;">|</span><span><strong style="color: #121214;">1,000+</strong> videos delivered</span><span style="color: #D9D6D0;">|</span><span>From <strong style="color: #121214;">$2,500</strong></span>
+      </div>
+    </div>
+    <div aria-label="Recent work" style="flex: 1 1 560px; min-width: 0; height: 760px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; overflow: hidden; border-radius: 28px;">
+      <div style="overflow: hidden;">
+        <div class="mms-col-up" style="display: flex; flex-direction: column; gap: 14px;">
+          <sc-for list="{{col1}}" as="t" hint-placeholder-count="8">
+            <div style="position: relative; border-radius: 18px; overflow: hidden; aspect-ratio: {{t.ratio}}; background: {{t.bg}}; border: 1px solid #EEECE7; display: flex; flex-direction: column; justify-content: flex-end; padding: 18px; box-sizing: border-box;">
+              <sc-if value="{{t.img}}" hint-placeholder-val="{{ true }}"><img src="{{t.img}}" alt="{{t.alt}}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: {{t.pos}};"></sc-if>
+              <span style="position: relative; font-size: {{t.size}}; font-weight: 600; letter-spacing: -0.03em; line-height: 1; color: {{t.fg}};">{{t.big}}</span>
+              <span style="position: relative; margin-top: 6px; font-size: 13px; color: {{t.sub}};">{{t.label}}</span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      <div style="overflow: hidden;">
+        <div class="mms-col-down" style="display: flex; flex-direction: column; gap: 14px;">
+          <sc-for list="{{col2}}" as="t" hint-placeholder-count="8">
+            <div style="position: relative; border-radius: 18px; overflow: hidden; aspect-ratio: {{t.ratio}}; background: {{t.bg}}; border: 1px solid #EEECE7; display: flex; flex-direction: column; justify-content: flex-end; padding: 18px; box-sizing: border-box;">
+              <sc-if value="{{t.img}}" hint-placeholder-val="{{ true }}"><img src="{{t.img}}" alt="{{t.alt}}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: {{t.pos}};"></sc-if>
+              <span style="position: relative; font-size: {{t.size}}; font-weight: 600; letter-spacing: -0.03em; line-height: 1; color: {{t.fg}};">{{t.big}}</span>
+              <span style="position: relative; margin-top: 6px; font-size: 13px; color: {{t.sub}};">{{t.label}}</span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      <div style="overflow: hidden;">
+        <div class="mms-col-up" style="display: flex; flex-direction: column; gap: 14px; animation-duration: 52s;">
+          <sc-for list="{{col3}}" as="t" hint-placeholder-count="8">
+            <div style="position: relative; border-radius: 18px; overflow: hidden; aspect-ratio: {{t.ratio}}; background: {{t.bg}}; border: 1px solid #EEECE7; display: flex; flex-direction: column; justify-content: flex-end; padding: 18px; box-sizing: border-box;">
+              <sc-if value="{{t.img}}" hint-placeholder-val="{{ true }}"><img src="{{t.img}}" alt="{{t.alt}}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: {{t.pos}};"></sc-if>
+              <span style="position: relative; font-size: {{t.size}}; font-weight: 600; letter-spacing: -0.03em; line-height: 1; color: {{t.fg}};">{{t.big}}</span>
+              <span style="position: relative; margin-top: 6px; font-size: 13px; color: {{t.sub}};">{{t.label}}</span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1400px; margin: 0 auto; padding: 96px 32px 0; text-align: center;">
+    <p style="margin: 0; font-size: clamp(22px, 2.2vw, 30px); letter-spacing: -0.02em; color: #3A3840;">Trusted by startups, studios and public-health teams</p>
+    <div style="margin-top: 36px; overflow: hidden; border-top: 1px solid #EEECE7; border-bottom: 1px solid #EEECE7;">
+      <div class="mms-marquee" style="display: flex; width: max-content;">
+        <sc-for list="{{logos}}" as="l" hint-placeholder-count="12">
+          <div style="width: 220px; height: 120px; display: flex; align-items: center; justify-content: center; border-right: 1px solid #EEECE7; color: #9A979F; font-size: 15px; font-weight: 600; letter-spacing: 0.04em;">{{l}}</div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" style="max-width: 1400px; margin: 0 auto; padding: 140px 32px 0;">
+    <h2 style="margin: 0 auto; text-align: center; font-weight: 600; font-size: clamp(34px, 3.6vw, 54px); letter-spacing: -0.035em; line-height: 1.05; max-width: 18ch;">Videos that did a job, <span style="font-family: Newsreader, serif; font-style: italic; font-weight: 400; color: #FF3D8B;">not just looked good.</span></h2>
+    <div style="margin-top: 64px; display: flex; flex-direction: column; gap: 20px;">
+      <sc-for list="{{cases}}" as="c" hint-placeholder-count="3">
+        <div style="display: grid; grid-template-columns: 300px minmax(0, 1fr) 320px; gap: 20px; align-items: stretch;">
+          <div style="display: flex; flex-direction: column; gap: 14px; padding: 8px 0;">
+            <span style="font-size: 13px; color: #7A7781;">{{c.tag}}</span>
+            <h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em;">{{c.headline}}</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #55535B;">{{c.story}}</p>
+            <div style="margin-top: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;">
+              <div style="border: 1px solid #E7E5E0; border-radius: 14px; padding: 14px; text-align: center; background: #FAF9F7;"><div style="font-size: 22px; font-weight: 600;">{{c.m1}}</div><div style="font-size: 12px; color: #7A7781;">{{c.m1l}}</div></div>
+              <div style="border: 1px solid #E7E5E0; border-radius: 14px; padding: 14px; text-align: center; background: #FAF9F7;"><div style="font-size: 22px; font-weight: 600;">{{c.m2}}</div><div style="font-size: 12px; color: #7A7781;">{{c.m2l}}</div></div>
+            </div>
+          </div>
+          <a href="#" aria-label="Play {{c.client}} video" style="position: relative; display: block; border-radius: 20px; overflow: hidden; aspect-ratio: 16 / 9; border: 1px solid #EEECE7;">
+            <img src="{{c.img}}" alt="{{c.alt}}" style="width: 100%; height: 100%; object-fit: cover; object-position: {{c.pos}}; display: block;">
+            <span style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 76px; height: 76px; border-radius: 999px; background: rgba(255,255,255,0.95); color: #121214; display: flex; align-items: center; justify-content: center; font-size: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.15);">▶</span>
+          </a>
+          <div style="border-radius: 20px; padding: 26px; background: {{c.cardBg}}; border: 1px solid #EEECE7; display: flex; flex-direction: column; gap: 18px;">
+            <span style="font-size: 20px; font-weight: 600;">{{c.client}}</span>
+            <p style="margin: 0; font-size: 17px; line-height: 1.45;">“{{c.quote}}”</p>
+            <span style="font-size: 13px; color: #55535B;">{{c.who}}</span>
+            <a href="#" style="margin-top: auto; text-align: center; text-decoration: none; font-weight: 600; font-size: 15px; padding: 14px; border-radius: 999px; background: #121214; color: #FFFFFF;">Read case study</a>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="max-width: 1400px; margin: 0 auto; padding: 140px 32px 0;">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap;">
+      <h2 style="margin: 0; font-weight: 600; font-size: clamp(34px, 3.6vw, 54px); letter-spacing: -0.035em;">Pick a style. <span style="font-family: Newsreader, serif; font-style: italic; font-weight: 400; color: #FF3D8B;">See it moving.</span></h2>
+      <div role="group" aria-label="Filter work" style="display: flex; gap: 8px; flex-wrap: wrap;">
+        <sc-for list="{{filters}}" as="f" hint-placeholder-count="6">
+          <button type="button" onClick="{{f.pick}}" style="padding: 10px 18px; border-radius: 999px; border: 1px solid {{f.border}}; background: {{f.bg}}; color: {{f.color}}; font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; min-height: 44px;">{{f.label}}</button>
+        </sc-for>
+      </div>
+    </div>
+    <div style="margin-top: 36px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px;">
+      <sc-for list="{{work}}" as="w" hint-placeholder-count="6">
+        <a href="#" style="text-decoration: none; color: #121214;">
+          <div style="position: relative; aspect-ratio: 4 / 3; border-radius: 18px; overflow: hidden; border: 1px solid #EEECE7;">
+            <img src="{{w.img}}" alt="{{w.alt}}" style="width: 100%; height: 100%; object-fit: cover; object-position: {{w.pos}}; display: block;">
+            <span style="position: absolute; left: 14px; top: 14px; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #FFFFFF; color: #121214;">{{w.tag}}</span>
+          </div>
+          <div style="margin-top: 14px; display: flex; justify-content: space-between; font-size: 17px;"><span style="font-weight: 600;">{{w.title}}</span><span style="color: #7A7781;">→</span></div>
+        </a>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="max-width: 1400px; margin: 0 auto; padding: 140px 32px 0;">
+    <h2 style="margin: 0 auto; text-align: center; font-weight: 600; font-size: clamp(34px, 3.6vw, 54px); letter-spacing: -0.035em; line-height: 1.05;">Need animation?<br><span style="font-family: Newsreader, serif; font-style: italic; font-weight: 400; color: #FF3D8B;">Don't build a team.</span></h2>
+    <div style="margin-top: 56px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px;">
+      <div style="border-radius: 20px; padding: 28px; background: radial-gradient(120% 70% at 50% 120%, rgba(255,197,49,0.55), rgba(255,61,139,0.15) 45%, rgba(255,255,255,0) 75%), #FFFFFF; border: 2px solid #121214; display: flex; flex-direction: column; gap: 14px;">
+        <img src="/_blob/089a096886043c50b21b47acd495046b" alt="Magic Motion Studio" style="height: 30px; width: auto; align-self: flex-start;">
+        <sc-for list="{{usPros}}" as="p" hint-placeholder-count="5"><div style="display: flex; gap: 10px; font-size: 15px;"><span aria-hidden="true" style="color: #D81B6A; font-weight: 700;">✓</span><span>{{p}}</span></div></sc-for>
+      </div>
+      <sc-for list="{{alts}}" as="a" hint-placeholder-count="3">
+        <div style="border-radius: 20px; padding: 28px; border: 1px solid #E7E5E0; background: #FAF9F7; display: flex; flex-direction: column; gap: 14px;">
+          <span style="font-size: 18px; font-weight: 600;">{{a.name}}</span>
+          <span style="font-size: 14px; color: #7A7781;">{{a.sum}}</span>
+          <sc-for list="{{a.items}}" as="i" hint-placeholder-count="4"><div style="display: flex; gap: 10px; font-size: 15px; color: #55535B;"><span aria-hidden="true" style="color: {{i.color}}; font-weight: 700;">{{i.mark}}</span><span>{{i.text}}</span></div></sc-for>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="max-width: 1400px; margin: 0 auto; padding: 140px 32px 0;">
+    <h2 style="margin: 0 0 40px; font-weight: 600; font-size: clamp(34px, 3.6vw, 54px); letter-spacing: -0.035em;">Brief to final cut in <span style="font-family: Newsreader, serif; font-style: italic; font-weight: 400; color: #FF3D8B;">3–4 weeks.</span></h2>
+    <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px;">
+      <sc-for list="{{steps}}" as="s" hint-placeholder-count="4">
+        <div style="border-radius: 20px; padding: 26px; border: 1px solid #EEECE7; background: {{s.bg}};">
+          <div style="display: flex; justify-content: space-between; font-size: 13px; color: #55535B;"><span>{{s.n}}</span><span>{{s.time}}</span></div>
+          <h3 style="margin: 40px 0 10px; font-size: 22px; font-weight: 600;">{{s.title}}</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #55535B;">{{s.body}}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section id="book" style="max-width: 1400px; margin: 0 auto; padding: 140px 32px 0;">
+    <div style="border-radius: 28px; padding: 64px; background: radial-gradient(80% 70% at 50% 120%, rgba(255,197,49,0.6) 0%, rgba(255,61,139,0.25) 42%, rgba(255,255,255,0) 78%), #FAF9F7; border: 1px solid #EEECE7;">
+      <h2 style="margin: 0; text-align: center; font-weight: 600; font-size: clamp(36px, 4vw, 60px); letter-spacing: -0.04em;">Let's make <span style="font-family: Newsreader, serif; font-style: italic; font-weight: 400; color: #FF3D8B;">yours.</span></h2>
+      <p style="margin: 14px 0 0; text-align: center; font-size: 17px; color: #55535B;">Two ways in. Both free, no obligation, reply within 1 business day (US hours).</p>
+      <div style="margin-top: 44px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px;">
+        <form style="border-radius: 20px; padding: 32px; background: #FFFFFF; border: 1px solid #E7E5E0; box-shadow: 0 20px 50px rgba(18,18,20,0.07); display: flex; flex-direction: column; gap: 18px;">
+          <span style="font-size: 20px; font-weight: 600;">Get a price in 24h</span>
+          <div role="group" aria-label="What do you need" style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <sc-for list="{{needs}}" as="n" hint-placeholder-count="5">
+              <button type="button" onClick="{{n.pick}}" style="padding: 10px 16px; border-radius: 999px; border: 1px solid {{n.border}}; background: {{n.bg}}; color: {{n.color}}; font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; min-height: 44px;">{{n.label}}</button>
+            </sc-for>
+          </div>
+          <label for="qn" style="font-size: 13px; color: #7A7781;">Name</label>
+          <input id="qn" type="text" style="margin-top: -12px; padding: 12px 0; border: none; border-bottom: 1px solid #D9D6D0; background: transparent; color: #121214; font: inherit; font-size: 16px;">
+          <label for="qe" style="font-size: 13px; color: #7A7781;">Work email</label>
+          <input id="qe" type="email" style="margin-top: -12px; padding: 12px 0; border: none; border-bottom: 1px solid #D9D6D0; background: transparent; color: #121214; font: inherit; font-size: 16px;">
+          <button type="button" style="margin-top: 8px; padding: 16px; border-radius: 999px; border: none; background: #FFC531; color: #121214; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer;">Send — get my price</button>
+        </form>
+        <div style="border-radius: 20px; padding: 32px; background: #FFFFFF; border: 1px solid #E7E5E0; box-shadow: 0 20px 50px rgba(18,18,20,0.07); display: flex; flex-direction: column; gap: 14px;">
+          <span style="font-size: 20px; font-weight: 600;">Or book a 30-min call</span>
+          <span style="font-size: 14px; color: #7A7781;">Google Meet or Zoom · pick a time in your time zone</span>
+          <div style="margin-top: 6px; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; font-size: 13px; text-align: center; color: #7A7781;">
+            <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
+            <sc-for list="{{days}}" as="d" hint-placeholder-count="35"><span style="padding: 9px 0; border-radius: 10px; background: {{d.bg}}; color: {{d.color}}; font-weight: {{d.w}};">{{d.n}}</span></sc-for>
+          </div>
+          <span style="margin-top: auto; font-size: 12px; color: #9A979F;">Live Calendly embed on the real site</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1000px; margin: 0 auto; padding: 140px 32px 0;">
+    <h2 style="margin: 0 0 32px; text-align: center; font-weight: 600; font-size: clamp(34px, 3.6vw, 54px); letter-spacing: -0.035em;">Questions, answered</h2>
+    <div style="display: flex; flex-direction: column; gap: 12px;">
+      <sc-for list="{{faqs}}" as="f" hint-placeholder-count="5">
+        <details style="border-radius: 16px; border: 1px solid #EEECE7; padding: 22px 26px; background: #FAF9F7;">
+          <summary style="cursor: pointer; font-size: 19px; font-weight: 500; list-style: none; display: flex; justify-content: space-between; gap: 20px;">{{f.q}}<span aria-hidden="true" style="color: #7A7781;">+</span></summary>
+          <p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #55535B;">{{f.a}}</p>
+        </details>
+      </sc-for>
+    </div>
+  </section>
+
+  <footer style="margin-top: 140px; background: #121214; color: #C9C6CE;">
+    <div style="max-width: 1400px; margin: 0 auto; padding: 64px 32px; display: grid; grid-template-columns: 1.4fr repeat(4, minmax(0, 1fr)); gap: 24px; font-size: 15px;">
+      <div style="display: flex; flex-direction: column; gap: 12px;"><img src="/_blob/d81e431eb85bc27be8d8d3e139c8e7c0" alt="Magic Motion Studio" style="height: 34px; width: auto; align-self: flex-start;"><span>info@magicmotionstudio.com</span><span>[US phone]</span><span>[US business address]</span><span style="margin-top: 8px; color: #FFFFFF;"><span style="color: #FFC531;">★★★★★</span> 5.0 on Google · [Clutch badge]</span></div>
+      <div style="display: flex; flex-direction: column; gap: 10px;"><span style="color: #FFFFFF;">Explainers</span><span>SaaS</span><span>Fintech</span><span>Healthcare</span><span>Government</span><span>Startups</span></div>
+      <div style="display: flex; flex-direction: column; gap: 10px;"><span style="color: #FFFFFF;">Anime</span><span>Brand campaigns</span><span>Pilots &amp; series</span><span>Openings &amp; MVs</span><span>VTuber</span></div>
+      <div style="display: flex; flex-direction: column; gap: 10px;"><span style="color: #FFFFFF;">US cities</span><span>New York</span><span>Los Angeles</span><span>San Francisco</span><span>Chicago · more</span></div>
+      <div style="display: flex; flex-direction: column; gap: 10px;"><span style="color: #FFFFFF;">Studio</span><span>Case studies</span><span>Pricing</span><span>About</span><span>Blog</span></div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6200}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { filter: 'All', need: 'Explainer' }; }
+  renderVals() {
+    const IMG = {
+      fight: '/_blob/7c925923dee13fcc40d45c03a570ba30', warrior: '/_blob/dcb06ac94a98897198f8d9aadf663abc',
+      drive: '/_blob/3f25d96c597271ea638af9d709bff1f1', bitzer: '/_blob/34459e4a78c41b35756f865c559e245d',
+      edu: '/_blob/98e27ebf00a3aa3c43c311cc0d289c34'
+    };
+    const pic = (img, alt, pos, ratio) => ({ img, alt, pos, ratio, bg: '#FAF9F7', big: '', label: '', fg: '#121214', sub: '#121214', size: '0px' });
+    const stat = (big, label, bg, fg, sub, ratio) => ({ img: '', alt: '', pos: '', ratio, bg, big, label, fg, sub, size: '44px' });
+    const c1 = [pic(IMG.warrior, 'Anime warrior frame', '50% 30%', '4 / 5'), stat('1,000+', 'videos delivered', '#FFC531', '#121214', '#5A4300', '1 / 1'), pic(IMG.bitzer, 'Bitzer AG explainer frame', '30% 50%', '4 / 5'), pic(IMG.edu, 'Education explainer frame', '70% 50%', '1 / 1')];
+    const c2 = [pic(IMG.drive, 'Noir driving scene', '72% 50%', '3 / 4'), stat('3–4 wks', 'brief to final cut', '#F3F1EC', '#121214', '#55535B', '1 / 1'), pic(IMG.fight, 'Anime arena fight', '50% 50%', '4 / 5'), stat('5.0 ★', 'Google rating', '#FF3D8B', '#FFFFFF', '#FFE3EE', '1 / 1')];
+    const c3 = [pic(IMG.edu, 'Explainer character frame', '80% 60%', '4 / 5'), pic(IMG.fight, 'Anime action frame', '30% 60%', '1 / 1'), stat('20+', 'voiceover languages', '#FFF3D1', '#121214', '#55535B', '1 / 1'), pic(IMG.warrior, 'Anime character design', '60% 50%', '3 / 4')];
+    const chip = (label, on, pick) => ({ label, pick, bg: on ? '#121214' : '#FFFFFF', border: on ? '#121214' : '#D9D6D0', color: on ? '#FFFFFF' : '#121214' });
+    const all = [
+      { title: 'BitBrawl', tag: 'Anime', img: IMG.fight, alt: 'BitBrawl anime', pos: '50% 50%' },
+      { title: 'Bitzer AG', tag: 'Explainer', img: IMG.bitzer, alt: 'Bitzer AG explainer', pos: '30% 50%' },
+      { title: 'Night Drive', tag: '2D', img: IMG.drive, alt: 'Night Drive', pos: '70% 50%' },
+      { title: 'Enter Tech', tag: 'Explainer', img: IMG.edu, alt: 'Enter Tech education series', pos: '60% 50%' },
+      { title: 'BitBrawl: Heroine', tag: 'Anime', img: IMG.warrior, alt: 'Anime heroine', pos: '50% 30%' },
+      { title: '[SaaS project]', tag: 'SaaS', img: IMG.bitzer, alt: 'SaaS explainer', pos: '80% 50%' }
+    ];
+    const s = this.state;
+    const tagList = ['All', 'Explainer', 'Anime', 'SaaS', 'Healthcare', '2D'];
+    const days = [];
+    for (let i = 0; i < 35; i++) { const n = i - 3; const ok = n > 0 && n <= 31; const pickDay = n === 12; const open = ok && i % 7 !== 0 && i % 7 !== 6; days.push({ n: ok ? String(n) : '', bg: pickDay ? '#FFC531' : (open ? '#FFF0F6' : 'transparent'), color: pickDay ? '#121214' : (open ? '#B0124F' : '#9A979F'), w: pickDay || open ? '600' : '400' }); }
+    const logo = ['[CLIENT]', '[CLIENT]', '[CLIENT]', '[CDPH — once approved]', '[CLIENT]', '[CLIENT]', '[CLIENT]', '[CLIENT]', '[CLIENT]', '[CLIENT]', '[CLIENT]', '[CLIENT]'];
+    return {
+      col1: c1.concat(c1), col2: c2.concat(c2), col3: c3.concat(c3),
+      logos: logo.concat(logo),
+      cases: [
+        { client: 'BitBrawl', tag: 'Anime · Entertainment', headline: '[Result headline, e.g. a launch trailer that built a waitlist]', story: '[Two lines: what they needed and what the film did.]', m1: '[0]', m1l: '[metric]', m2: '[0]', m2l: '[metric]', img: IMG.fight, alt: 'BitBrawl anime fight', pos: '50% 50%', quote: '[Approved client quote]', who: '[Name, title]', cardBg: '#FFF0F6' },
+        { client: 'Bitzer AG', tag: 'Explainer · Home services', headline: '[Result headline]', story: '[What the explainer had to communicate and the outcome.]', m1: '[0]', m1l: '[metric]', m2: '[0]', m2l: '[metric]', img: IMG.bitzer, alt: 'Bitzer AG explainer', pos: '50% 40%', quote: '[Approved client quote]', who: '[Name, title]', cardBg: '#FFF6DB' },
+        { client: 'Enter Tech', tag: 'Explainer series · Education', headline: '[Result headline]', story: '[Series scope and how it was used.]', m1: '[0]', m1l: '[metric]', m2: '[0]', m2l: '[metric]', img: IMG.edu, alt: 'Enter Tech education series', pos: '50% 50%', quote: '[Approved client quote]', who: '[Name, title]', cardBg: '#F3F1EC' }
+      ],
+      filters: tagList.map((t) => chip(t, s.filter === t, () => this.setState({ filter: t }))),
+      work: s.filter === 'All' ? all : all.filter((w) => w.tag === s.filter),
+      usPros: ['Script, art, voice, animation, sound in house', 'Fixed, published pricing', '3–4 week delivery', 'Anime + explainer specialists', 'You own every file'],
+      alts: [
+        { name: 'In-house team', sum: 'Deep product knowledge, slow to scale.', items: [{ mark: '+', color: '#1E9E62', text: 'Knows your product' }, { mark: '−', color: '#D93636', text: 'Hiring takes months' }, { mark: '−', color: '#D93636', text: 'Salaries + software' }, { mark: '−', color: '#D93636', text: 'One or two styles' }] },
+        { name: 'Freelancers', sum: 'Affordable, but inconsistent.', items: [{ mark: '+', color: '#1E9E62', text: 'Lower cost' }, { mark: '−', color: '#D93636', text: 'Quality varies' }, { mark: '−', color: '#D93636', text: 'You manage everything' }, { mark: '−', color: '#D93636', text: 'Availability risk' }] },
+        { name: 'Large agencies', sum: 'Great work, big retainers.', items: [{ mark: '+', color: '#1E9E62', text: 'High creative bar' }, { mark: '−', color: '#D93636', text: '6–12 week timelines' }, { mark: '−', color: '#D93636', text: 'Quote walls' }, { mark: '−', color: '#D93636', text: 'Premium pricing' }] }
+      ],
+      steps: [
+        { n: '01', time: 'Week 1', title: 'Strategy & script', body: 'One audience, one message, one action. You approve the script.', bg: '#FFF6DB' },
+        { n: '02', time: 'Week 1–2', title: 'Style & storyboard', body: 'Style frames and every scene boarded; pick a US voice.', bg: '#FFF0F6' },
+        { n: '03', time: 'Week 2–3', title: 'Animation', body: 'Toon Boom Harmony and After Effects, reviewed scene by scene.', bg: '#FFF6DB' },
+        { n: '04', time: 'Week 3–4', title: 'Sound & delivery', body: '16:9, 1:1, 9:16 the same day. Full commercial rights.', bg: '#FFF0F6' }
+      ],
+      needs: ['Explainer', 'Anime', 'SaaS demo', 'Healthcare', 'Not sure'].map((t) => chip(t, s.need === t, () => this.setState({ need: t }))),
+      days,
+      faqs: [
+        { q: 'How much does an explainer video cost?', a: 'Packages start at $2,500 for a 60-second explainer. [Link to pricing and estimator.]' },
+        { q: 'How long does production take?', a: 'Most 60–90 second videos take 3–4 weeks from approved brief.' },
+        { q: 'Do you produce anime for brands?', a: 'Yes: frame-by-frame anime for campaigns, pilots, openings and music videos.' },
+        { q: 'Do I own the final video and characters?', a: 'Yes. Full commercial rights and source files transfer on payment.' },
+        { q: 'Do you work in US time zones?', a: '[Real working hours and how communication works.]' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
