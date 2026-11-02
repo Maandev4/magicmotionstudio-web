@@ -1,0 +1,36 @@
+
+> scaf@0.1.0 seo:baseline
+> tsx scripts/seo-baseline.ts
+
+crawled 25
+crawled 50
+crawled 75
+crawled 100
+crawled 125
+crawled 150
+crawled 175
+crawled 200
+crawled 225
+crawled 250
+crawled 275
+crawled 300
+crawled 325
+crawled 350
+crawled 375
+crawled 400
+crawled 425
+crawled 450
+crawled 475
+crawled 500
+crawled 525
+crawled 550
+crawled 575
+crawled 600
+crawled 625
+crawled 650
+crawled 675
+crawled 700
+crawled 725
+crawled 750
+crawled 775
+saved 785 URLs to baseline/live.json
