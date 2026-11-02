@@ -15,23 +15,23 @@
   "approach": "Frame-by-frame fight choreography, three character turnarounds, a complete arena environment and cinematic sound design.",
   "metrics": [
     {
-      "value": "1 min",
-      "label": "trailer + 10s and 15s teasers"
+      "value": "210K+",
+      "label": "views on X across 2 launch videos"
     },
     {
-      "value": "3",
-      "label": "character turnarounds"
+      "value": "1 min",
+      "label": "trailer + 10s and 15s teasers"
     }
   ],
   "facts": [
     "Frame-by-frame 2D fight animation",
-    "Full arena environment",
+    "3 character turnarounds, full arena environment",
     "Cinematic sound design"
   ],
   "video": {
     "youtube": "mxRJSxHpsD4",
-    "preview": "/video/bitbrawl-retake-10s-1-preview.mp4",
-    "poster": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+    "preview": "/video/bitbrawl-final-preview.mp4",
+    "poster": "/video/bitbrawl-final-poster.jpg",
     "durationISO": "PT1M",
     "uploadDate": "2026-06-03T09:28:13+00:00",
     "aspect": "16/9"

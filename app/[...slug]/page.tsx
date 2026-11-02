@@ -1,37 +1,31 @@
+import * as cheerio from "cheerio";
 import { notFound } from "next/navigation";
 import { allDocs, getDoc } from "@/lib/content";
 import { toMetadata } from "@/lib/seo";
-import { stripBlocked, stripH1Marker } from "@/lib/render";
+import { liveHtml, textOnly } from "@/lib/render";
 import { CaseStudy } from "@/components/CaseStudy";
 import { workByPath } from "@/lib/work";
 import { PortfolioGrid } from "@/components/PortfolioGrid";
 import { ServicePage } from "@/components/ServicePage";
 import { PostPage } from "@/components/PostPage";
+import { QuotePanel } from "@/components/QuotePanel";
+import site from "@/content/site.json";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return [...allDocs().keys()]
-    .filter((p) => p !== "/")
-    .map((p) => ({ slug: p.replace(/^\/|\/$/g, "").split("/") }));
+  return [...allDocs().keys()].filter((p) => p !== "/").map((p) => ({ slug: p.replace(/^\/|\/$/g, "").split("/") }));
 }
 
 const pathOf = (slug: string[]) => `/${slug.join("/")}/`;
+const words = (html: string) => cheerio.load(html, null, false).root().text().replace(/\s+/g, " ").trim().split(" ").filter(Boolean).length;
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ slug: string[] }>;
-}) {
+export async function generateMetadata({ params }: { params: Promise<{ slug: string[] }> }) {
   const doc = getDoc(pathOf((await params).slug));
   return doc ? toMetadata(doc) : {};
 }
 
-export default async function Page({
-  params,
-}: {
-  params: Promise<{ slug: string[] }>;
-}) {
+export default async function Page({ params }: { params: Promise<{ slug: string[] }> }) {
   const path = pathOf((await params).slug);
   const doc = getDoc(path);
   if (!doc) notFound();
@@ -40,31 +34,40 @@ export default async function Page({
   const grid = path === "/animation-portfolio/" || path === "/case-studies/";
   if (!grid && (doc.template === "service" || doc.template === "location")) return <ServicePage doc={doc} />;
   if (doc.template === "post") return <PostPage doc={doc} />;
-  // Generic template (Phase 4 rollout pending): live H1 + live sections, verbatim. Portfolio + case-study index add the grid.
-  return (
-    <>
-      {grid && (
+
+  // Near-empty sections (old modal shells, lone "✕") are dropped; text always survives.
+  const secs = doc.sections.map((s) => (grid ? textOnly(liveHtml(s.html)) : liveHtml(s.html))).filter((h) => words(h) >= 3);
+  if (grid) {
+    // Portfolio + case-study index: the filterable grid IS the gallery. Live text renders as a short intro / CTA band.
+    const [intro, ...rest] = secs;
+    return (
+      <>
         <header className="mx-auto max-w-[1360px] px-4 pt-8 sm:px-8">
-          <h1 className="text-[clamp(40px,5vw,76px)] font-semibold leading-[1] tracking-[-0.04em]">
-            {doc.h1}
-          </h1>
+          <h1 className="text-[clamp(40px,5vw,76px)] font-semibold leading-[1] tracking-[-0.04em]">{doc.h1}</h1>
+          {intro && <div className="cs-live grid-intro mt-6" dangerouslySetInnerHTML={{ __html: intro }} />}
         </header>
-      )}
-      {grid && <PortfolioGrid />}
-      <article className="mx-auto max-w-[900px] px-4 pt-8 sm:px-8">
-        {!grid && (
-          <h1 className="text-[clamp(36px,4.5vw,64px)] font-semibold leading-[1.02] tracking-[-0.035em]">
-            {doc.h1}
-          </h1>
-        )}
-        {doc.sections.map((s, i) => (
-          <div
-            key={i}
-            className="prose-live mt-8 text-[17px] leading-relaxed text-muted"
-            dangerouslySetInnerHTML={{ __html: stripBlocked(stripH1Marker(s.html)) }}
-          />
+        <PortfolioGrid />
+        {rest.map((h, i) => (
+          <section key={i} className="cs-live grid-outro mx-auto max-w-[1360px] px-4 pt-16 text-center sm:px-8" dangerouslySetInnerHTML={{ __html: h }} />
         ))}
-      </article>
-    </>
+        <section id="book" className="mx-auto max-w-[1360px] px-4 pt-20 sm:px-8">
+          <div className="glow-center rounded-[32px] border border-line px-5 py-14 sm:p-16">
+            <h2 className="text-center text-[clamp(34px,4vw,58px)] font-semibold tracking-[-0.04em]">
+              Let&apos;s make <span className="font-serif font-normal italic text-pink">yours.</span>
+            </h2>
+            <QuotePanel calendly={site.calendly} preselect="Not sure" />
+          </div>
+        </section>
+      </>
+    );
+  }
+  // Generic template (legal etc.; rollout pending): live H1 + live sections, verbatim.
+  return (
+    <article className="mx-auto max-w-[900px] px-4 pt-8 sm:px-8">
+      <h1 className="text-[clamp(36px,4.5vw,64px)] font-semibold leading-[1.02] tracking-[-0.035em]">{doc.h1}</h1>
+      {secs.map((h, i) => (
+        <div key={i} className="cs-live mt-8" dangerouslySetInnerHTML={{ __html: h }} />
+      ))}
+    </article>
   );
 }

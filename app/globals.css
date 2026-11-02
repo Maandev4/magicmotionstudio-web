@@ -139,3 +139,9 @@
 .post-body th { background: var(--color-panel); color: var(--color-ink); }
 .cs-live table { display: block; overflow-x: auto; }
 .cs-live svg { display: none; }
+/* Old stat lists rendered as tiles (homepage style). */
+.cs-live .stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin: 24px 0; padding: 0; list-style: none; }
+.cs-live .stat-row > .stat { border: 1px solid var(--color-line-2); border-radius: 16px; background: var(--color-panel); padding: 16px; color: var(--color-faint); font-size: 13px; line-height: 1.35; }
+.cs-live .stat-row > .stat > :first-child, .cs-live .stat-row > .stat strong { display: block; color: var(--color-ink); font-size: 24px; font-weight: 600; letter-spacing: -0.02em; }
+.grid-intro > div > div > :first-child:not(.stat-row) { font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-faint); }
+.grid-outro a { display: inline-flex; min-height: 48px; align-items: center; border-radius: 999px; background: var(--color-yellow); color: var(--color-ink) !important; padding: 0 24px; text-decoration: none; }

@@ -77,23 +77,22 @@
         "tag": "Anime · Gaming",
         "headline": "A game trailer with real anime action.",
         "story": "Frame-by-frame fight animation and teasers for a game launch.",
-        "video": "bitbrawl-retake-10s-1",
+        "video": "bitbrawl-final",
         "href": "/bitbrawl/",
         "tint": "yellow",
-        "poster": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
         "metrics": [
+          {
+            "value": "210K+",
+            "label": "views on X across 2 launch videos"
+          },
           {
             "value": "1 min",
             "label": "trailer + 10s and 15s teasers"
-          },
-          {
-            "value": "3",
-            "label": "character turnarounds"
           }
         ],
         "facts": [
           "Frame-by-frame 2D fight animation",
-          "Female warrior vs. alien adversary in a full arena environment",
+          "3 character turnarounds, full arena environment",
           "Cinematic sound design"
         ]
       },

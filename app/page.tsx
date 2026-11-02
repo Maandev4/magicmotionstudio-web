@@ -6,10 +6,11 @@ import site from "@/content/site.json";
 import copy from "@/content/copy/home.json";
 import { PreviewVideo } from "@/components/PreviewVideo";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
-import { WorkFilter, type WorkItem } from "@/components/home/WorkFilter";
+import { ResultsStack, type StackItem } from "@/components/home/ResultsStack";
+import { WorkTile } from "@/components/home/WorkTile";
+import { allWork } from "@/lib/work";
 import { QuotePanel } from "@/components/QuotePanel";
 import { StickyCta } from "@/components/StickyCta";
-import { Demo } from "@/components/Demo";
 import { stripHeldClaims } from "@/lib/render";
 import { ReviewCard } from "@/components/home/ReviewCard";
 
@@ -78,18 +79,29 @@ const Wrap = ({ id, children, className = "" }: { id?: string; children: React.R
 
 export default function Home() {
   const h = getHome();
-  const work: WorkItem[] = [
-    { title: "Larry N' Leonard", tag: "2D", href: "/larry-n-leonard-adult-animated-comedy-pilot/", img: `${U}/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg`, alt: "Larry N' Leonard adult animated sitcom characters" },
-    { title: "BitBrawl", tag: "Anime", href: "/bitbrawl/", img: `${U}/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg`, alt: "BitBrawl anime fight scene" },
-    ...h.work.items.map((w) => ({
-      ...w,
-      tag: /bee-?bot/i.test(w.title) ? "2D" : "Explainer",
-      // US visitors: Bitzer still without the burned-in German subtitles.
-      img: /bitzer/i.test(w.title) ? "/video/bitzer-ag-animated-explainer-video-final-magic-motion-studio-poster.jpg" : w.img,
-    })),
-    { title: "Japanese-style anime", tag: "Anime", href: "/work/japanese-style-anime/", img: "/work-assets/japanese-style-anime/still-2.jpg", alt: "Japanese-style anime character with a magic portal" },
-    { title: "3D character reel", tag: "3D", href: "/work/3d-character-animation-reel/", img: "/work-assets/3d-character-animation-reel/still-3.jpg", alt: "Stylized 3D general at his desk" },
-    { title: "Noir action short", tag: "2D", href: "/work/noir-action-animation/", img: "/video/noir-action-animation-poster.jpg", alt: "Noir action animation: muscle car at dusk" },
+  // Stack order (owner): BitBrawl, Larry, Bitzer, Bee-Bot, then the rest. 3D reel goes in the strip.
+  const order = ["bitbrawl", "larry-n-leonard", "bitzer-ag", "bee-bot", "enter-tech", "homes-by-westbay", "noir-action-animation", "young-lyre-animated-series", "character-animator-promo", "japanese-style-anime"];
+  const rows = Object.fromEntries(copy.results.rows.map((r) => [r.href, r]));
+  const stack: StackItem[] = order
+    .map((slug) => allWork().find((w) => w.slug === slug))
+    .filter((w) => w !== undefined)
+    .map((w) => ({
+      path: w.path,
+      title: w.title,
+      tag: rows[w.path]?.tag ?? w.tags.join(" · "),
+      headline: rows[w.path]?.headline ?? w.summary,
+      story: rows[w.path]?.story ?? w.approach ?? "",
+      poster: w.video.poster,
+      preview: w.video.preview,
+      metrics: w.metrics,
+      quote: w.quote,
+      facts: w.facts,
+    }));
+  const strip = [
+    { title: "3D character reel", href: "/work/3d-character-animation-reel/", img: "/work-assets/3d-character-animation-reel/still-3.jpg", alt: "Stylized 3D general at his desk", preview: "/video/3d-reel-final-preview.mp4", tag: "3D" },
+    { title: "Lobee Learning designs", href: "/animation-portfolio/", img: "/work-assets/lobee-learning/characters.jpg", alt: "Lobee Learning kids series character line-up", tag: "Style frames" },
+    { title: "Anime character design", href: "/anime-animation-studio/", img: `${U}/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg`, alt: "Anime female warrior character design", tag: "Anime" },
+    { title: "Young Lyre cast", href: "/work/young-lyre-animated-series/", img: "/work-assets/young-lyre-animated-series/h2-lion-character-design-color-2.jpg", alt: "Young Lyre lion character design", tag: "Character design" },
   ];
   // Held claim (owner, 2026-11-02): drop the FAQ paragraph citing "96%" until a source is confirmed.
   const faq = h.faq.items.map((f) => ({ ...f, a: stripHeldClaims(f.a) }));
@@ -114,15 +126,11 @@ export default function Home() {
           <ul className="flex flex-wrap items-center gap-x-3.5 gap-y-2 text-sm text-muted">
             <li>
               <span aria-hidden className="mr-1.5 tracking-[2px] text-star">★★★★★</span>
-              <Demo note="owner to confirm: 5.0 on Google">
-                <strong className="text-ink">5.0</strong> on Google
-              </Demo>
+              <strong className="text-ink">5.0</strong> on Google
             </li>
             <li aria-hidden className="text-line-3">|</li>
             <li>
-              <Demo note="owner to confirm: 1,000+ videos delivered">
-                <strong className="text-ink">1,000+</strong> videos delivered
-              </Demo>
+              <strong className="text-ink">1,000+</strong> videos delivered
             </li>
             <li aria-hidden className="text-line-3">|</li>
             <li>
@@ -160,81 +168,37 @@ export default function Home() {
         </ul>
       </section>
 
-      {/* 3. Results rows */}
+      {/* 3. Results: stacked sticky cards (all approved case studies, most impressive first) */}
       <Wrap>
         <div className="text-center">
           <H2 a={copy.results.h2} b={copy.results.h2Accent} />
           <Sub className="mx-auto">{copy.results.sub}</Sub>
         </div>
-        <div className="mt-14 flex flex-col gap-6">
-          {copy.results.rows.map((r) => (
-            <article key={r.client} className="grid gap-5 items-center lg:grid-cols-[280px_minmax(0,1fr)_320px]">
-              <div className="flex flex-col gap-3.5 py-2">
-                <span className="text-[13px] text-faint">{r.tag}</span>
-                <h3 className="text-[22px] font-semibold leading-snug tracking-[-0.02em]">{r.headline}</h3>
-                <p className="text-[15px] leading-relaxed text-muted">{r.story}</p>
-              </div>
-              <Link href={r.href} aria-label={`${r.client} case study`} className="relative block aspect-video overflow-hidden rounded-[20px] border border-line">
-                <PreviewVideo src={`/video/${r.video}-preview.mp4`} poster={"poster" in r && r.poster ? r.poster : `/video/${r.video}-poster.jpg`} label={`${r.client} video preview`} className="absolute inset-0 size-full object-cover" />
-                <span aria-hidden className="absolute left-1/2 top-1/2 flex size-[72px] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-paper/95 text-xl shadow-[0_10px_30px_rgb(0_0_0/0.15)]">
-                  ▶
-                </span>
-              </Link>
-              <div className={`flex flex-col gap-4 rounded-[20px] border border-line p-6 ${r.tint === "pink" ? "bg-pink-tint" : r.tint === "yellow" ? "bg-yellow-tint" : "bg-panel-2"}`}>
-                <span className="text-xl font-semibold">{r.client}</span>
-                {"quote" in r && r.quote ? (
-                  <figure>
-                    <blockquote className="text-[16px] leading-snug">“{r.quote.text}”</blockquote>
-                    <figcaption className="mt-2 text-[13px] text-muted">
-                      {r.quote.who} · {r.quote.source}
-                    </figcaption>
-                  </figure>
-                ) : (
-                  <div>
-                    <p className="text-sm font-semibold">▶ Watch the film</p>
-                    <ul className="mt-2 flex flex-col gap-1 text-[14px] text-muted">
-                      {"facts" in r && r.facts?.map((f) => <li key={f}>· {f}</li>)}
-                    </ul>
-                  </div>
-                )}
-                <dl className="grid grid-cols-2 gap-2.5">
-                  {r.metrics.map((m) => (
-                    <div key={m.label} className="rounded-2xl border border-line-2 bg-paper/70 p-3 text-center">
-                      <dt className="text-xl font-semibold leading-tight">{m.value}</dt>
-                      <dd className="mt-0.5 text-xs leading-snug text-faint">{m.label}</dd>
-                    </div>
-                  ))}
-                </dl>
-                <Link href={r.href} className="rounded-full bg-ink px-5 py-3 text-center text-[15px] font-semibold text-paper hover:bg-ink-2">
-                  Read case study
-                </Link>
-              </div>
-            </article>
-          ))}
+        <div className="mt-14">
+          <ResultsStack items={stack} />
         </div>
       </Wrap>
 
-      {/* 4. Filterable work + reel */}
-      <Wrap id="reel">
-        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-          <div>
-            <H2 a={copy.work.h2} b={copy.work.h2Accent} />
-            <Sub>{copy.work.lead}</Sub>
-            <div className="mt-7 flex flex-wrap gap-3">
-              <a href="#book" className="inline-flex min-h-12 items-center rounded-full bg-yellow px-6 font-semibold text-ink hover:brightness-95">
-                Get a price in 24h
-              </a>
-              <Link href="/animation-portfolio/" className="inline-flex min-h-12 items-center rounded-full border border-line-3 px-6 font-medium hover:border-ink">
-                See all work
-              </Link>
-            </div>
-          </div>
-          <YouTubeFacade embed={h.work.reel} title={h.work.reelTitle} />
+      {/* 4. More work: slim strip (reel once) + See all work */}
+      <section id="reel" className="mx-auto max-w-[1360px] px-4 pt-24 sm:px-8 lg:pt-32">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <H2 a="More" b="work." />
+          <Link href="/animation-portfolio/" className="inline-flex min-h-12 items-center rounded-full border border-line-3 px-6 font-semibold hover:border-ink">
+            See all work →
+          </Link>
         </div>
-        <div className="mt-10">
-          <WorkFilter items={work} tags={["Explainer", "Anime", "2D", "3D"]} />
-        </div>
-      </Wrap>
+        <ul className="-mx-4 mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 sm:-mx-8 sm:px-8 [scrollbar-width:thin]">
+          <li className="w-[78vw] shrink-0 snap-start sm:w-[420px]">
+            <YouTubeFacade embed={h.work.reel} title={h.work.reelTitle} />
+            <p className="mt-3 font-semibold">Studio reel</p>
+          </li>
+          {strip.map((w) => (
+            <li key={w.title} className="w-[60vw] shrink-0 snap-start sm:w-[280px]">
+              <WorkTile {...w} />
+            </li>
+          ))}
+        </ul>
+      </section>
 
       {/* 5. Why us */}
       <Wrap>
@@ -323,10 +287,8 @@ export default function Home() {
         <div className="flex flex-wrap items-end justify-between gap-4">
           <H2 a={copy.reviews.h2} b={copy.reviews.h2Accent} />
           <p className="text-sm text-muted">
-            <Demo note="owner to confirm: 5.0 on Google">
-              <span aria-hidden className="mr-1.5 tracking-[2px] text-star">★★★★★</span>
+            <span aria-hidden className="mr-1.5 tracking-[2px] text-star">★★★★★</span>
               <strong className="text-ink">5.0</strong> Google reviews
-            </Demo>
           </p>
         </div>
         <ul className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">

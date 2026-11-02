@@ -8,18 +8,18 @@
     "Anime"
   ],
   "year": 2024,
-  "duration": "0:43",
-  "source": "PORT2 Japanese-Style-Animation_2.mp4",
+  "duration": "1:08 + 0:43",
+  "source": "uploads/2024/03/Japan-Style-Anime.mp4 + PORT2 Japanese-Style-Animation_2.mp4",
   "seo": {
     "title": "Japanese-Style Anime Animation Case Study | Magic Motion Studio",
-    "description": "A 43-second Japanese-style 2D anime piece: original character, magic portal effects and a cinematic stage reveal."
+    "description": "Two Japanese-style 2D anime pieces: a sword-fighting drama and an original character with magic portal effects, both in 1080p."
   },
-  "summary": "A 43-second Japanese-style 2D anime piece: an original character, magic portal effects and a cinematic stage reveal.",
+  "summary": "Two Japanese-style 2D anime pieces: a sword-fighting drama and an original character with magic portal effects.",
   "approach": "Original character design, layered lighting and effects animation in a Japanese anime style.",
   "metrics": [
     {
-      "value": "0:43",
-      "label": "anime sequence"
+      "value": "1:08 + 0:43",
+      "label": "two anime pieces"
     },
     {
       "value": "1080p",
@@ -27,7 +27,7 @@
     }
   ],
   "facts": [
-    "Original character",
+    "Sword-fighting drama and an original character piece",
     "Effects animation: portals and light",
     "Anime-style lighting and compositing"
   ],
@@ -39,6 +39,24 @@
   },
   "frames": {
     "Frames": [
+      {
+        "src": "/work-assets/japanese-style-anime/still-3.jpg",
+        "alt": "Swordsman in white robes facing a rival",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "/work-assets/japanese-style-anime/still-4.jpg",
+        "alt": "Close-up: fighter behind a raised blade",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "/work-assets/japanese-style-anime/still-5.jpg",
+        "alt": "Two swordsmen meet in a courtyard",
+        "w": 1920,
+        "h": 1080
+      },
       {
         "src": "/work-assets/japanese-style-anime/still-1.jpg",
         "alt": "Character silhouette on a glowing stage",

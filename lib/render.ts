@@ -61,7 +61,7 @@ export function faqToDetails(html: string): string {
 }
 
 /** Full render pipeline for imported live copy inside a template. */
-export const liveHtml = (html: string) => stripHeldClaims(faqToDetails(dedupeClones(stripBlocked(stripH1Marker(html))).html));
+export const liveHtml = (html: string) => statTiles(stripHeldClaims(faqToDetails(stripPopups(dedupeClones(stripBlocked(stripH1Marker(html))).html))));
 
 /** Live form shells also carry their hidden success/error messages. Keep only the heading and its intro line. */
 export function formHead(html: string): string {
@@ -77,11 +77,33 @@ export function formHead(html: string): string {
 }
 
 // Owner-held claims (2026-11-02, SEO-AUDIT C5): drop any sentence that makes them until the owner confirms.
-const HELD = [/one of the only US/i, /only ever 5-star/i, /1,?000\+ brands/i, /96% of people/i, /3-minute watch time/i, /2M\+/];
+const HELD = [/one of the only US/i, /only ever 5-star/i, /1,?000\+ brands/i, /96% of people/i, /3-minute watch time/i];
+
+// Owner-approved wording (2026-11-03): location line and views claim (sources: content/claims-sources.md).
+const REWRITE: [RegExp, string][] = [
+  [/We are not based in New York and we do not pretend to be\./g, "We are a New York-based distributed studio."],
+  [/\bBased in NYC since 2014\b/g, "New York-based distributed studio since 2014"],
+  [/\bBased in NYC\b/g, "New York-based distributed studio"],
+  [/\bBased in New York, we\b/g, "As a New York-based distributed studio, we"],
+  [/\bis a New York-based animation production company\b/g, "is a New York-based distributed studio"],
+  [/\bis based in New York but\b/g, "is a New York-based distributed studio, and"],
+  [/\bBased in New York\./g, "New York-based distributed studio."],
+  [/2M\+/g, "3M+"],
+  [/views on client platforms/gi, "views across client videos"],
+];
 const STATUS = /^(You['’]re all set!|Got it\b|Something went wrong)/i;
 
-export function stripHeldClaims(html: string): string {
+export function stripHeldClaims(input: string): string {
+  // Claims split across inline markup ("2M<span>+</span>", "Views on client<br>platforms").
+  const html = input.replace(/2M(\s*<span>)?\s*\+/g, "3M$1+").replace(/Views on client(\s*<br\s*\/?>\s*)platforms/gi, "Views across$1client videos");
   const $ = cheerio.load(html, null, false);
+  $("*")
+    .contents()
+    .each((_, n) => {
+      if (n.type !== "text") return;
+      const node = n as unknown as { data: string };
+      for (const [re, to] of REWRITE) node.data = node.data.replace(re, to);
+    });
   $("*")
     .contents()
     .each((_, n) => {
@@ -108,3 +130,46 @@ export function stripHeldClaims(html: string): string {
   });
   return $.html();
 }
+
+/** Old popup/lightbox markup: close glyphs, empty players, src-less iframes. */
+export function stripPopups(html: string): string {
+  const $ = cheerio.load(html, null, false);
+  $("iframe:not([src]), iframe[src=''], video:not([src]):not(:has(source))").remove();
+  $("*").each((_, el) => {
+    const $el = $(el);
+    if (/^[✕×✖]$/.test($el.text().trim())) {
+      let t = $el;
+      while (t.parent().length && /^[✕×✖]?$/.test(t.parent().text().trim())) t = t.parent();
+      t.remove();
+    }
+  });
+  return $.html();
+}
+
+/** Rows of short "value / label" items (1,000+ · Videos produced) become stat tiles. */
+export function statTiles(html: string): string {
+  const $ = cheerio.load(html, null, false);
+  $("div, ul").each((_, el) => {
+    const kids = $(el).children().toArray();
+    if (kids.length < 2 || kids.length > 6) return;
+    const ok = kids.every((k) => {
+      const t = $(k).text().replace(/\s+/g, " ").trim();
+      return t.length > 0 && t.length <= 48 && /^[\d$£€][\d,.]*\s*[+%kKMx★'’]?|^Since\b/.test(t) && !$(k).find("h2, h3, p p, img").length;
+    });
+    if (ok) {
+      $(el).addClass("stat-row");
+      kids.forEach((k) => $(k).addClass("stat"));
+    }
+  });
+  return $.html();
+}
+
+/** Text-only rendering for pages whose gallery is replaced by the portfolio grid. */
+export function textOnly(html: string): string {
+  const $ = cheerio.load(html, null, false);
+  $("img, video, iframe, picture, figure:not(:has(figcaption))").remove();
+  return $.html();
+}
+
+/** The same owner-approved wording rules for plain strings (meta descriptions, OG text). */
+export const rewriteText = (t: string) => REWRITE.reduce((acc, [re, to]) => acc.replace(re, to), t);
