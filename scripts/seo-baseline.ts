@@ -54,7 +54,7 @@ async function get(path: string, attempt = 0): Promise<Response> {
   }
 }
 
-function parseHtml(html: string, path: string): Page {
+function parseHtml(html: string): Page {
   const $ = cheerio.load(html);
   const meta = (sel: string) => $(sel).attr("content") ?? null;
   const og: Record<string, string> = {};
@@ -148,7 +148,7 @@ async function crawl(path: string): Promise<Page> {
       contentType: ct,
       xRobotsTag: res.headers.get("x-robots-tag"),
     };
-    if (ct.includes("html") && path === cur) Object.assign(page, parseHtml(body, cur));
+    if (ct.includes("html") && path === cur) Object.assign(page, parseHtml(body));
     else if (!ct.includes("html")) Object.assign(page, { bytes: body.length, body: body.length < 400_000 ? body : undefined });
     return page;
   }

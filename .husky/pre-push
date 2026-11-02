@@ -1,0 +1,8 @@
+# Block direct pushes to main (free-plan substitute for branch protection).
+while read -r local_ref local_sha remote_ref remote_sha; do
+  if [ "$remote_ref" = "refs/heads/main" ]; then
+    echo "Direct push to main is blocked. Open a PR from staging into main instead."
+    exit 1
+  fi
+done
+npm run lint && npm run typecheck && npm run validate && npm run build
