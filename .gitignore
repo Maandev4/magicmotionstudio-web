@@ -49,3 +49,4 @@ projects-src/*
 *.sql
 *.sql.gz
 baseline/*.raw/
+baseline/_originals/
