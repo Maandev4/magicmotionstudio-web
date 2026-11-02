@@ -10,6 +10,7 @@ import { WorkFilter, type WorkItem } from "@/components/home/WorkFilter";
 import { QuotePanel } from "@/components/QuotePanel";
 import { StickyCta } from "@/components/StickyCta";
 import { Demo } from "@/components/Demo";
+import { stripHeldClaims } from "@/lib/render";
 import { ReviewCard } from "@/components/home/ReviewCard";
 
 export const dynamic = "force-static";
@@ -91,7 +92,7 @@ export default function Home() {
     { title: "Noir action short", tag: "2D", href: "/work/noir-action-animation/", img: "/video/noir-action-animation-poster.jpg", alt: "Noir action animation: muscle car at dusk" },
   ];
   // Held claim (owner, 2026-11-02): drop the FAQ paragraph citing "96%" until a source is confirmed.
-  const faq = h.faq.items.map((f) => ({ ...f, a: f.a.replace(/<p>[^]*?96%[^]*?<\/p>/, "") }));
+  const faq = h.faq.items.map((f) => ({ ...f, a: stripHeldClaims(f.a) }));
   return (
     <>
       {/* 1. Hero */}

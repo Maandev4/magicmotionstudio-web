@@ -5,6 +5,8 @@ import { stripBlocked, stripH1Marker } from "@/lib/render";
 import { CaseStudy } from "@/components/CaseStudy";
 import { workByPath } from "@/lib/work";
 import { PortfolioGrid } from "@/components/PortfolioGrid";
+import { ServicePage } from "@/components/ServicePage";
+import { PostPage } from "@/components/PostPage";
 
 export const dynamicParams = false;
 
@@ -36,6 +38,8 @@ export default async function Page({
   const work = workByPath(path);
   if (work) return <CaseStudy doc={doc} work={work} />;
   const grid = path === "/animation-portfolio/" || path === "/case-studies/";
+  if (!grid && (doc.template === "service" || doc.template === "location")) return <ServicePage doc={doc} />;
+  if (doc.template === "post") return <PostPage doc={doc} />;
   // Generic template (Phase 4 rollout pending): live H1 + live sections, verbatim. Portfolio + case-study index add the grid.
   return (
     <>

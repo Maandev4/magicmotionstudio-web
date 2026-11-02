@@ -15,3 +15,13 @@ Every rewrite: before/after title, H1, meta. Status: DRAFT (owner reviewing) · 
 | Removed (owner hold) | "1000+ brands", "Only ever 5-star reviews", "One of the only US studios…", "3-minute watch time across 2M+ views", "96% of people…" (FAQ 1, 2nd paragraph) | held until confirmed |
 | Kept verbatim | 10 FAQ Q&As (minus the held sentence), 8 reviews, 6 industry links, 3 blog links, all footer links | |
 | Monitoring | Top-20 page: watch the 3 queries daily for 14 days after ship; revert rule > 3 positions | |
+
+## Sitewide · 2026-11-02 · SHIPPED to staging (SEO-AUDIT C5 + owner hold)
+
+| Change | Where | Reversible |
+|---|---|---|
+| Sentences containing held claims removed at render time: "one of the only US…", "only ever 5-star", "1000+ brands", "96% of people…", "3-minute watch time" | every page that renders live copy (`lib/render.ts` `stripHeldClaims`), incl. homepage FAQ | yes: delete the pattern from `HELD` once confirmed |
+| Hidden form success/error messages from the old site no longer render as text | service + location pages | – |
+
+## /explainer-video-pricing/ · PENDING owner decision
+Live copy says "Pro is $5,000" / "Pro explainer video plan $5,000 USD"; current owner pricing is Pro **$4,950**. Proposed fact fix: $5,000 → $4,950 in those lines (top-20 page; title/meta unchanged). Also shows "2M+ Views on client platforms" (related to the held "2M+ views" claim).

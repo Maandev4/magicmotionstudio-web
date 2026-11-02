@@ -43,3 +43,63 @@ export function stripBlocked(html: string): string {
   });
   return $.html();
 }
+
+/** Live FAQ widgets are <button>Question</button><div>Answer</div> pairs (JS accordions).
+ *  Turn each pair into native <details>/<summary> so every answer stays in the DOM without JS. */
+export function faqToDetails(html: string): string {
+  if (!/<button/i.test(html)) return html;
+  const $ = cheerio.load(html, null, false);
+  $("button").each((_, b) => {
+    const $b = $(b);
+    const q = $b.text().replace(/\s+/g, " ").trim();
+    const $a = $b.next();
+    if (!q.endsWith("?") || !$a.length || !$a.text().trim()) return;
+    $b.replaceWith(`<details class="faq"><summary><h3>${$b.find("span").first().html() ?? q}</h3></summary><div>${$a.html()}</div></details>`);
+    $a.remove();
+  });
+  return $.html();
+}
+
+/** Full render pipeline for imported live copy inside a template. */
+export const liveHtml = (html: string) => stripHeldClaims(faqToDetails(dedupeClones(stripBlocked(stripH1Marker(html))).html));
+
+/** Live form shells also carry their hidden success/error messages. Keep only the heading and its intro line. */
+export function formHead(html: string): string {
+  const $ = cheerio.load(html, null, false);
+  $("[data-form]").each((_, f) => {
+    const $f = $(f);
+    const h = $f.find("h2, h3").first();
+    const keep = h.length ? [h, h.next("p")] : [];
+    $f.empty();
+    keep.forEach((k) => k.length && $f.append(k));
+  });
+  return $.html();
+}
+
+// Owner-held claims (2026-11-02, SEO-AUDIT C5): drop any sentence that makes them until the owner confirms.
+const HELD = [/one of the only US/i, /only ever 5-star/i, /1,?000\+ brands/i, /96% of people/i, /3-minute watch time/i];
+const STATUS = /^(You['’]re all set!|Got it\b|Something went wrong)/i;
+
+export function stripHeldClaims(html: string): string {
+  const $ = cheerio.load(html, null, false);
+  $("*")
+    .contents()
+    .each((_, n) => {
+      if (n.type !== "text") return;
+      const t = (n as unknown as { data: string }).data;
+      if (!HELD.some((r) => r.test(t))) return;
+      (n as unknown as { data: string }).data = t
+        .split(/(?<=[.!?])\s+/)
+        .filter((s) => !HELD.some((r) => r.test(s)))
+        .join(" ");
+    });
+  // Sentences split across inline tags: remove the smallest block that still contains a held claim.
+  $("p, li").each((_, el) => {
+    if (HELD.some((r) => r.test($(el).text()))) $(el).remove();
+  });
+  // Hidden form success/error states from the old site.
+  $("div, p, span").each((_, el) => {
+    if (STATUS.test($(el).text().trim()) && $(el).text().length < 400) $(el).remove();
+  });
+  return $.html();
+}

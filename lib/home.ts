@@ -1,7 +1,6 @@
 import "server-only";
 import * as cheerio from "cheerio";
 import { getDoc } from "@/lib/content";
-import { isBlocked } from "@/lib/render";
 
 // Build-time adapter: the live homepage copy (content/pages/home.json) → structured data for the bespoke homepage.
 // Text is taken verbatim; only layout changes. Keep every heading, paragraph and internal link.
