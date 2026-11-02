@@ -1,0 +1,480 @@
+{
+  "path": "/explainer-video-production-perth/",
+  "wpId": 29904,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Explainer Video Production Perth | Magic Motion Studio",
+    "description": "Explainer Video Production Perth for mining, energy, defence, and government organisations. Fixed pricing published upfront. 14-day turnaround, AWST hours.",
+    "canonical": "https://magicmotionstudio.com/explainer-video-production-perth/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Explainer Video Production Perth",
+      "og:description": " Perth Explainer Video Studio Animated Explainer Videos for Perth Businesses Explainer Video Production Perth for mining and resources companies, energy firms, defence contractors, technology startups, healthcare organisations, and government agencies. Custom 2D animation, delivered in 14 business days. ",
+      "og:url": "https://magicmotionstudio.com/explainer-video-production-perth/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-07-23T20:55:18+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Explainer Video Production Perth",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-07-23T20:51:04+00:00",
+      "article:modified_time": "2026-07-23T20:55:18+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Explainer Video Production Perth | Magic Motion Studio",
+      "twitter:description": "Explainer Video Production Perth for mining, energy, defence, and government organisations. Fixed pricing published upfront. 14-day turnaround, AWST hours.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "10 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/explainer-video-production-perth/#webpage",
+          "url": "https://magicmotionstudio.com/explainer-video-production-perth/",
+          "name": "Explainer Video Production Perth | Magic Motion Studio",
+          "datePublished": "2026-07-23T20:51:04+00:00",
+          "dateModified": "2026-07-23T20:55:18+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Explainer Video Production Perth | Magic Motion Studio",
+          "keywords": "Explainer Video Production Perth",
+          "datePublished": "2026-07-23T20:51:04+00:00",
+          "dateModified": "2026-07-23T20:55:18+00:00",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Explainer Video Production Perth for mining, energy, defence, and government organisations. Fixed pricing published upfront. 14-day turnaround, AWST hours.",
+          "name": "Explainer Video Production Perth | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/explainer-video-production-perth/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production-perth/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production-perth/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Magic Motion Studio",
+      "description": "Custom animated explainer video production for Perth businesses. 2D animation and motion graphics for Perth mining, energy, defence, technology, healthcare, and government organisations. 14-day turnaround. Fully remote production with AWST business hours communication.",
+      "url": "https://magicmotionstudio.com/explainer-video-production-perth/",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Perth"
+        },
+        {
+          "@type": "City",
+          "name": "Fremantle"
+        },
+        {
+          "@type": "City",
+          "name": "Joondalup"
+        },
+        {
+          "@type": "State",
+          "name": "Western Australia"
+        }
+      ],
+      "serviceType": "Explainer Video Production",
+      "sameAs": [
+        "https://magicmotionstudio.com",
+        "https://magicmotionstudio.com/explainer-video-production/"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "serviceType": "Perth Explainer Video Production",
+      "name": "Explainer Video Production Perth",
+      "provider": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "areaServed": {
+        "@type": "State",
+        "name": "Western Australia",
+        "containedInPlace": {
+          "@type": "Country",
+          "name": "Australia"
+        }
+      },
+      "description": "Custom 2D animated explainer video production for Perth and Western Australian businesses. Fixed pricing published upfront. 14-day turnaround from brief to delivery. Script, voiceover, animation, and three aspect ratio exports included.",
+      "url": "https://magicmotionstudio.com/explainer-video-production-perth/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are you based in Perth?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Magic Motion Studio is a remote-first production studio founded in New York in 2014. We serve Perth clients with AWST business hours communication, structured online approval workflows, and a production process that does not require in-person meetings. Perth clients receive the same senior-team production depth as our New York and London clients."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does explainer video production in Perth cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All Perth explainer video production pricing is published upfront at magicmotionstudio.com/explainer-video-pricing/. You can view all tiers, inclusions, and add-ons before you contact us. There is no discovery call required to see a price. Every package includes a fixed price and a 14-day delivery timeline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does Perth explainer video production take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our standard production timeline is 14 business days from script approval to final delivery. Script is approved by Day 3, storyboard by Day 6, animation complete by Day 12, and final delivery on Day 14. The structured timeline accommodates Perth businesses with tender deadlines, board presentation schedules, and ASX announcement dates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work with WA mining and resources companies?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Mining, energy, and resources is one of our strongest Perth client segments. We produce explainer videos that communicate technical extraction processes, safety procedures, environmental compliance, and investor relations content for ASX-listed and private resources companies operating in Western Australia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you produce explainer videos for WA Government clients?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We produce explainer videos for WA Government departments and state agencies. Government explainer video production follows the same 14-day structured workflow as all other projects. We deliver accessible content with closed captions, multiple export formats, and full IP transfer on delivery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we need to meet in person for Perth explainer video production?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Our entire production process is online. The brief is submitted via a structured form. The script, storyboard, and draft animation are shared through a project portal. Revision feedback is collected in writing. Final files are delivered digitally. Perth clients can complete an entire explainer video project without attending a single meeting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What style of explainer video works best for Perth mining and resources companies?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For Perth mining and resources companies, motion graphics and 3D-style animation work best for explaining technical extraction processes, site operations, and safety systems. For investor relations and community consultation content, character animation with accessible language delivers the clearest results. We recommend the right format based on your specific audience and objective."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://magicmotionstudio.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Explainer Video Production",
+          "item": "https://magicmotionstudio.com/explainer-video-production/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Explainer Video Production Perth",
+          "item": "https://magicmotionstudio.com/explainer-video-production-perth/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Animated Explainer Videos for Perth Businesses",
+  "h1Html": " Animated Explainer Videos for <span class=\"pac\">Perth Businesses</span>",
+  "title": "Explainer Video Production Perth",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><span></span>Perth Explainer Video Studio</div><div></div><p><strong>Explainer Video Production Perth</strong> for mining and resources companies, energy firms, defence contractors, technology startups, healthcare organisations, and government agencies. Custom 2D animation, delivered in 14 business days.</p><div><a href=\"/contact/\">Get a Free Quote</a><a href=\"/animation-portfolio/\">View Portfolio</a></div><div><div><div><svg><path></path></svg></div><span><strong>Transparent pricing.</strong> Published at <a href=\"/explainer-video-pricing/\">our pricing page</a>.</span></div><div><div><svg><path></path></svg></div><span><strong>14-day turnaround.</strong> Script to final delivery, AWST hours.</span></div><div><div><svg><path></path></svg></div><span><strong>100% file ownership.</strong> All source files on delivery.</span></div></div><div><div><div>1,000<span>+</span></div><div>Videos Delivered</div></div><div><div>10<span>+</span></div><div>Years Operating</div></div><div><div>30<span>+</span></div><div>Countries Served</div></div><div><div>4.9<span>/5</span></div><div>Client Rating</div></div></div></section></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Explainer Video Production for Perth's Key Sectors",
+      "html": "<div><section><div><p>Perth industries we serve</p><h2>Explainer Video Production for Perth's Key Sectors</h2><p>Perth's economy is anchored by mining, energy, defence, and construction, with a growing technology sector and strong government and healthcare base. Our <a href=\"/explainer-video-production/\">Explainer Video Production Perth</a> service is built for organisations that communicate complex technical, regulatory, and operational content to diverse stakeholders.</p><div><div><div><svg><path></path><path></path><circle></circle></svg></div><h3>Mining and Resources</h3><p>BHP, Rio Tinto, Fortescue, and Mineral Resources are all headquartered or have major Perth operations. Explainer Video Production Perth for the resources sector covers investor relations content, safety procedure communication, environmental compliance, and community consultation. We explain complex extraction and processing operations to non-technical audiences. See our <a href=\"/corporate-explainer-video/\">corporate explainer video</a> service for examples.</p></div><div><div><svg><path></path></svg></div><h3>Energy and Utilities</h3><p>Woodside Energy, Santos, Chevron, and the broader LNG sector make Perth one of the world's most significant energy capitals. Explainer Video Production Perth for energy companies communicates project scope, regulatory compliance, stakeholder engagement, and operational safety to both specialist and community audiences.</p></div><div><div><svg><path></path></svg></div><h3>Defence and Marine</h3><p>HMAS Stirling, the Australian Marine Complex, and prime contractors such as BAE Systems, Thales, and L3Harris make Perth Australia's primary naval defence hub. Explainer Video Production Perth for defence organisations covers capability communication, recruitment, procurement, and stakeholder briefings within security-conscious production protocols.</p></div><div><div><svg><rect width=\"14\" height=\"12\"></rect><path></path></svg></div><h3>Technology and SaaS</h3><p>Perth's technology sector is growing rapidly, with GovTech, mining technology, and agritech companies establishing operations in the Perth CBD and Stirling precinct. Technology companies use <a href=\"/saas-explainer-video/\">SaaS explainer video production</a> to communicate product value to enterprise buyers in the resources, government, and agriculture sectors.</p></div><div><div><svg><path></path></svg></div><h3>Healthcare and Medical</h3><p>Royal Perth Hospital, Fiona Stanley Hospital, Hollywood Private Hospital, and Sir Charles Gairdner Hospital anchor one of Australia's largest healthcare networks. Our <a href=\"/healthcare-explainer-video/\">healthcare explainer video</a> service covers patient education, clinical device demonstrations, and internal staff training for WA health organisations.</p></div><div><div><svg><path></path></svg></div><h3>Government and Education</h3><p>The WA Government and universities including UWA, Curtin, Edith Cowan, and Murdoch commission explainer video production for public service communication, community education, and student recruitment. We understand WA Government procurement processes and deliver accessible, compliance-conscious content.</p></div></div><div><div><h3>Working with a Perth mining, energy, or defence organisation?</h3><p>View complete pricing, inclusions, and turnaround times at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. No discovery call required to see a number.</p></div><a href=\"/contact/\"> Start Your Project <svg><path></path></svg></a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Mining and Resources",
+          "html": "<p>BHP, Rio Tinto, Fortescue, and Mineral Resources are all headquartered or have major Perth operations. Explainer Video Production Perth for the resources sector covers investor relations content, safety procedure communication, environmental compliance, and community consultation. We explain complex extraction and processing operations to non-technical audiences. See our <a href=\"/corporate-explainer-video/\">corporate explainer video</a> service for examples.</p>"
+        },
+        {
+          "title": "Energy and Utilities",
+          "html": "<p>Woodside Energy, Santos, Chevron, and the broader LNG sector make Perth one of the world's most significant energy capitals. Explainer Video Production Perth for energy companies communicates project scope, regulatory compliance, stakeholder engagement, and operational safety to both specialist and community audiences.</p>"
+        },
+        {
+          "title": "Defence and Marine",
+          "html": "<p>HMAS Stirling, the Australian Marine Complex, and prime contractors such as BAE Systems, Thales, and L3Harris make Perth Australia's primary naval defence hub. Explainer Video Production Perth for defence organisations covers capability communication, recruitment, procurement, and stakeholder briefings within security-conscious production protocols.</p>"
+        },
+        {
+          "title": "Technology and SaaS",
+          "html": "<p>Perth's technology sector is growing rapidly, with GovTech, mining technology, and agritech companies establishing operations in the Perth CBD and Stirling precinct. Technology companies use <a href=\"/saas-explainer-video/\">SaaS explainer video production</a> to communicate product value to enterprise buyers in the resources, government, and agriculture sectors.</p>"
+        },
+        {
+          "title": "Healthcare and Medical",
+          "html": "<p>Royal Perth Hospital, Fiona Stanley Hospital, Hollywood Private Hospital, and Sir Charles Gairdner Hospital anchor one of Australia's largest healthcare networks. Our <a href=\"/healthcare-explainer-video/\">healthcare explainer video</a> service covers patient education, clinical device demonstrations, and internal staff training for WA health organisations.</p>"
+        },
+        {
+          "title": "Government and Education",
+          "html": "<p>The WA Government and universities including UWA, Curtin, Edith Cowan, and Murdoch commission explainer video production for public service communication, community education, and student recruitment. We understand WA Government procurement processes and deliver accessible, compliance-conscious content.</p>"
+        },
+        {
+          "title": "Working with a Perth mining, energy, or defence organisation?",
+          "html": "<p>View complete pricing, inclusions, and turnaround times at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. No discovery call required to see a number.</p>"
+        }
+      ],
+      "eyebrow": "Perth industries we serve"
+    },
+    {
+      "kind": "cta",
+      "html": "<div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Why Perth Organisations Choose Magic Motion Studio",
+      "html": "<div><section><div><p>Why Magic Motion Studio</p><h2>Why Perth Organisations Choose Magic Motion Studio</h2><p>Explainer Video Production Perth businesses commission from Magic Motion Studio comes with fixed pricing, a published timeline, and a process built for organisations that need to deliver content accurately and on schedule.</p><div><div><div>01</div><h3>Fixed Pricing, Published Upfront</h3><p>All Explainer Video Production Perth pricing is published at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a> before you contact us. Every tier includes a fixed total price, a defined scope, and a 14-day timeline. No estimate ranges, no discovery calls before you see a number, no scope creep billing. ASX-listed clients and WA Government procurers use our pricing page in purchase order approvals.</p></div><div><div>02</div><h3>14-Day Production Timeline</h3><p>Our Explainer Video Production Perth service runs to a fixed 14-day timeline from script approval to final delivery. Script by Day 3. Storyboard by Day 6. Draft animation by Day 12. Final delivery on Day 14. The structured workflow accommodates board presentation schedules, ASX announcement dates, tender submission deadlines, and product launch windows.</p></div><div><div>03</div><h3>Technical Content Capability</h3><p>Perth clients operate in some of the most technically complex industries in Australia: mining, LNG, naval defence, and construction. Magic Motion Studio has delivered Explainer Video Production Perth and international projects covering extraction processes, safety systems, regulatory compliance, and clinical device operation. We script and animate technical content accurately.</p></div><div><div>04</div><h3>Fully Remote, AWST Hours</h3><p>Our entire production process is online. Brief submission, script review, storyboard approval, animation feedback, and final delivery are all handled through structured workflows. Perth clients communicate with us within AWST business hours. There are no flights, no on-site meetings, and no timezone penalty. See <a href=\"/about-us/\">how we work</a> for the full production model.</p></div><div><div>05</div><h3>Full IP Transfer on Delivery</h3><p>Every Explainer Video Production Perth project delivers full source file transfer and complete intellectual property assignment on final delivery. Perth organisations, including WA Government clients and ASX-listed companies with IP governance obligations, receive all animation source files, voiceover stems, and licensed asset documentation as standard.</p></div><div><div>06</div><h3>Three Export Formats Included</h3><p>Every project includes three aspect ratio exports: 16:9 for presentations and YouTube, 1:1 for LinkedIn and social media, and 9:16 for vertical social content. Perth mining and energy companies use all three formats across investor presentations, community consultation portals, LinkedIn company pages, and internal training platforms.</p></div></div><div><div><h3>Compare pricing before you commit</h3><p>Complete pricing tiers, inclusions, and add-ons for Explainer Video Production Perth are published upfront at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. No contact required.</p></div><a href=\"/explainer-video-pricing/\"> View Pricing <svg><path></path></svg></a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Fixed Pricing, Published Upfront",
+          "html": "<p>All Explainer Video Production Perth pricing is published at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a> before you contact us. Every tier includes a fixed total price, a defined scope, and a 14-day timeline. No estimate ranges, no discovery calls before you see a number, no scope creep billing. ASX-listed clients and WA Government procurers use our pricing page in purchase order approvals.</p>"
+        },
+        {
+          "title": "14-Day Production Timeline",
+          "html": "<p>Our Explainer Video Production Perth service runs to a fixed 14-day timeline from script approval to final delivery. Script by Day 3. Storyboard by Day 6. Draft animation by Day 12. Final delivery on Day 14. The structured workflow accommodates board presentation schedules, ASX announcement dates, tender submission deadlines, and product launch windows.</p>"
+        },
+        {
+          "title": "Technical Content Capability",
+          "html": "<p>Perth clients operate in some of the most technically complex industries in Australia: mining, LNG, naval defence, and construction. Magic Motion Studio has delivered Explainer Video Production Perth and international projects covering extraction processes, safety systems, regulatory compliance, and clinical device operation. We script and animate technical content accurately.</p>"
+        },
+        {
+          "title": "Fully Remote, AWST Hours",
+          "html": "<p>Our entire production process is online. Brief submission, script review, storyboard approval, animation feedback, and final delivery are all handled through structured workflows. Perth clients communicate with us within AWST business hours. There are no flights, no on-site meetings, and no timezone penalty. See <a href=\"/about-us/\">how we work</a> for the full production model.</p>"
+        },
+        {
+          "title": "Full IP Transfer on Delivery",
+          "html": "<p>Every Explainer Video Production Perth project delivers full source file transfer and complete intellectual property assignment on final delivery. Perth organisations, including WA Government clients and ASX-listed companies with IP governance obligations, receive all animation source files, voiceover stems, and licensed asset documentation as standard.</p>"
+        },
+        {
+          "title": "Three Export Formats Included",
+          "html": "<p>Every project includes three aspect ratio exports: 16:9 for presentations and YouTube, 1:1 for LinkedIn and social media, and 9:16 for vertical social content. Perth mining and energy companies use all three formats across investor presentations, community consultation portals, LinkedIn company pages, and internal training platforms.</p>"
+        },
+        {
+          "title": "Compare pricing before you commit",
+          "html": "<p>Complete pricing tiers, inclusions, and add-ons for Explainer Video Production Perth are published upfront at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. No contact required.</p>"
+        }
+      ],
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "steps",
+      "heading": "Explainer Video Production Perth: How We Work",
+      "html": "<div><section><div><p>How we work</p><h2>Explainer Video Production Perth: How We Work</h2><p>Every Explainer Video Production Perth project follows the same four-phase workflow. The structure protects your deadline and removes the guesswork from a production process your organisation may not have run before.</p><div><div><div>1</div><div>Days 1–3</div><h3>Brief and Script</h3><p>You submit a structured brief covering your audience, objective, key messages, and any technical requirements. Our senior writer produces a script optimised for a 60–90 second animation. You review and approve by Day 3. Mining, energy, and defence clients can include technical documentation at this stage for accuracy review.</p></div><div><div>2</div><div>Days 4–6</div><h3>Storyboard</h3><p>A frame-by-frame visual plan shows exactly how the animation will unfold, scene by scene, against the approved script. Perth clients in regulated industries — mining, healthcare, WA Government — frequently use the storyboard to obtain internal stakeholder sign-off before animation commences. Storyboard approved by Day 6.</p></div><div><div>3</div><div>Days 7–12</div><h3>Animation</h3><p>Animation is produced to the approved storyboard with your brand palette, voiceover, and licensed music. A draft is delivered to you by Day 10 for a structured round of consolidated feedback. Revisions are applied and the final version is confirmed by Day 12. All animation matches the approved storyboard exactly.</p></div><div><div>4</div><div>Days 13–14</div><h3>Delivery</h3><p>Your Explainer Video Production Perth project is complete on Day 14. You receive three aspect ratio exports (16:9, 1:1, 9:16), all source files, voiceover stems, closed captions, and a full IP transfer document. Final delivery is via a secure download link accessible during AWST business hours.</p></div></div><div><div><svg><circle></circle><path></path></svg></div><div><h3>What about tender deadlines and ASX announcement windows?</h3><p>The 14-day timeline is fixed, not estimated. Perth clients with specific deadline constraints — ASX announcement windows, government tender submission dates, or board presentation schedules — should note the Day 3 script approval checkpoint when planning their project start date. We do not offer rush delivery outside the standard workflow, so the brief submission date sets the final delivery date exactly.</p></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Brief and Script",
+          "html": "<p>You submit a structured brief covering your audience, objective, key messages, and any technical requirements. Our senior writer produces a script optimised for a 60–90 second animation. You review and approve by Day 3. Mining, energy, and defence clients can include technical documentation at this stage for accuracy review.</p>"
+        },
+        {
+          "title": "Storyboard",
+          "html": "<p>A frame-by-frame visual plan shows exactly how the animation will unfold, scene by scene, against the approved script. Perth clients in regulated industries — mining, healthcare, WA Government — frequently use the storyboard to obtain internal stakeholder sign-off before animation commences. Storyboard approved by Day 6.</p>"
+        },
+        {
+          "title": "Animation",
+          "html": "<p>Animation is produced to the approved storyboard with your brand palette, voiceover, and licensed music. A draft is delivered to you by Day 10 for a structured round of consolidated feedback. Revisions are applied and the final version is confirmed by Day 12. All animation matches the approved storyboard exactly.</p>"
+        },
+        {
+          "title": "Delivery",
+          "html": "<p>Your Explainer Video Production Perth project is complete on Day 14. You receive three aspect ratio exports (16:9, 1:1, 9:16), all source files, voiceover stems, closed captions, and a full IP transfer document. Final delivery is via a secure download link accessible during AWST business hours.</p>"
+        },
+        {
+          "title": "What about tender deadlines and ASX announcement windows?",
+          "html": "<p>The 14-day timeline is fixed, not estimated. Perth clients with specific deadline constraints — ASX announcement windows, government tender submission dates, or board presentation schedules — should note the Day 3 script approval checkpoint when planning their project start date. We do not offer rush delivery outside the standard workflow, so the brief submission date sets the final delivery date exactly.</p>"
+        }
+      ],
+      "eyebrow": "How we work"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Explainer Video Production Perth: The Industry Context",
+      "html": "<div><section><div><p>Perth industry context</p><h2>Explainer Video Production Perth: The Industry Context</h2><p>Western Australia's economy is driven by extraction, energy, and infrastructure at a scale that requires constant stakeholder communication. Explainer Video Production Perth organisations need content that communicates operational complexity clearly to investors, regulators, communities, and staff. See the <a href=\"https://www.cmewa.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Chamber of Minerals and Energy WA</a> for sector scale data.</p><div><div><div>2.7M+</div><div>WA population, fastest growing state</div></div><div><div>#1</div><div>Australia's mining and resources capital</div></div><div><div>14 days</div><div>Fixed delivery, AWST hours communication</div></div></div><div><div><span>Mining and Resources</span><h3>Explaining Technical Operations to Non-Specialist Audiences</h3><p>Perth's resources sector — anchored by BHP, Rio Tinto, Fortescue, and Mineral Resources — requires constant communication to investor, regulatory, and community audiences who are not technical specialists. Explainer Video Production Perth for mining companies translates drilling techniques, processing systems, environmental management plans, and safety procedures into clear, credible animated content. A video brief is submitted at the same time as a project milestone report, and delivered 14 days later.</p></div><div><span>Energy and Defence</span><h3>Regulated Industries with Diverse Stakeholder Audiences</h3><p>Perth's energy sector (Woodside, Santos, Chevron) and defence precinct (HMAS Stirling, the Australian Marine Complex) operate under strict regulatory and security frameworks. Explainer Video Production Perth for energy and defence organisations covers community consultation, capability communication, and procurement content. We produce within structured approval workflows and can accommodate internal review cycles required by ASX-listed and Commonwealth-contracting organisations. See our <a href=\"/corporate-explainer-video/\">corporate explainer video</a> service for enterprise production protocols.</p></div><div><span>Healthcare and Universities</span><h3>Clinical and Academic Communication</h3><p>Perth's health network — Royal Perth, Fiona Stanley, Hollywood Private, and Sir Charles Gairdner — and its four universities (UWA, Curtin, ECU, Murdoch) commission explainer video production for patient education, clinical device demonstration, research communication, and student recruitment. Our <a href=\"/healthcare-explainer-video/\">healthcare explainer video</a> service is built for clinical accuracy, plain language requirements, and accessible format delivery.</p></div><div><span>Remote Production</span><h3>How Perth Clients Work With Us Remotely</h3><p>Magic Motion Studio produces all Explainer Video Production Perth projects through a fully online workflow. Brief submission is via a structured intake form. Script, storyboard, and draft animation approvals are managed through a project portal. All review cycles are written — no meetings required. Perth clients in any suburb, or regional WA clients in Karratha, Port Hedland, or Kalgoorlie, complete projects on the same structured 14-day schedule with AWST communication hours as standard.</p></div></div><div><a href=\"/explainer-video-production/\">Explainer Videos</a><a href=\"/corporate-explainer-video/\">Corporate Explainer</a><a href=\"/saas-explainer-video/\">SaaS Explainer</a><a href=\"/startup-explainer-video/\">Startup Explainer</a><a href=\"/healthcare-explainer-video/\">Healthcare Explainer</a><a href=\"/motion-graphics-services/\">Motion Graphics</a><a href=\"/explainer-video-production-melbourne/\">Melbourne</a><a href=\"/explainer-video-production-sydney/\">Sydney</a><a href=\"/explainer-video-production-brisbane/\">Brisbane</a><a href=\"/explainer-video-pricing/\">Pricing</a><a href=\"/case-studies/\">Case Studies</a><a href=\"/about-us/\">About MMS</a></div><p>WA sector data: <a href=\"https://www.cmewa.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Chamber of Minerals and Energy WA</a>. Population: ABS 2023 National State and Territory Population.</p></div></section></div>",
+      "items": [
+        {
+          "title": "Explaining Technical Operations to Non-Specialist Audiences",
+          "html": "<p>Perth's resources sector — anchored by BHP, Rio Tinto, Fortescue, and Mineral Resources — requires constant communication to investor, regulatory, and community audiences who are not technical specialists. Explainer Video Production Perth for mining companies translates drilling techniques, processing systems, environmental management plans, and safety procedures into clear, credible animated content. A video brief is submitted at the same time as a project milestone report, and delivered 14 days later.</p>"
+        },
+        {
+          "title": "Regulated Industries with Diverse Stakeholder Audiences",
+          "html": "<p>Perth's energy sector (Woodside, Santos, Chevron) and defence precinct (HMAS Stirling, the Australian Marine Complex) operate under strict regulatory and security frameworks. Explainer Video Production Perth for energy and defence organisations covers community consultation, capability communication, and procurement content. We produce within structured approval workflows and can accommodate internal review cycles required by ASX-listed and Commonwealth-contracting organisations. See our <a href=\"/corporate-explainer-video/\">corporate explainer video</a> service for enterprise production protocols.</p>"
+        },
+        {
+          "title": "Clinical and Academic Communication",
+          "html": "<p>Perth's health network — Royal Perth, Fiona Stanley, Hollywood Private, and Sir Charles Gairdner — and its four universities (UWA, Curtin, ECU, Murdoch) commission explainer video production for patient education, clinical device demonstration, research communication, and student recruitment. Our <a href=\"/healthcare-explainer-video/\">healthcare explainer video</a> service is built for clinical accuracy, plain language requirements, and accessible format delivery.</p>"
+        },
+        {
+          "title": "How Perth Clients Work With Us Remotely",
+          "html": "<p>Magic Motion Studio produces all Explainer Video Production Perth projects through a fully online workflow. Brief submission is via a structured intake form. Script, storyboard, and draft animation approvals are managed through a project portal. All review cycles are written — no meetings required. Perth clients in any suburb, or regional WA clients in Karratha, Port Hedland, or Kalgoorlie, complete projects on the same structured 14-day schedule with AWST communication hours as standard.</p>"
+        }
+      ],
+      "eyebrow": "Perth industry context"
+    },
+    {
+      "kind": "faq",
+      "heading": "Explainer Video Production Perth FAQs",
+      "html": "<div><section><div><p>Common questions</p><h2>Explainer Video Production Perth FAQs</h2><p>Common questions from Perth mining, energy, defence, and technology organisations about our animated explainer video production service.</p><div><div><button> Are you based in Perth? <svg><path></path></svg></button><div><div> Magic Motion Studio is a remote-first production studio founded in New York in 2014. We serve Perth clients through a fully online production workflow with AWST business hours communication. Perth clients receive the same senior-team production depth as our international clients, without the overhead of an on-site studio. See <a href=\"/about-us/\">our team and production model</a> for more detail. </div></div></div><div><button> How much does explainer video production in Perth cost? <svg><path></path></svg></button><div><div> All Explainer Video Production Perth pricing is published upfront at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. You can view all tiers, inclusions, and add-ons before contacting us. There is no discovery call required to see a price. Every package includes a fixed total price and a 14-day delivery timeline. Perth organisations using our pricing page in purchase order processes receive an official quote document on request. </div></div></div><div><button> How long does Explainer Video Production Perth take? <svg><path></path></svg></button><div><div> Our Explainer Video Production Perth timeline is 14 business days from script approval to final delivery. Script is approved by Day 3, storyboard by Day 6, draft animation on Day 10, and final delivery on Day 14. The structured milestones accommodate Perth clients with ASX announcement windows, government tender submission dates, and board presentation schedules. If you have a hard deadline, work backwards from Day 14 to set your brief submission date. </div></div></div><div><button> Do you work with Perth mining and resources companies? <svg><path></path></svg></button><div><div> Yes. Mining and resources is one of our strongest Perth client segments. We produce explainer videos for investor relations content, safety procedure communication, environmental compliance documentation, and community consultation for ASX-listed and private resources companies. We can script technical extraction and processing content accurately, and our animation team has produced mining-sector content for operators in WA, Queensland, and internationally. See our <a href=\"/corporate-explainer-video/\">corporate explainer video</a> service for enterprise-level production protocols. </div></div></div><div><button> Can you work with WA Government and defence clients? <svg><path></path></svg></button><div><div> Yes. We produce explainer videos for WA Government departments, state agencies, and Commonwealth defence contractors. Our structured online workflow accommodates the internal approval cycles common to government and defence procurement. We deliver accessible content with closed captions, multiple export formats, and full IP transfer documentation. For security-sensitive projects, we work within the review protocols specified by the client organisation. </div></div></div><div><button> What animation style works best for Perth technical industries? <svg><path></path></svg></button><div><div> For Perth mining, energy, and defence organisations, motion graphics with isometric or technical illustration work best for explaining operational processes, site layouts, and safety systems. For investor relations, community consultation, and government communication, character animation with accessible language delivers clearer comprehension results with non-specialist audiences. We recommend the right style based on your specific audience and objective as part of the brief process. Our <a href=\"/motion-graphics-services/\">motion graphics service</a> covers more technical visual options. </div></div></div><div><button> Do we need to meet in person for Explainer Video Production Perth? <svg><path></path></svg></button><div><div> No. Our entire Explainer Video Production Perth process is online. The brief is submitted via a structured form. Script, storyboard, and draft animation are reviewed through a project portal. Revision feedback is collected in writing. Final files are delivered digitally. Perth clients — including regional WA operators in Karratha, Port Hedland, and Kalgoorlie — complete entire projects without attending a single meeting. This is how we have operated since 2014. </div></div></div></div><div><p>Ready to start? Submit a brief and receive a fixed-price quote within 24 hours.</p><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a></div></div></section></div>",
+      "eyebrow": "Common questions"
+    },
+    {
+      "kind": "cta",
+      "heading": "Tell us about yourPerth project.",
+      "html": "<div><section><div><h2>Tell us about your<br>Perth <span>project.</span></h2><p>Start your Explainer Video Production Perth with a brief. We reply within 24 hours with a creative approach and fixed-price quote. No calls required.</p><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a></div></section></div>"
+    }
+  ],
+  "date": "2026-07-23T20:51:04Z",
+  "modified": "2026-07-23T20:55:18Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Explainer Video Production Perth"
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "path": "/explainer-video-storyboard/",
+  "wpId": 30444,
+  "type": "post",
+  "template": "post",
+  "seo": {
+    "title": "Explainer Video Storyboard: What to Expect at Every Stage (2026)",
+    "description": "Everything clients need to know about the explainer video storyboard stage: what each frame contains, how many frames to expect, how to review it, and what approval locks in.",
+    "canonical": "https://magicmotionstudio.com/explainer-video-storyboard/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Explainer Video Storyboard",
+      "og:description": " By Magic Motion Studio Updated: August 2026 Read time: 17 min Category: Explainer Video Production Explainer Video Storyboard: What to Expect at Every Stage (2026) Quick Answer An explainer video storyboard is a frame-by-frame",
+      "og:url": "https://magicmotionstudio.com/explainer-video-storyboard/",
+      "og:site_name": "Magic Motion Studio",
+      "article:section": "Explainer",
+      "og:updated_time": "2026-10-25T11:02:48+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/08/EXPLAINER-VIDEO-STORYBOARD-.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/08/EXPLAINER-VIDEO-STORYBOARD-.png",
+      "og:image:width": "1706",
+      "og:image:height": "922",
+      "og:image:alt": "Explainer Video Storyboard",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-08-10T08:32:41+00:00",
+      "article:modified_time": "2026-10-25T11:02:48+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Explainer Video Storyboard: What to Expect at Every Stage (2026)",
+      "twitter:description": "Everything clients need to know about the explainer video storyboard stage: what each frame contains, how many frames to expect, how to review it, and what approval locks in.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/08/EXPLAINER-VIDEO-STORYBOARD-.png",
+      "twitter:label1": "Written by",
+      "twitter:data1": "magicmotionstudio.com",
+      "twitter:label2": "Time to read",
+      "twitter:data2": "23 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/08/EXPLAINER-VIDEO-STORYBOARD-.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2026/08/EXPLAINER-VIDEO-STORYBOARD-.png",
+          "width": "200",
+          "height": "200",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/explainer-video-storyboard/#webpage",
+          "url": "https://magicmotionstudio.com/explainer-video-storyboard/",
+          "name": "Explainer Video Storyboard: What to Expect at Every Stage (2026)",
+          "datePublished": "2026-08-10T08:32:41+00:00",
+          "dateModified": "2026-10-25T11:02:48+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/08/EXPLAINER-VIDEO-STORYBOARD-.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Explainer Video Storyboard: What to Expect at Every Stage (2026)",
+          "keywords": "Explainer Video Storyboard",
+          "datePublished": "2026-08-10T08:32:41+00:00",
+          "dateModified": "2026-10-25T11:02:48+00:00",
+          "articleSection": "Explainer, Uncategorized",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Everything clients need to know about the explainer video storyboard stage: what each frame contains, how many frames to expect, how to review it, and what approval locks in.",
+          "name": "Explainer Video Storyboard: What to Expect at Every Stage (2026)",
+          "@id": "https://magicmotionstudio.com/explainer-video-storyboard/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/explainer-video-storyboard/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/08/EXPLAINER-VIDEO-STORYBOARD-.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/explainer-video-storyboard/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Explainer Video Storyboard",
+      "url": "https://magicmotionstudio.com/explainer-video-storyboard/",
+      "datePublished": "2026-08-10T08:32:41+00:00",
+      "dateModified": "2026-10-25T11:02:48+00:00",
+      "description": "By Magic Motion Studio Updated: August 2026 Read time: 17 min Category: Explainer Video Production Explainer Video Storyboard: What to Expect at Every Stage (2026) Quick Answer An explainer video&hellip;",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://magicmotionstudio.com/explainer-video-storyboard/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://magicmotionstudio.com/explainer-video-storyboard/",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://magicmotionstudio.com/explainer-video-storyboard/"
+          },
+          "headline": "Explainer Video Storyboard: What to Expect at Every Stage (2026)",
+          "description": "Everything clients need to know about the explainer video storyboard stage: what each frame contains, how many frames to expect, how to review it, and what approval locks in.",
+          "image": "https://magicmotionstudio.com/wp-content/uploads/2026/08/EXPLAINER-VIDEO-STORYBOARD-.png",
+          "author": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png"
+            }
+          },
+          "datePublished": "2026-08-10",
+          "dateModified": "2026-08-10",
+          "keywords": "explainer video storyboard, animation storyboard process, video storyboard frames, explainer video production process, storyboard approval, video production stages",
+          "articleSection": "Explainer Video Production",
+          "wordCount": "4300",
+          "inLanguage": "en-AU"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://magicmotionstudio.com/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Explainer Video Storyboard: What to Expect",
+              "item": "https://magicmotionstudio.com/explainer-video-storyboard/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How long does an explainer video storyboard take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A storyboard for a standard 60 to 90-second explainer video typically takes 1 to 2 weeks from script approval to final storyboard sign-off. The first draft from the studio arrives within 2 to 3 business days of script approval. Clients are then given 3 to 5 business days to review and return consolidated feedback. One to two revision rounds follow before the storyboard is approved and animation begins."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How many frames should a 60-second explainer video storyboard have?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A 60-second explainer video at standard voiceover pace (approximately 150 words per minute) produces around 150 words of script. Dividing by 12 to 15 words per frame gives 10 to 12 storyboard frames. If your studio delivers fewer than 8 frames for a 60-second video, each frame is covering too much visual territory and the storyboard will not provide sufficient production guidance for the animation team."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What should I focus on when reviewing my storyboard?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "When reviewing an explainer video storyboard, focus on: whether each frame communicates one clear idea, whether the visual matches or meaningfully supports the voiceover line on that frame, whether brand elements (characters, colours, tone) are correctly represented, whether the CTA is present and clearly positioned in the final frame, and whether the story sequence makes sense to someone who has never heard of your product. Do not focus on the illustration quality at this stage; the storyboard is not the finished art style."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I request changes after storyboard approval?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Changes to scenes, narrative sequence, or character direction after storyboard approval typically fall outside the original production scope and may require additional cost and timeline. This is because animation is built frame by frame, and a change to one scene often affects the transitions and adjacent frames already in production. If you are uncertain about any element, raise it before signing off. The storyboard review stage is specifically designed as the last inexpensive moment to make structural changes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between a storyboard and an animatic?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A storyboard is a static document: a sequence of frames showing what will appear on screen at each moment in the video, paired with voiceover lines, timing notes, and animation instructions. An animatic is a motion version of the storyboard: the frames are assembled into a rough video file, timed to the actual voiceover recording, so you can watch the video play out before any animation has been produced. Animatics give a clearer sense of pacing and flow but are not included as standard in all production budgets."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to provide any assets for the storyboard stage?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For the storyboard stage itself, most studios do not require client assets upfront. However, the storyboard will list any client-supplied assets needed during animation production, such as brand logo files, product screenshots, UI recordings, or specific photography. Reviewing those asset lists in the storyboard notes and preparing those files during the review window prevents delays when animation begins."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Explainer Video Storyboard: What to Expect at Every Stage (2026)",
+  "h1Html": "Explainer Video Storyboard: What to Expect at Every Stage (2026)",
+  "title": "Explainer Video Storyboard",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><div><span><strong>By</strong> Magic Motion Studio</span><span><strong>Updated:</strong> August 2026</span><span><strong>Read time:</strong> 17 min</span><span><strong>Category:</strong> Explainer Video Production</span></div><div></div><div><div>Quick Answer</div><p>An explainer video storyboard is a frame-by-frame visual plan of your video, created after the script is approved and before animation begins. Each frame contains a rough visual sketch, the voiceover line it accompanies, a frame duration, and animation notes for the production team. A 60-second video produces 10 to 12 frames. The storyboard phase takes 1 to 2 weeks from script lock to final approval. This guide covers what every frame contains, how to review it intelligently, how to give feedback your studio can act on, and what approving the storyboard commits you to.</p><p>Need a video made? Magic Motion Studio is an <a href=\"/explainer-video-production/\"><strong>explainer video production company</strong></a> with published pricing and 3 to 4 week delivery.</p></div><p>Most guides about the explainer video storyboard are written for animators, creative directors, and in-house designers. They explain which software to use, how to draw panels, and how to plan transitions. None of them tell a client commissioning a video what is actually about to arrive in their inbox, what they are being asked to approve, or what happens if they get it wrong.</p><p>That is what this guide covers. Whether you are receiving your first explainer video storyboard from a production studio or evaluating a new supplier and want to understand their process, this article walks you through every stage: what the document looks like, how many frames to expect, how to review each one intelligently, how to give feedback your studio can act on, and what approving the storyboard actually commits you to before animation begins.</p><p>The storyboard stage is where the quality of your final video is decided. According to Wyzowl's 2026 Video Marketing Statistics, 96% of consumers have watched an <a href=\"/what-is-an-explainer-video/\">explainer video</a> to learn about a product or service. Get the storyboard stage right and the animation runs smoothly. Miss something here and you pay for it in time and revision scope later.</p><img loading=\"lazy\" src=\"/wp-content/uploads/2026/08/EXPLAINER-VIDEO-STORYBOARD-.png\" alt=\"explainer video storyboard example showing frame panels with rough visual sketches, voiceover lines, timing notes and animation instructions laid out in sequence\" width=\"1200\" height=\"800\" title=\"Explainer Video Storyboard 4\"><div><div><div><span>10</span>–12</div><div>storyboard frames for a standard 60-second explainer video</div></div><div><div><span>1</span>–2 wks</div><div>typical duration of the full storyboard phase from script lock to final approval</div></div><div><div><span>2</span>–3 days</div><div>standard first draft delivery time after script approval</div></div><div><div><span>96</span>%</div><div>of consumers have watched an explainer video to learn about a product or service</div></div></div><p>Source: Wyzowl Video Marketing Statistics 2026; industry production standards.</p></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/08/EXPLAINER-VIDEO-STORYBOARD-.png",
+          "title": "explainer video storyboard example showing frame panels with rough visual sketches, voiceover lines, timing notes and animation instructions laid out in sequence"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "What Is an Explainer Video Storyboard?",
+      "html": "<div><h2>What Is an Explainer Video Storyboard?</h2><p>An explainer video storyboard is a frame-by-frame visual document showing exactly what will appear on screen at each moment of your video, created after the script is finalised and before any animation work begins. Each frame pairs a rough visual sketch with the voiceover line it accompanies, a duration in seconds, and written instructions for the animation team.</p><p>Think of it as the architectural blueprint for your video. The script tells the production team what will be said. The storyboard tells them what will be seen, in what sequence, and for how long. Without it, there is no shared reference for the animation team to build from. Every character position, every scene transition, every graphic appearance has to be planned and agreed before animation investment begins.</p><p>For clients, the storyboard serves a different but equally important function. It is the first opportunity to see how the creative team interpreted your script visually, and the most cost-effective moment to correct any misalignments. Changes made at the storyboard stage take minutes to resolve. The same change made once animation has begun can require hours of rework and additional scope cost.</p><h3>Storyboard vs Script: What Comes First</h3><p>The script always comes before the storyboard. Your studio's writer translates the brief into a timed voiceover narrative, typically written at approximately 150 words per 60 seconds of video. Once you approve that script, it passes to the visual team, who read it line by line and plan a corresponding frame for every key moment. The storyboard and the script are linked documents: every frame maps to a specific voiceover line, and the total frame durations should add up to the agreed video length.</p><h3>Storyboard vs Moodboard: The Confusion Most Clients Have</h3><p>A moodboard is a collection of visual references assembled to establish the aesthetic direction of the video before scene planning begins. It shows colour palettes, illustration styles, character references, and tone. It is typically presented before the script is written and before any scene-level planning takes place.</p><p>A storyboard is a sequenced production document showing the actual video, scene by scene. Moodboard approval and storyboard approval are two separate sign-off gates in a professional production process. If your studio presents these as the same deliverable, that is a process flag worth raising before production continues.</p></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "The 4 Elements Inside Every Storyboard Frame",
+      "html": "<div><h2>The 4 Elements Inside Every Storyboard Frame</h2><p>Every frame of a professional explainer video storyboard contains four elements. Understanding what each one communicates will make you a significantly more effective reviewer when the document arrives in your inbox.</p><div><div><div>Element 01</div><h3>The Visual Sketch</h3><p>The rough illustration or diagram showing what will be visible on screen during this scene. Studio storyboards range from basic stick figures with labelled placeholders through to detailed character poses with composition guides, depending on the studio's process and the complexity of the video.</p><p>The sketch does not need to be polished. This is not the finished art style of your video; that comes at the style frame and animation stages. What matters is that the layout communicates: where characters sit relative to each other, where text appears on screen, what objects are in frame, and how much of the screen each element occupies.</p><div><div>What to review</div><p>Does this match what you pictured when reading the script? Is there anything visible in the frame that should not be present at this moment in the story?</p></div></div><div><div>Element 02</div><h3>The Voiceover Line</h3><p>The exact script sentence or phrase from your approved voiceover copy that plays while this frame is on screen. In a correctly structured storyboard, every frame is paired with its corresponding voiceover text, and nothing from the script is left unaccounted for. This mapping is how the animation team syncs movement to speech.</p><p>If the script says \"our platform connects teams across three continents\" and the visual shows a single character at a desk, those are out of sync. The visual should either illustrate the voiceover directly or support it through a relevant metaphor.</p><div><div>What to review</div><p>Does the image illustrate or meaningfully support what is being said? Read both the voiceover line and the visual together, not separately.</p></div></div><div><div>Element 03</div><h3>Frame Timing</h3><p>The duration in seconds for which this frame's visual is on screen. Experienced studios mark timing on every frame because it directly informs how much animation movement is achievable in that window. A 3-second frame can carry a character entering from the side and completing one clear action. A 1-second frame can carry only a static or minimally animated element.</p><p>Total frame durations across the entire storyboard should equal your agreed video length. If they do not add up, raise it during the review. Timing discrepancies are far easier to address at this stage than during animation.</p><div><div>What to review</div><p>Do the durations feel right for each scene? Are complex visual ideas given enough time, and simple scenes not over-extended?</p></div></div><div><div>Element 04</div><h3>Animation Notes and Asset List</h3><p>Written instructions for the animator specifying: movement directions (\"camera zooms out slowly,\" \"character walks into frame from the right\"), transition type (\"cut to black,\" \"cross-dissolve\"), text and graphic appearance events (\"pricing callout fades in from bottom\"), and a list of visual assets required to build this scene.</p><p>The asset list is primarily an internal production document, but clients should scan it carefully for any assets the studio is expecting to receive from you: brand logo files, product screenshots, UI recordings, or specific photography.</p><div><div>What to review</div><p>Are any assets listed that the studio needs from your team? Delays in client-supplied assets are the most common cause of production delays after storyboard approval.</p></div></div></div></div>",
+      "items": [
+        {
+          "title": "The Visual Sketch",
+          "html": "<p>The rough illustration or diagram showing what will be visible on screen during this scene. Studio storyboards range from basic stick figures with labelled placeholders through to detailed character poses with composition guides, depending on the studio's process and the complexity of the video.</p><p>The sketch does not need to be polished. This is not the finished art style of your video; that comes at the style frame and animation stages. What matters is that the layout communicates: where characters sit relative to each other, where text appears on screen, what objects are in frame, and how much of the screen each element occupies.</p><div><div>What to review</div><p>Does this match what you pictured when reading the script? Is there anything visible in the frame that should not be present at this moment in the story?</p></div>"
+        },
+        {
+          "title": "The Voiceover Line",
+          "html": "<p>The exact script sentence or phrase from your approved voiceover copy that plays while this frame is on screen. In a correctly structured storyboard, every frame is paired with its corresponding voiceover text, and nothing from the script is left unaccounted for. This mapping is how the animation team syncs movement to speech.</p><p>If the script says \"our platform connects teams across three continents\" and the visual shows a single character at a desk, those are out of sync. The visual should either illustrate the voiceover directly or support it through a relevant metaphor.</p><div><div>What to review</div><p>Does the image illustrate or meaningfully support what is being said? Read both the voiceover line and the visual together, not separately.</p></div>"
+        },
+        {
+          "title": "Frame Timing",
+          "html": "<p>The duration in seconds for which this frame's visual is on screen. Experienced studios mark timing on every frame because it directly informs how much animation movement is achievable in that window. A 3-second frame can carry a character entering from the side and completing one clear action. A 1-second frame can carry only a static or minimally animated element.</p><p>Total frame durations across the entire storyboard should equal your agreed video length. If they do not add up, raise it during the review. Timing discrepancies are far easier to address at this stage than during animation.</p><div><div>What to review</div><p>Do the durations feel right for each scene? Are complex visual ideas given enough time, and simple scenes not over-extended?</p></div>"
+        },
+        {
+          "title": "Animation Notes and Asset List",
+          "html": "<p>Written instructions for the animator specifying: movement directions (\"camera zooms out slowly,\" \"character walks into frame from the right\"), transition type (\"cut to black,\" \"cross-dissolve\"), text and graphic appearance events (\"pricing callout fades in from bottom\"), and a list of visual assets required to build this scene.</p><p>The asset list is primarily an internal production document, but clients should scan it carefully for any assets the studio is expecting to receive from you: brand logo files, product screenshots, UI recordings, or specific photography.</p><div><div>What to review</div><p>Are any assets listed that the studio needs from your team? Delays in client-supplied assets are the most common cause of production delays after storyboard approval.</p></div>"
+        }
+      ]
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Types of Explainer Video Storyboards",
+      "html": "<div><h2>Types of Explainer Video Storyboards</h2><p>Not every explainer video storyboard looks the same. The format your studio delivers depends on their internal process, the complexity of your video, and what is included in the agreed production scope.</p><div><div><div>✎</div><h3>Hand-Drawn Thumbnail Storyboard</h3><p>The traditional format: pencil or digital sketches arranged in a printed or digital grid, one frame per scene. Simple, fast, and sufficient for most 60 to 90-second <a href=\"/explainer-video-production/\" title=\"explainer videos\">explainer videos</a> using <a href=\"/2d-animation-studio/\">2D animation</a> or <a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a>.</p><p>Studios producing straightforward animated content often deliver this format because it communicates all necessary visual information without requiring the full illustration style to be applied before animation begins.</p><div>What to expect</div><p>Rough outlines, labelled characters and props, basic composition guides. This is not the finished animation style.</p></div><div><div>💻</div><h3>Digital Annotated Storyboard</h3><p>A digital document produced in tools such as Boords, Milanote, or Figma. More detailed scene compositions, colour direction notes, and inline annotations pointing to specific elements in each frame.</p><p>More common in studios handling technically complex, brand-sensitive, or multi-scene productions where early visual alignment with the client is critical before animation investment begins.</p><div>What to expect</div><p>More visual detail than hand-drawn, with annotations explaining motion direction and transition types. Still not final art.</p></div><div><div>▶</div><h3>Animatic (Motion Storyboard)</h3><p>A rough video file assembled from the storyboard frames timed to the actual voiceover recording. Rather than reviewing a static document, you watch the video play out scene by scene before any animation has been produced. Animatics give the clearest preview of pacing and narrative flow.</p><p>Not included as standard in all production budgets, but common for videos longer than 90 seconds or those with complex narrative sequences involving multiple characters, locations, or story threads.</p><div>What to expect</div><p>A rough video playback of your story. The best format for reviewing timing and overall flow before animation begins.</p></div></div></div>",
+      "items": [
+        {
+          "title": "Hand-Drawn Thumbnail Storyboard",
+          "html": "<p>The traditional format: pencil or digital sketches arranged in a printed or digital grid, one frame per scene. Simple, fast, and sufficient for most 60 to 90-second <a href=\"/explainer-video-production/\" title=\"explainer videos\">explainer videos</a> using <a href=\"/2d-animation-studio/\">2D animation</a> or <a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a>.</p><p>Studios producing straightforward animated content often deliver this format because it communicates all necessary visual information without requiring the full illustration style to be applied before animation begins.</p><div>What to expect</div><p>Rough outlines, labelled characters and props, basic composition guides. This is not the finished animation style.</p>"
+        },
+        {
+          "title": "Digital Annotated Storyboard",
+          "html": "<p>A digital document produced in tools such as Boords, Milanote, or Figma. More detailed scene compositions, colour direction notes, and inline annotations pointing to specific elements in each frame.</p><p>More common in studios handling technically complex, brand-sensitive, or multi-scene productions where early visual alignment with the client is critical before animation investment begins.</p><div>What to expect</div><p>More visual detail than hand-drawn, with annotations explaining motion direction and transition types. Still not final art.</p>"
+        },
+        {
+          "title": "Animatic (Motion Storyboard)",
+          "html": "<p>A rough video file assembled from the storyboard frames timed to the actual voiceover recording. Rather than reviewing a static document, you watch the video play out scene by scene before any animation has been produced. Animatics give the clearest preview of pacing and narrative flow.</p><p>Not included as standard in all production budgets, but common for videos longer than 90 seconds or those with complex narrative sequences involving multiple characters, locations, or story threads.</p><div>What to expect</div><p>A rough video playback of your story. The best format for reviewing timing and overall flow before animation begins.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "How Many Frames Should Your Storyboard Have?",
+      "html": "<div><h2>How Many Frames Should Your Storyboard Have?</h2><p>The number of frames in an explainer video storyboard follows a consistent formula based on the length of the voiceover script. Understanding this formula helps you evaluate whether the storyboard you receive is sufficiently detailed for the complexity of your video.</p><div><div>Frame Count Formula</div><div><span>Voiceover word count</span> ÷ <span>12 to 15 words per frame</span> = <span>approximate storyboard frame count</span></div><p>At a standard voiceover pace of approximately 150 words per minute, a 60-second script contains roughly 150 words. Dividing by 12 to 15 words per frame gives 10 to 12 frames for a standard 60-second video.</p></div><div><table><thead><tr><th>Video Length</th><th>Approx Word Count</th><th>Expected Frame Range</th><th>Notes</th></tr></thead><tbody><tr><td>30 seconds</td><td>~75 words</td><td>5 – 7 frames</td><td>Tight brief; each frame must work hard</td></tr><tr><td>60 seconds</td><td>~150 words</td><td>10 – 12 frames</td><td>Most common format; industry standard</td></tr><tr><td>90 seconds</td><td>~225 words</td><td>15 – 18 frames</td><td>Suitable for multi-feature or complex briefs</td></tr><tr><td>2 minutes</td><td>~300 words</td><td>20 – 25 frames</td><td>Animatic recommended at this length</td></tr><tr><td>3 minutes</td><td>~450 words</td><td>30 – 38 frames</td><td>Multi-chapter structure recommended</td></tr></tbody></table></div><p>If your studio delivers a storyboard for a 60-second video with fewer than 8 frames, each frame is carrying too much visual territory. A single frame covering 25 to 30 words of voiceover cannot be properly illustrated in one static composition. Raise this during the review round and ask for a more granular breakdown before approving.</p><p>Transition frames, which show the moment between scenes rather than a primary scene visual, may add to the total frame count. These are typically brief and included at the studio's discretion based on the pacing requirements of the script.</p><div><div><h3>Working With a Studio That Takes Storyboards Seriously?</h3><p>Magic Motion Studio delivers annotated storyboards with voiceover mapping, frame timing, and full asset lists. Every project. Get a quote in 24 hours.</p></div><a href=\"/explainer-video-production/\">Get a Quote →</a></div></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "The Storyboard Stage: Timeline and What Your Studio Delivers",
+      "html": "<div><h2>The Storyboard Stage: Timeline and What Your Studio Delivers</h2><p>The full storyboard phase for a standard 60 to 90-second <a href=\"/explainer-video-production/\">explainer video production</a> typically runs between one and two weeks from script lock to storyboard sign-off. Here is what that timeline looks like in practice.</p><div><div><div>1</div><div>Day 0</div><h3>Script Approved</h3><p>Final voiceover script locked by client. Passes to the visual team to begin scene planning.</p></div><div><div>2</div><div>Days 2–4</div><h3>First Draft Delivered</h3><p>Studio delivers the storyboard document. All frames mapped to voiceover lines with timing and animation notes.</p></div><div><div>3</div><div>Days 4–9</div><h3>Client Review and Feedback</h3><p>Client reviews all frames and returns consolidated, frame-specific feedback within 3 to 5 business days.</p></div><div><div>4</div><div>Days 10–14</div><h3>Revised Draft and Final Approval</h3><p>Studio incorporates feedback and delivers revised storyboard. Client gives final sign-off. Animation begins.</p></div></div><h3>How Many Revision Rounds Are Standard?</h3><p>Most production agreements include one to two revision rounds at the storyboard stage. The first revision round addresses structural changes: scenes that do not match the brief, visual metaphors that do not land, character directions that need adjusting, or missing messages from the script. The second round addresses smaller refinements once those structural changes are in place.</p><p>If your production agreement does not specify revision rounds at the storyboard stage, ask before the first draft arrives. Unlimited revisions at this stage are not standard and can create timeline problems that push back the entire production schedule.</p><h3>What Consolidated Feedback Means</h3><p>Most professional studios specify that client feedback should be consolidated before it is submitted. This means all internal stakeholders on the client side have reviewed the storyboard, their comments have been collected by one designated contact person, any conflicting inputs have been resolved internally, and a single unified response goes back to the studio.</p><p>Studios cannot efficiently act on three separate emails from three team members providing contradictory instructions on the same frame. Designating one client-side contact who collects, prioritises, and submits all feedback is not a bureaucratic formality. It is what keeps the project on schedule and revision rounds from multiplying.</p></div>",
+      "items": [
+        {
+          "title": "Script Approved",
+          "html": "<p>Final voiceover script locked by client. Passes to the visual team to begin scene planning.</p>"
+        },
+        {
+          "title": "First Draft Delivered",
+          "html": "<p>Studio delivers the storyboard document. All frames mapped to voiceover lines with timing and animation notes.</p>"
+        },
+        {
+          "title": "Client Review and Feedback",
+          "html": "<p>Client reviews all frames and returns consolidated, frame-specific feedback within 3 to 5 business days.</p>"
+        },
+        {
+          "title": "Revised Draft and Final Approval",
+          "html": "<p>Studio incorporates feedback and delivers revised storyboard. Client gives final sign-off. Animation begins.</p>"
+        },
+        {
+          "title": "How Many Revision Rounds Are Standard?",
+          "html": "<p>Most production agreements include one to two revision rounds at the storyboard stage. The first revision round addresses structural changes: scenes that do not match the brief, visual metaphors that do not land, character directions that need adjusting, or missing messages from the script. The second round addresses smaller refinements once those structural changes are in place.</p><p>If your production agreement does not specify revision rounds at the storyboard stage, ask before the first draft arrives. Unlimited revisions at this stage are not standard and can create timeline problems that push back the entire production schedule.</p>"
+        },
+        {
+          "title": "What Consolidated Feedback Means",
+          "html": "<p>Most professional studios specify that client feedback should be consolidated before it is submitted. This means all internal stakeholders on the client side have reviewed the storyboard, their comments have been collected by one designated contact person, any conflicting inputs have been resolved internally, and a single unified response goes back to the studio.</p><p>Studios cannot efficiently act on three separate emails from three team members providing contradictory instructions on the same frame. Designating one client-side contact who collects, prioritises, and submits all feedback is not a bureaucratic formality. It is what keeps the project on schedule and revision rounds from multiplying.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "testimonials",
+      "heading": "What to Look for When Reviewing Your Storyboard",
+      "html": "<div><h2>What to Look for When Reviewing Your Storyboard</h2><p>Most clients review a storyboard too quickly and focus on the wrong things. They look at the illustration quality, which will not be the final art style, rather than the scene logic and message clarity. When your explainer video storyboard arrives, work through this review checklist before providing any feedback.</p><img loading=\"lazy\" src=\"/wp-content/uploads/2026/08/STORYBOARD.png\" alt=\"explainer video storyboard frame anatomy diagram showing four labelled elements: visual sketch area, voiceover line, frame timing duration, and animation notes and asset list\" width=\"1200\" height=\"600\" title=\"Explainer Video Storyboard 5\"><ul><li><strong>Message clarity per frame.</strong> Does each frame communicate one clear visual idea? A frame trying to show three simultaneous concepts is a problem to flag, not accept.</li><li><strong>Voiceover and visual alignment.</strong> Read the voiceover line and look at the visual together. Does the image illustrate or meaningfully support what the narrator is saying at that moment?</li><li><strong>Brand consistency.</strong> Are character appearances, brand colours where indicated, and visual tone markers applied correctly and consistently across all frames?</li><li><strong>The CTA frame.</strong> Is your call to action present? Is it positioned in the final frame of the video and clearly legible within the composition?</li><li><strong>Pacing across the full sequence.</strong> Watch through the frames in order. Does the story flow logically? Does a first-time viewer, unfamiliar with your product, follow the narrative from problem to solution?</li><li><strong>Transitions between scenes.</strong> Is the movement from one scene to the next logical? Are there any jumps in the story that would disorient a viewer?</li><li><strong>Missing messages.</strong> Are there key points from your brief or the approved script that have no corresponding visual frame? Those are gaps to flag.</li><li><strong>Client-supplied assets.</strong> Scan the animation notes for any assets the studio needs from you. Identify and prepare those files during the review window to prevent production delays.</li></ul><p><strong>The most important principle when reviewing:</strong> evaluate the storyboard as a first-time viewer, not as someone who already knows every detail of your product. The question is not \"does this look like us?\" but \"would a stranger understand this story, be persuaded by it, and know exactly what to do at the end?\"</p></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/08/STORYBOARD.png",
+          "title": "explainer video storyboard frame anatomy diagram showing four labelled elements: visual sketch area, voiceover line, frame timing duration, and animation notes and asset list"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "How to Give Feedback Your Studio Can Act On",
+      "html": "<div><h2>How to Give Feedback Your Studio Can Act On</h2><p>The quality of your storyboard feedback determines how many revision rounds are needed and how well those rounds resolve the actual issues. Vague feedback creates cascading back-and-forth emails that slow the project without improving the output. Frame-specific feedback resolves problems in a single round.</p><div><div><div>Feedback studios cannot act on</div><ul><li>This does not feel right</li><li>Can we make it more dynamic?</li><li>It does not really represent our brand</li><li>The style needs to change</li><li>Something feels off</li><li>Can you make it more exciting?</li></ul></div><div><div>Feedback studios can act on</div><ul><li>Frame 4: character should hold a laptop, not a phone. We are desktop-first.</li><li>Frame 7: replace the broadcast arrows with two characters facing each other, connected by a bridge graphic.</li><li>Frame 9: remove red from this scene. Our brand does not use red in any context.</li><li>Frames 11 to 12 transition too abruptly. Can an additional frame bridge these two scenes?</li><li>Frame 14: the CTA text reads \"Sign up free\" but our current offer is \"Start your trial.\" Please update.</li></ul></div></div><p>Each actionable piece of feedback does three things: names the frame number, describes what is currently shown, and specifies what should replace or adjust it. Studios do not need to guess at what you meant, and nothing gets lost in interpretation.</p><h3>Common Client Feedback Mistakes</h3><ul><li><strong>Approving without reading all frames.</strong> The most expensive mistake. Missing a scene direction error at this stage means catching it during animation, where fixes cost significantly more.</li><li><strong>Giving verbal feedback.</strong> Verbal notes have no paper trail, get misremembered, and cannot be referenced against the revised draft. All feedback should be written and frame-referenced.</li><li><strong>Sending multiple feedback documents</strong> from different team members separately. One consolidated document from one contact person, always.</li><li><strong>Commenting on illustration quality</strong> rather than scene logic. The storyboard sketch is not the final art. Focus on whether the story and composition are correct, not on line weight or colour.</li><li><strong>Not checking the voiceover pairing.</strong> Reading only the visuals without verifying that the voiceover line assigned to each frame matches the scene is the most common review mistake. Mismatches approved at this stage create confusing videos that require expensive re-animation.</li></ul></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "What Explainer Video Storyboard Approval Actually Means",
+      "html": "<div><h2>What Explainer Video Storyboard Approval Actually Means</h2><p>Storyboard approval is a formal production gate, not a casual acknowledgement. When you sign off on the storyboard, you are confirming a specific set of decisions that the animation team will build against from that point forward.</p><div><div><div>What approval locks in</div><ul><li>Every scene in the video and the messages it communicates</li><li>The narrative sequence and story flow</li><li>Character design directions and visual style markers</li><li>The position and wording of the CTA frame</li><li>Scene durations and overall video pacing</li><li>Client-supplied asset requirements</li></ul></div><div><div>What is still to come after approval</div><ul><li>Final colour palette (confirmed at style frame stage)</li><li>Voiceover recording (separate deliverable)</li><li>Music and sound design (animation and post-production)</li><li>Finished illustration and character artwork</li><li>Animated transitions and motion effects</li><li>Final render and delivery formats</li></ul></div></div><h3>What Changes Cost After Storyboard Approval</h3><p>Changes to scene content, character positioning, narrative sequence, or CTA wording after storyboard approval typically fall outside the original production scope. The reason is structural: animation is built frame by frame. If frame 5 changes significantly, the transition from frame 4 and the entrance state of frame 6 are both affected. The scope of rework is often broader than clients anticipate from a single change request.</p><p>This is not a punitive policy. It is a practical one. Every professional <a href=\"/explainer-video-production/\">animation studio</a> enforces this gate because animation hours are the highest-cost resource in the production process, and protecting them from preventable rework is in everyone's interest. Budget and timeline both benefit from decisions being finalised at the storyboard stage.</p><div><div>Key principle</div><p>If you are uncertain about any scene, resolve it before signing off. The storyboard review is specifically designed as the last inexpensive moment to make structural changes to your video. Once animation begins, the conversation shifts from \"how should this look\" to \"how much will changing it cost.\"</p></div><img loading=\"lazy\" src=\"/wp-content/uploads/2026/08/STORYBOARD.png\" alt=\"explainer video storyboard approval process timeline showing script lock, first draft, client review, revision round and animation production start stages\" width=\"1200\" height=\"600\" title=\"Explainer Video Storyboard 6\"></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/08/STORYBOARD.png",
+          "title": "explainer video storyboard approval process timeline showing script lock, first draft, client review, revision round and animation production start stages"
+        }
+      ]
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Common Explainer Video Storyboard Mistakes (and How Professional Studios Avoid Them)",
+      "html": "<div><h2>Common Explainer Video Storyboard Mistakes (and How Professional Studios Avoid Them)</h2><p>These are the five most frequent problems that appear in explainer video storyboard documents, either from less experienced studios or from productions where the brief was not fully resolved before scene planning began.</p><div><div><span>Mistake 01</span><h3>Overcrowded frames</h3><p>A single frame attempting to illustrate multiple simultaneous ideas: a character, three interface elements, a data chart, and a text callout, all at once. When a frame carries too many visual elements, the viewer's eye has no focal point and none of the ideas land effectively.</p><div>How professional studios handle this</div><p>One frame, one idea. If multiple elements are essential in a short window, they are introduced sequentially across sub-frames or through progressive reveal animations rather than placed simultaneously. If you see an overcrowded frame in your storyboard, ask the studio to split it rather than accepting it as-is.</p></div><div><span>Mistake 02</span><h3>Literal word-matching instead of visual metaphor</h3><p>Animating exactly what the voiceover line says rather than finding a more compelling visual equivalent. If the script says \"we connect businesses across the globe,\" showing a world map with lines between cities is the literal interpretation. Showing two characters reaching across a stylised globe and completing a handshake is the metaphorical version, and it is far more memorable.</p><div>How professional studios handle this</div><p>Strong storyboard artists use each visual to add meaning beyond the voiceover rather than to illustrate it word for word. The visual and the voiceover together should be richer than either alone. If every frame in your storyboard is a direct illustration of its voiceover line, ask whether any scenes can be elevated through metaphor.</p></div><div><span>Mistake 03</span><h3>Missing frame timing</h3><p>Storyboard frames delivered without duration notes leave the animation team estimating how long each scene should be. Timing is not a minor detail: it determines how much movement is possible per frame, whether complex scenes have enough room to breathe, and whether the total video will land at the agreed length. Pacing problems caught here take minutes to resolve. Pacing problems caught during animation review take hours.</p><div>How professional studios handle this</div><p>Every frame should carry a duration in seconds, with all frames totalling the agreed video length. If your storyboard arrives without timing notes, request them before proceeding with approval.</p></div><div><span>Mistake 04</span><h3>Vague animation instructions</h3><p>\"Character does something here\" and \"transition to next scene\" are not animation instructions. Without specific direction, the animator makes choices independently, and those choices may not match the creative intent. The animation note on each frame should specify the direction of entry and exit, movement type, any text or graphic appearance events, and transition style.</p><div>How professional studios handle this</div><p>Animation notes should be specific enough that any member of the production team picking up the project mid-way through could execute the frame without needing additional briefing. If notes in your storyboard are vague, ask the studio to detail them before approval.</p></div><div><span>Mistake 05</span><h3>No clear CTA frame</h3><p>The final frame of the video is the conversion moment: the point where a viewer who has just understood your product takes the next step. A storyboard that trails off without a clearly composed, legible, and prominent CTA frame is missing its most commercially important element. This is a common omission when storyboard artists focus on storytelling without connecting to the marketing objective of the video.</p><div>How professional studios handle this</div><p>The CTA frame should be reviewed explicitly. Check that the action you want viewers to take is clearly stated, that the CTA text matches your current offer, and that the visual composition gives it sufficient prominence relative to the other elements in the frame. If the storyboard does not include a dedicated CTA frame, request one before signing off.</p></div></div></div>",
+      "items": [
+        {
+          "title": "Overcrowded frames",
+          "html": "<p>A single frame attempting to illustrate multiple simultaneous ideas: a character, three interface elements, a data chart, and a text callout, all at once. When a frame carries too many visual elements, the viewer's eye has no focal point and none of the ideas land effectively.</p><div>How professional studios handle this</div><p>One frame, one idea. If multiple elements are essential in a short window, they are introduced sequentially across sub-frames or through progressive reveal animations rather than placed simultaneously. If you see an overcrowded frame in your storyboard, ask the studio to split it rather than accepting it as-is.</p>"
+        },
+        {
+          "title": "Literal word-matching instead of visual metaphor",
+          "html": "<p>Animating exactly what the voiceover line says rather than finding a more compelling visual equivalent. If the script says \"we connect businesses across the globe,\" showing a world map with lines between cities is the literal interpretation. Showing two characters reaching across a stylised globe and completing a handshake is the metaphorical version, and it is far more memorable.</p><div>How professional studios handle this</div><p>Strong storyboard artists use each visual to add meaning beyond the voiceover rather than to illustrate it word for word. The visual and the voiceover together should be richer than either alone. If every frame in your storyboard is a direct illustration of its voiceover line, ask whether any scenes can be elevated through metaphor.</p>"
+        },
+        {
+          "title": "Missing frame timing",
+          "html": "<p>Storyboard frames delivered without duration notes leave the animation team estimating how long each scene should be. Timing is not a minor detail: it determines how much movement is possible per frame, whether complex scenes have enough room to breathe, and whether the total video will land at the agreed length. Pacing problems caught here take minutes to resolve. Pacing problems caught during animation review take hours.</p><div>How professional studios handle this</div><p>Every frame should carry a duration in seconds, with all frames totalling the agreed video length. If your storyboard arrives without timing notes, request them before proceeding with approval.</p>"
+        },
+        {
+          "title": "Vague animation instructions",
+          "html": "<p>\"Character does something here\" and \"transition to next scene\" are not animation instructions. Without specific direction, the animator makes choices independently, and those choices may not match the creative intent. The animation note on each frame should specify the direction of entry and exit, movement type, any text or graphic appearance events, and transition style.</p><div>How professional studios handle this</div><p>Animation notes should be specific enough that any member of the production team picking up the project mid-way through could execute the frame without needing additional briefing. If notes in your storyboard are vague, ask the studio to detail them before approval.</p>"
+        },
+        {
+          "title": "No clear CTA frame",
+          "html": "<p>The final frame of the video is the conversion moment: the point where a viewer who has just understood your product takes the next step. A storyboard that trails off without a clearly composed, legible, and prominent CTA frame is missing its most commercially important element. This is a common omission when storyboard artists focus on storytelling without connecting to the marketing objective of the video.</p><div>How professional studios handle this</div><p>The CTA frame should be reviewed explicitly. Check that the action you want viewers to take is clearly stated, that the CTA text matches your current offer, and that the visual composition gives it sufficient prominence relative to the other elements in the frame. If the storyboard does not include a dedicated CTA frame, request one before signing off.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "faq",
+      "heading": "Frequently Asked Questions",
+      "html": "<div><h2>Frequently Asked Questions</h2><div><div><div>How long does an explainer video storyboard take?</div><p>A storyboard for a standard 60 to 90-second explainer video typically takes 1 to 2 weeks from script approval to final client sign-off. The first draft from the studio arrives within 2 to 3 business days of script lock. Clients are then given 3 to 5 business days to return consolidated feedback. One to two revision rounds follow before the storyboard is approved and animation begins. Complex briefs with multiple scenes or characters may extend the storyboard phase to 3 weeks.</p></div><div><div>How many frames should a 60-second explainer video storyboard have?</div><p>A 60-second explainer video at standard voiceover pace produces approximately 150 words of script. Dividing by 12 to 15 words per frame gives 10 to 12 storyboard frames as the expected range. If your studio delivers fewer than 8 frames for a 60-second video, each frame is covering too much visual territory to give the animation team sufficient production guidance. Ask for a more granular breakdown before approving.</p></div><div><div>What should I focus on when reviewing my storyboard?</div><p>Focus on: whether each frame communicates one clear idea; whether the visual matches or meaningfully supports the voiceover line paired with it; whether brand elements are correctly represented; whether the CTA is present and clearly composed in the final frame; and whether the full story sequence makes sense to someone unfamiliar with your product. Do not focus on illustration quality at this stage. The storyboard sketch is not the finished art style of your video.</p></div><div><div>Can I request changes after storyboard approval?</div><p>Changes to scenes, narrative sequence, or visual direction after storyboard approval typically fall outside the original production scope and may require additional cost and time. Animation is built frame by frame, and a change to one scene often affects adjacent frames already in production. If you are uncertain about any element, resolve it before signing off. The storyboard review stage is specifically designed as the last inexpensive moment to make structural changes to your video.</p></div><div><div>What is the difference between a storyboard and an animatic?</div><p>A storyboard is a static document: a sequence of frames showing what will appear on screen at each moment, paired with voiceover lines, timing, and animation notes. An animatic is a motion version: the frames are assembled into a rough video file, timed to the actual voiceover recording, so you watch the story play out before any animation has been produced. Animatics give a much clearer sense of pacing and narrative flow, but are not included as standard in all production budgets. Ask your studio whether an animatic is in scope if your video is longer than 90 seconds or involves complex scene sequences.</p></div><div><div>Do I need to provide any assets for the storyboard stage?</div><p>For the storyboard stage itself, most studios do not require client assets upfront. However, the animation notes in each frame will list any client-supplied assets needed during production: brand logo files, product screenshots, UI recordings, or specific photography. Reviewing those asset lists during the storyboard review window and preparing those files before animation begins prevents the most common cause of production delays after sign-off. Check the final frame in particular for any product visuals or brand marks that need to come from your team. You can also learn more about <a href=\"/how-to-measure-explainer-video-roi/\">measuring your video's ROI</a> once it is live.</p></div></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "The Storyboard Is Where Your Video Is Won or Lost",
+      "html": "<div><h2>The Storyboard Is Where Your Video Is Won or Lost</h2><p>Every structural decision about your video, every scene, every message priority, every visual metaphor, every pacing call, is made at the explainer video storyboard stage. The animation phase that follows is an execution of those decisions, not a revision of them. Clients who treat the storyboard review as a quick formality before the \"real\" work begins consistently end up with more revision rounds, longer timelines, and final videos that do not fully deliver against the original brief.</p><p>Clients who understand what the storyboard contains, how to read each frame against its voiceover line, how to give precise frame-specific feedback, and what approving the document actually commits them to, get better videos faster, with fewer surprises. The knowledge in this guide covers everything you need to be that kind of client.</p><p>At Magic Motion Studio, the storyboard is a client-facing alignment tool, not just an internal production document. Every frame is mapped to the approved voiceover, timed, and annotated so that what you are reviewing is a clear, actionable plan for your video, not a rough sketch for interpretation. If you are planning a <a href=\"/explainer-video-production/\">professional explainer video</a> and want to understand exactly what the production process looks like before committing, get in touch and we will walk you through it. You can also review our guide on <a href=\"/explainer-video-cost-australia/\">explainer video costs in Australia</a> to understand the full investment picture.</p><div><div>Magic Motion Studio</div><h2>Let's Build Your Video the <span>Right Way</span></h2><p>Professional explainer video production with a structured storyboard process. Custom animation for brands across Australia and the US.</p><a href=\"/explainer-video-production/\">Start Your Project →</a><div>Custom quote delivered within 24 hours. No templates, no offshore production.</div></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Related Guides",
+      "html": "<div><h2>Related Guides</h2><ul><li><a href=\"/what-is-an-explainer-video/\">What Is an Explainer Video? Types, Styles and Examples</a></li><li><a href=\"/what-is-2d-animation/\">What Is 2D Animation? Complete Guide for Businesses</a></li><li><a href=\"/2d-animation-studio/\">2D Animation Studio: Character Animation &amp; Motion Graphics</a></li><li><a href=\"/what-are-motion-graphics/\">What Are Motion Graphics? Guide for Businesses</a></li><li><a href=\"/2d-animation-styles/\">2D Animation Styles: Flat Design, Frame-by-Frame, Cutout and More</a></li><li><a href=\"/explainer-video-examples-that-convert/\">Explainer Video Examples That Convert: 12 Real-World Results</a></li><li><a href=\"/how-to-measure-explainer-video-roi/\">How to Measure Explainer Video ROI</a></li><li><a href=\"/explainer-video-cost-usa/\">Explainer Video Cost in the USA: 2026 Pricing Guide</a></li></ul></div>"
+    }
+  ],
+  "date": "2026-08-10T08:32:41Z",
+  "modified": "2026-10-25T11:02:48Z",
+  "author": "1",
+  "categories": [
+    "explainer",
+    "uncategorized"
+  ],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/08/EXPLAINER-VIDEO-STORYBOARD-.png",
+    "alt": "Explainer Video Storyboard"
+  }
+}

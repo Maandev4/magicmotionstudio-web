@@ -1,0 +1,370 @@
+{
+  "path": "/healthcare-explainer-video/",
+  "wpId": 29484,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Healthcare Explainer Video | Trusted Medical Animation Studio",
+    "description": "Healthcare Explainer Video production for medtech, digital health, and pharma brands. Script approved by your team. 14-day delivery. Published pricing.",
+    "canonical": "https://magicmotionstudio.com/healthcare-explainer-video/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Healthcare Explainer Video",
+      "og:description": " Healthcare Explainer Video Production Healthcare explainer video for brands that can't afford confusion. Custom animated explainer videos for medtech companies, digital health platforms, pharmaceutical brands, and healthcare",
+      "og:url": "https://magicmotionstudio.com/healthcare-explainer-video/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-24T19:59:55+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Healthcare Explainer Video",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-07-16T10:35:38+00:00",
+      "article:modified_time": "2026-10-24T19:59:55+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Healthcare Explainer Video | Trusted Medical Animation Studio",
+      "twitter:description": "Healthcare Explainer Video production for medtech, digital health, and pharma brands. Script approved by your team. 14-day delivery. Published pricing.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "11 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/healthcare-explainer-video/#webpage",
+          "url": "https://magicmotionstudio.com/healthcare-explainer-video/",
+          "name": "Healthcare Explainer Video | Trusted Medical Animation Studio",
+          "datePublished": "2026-07-16T10:35:38+00:00",
+          "dateModified": "2026-10-24T19:59:55+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Healthcare Explainer Video | Trusted Medical Animation Studio",
+          "keywords": "Healthcare Explainer Video",
+          "datePublished": "2026-07-16T10:35:38+00:00",
+          "dateModified": "2026-10-24T19:59:55+00:00",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Healthcare Explainer Video production for medtech, digital health, and pharma brands. Script approved by your team. 14-day delivery. Published pricing.",
+          "name": "Healthcare Explainer Video | Trusted Medical Animation Studio",
+          "@id": "https://magicmotionstudio.com/healthcare-explainer-video/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/healthcare-explainer-video/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/healthcare-explainer-video/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "name": "Healthcare Explainer Video Production",
+          "serviceType": "Animated Healthcare Explainer Video",
+          "provider": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com",
+            "logo": "https://magicmotionstudio.com/wp-content/uploads/2024/01/magic-motion-studio-logo.png"
+          },
+          "description": "Custom animated explainer videos for medtech companies, digital health brands, pharmaceutical companies, and healthcare SaaS teams. 14-day delivery. Published pricing.",
+          "url": "https://magicmotionstudio.com/healthcare-explainer-video/",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Explainer Video Packages",
+            "url": "https://magicmotionstudio.com/explainer-video-pricing/"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can you produce compliant healthcare explainer videos?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Magic Motion Studio has experience producing animated explainer videos for regulated healthcare categories including medtech devices, digital health platforms, pharmaceutical education, and clinical training. We do not make efficacy claims, regulatory submissions, or medical advice statements in any script. All scripts are reviewed and approved by your team before production begins to ensure clinical accuracy and compliance."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do we need to provide the script for a healthcare explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. We write the script for you. We gather the technical and clinical information we need from your brief, review any supporting materials you share, and write a script that is accurate, clear, and approved by your team before a single frame is animated. If your regulatory or legal team requires script sign-off, we build that into the timeline."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do you handle clinical accuracy in healthcare animation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Clinical accuracy in healthcare explainer video comes from the script approval process, not from us acting as medical experts. We write the script, you review it with your clinical or regulatory team, request any corrections, and approve. We then animate exactly what is approved. Nothing goes into production without your sign-off."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long should a healthcare explainer video be?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For patient-facing education, 60 to 90 seconds performs best. For HCP or clinical buyer audiences that already understand the category, 90 to 150 seconds is appropriate. For investor or regulatory-facing content, length depends on the complexity being explained. We advise on length as part of the brief review process."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What healthcare companies use explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Medtech device companies use animation to show how a device works without filming surgical or clinical procedures. Digital health and telehealth platforms use it to explain how their software works. Pharmaceutical brands use it for patient education and HCP outreach. Health insurance brands use it to explain plan structures and claims processes. Clinical training teams use animation for onboarding and compliance education."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I see healthcare explainer video pricing before I book?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. All packages and pricing are published at magicmotionstudio.com/explainer-video-pricing/. No call or form submission is required to see costs. Healthcare projects that fall outside standard packages are scoped individually."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does healthcare explainer video production take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Our standard timeline is 14 days from approved brief to final delivery. For healthcare projects requiring additional script review or regulatory sign-off rounds, we extend the timeline at the script stage and keep all other production milestones on schedule. Let us know in your brief if you require extended review windows."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://magicmotionstudio.com/services/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Healthcare Explainer Video",
+              "item": "https://magicmotionstudio.com/healthcare-explainer-video/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Healthcare explainer video for brands that can't afford confusion.",
+  "h1Html": "<span class=\"pac_pink\">Healthcare explainer video</span><br> for brands that can't afford confusion. ",
+  "title": "Healthcare Explainer Video",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><span></span><span>Healthcare Explainer Video Production</span></div><div></div><p>Custom animated explainer videos for medtech companies, digital health platforms, pharmaceutical brands, and healthcare SaaS teams. We make clinical complexity understandable without oversimplifying it. 14-day delivery. Published pricing.</p><div><a href=\"/contact/\"> Tell Us What You Need <svg><path></path></svg></a><a href=\"/explainer-video-pricing/\">See Pricing</a></div><div><div><span>500<span>+</span></span><span>Videos Produced</span></div><div><span>14<span> days</span></span><span>Standard Delivery</span></div><div><span>50<span>+</span></span><span>Brands Served</span></div><div><span>Published</span><span>Pricing. No Surprises.</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "testimonials",
+      "heading": "What clients say aboutworking with us.",
+      "html": "<div><section><div><div><div><div>Client Reviews</div><h2>What clients say about<br><span>working with us.</span></h2></div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><span>4.9 / 5 Google Rating</span></div></div><div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><span>\"</span><p>\"The quality is at a broadcast level. I have worked with studios in LA that charged four times more and took twice as long.\"</p><div><div>LK</div><div><div>Lauren K.</div><div>VP Marketing, Healthcare Tech</div></div></div></div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><span>\"</span><p>\"Magic Motion Studio delivered something our entire sales team now uses on every demo call. Conversions went up 34% in the first month.\"</p><div><div>JM</div><div><div>James M.</div><div>Founder, Series A SaaS</div></div></div></div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><span>\"</span><p>\"The script they wrote captured our brand voice better than our own marketing team had managed in two years.\"</p><div><div>DP</div><div><div>Daniel P.</div><div>CMO, Consumer Goods Brand</div></div></div></div></div><div><div><span>4.9<span>/5</span></span><span>Average Rating</span></div><div><span>98<span>%</span></span><span>On-Time Delivery</span></div><div><span>500<span>+</span></span><span>Videos Produced</span></div><div><span>85<span>%</span></span><span>Client Return Rate</span></div></div></div></section></div>",
+      "eyebrow": "Client Reviews"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Healthcare brands that useexplainer video.",
+      "html": "<div><section><div><div>Who We Work With</div><h2>Healthcare brands that use<br><span>explainer video.</span></h2><div><div><div><span>Medtech &amp; Medical Devices</span></div><h3>Show how your device works without filming a procedure</h3><p>Medical device companies cannot film real surgical or clinical procedures for marketing. Animation solves this completely. We produce healthcare explainer videos that show how a device is used, how it works inside the body, and what outcomes it achieves, all without a camera, patient, or operating room. We have produced medtech explainer videos for diagnostic devices, surgical instruments, wearables, and remote monitoring tools. All scripts are approved by your clinical or regulatory team before production begins.</p><a href=\"/contact/\">Discuss Your Project →</a></div><div><div><span>Digital Health &amp; SaaS</span></div><h3>Explain how your health platform works in 60 seconds</h3><p>Telehealth platforms, patient portals, EHR systems, and digital therapeutics all face the same challenge: the product is invisible until someone uses it. An animated healthcare explainer video walks patients, clinicians, or buyers through the product experience before they sign up, reducing drop-off at every stage of the funnel. We produce explainer videos for digital health brands that explain onboarding flows, data privacy practices, and clinical integration paths in plain language that does not require a medical background to understand.</p><a href=\"/contact/\">Discuss Your Project →</a></div><div><div><span>Pharma &amp; Life Sciences</span></div><h3>Patient education and HCP outreach without the filming cost</h3><p>Pharmaceutical brands use animated explainer video for patient education, mechanism of action explanations, clinical trial recruitment, and HCP outreach. Animation can show a drug's mechanism of action at a cellular level, explain a dosing schedule to patients in accessible language, or communicate a clinical trial protocol to investigators without any of the cost or complexity of live filming. We produce pharma explainer video with the understanding that scripts require internal review and sign-off before animation begins.</p><a href=\"/contact/\">Discuss Your Project →</a></div><div><div><span>Health Insurance &amp; Benefits</span></div><h3>Turn confusing plans and claims processes into clear video</h3><p>Health insurance is one of the most confusing product categories consumers encounter. Animated explainer video has become the standard format for explaining plan options, deductibles, claims processes, and benefits portals to members. HR teams use healthcare explainer video to onboard employees to new benefit packages. Insurers use it to reduce call centre volume by answering common policy questions through clear, visual content. We produce insurance explainer video that is accurate, compliant, and easy for any audience to understand.</p><a href=\"/contact/\">Discuss Your Project →</a></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Show how your device works without filming a procedure",
+          "html": "<p>Medical device companies cannot film real surgical or clinical procedures for marketing. Animation solves this completely. We produce healthcare explainer videos that show how a device is used, how it works inside the body, and what outcomes it achieves, all without a camera, patient, or operating room. We have produced medtech explainer videos for diagnostic devices, surgical instruments, wearables, and remote monitoring tools. All scripts are approved by your clinical or regulatory team before production begins.</p><a href=\"/contact/\">Discuss Your Project →</a>"
+        },
+        {
+          "title": "Explain how your health platform works in 60 seconds",
+          "html": "<p>Telehealth platforms, patient portals, EHR systems, and digital therapeutics all face the same challenge: the product is invisible until someone uses it. An animated healthcare explainer video walks patients, clinicians, or buyers through the product experience before they sign up, reducing drop-off at every stage of the funnel. We produce explainer videos for digital health brands that explain onboarding flows, data privacy practices, and clinical integration paths in plain language that does not require a medical background to understand.</p><a href=\"/contact/\">Discuss Your Project →</a>"
+        },
+        {
+          "title": "Patient education and HCP outreach without the filming cost",
+          "html": "<p>Pharmaceutical brands use animated explainer video for patient education, mechanism of action explanations, clinical trial recruitment, and HCP outreach. Animation can show a drug's mechanism of action at a cellular level, explain a dosing schedule to patients in accessible language, or communicate a clinical trial protocol to investigators without any of the cost or complexity of live filming. We produce pharma explainer video with the understanding that scripts require internal review and sign-off before animation begins.</p><a href=\"/contact/\">Discuss Your Project →</a>"
+        },
+        {
+          "title": "Turn confusing plans and claims processes into clear video",
+          "html": "<p>Health insurance is one of the most confusing product categories consumers encounter. Animated explainer video has become the standard format for explaining plan options, deductibles, claims processes, and benefits portals to members. HR teams use healthcare explainer video to onboard employees to new benefit packages. Insurers use it to reduce call centre volume by answering common policy questions through clear, visual content. We produce insurance explainer video that is accurate, compliant, and easy for any audience to understand.</p><a href=\"/contact/\">Discuss Your Project →</a>"
+        }
+      ],
+      "eyebrow": "Who We Work With"
+    },
+    {
+      "kind": "prose",
+      "heading": "Clinical clarity.Without compromise.",
+      "html": "<div><section><div><div><div><div>Why Magic Motion Studio</div><h2>Clinical clarity.<br><span>Without compromise.</span></h2><p>Healthcare video production usually means long timelines, expensive crews, and significant back-and-forth with compliance and legal. Animation removes every one of those friction points. There is no filming, no talent, no location, and no re-shoot when the regulatory review comes back with changes.</p><p>Magic Motion Studio produces healthcare explainer video that is accurate because you approve every word of the script before a frame is animated. It is delivered in 14 days. And the <a href=\"/explainer-video-pricing/\">pricing is published online</a> so you know the cost before you commit to anything. We work with health teams nationwide, including biotech and hospital teams hiring an animation studio in <a href=\"/animation-studio-philadelphia/\">Philadelphia</a> and public health groups in <a href=\"/animation-studio-washington-dc/\">Washington DC</a>.</p><div><div><span></span><span>Script Approved by Your Team</span></div><div><span></span><span>14-Day Delivery</span></div><div><span></span><span>No Filming Required</span></div></div></div><div></div></div><div><div><div><svg><path></path></svg></div><div>Script Approved Before Production</div><div>We write the script, you review it with your clinical, legal, or regulatory team, request any changes, and approve. Nothing is animated until you sign off. This is the only way to guarantee clinical accuracy in a healthcare explainer video.</div></div><div><div><svg><circle></circle><path></path></svg></div><div>14-Day Standard Delivery</div><div>From approved brief to final delivery in 14 days. For projects requiring extended compliance review at the script stage, we extend that window only and keep all downstream milestones on schedule. Rush timelines are available on request.</div></div><div><div><svg><path></path></svg></div><div>No Filming, No Reshoots</div><div>Animation removes the need for cameras, talent, locations, and reshoots. When your product updates or a regulatory review requires a change, one scene in the animation file is updated, not the entire production. Healthcare explainer video ages without re-production cost.</div></div><div><div><svg><rect width=\"14\" height=\"14\"></rect><path></path></svg></div><div>Published Pricing, No Surprises</div><div>All packages and pricing are published at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. Healthcare procurement teams can review and approve costs before any commitment is made. No discovery calls required to see pricing.</div></div><div><div><svg><path></path></svg></div><div>All Formats Included</div><div>Every healthcare explainer video is delivered in 16:9 for web, 1:1 and 9:16 for social, and MP4 for embedding. ProRes master for broadcast. Multi-language subtitle tracks available on request. No extra charges for format exports.</div></div><div><div><svg><path></path></svg></div><div>10+ Years of Production Experience</div><div>Magic Motion Studio has produced over 500 animated videos across SaaS, healthcare, fintech, and enterprise. We have navigated compliance reviews, multi-stakeholder approval chains, and tight regulatory timelines. That experience shortens your delivery time.</div></div></div></div></section></div>",
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "prose",
+      "heading": "From brief to deliveryin 14 days.",
+      "html": "<div><section><div><div><div><div>How It Works</div><h2>From brief to delivery<br><span>in 14 days.</span></h2></div><p>Every healthcare explainer video follows the same five-step process. Clinical review happens at the script stage, before animation begins.</p></div><div><div><div><span>Day 1</span><span>01</span><div>Brief and Discovery</div><p>You submit your brief online. We review your product, audience, clinical context, and any compliance requirements. We confirm the scope and timeline via email. No call required.</p></div><div><span>Day 3</span><span>02</span><div>Script and Clinical Review</div><p>We deliver a complete script. Your clinical, regulatory, or legal team reviews and approves before we proceed. Extended review windows are available at this stage if your compliance process requires additional time.</p></div><div><span>Day 6</span><span>03</span><div>Storyboard and Style Frames</div><p>We present the full storyboard and polished style frames showing exactly how the finished video will look. You review and approve the visual direction before animation begins.</p></div><div><span>Day 10</span><span>04</span><div>Animation, Voiceover, and Sound</div><p>With the approved storyboard, we animate the full video, record professional voiceover, add background music, and complete sound design. We share a review link for your feedback. Two rounds of revisions included.</p></div><div><span>Day 14</span><span>05</span><div>Final Delivery</div><p>We deliver the finished healthcare explainer video in all required formats: 16:9 web master, 1:1 and 9:16 social cuts, MP4 for web, and ProRes master. Multi-language subtitle tracks available on request.</p></div></div></div><div><div></div><div><button><svg><path></path></svg></button><button><svg><path></path></svg></button></div></div></div></section></div>",
+      "eyebrow": "How It Works"
+    },
+    {
+      "kind": "prose",
+      "heading": "What is ahealthcare explainer video?",
+      "html": "<div><section><div><div>The Format Explained</div><h2>What is a<br><span>healthcare explainer video?</span></h2><div><div><p>A healthcare explainer video is a short animated video that explains a medical product, clinical process, health platform, or healthcare service in clear, accessible language. The format typically runs 60 to 150 seconds, combines voiceover, animation, and music, and is designed to make a complex medical concept understandable to a specific audience, whether that is a patient, a clinician, an HCP, an investor, or a health system buyer.</p><p>Animation became the dominant format for <strong>healthcare video production</strong> because it removes every constraint that live video imposes. You cannot film an actual surgical procedure for marketing. You cannot show a drug mechanism of action with a camera. You cannot animate a patient's internal physiology with live footage. Animation solves all of these problems. It shows exactly what you need to show, at exactly the level of detail your audience requires, without any of the regulatory, ethical, or practical problems that filmed healthcare content creates.</p></div><div><p>The other critical advantage of healthcare explainer video is <strong>update cost</strong>. Healthcare products change. Drug indications change. Device approvals evolve. Platform features launch and iterate. With live video, a product update means a full reshoot. With animation, a regulatory change means updating one scene in the animation file. For healthcare brands operating in fast-moving markets, this agility is a genuine commercial advantage.</p><p>Healthcare explainer video also performs better across <strong>international markets</strong> than any other video format. There are no actors whose cultural presentation may not translate. There are no locations tied to one country. When you need a Spanish, French, or Mandarin version, only the voiceover and subtitle track change. The same animation file serves every market. See our <a href=\"/explainer-video-pricing/\">explainer video pricing</a> to understand what is included at each scope level.</p></div></div><div>Four healthcare explainer video formats</div><div><div><div>Patient Education</div><div>Condition explanations, treatment overviews, and medication guides. 60 to 90 seconds. Designed for low health literacy audiences.</div></div><div><div>Device and MOA</div><div>How a medical device works or how a drug acts at a cellular level. 90 to 150 seconds. HCP and investor-facing content.</div></div><div><div>Platform Walkthrough</div><div>Digital health and telehealth product demos. Onboarding flows and feature explanations. 60 to 120 seconds.</div></div><div><div>Benefits and Policy</div><div>Health plan explanations, claims processes, and employer benefits onboarding. Plain language. Any audience.</div></div></div></div></section></div>",
+      "eyebrow": "The Format Explained"
+    },
+    {
+      "kind": "prose",
+      "heading": "Questions about healthcare video.",
+      "html": "<div><section><div><div><div>FAQ</div><h2>Questions about <span>healthcare video.</span></h2><p>Common questions from medtech teams, digital health brands, and healthcare marketing managers before starting a production.</p><a href=\"/contact/\">Ask Us Anything</a></div><div><div><button><span>Can you produce compliant healthcare explainer videos?</span><span><svg><path></path></svg></span></button><div>Yes. We have experience producing animated explainer videos for regulated healthcare categories including medtech devices, digital health SaaS, pharmaceutical patient education, and health insurance. We do not make efficacy claims, regulatory submissions, or medical advice statements in any script. Every script is written, reviewed by your clinical or regulatory team, and approved before a single frame is animated. Your sign-off is the gate that protects compliance.</div></div><div><button><span>Do we need to provide the script?</span><span><svg><path></path></svg></span></button><div>No. We write the script for you based on your brief. We gather the clinical and product information we need from what you share, write a complete script, and send it to you for review. If your regulatory or legal team needs to sign off before production continues, we build that into the timeline at the script stage. You do not need to arrive with a finished script or clinical copy.</div></div><div><button><span>How do you ensure clinical accuracy?</span><span><svg><path></path></svg></span></button><div>Clinical accuracy in a healthcare explainer video comes from the script approval process. We write the script using the information you provide. Your clinical team reviews it, requests corrections, and approves it. We then animate exactly what is approved. Nothing is exaggerated, implied, or animated beyond what your team has signed off on. If you have clinical literature, product brochures, or IFU documents to share with your brief, those help us write a more accurate first draft.</div></div><div><button><span>How long does healthcare explainer video production take?</span><span><svg><path></path></svg></span></button><div>Our standard timeline is 14 days from approved brief to final delivery. For healthcare projects where the clinical or regulatory review at the script stage requires additional time, we extend that window only and keep all downstream production milestones on schedule. Let us know in your brief if you require an extended script review period of one week or more and we will adjust the timeline accordingly.</div></div><div><button><span>How long should a healthcare explainer video be?</span><span><svg><path></path></svg></span></button><div>For patient-facing education, 60 to 90 seconds performs best. Attention drops sharply beyond 90 seconds for audiences who are not already engaged with the subject matter. For HCP or clinical buyer audiences that already understand the category, 90 to 150 seconds is appropriate. For investor or regulatory-facing content where the complexity demands more explanation, length depends on what needs to be communicated. We advise on optimal length as part of the scoping process.</div></div><div><button><span>Can I update the video if our product or regulatory status changes?</span><span><svg><path></path></svg></span></button><div>Yes. This is one of the core advantages of animation over live video for healthcare. When a regulatory status changes, a device indication updates, or a platform feature launches, only the relevant scene in the animation file needs updating. We retain the original project files and can make targeted updates without reproducing the entire video. Contact us to discuss an update and we will confirm scope and cost based on what needs to change.</div></div><div><button><span>Can I see pricing before I book?</span><span><svg><path></path></svg></span></button><div>Yes. All packages and pricing are published at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. There is no need to book a call or submit a brief to see what a project costs. Healthcare procurement and marketing teams can review all options and costs before committing to anything. If your project falls outside a standard package, contact us and we will scope it individually.</div></div></div></div></section></div>",
+      "eyebrow": "FAQ"
+    },
+    {
+      "kind": "prose",
+      "heading": "Tell us about your healthcare product.",
+      "html": "<div><section><div><div><div>Start Your Healthcare Explainer Video</div><h2>Tell us about your healthcare product.</h2><p>Submit a brief and we will come back with a creative approach, confirmed timeline, and quote within 24 hours. No calls required. Clinical review windows are built into every healthcare production.</p><div><a href=\"/contact/\"> Tell Us What You Need <svg><path></path></svg></a><a href=\"/explainer-video-pricing/\">See Pricing</a></div><div><div><div></div><span>We respond to every brief within 24 hours, no obligation.</span></div><div><div></div><span>14-day standard delivery. Extended script review windows available.</span></div><div><div></div><span>Script approved by your team before animation begins.</span></div><div><div></div><span>Published pricing at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. No hidden fees.</span></div></div></div><div><div><div>What to include in your brief</div><h3>The more clinical context you share, the better our first draft.</h3><div><div><div></div><span>What your product is and what it does clinically</span></div><div><div></div><span>Who the target audience is (patient, HCP, buyer, investor)</span></div><div><div></div><span>Where the video will be used and in what format</span></div><div><div></div><span>Any compliance, regulatory, or legal review requirements</span></div><div><div></div><span>Your deadline and any existing brand or style guidelines</span></div></div><a href=\"/contact/\">Start the Brief</a></div><div><div>What happens next</div><div><div><div><svg><path></path></svg></div><span>We review your brief and respond within 24 hours</span></div><div><div><svg><path></path></svg></div><span>We share a creative approach, timeline, and quote</span></div><div><div><svg><path></path></svg></div><span>You approve the scope. Script goes to your team first.</span></div></div></div></div></div></section></div>",
+      "eyebrow": "Start Your Healthcare Explainer Video"
+    }
+  ],
+  "date": "2026-07-16T10:35:38Z",
+  "modified": "2026-10-24T19:59:55Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Healthcare Explainer Video"
+  }
+}

@@ -1,0 +1,975 @@
+{
+  "path": "/2d-animation-studio/",
+  "wpId": 29185,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "2D Animation Studio | Character Animation & Video Production | Magic Motion Studio",
+    "description": "Professional 2D animation studio delivering character animation, explainer videos, and brand stories. Toon Boom Harmony studio. Free quote in 24 hours.",
+    "canonical": "https://magicmotionstudio.com/2d-animation-studio/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "2d Animation",
+      "og:description": " Professional 2D Animation Studio 2D animation company built for your brand. Magic Motion Studio is a 2D animation company producing custom animated video with original characters, hand-crafted environments",
+      "og:url": "https://magicmotionstudio.com/2d-animation-studio/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-25T11:45:18+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "article:published_time": "2026-07-02T10:58:47+00:00",
+      "article:modified_time": "2026-10-25T11:45:18+00:00",
+      "og:video": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "2D Animation Studio | Character Animation & Video Production | Magic Motion Studio",
+      "twitter:description": "Professional 2D animation studio delivering character animation, explainer videos, and brand stories. Toon Boom Harmony studio. Free quote in 24 hours.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "28 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/2d-animation-studio/#webpage",
+          "url": "https://magicmotionstudio.com/2d-animation-studio/",
+          "name": "2D Animation Studio | Character Animation &amp; Video Production | Magic Motion Studio",
+          "datePublished": "2026-07-02T10:58:47+00:00",
+          "dateModified": "2026-10-25T11:45:18+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "2D Animation Studio | Character Animation &amp; Video Production | Magic Motion Studio",
+          "description": "Professional 2D animation studio delivering character animation, explainer videos, and brand stories. Toon Boom Harmony studio. Free quote in 24 hours.",
+          "datePublished": "2026-07-02T10:58:47+00:00",
+          "dateModified": "2026-10-25T11:45:18+00:00",
+          "keywords": "2d animation",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "2D Animation Studio | Character Animation &amp; Video Production | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/2d-animation-studio/#schema-299959",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/2d-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/2d-animation-studio/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "2D Animation Studio | Character Animation &amp; Video Production | Magic Motion Studio",
+          "description": "Professional 2D animation studio delivering character animation, explainer videos, and brand stories. Toon Boom Harmony studio. Free quote in 24 hours.",
+          "uploadDate": "2026-07-02T10:58:47+00:00",
+          "thumbnailUrl": "https://img.youtube.com/vi/qD6y6GNG0Dk/maxresdefault.jpg",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/2d-animation-studio/#schema-300031",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/2d-animation-studio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does a professional 2D animation video cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on length, style and character design. We quote every 2D project within 24 hours, and our explainer video pricing is published in full for comparison. All packages include script, voiceover, music, and full commercial rights. Final pricing depends on video length, animation style, and production complexity."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between frame-by-frame and rigged 2D animation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frame-by-frame animation involves drawing each individual pose, producing fluid, organic motion with a hand-crafted feel — ideal for character-driven storytelling and premium productions. Rigged animation uses a digitally built character puppet with articulated joints that animators manipulate across a timeline — faster to produce, more scalable, and perfect for explainer video series or ongoing brand content. We recommend the right technique based on your budget, timeline, and creative goals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does 2D animation production take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our standard turnaround is 3 to 4 weeks from approved script to final delivery. This covers script, storyboard, voiceover, animation production, and two revision rounds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you write the script or do I need to provide one?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All packages include professional scriptwriting as standard. Our strategist writes a conversion-focused script based on your brief, target audience, key message, and call to action. You receive the full script for approval with two revision rounds before any artwork or animation begins. If you already have a script, we can work from that and reduce the timeline accordingly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What 2D animation styles do you produce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We produce the full range of professional 2D animation styles: frame-by-frame character animation, rigged digital cut-out animation, vector motion graphics, whiteboard animation, flat design explainer videos, mixed-media animation, anime-influenced production, motion comics, and educational 2D animation. Each style is matched to your brand identity, audience expectations, and production budget."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you animate in an anime or Japanese animation style?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our team has extensive experience producing anime-influenced 2D animation using frame-by-frame techniques in Toon Boom Harmony. We have completed anime short films, anime-style brand campaigns, and character animation projects for entertainment IP launches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What software do you use for 2D animation production?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our primary production tool is Toon Boom Harmony — the industry standard used by major animation studios worldwide. We are a Toon Boom Harmony studio. We also use Adobe Animate for vector animation and web content, Adobe After Effects for motion graphics and compositing, Moho Pro for advanced rigging, and Adobe Audition for voiceover and sound design."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I own the 2D animation after it is delivered?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Upon final delivery and payment, you receive full commercial usage rights to the completed animation. You can use the video on your website, YouTube channel, paid advertising, social media, presentations, and broadcast media without any additional licensing fees. Source files are available on request as an add-on."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you produce 2D animation in languages other than English?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We work with professional voiceover artists in 20+ languages including Spanish, French, German, Arabic, Mandarin, Portuguese, Japanese, and more. Multilingual versions of the same animation can be produced with localized voiceover as an add-on."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What file formats do you deliver for 2D animation projects?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All deliveries include MP4 (web-optimized), MOV (broadcast quality), and social media cuts — 1:1 square for Instagram and Facebook, 9:16 vertical for TikTok, Instagram Reels, and YouTube Shorts. GIF versions, WebM, and transparent background MOV files with alpha channel are available as optional add-ons."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "2D Animation Studio",
+      "description": "Professional 2D animation production studio. Character animation, explainer videos, motion graphics, anime-style animation, and educational content. Toon Boom Harmony studio. Delivered in 3 to 4 weeks. Free quote within 24 hours.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "areaServed": "Worldwide",
+      "serviceType": "2D Animation Production",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Starter 2D Animation",
+          "price": "2500",
+          "priceCurrency": "USD",
+          "description": "60-second 2D animation with script, voiceover, and 2 revision rounds"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro 2D Animation",
+          "price": "5000",
+          "priceCurrency": "USD",
+          "description": "90-second custom character animation with premium voiceover, sound design, and 2 revision rounds"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "47",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://magicmotionstudio.com/2d-animation-studio/#business",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com/2d-animation-studio/",
+          "description": "Professional 2D animation studio in New York. Custom character animation, explainer videos, motion graphics, anime-style animation, and educational content. Produced in Toon Boom Harmony. 3 to 4 week delivery.",
+          "logo": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+          "email": "info@magicmotionstudio.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Jamaica Ave, Woodhaven",
+            "addressLocality": "New York",
+            "addressRegion": "NY",
+            "postalCode": "11421",
+            "addressCountry": "US"
+          },
+          "areaServed": [
+            "US",
+            "GB",
+            "AU",
+            "CA",
+            "AE"
+          ],
+          "serviceType": "2D Animation Production",
+          "foundingDate": "2014",
+          "sameAs": [
+            "https://www.linkedin.com/company/magic-motion-studio"
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "2D Animation Studio",
+              "item": "https://magicmotionstudio.com/2d-animation-studio/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does 2D animation cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "2D animation pricing at Magic Motion Studio is published upfront at magicmotionstudio.com/explainer-video-pricing/. Packages are available for 60-second, 90-second, and up to 3-minute videos. Every package includes script, professional voiceover, animation, sound design, and full commercial rights. No quote wall, no discovery call required to see pricing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does 2D animation take to produce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magic Motion Studio delivers completed 2D animation projects in 3 to 4 weeks from approved script to final delivery. This covers strategy, script, storyboard, character design, voiceover, animation production, sound design, and two rounds of revisions at every stage."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What styles of 2D animation do you produce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magic Motion Studio produces the full range of 2D animation styles including frame-by-frame character animation, rigged cut-out animation, vector and flat design animation, motion graphics, whiteboard animation, anime-style 2D animation, mixed-media animation, and motion comics. Each style is matched to your brand, audience, and budget."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between 2D animation and motion graphics?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "2D character animation uses custom-designed characters with expressive movement, emotion, and performance to tell a story. Motion graphics use animated shapes, text, icons, and data visualizations to communicate information. Character animation is ideal for brand storytelling and explainer videos. Motion graphics work best for data-driven content, SaaS product walkthroughs, and corporate presentations. Many productions combine both."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between frame-by-frame and rigged 2D animation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Frame-by-frame animation draws each individual pose separately, producing fluid, organic motion with a hand-crafted feel. It is more time-intensive and is the format used in premium productions and anime. Rigged animation builds a digital character puppet with articulated joints that animators move across a timeline. It is faster to produce and is ideal for explainer video series and ongoing brand content."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between 2D and 3D animation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "2D animation creates movement in a two-dimensional flat plane using illustration, color, and motion design. 3D animation builds three-dimensional models that exist in virtual space and can be lit, textured, and rendered from any camera angle. 2D is faster to produce, more cost-effective, and produces a warmer visual style. 3D is better for product visualization, architectural walkthroughs, and complex mechanical demonstrations."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you produce anime-style 2D animation for commercial brands?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Magic Motion Studio is one of the few US-based 2D animation studios producing authentic anime-style animation for commercial brands. We use frame-by-frame techniques in Toon Boom Harmony to create dynamic line work, expressive characters, speed effects, and cinematic compositions that are true to the Japanese animation aesthetic. We have completed anime short films, brand campaigns, and entertainment IP projects."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What software do you use for 2D animation production?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Our primary tool is Toon Boom Harmony, the industry-standard software used by major studios including Netflix, Disney, and Cartoon Network. We also use Adobe After Effects for motion graphics and compositing, Adobe Animate for vector animation, Moho Pro for advanced character rigging, and Adobe Audition for voiceover and sound design."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you write the script for the 2D animation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. All packages include professional scriptwriting. Our strategists write conversion-focused scripts based on your brief, target audience, key message, and desired action. You receive the script for approval with two revision rounds before any artwork or animation begins. If you already have a script, we can work from it and reduce the production timeline."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What file formats will I receive?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Every package includes MP4 (web-optimised), MOV (broadcast quality), 1:1 square cut for Instagram and Facebook, and 9:16 vertical cut for TikTok, Reels, and YouTube Shorts. GIF versions, WebM, and transparent background MOV files with alpha channel are available as add-ons. The Pro package includes full Toon Boom Harmony source files as standard."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I own the 2D animation files after delivery?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Full commercial rights transfer to you on final delivery and payment. You can publish the animation on your website, YouTube, paid ads, social media, presentations, and broadcast media with no licensing fees or usage restrictions. Source files are included in the Pro package and available as an add-on for the Starter package."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you produce 2D animation in languages other than English?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We work with professional voiceover artists in 20+ languages including Spanish, French, German, Arabic, Mandarin, Japanese, Portuguese, and Hindi. Multilingual versions of the same animation can be produced with localised voiceover and on-screen text as an add-on, making it cost-effective to reach international markets from a single production."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where should I use a 2D animated video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The highest-ROI placements for a 2D animated video are: above the fold on your homepage or landing page, on your product or features page, inside your app onboarding flow, in cold email and LinkedIn outreach sequences, as YouTube pre-roll and paid social ads, in your investor pitch deck, and at trade show booths. Every package includes social media cuts ready for immediate deployment across all major platforms."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I start a 2D animation project?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can start by booking a free 30-minute strategy call at magicmotionstudio.com/contact/ or by viewing our pricing and submitting a brief directly. After the initial call, we send a project brief form covering your product, audience, message, and creative goals. Once the brief is approved and the deposit is paid, production begins immediately with a 3 to 4 week delivery timeline."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What makes Magic Motion Studio different from other 2D animation studios?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magic Motion Studio offers transparent published pricing with no quote wall, 3 to 4 week delivery versus the industry standard of 6 to 12 weeks, Toon Boom Harmony production versus consumer tools, and a specialist team that covers every style from character animation to anime. We have produced over 1,000 videos across 50+ industries and maintain a 5-star client rating with 100% satisfaction guarantee."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "2D animation company built for your brand.",
+  "h1Html": "<span class=\"acc\">2D animation company</span> built for your brand.",
+  "title": "2d Animation",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><span></span> Professional 2D Animation Studio </div><div></div><p> Magic Motion Studio is a <strong>2D animation company</strong> producing custom animated video with original characters, hand-crafted environments and fluid motion. Full 2D animation services from script to delivery. Script, voiceover, and full file ownership included. <strong><a href=\"/explainer-video-pricing/\">Pricing published upfront.</a></strong></p><div><a href=\"/animation-portfolio/\">See Our Work</a><a href=\"/explainer-video-pricing/\">View Pricing</a></div><div><div><svg width=\"16\" height=\"16\"><circle></circle><path></path></svg> 1,000+ videos delivered </div><div><svg width=\"16\" height=\"16\"><circle></circle><path></path></svg> 10+ years in production </div><div><svg width=\"16\" height=\"16\"><circle></circle><path></path></svg> 5-star rated studio </div><div><svg width=\"16\" height=\"16\"><circle></circle><path></path></svg> Animated in house </div><div><svg width=\"16\" height=\"16\"><circle></circle><path></path></svg> Voiceover in 20+ languages </div></div></div><div><div><h3>Get a quote in 24 hours</h3><p>Tell us about your project. You will get a real answer from the team that would animate it, not a sales sequence.</p><div></div><div data-form=\"a2d-f\"></div><div>Free quote. No obligation. Reply within one business day.</div></div><div><div>🎬</div><h3>Got it</h3><p>You will hear back within one business day, from the people who would actually animate it.</p></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"2d Animation 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Six styles of 2D animation. One company.",
+      "html": "<div><section><div><div><div><p>Our Specialties</p><h2>Six styles of 2D animation. One company.</h2></div><div> Every style listed below is produced in-house by our specialist animation team. We help you select the right style based on your audience, message, and production goals. The style is never chosen first. The strategy is. </div></div><div><div>01 / 06</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><div><div>01</div><h3>2D Character Animation</h3><p>Custom-designed characters with expressive movement, lip sync, and emotional performance. The most powerful 2D animation format for brand storytelling, product explainers, and campaigns that need a human connection. Each character is designed from scratch around your brand identity, then animated with fluid, natural motion that feels alive rather than mechanical.</p><span><span></span>Most popular style</span><a href=\"/explainer-video-production/\">See character animation examples</a></div><div><div>02</div><h3>Motion Graphics Animation</h3><p>Animated icons, typography, data visualizations, UI walkthroughs, and kinetic text. The go-to 2D animation format for SaaS product demos, fintech explainers, and any brand that needs to communicate complex data or feature sets quickly and clearly. Motion graphics is the fastest-producing style and the most effective for B2B audiences. See how we use it in our <a href=\"/motion-graphics-services/\">motion graphics service</a>.</p><span><span></span>Best for SaaS and Tech</span></div><div><div>03</div><h3>Cut-Out Animation</h3><p>Characters and props built from layered, movable digital parts animated like puppets. Cut-out animation produces highly expressive character performances with faster turnaround than frame-by-frame, making it the ideal choice for ongoing series, social media campaigns, and budget-conscious multi-episode productions. Characters can be repositioned, re-voiced, and updated without rebuilding from scratch.</p><span><span></span>Best for series content</span></div><div><div>04</div><h3>Frame-by-Frame Cel Animation</h3><p>Every frame individually hand-illustrated for the smoothest, most premium 2D animation quality available. This is the format behind classic Disney productions and modern anime. Each pose is drawn separately, producing organic, fluid motion with a tactile, hand-crafted quality that cannot be replicated with rigging or AI tools. The best choice when visual quality is the primary statement your brand needs to make.</p><span><span></span>Premium quality</span></div><div><div>05</div><h3>Vector and Flat Design Animation</h3><p>Clean geometric shapes, bold colors, and scalable vector artwork animated with purpose. Flat design animation looks perfect at any resolution, loads fast on web, and communicates clearly without visual clutter. It is the most popular style for corporate explainer videos, app demos, and digital advertising where message clarity takes priority over stylistic complexity.</p><span><span></span>Best for corporate brands</span></div><div><div>06</div><h3>Anime-Style 2D Animation</h3><p>Authentic Japanese anime aesthetic with dramatic line work, expressive eyes, cinematic camera angles, and speed effects. Magic Motion Studio is one of the only US-based 2D animation studios producing genuine anime-style content for commercial brands using frame-by-frame techniques in Toon Boom Harmony. We have delivered anime short films, brand campaigns, and entertainment IP projects. See our <a href=\"/anime-animation-studio/\">anime animation studio</a> for dedicated anime production.</p><span><span></span>Unique to MMS</span></div></div><div></div></div></section></div>",
+      "items": [
+        {
+          "title": "2D Character Animation",
+          "html": "<p>Custom-designed characters with expressive movement, lip sync, and emotional performance. The most powerful 2D animation format for brand storytelling, product explainers, and campaigns that need a human connection. Each character is designed from scratch around your brand identity, then animated with fluid, natural motion that feels alive rather than mechanical.</p><span><span></span>Most popular style</span><a href=\"/explainer-video-production/\">See character animation examples</a>"
+        },
+        {
+          "title": "Motion Graphics Animation",
+          "html": "<p>Animated icons, typography, data visualizations, UI walkthroughs, and kinetic text. The go-to 2D animation format for SaaS product demos, fintech explainers, and any brand that needs to communicate complex data or feature sets quickly and clearly. Motion graphics is the fastest-producing style and the most effective for B2B audiences. See how we use it in our <a href=\"/motion-graphics-services/\">motion graphics service</a>.</p><span><span></span>Best for SaaS and Tech</span>"
+        },
+        {
+          "title": "Cut-Out Animation",
+          "html": "<p>Characters and props built from layered, movable digital parts animated like puppets. Cut-out animation produces highly expressive character performances with faster turnaround than frame-by-frame, making it the ideal choice for ongoing series, social media campaigns, and budget-conscious multi-episode productions. Characters can be repositioned, re-voiced, and updated without rebuilding from scratch.</p><span><span></span>Best for series content</span>"
+        },
+        {
+          "title": "Frame-by-Frame Cel Animation",
+          "html": "<p>Every frame individually hand-illustrated for the smoothest, most premium 2D animation quality available. This is the format behind classic Disney productions and modern anime. Each pose is drawn separately, producing organic, fluid motion with a tactile, hand-crafted quality that cannot be replicated with rigging or AI tools. The best choice when visual quality is the primary statement your brand needs to make.</p><span><span></span>Premium quality</span>"
+        },
+        {
+          "title": "Vector and Flat Design Animation",
+          "html": "<p>Clean geometric shapes, bold colors, and scalable vector artwork animated with purpose. Flat design animation looks perfect at any resolution, loads fast on web, and communicates clearly without visual clutter. It is the most popular style for corporate explainer videos, app demos, and digital advertising where message clarity takes priority over stylistic complexity.</p><span><span></span>Best for corporate brands</span>"
+        },
+        {
+          "title": "Anime-Style 2D Animation",
+          "html": "<p>Authentic Japanese anime aesthetic with dramatic line work, expressive eyes, cinematic camera angles, and speed effects. Magic Motion Studio is one of the only US-based 2D animation studios producing genuine anime-style content for commercial brands using frame-by-frame techniques in Toon Boom Harmony. We have delivered anime short films, brand campaigns, and entertainment IP projects. See our <a href=\"/anime-animation-studio/\">anime animation studio</a> for dedicated anime production.</p><span><span></span>Unique to MMS</span>"
+        }
+      ],
+      "eyebrow": "Our Specialties"
+    },
+    {
+      "kind": "cta",
+      "html": "<div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "2D animation services in action. Over 1,000 videos.",
+      "html": "<div><section><div><div><div>Our Work</div><h2>2D animation services in action. <span>Over 1,000 videos.</span></h2><p>Every video is 100% original. No stock assets, no recycled characters. Below is a selection of 2D animation projects across different styles and industries.</p></div><div><iframe src=\"https://www.youtube.com/embed/qD6y6GNG0Dk\" title=\"Magic Motion Studio — 2D Animation Reel\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></div><div><div><a href=\"/bitzer-ag-animated-explainer-video/\"><img src=\"/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Bitzer AG 2D Corporate Explainer Video\" loading=\"lazy\" title=\"2d Animation 35\"><div><div><svg><polygon></polygon></svg></div></div></a><div>Bitzer AG — Corporate Explainer</div></div><div><a href=\"/educational-animation-series/\"><img src=\"/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png\" alt=\"Enter Tech Educational Animation Series\" loading=\"lazy\" title=\"2d Animation 36\"><div><div><svg><polygon></polygon></svg></div></div></a><div>Enter Tech — Educational Series</div></div><div><a href=\"/bee-bot-educational-animation/\"><img src=\"/wp-content/uploads/2026/06/beebot-character.png\" alt=\"Bee-Bot Educational Animation\" loading=\"lazy\" title=\"2d Animation 37\"><div><div><svg><polygon></polygon></svg></div></div></a><div>Bee-Bot — Educational Animation Series</div></div></div><div><a href=\"/animation-portfolio/\">See All Projects →</a></div></div></section></div>",
+      "media": [
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "title": "Magic Motion Studio — 2D Animation Reel"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Bitzer AG 2D Corporate Explainer Video"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png",
+          "title": "Enter Tech Educational Animation Series"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/beebot-character.png",
+          "title": "Bee-Bot Educational Animation"
+        }
+      ],
+      "eyebrow": "Our Work"
+    },
+    {
+      "kind": "testimonials",
+      "heading": "What clients say after we deliver.",
+      "html": "<div><section><div><p>Client reviews</p><h2>What clients say after we deliver.</h2><div><div><b>5.0</b><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span><span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span> reviews</span></div><div><button type=\"button\"><svg width=\"20\" height=\"20\"><path></path></svg></button><button type=\"button\"><svg width=\"20\" height=\"20\"><path></path></svg></button></div></div><div><article><div><div></div><div><div>Luis S.</div><div>Founder &amp; Creative Director, Coat Studio · Bronx, NY</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Sep 2023</span></div><div>“Samsara” anime short film teaser</div><p>“I had the privilege of working with Magic Motion Studio on a 2D animation project, and I must say, they surpassed all expectations. From the outset, their commitment to understanding the vision and nuances of the anime style I was looking for was evident. Communication is key in any project, and with this team, it was nothing short of stellar. They kept me in the loop at every stage, welcomed feedback with grace, and ensured that every detail was in alignment with my vision. It's rare to find a team that not only listens but also anticipates potential challenges and proactively addresses them. What truly stands out about Magic Motion Studio is the confidence they exude in their craft. And it's not just talk, they delivered in every sense of the word. The final product was a testament to their skill, dedication, and passion for animation. For anyone looking to bring their vision to life through animation, I wholeheartedly recommend Magic Motion Studio. Their expertise in the anime style is unparalleled, and their professionalism is unmatched. Thank you for an outstanding job. I look forward to our next collaboration!”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Kole S.</div><div>Client</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Aug 2025</span></div><div>Anime-style cinematic fantasy short (60 sec)</div><p>“Magic Motion Studio was a pleasure to work with. They communicated clearly, responded quickly to feedback, and brought real creativity to the animation process. From storyboards to backgrounds to final animation, they kept everything organized and delivered on time. The final result captured the vision perfectly, and I appreciated their dedication to making adjustments along the way. I'd highly recommend them to anyone looking for high-quality animation and would be happy to work with them again in the future.”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Angelo C.</div><div>Creator, Larry N’ Leonard · Tampa, FL</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Aug 2024</span></div><div>Animated series, 1-minute episodes</div><p>“This was by far my best experience. Communicative, professional, and more importantly efficient with A grade skill.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>J M.</div><div>Client · London, UK</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Apr 2024</span></div><div>1 to 2 minute story animation</div><p>“Amazing work and amazing experience working with Magic Motion Studio. The work and efforts are unmatched and truly admirable. Loyal, hardworking team who will get the job done to a professional level and ensure you as a client are happy. Wouldn't hire any one else. Amazing team who I cannot credit enough!”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Tiny Pixel Creative</div><div>Animation studio</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Nov 2023</span></div><div>2D animation, recurring work</div><p>“Incredibly talented animator with access to an equally talented team. Highly recommend Magic Motion Studio's services to anyone in need of quality animation work. I will definitely be hiring again in the future!”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Azhar M.</div><div>Learning Roots</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Nov 2025</span></div><div>Promotional video (Character Animator + After Effects)</div><p>“Professional and courteous; we were very happy with Magic Motion Studio's work and their ability to make required adjustments.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Par J.</div><div>Client</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Oct 2024</span></div><div>Animations in Frank Miller style</div><p>“Fast communication and really good animators.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Ulmeken N.</div><div>Horizon Holdings · Dubai, UAE</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Jul 2023</span></div><div>YouTube video editing</div><p>“Great team for your video editing needs! Good communication skills and great attention to detail. Recommended!”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article></div><div></div></div></section></div>",
+      "eyebrow": "Client reviews"
+    },
+    {
+      "kind": "prose",
+      "heading": "Where a 2D animation company delivers the highest ROI",
+      "html": "<div><div><div><div><p>Where It Works</p><h2>Where a 2D animation company delivers the <span>highest ROI</span></h2></div><div> Not every placement is equal. The five use cases below are where 2D animation consistently outperforms every other content format on conversion rate, time-on-page, and brand recall. </div></div></div></div>",
+      "eyebrow": "Where It Works"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>01</div><div><h3>Homepage and Landing Page Hero Video</h3><p>A 60 to 90-second 2D animated explainer video placed above the fold on your homepage or landing page is the single highest-ROI placement available. It explains what you do, who it is for, and what action to take in under 90 seconds, without requiring a visitor to read a word. For SaaS products, fintech platforms, and service businesses where the value proposition requires explanation, a 2D animated hero video removes the primary conversion bottleneck: visitor confusion.</p><div><span>SaaS</span><span>Fintech</span><span>Professional Services</span><span>E-Commerce</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>02</div><div><h3>B2B Paid Advertising and LinkedIn Campaigns</h3><p>2D animated video ads stop the scroll in a feed of static images and text posts. Animation is inherently motion-first, meaning it demands attention before a viewer consciously decides to engage. For B2B campaigns on LinkedIn, YouTube pre-roll, and programmatic display, animated video is unexpected in professional feed environments. We produce 15-second, 30-second, and 60-second campaign versions of every 2D animation alongside the main delivery, ready to activate immediately across ad platforms.</p><div><span>LinkedIn Ads</span><span>YouTube Pre-Roll</span><span>Google Display</span><span>Meta Ads</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>03</div><div><h3>Product Onboarding and App Tutorial Videos</h3><p>New user onboarding is the moment where the highest percentage of SaaS churn occurs. A 2D animated onboarding video that walks new users through core features, interface navigation, and first-time actions reduces support load and improves early retention. Because the video is animated rather than screen-recorded, it remains accurate even as the UI is updated. Screens and interface elements can be updated in the source file without reshooting, which is a major advantage over live action product walkthroughs.</p><div><span>SaaS Onboarding</span><span>App Tutorial</span><span>Customer Success</span><span>Help Centre</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>04</div><div><h3>Internal Training and Corporate Communications</h3><p>2D animated training videos outperform text-based manuals and slide decks on knowledge retention. The combination of visual storytelling, voiceover narration, and motion design activates multiple cognitive channels at once rather than splitting attention between reading and listening. For compliance training, HR onboarding, process documentation, and product education across large or distributed teams, a 2D animated training video is scalable, consistent, and available on demand. No instructor scheduling, no regional inconsistency, no content drift. It is the most common brief we get from industrial and energy clients, including the <a href=\"/animation-studio-houston/\">animation studio Houston</a> market we work across.</p><div><span>HR Onboarding</span><span>Compliance Training</span><span>Process Documentation</span><span>Internal Comms</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>05</div><div><h3>Investor Pitch Decks and Fundraising</h3><p>A 60 to 90-second 2D animated product demo or concept video embedded at the opening of an investor pitch deck instantly elevates the perceived quality of the pitch. It demonstrates product vision, market opportunity, and execution capability before a single data slide appears. For early-stage startups pitching a product that does not yet exist at full scale, a 2D animated vision video communicates what a prototype cannot: what the product will feel like when it is finished, who it is for, and why it matters.</p><div><span>Seed Round</span><span>Series A</span><span>Crowdfunding</span><span>Demo Day</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "What makes us different from every other 2D animation company",
+      "html": "<div><section><div><div><div><p>Why Magic Motion Studio</p><h2>What makes us different from every other <span>2D animation company</span></h2></div><div> There are hundreds of 2D animation studios online. Most offer the same thing: stock templates, generic characters, and a 6 to 12-week turnaround. Here is what we do differently, and why it matters for your results. </div></div><div></div></div><div><div><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>Toon Boom Harmony, the professional standard</h3><p>Every project is produced in Toon Boom Harmony, the same software used by Netflix, Disney, Cartoon Network and Nickelodeon. The software sets the ceiling on animation quality, and it is what our animators use daily.</p><div><strong>Most studios</strong>Adobe Animate, After Effects templates, or Vyond</div></article><article><div><svg width=\"24\" height=\"24\"><circle></circle><path></path></svg></div><h3>3 to 4 week delivery, not 6 to 12 weeks</h3><p>We deliver in 3 to 4 weeks from approved brief, through a parallel workflow where scripting, character design and storyboarding run at the same time rather than in sequence. A structural advantage, not a marketing claim.</p><div><strong>Most studios</strong>6 to 12 weeks for comparable quality</div></article><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>100% original assets, no templates</h3><p>Every character, environment and prop is built from scratch for your brand. Audiences recognise stock characters across different brands, which undermines recall. Nothing in your video has appeared in anyone else's.</p><div><strong>Most studios</strong>Stock character libraries and reused asset packs</div></article></div></div><div><div><article><div><svg width=\"24\" height=\"24\"><rect width=\"18\" height=\"14\"></rect><path></path></svg></div><h3>Published pricing, no quote wall</h3><p>Most studios hide pricing behind a form, a 48-hour wait, a discovery call and a quote a week later that was never in your range. We publish everything on the <a href=\"/explainer-video-pricing/\">pricing page</a>. You see it, decide, and start.</p><div><strong>Most studios</strong>\"Contact us for a quote\" with no timeline or transparency</div></article><article><div><svg width=\"24\" height=\"24\"><circle></circle><path></path></svg></div><h3>A specialist team, not one freelancer</h3><p>A strategist for script, an art director for visual style, professional animators for the motion, a voice artist, and a sound designer. At most budget studios one or two people cover every one of those roles.</p><div><strong>Most studios</strong>One generalist handling script, design, animation and audio</div></article><article><div><svg width=\"24\" height=\"24\"><path></path><path></path></svg></div><h3>Voiceover in 20+ languages, one production</h3><p>Multilingual versions come from the same source file. We swap the voiceover, update on-screen text and re-export. No redesign, no re-animation, so one order can serve US, UK, EU, MENA and APAC markets.</p><div><strong>Most studios</strong>English only, or limited languages requiring full re-production</div></article></div></div></section></div>",
+      "items": [
+        {
+          "title": "Toon Boom Harmony, the professional standard",
+          "html": "<p>Every project is produced in Toon Boom Harmony, the same software used by Netflix, Disney, Cartoon Network and Nickelodeon. The software sets the ceiling on animation quality, and it is what our animators use daily.</p><div><strong>Most studios</strong>Adobe Animate, After Effects templates, or Vyond</div>"
+        },
+        {
+          "title": "3 to 4 week delivery, not 6 to 12 weeks",
+          "html": "<p>We deliver in 3 to 4 weeks from approved brief, through a parallel workflow where scripting, character design and storyboarding run at the same time rather than in sequence. A structural advantage, not a marketing claim.</p><div><strong>Most studios</strong>6 to 12 weeks for comparable quality</div>"
+        },
+        {
+          "title": "100% original assets, no templates",
+          "html": "<p>Every character, environment and prop is built from scratch for your brand. Audiences recognise stock characters across different brands, which undermines recall. Nothing in your video has appeared in anyone else's.</p><div><strong>Most studios</strong>Stock character libraries and reused asset packs</div>"
+        },
+        {
+          "title": "Published pricing, no quote wall",
+          "html": "<p>Most studios hide pricing behind a form, a 48-hour wait, a discovery call and a quote a week later that was never in your range. We publish everything on the <a href=\"/explainer-video-pricing/\">pricing page</a>. You see it, decide, and start.</p><div><strong>Most studios</strong>\"Contact us for a quote\" with no timeline or transparency</div>"
+        },
+        {
+          "title": "A specialist team, not one freelancer",
+          "html": "<p>A strategist for script, an art director for visual style, professional animators for the motion, a voice artist, and a sound designer. At most budget studios one or two people cover every one of those roles.</p><div><strong>Most studios</strong>One generalist handling script, design, animation and audio</div>"
+        },
+        {
+          "title": "Voiceover in 20+ languages, one production",
+          "html": "<p>Multilingual versions come from the same source file. We swap the voiceover, update on-screen text and re-export. No redesign, no re-animation, so one order can serve US, UK, EU, MENA and APAC markets.</p><div><strong>Most studios</strong>English only, or limited languages requiring full re-production</div>"
+        }
+      ],
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "steps",
+      "heading": "From brief to broadcast-ready in 5 steps.",
+      "html": "<div><section><div><div><span>Our Process</span><h2>From brief to <span>broadcast-ready</span> in 5 steps.</h2><p>Every 2D animation project follows a structured five-phase workflow developed over 10 years of production. Each phase has defined deliverables, a fixed timeline, and client approval gates so you are never left waiting or guessing.</p></div><div><div>01 / 05</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><article><div><div>01</div><h3>Strategy and Script</h3><p>We define the messaging architecture first: your audience, the one message that drives action, the tone, and the call to action. Then we write the full production script. A weak script produces a weak video regardless of animation quality.</p></div><div><svg><rect width=\"62\" height=\"80\"></rect><rect width=\"40\" height=\"5\"></rect><rect width=\"30\" height=\"4\"></rect><rect width=\"38\" height=\"4\"></rect><rect width=\"24\" height=\"4\"></rect><rect width=\"36\" height=\"48\"></rect><rect width=\"22\" height=\"3.5\"></rect><rect width=\"16\" height=\"3.5\"></rect><circle></circle></svg></div></article><article><div><div>02</div><h3>Art Direction and Storyboard</h3><p>Our art director sets the visual style guide, then produces a full storyboard showing every scene, camera angle and transition. You approve the visual story before any animation begins, which removes expensive revisions later.</p></div><div><svg><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><circle></circle><rect width=\"28\" height=\"3\"></rect><rect width=\"28\" height=\"3\"></rect><rect width=\"20\" height=\"3\"></rect><rect width=\"28\" height=\"3\"></rect><rect width=\"18\" height=\"3\"></rect><path></path></svg></div></article><article><div><div>03</div><h3>Voiceover Recording</h3><p>Runs in parallel with art direction, not after it. You choose from three to five professional voice samples matched to your brief. Recorded in a treated studio and delivered as a broadcast-quality WAV that becomes the timing track.</p></div><div><svg><rect width=\"20\" height=\"38\"></rect><path></path><path></path><rect width=\"4\" height=\"12\"></rect><rect width=\"4\" height=\"28\"></rect><rect width=\"4\" height=\"16\"></rect><rect width=\"4\" height=\"22\"></rect><rect width=\"4\" height=\"16\"></rect><rect width=\"4\" height=\"28\"></rect><rect width=\"4\" height=\"12\"></rect><rect width=\"4\" height=\"20\"></rect></svg></div></article><article><div><div>04</div><h3>Animation Production</h3><p>Every scene built in Toon Boom Harmony, frame by frame or rigged depending on the style. Lip sync on every speaking character and motion curves adjusted by hand. A senior animator checks each scene against the storyboard.</p></div><div><svg><rect width=\"88\" height=\"54\"></rect><path></path><rect width=\"88\" height=\"6\"></rect><rect width=\"46\" height=\"6\"></rect><circle></circle><rect width=\"10\" height=\"5\"></rect><rect width=\"10\" height=\"5\"></rect><rect width=\"10\" height=\"5\"></rect></svg></div></article><article><div><div>05</div><h3>Sound Design and Final Delivery</h3><p>Licensed music, sound effects timed to motion, and mastering to broadcast loudness. You receive four cuts on the same day: 16:9 MP4, 16:9 MOV, 1:1 square and 9:16 vertical. Full commercial rights transfer on payment.</p></div><div><svg><rect width=\"52\" height=\"66\"></rect><rect width=\"28\" height=\"4\"></rect><rect width=\"20\" height=\"4\"></rect><rect width=\"24\" height=\"4\"></rect><rect width=\"7\" height=\"14\"></rect><rect width=\"7\" height=\"20\"></rect><rect width=\"7\" height=\"10\"></rect><circle></circle><path></path></svg></div></article></div><div><a href=\"/contact/\">Start Your Project <svg width=\"15\" height=\"15\"><path></path></svg></a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Strategy and Script",
+          "html": "<p>We define the messaging architecture first: your audience, the one message that drives action, the tone, and the call to action. Then we write the full production script. A weak script produces a weak video regardless of animation quality.</p>"
+        },
+        {
+          "title": "Art Direction and Storyboard",
+          "html": "<p>Our art director sets the visual style guide, then produces a full storyboard showing every scene, camera angle and transition. You approve the visual story before any animation begins, which removes expensive revisions later.</p>"
+        },
+        {
+          "title": "Voiceover Recording",
+          "html": "<p>Runs in parallel with art direction, not after it. You choose from three to five professional voice samples matched to your brief. Recorded in a treated studio and delivered as a broadcast-quality WAV that becomes the timing track.</p>"
+        },
+        {
+          "title": "Animation Production",
+          "html": "<p>Every scene built in Toon Boom Harmony, frame by frame or rigged depending on the style. Lip sync on every speaking character and motion curves adjusted by hand. A senior animator checks each scene against the storyboard.</p>"
+        },
+        {
+          "title": "Sound Design and Final Delivery",
+          "html": "<p>Licensed music, sound effects timed to motion, and mastering to broadcast loudness. You receive four cuts on the same day: 16:9 MP4, 16:9 MOV, 1:1 square and 9:16 vertical. Full commercial rights transfer on payment.</p>"
+        }
+      ],
+      "eyebrow": "Our Process"
+    },
+    {
+      "kind": "testimonials",
+      "heading": "What clients say about our 2D animation studio",
+      "html": "<div><section><div><div><div><p>Client Reviews</p><h2>What clients say about our 2D animation studio</h2><div><div><svg width=\"20\" height=\"20\"><path></path></svg><svg width=\"20\" height=\"20\"><path></path></svg><svg width=\"20\" height=\"20\"><path></path></svg><svg width=\"20\" height=\"20\"><path></path></svg><svg width=\"20\" height=\"20\"><path></path></svg></div><span><strong>5.0 / 5.0</strong> verified client rating</span></div></div><a href=\"/contact/\">Start Your Project</a></div><div><div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg></div><p>Closed our Series A round within six weeks</p><p>\"We needed a 2D animated explainer for a product that was still in development, no prototype, no screenshots, nothing to show investors. Magic Motion Studio built a full visual concept from our brief and turned it into a 90-second video that communicated exactly what we were building. We screened it at our Series A pitch and closed the round within six weeks. The quality was at a level I would have expected from a much larger production company.\"</p><button type=\"button\">Read full review</button><div><div>JL</div><div><div>James L.</div><div>Co-Founder and CEO, SaaS Platform (New York)</div></div></div><div><strong>Project: 90-second investor explainer video</strong>Character animation, motion graphics, 2 revision rounds, delivered in 3 to 4 weeks</div></div><div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg></div><p>Completion rates up from 61% to 94%</p><p>\"We commissioned a training animation series for our compliance program across three countries, English, German, and Arabic versions. Most studios we spoke to said multilingual would require a full re-production for each language. Magic Motion Studio produced the English version, then delivered German and Arabic in four additional business days each. The quality across all three versions was identical. Our compliance completion rates went from 61% to 94% in the first quarter after deployment.\"</p><button type=\"button\">Read full review</button><div><div>SK</div><div><div>Sarah K.</div><div>Head of L&amp;D, Financial Services Group (London)</div></div></div><div><strong>Project: 3-part compliance training animation series</strong>3 languages, cut-out animation, full sound design, delivered in 21 days</div></div><div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg></div><p>Delivered exactly on the quoted timeline</p><p>\"I had worked with five different animation studios before finding Magic Motion Studio. The common problem was always the same: the quote was reasonable, the process took twice as long as promised, and the final video looked like it was made from a template. With Magic Motion Studio, the production timeline was exactly as quoted, the characters were designed specifically for our brand, and the animation quality was genuinely above what I expected at this price point. We have now ordered four videos from them and the consistency is remarkable.\"</p><button type=\"button\">Read full review</button><div><div>MR</div><div><div>Marcus R.</div><div>VP Marketing, HealthTech Company (San Francisco)</div></div></div><div><strong>Project: 4-video product animation series</strong>Character animation, 60s each, social cuts included, ongoing relationship</div></div></div></div></section></div>",
+      "eyebrow": "Client Reviews"
+    },
+    {
+      "kind": "prose",
+      "heading": "A 2D animation company working across every industry",
+      "html": "<div><section><div><div><p>Who We Serve</p><h2>A 2D animation company working across every industry</h2><p>We have produced 2D animation for clients across more than 50 industries. Here are the eight sectors where we work most frequently and where animation delivers the strongest measured results. We produce 2D work for brands nationwide, including companies searching for an animation studio in <a href=\"/animation-studio-seattle/\">Seattle</a>, <a href=\"/animation-studio-portland/\">Portland</a>, <a href=\"/animation-studio-atlanta/\">Atlanta</a>, <a href=\"/animation-studio-washington-dc/\">Washington DC</a>, <a href=\"/animation-studio-los-angeles/\">Los Angeles</a>, and <a href=\"/animation-studio-san-francisco/\">San Francisco</a>. Midwest teams can start with our <a href=\"/animation-studio-chicago/\">animation studio Chicago</a> page.</p></div><div><div>01 / 07</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><div><div><svg width=\"24\" height=\"24\"><rect width=\"18\" height=\"18\"></rect><path></path></svg></div><div>SaaS and Tech</div><p>Software products with complex feature sets need animation to communicate what screenshots cannot. We produce product demos, onboarding flows, and explainer videos that reduce churn and increase trial-to-paid conversion for B2B and B2C SaaS companies.</p><div>Common formats<span><span>Explainer video</span><span>UI walkthrough</span><span>feature demo</span><span>onboarding animation</span></span></div></div><div><div><svg width=\"24\" height=\"24\"><path></path><path></path></svg></div><div>Fintech and Finance</div><p>Financial products carry regulatory complexity and trust barriers that animation uniquely solves. We produce clear, compliant 2D animation explaining investment platforms, insurance products, payment services, and banking apps to audiences who need reassurance before action.</p><div>Common formats<span><span>Regulatory explainer</span><span>product demo</span><span>investor presentation</span><span>trust-building content</span></span></div></div><div><div><svg width=\"24\" height=\"24\"><path></path><circle></circle></svg></div><div>Healthcare and Medical</div><p>Medical and health technology products require clear visual communication of processes that are invisible to the naked eye. We animate drug mechanisms, device functions, patient journeys, and clinical trial results for pharmaceutical companies, medtech startups, and hospital systems.</p><div>Common formats<span><span>Mechanism of action</span><span>patient education</span><span>device demo</span><span>clinical explainer</span></span></div></div><div><div><svg width=\"24\" height=\"24\"><path></path></svg></div><div>Education and E-Learning</div><p>Educational animation has been shown to increase knowledge retention by up to 68% versus text-only instruction. We produce curriculum content, course introduction videos, concept explainers, and eLearning animations for universities, online course platforms, and corporate L&amp;D departments.</p><div>Common formats<span><span>Course intro</span><span>concept explainer</span><span>process animation</span><span>assessment walkthrough</span></span></div></div><div><div><svg width=\"24\" height=\"24\"><path></path><path></path></svg></div><div>Real Estate and PropTech</div><p>Real estate developers and property technology platforms use 2D animation to visualize developments before construction, explain investment structures, and demonstrate platform workflows. Animation lets buyers and investors experience a property concept without a physical showroom or rendered 3D walkthrough.</p><div>Common formats<span><span>Development visualization</span><span>investment explainer</span><span>platform walkthrough</span><span>community overview</span></span></div></div><div><div><svg width=\"24\" height=\"24\"><path></path><circle></circle><path></path><path></path></svg></div><div>Non-Profit and Social Impact</div><p>Mission-driven organizations use 2D animation to communicate impact, attract donors, and educate communities at a scale that their production budgets could not achieve with live action. We have helped NGOs, charities, and social enterprises communicate their work across global audiences in multiple languages.</p><div>Common formats<span><span>Impact report animation</span><span>donor appeal</span><span>awareness campaign</span><span>program explainer</span></span></div></div><div><div><svg width=\"24\" height=\"24\"><path></path><path></path></svg></div><div>E-Commerce and Consumer Brands</div><p>Product animation on e-commerce listings has been shown to increase conversion rates by an average of 144%. We produce product explainer animations, unboxing animations, feature highlight videos, and brand story animations for DTC brands and consumer product companies competing in crowded marketplace environments.</p><div>Common formats<span><span>Product demo</span><span>feature highlight</span><span>brand story</span><span>marketplace listing video</span></span></div></div><div><div><svg width=\"24\" height=\"24\"><path></path></svg></div><div>Entertainment and IP</div><p>We produce original animated short films, series pilots, animated trailers, and brand mascot content for entertainment companies, game studios, and IP developers. Our frame-by-frame and anime-style animation capabilities make us one of the few US studios with the production depth for entertainment-grade animation at commercial project budgets.</p><div>Common formats<span><span>Animated short</span><span>series pilot</span><span>brand mascot</span><span>game cinematic</span><span>animated trailer</span></span></div></div></div><div></div></div></section></div>",
+      "eyebrow": "Who We Serve"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "The professional 2D animation software stack",
+      "html": "<div><section><div><div><div><p>Production Tools</p><h2>The professional 2D animation software stack</h2></div><div> The tools we use set the ceiling on what is possible. Our stack is the same one running in the world's top animation studios, not consumer tools dressed up as professional software. </div></div><div><div>01 / 03</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><article><div><div>01</div><div><span>TB</span></div><div><h3>Toon Boom Harmony</h3><p>Primary animation tool</p></div></div><div><p>The industry-standard package used by Netflix, Disney, Cartoon Network and Nickelodeon. It handles frame-by-frame drawing, advanced character rigging, cut-out production and broadcast-quality compositing in one environment, which is why it is where the majority of our production hours are spent.</p><div><strong>What we build in it</strong>Character animation, cel animation, anime-style work, and final broadcast renders</div></div></article><article><div><div>02</div><div><span>Ae</span></div><div><h3>Adobe After Effects</h3><p>Motion graphics and compositing</p></div></div><div><p>The standard for motion graphics, visual effects compositing and kinetic typography. Every animated icon, data visualisation, interface walkthrough and layered background pass goes through After Effects, along with any sequence that has to sit on top of live action footage.</p><div><strong>What we build in it</strong>Motion graphics, kinetic type, UI animation, data visualisation, final compositing</div></div></article><article><div><div>03</div><div><span>An</span></div><div><h3>Adobe Animate</h3><p>Vector and web animation</p></div></div><div><p>Used where the output has to stay sharp at any size and stay small enough to load fast. Animate produces true vector animation that exports to HTML5 Canvas and WebGL, which makes it the right tool for flat design work, interactive media and anything destined to be embedded in a web page.</p><div><strong>What we build in it</strong>Flat design animation, scalable vector assets, web and interactive output</div></div></article><article><div><div>04</div><div><span>Mo</span></div><div><h3>Moho Pro</h3><p>Advanced character rigging</p></div></div><div><p>Our rigging specialist tool for complex bone structures, physics-driven secondary motion and smart bone actions. It produces fluid character performance from a smaller frame count, which is what makes longer-running series and multi-episode productions viable without quality dropping off.</p><div><strong>What we build in it</strong>Complex character rigs, series production, repeatable performance systems</div></div></article><article><div><div>05</div><div><span>CS</span></div><div><h3>Clip Studio Paint</h3><p>Anime and manga artwork</p></div></div><div><p>The leading tool for manga, webtoon and anime-style illustration, with brushes and inking controls that give line work a true hand-drawn feel. We use it for key frames, clean-up, colouring and detailed backgrounds, and for frame-by-frame animation where the drawn look matters most.</p><div><strong>What we build in it</strong>Anime key frames, line art and colouring, backgrounds, manga and webtoon motion</div></div></article></div><div></div><div><div><svg width=\"28\" height=\"28\"><path></path></svg></div><div><h3>Why Toon Boom Harmony matters for your project</h3><p>Toon Boom Harmony is the production tool of choice at Disney, Netflix, Cartoon Network and Nickelodeon, and it is what our team works in every day. The software sets the ceiling on what animation quality is achievable. Most budget studios and freelancers work in After Effects alone, or in consumer tools such as Vyond, and that ceiling shows up in the finished video. Producing in Harmony means your animation is built in a professional broadcast environment, with the frame-level precision and compositing depth that mass-market tools cannot reach.</p></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Toon Boom Harmony",
+          "html": "<p>Primary animation tool</p>"
+        },
+        {
+          "title": "Adobe After Effects",
+          "html": "<p>Motion graphics and compositing</p>"
+        },
+        {
+          "title": "Adobe Animate",
+          "html": "<p>Vector and web animation</p>"
+        },
+        {
+          "title": "Moho Pro",
+          "html": "<p>Advanced character rigging</p>"
+        },
+        {
+          "title": "Clip Studio Paint",
+          "html": "<p>Anime and manga artwork</p>"
+        },
+        {
+          "title": "Why Toon Boom Harmony matters for your project",
+          "html": "<p>Toon Boom Harmony is the production tool of choice at Disney, Netflix, Cartoon Network and Nickelodeon, and it is what our team works in every day. The software sets the ceiling on what animation quality is achievable. Most budget studios and freelancers work in After Effects alone, or in consumer tools such as Vyond, and that ceiling shows up in the finished video. Producing in Harmony means your animation is built in a professional broadcast environment, with the frame-level precision and compositing depth that mass-market tools cannot reach.</p>"
+        }
+      ],
+      "eyebrow": "Production Tools"
+    },
+    {
+      "kind": "prose",
+      "heading": "What is 2D animation and why does it work?",
+      "html": "<div><section><div><div><div><p>The Craft</p><h2>What is 2D animation and why does it work?</h2><p><strong>2D animation</strong> is the art of creating movement through digitally illustrated characters, environments, and motion design in a two-dimensional plane. Every element, from how a character turns their head to how a product slides into frame, is crafted frame by frame or through digital rigging to produce the illusion of life. </p><p> It is the most widely used commercial animation format in the world, which is why most brands looking for animated video end up briefing a 2D animation company rather than a live-action crew. 2D animation combines the warmth of human storytelling with the precision of great visual design. A 60-second 2D animated video can communicate what a landing page takes 10 minutes to read, and it does it in a format that viewers actually finish. </p><p> Unlike live action video, <strong>2D animation has no limits</strong>. It can show a product that does not yet exist, visualize a process that is invisible to the naked eye, simplify a concept that is impossible to film, and adapt a character to speak any language for any market. This is why SaaS companies, healthcare brands, fintech platforms, and enterprise businesses consistently choose 2D animation over live action for their core marketing and educational content. </p><p> As a 2D animation company, every project we take on starts with a strategy conversation, not a style conversation. We identify what your audience needs to understand, what they need to feel, and what action you need them to take. The animation style, character design, and motion approach all flow from that foundation. The result is not just a video that looks good. It is a video that works. <a href=\"/explainer-video-production/\">See how we approach explainer video production</a>. </p><div><div>72%</div><div>of marketers say video content has directly increased their sales, according to Wyzowl's 2026 State of Video Marketing report. 2D animation is the most cost-effective video format at scale.</div></div><p> 2D animation is also the most versatile format across business size and budget. An early-stage startup can produce a high-quality 2D explainer video for the same investment a larger company might spend on a single day of live action filming. And because the source files are digital, updating a 2D animated video as your product evolves costs a fraction of reshooting live action footage. </p><button type=\"button\">Read more about 2D animation</button></div><div><div><div><svg width=\"20\" height=\"20\"><path></path></svg></div><div><div>No physical limits</div><div>Show products, processes, and concepts that cannot be filmed. Visualize the inside of a machine, a chemical reaction, or a future state of your software.</div></div></div><div><div><svg width=\"20\" height=\"20\"><circle></circle><path></path></svg></div><div><div>Faster than live action</div><div>No sets, no crews, no scheduling. A complete 60-second 2D animated video is produced and delivered in 3 to 4 weeks from approved script.</div></div></div><div><div><svg width=\"20\" height=\"20\"><path></path></svg></div><div><div>Scalable across markets</div><div>Swap voiceover for any language and localize on-screen text without reshooting. One production, every market.</div></div></div><div><div><svg width=\"20\" height=\"20\"><rect width=\"14\" height=\"10\"></rect><path></path></svg></div><div><div>Works on every platform</div><div>Every delivery includes 16:9 web, 1:1 social, and 9:16 vertical cuts ready for YouTube, LinkedIn, Instagram, TikTok, and paid ads.</div></div></div><div><div><svg width=\"20\" height=\"20\"><path></path></svg></div><div><div>100% original assets</div><div>No stock libraries, no recycled templates. Every character, environment, and motion element is built from scratch for your brand and owned by you after delivery.</div></div></div><div><div><svg width=\"20\" height=\"20\"><path></path></svg></div><div><div>Updateable over time</div><div>When your product changes, updating a 2D animated video costs a fraction of reshooting live action. Digital source files make future edits fast and affordable.</div></div></div></div></div></div></section></div>",
+      "eyebrow": "The Craft"
+    },
+    {
+      "kind": "faq",
+      "heading": "2D animation services: frequently asked questions",
+      "html": "<div><section><div><div><p>Questions Answered</p><h2>2D animation services: frequently asked questions</h2><p>Everything you need to know before briefing a 2D animation company. Can't find your question? <a href=\"/contact/\">Ask us directly.</a></p></div><div><details><summary>How much does 2D animation cost? <div><svg width=\"14\" height=\"14\"><path></path></svg></div></summary><div><p>Magic Motion Studio publishes all pricing transparently at <a href=\"/explainer-video-pricing/\">magicmotionstudio.com/explainer-video-pricing/</a>. Our packages cover 60-second, 90-second, and up to 3-minute productions at clearly stated price points. Every package includes script, professional voiceover, animation production, sound design, and full commercial rights.</p><p>There is no quote wall. You can view all pricing without filling a contact form or booking a discovery call. If your project falls outside standard packages, a multi-video series, a long-form educational series, or an entertainment production, contact us for a custom proposal.</p></div></details><details><summary>How long does 2D animation take to produce? <div><svg width=\"14\" height=\"14\"><path></path></svg></div></summary><div><p>Our standard delivery is 3 to 4 weeks from approved brief to final delivery of all files. This covers the full production pipeline: strategy and script (days 1–2), art direction and storyboard (days 3–5), voiceover recording (parallel with days 4–6), animation production (days 6–12), and sound design plus final delivery (days 12–14).</p><p>The industry average for comparable quality from a traditional 2D animation agency is 6 to 12 weeks. Our 3 to 4 week timeline is a structural advantage built from 10 years of refining the production process, not a corner-cutting shortcut.</p></div></details><details><summary>What 2D animation styles do you produce? <div><svg width=\"14\" height=\"14\"><path></path></svg></div></summary><div><p>Unlike a 2D animation agency that subcontracts, we produce the full range of 2D animation styles in-house: frame-by-frame character animation, rigged cut-out animation, vector and flat design animation, motion graphics, anime-style 2D animation, whiteboard animation, mixed-media animation, and motion comics.</p><p>Every style is produced by our specialist team in Toon Boom Harmony or the appropriate professional software for that style. We help you select the right style based on your audience, message, and budget, we never push clients toward a style for production convenience.</p></div></details><details><summary>What software do you use for 2D animation? <div><svg width=\"14\" height=\"14\"><path></path></svg></div></summary><div><p>Our primary production tool is Toon Boom Harmony, the industry-standard software used by Disney, Netflix, Cartoon Network, and Nickelodeon. Our team works in Toon Boom daily, it is not a tool we pull out for select projects.</p><p>We also use Adobe After Effects for motion graphics and compositing, Adobe Animate for vector animation projects, Moho Pro for advanced character rigging, and Adobe Audition for voiceover and sound design. The tool is always selected based on what produces the best result for the specific project, not what is easiest for production.</p></div></details><details><summary>Do I own the 2D animation after delivery? <div><svg width=\"14\" height=\"14\"><path></path></svg></div></summary><div><p>Yes. Full commercial rights transfer to you on final delivery and payment confirmation. You can publish the animation anywhere: your website, YouTube, LinkedIn, paid ads, broadcast television, presentations, trade shows, or any other media, with no licensing fees, usage caps, or time restrictions.</p><p>Source files in Toon Boom Harmony format are included in the Pro package and are available as an add-on for the Starter package. Owning the source files means future updates, new products, new pricing, or new markets can be made at a fraction of the cost of a new production.</p></div></details><details><summary>Can you produce 2D animation in multiple languages? <div><svg width=\"14\" height=\"14\"><path></path></svg></div></summary><div><p>Yes. We work with professional voiceover artists in 20+ languages including Spanish, French, German, Italian, Portuguese, Arabic, Mandarin, Japanese, Hindi, Korean, Dutch, Russian, and more. Multilingual versions are produced from the same source file by substituting the voiceover track and updating on-screen text.</p><p>A multilingual add-on does not require re-designing or re-animating the video. For brands targeting multiple international markets, this makes 2D animation the most cost-effective video format for global scale.</p></div></details><details><summary>What is the difference between 2D animation and motion graphics? <div><svg width=\"14\" height=\"14\"><path></path></svg></div></summary><div><p>2D character animation uses custom-illustrated characters with expressive movement, emotion, and narrative performance. It is best for brand storytelling, explainer videos, and content where a human connection drives the message. Motion graphics use animated shapes, icons, typography, and data visualizations without characters. It is best for technical product demos, data-driven content, SaaS walkthroughs, and B2B corporate presentations.</p><p>Many productions effectively combine both formats: a character-driven opening that transitions into a motion graphics feature explanation. We advise on the right balance for your specific use case.</p></div></details><details><summary>What is the difference between 2D and 3D animation? <div><svg width=\"14\" height=\"14\"><path></path></svg></div></summary><div><p>2D animation creates movement in a two-dimensional flat plane using illustration, motion design, and color. 3D animation builds three-dimensional models that exist in virtual space and can be lit, textured, and rendered from any camera angle. 2D is faster to produce, more cost-effective, and produces a warmer visual aesthetic that works well for storytelling and brand content.</p><p>3D animation is better suited to product visualization requiring realistic surface rendering, architectural walkthroughs, complex mechanical demonstrations, and game cinematic production. If you are unsure which format serves your project better, we are happy to advise based on your brief.</p></div></details><details><summary>Do you write the script for the animation? <div><svg width=\"14\" height=\"14\"><path></path></svg></div></summary><div><p>Yes. All packages include professional scriptwriting as standard. Our strategists write conversion-focused scripts based on your project brief, which is work many a 2D animation agency outsources, target audience, core message, and desired action. You receive the script with two revision rounds for approval before any artwork or animation begins.</p><p>If you already have a script you are happy with, we can work from it directly and adjust the production timeline accordingly. We always review and provide feedback on client-supplied scripts before production begins to ensure the pacing, word count, and CTA structure will produce an effective video.</p></div></details><details><summary>What file formats will I receive? <div><svg width=\"14\" height=\"14\"><path></path></svg></div></summary><div><p>Every delivery package includes: MP4 (web-optimized H.264), MOV (broadcast quality ProRes), 1:1 square cut for Instagram and Facebook, and 9:16 vertical cut for TikTok, Reels, and YouTube Shorts. All four aspect ratios are delivered on the same day at no additional cost.</p><p>Available as add-ons: animated GIF versions, WebM format for web embedding, transparent background MOV with alpha channel, and Toon Boom Harmony source project files. The Pro package includes source files as standard.</p></div></details><details><summary>Can you produce anime-style 2D animation for commercial brands? <div><svg width=\"14\" height=\"14\"><path></path></svg></div></summary><div><p>Yes. Magic Motion Studio is one of the very few US-based 2D animation companies that produces authentic anime-style animation for commercial brands using genuine frame-by-frame production techniques in Toon Boom Harmony.</p><p>We have completed anime short films, anime-style brand campaigns, and entertainment IP projects. Our anime animation capabilities are showcased at our dedicated <a href=\"/anime-animation-studio/\">anime animation studio</a> page with portfolio examples and production details.</p></div></details><details><summary>Where should I use my 2D animated video once it is delivered? <div><svg width=\"14\" height=\"14\"><path></path></svg></div></summary><div><p>The highest-ROI placements for a 2D animated explainer video are: above the fold on your homepage or landing page (80% conversion lift on average), on your product features page, inside your app onboarding flow, in cold email and LinkedIn outreach sequences, and as YouTube pre-roll or paid social ads.</p><p>Every delivery includes 4 aspect ratios ready for immediate deployment across YouTube, LinkedIn, Instagram, TikTok, Facebook, and paid ad platforms. We also recommend including the video in your investor pitch deck, your email signature, and at trade show booths.</p></div></details><details><summary>How do I start a 2D animation project with Magic Motion Studio? <div><svg width=\"14\" height=\"14\"><path></path></svg></div></summary><div><p>Start by reviewing our pricing at <a href=\"/explainer-video-pricing/\">magicmotionstudio.com/explainer-video-pricing/</a> and selecting the package that fits your project. Then book a free 30-minute strategy call at <a href=\"/contact/\">magicmotionstudio.com/contact/</a> or submit your brief directly.</p><p>After the strategy call, we send a project brief form covering your product, audience, core message, tone, and creative references. Once the brief is approved and the deposit is confirmed, production begins immediately. Your 3 to 4 week timeline starts the next working day.</p></div></details><details><summary>What happens if I need revisions? <div><svg width=\"14\" height=\"14\"><path></path></svg></div></summary><div><p>Every production stage includes two client revision rounds: two rounds on the script, two rounds on the storyboard, two rounds on the animation preview, and two rounds on the final audio mix. Revisions within scope, timing adjustments, color changes, text edits, voiceover retakes, are covered within these rounds at no extra cost.</p><p>Revisions that require rebuilding an approved stage (changing the script after storyboard approval, adding new scenes after animation begins) are scoped separately. Our approval-gate process is designed to surface these decisions early, before they become expensive.</p></div></details><details><summary>Is Magic Motion Studio based in New York? <div><svg width=\"14\" height=\"14\"><path></path></svg></div></summary><div><p>Yes. Magic Motion Studio is based in Woodhaven, New York, and has been operating as a professional 2D animation company since 2014. We work with clients across the United States, United Kingdom, Canada, Australia, and the UAE on a fully remote production basis.</p><p>All strategy calls, brief reviews, and production updates are conducted via video call and asynchronous communication tools. Time zone differences have never been a barrier to production quality or delivery timeline for our international clients.</p></div></details></div></div></section></div>",
+      "faq": [
+        {
+          "q": "How much does 2D animation cost?",
+          "a": "<div><p>Magic Motion Studio publishes all pricing transparently at <a href=\"/explainer-video-pricing/\">magicmotionstudio.com/explainer-video-pricing/</a>. Our packages cover 60-second, 90-second, and up to 3-minute productions at clearly stated price points. Every package includes script, professional voiceover, animation production, sound design, and full commercial rights.</p><p>There is no quote wall. You can view all pricing without filling a contact form or booking a discovery call. If your project falls outside standard packages, a multi-video series, a long-form educational series, or an entertainment production, contact us for a custom proposal.</p></div>"
+        },
+        {
+          "q": "How long does 2D animation take to produce?",
+          "a": "<div><p>Our standard delivery is 3 to 4 weeks from approved brief to final delivery of all files. This covers the full production pipeline: strategy and script (days 1–2), art direction and storyboard (days 3–5), voiceover recording (parallel with days 4–6), animation production (days 6–12), and sound design plus final delivery (days 12–14).</p><p>The industry average for comparable quality from a traditional 2D animation agency is 6 to 12 weeks. Our 3 to 4 week timeline is a structural advantage built from 10 years of refining the production process, not a corner-cutting shortcut.</p></div>"
+        },
+        {
+          "q": "What 2D animation styles do you produce?",
+          "a": "<div><p>Unlike a 2D animation agency that subcontracts, we produce the full range of 2D animation styles in-house: frame-by-frame character animation, rigged cut-out animation, vector and flat design animation, motion graphics, anime-style 2D animation, whiteboard animation, mixed-media animation, and motion comics.</p><p>Every style is produced by our specialist team in Toon Boom Harmony or the appropriate professional software for that style. We help you select the right style based on your audience, message, and budget, we never push clients toward a style for production convenience.</p></div>"
+        },
+        {
+          "q": "What software do you use for 2D animation?",
+          "a": "<div><p>Our primary production tool is Toon Boom Harmony, the industry-standard software used by Disney, Netflix, Cartoon Network, and Nickelodeon. Our team works in Toon Boom daily, it is not a tool we pull out for select projects.</p><p>We also use Adobe After Effects for motion graphics and compositing, Adobe Animate for vector animation projects, Moho Pro for advanced character rigging, and Adobe Audition for voiceover and sound design. The tool is always selected based on what produces the best result for the specific project, not what is easiest for production.</p></div>"
+        },
+        {
+          "q": "Do I own the 2D animation after delivery?",
+          "a": "<div><p>Yes. Full commercial rights transfer to you on final delivery and payment confirmation. You can publish the animation anywhere: your website, YouTube, LinkedIn, paid ads, broadcast television, presentations, trade shows, or any other media, with no licensing fees, usage caps, or time restrictions.</p><p>Source files in Toon Boom Harmony format are included in the Pro package and are available as an add-on for the Starter package. Owning the source files means future updates, new products, new pricing, or new markets can be made at a fraction of the cost of a new production.</p></div>"
+        },
+        {
+          "q": "Can you produce 2D animation in multiple languages?",
+          "a": "<div><p>Yes. We work with professional voiceover artists in 20+ languages including Spanish, French, German, Italian, Portuguese, Arabic, Mandarin, Japanese, Hindi, Korean, Dutch, Russian, and more. Multilingual versions are produced from the same source file by substituting the voiceover track and updating on-screen text.</p><p>A multilingual add-on does not require re-designing or re-animating the video. For brands targeting multiple international markets, this makes 2D animation the most cost-effective video format for global scale.</p></div>"
+        },
+        {
+          "q": "What is the difference between 2D animation and motion graphics?",
+          "a": "<div><p>2D character animation uses custom-illustrated characters with expressive movement, emotion, and narrative performance. It is best for brand storytelling, explainer videos, and content where a human connection drives the message. Motion graphics use animated shapes, icons, typography, and data visualizations without characters. It is best for technical product demos, data-driven content, SaaS walkthroughs, and B2B corporate presentations.</p><p>Many productions effectively combine both formats: a character-driven opening that transitions into a motion graphics feature explanation. We advise on the right balance for your specific use case.</p></div>"
+        },
+        {
+          "q": "What is the difference between 2D and 3D animation?",
+          "a": "<div><p>2D animation creates movement in a two-dimensional flat plane using illustration, motion design, and color. 3D animation builds three-dimensional models that exist in virtual space and can be lit, textured, and rendered from any camera angle. 2D is faster to produce, more cost-effective, and produces a warmer visual aesthetic that works well for storytelling and brand content.</p><p>3D animation is better suited to product visualization requiring realistic surface rendering, architectural walkthroughs, complex mechanical demonstrations, and game cinematic production. If you are unsure which format serves your project better, we are happy to advise based on your brief.</p></div>"
+        },
+        {
+          "q": "Do you write the script for the animation?",
+          "a": "<div><p>Yes. All packages include professional scriptwriting as standard. Our strategists write conversion-focused scripts based on your project brief, which is work many a 2D animation agency outsources, target audience, core message, and desired action. You receive the script with two revision rounds for approval before any artwork or animation begins.</p><p>If you already have a script you are happy with, we can work from it directly and adjust the production timeline accordingly. We always review and provide feedback on client-supplied scripts before production begins to ensure the pacing, word count, and CTA structure will produce an effective video.</p></div>"
+        },
+        {
+          "q": "What file formats will I receive?",
+          "a": "<div><p>Every delivery package includes: MP4 (web-optimized H.264), MOV (broadcast quality ProRes), 1:1 square cut for Instagram and Facebook, and 9:16 vertical cut for TikTok, Reels, and YouTube Shorts. All four aspect ratios are delivered on the same day at no additional cost.</p><p>Available as add-ons: animated GIF versions, WebM format for web embedding, transparent background MOV with alpha channel, and Toon Boom Harmony source project files. The Pro package includes source files as standard.</p></div>"
+        },
+        {
+          "q": "Can you produce anime-style 2D animation for commercial brands?",
+          "a": "<div><p>Yes. Magic Motion Studio is one of the very few US-based 2D animation companies that produces authentic anime-style animation for commercial brands using genuine frame-by-frame production techniques in Toon Boom Harmony.</p><p>We have completed anime short films, anime-style brand campaigns, and entertainment IP projects. Our anime animation capabilities are showcased at our dedicated <a href=\"/anime-animation-studio/\">anime animation studio</a> page with portfolio examples and production details.</p></div>"
+        },
+        {
+          "q": "Where should I use my 2D animated video once it is delivered?",
+          "a": "<div><p>The highest-ROI placements for a 2D animated explainer video are: above the fold on your homepage or landing page (80% conversion lift on average), on your product features page, inside your app onboarding flow, in cold email and LinkedIn outreach sequences, and as YouTube pre-roll or paid social ads.</p><p>Every delivery includes 4 aspect ratios ready for immediate deployment across YouTube, LinkedIn, Instagram, TikTok, Facebook, and paid ad platforms. We also recommend including the video in your investor pitch deck, your email signature, and at trade show booths.</p></div>"
+        },
+        {
+          "q": "How do I start a 2D animation project with Magic Motion Studio?",
+          "a": "<div><p>Start by reviewing our pricing at <a href=\"/explainer-video-pricing/\">magicmotionstudio.com/explainer-video-pricing/</a> and selecting the package that fits your project. Then book a free 30-minute strategy call at <a href=\"/contact/\">magicmotionstudio.com/contact/</a> or submit your brief directly.</p><p>After the strategy call, we send a project brief form covering your product, audience, core message, tone, and creative references. Once the brief is approved and the deposit is confirmed, production begins immediately. Your 3 to 4 week timeline starts the next working day.</p></div>"
+        },
+        {
+          "q": "What happens if I need revisions?",
+          "a": "<div><p>Every production stage includes two client revision rounds: two rounds on the script, two rounds on the storyboard, two rounds on the animation preview, and two rounds on the final audio mix. Revisions within scope, timing adjustments, color changes, text edits, voiceover retakes, are covered within these rounds at no extra cost.</p><p>Revisions that require rebuilding an approved stage (changing the script after storyboard approval, adding new scenes after animation begins) are scoped separately. Our approval-gate process is designed to surface these decisions early, before they become expensive.</p></div>"
+        },
+        {
+          "q": "Is Magic Motion Studio based in New York?",
+          "a": "<div><p>Yes. Magic Motion Studio is based in Woodhaven, New York, and has been operating as a professional 2D animation company since 2014. We work with clients across the United States, United Kingdom, Canada, Australia, and the UAE on a fully remote production basis.</p><p>All strategy calls, brief reviews, and production updates are conducted via video call and asynchronous communication tools. Time zone differences have never been a barrier to production quality or delivery timeline for our international clients.</p></div>"
+        }
+      ],
+      "eyebrow": "Questions Answered"
+    },
+    {
+      "kind": "prose",
+      "heading": "Ready to brief a 2D animation company?",
+      "html": "<div><section><div><div><p>Start Your 2D Animation Company Brief</p><h2>Ready to brief a <span>2D animation company?</span></h2><p>Magic Motion Studio delivers <strong>broadcast-quality 2D animation in 3 to 4 weeks.</strong> Produced in Toon Boom Harmony. 100% original assets. Full commercial rights included. Pricing published, no quote wall.</p><div><div><svg width=\"16\" height=\"16\"><circle></circle><path></path></svg> 3 to 4 week delivery guarantee </div><div><svg width=\"16\" height=\"16\"><circle></circle><path></path></svg> 5.0 / 5 verified client rating </div><div><svg width=\"16\" height=\"16\"><circle></circle><path></path></svg> Toon Boom Harmony studio </div><div><svg width=\"16\" height=\"16\"><circle></circle><path></path></svg> 1,000+ videos delivered </div></div></div><div><a href=\"/contact/\"> Get a Free Quote <svg width=\"18\" height=\"18\"><path></path></svg></a><a href=\"/explainer-video-pricing/\"> View pricing first <svg width=\"13\" height=\"13\"><path></path></svg></a></div></div></section></div>",
+      "eyebrow": "Start Your 2D Animation Company Brief"
+    }
+  ],
+  "date": "2026-07-02T10:58:47Z",
+  "modified": "2026-10-25T11:45:18Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}

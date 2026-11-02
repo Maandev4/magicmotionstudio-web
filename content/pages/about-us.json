@@ -1,0 +1,373 @@
+{
+  "path": "/about-us/",
+  "wpId": 3786,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "About Magic Motion Studio | 10+ Years, 1,000+ Videos",
+    "description": "Magic Motion Studio has produced 1,000+ animated explainer videos for brands across 50+ industries since 2014. Meet the studio behind the work.",
+    "canonical": "https://magicmotionstudio.com/about-us/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "About Us",
+      "og:description": " New York Animation Studio We make brands move. Magic Motion Studio is a New York-based animation production company founded in 2016. We produce 2D animation, motion graphics, and character-driven brand films for startups, agencies, and enterprise",
+      "og:url": "https://magicmotionstudio.com/about-us/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-09-16T11:01:34+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/07/Founder-Magic-Motion-Studio.jpeg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/07/Founder-Magic-Motion-Studio.jpeg",
+      "og:image:width": "1023",
+      "og:image:height": "1537",
+      "og:image:alt": "About Us",
+      "og:image:type": "image/jpeg",
+      "article:published_time": "2020-05-26T14:26:50+00:00",
+      "article:modified_time": "2026-09-16T11:01:34+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "About Magic Motion Studio | 10+ Years, 1,000+ Videos",
+      "twitter:description": "Magic Motion Studio has produced 1,000+ animated explainer videos for brands across 50+ industries since 2014. Meet the studio behind the work.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/07/Founder-Magic-Motion-Studio.jpeg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "6 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/07/Founder-Magic-Motion-Studio.jpeg",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2026/07/Founder-Magic-Motion-Studio.jpeg",
+          "width": "200",
+          "height": "200",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/about-us/#webpage",
+          "url": "https://magicmotionstudio.com/about-us/",
+          "name": "About Magic Motion Studio | 10+ Years, 1,000+ Videos",
+          "datePublished": "2020-05-26T14:26:50+00:00",
+          "dateModified": "2026-09-16T11:01:34+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/07/Founder-Magic-Motion-Studio.jpeg"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "About Magic Motion Studio | 10+ Years, 1,000+ Videos",
+          "datePublished": "2020-05-26T14:26:50+00:00",
+          "dateModified": "2026-09-16T11:01:34+00:00",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Magic Motion Studio has produced 1,000+ animated explainer videos for brands across 50+ industries since 2014. Meet the studio behind the work.",
+          "name": "About Magic Motion Studio | 10+ Years, 1,000+ Videos",
+          "@id": "https://magicmotionstudio.com/about-us/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/about-us/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/07/Founder-Magic-Motion-Studio.jpeg"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/about-us/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "name": "About Magic Motion Studio",
+      "url": "https://magicmotionstudio.com/about-us/",
+      "description": "Magic Motion Studio is a professional 2D animation and explainer video production company serving startups, SaaS brands, and enterprises worldwide.",
+      "mainEntity": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com",
+        "foundingDate": "2020",
+        "description": "Professional animation studio specializing in 2D animation, explainer videos, motion graphics, and anime-style production.",
+        "areaServed": "Worldwide"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Usman Masood",
+      "jobTitle": "Founder and Animation Director",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "url": "https://magicmotionstudio.com/about/",
+      "sameAs": [
+        "https://www.linkedin.com/in/usman-masood-623080125"
+      ],
+      "knowsAbout": [
+        "2D Animation",
+        "Anime Animation",
+        "Explainer Video Production",
+        "Motion Graphics",
+        "Toon Boom Harmony",
+        "SaaS Marketing Video",
+        "Character Animation"
+      ],
+      "description": "Founder and Animation Director of Magic Motion Studio. 10 years directing animated explainer videos for SaaS companies, fintech platforms, real estate brands, and game studios across 30+ countries.",
+      "email": "usman@magicmotionstudio.com"
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/logo.png"
+          },
+          "description": "Magic Motion Studio is a New York-based 2D animation production company. We produce character animation, explainer videos, motion graphics, and brand films for startups, agencies, and Fortune 500 companies.",
+          "foundingDate": "2014",
+          "numberOfEmployees": {
+            "@type": "QuantitativeValue",
+            "value": "10"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "New York",
+            "addressRegion": "NY",
+            "addressCountry": "US"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "sales",
+            "url": "https://magicmotionstudio.com/contact/",
+            "availableLanguage": "English"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/magic-motion-studio",
+            "https://www.youtube.com/@magicmotionstudio",
+            "https://www.instagram.com/magicmotionstudio"
+          ],
+          "areaServed": "Worldwide",
+          "knowsAbout": [
+            "2D animation",
+            "character animation",
+            "explainer video production",
+            "motion graphics",
+            "brand films",
+            "Toon Boom Harmony",
+            "Adobe After Effects"
+          ]
+        },
+        {
+          "@type": "AboutPage",
+          "@id": "https://magicmotionstudio.com/about/#webpage",
+          "url": "https://magicmotionstudio.com/about/",
+          "name": "About Magic Motion Studio: New York Animation Studio",
+          "description": "Learn about Magic Motion Studio, a New York 2D animation studio founded in 2014. Over 1,000 videos produced for 50+ industries. Toon Boom Harmony workflow. Delivery in 3 to 4 weeks.",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "about": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://magicmotionstudio.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "About",
+                "item": "https://magicmotionstudio.com/about/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "We make brands move.",
+  "h1Html": "We make brands <span class=\"acc\">move.</span>",
+  "title": "About Us",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><span></span><span>New York Animation Studio</span></div><div></div><p>Magic Motion Studio is a New York-based animation production company founded in 2016. We produce 2D animation, motion graphics, and character-driven brand films for startups, agencies, and enterprise teams worldwide.</p><div><div><div>10<span>+</span></div><div>Years in business</div></div><div><div>1,000<span>+</span></div><div>Videos produced</div></div><div><div>50<span>+</span></div><div>Industries served</div></div></div></div><div><span>2016</span><div>Founded in New York</div><div></div><div><div><div><svg><polyline></polyline></svg></div><span>Toon Boom Harmony workflow</span></div><div><div><svg><polyline></polyline></svg></div><span>Delivery in 3 to 4 weeks</span></div><div><div><svg><polyline></polyline></svg></div><span>100% file ownership transferred</span></div><div><div><svg><polyline></polyline></svg></div><span>Starting at <a href=\"/explainer-video-pricing/\">view our pricing</a> per video</span></div></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Built on one belief: animation sells.",
+      "html": "<div><section><div><div><div>Our Story</div><h2>Built on one belief: <span>animation sells.</span></h2><div><p>Magic Motion Studio was founded in New York in 2014 with a single conviction: <strong>a well-made animated video can do more for a brand in 60 seconds than a landing page can do in 10 minutes.</strong></p><p>We started as a small team of animators and storytellers who were tired of watching great companies fail to communicate clearly. Product demos that confused. Pitches that put investors to sleep. Marketing videos that cost $20,000 and converted nobody.</p><p>So we built a studio around the opposite principle: make it <strong>clear, make it beautiful, make it fast</strong>, and deliver it at a price that respects the client's budget. We use Toon Boom Harmony, the same software as Disney, Netflix, and Cartoon Network. We just charge less and move faster.</p><p>Ten years and 1,000+ videos later, we work with everyone from first-time founders to Fortune 500 marketing teams. The mission has not changed.</p></div></div><div><div><div><svg><path></path></svg></div><div><div>2014</div><div>Founded in New York</div><div>Three animators, one mission: make animation accessible to brands that cannot afford big studio rates.</div></div></div><div><div><svg><rect width=\"12\" height=\"9\"></rect><path></path></svg></div><div><div>2016</div><div>Adopted Toon Boom Harmony</div><div>Migrated the entire production pipeline to the same industry-standard software used by major broadcast studios.</div></div></div><div><div><svg><circle></circle><path></path></svg></div><div><div>2019</div><div>500 videos milestone</div><div>Crossed 500 completed projects across 30+ industries. Refined the 3-to-4-week delivery system still in use today.</div></div></div><div><div><svg><polyline></polyline></svg></div><div><div>2024</div><div>1,000+ videos produced</div><div>Ten years in. Over 1,000 animated videos produced for clients across 50+ industries in 20+ countries.</div></div></div></div></div></section></div>",
+      "eyebrow": "Our Story"
+    },
+    {
+      "kind": "prose",
+      "heading": "Usman Masood",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/07/Founder-Magic-Motion-Studio.jpeg\" alt=\"Usman Masood, Founder of Magic Motion Studio\" title=\"About Us 1\"><div>10 Years in Animation</div></div><div><div><span>Role</span><span>Founder &amp; Animation Director</span></div><div><span>Studio</span><span>Magic Motion Studio</span></div><div><span>In Business Since</span><span>2016</span></div><div><span>Videos Produced</span><span>1,000+</span></div><div><span>Countries Served</span><span>30+</span></div></div><a href=\"https://www.linkedin.com/in/usman-masood-623080125\" target=\"_blank\" rel=\"noopener\"><svg><path></path></svg> LinkedIn </a></div><div><p>Meet the Founder</p><h2>Usman Masood</h2><p>Founder &amp; Animation Director, Magic Motion Studio</p><div><p>I started Magic Motion Studio in 2016 with one goal: produce animation that actually moves the needle for the businesses that commission it. Not template-based work. Not generic explainer videos that look the same as every competitor's. Custom animation built around a specific business problem, a specific audience, and a specific result.</p><p>Over the past 10 years I have directed 1,000+ animated explainer videos, product videos, and brand films for SaaS companies, fintech platforms, real estate developers, healthcare brands, and game studios across the US, Australia, UK, Europe, and Asia. Every project runs through the same script-first process I developed from the beginning: understand the business problem first, then build the animation around solving it.</p><p>My background is in computer science, which means I understand the products we animate. When a Series A SaaS founder briefs me on their product workflow, I can write a script that accurately represents it, not a generic approximation. That technical foundation combined with 10 years of animation direction is what separates our work from studios that focus on style over substance.</p></div><div><div><div>40<span>%</span></div><div>Demo booking increase for a Series B SaaS client after launching a problem-first explainer video</div></div><div><div>30<span>+</span></div><div>Video segments produced for a bestselling author's book launch series</div></div><div><div>1,000<span>+</span></div><div>Animated videos directed across SaaS, fintech, real estate, healthcare, and gaming</div></div><div><div>10<span>yrs</span></div><div>Running Magic Motion Studio, building a process that delivers on time, every time</div></div></div><p>Production Tools</p><div><span>Toon Boom Harmony</span><span>Adobe After Effects</span><span>Clip Studio Paint</span><span>Blender</span><span>2D Character Animation</span><span>Anime-Style Direction</span><span>Script to Screen</span></div><div><p>\"Usman and his team refined and combined my raw video footage, added a musical intro and outro to each segment, and exact subtitles in their proper places. Excellent work, timely edits, fabulous outcome!\"</p><div><div>MM</div><div><div>Dr. Myke Merrill</div><div>Author, Consultant &amp; Speaker, 30-segment book launch video project</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/07/Founder-Magic-Motion-Studio.jpeg",
+          "title": "Usman Masood, Founder of Magic Motion Studio"
+        }
+      ],
+      "eyebrow": "Meet the Founder"
+    },
+    {
+      "kind": "prose",
+      "heading": "A decade of doing it right.",
+      "html": "<div><section><div><div><div>The Numbers</div><h2>A decade of doing it <span>right.</span></h2></div><div><div><div>10<span>+</span></div><div>Years in Business</div><div>Operating continuously since 2014 with zero missed client deadlines.</div></div><div><div>1,000<span>+</span></div><div>Videos Produced</div><div>Explainers, character animations, motion graphics, and brand films delivered to clients worldwide.</div></div><div><div>50<span>+</span></div><div>Industries Served</div><div>From SaaS and healthcare to gaming, finance, and consumer products.</div></div><div><div>100<span>%</span></div><div>File Ownership</div><div>Every file we produce is yours on final delivery. No licensing fees, ever.</div></div></div></div></section></div>",
+      "eyebrow": "The Numbers"
+    },
+    {
+      "kind": "cta",
+      "html": "<div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Principles that shape every frame.",
+      "html": "<div><section><div><div><div>What We Stand For</div><h2>Principles that shape every <span>frame.</span></h2><p>Every decision we make, from how we scope a project to how we export a final file, is guided by the same set of values.</p></div><div><div><div><svg><path></path></svg></div><div>Craft over shortcuts</div><p>We do not use AI-generated animation, stock character libraries, or recycled templates. Every asset in every project is built from scratch by a human animator. Quality is not negotiable.</p></div><div><div><svg><circle></circle><path></path></svg></div><div>Deadlines are promises</div><p>We have never missed a client deadline. Our 3-to-4-week delivery window is a commitment, not an estimate. If a project runs late, the client does not pay for the delay.</p></div><div><div><svg><path></path><circle></circle><path></path></svg></div><div>Clients are partners</div><p>We do not disappear after the brief is signed. Every project has a dedicated point of contact. Revisions are handled with the same attention as the original work.</p></div><div><div><svg><polyline></polyline></svg></div><div>Results over aesthetics</div><p>Beautiful animation that does not convert is a failure. We write scripts, frame stories, and design visuals to move audiences toward a specific outcome, not just to look impressive on a showreel.</p></div><div><div><svg><rect width=\"18\" height=\"11\"></rect><path></path></svg></div><div>Radical transparency</div><p>Pricing is published on our website. Timelines are written into the contract. There are no surprise fees, no scope creep traps, and no vague deliverable language.</p></div><div><div><svg><path></path></svg></div><div>Honest feedback, always</div><p>If your brief has a strategic problem, we will tell you before we start animating. We would rather have an uncomfortable conversation early than deliver a polished video that does not work.</p></div></div></div></section></div>",
+      "eyebrow": "What We Stand For"
+    },
+    {
+      "kind": "prose",
+      "heading": "The people behind the pixels.",
+      "html": "<div><section><div><div><div>The Team</div><h2>The people behind <span>the pixels.</span></h2><p>Every video is made by a dedicated animator, not outsourced to a freelance marketplace or generated by a tool.</p></div><div><div><div>Usman</div><div>Founder &amp; Creative Director</div><div>Leads the studio vision, client relationships, and creative direction across all projects at Magic Motion Studio.</div></div><div><div>Sara R.</div><div>Lead 2D Animator</div><div>Toon Boom Harmony specialist. 8 years of character animation experience across broadcast and digital.</div></div><div><div>Marcus J.</div><div>Motion Graphics Lead</div><div>After Effects and Cinema 4D expert. Specializes in data visualization and kinetic typography.</div></div><div><div>Nina P.</div><div>Script &amp; Story</div><div>Writes every script in-house. Former advertising copywriter with a focus on conversion-driven video structure.</div></div></div><div><div>Our production stack</div><div><span>Toon Boom Harmony</span><span>Adobe After Effects</span><span>Adobe Premiere Pro</span><span>Cinema 4D</span><span>Adobe Illustrator</span><span>DaVinci Resolve</span></div></div></div></section></div>",
+      "eyebrow": "The Team"
+    },
+    {
+      "kind": "prose",
+      "heading": "Trusted by brands that need it done right.",
+      "html": "<div><section><div><div><div>What Clients Say</div><h2>Trusted by brands that need it <span>done right.</span></h2></div><div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><div>We needed a video that could explain our SaaS product in under 90 seconds. Magic Motion Studio delivered something our entire sales team now uses on every demo call. Conversions went up 34% in the first month.</div><div></div><div><div>JM</div><div><div>James M.</div><div>Founder, Series A SaaS</div></div></div></div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><div>Three weeks from brief to final delivery. The quality is at a broadcast level. I have worked with studios in LA that charged four times more and took twice as long. Magic Motion is the real deal.</div><div></div><div><div>LK</div><div><div>Lauren K.</div><div>VP Marketing, Healthcare Tech</div></div></div></div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><div>The script they wrote captured our brand voice better than our own marketing team had managed in two years. The animation itself was exceptional. We have used the video on our website, at trade shows, and in pitch decks.</div><div></div><div><div>DP</div><div><div>Daniel P.</div><div>CMO, Consumer Goods Brand</div></div></div></div></div><div><div><div>4.9<span>/5</span></div><div>Average client rating</div></div><div><div>98<span>%</span></div><div>On-time delivery rate</div></div><div><div>85<span>%</span></div><div>Clients return for a second project</div></div><div><div>0</div><div>Missed deadlines, ever</div></div></div></div></section></div>",
+      "eyebrow": "What Clients Say"
+    },
+    {
+      "kind": "cta",
+      "heading": "Ready to see what we can make?",
+      "html": "<div><section><div><h2>Ready to see what we can <span>make?</span></h2><p>Tell us about your project. We will respond within one business day with a proposal, a timeline, and a price. No obligation.</p><div><a href=\"/contact/\"> Start a Project <svg><path></path></svg></a><a href=\"/animation-portfolio/\"> View Our Work </a></div><span>Starting at <a href=\"/explainer-video-pricing/\">view our pricing</a>. Delivered in 3 to 4 weeks.</span></div></section></div>"
+    }
+  ],
+  "date": "2020-05-26T14:26:50Z",
+  "modified": "2026-09-16T11:01:34Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/07/Founder-Magic-Motion-Studio.jpeg",
+    "alt": "About Us"
+  }
+}

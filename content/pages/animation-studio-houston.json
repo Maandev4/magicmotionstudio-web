@@ -1,0 +1,860 @@
+{
+  "path": "/animation-studio-houston/",
+  "wpId": 31788,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Animation Studio Houston | 1,000+ Videos Delivered",
+    "description": "Animation Studio Houston. 2D, anime, motion graphics and explainer video built to sell. 1,000+ videos delivered. Free quote in 24 hours.",
+    "canonical": "https://magicmotionstudio.com/animation-studio-houston/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Animation Studio Houston",
+      "og:description": " Serving Houston, Texas The animation studio Houston businesses actually hire twice. Magic Motion Studio is the animation studio Houston companies in energy, healthcare, aerospace and logistics turn to for 2D animation, anime, motion graphics and explainer video. Script, design, animation, voiceover and sound design",
+      "og:url": "https://magicmotionstudio.com/animation-studio-houston/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-09T12:08:35+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "article:published_time": "2026-10-09T11:59:40+00:00",
+      "article:modified_time": "2026-10-09T12:08:35+00:00",
+      "og:video": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Animation Studio Houston | 1,000+ Videos Delivered",
+      "twitter:description": "Animation Studio Houston. 2D, anime, motion graphics and explainer video built to sell. 1,000+ videos delivered. Free quote in 24 hours.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "18 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/animation-studio-houston/#webpage",
+          "url": "https://magicmotionstudio.com/animation-studio-houston/",
+          "name": "Animation Studio Houston | 1,000+ Videos Delivered",
+          "datePublished": "2026-10-09T11:59:40+00:00",
+          "dateModified": "2026-10-09T12:08:35+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Animation Studio Houston | 1,000+ Videos Delivered",
+          "description": "Animation Studio Houston. 2D, anime, motion graphics and explainer video built to sell. 1,000+ videos delivered. Free quote in 24 hours.",
+          "datePublished": "2026-10-09T11:59:40+00:00",
+          "dateModified": "2026-10-09T12:08:35+00:00",
+          "keywords": "Animation Studio Houston",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Animation Studio Houston | 1,000+ Videos Delivered",
+          "@id": "https://magicmotionstudio.com/animation-studio-houston/#schema-346663",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-studio-houston/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/animation-studio-houston/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Animation Studio Houston | 1,000+ Videos Delivered",
+          "description": "Animation Studio Houston. 2D, anime, motion graphics and explainer video built to sell. 1,000+ videos delivered. Free quote in 24 hours.",
+          "uploadDate": "2026-10-09T11:59:40+00:00",
+          "thumbnailUrl": "https://img.youtube.com/vi/qD6y6GNG0Dk/maxresdefault.jpg",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-studio-houston/#schema-346664",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-studio-houston/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/animation-studio-houston/#service",
+          "name": "Animation Studio Services for Houston Businesses",
+          "serviceType": "Animation production",
+          "description": "2D animation, motion graphics, explainer video, anime animation and 3D animation produced for Houston companies in energy, healthcare, aerospace, logistics and SaaS.",
+          "provider": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com/",
+            "email": "info@magicmotionstudio.com"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Houston",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Texas"
+            }
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Animation services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "2D animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Motion graphics"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Explainer video production"
+                },
+                "priceCurrency": "USD",
+                "price": 2500
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Anime animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "3D animation"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Animation Studio Houston",
+              "item": "https://magicmotionstudio.com/animation-studio-houston/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com/",
+          "email": "info@magicmotionstudio.com",
+          "logo": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+          "foundingDate": "2014",
+          "sameAs": [
+            "https://www.linkedin.com/company/magic-motion-studio"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/animation-studio-houston/#webpage",
+          "url": "https://magicmotionstudio.com/animation-studio-houston/",
+          "name": "Animation Studio in Houston",
+          "description": "Animation studio working with Houston businesses in energy, healthcare, aerospace, logistics and SaaS. 2D animation, motion graphics, explainer video, anime and 3D animation.",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "about": {
+            "@id": "https://magicmotionstudio.com/animation-studio-houston/#service"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/animation-studio-houston/#service",
+          "name": "Animation Studio Services for Houston Businesses",
+          "serviceType": "Animation production",
+          "description": "2D animation, motion graphics, explainer video, anime animation and 3D animation produced remotely for Houston companies in energy, healthcare, aerospace, logistics and SaaS.",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Houston",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Texas",
+              "containedInPlace": {
+                "@type": "Country",
+                "name": "United States"
+              }
+            }
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Animation services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "2D animation",
+                  "url": "https://magicmotionstudio.com/2d-animation-studio/"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Motion graphics",
+                  "url": "https://magicmotionstudio.com/motion-graphics-services/"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Explainer video production",
+                  "url": "https://magicmotionstudio.com/explainer-video-production/"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Anime animation",
+                  "url": "https://magicmotionstudio.com/anime-animation-studio/"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "3D animation"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://magicmotionstudio.com/animation-studio-houston/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Animation Studio Houston",
+              "item": "https://magicmotionstudio.com/animation-studio-houston/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://magicmotionstudio.com/animation-studio-houston/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you have an office in Houston?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Magic Motion Studio works with Houston companies remotely. Animation is produced on screens, reviewed on screens and delivered as files, so for most projects the studio's location changes nothing about the work. If your brief needs someone physically on site, for example live action footage shot in Houston, a local studio is the better choice."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much do animation studios in Houston charge?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Quotes for the same brief routinely differ by a factor of ten, and the reason is almost never honesty. It is team size and overhead. A freelancer covering script, design, animation and audio alone sits at one end. An agency with strategists and account managers who never touch the animation sits at the other. In between is the small specialist studio, which is where we are. Every figure of ours is published on our explainer video pricing page rather than held back for a call."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which Houston industries do you work with?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Energy and oil and gas, healthcare and medical technology, aerospace and advanced manufacturing, logistics and the port economy, and SaaS and professional services. These sectors share one trait: the product is usually invisible, technical or impossible to film, which is exactly where animation earns its cost."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What animation styles do you produce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Five formats, all produced in house: 2D animation, motion graphics, explainer video, anime animation and 3D animation. Most animation studios in Houston specialise in one or two. Because we produce all five, the format is chosen on what the message needs rather than on studio specialism."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I own the video when it is finished?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Full ownership transfers on final payment, with no licensing fees, no annual renewal and no restriction on using the video in paid advertising or in any territory."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the script included, or do I have to write it?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Included. A strategist writes a full script for the runtime, and you approve it in writing before any animation is planned. A number of cheaper quotes in this market assume the client supplies a finished, timed script."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you work alongside our in-house marketing team?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, and most projects run that way. You supply brand guidelines, product knowledge and approvals, we supply the production. For regulated sectors such as energy and healthcare we build compliance review into the script and storyboard stages."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do we get started?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Send a short description of the project and we reply within 24 hours with a scope, a timeline and a fixed price. The price does not change once agreed. There is no obligation before you approve the quote."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "The animation studio Houston businesses actually hire twice.",
+  "h1Html": "The animation studio Houston businesses <span class=\"acc\">actually</span> hire twice.",
+  "title": "Animation Studio Houston",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><span></span>Serving Houston, Texas</div><div></div><p>Magic Motion Studio is the animation studio Houston companies in energy, healthcare, aerospace and logistics turn to for 2D animation, anime, motion graphics and explainer video. Script, design, animation, voiceover and sound design included, <strong>with pricing published upfront</strong>.</p><p>1,000+ videos delivered. Ten years in production. Every price on the site, before you call.</p><div><button type=\"button\"> Get a free quote <svg><path></path></svg></button><a href=\"/explainer-video-pricing/\"> See pricing <svg><path></path></svg></a></div><div><span><svg><path></path></svg>1,000+ videos delivered</span><span><svg><path></path></svg>10+ years in production</span><span><svg><path></path></svg>Fixed price, published</span><span><svg><path></path></svg>You own every file</span></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Get your free quote",
+      "html": "<div><div><div><button type=\"button\"><svg><line></line><line></line></svg></button><div><div><svg><polyline></polyline></svg></div><div>You're all set!</div><p>We've received your details and will send your Calendly booking link within a few minutes. Check your inbox, we'll be in touch shortly.</p></div><div data-form=\"houModalForm\"><h2>Get your free quote</h2><p>Fill in your details and we'll send your Calendly booking link straight to your inbox.</p><p>Something went wrong. Please email us at <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a></p></div></div></div></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Houston 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "The work behind the animation studio Houston brands come back to.",
+      "html": "<div><section><div><div><p>Our Work</p><h2>The work behind the animation studio Houston brands <span>come back to.</span></h2><p>Every frame is original. No stock assets, no recycled characters, no template packs that turn up in another company's video. Below is a selection across the industries Houston runs on.</p></div><div><div><img src=\"https://i.ytimg.com/vi/qD6y6GNG0Dk/hqdefault.jpg\" loading=\"lazy\" alt=\"Play video\"><div><svg height=\"100%\" width=\"100%\"><path></path><path></path></svg></div></div></div><div><div><a href=\"/bitzer-ag-animated-explainer-video/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video produced for Bitzer AG, an industrial refrigeration manufacturer\" title=\"Animation Studio Houston 35\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Bitzer AG, industrial corporate explainer</p></div><div><a href=\"/educational-animation-series/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png\" alt=\"Educational animation series produced for Enter Tech\" title=\"Animation Studio Houston 36\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Enter Tech, educational series</p></div><div><a href=\"/bee-bot-educational-animation/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/beebot-character.png\" alt=\"Bee-Bot character design from an educational animation series\" title=\"Animation Studio Houston 37\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Bee-Bot, character animation series</p></div></div><div><button type=\"button\"> Get a free quote <svg><path></path></svg></button><a href=\"/animation-portfolio/\"> See all projects <svg><path></path></svg></a></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://i.ytimg.com/vi/qD6y6GNG0Dk/hqdefault.jpg",
+          "title": "Play video"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video produced for Bitzer AG, an industrial refrigeration manufacturer"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png",
+          "title": "Educational animation series produced for Enter Tech"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/beebot-character.png",
+          "title": "Bee-Bot character design from an educational animation series"
+        }
+      ],
+      "eyebrow": "Our Work"
+    },
+    {
+      "kind": "prose",
+      "heading": "Why Houston companies need animation more than most",
+      "html": "<div><div><div><div><p>Industries We Serve</p><h2>Why Houston companies need <span>animation</span> more than most</h2></div><div> The animation studios Houston businesses actually need are the ones that understand its industries, where the product is routinely invisible, technical or impossible to film. Subsurface reservoirs, surgical devices, spacecraft systems, port logistics. Animation is not a stylistic choice for these companies. It is often the only way to show the thing at all. </div></div></div></div>",
+      "eyebrow": "Industries We Serve"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>01</div><div><h3>Energy, oil and gas</h3><p>Houston is the headquarters city of the American energy industry. As of the 2026 Fortune 500 list, <strong>27 companies on it are headquartered in the Houston area</strong>, which ties Houston with Chicago for second place nationally behind New York. ExxonMobil sits at number 9, Chevron at 21, Phillips 66 at 29 and ConocoPhillips at 75.</p><p>Energy is also the hardest sector in the world to film. You cannot send a camera three miles below the seabed, inside a refinery column, or into a carbon capture reservoir. Animation is how subsurface modelling, drilling sequences, pipeline integrity, LNG processing and emissions capture get explained to investors, regulators and new hires, and it is the brief animation studios in Houston receive more than any other. This is the single most common reason energy companies come to animation studios in Houston at all.</p><div><span>Subsurface visualisation</span><span>HSE and safety training</span><span>Investor relations</span><span>Energy transition and ESG</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>02</div><div><h3>Healthcare and medical technology</h3><p>The <a href=\"https://en.wikipedia.org/wiki/Texas_Medical_Center\" target=\"_blank\" rel=\"noopener\">Texas Medical Center</a> is the largest medical complex in the world. More than 50 million developed square feet, over 100,000 employees, and 59 member institutions covering hospitals, medical schools, research centres and nursing programmes. It is the eighth largest business district in the United States in its own right.</p><p>That concentration creates a specific kind of demand. Device manufacturers need mechanism-of-action animation. Hospitals need patient education that works at a sixth grade reading level. Research institutions need grant and conference visuals. Digital health platforms need onboarding that clinicians will actually finish. Medical animation has to be anatomically accurate and visually calm at the same time, which is a narrower brief than most animation studios in Houston are set up for, and a reason to check portfolios for medical work specifically.</p><div><span>Mechanism of action</span><span>Patient education</span><span>Device demonstration</span><span>Clinical onboarding</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>03</div><div><h3>Aerospace and advanced manufacturing</h3><p>NASA's Johnson Space Center sits south east of the city, and around it has grown a dense supplier network of aerospace engineering firms, contractors and manufacturers. Add the region's industrial manufacturing base and you have a cluster of companies whose products are complex, expensive and frequently classified in part.</p><p>These buyers need animation for the same reason energy does. A procurement committee cannot be shown the inside of a propulsion assembly, so it has to be built and animated. The work demands technical precision above visual flourish. When comparing animation studios in Houston for aerospace work, look for a studio that will take the engineering drawings seriously rather than one making something that merely looks impressive.</p><div><span>Technical visualisation</span><span>Assembly and process</span><span>Procurement and RFP</span><span>Training simulation</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>04</div><div><h3>Logistics, shipping and the port economy</h3><p><a href=\"https://en.wikipedia.org/wiki/Port_of_Houston\" target=\"_blank\" rel=\"noopener\">Port Houston</a> is the busiest port in the United States by total tonnage, a fifty mile complex of public and private terminals running inland from the Gulf of Mexico. Around it sits an entire economy of freight forwarders, customs brokers, terminal operators, logistics software companies and supply chain consultancies.</p><p>Logistics is a sector of processes rather than products, and processes are what animation explains best. A freight routing platform, a customs clearance workflow, a cold chain protocol: none of these can be filmed, all of them can be animated in sixty seconds. Motion graphics is usually the right format here, because the subject is data and sequence rather than character and story, and it is the cheapest format any animation studio in Houston will quote you.</p><div><span>Process explainers</span><span>Platform demos</span><span>Supply chain training</span><span>Data visualisation</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>05</div><div><h3>SaaS, startups and professional services</h3><p>Houston's technology sector has grown around its industrial base rather than separately from it. Energy tech, health tech, logistics software, industrial IoT. These companies sell complicated products to conservative buyers, which is the exact situation an explainer video is built for.</p><p>The brief here is different again. Shorter runtimes, tighter messaging, a clear call to action, and assets that can be cut down for paid campaigns and sales decks. It is also the segment most likely to need several videos rather than one, which changes the economics considerably in the client's favour and is worth raising with any animation studio in Houston at the quoting stage.</p><div><span>Product explainers</span><span>Onboarding</span><span>Sales enablement</span><span>Paid campaign assets</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "cta",
+      "html": "<div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Five formats, one Houston animation partner",
+      "html": "<div><section><div><div><div><p>What We Produce</p><h2>Five formats, one <span>Houston</span> animation partner</h2></div><div> Most animation studios in Houston specialise in one format and quietly push every brief toward it. We produce all five in house, which is rare among animation studios in Houston and means the format gets chosen on what your message needs rather than on what we happen to be good at. </div></div><div><div>01 / 05</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><article><div>01</div><h3>2D animation</h3><p>Custom characters, environments and fluid motion, produced in Toon Boom Harmony. The most versatile format and the one most briefs sent to animation studios in Houston end up using, because it carries a story and a product at the same time. Nothing is built from stock libraries. See our <a href=\"/2d-animation-studio/\">2D animation studio</a>.</p><span><span></span>Most requested</span></article><article><div>02</div><h3>Motion graphics</h3><p>Animated icons, kinetic typography, charts and interface walkthroughs. The right choice for logistics platforms, energy data, fintech and any subject where clarity beats character. It is also the fastest format to produce, which makes it the most cost efficient. More on <a href=\"/motion-graphics-services/\">motion graphics</a>.</p><span><span></span>Best for data</span></article><article><div>03</div><h3>Explainer video</h3><p>A complete 60 to 90 second piece built to make a complex product understood in one viewing. Script, voiceover, animation and sound design included, with the price published rather than quoted. See the <a href=\"/explainer-video-pricing/\">pricing page</a> for the figures. This is the format most Houston SaaS and professional services firms arrive at animation studios asking for by name. See <a href=\"/explainer-video-production/\">explainer video production</a>.</p><span><span></span>Published pricing</span></article><article><div>04</div><h3>Anime animation</h3><p>Genuine Japanese anime visual language, frame by frame. Dramatic composition, expressive characters, cinematic camera work. We are one of very few studios producing authentic anime style work for commercial clients rather than fan projects. Quoted per finished minute. See our <a href=\"/anime-animation-studio/\">anime animation studio</a>.</p><span><span></span>Specialist work</span></article><article><div>05</div><h3>3D animation</h3><p>Product visualisation, technical assemblies and photorealistic rendering. This is the format Houston energy, aerospace and medical device companies need most, and the one fewest animation studios in Houston produce in house, because it shows the inside of things that cannot be filmed. A separate production pipeline, so it is always quoted individually.</p><span><span></span>Custom quote</span></article></div><div></div></div></section></div>",
+      "items": [
+        {
+          "title": "2D animation",
+          "html": "<p>Custom characters, environments and fluid motion, produced in Toon Boom Harmony. The most versatile format and the one most briefs sent to animation studios in Houston end up using, because it carries a story and a product at the same time. Nothing is built from stock libraries. See our <a href=\"/2d-animation-studio/\">2D animation studio</a>.</p><span><span></span>Most requested</span>"
+        },
+        {
+          "title": "Motion graphics",
+          "html": "<p>Animated icons, kinetic typography, charts and interface walkthroughs. The right choice for logistics platforms, energy data, fintech and any subject where clarity beats character. It is also the fastest format to produce, which makes it the most cost efficient. More on <a href=\"/motion-graphics-services/\">motion graphics</a>.</p><span><span></span>Best for data</span>"
+        },
+        {
+          "title": "Explainer video",
+          "html": "<p>A complete 60 to 90 second piece built to make a complex product understood in one viewing. Script, voiceover, animation and sound design included, with the price published rather than quoted. See the <a href=\"/explainer-video-pricing/\">pricing page</a> for the figures. This is the format most Houston SaaS and professional services firms arrive at animation studios asking for by name. See <a href=\"/explainer-video-production/\">explainer video production</a>.</p><span><span></span>Published pricing</span>"
+        },
+        {
+          "title": "Anime animation",
+          "html": "<p>Genuine Japanese anime visual language, frame by frame. Dramatic composition, expressive characters, cinematic camera work. We are one of very few studios producing authentic anime style work for commercial clients rather than fan projects. Quoted per finished minute. See our <a href=\"/anime-animation-studio/\">anime animation studio</a>.</p><span><span></span>Specialist work</span>"
+        },
+        {
+          "title": "3D animation",
+          "html": "<p>Product visualisation, technical assemblies and photorealistic rendering. This is the format Houston energy, aerospace and medical device companies need most, and the one fewest animation studios in Houston produce in house, because it shows the inside of things that cannot be filmed. A separate production pipeline, so it is always quoted individually.</p><span><span></span>Custom quote</span>"
+        }
+      ],
+      "eyebrow": "What We Produce"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "What we do differently from other animation studios",
+      "html": "<div><section><div><div><div><p>Why Magic Motion Studio</p><h2>What we do differently from other <span>animation studios</span></h2></div><div> We are not based in Houston and we do not pretend to be. What separates us from the animation studios Houston companies usually shortlist is simpler than geography. Here is each difference, and why it shows up in the finished video. </div></div><div></div></div><div><div><article><div><svg width=\"24\" height=\"24\"><rect width=\"18\" height=\"14\"></rect><path></path></svg></div><h3>Published pricing, no quote wall</h3><p>Every plan and every inclusion is listed on the <a href=\"/explainer-video-pricing/\">pricing page</a>. You find out whether we are in range before you spend half an hour on a call discovering we are not.</p><div><strong>Most studios</strong>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range</div></article><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>100% original assets, no templates</h3><p>Every character, environment and prop is built from scratch for your brand. Spotting a reused stock character is the fastest way to tell cheap animation studios in Houston from serious ones.</p><div><strong>Most studios</strong>Stock character libraries and template packs reused across dozens of clients</div></article><article><div><svg width=\"24\" height=\"24\"><circle></circle><path></path></svg></div><h3>A specialist team, not one generalist</h3><p>A strategist writes the script, an art director sets the visual language, animators handle the motion and a sound designer mixes original audio. Four disciplines, four people who do only that.</p><div><strong>Most studios</strong>One or two people covering script, design, animation and audio between them</div></article></div></div><div><div><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>Toon Boom Harmony, the professional standard</h3><p>The same package used by Netflix, Disney, Cartoon Network and Nickelodeon. Software sets the ceiling on what animation quality is achievable, and that ceiling is visible in the finished video whether or not a viewer knows why.</p><div><strong>Most studios</strong>After Effects alone, or consumer tools such as Vyond</div></article><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>You own everything on delivery</h3><p>Full ownership transfers on final payment. No licensing fees, no annual renewal, no restriction on running it as a paid ad or in any territory. Ask for this in writing from anyone you hire, not just us.</p><div><strong>Some studios</strong>License the video to you rather than sell it, with a recurring fee or usage limits</div></article><article><div><svg width=\"24\" height=\"24\"><circle></circle><path></path></svg></div><h3>Remote, which is the point</h3><p>Animation is produced on screens, reviewed on screens and delivered as files. Being down the road changes nothing, which is why Houston companies increasingly look past the animation studios in Houston itself without losing anything.</p><div><strong>The trade-off</strong>No in-person kickoff. If that matters to you, a local studio is the better fit and we will say so</div></article></div></div></section></div>",
+      "items": [
+        {
+          "title": "Published pricing, no quote wall",
+          "html": "<p>Every plan and every inclusion is listed on the <a href=\"/explainer-video-pricing/\">pricing page</a>. You find out whether we are in range before you spend half an hour on a call discovering we are not.</p><div><strong>Most studios</strong>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range</div>"
+        },
+        {
+          "title": "100% original assets, no templates",
+          "html": "<p>Every character, environment and prop is built from scratch for your brand. Spotting a reused stock character is the fastest way to tell cheap animation studios in Houston from serious ones.</p><div><strong>Most studios</strong>Stock character libraries and template packs reused across dozens of clients</div>"
+        },
+        {
+          "title": "A specialist team, not one generalist",
+          "html": "<p>A strategist writes the script, an art director sets the visual language, animators handle the motion and a sound designer mixes original audio. Four disciplines, four people who do only that.</p><div><strong>Most studios</strong>One or two people covering script, design, animation and audio between them</div>"
+        },
+        {
+          "title": "Toon Boom Harmony, the professional standard",
+          "html": "<p>The same package used by Netflix, Disney, Cartoon Network and Nickelodeon. Software sets the ceiling on what animation quality is achievable, and that ceiling is visible in the finished video whether or not a viewer knows why.</p><div><strong>Most studios</strong>After Effects alone, or consumer tools such as Vyond</div>"
+        },
+        {
+          "title": "You own everything on delivery",
+          "html": "<p>Full ownership transfers on final payment. No licensing fees, no annual renewal, no restriction on running it as a paid ad or in any territory. Ask for this in writing from anyone you hire, not just us.</p><div><strong>Some studios</strong>License the video to you rather than sell it, with a recurring fee or usage limits</div>"
+        },
+        {
+          "title": "Remote, which is the point",
+          "html": "<p>Animation is produced on screens, reviewed on screens and delivered as files. Being down the road changes nothing, which is why Houston companies increasingly look past the animation studios in Houston itself without losing anything.</p><div><strong>The trade-off</strong>No in-person kickoff. If that matters to you, a local studio is the better fit and we will say so</div>"
+        }
+      ],
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "How to choose between animation studios in Houston",
+      "html": "<div><section><div><div><p>Buyer's Guide</p><h2>How to choose between animation studios in <span>Houston</span></h2><p>Search for animation studios in Houston and you get three different things mixed together: genuine local studios, national studios running a Houston landing page, and directory sites listing both. <strong>Knowing which is which changes how you read every quote you receive.</strong> Five steps to work through the shortlist.</p></div><div><article><div>01</div><div><h3>Decide whether local actually matters to you</h3><p>This is the question almost nobody asks first, and it narrows a list of animation studios in Houston faster than anything else. Animation is produced on a screen, reviewed on a screen and delivered as a file. For the overwhelming majority of projects, a studio three miles away and a studio three time zones away do identical work in identical ways.</p><p>Local genuinely matters in two cases. If your project needs live action plates shot in Houston and composited with animation, somebody has to be there with a camera. And if your organisation requires in-person kickoff or review meetings as a matter of policy, that rules out remote studios regardless of quality.</p><p>Outside those two cases, limiting yourself to animation studios in Houston with a local address shrinks your shortlist for no gain. Worse, it can cost you, because a smaller pool means less competition and you may pay a premium for proximity you never use.</p><div><p>Where we stand on this</p><p>We work with Houston companies remotely and we do not claim a Houston office. If your brief needs someone physically on site, a local studio is the right answer and we will tell you that rather than take the project.</p></div></div></article><article><div>02</div><div><h3>Check whether the page you are reading is actually about Houston</h3><p>A surprising number of pages ranking for animation studios in Houston were not written about Houston at all. One of the pages currently on page one for this term does not contain the word Houston anywhere in its body copy. Its title refers to Texas, and the Houston relevance is inferred by Google rather than stated by the studio.</p><p>That is not necessarily disqualifying, but it tells you something. Among animation studios in Houston results, a studio that has not bothered to write a sentence about your city has probably not thought about your industry either. Look for whether the page understands what Houston companies actually make and sell, or whether it is a generic services page with a city name dropped into the title tag.</p></div></article><article><div>03</div><div><h3>Work out which tier you are talking to</h3><p>Quotes from animation studios in Houston for the same brief routinely differ by a factor of ten. The reason is almost never honesty. It is team size and overhead.</p><p>At one end is a freelancer: one person covering script, design, animation and audio. Genuinely the right answer for a simple social clip, and the risk is capacity, because if they are unavailable your project stops. At the other end is an agency, where a substantial share of the budget goes to strategists and account managers who never touch the animation. In between sits the small specialist studio, with discipline specialists and a process that survives one person being away.</p><p>Work out which of those you are talking to before you compare two numbers. <a href=\"/explainer-video-pricing/\">Our own figures are published in full</a>, which at least removes the guesswork on one of them.</p><p>None of those tiers is wrong. They solve different problems. The mistake is comparing a freelancer quote to an agency quote and concluding one of them is dishonest.</p></div></article><article><div>04</div><div><h3>Ask the six questions that actually separate studios</h3><p>Ask every animation studio in Houston on your shortlist the same six questions and the differences will be obvious within a day.</p><div><div><span>1</span><div><p>Is the script included?</p><p>Many low quotes assume you supply a finished, timed script.</p></div></div><div><span>2</span><div><p>Is the voiceover a real person?</p><p>Synthetic narration passes a quick listen and falls apart over a full minute.</p></div></div><div><span>3</span><div><p>Are the characters original?</p><p>Stock libraries appear across hundreds of brands, working against your recall.</p></div></div><div><span>4</span><div><p>How many revisions, and at which stages?</p><p>Unlimited revisions with no checkpoints usually means feedback arrives too late to act on cheaply.</p></div></div><div><span>5</span><div><p>Who owns the file and the project source?</p><p>Get it in writing before work starts, not when you want to run the video as an ad.</p></div></div><div><span>6</span><div><p>What happens if scope changes?</p><p>A studio with a clear answer has thought about it. One without will improvise, in their favour.</p></div></div></div></div></article><article><div>05</div><div><h3>Match the format to your industry, not to the showreel</h3><p>The most common and most expensive mistake clients make with animation studios in Houston is choosing a style because it looked impressive in a portfolio rather than because it suits the message. A subsurface energy process does not need expressive characters. A patient education video does not need cinematic camera work. A logistics platform demo does not need frame-by-frame animation, and paying for it is money that could have funded a second video.</p><p>If the budget is tight, <strong>cut the style before you cut the script or the audio.</strong> A sharp script in clean motion graphics outperforms a weak script in beautiful animation every time. Audiences forgive simple visuals. They do not forgive being confused about what you do.</p></div></article></div><div><p>Work through those five steps and a long list of animation studios in Houston usually resolves itself. <strong>If we come out of it as a fit, the next step is a fixed quote rather than a sales process.</strong></p><button type=\"button\"> Get a fixed quote <svg><path></path></svg></button></div></div></section></div>",
+      "items": [
+        {
+          "title": "Decide whether local actually matters to you",
+          "html": "<p>This is the question almost nobody asks first, and it narrows a list of animation studios in Houston faster than anything else. Animation is produced on a screen, reviewed on a screen and delivered as a file. For the overwhelming majority of projects, a studio three miles away and a studio three time zones away do identical work in identical ways.</p><p>Local genuinely matters in two cases. If your project needs live action plates shot in Houston and composited with animation, somebody has to be there with a camera. And if your organisation requires in-person kickoff or review meetings as a matter of policy, that rules out remote studios regardless of quality.</p><p>Outside those two cases, limiting yourself to animation studios in Houston with a local address shrinks your shortlist for no gain. Worse, it can cost you, because a smaller pool means less competition and you may pay a premium for proximity you never use.</p><div><p>Where we stand on this</p><p>We work with Houston companies remotely and we do not claim a Houston office. If your brief needs someone physically on site, a local studio is the right answer and we will tell you that rather than take the project.</p></div>"
+        },
+        {
+          "title": "Check whether the page you are reading is actually about Houston",
+          "html": "<p>A surprising number of pages ranking for animation studios in Houston were not written about Houston at all. One of the pages currently on page one for this term does not contain the word Houston anywhere in its body copy. Its title refers to Texas, and the Houston relevance is inferred by Google rather than stated by the studio.</p><p>That is not necessarily disqualifying, but it tells you something. Among animation studios in Houston results, a studio that has not bothered to write a sentence about your city has probably not thought about your industry either. Look for whether the page understands what Houston companies actually make and sell, or whether it is a generic services page with a city name dropped into the title tag.</p>"
+        },
+        {
+          "title": "Work out which tier you are talking to",
+          "html": "<p>Quotes from animation studios in Houston for the same brief routinely differ by a factor of ten. The reason is almost never honesty. It is team size and overhead.</p><p>At one end is a freelancer: one person covering script, design, animation and audio. Genuinely the right answer for a simple social clip, and the risk is capacity, because if they are unavailable your project stops. At the other end is an agency, where a substantial share of the budget goes to strategists and account managers who never touch the animation. In between sits the small specialist studio, with discipline specialists and a process that survives one person being away.</p><p>Work out which of those you are talking to before you compare two numbers. <a href=\"/explainer-video-pricing/\">Our own figures are published in full</a>, which at least removes the guesswork on one of them.</p><p>None of those tiers is wrong. They solve different problems. The mistake is comparing a freelancer quote to an agency quote and concluding one of them is dishonest.</p>"
+        },
+        {
+          "title": "Ask the six questions that actually separate studios",
+          "html": "<p>Ask every animation studio in Houston on your shortlist the same six questions and the differences will be obvious within a day.</p><div><div><span>1</span><div><p>Is the script included?</p><p>Many low quotes assume you supply a finished, timed script.</p></div></div><div><span>2</span><div><p>Is the voiceover a real person?</p><p>Synthetic narration passes a quick listen and falls apart over a full minute.</p></div></div><div><span>3</span><div><p>Are the characters original?</p><p>Stock libraries appear across hundreds of brands, working against your recall.</p></div></div><div><span>4</span><div><p>How many revisions, and at which stages?</p><p>Unlimited revisions with no checkpoints usually means feedback arrives too late to act on cheaply.</p></div></div><div><span>5</span><div><p>Who owns the file and the project source?</p><p>Get it in writing before work starts, not when you want to run the video as an ad.</p></div></div><div><span>6</span><div><p>What happens if scope changes?</p><p>A studio with a clear answer has thought about it. One without will improvise, in their favour.</p></div></div></div>"
+        },
+        {
+          "title": "Match the format to your industry, not to the showreel",
+          "html": "<p>The most common and most expensive mistake clients make with animation studios in Houston is choosing a style because it looked impressive in a portfolio rather than because it suits the message. A subsurface energy process does not need expressive characters. A patient education video does not need cinematic camera work. A logistics platform demo does not need frame-by-frame animation, and paying for it is money that could have funded a second video.</p><p>If the budget is tight, <strong>cut the style before you cut the script or the audio.</strong> A sharp script in clean motion graphics outperforms a weak script in beautiful animation every time. Audiences forgive simple visuals. They do not forgive being confused about what you do.</p>"
+        }
+      ],
+      "eyebrow": "Buyer's Guide"
+    },
+    {
+      "kind": "steps",
+      "heading": "From brief to broadcast-ready in 5 steps.",
+      "html": "<div><section><div><div><span>Our Process</span><h2>From brief to <span>broadcast-ready</span> in 5 steps.</h2><p>Every project follows a structured five-phase workflow developed over ten years of production. Each phase has defined deliverables and a client approval gate, so you are never left waiting or guessing. It is also why working with an animation studio in Houston remotely feels no different from working with one down the road.</p></div><div><div>01 / 05</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><article><div><div>01</div><h3>Strategy and Script</h3><p>We define the messaging first: your audience, the one message that drives action, the tone, and the call to action. Then we write the full production script. A weak script produces a weak video regardless of animation quality.</p></div><div><svg><rect width=\"62\" height=\"80\"></rect><rect width=\"40\" height=\"5\"></rect><rect width=\"30\" height=\"4\"></rect><rect width=\"38\" height=\"4\"></rect><rect width=\"24\" height=\"4\"></rect><rect width=\"36\" height=\"48\"></rect><rect width=\"22\" height=\"3.5\"></rect><rect width=\"16\" height=\"3.5\"></rect><circle></circle></svg></div></article><article><div><div>02</div><h3>Art Direction and Storyboard</h3><p>Our art director sets the visual style guide, then produces a full storyboard showing every scene, camera angle and transition. You approve the visual story before any animation begins, which removes expensive revisions later.</p></div><div><svg><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><circle></circle><rect width=\"28\" height=\"3\"></rect><rect width=\"28\" height=\"3\"></rect><rect width=\"20\" height=\"3\"></rect><rect width=\"28\" height=\"3\"></rect><rect width=\"18\" height=\"3\"></rect><path></path></svg></div></article><article><div><div>03</div><h3>Voiceover Recording</h3><p>Runs in parallel with art direction, not after it. You choose from three to five professional voice samples matched to your brief. Recorded in a treated studio and delivered as a broadcast-quality WAV that becomes the timing track.</p></div><div><svg><rect width=\"20\" height=\"38\"></rect><path></path><path></path><rect width=\"4\" height=\"12\"></rect><rect width=\"4\" height=\"28\"></rect><rect width=\"4\" height=\"16\"></rect><rect width=\"4\" height=\"22\"></rect><rect width=\"4\" height=\"16\"></rect><rect width=\"4\" height=\"28\"></rect><rect width=\"4\" height=\"12\"></rect><rect width=\"4\" height=\"20\"></rect></svg></div></article><article><div><div>04</div><h3>Animation Production</h3><p>Every scene built in Toon Boom Harmony, frame by frame or rigged depending on the style. Lip sync on every speaking character and motion curves adjusted by hand. A senior animator checks each scene against the storyboard.</p></div><div><svg><rect width=\"88\" height=\"54\"></rect><path></path><rect width=\"88\" height=\"6\"></rect><rect width=\"46\" height=\"6\"></rect><circle></circle><rect width=\"10\" height=\"5\"></rect><rect width=\"10\" height=\"5\"></rect><rect width=\"10\" height=\"5\"></rect></svg></div></article><article><div><div>05</div><h3>Sound Design and Final Delivery</h3><p>Licensed music, sound effects timed to motion, and mastering to broadcast loudness. You receive four cuts on the same day: 16:9 MP4, 16:9 MOV, 1:1 square and 9:16 vertical. Full commercial rights transfer on payment.</p></div><div><svg><rect width=\"52\" height=\"66\"></rect><rect width=\"28\" height=\"4\"></rect><rect width=\"20\" height=\"4\"></rect><rect width=\"24\" height=\"4\"></rect><rect width=\"7\" height=\"14\"></rect><rect width=\"7\" height=\"20\"></rect><rect width=\"7\" height=\"10\"></rect><circle></circle><path></path></svg></div></article></div><div><button type=\"button\"> Start your project <svg><path></path></svg></button></div></div></section></div>",
+      "items": [
+        {
+          "title": "Strategy and Script",
+          "html": "<p>We define the messaging first: your audience, the one message that drives action, the tone, and the call to action. Then we write the full production script. A weak script produces a weak video regardless of animation quality.</p>"
+        },
+        {
+          "title": "Art Direction and Storyboard",
+          "html": "<p>Our art director sets the visual style guide, then produces a full storyboard showing every scene, camera angle and transition. You approve the visual story before any animation begins, which removes expensive revisions later.</p>"
+        },
+        {
+          "title": "Voiceover Recording",
+          "html": "<p>Runs in parallel with art direction, not after it. You choose from three to five professional voice samples matched to your brief. Recorded in a treated studio and delivered as a broadcast-quality WAV that becomes the timing track.</p>"
+        },
+        {
+          "title": "Animation Production",
+          "html": "<p>Every scene built in Toon Boom Harmony, frame by frame or rigged depending on the style. Lip sync on every speaking character and motion curves adjusted by hand. A senior animator checks each scene against the storyboard.</p>"
+        },
+        {
+          "title": "Sound Design and Final Delivery",
+          "html": "<p>Licensed music, sound effects timed to motion, and mastering to broadcast loudness. You receive four cuts on the same day: 16:9 MP4, 16:9 MOV, 1:1 square and 9:16 vertical. Full commercial rights transfer on payment.</p>"
+        }
+      ],
+      "eyebrow": "Our Process"
+    },
+    {
+      "kind": "prose",
+      "heading": "Hiring animation studios in Houston, answered",
+      "html": "<div><section><div><p>Common Questions</p><h2>Hiring animation studios in <span>Houston</span>, answered</h2><p>Still have a question after this? Email <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a> and we reply within 24 hours.</p><div><button type=\"button\"> Do you have an office in Houston? <svg><path></path></svg></button><div><p>No, and we will not pretend otherwise. Unlike the animation studios in Houston with a local address, Magic Motion Studio works with Houston companies remotely. Animation is produced on screens, reviewed on screens and delivered as files, so for most projects the studio's location changes nothing about the work. If your brief needs someone physically on site, for example live action footage shot in Houston, a local studio is the better choice and we will say so.</p></div></div><div><button type=\"button\"> How much do animation studios in Houston charge? <svg><path></path></svg></button><div><p>Quotes for the same brief routinely differ by a factor of ten, and the reason is almost never honesty. It is team size and overhead. A freelancer covering script, design, animation and audio alone sits at one end. An agency with strategists and account managers who never touch the animation sits at the other. In between is the small specialist studio, which is where we are.</p><p>Every figure of ours is published on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a> rather than held back for a call.</p></div></div><div><button type=\"button\"> Which Houston industries do you work with? <svg><path></path></svg></button><div><p>Energy and oil and gas, healthcare and medical technology, aerospace and advanced manufacturing, logistics and the port economy, and SaaS and professional services. These are the sectors that dominate the Houston economy, and the ones animation studios in Houston are most often briefed on. They share one trait: the product is usually invisible, technical or impossible to film, which is exactly where animation earns its cost.</p></div></div><div><button type=\"button\"> What animation styles do you produce? <svg><path></path></svg></button><div><p>Five formats, all produced in house: <a href=\"/2d-animation-studio/\">2D animation</a>, <a href=\"/motion-graphics-services/\">motion graphics</a>, <a href=\"/explainer-video-production/\">explainer video</a>, <a href=\"/anime-animation-studio/\">anime animation</a> and 3D animation. Most animation studios in Houston specialise in one or two. Because we produce all five, the format gets chosen on what your message needs rather than on what we happen to specialise in.</p></div></div><div><button type=\"button\"> Do I own the video when it is finished? <svg><path></path></svg></button><div><p>Yes. Full ownership transfers on final payment, with no licensing fees, no annual renewal and no restriction on using the video in paid advertising or in any territory. This is worth asking every studio you shortlist, because some license the video to you rather than sell it, which means a recurring fee or limits on where it can run.</p></div></div><div><button type=\"button\"> Is the script included, or do I have to write it? <svg><path></path></svg></button><div><p>Included. A strategist writes a full script for the runtime, and you approve it in writing before any animation is planned. Be careful here when comparing quotes, because a number of cheaper quotes in this market assume you are supplying a finished, timed script yourself. If you do not have one, that is a separate cost and a separate skill.</p></div></div><div><button type=\"button\"> Can you work alongside our in-house marketing team? <svg><path></path></svg></button><div><p>Yes, and most of our work runs that way. You supply brand guidelines, product knowledge and the approvals, we supply the production. For regulated sectors such as energy and healthcare we build the compliance review into the script and storyboard stages, so legal sees the words and the frames before anything is animated rather than after.</p></div></div><div><button type=\"button\"> How do we get started? <svg><path></path></svg></button><div><p>Send us a short description of the project and we reply within 24 hours with a scope, a timeline and a fixed price. The price does not change once it is agreed. If it works, we book a strategy call and start. There is no obligation at any point before you approve the quote.</p></div></div></div></section></div>",
+      "eyebrow": "Common Questions"
+    },
+    {
+      "kind": "prose",
+      "heading": "Ready to brief an animation studio?",
+      "html": "<div><section><div><div><p>Free quote, no obligation</p><h2>Ready to brief an <span>animation studio?</span></h2><p>If you are comparing animation studios in Houston, tell us what you are making and we come back within 24 hours with a scope, a timeline and a fixed price. If we are not the right fit for your project, we will tell you that instead.</p><div><button type=\"button\"> Get your free quote <svg><path></path></svg></button><a href=\"/explainer-video-pricing/\">See pricing first</a></div><div><span><svg><path></path></svg>Fixed price, always</span><span><svg><path></path></svg>You own all files</span><span><svg><path></path></svg>1,000+ videos delivered</span><span><svg><path></path></svg>Reply within 24 hours</span></div></div></div></section></div>",
+      "eyebrow": "Free quote, no obligation"
+    }
+  ],
+  "date": "2026-10-09T11:59:40Z",
+  "modified": "2026-10-09T12:08:35Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}

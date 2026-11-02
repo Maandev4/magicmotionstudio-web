@@ -1,0 +1,647 @@
+{
+  "path": "/animation-studio-philadelphia/",
+  "wpId": 32080,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Animation Studio Philadelphia | Magic Motion Studio",
+    "description": "Animation studio Philadelphia teams hire for biotech, health and university video. Explainer pricing published. You own every file.",
+    "canonical": "https://magicmotionstudio.com/animation-studio-philadelphia/",
+    "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Animation Studio Philadelphia",
+      "og:description": " Serving Philadelphia, Pennsylvania\nThe animation studio Philadelphia teams hire when the science cannot be filmed.\nPhiladelphia sells things a camera cannot see: a T cell reprogrammed to find a tumor, a gene carried into the body by a virus, an mRNA instruction, a health plan benefit, a research finding. That is the work this animation studio",
+      "og:url": "https://magicmotionstudio.com/animation-studio-philadelphia/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-24T19:43:57+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "og:video": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Animation Studio Philadelphia | Magic Motion Studio",
+      "twitter:description": "Animation studio Philadelphia teams hire for biotech, health and university video. Explainer pricing published. You own every file.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "21 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/animation-studio-philadelphia/#webpage",
+          "url": "https://magicmotionstudio.com/animation-studio-philadelphia/",
+          "name": "Animation Studio Philadelphia | Magic Motion Studio",
+          "datePublished": "2026-10-24T19:40:25+00:00",
+          "dateModified": "2026-10-24T19:43:57+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Animation Studio Philadelphia | Magic Motion Studio",
+          "description": "Animation studio Philadelphia teams hire for biotech, health and university video. Explainer pricing published. You own every file.",
+          "uploadDate": "2026-10-24T19:40:25+00:00",
+          "thumbnailUrl": "https://img.youtube.com/vi/qD6y6GNG0Dk/maxresdefault.jpg",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-studio-philadelphia/#schema-356826",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-studio-philadelphia/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://magicmotionstudio.com/animation-studio-philadelphia/#service",
+      "name": "Animation Studio Services for Philadelphia Organizations",
+      "serviceType": "Animation production",
+      "description": "2D animation, motion graphics, explainer video, 3D animation and anime animation produced remotely for Philadelphia organizations in cell and gene therapy, pharma and biotech, health systems and children's hospitals, universities and research, insurance, asset management and media.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Philadelphia",
+          "sameAs": "https://en.wikipedia.org/wiki/Philadelphia"
+        },
+        {
+          "@type": "State",
+          "name": "Pennsylvania"
+        },
+        {
+          "@type": "State",
+          "name": "New Jersey"
+        },
+        {
+          "@type": "State",
+          "name": "Delaware"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Life science, healthcare, higher education, insurance and financial organizations in Greater Philadelphia"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://magicmotionstudio.com/explainer-video-pricing/",
+        "description": "Explainer video plans published in full. All other formats quoted on the brief."
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Animation services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "2D animation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Motion graphics"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Explainer video production"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "3D animation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Healthcare and life science animation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Anime animation"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "The animation studio Philadelphia teams hire when the science cannot be filmed.",
+  "h1Html": "The animation studio Philadelphia teams hire when the science <span class=\"acc\">cannot be filmed</span>.",
+  "title": "Animation Studio Philadelphia",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><span></span>Serving Philadelphia, Pennsylvania</div><div></div><p>Philadelphia sells things a camera cannot see: a T cell reprogrammed to find a tumor, a gene carried into the body by a virus, an mRNA instruction, a health plan benefit, a research finding. That is the work this animation studio Philadelphia life science, health system and university teams hire is built for. Script, design, animation, voiceover and sound design included, <strong>with explainer video pricing published upfront</strong>.</p><p>We are a remote studio. No Philadelphia office, no Center City rent in your quote. Explainer videos take 3 to 4 weeks from approved brief to final file, and everything else is quoted within 24 hours.</p><div><button type=\"button\">\nGet a free quote\n<svg><path></path></svg></button><a href=\"/explainer-video-pricing/\">\nSee pricing\n<svg><path></path></svg></a></div><div><span><svg><path></path></svg>1,000+ videos delivered</span><span><svg><path></path></svg>10+ years in production</span><span><svg><path></path></svg>Fixed price, agreed upfront</span><span><svg><path></path></svg>You own every file</span></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Get your free quote",
+      "html": "<div><div><div><button type=\"button\"><svg><line></line><line></line></svg></button><div><div><svg><polyline></polyline></svg></div><div>You're all set!</div><p>We've received your details and will send your Calendly booking link within a few minutes. Check your inbox, we'll be in touch shortly.</p></div><div data-form=\"phlModalForm\"><h2>Get your free quote</h2><p>Fill in your details and we'll send your Calendly booking link straight to your inbox.</p><p>Something went wrong. Please email us at <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a></p></div></div></div></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Philadelphia 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style, Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "The work behind the animation studio Philadelphia teams brief remotely.",
+      "html": "<div><section><div><div><p>Our Work</p><h2>The work behind the animation studio Philadelphia teams <span>brief remotely.</span></h2><p>Every frame from this animation studio Philadelphia clients commission is original. No stock assets, no recycled characters, no template packs that turn up in another company's video. Below is a selection weighted toward the work Philadelphia asks for most: corporate explanation, education and character animation. Full write-ups, with the brief, the approach and the result, are on our <a href=\"/case-studies/\">animation case studies</a> page.</p></div><div><div><img src=\"https://i.ytimg.com/vi/qD6y6GNG0Dk/hqdefault.jpg\" loading=\"lazy\" alt=\"Play video\"><div><svg height=\"100%\" width=\"100%\"><path></path><path></path></svg></div></div></div><div><div><a href=\"/bitzer-ag-animated-explainer-video/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video produced for Bitzer AG, an industrial refrigeration manufacturer\" title=\"Animation Studio Philadelphia 35\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Bitzer AG, technical corporate explainer</p></div><div><a href=\"/educational-animation-series/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png\" alt=\"Educational animation series produced for Enter Tech\" title=\"Animation Studio Philadelphia 36\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Enter Tech, educational series</p></div><div><a href=\"/bee-bot-educational-animation/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/beebot-character.png\" alt=\"Bee-Bot character design from an educational animation series\" title=\"Animation Studio Philadelphia 37\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Bee-Bot, character animation for young learners</p></div></div><div><button type=\"button\">\nGet a free quote\n<svg><path></path></svg></button><a href=\"/animation-portfolio/\">\nSee all projects\n<svg><path></path></svg></a></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://i.ytimg.com/vi/qD6y6GNG0Dk/hqdefault.jpg",
+          "title": "Play video"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video produced for Bitzer AG, an industrial refrigeration manufacturer"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png",
+          "title": "Educational animation series produced for Enter Tech"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/beebot-character.png",
+          "title": "Bee-Bot character design from an educational animation series"
+        }
+      ],
+      "eyebrow": "Our Work"
+    },
+    {
+      "kind": "prose",
+      "heading": "Philadelphia runs on eds, meds and money, and all three need explaining",
+      "html": "<div><div><div><div><p>Industries We Serve</p><h2>Philadelphia runs on eds, meds and money, and all three need <span>explaining</span></h2></div><div>Ask who employs Philadelphia and the answer is mostly universities and hospitals. Penn, Thomas Jefferson University, Children's Hospital of Philadelphia and Temple are all named among the region's largest employers, and around them sit drug developers, health insurers, an asset manager in Malvern and a media company headquartered in the city. An animation studio Philadelphia organizations rely on has to write for scientists, clinicians, patients, students, plan members and financial advisers. Each of the four sectors below briefs an animation studio Philadelphia side very differently, and the briefs are not interchangeable.</div></div></div></div>",
+      "eyebrow": "Industries We Serve"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>01</div><div><h3>Cell and gene therapy, pharma and biotech</h3><p>Some of Philadelphia's biggest recent science stories are ones no camera could record. A CAR-T therapy developed at the University of Pennsylvania by a team led by Carl June, <a href=\"https://en.wikipedia.org/wiki/Tisagenlecleucel\" target=\"_blank\" rel=\"noopener\">tisagenlecleucel</a>, became the first gene therapy approved in the United States in 2017. Later that year <strong>Spark Therapeutics</strong>, founded in 2013 to commercialize research from Children's Hospital of Philadelphia, won approval for Luxturna, which <a href=\"https://www.npr.org/sections/health-shots/2017/12/19/571962226/first-gene-therapy-for-inherited-disease-gets-fda-approval\" target=\"_blank\" rel=\"noopener\">NPR reported</a> as the first gene therapy for an inherited disease. Katalin Karikó and Drew Weissman shared the 2023 Nobel Prize in Physiology or Medicine for modified mRNA work done together at Penn. Add a major Merck research and manufacturing site at West Point, and it is easy to see why the region's cell and gene therapy cluster gets called Cellicon Valley.</p><p>A T cell engineered to find a cancer, an AAV vector delivering a working gene, an mRNA instruction read inside a cell: these are mechanisms, and mechanism of action (MOA) animation is how they get explained to investors, partners, physicians and patients. An animation studio Philadelphia biotech teams hire should use 2D where clarity matters most and <a href=\"/3d-animation/\">3D animation</a> where the scene is cellular or molecular. Device teams can see how we handle hardware on our <a href=\"/medical-device-explainer-videos/\">medical device explainer videos</a> page.</p><p>Then there is review. <strong>Every script is laid out for your medical, legal and regulatory reviewers</strong>: each claim on its own line, easy to locate, reference and change, with edits made at script stage when they cost nothing. Your MLR team owns the claims; the job of any animation studio Philadelphia pharma teams hire is to make their markup fast.</p><div><span>Mechanism of action</span><span>Patient education</span><span>HCP education</span><span>Investor and partnering</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>02</div><div><h3>Health systems and children's hospitals</h3><p>Philadelphia's hospital history runs deep. <strong>Pennsylvania Hospital</strong> was founded in 1751 by Benjamin Franklin and Thomas Bond and is now part of the University of Pennsylvania Health System. <strong>Children's Hospital of Philadelphia</strong>, founded in 1855, was the first hospital in the United States dedicated to the healthcare of children. Jefferson and Temple run large systems too.</p><p>Most of what reaches an animation studio Philadelphia hospitals brief is patient education: what happens before a procedure, how to take a medication, what to expect after discharge. It has to be calm, accurate and readable at a low reading level, and it often has to work for a child and a parent at once. That is where character animation earns its place, and it is a real strength of our <a href=\"/2d-animation-studio/\">2D animation studio</a>. We weigh the formats honestly in <a href=\"/patient-education-videos-animated-vs-live-action/\">patient education videos, animated vs live action</a>, and our <a href=\"/healthcare-explainer-video/\">healthcare explainer video</a> page covers the wider range: staff onboarding, service line launches, donor and foundation films.</p><div><span>Patient education</span><span>Pediatric</span><span>Staff training</span><span>Philanthropy</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>03</div><div><h3>Universities and research communication</h3><p>Penn, Drexel, Temple and Thomas Jefferson University anchor a large higher education sector, with many more colleges across the region. The mRNA story shows what is at stake. Work on modified mRNA at Penn led to a Nobel Prize, yet most people still could not explain how it works.</p><p>Universities bring an animation studio Philadelphia researchers can work with four kinds of brief: research explainers for grant reports and public engagement, admissions and program films, animation for online courses, and pitch videos for tech transfer and spinout companies. <a href=\"/motion-graphics-services/\">Motion graphics</a> carry the data and the process; character work carries the human side. See how this fits campus and public sector work on our <a href=\"/explainer-videos-for-government-and-education/\">explainer videos for government and education</a> page.</p><div><span>Research explainers</span><span>Admissions</span><span>Online learning</span><span>Tech transfer</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>04</div><div><h3>Insurance, asset management and media</h3><p><strong>Independence Blue Cross</strong>, founded in 1938 and headquartered in Philadelphia, is the largest health insurer in the Philadelphia area. <strong>Vanguard</strong> runs its corporate headquarters from Malvern, a Philadelphia suburb, and <strong>Comcast</strong> is headquartered at the Comcast Center in the city.</p><p>Health plan briefs are member onboarding, benefits explainers and open enrollment, where the reader is busy and the product is a contract. Investment briefs are investor education that must never overpromise. Media and technology briefs are product demos and internal communications at enterprise scale. An animation studio Philadelphia insurers and financial firms commission has to flag anything that reads as a guarantee or a projection while it is still words on a page, and that is how we work. Related reading: <a href=\"/explainer-videos-for-fintech-and-financial-services/\">explainer videos for fintech and financial services</a> and <a href=\"/explainer-videos-for-employee-onboarding/\">explainer videos for employee onboarding</a>.</p><div><span>Member onboarding</span><span>Investor education</span><span>Platform demos</span><span>Internal comms</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Six formats, one Philadelphia animation partner",
+      "html": "<div><section><div><div><div><p>What We Produce</p><h2>Six formats, one <span>Philadelphia</span> animation partner</h2></div><div>\nPlenty of studios specialize in one format and quietly push every brief toward it. An animation studio Philadelphia companies can brief across formats lets the message choose the format, not the studio's habits. We produce all six in house, so a pharma MOA, a pediatric character and a benefits explainer can come from the same team.\n</div></div><div><div>01 / 06</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><article><div>01</div><h3>2D animation</h3><p>Custom characters, environments and fluid motion. It is the format for patient education, children's content and any story that needs a human face. Most of the 2D animation in Philadelphia that we produce is character led, for patients, students and plan members. See our <a href=\"/2d-animation-studio/\">2D animation studio</a>.</p><span><span></span>Most requested</span></article><article><div>02</div><h3>Motion graphics</h3><p>Animated icons, kinetic typography, charts and interface walkthroughs. The right choice for research data, benefits tables, study results and platform demos, anywhere clarity beats character. Motion graphics in Philadelphia research and finance work is usually the fastest and most cost efficient route to a clear message. More on <a href=\"/motion-graphics-services/\">motion graphics services</a>.</p><span><span></span>Ideal for data</span></article><article><div>03</div><h3>Explainer video</h3><p>A complete 60 to 90 second piece that makes a complex product understood in one viewing. Script, voiceover, animation and sound design included, with the price published rather than quoted and delivery in 3 to 4 weeks from approved brief to final file. The figures are on our <a href=\"/explainer-video-pricing/\">explainer video pricing</a> page, and the method is on <a href=\"/explainer-video-production/\">explainer video production</a>.</p><span><span></span>Published pricing</span></article><article><div>04</div><h3>3D animation</h3><p>Cells, molecules, viral vectors, devices and assemblies. 3D shows the inside of things that cannot be filmed, which makes it the format an animation studio Philadelphia biotech and device teams need most for MOA scenes. It runs on a separate production pipeline, so it is always quoted individually. See <a href=\"/3d-animation/\">3D animation</a>.</p><span><span></span>Custom quote</span></article><article><div>05</div><h3>Healthcare and life science video</h3><p>Patient education, HCP education, MOA and device demonstrations, written for the reader rather than the brochure and laid out for medical review. Our <a href=\"/healthcare-explainer-video/\">healthcare explainer video</a> page covers the full range, and our guide to <a href=\"/explainer-videos-for-healthcare/\">explainer videos for healthcare</a> explains when animation beats footage.</p><span><span></span>Life sciences</span></article><article><div>06</div><h3>Anime animation</h3><p>Genuine Japanese anime visual language, frame by frame: dramatic composition, expressive characters, cinematic camera work. No local studio we are aware of offers it, so an animation studio Philadelphia brands can book for anime usually sits out of state anyway. Quoted per finished minute. See our <a href=\"/anime-animation-studio/\">anime animation studio</a>.</p><span><span></span>Specialist work</span></article></div><div></div></div></section></div>",
+      "items": [
+        {
+          "title": "2D animation",
+          "html": "<p>Custom characters, environments and fluid motion. It is the format for patient education, children's content and any story that needs a human face. Most of the 2D animation in Philadelphia that we produce is character led, for patients, students and plan members. See our <a href=\"/2d-animation-studio/\">2D animation studio</a>.</p><span><span></span>Most requested</span>"
+        },
+        {
+          "title": "Motion graphics",
+          "html": "<p>Animated icons, kinetic typography, charts and interface walkthroughs. The right choice for research data, benefits tables, study results and platform demos, anywhere clarity beats character. Motion graphics in Philadelphia research and finance work is usually the fastest and most cost efficient route to a clear message. More on <a href=\"/motion-graphics-services/\">motion graphics services</a>.</p><span><span></span>Ideal for data</span>"
+        },
+        {
+          "title": "Explainer video",
+          "html": "<p>A complete 60 to 90 second piece that makes a complex product understood in one viewing. Script, voiceover, animation and sound design included, with the price published rather than quoted and delivery in 3 to 4 weeks from approved brief to final file. The figures are on our <a href=\"/explainer-video-pricing/\">explainer video pricing</a> page, and the method is on <a href=\"/explainer-video-production/\">explainer video production</a>.</p><span><span></span>Published pricing</span>"
+        },
+        {
+          "title": "3D animation",
+          "html": "<p>Cells, molecules, viral vectors, devices and assemblies. 3D shows the inside of things that cannot be filmed, which makes it the format an animation studio Philadelphia biotech and device teams need most for MOA scenes. It runs on a separate production pipeline, so it is always quoted individually. See <a href=\"/3d-animation/\">3D animation</a>.</p><span><span></span>Custom quote</span>"
+        },
+        {
+          "title": "Healthcare and life science video",
+          "html": "<p>Patient education, HCP education, MOA and device demonstrations, written for the reader rather than the brochure and laid out for medical review. Our <a href=\"/healthcare-explainer-video/\">healthcare explainer video</a> page covers the full range, and our guide to <a href=\"/explainer-videos-for-healthcare/\">explainer videos for healthcare</a> explains when animation beats footage.</p><span><span></span>Life sciences</span>"
+        },
+        {
+          "title": "Anime animation",
+          "html": "<p>Genuine Japanese anime visual language, frame by frame: dramatic composition, expressive characters, cinematic camera work. No local studio we are aware of offers it, so an animation studio Philadelphia brands can book for anime usually sits out of state anyway. Quoted per finished minute. See our <a href=\"/anime-animation-studio/\">anime animation studio</a>.</p><span><span></span>Specialist work</span>"
+        }
+      ],
+      "eyebrow": "What We Produce"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "What we do differently from other animation studios",
+      "html": "<div><section><div><div><div><p>Why Magic Motion Studio</p><h2>What we do differently from other <span>animation studios</span></h2></div><div>\nWe are not based in Philadelphia and we do not pretend to be. What separates this animation studio Philadelphia teams can hire remotely from the usual local shortlist is how the work is run, not where the desks are. Here is each difference.\n</div></div><div></div></div><div><div><article><div><svg width=\"24\" height=\"24\"><rect width=\"18\" height=\"14\"></rect><path></path></svg></div><h3>Explainer pricing published, no quote wall</h3><p>Every explainer plan and inclusion is listed on the <a href=\"/explainer-video-pricing/\">pricing page</a>. A hospital department or university office can see the number before the first call, which shortens the approval chain.</p><div><strong>Most studios</strong>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range</div></article><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>Scripts built for review committees</h3><p>Claims sit on their own lines, references are noted against them, and edits happen in the script, where they are free. Set up for medical, legal, regulatory and academic reviewers, who keep full ownership of the approval.</p><div><strong>Most studios</strong>Animate first, then discover a claim cannot be approved and rebuild the scene</div></article><article><div><svg width=\"24\" height=\"24\"><circle></circle><path></path></svg></div><h3>A specialist team, not one generalist</h3><p>A strategist writes the script, an art director sets the visual language, animators handle the motion and a sound designer mixes original audio. Four disciplines, four people who do only that.</p><div><strong>Most studios</strong>One or two people covering script, design, animation and audio between them</div></article></div></div><div><div><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>Characters for patients and children</h3><p>Pediatric and patient audiences need characters that reassure rather than perform. We design them from scratch for each client and keep them consistent across a whole series, so the tenth video looks like the first.</p><div><strong>Most studios</strong>Stock character libraries reused across dozens of clients</div></article><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>You own everything on delivery</h3><p>Full ownership transfers on final payment. No licensing fees, no annual renewal, no restriction on running it as a paid ad, at a conference or in any territory.</p><div><strong>Some studios</strong>License the video to you rather than sell it, with a recurring fee or usage limits</div></article><article><div><svg width=\"24\" height=\"24\"><circle></circle><path></path></svg></div><h3>Remote, which is the point</h3><p>Animation is produced on screens, reviewed on screens and delivered as files. An animation studio Philadelphia clients never need to visit costs them nothing in Center City rent and loses nothing in quality.</p><div><strong>What this means for you</strong>Every review happens on a shared screen with the work in front of you, so feedback lands on the frame rather than in a meeting room</div></article></div></div></section></div>",
+      "items": [
+        {
+          "title": "Explainer pricing published, no quote wall",
+          "html": "<p>Every explainer plan and inclusion is listed on the <a href=\"/explainer-video-pricing/\">pricing page</a>. A hospital department or university office can see the number before the first call, which shortens the approval chain.</p><div><strong>Most studios</strong>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range</div>"
+        },
+        {
+          "title": "Scripts built for review committees",
+          "html": "<p>Claims sit on their own lines, references are noted against them, and edits happen in the script, where they are free. Set up for medical, legal, regulatory and academic reviewers, who keep full ownership of the approval.</p><div><strong>Most studios</strong>Animate first, then discover a claim cannot be approved and rebuild the scene</div>"
+        },
+        {
+          "title": "A specialist team, not one generalist",
+          "html": "<p>A strategist writes the script, an art director sets the visual language, animators handle the motion and a sound designer mixes original audio. Four disciplines, four people who do only that.</p><div><strong>Most studios</strong>One or two people covering script, design, animation and audio between them</div>"
+        },
+        {
+          "title": "Characters for patients and children",
+          "html": "<p>Pediatric and patient audiences need characters that reassure rather than perform. We design them from scratch for each client and keep them consistent across a whole series, so the tenth video looks like the first.</p><div><strong>Most studios</strong>Stock character libraries reused across dozens of clients</div>"
+        },
+        {
+          "title": "You own everything on delivery",
+          "html": "<p>Full ownership transfers on final payment. No licensing fees, no annual renewal, no restriction on running it as a paid ad, at a conference or in any territory.</p><div><strong>Some studios</strong>License the video to you rather than sell it, with a recurring fee or usage limits</div>"
+        },
+        {
+          "title": "Remote, which is the point",
+          "html": "<p>Animation is produced on screens, reviewed on screens and delivered as files. An animation studio Philadelphia clients never need to visit costs them nothing in Center City rent and loses nothing in quality.</p><div><strong>What this means for you</strong>Every review happens on a shared screen with the work in front of you, so feedback lands on the frame rather than in a meeting room</div>"
+        }
+      ],
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "steps",
+      "heading": "From brief to broadcast-ready in 5 steps.",
+      "html": "<div><section><div><div><span>Our Process</span><h2>From brief to <span>broadcast-ready</span> in 5 steps.</h2><p>Every project follows a structured five-phase workflow developed over 10+ years of production. Each phase has defined deliverables and a client approval gate, so you are never left waiting or guessing, and your medical, legal or academic reviewers see the script and storyboard at exactly the points where their markup matters. It is also why working with an animation studio Philadelphia teams brief remotely feels no different from working with one in Center City.</p></div><div><div>01 / 05</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><article><div><div>01</div><h3>Strategy and Script</h3><p>We define the messaging first: your audience, the one message that drives action, the tone, and the call to action. Then we write the full production script. A weak script produces a weak video regardless of animation quality.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"62\" height=\"80\"></rect><rect width=\"40\" height=\"5\"></rect><rect width=\"30\" height=\"4\"></rect><rect width=\"38\" height=\"4\"></rect><rect width=\"24\" height=\"4\"></rect><rect width=\"36\" height=\"48\"></rect><rect width=\"22\" height=\"3.5\"></rect><rect width=\"16\" height=\"3.5\"></rect><circle></circle></svg></div></article><article><div><div>02</div><h3>Art Direction and Storyboard</h3><p>Our art director sets the visual style guide, then produces a full storyboard showing every scene, camera angle and transition. You approve the visual story before any animation begins, which removes expensive revisions later.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><circle></circle><rect width=\"28\" height=\"3\"></rect><rect width=\"28\" height=\"3\"></rect><rect width=\"20\" height=\"3\"></rect><rect width=\"28\" height=\"3\"></rect><rect width=\"18\" height=\"3\"></rect><path></path></svg></div></article><article><div><div>03</div><h3>Voiceover Recording</h3><p>Runs in parallel with art direction, not after it. You choose from three to five professional voice samples matched to your brief. Recorded in a treated studio and delivered as a broadcast-quality WAV that becomes the timing track.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"20\" height=\"38\"></rect><path></path><path></path><rect width=\"4\" height=\"12\"></rect><rect width=\"4\" height=\"28\"></rect><rect width=\"4\" height=\"16\"></rect><rect width=\"4\" height=\"22\"></rect><rect width=\"4\" height=\"16\"></rect><rect width=\"4\" height=\"28\"></rect><rect width=\"4\" height=\"12\"></rect><rect width=\"4\" height=\"20\"></rect></svg></div></article><article><div><div>04</div><h3>Animation Production</h3><p>Every scene built from scratch, frame by frame or rigged depending on the style. Lip sync on every speaking character and motion curves adjusted by hand. A senior animator checks each scene against the storyboard.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"88\" height=\"54\"></rect><path></path><rect width=\"88\" height=\"6\"></rect><rect width=\"46\" height=\"6\"></rect><circle></circle><rect width=\"10\" height=\"5\"></rect><rect width=\"10\" height=\"5\"></rect><rect width=\"10\" height=\"5\"></rect></svg></div></article><article><div><div>05</div><h3>Sound Design and Final Delivery</h3><p>Licensed music, sound effects timed to motion, and mastering to broadcast loudness. You receive four cuts on the same day: 16:9 MP4, 16:9 MOV, 1:1 square and 9:16 vertical. Full commercial rights transfer on payment.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"52\" height=\"66\"></rect><rect width=\"28\" height=\"4\"></rect><rect width=\"20\" height=\"4\"></rect><rect width=\"24\" height=\"4\"></rect><rect width=\"7\" height=\"14\"></rect><rect width=\"7\" height=\"20\"></rect><rect width=\"7\" height=\"10\"></rect><circle></circle><path></path></svg></div></article></div><div><button type=\"button\">\nStart your project\n<svg><path></path></svg></button></div></div></section></div>",
+      "items": [
+        {
+          "title": "Strategy and Script",
+          "html": "<p>We define the messaging first: your audience, the one message that drives action, the tone, and the call to action. Then we write the full production script. A weak script produces a weak video regardless of animation quality.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Art Direction and Storyboard",
+          "html": "<p>Our art director sets the visual style guide, then produces a full storyboard showing every scene, camera angle and transition. You approve the visual story before any animation begins, which removes expensive revisions later.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Voiceover Recording",
+          "html": "<p>Runs in parallel with art direction, not after it. You choose from three to five professional voice samples matched to your brief. Recorded in a treated studio and delivered as a broadcast-quality WAV that becomes the timing track.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Animation Production",
+          "html": "<p>Every scene built from scratch, frame by frame or rigged depending on the style. Lip sync on every speaking character and motion curves adjusted by hand. A senior animator checks each scene against the storyboard.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Sound Design and Final Delivery",
+          "html": "<p>Licensed music, sound effects timed to motion, and mastering to broadcast loudness. You receive four cuts on the same day: 16:9 MP4, 16:9 MOV, 1:1 square and 9:16 vertical. Full commercial rights transfer on payment.</p><button type=\"button\">Read more</button>"
+        }
+      ],
+      "eyebrow": "Our Process"
+    },
+    {
+      "kind": "prose",
+      "heading": "What animation costs in Philadelphia, published",
+      "html": "<div><div><div><p>Pricing</p><h2>What animation costs in Philadelphia, <span>published</span></h2><p>Asking an animation studio Philadelphia buyers shortlist what a video costs should not require a meeting, especially when a procurement office, a department head or a grant budget needs a figure first. Both explainer video plans are listed in full, factor by factor, on our pricing page. Everything else is quoted on the brief and we come back within 24 hours. The same rates apply in Center City, on the Main Line, in South Jersey and in Delaware.</p><div><table><thead><tr><th>Plan</th><th>What is included</th></tr></thead><tbody><tr><td>Standard</td><td>One complete 60 second animated video. Script, storyboard, custom animation, professional voiceover, sound design and revisions, all included.</td></tr><tr><td>Pro</td><td>Everything in Standard, plus 60 to 90 second runtime, five revision rounds, social resizes, cutdowns, animated GIFs, still images and source files.</td></tr><tr><td>3D animation</td><td>Quoted per project because 3D runs on a separate rendering pipeline with different cost drivers.</td></tr><tr><td>Series and longer runtimes</td><td>Per minute cost falls once characters and environments are built, because those assets carry across every episode.</td></tr></tbody></table></div><p><strong>Nothing is added later.</strong> No licensing fees, no renewal fees, no charge for the files you already paid to have made. Anime is quoted per finished minute and covered on our <a href=\"/anime-animation-studio/\">anime animation studio</a> page. The full factor by factor breakdown is on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>.</p><a href=\"/explainer-video-pricing/\">See the full pricing breakdown</a></div><div><div><p>Know your number? Get it scoped.</p><p>Send us the brief and this animation studio Philadelphia teams use comes back with a fixed price and a schedule, usually within 24 hours.</p></div><button type=\"button\">Get a free quote<svg><path></path></svg></button></div></div></div>",
+      "eyebrow": "Pricing"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Six questions for any animation studio in Philadelphia, including us",
+      "html": "<div><section><div><p>Buyer's Guide</p><h2>Six questions for any animation studio in Philadelphia, <span>including us</span></h2><p>Ask every animation studio Philadelphia has on your shortlist the same six. <strong>Compare the answers, not the showreels.</strong> A showreel is selected highlights and tells you almost nothing about what your project will actually be like.</p><div><button type=\"button\"><i>01</i>Price before a call</button><button type=\"button\"><i>02</i>File ownership</button><button type=\"button\"><i>03</i>Audio included</button><button type=\"button\"><i>04</i>Revisions</button><button type=\"button\"><i>05</i>Sector experience</button><button type=\"button\"><i>06</i>Storyboard approval</button></div><div><div><h3>Will you show me the price before a call?</h3><p>An animation studio Philadelphia buyers approach that will not state a range until it has qualified your budget is pricing you, not the project. The same sixty second video should not cost a startup in the Navy Yard and a health system in University City two different amounts because one of them looked better funded on a call.</p><div><div><p>Red flag</p><p>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range.</p></div><div><p>Where we stand</p><p><strong>Both explainer plans published in full.</strong> You can budget tonight without speaking to anyone.</p></div></div></div><div><h3>Who owns the files when it is finished?</h3><p>Ask directly, and ask specifically whether editable source files are included. Plenty of studios keep the project files and charge an export fee later if you want the video changed, which hurts when a label update or a new indication means one scene must change.</p><div><div><p>Red flag</p><p>Ownership is not mentioned in the proposal, or source files appear as an upsell.</p></div><div><p>Where we stand</p><p><strong>Full ownership on delivery.</strong> No licensing or renewal fees. Source files on the Pro plan.</p></div></div></div><div><h3>Is voiceover and sound design inside the price?</h3><p>This is where cheap quotes hide. Professional voiceover casting, direction and recording, plus sound design and a music mix, often appear later as separate line items. A quote without them is not a cheaper video, it is an incomplete one.</p><div><div><p>Red flag</p><p>Audio listed as \"optional\" or \"client supplied\" anywhere in the scope.</p></div><div><p>Where we stand</p><p><strong>Included at both plan levels.</strong> Script, voiceover, sound design and music.</p></div></div></div><div><h3>How many revision rounds, and what happens after?</h3><p>Unlimited revisions is either untrue or priced in somewhere you cannot see. A fixed number of rounds at each stage, with a stated rate beyond them, is the honest structure. Ask what specifically triggers a change order, because that definition is where disputes start.</p><div><div><p>Red flag</p><p>\"Unlimited revisions\" with no definition anywhere of what counts as one.</p></div><div><p>Where we stand</p><p><strong>Fixed rounds at every stage.</strong> Scope changes are flagged before they are billed, never after.</p></div></div></div><div><h3>Have you worked in my sector before?</h3><p>This matters more in Philadelphia than in most cities. Cell and gene therapy, health systems, universities and insurers each carry their own vocabulary, audiences and review process. For a pharma or biotech project, ask five things: how scientific accuracy is checked, how the studio works with your subject matter experts and medical writers, how many review rounds the script and storyboard get, whether cutdowns are included, and whether you receive the source files. <strong>An animation studio Philadelphia life science teams hire should answer all five in writing.</strong></p><div><div><p>Red flag</p><p>Every example shown is from a different industry to yours, and accuracy is \"handled by the client\".</p></div><div><p>Where we stand</p><p><strong>1,000+ videos</strong> across healthcare, education, finance, software and manufacturing. Every scene checked against your sources.</p></div></div></div><div><h3>Can I see the script and storyboard before animation?</h3><p>Any animation studio Philadelphia companies hire that animates before you approve a storyboard is setting up an expensive argument. Changing words costs nothing. Changing finished frames costs weeks.</p><div><div><p>Red flag</p><p>The first thing you are shown is a near-finished animation.</p></div><div><p>Where we stand</p><p><strong>Script, then storyboard and style frames</strong>, both approved before a single frame is animated.</p></div></div></div><div><span>Question 01 of 06</span><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Will you show me the price before a call?",
+          "html": "<p>An animation studio Philadelphia buyers approach that will not state a range until it has qualified your budget is pricing you, not the project. The same sixty second video should not cost a startup in the Navy Yard and a health system in University City two different amounts because one of them looked better funded on a call.</p><div><div><p>Red flag</p><p>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range.</p></div><div><p>Where we stand</p><p><strong>Both explainer plans published in full.</strong> You can budget tonight without speaking to anyone.</p></div></div>"
+        },
+        {
+          "title": "Who owns the files when it is finished?",
+          "html": "<p>Ask directly, and ask specifically whether editable source files are included. Plenty of studios keep the project files and charge an export fee later if you want the video changed, which hurts when a label update or a new indication means one scene must change.</p><div><div><p>Red flag</p><p>Ownership is not mentioned in the proposal, or source files appear as an upsell.</p></div><div><p>Where we stand</p><p><strong>Full ownership on delivery.</strong> No licensing or renewal fees. Source files on the Pro plan.</p></div></div>"
+        },
+        {
+          "title": "Is voiceover and sound design inside the price?",
+          "html": "<p>This is where cheap quotes hide. Professional voiceover casting, direction and recording, plus sound design and a music mix, often appear later as separate line items. A quote without them is not a cheaper video, it is an incomplete one.</p><div><div><p>Red flag</p><p>Audio listed as \"optional\" or \"client supplied\" anywhere in the scope.</p></div><div><p>Where we stand</p><p><strong>Included at both plan levels.</strong> Script, voiceover, sound design and music.</p></div></div>"
+        },
+        {
+          "title": "How many revision rounds, and what happens after?",
+          "html": "<p>Unlimited revisions is either untrue or priced in somewhere you cannot see. A fixed number of rounds at each stage, with a stated rate beyond them, is the honest structure. Ask what specifically triggers a change order, because that definition is where disputes start.</p><div><div><p>Red flag</p><p>\"Unlimited revisions\" with no definition anywhere of what counts as one.</p></div><div><p>Where we stand</p><p><strong>Fixed rounds at every stage.</strong> Scope changes are flagged before they are billed, never after.</p></div></div>"
+        },
+        {
+          "title": "Have you worked in my sector before?",
+          "html": "<p>This matters more in Philadelphia than in most cities. Cell and gene therapy, health systems, universities and insurers each carry their own vocabulary, audiences and review process. For a pharma or biotech project, ask five things: how scientific accuracy is checked, how the studio works with your subject matter experts and medical writers, how many review rounds the script and storyboard get, whether cutdowns are included, and whether you receive the source files. <strong>An animation studio Philadelphia life science teams hire should answer all five in writing.</strong></p><div><div><p>Red flag</p><p>Every example shown is from a different industry to yours, and accuracy is \"handled by the client\".</p></div><div><p>Where we stand</p><p><strong>1,000+ videos</strong> across healthcare, education, finance, software and manufacturing. Every scene checked against your sources.</p></div></div>"
+        },
+        {
+          "title": "Can I see the script and storyboard before animation?",
+          "html": "<p>Any animation studio Philadelphia companies hire that animates before you approve a storyboard is setting up an expensive argument. Changing words costs nothing. Changing finished frames costs weeks.</p><div><div><p>Red flag</p><p>The first thing you are shown is a near-finished animation.</p></div><div><p>Where we stand</p><p><strong>Script, then storyboard and style frames</strong>, both approved before a single frame is animated.</p></div></div>"
+        }
+      ],
+      "eyebrow": "Buyer's Guide"
+    },
+    {
+      "kind": "prose",
+      "heading": "Philadelphia was animating before animation had a name",
+      "html": "<div><section><div><div><div><p>Philadelphia Animation Heritage</p><h2>Philadelphia was animating before animation <span>had a name</span></h2></div><div>Philadelphia is rarely listed among American animation cities, yet its inventors were making still pictures move decades before cinema. <strong>The city's claim on moving images is older than film itself</strong>, and one of its universities hosted the motion studies that animators still learn from. For an animation studio Philadelphia clients hire today, that history is more than trivia.</div></div><div><div><p>1861</p><p>Coleman Sellers of Philadelphia patents the Kinematoscope</p></div><div><p>1870</p><p>Henry Heyl shows the Phasmatrope at the Academy of Music to about 1,500 people</p></div><div><p>1887</p><p>Animal Locomotion published from Muybridge's work at Penn, 781 plates</p></div></div><div><h3>A Philadelphia timeline of moving images</h3><p>From parlor devices to a university motion lab and a film studio of its own.</p><div><div><p>1861, Coleman Sellers</p><p>Kinematoscope patent, stereo images in motion</p></div><div><p>1870, Henry Heyl</p><p>Phasmatrope at the Academy of Music</p></div><div><p>Mid 1880s, Muybridge at Penn</p><p>More than 100,000 images of motion</p></div><div><p>1887, Animal Locomotion</p><p>781 collotype plates published</p></div><div><p>1902, Siegmund Lubin</p><p>Lubin Manufacturing Company formed</p></div><div><p>Since 1805, PAFA</p><p>Pennsylvania Academy of the Fine Arts</p></div></div></div><p>On February 5, 1870, <a href=\"https://en.wikipedia.org/wiki/Henry_Heyl\" target=\"_blank\" rel=\"noopener\">Henry Heyl</a> projected waltzing dancers and an acrobat from glass transparencies on a rotating disk, timed to music, in one of the earliest public projections of moving photographic images. In the mid 1880s <a href=\"https://en.wikipedia.org/wiki/Eadweard_Muybridge\" target=\"_blank\" rel=\"noopener\">Eadweard Muybridge</a> worked at the University of Pennsylvania, producing more than 100,000 images of people and animals in motion. The sequences published in 1887 as Animal Locomotion are still used as reference for walk and run cycles. By 1910 Siegmund Lubin's film studio, known as Lubinville, stood at Twentieth and Indiana Streets.</p><p>The tradition continues in the classroom. Drexel offers a BS in Animation and Visual Effects with a co-op, PAFA is the longest continuously operating art museum and art school in the United States, and the 2024 closure of the University of the Arts, whose students included film and animation majors, sent many of them on to Temple, Drexel and Moore.</p><div><p>Our observation, for what it is worth: a city that broke motion into frames still judges motion carefully. Philadelphia briefs tend to ask for accuracy before spectacle, which suits an animation studio Philadelphia scientists and clinicians have to sign off.</p></div></div></section></div>",
+      "eyebrow": "Philadelphia Animation Heritage"
+    },
+    {
+      "kind": "prose",
+      "heading": "An animation studio Philadelphia wide, and across PA, NJ and DE",
+      "html": "<div><section><div><div><div><p>Areas We Serve</p><h2>An animation studio Philadelphia wide, and across <span>PA, NJ and DE</span></h2></div><div>Animation is produced digitally and reviewed on a shared screen, so an animation studio Philadelphia businesses engage remotely can serve a University City lab and a King of Prussia insurer on identical terms. <strong>Pricing never changes between Center City and Cherry Hill.</strong> The same terms apply across Pennsylvania, New Jersey and Delaware, and our <a href=\"/3d-animation/\">3D animation</a> and <a href=\"/anime-animation-studio/\">anime animation</a> services cover the same area. Teams further up the Northeast Corridor can see our <a href=\"/animation-studio-new-york/\">New York animation studio</a> and <a href=\"/animation-studio-boston/\">Boston animation studio</a> pages.</div></div><div></div></div><p>Philadelphia neighborhoods</p><div><div><span>Center City</span><span>Rittenhouse Square</span><span>Old City</span><span>University City</span><span>Navy Yard</span><span>Fishtown</span><span>Northern Liberties</span><span>Society Hill</span><span>Logan Square</span><span>Graduate Hospital</span><span>East Falls</span><span>Manayunk</span><span>Center City</span><span>Rittenhouse Square</span><span>Old City</span><span>University City</span><span>Navy Yard</span><span>Fishtown</span><span>Northern Liberties</span><span>Society Hill</span><span>Logan Square</span><span>Graduate Hospital</span><span>East Falls</span><span>Manayunk</span></div></div><p>Greater Philadelphia, PA, NJ and DE</p><div><div><span>King of Prussia</span><span>Conshohocken</span><span>Malvern</span><span>Radnor</span><span>Wayne</span><span>Bala Cynwyd</span><span>Plymouth Meeting</span><span>Blue Bell</span><span>Horsham</span><span>West Point</span><span>Fort Washington</span><span>Media</span><span>West Chester</span><span>Doylestown</span><span>Cherry Hill, NJ</span><span>Camden, NJ</span><span>Princeton, NJ</span><span>Wilmington, DE</span><span>King of Prussia</span><span>Conshohocken</span><span>Malvern</span><span>Radnor</span><span>Wayne</span><span>Bala Cynwyd</span><span>Plymouth Meeting</span><span>Blue Bell</span><span>Horsham</span><span>West Point</span><span>Fort Washington</span><span>Media</span><span>West Chester</span><span>Doylestown</span><span>Cherry Hill, NJ</span><span>Camden, NJ</span><span>Princeton, NJ</span><span>Wilmington, DE</span></div></div></section></div>",
+      "eyebrow": "Areas We Serve"
+    },
+    {
+      "kind": "prose",
+      "heading": "Hiring animation studios in Philadelphia, answered",
+      "html": "<div><section><div><p>Common Questions</p><h2>Hiring animation studios in <span>Philadelphia</span>, answered</h2><p>Still have a question after this? Email <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a> and we reply within 24 hours.</p><div><button type=\"button\">\nHow much does an animation studio in Philadelphia cost?\n<svg><path></path></svg></button><div><p>Explainer video pricing is published in full on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>, both plans, factor by factor, so you can budget without a call. Every other format, 2D character work, motion graphics, 3D and anime, is quoted on the brief and we come back within 24 hours. Because we are a remote animation studio Philadelphia clients hire without a local office, there is no Center City lease inside the number.</p></div></div><div><button type=\"button\">\nDo you have an office in Philadelphia?\n<svg><path></path></svg></button><div><p>No. Magic Motion Studio is a remote animation studio serving Philadelphia, and we will not pretend otherwise. Animation is produced on screens, reviewed on screens and delivered as files, so a local address would add rent to your quote without adding anything to the video.</p></div></div><div><button type=\"button\">\nCan you animate a mechanism of action for a cell or gene therapy?\n<svg><path></path></svg></button><div><p>Yes. We build MOA animation in 2D or 3D for stories such as CAR-T, AAV gene therapy and mRNA, working from your references, publications and subject matter experts. Every scene is checked against the sources you provide, and your scientists approve the storyboard before animation starts. Any animation studio Philadelphia biotech teams brief should show you that step rather than skip it.</p></div></div><div><button type=\"button\">\nWill the script work with our medical, legal and regulatory review?\n<svg><path></path></svg></button><div><p>It is written for it. Scripts and storyboards are set up for your medical, legal and regulatory reviewers: every claim on its own line, numbered, easy to reference and easy to change. Changes are made at script stage, when they are free. Your MLR team owns the claims and the approval. We do not provide regulatory advice; we make your reviewers' job faster.</p></div></div><div><button type=\"button\">\nDo you make patient education and pediatric animation for Philadelphia hospitals?\n<svg><path></path></svg></button><div><p>Yes. Patient education is written in plain language at a low reading level and built around the questions patients actually ask. For children we design original characters that reassure rather than perform, and keep them consistent across a whole series. Our <a href=\"/healthcare-explainer-video/\">healthcare explainer video</a> page shows the wider range of health work.</p></div></div><div><button type=\"button\">\nCan you turn university research into a short animated explainer?\n<svg><path></path></svg></button><div><p>Yes. As an animation studio Philadelphia universities can brief remotely, we turn papers, grant reports and lab findings into short explainers for funders, public engagement, admissions and tech transfer. Your researchers review the script for accuracy before anything is drawn, and motion graphics carry the data so it is simplified for the audience without becoming untrue.</p></div></div><div><button type=\"button\">\nDo you work with companies in King of Prussia, Cherry Hill or Wilmington?\n<svg><path></path></svg></button><div><p>Yes. This animation studio Philadelphia companies hire works on exactly the same terms in the suburbs as in Center City. King of Prussia, Conshohocken, Malvern, Cherry Hill, Camden, Princeton and Wilmington are all served remotely at the same price, because location does not change what it takes to produce animation. The same applies anywhere in Pennsylvania, New Jersey or Delaware.</p></div></div><div><button type=\"button\">\nDo I own the video and source files?\n<svg><path></path></svg></button><div><p>Yes, in full, on delivery. No licensing fees, no annual renewal, no restriction on running it as a paid ad, at a conference or in any territory. Editable source files are included on the Pro explainer plan. Ask for this in writing from any animation studio Philadelphia buyers shortlist, not just us.</p></div></div></div></section></div>",
+      "eyebrow": "Common Questions"
+    },
+    {
+      "kind": "prose",
+      "heading": "Tell us what Philadelphia needs to see",
+      "html": "<div><section><div><div><p>Free quote, no obligation</p><h2>Tell us what Philadelphia needs <span>to see</span></h2><p>A mechanism of action, a pediatric patient guide, a research explainer or a benefits walkthrough: tell us what you are making and this animation studio Philadelphia teams brief remotely comes back within 24 hours with a scope, a schedule and a fixed price. If we are not the right animation studio Philadelphia needs for the project, we will tell you that instead.</p><div><button type=\"button\">\nGet your free quote\n<svg><path></path></svg></button><a href=\"/explainer-video-pricing/\">See pricing first</a></div><div><span><svg><path></path></svg>Fixed price, always</span><span><svg><path></path></svg>You own all files</span><span><svg><path></path></svg>1,000+ videos delivered</span><span><svg><path></path></svg>Reply within 24 hours</span></div></div></div></section></div>",
+      "eyebrow": "Free quote, no obligation"
+    }
+  ],
+  "date": "2026-10-24T19:40:25Z",
+  "modified": "2026-10-24T19:43:57Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}

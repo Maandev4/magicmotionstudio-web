@@ -13,6 +13,7 @@ Read these before writing code:
 - `docs/SEO-AUDIT.md`: what exists today, what's broken, what must be preserved, and the GSC findings
 - `docs/DESIGN.md`: design system and page templates
 - `docs/CONVERSION.md`: page anatomy, forms, pricing, trust, tracking (USA-first)
+- `docs/SEO-MASTER.md`: the full technical / on-page / E-E-A-T / AEO / GEO / local / off-page checklist with launch gates. Track it in docs/SEO-STATUS.md
 - `docs/mockups/`: the approved design files (`Main.dc.html` = homepage spec); read its README
 - `docs/DEPLOYMENT.md`: GitHub + Vercel, push-to-deploy, one-file-per-page, CI checks that block SEO-breaking changes (set this up in Phase 1)
 - `docs/CONTENT-STRATEGY.md`: keyword-preservation contract, explainer + anime topical map, case studies, video hosting/SEO, CDPH/government positioning

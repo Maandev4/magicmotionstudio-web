@@ -1,0 +1,385 @@
+{
+  "path": "/what-software-do-anime-studios-use/",
+  "wpId": 31192,
+  "type": "post",
+  "template": "post",
+  "seo": {
+    "title": "What Software Do Anime Studios Use? Every Tool Revealed",
+    "description": "What software do anime studios use, broken down by pipeline phase. RETAS, TVPaint, Harmony, Clip Studio and more. The complete list no other guide covers.",
+    "canonical": "https://magicmotionstudio.com/what-software-do-anime-studios-use/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "What Software Do Anime Studios Use",
+      "og:description": " What Software Do Anime Studios Use? The Full Production Stack Anime Production What Software Do Anime Studios Use? From RETAS Stylos in Toei Animation's pipeline to TVPaint at WIT Studio and custom Maya rigs at Ufotable: the complete breakdown of every tool professional",
+      "og:url": "https://magicmotionstudio.com/what-software-do-anime-studios-use/",
+      "og:site_name": "Magic Motion Studio",
+      "article:section": "Anime",
+      "og:updated_time": "2026-10-07T09:16:12+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "What Software Do Anime Studios Use",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-09-23T21:38:17+00:00",
+      "article:modified_time": "2026-10-07T09:16:12+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "What Software Do Anime Studios Use? Every Tool Revealed",
+      "twitter:description": "What software do anime studios use, broken down by pipeline phase. RETAS, TVPaint, Harmony, Clip Studio and more. The complete list no other guide covers.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Written by",
+      "twitter:data1": "magicmotionstudio.com",
+      "twitter:label2": "Time to read",
+      "twitter:data2": "21 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/what-software-do-anime-studios-use/#webpage",
+          "url": "https://magicmotionstudio.com/what-software-do-anime-studios-use/",
+          "name": "What Software Do Anime Studios Use? Every Tool Revealed",
+          "datePublished": "2026-09-23T21:38:17+00:00",
+          "dateModified": "2026-10-07T09:16:12+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "What Software Do Anime Studios Use? Every Tool Revealed",
+          "keywords": "What Software Do Anime Studios Use",
+          "datePublished": "2026-09-23T21:38:17+00:00",
+          "dateModified": "2026-10-07T09:16:12+00:00",
+          "articleSection": "Anime, Uncategorized",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "What software do anime studios use, broken down by pipeline phase. RETAS, TVPaint, Harmony, Clip Studio and more. The complete list no other guide covers.",
+          "name": "What Software Do Anime Studios Use? Every Tool Revealed",
+          "@id": "https://magicmotionstudio.com/what-software-do-anime-studios-use/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/what-software-do-anime-studios-use/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/what-software-do-anime-studios-use/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "What Software Do Anime Studios Use",
+      "url": "https://magicmotionstudio.com/what-software-do-anime-studios-use/",
+      "datePublished": "2026-09-23T21:38:17+00:00",
+      "dateModified": "2026-10-07T09:16:12+00:00",
+      "description": "What Software Do Anime Studios Use? The Full Production Stack Anime Production What Software Do Anime Studios Use? From RETAS Stylos in Toei Animation&#8217;s pipeline to TVPaint at WIT Studio&hellip;",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://magicmotionstudio.com/what-software-do-anime-studios-use/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://magicmotionstudio.com/what-software-do-anime-studios-use/#article",
+          "headline": "What Software Do Anime Studios Use? The Full Production Stack",
+          "description": "A complete guide to the software tools professional anime studios use across every production phase, from pre-production through compositing and post.",
+          "image": "https://magicmotionstudio.com/wp-content/uploads/2026/09/what-software-do-anime-studios-use.jpg",
+          "datePublished": "2026-09-23",
+          "dateModified": "2026-09-23",
+          "author": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://magicmotionstudio.com/wp-content/uploads/logo.png"
+            }
+          },
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://magicmotionstudio.com/what-software-do-anime-studios-use/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://magicmotionstudio.com/what-software-do-anime-studios-use/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://magicmotionstudio.com/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "What Software Do Anime Studios Use?",
+              "item": "https://magicmotionstudio.com/what-software-do-anime-studios-use/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://magicmotionstudio.com/what-software-do-anime-studios-use/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What software do anime studios use for in-betweening?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Japanese studios predominantly use RETAS PaintMan HD and CoreRETAS for the in-betweening and cleanup phases. Western studios doing anime-style work often use Toon Boom Harmony or TVPaint Animation for the same purpose. The in-betweening role (douga) is the most labour-intensive phase and is where software choice has the biggest impact on production throughput."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do professional anime studios use Clip Studio Paint?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Clip Studio Paint EX is actively used by several major studios including Toei Animation, OLM Asia for the Pokemon anime, and Yostar Pictures. It is gaining adoption particularly for character design, key animation reference sheets, and studios blending manga and animation workflows. It is more common in hybrid production pipelines than as the sole animation tool."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Toon Boom Harmony used in Japan?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Toon Boom Harmony is more widely used in North American and European studios producing anime-style content than in Japan itself. Japanese studios built their workflows around RETAS decades ago and have deeply integrated it into their pipelines. Western anime-style productions, co-productions, and studios producing shows for streaming services more commonly use Toon Boom Harmony."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What 3D software do anime studios use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Autodesk Maya and 3ds Max are the primary 3D tools used when anime incorporates CGI elements. Ufotable built custom Python-scripted Maya pipelines for productions like Demon Slayer, seamlessly blending hand-drawn 2D with 3D environments. Blender is increasingly used by independent anime projects and smaller studios for its zero licence cost and strong community support."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What hardware do anime studios use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The Wacom Cintiq series is the professional standard across almost every anime studio. Key animators and character designers typically use the Cintiq Pro 24 or Cintiq 22, which allow drawing directly on a high-resolution display. Some studios also use iPad Pro with Apple Pencil for storyboarding and reference work, though Wacom Cintiq remains the production standard for production drawing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What software do anime studios use for compositing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Adobe After Effects is the compositing standard across most mid-to-large anime studios. RETAS CoreRETAS handles basic cel compositing within the RETAS pipeline. Studios with heavy CGI integration, like Ufotable, build custom compositing pipelines around Autodesk Maya. DaVinci Resolve is increasingly used for colour grading and final output at the finishing stage."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "What Software Do Anime Studios Use?",
+  "h1Html": "What <span class=\"pac\">Software</span> Do Anime Studios Use?",
+  "title": "What Software Do Anime Studios Use",
+  "sections": [
+    {
+      "kind": "card-grid",
+      "heading": "Why Answering This Is More Complicated Than It Looks",
+      "html": "<div><header><span>Anime Production</span><div></div><p>From RETAS Stylos in Toei Animation's pipeline to TVPaint at WIT Studio and custom Maya rigs at Ufotable: the complete breakdown of every tool professional anime studios rely on, organised by production phase, role, and geography.</p></header><img src=\"/wp-content/uploads/2026/09/what-software-do-anime-studios-use.jpg\" alt=\"What software do anime studios use: a visual breakdown of production tools from RETAS Stylos HD to Toon Boom Harmony and Adobe After Effects\" loading=\"eager\"><div><div><div>80%+</div><div>Japanese studio market share held by RETAS</div></div><div><div>4</div><div>Core production phases, each with its own software stack</div></div><div><div>9+</div><div>Distinct tools in a complete studio pipeline</div></div><div><div>2</div><div>Distinct workflows: Japan versus Western hybrid studios</div></div></div><div><h2>Why Answering This Is More Complicated Than It Looks</h2><p>Most lists online answer the wrong question. They tell you what software you can use to make anime-style animation at home. That is a useful question for hobbyists. But it is not what professional studios actually use in production, and the two answers are almost entirely different.</p><p>Answering what software do anime studios use in a professional context requires separating three distinct categories: the tools used in Japanese studios, the tools used in Western studios producing anime-style content, and the tools used in hybrid international co-productions that have become increasingly common on streaming platforms. Each category has its own dominant tools, conventions, and workflows built over decades of production history.</p><p>There is also a hardware layer, a compositing layer, a post-production layer, and now an emerging AI tools layer to account for. Every role in the studio uses different software even on the same project. This guide covers all of it, organised by production phase so you can see exactly which tools apply at each stage of making an anime.</p><p>The single most important fact to understand upfront: the Japanese anime industry runs almost entirely on a software suite called RETAS, developed by CELSYS, which has held over 80% market share in Japan since the 1990s. If a list of anime production software does not mention RETAS, it is describing hobby tools, not professional studio infrastructure.</p><h2>The 4-Phase Production Pipeline</h2><p>Professional anime production follows a clear four-phase structure. Each phase uses different software managed by different specialists. Understanding this pipeline is the essential context for everything that follows.</p><div><div><div>Phase 01</div><div>Pre-Production</div><div>Script, storyboard, animatic, character design sheets, setting design</div></div><div><div>Phase 02</div><div>Key Animation</div><div>Layout, genga (key frames), key pose drawing, line art</div></div><div><div>Phase 03</div><div>In-Betweening and Ink/Paint</div><div>Douga (in-betweens), cleanup, digital ink, flat colour painting</div></div><div><div>Phase 04</div><div>Compositing and Post</div><div>Cel compositing, effects, CGI integration, colour grade, sound mix</div></div></div><p>Most production bottlenecks occur in Phase 3. The douga (in-betweening) phase is where the largest number of artists work, and where software workflow choices have the most direct impact on throughput and cost. This is why RETAS has held its position as the dominant tool for over three decades: every frame of every scene passes through its ink-and-paint components multiple times before compositing begins.</p><h2>Phase 1: Pre-Production Software</h2><p>Pre-production in anime covers everything from script development through to locked storyboards and finalised character and setting design sheets. The tools used here are more varied than in any other phase, because different roles pull toward different preferences and many pre-production tasks still involve paper at Japanese studios.</p><h3>Storyboarding and Animatics</h3><p>Storyboard artists in Japan (ekonte artists) have historically worked on paper, with physical boards scanned and assembled digitally for timing and animatic review. Increasingly, digital storyboarding tools are replacing paper at the boards stage. The most common digital tools at this stage are:</p><ul><li><strong>Clip Studio Paint EX:</strong> Widely used in both storyboarding and character design at Japanese studios with manga-adjacent workflows. Toei Animation, OLM Asia, and Yostar Pictures all use Clip Studio Paint in active production. Its timeline tools and brush engine make it a natural fit for studios already using it for illustration and manga work.</li><li><strong>TVPaint Animation:</strong> The Professional Edition includes a dedicated storyboard mode with full scene management and export tools. Widely used at European and Western productions for both storyboarding and animatics before moving into full animation.</li><li><strong>Toon Boom Storyboard Pro:</strong> The industry standard for Western animation pre-production, used alongside Toon Boom Harmony in studios running a fully integrated Toon Boom pipeline from concept through to compositing.</li><li><strong>Adobe Photoshop:</strong> Still used extensively for concept art, character design sheets (settei), background rough sketches, and colour script development. Its brush versatility makes it a pre-production staple even at studios using other tools for actual animation production.</li></ul><h3>Character Design and Model Sheets</h3><p>Character designers (kyara dezainaa) produce the settei, the official character model sheets that govern how every character looks from every angle at every scale throughout the entire production. These documents are produced in either Clip Studio Paint or Adobe Photoshop in most Japanese productions and distributed to all animators as locked reference PDFs.</p><p>The quality and completeness of the settei has a direct impact on character consistency across a full series. Poor or incomplete model sheets result in off-model frames that require expensive correction. Experienced character designers at larger studios spend significant time on settei before a single production frame is animated, producing not just standard poses but detailed facial expression sheets, hand gesture sheets, and costume reference sheets for every major character.</p><p>Background art (bijutsu) is handled primarily in Adobe Photoshop, with reference to physical gouache and watercolour painting in Japanese studios that maintain that traditional aesthetic. Studios like Kyoto Animation are known for their painstaking background quality, produced by dedicated background departments using digital painting tools to match the warmth of traditional media.</p><h2>Phase 2: Key Animation Software</h2><div><div>80%+</div><p>of the Japanese anime industry runs on RETAS, developed by CELSYS and in continuous professional use since 1993. Toei Animation, Sunrise, and over 100 production companies use it as their core production tool across key animation, in-betweening, and compositing.</p></div><p>Knowing the key animation phase means understanding RETAS first. RETAS (Revolutionary Engineering Total Animation System) is not a single application but a suite of four specialised tools that together cover the complete <a href=\"/2d-animation-studio/\" title=\"2D animation\">2D animation</a> production workflow from line art drawing through to final cel compositing.</p><h3>The RETAS Suite: All Four Components</h3><div><div><div>Stylos HD</div><div>Key Animation Drawing</div><div>The primary drawing tool for key animators. Uses a Wacom tablet to draw vector line art directly into numbered frame sequences. Supports frame-by-frame hand-drawn animation with onion-skinning, timing controls, and a light table function. The digital equivalent of traditional genga drawing on paper with a pencil and peg bar.</div></div><div><div>TraceMan HD</div><div>Scan and Vectorise</div><div>Scans and vectorises paper line art for studios still running paper animation workflows. Cleans up scanned frames, removes paper texture noise, and prepares hand-drawn frames for the digital ink-and-paint stage. Critical for studios running hybrid paper-to-digital pipelines, which remain common in Japanese production.</div></div><div><div>PaintMan HD</div><div>Ink and Paint</div><div>Handles all flat colour painting for completed line art. Described by Anime News Network as a very streamlined bucket-tool application with the core features of Photoshop, designed specifically for the high-volume repetitive painting demands of series production. Paint artists can complete hundreds of frames per day using its colour zone system.</div></div><div><div>CoreRETAS</div><div>Compositing</div><div>Combines animated cel sequences with background artwork, applies camera motion paths, and exports final composited scenes. The internal compositing engine for the RETAS pipeline, handling all multi-layer cel assembly before sequences move to Adobe After Effects for additional effects work and colour enhancement.</div></div></div><p>The dominance of RETAS is a product of its deep integration into Japanese studio workflows built up over more than 30 years. The entire production pipeline structure, from how files are named to how frames are numbered, tracked, and handed between artists, has been organised around RETAS conventions. Switching to a different core tool would mean rebuilding not just the software environment but the organisational infrastructure and institutional muscle memory of the entire studio.</p><p>RETAS also handles the intersection between paper and digital production particularly well. Many of Japan's most celebrated animators, including the older generation of key animators at major studios, still prefer drawing on paper. TraceMan HD allows paper-drawn genga to move into the digital pipeline without requiring those animators to change their working method.</p><div><p>Source: <a href=\"https://en.wikipedia.org/wiki/RETAS\" target=\"_blank\" rel=\"noopener\">RETAS on Wikipedia</a> documents the system's history from its 1993 launch by CELSYS through to its current position as the production standard in Japan. The <a href=\"https://www.animenewsnetwork.com/answerman/2018-03-30/.129615\" target=\"_blank\" rel=\"noopener\">Anime News Network Answerman column on production software</a> remains one of the most detailed public accounts of how Japanese studio pipelines function in practice.</p></div><h2>Phase 3: In-Betweening, Cleanup and Ink/Paint</h2><p>This phase is the production engine of an anime series. In-betweening artists (douga-ka) fill the frames between the key animator's poses to create the illusion of smooth movement. Cleanup artists (dougaman) then refine the rough key animation lines to match the character's model sheet before the frame is passed to ink-and-paint. Together, these roles account for the majority of the labour hours in any anime production, often representing 60 to 70 percent of total artist time on a series.</p><p>In Japanese studios, all three tasks run through the RETAS suite. Stylos HD handles cleanup drawing, TraceMan HD handles scanning of any paper in-betweens, and PaintMan HD handles the painting of every approved frame. This is why RETAS market share in Japan looks so high: every frame of every scene passes through multiple components of the suite before compositing begins.</p><h3>TVPaint as a Frame-by-Frame Alternative</h3><p>TVPaint Animation is the primary alternative tool for studios wanting frame-by-frame traditional animation outside the RETAS ecosystem. It is a French application with roots going back to 1991, and it handles the full production pipeline from storyboard through animation, ink, and paint to compositing within a single application environment.</p><p>WIT Studio, the studio behind the first three seasons of Attack on Titan and Vinland Saga, uses TVPaint in its production pipeline. Cartoon Saloon used it on Wolfwalkers. Studio La Cachette used it on Primal. TVPaint's bitmap-based drawing system is preferred by animators who want an experience closer to traditional paper animation, with highly customisable brushes, a powerful light table function, and precise line control that raster tools provide over vector alternatives.</p><p>TVPaint is also used extensively in animation education programs and smaller independent studios because its pipeline, while powerful, is less locked into enterprise-scale organisational requirements than RETAS. An independent creator making an anime short can run the entire production workflow in TVPaint on a single machine.</p><h2>Phase 4: Compositing and Post-Production Software</h2><p>Compositing is where backgrounds, animated cel layers, effects, and any 3D elements are combined into the final picture. It is also where the visual identity of a studio is most distinctly expressed: through colour temperature choices, atmospheric haze, lens effects, and the specific way light interacts with character surfaces and backgrounds. The difference in visual quality between studios is often most visible at the compositing stage.</p><div><div><div>Adobe After Effects</div><div>Compositing Standard</div><div>The compositing standard across most mid-to-large studios for advanced effects, atmospheric lighting, and scene polish beyond what CoreRETAS handles internally. Used for particle effects, motion blur, camera shake, light bloom, and final scene enhancement before editorial assembly.</div><div>Used by: Most mid-tier and large Japanese and international studios</div></div><div><div>Autodesk Maya</div><div>3D and CGI Integration</div><div>Used when anime incorporates CGI environments, vehicles, or effects sequences. Ufotable built custom Python-scripted Maya pipelines for Demon Slayer to seamlessly blend 3D elements with 2D character animation. Maya is also used for 3D layout (rough positioning) before 2D characters are composited into scenes.</div><div>Used by: Ufotable, MAPPA, and studios with heavy CGI sequences</div></div><div><div>DaVinci Resolve</div><div>Colour Grade and Finishing</div><div>Increasingly used for final colour grading and delivery preparation. Its Colour page is the industry standard for grading finished animation sequences before broadcast or streaming delivery, providing precise control over the final look of the image across the full episode.</div><div>Used by: Post-production and finishing facilities handling delivery</div></div><div><div>Adobe Premiere Pro</div><div>Non-Linear Editing</div><div>Used for editorial assembly, timing adjustments, and final export for broadcast and streaming delivery. Assembles the completed episode from approved scene renders, dialogue audio, music tracks, and sound effects. Avid Media Composer is used in larger broadcast-oriented productions with established post-production facility relationships.</div><div>Used by: Editorial and delivery teams at most studios</div></div></div><h2>Western and Hybrid Studio Tools</h2><p>The picture shifts significantly for Western studios producing anime-style content, North American streaming co-productions, and independent anime projects from creators outside Japan. In this context, RETAS is largely absent and two other tools dominate the professional pipeline: Toon Boom Harmony and TVPaint Animation.</p><h3>Toon Boom Harmony</h3><p>Toon Boom Harmony is the professional standard for TV animation in North America and the dominant tool in Western anime-style productions. It supports both rigged character animation using cut-out puppet systems and <a href=\"/frame-by-frame-anime-animation/\">frame-by-frame hand-drawn animation</a>, giving studios the flexibility to mix approaches within the same production or across different projects.</p><p>Toon Boom Harmony's network compositing system is significantly more powerful than CoreRETAS, allowing complex multi-layer effects, per-scene lighting nodes, and fully integrated particle systems without requiring a separate compositing application for most shots. Studios running a full Toon Boom Harmony pipeline can complete animation and compositing within a single software environment.</p><p>Magic Motion Studio is a Toon Boom Harmony studio, using it as the core production tool in anime-style productions for brands, independent creators, and commercial projects. Its full pipeline integration from layout and drawing through compositing and scene assembly makes it the most capable single-application professional solution available outside the RETAS ecosystem.</p><h3>Clip Studio Paint EX</h3><p>Clip Studio Paint EX has established itself as the most broadly adopted drawing tool across both professional and semi-professional anime production globally. It began as a manga illustration tool and evolved into a full animation platform with timeline controls, onion-skinning, frame export, and dedicated animation file management.</p><p>Its biggest advantage is an intuitive drawing experience that closely matches traditional media, combined with an extensive library of community-created brush assets that allow artists to replicate specific traditional looks. In Japan, Toei Animation and OLM Asia use it in active production. Among independent creators and smaller studios globally, it is the most commonly used tool for anime-style frame-by-frame animation at a non-enterprise scale.</p><p>Clip Studio Paint EX is also used alongside RETAS or Toon Boom at larger studios, particularly for character design reference work, settei production, and pre-production illustration. Its adoption is growing fastest in studios that straddle manga illustration and animation production, particularly those working on multimedia projects spanning comics and animation simultaneously.</p><div><div><h3>Looking for a Studio Running a Professional Pipeline?</h3><p>Magic Motion Studio produces anime-style animation using Toon Boom Harmony, After Effects, and the same production standards as broadcast-level studios.</p></div><a href=\"/anime-animation-studio/\">See Our Anime Work</a></div><h2>The Hardware Layer</h2><p>Software tools only produce results when paired with hardware that matches the demands of professional frame-by-frame production. In anime studios, the drawing hardware is almost as standardised as the software itself. The Wacom Cintiq series has been the professional standard for well over a decade, and its position has not been meaningfully challenged by any alternative.</p><div><div><span>🖊️</span><div>Wacom Cintiq Pro 24</div><div>The professional standard for key animators and character designers. Direct on-screen drawing at 4K resolution with near-zero pen latency. Standard equipment at animation desks in most major studios.</div></div><div><span>🖥️</span><div>Wacom Cintiq 22</div><div>The mid-tier professional standard for in-betweening and cleanup artists. High display accuracy and professional pen response at a price point that makes equipping large douga teams practical for studios.</div></div><div><span>📱</span><div>iPad Pro with Apple Pencil</div><div>Increasingly accepted for storyboarding, rough layout sketches, and remote animation work. Not a replacement for Cintiq in production but used at most studios for pre-production mobility and director review workflows.</div></div></div><p>The reason the Wacom Cintiq family holds its position so firmly is the specific combination of pen tip feel, pressure curve accuracy, and display colour fidelity it provides. A key animator may draw several thousand individual lines per working day, and the tactile experience of drawing on a Cintiq Pro 24 closely matches the experience of drawing on paper with a mechanical pencil, which is why animators who trained on paper accept it as a natural transition.</p><p>Some studios, particularly those with in-betweening teams operating in Southeast Asia and South Korea under Japanese production supervision, also use Wacom Intuos Pro tablets without built-in displays, paired with external reference monitors. The significant cost difference makes equipping large douga teams considerably more economical. Experienced in-betweening artists adapt to the coordinate-mapping requirement of a non-display tablet, particularly when drawing reference lines they know by muscle memory rather than novel forms.</p><p>Audio production uses Pro Tools or Logic Pro as the standard DAW for both voice recording, sound effects editing, and final music mix. Sound directors (onkyou kantoku) working across Japanese productions predominantly use Pro Tools, which remains the broadcast standard for audio post-production at delivery facilities worldwide.</p><h2>Role-by-Role Software Map</h2><p>The tools in use depend entirely on which role you are asking about. Different specialists use different software even within the same studio on the same project. The table below maps each production role to its primary and alternative tools.</p><div><table><thead><tr><th>Role</th><th>Primary Software</th><th>Alternative Tools</th><th>Drawing Hardware</th></tr></thead><tbody><tr><td><span>Director</span><span>Kantoku</span></td><td>Clip Studio Paint, paper boards</td><td>Storyboard Pro, TVPaint</td><td>Cintiq / paper and scanner</td></tr><tr><td><span>Character Designer</span><span>Kyara Dezainaa</span></td><td>Clip Studio Paint EX, Photoshop</td><td>TVPaint, RETAS Stylos HD</td><td>Cintiq Pro 24</td></tr><tr><td><span>Key Animator</span><span>Genga-ka</span></td><td>RETAS Stylos HD (Japan) / Toon Boom Harmony (West)</td><td>TVPaint, Clip Studio Paint</td><td>Cintiq Pro 24</td></tr><tr><td><span>In-Between Animator</span><span>Douga-ka</span></td><td>RETAS Stylos HD, TraceMan HD</td><td>Toon Boom Harmony</td><td>Cintiq 22 / Intuos Pro</td></tr><tr><td><span>Ink and Paint Artist</span><span>Shiage</span></td><td>RETAS PaintMan HD</td><td>TVPaint, Toon Boom Harmony</td><td>Cintiq 22 / Intuos Pro</td></tr><tr><td><span>Background Artist</span><span>Bijutsukan</span></td><td>Adobe Photoshop</td><td>Clip Studio Paint, Procreate (concepts)</td><td>Cintiq Pro 24</td></tr><tr><td><span>Compositing Artist</span><span>Sougou-ka</span></td><td>Adobe After Effects, CoreRETAS</td><td>Toon Boom Harmony (network), Maya</td><td>Dual-monitor workstation</td></tr><tr><td><span>3D CGI Artist</span></td><td>Autodesk Maya, 3ds Max</td><td>Blender</td><td>GPU workstation</td></tr><tr><td><span>Sound Director</span><span>Onkyou Kantoku</span></td><td>Pro Tools, Logic Pro</td><td>Reaper, Adobe Audition</td><td>DAW workstation and monitors</td></tr><tr><td><span>Editor</span><span>Henshuusha</span></td><td>Adobe Premiere Pro</td><td>Avid Media Composer</td><td>Editing workstation</td></tr></tbody></table></div><h2>Japan vs Western Studio Workflows: A Direct Comparison</h2><p>The divide between Japanese and Western anime-style production workflows is one of the sharpest in any creative industry. Understanding what software do anime studios use in Japan versus the West reflects two entirely different production philosophies, optimised for different output scales, different labour models, and different aesthetic priorities.</p><div><table><thead><tr><th>Production Aspect</th><th>Japanese Studio Pipeline</th><th>Western / Hybrid Pipeline</th></tr></thead><tbody><tr><td>Core Drawing Tool</td><td>RETAS Stylos HD</td><td>Toon Boom Harmony or TVPaint</td></tr><tr><td>Ink and Paint</td><td>RETAS PaintMan HD</td><td>Built into Toon Boom or TVPaint</td></tr><tr><td>Compositing</td><td>CoreRETAS plus After Effects</td><td>Toon Boom network or After Effects</td></tr><tr><td>Pre-Production</td><td>Paper boards plus Clip Studio Paint</td><td>Storyboard Pro plus Clip Studio Paint</td></tr><tr><td>Character Design</td><td>Clip Studio Paint EX, Photoshop</td><td>Clip Studio Paint EX, Photoshop</td></tr><tr><td>Paper Workflow</td><td>Hybrid (paper key frames common)</td><td>Fully digital in most studios</td></tr><tr><td>3D Integration</td><td>Maya with proprietary plug-ins</td><td>Maya, Blender, or Cinema 4D</td></tr><tr><td>Background Art</td><td>Photoshop, gouache-reference painting</td><td>Photoshop, Clip Studio Paint</td></tr><tr><td>Pipeline Flexibility</td><td>Highly standardised around RETAS</td><td>More varied tool combinations</td></tr><tr><td>Typical Output Scale</td><td>12 to 24 episodes per cour, weekly delivery</td><td>Shorter series or film, flexible schedule</td></tr></tbody></table></div><h2>AI and Emerging Tools in 2026</h2><p>The anime production industry is beginning to integrate AI-assisted tools at specific points in the pipeline, with the most significant current adoption happening in the in-betweening phase. AI in-betweening tools are changing what software do anime studios use for generating the frames between key poses, reducing the volume of manual douga work required per scene without replacing the creative judgment of the human artists overseeing the process.</p><div><div><div>AI-Assisted In-Betweening</div><div>Active Adoption</div><div>Several Japanese studios have begun integrating AI frame-interpolation tools to assist in-betweening teams. These tools generate candidate intermediate frames from approved key poses, which douga artists then review, correct, and sign off. They reduce manual frame volume without removing the artist from the approval chain.</div></div><div><div>Background Generation Assistance</div><div>Experimental</div><div>Some studios are experimenting with AI image generation as a starting point for background rough sketches, which background artists then repaint and finalise. This remains outside any standard production pipeline and is the subject of significant debate among background art departments.</div></div><div><div>Automated Colour Checking</div><div>In Development</div><div>AI-powered colour consistency checking tools are in active development to assist the ink-and-paint phase. These flag colour deviations between frames automatically, reducing the manual quality-checking workload at the shiage stage and helping smaller studios maintain series-level colour consistency.</div></div><div><div>Script and Storyboard Assistance</div><div>Limited Use</div><div>LLM-based tools are used by some independent creators for script development and rough shot planning, but have very limited adoption inside professional studio environments. Creative directors at major studios have publicly resisted AI involvement in the conceptual and narrative phases of production.</div></div></div><p>The consensus across professional anime studios is that AI tools are useful labour-assistance tools at specific high-volume repetitive stages, not replacements for the skilled craft work and creative judgment that define the medium. The most likely near-term normalisation is douga teams working alongside AI in-betweening tools that reduce per-episode frame generation time while keeping human artists in the quality control loop.</p><div></div><div><h2>Frequently Asked Questions</h2><div><p>What software do anime studios use for in-betweening?</p><p>Japanese studios predominantly use RETAS PaintMan HD and CoreRETAS for the in-betweening and cleanup phases. Western studios doing anime-style work often use Toon Boom Harmony or TVPaint Animation for the same purpose. The in-betweening role (douga) is the most labour-intensive phase and is where software choice has the biggest impact on production throughput.</p></div><div><p>Do professional anime studios use Clip Studio Paint?</p><p>Yes. Clip Studio Paint EX is actively used by several major studios including Toei Animation, OLM Asia for the Pokemon anime, and Yostar Pictures. It is gaining adoption particularly for character design, key animation reference sheets, and studios blending manga and animation workflows. It is more common in hybrid production pipelines than as the sole animation tool for full series production.</p></div><div><p>Is Toon Boom Harmony used in Japan?</p><p>Toon Boom Harmony is more widely used in North American and European studios producing anime-style content than in Japan itself. Japanese studios built their workflows around RETAS decades ago and have deeply integrated it into their pipelines. Western anime-style productions, co-productions, and studios producing shows specifically for international streaming platforms more commonly use Toon Boom Harmony.</p></div><div><p>What 3D software do anime studios use?</p><p>Autodesk Maya and 3ds Max are the primary 3D tools used when anime incorporates CGI elements. Ufotable built custom Python-scripted Maya pipelines for productions like Demon Slayer, seamlessly blending hand-drawn 2D character animation with 3D environments and effects. Blender is increasingly used by independent anime projects and smaller studios for its zero licence cost and active development community.</p></div><div><p>What hardware do anime studios use?</p><p>The Wacom Cintiq series is the professional standard across almost every anime studio. Key animators and character designers typically use the Cintiq Pro 24 or Cintiq 22, which allow drawing directly on a high-resolution display. Some studios also use iPad Pro with Apple Pencil for storyboarding and reference work, though Wacom Cintiq remains the production drawing standard for all frame work.</p></div><div><p>What software do anime studios use for compositing?</p><p>Adobe After Effects is the compositing standard across most mid-to-large anime studios. RETAS CoreRETAS handles basic cel compositing within the RETAS pipeline. Studios with heavy CGI integration, like Ufotable, build custom compositing pipelines around Autodesk Maya. DaVinci Resolve is increasingly used for colour grading and final output preparation at the finishing stage before streaming or broadcast delivery.</p></div></div><div></div><h2>What This Means If You Are Commissioning Anime Production</h2><p>The tools a studio runs at each production phase have a direct practical consequence when briefing them on a project. They reveal workflow depth, production capacity, and the ability to deliver consistent quality across a multi-scene project.</p><p>A studio running Toon Boom Harmony as its core animation tool, combined with After Effects for compositing and Clip Studio Paint for character design, is operating a production-grade pipeline comparable to international broadcast standards. Studios using only consumer-tier applications, or tools not designed for series production, will show that in their output consistency and their ability to manage multi-asset deliveries on schedule.</p><p>When you <a href=\"/how-to-commission-anime-animation/\">commission anime animation</a>, asking about the production pipeline by phase is a legitimate and useful part of the scoping process. A studio that can describe what it uses for key animation, ink and paint, compositing, and audio separately is a studio that has built genuine production infrastructure. A studio that answers the question with a single tool name has likely not separated those phases into a structured workflow.</p><p>For a broader view of how the production process works from concept through delivery, see our guide on <a href=\"/what-is-anime-animation/\">what anime animation is</a> and how it differs from other animation forms. If you are working toward your own anime project, the guide on <a href=\"/how-to-make-an-anime-pilot/\">how to make an anime pilot</a> walks through every production phase in detail, including the specific role each software tool plays in that process. For communicating your creative vision clearly to a production team, see <a href=\"/how-to-brief-an-anime-studio/\">how to brief an anime studio</a>.</p><p>For an understanding of the frame-by-frame technique that underpins most of the software discussed on this page, see our guide on <a href=\"/what-is-frame-by-frame-animation/\">what frame-by-frame animation is</a> and why studios choose it over rigged animation approaches. And if you are evaluating studios by location as well as capability, our overview of the <a href=\"/best-anime-animation-studios-usa/\">best anime animation studios in the USA</a> covers how different studios position their pipeline and output quality.</p><div><h2>Work With a Studio That Runs a Production-Grade Pipeline</h2><p>Magic Motion Studio uses Toon Boom Harmony, After Effects, and the same tools and standards as professional broadcast studios to deliver anime-style animation for brands and independent creators.</p><a href=\"/anime-animation-studio/\">See Our Anime Animation Studio</a></div></div></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/what-software-do-anime-studios-use.jpg",
+          "title": "What software do anime studios use: a visual breakdown of production tools from RETAS Stylos HD to Toon Boom Harmony and Adobe After Effects"
+        }
+      ],
+      "items": [
+        {
+          "title": "Storyboarding and Animatics",
+          "html": "<p>Storyboard artists in Japan (ekonte artists) have historically worked on paper, with physical boards scanned and assembled digitally for timing and animatic review. Increasingly, digital storyboarding tools are replacing paper at the boards stage. The most common digital tools at this stage are:</p><ul><li><strong>Clip Studio Paint EX:</strong> Widely used in both storyboarding and character design at Japanese studios with manga-adjacent workflows. Toei Animation, OLM Asia, and Yostar Pictures all use Clip Studio Paint in active production. Its timeline tools and brush engine make it a natural fit for studios already using it for illustration and manga work.</li><li><strong>TVPaint Animation:</strong> The Professional Edition includes a dedicated storyboard mode with full scene management and export tools. Widely used at European and Western productions for both storyboarding and animatics before moving into full animation.</li><li><strong>Toon Boom Storyboard Pro:</strong> The industry standard for Western animation pre-production, used alongside Toon Boom Harmony in studios running a fully integrated Toon Boom pipeline from concept through to compositing.</li><li><strong>Adobe Photoshop:</strong> Still used extensively for concept art, character design sheets (settei), background rough sketches, and colour script development. Its brush versatility makes it a pre-production staple even at studios using other tools for actual animation production.</li></ul>"
+        },
+        {
+          "title": "Character Design and Model Sheets",
+          "html": "<p>Character designers (kyara dezainaa) produce the settei, the official character model sheets that govern how every character looks from every angle at every scale throughout the entire production. These documents are produced in either Clip Studio Paint or Adobe Photoshop in most Japanese productions and distributed to all animators as locked reference PDFs.</p><p>The quality and completeness of the settei has a direct impact on character consistency across a full series. Poor or incomplete model sheets result in off-model frames that require expensive correction. Experienced character designers at larger studios spend significant time on settei before a single production frame is animated, producing not just standard poses but detailed facial expression sheets, hand gesture sheets, and costume reference sheets for every major character.</p><p>Background art (bijutsu) is handled primarily in Adobe Photoshop, with reference to physical gouache and watercolour painting in Japanese studios that maintain that traditional aesthetic. Studios like Kyoto Animation are known for their painstaking background quality, produced by dedicated background departments using digital painting tools to match the warmth of traditional media.</p>"
+        },
+        {
+          "title": "The RETAS Suite: All Four Components",
+          "html": "<div><div><div>Stylos HD</div><div>Key Animation Drawing</div><div>The primary drawing tool for key animators. Uses a Wacom tablet to draw vector line art directly into numbered frame sequences. Supports frame-by-frame hand-drawn animation with onion-skinning, timing controls, and a light table function. The digital equivalent of traditional genga drawing on paper with a pencil and peg bar.</div></div><div><div>TraceMan HD</div><div>Scan and Vectorise</div><div>Scans and vectorises paper line art for studios still running paper animation workflows. Cleans up scanned frames, removes paper texture noise, and prepares hand-drawn frames for the digital ink-and-paint stage. Critical for studios running hybrid paper-to-digital pipelines, which remain common in Japanese production.</div></div><div><div>PaintMan HD</div><div>Ink and Paint</div><div>Handles all flat colour painting for completed line art. Described by Anime News Network as a very streamlined bucket-tool application with the core features of Photoshop, designed specifically for the high-volume repetitive painting demands of series production. Paint artists can complete hundreds of frames per day using its colour zone system.</div></div><div><div>CoreRETAS</div><div>Compositing</div><div>Combines animated cel sequences with background artwork, applies camera motion paths, and exports final composited scenes. The internal compositing engine for the RETAS pipeline, handling all multi-layer cel assembly before sequences move to Adobe After Effects for additional effects work and colour enhancement.</div></div></div><p>The dominance of RETAS is a product of its deep integration into Japanese studio workflows built up over more than 30 years. The entire production pipeline structure, from how files are named to how frames are numbered, tracked, and handed between artists, has been organised around RETAS conventions. Switching to a different core tool would mean rebuilding not just the software environment but the organisational infrastructure and institutional muscle memory of the entire studio.</p><p>RETAS also handles the intersection between paper and digital production particularly well. Many of Japan's most celebrated animators, including the older generation of key animators at major studios, still prefer drawing on paper. TraceMan HD allows paper-drawn genga to move into the digital pipeline without requiring those animators to change their working method.</p><div><p>Source: <a href=\"https://en.wikipedia.org/wiki/RETAS\" target=\"_blank\" rel=\"noopener\">RETAS on Wikipedia</a> documents the system's history from its 1993 launch by CELSYS through to its current position as the production standard in Japan. The <a href=\"https://www.animenewsnetwork.com/answerman/2018-03-30/.129615\" target=\"_blank\" rel=\"noopener\">Anime News Network Answerman column on production software</a> remains one of the most detailed public accounts of how Japanese studio pipelines function in practice.</p></div>"
+        },
+        {
+          "title": "TVPaint as a Frame-by-Frame Alternative",
+          "html": "<p>TVPaint Animation is the primary alternative tool for studios wanting frame-by-frame traditional animation outside the RETAS ecosystem. It is a French application with roots going back to 1991, and it handles the full production pipeline from storyboard through animation, ink, and paint to compositing within a single application environment.</p><p>WIT Studio, the studio behind the first three seasons of Attack on Titan and Vinland Saga, uses TVPaint in its production pipeline. Cartoon Saloon used it on Wolfwalkers. Studio La Cachette used it on Primal. TVPaint's bitmap-based drawing system is preferred by animators who want an experience closer to traditional paper animation, with highly customisable brushes, a powerful light table function, and precise line control that raster tools provide over vector alternatives.</p><p>TVPaint is also used extensively in animation education programs and smaller independent studios because its pipeline, while powerful, is less locked into enterprise-scale organisational requirements than RETAS. An independent creator making an anime short can run the entire production workflow in TVPaint on a single machine.</p>"
+        },
+        {
+          "title": "Toon Boom Harmony",
+          "html": "<p>Toon Boom Harmony is the professional standard for TV animation in North America and the dominant tool in Western anime-style productions. It supports both rigged character animation using cut-out puppet systems and <a href=\"/frame-by-frame-anime-animation/\">frame-by-frame hand-drawn animation</a>, giving studios the flexibility to mix approaches within the same production or across different projects.</p><p>Toon Boom Harmony's network compositing system is significantly more powerful than CoreRETAS, allowing complex multi-layer effects, per-scene lighting nodes, and fully integrated particle systems without requiring a separate compositing application for most shots. Studios running a full Toon Boom Harmony pipeline can complete animation and compositing within a single software environment.</p><p>Magic Motion Studio is a Toon Boom Harmony studio, using it as the core production tool in anime-style productions for brands, independent creators, and commercial projects. Its full pipeline integration from layout and drawing through compositing and scene assembly makes it the most capable single-application professional solution available outside the RETAS ecosystem.</p>"
+        },
+        {
+          "title": "Clip Studio Paint EX",
+          "html": "<p>Clip Studio Paint EX has established itself as the most broadly adopted drawing tool across both professional and semi-professional anime production globally. It began as a manga illustration tool and evolved into a full animation platform with timeline controls, onion-skinning, frame export, and dedicated animation file management.</p><p>Its biggest advantage is an intuitive drawing experience that closely matches traditional media, combined with an extensive library of community-created brush assets that allow artists to replicate specific traditional looks. In Japan, Toei Animation and OLM Asia use it in active production. Among independent creators and smaller studios globally, it is the most commonly used tool for anime-style frame-by-frame animation at a non-enterprise scale.</p><p>Clip Studio Paint EX is also used alongside RETAS or Toon Boom at larger studios, particularly for character design reference work, settei production, and pre-production illustration. Its adoption is growing fastest in studios that straddle manga illustration and animation production, particularly those working on multimedia projects spanning comics and animation simultaneously.</p><div><div><h3>Looking for a Studio Running a Professional Pipeline?</h3><p>Magic Motion Studio produces anime-style animation using Toon Boom Harmony, After Effects, and the same production standards as broadcast-level studios.</p></div><a href=\"/anime-animation-studio/\">See Our Anime Work</a></div>"
+        },
+        {
+          "title": "Looking for a Studio Running a Professional Pipeline?",
+          "html": "<p>Magic Motion Studio produces anime-style animation using Toon Boom Harmony, After Effects, and the same production standards as broadcast-level studios.</p>"
+        }
+      ]
+    }
+  ],
+  "date": "2026-09-23T21:38:17Z",
+  "modified": "2026-10-07T09:16:12Z",
+  "author": "1",
+  "categories": [
+    "anime",
+    "uncategorized"
+  ],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "What Software Do Anime Studios Use"
+  }
+}

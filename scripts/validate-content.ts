@@ -55,7 +55,7 @@ for (const { file, doc } of docs) {
   if (SPAM.test(raw)) errors.push(`${file}: contains betting/casino term (${raw.match(SPAM)![0]})`);
   const h1s = raw.match(/<h1[\s>]/gi)?.length ?? 0;
   if (h1s > 0) errors.push(`${file}: ${h1s} <h1> inside sections; the template renders the only H1`);
-  for (const m of raw.matchAll(/<img\b[^>]*>/gi)) if (!/\balt=/.test(m[0])) errors.push(`${file}: image without alt: ${m[0].slice(0, 80)}`);
+  for (const m of raw.matchAll(/<img\b[^>]*>/gi)) if (!/\balt=\\"[^"\\]/.test(m[0])) errors.push(`${file}: image without alt: ${m[0].slice(0, 80)}`);
 }
 
 warnings.forEach((w) => console.warn("warn ", w));

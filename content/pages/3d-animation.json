@@ -1,0 +1,643 @@
+{
+  "path": "/3d-animation/",
+  "wpId": 24459,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "3D Animation Studio | 3D Animation Services | Magic Motion Studio",
+    "description": "3D animation studio producing character animation, kids and family content, commercials and 3D explainer video. Modelled, rigged and rendered in-house. Free quote in 24 hours.",
+    "canonical": "https://magicmotionstudio.com/3d-animation/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "3D Animation",
+      "og:description": " 3D Animation Studio\n3D animation services built around character and story.\nMagic Motion Studio is a 3D animation company producing character work, kids and family content, commercials and 3D explainer video. Modelled, rigged, lit and rendered in-house, with full commercial rights and source files included.\nGet a Free Quote See the 3D Work 1,000+Videos delivered\n10+Years in production\n50+Industries served\n100%In-house",
+      "og:url": "https://magicmotionstudio.com/3d-animation/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-24T09:47:00+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "3d animation",
+      "og:image:type": "image/png",
+      "article:published_time": "2024-03-26T11:26:56+00:00",
+      "article:modified_time": "2026-10-24T09:47:00+00:00",
+      "og:video": "https://magicmotionstudio.com/wp-content/uploads/2024/03/videoplayback.mp4",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "3D Animation Studio | 3D Animation Services | Magic Motion Studio",
+      "twitter:description": "3D animation studio producing character animation, kids and family content, commercials and 3D explainer video. Modelled, rigged and rendered in-house. Free quote in 24 hours.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "13 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/3d-animation/#webpage",
+          "url": "https://magicmotionstudio.com/3d-animation/",
+          "name": "3D Animation Studio | 3D Animation Services | Magic Motion Studio",
+          "datePublished": "2024-03-26T11:26:56+00:00",
+          "dateModified": "2026-10-24T09:47:00+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/usman/",
+          "name": "Usman",
+          "url": "https://magicmotionstudio.com/author/usman/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/eee65cf6f061dd98371f45027a734a3c446d86ce6ca99d0f661f5ac3fda31723?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/eee65cf6f061dd98371f45027a734a3c446d86ce6ca99d0f661f5ac3fda31723?s=96&amp;d=mm&amp;r=g",
+            "caption": "Usman",
+            "inLanguage": "en-US"
+          },
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "3D Animation Studio | 3D Animation Services | Magic Motion Studio",
+          "description": "3D animation studio producing character animation, kids and family content, commercials and 3D explainer video. Modelled, rigged and rendered in-house. Free quote in 24 hours.",
+          "datePublished": "2024-03-26T11:26:56+00:00",
+          "dateModified": "2026-10-24T09:47:00+00:00",
+          "keywords": "3d animation",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/usman/",
+            "name": "Usman"
+          },
+          "@type": "Article",
+          "name": "3D Animation Studio | 3D Animation Services | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/3d-animation/#schema-227181",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/3d-animation/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/3d-animation/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "3D Animation Studio | 3D Animation Services | Magic Motion Studio",
+          "description": "3D animation studio producing character animation, kids and family content, commercials and 3D explainer video. Modelled, rigged and rendered in-house. Free quote in 24 hours.",
+          "uploadDate": "2024-03-26T11:26:56+00:00",
+          "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/3D-Animation.mp4",
+          "width": "1920",
+          "height": "1050",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/3d-animation/#schema-227182",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/3d-animation/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/3d-animation/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "3D Animation Studio | 3D Animation Services | Magic Motion Studio",
+          "description": "3D animation studio producing character animation, kids and family content, commercials and 3D explainer video. Modelled, rigged and rendered in-house. Free quote in 24 hours.",
+          "uploadDate": "2024-03-26T11:26:56+00:00",
+          "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/videoplayback_2_2.mp4",
+          "width": "1920",
+          "height": "1080",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/3d-animation/#schema-227183",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/3d-animation/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/3d-animation/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "3D Animation Studio | 3D Animation Services | Magic Motion Studio",
+          "description": "3D animation studio producing character animation, kids and family content, commercials and 3D explainer video. Modelled, rigged and rendered in-house. Free quote in 24 hours.",
+          "uploadDate": "2024-03-26T11:26:56+00:00",
+          "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/videoplayback_2.mp4",
+          "width": "1920",
+          "height": "1080",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/3d-animation/#schema-227184",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/3d-animation/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/3d-animation/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "3D Animation Studio | 3D Animation Services | Magic Motion Studio",
+          "description": "3D animation studio producing character animation, kids and family content, commercials and 3D explainer video. Modelled, rigged and rendered in-house. Free quote in 24 hours.",
+          "uploadDate": "2024-03-26T11:26:56+00:00",
+          "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/videoplayback.mp4",
+          "width": "640",
+          "height": "360",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/3d-animation/#schema-227185",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/3d-animation/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/3d-animation/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "3D Animation Production",
+      "description": "Professional 3D animation production services for product visualization, architectural walkthroughs, character animation, and brand videos. Custom 3D animation starting at $2,500.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "areaServed": "Worldwide",
+      "serviceType": "3D Animation Production",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Starter 3D Animation",
+          "price": "2500",
+          "priceCurrency": "USD",
+          "description": "30-second 3D animation with script, voiceover, and 2 revision rounds"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro 3D Animation",
+          "price": "5000",
+          "priceCurrency": "USD",
+          "description": "60-second premium 3D animation with character rigging and sound design"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "47",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/3d-animation/#service",
+          "serviceType": "3D Animation Services",
+          "name": "3D Animation Services",
+          "description": "3D animation services for character animation, kids and family content, commercials, series work and 3D explainer video. Produced in-house in Blender, Maya, Cinema 4D and 3ds Max.",
+          "url": "https://magicmotionstudio.com/3d-animation/",
+          "provider": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com",
+            "logo": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "email": "info@magicmotionstudio.com",
+            "foundingDate": "2014",
+            "knowsAbout": [
+              "3D animation",
+              "3D character animation",
+              "CGI animation",
+              "3D explainer video",
+              "Blender",
+              "Maya",
+              "Cinema 4D",
+              "Unreal Engine"
+            ]
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "United States"
+            },
+            {
+              "@type": "Country",
+              "name": "United Kingdom"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            },
+            {
+              "@type": "Country",
+              "name": "Canada"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "3D Animation Services",
+              "item": "https://magicmotionstudio.com/3d-animation/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What does a 3D animation studio actually do?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A 3D animation studio builds every element of a shot in three-dimensional space. Models are sculpted, surfaces are textured, characters are rigged with a digital skeleton, cameras and lights are placed, and the result is rendered frame by frame. Unlike 2D animation, where artwork is drawn flat, a 3D scene can be re-lit, re-shot from a new camera angle or extended without redrawing anything."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much do 3D animation services cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "3D animation cost depends on complexity rather than runtime. The main drivers are how many characters need rigging, how detailed the environments are, whether assets already exist or must be built from scratch, and how heavy the final render is. A stylised single-character piece sits far below a multi-character scene with complex lighting. We quote every 3D animation project individually after reviewing the brief."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What software do you use for 3D animation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Modelling and animation in Blender, Maya, Cinema 4D and 3ds Max. Rendering through Cycles, Eevee, Redshift and Octane depending on the look and the deadline. Texturing and look development in Substance Painter. Realtime sequences in Unreal Engine. Final compositing and colour grade in After Effects."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is 3D animation better than 2D animation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Neither is better, they solve different problems. 3D animation wins when you need physical believability, camera movement through a space, or assets you will reuse across many pieces. 2D animation wins on speed, cost and stylistic range, and remains the stronger choice for most explainer and marketing video. We produce both and will recommend whichever suits the brief."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you produce 3D character animation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. 3D character animation is the core of our 3D work. Our reel includes rigged human characters in a sci-fi environment for SYYX, and stylised animal characters for kids and family content. Character work covers design, modelling, rigging, skinning, lip sync and performance animation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you make 3D explainer videos?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. A 3D explainer video uses dimensional characters, environments and camera movement to explain a product or service. It suits products where physical form matters, or brands that want a mascot with real presence."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is CGI animation and is it the same as 3D animation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "CGI stands for computer-generated imagery, and in practice the terms overlap almost completely. CGI animation is the broader label, covering any imagery produced on a computer including visual effects composited into live footage. 3D animation describes work built and rendered in three-dimensional space. Most studios, including ours, use the terms interchangeably when talking to clients."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you produce 3D animation for kids and family content?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, and it is one of our strongest areas. Several pieces on our 3D reel are kids and family content featuring stylised animal characters in detailed natural environments. Children's 3D animation has its own demands around readable silhouettes, exaggerated performance and colour, which is different work from corporate 3D."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you animate an existing 3D model or character?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. If you already have models, we can rig and animate them, which removes the modelling stage and reduces the quote. We will review the mesh topology first, because models built for static renders often need rework before they will deform correctly in animation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I own the 3D animation and the source files?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Full commercial rights transfer to you on final delivery and payment. Project source files, including models, rigs and scene files, are available so your animation can be extended or re-rendered later without rebuilding the asset."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is your 3D animation produced in-house?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. 3D animation is produced in-house by our own team, the same studio that produces our 2D animation and anime work. Modelling, rigging, animation, lighting, rendering and compositing all happen internally rather than being passed to subcontractors."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "3D animation services built around character and story.",
+  "h1Html": "<span class=\"acc\">3D animation services</span> built around character and story.",
+  "title": "3D Animation",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><div><i></i>3D Animation Studio</div><div></div><p>Magic Motion Studio is a 3D animation company producing character work, kids and family content, commercials and 3D explainer video. Modelled, rigged, lit and rendered in-house, with full commercial rights and source files included.</p><div><a href=\"/contact/\">Get a Free Quote <svg><path></path></svg></a><a href=\"#our-3d-work\">See the 3D Work</a></div></div><div><video><source src=\"https://magicmotionstudio.com/wp-content/uploads/2024/03/videoplayback.mp4\" type=\"video/mp4\"></video></div></div><div><div><div>1,000<span>+</span></div><div>Videos delivered</div></div><div><div>10<span>+</span></div><div>Years in production</div></div><div><div>50<span>+</span></div><div>Industries served</div></div><div><div>100<span>%</span></div><div>In-house 3D team</div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "video",
+          "src": "https://magicmotionstudio.com/wp-content/uploads/2024/03/videoplayback.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "card-grid",
+      "heading": "3D animation we produced in-house.",
+      "html": "<div><section><div><div><div><div>Our 3D work</div><h2><span>3D animation</span> we produced in-house.</h2><p>Every frame below was modelled, rigged, lit and rendered by our own team. No stock assets, no outsourced sequences.</p></div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><div><div><video></video></div><div><h3>SYYX</h3><p>Rigged human characters moving through a sci-fi interior. Blocking, camera work and performance animation for a narrative sequence.</p><span>3D character animation</span></div></div><div><div><video></video></div><div><h3>Kids Cartoon</h3><p>Stylised animal character in a sculpted ice cave environment. Readable silhouette and exaggerated performance built for a young audience.</p><span>Kids and family 3D</span></div></div><div><div><video></video></div><div><h3>Forest Sequence</h3><p>Character animation through a dense natural environment. Foliage scattering, depth of field and atmospheric lighting carry the shot.</p><span>Environment and character</span></div></div><div><div><video></video></div><div><h3>Kids Series Sequence</h3><p>Episodic children's 3D animation. Rigs and environments built for reuse so later episodes cost a fraction of the first.</p><span>Series production</span></div></div></div><div></div><div><a href=\"/animation-portfolio/\">See the full portfolio</a></div></div></section></div>",
+      "media": [
+        {
+          "type": "video",
+          "src": ""
+        },
+        {
+          "type": "video",
+          "src": ""
+        },
+        {
+          "type": "video",
+          "src": ""
+        },
+        {
+          "type": "video",
+          "src": ""
+        }
+      ],
+      "items": [
+        {
+          "title": "SYYX",
+          "html": "<p>Rigged human characters moving through a sci-fi interior. Blocking, camera work and performance animation for a narrative sequence.</p><span>3D character animation</span>"
+        },
+        {
+          "title": "Kids Cartoon",
+          "html": "<p>Stylised animal character in a sculpted ice cave environment. Readable silhouette and exaggerated performance built for a young audience.</p><span>Kids and family 3D</span>"
+        },
+        {
+          "title": "Forest Sequence",
+          "html": "<p>Character animation through a dense natural environment. Foliage scattering, depth of field and atmospheric lighting carry the shot.</p><span>Environment and character</span>"
+        },
+        {
+          "title": "Kids Series Sequence",
+          "html": "<p>Episodic children's 3D animation. Rigs and environments built for reuse so later episodes cost a fraction of the first.</p><span>Series production</span>"
+        }
+      ],
+      "eyebrow": "Our 3D work"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Six kinds of 3D animation, one studio.",
+      "html": "<div><section><div><div><div>What we produce</div><h2>Six kinds of <span>3D animation</span>, one studio.</h2><p>As a 3D animation company we cover the formats our team produces regularly and can show you work for. We do not list capabilities we cannot evidence.</p></div><div><div><div>01</div><h3>3D character animation</h3><p>Design, modelling, rigging, skinning and performance. Characters that hold weight, carry expression and sell a line of dialogue. This is the centre of our 3D animation work.</p></div><div><div>02</div><h3>Kids and family 3D</h3><p>Children's 3D animation is its own discipline. Silhouettes have to read instantly, performance runs broader, and colour does structural work. Several pieces on our reel were built to those rules.</p></div><div><div>03</div><h3>3D commercials and ads</h3><p>Short-form 3D animation for paid media and brand campaigns. Product hero shots, brand characters and a clean close on the call to action.</p></div><div><div>04</div><h3>Episodic and series work</h3><p>Rigs, environments and shaders built once and reused. Later episodes built on that model cost far less than the first.</p></div><div><div>05</div><h3>3D explainer video</h3><p>When a product's physical form is the argument, a 3D explainer video shows it rotating, opening and working. Pairs naturally with our <a href=\"/explainer-video-production/\">explainer video production</a> work.</p></div><div><div>06</div><h3>CGI for mixed media</h3><p>CGI animation composited into filmed footage, or 3D elements layered into 2D sequences. Useful when a live shoot needs something that cannot be filmed.</p></div></div><div><div><div>Full pipeline</div><h3>3D Animation</h3><p>Concept to final render, handled in-house: scripting, design, animation, lighting and rendering.</p><ul><li>Character and creature animation</li><li>Product visualisation</li><li>Kids cartoon and broadcast animation</li><li>VFX integration and compositing</li></ul></div><div><div>Movement that feels real</div><h3>3D Rigging</h3><p>A movable skeleton and control system for every character, so animation carries real weight and presence.</p><ul><li>Full character skeletal rigging</li><li>Facial rigs with blend shapes</li><li>Biped and quadruped rigs</li><li>Mechanical and prop rigging</li></ul></div><div><div>Animation-ready assets</div><h3>3D Modeling</h3><p>Human figures, animals, products and environments, built to your visual spec from stylised to photoreal.</p><ul><li>Characters, bipeds and quadrupeds</li><li>Mechanical and product models</li><li>Environment and set design</li><li>Texturing, shading and UV mapping</li></ul></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "3D character animation",
+          "html": "<p>Design, modelling, rigging, skinning and performance. Characters that hold weight, carry expression and sell a line of dialogue. This is the centre of our 3D animation work.</p>"
+        },
+        {
+          "title": "Kids and family 3D",
+          "html": "<p>Children's 3D animation is its own discipline. Silhouettes have to read instantly, performance runs broader, and colour does structural work. Several pieces on our reel were built to those rules.</p>"
+        },
+        {
+          "title": "3D commercials and ads",
+          "html": "<p>Short-form 3D animation for paid media and brand campaigns. Product hero shots, brand characters and a clean close on the call to action.</p>"
+        },
+        {
+          "title": "Episodic and series work",
+          "html": "<p>Rigs, environments and shaders built once and reused. Later episodes built on that model cost far less than the first.</p>"
+        },
+        {
+          "title": "3D explainer video",
+          "html": "<p>When a product's physical form is the argument, a 3D explainer video shows it rotating, opening and working. Pairs naturally with our <a href=\"/explainer-video-production/\">explainer video production</a> work.</p>"
+        },
+        {
+          "title": "CGI for mixed media",
+          "html": "<p>CGI animation composited into filmed footage, or 3D elements layered into 2D sequences. Useful when a live shoot needs something that cannot be filmed.</p>"
+        },
+        {
+          "title": "3D Animation",
+          "html": "<p>Concept to final render, handled in-house: scripting, design, animation, lighting and rendering.</p><ul><li>Character and creature animation</li><li>Product visualisation</li><li>Kids cartoon and broadcast animation</li><li>VFX integration and compositing</li></ul>"
+        },
+        {
+          "title": "3D Rigging",
+          "html": "<p>A movable skeleton and control system for every character, so animation carries real weight and presence.</p><ul><li>Full character skeletal rigging</li><li>Facial rigs with blend shapes</li><li>Biped and quadruped rigs</li><li>Mechanical and prop rigging</li></ul>"
+        },
+        {
+          "title": "3D Modeling",
+          "html": "<p>Human figures, animals, products and environments, built to your visual spec from stylised to photoreal.</p><ul><li>Characters, bipeds and quadrupeds</li><li>Mechanical and product models</li><li>Environment and set design</li><li>Texturing, shading and UV mapping</li></ul>"
+        }
+      ],
+      "eyebrow": "What we produce"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Studio expertise. Indie speed.",
+      "html": "<div><section><div><div><div>Why Magic Motion Studio</div><h2>Studio expertise. <span>Indie speed.</span></h2><p>The discipline of a large-studio pipeline on every project, with the responsiveness and accountability of a focused, dedicated team.</p></div><div><div><div><svg><path></path><circle></circle><path></path></svg></div><h3>Dedicated technical director</h3><p>Every project gets a Technical Director and Project Manager overseeing the team from script through final render.</p></div><div><div><svg><circle></circle><path></path></svg></div><h3>On time, every time</h3><p>Timelines are written into the contract and treated as commitments, not estimates.</p></div><div><div><svg><path></path></svg></div><h3>End-to-end in-house</h3><p>Modelling, rigging, animation, lighting, rendering and compositing all happen internally. Nothing is handed to a subcontractor.</p></div><div><div><svg><rect width=\"18\" height=\"11\"></rect><path></path></svg></div><h3>Full file ownership</h3><p>Rendered files plus models, rigs and scene files transfer to you on final payment. No licensing fees, ever.</p></div></div><div><div>Where our 3D animation services get used</div><div><div><div>Kids and family media</div><div>Children's series, educational content and character-led properties, with rigs built to carry a full season.</div></div><div><div>Food and beverage</div><div>Product hero shots, brand characters and appetite appeal a camera cannot always capture.</div></div><div><div>Entertainment and IP</div><div>Pilots, trailers, proof-of-concept sequences and recurring characters for studios and creators.</div></div><div><div>Games and interactive</div><div>Cinematics, character tests and Unreal Engine sequences that need to run rather than render.</div></div><div><div>Consumer products</div><div>Launch films and trade show loops where the object needs to be seen turning, opening and working.</div></div><div><div>Technology and SaaS</div><div>Usually better served by <a href=\"/saas-explainer-video/\">2D SaaS explainers</a>, but 3D earns its place for hardware or a mascot.</div></div></div></div><div><div><div>Your happiness, our guarantee.</div><p>We review at every stage of production and will not finalise the video until every detail meets your approval.</p></div><a href=\"/contact/\">Start a Project <svg><path></path></svg></a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Dedicated technical director",
+          "html": "<p>Every project gets a Technical Director and Project Manager overseeing the team from script through final render.</p>"
+        },
+        {
+          "title": "On time, every time",
+          "html": "<p>Timelines are written into the contract and treated as commitments, not estimates.</p>"
+        },
+        {
+          "title": "End-to-end in-house",
+          "html": "<p>Modelling, rigging, animation, lighting, rendering and compositing all happen internally. Nothing is handed to a subcontractor.</p>"
+        },
+        {
+          "title": "Full file ownership",
+          "html": "<p>Rendered files plus models, rigs and scene files transfer to you on final payment. No licensing fees, ever.</p>"
+        }
+      ],
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "prose",
+      "heading": "3D character animation that performs, not just moves.",
+      "html": "<div><section><div><div><div>Our core discipline</div><h2>3D character animation that <span>performs</span>, not just moves.</h2></div><div><div><p>Most 3D animation that falls flat fails at the same point. The model is clean, the lighting is competent, and the character still moves like a mannequin on rails. The difference is in weight, anticipation and the small overlapping motions that happen a few frames after the main action.</p><p>That is what our 3D character animation work focuses on. The SYYX sequence on our reel is rigged human characters moving through an interior, where believability depends on how the body carries itself. The kids and family pieces are the opposite problem: stylised animals where the performance has to run broader and read in a fraction of a second.</p><p>Both come from the same in-house team that produces our <a href=\"/2d-animation-studio/\">2D animation</a> and <a href=\"/anime-animation-studio/\">anime animation</a>. Character craft transfers across formats. The software changes, the principles do not.</p><p><strong>Already have a character?</strong> We can rig and animate your existing model, which removes the modelling stage. We review the mesh first, because models built for still renders often need rework before they deform cleanly.</p></div><div><div><div>01</div><div><div>Design and modelling</div><div>Turnaround sheets, then the mesh built with animation-ready topology.</div></div></div><div><div>02</div><div><div>Rigging and skinning</div><div>Skeleton, controls and deformation tested through extreme poses before animation starts.</div></div></div><div><div>03</div><div><div>Blocking</div><div>Key poses and timing approved before anything is polished, so changes stay cheap.</div></div></div><div><div>04</div><div><div>Performance pass</div><div>Spacing, arcs, overlap and settle. This is where a character stops looking rigged.</div></div></div><div><div>05</div><div><div>Facial and lip sync</div><div>Phoneme shapes matched to the recorded voiceover, then expression layered on top.</div></div></div></div></div></div></section></div>",
+      "eyebrow": "Our core discipline"
+    },
+    {
+      "kind": "prose",
+      "heading": "3D explainer video for products you need to show, not describe.",
+      "html": "<div><section><div><div><div>When dimension is the argument</div><h2><span>3D explainer video</span> for products you need to show, not describe.</h2><p>Most explainer video should be 2D. It is faster, cheaper and stylistically broader. But when the physical form of a product carries the message, a 3D explainer video does something flat illustration cannot.</p></div><div><div><p>A 3D explainer video lets a camera move around an object, cut inside it, and show a mechanism working. For hardware, packaging, devices and anything with moving parts, that is the difference between a viewer understanding the product and merely being told about it.</p><p>Done well, the product is the hero, a brand character gives it personality, and the camera does work that a 2D version would have to explain in words.</p><p>If your product is software or a service, we will almost always steer you to <a href=\"/explainer-video-production/\">2D explainer video production</a> instead, because 3D adds cost without adding clarity.</p></div><div><div><div>Choose 3D explainer video when</div><div>The product has physical form that matters. There are internal mechanisms to reveal. You need hero renders you can reuse as stills. The asset will be reused across many campaigns, so the modelling cost amortises.</div></div><div><div>Choose 2D instead when</div><div>You are explaining a concept, a workflow or a piece of software. Budget or timeline is tight. The brand voice is illustrative rather than photoreal. Most explainer briefs land here.</div></div></div></div></div></section></div>",
+      "eyebrow": "When dimension is the argument"
+    },
+    {
+      "kind": "prose",
+      "heading": "Should your project be 2D or 3D?",
+      "html": "<div><section><div><div><div>An honest comparison</div><h2>Should your project be <span>2D or 3D?</span></h2><p>We produce both, so we have no reason to push you toward the more expensive one. Here is how the two formats differ, and when 3D animation earns its cost.</p></div><div><div><div>Factor</div><div>2D animation</div><div>3D animation</div></div><div><div>Production cost</div><div><span>2D</span>Lower. Artwork is drawn once and animated flat.</div><div><span>3D</span>Higher. Models, rigs, textures and render time are built before a frame moves.</div></div><div><div>Timeline</div><div><span>2D</span>Faster across almost every brief.</div><div><span>3D</span>Longer. Rigging and rendering are time-intensive and hard to compress.</div></div><div><div>Camera movement</div><div><span>2D</span>Simulated with parallax and scale.</div><div><span>3D</span>Real. The camera moves through an actual space and can be re-shot without redrawing.</div></div><div><div>Reusing assets</div><div><span>2D</span>Limited. New angles usually mean new artwork.</div><div><span>3D</span>Strong. Once rigged, a character can be posed and re-lit indefinitely.</div></div><div><div>Stylistic range</div><div><span>2D</span>Very broad. Flat, hand-drawn, cut-out, anime.</div><div><span>3D</span>Narrower, though stylised 3D has closed much of that gap.</div></div><div><div>Physical products</div><div><span>2D</span>Workable but abstracted.</div><div><span>3D</span>The clear winner. Form, material and mechanism all read correctly.</div></div><div><div>Series economics</div><div><span>2D</span>Each episode costs roughly the same.</div><div><span>3D</span>First episode is expensive, later ones far cheaper once assets exist.</div></div></div><p>The short version: if you are explaining a concept, start with <a href=\"/2d-animation-studio/\">2D animation</a>. If the thing you are selling has physical form, or you plan a library of content around recurring characters, 3D animation pays for itself over time.</p></div></section></div>",
+      "eyebrow": "An honest comparison"
+    },
+    {
+      "kind": "prose",
+      "heading": "The complete 3D pipeline, stage by stage.",
+      "html": "<div><section><div><div><div>How 3D animation gets made</div><h2>The complete <span>3D pipeline</span>, stage by stage.</h2><p>3D animation is not one job, it is eight. Knowing where your project sits in the pipeline is also how you understand a quote, because cost concentrates in modelling, rigging and rendering rather than in the animation itself.</p></div><div><div><div>01</div><div>Pre-production</div><div>Concept and script</div><p>Audience, message and the one action the animation has to drive. Script and style direction approved before any asset is built.</p></div><div><div>02</div><div>Pre-production</div><div>Storyboarding</div><p>Scene-by-scene boards covering camera angles, character positions and pacing. You approve before 3D work begins.</p></div><div><div>03</div><div>Production</div><div>Character and environment design</div><p>Turnaround sheets and style frames for characters, props and sets, matched to your visual brief.</p></div><div><div>04</div><div>Production</div><div>3D modelling</div><p>Characters, props and environments built in Blender, Maya, Cinema 4D or 3ds Max, with topology made for deformation.</p></div><div><div>05</div><div>Production</div><div>Texturing and look dev</div><p>Surfaces authored in Substance Painter and tested under final lighting, so materials hold up in the render.</p></div><div><div>06</div><div>Production</div><div>Rigging and animation</div><p>Skeletal and facial rigs stress-tested, then blocking and a full performance pass with weight, inertia and follow-through.</p></div><div><div>07</div><div>Post-production</div><div>Lighting and rendering</div><p>Lighting designed per shot, rendered through Cycles, Eevee, Redshift or Octane depending on the look and schedule.</p></div><div><div>08</div><div>Post-production</div><div>Compositing and delivery</div><p>Passes assembled and graded in After Effects, sound design and mix, then delivery in every format you need.</p></div></div></div></section></div>",
+      "eyebrow": "How 3D animation gets made"
+    },
+    {
+      "kind": "prose",
+      "heading": "The 3D animation stack we actually run.",
+      "html": "<div><section><div><div><div>Production tools</div><h2>The <span>3D animation</span> stack we actually run.</h2><p>Grouped by what each tool does in the pipeline rather than a wall of logos. Every one is used by the in-house team on real projects.</p></div><div><div><div>Modelling and animation</div><div>Blender <span>·</span> Maya <span>·</span> Cinema 4D <span>·</span> 3ds Max</div><div>Blender for most character and environment work, Maya where a client pipeline demands it, Cinema 4D for motion-led pieces, 3ds Max for hard-surface and architectural assets.</div></div><div><div>Rendering</div><div>Cycles <span>·</span> Eevee <span>·</span> Redshift <span>·</span> Octane</div><div>Cycles for physically accurate light, Eevee when speed matters more, Redshift and Octane for GPU-heavy shots where render time would otherwise dictate the schedule.</div></div><div><div>Texturing and look dev</div><div>Substance Painter</div><div>Surfacing authored properly rather than bolted on. Materials are built to respond to the actual lighting of the shot.</div></div><div><div>Realtime</div><div>Unreal Engine</div><div>Used where a sequence benefits from realtime iteration, or where the client wants an interactive deliverable alongside the rendered film.</div></div><div><div>Compositing and grade</div><div>After Effects</div><div>Render passes assembled, depth and atmosphere added, colour graded. The stage that makes a correct render look finished.</div></div><div><div>Already have models?</div><div>Bring your own assets</div><div>Send us your existing models or CAD files. We check the topology, then rig and animate them, which removes the most expensive stage of the build.</div></div></div></div></section></div>",
+      "eyebrow": "Production tools"
+    },
+    {
+      "kind": "prose",
+      "heading": "What drives the cost of 3D animation.",
+      "html": "<div><section><div><div><div>What a quote is made of</div><h2>What drives the cost of <span>3D animation</span>.</h2><p>3D animation is priced on complexity, not runtime. A thirty-second piece with four rigged characters costs considerably more than ninety seconds of one character on a simple set. These are the variables that move a quote.</p></div><div><div><div>Character count</div><div>Every character needs modelling, rigging and a performance pass. Going from one character to three is closer to tripling the character budget than adding a third.</div></div><div><div>Rig complexity</div><div>A stylised animal with simple deformation is a different build from a human face with full facial controls and corrective shapes.</div></div><div><div>Environment detail</div><div>A single interior set costs far less than four exteriors with foliage, atmosphere and set dressing built from scratch.</div></div><div><div>Existing assets</div><div>If you already own models, rigging and animating them removes the most expensive stage. Topology is checked first.</div></div><div><div>Render weight</div><div>Lighting, resolution, motion blur and effects all drive render time, and render time is machine hours.</div></div><div><div>Reuse across a series</div><div>The first episode carries the asset build. Later episodes reuse rigs and sets and cost a fraction of it.</div></div></div><div><p>Because those variables swing so widely, we quote every 3D project individually and send it <strong>within 24 hours</strong> of your brief. For a sense of published pricing, compare our <a href=\"/explainer-video-pricing/\">explainer video pricing</a>.</p><a href=\"/contact/\">Get a 3D Quote <svg><path></path></svg></a></div></div></section></div>",
+      "eyebrow": "What a quote is made of"
+    },
+    {
+      "kind": "faq",
+      "heading": "3D animation FAQs.",
+      "html": "<div><section><div><div><div>Questions answered</div><h2><span>3D animation</span> FAQs.</h2><p>Still unsure? Send us the brief and we will answer with a real quote within 24 hours.</p><a href=\"/contact/\">Ask us directly</a></div><div><div><button type=\"button\"><span>What does a 3D animation studio actually do?</span><i><svg><path></path></svg></i></button><div>A 3D animation studio builds every element of a shot in three-dimensional space. Models are sculpted, surfaces are textured, characters are rigged with a digital skeleton, cameras and lights are placed, and the result is rendered frame by frame. Unlike 2D animation, where artwork is drawn flat, a 3D scene can be re-lit, re-shot from a new camera angle or extended without redrawing anything.</div></div><div><button type=\"button\"><span>How much do 3D animation services cost?</span><i><svg><path></path></svg></i></button><div>3D animation cost depends on complexity rather than runtime. The main drivers are how many characters need rigging, how detailed the environments are, whether assets already exist or must be built from scratch, and how heavy the final render is. A stylised single-character piece sits far below a multi-character scene with complex lighting. We quote every 3D animation project individually after reviewing the brief.</div></div><div><button type=\"button\"><span>What software do you use for 3D animation?</span><i><svg><path></path></svg></i></button><div>Modelling and animation in Blender, Maya, Cinema 4D and 3ds Max. Rendering through Cycles, Eevee, Redshift and Octane depending on the look and the deadline. Texturing and look development in Substance Painter. Realtime sequences in Unreal Engine. Final compositing and colour grade in After Effects.</div></div><div><button type=\"button\"><span>Is 3D animation better than 2D animation?</span><i><svg><path></path></svg></i></button><div>Neither is better, they solve different problems. 3D animation wins when you need physical believability, camera movement through a space, or assets you will reuse across many pieces. 2D animation wins on speed, cost and stylistic range, and remains the stronger choice for most explainer and marketing video. We produce both and will recommend whichever suits the brief.</div></div><div><button type=\"button\"><span>Can you produce 3D character animation?</span><i><svg><path></path></svg></i></button><div>Yes. 3D character animation is the core of our 3D work. Our reel includes rigged human characters in a sci-fi environment for SYYX, and stylised animal characters for kids and family content. Character work covers design, modelling, rigging, skinning, lip sync and performance animation.</div></div><div><button type=\"button\"><span>Do you make 3D explainer videos?</span><i><svg><path></path></svg></i></button><div>Yes. A 3D explainer video uses dimensional characters, environments and camera movement to explain a product or service. It suits products where physical form matters, or brands that want a mascot with real presence.</div></div><div><button type=\"button\"><span>What is CGI animation and is it the same as 3D animation?</span><i><svg><path></path></svg></i></button><div>CGI stands for computer-generated imagery, and in practice the terms overlap almost completely. CGI animation is the broader label, covering any imagery produced on a computer including visual effects composited into live footage. 3D animation describes work built and rendered in three-dimensional space. Most studios, including ours, use the terms interchangeably when talking to clients.</div></div><div><button type=\"button\"><span>Do you produce 3D animation for kids and family content?</span><i><svg><path></path></svg></i></button><div>Yes, and it is one of our strongest areas. Several pieces on our 3D reel are kids and family content featuring stylised animal characters in detailed natural environments. Children's 3D animation has its own demands around readable silhouettes, exaggerated performance and colour, which is different work from corporate 3D.</div></div><div><button type=\"button\"><span>Can you animate an existing 3D model or character?</span><i><svg><path></path></svg></i></button><div>Yes. If you already have models, we can rig and animate them, which removes the modelling stage and reduces the quote. We will review the mesh topology first, because models built for static renders often need rework before they will deform correctly in animation.</div></div><div><button type=\"button\"><span>Do I own the 3D animation and the source files?</span><i><svg><path></path></svg></i></button><div>Full commercial rights transfer to you on final delivery and payment. Project source files, including models, rigs and scene files, are available so your animation can be extended or re-rendered later without rebuilding the asset.</div></div><div><button type=\"button\"><span>Is your 3D animation produced in-house?</span><i><svg><path></path></svg></i></button><div>Yes. 3D animation is produced in-house by our own team, the same studio that produces our 2D animation and anime work. Modelling, rigging, animation, lighting, rendering and compositing all happen internally rather than being passed to subcontractors.</div></div></div></div></section></div>",
+      "eyebrow": "Questions answered"
+    },
+    {
+      "kind": "prose",
+      "heading": "Have a cool project? Let's build it in 3D.",
+      "html": "<div><section><div><h2>Have a cool project? <span>Let's build it in 3D.</span></h2><p>Send us the concept, the character count and where the finished piece is going. You will get a real quote rather than a range, within 24 hours.</p><div><a href=\"/contact/\">Start Your 3D Project <svg><path></path></svg></a><a href=\"https://calendly.com/masoodusman04/30min\" target=\"_blank\" rel=\"noopener\">Book a Free Call</a></div><div><span>1,000+ videos delivered</span><span>In-house 3D team</span><span>Full commercial rights</span><span>Source files included</span></div></div></section></div>"
+    }
+  ],
+  "date": "2024-03-26T11:26:56Z",
+  "modified": "2026-10-24T09:47:00Z",
+  "author": "2",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "3d animation"
+  }
+}

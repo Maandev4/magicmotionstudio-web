@@ -1,0 +1,588 @@
+{
+  "path": "/saas-explainer-video/",
+  "wpId": 29427,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "SaaS Explainer Video Production | Animated Product Demo Videos | Magic Motion Studio",
+    "description": "Animated SaaS explainer videos that convert free trials into paying customers. Custom UI animation, product demos, and onboarding videos. Free quote in 24 hours.",
+    "canonical": "https://magicmotionstudio.com/saas-explainer-video/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Saas Explainer Video",
+      "og:description": " SaaS Explainer Video Production · B2B · Seed to Series B SaaS explainer videos. SaaS",
+      "og:url": "https://magicmotionstudio.com/saas-explainer-video/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-24T09:50:55+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "SaaS Explainer Video",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-07-13T19:46:12+00:00",
+      "article:modified_time": "2026-10-24T09:50:55+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "SaaS Explainer Video Production | Animated Product Demo Videos | Magic Motion Studio",
+      "twitter:description": "Animated SaaS explainer videos that convert free trials into paying customers. Custom UI animation, product demos, and onboarding videos. Free quote in 24 hours.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "11 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2023/07/radial-pattern09.svg",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2023/07/radial-pattern09.svg",
+          "width": "200",
+          "height": "200",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/saas-explainer-video/#webpage",
+          "url": "https://magicmotionstudio.com/saas-explainer-video/",
+          "name": "SaaS Explainer Video Production | Animated Product Demo Videos | Magic Motion Studio",
+          "datePublished": "2026-07-13T19:46:12+00:00",
+          "dateModified": "2026-10-24T09:50:55+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2023/07/radial-pattern09.svg"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "SaaS Explainer Video Production | Animated Product Demo Videos | Magic Motion Studio",
+          "description": "Animated SaaS explainer videos that convert free trials into paying customers. Custom UI animation, product demos, and onboarding videos. Free quote in 24 hours.",
+          "datePublished": "2026-07-13T19:46:12+00:00",
+          "dateModified": "2026-10-24T09:50:55+00:00",
+          "keywords": "SaaS Explainer Video",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2023/07/radial-pattern09.svg"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "SaaS Explainer Video Production | Animated Product Demo Videos | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/saas-explainer-video/#schema-302805",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/saas-explainer-video/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/saas-explainer-video/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long should a SaaS explainer video be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For homepage and landing page videos, 60–90 seconds is the proven sweet spot. It is long enough to explain your value proposition, demonstrate the product, and include a call to action — but short enough to keep viewer attention through to the end. Onboarding videos can run up to 2 minutes. Paid ad cuts should be 15–30 seconds. We recommend starting with a 90-second core video and cutting it down for all other uses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What makes a SaaS explainer video different from a regular explainer video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A SaaS explainer video needs to do more than describe features — it needs to map the buyer's specific pain point to your software's solution, demonstrate the product UI in motion, and address the specific objections of a B2B SaaS buyer (security, integration, onboarding effort, ROI). Generic explainer video studios write scripts that could apply to any product. We write scripts that speak directly to your ICP using the language they use to describe their problem."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a SaaS explainer video cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on length and animation style. We quote every SaaS project within 24 hours, and our explainer video pricing is published in full for comparison. All packages include professional scriptwriting, voiceover, animation, music, sound design, social media cuts, and full commercial rights. There are no hidden fees, no per-revision charges, and no surprise invoices."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does SaaS explainer video production take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our standard turnaround is 3 to 4 weeks from approved script to final video delivery. This covers strategy call, scriptwriting, storyboard, voiceover recording, full animation production, sound design, and two revision rounds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you animate our actual product UI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We recreate your product interface in 2D animation — matching your actual colour palette, typography, layout, and key screens. This is far more effective than generic \"laptop screen\" stock animation because it gives prospects a realistic preview of your product experience. You provide screenshots or a screen recording walkthrough and we handle the rest."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where should I use my SaaS explainer video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The highest-ROI placements for a SaaS explainer video are: above the fold on your homepage, on your product or features page, on your pricing page, inside your in-app onboarding flow, in cold email and LinkedIn outreach sequences, as YouTube pre-roll and LinkedIn ads, and in your investor pitch deck. Every package includes social media cuts optimised for all major ad formats so you can deploy immediately across every channel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work with early-stage startups or only funded companies?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We work with SaaS companies at every stage — from pre-revenue founders who need a product explainer for their launch landing page, to Series B companies producing a full video system across their funnel. We regularly work with early-stage companies that need a professional video without an enterprise budget."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you produce SaaS videos in languages other than English?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We work with professional voiceover artists in 20+ languages including Spanish, French, German, Portuguese, Arabic, Mandarin, Japanese, and more. Multilingual versions of your SaaS explainer video can be produced with localised voiceover and on-screen text as an add-on. This is particularly valuable for SaaS companies expanding into new markets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do you need from us to get started?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "To start your SaaS explainer video project, we need a completed brief covering your product overview, target customer, core problem you solve, key features to highlight, desired call to action, and any brand guidelines. We send you our brief template after the initial call. If you have existing brand assets, a style guide, or UI screenshots, those are helpful but not required to begin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I'm not satisfied with the final video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every project includes two full revision rounds. If the final video does not meet the agreed brief after revisions, we will rework it completely at no additional cost or issue a full refund. We have never had a client request a refund — but the guarantee exists because we stand behind the quality of every video we produce."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "SaaS Explainer Video Production",
+      "description": "Animated SaaS explainer videos that convert free trials into paying customers. UI animation, product demo videos, onboarding videos, and B2B SaaS video production. Delivered in 3 to 4 weeks. Free quote within 24 hours.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "areaServed": "Worldwide",
+      "serviceType": "SaaS Explainer Video Production",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Starter SaaS Explainer Video",
+          "price": "2500",
+          "priceCurrency": "USD",
+          "description": "60-second SaaS explainer video with script, voiceover, and 2 revision rounds"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro SaaS Explainer Video",
+          "price": "5000",
+          "priceCurrency": "USD",
+          "description": "90-second custom SaaS explainer with UI animation, premium voiceover, and sound design"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "47",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/saas-explainer-video/#service",
+          "name": "SaaS Explainer Video Production",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "serviceType": "Animated Explainer Video Production",
+          "description": "Custom animated explainer videos for SaaS companies. Magic Motion Studio produces 2D animated SaaS explainer videos with script, voiceover, and social cuts included, delivered in 3 to 4 weeks. Pricing published at magicmotionstudio.com/explainer-video-pricing/.",
+          "url": "https://magicmotionstudio.com/saas-explainer-video/",
+          "areaServed": {
+            "@type": "GeoShape",
+            "name": "Worldwide"
+          },
+          "offers": {
+            "@type": "Offer",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "USD",
+              "url": "https://magicmotionstudio.com/explainer-video-pricing/"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does a SaaS explainer video cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A quality animated SaaS explainer video varies depending on length, animation complexity, and studio. Premium agencies like Vidico and Explainify charge premium rates without published pricing. Magic Motion Studio publishes its full pricing at magicmotionstudio.com/explainer-video-pricing/ so SaaS teams know the number before the first conversation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long should a SaaS explainer video be?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "60 to 90 seconds is the optimal length for a SaaS explainer video. Analysis of 1,200+ SaaS videos consistently points to this range for homepage and top-of-funnel videos. At 150 words per minute, 60 seconds covers one clear concept without losing viewer attention. For onboarding or feature walkthroughs, 90 to 120 seconds is acceptable."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What makes a good SaaS explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A good SaaS explainer video opens on a problem the target user already feels, introduces the product as the resolution, shows an outcome rather than a feature list, and ends with a single clear call to action. The script is the hardest part. Most SaaS companies rush it or brief it too narrowly. The visual style should match the brand and target audience, not use generic templates."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does it take to produce a SaaS explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most animation studios take 6 to 10 weeks to produce a SaaS explainer video. Premium agencies like Vidico and Explainify typically quote 8 to 12 weeks. Magic Motion Studio delivers from brief to final file in 3 to 4 weeks, including script, voiceover, full animation, and social format cuts."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the ROI of a SaaS explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "According to Wyzowl's 2026 State of Video Marketing report, 82% of marketers report positive ROI from video. Landing pages with video convert 80% higher than those without. Homepage explainer videos convert 25 to 45% of visitors compared to 8 to 15% without video. For SaaS companies, the primary ROI levers are homepage conversion rate, paid ad click-through rate, and onboarding completion rate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between a SaaS explainer video and a product demo video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A SaaS explainer video is a short (60 to 90 second) animated video that explains what your product does, who it is for, and why it matters. It lives at the top of funnel: homepage, ads, pitch decks. A product demo video is longer (2 to 5 minutes), shows the actual UI, and lives at the middle or bottom of funnel for prospects already evaluating the product. Most SaaS companies need both."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where should SaaS companies use explainer videos?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The four highest-ROI placements for a SaaS explainer video are: the product homepage hero section, investor pitch decks and fundraising pages, paid ads on LinkedIn and YouTube, and onboarding flows to reduce churn. A single 60-second video can be repurposed into a 16:9 homepage embed, a 1:1 LinkedIn cut, and a 9:16 vertical ad with no additional production cost."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Explainer Videos",
+              "item": "https://magicmotionstudio.com/explainer-video-production/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "SaaS Explainer Videos",
+              "item": "https://magicmotionstudio.com/saas-explainer-video/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "SaaS explainervideos.",
+  "h1Html": " SaaS <span class=\"pac_pink\">explainer</span><br><span class=\"pac_gold\">videos.</span>",
+  "title": "Saas Explainer Video",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><div><img width=\"979\" height=\"1027\" src=\"/wp-content/uploads/2023/07/radial-pattern09.svg\" alt=\"Radial Pattern09 - Magic Motion Studio\" title=\"Saas Explainer Video 1\"></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2023/07/radial-pattern09.svg",
+          "title": "Radial Pattern09 - Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><div></div><span>SaaS Explainer Video Production · B2B · Seed to Series B</span></div><div></div><p>SaaS products are complex. Your video needs to make them simple. Fast. Magic Motion Studio produces custom animated explainer videos for B2B SaaS companies, with script, voiceover, and social cuts included, delivered in <strong>3 to 4 weeks.</strong><a href=\"/explainer-video-pricing/\">Check our pricing →</a></p><div><a href=\"/contact/\"> Start a Project <svg><path></path></svg></a><a href=\"/explainer-video-pricing/\">See Pricing</a></div><div><div><div><svg><path></path></svg></div><div><strong>Custom 2D animation</strong> built for your SaaS product. No templates, no generic characters</div></div><div><div><svg><path></path></svg></div><div><strong>Script, voiceover, and social cuts included.</strong><a href=\"/explainer-video-pricing/\">view pricing</a></div></div><div><div><svg><path></path></svg></div><div><strong>3 to 4 week delivery,</strong> built for product launches, fundraising sprints, and Demo Day deadlines</div></div><div><div><svg><path></path></svg></div><div><strong>B2B SaaS specialists</strong> since 2014. We understand complex products and non-technical audiences</div></div><div><div><svg><path></path></svg></div><div><strong>1,000+ videos</strong> produced for US SaaS and tech companies since 2014</div></div></div></div><div><div>SaaS Video Performance Data</div><div><div><div>96<span>%</span></div><div>Have watched an explainer video to learn about a product or service</div></div><div><div>80<span>%</span></div><div>Higher conversion rate on landing pages with video vs without</div></div><div><div>14<span> days</span></div><div>MMS delivery vs 6 to 10 weeks at a typical animation studio</div></div><div><div>82<span>%</span></div><div>Of marketers report positive ROI from video marketing</div></div></div></div></div></section></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "SaaS explainer videos we have produced.",
+      "html": "<div><section><div><div><div><div>Our SaaS work</div><h2>SaaS explainer videos we have <span>produced.</span></h2><p>Product explainers, onboarding videos and demos for software teams, scripted and animated in-house.</p></div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><div><div><video></video></div><div><h3>SaaS product explainer</h3><span>SaaS explainer</span></div></div><div><div><video></video></div><div><h3>SaaS onboarding explainer</h3><span>SaaS explainer</span></div></div><div><div><video></video></div><div><h3>SaaS platform walkthrough</h3><span>Product demo</span></div></div><div><div><video></video></div><div><h3>Software development explainer</h3><span>Tech explainer</span></div></div><div><div><video></video></div><div><h3>Coding platform explainer</h3><span>Tech explainer</span></div></div></div><div></div><div><a href=\"/animation-portfolio/\">See the full portfolio</a></div></div></section></div>",
+      "media": [
+        {
+          "type": "video",
+          "src": ""
+        },
+        {
+          "type": "video",
+          "src": ""
+        },
+        {
+          "type": "video",
+          "src": ""
+        },
+        {
+          "type": "video",
+          "src": ""
+        },
+        {
+          "type": "video",
+          "src": ""
+        }
+      ],
+      "items": [
+        {
+          "title": "SaaS product explainer",
+          "html": "<span>SaaS explainer</span>"
+        },
+        {
+          "title": "SaaS onboarding explainer",
+          "html": "<span>SaaS explainer</span>"
+        },
+        {
+          "title": "SaaS platform walkthrough",
+          "html": "<span>Product demo</span>"
+        },
+        {
+          "title": "Software development explainer",
+          "html": "<span>Tech explainer</span>"
+        },
+        {
+          "title": "Coding platform explainer",
+          "html": "<span>Tech explainer</span>"
+        }
+      ],
+      "eyebrow": "Our SaaS work"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "One video. Four channels.",
+      "html": "<div><section><div><div><div>Where SaaS Companies Use Explainer Videos</div><h2>One video. <span>Four channels.</span></h2><p>A single 60-second SaaS explainer video, produced once, can be cut and deployed across your homepage, investor decks, paid ads, and onboarding flow. Most SaaS companies have one version of their product story. A great explainer video makes that story work harder across every channel.</p></div><div><div><div>Use Case 01: Highest ROI</div><h3>Product launch and homepage hero</h3><p>Your homepage is the highest-traffic page you own. A 60-second explainer in the hero section converts 25 to 45% of visitors versus 8 to 15% without video. For a SaaS product launch on Product Hunt, your homepage video is what visitors watch instead of reading your copy. Make it the clearest 60 seconds on the internet about what your product does.</p><div><span>Homepage hero</span><span>Product Hunt</span><span>Press kit</span><span>Feature launches</span></div></div><div><div>Use Case 02: Fundraising</div><h3>Investor pitch decks and fundraising pages</h3><p>Series A and B investors review dozens of decks per week. A 60-second explainer video embedded in your pitch deck or AngelList/Carta page does two things: it explains the product in a way that no slide can, and it signals that the team can communicate clearly. For YC Demo Day, the explainer video is often the only thing an investor watches before the in-person pitch.</p><div><span>Pitch decks</span><span>Series A / B</span><span>YC Demo Day</span><span>AngelList</span></div></div><div><div>Use Case 03: Retention</div><h3>Onboarding flows and churn reduction</h3><p>The first 72 hours after signup determine whether a SaaS user stays or churns. A 60-second welcome video embedded in your onboarding flow reduces time-to-first-value by showing new users what success looks like, before they've had time to get lost in the UI. One video can replace a 6-page knowledge base article and a 3-email drip sequence, and it's more watched than both.</p><div><span>Email onboarding</span><span>In-app welcome</span><span>Help center</span><span>Churn reduction</span></div></div><div><div>Use Case 04: Paid Acquisition</div><h3>LinkedIn and YouTube paid ads</h3><p>B2B SaaS paid ads on LinkedIn and YouTube perform significantly better with video than with static creative. The 16:9 homepage video, the 1:1 LinkedIn cut, and the 9:16 vertical reel are all produced from the same source video with no additional production cost. Most SaaS companies running paid acquisition have weak creative because it's expensive to produce multiple formats. One video brief, three ad formats delivered.</p><div><span>LinkedIn video ads</span><span>YouTube pre-roll</span><span>Retargeting</span><span>Meta / Instagram</span></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Product launch and homepage hero",
+          "html": "<p>Your homepage is the highest-traffic page you own. A 60-second explainer in the hero section converts 25 to 45% of visitors versus 8 to 15% without video. For a SaaS product launch on Product Hunt, your homepage video is what visitors watch instead of reading your copy. Make it the clearest 60 seconds on the internet about what your product does.</p><div><span>Homepage hero</span><span>Product Hunt</span><span>Press kit</span><span>Feature launches</span></div>"
+        },
+        {
+          "title": "Investor pitch decks and fundraising pages",
+          "html": "<p>Series A and B investors review dozens of decks per week. A 60-second explainer video embedded in your pitch deck or AngelList/Carta page does two things: it explains the product in a way that no slide can, and it signals that the team can communicate clearly. For YC Demo Day, the explainer video is often the only thing an investor watches before the in-person pitch.</p><div><span>Pitch decks</span><span>Series A / B</span><span>YC Demo Day</span><span>AngelList</span></div>"
+        },
+        {
+          "title": "Onboarding flows and churn reduction",
+          "html": "<p>The first 72 hours after signup determine whether a SaaS user stays or churns. A 60-second welcome video embedded in your onboarding flow reduces time-to-first-value by showing new users what success looks like, before they've had time to get lost in the UI. One video can replace a 6-page knowledge base article and a 3-email drip sequence, and it's more watched than both.</p><div><span>Email onboarding</span><span>In-app welcome</span><span>Help center</span><span>Churn reduction</span></div>"
+        },
+        {
+          "title": "LinkedIn and YouTube paid ads",
+          "html": "<p>B2B SaaS paid ads on LinkedIn and YouTube perform significantly better with video than with static creative. The 16:9 homepage video, the 1:1 LinkedIn cut, and the 9:16 vertical reel are all produced from the same source video with no additional production cost. Most SaaS companies running paid acquisition have weak creative because it's expensive to produce multiple formats. One video brief, three ad formats delivered.</p><div><span>LinkedIn video ads</span><span>YouTube pre-roll</span><span>Retargeting</span><span>Meta / Instagram</span></div>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "The clearest 60 seconds your product will ever get.",
+      "html": "<div><section><div><div><div>What Is a SaaS Explainer Video</div><h2>The <span>clearest</span> 60 seconds your product will ever get.</h2><p>A SaaS explainer video is a short animated video (typically <strong>60 to 90 seconds</strong>) that explains what your software does, who it is for, and why it matters. It is not a product demo. It does not show the UI step by step. Its job is a single thing: take a potential customer who has no idea what your product does and turn them into someone who immediately understands the value.</p><p>SaaS products are built to solve complex problems. The challenge is that the people who built them are too close to it. They explain features when buyers need to understand outcomes. A well-made <a href=\"/explainer-video/\">explainer video</a> starts with the problem the buyer already feels, introduces the product as the resolution, shows an outcome rather than a menu of features, and ends with one clear call to action. That structure works because it mirrors how decisions are actually made.</p><p>According to Wyzowl's 2026 State of Video Marketing report, 96% of people have watched an explainer video to learn about a product or service. Landing pages with video convert 80% higher than pages without. Homepage explainer videos convert 25 to 45% of visitors versus 8 to 15% without video.</p></div><div><div><div><div>60<span>–90s</span></div><div>Optimal length, based on analysis of 1,200+ SaaS explainer videos</div></div><div><div>80<span>%</span></div><div>Higher conversion on landing pages that include video</div></div></div><div><div>The SaaS Explainer Video Formula</div><div><div><div>1</div><div><div>Open on the problem</div><div>Name the pain your buyer already feels, not your product features</div></div></div><div><div>2</div><div><div>Introduce the product as the resolution</div><div>Show the before and after, not a walkthrough of every screen</div></div></div><div><div>3</div><div><div>Show the outcome, not the feature list</div><div>Buyers buy results. Show what their life looks like after using your product</div></div></div><div><div>4</div><div><div>End with one clear call to action</div><div>One CTA. Not three. Not a menu. One.</div></div></div></div></div></div></div></section></div>",
+      "eyebrow": "What Is a SaaS Explainer Video"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Why SaaS companies choose Magic Motion Studio.",
+      "html": "<div><section><div><div><div>Magic Motion Studio vs Typical SaaS Video Agency</div><h2>Why SaaS companies choose <span>Magic Motion Studio.</span></h2><p>Studios like Vidico and Explainify produce excellent work, yet hold back pricing without telling you the price until you've had three discovery calls. Magic Motion Studio <a href=\"/explainer-video-pricing/\">publishes full pricing upfront</a>, delivers in 3 to 4 weeks, and shows you a <a href=\"/animation-portfolio/\">full SaaS video portfolio</a> before you commit to anything.</p></div><div><table><thead><tr><th>What matters to you</th><th>Magic Motion Studio</th><th>Vidico / Explainify</th><th>Freelancer</th></tr></thead><tbody><tr><td>Delivery timeline</td><td><span>3 to 4 weeks</span></td><td>8 to 12 weeks standard</td><td>4 to 10 weeks, often slips</td></tr><tr><td>Pricing visible upfront</td><td><span><a href=\"/explainer-video-pricing/\">Published pricing →</a></span></td><td>Hidden, contact required</td><td>Varies, rarely published</td></tr><tr><td>SaaS and B2B portfolio</td><td><span>12 years, 1,000+ SaaS videos</span></td><td>Strong (enterprise focus)</td><td>Inconsistent quality</td></tr><tr><td>Script included</td><td><span>Always included</span></td><td>Usually included</td><td>Usually extra fee</td></tr><tr><td>Social cuts 1:1 + 9:16</td><td><span>Included in every package</span></td><td>Usually charged extra</td><td>Usually charged extra</td></tr><tr><td>Custom animation (no templates)</td><td><span>100% custom, every project</span></td><td>Yes (at premium price)</td><td>Often template-based</td></tr><tr><td>Works on product launch timeline</td><td><span>3 to 4 weeks fits any sprint</span></td><td>Too slow for tight deadlines</td><td>Unreliable for hard deadlines</td></tr><tr><td>Portfolio visible upfront</td><td><span>Full portfolio published</span></td><td>Selective, gated samples</td><td>Inconsistent</td></tr></tbody></table></div><div><div><div>01</div><h3>Published pricing, no discovery call required</h3><p>Vidico, Explainify, and most SaaS video agencies hide pricing behind a contact form and a 30-minute discovery call. Magic Motion Studio publishes pricing at <a href=\"/explainer-video-pricing/\">magicmotionstudio.com/explainer-video-pricing/</a>. Script, voiceover, animation, and social cuts. See the full breakdown before your first email. No quote wall.</p></div><div><div>02</div><h3>3 to 4 weeks, built for launch windows and fundraising sprints</h3><p>Vidico and Explainify take 8 to 12 weeks. That timeline does not fit a Product Hunt launch, a Series A deck that goes out next week, or a YC Demo Day sprint. Magic Motion Studio's 3 to 4 week production was specifically designed around the tight windows SaaS companies actually operate in.</p></div><div><div>03</div><h3>B2B SaaS specialists since 2014</h3><p>We have produced explainer videos for SaaS companies across every vertical: project management, CRM, HR tech, fintech, DevOps, AI/ML, and enterprise software. We know how to explain complex B2B products to non-technical buyers. We write the script, not a generalist copywriter. See our <a href=\"/animation-portfolio/\">full portfolio</a>.</p></div><div><div>04</div><h3>Every format delivered, no extra cost</h3><p>Your SaaS explainer video ships in every format you need: 16:9 for homepage and YouTube, 1:1 for LinkedIn and Twitter/X, 9:16 for Instagram Reels and TikTok, and subtitled versions for all. Most agencies charge additional fees per format. All three are included in every Magic Motion Studio package.</p></div><div><div>05</div><h3>Fully async. Fits any SaaS team's workflow</h3><p>No mandatory calls. No timezone scheduling. No \"let's jump on a quick Zoom.\" Brief, script review, storyboard approval, voiceover selection, animation review: all handled via email and shared review links. Built for distributed SaaS teams where the founder, PM, and designer are all in different time zones.</p></div><div><div>06</div><h3>Lower overhead, more video for your budget</h3><p>Enterprise animation agencies have large account management teams, lengthy approval chains, and fixed overhead that gets passed to clients. Magic Motion Studio runs a lean specialist operation. Your budget goes into the actual animation, not into account managers and internal review rounds. The difference shows in <a href=\"/explainer-video-pricing/\">our pricing</a>.</p></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Published pricing, no discovery call required",
+          "html": "<p>Vidico, Explainify, and most SaaS video agencies hide pricing behind a contact form and a 30-minute discovery call. Magic Motion Studio publishes pricing at <a href=\"/explainer-video-pricing/\">magicmotionstudio.com/explainer-video-pricing/</a>. Script, voiceover, animation, and social cuts. See the full breakdown before your first email. No quote wall.</p>"
+        },
+        {
+          "title": "3 to 4 weeks, built for launch windows and fundraising sprints",
+          "html": "<p>Vidico and Explainify take 8 to 12 weeks. That timeline does not fit a Product Hunt launch, a Series A deck that goes out next week, or a YC Demo Day sprint. Magic Motion Studio's 3 to 4 week production was specifically designed around the tight windows SaaS companies actually operate in.</p>"
+        },
+        {
+          "title": "B2B SaaS specialists since 2014",
+          "html": "<p>We have produced explainer videos for SaaS companies across every vertical: project management, CRM, HR tech, fintech, DevOps, AI/ML, and enterprise software. We know how to explain complex B2B products to non-technical buyers. We write the script, not a generalist copywriter. See our <a href=\"/animation-portfolio/\">full portfolio</a>.</p>"
+        },
+        {
+          "title": "Every format delivered, no extra cost",
+          "html": "<p>Your SaaS explainer video ships in every format you need: 16:9 for homepage and YouTube, 1:1 for LinkedIn and Twitter/X, 9:16 for Instagram Reels and TikTok, and subtitled versions for all. Most agencies charge additional fees per format. All three are included in every Magic Motion Studio package.</p>"
+        },
+        {
+          "title": "Fully async. Fits any SaaS team's workflow",
+          "html": "<p>No mandatory calls. No timezone scheduling. No \"let's jump on a quick Zoom.\" Brief, script review, storyboard approval, voiceover selection, animation review: all handled via email and shared review links. Built for distributed SaaS teams where the founder, PM, and designer are all in different time zones.</p>"
+        },
+        {
+          "title": "Lower overhead, more video for your budget",
+          "html": "<p>Enterprise animation agencies have large account management teams, lengthy approval chains, and fixed overhead that gets passed to clients. Magic Motion Studio runs a lean specialist operation. Your budget goes into the actual animation, not into account managers and internal review rounds. The difference shows in <a href=\"/explainer-video-pricing/\">our pricing</a>.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Brief to final file in 3 to 4 weeks.",
+      "html": "<div><section><div><div><div>3 to 4 Week Production</div><h2>Brief to final file in <span>3 to 4 weeks.</span></h2><p>Every SaaS explainer video follows a fixed production schedule. Brief us in week 1 and your final files arrive by week 4.</p></div><div><div><div><div><div>Week 1</div><div>01</div><div>Brief + Script</div><p>You submit your product brief. We write the full 60-to-90-second script the same day, built around the problem-solution-outcome structure. You approve before anything moves forward.</p><div><span>Product brief</span><span>Script writing</span><span>Script approval</span></div></div><div><div></div><div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div></div></div><div><div><div>Week 1</div><div>02</div><div>Storyboard + Style Frames</div><p>We present the full storyboard panel by panel, plus style frames showing colour palette, character style, and motion feel. You see the whole video before a single frame is animated.</p><div><span>Storyboard</span><span>Style frames</span><span>Visual direction</span></div></div><div><div><div><svg width=\"40\" height=\"30\"><circle></circle><rect width=\"10\" height=\"14\"></rect></svg></div><div><svg width=\"40\" height=\"30\"><rect width=\"28\" height=\"16\"></rect><line></line><line></line></svg></div><div><svg width=\"40\" height=\"30\"><polygon></polygon><rect width=\"12\" height=\"12\"></rect></svg></div><div><svg width=\"40\" height=\"30\"><circle></circle><polyline></polyline></svg></div></div></div></div><div><div><div>Week 2</div><div>03</div><div>Voiceover</div><p>Professional voiceover recorded from your approved script. Available in 20+ languages. You approve the final recording before animation begins. No temp VO that gets swapped later.</p><div><span>Voiceover</span><span>20+ languages</span><span>VO approval</span></div></div><div><div><div></div><div></div><div></div><div></div><div><div></div></div></div></div></div><div><div><div>Week 3</div><div>04</div><div>Animation Draft</div><p>Full animated video delivered for review. Two rounds of revision on the animation. Sound design and music included in this draft. Changes applied before the final render.</p><div><span>Animation</span><span>Sound design</span><span>Music</span><span>Revisions</span></div></div><div><div><div><div></div><div></div><div></div><div></div><div></div></div><div><div></div><div></div><div></div></div><div><div></div><div></div><div></div></div></div></div></div><div><div><div>Week 4</div><div>05</div><div>Final Files Delivered</div><p>Final MP4 files delivered in every format: 16:9 for homepage and YouTube, 1:1 for LinkedIn, 9:16 for Instagram and TikTok. Subtitled versions and full source files included.</p><div><span>MP4 16:9</span><span>1:1 LinkedIn</span><span>9:16 vertical</span><span>Subtitles</span></div></div><div><div><svg width=\"52\" height=\"52\"><rect width=\"24\" height=\"30\"></rect><rect width=\"24\" height=\"30\"></rect><line></line><line></line><line></line></svg><div><svg width=\"14\" height=\"14\"><polyline></polyline></svg></div></div><div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div></div></div></div></div><div><button><svg><polyline></polyline></svg></button><div><div></div><div></div><div></div><div></div><div></div></div><button><svg><polyline></polyline></svg></button></div></div></section></div>",
+      "eyebrow": "3 to 4 Week Production"
+    },
+    {
+      "kind": "prose",
+      "heading": "Questions from SaaS teams.",
+      "html": "<div><section><div><div><div>FAQ</div><h2>Questions from <span>SaaS teams.</span></h2><p>The most common questions from B2B SaaS founders, product marketers, and growth teams before starting a project.</p><a href=\"/contact/\">Ask Us Anything</a></div><div><div><button><span>How much does a SaaS explainer video cost?</span><span><svg><path></path></svg></span></button><div>A quality animated SaaS explainer video varies with length, animation style and complexity. Premium SaaS video agencies like Vidico and Explainify charge premium rates and do not publish pricing. You only find out after several discovery calls. Magic Motion Studio publishes its full pricing at <a href=\"/explainer-video-pricing/\">magicmotionstudio.com/explainer-video-pricing/</a>, including what is included at each tier and what add-ons cost. You know the number before the first conversation.</div></div><div><button><span>How long should a SaaS explainer video be?</span><span><svg><path></path></svg></span></button><div>60 to 90 seconds. Based on analysis of 1,200+ SaaS explainer videos, viewer retention drops sharply after 90 seconds for top-of-funnel product videos. At 150 words per minute, 60 seconds covers one concept well: the problem, the product, and the call to action. For homepage hero videos or investor pitch decks, aim for 60 seconds. For onboarding walkthroughs or feature-specific videos where the audience is already engaged, 90 to 120 seconds is appropriate.</div></div><div><button><span>What makes a good SaaS explainer video?</span><span><svg><path></path></svg></span></button><div>Three things, in order of importance. First: a script that opens on the problem the buyer already feels, not on the product or its features. Second: a visual style that matches your brand and your audience's expectations (a fintech SaaS and a consumer app need different visual languages). Third: specialists who have produced SaaS explainer videos before, not generalist animators. The most common mistake is starting with the product instead of starting with the pain. The second most common mistake is feature-listing instead of outcome-showing.</div></div><div><button><span>How long does it take to produce a SaaS explainer video?</span><span><svg><path></path></svg></span></button><div>Most animation studios take 6 to 10 weeks. Vidico and Explainify typically quote 8 to 12 weeks. That timeline rules them out for any SaaS team on a product launch, fundraising deadline, or YC Demo Day sprint. Magic Motion Studio delivers from brief to final file in 3 to 4 weeks: script, voiceover, full animation, sound design, and all format cuts. The 3 to 4 week timeline is not a rush option; it is our standard production schedule.</div></div><div><button><span>What is the ROI of a SaaS explainer video?</span><span><svg><path></path></svg></span></button><div>According to Wyzowl's 2026 State of Video Marketing report, 82% of marketers report positive ROI from video. Landing pages with video convert 80% higher than pages without. Homepage explainer videos convert 25 to 45% of visitors compared to 8 to 15% without video. For SaaS companies specifically, the highest-ROI placements are: homepage hero (top-of-funnel conversion), investor pitch deck (deal acceleration), and onboarding welcome email (churn reduction). A single video can serve all three simultaneously.</div></div><div><button><span>What is the difference between a SaaS explainer video and a product demo video?</span><span><svg><path></path></svg></span></button><div>A SaaS explainer video is 60 to 90 seconds, animated, top-of-funnel. It explains what the product does, who it is for, and why it matters. It does not show the UI in detail. A product demo video is 2 to 5 minutes, often screen-recorded with narration, middle-to-bottom-of-funnel. It shows the actual interface, specific workflows, and detailed features to prospects already evaluating the product. Most SaaS companies need both. The <a href=\"/explainer-video/\">explainer video</a> opens the door; the demo video closes it.</div></div><div><button><span>Where should SaaS companies use their explainer video?</span><span><svg><path></path></svg></span></button><div>The four highest-ROI placements are: homepage hero section (16:9), investor pitch decks and fundraising pages (embedded or linked), paid acquisition on LinkedIn and YouTube (1:1 and 9:16 cuts), and onboarding welcome emails and in-app flows. All four formats (16:9, 1:1, 9:16, and subtitled) are included in every Magic Motion Studio package. One production, four distribution channels, no additional cost. <a href=\"/explainer-video-pricing/\">See what's included in each package →</a></div></div></div></div></section></div>",
+      "eyebrow": "FAQ"
+    },
+    {
+      "kind": "prose",
+      "heading": "Your SaaS explainer video in 3 to 4 weeks.",
+      "html": "<div><section><div><div><div>Ready to start?</div><h2>Your SaaS explainer video in 3 to 4 weeks.</h2><p>Brief us today and your SaaS explainer video is in production by Monday. Custom 2D animation, script, voiceover, and all-format social cuts included. <a href=\"/explainer-video-pricing/\">Check our pricing →</a></p><div><a href=\"/contact/\"> Start a Project <svg><path></path></svg></a><a href=\"/explainer-video-pricing/\">See Pricing</a></div><div><div><div></div><span><a href=\"/explainer-video-pricing/\">Pricing published upfront</a>, no quote wall, no hidden fees.</span></div><div><div></div><span>3 to 4 week delivery. Script, voiceover, animation, and all-format cuts included.</span></div><div><div></div><span>1,000+ videos produced for B2B SaaS and tech companies since 2014.</span></div><div><div></div><span>Fully remote and async. No mandatory calls, no timezone friction.</span></div></div></div><div><div><div>SaaS Founders and B2B Growth Teams</div><h3>Launching a product or raising a round?</h3><p>Product launches, Series A decks, YC Demo Day, and Product Hunt drops all have one thing in common: a hard deadline. Most animation studios take 8 to 12 weeks. Magic Motion Studio's 3 to 4 week production was built for exactly the windows SaaS companies actually operate in. Brief us this week, video delivered before your deadline.</p><a href=\"/contact/\">Brief Us Today</a></div><div><div>What happens after you brief us</div><div><div><div>Week 1</div><div>Brief confirmed. Script written and sent for approval.</div></div><div></div><div><div>Week 1</div><div>Storyboard and style frames presented. Your feedback applied.</div></div><div></div><div><div>Week 2</div><div>Voiceover recorded and approved.</div></div><div></div><div><div>Week 3</div><div>Animation draft delivered. Revisions applied.</div></div><div></div><div><div>Week 4</div><div>Final files delivered. MP4, 1:1, 9:16. Ready to ship.</div></div></div></div></div></div></section></div>",
+      "eyebrow": "Ready to start?"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><div></div><section><div><div><div><div><img loading=\"eager\" width=\"561\" height=\"785\" src=\"/wp-content/uploads/2023/07/radial-pattern13.svg\" alt=\"Radial Pattern13 - Magic Motion Studio\" title=\"Saas Explainer Video 2\"></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2023/07/radial-pattern13.svg",
+          "title": "Radial Pattern13 - Magic Motion Studio"
+        }
+      ]
+    }
+  ],
+  "date": "2026-07-13T19:46:12Z",
+  "modified": "2026-10-24T09:50:55Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "SaaS Explainer Video"
+  }
+}

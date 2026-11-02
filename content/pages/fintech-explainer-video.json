@@ -1,0 +1,374 @@
+{
+  "path": "/fintech-explainer-video/",
+  "wpId": 29609,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Fintech Explainer Video | Trusted Compliance-Safe Production",
+    "description": "Fintech Explainer Video for payment platforms, crypto brands, and neobanks. Compliance-safe scripts, fixed pricing, 14-day delivery. Get in Touch.",
+    "canonical": "https://magicmotionstudio.com/fintech-explainer-video/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Fintech Explainer Video",
+      "og:description": " Fintech Explainer Video Production Fintech explainer video that builds trust before the click. Custom animated explainer videos for fintech startups, payment platforms, neobanks, and financial brands. We",
+      "og:url": "https://magicmotionstudio.com/fintech-explainer-video/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-07-17T13:32:48+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Fintech Explainer Video",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-07-17T11:51:21+00:00",
+      "article:modified_time": "2026-07-17T13:32:48+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Fintech Explainer Video | Trusted Compliance-Safe Production",
+      "twitter:description": "Fintech Explainer Video for payment platforms, crypto brands, and neobanks. Compliance-safe scripts, fixed pricing, 14-day delivery. Get in Touch.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "11 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/fintech-explainer-video/#webpage",
+          "url": "https://magicmotionstudio.com/fintech-explainer-video/",
+          "name": "Fintech Explainer Video | Trusted Compliance-Safe Production",
+          "datePublished": "2026-07-17T11:51:21+00:00",
+          "dateModified": "2026-07-17T13:32:48+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Fintech Explainer Video | Trusted Compliance-Safe Production",
+          "keywords": "Fintech Explainer Video",
+          "datePublished": "2026-07-17T11:51:21+00:00",
+          "dateModified": "2026-07-17T13:32:48+00:00",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Fintech Explainer Video for payment platforms, crypto brands, and neobanks. Compliance-safe scripts, fixed pricing, 14-day delivery. Get in Touch.",
+          "name": "Fintech Explainer Video | Trusted Compliance-Safe Production",
+          "@id": "https://magicmotionstudio.com/fintech-explainer-video/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/fintech-explainer-video/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/fintech-explainer-video/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "name": "Fintech Explainer Video Production",
+          "serviceType": "Animated Fintech Explainer Video",
+          "provider": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com",
+            "logo": "https://magicmotionstudio.com/wp-content/uploads/2024/01/magic-motion-studio-logo.png"
+          },
+          "description": "Custom animated explainer videos for fintech startups, payment platforms, neobanks, and financial brands. Complex financial products made instantly understandable. 14-day delivery.",
+          "url": "https://magicmotionstudio.com/fintech-explainer-video/",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Explainer Video Packages",
+            "url": "https://magicmotionstudio.com/explainer-video-pricing/"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can fintech explainer videos include financial claims or promises?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No script produced by Magic Motion Studio includes financial advice, investment promises, guaranteed returns, or regulatory claims. We explain how a product works and what it does, not what results it guarantees. All scripts are reviewed and approved by your compliance or legal team before production begins. If your compliance team requires specific language or disclosures, we include them exactly as directed."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do you explain complex financial products clearly in an explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The key to a strong fintech explainer video is structuring the script around the user problem first, then the product solution. We do not lead with features or technical mechanisms. We open with the frustration or gap the product addresses, then show how it works in plain language, then close with the action. Animation then visualises the flow so the viewer can see the process rather than just hear about it."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can fintech explainer video work across multiple jurisdictions?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Animation is the most international-friendly video format available. There are no actors tied to a specific culture, no location visuals that date the video, and no language embedded in the animation itself. To produce a version for a new market, only the voiceover and subtitle track need to change. We can deliver multi-language masters on request."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can animation explain blockchain or DeFi concepts clearly?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Animation is the best format for explaining blockchain and DeFi because these concepts involve invisible processes that cannot be filmed. Animated explainer video can visualise a transaction moving through a network, show how a smart contract executes, or illustrate the difference between custodial and non-custodial wallets in a way that text and diagrams cannot."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What fintech companies use explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Payment processors use explainer video to show merchants how the integration works. Neobanks use it to explain account features and onboard new users. Lending platforms use it to walk borrowers through the application process. Crypto and DeFi platforms use it to explain protocols without overwhelming new users. InsurTech brands use it to simplify policy structures and claims flows. Wealth and investment platforms use it for investor onboarding and product education."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long should a fintech explainer video be?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For a product landing page or app onboarding, 60 to 90 seconds performs best. For investor or partner-facing content where the audience already understands the category, 90 to 150 seconds is appropriate. For paid social ads, 15 to 30 seconds is the optimal format. We advise on length and format split as part of the scoping process."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does fintech explainer video production take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Our standard timeline is 14 days from approved brief to final delivery. Script on Day 3, storyboard on Day 6, animation on Day 10, final delivery on Day 14. For fintech projects requiring legal or compliance review at the script stage, we extend the script window and maintain all downstream milestones."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://magicmotionstudio.com/services/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Fintech Explainer Video",
+              "item": "https://magicmotionstudio.com/fintech-explainer-video/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Fintech explainer video that builds trust before the click.",
+  "h1Html": "<span class=\"pac_gold\">Fintech explainer video</span><br> that builds trust before the click. ",
+  "title": "Fintech Explainer Video",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><span></span><span>Fintech Explainer Video Production</span></div><div></div><p>Custom animated explainer videos for fintech startups, payment platforms, neobanks, and financial brands. We take complex financial products and make them instantly understandable. 14-day delivery. Published pricing. No discovery call required.</p><div><a href=\"/contact/\"> Tell Us What You Need <svg><path></path></svg></a><a href=\"/explainer-video-pricing/\">See Pricing</a></div><div><div><span>500<span>+</span></span><span>Videos Produced</span></div><div><span>14<span> days</span></span><span>Standard Delivery</span></div><div><span>50<span>+</span></span><span>Brands Served</span></div><div><span>Published</span><span>Pricing. No Surprises.</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Fintech brands that useexplainer video.",
+      "html": "<div><section><div><div>Who We Work With</div><h2>Fintech brands that use<br><span>explainer video.</span></h2><div><div><div><span>Neobanks &amp; Payments</span></div><h3>Turn account opening and payment flows into 60 seconds of clarity</h3><p>Neobanks and payment platforms compete on trust and simplicity. A new user who cannot understand your product in the first 60 seconds will not complete sign-up. Animated fintech explainer video is the fastest way to show how an account works, how money moves, and why your product is different from a traditional bank. We produce explainer videos for neobanks, digital wallets, payment processors, and embedded finance platforms that convert landing page visitors into app installs and account opens.</p><a href=\"/contact/\">Discuss Your Project →</a></div><div><div><span>Crypto &amp; DeFi Platforms</span></div><h3>Explain blockchain and DeFi to audiences who are new to both</h3><p>Blockchain and DeFi products face a challenge no other fintech category has: the product is entirely invisible and the underlying concepts are unfamiliar to most users. Animation is the only format that can show how a blockchain transaction propagates, how a smart contract executes, or how a liquidity pool works without requiring the viewer to already understand the category. We produce crypto and DeFi explainer videos that open with the user problem, explain the mechanism visually, and close with a clear action, without assuming any prior knowledge.</p><a href=\"/contact/\">Discuss Your Project →</a></div><div><div><span>InsurTech &amp; LendTech</span></div><h3>Simplify policy structures, quote flows, and loan products</h3><p>Insurance and lending are two of the most distrusted product categories in financial services. Animated fintech explainer video reduces that distrust by showing exactly how a product works before the customer is asked to commit to anything. InsurTech brands use it to explain coverage structures, claims processes, and exclusions in plain language. LendTech platforms use it to walk borrowers through application steps, rate structures, and repayment options. A well-produced explainer video reduces abandonment at every stage of the funnel and significantly lowers inbound support volume.</p><a href=\"/contact/\">Discuss Your Project →</a></div><div><div><span>Investment &amp; Wealth Tech</span></div><h3>Build confidence in investment products without making claims</h3><p>Investment and wealth management platforms operate under strict regulatory requirements that prohibit returns-based marketing. Animated fintech explainer video works within these constraints because it explains how a product works, not what returns it will generate. We produce explainer videos for robo-advisors, portfolio management platforms, retirement planning tools, and alternative investment marketplaces that educate investors, build confidence in the product mechanics, and drive sign-ups, all without making promises that could attract regulatory scrutiny. All scripts are reviewed by your compliance team before animation begins.</p><a href=\"/contact/\">Discuss Your Project →</a></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Turn account opening and payment flows into 60 seconds of clarity",
+          "html": "<p>Neobanks and payment platforms compete on trust and simplicity. A new user who cannot understand your product in the first 60 seconds will not complete sign-up. Animated fintech explainer video is the fastest way to show how an account works, how money moves, and why your product is different from a traditional bank. We produce explainer videos for neobanks, digital wallets, payment processors, and embedded finance platforms that convert landing page visitors into app installs and account opens.</p><a href=\"/contact/\">Discuss Your Project →</a>"
+        },
+        {
+          "title": "Explain blockchain and DeFi to audiences who are new to both",
+          "html": "<p>Blockchain and DeFi products face a challenge no other fintech category has: the product is entirely invisible and the underlying concepts are unfamiliar to most users. Animation is the only format that can show how a blockchain transaction propagates, how a smart contract executes, or how a liquidity pool works without requiring the viewer to already understand the category. We produce crypto and DeFi explainer videos that open with the user problem, explain the mechanism visually, and close with a clear action, without assuming any prior knowledge.</p><a href=\"/contact/\">Discuss Your Project →</a>"
+        },
+        {
+          "title": "Simplify policy structures, quote flows, and loan products",
+          "html": "<p>Insurance and lending are two of the most distrusted product categories in financial services. Animated fintech explainer video reduces that distrust by showing exactly how a product works before the customer is asked to commit to anything. InsurTech brands use it to explain coverage structures, claims processes, and exclusions in plain language. LendTech platforms use it to walk borrowers through application steps, rate structures, and repayment options. A well-produced explainer video reduces abandonment at every stage of the funnel and significantly lowers inbound support volume.</p><a href=\"/contact/\">Discuss Your Project →</a>"
+        },
+        {
+          "title": "Build confidence in investment products without making claims",
+          "html": "<p>Investment and wealth management platforms operate under strict regulatory requirements that prohibit returns-based marketing. Animated fintech explainer video works within these constraints because it explains how a product works, not what returns it will generate. We produce explainer videos for robo-advisors, portfolio management platforms, retirement planning tools, and alternative investment marketplaces that educate investors, build confidence in the product mechanics, and drive sign-ups, all without making promises that could attract regulatory scrutiny. All scripts are reviewed by your compliance team before animation begins.</p><a href=\"/contact/\">Discuss Your Project →</a>"
+        }
+      ],
+      "eyebrow": "Who We Work With"
+    },
+    {
+      "kind": "cta",
+      "html": "<div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div></div>"
+    },
+    {
+      "kind": "testimonials",
+      "heading": "What clients say aboutworking with us.",
+      "html": "<div><section><div><div><div><div>Client Reviews</div><h2>What clients say about<br><span>working with us.</span></h2></div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><span>4.9 / 5 Google Rating</span></div></div><div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><span>\"</span><p>\"The quality is at a broadcast level. I have worked with studios in LA that charged four times more and took twice as long.\"</p><div><div>LK</div><div><div>Lauren K.</div><div>VP Marketing, Healthcare Tech</div></div></div></div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><span>\"</span><p>\"Magic Motion Studio delivered something our entire sales team now uses on every demo call. Conversions went up 34% in the first month.\"</p><div><div>JM</div><div><div>James M.</div><div>Founder, Series A SaaS</div></div></div></div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><span>\"</span><p>\"The script they wrote captured our brand voice better than our own marketing team had managed in two years.\"</p><div><div>DP</div><div><div>Daniel P.</div><div>CMO, Consumer Goods Brand</div></div></div></div></div><div><div><span>4.9<span>/5</span></span><span>Average Rating</span></div><div><span>98<span>%</span></span><span>On-Time Delivery</span></div><div><span>500<span>+</span></span><span>Videos Produced</span></div><div><span>85<span>%</span></span><span>Client Return Rate</span></div></div></div></section></div>",
+      "eyebrow": "Client Reviews"
+    },
+    {
+      "kind": "prose",
+      "heading": "Complex products.Made simple.",
+      "html": "<div><section><div><div><div><div>Why Magic Motion Studio</div><h2>Complex products.<br><span>Made simple.</span></h2><p>Fintech brands spend millions on product development and too little on explaining what they built. A prospect who does not understand your product in the first 60 seconds will not convert, regardless of how good the underlying technology is.</p><p>Magic Motion Studio produces fintech explainer video that leads with the problem, explains the product visually, and closes with a clear action. We write the script, direct the creative, and deliver the finished video in 14 days. <a href=\"/explainer-video-pricing/\">All pricing is published online.</a> No calls required to see what a project costs.</p><div><div><span></span><span>Compliance-Safe Scripting</span></div><div><span></span><span>14-Day Delivery</span></div><div><span></span><span>Published Pricing</span></div></div></div><div></div></div><div><div><div><svg><path></path></svg></div><div>Compliance-Safe Scripts</div><div>We do not make financial claims, promise returns, or include regulatory statements without your legal team's explicit sign-off. All fintech scripts are reviewed and approved by your compliance or legal team before production begins. Nothing goes into animation without your approval.</div></div><div><div><svg><circle></circle><path></path></svg></div><div>14-Day Standard Delivery</div><div>From approved brief to final delivery in 14 days. Script on Day 3, storyboard on Day 6, animation on Day 10, final cut on Day 14. For projects requiring compliance review at the script stage, we extend that window only. All other milestones stay on schedule.</div></div><div><div><svg><path></path></svg></div><div>Published Pricing, No Surprises</div><div>All packages and pricing are published at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. Fintech procurement teams can review costs before any commitment. No discovery calls or quote requests required to see what a project costs.</div></div><div><div><svg><rect width=\"14\" height=\"10\"></rect><path></path></svg></div><div>Works Across Jurisdictions</div><div>No actors, no location footage, no culture-specific visuals. Localising a fintech explainer video for a new market requires only a voiceover swap and subtitle track update. We deliver multi-language masters on request, making international expansion straightforward.</div></div><div><div><svg><path></path></svg></div><div>All Formats Included</div><div>Every fintech explainer video is delivered in 16:9 for web, 1:1 and 9:16 for social, and MP4 for embedding. ProRes master available. Social ad cuts for LinkedIn, Meta, and YouTube are included as standard, not as extras.</div></div><div><div><svg><path></path></svg></div><div>10+ Years of Production Experience</div><div>Over 500 animated videos produced across fintech, SaaS, healthcare, and enterprise. We have produced explainer videos for payment platforms, crypto products, robo-advisors, and insurance brands. That breadth of experience means we understand your audience before the brief is even submitted.</div></div></div></div></section></div>",
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "prose",
+      "heading": "From brief to deliveryin 14 days.",
+      "html": "<div><section><div><div><div><div>How It Works</div><h2>From brief to delivery<br><span>in 14 days.</span></h2></div><p>Every fintech explainer video follows the same five-step process. Compliance review happens at the script stage, before a single frame is animated.</p></div><div><div><div><span>Day 1</span><span>01</span><div>Brief and Discovery</div><p>You submit your brief online. We review your product, target audience, compliance requirements, and any reference material. We confirm scope and timeline. No call required to begin.</p></div><div><span>Day 3</span><span>02</span><div>Script and Compliance Review</div><p>We deliver a complete script built around your product and user problem. Your legal or compliance team reviews and approves before production continues. Extended review windows are available at this stage.</p></div><div><span>Day 6</span><span>03</span><div>Storyboard and Style Frames</div><p>We present a full storyboard and polished style frames. You review and approve the visual direction before any animation begins. This is the stage where we confirm the UI flows and visual metaphors that explain your product.</p></div><div><span>Day 10</span><span>04</span><div>Animation, Voiceover, and Sound</div><p>With the approved storyboard, we animate the full video, record professional voiceover, add background music, and complete sound design. We share a review link. Two rounds of revisions included.</p></div><div><span>Day 14</span><span>05</span><div>Final Delivery</div><p>Finished fintech explainer video delivered in all formats: 16:9 web master, 1:1 and 9:16 social cuts, MP4 for web, ProRes master for broadcast. Multi-language versions available on request.</p></div></div></div><div><div></div><div><button><svg><path></path></svg></button><button><svg><path></path></svg></button></div></div></div></section></div>",
+      "eyebrow": "How It Works"
+    },
+    {
+      "kind": "prose",
+      "heading": "What is afintech explainer video?",
+      "html": "<div><section><div><div>The Format Explained</div><h2>What is a<br><span>fintech explainer video?</span></h2><div><div><p>A fintech explainer video is a short animated video that explains how a financial product works, why it exists, and what a user should do next. The format runs 60 to 120 seconds, uses voiceover, animation, and music, and is designed to reduce friction at the most critical point in the conversion funnel: the moment when a prospect understands the product well enough to trust it. Our <a href=\"/explainer-video-production/\">explainer video production</a> process covers everything from script to final delivery in 14 days.</p><p>Financial products fail to convert not because they are bad products but because they are difficult to explain. <strong>Trust and understanding</strong> are the two barriers between a fintech prospect and a paying customer. A well-produced fintech explainer video addresses both simultaneously: it shows how the product works in plain visual language, and it signals the quality and credibility of the brand behind it. This is why fintech brands consistently report that adding an explainer video to a landing page increases conversion rates significantly.</p></div><div><p>Animation is uniquely suited to fintech because <strong>financial products are invisible</strong>. Unlike a <a href=\"/saas-explainer-video/\">SaaS explainer video</a> where you can show a UI, fintech products move money through invisible systems. Money moving between accounts, interest accruing on a balance, a smart contract executing on a blockchain, a risk model scoring a loan application: none of these can be filmed. Animation shows exactly what is happening at every step of the process, making abstract financial mechanisms concrete and understandable without requiring the viewer to already understand the category.</p><p>Fintech explainer videos also perform better <strong>across regulatory environments and international markets</strong> than any other format. No actors, no location footage, no cultural specificity embedded in the visuals. When you expand to a new market, only the voiceover and subtitle track change. When your compliance team requires new disclosures, they are added to the script without a reshoot. See our <a href=\"/explainer-video-pricing/\">explainer video pricing</a> to understand what is included at each scope level.</p></div></div><div>Four fintech explainer video formats</div><div><div><div>Product Landing Page</div><div>Hero video explaining how the product works and why it is different. 60 to 90 seconds. Autoplay or click-to-play.</div></div><div><div>Onboarding Video</div><div>Walks a new user through account setup, key features, and first actions. 90 to 150 seconds. In-app or email delivery.</div></div><div><div>Paid Social Ad</div><div>15 to 30 second attention cut for LinkedIn, Meta, and YouTube pre-roll. 1:1 and 9:16 formats included.</div></div><div><div>Investor and Partner</div><div>Pitch deck video or investor brief. No voiceover version available. Captioned for silent playback. 60 to 90 seconds.</div></div></div></div></section></div>",
+      "eyebrow": "The Format Explained"
+    },
+    {
+      "kind": "prose",
+      "heading": "Questions about fintech video.",
+      "html": "<div><section><div><div><div>FAQ</div><h2>Questions about <span>fintech video.</span></h2><p>Common questions from fintech marketing teams, founders, and compliance managers before starting a production.</p><a href=\"/contact/\">Ask Us Anything</a></div><div><div><button><span>Can fintech explainer videos include financial claims or promises?</span><span><svg><path></path></svg></span></button><div>No script produced by Magic Motion Studio includes financial advice, investment promises, guaranteed returns, or regulatory claims. We explain how a product works and what it does, not what results it guarantees. All scripts are reviewed and approved by your compliance or legal team before production begins. If your compliance team requires specific regulatory language or disclosures, we include them exactly as directed.</div></div><div><button><span>How do you explain complex financial products clearly?</span><span><svg><path></path></svg></span></button><div>The key is script structure, not simplification. We lead with the problem the product solves, not with features or mechanisms. Once the viewer recognises their own situation in the opening seconds, they engage with the explanation that follows. Animation then visualises the product flow so the viewer can see how it works rather than just hearing about it. We do not condescend or oversimplify. We find the level of detail that matches your audience and explain at that level precisely.</div></div><div><button><span>Can animation explain blockchain or DeFi concepts?</span><span><svg><path></path></svg></span></button><div>Yes, and animation is the only format that can do it well. Blockchain transactions, smart contract execution, liquidity pool mechanics, and wallet custody models are all invisible processes. You cannot film them. Animation shows exactly what is happening at each step of the process in a way that text, diagrams, or talking-head video cannot. We have produced crypto and DeFi explainer videos for both technical audiences and complete beginners, and we calibrate the depth to match your target viewer.</div></div><div><button><span>How long should a fintech explainer video be?</span><span><svg><path></path></svg></span></button><div>For a product landing page or app onboarding, 60 to 90 seconds is the most effective length. It is long enough to explain a complete product flow but short enough to hold a cold visitor's attention. See our full guide on <a href=\"/how-long-should-an-explainer-video-be/\">how long an explainer video should be</a> for platform-by-platform data. For investor or partner-facing content, 90 to 120 seconds allows more depth. For paid social ads, 15 to 30 seconds is the standard. We advise on optimal length as part of the scoping process and can deliver multiple cuts from one production.</div></div><div><button><span>Can fintech explainer video work across multiple markets?</span><span><svg><path></path></svg></span></button><div>Yes. This is one of animation's strongest advantages over live video for global fintech brands. There are no actors tied to a specific cultural presentation, no location footage, and no language embedded in the animation itself. To localise for a new market, only the voiceover and subtitle track change. We can deliver multi-language masters on request. Regulatory disclosures specific to a jurisdiction can be added as text cards without reworking the animation.</div></div><div><button><span>How long does fintech explainer video production take?</span><span><svg><path></path></svg></span></button><div>Our standard <a href=\"/explainer-video-production/\">explainer video production</a> timeline is 14 days from approved brief to final delivery. Script on Day 3, storyboard on Day 6, animation on Day 10, final delivery on Day 14. For fintech projects requiring legal or compliance review at the script stage, we extend that window only and keep all downstream milestones on schedule. Include any known review timelines in your brief and we will adjust the production schedule accordingly.</div></div><div><button><span>Can I see pricing before I book?</span><span><svg><path></path></svg></span></button><div>Yes. All packages and pricing are published at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. No discovery call or quote request is required to see what a project costs. Fintech marketing and procurement teams can review all options and costs independently before committing to anything. If your project requires a bespoke scope, contact us and we will quote individually.</div></div></div></div></section></div>",
+      "eyebrow": "FAQ"
+    },
+    {
+      "kind": "prose",
+      "heading": "Tell us what your fintech product does.",
+      "html": "<div><section><div><div><div>Start Your Fintech Explainer Video</div><h2>Tell us what your fintech product does.</h2><p>Submit a brief and we will come back with a creative approach, confirmed timeline, and quote within 24 hours. No calls required. Compliance review windows are built into every fintech production.</p><div><a href=\"/contact/\"> Tell Us What You Need <svg><path></path></svg></a><a href=\"/explainer-video-pricing/\">See Pricing</a></div><div><div><div></div><span>We respond to every brief within 24 hours, no obligation.</span></div><div><div></div><span>14-day standard delivery. Compliance review windows available.</span></div><div><div></div><span>No financial claims or promises in any script without your sign-off.</span></div><div><div></div><span>Published pricing at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. No hidden fees.</span></div></div></div><div><div><div>What to include in your brief</div><h3>The more product detail you share, the clearer our first draft.</h3><div><div><div></div><span>What your product is and the problem it solves</span></div><div><div></div><span>Your target audience and their level of financial knowledge</span></div><div><div></div><span>Where the video will be used (landing page, social, pitch deck)</span></div><div><div></div><span>Any compliance, regulatory, or legal review requirements</span></div><div><div></div><span>Your deadline and any existing brand guidelines</span></div></div><a href=\"/contact/\">Start the Brief</a></div><div><div>What happens next</div><div><div><div><svg><path></path></svg></div><span>We review your brief and respond within 24 hours</span></div><div><div><svg><path></path></svg></div><span>We share a creative approach, timeline, and quote</span></div><div><div><svg><path></path></svg></div><span>You approve the scope. Script goes to compliance first.</span></div></div></div></div></div></section></div>",
+      "eyebrow": "Start Your Fintech Explainer Video"
+    }
+  ],
+  "date": "2026-07-17T11:51:21Z",
+  "modified": "2026-07-17T13:32:48Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Fintech Explainer Video"
+  }
+}

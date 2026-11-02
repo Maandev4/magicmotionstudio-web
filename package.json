@@ -10,7 +10,11 @@
     "seo:baseline": "tsx scripts/seo-baseline.ts",
     "typecheck": "tsc --noEmit",
     "prepare": "husky",
-    "validate": "tsx scripts/validate-content.ts"
+    "validate": "tsx scripts/validate-content.ts",
+    "import:wp": "tsx scripts/import-wp.ts",
+    "redirects:build": "tsx scripts/build-redirects.ts",
+    "redirects:check": "tsx scripts/check-redirects.ts",
+    "urls:check": "tsx scripts/check-redirects.ts"
   },
   "dependencies": {
     "next": "^16.4.4",

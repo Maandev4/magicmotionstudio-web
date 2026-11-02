@@ -1,0 +1,631 @@
+{
+  "path": "/animation-studio-washington-dc/",
+  "wpId": 32077,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Animation Studio Washington DC | Magic Motion Studio",
+    "description": "Animation studio Washington DC agencies and associations hire for 2D, motion graphics, 3D and explainers. Explainer pricing published.",
+    "canonical": "https://magicmotionstudio.com/animation-studio-washington-dc/",
+    "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Animation Studio Washington DC",
+      "og:description": " Serving Washington, DC, Maryland and Northern Virginia\nThe animation studio Washington DC teams hire when the message must be plain, accurate and accessible.\nThis animation studio Washington DC agencies, associations, contractors and research institutes brief remotely works for a city where much of what needs explaining is a rule, a benefit, a system or a finding",
+      "og:url": "https://magicmotionstudio.com/animation-studio-washington-dc/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-24T19:41:15+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "og:video": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Animation Studio Washington DC | Magic Motion Studio",
+      "twitter:description": "Animation studio Washington DC agencies and associations hire for 2D, motion graphics, 3D and explainers. Explainer pricing published.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "21 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/animation-studio-washington-dc/#webpage",
+          "url": "https://magicmotionstudio.com/animation-studio-washington-dc/",
+          "name": "Animation Studio Washington DC | Magic Motion Studio",
+          "datePublished": "2026-10-24T19:40:08+00:00",
+          "dateModified": "2026-10-24T19:41:15+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Animation Studio Washington DC | Magic Motion Studio",
+          "description": "Animation studio Washington DC agencies and associations hire for 2D, motion graphics, 3D and explainers. Explainer pricing published.",
+          "uploadDate": "2026-10-24T19:40:08+00:00",
+          "thumbnailUrl": "https://img.youtube.com/vi/qD6y6GNG0Dk/maxresdefault.jpg",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-studio-washington-dc/#schema-356739",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-studio-washington-dc/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://magicmotionstudio.com/animation-studio-washington-dc/#service",
+      "name": "Animation Studio Services for Washington DC Organizations",
+      "serviceType": "Animation production",
+      "description": "2D animation, motion graphics, explainer video, anime animation and 3D animation produced remotely for organizations in Washington, District of Columbia, and the surrounding Maryland and Northern Virginia region: federal agencies and public programs, associations, trade groups and advocacy organizations, government contractors and defense technology firms, and public health and research institutions.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Washington",
+          "sameAs": "https://en.wikipedia.org/wiki/Washington,_D.C."
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "District of Columbia"
+        },
+        {
+          "@type": "State",
+          "name": "Virginia"
+        },
+        {
+          "@type": "State",
+          "name": "Maryland"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Animation services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "2D animation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Anime animation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Explainer video production"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Motion graphics"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "3D animation"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "The animation studio Washington DC teams hire when the message must be plain, accurate and accessible.",
+  "h1Html": "The animation studio Washington DC teams hire when the message must be plain, accurate and <span class=\"acc\">accessible</span>.",
+  "title": "Animation Studio Washington DC",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><span></span>Serving Washington, DC, Maryland and Northern Virginia</div><div></div><p>This animation studio Washington DC agencies, associations, contractors and research institutes brief remotely works for a city where much of what needs explaining is a rule, a benefit, a system or a finding that cannot be filmed. Most of it passes a plain language edit, a legal read and, for federal work, an accessibility check before it is published. Script, design, animation, voiceover and sound design included, <strong>with explainer video pricing published upfront</strong>.</p><p>Explainer pricing published in full. Everything else quoted within 24 hours. No discovery call required to find out whether we are in range. 1,000+ videos delivered, 10+ years in production.</p><div><button type=\"button\">\nGet a free quote\n<svg><path></path></svg></button><a href=\"/explainer-video-pricing/\">\nSee explainer pricing\n<svg><path></path></svg></a></div><div><span><svg><path></path></svg>1,000+ videos delivered</span><span><svg><path></path></svg>10+ years in production</span><span><svg><path></path></svg>Fixed price, agreed upfront</span><span><svg><path></path></svg>You own every file</span></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Get your free quote",
+      "html": "<div><div><div><button type=\"button\"><svg><line></line><line></line></svg></button><div><div><svg><polyline></polyline></svg></div><div>You're all set!</div><p>We've received your details and will send your Calendly booking link within a few minutes. Check your inbox, we'll be in touch shortly.</p></div><div data-form=\"dcModalForm\"><h2>Get your free quote</h2><p>Fill in your details and we'll send your Calendly booking link straight to your inbox.</p><p>Something went wrong. Please email us at <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a></p></div></div></div></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio Washington DC 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style, Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Work from the animation studio Washington DC teams can show to any audience.",
+      "html": "<div><section><div><div><p>Our Work</p><h2>Work from the animation studio Washington DC teams can show to <span>any audience.</span></h2><p>Every frame this animation studio Washington DC clients commission is original. No stock assets, no recycled characters and no template packs that turn up in another organization's video. The selection below leans toward the work closest to a Washington brief: teaching, explaining and onboarding rather than selling. For long-form public education, see our <a href=\"/educational-animation-series/\">educational animation series</a> work, and for staff and member training, our guide to <a href=\"/explainer-videos-for-employee-onboarding/\">explainer videos for employee onboarding</a>.</p></div><div><div><img src=\"https://i.ytimg.com/vi/qD6y6GNG0Dk/hqdefault.jpg\" loading=\"lazy\" alt=\"Play video\"><div><svg height=\"100%\" width=\"100%\"><path></path><path></path></svg></div></div></div><div><div><a href=\"/educational-animation-series/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png\" alt=\"Educational animation series for a public audience, from an animation studio Washington DC teams brief remotely\" title=\"Animation Studio Washington DC 35\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Enter Tech, educational series</p></div><div><a href=\"/bitzer-ag-animated-explainer-video/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video produced for Bitzer AG, an industrial refrigeration manufacturer\" title=\"Animation Studio Washington DC 36\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Bitzer AG, technical corporate explainer</p></div><div><a href=\"/bee-bot-educational-animation/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/beebot-character.png\" alt=\"Bee-Bot character design from an educational animation series\" title=\"Animation Studio Washington DC 37\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Bee-Bot, character animation for learning</p></div></div><div><button type=\"button\">\nGet a free quote\n<svg><path></path></svg></button><a href=\"/animation-portfolio/\">\nSee all projects\n<svg><path></path></svg></a></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://i.ytimg.com/vi/qD6y6GNG0Dk/hqdefault.jpg",
+          "title": "Play video"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png",
+          "title": "Educational animation series for a public audience, from an animation studio Washington DC teams brief remotely"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video produced for Bitzer AG, an industrial refrigeration manufacturer"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/beebot-character.png",
+          "title": "Bee-Bot character design from an educational animation series"
+        }
+      ],
+      "eyebrow": "Our Work"
+    },
+    {
+      "kind": "prose",
+      "heading": "Washington does not buy animation to sell. It buys it to explain.",
+      "html": "<div><div><div><div><p>Industries We Serve</p><h2>Washington does not buy animation to sell. It buys it to <span>explain.</span></h2></div><div>The Washington metropolitan area counted more than 6.3 million people at the 2020 Census, and its buyers sit in three jurisdictions: the District of Columbia, suburban Maryland and Northern Virginia. An animation studio Washington DC organizations rely on has to brief four very different sectors, and almost none of them is trying to sell a product. They are explaining a program, a policy, a capability or a finding to someone who did not ask to learn it.</div></div></div></div>",
+      "eyebrow": "Industries We Serve"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>01</div><div><h3>Federal agencies and public programs</h3><p>Benefit enrollment, program awareness, rule changes and internal workforce training are the core of this sector. The <a href=\"https://en.wikipedia.org/wiki/Plain_Writing_Act_of_2010\" target=\"_blank\" rel=\"noopener\">Plain Writing Act of 2010</a>, signed on October 13, 2010, requires federal executive agencies to use plain writing in the documents they issue, and the same expectation now shapes their video. <strong>A script that a member of the public cannot follow on first viewing has failed</strong>, however accurate it is.</p><p>An animation studio Washington DC program offices work with has to write for that standard: short sentences, defined terms, one idea per scene and a tone that informs rather than persuades. Animation suits this work because the same project can carry caption files, a transcript and a clean voiceover track, and because <a href=\"/motion-graphics-services/\">motion graphics for data and process</a> show eligibility rules or a timeline far faster than a page of text. Our usual route into federal work is through the communications firms and contractors that hold the agency relationship.</p><div><span>Program explainers</span><span>Rule and policy</span><span>Workforce training</span><span>Public awareness</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>02</div><div><h3>Associations, trade groups and advocacy</h3><p>K Street is shorthand for this sector, and the American Society of Association Executives itself is headquartered at 1101 K Street NW. Trade associations, professional societies, nonprofits and think tanks fill the District, and international institutions such as the <strong>International Monetary Fund</strong> and the <strong>World Bank</strong> keep their headquarters a few blocks apart in the same city.</p><p>Association briefs reaching an animation studio Washington DC members groups trust tend to be member value videos, annual meeting openers, issue explainers written for members and Hill staff, and continuing education modules. Each one is reviewed by a board, a committee or a policy team, sometimes all three. Nonprofit and development work adds donor and impact storytelling, where a program on another continent has to feel real to a reader in Arlington or Alexandria.</p><div><span>Member value</span><span>Issue explainers</span><span>Annual meeting</span><span>Donor and impact</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>03</div><div><h3>Government contractors and defense technology</h3><p>This sector lives mostly outside the District. Lockheed Martin is headquartered in Bethesda, Maryland. Leidos, SAIC and General Dynamics are in Reston, Virginia, Northrop Grumman is in Falls Church, and many defense contractors cluster in Arlington near the Pentagon. Capital One's headquarters campus is in Tysons, and Amazon's second headquarters, HQ2, is in Arlington.</p><p>The corridor that holds those firms briefs an animation studio Washington DC contractors use for capability videos, proposal and orals support, trade show loops and recruiting. Much of what they build cannot be photographed at all, either because it is software, because it is still a design, or because showing the real thing is not permitted. Animation shows the system as a clean abstraction, and <a href=\"/3d-animation/\">3D animation for systems and hardware</a> or a <a href=\"/corporate-explainer-video/\">corporate explainer video</a> gives a capability a shape a review panel can remember.</p><div><span>Capability and proposal</span><span>Systems visualization</span><span>Trade show</span><span>Recruiting</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>04</div><div><h3>Public health, research and life sciences</h3><p>The National Institutes of Health campus sits on Rockville Pike in Bethesda, and the FDA's headquarters is the White Oak campus in Silver Spring, Maryland. Around them is a research and regulatory ecosystem of institutes, universities, patient groups and life sciences companies across Montgomery County and beyond.</p><p>An animation studio Washington DC research teams hire is asked for mechanism of action, study recruitment, patient education and the plain language summary of a finding. <strong>Accuracy comes before polish</strong>, and public audiences need the science without the jargon. We build clinical, patient and public versions from one asset library. See our <a href=\"/healthcare-explainer-video/\">healthcare explainer video</a> and <a href=\"/medical-device-explainer-videos/\">medical device explainer video</a> work.</p><div><span>Patient education</span><span>Research dissemination</span><span>Mechanism of action</span><span>Public health campaigns</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Five formats, one Washington animation partner",
+      "html": "<div><section><div><div><div><p>What We Produce</p><h2>Five formats, one <span>Washington</span> animation partner</h2></div><div>\nA policy explainer, a member video and a capability piece for a proposal rarely need the same format. An animation studio Washington DC buyers can brief across all five saves them from managing three vendors for one campaign. This animation studio Washington DC teams brief produces every format in house, so the format is chosen on what your audience needs rather than on what a studio happens to sell.\n</div></div><div><div>01 / 05</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><article><div>01</div><h3>2D animation</h3><p>Custom characters and environments for public programs, member campaigns and patient education. A character gives a benefit or a rule a human face without casting a real person who might read as partisan or dated. Nothing is built from stock libraries. See our <a href=\"/2d-animation-studio/\">2D animation studio</a>.</p><span><span></span>Most requested</span></article><article><div>02</div><h3>Motion graphics</h3><p>Animated charts, kinetic typography, process maps and interface walkthroughs. The right choice for policy data, eligibility rules, budget figures and any subject where clarity beats character, and usually the most cost efficient format to produce. More on our <a href=\"/motion-graphics-services/\">motion graphics services</a>.</p><span><span></span>Best for data and policy</span></article><article><div>03</div><h3>Explainer video</h3><p>A complete 60 to 90 second piece built to make one program, product or finding understood in a single viewing. Script, voiceover, animation and sound design included, with the price published rather than quoted on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>. An explainer takes 3 to 4 weeks from approved brief to final file. See <a href=\"/explainer-video-production/\">explainer video production</a>.</p><span><span></span>Published pricing</span></article><article><div>04</div><h3>Anime animation</h3><p>Genuine Japanese anime visual language, frame by frame, for youth outreach, recruiting and brand campaigns that need to stop a scroll. None of the Washington studio pages we reviewed in search results offers it. Quoted per finished minute. See our <a href=\"/anime-animation-studio/\">anime animation studio</a>.</p><span><span></span>Specialist work</span></article><article><div>05</div><h3>3D animation</h3><p>Systems visualization, hardware, devices and molecular or cellular processes. It is the format Northern Virginia contractors and Maryland life sciences teams ask an animation studio Washington DC side for most, because it shows the inside of things that cannot be filmed. A separate production pipeline, always quoted individually. See <a href=\"/3d-animation/\">3D animation</a>.</p><span><span></span>Custom quote</span></article></div><div></div></div></section></div>",
+      "items": [
+        {
+          "title": "2D animation",
+          "html": "<p>Custom characters and environments for public programs, member campaigns and patient education. A character gives a benefit or a rule a human face without casting a real person who might read as partisan or dated. Nothing is built from stock libraries. See our <a href=\"/2d-animation-studio/\">2D animation studio</a>.</p><span><span></span>Most requested</span>"
+        },
+        {
+          "title": "Motion graphics",
+          "html": "<p>Animated charts, kinetic typography, process maps and interface walkthroughs. The right choice for policy data, eligibility rules, budget figures and any subject where clarity beats character, and usually the most cost efficient format to produce. More on our <a href=\"/motion-graphics-services/\">motion graphics services</a>.</p><span><span></span>Best for data and policy</span>"
+        },
+        {
+          "title": "Explainer video",
+          "html": "<p>A complete 60 to 90 second piece built to make one program, product or finding understood in a single viewing. Script, voiceover, animation and sound design included, with the price published rather than quoted on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>. An explainer takes 3 to 4 weeks from approved brief to final file. See <a href=\"/explainer-video-production/\">explainer video production</a>.</p><span><span></span>Published pricing</span>"
+        },
+        {
+          "title": "Anime animation",
+          "html": "<p>Genuine Japanese anime visual language, frame by frame, for youth outreach, recruiting and brand campaigns that need to stop a scroll. None of the Washington studio pages we reviewed in search results offers it. Quoted per finished minute. See our <a href=\"/anime-animation-studio/\">anime animation studio</a>.</p><span><span></span>Specialist work</span>"
+        },
+        {
+          "title": "3D animation",
+          "html": "<p>Systems visualization, hardware, devices and molecular or cellular processes. It is the format Northern Virginia contractors and Maryland life sciences teams ask an animation studio Washington DC side for most, because it shows the inside of things that cannot be filmed. A separate production pipeline, always quoted individually. See <a href=\"/3d-animation/\">3D animation</a>.</p><span><span></span>Custom quote</span>"
+        }
+      ],
+      "eyebrow": "What We Produce"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "What we do differently from other animation studios",
+      "html": "<div><section><div><div><div><p>Why Magic Motion Studio</p><h2>What we do differently from other <span>animation studios</span></h2></div><div>\nWe are not based in Washington and we do not pretend to be. What separates this animation studio Washington DC teams can hire remotely from the usual shortlist is how the work is priced, reviewed and handed over. Here is each difference.\n</div></div><div></div></div><div><div><article><div><svg width=\"24\" height=\"24\"><rect width=\"18\" height=\"14\"></rect><path></path></svg></div><h3>Explainer pricing published, no quote wall</h3><p>Every explainer plan and every inclusion is listed on the <a href=\"/explainer-video-pricing/\">pricing page</a>. A program manager can check whether we fit the budget line before a single meeting goes on the calendar.</p><div><strong>Most studios</strong>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range</div></article><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>Approval gates built for multi-office review</h3><p>Script, storyboard and animation are approved separately, so program staff, counsel, communications and your accessibility reviewer each see the work while changes are still cheap. An animation studio Washington DC reviewers sign off on has to plan for more than one approver.</p><div><strong>Most studios</strong>One review at the end, when every comment means re-animating finished frames</div></article><article><div><svg width=\"24\" height=\"24\"><rect width=\"18\" height=\"12\"></rect><path></path></svg></div><h3>Caption files, voiceover and transcripts</h3><p>We deliver caption files, a clean voiceover track and a transcript with the finished video, so your team has the materials its own accessibility review needs. They are planned from the script stage, not bolted on after delivery.</p><div><strong>Most studios</strong>Burned-in subtitles added at the end, with no separate caption file or transcript</div></article></div></div><div><div><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>100% original assets, no templates</h3><p>Every character, environment and icon is built from scratch for your organization. Public audiences notice when an agency video uses the same stock character as a mattress commercial, and that costs trust you cannot buy back.</p><div><strong>Most studios</strong>Stock character libraries and template packs reused across dozens of clients</div></article><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>You own everything on delivery</h3><p>Full ownership transfers on final payment. No licensing fees, no annual renewal and no restriction on where the video runs, which matters when a program video has to live on a public site for years.</p><div><strong>Some studios</strong>License the video to you rather than sell it, with a recurring fee or usage limits</div></article><article><div><svg width=\"24\" height=\"24\"><circle></circle><path></path></svg></div><h3>Remote, with no office mark-up</h3><p>Animation is produced, reviewed and delivered on screens. A downtown address adds rent to a quote without adding anything to the video, and this animation studio Washington DC buyers hire charges the same in the District, Maryland and Virginia.</p><div><strong>What this means for you</strong>Every review happens on a shared screen with the work in front of you, so feedback lands on the frame</div></article></div></div></section></div>",
+      "items": [
+        {
+          "title": "Explainer pricing published, no quote wall",
+          "html": "<p>Every explainer plan and every inclusion is listed on the <a href=\"/explainer-video-pricing/\">pricing page</a>. A program manager can check whether we fit the budget line before a single meeting goes on the calendar.</p><div><strong>Most studios</strong>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range</div>"
+        },
+        {
+          "title": "Approval gates built for multi-office review",
+          "html": "<p>Script, storyboard and animation are approved separately, so program staff, counsel, communications and your accessibility reviewer each see the work while changes are still cheap. An animation studio Washington DC reviewers sign off on has to plan for more than one approver.</p><div><strong>Most studios</strong>One review at the end, when every comment means re-animating finished frames</div>"
+        },
+        {
+          "title": "Caption files, voiceover and transcripts",
+          "html": "<p>We deliver caption files, a clean voiceover track and a transcript with the finished video, so your team has the materials its own accessibility review needs. They are planned from the script stage, not bolted on after delivery.</p><div><strong>Most studios</strong>Burned-in subtitles added at the end, with no separate caption file or transcript</div>"
+        },
+        {
+          "title": "100% original assets, no templates",
+          "html": "<p>Every character, environment and icon is built from scratch for your organization. Public audiences notice when an agency video uses the same stock character as a mattress commercial, and that costs trust you cannot buy back.</p><div><strong>Most studios</strong>Stock character libraries and template packs reused across dozens of clients</div>"
+        },
+        {
+          "title": "You own everything on delivery",
+          "html": "<p>Full ownership transfers on final payment. No licensing fees, no annual renewal and no restriction on where the video runs, which matters when a program video has to live on a public site for years.</p><div><strong>Some studios</strong>License the video to you rather than sell it, with a recurring fee or usage limits</div>"
+        },
+        {
+          "title": "Remote, with no office mark-up",
+          "html": "<p>Animation is produced, reviewed and delivered on screens. A downtown address adds rent to a quote without adding anything to the video, and this animation studio Washington DC buyers hire charges the same in the District, Maryland and Virginia.</p><div><strong>What this means for you</strong>Every review happens on a shared screen with the work in front of you, so feedback lands on the frame</div>"
+        }
+      ],
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "steps",
+      "heading": "From brief to broadcast-ready in 5 steps.",
+      "html": "<div><section><div><div><span>Our Process</span><h2>From brief to <span>broadcast-ready</span> in 5 steps.</h2><p>Every project follows a structured five-phase workflow refined over 10+ years of production. Each phase has defined deliverables and a client approval gate. For Washington clients we add one thing: a named review slot at the storyboard stage for counsel and your accessibility reviewer, so this animation studio Washington DC teams brief never animates a scene that has not cleared every office.</p></div><div><div>01 / 05</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><article><div><div>01</div><h3>Strategy and Script</h3><p>We define the messaging first: your audience, the one message that drives action, the tone and the call to action. Then we write the full script in plain language, with every figure sourced. A weak script produces a weak video regardless of animation quality.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"62\" height=\"80\"></rect><rect width=\"40\" height=\"5\"></rect><rect width=\"30\" height=\"4\"></rect><rect width=\"38\" height=\"4\"></rect><rect width=\"24\" height=\"4\"></rect><rect width=\"36\" height=\"48\"></rect><rect width=\"22\" height=\"3.5\"></rect><rect width=\"16\" height=\"3.5\"></rect><circle></circle></svg></div></article><article><div><div>02</div><h3>Art Direction and Storyboard</h3><p>Our art director sets the visual style guide, then produces a full storyboard showing every scene and transition. Program, legal, communications and accessibility reviewers all comment here, before any animation begins, which removes expensive revisions later.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><circle></circle><rect width=\"28\" height=\"3\"></rect><rect width=\"28\" height=\"3\"></rect><rect width=\"20\" height=\"3\"></rect><rect width=\"28\" height=\"3\"></rect><rect width=\"18\" height=\"3\"></rect><path></path></svg></div></article><article><div><div>03</div><h3>Voiceover Recording</h3><p>Runs in parallel with art direction, not after it. You choose from three to five professional voice samples matched to your brief. Recorded in a treated studio and delivered as a broadcast-quality WAV that becomes the timing track.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"20\" height=\"38\"></rect><path></path><path></path><rect width=\"4\" height=\"12\"></rect><rect width=\"4\" height=\"28\"></rect><rect width=\"4\" height=\"16\"></rect><rect width=\"4\" height=\"22\"></rect><rect width=\"4\" height=\"16\"></rect><rect width=\"4\" height=\"28\"></rect><rect width=\"4\" height=\"12\"></rect><rect width=\"4\" height=\"20\"></rect></svg></div></article><article><div><div>04</div><h3>Animation Production</h3><p>Every scene built from scratch, frame by frame or rigged depending on the style. Lip sync on every speaking character and motion curves adjusted by hand. A senior animator checks each scene against the storyboard.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"88\" height=\"54\"></rect><path></path><rect width=\"88\" height=\"6\"></rect><rect width=\"46\" height=\"6\"></rect><circle></circle><rect width=\"10\" height=\"5\"></rect><rect width=\"10\" height=\"5\"></rect><rect width=\"10\" height=\"5\"></rect></svg></div></article><article><div><div>05</div><h3>Sound Design and Final Delivery</h3><p>Licensed music, sound effects timed to motion and mastering to broadcast loudness. You receive the video in 16:9, 1:1 and 9:16, with caption files, a clean voiceover track and a transcript. Full rights transfer on payment.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"52\" height=\"66\"></rect><rect width=\"28\" height=\"4\"></rect><rect width=\"20\" height=\"4\"></rect><rect width=\"24\" height=\"4\"></rect><rect width=\"7\" height=\"14\"></rect><rect width=\"7\" height=\"20\"></rect><rect width=\"7\" height=\"10\"></rect><circle></circle><path></path></svg></div></article></div><div><button type=\"button\">\nStart your project\n<svg><path></path></svg></button></div></div></section></div>",
+      "items": [
+        {
+          "title": "Strategy and Script",
+          "html": "<p>We define the messaging first: your audience, the one message that drives action, the tone and the call to action. Then we write the full script in plain language, with every figure sourced. A weak script produces a weak video regardless of animation quality.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Art Direction and Storyboard",
+          "html": "<p>Our art director sets the visual style guide, then produces a full storyboard showing every scene and transition. Program, legal, communications and accessibility reviewers all comment here, before any animation begins, which removes expensive revisions later.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Voiceover Recording",
+          "html": "<p>Runs in parallel with art direction, not after it. You choose from three to five professional voice samples matched to your brief. Recorded in a treated studio and delivered as a broadcast-quality WAV that becomes the timing track.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Animation Production",
+          "html": "<p>Every scene built from scratch, frame by frame or rigged depending on the style. Lip sync on every speaking character and motion curves adjusted by hand. A senior animator checks each scene against the storyboard.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Sound Design and Final Delivery",
+          "html": "<p>Licensed music, sound effects timed to motion and mastering to broadcast loudness. You receive the video in 16:9, 1:1 and 9:16, with caption files, a clean voiceover track and a transcript. Full rights transfer on payment.</p><button type=\"button\">Read more</button>"
+        }
+      ],
+      "eyebrow": "Our Process"
+    },
+    {
+      "kind": "prose",
+      "heading": "What animation in Washington actually costs",
+      "html": "<div><div><div><p>Pricing</p><h2>What animation in Washington actually <span>costs</span></h2><p>None of the Washington studio pages we reviewed publishes a price, so most buyers find out at the end of a discovery call. Asking an animation studio Washington DC organizations shortlist what a video costs should not need a meeting, especially when you are building a budget line or a proposal cost volume. Both explainer video plans are listed in full on our pricing page. Everything else is quoted on the brief within 24 hours. The same fixed rates apply in the District, Maryland and Virginia.</p><div><table><thead><tr><th>Plan</th><th>What is included</th></tr></thead><tbody><tr><td>Standard</td><td>One complete 60 second animated video. Script, storyboard, custom animation, professional voiceover, sound design and revisions, all included.</td></tr><tr><td>Pro</td><td>Everything in Standard, plus 60 to 90 second runtime, five revision rounds, social resizes, cutdowns, animated GIFs, still images and source files.</td></tr><tr><td>3D animation</td><td>Quoted per project because 3D runs on a separate rendering pipeline with different cost drivers.</td></tr><tr><td>Series and longer runtimes</td><td>Per minute cost falls once characters and environments are built, because those assets carry across every episode.</td></tr></tbody></table></div><p><strong>Nothing is added later.</strong> Any animation studio Washington DC buyers compare should put that in writing. No licensing fees, no renewal fees and no charge for the caption files or source files you already paid to have made. Anime is quoted per finished minute and covered on our <a href=\"/anime-animation-studio/\">anime animation studio</a> page. The full factor by factor breakdown is on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>.</p><a href=\"/explainer-video-pricing/\">See the full pricing breakdown</a></div><div><div><p>Know your number? Get it scoped.</p><p>Send us the brief and we come back with a fixed price and a timeline, usually within 24 hours.</p></div><button type=\"button\">Get a free quote<svg><path></path></svg></button></div></div></div>",
+      "eyebrow": "Pricing"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Seven questions for any animation studio in Washington, including us",
+      "html": "<div><section><div><p>Buyer's Guide</p><h2>Seven questions for any animation studio in Washington, <span>including us</span></h2><p>Ask every animation studio Washington DC has on your shortlist the same seven. <strong>Compare the answers, not the showreels.</strong> A showreel shows highlights, not how your review cycle will run.</p><div><button type=\"button\"><i>01</i>Price before a call</button><button type=\"button\"><i>02</i>Accessibility files</button><button type=\"button\"><i>03</i>File ownership</button><button type=\"button\"><i>04</i>Audio included</button><button type=\"button\"><i>05</i>Revisions</button><button type=\"button\"><i>06</i>Sector experience</button><button type=\"button\"><i>07</i>Storyboard approval</button></div><div><div><h3>Will you show me the price before a call?</h3><p>An animation studio Washington DC buyers approach that will not state a range until it has qualified your budget is pricing you, not the project. Association and program budgets are set months ahead, so a published number is worth more here than almost anywhere.</p><div><div><p>Red flag</p><p>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range.</p></div><div><p>Where we stand</p><p><strong>Both explainer plans published in full.</strong> You can build the budget line tonight.</p></div></div></div><div><h3>What accessibility files do you deliver, in writing?</h3><p>Ask for the list in the proposal, not on a call. Caption files, a transcript and a clean voiceover track are what your own accessibility reviewer will ask for. Be wary of any vendor that calls itself \"certified\" for accessibility: <strong>there is no official Section 508 certification for a vendor</strong>, and conformance is judged on the finished content by the organization that publishes it.</p><div><div><p>Red flag</p><p>Burned-in subtitles only, or a certification claim with nothing specific behind it.</p></div><div><p>Where we stand</p><p><strong>Caption files, voiceover and transcript</strong> delivered with the video, ready for your review.</p></div></div></div><div><h3>Who owns the files when it is finished?</h3><p>Ask directly, and ask whether editable source files are included. Some studios keep the project files and charge an export fee when a rule changes and the video needs updating. Others license the video rather than sell it, with a recurring fee you only discover at renewal.</p><div><div><p>Red flag</p><p>Ownership is not mentioned in the proposal, or source files appear as an upsell.</p></div><div><p>Where we stand</p><p><strong>Full ownership on delivery.</strong> No licensing or renewal fees. Source files on the Pro plan.</p></div></div></div><div><h3>Is voiceover and sound design inside the price?</h3><p>This is where cheap quotes hide. Voiceover casting, direction and recording, plus sound design and a music mix, often appear as a separate line item. A quote without them is not a cheaper video, it is an incomplete one.</p><div><div><p>Red flag</p><p>Audio listed as \"optional\" or \"client supplied\" anywhere in the scope.</p></div><div><p>Where we stand</p><p><strong>Included at both plan levels.</strong> Script, voiceover, sound design and music.</p></div></div></div><div><h3>How many revision rounds, and what happens after?</h3><p>With several offices reviewing, this question matters more in Washington than anywhere. Unlimited revisions is either untrue or priced in somewhere you cannot see. A fixed number of rounds at each stage, with consolidated feedback from your side, is the honest structure.</p><div><div><p>Red flag</p><p>\"Unlimited revisions\" with no definition anywhere of what counts as one.</p></div><div><p>Where we stand</p><p><strong>Fixed rounds at every stage.</strong> Scope changes are flagged before they are billed, never after.</p></div></div></div><div><h3>Have you worked in my sector before?</h3><p>A federal program, a trade association, a defense contractor and a research institute each carry their own vocabulary and review culture. An animation studio Washington DC clients hire to learn their sector on their budget will take longer and get it wrong more often. <strong>Ask to see two projects close to your own</strong>, not the general reel.</p><div><div><p>Red flag</p><p>Every example shown is a consumer ad, with nothing that teaches or explains.</p></div><div><p>Where we stand</p><p><strong>1,000+ videos</strong> across education, healthcare, software, finance and manufacturing.</p></div></div></div><div><h3>Can I see the script and storyboard before animation?</h3><p>Any animation studio Washington DC organizations hire that animates before you approve a storyboard is setting up an expensive argument with your counsel. Approval gates are the only point where changes are still cheap. Changing words costs nothing. Changing finished frames costs weeks.</p><div><div><p>Red flag</p><p>The first thing you are shown is a near-finished animation.</p></div><div><p>Where we stand</p><p><strong>Script, then storyboard and style frames</strong>, both approved before a single frame is animated.</p></div></div></div><div><span>Question 01 of 07</span><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Will you show me the price before a call?",
+          "html": "<p>An animation studio Washington DC buyers approach that will not state a range until it has qualified your budget is pricing you, not the project. Association and program budgets are set months ahead, so a published number is worth more here than almost anywhere.</p><div><div><p>Red flag</p><p>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range.</p></div><div><p>Where we stand</p><p><strong>Both explainer plans published in full.</strong> You can build the budget line tonight.</p></div></div>"
+        },
+        {
+          "title": "What accessibility files do you deliver, in writing?",
+          "html": "<p>Ask for the list in the proposal, not on a call. Caption files, a transcript and a clean voiceover track are what your own accessibility reviewer will ask for. Be wary of any vendor that calls itself \"certified\" for accessibility: <strong>there is no official Section 508 certification for a vendor</strong>, and conformance is judged on the finished content by the organization that publishes it.</p><div><div><p>Red flag</p><p>Burned-in subtitles only, or a certification claim with nothing specific behind it.</p></div><div><p>Where we stand</p><p><strong>Caption files, voiceover and transcript</strong> delivered with the video, ready for your review.</p></div></div>"
+        },
+        {
+          "title": "Who owns the files when it is finished?",
+          "html": "<p>Ask directly, and ask whether editable source files are included. Some studios keep the project files and charge an export fee when a rule changes and the video needs updating. Others license the video rather than sell it, with a recurring fee you only discover at renewal.</p><div><div><p>Red flag</p><p>Ownership is not mentioned in the proposal, or source files appear as an upsell.</p></div><div><p>Where we stand</p><p><strong>Full ownership on delivery.</strong> No licensing or renewal fees. Source files on the Pro plan.</p></div></div>"
+        },
+        {
+          "title": "Is voiceover and sound design inside the price?",
+          "html": "<p>This is where cheap quotes hide. Voiceover casting, direction and recording, plus sound design and a music mix, often appear as a separate line item. A quote without them is not a cheaper video, it is an incomplete one.</p><div><div><p>Red flag</p><p>Audio listed as \"optional\" or \"client supplied\" anywhere in the scope.</p></div><div><p>Where we stand</p><p><strong>Included at both plan levels.</strong> Script, voiceover, sound design and music.</p></div></div>"
+        },
+        {
+          "title": "How many revision rounds, and what happens after?",
+          "html": "<p>With several offices reviewing, this question matters more in Washington than anywhere. Unlimited revisions is either untrue or priced in somewhere you cannot see. A fixed number of rounds at each stage, with consolidated feedback from your side, is the honest structure.</p><div><div><p>Red flag</p><p>\"Unlimited revisions\" with no definition anywhere of what counts as one.</p></div><div><p>Where we stand</p><p><strong>Fixed rounds at every stage.</strong> Scope changes are flagged before they are billed, never after.</p></div></div>"
+        },
+        {
+          "title": "Have you worked in my sector before?",
+          "html": "<p>A federal program, a trade association, a defense contractor and a research institute each carry their own vocabulary and review culture. An animation studio Washington DC clients hire to learn their sector on their budget will take longer and get it wrong more often. <strong>Ask to see two projects close to your own</strong>, not the general reel.</p><div><div><p>Red flag</p><p>Every example shown is a consumer ad, with nothing that teaches or explains.</p></div><div><p>Where we stand</p><p><strong>1,000+ videos</strong> across education, healthcare, software, finance and manufacturing.</p></div></div>"
+        },
+        {
+          "title": "Can I see the script and storyboard before animation?",
+          "html": "<p>Any animation studio Washington DC organizations hire that animates before you approve a storyboard is setting up an expensive argument with your counsel. Approval gates are the only point where changes are still cheap. Changing words costs nothing. Changing finished frames costs weeks.</p><div><div><p>Red flag</p><p>The first thing you are shown is a near-finished animation.</p></div><div><p>Where we stand</p><p><strong>Script, then storyboard and style frames</strong>, both approved before a single frame is animated.</p></div></div>"
+        }
+      ],
+      "eyebrow": "Buyer's Guide"
+    },
+    {
+      "kind": "prose",
+      "heading": "Washington has been commissioning animation since 1942",
+      "html": "<div><section><div><div><div><p>Washington Animation Heritage</p><h2>Washington has been commissioning animation since <span>1942</span></h2></div><div>Washington is not a studio town in the Hollywood sense, and it never needed to be. <strong>It has been one of animation's most important clients</strong>, and every animation studio Washington DC organizations hire today works in that tradition. For more than eighty years, the federal government and the city's broadcasters have used drawn characters to explain taxes, safety and civics to the whole country.</div></div><div><div><p>1942</p><p>The Treasury commissions Disney's The New Spirit to explain wartime income tax</p></div><div><p>1952</p><p>Duck and Cover and Bert the Turtle, for the Federal Civil Defense Administration</p></div><div><p>1955</p><p>Jim Henson's Sam and Friends debuts on WRC-TV in Washington</p></div></div><div><h3>Six moments in Washington's media heritage</h3><p>Animation commissioned by the government, puppetry made in the city, and the national institutions that now preserve both.</p><div><div><p>The New Spirit</p><p>1942, US Treasury</p></div><div><p>Duck and Cover</p><p>1952, Civil Defense</p></div><div><p>Sam and Friends</p><p>1955 to 1961, WRC-TV</p></div><div><p>I'm Just a Bill</p><p>Mid-1970s, Schoolhouse Rock!</p></div><div><p>National Film Registry</p><p>First selections 1989</p></div><div><p>The original Kermit</p><p>2010, Smithsonian</p></div></div></div><p>Released in January 1942, <a href=\"https://en.wikipedia.org/wiki/The_New_Spirit\" target=\"_blank\" rel=\"noopener\">The New Spirit</a> was produced by Walt Disney at the request of Treasury Secretary Henry Morgenthau Jr., to encourage Americans to pay their income tax for the war effort. It earned an Academy Award nomination for Best Documentary. A decade later the Federal Civil Defense Administration funded <a href=\"https://en.wikipedia.org/wiki/Duck_and_Cover_(film)\" target=\"_blank\" rel=\"noopener\">Duck and Cover</a>, whose animated Bert the Turtle was selected for the National Film Registry in 2004.</p><p>The city made its own media too. Jim Henson created <a href=\"https://en.wikipedia.org/wiki/Sam_and_Friends\" target=\"_blank\" rel=\"noopener\">Sam and Friends</a> while a freshman at the University of Maryland, College Park, and it aired on WRC-TV from 1955 to 1961. It was puppetry rather than animation, but it included a prototype Kermit, and in 2010 the Smithsonian's National Museum of American History accepted the original Kermit from Jane Henson. In the mid-1970s, <a href=\"https://en.wikipedia.org/wiki/I%27m_Just_a_Bill\" target=\"_blank\" rel=\"noopener\">I'm Just a Bill</a> taught a generation how a bill in Congress becomes law. The Library of Congress now preserves animation alongside live action through the <a href=\"https://en.wikipedia.org/wiki/National_Film_Registry\" target=\"_blank\" rel=\"noopener\">National Film Registry</a>, which inducted Gertie the Dinosaur in 1991.</p><div><p>Washington buyers inherit that habit. They expect animation to teach, not just to sell, and an animation studio Washington DC teams hire is judged on whether a stranger understands the idea after one viewing.</p></div></div></section></div>",
+      "eyebrow": "Washington Animation Heritage"
+    },
+    {
+      "kind": "prose",
+      "heading": "An animation studio Washington DC wide, and across Maryland and Virginia",
+      "html": "<div><section><div><div><div><p>Areas We Serve</p><h2>An animation studio Washington DC wide, and across Maryland and <span>Virginia</span></h2></div><div>Washington's buyers sit in a district and two states, a region locals call the DMV (the District, Maryland and Virginia). Animation is produced digitally and reviewed on a shared screen, so an animation studio Washington DC organizations engage remotely can serve a Capitol Hill association and a Reston contractor on identical terms. <strong>Pricing never changes by jurisdiction.</strong> See the wider <a href=\"https://en.wikipedia.org/wiki/Washington_metropolitan_area\" target=\"_blank\" rel=\"noopener\">Washington metropolitan area</a>. Along the East Coast we also run hubs for <a href=\"/animation-studio-new-york/\">animation in New York</a> and <a href=\"/animation-studio-boston/\">animation in Boston</a>.</div></div><div></div></div><p>Washington, District of Columbia</p><div><div><span>Capitol Hill</span><span>Downtown</span><span>K Street</span><span>Dupont Circle</span><span>Foggy Bottom</span><span>Georgetown</span><span>Navy Yard</span><span>NoMa</span><span>Penn Quarter</span><span>Shaw</span><span>The Wharf</span><span>Union Market</span><span>Capitol Hill</span><span>Downtown</span><span>K Street</span><span>Dupont Circle</span><span>Foggy Bottom</span><span>Georgetown</span><span>Navy Yard</span><span>NoMa</span><span>Penn Quarter</span><span>Shaw</span><span>The Wharf</span><span>Union Market</span></div></div><p>Northern Virginia and suburban Maryland</p><div><div><span>Arlington, VA</span><span>Alexandria, VA</span><span>Tysons, VA</span><span>McLean, VA</span><span>Reston, VA</span><span>Herndon, VA</span><span>Fairfax, VA</span><span>Bethesda, MD</span><span>Silver Spring, MD</span><span>Rockville, MD</span><span>Gaithersburg, MD</span><span>College Park, MD</span><span>Arlington, VA</span><span>Alexandria, VA</span><span>Tysons, VA</span><span>McLean, VA</span><span>Reston, VA</span><span>Herndon, VA</span><span>Fairfax, VA</span><span>Bethesda, MD</span><span>Silver Spring, MD</span><span>Rockville, MD</span><span>Gaithersburg, MD</span><span>College Park, MD</span></div></div></section></div>",
+      "eyebrow": "Areas We Serve"
+    },
+    {
+      "kind": "prose",
+      "heading": "Hiring an animation studio in Washington DC, answered",
+      "html": "<div><section><div><p>Common Questions</p><h2>Hiring an animation studio in <span>Washington DC</span>, answered</h2><p>Still have a question after this? Email <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a> and we reply within 24 hours.</p><div><button type=\"button\">\nHow much does an animation studio in Washington DC cost?\n<svg><path></path></svg></button><div><p>Explainer video pricing is published in full on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>, both plans, factor by factor, so you can build a budget line without a call. Every other format, including 2D character work, motion graphics, 3D and anime, is quoted on the brief and we reply within 24 hours.</p></div></div><div><button type=\"button\">\nDo you have an office in Washington DC?\n<svg><path></path></svg></button><div><p>No, and we will not pretend otherwise. This animation studio Washington DC clients use works remotely. Animation is produced on screens, reviewed on screens and delivered as files, so a District address adds rent to your quote without adding anything to the video. Reviews run on a shared screen with the work in front of every approver, wherever they sit.</p></div></div><div><button type=\"button\">\nCan you work on federal projects?\n<svg><path></path></svg></button><div><p>Yes, through the right route. As an animation studio Washington DC contractors can bring onto a team, we work directly with associations, nonprofits, research groups and contractors, and as the animation partner to firms that hold federal contracts. In that arrangement the prime contractor or communications firm manages the agency relationship and we produce the animation to their brief, review schedule and accessibility requirements.</p></div></div><div><button type=\"button\">\nCan you deliver video for a Section 508 review?\n<svg><path></path></svg></button><div><p>As an animation studio Washington DC teams use for public video, we deliver caption files, a clean voiceover track and a transcript with every video, which give your team what its own accessibility review needs. <a href=\"https://en.wikipedia.org/wiki/Section_508_Amendment_to_the_Rehabilitation_Act_of_1973\" target=\"_blank\" rel=\"noopener\">Section 508</a> applies to federal agencies, and the Revised 508 Standards, in effect since January 18, 2018, adopt WCAG 2.0 Level A and AA. For prerecorded video that means captions, and also audio description, which should be scoped separately. There is no official vendor certification. Conformance is confirmed by your own reviewers.</p></div></div><div><button type=\"button\">\nWill the script survive legal, program and communications review?\n<svg><path></path></svg></button><div><p>Usually, because an animation studio Washington DC teams brief should write expecting several reviewers. We source every figure in the script, keep claims inside what your program can support and flag anything that reads as a promise or a projection while it is still words on a page, when changing it is free. The storyboard stage then gives every office a second look before animation starts.</p></div></div><div><button type=\"button\">\nCan you keep a policy explainer nonpartisan?\n<svg><path></path></svg></button><div><p>Yes. We write in plain, accurate and balanced language, direct the voiceover to inform rather than persuade, cite figures to their source and avoid imagery that reads as loaded or as a caricature of any group. If a sentence would sound different to readers on either side of an issue, we flag it at script stage for your team to decide.</p></div></div><div><button type=\"button\">\nWhich Washington DC industries do you work with?\n<svg><path></path></svg></button><div><p>Four sectors cover most Washington briefs: federal agencies and public programs, associations, trade groups and advocacy organizations, government contractors and defense technology firms in Northern Virginia and Bethesda, and public health and research teams around NIH and FDA. Each briefs an animation studio Washington DC buyers hire very differently, so we write each one in its own register.</p></div></div><div><button type=\"button\">\nHow long does an explainer video take?\n<svg><path></path></svg></button><div><p>An explainer video takes 3 to 4 weeks from approved brief to final file. That covers scripting, storyboard and style frames, animation with voiceover and sound design, then revisions and delivery. Character animation, 3D and anime are scheduled per project, because the timeline depends on length and complexity, and you get that schedule with your quote.</p></div></div><div><button type=\"button\">\nDo rates change between DC, Maryland and Northern Virginia?\n<svg><path></path></svg></button><div><p>No. Whether you are on Capitol Hill, in Bethesda, Silver Spring, Arlington, Alexandria or Tysons, this animation studio Washington DC clients hire charges the same. Location does not change what it takes to produce animation, so it does not change what we charge.</p></div></div></div></section></div>",
+      "eyebrow": "Common Questions"
+    },
+    {
+      "kind": "prose",
+      "heading": "Brief the animation studio Washington DC teams can approve in one pass.",
+      "html": "<div><section><div><div><p>Free quote, no obligation</p><h2>Brief the animation studio Washington DC teams can approve in <span>one pass.</span></h2><p>Tell us what you need to explain and who has to sign it off. This animation studio Washington DC organizations trust comes back within 24 hours with a scope, a review plan and a fixed price. If we are not the right fit for your project, we will tell you that instead.</p><div><button type=\"button\">\nGet your free quote\n<svg><path></path></svg></button><a href=\"/explainer-video-pricing/\">See pricing first</a></div><div><span><svg><path></path></svg>Fixed price, always</span><span><svg><path></path></svg>You own all files</span><span><svg><path></path></svg>1,000+ videos delivered</span><span><svg><path></path></svg>Reply within 24 hours</span></div></div></div></section></div>",
+      "eyebrow": "Free quote, no obligation"
+    }
+  ],
+  "date": "2026-10-24T19:40:08Z",
+  "modified": "2026-10-24T19:41:15Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}

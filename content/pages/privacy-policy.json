@@ -1,0 +1,308 @@
+{
+  "path": "/privacy-policy/",
+  "wpId": 31537,
+  "type": "page",
+  "template": "legal",
+  "seo": {
+    "title": "Privacy Policy | Magic Motion Studio",
+    "description": "How Magic Motion Studio collects, uses and protects your information when you use our site, submit an enquiry or book a call. Your rights and how to exercise them.",
+    "canonical": "https://magicmotionstudio.com/privacy-policy/",
+    "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Privacy Policy",
+      "og:description": " Privacy Policy This policy explains what information Magic Motion Studio collects when you visit this website, submit an enquiry, book a call or subscribe to updates, how that information is used, who it is shared with, and what rights you have over it. Last updated: 28 September 2026 ",
+      "og:url": "https://magicmotionstudio.com/privacy-policy/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-09-28T11:59:52+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "privacy policy",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-09-28T11:59:15+00:00",
+      "article:modified_time": "2026-09-28T11:59:52+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Privacy Policy | Magic Motion Studio",
+      "twitter:description": "How Magic Motion Studio collects, uses and protects your information when you use our site, submit an enquiry or book a call. Your rights and how to exercise them.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "7 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/privacy-policy/#webpage",
+          "url": "https://magicmotionstudio.com/privacy-policy/",
+          "name": "Privacy Policy | Magic Motion Studio",
+          "datePublished": "2026-09-28T11:59:15+00:00",
+          "dateModified": "2026-09-28T11:59:52+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Privacy Policy | Magic Motion Studio",
+          "description": "How Magic Motion Studio collects, uses and protects your information when you use our site, submit an enquiry or book a call. Your rights and how to exercise them.",
+          "datePublished": "2026-09-28T11:59:15+00:00",
+          "dateModified": "2026-09-28T11:59:52+00:00",
+          "keywords": "privacy policy",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Privacy Policy | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/privacy-policy/#schema-339341",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/privacy-policy/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/privacy-policy/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/privacy-policy/",
+          "url": "https://magicmotionstudio.com/privacy-policy/",
+          "name": "Privacy Policy",
+          "description": "How Magic Motion Studio collects, uses and protects your information when you use our site, submit an enquiry or book a call.",
+          "inLanguage": "en-AU",
+          "isPartOf": {
+            "@type": "WebSite",
+            "@id": "https://magicmotionstudio.com/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com"
+          },
+          "dateModified": "2026-09-28"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Privacy Policy",
+              "item": "https://magicmotionstudio.com/privacy-policy/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Privacy Policy",
+  "h1Html": "Privacy Policy",
+  "title": "Privacy Policy",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><div></div><p>This policy explains what information Magic Motion Studio collects when you visit this website, submit an enquiry, book a call or subscribe to updates, how that information is used, who it is shared with, and what rights you have over it.</p><p><strong>Last updated:</strong> 28 September 2026</p><div><div>In short</div><p>We collect the details you give us when you contact us, plus standard analytics about how the site is used. We do not sell your information. We use it to reply to you, deliver work you have commissioned, and improve the site. You can ask us at any time what we hold about you and ask us to delete it.</p></div><div><div>On this page</div><ol><li><a href=\"#who-we-are\">Who we are</a></li><li><a href=\"#what-we-collect\">What we collect</a></li><li><a href=\"#how-we-use-it\">How we use it</a></li><li><a href=\"#legal-basis\">Legal basis</a></li><li><a href=\"#third-parties\">Third party services</a></li><li><a href=\"#cookies\">Cookies and tracking</a></li><li><a href=\"#retention\">How long we keep it</a></li><li><a href=\"#sharing\">Sharing and disclosure</a></li><li><a href=\"#transfers\">International transfers</a></li><li><a href=\"#security\">Security</a></li><li><a href=\"#your-rights\">Your rights</a></li><li><a href=\"#children\">Children</a></li><li><a href=\"#changes\">Changes to this policy</a></li><li><a href=\"#contact\">How to contact us</a></li></ol></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "1. Who we are",
+      "html": "<div><h2>1. Who we are</h2><p>Magic Motion Studio is an animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for clients internationally. This website is magicmotionstudio.com.</p><p>For the purposes of data protection law, Magic Motion Studio is the controller of the personal information described in this policy.</p><p><strong>Business name:</strong> Magic Motion Studio<br><strong>Contact:</strong><a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a></p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "2. What we collect",
+      "html": "<div><h2>2. What we collect</h2><h3>Information you give us directly</h3><ul><li><strong>Enquiry and contact forms.</strong> Name, email address, company or brand name, phone number where you provide one, and the content of your message, including project details, budget indications and timelines.</li><li><strong>Scheduling a call.</strong> When you book through our embedded scheduling tool we receive your name, email address, selected time and any answers you give to the booking questions.</li><li><strong>Email subscriptions.</strong> If you subscribe to updates through a form or on-site prompt, we collect your email address and the date of subscription.</li><li><strong>Project materials.</strong> If you become a client, we receive whatever you send us in order to produce the work: scripts, brand assets, briefs, feedback and correspondence.</li></ul><h3>Information collected automatically</h3><ul><li><strong>Usage data.</strong> Pages visited, time on page, referring source, approximate location derived from IP address, device type, browser and operating system.</li><li><strong>Technical and security data.</strong> IP address, request logs and failed login attempts, collected by our security plugin to detect and block malicious activity.</li><li><strong>Country-level location.</strong> Our site uses IP-based country detection for access control and regional content.</li></ul><p>We do not deliberately collect special category information such as health data, and we ask that you do not send it to us through our forms.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "3. How we use it",
+      "html": "<div><h2>3. How we use it</h2><div><table><thead><tr><th>Purpose</th><th>What this involves</th></tr></thead><tbody><tr><td>Responding to enquiries</td><td>Replying to you, preparing a quote or scope, and arranging a call</td></tr><tr><td>Delivering commissioned work</td><td>Managing your project, sharing drafts, taking feedback and delivering final files</td></tr><tr><td>Administration and billing</td><td>Issuing invoices, keeping financial records and meeting tax obligations</td></tr><tr><td>Site improvement</td><td>Understanding which pages are useful so we can improve the content and structure</td></tr><tr><td>Marketing communications</td><td>Sending updates or portfolio news, only where you have asked to receive them</td></tr><tr><td>Security and fraud prevention</td><td>Detecting attacks, blocking malicious traffic and protecting the site</td></tr><tr><td>Legal compliance</td><td>Meeting obligations that apply to us and responding to lawful requests</td></tr></tbody></table></div><p>We do not sell your personal information, and we do not share it with third parties for their own marketing purposes.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "4. Legal basis for processing",
+      "html": "<div><h2>4. Legal basis for processing</h2><p>Where data protection law requires us to identify a legal basis, we rely on the following.</p><ul><li><strong>Performance of a contract.</strong> Processing needed to deliver work you have commissioned or to take steps before entering an agreement with you.</li><li><strong>Legitimate interests.</strong> Responding to enquiries, keeping the site secure, and understanding how the site is used, balanced against your rights.</li><li><strong>Consent.</strong> Marketing emails and non-essential cookies. You can withdraw consent at any time.</li><li><strong>Legal obligation.</strong> Retaining financial records and responding to lawful requests.</li></ul></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "5. Third party services we use",
+      "html": "<div><h2>5. Third party services we use</h2><p>The following services process information on our behalf or receive data when you interact with parts of this site. Each operates under its own privacy policy.</p><div><table><thead><tr><th>Service</th><th>What it does and what it receives</th></tr></thead><tbody><tr><td>Web hosting</td><td>Hosts this website and stores form submissions and server logs, including IP addresses</td></tr><tr><td>Form tools</td><td>Process and store enquiry form submissions and deliver them to us by email</td></tr><tr><td>Scheduling tool</td><td>Handles call bookings and receives the name, email and booking details you provide</td></tr><tr><td>Google Analytics and Search Console</td><td>Provide aggregated statistics about site usage and search performance</td></tr><tr><td>Email capture and on-site prompts</td><td>Display subscription prompts and store email addresses you submit</td></tr><tr><td>Review platform</td><td>Displays client reviews. Visiting a review widget may set cookies from that provider</td></tr><tr><td>Social media embeds</td><td>Instagram content embedded on the site may set cookies from that platform</td></tr><tr><td>Video embeds</td><td>Videos embedded from YouTube are served in privacy-enhanced mode where available</td></tr><tr><td>Security plugin</td><td>Logs IP addresses and request data to detect and block malicious traffic</td></tr></tbody></table></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "6. Cookies and tracking",
+      "html": "<div><h2>6. Cookies and tracking</h2><p>Cookies are small files stored on your device. This site uses them for the following purposes.</p><ul><li><strong>Essential cookies.</strong> Required for the site to function, including security, caching and form submission. These cannot be switched off.</li><li><strong>Analytics cookies.</strong> Help us understand which pages are visited and how visitors move through the site. Data is aggregated.</li><li><strong>Functional cookies.</strong> Set by embedded content such as video players, scheduling tools, review widgets and social feeds.</li></ul><p>You can control cookies through your browser settings, including blocking or deleting them. Blocking essential cookies may stop parts of the site working. Where required in your region, we ask for consent before setting non-essential cookies.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "7. How long we keep your information",
+      "html": "<div><h2>7. How long we keep your information</h2><div><table><thead><tr><th>Type of information</th><th>Retention period</th></tr></thead><tbody><tr><td>Enquiries that do not become projects</td><td>24 months from last contact</td></tr><tr><td>Client project records and correspondence</td><td>7 years after project completion</td></tr><tr><td>Financial and invoicing records</td><td>As required by applicable tax law, typically 5 to 7 years</td></tr><tr><td>Email subscription data</td><td>Until you unsubscribe, then removed within 30 days</td></tr><tr><td>Analytics data</td><td>14 months, as configured in our analytics account</td></tr><tr><td>Security logs</td><td>Up to 90 days</td></tr></tbody></table></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "8. Sharing and disclosure",
+      "html": "<div><h2>8. Sharing and disclosure</h2><p>We share personal information only in these circumstances:</p><ul><li><strong>Service providers.</strong> The tools listed above, which process data on our instructions.</li><li><strong>Contractors and collaborators.</strong> Where a project requires specialist freelancers such as voice artists or animators, they receive only what is needed to do the work and are bound by confidentiality.</li><li><strong>Professional advisers.</strong> Accountants and legal advisers where necessary.</li><li><strong>Legal requirements.</strong> Where we are required to disclose information by law or to protect our rights.</li><li><strong>Business transfer.</strong> If the business is sold or restructured, information may transfer to the new owner under the same protections.</li></ul></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "9. International transfers",
+      "html": "<div><h2>9. International transfers</h2><p>We work with clients internationally and some of the services we use store data outside your country, including in the United States. Where information is transferred internationally, we take reasonable steps to ensure it remains protected to a standard comparable to that in your own jurisdiction, including relying on the provider's standard contractual clauses where applicable.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "10. Security",
+      "html": "<div><h2>10. Security</h2><p>We take reasonable technical and organisational measures to protect your information, including encrypted connections (HTTPS), access controls, a website firewall and malware scanning, and restricted access to project files.</p><p>No method of transmission or storage is completely secure. If a breach occurs that is likely to result in a risk to your rights, we will notify you and the relevant authority as required by law.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "11. Your rights",
+      "html": "<div><h2>11. Your rights</h2><p>Depending on where you live, you may have the following rights over your personal information.</p><ul><li><strong>Access.</strong> Ask what we hold about you and receive a copy.</li><li><strong>Correction.</strong> Ask us to correct information that is inaccurate or incomplete.</li><li><strong>Deletion.</strong> Ask us to delete information we no longer need to hold.</li><li><strong>Restriction and objection.</strong> Ask us to limit how we use your information, or object to certain processing.</li><li><strong>Portability.</strong> Receive your information in a portable format.</li><li><strong>Withdraw consent.</strong> Where we rely on consent, withdraw it at any time.</li><li><strong>Opt out of marketing.</strong> Unsubscribe from any marketing email using the link in that email.</li></ul><p>To exercise any of these, contact us using the details below. We will respond within the period required by the law that applies to you, and within 30 days wherever possible. We may need to verify your identity first.</p><p>If you are unhappy with how we have handled your information, you may complain to your local data protection authority. In Australia that is the Office of the Australian Information Commissioner. In the United Kingdom and European Economic Area, your national supervisory authority.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "12. Children",
+      "html": "<div><h2>12. Children</h2><p>This site and our services are directed at businesses and are not intended for children. We do not knowingly collect personal information from anyone under 16. If you believe a child has provided us with information, contact us and we will delete it.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "13. Changes to this policy",
+      "html": "<div><h2>13. Changes to this policy</h2><p>We may update this policy as our services, tools or legal obligations change. The date at the top shows when it was last revised. Where a change materially affects how we handle your information, we will take reasonable steps to bring it to your attention.</p><div><h2>14. How to contact us</h2><p>For any question about this policy, or to exercise any of the rights above:</p><p><strong>Email:</strong><a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a></p><p>You can also reach us through our <a href=\"/contact/\">contact page</a>.</p></div></div>"
+    }
+  ],
+  "date": "2026-09-28T11:59:15Z",
+  "modified": "2026-09-28T11:59:52Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "privacy policy"
+  }
+}
