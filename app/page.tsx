@@ -174,12 +174,12 @@ export default function Home() {
         </ul>
       </section>
 
-      {/* 3. Results: Zelios-pattern rows with a scroll spotlight; ends with the reel (once) + See all work. */}
+      {/* 3. Results: top 3 case studies (Zelios-pattern rows), reel once, See all work. */}
       <Wrap id="work">
         <H2 a={copy.results.h2} b={copy.results.h2Accent} />
         <Sub>{copy.results.sub}</Sub>
         <div className="mt-14">
-          <ResultsSpotlight items={spotlight} />
+          <ResultsSpotlight items={spotlight.slice(0, 3)} dim={false} />
         </div>
         <div id="reel" className="mx-auto mt-20 max-w-[760px]">
           <YouTubeFacade embed={h.work.reel} title={h.work.reelTitle} />

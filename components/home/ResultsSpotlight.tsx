@@ -53,7 +53,7 @@ function CountUp({ value, run }: { value: string; run: boolean }) {
 }
 
 // "Work that did a job": Zelios-pattern results rows with a scroll spotlight (no pinning, no stacking).
-export function ResultsSpotlight({ items }: { items: SpotlightItem[] }) {
+export function ResultsSpotlight({ items, dim = true }: { items: SpotlightItem[]; dim?: boolean }) {
   const motion = useMq(MOTION);
   const desktop = useMq(DESKTOP);
   const rows = useRef<(HTMLElement | null)[]>([]);
@@ -99,7 +99,7 @@ export function ResultsSpotlight({ items }: { items: SpotlightItem[] }) {
     });
   }, [active, motion]);
 
-  const spot = motion && desktop;
+  const spot = dim && motion && desktop;
   return (
     <ol className="flex flex-col gap-12">
       {items.map((w, i) => {
