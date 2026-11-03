@@ -150,7 +150,6 @@ export function ResultsWindow({ items, heading }: { items: SpotlightItem[]; head
         const target = p * (n - 1);
         cur += (target - cur) * 0.14; // spring-like smoothing
         if (list.current) list.current.style.transform = `translate3d(0, ${(1 - cur) * step}px, 0)`;
-        rowEls.current.forEach((el, i) => el && (el.style.opacity = (1 - 0.4 * Math.min(1, Math.abs(i - cur))).toFixed(2)));
         const a = Math.round(cur);
         setActive((prev) => (prev === a ? prev : a));
       }
@@ -194,7 +193,7 @@ export function ResultsWindow({ items, heading }: { items: SpotlightItem[]; head
         <div className="relative mx-auto mt-8 w-full max-w-[1360px] px-8">
           <div
             className="overflow-hidden"
-            style={{ height: 3 * rowH + 2 * GAP, maskImage: "linear-gradient(to bottom, transparent 0, #000 9%, #000 91%, transparent 100%)", WebkitMaskImage: "linear-gradient(to bottom, transparent 0, #000 9%, #000 91%, transparent 100%)" }}
+            style={{ height: 3 * rowH + 2 * GAP }}
           >
             <ol ref={list} className="flex flex-col will-change-transform" style={{ gap: GAP }}>
               {items.map((w, i) => (
