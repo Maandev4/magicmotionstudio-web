@@ -7,7 +7,10 @@ import copy from "@/content/copy/home.json";
 import { PreviewVideo } from "@/components/PreviewVideo";
 import { ResultsWindow, type WindowItem } from "@/components/home/ResultsWindow";
 import { WhyBento } from "@/components/home/WhyBento";
-import { YouTubeFacade } from "@/components/YouTubeFacade";
+import { ServicesMarquee } from "@/components/home/ServicesMarquee";
+import { MakingOf } from "@/components/home/MakingOf";
+import { ReelButton } from "@/components/home/ReelButton";
+import { RevealHeading } from "@/components/RevealHeading";
 import { allWork } from "@/lib/work";
 import { QuotePanel } from "@/components/QuotePanel";
 import { StickyCta } from "@/components/StickyCta";
@@ -65,14 +68,10 @@ function TileView({ t, eager }: { t: Tile; eager: boolean }) {
 }
 
 const Accent = ({ children }: { children: React.ReactNode }) => <span className="font-serif font-normal italic text-pink">{children}</span>;
-const H2 = ({ a, b, className = "" }: { a: string; b?: string; className?: string }) => (
-  <h2 className={`text-[clamp(34px,3.8vw,56px)] font-semibold leading-[1.04] tracking-[-0.035em] ${className}`}>
-    {a} {b && <Accent>{b}</Accent>}
-  </h2>
-);
+const H2 = ({ a, b, className = "" }: { a: string; b?: string; className?: string }) => <RevealHeading a={a} b={b} className={className} />;
 const Sub = ({ children, className = "" }: { children: React.ReactNode; className?: string }) => <p className={`mt-4 max-w-[56ch] text-lg leading-relaxed text-muted ${className}`}>{children}</p>;
 const Wrap = ({ id, children, className = "" }: { id?: string; children: React.ReactNode; className?: string }) => (
-  <section id={id} className={`mx-auto max-w-[1360px] px-4 pt-24 sm:px-8 lg:pt-32 ${className}`}>
+  <section id={id} className={`mx-auto max-w-[1200px] px-4 py-[72px] sm:px-8 lg:py-[120px] ${className}`}>
     {children}
   </section>
 );
@@ -126,9 +125,7 @@ export default function Home() {
             <a href="#book" className="inline-flex min-h-12 items-center rounded-full bg-yellow px-6 font-semibold text-ink hover:brightness-95">
               {copy.hero.primary}
             </a>
-            <a href="#reel" className="inline-flex min-h-12 items-center rounded-full border border-line-3 bg-paper px-6 font-medium hover:border-ink">
-              ▶ {copy.hero.secondary}
-            </a>
+            <ReelButton embed={h.work.reel} title={h.work.reelTitle} label={copy.hero.secondary} />
           </div>
           <ul className="flex flex-wrap items-center gap-x-3.5 gap-y-2 text-sm text-muted">
             <li>
@@ -160,22 +157,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 2. Logo strip */}
-      <section className="mx-auto max-w-[1360px] px-4 pt-16 text-center sm:px-8 lg:pt-20">
-        <p className="text-[clamp(20px,2vw,26px)] tracking-[-0.02em] text-ink-2">{copy.logos.headline}</p>
-        <ul className="mt-8 flex flex-wrap justify-center gap-3">
-          {copy.logos.pills.map((p) => (
-            <li key={p.href}>
-              <Link href={p.href} className="inline-flex min-h-11 items-center gap-2 rounded-full border border-line-2 bg-paper px-5 text-sm hover:border-ink">
-                <span className="font-semibold">{p.name}</span>
-                <span className="text-faint">{p.format}</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
+      {/* 2. Services marquee */}
+      <div className="mt-[72px] lg:mt-[120px]">
+        <ServicesMarquee />
+      </div>
 
-      {/* 3. Results: pinned 3-row window (6 projects); then the studio reel block. */}
+      {/* 3. Results: pinned 3-row window (6 projects) + See all work */}
       <ResultsWindow
         items={windowItems}
         heading={
@@ -191,19 +178,9 @@ export default function Home() {
             See all work →
           </Link>
         </p>
-        <div id="reel" className="mt-24 grid items-center gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-          <div>
-            <H2 a="The studio" b="reel." />
-            <Sub>Two minutes of explainers, anime and 2D from the Magic Motion Studio team.</Sub>
-            <a href="#book" className="mt-7 inline-flex min-h-12 items-center rounded-full bg-yellow px-6 font-semibold text-ink hover:brightness-95">
-              Get a price in 24h
-            </a>
-          </div>
-          <YouTubeFacade embed={h.work.reel} title={h.work.reelTitle} />
-        </div>
       </Wrap>
 
-      {/* 5. Why us: animated bento grid */}
+      {/* 4. Why us: animated bento grid + comparison */}
       <Wrap>
         <WhyBento
           heading={
@@ -213,11 +190,7 @@ export default function Home() {
             </>
           }
         />
-      </Wrap>
-
-      {/* 6. Comparison */}
-      <Wrap>
-        <h2 className="text-center text-[clamp(34px,3.8vw,56px)] font-semibold leading-[1.04] tracking-[-0.035em]">
+        <h2 className="mt-24 text-center text-[clamp(34px,3.8vw,56px)] font-semibold leading-[1.04] tracking-[-0.035em]">
           {copy.compare.h2}
           <br />
           <Accent>{copy.compare.h2Accent}</Accent>
@@ -254,24 +227,24 @@ export default function Home() {
         </div>
       </Wrap>
 
-      {/* 7. Process */}
-      <Wrap>
-        <H2 a={copy.process.h2} b={copy.process.h2Accent} />
-        <ol className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {copy.process.steps.map((s, i) => (
-            <li key={s.n} className={`rounded-[20px] border border-line p-6 ${i % 2 ? "bg-pink-tint" : "bg-yellow-tint"}`}>
-              <div className="flex justify-between text-[13px] text-muted">
-                <span>{s.n}</span>
-                <span>{s.time}</span>
-              </div>
-              <h3 className="mt-10 text-[22px] font-semibold">{s.title}</h3>
-              <p className="mt-2.5 text-[15px] leading-relaxed text-muted">{s.body}</p>
-            </li>
-          ))}
-        </ol>
-      </Wrap>
+      {/* 5. Process as a story: "The making of your film" */}
+      <MakingOf
+        heading={
+          <>
+            <H2 a="The making of" b="your film." />
+            <Sub>
+              {copy.process.h2} {copy.process.h2Accent}
+            </Sub>
+          </>
+        }
+        cta={
+          <a href="#book" className="inline-flex min-h-12 items-center rounded-full bg-yellow px-6 font-semibold text-ink hover:brightness-95">
+            Start your film
+          </a>
+        }
+      />
 
-      {/* 8. Testimonials (live reviews, verbatim) */}
+      {/* 6. Testimonials (live reviews, verbatim) */}
       <Wrap>
         <div className="flex flex-wrap items-end justify-between gap-4">
           <H2 a={copy.reviews.h2} b={copy.reviews.h2Accent} />
@@ -289,18 +262,18 @@ export default function Home() {
         </ul>
       </Wrap>
 
-      {/* 9. Booking panel */}
+      {/* 7. Booking panel */}
       <Wrap id="book">
         <div className="glow-center rounded-[32px] border border-line px-5 py-14 sm:p-16 lg:p-20">
           <h2 className="text-center text-[clamp(38px,4.4vw,64px)] font-semibold tracking-[-0.04em]">
             {copy.book.h2} <Accent>{copy.book.h2Accent}</Accent>
           </h2>
           <p className="mx-auto mt-4 max-w-[60ch] text-center text-[17px] text-muted">{copy.book.sub}</p>
-          <QuotePanel calendly={site.calendly} />
+          <QuotePanel calendly={site.calendly} proof />
         </div>
       </Wrap>
 
-      {/* 10. What we do (condensed SEO + industry links) */}
+      {/* 8. What we do (condensed SEO + industry links) */}
       <Wrap>
         <H2 a={copy.whatWeDo.h2} />
         <ul className="mt-10 grid gap-x-10 gap-y-6 md:grid-cols-2 lg:grid-cols-3">
@@ -329,7 +302,7 @@ export default function Home() {
         </ul>
       </Wrap>
 
-      {/* 11. FAQ (answers in the DOM) + blog links */}
+      {/* 9. FAQ (answers in the DOM) + blog links */}
       <section className="mx-auto max-w-[960px] px-4 pt-24 sm:px-8 lg:pt-32">
         <H2 a={copy.faq.h2} b={copy.faq.h2Accent} className="text-center" />
         <div className="mt-10 flex flex-col gap-3">

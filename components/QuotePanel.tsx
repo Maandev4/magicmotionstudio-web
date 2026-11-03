@@ -7,7 +7,7 @@ const NEEDS = ["Explainer", "Anime", "2D animation", "SaaS demo", "Healthcare", 
 
 // Two paths side by side (DESIGN v4 §8): short quote form + inline Calendly.
 // The form posts to /api/contact (integration step 8.2); Calendly's script loads only when asked for.
-export function QuotePanel({ calendly, preselect = "Explainer" }: { calendly: string; preselect?: string }) {
+export function QuotePanel({ calendly, preselect = "Explainer", proof = false }: { calendly: string; preselect?: string; proof?: boolean }) {
   const [need, setNeed] = useState(preselect);
   // Other components (e.g. the work lightbox) can preselect the need: window.dispatchEvent(new CustomEvent("mms:need", { detail: "Anime" })).
   useEffect(() => {
@@ -58,11 +58,25 @@ export function QuotePanel({ calendly, preselect = "Explainer" }: { calendly: st
         <p className="text-xs text-faint">
           Reply within 1 business day (US hours). We never share your details. <Link href="/privacy-policy/" className="underline">Privacy policy</Link>
         </p>
+        {proof && (
+          <dl className="mt-4 grid grid-cols-3 gap-2 border-t border-line pt-5 text-center">
+            {[
+              ["5.0 ★", "Google reviews"],
+              ["3M+", "views across client videos"],
+              ["1 day", "reply (US hours)"],
+            ].map(([v, l]) => (
+              <div key={l}>
+                <dt className="text-xl font-semibold">{v}</dt>
+                <dd className="mt-0.5 text-xs leading-snug text-faint">{l}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
       </form>
       <div className="flex flex-col gap-3 rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] sm:p-8">
         <h3 className="text-xl font-semibold">Or book a 30-min call</h3>
         <p className="text-sm text-faint">Google Meet or Zoom · pick a time in your time zone</p>
-        <div ref={calBox} className="relative mt-2 min-h-[620px] overflow-hidden rounded-xl border border-line bg-paper">
+        <div ref={calBox} className="relative mt-2 min-h-[440px] flex-1 overflow-hidden rounded-xl border border-line bg-paper">
           {/* Calendar preview (current month, no invented availability) sits under the live embed until it loads. */}
           <CalendarPreview calendly={calendly} />
           {cal && <iframe src={`${calendly}?hide_gdpr_banner=1&hide_event_type_details=1&primary_color=ff3d8b`} title="Book a 30-minute call" className="absolute inset-0 h-full w-full border-0 bg-transparent" />}
@@ -78,7 +92,7 @@ export function QuotePanel({ calendly, preselect = "Explainer" }: { calendly: st
 function CalendarPreview({ calendly }: { calendly: string }) {
   // Server snapshot is null, browser snapshot is today: static HTML and hydration never disagree about the date.
   const now = useSyncExternalStore(noop, todaySnapshot, nullSnapshot);
-  if (!now) return <div aria-hidden className="h-full min-h-[620px] animate-pulse bg-panel" />;
+  if (!now) return <div aria-hidden className="h-full min-h-[440px] animate-pulse bg-panel" />;
   const first = new Date(now.getFullYear(), now.getMonth(), 1);
   const days = new Date(now.getFullYear(), now.getMonth() + 1, 0).getDate();
   const cells = [...Array(first.getDay()).fill(null), ...Array.from({ length: days }, (_, i) => i + 1)];

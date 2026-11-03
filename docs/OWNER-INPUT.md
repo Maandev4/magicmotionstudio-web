@@ -63,3 +63,6 @@ Placeholders on the site stay `[bracketed]` until these are answered. Never inve
 | 39 | Upload the 6 new /work/ films to YouTube (content/youtube-uploads.md) and send the IDs | /work/* pages (DEMO "full film on YouTube soon"; production build fails until set) | preview loop |
 | 40 | `Japan-Style-Anime.mp4`: characters resemble Mo Dao Zu Shi (white-robed swordsman, long-haired figure in black). Commission/original? | Removed from hero + /work/japanese-style-anime/ until confirmed | excluded |
 | 41 | SaaS explainer (white-label?): removed from build, portfolio, homepage and sitemaps until written permission | Removed |
+| 42 | Google Business Profile URL (to link the "5.0 on Google" badge) and a real Clutch profile URL (badge hidden until it exists) | Footer trust strip | text badge only |
+| 43 | Video testimonials: none found in projects-src / PORT folders | Reviews section | skipped |
+| 44 | True line-art + colour passes of one shot (for a 4-stage "making of"); today it uses Hyper animatic → painted BG08 → final | Process story | real 3-stage + styled brief note |

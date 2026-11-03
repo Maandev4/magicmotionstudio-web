@@ -146,3 +146,6 @@
 .grid-intro > div > div > :first-child:not(.stat-row) { font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-faint); }
 .grid-outro a { display: inline-flex; min-height: 48px; align-items: center; border-radius: 999px; background: var(--color-yellow); color: var(--color-ink) !important; padding: 0 24px; text-decoration: none; }
 @keyframes fadeup { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes wave { 0%, 100% { transform: scaleY(0.4); } 50% { transform: scaleY(1); } }
+@keyframes wordin { from { opacity: 0.25; } to { opacity: 1; } }

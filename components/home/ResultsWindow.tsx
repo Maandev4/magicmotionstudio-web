@@ -274,7 +274,7 @@ export function ResultsWindow({ items, heading }: { items: WindowItem[]; heading
 
   if (!pinned)
     return (
-      <section id="work" className="mx-auto max-w-[1360px] px-4 pt-24 sm:px-8">
+      <section id="work" className="mx-auto max-w-[1200px] px-4 pt-[72px] sm:px-8 lg:pt-[120px]">
         <div>{heading}</div>
         {/* Mobile / reduced motion / short screens: one swipeable card per project. */}
         <ul className="-mx-4 mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 sm:-mx-8 sm:px-8 lg:mx-0 lg:flex-col lg:gap-10 lg:overflow-visible lg:px-0 [scrollbar-width:none]">
@@ -291,10 +291,10 @@ export function ResultsWindow({ items, heading }: { items: WindowItem[]; heading
   return (
     <section id="work" ref={section} className="relative" style={{ height: `calc(100vh + ${steps} * max(${step}px, 70vh))` }}>
       <div className="sticky top-0 h-screen transition-[background-color] duration-700" style={{ backgroundColor: `rgb(${tint} / 0.07)` }}>
-        <div ref={head} className="mx-auto w-full max-w-[1360px] px-8 pt-[88px]">
+        <div ref={head} className="mx-auto w-full max-w-[1200px] px-8 pt-[88px]">
           {heading}
         </div>
-        <div className="mx-auto mt-8 grid w-full max-w-[1360px] grid-cols-[minmax(0,1fr)_170px] gap-8 px-8">
+        <div className="mx-auto mt-8 w-full max-w-[1200px] px-8">
           <div className="overflow-hidden" style={{ height: 3 * rowH + 2 * GAP }}>
             <ol ref={list} className="flex flex-col will-change-transform" style={{ gap: GAP }}>
               {items.map((w, i) => (
@@ -304,26 +304,6 @@ export function ResultsWindow({ items, heading }: { items: WindowItem[]; heading
               ))}
             </ol>
           </div>
-          <nav aria-label="Projects in this section">
-            <ol className="flex flex-col gap-1 border-l border-line pl-4 text-sm">
-              {items.map((w, i) => {
-                const on = i >= active && i < active + 3;
-                return (
-                  <li key={w.path}>
-                    <button
-                      type="button"
-                      onClick={() => goTo(i)}
-                      aria-current={i === active ? "true" : undefined}
-                      className={`w-full py-1 text-left transition-colors ${i === active ? "font-semibold text-pink-ink" : on ? "text-ink" : "text-faint hover:text-ink"}`}
-                    >
-                      <span className="mr-2 text-xs tabular-nums">{String(i + 1).padStart(2, "0")}</span>
-                      {w.title}
-                    </button>
-                  </li>
-                );
-              })}
-            </ol>
-          </nav>
         </div>
       </div>
       {open && <Lightbox item={open} onClose={() => setOpen(null)} />}

@@ -21,7 +21,8 @@
     "postbuild": "tsx scripts/check-placeholders.ts",
     "placeholders": "tsx scripts/check-placeholders.ts",
     "shot:window": "tsx scripts/shot-window.ts",
-    "shot:bento": "tsx scripts/shot-bento.ts"
+    "shot:bento": "tsx scripts/shot-bento.ts",
+    "shot:polish": "tsx scripts/shot-polish.ts"
   },
   "dependencies": {
     "next": "^16.4.4",

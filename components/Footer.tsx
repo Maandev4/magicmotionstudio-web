@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import site from "@/content/site.json";
+import { Demo } from "@/components/Demo";
 
 type L = { label: string; href: string };
 
@@ -63,6 +64,32 @@ export function Footer() {
               </Link>
             </li>
           ))}
+        </ul>
+      </div>
+      {/* Trust strip: only genuine badges. Clutch appears once a real profile exists (OWNER-INPUT). */}
+      <div className="border-t border-white/10">
+        <ul className="mx-auto flex max-w-[1400px] flex-wrap items-center gap-x-8 gap-y-3 px-4 py-6 text-sm sm:px-8">
+          <li className="flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-paper">
+            <span aria-hidden className="tracking-[2px] text-yellow">★★★★★</span> 5.0 on Google
+          </li>
+          <li>
+            <a href={`mailto:${site.email}`} className="hover:text-yellow">
+              {site.email}
+            </a>
+          </li>
+          <li>{/^\[/.test(site.phone) ? <Demo note="owner to supply the US phone number">{site.phone}</Demo> : <a href={`tel:${site.phone.replace(/[^\d+]/g, "")}`}>{site.phone}</a>}</li>
+          <li className="flex flex-wrap gap-x-5 gap-y-2">
+            {site.footer[0].links.slice(0, 4).map((l) => (
+              <Link key={l.href} href={l.href} className="inline-block py-1.5 hover:text-yellow">
+                {l.label}
+              </Link>
+            ))}
+          </li>
+          <li>
+            <a href={site.socials[0].href} rel="me noopener" className="hover:text-yellow">
+              YouTube ↗
+            </a>
+          </li>
         </ul>
       </div>
       <div className="border-t border-white/10">
