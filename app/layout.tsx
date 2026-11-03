@@ -6,8 +6,8 @@ import { SITE_URL } from "@/lib/env";
 import "./globals.css";
 
 // Self-hosted at build time by next/font (no Google Fonts request from the browser).
-const hanken = Hanken_Grotesk({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-hanken", display: "swap" });
-const newsreader = Newsreader({ subsets: ["latin"], style: "italic", weight: "400", variable: "--font-newsreader", display: "swap" });
+const hanken = Hanken_Grotesk({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-hanken", display: "optional" });
+const newsreader = Newsreader({ subsets: ["latin"], style: "italic", weight: "400", variable: "--font-newsreader", display: "optional" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

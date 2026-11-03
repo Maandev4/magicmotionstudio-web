@@ -1,0 +1,81 @@
+{
+  "slug": "hyper-episode-2",
+  "path": "/work/hyper-episode-2/",
+  "title": "Hyper: Episode 2",
+  "industry": "entertainment",
+  "format": "2d",
+  "tags": [
+    "2D",
+    "Series"
+  ],
+  "year": 2024,
+  "duration": "1:28",
+  "source": "PORT2 Hyper Ep02_Animation - 0906.mp4 + animatic + 23 backgrounds",
+  "seo": {
+    "title": "Hyper Episode 2 Animated Series Case Study | Magic Motion Studio",
+    "description": "Episode 2 of the animated series Hyper: animatic, 23 background paintings and a finished 88-second 2D episode with neon night-city art direction."
+  },
+  "summary": "Episode 2 of the animated series Hyper: a neon night city, built from animatic to a finished 88-second episode.",
+  "approach": "Animatic first, then 23 painted backgrounds and full 2D animation with moody neon lighting.",
+  "metrics": [
+    {
+      "value": "1:28",
+      "label": "finished episode"
+    },
+    {
+      "value": "23",
+      "label": "background paintings"
+    }
+  ],
+  "facts": [
+    "Animatic → final episode",
+    "Neon night-city art direction",
+    "Series pipeline, episode by episode"
+  ],
+  "video": {
+    "preview": "/video/hyper-ep02-preview.mp4",
+    "poster": "/video/hyper-ep02-poster.webp",
+    "durationISO": "PT1M28S",
+    "aspect": "16/9"
+  },
+  "frames": {
+    "Frames": [
+      {
+        "src": "/work-assets/hyper-episode-2/still-1.jpg",
+        "alt": "Neon city street at night",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "/work-assets/hyper-episode-2/still-2.jpg",
+        "alt": "\"hypertalks\" article on a laptop screen",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "/work-assets/hyper-episode-2/still-3.jpg",
+        "alt": "Lone figure at a desk in a dark apartment",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "/work-assets/hyper-episode-2/still-4.jpg",
+        "alt": "Glass tower lit in blue",
+        "w": 1920,
+        "h": 1080
+      }
+    ]
+  },
+  "credits": [
+    "Backgrounds, animation: Magic Motion Studio"
+  ],
+  "services": [
+    "/2d-animation-studio/",
+    "/anime-pilot-production-studio/"
+  ],
+  "related": [
+    "/larry-n-leonard-adult-animated-comedy-pilot/",
+    "/work/sweden-rock-festival/",
+    "/bitbrawl/"
+  ]
+}

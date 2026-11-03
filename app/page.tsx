@@ -5,8 +5,7 @@ import { toMetadata } from "@/lib/seo";
 import site from "@/content/site.json";
 import copy from "@/content/copy/home.json";
 import { PreviewVideo } from "@/components/PreviewVideo";
-import { type SpotlightItem } from "@/components/home/ResultsSpotlight";
-import { ResultsWindow } from "@/components/home/ResultsWindow";
+import { ResultsWindow, type WindowItem } from "@/components/home/ResultsWindow";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { allWork } from "@/lib/work";
 import { QuotePanel } from "@/components/QuotePanel";
@@ -46,15 +45,15 @@ function TileView({ t, eager }: { t: Tile; eager: boolean }) {
   const box = "relative aspect-[4/5] overflow-hidden rounded-[20px] border border-line";
   if (t.kind === "stat")
     return (
-      <div className={`${box} flex flex-col justify-end p-4 sm:p-5 ${t.tone === "yellow" ? "bg-yellow text-ink" : "bg-pink text-paper"}`}>
+      <div className={`${box} flex flex-col justify-end p-4 sm:p-5 ${t.tone === "yellow" ? "bg-yellow text-ink" : "bg-pink-ink text-paper"}`}>
         <span className="text-[24px] font-semibold leading-none tracking-[-0.03em] sm:text-[40px]">{t.big}</span>
-        <span className="mt-2 text-xs opacity-85 sm:text-sm">{t.label}</span>
+        <span className="mt-2 text-xs sm:text-sm">{t.label}</span>
       </div>
     );
   if (t.kind === "video")
     return (
       <div className={box}>
-        <PreviewVideo src={`/video/${t.name}-preview.mp4`} poster={`/video/${t.name}-poster.jpg`} label={t.alt} className="absolute inset-0 size-full object-cover" />
+        <PreviewVideo src={`/video/${t.name}-preview.mp4`} poster={`/video/${t.name}-poster-sm.webp`} label={t.alt} className="absolute inset-0 size-full object-cover" />
       </div>
     );
   return (
@@ -80,36 +79,36 @@ const Wrap = ({ id, children, className = "" }: { id?: string; children: React.R
 export default function Home() {
   const h = getHome();
   // Stack order (owner): BitBrawl, Larry, Bitzer, Bee-Bot, then the rest. 3D reel goes in the strip.
-  const order = ["sweden-rock-festival", "bitbrawl", "bee-bot", "larry-n-leonard", "anime-style-ad"];
-  const rows = Object.fromEntries(copy.results.rows.map((r) => [r.href, r]));
-  // Short result headlines from verified facts (owner copy covers the first four rows).
-  const SHORT: Record<string, string> = {
-    "enter-tech": "Seven episodes. One IT career each.",
-    "homes-by-westbay": "Mortgage tips, made clear.",
-    "sweden-rock-festival": "62 seconds of noir action.",
-    "young-lyre-animated-series": "A 5-minute adventure episode.",
-    "character-animator-promo": "A 31-second vertical promo.",
-    "anime-style-ad": "Two anime pieces, 1080p.",
+  // Homepage results (owner order). Facts from the case-study data and project files.
+  const W = (slug: string) => allWork().find((w) => w.slug === slug)!;
+  const card = (slug: string, x: Omit<WindowItem, "path" | "title" | "poster" | "preview" | "youtube" | "quote" | "facts" | "linkLabel" | "story">) => {
+    const w = W(slug);
+    return { path: w.path, title: w.title, poster: w.video.poster, preview: w.video.preview || undefined, youtube: w.video.youtube, quote: w.quote, facts: w.facts, linkLabel: "Read case study", story: w.summary, ...x };
   };
-  // Headline + story per row: owner copy for the first rows, case-study summary for the rest. Only real quotes/facts.
-  const spotlight: SpotlightItem[] = order
-    .map((slug) => allWork().find((w) => w.slug === slug))
-    .filter((w) => w !== undefined)
-    .map((w) => {
-      const r = rows[w.path] as (typeof copy.results.rows)[number] & { metrics?: { value: string; label: string }[] } | undefined;
-      return {
-        path: w.path,
-        title: w.title,
-        headline: w.slug === "bitbrawl" ? "210K+ views. Two launch videos." : (r?.headline ?? SHORT[w.slug] ?? w.title),
-        story: r?.story ?? w.summary,
-        metrics: w.slug === "bitbrawl" ? [{ value: "210K+", label: "views on X" }, { value: "2", label: "launch videos" }] : w.metrics,
-        poster: w.video.poster,
-        preview: w.video.preview,
-        youtube: w.video.youtube,
-        quote: w.quote,
-        facts: w.facts,
-      };
-    });
+  const windowItems: WindowItem[] = [
+    card("sweden-rock-festival", { chips: "2D · Music festival", headline: "62 seconds of noir action.", result: { value: "1:02", label: "short film" }, second: { value: "4K", label: "film + vertical cut" }, need: "2D animation", cta: "Want a festival promo like this? Get a price →", tint: "200 40 40" }),
+    card("bitbrawl", { chips: "Anime · Game launch", headline: "210K+ views. Two launch videos.", result: { value: "210K+", label: "views on X" }, second: { value: "2", label: "launch videos" }, need: "Anime", cta: "Want an anime trailer like this? Get a price →", tint: "120 60 200" }),
+    card("bee-bot", { chips: "2D · Kids education", headline: "Coding lessons kids actually watch.", result: { value: "6", label: "sessions" }, second: { value: "Ages 3–7", label: "early childhood" }, need: "2D animation", cta: "Want an educational series like this? Get a price →", tint: "60 160 230" }),
+    card("larry-n-leonard", { chips: "2D · Adult comedy pilot", headline: "A pilot episode, built from a script.", result: { value: "1:06", label: "pilot episode" }, second: { value: "7 + 7", label: "characters · backgrounds" }, need: "2D animation", cta: "Want a pilot like this? Get a price →", tint: "220 170 80" }),
+    card("hyper-episode-2", { chips: "2D · Animated series", headline: "A neon city, episode by episode.", result: { value: "23", label: "background paintings" }, second: { value: "1:28", label: "episode" }, need: "2D animation", cta: "Want an animated series like this? Get a price →", tint: "40 120 220" }),
+    {
+      path: "/animation-portfolio/",
+      linkLabel: "View in portfolio",
+      title: "Lobee Learning",
+      chips: "2D · Kids education series",
+      headline: "A kids' learning series, episode one.",
+      story: "A 2D educational kids series: character designs, scripts and storyboards, then finished episodes.",
+      result: { value: "1:54", label: "episode 1" },
+      second: { value: "10", label: "storyboards" },
+      poster: "/video/lobee-video-01-poster.webp",
+      preview: "/video/lobee-video-01-preview.mp4",
+      youtube: "NAr6JLkMdpo",
+      facts: ["Space-lab lesson with recurring characters", "Scripts for the first 6 episodes"],
+      need: "2D animation",
+      cta: "Want a kids' series like this? Get a price →",
+      tint: "70 90 200",
+    },
+  ];
   // Held claim (owner, 2026-11-02): drop the FAQ paragraph citing "96%" until a source is confirmed.
   const faq = h.faq.items.map((f) => ({ ...f, a: stripHeldClaims(f.a) }));
   return (
@@ -175,9 +174,9 @@ export default function Home() {
         </ul>
       </section>
 
-      {/* 3. Results: pinned 3-row window, the list scrolls up through all approved case studies. */}
+      {/* 3. Results: pinned 3-row window (6 projects); then the studio reel block. */}
       <ResultsWindow
-        items={spotlight}
+        items={windowItems}
         heading={
           <>
             <H2 a={copy.results.h2} b={copy.results.h2Accent} />
@@ -191,7 +190,14 @@ export default function Home() {
             See all work →
           </Link>
         </p>
-        <div id="reel" className="mx-auto mt-20 max-w-[760px]">
+        <div id="reel" className="mt-24 grid items-center gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+          <div>
+            <H2 a="The studio" b="reel." />
+            <Sub>Two minutes of explainers, anime and 2D from the Magic Motion Studio team.</Sub>
+            <a href="#book" className="mt-7 inline-flex min-h-12 items-center rounded-full bg-yellow px-6 font-semibold text-ink hover:brightness-95">
+              Get a price in 24h
+            </a>
+          </div>
           <YouTubeFacade embed={h.work.reel} title={h.work.reelTitle} />
         </div>
       </Wrap>

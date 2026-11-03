@@ -17,12 +17,12 @@ export function PortfolioGrid() {
     preview: w.video.preview || undefined,
   }));
   items.push({
-    title: "Lobee Learning: kids series designs",
+    title: "Lobee Learning: kids education series",
     tag: "2D",
     tags: ["2D", "Education"],
-    img: "/work-assets/lobee-learning/characters.jpg",
-    alt: "Lobee Learning kids series: character line-up in a cave",
-    label: "Style frames",
+    img: "/video/lobee-video-01-poster.jpg",
+    alt: "Lobee Learning episode 1: scientist and kids in a space lab",
+    preview: "/video/lobee-video-01-preview.mp4",
   });
   const used = TAGS.filter((t) => items.some((i) => i.tag === t || i.tags?.includes(t)));
   return (

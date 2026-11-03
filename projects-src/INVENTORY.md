@@ -13,7 +13,7 @@ client location (US-first ranking), and confirmation of category.
 
 | # | Project (zip) | Client (per index) | Format / industry (detected) | Files in zip (video / stills / docs) | Matching masters elsewhere | Existing live URL? | Notes / what's missing | Status |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 2022-11 Lobee Learning, Animaker kids educational series | John Moye (Lobee Learning) | 2D, education (fairy-tale gnome/dwarf characters) | 0 / 1 / 12 (scripts for 6 videos, 11 storyboards) | none found | **Not** `/educational-animation-series/` (checked 2026-11-02: no Enter Tech material here) | **No final video in zip.** Need the finished episodes | ASK |
+| 1 | 2022-11 Lobee Learning, Animaker kids educational series | John Moye (Lobee Learning) | 2D, education (fairy-tale gnome/dwarf characters) | 0 / 1 / 12 (scripts for 6 videos, 10 storyboards) | none found | **Not** `/educational-animation-series/` (checked 2026-11-02: no Enter Tech material here) | Final **Video 01** found (owner, ~/Downloads `Video 01_Final Version.mp4`, 1:54, 1080p; YouTube NAr6JLkMdpo). Other episodes: owner to confirm | ASK |
 | 2 | 2023-04 J Mae, storyline animation | J Mae | 2D storytelling | 1 / 0 / 22 | – | – | Need client type, permission | ASK |
 | 3 | 2023-10 Tiny Pixel Creative, 2D/flash | Tiny Pixel Creative (studio) | 2D, subcontract | 3 / 0 / 1 | – | – | Studio-to-studio work: may be white-label, confirm we may show it | ASK |
 | 4 | 2023-11 Valerie Giuili, adult animation series test | Valerie Giuili | 2D series test | 2 / 0 / 1 | – | – | Test footage; check content is brand-safe | ASK |

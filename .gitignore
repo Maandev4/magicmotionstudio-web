@@ -51,3 +51,4 @@ projects-src/*
 baseline/*.raw/
 baseline/_originals/
 shots/
+.next-prod/

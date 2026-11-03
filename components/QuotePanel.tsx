@@ -3,12 +3,18 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 
-const NEEDS = ["Explainer", "Anime", "SaaS demo", "Healthcare", "Not sure"];
+const NEEDS = ["Explainer", "Anime", "2D animation", "SaaS demo", "Healthcare", "Not sure"];
 
 // Two paths side by side (DESIGN v4 §8): short quote form + inline Calendly.
 // The form posts to /api/contact (integration step 8.2); Calendly's script loads only when asked for.
 export function QuotePanel({ calendly, preselect = "Explainer" }: { calendly: string; preselect?: string }) {
   const [need, setNeed] = useState(preselect);
+  // Other components (e.g. the work lightbox) can preselect the need: window.dispatchEvent(new CustomEvent("mms:need", { detail: "Anime" })).
+  useEffect(() => {
+    const on = (e: Event) => setNeed((e as CustomEvent<string>).detail);
+    window.addEventListener("mms:need", on);
+    return () => window.removeEventListener("mms:need", on);
+  }, []);
   const [cal, setCal] = useState(false);
   const calBox = useRef<HTMLDivElement>(null);
   // Load the Calendly embed only when the booking card is about to scroll into view.
@@ -87,7 +93,7 @@ function CalendarPreview({ calendly }: { calendly: string }) {
           const wk = i % 7 !== 0 && i % 7 !== 6;
           const past = d !== null && d < now.getDate();
           return (
-            <span key={i} className={`rounded-lg py-2 ${d && wk && !past ? "bg-pink-tint font-semibold text-pink-ink" : ""}`}>
+            <span key={i} className={`rounded-lg py-2 ${d && wk && !past ? "bg-pink-tint font-semibold text-[#b0124f]" : ""}`}>
               {d ?? ""}
             </span>
           );
