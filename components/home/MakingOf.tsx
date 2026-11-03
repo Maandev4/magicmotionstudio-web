@@ -135,16 +135,23 @@ function Monitor({
       {/* 04 final: muted 7 s loop + delivery chip */}
       {show(3) && (
         <div className={layer(3)}>
+          {/* Poster as a lazy image under the video (a video poster attribute would load eagerly). */}
+          {/* eslint-disable-next-line @next/next/no-img-element -- poster frame */}
+          <img
+            src="/video/hyper-ep02-poster-sm.webp"
+            alt=""
+            loading="lazy"
+            className="absolute inset-0 size-full object-cover"
+          />
           <video
             ref={video}
             data-src="/video/hyper-ep02-preview.mp4"
-            poster="/video/hyper-ep02-poster.webp"
             muted
             loop
             playsInline
             preload="none"
             aria-hidden
-            className="size-full object-cover"
+            className="relative size-full object-cover"
           />
           <span className="absolute bottom-4 right-4 rounded-full bg-paper px-3 py-1.5 text-xs font-semibold">
             Final_cut_v1.mp4 ✓
@@ -191,7 +198,7 @@ export function MakingOf({
           0.999,
           Math.max(
             0,
-            -s.getBoundingClientRect().top /
+            (84 - s.getBoundingClientRect().top) /
               Math.max(1, s.offsetHeight - window.innerHeight),
           ),
         );
@@ -236,8 +243,9 @@ export function MakingOf({
 
   const s = STEPS[step];
   return (
-    <section ref={section} className="relative h-[300vh]">
-      <div className="sticky top-0 flex h-screen flex-col justify-center">
+    // Standard 120px top padding; the stage sticks just under the fixed header. 4 scenes over ~1.6 viewports of scroll.
+    <section ref={section} className="relative h-[260vh] pt-[120px]">
+      <div className="sticky top-[84px]">
         <div className="mx-auto w-full max-w-[1200px] px-8">
           {heading}
           {/* Film-strip progress: 01–04, WK 1 → WK 4 */}

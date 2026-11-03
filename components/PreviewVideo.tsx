@@ -1,11 +1,19 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 // Muted preview loop: poster first, video only loads and plays while visible.
 // Skipped for reduced motion and Save-Data, so it never competes with LCP.
 export function PreviewVideo({ src, poster, label, className = "" }: { src: string; poster: string; label: string; className?: string }) {
   const ref = useRef<HTMLVideoElement>(null);
+  // Decorative poster (alt=""): fetched after window load so it never competes with the LCP text.
+  const [showPoster, setShowPoster] = useState(false);
+  useEffect(() => {
+    const on = () => setShowPoster(true);
+    if (document.readyState === "complete") on();
+    else window.addEventListener("load", on, { once: true });
+    return () => window.removeEventListener("load", on);
+  }, []);
   useEffect(() => {
     const v = ref.current;
     if (!v) return;
@@ -24,5 +32,12 @@ export function PreviewVideo({ src, poster, label, className = "" }: { src: stri
     io.observe(v);
     return () => io.disconnect();
   }, [src]);
-  return <video ref={ref} poster={poster} muted loop playsInline preload="none" aria-label={label} className={className} />;
+  // Poster is an <img> under the video (a video poster attribute downloads eagerly, even far below the fold).
+  return (
+    <>
+      {/* eslint-disable-next-line @next/next/no-img-element -- poster frame */}
+      {showPoster && <img src={poster} alt="" decoding="async" className={className} />}
+      <video ref={ref} muted loop playsInline preload="none" aria-label={label} className={className} />
+    </>
+  );
 }

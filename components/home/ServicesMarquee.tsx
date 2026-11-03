@@ -13,10 +13,20 @@ const SERVICES: { label: string; href: string }[] = [
 
 // Services marquee: real links, slow infinite scroll (CSS only), pauses on hover; 2 rows opposite ways on desktop,
 // 1 row on mobile; reduced motion = static wrapped list. The second copy of each row is aria-hidden (decorative loop).
-function Row({ reverse = false, className = "" }: { reverse?: boolean; className?: string }) {
+function Row({
+  reverse = false,
+  className = "",
+}: {
+  reverse?: boolean;
+  className?: string;
+}) {
   const items = (hidden: boolean) =>
     SERVICES.map((s, i) => (
-      <li key={`${s.label}-${hidden}`} className={`flex shrink-0 items-center ${hidden ? "motion-reduce:hidden" : ""}`} aria-hidden={hidden || undefined}>
+      <li
+        key={`${s.label}-${hidden}`}
+        className={`flex shrink-0 items-center ${hidden ? "motion-reduce:hidden" : ""}`}
+        aria-hidden={hidden || undefined}
+      >
         <Link
           href={s.href}
           tabIndex={hidden ? -1 : undefined}
@@ -31,7 +41,9 @@ function Row({ reverse = false, className = "" }: { reverse?: boolean; className
     ));
   return (
     <div className={`group overflow-hidden [contain:content] ${className}`}>
-      <ul className={`flex w-max motion-safe:animate-[marquee_60s_linear_infinite] group-hover:[animation-play-state:paused] ${reverse ? "motion-safe:[animation-direction:reverse]" : ""} motion-reduce:w-auto motion-reduce:flex-wrap motion-reduce:justify-center motion-reduce:gap-y-4`}>
+      <ul
+        className={`flex w-max motion-safe:animate-[marquee_60s_linear_infinite] group-hover:[animation-play-state:paused] ${reverse ? "motion-safe:[animation-direction:reverse]" : ""} motion-reduce:w-auto motion-reduce:flex-wrap motion-reduce:justify-center motion-reduce:gap-y-4`}
+      >
         {items(false)}
         {items(true)}
       </ul>
@@ -41,7 +53,10 @@ function Row({ reverse = false, className = "" }: { reverse?: boolean; className
 
 export function ServicesMarquee() {
   return (
-    <section aria-label="Services" className="flex flex-col gap-6 border-y border-line py-10 lg:py-14">
+    <section
+      aria-label="Services"
+      className="flex flex-col gap-6 border-y border-line py-10 lg:py-14"
+    >
       <Row />
       <Row reverse className="hidden lg:block motion-reduce:lg:hidden" />
     </section>

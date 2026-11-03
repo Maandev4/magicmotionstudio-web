@@ -66,3 +66,5 @@ Placeholders on the site stay `[bracketed]` until these are answered. Never inve
 | 42 | Google Business Profile URL (to link the "5.0 on Google" badge) and a real Clutch profile URL (badge hidden until it exists) | Footer trust strip | text badge only |
 | 43 | Video testimonials: none found in projects-src / PORT folders | Reviews section | skipped |
 | 44 | True line-art + colour passes of one shot (for a 4-stage "making of"); today it uses Hyper animatic → painted BG08 → final | Process story | real 3-stage + styled brief note |
+| 45 | Client logos for the homepage proof strip: which clients allow their logo (SVG/PNG)? Until then the strip shows text names of clients with published case studies. Also confirm the line "Trusted by startups, schools and public-health teams across the US" (several named clients are outside the US). | Open |
+| 46 | Resend API key + verified sending domain, and CONTACT_TO address, for /api/contact. Until set, the quote form shows its error state (no lead is lost silently). | Open |
