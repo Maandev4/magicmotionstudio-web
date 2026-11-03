@@ -19,7 +19,8 @@
     "shot": "tsx scripts/screenshot.ts",
     "overflow": "tsx scripts/check-overflow.ts",
     "postbuild": "tsx scripts/check-placeholders.ts",
-    "placeholders": "tsx scripts/check-placeholders.ts"
+    "placeholders": "tsx scripts/check-placeholders.ts",
+    "shot:window": "tsx scripts/shot-window.ts"
   },
   "dependencies": {
     "next": "^16.4.4",

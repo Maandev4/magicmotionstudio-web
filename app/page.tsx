@@ -5,7 +5,8 @@ import { toMetadata } from "@/lib/seo";
 import site from "@/content/site.json";
 import copy from "@/content/copy/home.json";
 import { PreviewVideo } from "@/components/PreviewVideo";
-import { ResultsSpotlight, type SpotlightItem } from "@/components/home/ResultsSpotlight";
+import { type SpotlightItem } from "@/components/home/ResultsSpotlight";
+import { ResultsWindow } from "@/components/home/ResultsWindow";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { allWork } from "@/lib/work";
 import { QuotePanel } from "@/components/QuotePanel";
@@ -174,21 +175,25 @@ export default function Home() {
         </ul>
       </section>
 
-      {/* 3. Results: top 3 case studies (Zelios-pattern rows), reel once, See all work. */}
-      <Wrap id="work">
-        <H2 a={copy.results.h2} b={copy.results.h2Accent} />
-        <Sub>{copy.results.sub}</Sub>
-        <div className="mt-14">
-          <ResultsSpotlight items={spotlight.slice(0, 3)} dim={false} />
-        </div>
-        <div id="reel" className="mx-auto mt-20 max-w-[760px]">
-          <YouTubeFacade embed={h.work.reel} title={h.work.reelTitle} />
-        </div>
-        <p className="mt-10 text-center">
+      {/* 3. Results: pinned 3-row window, the list scrolls up through all approved case studies. */}
+      <ResultsWindow
+        items={spotlight}
+        heading={
+          <>
+            <H2 a={copy.results.h2} b={copy.results.h2Accent} />
+            <Sub>{copy.results.sub}</Sub>
+          </>
+        }
+      />
+      <Wrap>
+        <p className="text-center">
           <Link href="/animation-portfolio/" className="inline-flex min-h-14 items-center rounded-full bg-ink px-8 text-lg font-semibold text-paper hover:bg-ink-2">
             See all work →
           </Link>
         </p>
+        <div id="reel" className="mx-auto mt-20 max-w-[760px]">
+          <YouTubeFacade embed={h.work.reel} title={h.work.reelTitle} />
+        </div>
       </Wrap>
 
       {/* 5. Why us */}
