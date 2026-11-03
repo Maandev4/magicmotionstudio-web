@@ -1,7 +1,7 @@
 {
-  "slug": "noir-action-animation",
-  "path": "/work/noir-action-animation/",
-  "title": "Noir Action Animation",
+  "slug": "sweden-rock-festival",
+  "path": "/work/sweden-rock-festival/",
+  "title": "Sweden Rock Festival",
   "industry": "entertainment",
   "format": "2d",
   "tags": [
@@ -12,19 +12,19 @@
   "duration": "1:02",
   "source": "PORT/2024-07_Par-Johansson…zip + PORT2 fk_10.15 (4K)",
   "seo": {
-    "title": "Noir Action Animation Case Study | Magic Motion Studio",
-    "description": "A 62-second noir action short in a high-contrast graphic style: a night car chase in red and black. 4K film plus a vertical cut."
+    "title": "Sweden Rock Festival Animation Case Study | Magic Motion Studio",
+    "description": "A 62-second noir action short for Sweden Rock Festival in a high-contrast graphic style: a night car chase in red and black. 4K film plus a vertical cut."
   },
-  "summary": "A 62-second noir action short in a high-contrast graphic style: a night car chase in red and black.",
+  "summary": "A 62-second noir action short for Sweden Rock Festival in a high-contrast graphic style: a night car chase in red and black.",
   "approach": "A graphic, two-tone visual language with character design, background paintings and shot-by-shot frames, delivered as a 4K film and a vertical cut.",
   "metrics": [
     {
       "value": "1:02",
-      "label": "4K film + vertical cut"
+      "label": "short film"
     },
     {
-      "value": "6",
-      "label": "key shots shown below"
+      "value": "4K",
+      "label": "film + vertical cut"
     }
   ],
   "quote": {
@@ -102,6 +102,6 @@
   "related": [
     "/bitbrawl/",
     "/larry-n-leonard-adult-animated-comedy-pilot/",
-    "/work/japanese-style-anime/"
+    "/work/anime-style-ad/"
   ]
 }

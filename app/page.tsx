@@ -80,16 +80,16 @@ const Wrap = ({ id, children, className = "" }: { id?: string; children: React.R
 export default function Home() {
   const h = getHome();
   // Stack order (owner): BitBrawl, Larry, Bitzer, Bee-Bot, then the rest. 3D reel goes in the strip.
-  const order = ["bitbrawl", "larry-n-leonard", "bitzer-ag", "bee-bot", "enter-tech", "homes-by-westbay", "noir-action-animation", "young-lyre-animated-series", "character-animator-promo", "japanese-style-anime"];
+  const order = ["sweden-rock-festival", "bitbrawl", "bee-bot", "larry-n-leonard", "anime-style-ad"];
   const rows = Object.fromEntries(copy.results.rows.map((r) => [r.href, r]));
   // Short result headlines from verified facts (owner copy covers the first four rows).
   const SHORT: Record<string, string> = {
     "enter-tech": "Seven episodes. One IT career each.",
     "homes-by-westbay": "Mortgage tips, made clear.",
-    "noir-action-animation": "62 seconds of noir action.",
+    "sweden-rock-festival": "62 seconds of noir action.",
     "young-lyre-animated-series": "A 5-minute adventure episode.",
     "character-animator-promo": "A 31-second vertical promo.",
-    "japanese-style-anime": "Two anime pieces, 1080p.",
+    "anime-style-ad": "Two anime pieces, 1080p.",
   };
   // Headline + story per row: owner copy for the first rows, case-study summary for the rest. Only real quotes/facts.
   const spotlight: SpotlightItem[] = order

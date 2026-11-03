@@ -24,7 +24,7 @@ Status: ✅ built · 🟡 ready to build · 🔒 needs owner input first · ⛔ 
 | 8 | Cataract Surgery Explainer | `/work/cataract-surgery-explainer/` | PORT `2024-11_Augenklinik-Frauenfeld…zip` (3 videos, 7 docs) | Explainer · Healthcare | client OK to name (Augenklinik Frauenfeld), metrics, quote | 🔒 name |
 | 9 | Medical Case Study Animation | `/work/medical-case-study-animation/` | PORT `2026-04_Armorteria_Bromiley…zip` (2 videos, 3 stills) | Explainer · Healthcare | client OK (Armorteria), metrics, quote | 🔒 name |
 | 10 | Portal Masters: Anime Fantasy Short | `/work/portal-masters-anime-short/` | PORT `2025-07_Portal-Masters…zip` + PORT2 (animatic, 27+27 backgrounds) + PORT3 (Malach, Miles, Ravok sheets, script) | Anime · Entertainment | **HD master** (480p/540p only), client OK, quote (live review "Kole S.") | 🔒 HD master |
-| 11 | Noir Action Animation | `/work/noir-action-animation/` | PORT `2024-07_Par-Johansson…zip` (2 videos, 15 stills) | 2D · Entertainment | client OK, quote (live review "Par J.") | 🟡 |
+| 11 | Sweden Rock Festival | `/work/sweden-rock-festival/` | PORT `2024-07_Par-Johansson…zip` (2 videos, 15 stills) | 2D · Entertainment | client OK, quote (live review "Par J.") | 🟡 |
 | 12 | Young Lyre: Animated Series | `/work/young-lyre-animated-series/` | PORT `2024-09_Young-Lyre…zip` (1 video, 14 stills) | 2D · Entertainment | client OK; no quote (rating 3.8) | 🟡 |
 | 13 | Adult Animation Series Test | `/work/adult-animation-series-test/` | PORT `2023-11_Valerie-Giuili…zip` (2 videos) | 2D · Entertainment | brand-safety check, client OK | 🔒 check |
 | 14 | 2D Flash Animation (studio partner) | `/work/2d-flash-animation-studio-partner/` | PORT `2023-10_Tiny-Pixel-Creative…zip` (3 videos) | 2D · Entertainment | white-label: may we show it? (live review "Tiny Pixel Creative") | 🔒 |
@@ -35,7 +35,7 @@ Status: ✅ built · 🟡 ready to build · 🔒 needs owner input first · ⛔ 
 | 19 | Storytime Channel Animation | `/work/storytime-channel-animation/` | PORT `2025-07_Fantasy-Storytime…zip` (8 MB) | 2D · YouTube | HD master | 🔒 HD |
 | 20 | Parody Music Video | `/work/parody-music-video/` | PORT `2024-10_Space-Zambonie…zip` | Music video | third-party characters/music check | 🔒 IP check |
 | 21 | SaaS explainer | – | uploads/2026/04/SAAS4.mp4 | Explainer · SaaS | owner hold: possible white-label work, written permission needed | ⛔ removed |
-| 22 | Japanese-Style Anime | `/work/japanese-style-anime/` | `uploads/2024/03/Japan-Style-Anime.mp4` + PORT2 `Japanese-Style-Animation_2.mp4` | Anime | project/client name | 🟡 |
+| 22 | Anime Style Ad | `/work/anime-style-ad/` | `uploads/2024/03/Japan-Style-Anime.mp4` + PORT2 `Japanese-Style-Animation_2.mp4` | Anime | project/client name | 🟡 |
 | 23 | 3D Character Animation Reel | `/work/3d-character-animation-reel/` | `3D-Animation-clean.mp4` (slate cropped) + `videoplayback*.mp4` | 3D | – | 🟡 |
 | 24 | FK (4K) | `/work/[fk-project]/` | PORT2 `FK_10.9 / 10.13 / 10.15` (4K + vertical, 1:02) | ? | **what is FK?** client, format | 🔒 |
 | 25 | Hyper: Episode 2 | `/work/hyper-episode-2/` | PORT2 animatic + 23 backgrounds + retakes | Anime/2D series | client, final cut | 🔒 |

@@ -8,7 +8,7 @@ import { chromium } from "playwright";
   const g = await p.evaluate(() => { const s = document.querySelector("#work") as HTMLElement; return { top: s.getBoundingClientRect().top + scrollY, h: s.offsetHeight }; });
   for (const [n, f] of [["start", 0], ["middle", 0.5], ["end", 1]] as const) {
     await p.evaluate((y) => window.scrollTo(0, y), g.top + (g.h - 900) * f);
-    await p.waitForTimeout(1500);
+    await p.waitForTimeout(2500);
     await p.screenshot({ path: `shots/home-window-${n}.png` });
     console.log(n, await p.evaluate(() => document.querySelector("#work [aria-live]")?.textContent));
   }

@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { SpotlightItem } from "@/components/home/ResultsSpotlight";
 
-const QUERY = "(min-width: 1024px) and (prefers-reduced-motion: no-preference)";
+// Pin only where three full rows fit (short laptop screens get the plain list, never sliced rows).
+const QUERY = "(min-width: 1024px) and (min-height: 860px) and (prefers-reduced-motion: no-preference)";
 const subscribe = (cb: () => void) => {
   const mq = window.matchMedia(QUERY);
   mq.addEventListener("change", cb);
@@ -20,7 +21,7 @@ function CountUp({ value, run }: { value: string; run: boolean }) {
   useEffect(() => {
     const m = value.match(/^(\d+(?:\.\d+)?)([KM]?)(\+?)$/);
     const el = ref.current;
-    if (!m || !run || done.current || !el) return;
+    if (!m || !run || done.current || !el || (parseFloat(m[1]) < 20 && !m[2])) return;
     done.current = true;
     const target = parseFloat(m[1]);
     const t0 = performance.now();
@@ -53,20 +54,20 @@ function Row({ w, active, pinned, height }: { w: SpotlightItem; active: boolean;
   const metrics = (
     <dl className="grid grid-cols-2 gap-2.5">
       {w.metrics.map((m) => (
-        <div key={m.label} className="rounded-2xl border border-line-2 bg-panel p-3.5">
-          <dt className="text-[26px] font-semibold leading-none tracking-[-0.02em]">
+        <div key={m.label} className={`rounded-2xl border border-line-2 bg-panel ${pinned ? "px-3 py-2.5" : "p-3.5"}`}>
+          <dt className={`${pinned ? "text-[22px]" : "text-[26px]"} font-semibold leading-none tracking-[-0.02em]`}>
             <CountUp value={m.value} run={active && pinned} />
           </dt>
-          <dd className="mt-1.5 text-xs leading-snug text-faint">{m.label}</dd>
+          <dd className="mt-1 text-xs leading-snug text-faint">{m.label}</dd>
         </div>
       ))}
     </dl>
   );
   return (
     <article className="grid gap-5 lg:grid-cols-[28fr_44fr_28fr]" style={pinned ? { height } : undefined}>
-      <div className="flex min-h-0 flex-col gap-2.5 py-1">
-        <h3 className="text-[24px] font-semibold leading-[1.15] tracking-[-0.025em]">{w.headline}</h3>
-        <p className="line-clamp-3 text-[15px] leading-relaxed text-muted">{w.story}</p>
+      <div className={`flex min-h-0 flex-col ${pinned ? "gap-1.5" : "gap-2.5 py-1"}`}>
+        <h3 className={`${pinned ? "line-clamp-2 text-[21px]" : "text-[24px]"} font-semibold leading-[1.15] tracking-[-0.025em]`}>{w.headline}</h3>
+        <p className={`text-[15px] leading-relaxed text-muted ${pinned ? "line-clamp-2" : ""}`}>{w.story}</p>
         <div className="mt-auto hidden lg:block">{metrics}</div>
       </div>
       <div className={`relative overflow-hidden rounded-[20px] border border-line bg-ink ${pinned ? "h-full" : "aspect-[16/10]"}`}>
@@ -89,13 +90,13 @@ function Row({ w, active, pinned, height }: { w: SpotlightItem; active: boolean;
       </div>
       <div className="lg:hidden">{metrics}</div>
       <div
-        className="flex min-h-0 flex-col gap-3 rounded-[20px] border border-line p-5"
+        className={`flex min-h-0 flex-col rounded-[20px] border border-line ${pinned ? "gap-2 p-4" : "gap-3 p-5"}`}
         style={{ background: "radial-gradient(120% 70% at 50% 118%, rgb(255 197 49 / .5), rgb(255 61 139 / .18) 45%, rgb(255 255 255 / 0) 75%), var(--color-panel)" }}
       >
         <span className="text-lg font-semibold">{w.title}</span>
         {w.quote ? (
           <figure className="flex min-h-0 flex-col gap-2">
-            <blockquote className="line-clamp-4 text-[15px] leading-snug">{w.quote.text}</blockquote>
+            <blockquote className="line-clamp-3 text-[15px] leading-snug">{w.quote.text}</blockquote>
             <figcaption className="text-xs text-muted">
               {w.quote.who} · {w.quote.source}
             </figcaption>
@@ -103,10 +104,10 @@ function Row({ w, active, pinned, height }: { w: SpotlightItem; active: boolean;
         ) : (
           <div>
             <p className="text-sm font-semibold">▶ Watch the film</p>
-            <ul className="mt-1.5 flex flex-col gap-1 text-[14px] text-muted">{w.facts?.slice(0, 2).map((f) => <li key={f}>· {f}</li>)}</ul>
+            <ul className={`mt-1 flex flex-col gap-0.5 text-muted ${pinned ? "text-[13px]" : "text-[14px]"}`}>{w.facts?.slice(0, 2).map((f) => <li key={f} className={pinned ? "line-clamp-1" : ""}>· {f}</li>)}</ul>
           </div>
         )}
-        <Link href={w.path} className="mt-auto rounded-full bg-ink px-5 py-3 text-center text-[15px] font-semibold text-paper hover:bg-ink-2">
+        <Link href={w.path} className={`mt-auto rounded-full bg-ink px-5 text-center text-[15px] font-semibold text-paper hover:bg-ink-2 ${pinned ? "py-2.5" : "py-3"}`}>
           Read case study
         </Link>
       </div>
@@ -130,8 +131,9 @@ export function ResultsWindow({ items, heading }: { items: SpotlightItem[]; head
   useEffect(() => {
     if (!pinned) return;
     const measure = () => {
-      const avail = window.innerHeight - (head.current?.offsetHeight ?? 180) - 140;
-      setRowH(Math.max(240, Math.min(280, Math.floor((avail - 2 * GAP) / 3))));
+      // Space under the heading, minus the window margin and a bottom breathing gap: three full rows must fit.
+      const avail = window.innerHeight - (head.current?.offsetHeight ?? 180) - 20 - 28;
+      setRowH(Math.max(180, Math.min(260, Math.floor((avail - 2 * GAP) / 3))));
     };
     measure();
     window.addEventListener("resize", measure);
@@ -147,9 +149,11 @@ export function ResultsWindow({ items, heading }: { items: SpotlightItem[]; head
       if (s) {
         const dist = Math.max(1, s.offsetHeight - window.innerHeight);
         const p = Math.min(1, Math.max(0, -s.getBoundingClientRect().top / dist));
-        const target = p * (n - 1);
-        cur += (target - cur) * 0.14; // spring-like smoothing
-        if (list.current) list.current.style.transform = `translate3d(0, ${(1 - cur) * step}px, 0)`;
+        const steps = Math.max(0, n - 3);
+        const target = Math.min(steps, Math.round(p * steps)); // settle on whole rows
+        cur += (target - cur) * 0.12; // eased
+        if (Math.abs(target - cur) < 0.001) cur = target;
+        if (list.current) list.current.style.transform = `translate3d(0, ${-cur * step}px, 0)`;
         const a = Math.round(cur);
         setActive((prev) => (prev === a ? prev : a));
       }
@@ -165,7 +169,8 @@ export function ResultsWindow({ items, heading }: { items: SpotlightItem[]; head
       const s = section.current;
       if (!pinned || !s) return;
       const dist = s.offsetHeight - window.innerHeight;
-      window.scrollTo({ top: s.getBoundingClientRect().top + window.scrollY + (i / Math.max(1, n - 1)) * dist });
+      const steps = Math.max(1, n - 3);
+      window.scrollTo({ top: s.getBoundingClientRect().top + window.scrollY + (Math.min(i, steps) / steps) * dist });
     },
     [pinned, n],
   );
@@ -185,12 +190,12 @@ export function ResultsWindow({ items, heading }: { items: SpotlightItem[]; head
     );
 
   return (
-    <section id="work" ref={section} className="relative" style={{ height: `calc(100vh + ${(n - 1) * step}px)` }}>
+    <section id="work" ref={section} className="relative" style={{ height: `calc(100vh + ${Math.max(0, n - 3)} * max(${step}px, 70vh))` }}>
       <div className="sticky top-0 flex h-screen flex-col">
-        <div ref={head} className="mx-auto w-full max-w-[1360px] px-8 pt-24">
+        <div ref={head} className="mx-auto w-full max-w-[1360px] px-8 pt-[88px]">
           {heading}
         </div>
-        <div className="relative mx-auto mt-8 w-full max-w-[1360px] px-8">
+        <div className="relative mx-auto mt-5 w-full max-w-[1360px] px-8">
           <div
             className="overflow-hidden"
             style={{ height: 3 * rowH + 2 * GAP }}
