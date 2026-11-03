@@ -6,6 +6,7 @@ import site from "@/content/site.json";
 import copy from "@/content/copy/home.json";
 import { PreviewVideo } from "@/components/PreviewVideo";
 import { ResultsWindow, type WindowItem } from "@/components/home/ResultsWindow";
+import { WhyBento } from "@/components/home/WhyBento";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { allWork } from "@/lib/work";
 import { QuotePanel } from "@/components/QuotePanel";
@@ -26,7 +27,7 @@ const cols: Tile[][] = [
   [
     { kind: "img", src: `${U}/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg`, alt: "Anime female warrior character design by Magic Motion Studio" },
     { kind: "video", name: "bitzer-ag-animated-explainer-video-final-magic-motion-studio", alt: "Bitzer AG 2D explainer video preview" },
-    { kind: "stat", big: "$2,500", label: "starting price", tone: "yellow" },
+    { kind: "stat", big: "10+ yrs", label: "in production", tone: "yellow" },
   ],
   [
     { kind: "video", name: "larry-n-leonard", alt: "Larry N' Leonard adult animated pilot preview" },
@@ -86,10 +87,10 @@ export default function Home() {
     return { path: w.path, title: w.title, poster: w.video.poster, preview: w.video.preview || undefined, youtube: w.video.youtube, quote: w.quote, facts: w.facts, linkLabel: "Read case study", story: w.summary, ...x };
   };
   const windowItems: WindowItem[] = [
-    card("sweden-rock-festival", { chips: "2D · Music festival", headline: "62 seconds of noir action.", result: { value: "1:02", label: "short film" }, second: { value: "4K", label: "film + vertical cut" }, need: "2D animation", cta: "Want a festival promo like this? Get a price →", tint: "200 40 40" }),
     card("bitbrawl", { chips: "Anime · Game launch", headline: "210K+ views. Two launch videos.", result: { value: "210K+", label: "views on X" }, second: { value: "2", label: "launch videos" }, need: "Anime", cta: "Want an anime trailer like this? Get a price →", tint: "120 60 200" }),
     card("bee-bot", { chips: "2D · Kids education", headline: "Coding lessons kids actually watch.", result: { value: "6", label: "sessions" }, second: { value: "Ages 3–7", label: "early childhood" }, need: "2D animation", cta: "Want an educational series like this? Get a price →", tint: "60 160 230" }),
     card("larry-n-leonard", { chips: "2D · Adult comedy pilot", headline: "A pilot episode, built from a script.", result: { value: "1:06", label: "pilot episode" }, second: { value: "7 + 7", label: "characters · backgrounds" }, need: "2D animation", cta: "Want a pilot like this? Get a price →", tint: "220 170 80" }),
+    card("sweden-rock-festival", { chips: "2D · Music festival", headline: "62 seconds of noir action.", result: { value: "1:02", label: "short film" }, second: { value: "4K", label: "film + vertical cut" }, need: "2D animation", cta: "Want a festival promo like this? Get a price →", tint: "200 40 40" }),
     card("hyper-episode-2", { chips: "2D · Animated series", headline: "A neon city, episode by episode.", result: { value: "23", label: "background paintings" }, second: { value: "1:28", label: "episode" }, need: "2D animation", cta: "Want an animated series like this? Get a price →", tint: "40 120 220" }),
     {
       path: "/animation-portfolio/",
@@ -140,7 +141,7 @@ export default function Home() {
             </li>
             <li aria-hidden className="text-line-3">|</li>
             <li>
-              From <strong className="text-ink">$2,500</strong>
+              <strong className="text-ink">10+ years</strong> in production
             </li>
           </ul>
         </div>
@@ -202,30 +203,16 @@ export default function Home() {
         </div>
       </Wrap>
 
-      {/* 5. Why us */}
+      {/* 5. Why us: animated bento grid */}
       <Wrap>
-        <div className="grid items-center gap-12 lg:grid-cols-2">
-          <div>
-            <H2 a={copy.why.h2} b={copy.why.h2Accent} />
-            <Sub>One studio for script, art, voice, animation and sound. Fixed price, fixed timeline.</Sub>
-            <dl className="mt-8 grid grid-cols-3 gap-3">
-              {copy.why.stats.map((s) => (
-                <div key={s.value} className="rounded-2xl border border-line-2 bg-panel p-4">
-                  <dt className="text-xl font-semibold sm:text-2xl">{s.value}</dt>
-                  <dd className="mt-1 text-[13px] text-faint">{s.label}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-          <ul className="grid gap-4 sm:grid-cols-2">
-            {copy.why.points.map((p) => (
-              <li key={p.title} className="rounded-[20px] border border-line p-6">
-                <h3 className="text-lg font-semibold leading-snug">{p.title}</h3>
-                <p className="mt-2 text-[15px] text-muted">{p.body}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
+        <WhyBento
+          heading={
+            <>
+              <H2 a={copy.why.h2} b={copy.why.h2Accent} />
+              <Sub>{copy.why.sub}</Sub>
+            </>
+          }
+        />
       </Wrap>
 
       {/* 6. Comparison */}

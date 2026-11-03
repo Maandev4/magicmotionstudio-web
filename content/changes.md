@@ -35,3 +35,12 @@ Every rewrite: before/after title, H1, meta. Status: DRAFT (owner reviewing) · 
 
 ## Sitewide · 2026-11-03 · held claim added
 "2M+" (e.g. "2M+ Views on client platforms") joins the held list: sentences and stat tiles containing it no longer render.
+
+## / (homepage) · 2026-11-04 · owner brief ("Why teams pick us")
+| Field | Before | After |
+|---|---|---|
+| Hero sub | "…explainers, anime and 2D, from $2,500, in 3–4 weeks." | "…explainers, anime and 2D, delivered in 3–4 weeks." (homepage covers anime/2D/3D; explainer prices stay on explainer + pricing pages) |
+| Hero trust row | "From $2,500" | "10+ years in production" |
+| Hero stat tile | "$2,500 starting price" | "10+ yrs in production" |
+| "Why teams pick us" | 3 stat boxes (incl. "$2,500 starting price") + 4 text cards | Animated bento grid + stat strip (1,000+ videos · 5.0 on Google · 20+ languages · 3M+ views) |
+| Title / meta / canonical | unchanged ("From $2,500" remains in the live meta description: head parity) | unchanged |

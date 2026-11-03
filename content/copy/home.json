@@ -4,7 +4,7 @@
     "badge": "Animation studio for US brands",
     "h1": "Animated explainer videos",
     "h1Accent": "that convert.",
-    "sub": "Magic Motion Studio is the video animation studio for SaaS, fintech and healthcare teams: explainers, anime and 2D, from $2,500, in 3–4 weeks.",
+    "sub": "Magic Motion Studio is the video animation studio for SaaS, fintech and healthcare teams: explainers, anime and 2D, delivered in 3–4 weeks.",
     "primary": "Get a price in 24h",
     "secondary": "Watch the reel"
   },
@@ -154,38 +154,7 @@
   "why": {
     "h2": "Why teams",
     "h2Accent": "pick us.",
-    "stats": [
-      {
-        "value": "3–4 wks",
-        "label": "average delivery"
-      },
-      {
-        "value": "$2,500",
-        "label": "starting price"
-      },
-      {
-        "value": "100%",
-        "label": "file ownership"
-      }
-    ],
-    "points": [
-      {
-        "title": "Toon Boom Harmony + After Effects pipeline.",
-        "body": "Broadcast-grade tools on every project."
-      },
-      {
-        "title": "You own every file.",
-        "body": "Source files, rigs and stems. No licensing fees."
-      },
-      {
-        "title": "Revisions at every stage.",
-        "body": "Script, storyboard, animation, final."
-      },
-      {
-        "title": "Scripts built for one action.",
-        "body": "One audience, one message, one next step."
-      }
-    ]
+    "sub": "One studio for script, art, voice, animation and sound."
   },
   "compare": {
     "h2": "Need animation?",
