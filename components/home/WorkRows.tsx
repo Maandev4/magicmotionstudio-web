@@ -1,0 +1,205 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { track } from "@/lib/track";
+
+export type WorkRow = {
+  name: string; // client / project name shown on the card
+  logo?: { src: string; w: number; h: number }; // white logo on ink, only where a real file exists
+  href: string;
+  headline: string;
+  story: string;
+  stats: { value: string; label: string }[]; // verified results or honest deliverable stats
+  poster: string;
+  youtube?: string; // full film (youtube-nocookie, loads on click only)
+  preview?: string; // local clip, used when no full upload exists
+  quote?: { text: string; who: string };
+  bullets?: string[]; // 2 deliverables when there is no real quote
+};
+
+const EFFECTS = "(min-width: 1024px) and (prefers-reduced-motion: no-preference)";
+const REDUCE = "(prefers-reduced-motion: reduce)";
+const mqSub = (q: string) => (cb: () => void) => {
+  const m = window.matchMedia(q);
+  m.addEventListener("change", cb);
+  return () => m.removeEventListener("change", cb);
+};
+const subEffects = mqSub(EFFECTS);
+const subReduce = mqSub(REDUCE);
+
+// Click-to-play: poster only until play; full film via youtube-nocookie (owner decision: films live on YouTube),
+// or the local clip with native controls when no upload exists. Only one video plays at a time.
+function Player({ row, active, onPlay }: { row: WorkRow; active: boolean; onPlay: () => void }) {
+  return (
+    <div className="relative aspect-video overflow-hidden rounded-[20px] border-[1.5px] border-white/20 bg-[#17172b]">
+      {active ? (
+        row.youtube ? (
+          <iframe
+            src={`https://www.youtube-nocookie.com/embed/${row.youtube}?autoplay=1&rel=0&modestbranding=1&playsinline=1`}
+            title={`${row.name}: video`}
+            allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+            allowFullScreen
+            className="absolute inset-0 size-full border-0"
+          />
+        ) : (
+          <video src={row.preview} controls autoPlay playsInline className="absolute inset-0 size-full object-cover" aria-label={`${row.name}: video`} />
+        )
+      ) : (
+        <button type="button" onClick={onPlay} aria-label={`Play ${row.name} video`} className="group absolute inset-0 block size-full">
+          {/* eslint-disable-next-line @next/next/no-img-element -- lazy poster frame */}
+          <img src={row.poster} alt="" loading="lazy" decoding="async" width={1280} height={720} className="size-full object-cover" />
+          <span
+            aria-hidden
+            className="absolute left-1/2 top-1/2 flex size-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white text-ink transition duration-300 group-hover:scale-105 group-focus-visible:scale-105 motion-reduce:transition-none"
+          >
+            <svg viewBox="0 0 24 24" className="ml-1 size-8" fill="currentColor">
+              <path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z" />
+            </svg>
+          </span>
+        </button>
+      )}
+    </div>
+  );
+}
+
+// Work (owner brief 2026-11-04): full-bleed ink section; heading pinned under the nav on desktop while the rows
+// scroll normally in one column (no stacking, no hijack). The row nearest the viewport centre is in focus; others
+// dim to 35% / scale .98 (desktop, motion allowed). Rows rise 24px once on first entry. Mobile: plain flow.
+export function WorkRows({ rows, heading, footer }: { rows: WorkRow[]; heading: React.ReactNode; footer: React.ReactNode }) {
+  const [playing, setPlaying] = useState(-1);
+  const [focus, setFocus] = useState(0);
+  const [seen, setSeen] = useState<Set<number>>(() => new Set());
+  const effects = useSyncExternalStore(subEffects, () => window.matchMedia(EFFECTS).matches, () => false);
+  const reduce = useSyncExternalStore(subReduce, () => window.matchMedia(REDUCE).matches, () => false);
+  const refs = useRef<(HTMLElement | null)[]>([]);
+
+  // Entry: rise once (skipped under reduced motion).
+  useEffect(() => {
+    if (reduce) return;
+    const io = new IntersectionObserver(
+      (es) =>
+        es.forEach((e) => {
+          if (!e.isIntersecting) return;
+          const i = Number((e.target as HTMLElement).dataset.i);
+          setSeen((s) => (s.has(i) ? s : new Set(s).add(i)));
+          io.unobserve(e.target);
+        }),
+      { rootMargin: "0px 0px -10% 0px" },
+    );
+    refs.current.forEach((el) => el && io.observe(el));
+    return () => io.disconnect();
+  }, [rows, reduce]);
+
+  // Focus: nearest row to the viewport centre (rAF-throttled scroll listener, desktop only).
+  useEffect(() => {
+    if (!effects) return;
+    let raf = 0;
+    const pick = () => {
+      raf = 0;
+      const mid = window.innerHeight / 2;
+      let best = 0;
+      let d = Infinity;
+      refs.current.forEach((el, i) => {
+        if (!el) return;
+        const r = el.getBoundingClientRect();
+        const dist = Math.abs(r.top + r.height / 2 - mid);
+        if (dist < d) {
+          d = dist;
+          best = i;
+        }
+      });
+      setFocus((f) => (f === best ? f : best));
+    };
+    const on = () => {
+      if (!raf) raf = requestAnimationFrame(pick);
+    };
+    pick();
+    window.addEventListener("scroll", on, { passive: true });
+    window.addEventListener("resize", on);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener("scroll", on);
+      window.removeEventListener("resize", on);
+    };
+  }, [effects]);
+
+  const play = (i: number) => {
+    track("video_play", { label: rows[i].name, location: "home_work" });
+    setPlaying(i);
+  };
+
+  return (
+    <section id="work" className="bg-ink text-white">
+      {/* Heading pins under the floating nav on desktop while the rows scroll past; unpins with the section. */}
+      <div className="z-10 bg-ink px-4 pb-8 pt-16 text-center sm:px-8 lg:sticky lg:top-[72px] lg:pb-10 lg:pt-20">{heading}</div>
+      <div className="mx-auto flex max-w-[1400px] flex-col gap-16 px-4 pb-20 sm:px-8 lg:gap-24 lg:pb-28">
+        {rows.map((r, i) => {
+          const dim = effects && i !== focus;
+          const shown = reduce || seen.has(i);
+          return (
+            <article
+              key={r.href + r.name}
+              data-i={i}
+              ref={(el) => {
+                refs.current[i] = el;
+              }}
+              className={`grid gap-6 transition-[opacity,transform] duration-700 ease-[var(--ease-out)] focus-within:!scale-100 focus-within:!opacity-100 motion-reduce:transition-none md:grid-cols-2 lg:grid-cols-[26fr_48fr_26fr] lg:items-stretch lg:gap-8 ${
+                shown ? (dim ? "scale-[0.98] opacity-35" : "scale-100 opacity-100") : "translate-y-6 opacity-0"
+              }`}
+            >
+              {/* Centre on desktop; first on mobile/tablet (full width on tablet). */}
+              <div className="md:col-span-2 lg:order-2 lg:col-span-1 lg:self-center">
+                <Player row={r} active={playing === i} onPlay={() => play(i)} />
+              </div>
+              {/* Left: result headline, story, 2 stat boxes. */}
+              <div className="flex flex-col lg:order-1">
+                <h3 className="text-[26px] font-black leading-[1.1] tracking-[-0.02em] lg:text-[28px]">{r.headline}</h3>
+                <p className="mt-3 text-[16px] leading-relaxed text-white/80">{r.story}</p>
+                <dl className="mt-6 grid grid-cols-2 gap-3 lg:mt-auto lg:pt-6">
+                  {r.stats.slice(0, 2).map((s) => (
+                    <div key={s.label} className="flex flex-col-reverse rounded-[14px] border border-white/20 p-4">
+                      <dt className="mt-1 text-[13px] leading-snug text-white/75">{s.label}</dt>
+                      <dd className="font-[family-name:var(--font-display)] text-[24px] font-black leading-none tracking-[-0.02em]">{s.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+              {/* Right: raised ink card with client, real quote (or 2 deliverables), lemon CTA. */}
+              <div className="flex flex-col rounded-[20px] bg-[#17172b] p-6 lg:order-3">
+                {r.logo ? (
+                  // eslint-disable-next-line @next/next/no-img-element -- real client logo (white)
+                  <img src={r.logo.src} alt={r.name} width={r.logo.w} height={r.logo.h} loading="lazy" className="h-9 w-auto self-start" />
+                ) : (
+                  <p className="font-[family-name:var(--font-display)] text-[20px] font-bold">{r.name}</p>
+                )}
+                {r.quote ? (
+                  <figure className="mt-5">
+                    <blockquote className="text-[17px] leading-relaxed text-white/90">{r.quote.text}</blockquote>
+                    <figcaption className="mt-3 text-[14px] text-white/70">{r.quote.who}</figcaption>
+                  </figure>
+                ) : (
+                  <ul className="mt-5 flex flex-col gap-3 text-[16px] text-white/90">
+                    {(r.bullets ?? []).slice(0, 2).map((b) => (
+                      <li key={b} className="flex gap-3">
+                        <span aria-hidden className="mt-2 size-1.5 shrink-0 rounded-full bg-[#fff259]" />
+                        {b}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                <Link
+                  href={r.href}
+                  className="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-[#fff259] px-6 font-[family-name:var(--font-display)] font-bold text-ink transition hover:brightness-95 lg:mt-auto"
+                >
+                  {r.href === "/animation-portfolio/" ? "View in portfolio →" : "Read case study →"}
+                </Link>
+              </div>
+            </article>
+          );
+        })}
+        <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4 pt-4">{footer}</div>
+      </div>
+    </section>
+  );
+}

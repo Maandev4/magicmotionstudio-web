@@ -4,10 +4,7 @@ import { getHome } from "@/lib/home";
 import { toMetadata } from "@/lib/seo";
 import site from "@/content/site.json";
 import copy from "@/content/copy/home.json";
-import {
-  WorkShowcase,
-  type ShowcaseItem,
-} from "@/components/home/WorkShowcase";
+import { WorkRows, type WorkRow } from "@/components/home/WorkRows";
 import { Hero } from "@/components/home/Hero";
 import { ProofBand } from "@/components/home/ProofBand";
 import { ReelSelector, type ReelService } from "@/components/home/ReelSelector";
@@ -17,7 +14,7 @@ import { RevealHeading } from "@/components/RevealHeading";
 import { allWork } from "@/lib/work";
 import { QuotePanel } from "@/components/QuotePanel";
 import { StickyCta } from "@/components/StickyCta";
-import { PrimaryCta, SecondaryCta, TextLink } from "@/components/Button";
+import { PrimaryCta, SecondaryCta } from "@/components/Button";
 import { stripHeldClaims } from "@/lib/render";
 
 export const dynamic = "force-static";
@@ -79,105 +76,55 @@ const Wrap = ({
 
 export default function Home() {
   const h = getHome();
-  // Facts from the case-study data and project files.
+  // Work rows (owner brief 2026-11-04): commercial first. Stats copied verbatim from each case JSON `results`
+  // (verified results or honest deliverables); quotes only where a real, verbatim review exists (otherwise 2 deliverable bullets).
   const W = (slug: string) => allWork().find((w) => w.slug === slug)!;
-  const card = (
-    slug: string,
-    x: Omit<
-      ShowcaseItem,
-      | "path"
-      | "title"
-      | "poster"
-      | "preview"
-      | "youtube"
-      | "quote"
-      | "facts"
-      | "linkLabel"
-    >,
-  ): ShowcaseItem => {
+  const row = (slug: string, x: Pick<WorkRow, "headline" | "story"> & Partial<WorkRow>): WorkRow => {
     const w = W(slug);
     return {
-      path: w.path,
-      title: w.title,
+      name: w.client || w.title,
+      href: w.path,
       poster: w.video.poster,
+      youtube: w.video.youtube || undefined,
       preview: w.video.preview || undefined,
-      youtube: w.video.youtube,
-      quote: w.quote,
-      facts: w.facts,
-      linkLabel: "Read case study",
+      stats: [],
+      quote: w.quote ? { text: w.quote.text, who: w.quote.who } : undefined,
+      bullets: (w.facts ?? []).slice(0, 2),
       ...x,
     };
   };
-  // Lead with the commercial explainer closest to the B2B buyer, then range. Short copy written to fit (no clamping).
-  // TODO(owner): no SaaS/fintech/healthcare case study exists yet; swap the featured slot when one is approved.
-  const windowItems: ShowcaseItem[] = [
-    card("bitzer-ag", {
-      chips: "2D explainer · Home services",
+  const workRows: WorkRow[] = [
+    row("bitzer-ag", {
       headline: "A character-led explainer, scene by scene.",
       story: "Eight scenes that walk customers from planning to installation, in German.",
-      result: { value: "8", label: "scenes" },
-      second: { value: "1:06", label: "runtime" },
-      need: "Explainer",
-      cta: "Want an explainer like this? Get a price →",
-      tint: "", tone: "#78d8d8",
+      poster: "/video/bitzer-ag-business-poster.webp",
+      stats: [{ value: "8", label: "scenes" }, { value: "German", label: "voiceover + subtitles" }],
     }),
-    card("enter-tech", {
-      chips: "Explainer series · EdTech",
+    row("enter-tech", {
+      logo: { src: "/brand/clients/inco-academy-white.png", w: 232, h: 72 },
       headline: "Seven IT careers, explained.",
-      story: "An explainer series for adult learners, one IT career per episode.",
-      result: { value: "7", label: "episodes" },
-      need: "Explainer",
-      cta: "",
-      tint: "", tone: "#182848",
+      story: "An explainer series for adult learners, one complete IT career per episode.",
+      stats: [{ value: "7", label: "episodes" }, { value: "1 career", label: "per episode" }],
     }),
-    card("bitbrawl", {
-      chips: "Anime · Game launch",
-      headline: "210K+ views. Two launch videos.",
-      story: "A cinematic 2D fight scene and trailer for a game launch.",
-      result: { value: "210K+", label: "views on X" },
-      need: "Anime",
-      cta: "",
-      tint: "", tone: "#080818",
-    }),
-    card("bee-bot", {
-      chips: "2D · Kids education",
-      headline: "Coding lessons kids actually watch.",
-      story: "A 6-session series teaching ages 3 to 7 the basics of coding.",
-      result: { value: "6", label: "sessions" },
-      need: "2D animation",
-      cta: "",
-      tint: "", tone: "#58b8e8",
-    }),
-    card("larry-n-leonard", {
-      chips: "2D · Comedy pilot",
-      headline: "A pilot episode, built from a script.",
-      story: "An adult comedy pilot, from the writer's script to final cut.",
-      result: { value: "7 + 7", label: "characters · backgrounds" },
-      need: "2D animation",
-      cta: "",
-      tint: "", tone: "#d8d8d8",
-    }),
-    card("sweden-rock-festival", {
-      chips: "2D · Music festival",
-      headline: "62 seconds of noir action.",
-      story: "A noir action short in a high-contrast graphic style, plus a vertical cut.",
-      result: { value: "1:02", label: "short film" },
-      need: "2D animation",
-      cta: "",
-      tint: "", tone: "#080808",
-    }),
-    card("hyper-episode-2", {
-      chips: "2D · Animated series",
-      headline: "A neon city, episode by episode.",
-      story: "Episode 2 of an animated series, from animatic to finished night city.",
-      result: { value: "23", label: "background paintings" },
-      need: "2D animation",
-      cta: "",
-      tint: "", tone: "#080808",
-    }),
+    row("bitbrawl", { name: "BitBrawl", headline: "210K+ views. Two launch videos.", story: "A cinematic 2D fight scene and trailer for a game launch.", poster: "/video/bitbrawl-skyline-poster.webp", stats: [{ value: "210K+", label: "views on X across 2 launch videos" }, { value: "1 min", label: "trailer + 10s and 15s teasers" }] }),
+    row("bee-bot", { name: "Bee-Bot", headline: "Coding lessons kids actually watch.", story: "A 6-session series teaching ages 3 to 7 the basics of coding.", stats: [{ value: "6", label: "sessions" }, { value: "Ages 3\u20137", label: "early childhood" }] }),
+    row("larry-n-leonard", { name: "Larry N\u2019 Leonard", headline: "A pilot episode, built from a script.", story: "An adult comedy pilot, from the writer\u2019s script to final cut.", stats: [{ value: "1:06", label: "pilot episode" }, { value: "7 + 7", label: "characters \u00b7 backgrounds" }] }),
+    row("sweden-rock-festival", { name: "Sweden Rock Festival", headline: "62 seconds of noir action.", story: "A noir action short in a high-contrast graphic style, plus a vertical cut.", stats: [{ value: "1:02", label: "short film" }, { value: "4K", label: "film + vertical cut" }] }),
+    row("hyper-episode-2", { name: "Hyper", headline: "A neon city, episode by episode.", story: "Episode 2 of an animated series, from animatic to a finished night city.", stats: [{ value: "1:28", label: "finished episode" }, { value: "23", label: "background paintings" }] }),
+    {
+      name: "Lobee Learning",
+      href: "/animation-portfolio/",
+      headline: "A kids\u2019 learning series, episode one.",
+      story: "Character designs, scripts and storyboards, then finished episodes for a kids\u2019 education brand.",
+      stats: [
+        { value: "1:54", label: "episode 1" },
+        { value: "10", label: "storyboards" },
+      ],
+      poster: "/video/lobee-video-01-poster.webp",
+      youtube: "NAr6JLkMdpo",
+      bullets: ["Space-lab lesson with recurring characters", "Scripts for the first 6 episodes"],
+    },
   ];
-  // Featured Bitzer uses the business-context cut (van, technician), not the bathroom close-up.
-  windowItems[0] = { ...windowItems[0], poster: "/video/bitzer-ag-business-poster.webp", preview: "/video/bitzer-ag-business-preview.mp4" };
   // Held claim (owner, 2026-11-02): drop the FAQ paragraph citing "96%" until a source is confirmed.
   const faq = h.faq.items.map((f) => ({ ...f, a: stripHeldClaims(f.a) }));
   return (
@@ -188,20 +135,21 @@ export default function Home() {
       {/* 2. Proof Band (stage, rounded top edge over the paper hero) */}
       <ProofBand eyebrow="Trusted by startups, product teams and educators across the US" />
 
-      {/* 4. Work: featured case + grid; one CTA + See all work underneath */}
-      <WorkShowcase
-        items={windowItems}
+      {/* 3. Work: ink section, pinned heading, 3-column case rows (owner brief 2026-11-04) */}
+      <WorkRows
+        rows={workRows}
         heading={
-          <>
-            <H2 a={copy.results.h2} b={copy.results.h2Accent} />
-            <Sub>{copy.results.sub}</Sub>
-          </>
+          <h2>
+            Work that <span className="font-serif text-[#fff259]">did a job.</span>
+          </h2>
         }
         footer={
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
-            <PrimaryCta />
-            <TextLink href="/animation-portfolio/">See all work</TextLink>
-          </div>
+          <>
+            <PrimaryCta className="!bg-[#fff259] !text-ink">Get a price in 24h</PrimaryCta>
+            <Link href="/animation-portfolio/" className="inline-flex min-h-12 items-center font-[family-name:var(--font-display)] font-bold text-white underline-offset-4 hover:underline">
+              See all work <span aria-hidden className="ml-1.5">→</span>
+            </Link>
+          </>
         }
       />
 

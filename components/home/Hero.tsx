@@ -28,22 +28,18 @@ const COLUMNS = Array.from({ length: 5 }, (_, c) => Array.from({ length: 6 }, (_
 
 export function Hero({ reel, reelTitle }: { reel?: string; reelTitle?: string }) {
   return (
-    <section className="relative isolate -mt-[84px] flex h-[100svh] min-h-[820px] items-center justify-center overflow-hidden bg-ink pb-12 pt-[124px] text-white">
+    <section className="relative isolate -mt-[84px] flex h-[100svh] min-h-[820px] items-center justify-center overflow-hidden bg-black pb-12 pt-[124px] text-white">
       <LivingWall columns={COLUMNS} />
-      {/* One continuous brand overlay across the whole hero (CSS only, no blur): diagonal ink → indigo → magenta at
-          ~78-82%, plus a deeper ink layer behind the copy so every line passes AA over the brightest tile, and a
+      {/* One continuous brand overlay across the whole hero (CSS only, no blur): diagonal black at
+          ~78-82% (owner: purple → black), plus a deeper ink layer behind the copy so every line passes AA over the brightest tile, and a
           very soft pink/sky glow for depth. The artwork stays recognisable around the edges. */}
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 bg-[linear-gradient(135deg,rgb(13_13_30/0.82)_0%,rgb(35_26_92/0.78)_50%,rgb(107_20_94/0.8)_100%)]"
+        className="pointer-events-none absolute inset-0 bg-[linear-gradient(135deg,rgb(0_0_0/0.82)_0%,rgb(10_10_12/0.78)_50%,rgb(0_0_0/0.8)_100%)]"
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_44%_at_50%_52%,rgb(13_13_30/0.5)_0%,rgb(13_13_30/0.42)_45%,rgb(13_13_30/0.22)_72%,rgb(13_13_30/0)_100%)] lg:bg-[radial-gradient(ellipse_50%_56%_at_50%_47%,rgb(13_13_30/0.68)_0%,rgb(13_13_30/0.6)_48%,rgb(13_13_30/0.32)_74%,rgb(13_13_30/0)_100%)]"
-      />
-      <div
-        aria-hidden
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_30%_22%_at_38%_30%,rgb(255_63_172/0.10),transparent_70%),radial-gradient(ellipse_30%_22%_at_64%_74%,rgb(96_165_245/0.10),transparent_70%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_44%_at_50%_52%,rgb(0_0_0/0.5)_0%,rgb(0_0_0/0.42)_45%,rgb(0_0_0/0.22)_72%,rgb(0_0_0/0)_100%)] lg:bg-[radial-gradient(ellipse_50%_56%_at_50%_47%,rgb(0_0_0/0.68)_0%,rgb(0_0_0/0.6)_48%,rgb(0_0_0/0.32)_74%,rgb(0_0_0/0)_100%)]"
       />
       <div className="relative z-10 mx-auto flex max-w-[1180px] flex-col items-center px-4 text-center sm:px-8">
         {/* H1 (owner-approved 2026-11-04, real text): "Animated explainer videos that drive demos and sign-ups." Pacifico accents: pink "explainer", sky blue "sign-ups" (kept on one line); every other word white DM Sans. */}
