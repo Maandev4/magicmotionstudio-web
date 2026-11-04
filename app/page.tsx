@@ -9,6 +9,7 @@ import {
   WorkShowcase,
   type ShowcaseItem,
 } from "@/components/home/WorkShowcase";
+import { HomeReel } from "@/components/home/HomeReel";
 import { WhyBento } from "@/components/home/WhyBento";
 import { ServicesMarquee } from "@/components/home/ServicesMarquee";
 import { MakingOf } from "@/components/home/MakingOf";
@@ -104,7 +105,7 @@ const cols: Tile[][] = [
 ];
 const speeds = ["90s", "110s", "100s"];
 
-function TileView({ t, eager }: { t: Tile; eager: boolean }) {
+function TileView({ t }: { t: Tile }) {
   const box =
     "relative aspect-[4/5] overflow-hidden rounded-[20px] border border-line";
   if (t.kind === "stat")
@@ -344,7 +345,7 @@ export default function Home() {
               >
                 {[...col, ...col].map((t, j) => (
                   <div key={j} aria-hidden={j >= col.length || undefined}>
-                    <TileView t={t} eager={j === 0 && i === 0} />
+                    <TileView t={t} />
                   </div>
                 ))}
               </div>
@@ -466,6 +467,9 @@ export default function Home() {
           }
         />
       </Wrap>
+
+      {/* 6b. Full-bleed reel on the light page (mid-page peak, no dark band) */}
+      <HomeReel embed={h.work.reel} title={h.work.reelTitle} />
 
       {/* 7. Process as a story: "The making of your film" */}
       <MakingOf

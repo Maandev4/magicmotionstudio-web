@@ -27,7 +27,7 @@ export function ProofStrip() {
       className="mx-auto max-w-[1200px] px-4 pt-10 sm:px-8 lg:pt-14"
     >
       <p className="text-center text-sm text-muted">
-        Trusted by startups, schools and public-health teams across the US
+        Trusted by startups, product teams and educators across the US
       </p>
       <div className="mt-5 overflow-hidden [contain:content]">
         <ul className="flex w-max animate-[marquee_40s_linear_infinite] items-center lg:w-auto lg:animate-none lg:flex-wrap lg:justify-center lg:gap-x-10 lg:gap-y-3 motion-reduce:w-auto motion-reduce:animate-none motion-reduce:flex-wrap motion-reduce:justify-center">

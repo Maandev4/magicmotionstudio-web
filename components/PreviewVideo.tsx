@@ -6,7 +6,14 @@ import { useEffect, useRef, useState } from "react";
 // so a screen full of tiles never decodes 5+ videos in parallel.
 const MAX = 2;
 const ratios = new Map<HTMLVideoElement, { r: number; src: string }>();
+// Debounced: intersection callbacks arrive in bursts while layout settles (hydration, scroll), so the winners are
+// picked once things are stable. A src is only ever assigned to a current winner, so at most MAX files download.
+let timer = 0;
 function schedule() {
+  window.clearTimeout(timer);
+  timer = window.setTimeout(pick, 200);
+}
+function pick() {
   const ranked = [...ratios.entries()].filter(([, v]) => v.r >= 0.25).sort((a, b) => b[1].r - a[1].r);
   const winners = new Set(ranked.slice(0, MAX).map(([el]) => el));
   for (const [el, v] of ratios) {
@@ -55,7 +62,7 @@ export function PreviewVideo({ src, poster, label, className = "" }: { src: stri
   return (
     <>
       {/* eslint-disable-next-line @next/next/no-img-element -- poster frame */}
-      {showPoster && <img src={poster} alt="" decoding="async" className={className} />}
+      {showPoster && <img src={poster} alt="" loading="lazy" decoding="async" className={className} />}
       <video ref={ref} muted loop playsInline preload="none" aria-label={label} className={className} />
     </>
   );

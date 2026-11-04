@@ -108,8 +108,8 @@ function Monitor({
         </div>
       )}
       {/* 02 storyboard: the real animatic frame */}
-      {/* eslint-disable-next-line @next/next/no-img-element -- process frame */}
       {show(1) && (
+        // eslint-disable-next-line @next/next/no-img-element -- small pre-sized webp inside an animated monitor; next/image adds a wrapper that breaks the crossfade layers
         <img
           src="/work-assets/making-of/02-storyboard.webp"
           alt="Storyboard: car arrives in a rainy alley (Hyper, animatic)"

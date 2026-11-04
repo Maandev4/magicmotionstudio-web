@@ -366,7 +366,7 @@ export function ResultsWindow({
     measure();
     window.addEventListener("resize", measure);
     return () => window.removeEventListener("resize", measure);
-  }, [pinned]);
+  }, [pinned, footer]);
 
   // Scroll → whole-row target; eased quickly and always settles on an exact row.
   useEffect(() => {
