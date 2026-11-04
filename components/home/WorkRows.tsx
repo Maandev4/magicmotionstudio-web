@@ -63,8 +63,8 @@ function Player({ row, active, onPlay }: { row: WorkRow; active: boolean; onPlay
   );
 }
 
-// Work (owner brief 2026-11-04): full-bleed ink section; the heading scrolls with the section (not sticky) and the
-// rows scroll normally in one column (no stacking, no hijack). The row nearest the viewport centre is in focus; others
+// Work (owner brief 2026-11-04): full-bleed ink section; the heading pins under the nav on desktop while the rows
+// scroll normally beneath it in one column (no stacking, no hijack). The row nearest the viewport centre is in focus; others
 // dim to 35% / scale .98 (desktop, motion allowed). Rows rise 24px once on first entry. Mobile: plain flow.
 export function WorkRows({ rows, heading, footer }: { rows: WorkRow[]; heading: React.ReactNode; footer: React.ReactNode }) {
   const [playing, setPlaying] = useState(-1);
@@ -131,8 +131,9 @@ export function WorkRows({ rows, heading, footer }: { rows: WorkRow[]; heading: 
 
   return (
     <section id="work" className="bg-ink text-white">
-      {/* Heading scrolls with the section (not sticky, owner 2026-11-04). */}
-      <div className="px-4 pb-8 pt-14 text-center sm:px-8 lg:px-16 lg:pb-10 lg:pt-16">{heading}</div>
+      {/* Heading pins just below the floating nav on desktop (owner, confirmed 2026-11-04) on solid ink; rows pass
+          beneath it in one column (no stacking) and it unpins when the section ends. */}
+      <div className="z-20 bg-ink px-4 pb-8 pt-14 text-center sm:px-8 lg:sticky lg:top-[72px] lg:px-16 lg:pb-8 lg:pt-10">{heading}</div>
       <div className="mx-auto flex max-w-[1400px] flex-col gap-14 px-4 pb-16 sm:px-8 lg:gap-14 lg:px-16 lg:pb-16">
         {rows.map((r, i) => {
           const dim = effects && i !== focus;

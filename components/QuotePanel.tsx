@@ -27,13 +27,16 @@ export function QuotePanel({
   proof = false,
   needs = NEEDS,
   submitLabel = "Send: get my price",
+  marks = "yellow",
 }: {
   calendly: string;
   preselect?: string;
   proof?: boolean;
   needs?: string[];
   submitLabel?: string;
+  marks?: "yellow" | "ink"; // small marks (tick, step numbers) on the white cards: "ink" where yellow would fail AA
 }) {
+  const mark = marks === "ink" ? "bg-ink text-white" : "bg-yellow text-ink";
   // Any value not offered as a chip maps to a safe one, so submissions always carry a valid "need".
   const [need, setNeed] = useState(() => normNeed(needs, preselect));
   const needsKey = needs.join("|");
@@ -86,7 +89,7 @@ export function QuotePanel({
         >
           <span
             aria-hidden
-            className="flex size-12 items-center justify-center rounded-full bg-yellow text-2xl font-semibold text-ink"
+            className={`flex size-12 items-center justify-center rounded-full text-2xl font-semibold ${mark}`}
           >
             ✓
           </span>
@@ -238,7 +241,7 @@ export function QuotePanel({
               className={`absolute inset-0 h-full w-full border-0 bg-transparent transition-opacity duration-300 ${calReady ? "" : "opacity-0"}`}
             />
           )}
-          <CalendarLoading calendly={calendly} done={calReady} />
+          <CalendarLoading calendly={calendly} done={calReady} mark={mark} />
         </div>
         <a
           href={calendly}
@@ -255,7 +258,7 @@ export function QuotePanel({
 
 // Designed loading state for the Calendly embed: reserves the height, explains what is happening and keeps
 // the direct Calendly link prominent, so the panel never reads as broken (also renders before hydration).
-function CalendarLoading({ calendly, done }: { calendly: string; done: boolean }) {
+function CalendarLoading({ calendly, done, mark }: { calendly: string; done: boolean; mark: string }) {
   return (
     <div
       className={`absolute inset-0 flex flex-col items-center justify-center gap-5 bg-panel p-6 text-center transition-opacity duration-300 ${done ? "pointer-events-none opacity-0" : ""}`}
@@ -284,7 +287,7 @@ function CalendarLoading({ calendly, done }: { calendly: string; done: boolean }
           "A fixed quote, no surprises",
         ].map((t, i) => (
           <li key={t} className="flex items-center gap-3">
-            <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-yellow text-[13px] font-semibold">
+            <span className={`flex size-6 shrink-0 items-center justify-center rounded-full text-[13px] font-semibold ${mark}`}>
               {i + 1}
             </span>
             {t}

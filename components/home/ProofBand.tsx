@@ -14,7 +14,7 @@ const STATS = [
 ];
 const MIN_LOGOS = 4; // below this the marquee would look broken, so it isn't rendered (see content/clients.json)
 
-type Client = { name: string; logo?: string; w?: number; h?: number; size?: "sm" };
+type Client = { name: string; logo?: string; w?: number; h?: number; height?: number };
 
 function Count({ value, run }: { value: string; run: boolean }) {
   const ref = useRef<HTMLSpanElement>(null);
@@ -53,7 +53,8 @@ function Logo({ c }: { c: Client }) {
         height={c.h}
         loading="lazy"
         decoding="async"
-        className={c.size === "sm" ? "h-6 w-auto lg:h-8" : "h-8 w-auto lg:h-11"}
+        className="h-[var(--lh-m)] w-auto lg:h-[var(--lh)]"
+        style={{ "--lh": `${c.height ?? 40}px`, "--lh-m": `${Math.round((c.height ?? 40) * 0.75)}px` } as React.CSSProperties}
       />
     </picture>
   );

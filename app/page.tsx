@@ -109,10 +109,7 @@ export default function Home() {
       bullets: ["Space-lab lesson with recurring characters", "Scripts for the first 6 episodes"],
     },
   ];
-  // Row order (owner, 2026-11-04): BitBrawl, Larry N' Leonard, Sweden Rock, Hyper, Lobee, Bee-Bot, then the rest.
-  const FIRST = ["BitBrawl", "Larry N\u2019 Leonard", "Sweden Rock Festival", "Hyper", "Lobee Learning", "Bee-Bot"];
-  const rank = (r: WorkRow) => (FIRST.includes(r.name) ? FIRST.indexOf(r.name) : FIRST.length);
-  workRows.sort((x, y) => rank(x) - rank(y));
+  // Row order (owner, confirmed 2026-11-04): Bitzer AG, INCO Academy, BitBrawl, Bee-Bot, Larry N' Leonard, Sweden Rock, Hyper, Lobee Learning (array order).
   // Held claim (owner, 2026-11-02): drop the FAQ paragraph citing "96%" until a source is confirmed.
   const faq = h.faq.items.map((f) => ({ ...f, a: stripHeldClaims(f.a) }));
   return (
@@ -214,12 +211,14 @@ export default function Home() {
         cta={<PrimaryCta />}
       />
 
-      {/* 8. Reviews (live reviews, verbatim) */}
-      <div className="stage stage-glow stage-in [--gx:15%] [--gy:0%]">
+      {/* 8. Reviews (live reviews, verbatim). Flat ink, straight edges, lemon accent (owner 2026-11-04). */}
+      <div className="stage">
       {/* No content-visibility here: axe/Lighthouse misread the stage background in skipped sections. */}
       <section className="mx-auto max-w-[1200px] px-4 py-16 sm:px-8 lg:py-20">
         <div className="flex flex-wrap items-end justify-between gap-4">
-          <H2 a={copy.reviews.h2} b={copy.reviews.h2Accent} />
+          <h2>
+            {copy.reviews.h2} <span className="font-serif text-[var(--color-lemon)]">{copy.reviews.h2Accent}</span>
+          </h2>
           <p className="text-sm text-on-stage-muted">
             <span aria-hidden className="mr-1.5 tracking-[2px] text-star">
               ★★★★★
@@ -375,7 +374,7 @@ export default function Home() {
           <p className="mx-auto mt-4 max-w-[60ch] text-center text-[17px] text-on-stage-muted">
             {copy.book.sub}
           </p>
-          <QuotePanel calendly={site.calendly} proof needs={["Explainer", "Anime", "2D animation", "Not sure"]} submitLabel="Get my price" />
+          <QuotePanel calendly={site.calendly} proof needs={["Explainer", "Anime", "2D animation", "Not sure"]} submitLabel="Get my price" marks="ink" />
         </div>
       </section>
 

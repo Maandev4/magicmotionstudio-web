@@ -1,5 +1,5 @@
 {
-  "_note": "Proof Band logo marquee (owner-approved clients, 2026-11-04). Add \"logo\" (path under /brand/clients/, ink #0D0D1E on transparent, ~96px tall PNG/WebP or SVG) plus \"w\"/\"h\" (intrinsic size) only when a real, good-quality logo file exists. Never substitute a wordmark or a frame from footage. Fewer than 4 logos: a static centred row. 4 or more: seamless marquee. \"size\": \"sm\" for wide wordmarks so optical sizes match.",
+  "_note": "Proof Band logos (owner-approved clients). Ink #0D0D1E on transparent, 96px-tall PNG + WebP, from each company's official source: INCO Academy (MMS WordPress uploads, client-supplied white logo), Codestrap (official logo pack in ~/Downloads), Sweden Rock (swedenrock.com header logo), Lobee Learning (lobeelearning.com navbar logo), Codafication (codafication.com Logo-Light-Background.svg). \"height\" = desktop display px for matching optical size (mobile 75%). BitBrawl + Bitzer AG: no official file yet (never cut from video). Fewer than 4 logos: static row; 4+: seamless marquee.",
   "clients": [
     {
       "name": "BitBrawl"
@@ -8,23 +8,36 @@
       "name": "INCO Academy",
       "logo": "/brand/clients/inco-academy",
       "w": 310,
-      "h": 96
+      "h": 96,
+      "height": 44
     },
     {
-      "name": "Sweden Rock Festival"
+      "name": "Sweden Rock Festival",
+      "logo": "/brand/clients/sweden-rock",
+      "w": 413,
+      "h": 96,
+      "height": 38
     },
     {
       "name": "Codestrap",
       "logo": "/brand/clients/codestrap",
       "w": 583,
       "h": 96,
-      "size": "sm"
+      "height": 30
     },
     {
-      "name": "Lobee Learning"
+      "name": "Lobee Learning",
+      "logo": "/brand/clients/lobee-learning",
+      "w": 559,
+      "h": 96,
+      "height": 36
     },
     {
-      "name": "Codafication"
+      "name": "Codafication",
+      "logo": "/brand/clients/codafication",
+      "w": 595,
+      "h": 96,
+      "height": 34
     },
     {
       "name": "Bitzer AG"
