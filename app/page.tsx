@@ -4,11 +4,11 @@ import { getHome } from "@/lib/home";
 import { toMetadata } from "@/lib/seo";
 import site from "@/content/site.json";
 import copy from "@/content/copy/home.json";
-import { PreviewVideo } from "@/components/PreviewVideo";
 import {
   WorkShowcase,
   type ShowcaseItem,
 } from "@/components/home/WorkShowcase";
+import { Hero, type HeroVariant } from "@/components/home/Hero";
 import { ProofBand } from "@/components/home/ProofBand";
 import { ReelSelector, type ReelService } from "@/components/home/ReelSelector";
 import { WhyBento } from "@/components/home/WhyBento";
@@ -25,119 +25,12 @@ export function generateMetadata() {
   return toMetadata(getHome().doc);
 }
 
-const U = "/wp-content/uploads";
-type Tile =
-  | { kind: "img"; src: string; alt: string }
-  | { kind: "video"; name: string; alt: string; tone: string }
-  | { kind: "stat"; big: string; label: string; tone: "yellow" | "pink" };
-
-// Hero mosaic: commercial explainer/product work leads (top of each column), anime follows as range.
-// Every media tile carries a fallback colour matching its poster, so no tile is ever an empty block.
-const cols: Tile[][] = [
-  [
-    {
-      kind: "video",
-      name: "bitzer-ag-animated-explainer-video-final-magic-motion-studio",
-      alt: "Bitzer AG 2D explainer video preview",
-      tone: "#c8e8f8",
-    },
-    {
-      kind: "video",
-      name: "beebot-session1-animation",
-      alt: "Bee-Bot educational 2D animation preview",
-      tone: "#58b8e8",
-    },
-    {
-      kind: "img",
-      src: `${U}/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg`,
-      alt: "Anime female warrior character design by Magic Motion Studio",
-    },
-  ],
-  [
-    {
-      kind: "video",
-      name: "Video-05_Software-Development_V3",
-      alt: "Enter Tech software development explainer preview",
-      tone: "#182848",
-    },
-    { kind: "stat", big: "10+ yrs", label: "in production", tone: "yellow" },
-    {
-      kind: "video",
-      name: "larry-n-leonard",
-      alt: "Larry N' Leonard adult animated pilot preview",
-      tone: "#d8d8d8",
-    },
-    {
-      kind: "img",
-      src: `${U}/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg`,
-      alt: "Anime-style driving scene animation",
-    },
-  ],
-  [
-    {
-      kind: "video",
-      name: "3D-Animation",
-      alt: "3D product animation preview",
-      tone: "#989898",
-    },
-    { kind: "stat", big: "3–4 wks", label: "brief to final cut", tone: "pink" },
-    {
-      kind: "video",
-      name: "Japanese-Style-Animation_2",
-      alt: "Japanese-style anime animation preview",
-      tone: "#141418",
-    },
-    {
-      kind: "img",
-      src: `${U}/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg`,
-      alt: "BitBrawl anime action fight scene",
-    },
-  ],
-];
-const speeds = ["90s", "110s", "100s"];
-
-function TileView({ t }: { t: Tile }) {
-  const box =
-    "relative aspect-[4/5] overflow-hidden rounded-[20px] border border-line";
-  if (t.kind === "stat")
-    return (
-      <div
-        className={`${box} flex flex-col justify-end p-4 sm:p-5 ${t.tone === "yellow" ? "bg-yellow text-ink" : "bg-pink-ink text-paper"}`}
-      >
-        <span className="text-[24px] font-semibold leading-none tracking-[-0.03em] sm:text-[40px]">
-          {t.big}
-        </span>
-        <span className="mt-2 text-[13px] sm:text-sm">{t.label}</span>
-      </div>
-    );
-  if (t.kind === "video")
-    return (
-      <div className={box} style={{ background: t.tone }}>
-        <PreviewVideo
-          src={`/video/${t.name}-preview.mp4`}
-          poster={`/video/${t.name}-poster-sm.webp`}
-          label={t.alt}
-          className="absolute inset-0 size-full object-cover"
-        />
-      </div>
-    );
-  return (
-    <div className={`${box} bg-[#1b1b22]`}>
-      <Image
-        src={t.src}
-        alt={t.alt}
-        fill
-
-        sizes="(min-width: 1024px) 15vw, 30vw"
-        className="object-cover"
-      />
-    </div>
-  );
-}
+// Hero variant for the owner's comparison: "stage" (A, dark cinematic) or "paper" (B, flat ivory).
+const HERO_VARIANT: HeroVariant = "paper";
 
 // Reel Selector media: the most commercial approved clip per service, captioned with the real project.
 const CLIP: Record<string, { clip: string; caption: string; tone: string }> = {
-  "/explainer-video-production/": { clip: "bitzer-ag-animated-explainer-video-final-magic-motion-studio", caption: "Bitzer AG · character-led 2D explainer", tone: "#c8e8f8" },
+  "/explainer-video-production/": { clip: "bitzer-ag-business", caption: "Bitzer AG · 2D explainer for a plumbing and renovation company", tone: "#78d8d8" },
   "/anime-animation-studio/": { clip: "bitbrawl-final", caption: "BitBrawl · anime fight scene for a game launch", tone: "#080818" },
   "/2d-animation-studio/": { clip: "beebot-session1-animation", caption: "Bee-Bot · educational 2D series", tone: "#58b8e8" },
   "/motion-graphics-services/": { clip: "Video-05_Software-Development_V3", caption: "Enter Tech for INCO Academy · IT careers series", tone: "#182848" },
@@ -229,7 +122,7 @@ export default function Home() {
       second: { value: "1:06", label: "runtime" },
       need: "Explainer",
       cta: "Want an explainer like this? Get a price →",
-      tint: "", tone: "#c8e8f8",
+      tint: "", tone: "#78d8d8",
     }),
     card("enter-tech", {
       chips: "Explainer series · EdTech",
@@ -286,57 +179,14 @@ export default function Home() {
       tint: "", tone: "#080808",
     }),
   ];
+  // Featured Bitzer uses the business-context cut (van, technician), not the bathroom close-up.
+  windowItems[0] = { ...windowItems[0], poster: "/video/bitzer-ag-business-poster.webp", preview: "/video/bitzer-ag-business-preview.mp4" };
   // Held claim (owner, 2026-11-02): drop the FAQ paragraph citing "96%" until a source is confirmed.
   const faq = h.faq.items.map((f) => ({ ...f, a: stripHeldClaims(f.a) }));
   return (
     <>
-      {/* 1. Hero */}
-      <section className="mx-auto grid max-w-[1360px] gap-6 px-4 pt-4 sm:px-8 lg:grid-cols-2 lg:gap-8">
-        <div className="glow flex flex-col justify-center gap-7 rounded-[28px] border border-line px-6 py-12 sm:px-12 sm:py-14 lg:min-h-[600px]">
-          <span className="self-start rounded-full border border-line-2 bg-paper px-3.5 py-1.5 text-[13px] font-medium text-ink-2">
-            {copy.hero.badge}
-          </span>
-          <h1 className="text-[clamp(44px,5.2vw,80px)] font-semibold leading-[0.98] tracking-[-0.04em]">
-            {copy.hero.h1} <Accent>{copy.hero.h1Accent}</Accent>
-          </h1>
-          <p className="max-w-[44ch] text-lg leading-relaxed text-muted">
-            {copy.hero.sub}
-          </p>
-          <div className="flex flex-wrap gap-3">
-            <PrimaryCta>{copy.hero.primary}</PrimaryCta>
-            <SecondaryCta />
-          </div>
-          <p className="text-sm text-muted">
-            <span aria-hidden className="text-star">
-              ★
-            </span>{" "}
-            <strong className="text-ink">5.0</strong> on Google ·{" "}
-            <strong className="text-ink">1,000+</strong> videos ·{" "}
-            <strong className="text-ink">3M+</strong> views · Reply in 1
-            business day
-          </p>
-        </div>
-        <div
-          aria-label="Recent work"
-          role="region"
-          className="grid h-[460px] grid-cols-3 gap-3 overflow-hidden rounded-[28px] sm:h-[600px] sm:gap-4"
-        >
-          {cols.map((col, i) => (
-            <div key={i} className="overflow-hidden">
-              <div
-                className={`flex flex-col gap-3 sm:gap-4 ${i === 1 ? "col-down" : "col-up"}`}
-                style={{ animationDuration: speeds[i] }}
-              >
-                {[...col, ...col].map((t, j) => (
-                  <div key={j} aria-hidden={j >= col.length || undefined}>
-                    <TileView t={t} />
-                  </div>
-                ))}
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
+      {/* 1. Hero (opening shot) */}
+      <Hero variant={HERO_VARIANT} />
 
       {/* 2. Proof Band (stage) */}
       <ProofBand eyebrow="Trusted by startups, product teams and educators across the US" />
@@ -423,7 +273,8 @@ export default function Home() {
 
       {/* 8. Reviews (live reviews, verbatim) */}
       <div className="stage stage-glow stage-in [--gx:15%] [--gy:0%]">
-      <Wrap>
+      {/* No content-visibility here: axe/Lighthouse misread the stage background in skipped sections. */}
+      <section className="mx-auto max-w-[1200px] px-4 py-[72px] sm:px-8 lg:py-[120px]">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <H2 a={copy.reviews.h2} b={copy.reviews.h2Accent} />
           <p className="text-sm text-on-stage-muted">
@@ -508,7 +359,7 @@ export default function Home() {
             </>
           );
         })()}
-      </Wrap>
+      </section>
       </div>
 
       {/* 9. FAQ (answers in the DOM) + blog links */}

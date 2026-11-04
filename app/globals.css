@@ -87,12 +87,9 @@
       var(--color-stage);
   }
   .stage :focus-visible { outline-color: var(--color-amber); }
-  /* Deliberate paper→stage transition: a soft fade from paper into the stage top edge. */
-  .stage-in { position: relative; }
-  .stage-in::before {
-    content: ""; position: absolute; inset: -64px 0 auto 0; height: 64px; pointer-events: none;
-    background: linear-gradient(to bottom, rgb(246 241 232 / 0), var(--color-stage));
-  }
+  /* Paper→stage edge: no blur or gradient. The stage panel rises over the paper with large rounded top corners. */
+  .stage-in { border-radius: 28px 28px 0 0; }
+  @media (min-width: 1024px) { .stage-in { border-radius: 48px 48px 0 0; } }
   .hair { border-color: var(--hair, rgb(245 239 230 / 0.12)); }
   .smallcaps { font-variant-caps: all-small-caps; letter-spacing: 0.14em; }
   /* Animated underline for inline links on stage. */

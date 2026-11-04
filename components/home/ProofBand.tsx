@@ -54,7 +54,7 @@ export function ProofBand({ eyebrow }: { eyebrow: string }) {
         <p className="text-sm text-on-stage-muted">{eyebrow}</p>
         <div className="mt-6 grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:items-end lg:gap-16">
           <p className="text-[clamp(40px,5vw,72px)] font-semibold leading-[1.02] tracking-[-0.04em]">
-            1,000+ videos. 3M+ views. <span className="font-serif font-normal italic text-pink">One studio.</span>
+            Every frame made to <span className="font-serif font-normal italic text-pink">earn attention.</span>
           </p>
           <dl className="grid grid-cols-2 border-l border-t hair">
             {STATS.map((s) => (
@@ -68,13 +68,14 @@ export function ProofBand({ eyebrow }: { eyebrow: string }) {
           </dl>
         </div>
         {/* Client row: names in small caps until logo rights exist; a "logo" field in content/clients.json swaps them in. */}
-        <ul aria-label="Clients" className="mt-16 grid grid-cols-2 border-l border-t hair sm:grid-cols-4">
+        {/* Mobile/tablet: compact hairline cells; desktop: one quiet single row divided by hairlines. */}
+        <ul aria-label="Clients" className="mt-16 grid grid-cols-2 border-l border-t hair sm:grid-cols-4 lg:flex lg:flex-nowrap lg:justify-between lg:border-0 lg:border-y lg:py-5">
           {data.clients.map((c: { name: string; logo?: string }) => (
-            <li key={c.name} className="flex min-h-20 items-center justify-center border-b border-r hair px-4 text-center">
+            <li key={c.name} className="flex min-h-14 items-center justify-center border-b border-r hair px-3 text-center lg:min-h-0 lg:border-0 lg:px-0">
               {c.logo ? (
-                <Image src={c.logo} alt={c.name} width={140} height={40} className="h-8 w-auto opacity-70" />
+                <Image src={c.logo} alt={c.name} width={140} height={40} className="h-8 w-auto opacity-85" />
               ) : (
-                <span className="smallcaps text-[17px] font-medium text-on-stage/70">{c.name}</span>
+                <span className="smallcaps whitespace-nowrap text-[17px] font-medium text-on-stage/85 lg:text-[18px]">{c.name}</span>
               )}
             </li>
           ))}
