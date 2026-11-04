@@ -124,16 +124,16 @@ export function ReelSelector({ items, heading, after }: { items: ReelService[]; 
   );
 
   return (
-    <section ref={root} id="services" className="stage stage-in">
+    <section ref={root} id="services" className="bg-white text-ink">
       <div className="mx-auto max-w-[1200px] px-4 py-20 sm:px-8 lg:py-28">
         {heading}
         {/* Both layouts are in the HTML (CSS picks one), so hydration never shifts layout; JS only drives playback. */}
         <div className="mt-14 hidden grid-cols-[minmax(0,4fr)_minmax(0,6fr)] gap-14 lg:grid">
-            <div role="group" aria-label="Services" className="border-t hair">
+            <div role="group" aria-label="Services" className="border-t border-line-3">
               {items.map((s, i) => {
                 const on = i === active;
                 return (
-                  <div key={s.href} className="border-b hair">
+                  <div key={s.href} className="border-b border-line-3">
                     <button
                       ref={(el) => {
                         tabs.current[i] = el;
@@ -147,11 +147,11 @@ export function ReelSelector({ items, heading, after }: { items: ReelService[]; 
                       onKeyDown={(e) => onKey(e, i)}
                       className="flex w-full items-baseline gap-5 py-5 text-left"
                     >
-                      <span className={`font-mono text-sm tabular-nums transition-colors duration-700 ${on ? "text-amber" : "text-on-stage-muted"}`}>
+                      <span className={`font-mono text-sm tabular-nums transition-colors duration-700 ${on ? "text-pink-ink" : "text-muted"}`}>
                         {String(i + 1).padStart(2, "0")}
                       </span>
                       <span
-                        className={`text-[clamp(28px,2.8vw,40px)] font-semibold leading-tight tracking-[-0.03em] transition-colors duration-700 ${on ? "text-on-stage" : "text-on-stage/45"}`}
+                        className={`text-[clamp(28px,2.8vw,40px)] font-semibold leading-tight tracking-[-0.03em] transition-colors duration-700 ${on ? "text-ink" : "text-ink/55"}`}
                       >
                         {s.title}
                       </span>
@@ -160,11 +160,11 @@ export function ReelSelector({ items, heading, after }: { items: ReelService[]; 
                       className={`grid transition-[grid-template-rows] duration-700 ease-[var(--ease-out)] motion-reduce:transition-none ${on ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
                     >
                       <div className="overflow-hidden">
-                        <p className="pb-2 pl-11 text-[17px] text-on-stage-muted">{s.body}</p>
+                        <p className="pb-2 pl-11 text-[17px] text-muted">{s.body}</p>
                         <Link
                           href={s.href}
                           tabIndex={on ? 0 : -1}
-                          className="ml-11 mb-5 inline-flex min-h-11 items-center gap-2 font-semibold text-on-stage hover:text-amber"
+                          className="ml-11 mb-5 inline-flex min-h-11 items-center gap-2 font-semibold text-ink hover:text-pink-ink"
                         >
                           Explore {s.title.replace(/^[A-Z](?=[a-z])/, (c) => c.toLowerCase())} <span aria-hidden>→</span>
                         </Link>
@@ -176,7 +176,7 @@ export function ReelSelector({ items, heading, after }: { items: ReelService[]; 
             </div>
             <div>
               <div id="svc-stage" aria-live="polite" aria-labelledby={`svc-tab-${active}`} className="sticky top-[110px]">
-                <div className="relative aspect-[16/10] overflow-hidden rounded-[20px] border hair">
+                <div className="relative aspect-[16/10] overflow-hidden rounded-[20px] border border-line-3">
                   {items.map((s, i) => (
                     <div
                       key={s.href}
@@ -187,23 +187,23 @@ export function ReelSelector({ items, heading, after }: { items: ReelService[]; 
                     </div>
                   ))}
                 </div>
-                <p className="mt-4 text-sm text-on-stage-muted">
-                  <span className="text-on-stage">Now showing:</span> {items[active].caption}
+                <p className="mt-4 text-sm text-muted">
+                  <span className="text-ink">Now showing:</span> {items[active].caption}
                 </p>
               </div>
             </div>
           </div>
-          <ol className="mt-10 flex flex-col border-t hair lg:hidden">
+          <ol className="mt-10 flex flex-col border-t border-line-3 lg:hidden">
             {items.map((s, i) => (
-              <li key={s.href} className="border-b hair py-8">
-                <div className="overflow-hidden rounded-[16px] border hair">{media(s, i, !calm, "aspect-video", false)}</div>
-                <p className="mt-2 text-[13px] text-on-stage-muted">{s.caption}</p>
+              <li key={s.href} className="border-b border-line-3 py-8">
+                <div className="overflow-hidden rounded-[16px] border border-line-3">{media(s, i, !calm, "aspect-video", false)}</div>
+                <p className="mt-2 text-[13px] text-muted">{s.caption}</p>
                 <h3 className="mt-4 flex items-baseline gap-4 text-[28px] font-semibold tracking-[-0.03em]">
-                  <span className="font-mono text-sm text-amber">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="font-mono text-sm text-pink-ink">{String(i + 1).padStart(2, "0")}</span>
                   {s.title}
                 </h3>
-                <p className="mt-2 text-[17px] text-on-stage-muted">{s.body}</p>
-                <Link href={s.href} className="mt-2 inline-flex min-h-11 items-center gap-2 font-semibold text-on-stage">
+                <p className="mt-2 text-[17px] text-muted">{s.body}</p>
+                <Link href={s.href} className="mt-2 inline-flex min-h-11 items-center gap-2 font-semibold text-ink">
                   Explore {s.title.replace(/^[A-Z](?=[a-z])/, (c) => c.toLowerCase())} <span aria-hidden>→</span>
                 </Link>
               </li>

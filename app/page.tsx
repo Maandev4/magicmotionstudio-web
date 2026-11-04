@@ -157,7 +157,7 @@ export default function Home() {
         }
       />
 
-      {/* 5. Reel Selector + Industries (stage) */}
+      {/* 5. Reel Selector + Industries (white, ink text; owner 2026-11-04) */}
       <ReelSelector
         items={REEL}
         heading={
@@ -169,19 +169,19 @@ export default function Home() {
           <>
             <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4">
               <PrimaryCta />
-              <Link href="/explainer-video-pricing/" className="uline inline-flex min-h-11 items-center text-[15px] text-on-stage-muted hover:text-on-stage">
+              <Link href="/explainer-video-pricing/" className="uline inline-flex min-h-11 items-center text-[15px] text-muted hover:text-ink">
                 Explainer, 2D and motion prices are published; anime and 3D are quoted per project. See pricing →
               </Link>
             </div>
-            <nav aria-label="Industries" className="mt-16 border-t hair pt-10">
+            <nav aria-label="Industries" className="mt-16 border-t border-line-3 pt-10">
               <p className="text-[clamp(24px,2.6vw,36px)] font-semibold leading-snug tracking-[-0.02em]">
-                <span className="mr-3 font-serif font-normal italic text-on-stage-muted">Built for</span>
+                <span className="mr-3 font-serif font-normal italic text-muted">Built for</span>
                 {h.industries.items.map((c, i) => (
                   <span key={c.title}>
-                    <Link href={c.href!} className="uline inline-block py-1 hover:text-amber">
+                    <Link href={c.href!} className="uline inline-block py-1 hover:text-pink-ink">
                       {c.title}
                     </Link>
-                    {i < h.industries.items.length - 1 && <span aria-hidden className="mx-3 text-on-stage-muted">·</span>}
+                    {i < h.industries.items.length - 1 && <span aria-hidden className="mx-3 text-muted">·</span>}
                   </span>
                 ))}
               </p>
