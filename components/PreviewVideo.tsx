@@ -2,8 +2,24 @@
 
 import { useEffect, useRef, useState } from "react";
 
+// Page-wide limiter: at most MAX muted previews play at once (the most visible ones win),
+// so a screen full of tiles never decodes 5+ videos in parallel.
+const MAX = 2;
+const ratios = new Map<HTMLVideoElement, { r: number; src: string }>();
+function schedule() {
+  const ranked = [...ratios.entries()].filter(([, v]) => v.r >= 0.25).sort((a, b) => b[1].r - a[1].r);
+  const winners = new Set(ranked.slice(0, MAX).map(([el]) => el));
+  for (const [el, v] of ratios) {
+    if (winners.has(el)) {
+      if (!el.getAttribute("src")) el.src = v.src;
+      el.play().catch(() => {});
+    } else if (!el.paused) el.pause();
+  }
+}
+
 // Muted preview loop: poster first, video only loads and plays while visible.
 // Skipped for reduced motion and Save-Data, so it never competes with LCP.
+// The parent box should carry a background colour matching the poster, so no empty block ever shows.
 export function PreviewVideo({ src, poster, label, className = "" }: { src: string; poster: string; label: string; className?: string }) {
   const ref = useRef<HTMLVideoElement>(null);
   // Decorative poster (alt=""): fetched after window load so it never competes with the LCP text.
@@ -20,17 +36,20 @@ export function PreviewVideo({ src, poster, label, className = "" }: { src: stri
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
     if (reduce || saveData) return;
+    ratios.set(v, { r: 0, src });
     const io = new IntersectionObserver(
       ([e]) => {
-        if (e.isIntersecting) {
-          if (!v.src) v.src = src;
-          v.play().catch(() => {});
-        } else v.pause();
+        ratios.set(v, { r: e.isIntersecting ? e.intersectionRatio : 0, src });
+        schedule();
       },
-      { threshold: 0.25 },
+      { threshold: [0, 0.25, 0.5, 0.75, 1] },
     );
     io.observe(v);
-    return () => io.disconnect();
+    return () => {
+      io.disconnect();
+      ratios.delete(v);
+      schedule();
+    };
   }, [src]);
   // Poster is an <img> under the video (a video poster attribute downloads eagerly, even far below the fold).
   return (

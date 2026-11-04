@@ -36,39 +36,29 @@ export function generateMetadata() {
 const U = "/wp-content/uploads";
 type Tile =
   | { kind: "img"; src: string; alt: string }
-  | { kind: "video"; name: string; alt: string }
+  | { kind: "video"; name: string; alt: string; tone: string }
   | { kind: "stat"; big: string; label: string; tone: "yellow" | "pink" };
 
-// Calmer hero: three equal columns, all tiles 4:5, two stat tiles total, slow drift.
+// Hero mosaic: commercial explainer/product work leads (top of each column), anime follows as range.
+// Every media tile carries a fallback colour matching its poster, so no tile is ever an empty block.
 const cols: Tile[][] = [
   [
-    {
-      kind: "img",
-      src: `${U}/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg`,
-      alt: "Anime female warrior character design by Magic Motion Studio",
-    },
     {
       kind: "video",
       name: "bitzer-ag-animated-explainer-video-final-magic-motion-studio",
       alt: "Bitzer AG 2D explainer video preview",
+      tone: "#c8e8f8",
     },
-    { kind: "stat", big: "10+ yrs", label: "in production", tone: "yellow" },
-  ],
-  [
     {
       kind: "video",
-      name: "larry-n-leonard",
-      alt: "Larry N' Leonard adult animated pilot preview",
+      name: "beebot-session1-animation",
+      alt: "Bee-Bot educational 2D animation preview",
+      tone: "#58b8e8",
     },
     {
       kind: "img",
-      src: `${U}/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg`,
-      alt: "Anime-style driving scene animation",
-    },
-    {
-      kind: "video",
-      name: "Japanese-Style-Animation_2",
-      alt: "Japanese-style anime animation preview",
+      src: `${U}/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg`,
+      alt: "Anime female warrior character design by Magic Motion Studio",
     },
   ],
   [
@@ -76,8 +66,35 @@ const cols: Tile[][] = [
       kind: "video",
       name: "Video-05_Software-Development_V3",
       alt: "Enter Tech software development explainer preview",
+      tone: "#182848",
+    },
+    { kind: "stat", big: "10+ yrs", label: "in production", tone: "yellow" },
+    {
+      kind: "video",
+      name: "larry-n-leonard",
+      alt: "Larry N' Leonard adult animated pilot preview",
+      tone: "#d8d8d8",
+    },
+    {
+      kind: "img",
+      src: `${U}/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg`,
+      alt: "Anime-style driving scene animation",
+    },
+  ],
+  [
+    {
+      kind: "video",
+      name: "3D-Animation",
+      alt: "3D product animation preview",
+      tone: "#989898",
     },
     { kind: "stat", big: "3–4 wks", label: "brief to final cut", tone: "pink" },
+    {
+      kind: "video",
+      name: "Japanese-Style-Animation_2",
+      alt: "Japanese-style anime animation preview",
+      tone: "#141418",
+    },
     {
       kind: "img",
       src: `${U}/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg`,
@@ -103,7 +120,7 @@ function TileView({ t, eager }: { t: Tile; eager: boolean }) {
     );
   if (t.kind === "video")
     return (
-      <div className={box}>
+      <div className={box} style={{ background: t.tone }}>
         <PreviewVideo
           src={`/video/${t.name}-preview.mp4`}
           poster={`/video/${t.name}-poster-sm.webp`}
@@ -113,7 +130,7 @@ function TileView({ t, eager }: { t: Tile; eager: boolean }) {
       </div>
     );
   return (
-    <div className={box}>
+    <div className={`${box} bg-[#1b1b22]`}>
       <Image
         src={t.src}
         alt={t.alt}

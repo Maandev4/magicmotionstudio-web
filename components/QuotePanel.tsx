@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState } from "react";
 import { track } from "@/lib/track";
 
 const NEEDS = [
@@ -53,6 +53,7 @@ export function QuotePanel({
     }
   };
   const [cal, setCal] = useState(false);
+  const [calReady, setCalReady] = useState(false);
   const calBox = useRef<HTMLDivElement>(null);
   // Load the Calendly embed only when the booking card is about to scroll into view.
   useEffect(() => {
@@ -72,6 +73,12 @@ export function QuotePanel({
           role="status"
           className="flex flex-col justify-center gap-4 rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] sm:p-8"
         >
+          <span
+            aria-hidden
+            className="flex size-12 items-center justify-center rounded-full bg-yellow text-2xl font-semibold text-ink"
+          >
+            ✓
+          </span>
           <h3 className="text-2xl font-semibold">
             Thanks, we have your brief.
           </h3>
@@ -112,32 +119,38 @@ export function QuotePanel({
               </button>
             ))}
           </div>
-          <label className="mt-1 text-[13px] text-faint">
+          <label className="mt-1 text-sm font-medium text-ink-2">
             Name
             <input
               name="name"
               type="text"
               autoComplete="name"
               required
-              className="mt-1 block w-full border-0 border-b border-line-3 bg-transparent py-3 text-base text-ink focus:border-ink focus:outline-none"
+              className="peer mt-1 block w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-3 text-base text-ink transition-colors focus:border-pink focus:bg-pink-tint/40 focus:outline-none user-invalid:border-[#b0124f]"
             />
+            <span className="mt-1.5 hidden text-[13px] text-[#b0124f] peer-user-invalid:block">
+              Please add your name.
+            </span>
           </label>
-          <label className="text-[13px] text-faint">
+          <label className="text-sm font-medium text-ink-2">
             Work email
             <input
               name="email"
               type="email"
               autoComplete="email"
               required
-              className="mt-1 block w-full border-0 border-b border-line-3 bg-transparent py-3 text-base text-ink focus:border-ink focus:outline-none"
+              className="peer mt-1 block w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-3 text-base text-ink transition-colors focus:border-pink focus:bg-pink-tint/40 focus:outline-none user-invalid:border-[#b0124f]"
             />
+            <span className="mt-1.5 hidden text-[13px] text-[#b0124f] peer-user-invalid:block">
+              Please enter a valid email so we can send your price.
+            </span>
           </label>
-          <label className="text-[13px] text-faint">
-            Budget <span className="text-faint">(optional)</span>
+          <label className="text-sm font-medium text-ink-2">
+            Budget <span className="font-normal text-muted">(optional)</span>
             <select
               name="budget"
               defaultValue=""
-              className="mt-1 block min-h-11 w-full border-0 border-b border-line-3 bg-transparent py-2 text-base text-ink focus:border-ink focus:outline-none"
+              className="mt-1 block min-h-11 w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-2 text-base text-ink focus:border-pink focus:bg-pink-tint/40 focus:outline-none"
             >
               <option value="">Not sure yet</option>
               {BUDGETS.map((b) => (
@@ -163,7 +176,7 @@ export function QuotePanel({
           {state === "error" && (
             <p
               role="alert"
-              className="rounded-xl bg-pink-tint px-4 py-3 text-sm text-[#b0124f]"
+              className="rounded-xl border border-[#b0124f]/30 bg-pink-tint px-4 py-3 text-sm font-medium text-[#b0124f]"
             >
               That didn&apos;t go through. Please try again, or email{" "}
               <a href="mailto:info@magicmotionstudio.com" className="underline">
@@ -172,7 +185,7 @@ export function QuotePanel({
               .
             </p>
           )}
-          <p className="text-xs text-faint">
+          <p className="text-[13px] text-muted">
             Reply within 1 business day (US hours). We never share your details.{" "}
             <Link href="/privacy-policy/" className="underline">
               Privacy policy
@@ -187,7 +200,7 @@ export function QuotePanel({
               ].map(([v, l]) => (
                 <div key={l}>
                   <dt className="text-xl font-semibold">{v}</dt>
-                  <dd className="mt-0.5 text-xs leading-snug text-faint">
+                  <dd className="mt-0.5 text-[13px] leading-snug text-muted">
                     {l}
                   </dd>
                 </div>
@@ -198,100 +211,75 @@ export function QuotePanel({
       )}
       <div className="flex flex-col gap-3 rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] sm:p-8">
         <h3 className="text-xl font-semibold">Or book a 30-min call</h3>
-        <p className="text-sm text-faint">
+        <p className="text-sm text-muted">
           Google Meet or Zoom · pick a time in your time zone
         </p>
         <div
           ref={calBox}
-          className="relative mt-2 min-h-[440px] flex-1 overflow-hidden rounded-xl border border-line bg-paper"
+          className="relative mt-2 min-h-[560px] flex-1 overflow-hidden rounded-xl border border-line bg-paper"
         >
           {/* Calendar preview (current month, no invented availability) sits under the live embed until it loads. */}
-          <CalendarPreview calendly={calendly} />
           {cal && (
             <iframe
+              onLoad={() => setCalReady(true)}
               src={`${calendly}?hide_gdpr_banner=1&hide_event_type_details=1&primary_color=ffc531&text_color=121214`}
               title="Book a 30-minute call"
-              className="absolute inset-0 h-full w-full border-0 bg-transparent"
+              className={`absolute inset-0 h-full w-full border-0 bg-transparent transition-opacity duration-300 ${calReady ? "" : "opacity-0"}`}
             />
           )}
+          <CalendarLoading calendly={calendly} done={calReady} />
         </div>
-        <a href={calendly} className="text-center text-sm text-faint underline">
-          Open Calendly in a new tab
+        <a
+          href={calendly}
+          target="_blank"
+          rel="noopener"
+          className="inline-flex min-h-11 items-center justify-center text-[15px] font-semibold text-ink underline underline-offset-4"
+        >
+          Open Calendly in a new tab ↗
         </a>
       </div>
     </div>
   );
 }
 
-function CalendarPreview({ calendly }: { calendly: string }) {
-  // Server snapshot is null, browser snapshot is today: static HTML and hydration never disagree about the date.
-  const now = useSyncExternalStore(noop, todaySnapshot, nullSnapshot);
-  if (!now)
-    return (
-      <div
-        aria-hidden
-        className="h-full min-h-[440px] animate-pulse bg-panel"
-      />
-    );
-  const first = new Date(now.getFullYear(), now.getMonth(), 1);
-  const days = new Date(now.getFullYear(), now.getMonth() + 1, 0).getDate();
-  const cells = [
-    ...Array(first.getDay()).fill(null),
-    ...Array.from({ length: days }, (_, i) => i + 1),
-  ];
+// Designed loading state for the Calendly embed: reserves the height, explains what is happening and keeps
+// the direct Calendly link prominent, so the panel never reads as broken (also renders before hydration).
+function CalendarLoading({ calendly, done }: { calendly: string; done: boolean }) {
   return (
-    <div aria-hidden className="p-5">
-      <p className="text-sm font-semibold">
-        {now.toLocaleString("en-US", { month: "long", year: "numeric" })}
+    <div
+      className={`absolute inset-0 flex flex-col items-center justify-center gap-5 bg-panel p-6 text-center transition-opacity duration-300 ${done ? "pointer-events-none opacity-0" : ""}`}
+      aria-hidden={done || undefined}
+    >
+      <span
+        aria-hidden
+        className="size-9 animate-spin rounded-full border-[3px] border-line-2 border-t-pink motion-reduce:animate-none"
+      />
+      <p role="status" className="text-base font-semibold text-ink">
+        Loading calendar…
       </p>
-      <div className="mt-3 grid grid-cols-7 gap-1.5 text-center text-xs text-faint">
-        {["S", "M", "T", "W", "T", "F", "S"].map((d, i) => (
-          <span key={i}>{d}</span>
-        ))}
-        {cells.map((d, i) => {
-          const wk = i % 7 !== 0 && i % 7 !== 6;
-          const past = d !== null && d < now.getDate();
-          return (
-            <span
-              key={i}
-              className={`rounded-lg border py-2 ${d && wk && !past ? "border-ink/25 font-semibold text-ink" : "border-transparent"}`}
-            >
-              {d ?? ""}
-            </span>
-          );
-        })}
-      </div>
       <a
         href={calendly}
-        tabIndex={-1}
-        className="mt-5 flex min-h-11 items-center justify-center rounded-full bg-ink text-sm font-semibold text-paper"
+        target="_blank"
+        rel="noopener"
+        tabIndex={done ? -1 : undefined}
+        className="inline-flex min-h-12 items-center rounded-full bg-ink px-6 font-semibold text-paper hover:bg-ink-2"
       >
-        Pick a time
+        Open Calendly ↗
       </a>
-      <div className="mt-6 border-t border-line pt-5">
-        <p className="text-xs font-semibold uppercase tracking-[0.08em] text-faint">
-          What happens next
-        </p>
-        <ol className="mt-3 flex flex-col gap-2.5 text-sm text-ink">
-          {[
-            "Reply in 24h (US business days)",
-            "A script idea for your video",
-            "A fixed quote, no surprises",
-          ].map((t, i) => (
-            <li key={t} className="flex items-center gap-3">
-              <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-yellow text-xs font-semibold">
-                {i + 1}
-              </span>
-              {t}
-            </li>
-          ))}
-        </ol>
-      </div>
+      <ol className="mt-2 flex flex-col gap-2.5 text-left text-[15px] text-ink">
+        {[
+          "Reply in 24h (US business days)",
+          "A script idea for your video",
+          "A fixed quote, no surprises",
+        ].map((t, i) => (
+          <li key={t} className="flex items-center gap-3">
+            <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-yellow text-[13px] font-semibold">
+              {i + 1}
+            </span>
+            {t}
+          </li>
+        ))}
+      </ol>
     </div>
   );
 }
-
-const TODAY = typeof window === "undefined" ? null : new Date();
-const noop = () => () => {};
-const todaySnapshot = () => TODAY;
-const nullSnapshot = () => null;

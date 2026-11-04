@@ -158,7 +158,7 @@ function Monitor({
           </span>
         </div>
       )}
-      <span className="absolute left-4 top-4 rounded-full bg-ink/70 px-2.5 py-1 font-mono text-[11px] text-paper">
+      <span className="absolute left-4 top-4 rounded-full bg-ink/70 px-2.5 py-1 font-mono text-[13px] text-paper">
         {
           [
             "Brief",
@@ -198,7 +198,7 @@ export function MakingOf({
           0.999,
           Math.max(
             0,
-            (84 - s.getBoundingClientRect().top) /
+            (0 - s.getBoundingClientRect().top) /
               Math.max(1, s.offsetHeight - window.innerHeight),
           ),
         );
@@ -243,25 +243,26 @@ export function MakingOf({
 
   const s = STEPS[step];
   return (
-    // Standard 120px top padding; the stage sticks just under the fixed header. 4 scenes over ~1.6 viewports of scroll.
-    <section ref={section} className="relative h-[260vh] pt-[120px]">
-      <div className="sticky top-[84px]">
+    // Pinned stage fills the viewport and centres its content vertically (offset for the fixed header).
+    // 4 scenes over ~1 viewport of scroll (200vh total), so no dead space under the stage.
+    <section ref={section} className="relative h-[200vh]">
+      <div className="sticky top-0 flex h-screen items-center pt-[72px]">
         <div className="mx-auto w-full max-w-[1200px] px-8">
           {heading}
           {/* Film-strip progress: 01–04, WK 1 → WK 4 */}
           <div aria-hidden className="mt-8 flex items-center gap-4">
-            <span className="font-mono text-xs text-faint">WK 1</span>
-            <ol className="flex flex-1 gap-1.5 rounded-lg bg-ink p-1.5">
+            <span className="font-mono text-[13px] text-muted">WK 1</span>
+            <ol className="flex flex-1 gap-1.5 rounded-full border border-line bg-panel p-1.5">
               {STEPS.map((x, i) => (
                 <li
                   key={x.n}
-                  className={`flex-1 rounded-[4px] py-1 text-center font-mono text-[11px] transition-colors duration-500 ${i === step ? "bg-pink text-paper" : i < step ? "bg-paper/80 text-ink" : "bg-paper/15 text-paper/70"}`}
+                  className={`flex-1 rounded-full py-1 text-center font-mono text-[13px] transition-colors duration-500 ${i === step ? "bg-pink-ink text-paper" : i < step ? "bg-yellow text-ink" : "bg-paper text-muted"}`}
                 >
                   {x.n}
                 </li>
               ))}
             </ol>
-            <span className="font-mono text-xs text-faint">WK 4</span>
+            <span className="font-mono text-[13px] text-muted">WK 4</span>
           </div>
           <div className="mt-10 grid items-center gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
             <div aria-live="polite">
@@ -277,7 +278,7 @@ export function MakingOf({
               <p className="mt-2 max-w-[36ch] text-lg text-muted">
                 {s.caption}
               </p>
-              <p className="mt-4 font-mono text-sm text-faint">{s.week}</p>
+              <p className="mt-4 font-mono text-sm text-muted">{s.week}</p>
               <div className="mt-8">{cta}</div>
             </div>
             <Monitor step={step} playing />

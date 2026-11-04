@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import site from "@/content/site.json";
-import { Demo } from "@/components/Demo";
 
 type L = { label: string; href: string };
 
@@ -77,7 +76,14 @@ export function Footer() {
               {site.email}
             </a>
           </li>
-          <li>{/^\[/.test(site.phone) ? <Demo note="owner to supply the US phone number">{site.phone}</Demo> : <a href={`tel:${site.phone.replace(/[^\d+]/g, "")}`}>{site.phone}</a>}</li>
+          {/* Phone renders only once a real number replaces the placeholder in site.json (TODO owner). */}
+          {!/^\[/.test(site.phone) && (
+            <li>
+              <a href={`tel:${site.phone.replace(/[^\d+]/g, "")}`} className="hover:text-yellow">
+                {site.phone}
+              </a>
+            </li>
+          )}
           <li className="flex flex-wrap gap-x-5 gap-y-2">
             {site.footer[0].links.slice(0, 4).map((l) => (
               <Link key={l.href} href={l.href} className="inline-block py-1.5 hover:text-yellow">
