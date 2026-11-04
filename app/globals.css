@@ -1,21 +1,28 @@
 @import "tailwindcss";
 
-/* Design tokens: docs/DESIGN.md v4 (light). */
+/* Design tokens: docs/DESIGN.md v5 "The Screening Room" (paper for reading, stage for proof + work). */
 @theme {
-  --color-paper: #ffffff;
-  --color-panel: #faf9f7;
-  --color-panel-2: #f3f1ec;
-  --color-line: #eeece7;
-  --color-line-2: #e7e5e0;
-  --color-line-3: #d9d6d0;
+  --color-paper: #f6f1e8;
+  --color-panel: #fbf8f3;
+  --color-panel-2: #efe8dc;
+  --color-line: #e6dfd3;
+  --color-line-2: #ddd5c8;
+  --color-line-3: #c9bfb0;
+  /* Stage (dark cinematic sections). Text tokens pass AA on stage and stage-2. */
+  --color-stage: #120d18;
+  --color-stage-2: #1c1524;
+  --color-on-stage: #f5efe6;
+  --color-on-stage-muted: #a99fb0;
+  --color-amber: #ffb547;
+  --color-rose: #e8246f;
   --color-ink: #121214;
   --color-ink-2: #3a3840;
   --color-muted: #55535b;
   --color-faint: #6b6872;
   --color-yellow: #ffc531;
   --color-yellow-tint: #fff6db;
-  --color-pink: #ff3d8b;
-  --color-pink-ink: #d81b6a;
+  --color-pink: #e8246f; /* accent words on paper (3.8:1, large text only) */
+  --color-pink-ink: #c8155f; /* small pink text + pink tiles (5.0:1 on paper) */
   --color-pink-tint: #fff0f6;
   --color-star: #e8a600;
 
@@ -24,7 +31,7 @@
 
   --radius-card: 20px;
   --radius-panel: 28px;
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); /* v5: 600-900ms, no bounce */
 }
 
 @layer base {
@@ -58,14 +65,40 @@
   /* Signature yellow→pink glow rising from the bottom of a panel. */
   .glow {
     background:
-      radial-gradient(110% 75% at 15% 115%, rgb(255 197 49 / 0.45) 0%, rgb(255 61 139 / 0.22) 38%, rgb(255 255 255 / 0) 72%),
+      radial-gradient(110% 75% at 15% 115%, rgb(255 181 71 / 0.42) 0%, rgb(232 36 111 / 0.16) 40%, rgb(255 255 255 / 0) 72%),
       var(--color-panel);
   }
   .glow-center {
     background:
-      radial-gradient(80% 70% at 50% 120%, rgb(255 197 49 / 0.6) 0%, rgb(255 61 139 / 0.25) 42%, rgb(255 255 255 / 0) 78%),
+      radial-gradient(80% 70% at 50% 120%, rgb(255 181 71 / 0.5) 0%, rgb(232 36 111 / 0.2) 42%, rgb(255 255 255 / 0) 78%),
       var(--color-panel);
   }
+  /* v5 stage: full-bleed dark section. No shadows on stage; hairlines + light only. */
+  .stage {
+    --color-pink: #ff3d8b; /* brighter brand pink on stage (5.7:1) */
+    background: var(--color-stage);
+    color: var(--color-on-stage);
+    --hair: rgb(245 239 230 / 0.12);
+  }
+  /* One soft amber→pink light per stage section (at most once). Position via --gx/--gy. */
+  .stage-glow {
+    background:
+      radial-gradient(60% 55% at var(--gx, 85%) var(--gy, 0%), rgb(255 181 71 / 0.16) 0%, rgb(232 36 111 / 0.09) 45%, rgb(18 13 24 / 0) 75%),
+      var(--color-stage);
+  }
+  .stage :focus-visible { outline-color: var(--color-amber); }
+  /* Deliberate paper→stage transition: a soft fade from paper into the stage top edge. */
+  .stage-in { position: relative; }
+  .stage-in::before {
+    content: ""; position: absolute; inset: -64px 0 auto 0; height: 64px; pointer-events: none;
+    background: linear-gradient(to bottom, rgb(246 241 232 / 0), var(--color-stage));
+  }
+  .hair { border-color: var(--hair, rgb(245 239 230 / 0.12)); }
+  .smallcaps { font-variant-caps: all-small-caps; letter-spacing: 0.14em; }
+  /* Animated underline for inline links on stage. */
+  .uline { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size 600ms var(--ease-out); }
+  .uline:hover, .uline:focus-visible { background-size: 100% 1px; }
+  @media (prefers-reduced-motion: reduce) { .uline { transition: none; } }
   .accent {
     font-family: var(--font-serif);
     font-style: italic;
@@ -149,3 +182,6 @@
 @keyframes marquee { to { transform: translateX(-50%); } }
 @keyframes wave { 0%, 100% { transform: scaleY(0.4); } 50% { transform: scaleY(1); } }
 @keyframes wordin { from { opacity: 0.25; } to { opacity: 1; } }
+
+/* Home: the booking stage runs straight into the footer (one continuous stage). */
+body:has(#book.stage) footer { margin-top: 0; border-top: 1px solid rgb(245 239 230 / 0.12); }

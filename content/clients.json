@@ -1,0 +1,13 @@
+{
+  "_note": "Proof Band client row. Add \"logo\": \"/brand/clients/<file>.svg\" (single-tone, light) only once logo rights are confirmed (OWNER-INPUT #45); until then the name renders in small caps.",
+  "clients": [
+    { "name": "BitBrawl" },
+    { "name": "Bee-Bot" },
+    { "name": "Bitzer AG" },
+    { "name": "Larry N' Leonard" },
+    { "name": "Sweden Rock Festival" },
+    { "name": "Hyper" },
+    { "name": "Lobee Learning" },
+    { "name": "INCO Academy" }
+  ]
+}

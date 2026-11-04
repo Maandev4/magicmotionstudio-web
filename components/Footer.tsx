@@ -22,7 +22,7 @@ const Col = ({ title, links }: { title: string; links: L[] }) => (
 // Ink footer (DESIGN v4 §10). Keeps every unique footer link from the live site (internal link equity).
 export function Footer() {
   return (
-    <footer className="mt-36 bg-ink text-[#c9c6ce]">
+    <footer className="mt-36 bg-stage text-[#cfc7d4]">
       <div className="mx-auto grid max-w-[1400px] gap-10 px-4 py-16 sm:px-8 lg:grid-cols-[1.4fr_repeat(3,minmax(0,1fr))]">
         <div className="flex flex-col gap-3 text-[15px]">
           <Image src="/brand/logo-white.png" alt="Magic Motion Studio" width={136} height={34} className="h-[34px] w-auto self-start" />

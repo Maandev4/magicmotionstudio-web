@@ -9,19 +9,10 @@ import {
   WorkShowcase,
   type ShowcaseItem,
 } from "@/components/home/WorkShowcase";
-import { HomeReel } from "@/components/home/HomeReel";
+import { ProofBand } from "@/components/home/ProofBand";
+import { ReelSelector, type ReelService } from "@/components/home/ReelSelector";
 import { WhyBento } from "@/components/home/WhyBento";
-import { ServicesMarquee } from "@/components/home/ServicesMarquee";
 import { MakingOf } from "@/components/home/MakingOf";
-import { ProofStrip } from "@/components/home/ProofStrip";
-import {
-  Code2,
-  HeartPulse,
-  LineChart,
-  ShoppingBag,
-  Brain,
-  type LucideIcon,
-} from "lucide-react";
 import { RevealHeading } from "@/components/RevealHeading";
 import { allWork } from "@/lib/work";
 import { QuotePanel } from "@/components/QuotePanel";
@@ -144,22 +135,15 @@ function TileView({ t }: { t: Tile }) {
   );
 }
 
-// Industry line icons (lucide, 1.5px), keyed by the live card title.
-const INDUSTRY_ICON: Record<string, LucideIcon> = {
-  "SaaS & Software": Code2,
-  "FinTech & Finance": LineChart,
-  "Healthcare & MedTech": HeartPulse,
-  "eCommerce & Retail": ShoppingBag,
-  "AI & Deep Tech": Brain,
+// Reel Selector media: the most commercial approved clip per service, captioned with the real project.
+const CLIP: Record<string, { clip: string; caption: string; tone: string }> = {
+  "/explainer-video-production/": { clip: "bitzer-ag-animated-explainer-video-final-magic-motion-studio", caption: "Bitzer AG · character-led 2D explainer", tone: "#c8e8f8" },
+  "/anime-animation-studio/": { clip: "bitbrawl-final", caption: "BitBrawl · anime fight scene for a game launch", tone: "#080818" },
+  "/2d-animation-studio/": { clip: "beebot-session1-animation", caption: "Bee-Bot · educational 2D series", tone: "#58b8e8" },
+  "/motion-graphics-services/": { clip: "Video-05_Software-Development_V3", caption: "Enter Tech for INCO Academy · IT careers series", tone: "#182848" },
+  "/3d-animation/": { clip: "3d-reel-final", caption: "3D character animation reel", tone: "#884828" },
 };
-// Small looping visual per service (muted preview, max 2 play at once). Tone = poster colour fallback.
-const SERVICE_LOOP: Record<string, { name: string; tone: string }> = {
-  "/explainer-video-production/": { name: "bitzer-ag-animated-explainer-video-final-magic-motion-studio", tone: "#c8e8f8" },
-  "/anime-animation-studio/": { name: "Japanese-Style-Animation_2", tone: "#141418" },
-  "/2d-animation-studio/": { name: "larry-n-leonard", tone: "#d8d8d8" },
-  "/motion-graphics-services/": { name: "Video-05_Software-Development_V3", tone: "#182848" },
-  "/3d-animation/": { name: "3D-Animation", tone: "#989898" },
-};
+const REEL: ReelService[] = copy.whatWeDo.items.map((i) => ({ title: i.title, href: i.href, body: i.body, ...CLIP[i.href] }));
 
 const Accent = ({ children }: { children: React.ReactNode }) => (
   <span className="font-serif font-normal italic text-pink">{children}</span>
@@ -354,13 +338,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 2. Proof strip */}
-      <ProofStrip />
-
-      {/* 3. Services marquee */}
-      <div className="mt-10 lg:mt-14">
-        <ServicesMarquee />
-      </div>
+      {/* 2. Proof Band (stage) */}
+      <ProofBand eyebrow="Trusted by startups, product teams and educators across the US" />
 
       {/* 4. Work: featured case + grid; one CTA + See all work underneath */}
       <WorkShowcase
@@ -379,82 +358,38 @@ export default function Home() {
         }
       />
 
-      {/* 5. What we do + industries */}
-      <Wrap>
-        <H2 a={copy.whatWeDo.h2} />
-        {/* Balanced 2 + 3 layout (no orphan cell); prices live on /pricing/ so every service is treated the same. */}
-        <ul className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-6">
-          {copy.whatWeDo.items.map((i, n) => {
-            const v = SERVICE_LOOP[i.href];
-            return (
-              <li
-                key={i.href}
-                className={n < 2 ? "md:col-span-1 lg:col-span-3" : n === 4 ? "md:col-span-2 lg:col-span-2" : "lg:col-span-2"}
-              >
-                <Link
-                  href={i.href}
-                  className="group flex h-full flex-col overflow-hidden rounded-[20px] border border-line bg-paper transition-colors hover:border-ink"
-                >
-                  {v && (
-                    <span
-                      className={`relative block overflow-hidden ${n < 2 ? "aspect-[16/7]" : "aspect-[16/8]"}`}
-                      style={{ background: v.tone }}
-                    >
-                      <PreviewVideo
-                        src={`/video/${v.name}-preview.mp4`}
-                        poster={`/video/${v.name}-poster-sm.webp`}
-                        label={`${i.title} sample loop`}
-                        className="absolute inset-0 size-full object-cover"
-                      />
-                    </span>
-                  )}
-                  <span className="flex flex-1 flex-col p-5">
-                    <h3 className="text-lg font-semibold group-hover:text-pink-ink">
-                      {i.title} <span aria-hidden>→</span>
-                    </h3>
-                    <span className="mt-1.5 text-[15px] text-muted">{i.body}</span>
-                  </span>
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-        <p className="mt-6 text-[15px] text-muted">
-          Explainer, 2D and motion prices are published; anime and 3D are quoted per project.{" "}
-          <Link href="/explainer-video-pricing/" className="font-semibold text-ink underline underline-offset-4">
-            See pricing →
-          </Link>
-        </p>
-        <h3 className="mt-12 text-sm font-semibold uppercase tracking-[0.08em] text-faint">
-          Industries
-        </h3>
-        <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {h.industries.items.map((c) => (
-            <li key={c.title}>
-              <Link
-                href={c.href!}
-                className="group flex h-full items-start gap-3 rounded-2xl border border-line p-4 hover:border-ink"
-              >
-                {(() => {
-                  const Icon = INDUSTRY_ICON[c.title];
-                  return Icon ? (
-                    <Icon
-                      aria-hidden
-                      size={22}
-                      strokeWidth={1.5}
-                      className="mt-0.5 shrink-0 text-ink group-hover:text-pink-ink"
-                    />
-                  ) : null;
-                })()}
-                <span>
-                  <span className="block font-semibold">{c.title}</span>
-                  <span className="block text-sm text-muted">{c.cta}</span>
-                </span>
+      {/* 5. Reel Selector + Industries (stage) */}
+      <ReelSelector
+        items={REEL}
+        heading={
+          <h2 className="text-[clamp(40px,4.6vw,64px)] font-semibold leading-[1.02] tracking-[-0.04em]">
+            What we <span className="font-serif font-normal italic text-pink">make</span>
+          </h2>
+        }
+        after={
+          <>
+            <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4">
+              <PrimaryCta />
+              <Link href="/explainer-video-pricing/" className="uline inline-flex min-h-11 items-center text-[15px] text-on-stage-muted hover:text-on-stage">
+                Explainer, 2D and motion prices are published; anime and 3D are quoted per project. See pricing →
               </Link>
-            </li>
-          ))}
-        </ul>
-      </Wrap>
+            </div>
+            <nav aria-label="Industries" className="mt-16 border-t hair pt-10">
+              <p className="text-[clamp(24px,2.6vw,36px)] font-semibold leading-snug tracking-[-0.02em]">
+                <span className="mr-3 font-serif font-normal italic text-on-stage-muted">Built for</span>
+                {h.industries.items.map((c, i) => (
+                  <span key={c.title}>
+                    <Link href={c.href!} className="uline inline-block py-1 hover:text-amber">
+                      {c.title}
+                    </Link>
+                    {i < h.industries.items.length - 1 && <span aria-hidden className="mx-3 text-on-stage-muted">·</span>}
+                  </span>
+                ))}
+              </p>
+            </nav>
+          </>
+        }
+      />
 
       {/* 6. Why teams pick us: bento + stats */}
       <Wrap>
@@ -467,9 +402,6 @@ export default function Home() {
           }
         />
       </Wrap>
-
-      {/* 6b. Full-bleed reel on the light page (mid-page peak, no dark band) */}
-      <HomeReel embed={h.work.reel} title={h.work.reelTitle} />
 
       {/* 7. Process as a story: "The making of your film" */}
       <MakingOf
@@ -490,14 +422,15 @@ export default function Home() {
       />
 
       {/* 8. Reviews (live reviews, verbatim) */}
+      <div className="stage stage-glow stage-in [--gx:15%] [--gy:0%]">
       <Wrap>
         <div className="flex flex-wrap items-end justify-between gap-4">
           <H2 a={copy.reviews.h2} b={copy.reviews.h2Accent} />
-          <p className="text-sm text-muted">
+          <p className="text-sm text-on-stage-muted">
             <span aria-hidden className="mr-1.5 tracking-[2px] text-star">
               ★★★★★
             </span>
-            <strong className="text-ink">5.0</strong> Google reviews
+            <strong className="text-on-stage">5.0</strong> Google reviews
           </p>
         </div>
         {(() => {
@@ -509,32 +442,32 @@ export default function Home() {
           const support = ["Tiny Pixel", "Azhar", "Ulmeken"].map(pick).filter(Boolean) as typeof all;
           const more = all.filter((r) => r !== lead && !support.includes(r));
           const Card = ({ r }: { r: (typeof all)[number] }) => (
-            <figure className="flex h-full flex-col gap-4 rounded-[20px] border border-line bg-panel p-6">
+            <figure className="flex h-full flex-col gap-4 rounded-[20px] border hair bg-stage-2 p-6">
               <span aria-label="5 out of 5 stars" className="tracking-[2px] text-star">★★★★★</span>
               <blockquote className="text-[15px] leading-relaxed">{r.text}</blockquote>
               <figcaption className="mt-auto text-sm">
                 <strong className="font-semibold">{r.name}</strong>
-                <span className="block text-muted">{r.role}</span>
+                <span className="block text-on-stage-muted">{r.role}</span>
               </figcaption>
             </figure>
           );
           return (
             <>
               {lead && (
-                <figure className="mt-10 grid items-center gap-8 rounded-[28px] border border-line bg-yellow-tint p-6 sm:p-10 lg:grid-cols-[minmax(0,8fr)_minmax(0,4fr)] lg:gap-12">
+                <figure className="mt-10 grid items-center gap-8 border-y hair py-10 sm:py-14 lg:grid-cols-[minmax(0,8fr)_minmax(0,4fr)] lg:gap-12">
                   <div>
                     <span aria-label="5 out of 5 stars" className="text-lg tracking-[3px] text-star">★★★★★</span>
-                    <blockquote className="mt-4 font-serif text-[clamp(28px,3.2vw,44px)] italic leading-[1.15] tracking-[-0.01em] text-ink">
+                    <blockquote className="mt-4 font-serif text-[clamp(28px,3.2vw,44px)] italic leading-[1.15] tracking-[-0.01em] text-on-stage">
                       {lead.text}
                     </blockquote>
                     <figcaption className="mt-6 text-base">
                       <strong className="font-semibold">{lead.name}</strong>
-                      <span className="text-muted"> · {lead.role}</span>
+                      <span className="text-on-stage-muted"> · {lead.role}</span>
                     </figcaption>
                   </div>
                   <Link
                     href="/larry-n-leonard-adult-animated-comedy-pilot/"
-                    className="group block overflow-hidden rounded-[20px] border border-line bg-[#d8d8d8]"
+                    className="group block overflow-hidden rounded-[16px] border hair bg-[#d8d8d8]"
                   >
                     <Image
                       src="/video/larry-n-leonard-poster.webp"
@@ -544,7 +477,7 @@ export default function Home() {
                       sizes="(min-width: 1024px) 380px, 90vw"
                       className="aspect-video w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                     />
-                    <span className="flex min-h-11 items-center justify-between bg-paper px-4 py-3 text-sm font-semibold">
+                    <span className="flex min-h-11 items-center justify-between bg-stage-2 px-4 py-3 text-sm font-semibold text-on-stage">
                       See the project <span aria-hidden>→</span>
                     </span>
                   </Link>
@@ -576,6 +509,7 @@ export default function Home() {
           );
         })()}
       </Wrap>
+      </div>
 
       {/* 9. FAQ (answers in the DOM) + blog links */}
       <section className="mx-auto max-w-[960px] px-4 py-[72px] [contain-intrinsic-size:auto_1400px] [content-visibility:auto] sm:px-8 lg:py-[120px]">
@@ -628,18 +562,18 @@ export default function Home() {
           </ul>
         </div>
       </section>
-      {/* Closing: booking panel */}
-      <Wrap id="book">
-        <div className="glow-center rounded-[32px] border border-line px-5 py-14 sm:p-16 lg:p-20">
+      {/* Closing: booking stage (runs into the stage footer) */}
+      <section id="book" className="stage stage-glow stage-in [--gx:50%] [--gy:100%]">
+        <div className="mx-auto max-w-[1200px] px-4 py-20 sm:px-8 lg:py-28">
           <h2 className="text-center text-[clamp(38px,4.4vw,64px)] font-semibold tracking-[-0.04em]">
             {copy.book.h2} <Accent>{copy.book.h2Accent}</Accent>
           </h2>
-          <p className="mx-auto mt-4 max-w-[60ch] text-center text-[17px] text-muted">
+          <p className="mx-auto mt-4 max-w-[60ch] text-center text-[17px] text-on-stage-muted">
             {copy.book.sub}
           </p>
           <QuotePanel calendly={site.calendly} proof />
         </div>
-      </Wrap>
+      </section>
 
       <StickyCta />
     </>

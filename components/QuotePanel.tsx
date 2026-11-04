@@ -71,7 +71,7 @@ export function QuotePanel({
       {state === "sent" ? (
         <div
           role="status"
-          className="flex flex-col justify-center gap-4 rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] sm:p-8"
+          className="flex flex-col justify-center gap-4 rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] in-[.stage]:shadow-none in-[.stage]:text-ink sm:p-8"
         >
           <span
             aria-hidden
@@ -98,7 +98,7 @@ export function QuotePanel({
           action="/api/contact"
           method="post"
           onSubmit={submit}
-          className="flex flex-col gap-4 rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] sm:p-8"
+          className="flex flex-col gap-4 rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] in-[.stage]:shadow-none in-[.stage]:text-ink sm:p-8"
         >
           <h3 className="text-xl font-semibold">Get a price in 24h</h3>
           <input type="hidden" name="need" value={need} />
@@ -209,7 +209,7 @@ export function QuotePanel({
           )}
         </form>
       )}
-      <div className="flex flex-col gap-3 rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] sm:p-8">
+      <div className="flex flex-col gap-3 rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] in-[.stage]:shadow-none in-[.stage]:text-ink sm:p-8">
         <h3 className="text-xl font-semibold">Or book a 30-min call</h3>
         <p className="text-sm text-muted">
           Google Meet or Zoom · pick a time in your time zone

@@ -1,6 +1,34 @@
 # Design system: Magic Motion Studio
 
-> **CURRENT DIRECTION v4: "Results-led studio" (homepage artboard on the canvas). Overrides v3 and everything below.**
+> **CURRENT DIRECTION v5: "The Screening Room" (owner-approved 2026-11-04). Overrides v4's light-only rule, the
+> 2026-11-02 "black only in the footer" decision, and everything below where they conflict.**
+> Paper-light sections for reading; dark cinematic "stage" sections for proof and work. Must not resemble Zelios
+> (no black + violet look, no purple gradients). Type unchanged: Hanken Grotesk 600 headings/body, Newsreader italic for accent words.
+>
+> **Tokens** (`app/globals.css` `@theme`):
+> | Token | Value | Use |
+> |---|---|---|
+> | `stage` | `#120D18` warm plum-black | dark sections |
+> | `stage-2` | `#1C1524` | raised surfaces on stage |
+> | `paper` | `#F6F1E8` warm ivory | page / reading sections (`panel` `#FBF8F3` cards, `line` `#E6DFD3`) |
+> | `on-stage` | `#F5EFE6` | text on stage (16.8:1) |
+> | `on-stage-muted` | `#A99FB0` | secondary text on stage (7.5:1 on stage, 7.0:1 on stage-2) |
+> | hairline on stage | `rgba(245,239,230,.12)` (`.hair`) | dividers, card borders |
+> | glow | amber `#FFB547` → pink `#E8246F`, soft + large (`.stage-glow`, `.glow`) | at most once per section |
+> | `yellow` `#FFC531` | primary CTA **only** ("Get a price in 24h") |
+> | `pink` | Newsreader italic accent words **only**, 24px+: `#E8246F` on paper (3.8:1), brand `#FF3D8B` on stage (5.7:1); `pink-ink` `#C8155F` for small pink text (5.0:1) |
+>
+> **Rules:** no purple gradients; no drop shadows on stage (hairlines + light only); fewer rounded pills; more negative space;
+> motion 600–900ms ease-out, no bounce; every paper→stage edge uses the soft `.stage-in` transition; never more than two
+> stage sections in a row without paper between them. CTAs: `components/Button.tsx` (yellow = price, ink/on-stage = book a call, text link + arrow).
+>
+> **Homepage rhythm:** paper hero → stage Proof Band → paper Work (featured + grid) → stage Reel Selector + "Built for" industries →
+> paper Why teams → paper Process → stage testimonial feature → paper FAQ → stage booking, continuous with the stage footer.
+> Service marquee removed. Client row shows small-caps names until logo rights exist (`content/clients.json` `logo` field).
+
+---
+
+> **SUPERSEDED v4 (kept for reference):: "Results-led studio" (homepage artboard on the canvas). Overrides v3 and everything below.**
 > Inspired by the *patterns* (not the visuals or copy) of zelios.agency (results-led B2B video agency) and explanimate.com (friendly
 > animation studio with strong social proof). Structure, in order:
 > 1. Floating pill nav (logo · Work · Explainers · Anime · Industries · Pricing · yellow "Book a call").
