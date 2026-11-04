@@ -74,7 +74,7 @@ function CountUp({ value, run }: { value: string; run: boolean }) {
 }
 
 /** In-page player: YouTube (or the local preview when no upload exists yet), ESC/close, focus trapped. */
-function Lightbox({
+export function Lightbox({
   item,
   onClose,
 }: {

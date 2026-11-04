@@ -6,9 +6,9 @@ import site from "@/content/site.json";
 import copy from "@/content/copy/home.json";
 import { PreviewVideo } from "@/components/PreviewVideo";
 import {
-  ResultsWindow,
-  type WindowItem,
-} from "@/components/home/ResultsWindow";
+  WorkShowcase,
+  type ShowcaseItem,
+} from "@/components/home/WorkShowcase";
 import { WhyBento } from "@/components/home/WhyBento";
 import { ServicesMarquee } from "@/components/home/ServicesMarquee";
 import { MakingOf } from "@/components/home/MakingOf";
@@ -26,7 +26,6 @@ import { allWork } from "@/lib/work";
 import { QuotePanel } from "@/components/QuotePanel";
 import { StickyCta } from "@/components/StickyCta";
 import { stripHeldClaims } from "@/lib/render";
-import { ReviewCard } from "@/components/home/ReviewCard";
 
 export const dynamic = "force-static";
 export function generateMetadata() {
@@ -151,10 +150,13 @@ const INDUSTRY_ICON: Record<string, LucideIcon> = {
   "eCommerce & Retail": ShoppingBag,
   "AI & Deep Tech": Brain,
 };
-// "from $" anchors only where pricing is published (explainer, 2D character). None for anime / 3D.
-const FROM: Record<string, string> = {
-  "/explainer-video-production/": "from $2,500",
-  "/2d-animation-studio/": "from $2,950",
+// Small looping visual per service (muted preview, max 2 play at once). Tone = poster colour fallback.
+const SERVICE_LOOP: Record<string, { name: string; tone: string }> = {
+  "/explainer-video-production/": { name: "bitzer-ag-animated-explainer-video-final-magic-motion-studio", tone: "#c8e8f8" },
+  "/anime-animation-studio/": { name: "Japanese-Style-Animation_2", tone: "#141418" },
+  "/2d-animation-studio/": { name: "larry-n-leonard", tone: "#d8d8d8" },
+  "/motion-graphics-services/": { name: "Video-05_Software-Development_V3", tone: "#182848" },
+  "/3d-animation/": { name: "3D-Animation", tone: "#989898" },
 };
 
 const Accent = ({ children }: { children: React.ReactNode }) => (
@@ -201,13 +203,12 @@ const Wrap = ({
 
 export default function Home() {
   const h = getHome();
-  // Stack order (owner): BitBrawl, Larry, Bitzer, Bee-Bot, then the rest. 3D reel goes in the strip.
-  // Homepage results (owner order). Facts from the case-study data and project files.
+  // Facts from the case-study data and project files.
   const W = (slug: string) => allWork().find((w) => w.slug === slug)!;
   const card = (
     slug: string,
     x: Omit<
-      WindowItem,
+      ShowcaseItem,
       | "path"
       | "title"
       | "poster"
@@ -216,9 +217,8 @@ export default function Home() {
       | "quote"
       | "facts"
       | "linkLabel"
-      | "story"
     >,
-  ) => {
+  ): ShowcaseItem => {
     const w = W(slug);
     return {
       path: w.path,
@@ -229,77 +229,76 @@ export default function Home() {
       quote: w.quote,
       facts: w.facts,
       linkLabel: "Read case study",
-      story: w.summary,
       ...x,
     };
   };
-  const windowItems: WindowItem[] = [
+  // Lead with the commercial explainer closest to the B2B buyer, then range. Short copy written to fit (no clamping).
+  // TODO(owner): no SaaS/fintech/healthcare case study exists yet; swap the featured slot when one is approved.
+  const windowItems: ShowcaseItem[] = [
+    card("bitzer-ag", {
+      chips: "2D explainer · Home services",
+      headline: "A character-led explainer, scene by scene.",
+      story: "Eight scenes that walk customers from planning to installation, in German.",
+      result: { value: "8", label: "scenes" },
+      second: { value: "1:06", label: "runtime" },
+      need: "Explainer",
+      cta: "Want an explainer like this? Get a price →",
+      tint: "", tone: "#c8e8f8",
+    }),
+    card("enter-tech", {
+      chips: "Explainer series · EdTech",
+      headline: "Seven IT careers, explained.",
+      story: "An explainer series for adult learners, one IT career per episode.",
+      result: { value: "7", label: "episodes" },
+      need: "Explainer",
+      cta: "",
+      tint: "", tone: "#182848",
+    }),
     card("bitbrawl", {
       chips: "Anime · Game launch",
       headline: "210K+ views. Two launch videos.",
+      story: "A cinematic 2D fight scene and trailer for a game launch.",
       result: { value: "210K+", label: "views on X" },
-      second: { value: "2", label: "launch videos" },
       need: "Anime",
-      cta: "Want an anime trailer like this? Get a price →",
-      tint: "120 60 200",
+      cta: "",
+      tint: "", tone: "#080818",
     }),
     card("bee-bot", {
       chips: "2D · Kids education",
       headline: "Coding lessons kids actually watch.",
+      story: "A 6-session series teaching ages 3 to 7 the basics of coding.",
       result: { value: "6", label: "sessions" },
-      second: { value: "Ages 3–7", label: "early childhood" },
       need: "2D animation",
-      cta: "Want an educational series like this? Get a price →",
-      tint: "60 160 230",
+      cta: "",
+      tint: "", tone: "#58b8e8",
     }),
     card("larry-n-leonard", {
-      chips: "2D · Adult comedy pilot",
+      chips: "2D · Comedy pilot",
       headline: "A pilot episode, built from a script.",
-      result: { value: "1:06", label: "pilot episode" },
-      second: { value: "7 + 7", label: "characters · backgrounds" },
+      story: "An adult comedy pilot, from the writer's script to final cut.",
+      result: { value: "7 + 7", label: "characters · backgrounds" },
       need: "2D animation",
-      cta: "Want a pilot like this? Get a price →",
-      tint: "220 170 80",
+      cta: "",
+      tint: "", tone: "#d8d8d8",
     }),
     card("sweden-rock-festival", {
       chips: "2D · Music festival",
       headline: "62 seconds of noir action.",
+      story: "A noir action short in a high-contrast graphic style, plus a vertical cut.",
       result: { value: "1:02", label: "short film" },
-      second: { value: "4K", label: "film + vertical cut" },
       need: "2D animation",
-      cta: "Want a festival promo like this? Get a price →",
-      tint: "200 40 40",
+      cta: "",
+      tint: "", tone: "#080808",
     }),
     card("hyper-episode-2", {
       chips: "2D · Animated series",
       headline: "A neon city, episode by episode.",
+      story: "Episode 2 of an animated series, from animatic to finished night city.",
       result: { value: "23", label: "background paintings" },
-      second: { value: "1:28", label: "episode" },
       need: "2D animation",
-      cta: "Want an animated series like this? Get a price →",
-      tint: "40 120 220",
+      cta: "",
+      tint: "", tone: "#080808",
     }),
-    {
-      path: "/animation-portfolio/",
-      linkLabel: "View in portfolio",
-      title: "Lobee Learning",
-      chips: "2D · Kids education series",
-      headline: "A kids' learning series, episode one.",
-      story:
-        "A 2D educational kids series: character designs, scripts and storyboards, then finished episodes.",
-      result: { value: "1:54", label: "episode 1" },
-      second: { value: "10", label: "storyboards" },
-      poster: "/video/lobee-video-01-poster.webp",
-      preview: "/video/lobee-video-01-preview.mp4",
-      youtube: "NAr6JLkMdpo",
-      facts: [
-        "Space-lab lesson with recurring characters",
-        "Scripts for the first 6 episodes",
-      ],
-      need: "2D animation",
-      cta: "Want a kids' series like this? Get a price →",
-      tint: "70 90 200",
-    },
   ];
   // Held claim (owner, 2026-11-02): drop the FAQ paragraph citing "96%" until a source is confirmed.
   const faq = h.faq.items.map((f) => ({ ...f, a: stripHeldClaims(f.a) }));
@@ -371,8 +370,8 @@ export default function Home() {
         <ServicesMarquee />
       </div>
 
-      {/* 4. Work: pinned 3-row window (6 projects); one CTA + See all work underneath */}
-      <ResultsWindow
+      {/* 4. Work: featured case + grid; one CTA + See all work underneath */}
+      <WorkShowcase
         items={windowItems}
         heading={
           <>
@@ -401,21 +400,49 @@ export default function Home() {
       {/* 5. What we do + industries */}
       <Wrap>
         <H2 a={copy.whatWeDo.h2} />
-        <ul className="mt-10 grid gap-x-10 gap-y-6 md:grid-cols-2 lg:grid-cols-3">
-          {copy.whatWeDo.items.map((i) => (
-            <li key={i.href} className="border-t border-line pt-5">
-              <Link href={i.href} className="group">
-                <h3 className="text-lg font-semibold group-hover:text-pink-ink">
-                  {i.title} →
-                </h3>
-              </Link>
-              <p className="mt-1.5 text-[15px] text-muted">{i.body}</p>
-              {FROM[i.href] && (
-                <p className="mt-2 text-sm font-semibold">{FROM[i.href]}</p>
-              )}
-            </li>
-          ))}
+        {/* Balanced 2 + 3 layout (no orphan cell); prices live on /pricing/ so every service is treated the same. */}
+        <ul className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-6">
+          {copy.whatWeDo.items.map((i, n) => {
+            const v = SERVICE_LOOP[i.href];
+            return (
+              <li
+                key={i.href}
+                className={n < 2 ? "md:col-span-1 lg:col-span-3" : n === 4 ? "md:col-span-2 lg:col-span-2" : "lg:col-span-2"}
+              >
+                <Link
+                  href={i.href}
+                  className="group flex h-full flex-col overflow-hidden rounded-[20px] border border-line bg-paper transition-colors hover:border-ink"
+                >
+                  {v && (
+                    <span
+                      className={`relative block overflow-hidden ${n < 2 ? "aspect-[16/7]" : "aspect-[16/8]"}`}
+                      style={{ background: v.tone }}
+                    >
+                      <PreviewVideo
+                        src={`/video/${v.name}-preview.mp4`}
+                        poster={`/video/${v.name}-poster-sm.webp`}
+                        label={`${i.title} sample loop`}
+                        className="absolute inset-0 size-full object-cover"
+                      />
+                    </span>
+                  )}
+                  <span className="flex flex-1 flex-col p-5">
+                    <h3 className="text-lg font-semibold group-hover:text-pink-ink">
+                      {i.title} <span aria-hidden>→</span>
+                    </h3>
+                    <span className="mt-1.5 text-[15px] text-muted">{i.body}</span>
+                  </span>
+                </Link>
+              </li>
+            );
+          })}
         </ul>
+        <p className="mt-6 text-[15px] text-muted">
+          Explainer, 2D and motion prices are published; anime and 3D are quoted per project.{" "}
+          <Link href="/explainer-video-pricing/" className="font-semibold text-ink underline underline-offset-4">
+            See pricing →
+          </Link>
+        </p>
         <h3 className="mt-12 text-sm font-semibold uppercase tracking-[0.08em] text-faint">
           Industries
         </h3>
@@ -490,13 +517,81 @@ export default function Home() {
             <strong className="text-ink">5.0</strong> Google reviews
           </p>
         </div>
-        <ul className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-          {h.reviews.items.map((r) => (
-            <li key={r.name} className="flex">
-              <ReviewCard {...r} />
-            </li>
-          ))}
-        </ul>
+        {(() => {
+          // Real reviews, verbatim and never trimmed. One pulled out large; three short ones as support;
+          // the rest stay in the DOM (text parity) behind a disclosure.
+          const all = h.reviews.items;
+          const pick = (n: string) => all.find((r) => r.name.startsWith(n));
+          const lead = pick("Angelo");
+          const support = ["Tiny Pixel", "Azhar", "Ulmeken"].map(pick).filter(Boolean) as typeof all;
+          const more = all.filter((r) => r !== lead && !support.includes(r));
+          const Card = ({ r }: { r: (typeof all)[number] }) => (
+            <figure className="flex h-full flex-col gap-4 rounded-[20px] border border-line bg-panel p-6">
+              <span aria-label="5 out of 5 stars" className="tracking-[2px] text-star">★★★★★</span>
+              <blockquote className="text-[15px] leading-relaxed">{r.text}</blockquote>
+              <figcaption className="mt-auto text-sm">
+                <strong className="font-semibold">{r.name}</strong>
+                <span className="block text-muted">{r.role}</span>
+              </figcaption>
+            </figure>
+          );
+          return (
+            <>
+              {lead && (
+                <figure className="mt-10 grid items-center gap-8 rounded-[28px] border border-line bg-yellow-tint p-6 sm:p-10 lg:grid-cols-[minmax(0,8fr)_minmax(0,4fr)] lg:gap-12">
+                  <div>
+                    <span aria-label="5 out of 5 stars" className="text-lg tracking-[3px] text-star">★★★★★</span>
+                    <blockquote className="mt-4 font-serif text-[clamp(28px,3.2vw,44px)] italic leading-[1.15] tracking-[-0.01em] text-ink">
+                      {lead.text}
+                    </blockquote>
+                    <figcaption className="mt-6 text-base">
+                      <strong className="font-semibold">{lead.name}</strong>
+                      <span className="text-muted"> · {lead.role}</span>
+                    </figcaption>
+                  </div>
+                  <Link
+                    href="/larry-n-leonard-adult-animated-comedy-pilot/"
+                    className="group block overflow-hidden rounded-[20px] border border-line bg-[#d8d8d8]"
+                  >
+                    <Image
+                      src="/video/larry-n-leonard-poster.webp"
+                      alt="Larry N' Leonard pilot, the project behind this review"
+                      width={640}
+                      height={360}
+                      sizes="(min-width: 1024px) 380px, 90vw"
+                      className="aspect-video w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                    />
+                    <span className="flex min-h-11 items-center justify-between bg-paper px-4 py-3 text-sm font-semibold">
+                      See the project <span aria-hidden>→</span>
+                    </span>
+                  </Link>
+                </figure>
+              )}
+              <ul className="mt-4 grid gap-4 md:grid-cols-3">
+                {support.map((r) => (
+                  <li key={r.name}>
+                    <Card r={r} />
+                  </li>
+                ))}
+              </ul>
+              {more.length > 0 && (
+                <details className="group mt-4">
+                  <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 font-semibold underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden">
+                    More reviews ({more.length})
+                    <span aria-hidden className="transition group-open:rotate-45">+</span>
+                  </summary>
+                  <ul className="mt-4 grid gap-4 md:grid-cols-2">
+                    {more.map((r) => (
+                      <li key={r.name}>
+                        <Card r={r} />
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              )}
+            </>
+          );
+        })()}
       </Wrap>
 
       {/* 9. FAQ (answers in the DOM) + blog links */}
