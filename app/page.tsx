@@ -9,6 +9,7 @@ import {
   type ShowcaseItem,
 } from "@/components/home/WorkShowcase";
 import { Hero } from "@/components/home/Hero";
+import type { StripTile } from "@/components/home/Filmstrip";
 import { ProofBand } from "@/components/home/ProofBand";
 import { ReelSelector, type ReelService } from "@/components/home/ReelSelector";
 import { WhyBento } from "@/components/home/WhyBento";
@@ -24,6 +25,22 @@ export const dynamic = "force-static";
 export function generateMetadata() {
   return toMetadata(getHome().doc);
 }
+
+// Living Filmstrip (hero). Commercial work first, then range. Verified proof only, placed next to its project.
+// Only BitBrawl has a real storyboard frame aligned to its shot (SC017: animatic board → final trailer shot).
+const V = "/video";
+const STRIP: StripTile[] = [
+  { kind: "work", name: "Bitzer AG", type: "2D explainer", href: "/bitzer-ag-animated-explainer-video/", clip: `${V}/bitzer-ag-business-preview.mp4`, still: `${V}/bitzer-ag-business-poster.webp`, stillSm: `${V}/bitzer-ag-business-poster-sm.webp`, ratio: "wide", tone: "#78d8d8" },
+  { kind: "work", name: "Enter Tech", type: "Explainer series", href: "/educational-animation-series/", clip: `${V}/Video-05_Software-Development_V3-preview.mp4`, still: `${V}/Video-05_Software-Development_V3-poster.webp`, stillSm: `${V}/Video-05_Software-Development_V3-poster-sm.webp`, ratio: "wide", tone: "#182848" },
+  { kind: "work", name: "BitBrawl", type: "Anime game trailer", href: "/bitbrawl/", clip: `${V}/bitbrawl-sc017-final.mp4`, still: `${V}/bitbrawl-sc017-final.webp`, board: `${V}/bitbrawl-sc017-board.webp`, ratio: "wide", tone: "#c87850" },
+  { kind: "proof", tone: "ink", big: "210K+", label: "views on X for the BitBrawl launch videos" },
+  { kind: "work", name: "Bee-Bot", type: "Educational 2D series", href: "/bee-bot-educational-animation/", clip: `${V}/beebot-session1-animation-preview.mp4`, still: `${V}/beebot-session1-animation-poster.webp`, stillSm: `${V}/beebot-session1-animation-poster-sm.webp`, ratio: "std", tone: "#58b8e8" },
+  { kind: "work", name: "3D character reel", type: "3D animation", href: "/work/3d-character-animation-reel/", clip: `${V}/3d-reel-final-preview.mp4`, still: `${V}/3d-reel-final-poster.webp`, stillSm: `${V}/3d-reel-final-poster-sm.webp`, ratio: "std", tone: "#884828" },
+  { kind: "work", name: "Larry N' Leonard", type: "Adult comedy pilot", href: "/larry-n-leonard-adult-animated-comedy-pilot/", clip: `${V}/larry-n-leonard-preview.mp4`, still: `${V}/larry-n-leonard-poster.webp`, stillSm: `${V}/larry-n-leonard-poster-sm.webp`, ratio: "wide", tone: "#d8d8d8" },
+  { kind: "proof", tone: "ivory", quote: true, big: "\u201cThis was by far my best experience. Communicative, professional, and more importantly efficient with A grade skill.\u201d", label: "Angelo C., creator of Larry N\u2019 Leonard" },
+  { kind: "work", name: "Hyper", type: "Animated series", href: "/work/hyper-episode-2/", clip: `${V}/hyper-ep02-preview.mp4`, still: `${V}/hyper-ep02-poster.webp`, stillSm: `${V}/hyper-ep02-poster-sm.webp`, ratio: "std", tone: "#080808" },
+  { kind: "work", name: "Sweden Rock Festival", type: "Noir action short", href: "/work/sweden-rock-festival/", clip: `${V}/noir-action-animation-preview.mp4`, still: `${V}/noir-action-animation-poster.webp`, stillSm: `${V}/noir-action-animation-poster-sm.webp`, ratio: "wide", tone: "#080808" },
+];
 
 // Reel Selector media: the most commercial approved clip per service, captioned with the real project.
 const CLIP: Record<string, { clip: string; caption: string; tone: string }> = {
@@ -183,9 +200,9 @@ export default function Home() {
   return (
     <>
       {/* 1. Hero (opening shot) */}
-      <Hero reel={h.work.reel} reelTitle={h.work.reelTitle} />
+      <Hero tiles={STRIP} reel={h.work.reel} reelTitle={h.work.reelTitle} />
 
-      {/* 2. Proof Band (paper: the stage hero above is already dark) */}
+      {/* 2. Proof Band (stage, rounded top edge over the paper hero) */}
       <ProofBand eyebrow="Trusted by startups, product teams and educators across the US" />
 
       {/* 4. Work: featured case + grid; one CTA + See all work underneath */}
