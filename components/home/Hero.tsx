@@ -15,17 +15,18 @@ export function Hero({ tiles, reel, reelTitle }: { tiles: StripTile[]; reel?: st
         className="pointer-events-none absolute left-1/2 top-[-140px] -z-10 h-[760px] w-[min(1400px,140vw)] -translate-x-1/2 [mask-image:radial-gradient(closest-side,#000_50%,transparent)]"
         style={{
           background:
-            "radial-gradient(46% 50% at 30% 45%, rgb(255 236 128 / 0.62), rgb(255 236 128 / 0.25) 45%, transparent 80%), radial-gradient(44% 48% at 70% 40%, rgb(255 170 214 / 0.5), rgb(255 170 214 / 0.2) 45%, transparent 80%), radial-gradient(38% 42% at 55% 70%, rgb(170 205 255 / 0.38), rgb(170 205 255 / 0.14) 45%, transparent 80%)",
+            "radial-gradient(46% 50% at 30% 45%, rgb(255 236 128 / 0.31), rgb(255 236 128 / 0.12) 45%, transparent 80%), radial-gradient(44% 48% at 70% 40%, rgb(255 170 214 / 0.25), rgb(255 170 214 / 0.1) 45%, transparent 80%), radial-gradient(38% 42% at 55% 70%, rgb(170 205 255 / 0.19), rgb(170 205 255 / 0.07) 45%, transparent 80%)",
         }}
       />
-      <div className="mx-auto flex max-w-[1000px] flex-col items-center px-4 pt-10 text-center sm:px-8 lg:pt-14">
+      <div className="mx-auto flex max-w-[1000px] flex-col items-center px-4 pt-10 text-center sm:px-8 lg:pt-8">
         <span className="text-[13px] font-medium uppercase tracking-[0.12em] text-muted">{copy.hero.badge}</span>
-        <h1 className="mt-5 text-[clamp(44px,5.8vw,84px)] font-semibold leading-[1.0] tracking-[-0.04em] [text-wrap:balance]">
-          {copy.hero.h1}{" "}
-          <span className="relative inline-block whitespace-nowrap font-serif font-normal italic text-pink">
-            {copy.hero.h1Accent}
+        {/* H1 = "Better than a template explainer." (real text). Two Pacifico accents by owner request: pink "Better", blue "explainer". */}
+        <h1 className="mt-5 [text-wrap:balance]">
+          <span className="font-serif text-pink">Better</span> than a template{" "}
+          <span className="relative inline-block whitespace-nowrap font-serif text-[#2f6bff]">
+            explainer.
             {/* One hand-drawn underline that draws on once (static under reduced motion). */}
-            <svg aria-hidden viewBox="0 0 400 24" preserveAspectRatio="none" className="absolute -bottom-[0.12em] left-[2%] h-[0.22em] w-[94%] overflow-visible">
+            <svg aria-hidden viewBox="0 0 400 24" preserveAspectRatio="none" className="absolute -bottom-[0.06em] left-[2%] h-[0.2em] w-[94%] overflow-visible">
               <path
                 d="M3 15 C 60 7, 120 19, 190 12 S 320 6, 397 13"
                 fill="none"
@@ -38,7 +39,11 @@ export function Hero({ tiles, reel, reelTitle }: { tiles: StripTile[]; reel?: st
             </svg>
           </span>
         </h1>
-        <p className="mt-6 max-w-[640px] text-[20px] leading-relaxed text-muted lg:text-[22px]">{copy.hero.sub}</p>
+        <p className="mt-6 max-w-[640px] text-[20px] leading-relaxed text-muted lg:text-[22px]">{/* Keep "3–4 weeks" together (no break after the en dash). */}
+          {copy.hero.sub.split("3–4 weeks")[0]}
+          <span className="whitespace-nowrap">3–4 weeks</span>
+          {copy.hero.sub.split("3–4 weeks")[1]}
+        </p>
         <div className="mt-8 flex w-full flex-col items-center gap-3 sm:w-auto sm:flex-row sm:gap-6">
           <PrimaryCta className="w-full sm:w-auto">{copy.hero.primary}</PrimaryCta>
           {reel && (
@@ -62,7 +67,7 @@ export function Hero({ tiles, reel, reelTitle }: { tiles: StripTile[]; reel?: st
           videos · <strong className="text-ink">3–4 weeks</strong> brief to final cut
         </p>
       </div>
-      <div className="mt-10 lg:mt-12">
+      <div className="mt-7 lg:mt-8">
         <Filmstrip tiles={tiles} />
       </div>
     </section>

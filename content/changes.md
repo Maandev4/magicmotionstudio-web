@@ -2,6 +2,15 @@
 
 Every rewrite: before/after title, H1, meta. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
+## / (homepage) · 2026-11-04 · owner brief (Living Filmstrip hero copy) · PENDING owner review
+
+| Field | Before | After |
+|---|---|---|
+| H1 | Your product deserves better than a *template explainer.* | *Better* than a template *explainer.* |
+| Eyebrow (first text in the hero) | Animation studio for US brands | Animated explainer videos for SaaS, fintech and healthcare brands |
+| Hero sub | Magic Motion Studio is an animated explainer video company for SaaS, fintech and healthcare teams: scripted, animated and delivered in 3–4 weeks. | Magic Motion Studio is an animation studio that scripts, designs and animates videos people actually watch, delivered in 3–4 weeks. |
+| Keyword contract | **Conflict (flagged to owner): rule 1 keeps the primary keyword in the H1; the new H1 has "explainer" only.** "Animated explainer videos" (title phrase) is in the eyebrow and "animation studio" in the sub, both in the first 100 words. "video animation services" still absent. | 14-day daily US monitoring, > 3-position revert rule |
+
 ## / (homepage) · 2026-11-04 · owner brief (stage showreel hero) · PENDING owner review
 
 | Field | Before | After |

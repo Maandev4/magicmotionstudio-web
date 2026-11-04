@@ -25,8 +25,11 @@ const EAGER = 4; // the first screen of tiles loads normally; everything after (
 
 // Tile box sizes are fixed per breakpoint in CSS, so nothing can shift when images arrive (CLS 0).
 const BOX = {
-  wide: "h-[260px] w-[462px] md:h-[340px] md:w-[604px] lg:h-[400px] lg:w-[711px]",
-  narrow: "h-[260px] w-[208px] md:h-[340px] md:w-[272px] lg:h-[400px] lg:w-[320px]",
+  // Height: 200 mobile · 230 tablet · 250 desktop (1280+) · 280 very large (1536+). Widths keep fixed ratios
+  // (wide 1.56, portrait 0.72, proof 1.2) so the cropped AVIF/WebP banners fill them exactly.
+  wide: "h-[200px] w-[312px] md:h-[230px] md:w-[359px] xl:h-[250px] xl:w-[390px] 2xl:h-[280px] 2xl:w-[437px]",
+  portrait: "h-[200px] w-[144px] md:h-[230px] md:w-[166px] xl:h-[250px] xl:w-[180px] 2xl:h-[280px] 2xl:w-[202px]",
+  proof: "h-[200px] w-[240px] md:h-[230px] md:w-[276px] xl:h-[250px] xl:w-[300px] 2xl:h-[280px] 2xl:w-[336px]",
 };
 
 // "Living Filmstrip": a full-bleed ribbon of still work banners + proof tiles drifting left, seamless loop.
@@ -149,7 +152,7 @@ export function Filmstrip({ tiles }: { tiles: StripTile[] }) {
         ref={track}
         role={motion ? undefined : "list"}
         aria-label={motion ? undefined : "Recent work"}
-        className="flex w-max touch-pan-y select-none gap-[18px] px-4 will-change-transform sm:px-8"
+        className="flex w-max touch-pan-y select-none gap-3 px-4 will-change-transform sm:px-8"
       >
         {list.map((t, i) => {
           const clone = i >= n;
@@ -167,19 +170,21 @@ export function Filmstrip({ tiles }: { tiles: StripTile[] }) {
               <div
                 key={i}
                 {...shared}
-                className={`${BOX.narrow} flex shrink-0 snap-center flex-col justify-between rounded-[24px] p-6 lg:p-7 ${t.tone === "lemon" ? "bg-[#fff4b0]" : "bg-panel"} text-ink`}
+                className={`${BOX.proof} flex shrink-0 snap-center flex-col justify-between rounded-[28px] p-5 xl:p-6 ${t.tone === "lemon" ? "bg-[#fff4b0]" : "bg-panel"} text-ink`}
               >
-                <p className="text-[15px] font-medium text-ink/75">{t.label}</p>
-                <p className="font-[family-name:var(--font-display)] text-[64px] font-black leading-none tracking-[-0.04em] md:text-[80px] lg:text-[96px]">
+                <p className="text-[16px] font-medium leading-snug text-ink/75">{t.label}</p>
+                <p className="font-[family-name:var(--font-display)] text-[40px] font-black leading-none tracking-[-0.04em] xl:text-[48px]">
                   {t.big}
                 </p>
               </div>
             );
           const wide = t.shape === "wide";
-          const [w1, w2] = wide ? [711, 1422] : [320, 640];
-          const sizes = wide ? "(min-width: 1024px) 711px, (min-width: 768px) 604px, 462px" : "(min-width: 1024px) 320px, (min-width: 768px) 272px, 208px";
+          const [w1, w2] = wide ? [440, 880] : [205, 410];
+          const sizes = wide
+            ? "(min-width: 1536px) 437px, (min-width: 1280px) 390px, (min-width: 768px) 359px, 312px"
+            : "(min-width: 1536px) 202px, (min-width: 1280px) 180px, (min-width: 768px) 166px, 144px";
           return (
-            <div key={i} {...shared} className={`${wide ? BOX.wide : BOX.narrow} shrink-0 snap-center overflow-hidden rounded-[24px]`} style={{ background: t.tone }}>
+            <div key={i} {...shared} className={`${wide ? BOX.wide : BOX.portrait} shrink-0 snap-center overflow-hidden rounded-[28px]`} style={{ background: t.tone }}>
               <Link
                 href={t.href}
                 tabIndex={clone ? -1 : undefined}
@@ -196,7 +201,7 @@ export function Filmstrip({ tiles }: { tiles: StripTile[] }) {
                     sizes={sizes}
                     alt=""
                     width={w1}
-                    height={400}
+                    height={wide ? 282 : 285}
                     loading={lazy ? "lazy" : undefined}
                     fetchPriority="low"
                     decoding="async"
@@ -204,7 +209,7 @@ export function Filmstrip({ tiles }: { tiles: StripTile[] }) {
                     className="size-full object-cover transition-transform duration-[600ms] ease-[var(--ease-out)] group-hover:scale-[1.02] group-focus-visible:scale-[1.02] motion-reduce:transition-none"
                   />
                 </picture>
-                <span className="absolute bottom-4 left-4 translate-y-1 rounded-full bg-white px-3.5 py-1.5 text-[14px] font-bold text-ink opacity-0 transition duration-300 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100 motion-reduce:transition-none">
+                <span className="absolute bottom-3 left-3 max-w-[calc(100%-24px)] translate-y-1 truncate rounded-full bg-white px-3 py-1 text-[13px] font-bold text-ink opacity-0 transition duration-300 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100 motion-reduce:transition-none">
                   {t.name} <span className="font-normal text-muted">· {t.type}</span>
                 </span>
               </Link>
