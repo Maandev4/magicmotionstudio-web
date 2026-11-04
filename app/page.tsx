@@ -125,6 +125,10 @@ export default function Home() {
       bullets: ["Space-lab lesson with recurring characters", "Scripts for the first 6 episodes"],
     },
   ];
+  // Row order (owner, 2026-11-04): BitBrawl, Larry N' Leonard, Sweden Rock, Hyper, Lobee, Bee-Bot, then the rest.
+  const FIRST = ["BitBrawl", "Larry N\u2019 Leonard", "Sweden Rock Festival", "Hyper", "Lobee Learning", "Bee-Bot"];
+  const rank = (r: WorkRow) => (FIRST.includes(r.name) ? FIRST.indexOf(r.name) : FIRST.length);
+  workRows.sort((x, y) => rank(x) - rank(y));
   // Held claim (owner, 2026-11-02): drop the FAQ paragraph citing "96%" until a source is confirmed.
   const faq = h.faq.items.map((f) => ({ ...f, a: stripHeldClaims(f.a) }));
   return (
