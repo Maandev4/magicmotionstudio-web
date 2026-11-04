@@ -18,13 +18,6 @@ const colsSub = (cb: () => void) => {
   b.addEventListener("change", cb);
   return () => (a.removeEventListener("change", cb), b.removeEventListener("change", cb));
 };
-// Phones get a static wall (owner fallback 2026-11-04: drift missed the mobile perf targets).
-const PHONE = "(max-width: 767px)";
-const phoneSub = (cb: () => void) => {
-  const m = window.matchMedia(PHONE);
-  m.addEventListener("change", cb);
-  return () => m.removeEventListener("change", cb);
-};
 const colsNow = () => (window.matchMedia(COLS).matches ? 5 : window.matchMedia(COLS4).matches ? 4 : 3);
 const saveDataNow = () => !!(navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
 
@@ -35,7 +28,6 @@ const saveDataNow = () => !!(navigator as Navigator & { connection?: { saveData?
 export function LivingWall({ columns }: { columns: WallTile[][] }) {
   const saveData = useSyncExternalStore(noSub, saveDataNow, () => false);
   const shown = useSyncExternalStore(colsSub, colsNow, () => 3);
-  const phone = useSyncExternalStore(phoneSub, () => window.matchMedia(PHONE).matches, () => true);
   const [ready, setReady] = useState(false);
   const root = useRef<HTMLDivElement>(null);
 
@@ -98,7 +90,7 @@ export function LivingWall({ columns }: { columns: WallTile[][] }) {
     >
       {columns.map((col, c) => {
         const tiles = saveData ? col.slice(0, 3) : col;
-        const loop = !saveData && !phone; // Save-Data and phones: one static set, no animation
+        const loop = !saveData; // Save-Data: one static set, no animation (phones drift slower, see SPEED)
         return (
           <div key={c} className={`overflow-hidden ${c === 3 ? "hidden lg:block" : c === 4 ? "hidden 2xl:block" : ""}`}>
             <div

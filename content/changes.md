@@ -6,7 +6,7 @@ Every rewrite: before/after title, H1, meta. Status: DRAFT (owner reviewing) · 
 
 | Field | Before | After |
 |---|---|---|
-| H1 | Your product deserves better than a *template explainer.* | "Animated explainer videos for SaaS, fintech and healthcare: *Better* than a template *explainer.*" (eyebrow is a small span inside the H1: primary keyword back in the H1, resolves the earlier conflict) |
+| H1 | Your product deserves better than a *template explainer.* | "Animated *explainer* videos that drive demos and *sign-ups.*" (owner-approved 2026-11-04; primary keyword at the start of the H1). Eyebrow "For SaaS, fintech and healthcare brands" is a separate line outside the H1 (eyebrow is a small span inside the H1: primary keyword back in the H1, resolves the earlier conflict) |
 | Eyebrow (first text in the hero) | Animation studio for US brands | Animated explainer videos for SaaS, fintech and healthcare brands |
 | Hero sub | Magic Motion Studio is an animated explainer video company for SaaS, fintech and healthcare teams: scripted, animated and delivered in 3–4 weeks. | Magic Motion Studio is an animation studio that scripts, designs and animates videos people actually watch, delivered in 3–4 weeks. |
 | Eyebrow / sub (revised, owner) | (as above) | Eyebrow "Animated explainer videos for SaaS, fintech and healthcare"; sub "Magic Motion Studio scripts, designs and animates videos people actually watch, delivered in 3–4 weeks." Sub later revised to "Our animation studio scripts, designs and animates videos people actually watch, delivered in 3–4 weeks." ("animation studio" restored). |
