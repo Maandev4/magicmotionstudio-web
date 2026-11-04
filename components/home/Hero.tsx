@@ -46,20 +46,27 @@ export function Hero({ reel, reelTitle }: { reel?: string; reelTitle?: string })
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_30%_22%_at_38%_30%,rgb(255_63_172/0.10),transparent_70%),radial-gradient(ellipse_30%_22%_at_64%_74%,rgb(96_165_245/0.10),transparent_70%)]"
       />
       <div className="relative z-10 mx-auto flex max-w-[1180px] flex-col items-center px-4 text-center sm:px-8">
-        <span className="font-[family-name:var(--font-display)] text-[17px] font-bold text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.5)] lg:text-[18px]">{copy.hero.badge}</span>
         {/* H1 = "Better than a template explainer." (real text). Two Pacifico accents by owner request: pink "Better", sky blue "explainer". */}
         {/* Hero H1 scale is set inline (the global main h1 rule caps at 78px): ~54px @390 (3 lines), ~80px @768, 108px on tall desktops; capped at 13vh so short laptops (1280×720) keep the copy above the fold.
             Thin dark outline painted under the fill (paint-order) + soft shadow, so even the Pacifico letters stay clean. */}
         <h1
-          className="mt-5 max-w-[1100px] text-white [text-wrap:balance]"
+          className="max-w-[1100px] text-white [text-wrap:balance] lg:[text-shadow:0_2px_22px_rgb(13_13_30/0.45)]"
           style={{
             fontSize: "clamp(52px, min(calc(27px + 6.9vw), 13vh), 108px)",
             lineHeight: 1,
             WebkitTextStroke: "1px rgb(13 13 30 / 0.55)",
             paintOrder: "stroke fill",
-            textShadow: "0 2px 22px rgb(13 13 30 / 0.45)",
           }}
         >
+          {/* Eyebrow lives inside the H1 (keyword contract: primary keyword in the H1) but keeps its small look.
+              Reads naturally: "Animated explainer videos for SaaS, fintech and healthcare: Better than a template explainer." */}
+          <span
+            className="mb-5 block font-[family-name:var(--font-display)] text-[17px] font-bold leading-snug tracking-normal text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.5)] lg:text-[18px]"
+            style={{ WebkitTextStroke: "0" }}
+          >
+            {copy.hero.badge}
+            <span className="sr-only">:</span>
+          </span>{" "}
           <span className="font-serif text-pink">Better</span> than a template{" "}
           <span className="relative inline-block whitespace-nowrap font-serif text-[#60a5f5]">
             explainer.

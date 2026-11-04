@@ -195,7 +195,7 @@ h1 .font-serif, h2 .font-serif { padding-bottom: 0.06em; }
 header a, header summary, a.rounded-full, button.rounded-full, .btn { font-family: var(--font-display); font-weight: 700; }
 
 /* Hero Living Wall: columns loop a doubled set; translating exactly -50% lands on an identical frame. */
-.wall-up, .wall-down { animation: wall-up 60s linear infinite; animation-play-state: var(--wall-state, running); }
+.wall-up, .wall-down { animation: wall-up 60s linear infinite; animation-play-state: var(--wall-state, paused); }
 .wall-down { animation-name: wall-down; }
 @keyframes wall-up { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(0, -50%, 0); } }
 @keyframes wall-down { from { transform: translate3d(0, -50%, 0); } to { transform: translate3d(0, 0, 0); } }
