@@ -1,13 +1,12 @@
 {
-  "_note": "Proof Band client row. Add \"logo\": \"/brand/clients/<file>.svg\" (single-tone, light) only once logo rights are confirmed (OWNER-INPUT #45); until then the name renders in small caps.",
+  "_note": "Proof Band logo marquee (owner-approved clients, 2026-11-04). Add \"logo\" (path under /brand/clients/, ink #0D0D1E on transparent, ~96px tall PNG/WebP or SVG) plus \"w\"/\"h\" (intrinsic size) only when a real, good-quality logo file exists. Never substitute a wordmark or a frame from footage. The marquee renders once at least 4 entries have logos.",
   "clients": [
     { "name": "BitBrawl" },
-    { "name": "Bee-Bot" },
-    { "name": "Bitzer AG" },
-    { "name": "Larry N' Leonard" },
+    { "name": "INCO Academy", "logo": "/brand/clients/inco-academy", "w": 310, "h": 96 },
     { "name": "Sweden Rock Festival" },
-    { "name": "Hyper" },
+    { "name": "Codestrap" },
     { "name": "Lobee Learning" },
-    { "name": "INCO Academy" }
+    { "name": "Codafication" },
+    { "name": "Bitzer AG" }
   ]
 }

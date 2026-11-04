@@ -1,18 +1,21 @@
 "use client";
 
-import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import data from "@/content/clients.json";
 
-// v5 Proof Band: one full-bleed stage section after the hero. Verified figures only (see content/claims-sources.md).
+// Proof Band (owner brief 2026-11-04): full-bleed lemon #FFF259, ink #0D0D1E only, hard edge under the hero.
+// Verified figures only. Statement reveals word by word once; stats count up once; logo marquee drifts ~40px/s
+// (slower on phones), pauses on hover/focus. Reduced motion: no reveal, no count-up, no drift (static logo grid).
 const STATS = [
   { value: "5.0", label: "Google rating" },
   { value: "1,000+", label: "videos delivered" },
-  { value: "3M+", label: "views across client videos" },
+  { value: "3M+", label: "views across client work" },
   { value: "210K+", label: "views on X for BitBrawl" },
 ];
+const MIN_LOGOS = 4; // below this the marquee would look broken, so it isn't rendered (see content/clients.json)
 
-/** Counts the leading number up once when the band enters view; formatting (commas, suffix, decimals) is kept. */
+type Client = { name: string; logo?: string; w?: number; h?: number };
+
 function Count({ value, run }: { value: string; run: boolean }) {
   const ref = useRef<HTMLSpanElement>(null);
   useEffect(() => {
@@ -38,49 +41,99 @@ function Count({ value, run }: { value: string; run: boolean }) {
   return <span ref={ref}>{value}</span>;
 }
 
+function Logo({ c }: { c: Client }) {
+  return (
+    <picture>
+      <source type="image/webp" srcSet={`${c.logo}.webp`} />
+      {/* eslint-disable-next-line @next/next/no-img-element -- pre-sized single-tone client logo */}
+      <img
+        src={`${c.logo}.png`}
+        alt={c.name}
+        width={c.w}
+        height={c.h}
+        loading="lazy"
+        decoding="async"
+        className="h-8 w-auto lg:h-11"
+      />
+    </picture>
+  );
+}
+
 export function ProofBand({ eyebrow }: { eyebrow: string }) {
   const box = useRef<HTMLElement>(null);
   const [run, setRun] = useState(false);
+  const [reveal, setReveal] = useState(false);
   useEffect(() => {
     const el = box.current;
-    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const io = new IntersectionObserver(([e]) => e.isIntersecting && (setRun(true), io.disconnect()), { threshold: 0.35 });
+    if (!el) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (!e.isIntersecting) return;
+        setRun(true);
+        setReveal(true);
+        io.disconnect();
+      },
+      { threshold: 0.3 },
+    );
     io.observe(el);
     return () => io.disconnect();
   }, []);
+
+  const words = ["Every", "frame", "made", "to", "earn"];
+  const logos = (data.clients as Client[]).filter((c) => c.logo);
+  const strip = (hidden: boolean) =>
+    logos.map((c) => (
+      <li key={`${c.name}-${hidden}`} aria-hidden={hidden || undefined} className={`flex shrink-0 items-center px-8 lg:px-12 ${hidden ? "motion-reduce:hidden" : ""}`}>
+        <Logo c={c} />
+      </li>
+    ));
+  // Hidden only until the reveal runs; reduced motion (and no-JS) never hides the words.
+  const word = `inline-block transition-[opacity,transform] duration-700 ease-[var(--ease-out)] motion-reduce:!translate-y-0 motion-reduce:!opacity-100 motion-reduce:transition-none ${reveal ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"}`;
+
   return (
-    <section ref={box} aria-label="Proof" className="stage stage-glow stage-in mt-16 [--gx:90%] [--gy:10%] lg:mt-24">
-      <div className="mx-auto max-w-[1200px] px-4 py-20 sm:px-8 lg:py-28">
-        <p className="text-sm text-on-stage-muted">{eyebrow}</p>
-        <div className="mt-6 grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:items-end lg:gap-16">
-          <p className="font-[family-name:var(--font-display)] text-[clamp(40px,4.6vw,64px)] font-black leading-[1.04] tracking-[-0.04em]">
-            Every frame made to <span className="font-serif font-normal italic text-pink">earn attention.</span>
-          </p>
-          <dl className="grid grid-cols-2 border-l border-t hair">
-            {STATS.map((s) => (
-              <div key={s.label} className="flex flex-col-reverse border-b border-r hair p-5 sm:p-7">
-                <dt className="mt-3 text-sm text-on-stage-muted">{s.label}</dt>
-                <dd className="font-[family-name:var(--font-display)] text-[clamp(36px,4vw,56px)] font-black leading-none tracking-[-0.04em] tabular-nums">
-                  <Count value={s.value} run={run} />
-                </dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-        {/* Client row: names in small caps until logo rights exist; a "logo" field in content/clients.json swaps them in. */}
-        {/* Mobile/tablet: compact hairline cells; desktop: one quiet single row divided by hairlines. */}
-        <ul aria-label="Clients" className="mt-16 grid grid-cols-2 border-l border-t hair sm:grid-cols-4 lg:flex lg:flex-nowrap lg:justify-between lg:border-0 lg:border-y lg:py-5">
-          {data.clients.map((c: { name: string; logo?: string }) => (
-            <li key={c.name} className="flex min-h-14 items-center justify-center border-b border-r hair px-3 text-center lg:min-h-0 lg:border-0 lg:px-0">
-              {c.logo ? (
-                <Image src={c.logo} alt={c.name} width={140} height={40} className="h-8 w-auto opacity-85" />
-              ) : (
-                <span className="smallcaps whitespace-nowrap text-[17px] font-medium text-on-stage/85 lg:text-[18px]">{c.name}</span>
-              )}
-            </li>
+    <section ref={box} aria-label="Proof" className="bg-[#fff259] text-ink">
+      <div className="mx-auto max-w-[1200px] px-4 py-16 sm:px-8 lg:py-28">
+        <p className="font-[family-name:var(--font-display)] text-[17px] font-bold">{eyebrow}</p>
+        {/* Statement: DM Sans 900, one Pacifico accent (ink), word-by-word reveal once. */}
+        <p className="mt-6 max-w-[1000px] font-[family-name:var(--font-display)] text-[clamp(48px,6.4vw,92px)] font-black leading-[1.02] tracking-[-0.035em]">
+          {words.map((w, i) => (
+            <span key={w} className={word} style={{ transitionDelay: `${i * 90}ms` }}>
+              {w}&nbsp;
+            </span>
           ))}
-        </ul>
+          <span className={`${word} font-serif text-ink`} style={{ transitionDelay: `${words.length * 90}ms` }}>
+            attention.
+          </span>
+        </p>
+        {/* Stats: one row of 4 split by 2px ink rules (2×2 on phones), no boxes. */}
+        <dl className="mt-14 grid grid-cols-2 lg:mt-20 lg:grid-cols-4">
+          {STATS.map((s, i) => (
+            <div
+              key={s.label}
+              className={`flex flex-col-reverse py-6 lg:py-2 ${i % 2 ? "border-l-2 border-ink pl-5 lg:pl-8" : "pr-5 lg:pr-0"} ${i >= 2 ? "border-t-2 border-ink lg:border-t-0" : ""} ${i === 2 ? "lg:border-l-2 lg:pl-8" : ""}`}
+            >
+              <dt className="mt-2 text-[16px] lg:text-[17px]">{s.label}</dt>
+              <dd className="font-[family-name:var(--font-display)] text-[clamp(48px,5.4vw,78px)] font-black leading-none tracking-[-0.04em] tabular-nums">
+                <Count value={s.value} run={run} />
+              </dd>
+            </div>
+          ))}
+        </dl>
       </div>
+      {logos.length >= MIN_LOGOS && (
+        <div className="group border-y-2 border-ink py-6 lg:py-8">
+          <div className="overflow-hidden">
+            <ul
+              aria-label="Clients"
+              className="flex w-max animate-[marquee_60s_linear_infinite] items-center group-hover:[animation-play-state:paused] group-focus-within:[animation-play-state:paused] lg:animate-[marquee_40s_linear_infinite] motion-reduce:w-auto motion-reduce:animate-none motion-reduce:flex-wrap motion-reduce:justify-center motion-reduce:gap-y-6"
+            >
+              {strip(false)}
+              {strip(true)}
+            </ul>
+          </div>
+        </div>
+      )}
     </section>
   );
 }
