@@ -9,6 +9,7 @@ Every rewrite: before/after title, H1, meta. Status: DRAFT (owner reviewing) · 
 | H1 | Your product deserves better than a *template explainer.* | *Better* than a template *explainer.* |
 | Eyebrow (first text in the hero) | Animation studio for US brands | Animated explainer videos for SaaS, fintech and healthcare brands |
 | Hero sub | Magic Motion Studio is an animated explainer video company for SaaS, fintech and healthcare teams: scripted, animated and delivered in 3–4 weeks. | Magic Motion Studio is an animation studio that scripts, designs and animates videos people actually watch, delivered in 3–4 weeks. |
+| Eyebrow / sub (revised, owner) | (as above) | Eyebrow "Animated explainer videos for SaaS, fintech and healthcare"; sub "Magic Motion Studio scripts, designs and animates videos people actually watch, delivered in 3–4 weeks." **Flag: "animation studio" (protected US query) is no longer in the first 100 words.** |
 | Keyword contract | **Conflict (flagged to owner): rule 1 keeps the primary keyword in the H1; the new H1 has "explainer" only.** "Animated explainer videos" (title phrase) is in the eyebrow and "animation studio" in the sub, both in the first 100 words. "video animation services" still absent. | 14-day daily US monitoring, > 3-position revert rule |
 
 ## / (homepage) · 2026-11-04 · owner brief (stage showreel hero) · PENDING owner review

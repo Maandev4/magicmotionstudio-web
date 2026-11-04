@@ -202,7 +202,7 @@ export default function Home() {
   return (
     <>
       {/* 1. Hero (opening shot) */}
-      <Hero tiles={STRIP} reel={h.work.reel} reelTitle={h.work.reelTitle} />
+      <Hero reel={h.work.reel} reelTitle={h.work.reelTitle} />
 
       {/* 2. Proof Band (stage, rounded top edge over the paper hero) */}
       <ProofBand eyebrow="Trusted by startups, product teams and educators across the US" />
