@@ -131,8 +131,8 @@ export function WorkRows({ rows, heading, footer }: { rows: WorkRow[]; heading: 
 
   return (
     <section id="work" className="bg-ink text-white">
-      {/* Heading pins under the floating nav on desktop while the rows scroll past; unpins with the section. */}
-      <div className="z-10 bg-ink px-4 pb-8 pt-16 text-center sm:px-8 lg:sticky lg:top-[72px] lg:pb-10 lg:pt-20">{heading}</div>
+      {/* Heading scrolls with the section (not sticky, owner 2026-11-04). */}
+      <div className="px-4 pb-8 pt-16 text-center sm:px-8 lg:pb-10 lg:pt-20">{heading}</div>
       <div className="mx-auto flex max-w-[1400px] flex-col gap-16 px-4 pb-20 sm:px-8 lg:gap-24 lg:pb-28">
         {rows.map((r, i) => {
           const dim = effects && i !== focus;
