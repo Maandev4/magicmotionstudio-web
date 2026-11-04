@@ -8,7 +8,7 @@ import { WorkRows, type WorkRow } from "@/components/home/WorkRows";
 import { Hero } from "@/components/home/Hero";
 import { ProofBand } from "@/components/home/ProofBand";
 import { ReelSelector, type ReelService } from "@/components/home/ReelSelector";
-import { WhyBento } from "@/components/home/WhyBento";
+import { NoSurprises } from "@/components/home/NoSurprises";
 import { MakingOf } from "@/components/home/MakingOf";
 import { RevealHeading } from "@/components/RevealHeading";
 import { allWork } from "@/lib/work";
@@ -56,22 +56,6 @@ const Sub = ({
   >
     {children}
   </p>
-);
-const Wrap = ({
-  id,
-  children,
-  className = "",
-}: {
-  id?: string;
-  children: React.ReactNode;
-  className?: string;
-}) => (
-  <section
-    id={id}
-    className={`mx-auto max-w-[1200px] px-4 py-[72px] [contain-intrinsic-size:auto_900px] [content-visibility:auto] sm:px-8 lg:py-[120px] ${className}`}
-  >
-    {children}
-  </section>
 );
 
 export default function Home() {
@@ -190,17 +174,17 @@ export default function Home() {
         }
       />
 
-      {/* 6. Why teams pick us: bento + stats */}
-      <Wrap>
-        <WhyBento
-          heading={
-            <>
-              <H2 a={copy.why.h2} b={copy.why.h2Accent} />
-              <Sub>{copy.why.sub}</Sub>
-            </>
-          }
-        />
-      </Wrap>
+      {/* 6. No surprises (replaces "Why teams pick us"; WhyBento.tsx kept unused for its Animatic→Final comparison) */}
+      <NoSurprises
+        cta={
+          <a
+            href="#book"
+            className="inline-flex min-h-14 w-full items-center justify-center rounded-full bg-[#fff259] px-8 font-[family-name:var(--font-display)] text-[18px] font-bold text-ink transition hover:brightness-95 lg:w-auto"
+          >
+            Get a price in 24h <span aria-hidden className="ml-2">→</span>
+          </a>
+        }
+      />
 
       {/* 7. Process as a story: "The making of your film" */}
       <MakingOf
