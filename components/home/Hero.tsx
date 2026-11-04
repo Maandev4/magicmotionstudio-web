@@ -7,7 +7,17 @@ import copy from "@/content/copy/home.json";
 // ribbon of work that develops from still to colour to motion at the viewport centre.
 export function Hero({ tiles, reel, reelTitle }: { tiles: StripTile[]; reel?: string; reelTitle?: string }) {
   return (
-    <section className="pb-14 lg:pb-20">
+    <section className="relative isolate overflow-hidden pb-14 lg:pb-20">
+      {/* Soft premium wash behind the copy only: lemon + pink with a touch of blue, fading fully to white
+          well before the page edges and the filmstrip. Pure CSS gradients (no blur filter: too costly to paint on phones), absolutely positioned (no CLS). */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute left-1/2 top-[-140px] -z-10 h-[760px] w-[min(1400px,140vw)] -translate-x-1/2 [mask-image:radial-gradient(closest-side,#000_50%,transparent)]"
+        style={{
+          background:
+            "radial-gradient(46% 50% at 30% 45%, rgb(255 236 128 / 0.62), rgb(255 236 128 / 0.25) 45%, transparent 80%), radial-gradient(44% 48% at 70% 40%, rgb(255 170 214 / 0.5), rgb(255 170 214 / 0.2) 45%, transparent 80%), radial-gradient(38% 42% at 55% 70%, rgb(170 205 255 / 0.38), rgb(170 205 255 / 0.14) 45%, transparent 80%)",
+        }}
+      />
       <div className="mx-auto flex max-w-[1000px] flex-col items-center px-4 pt-10 text-center sm:px-8 lg:pt-14">
         <span className="text-[13px] font-medium uppercase tracking-[0.12em] text-muted">{copy.hero.badge}</span>
         <h1 className="mt-5 text-[clamp(44px,5.8vw,84px)] font-semibold leading-[1.0] tracking-[-0.04em] [text-wrap:balance]">

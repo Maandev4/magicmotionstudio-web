@@ -26,21 +26,22 @@ export function generateMetadata() {
   return toMetadata(getHome().doc);
 }
 
-// Living Filmstrip (hero). Commercial work first, then range. Verified proof only, placed next to its project.
-// Only BitBrawl has a real storyboard frame aligned to its shot (SC017: animatic board → final trailer shot).
-const V = "/video";
+// Living Filmstrip (hero): still banners only, cut from our own masters (public/strip/*, AVIF + WebP, 1x/2x).
+// Commercial work first, then range; proof tiles carry verified figures only, 210K+ sits next to BitBrawl.
+// Order avoids two similar tiles side by side, including across the loop seam.
+const S = "/strip";
 const STRIP: StripTile[] = [
-  { kind: "work", name: "Bitzer AG", type: "2D explainer", href: "/bitzer-ag-animated-explainer-video/", clip: `${V}/bitzer-ag-business-preview.mp4`, still: `${V}/bitzer-ag-business-poster.webp`, stillSm: `${V}/bitzer-ag-business-poster-sm.webp`, ratio: "wide", tone: "#78d8d8" },
-  { kind: "proof", tone: "ivory", big: "5.0", label: "\u2605\u2605\u2605\u2605\u2605 Google rating" },
-  { kind: "work", name: "Enter Tech", type: "Explainer series", href: "/educational-animation-series/", clip: `${V}/Video-05_Software-Development_V3-preview.mp4`, still: `${V}/Video-05_Software-Development_V3-poster.webp`, stillSm: `${V}/Video-05_Software-Development_V3-poster-sm.webp`, ratio: "wide", tone: "#182848" },
-  { kind: "work", name: "BitBrawl", type: "Anime game trailer", href: "/bitbrawl/", clip: `${V}/bitbrawl-sc017-final.mp4`, still: `${V}/bitbrawl-sc017-final.webp`, board: `${V}/bitbrawl-sc017-board.webp`, ratio: "wide", tone: "#c87850" },
-  { kind: "proof", tone: "ink", big: "210K+", label: "views on X for the BitBrawl launch videos" },
-  { kind: "work", name: "Bee-Bot", type: "Educational 2D series", href: "/bee-bot-educational-animation/", clip: `${V}/beebot-session1-animation-preview.mp4`, still: `${V}/beebot-session1-animation-poster.webp`, stillSm: `${V}/beebot-session1-animation-poster-sm.webp`, ratio: "std", tone: "#58b8e8" },
-  { kind: "work", name: "3D character reel", type: "3D animation", href: "/work/3d-character-animation-reel/", clip: `${V}/3d-reel-final-preview.mp4`, still: `${V}/3d-reel-final-poster.webp`, stillSm: `${V}/3d-reel-final-poster-sm.webp`, ratio: "portrait", tone: "#884828" },
-  { kind: "work", name: "Larry N' Leonard", type: "Adult comedy pilot", href: "/larry-n-leonard-adult-animated-comedy-pilot/", clip: `${V}/larry-n-leonard-preview.mp4`, still: `${V}/larry-n-leonard-poster.webp`, stillSm: `${V}/larry-n-leonard-poster-sm.webp`, ratio: "wide", tone: "#d8d8d8" },
-  { kind: "proof", tone: "ivory", quote: true, big: "\u201cThis was by far my best experience. Communicative, professional, and more importantly efficient with A grade skill.\u201d", label: "Angelo C., creator of Larry N\u2019 Leonard" },
-  { kind: "work", name: "Hyper", type: "Animated series", href: "/work/hyper-episode-2/", clip: `${V}/hyper-ep02-preview.mp4`, still: `${V}/hyper-ep02-poster.webp`, stillSm: `${V}/hyper-ep02-poster-sm.webp`, ratio: "portrait", tone: "#080808" },
-  { kind: "work", name: "Sweden Rock Festival", type: "Noir action short", href: "/work/sweden-rock-festival/", clip: `${V}/noir-action-animation-preview.mp4`, still: `${V}/noir-action-animation-poster.webp`, stillSm: `${V}/noir-action-animation-poster-sm.webp`, ratio: "wide", tone: "#080808" },
+  { kind: "work", name: "Bitzer AG", type: "2D explainer", href: "/bitzer-ag-animated-explainer-video/", img: `${S}/bitzer`, shape: "wide", tone: "#cfe3ee" },
+  { kind: "proof", tone: "lemon", big: "5.0", label: "\u2605\u2605\u2605\u2605\u2605 Google rating" },
+  { kind: "work", name: "Enter Tech", type: "Explainer series", href: "/educational-animation-series/", img: `${S}/entertech`, shape: "wide", tone: "#182848" },
+  { kind: "work", name: "BitBrawl", type: "Anime game trailer", href: "/bitbrawl/", img: `${S}/bitbrawl`, shape: "portrait", tone: "#c87850" },
+  { kind: "proof", tone: "grey", big: "210K+", label: "views on X for the BitBrawl launch" },
+  { kind: "work", name: "Larry N\u2019 Leonard", type: "Adult comedy pilot", href: "/larry-n-leonard-adult-animated-comedy-pilot/", img: `${S}/larry`, shape: "wide", tone: "#d8d8d8" },
+  { kind: "work", name: "Hyper", type: "Animated series", href: "/work/hyper-episode-2/", img: `${S}/hyper`, shape: "portrait", tone: "#0e2a33" },
+  { kind: "work", name: "Bee-Bot", type: "Educational 2D series", href: "/bee-bot-educational-animation/", img: `${S}/beebot`, shape: "wide", tone: "#58b8e8" },
+  { kind: "proof", tone: "lemon", big: "1,000+", label: "videos delivered" },
+  { kind: "work", name: "Sweden Rock Festival", type: "Noir action short", href: "/work/sweden-rock-festival/", img: `${S}/noir`, shape: "wide", tone: "#2a0a0a" },
+  { kind: "proof", tone: "grey", big: "3M+", label: "views across client videos" },
 ];
 
 // Reel Selector media: the most commercial approved clip per service, captioned with the real project.
