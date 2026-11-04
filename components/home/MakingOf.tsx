@@ -184,7 +184,7 @@ function Monitor({
   );
 }
 
-// "The making of your film": pinned scroll story (desktop) through the 4 steps; stacked scenes on mobile / reduced motion.
+// "The making of your film": pinned scroll story (desktop, 150vh ≈ 1,350px at 900px tall) through the 4 steps; stacked scenes on mobile / reduced motion.
 export function MakingOf({
   heading,
   cta,
@@ -232,10 +232,10 @@ export function MakingOf({
               <Monitor step={i} playing only />
             </div>
           )}
-          <p className="text-sm font-semibold text-pink-ink">
+          <p className="font-[family-name:var(--font-display)] text-[15px] font-bold text-ink">
             Scene {s.n} · {s.week}
           </p>
-          <h3 className="mt-1 text-[28px] font-semibold tracking-[-0.025em]">
+          <h3 className="mt-1 text-[28px] !font-black tracking-[-0.025em]">
             {s.title}
           </h3>
           <p className="mt-1 text-[17px] text-muted">{s.caption}</p>
@@ -257,40 +257,40 @@ export function MakingOf({
   return (
     // Pinned stage fills the viewport and centres its content vertically (offset for the fixed header).
     // 4 scenes over ~1 viewport of scroll (200vh total), so no dead space under the stage.
-    <section ref={section} className="relative h-[200vh]">
+    <section ref={section} className="relative h-[150vh]">
       <div className="sticky top-0 flex h-screen items-center pt-[72px]">
         <div className="mx-auto w-full max-w-[1200px] px-8">
           {heading}
           {/* Film-strip progress: 01–04, WK 1 → WK 4 */}
           <div aria-hidden className="mt-8 flex items-center gap-4">
-            <span className="font-mono text-[13px] text-muted">WK 1</span>
-            <ol className="flex flex-1 gap-1.5 rounded-full border border-line bg-panel p-1.5">
+            <span className="font-[family-name:var(--font-display)] text-[14px] font-bold text-ink">WK 1</span>
+            <ol className="flex flex-1 gap-1.5 rounded-full border-2 border-ink bg-white p-1.5">
               {STEPS.map((x, i) => (
                 <li
                   key={x.n}
-                  className={`flex-1 rounded-full py-1 text-center font-mono text-[13px] transition-colors duration-500 ${i === step ? "bg-pink-ink text-paper" : i < step ? "bg-yellow text-ink" : "bg-paper text-muted"}`}
+                  className={`flex-1 rounded-full py-1.5 text-center font-[family-name:var(--font-display)] text-[14px] font-black transition-colors duration-500 ${i === step ? "bg-ink text-white" : i < step ? "bg-[#fff259] text-ink" : "bg-white text-ink/70"}`}
                 >
                   {x.n}
                 </li>
               ))}
             </ol>
-            <span className="font-mono text-[13px] text-muted">WK 4</span>
+            <span className="font-[family-name:var(--font-display)] text-[14px] font-bold text-ink">WK 4</span>
           </div>
           <div className="mt-10 grid items-center gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
             <div aria-live="polite">
-              <p className="text-[clamp(56px,7vw,104px)] font-semibold leading-none tracking-[-0.045em]">
+              <p className="font-[family-name:var(--font-display)] text-[clamp(56px,7vw,104px)] font-black leading-none tracking-[-0.045em]">
                 Scene{" "}
-                <span className="font-serif font-normal italic text-pink-ink">
+                <span className="font-serif text-ink">
                   {s.n}
                 </span>
               </p>
-              <h3 className="mt-5 text-[30px] font-semibold tracking-[-0.025em]">
+              <h3 className="mt-5 text-[30px] !font-black tracking-[-0.025em]">
                 {s.title}
               </h3>
               <p className="mt-2 max-w-[36ch] text-lg text-muted">
                 {s.caption}
               </p>
-              <p className="mt-4 font-mono text-sm text-muted">{s.week}</p>
+              <p className="mt-4 font-[family-name:var(--font-display)] text-[15px] font-bold text-muted">{s.week}</p>
               <div className="mt-8">{cta}</div>
             </div>
             <Monitor step={step} playing />

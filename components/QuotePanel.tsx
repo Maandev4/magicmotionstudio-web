@@ -16,22 +16,33 @@ const BUDGETS = ["Under $3k", "$3k–6k", "$6k–12k", "$12k+"];
 
 // Two paths side by side (DESIGN v4 §8): short quote form + inline Calendly.
 // The form posts to /api/contact (integration step 8.2); Calendly's script loads only when asked for.
+// Values that may arrive from elsewhere (e.g. "mms:need" events) but aren't a chip in a reduced list.
+const NEED_MAP: Record<string, string> = { "SaaS demo": "Explainer", Healthcare: "Explainer" };
+const normNeed = (needs: string[], v: string) =>
+  needs.includes(v) ? v : needs.includes(NEED_MAP[v]) ? NEED_MAP[v] : needs.includes("Not sure") ? "Not sure" : needs[0];
+
 export function QuotePanel({
   calendly,
   preselect = "Explainer",
   proof = false,
+  needs = NEEDS,
+  submitLabel = "Send: get my price",
 }: {
   calendly: string;
   preselect?: string;
   proof?: boolean;
+  needs?: string[];
+  submitLabel?: string;
 }) {
-  const [need, setNeed] = useState(preselect);
+  // Any value not offered as a chip maps to a safe one, so submissions always carry a valid "need".
+  const [need, setNeed] = useState(() => normNeed(needs, preselect));
+  const needsKey = needs.join("|");
   // Other components (e.g. the work lightbox) can preselect the need: window.dispatchEvent(new CustomEvent("mms:need", { detail: "Anime" })).
   useEffect(() => {
-    const on = (e: Event) => setNeed((e as CustomEvent<string>).detail);
+    const on = (e: Event) => setNeed(normNeed(needsKey.split("|"), (e as CustomEvent<string>).detail));
     window.addEventListener("mms:need", on);
     return () => window.removeEventListener("mms:need", on);
-  }, []);
+  }, [needsKey]);
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">(
     "idle",
   );
@@ -107,7 +118,7 @@ export function QuotePanel({
             aria-label="What do you need?"
             className="flex flex-wrap gap-2"
           >
-            {NEEDS.map((n) => (
+            {needs.map((n) => (
               <button
                 key={n}
                 type="button"
@@ -171,7 +182,7 @@ export function QuotePanel({
             disabled={state === "sending"}
             className="mt-2 min-h-12 rounded-full bg-yellow px-6 font-semibold text-ink hover:brightness-95 disabled:opacity-60"
           >
-            {state === "sending" ? "Sending…" : "Send: get my price"}
+            {state === "sending" ? "Sending…" : submitLabel}
           </button>
           {state === "error" && (
             <p

@@ -1,12 +1,33 @@
 {
-  "_note": "Proof Band logo marquee (owner-approved clients, 2026-11-04). Add \"logo\" (path under /brand/clients/, ink #0D0D1E on transparent, ~96px tall PNG/WebP or SVG) plus \"w\"/\"h\" (intrinsic size) only when a real, good-quality logo file exists. Never substitute a wordmark or a frame from footage. The marquee renders once at least 4 entries have logos.",
+  "_note": "Proof Band logo marquee (owner-approved clients, 2026-11-04). Add \"logo\" (path under /brand/clients/, ink #0D0D1E on transparent, ~96px tall PNG/WebP or SVG) plus \"w\"/\"h\" (intrinsic size) only when a real, good-quality logo file exists. Never substitute a wordmark or a frame from footage. Fewer than 4 logos: a static centred row. 4 or more: seamless marquee. \"size\": \"sm\" for wide wordmarks so optical sizes match.",
   "clients": [
-    { "name": "BitBrawl" },
-    { "name": "INCO Academy", "logo": "/brand/clients/inco-academy", "w": 310, "h": 96 },
-    { "name": "Sweden Rock Festival" },
-    { "name": "Codestrap" },
-    { "name": "Lobee Learning" },
-    { "name": "Codafication" },
-    { "name": "Bitzer AG" }
+    {
+      "name": "BitBrawl"
+    },
+    {
+      "name": "INCO Academy",
+      "logo": "/brand/clients/inco-academy",
+      "w": 310,
+      "h": 96
+    },
+    {
+      "name": "Sweden Rock Festival"
+    },
+    {
+      "name": "Codestrap",
+      "logo": "/brand/clients/codestrap",
+      "w": 583,
+      "h": 96,
+      "size": "sm"
+    },
+    {
+      "name": "Lobee Learning"
+    },
+    {
+      "name": "Codafication"
+    },
+    {
+      "name": "Bitzer AG"
+    }
   ]
 }

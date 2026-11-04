@@ -31,15 +31,15 @@ export function Hero({ reel, reelTitle }: { reel?: string; reelTitle?: string })
     <section className="relative isolate -mt-[84px] flex h-[100svh] min-h-[820px] items-center justify-center overflow-hidden bg-black pb-12 pt-[124px] text-white">
       <LivingWall columns={COLUMNS} />
       {/* One continuous brand overlay across the whole hero (CSS only, no blur): diagonal black at
-          ~78-82% (owner: purple → black), plus a deeper ink layer behind the copy so every line passes AA over the brightest tile, and a
+          ~70-73% (outer columns lightened ~9%, owner), plus a stronger black layer behind the copy (purple → black), plus a deeper ink layer behind the copy so every line passes AA over the brightest tile, and a
           very soft pink/sky glow for depth. The artwork stays recognisable around the edges. */}
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 bg-[linear-gradient(135deg,rgb(0_0_0/0.82)_0%,rgb(10_10_12/0.78)_50%,rgb(0_0_0/0.8)_100%)]"
+        className="pointer-events-none absolute inset-0 bg-[linear-gradient(135deg,rgb(0_0_0/0.73)_0%,rgb(10_10_12/0.69)_50%,rgb(0_0_0/0.71)_100%)]"
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_44%_at_50%_52%,rgb(0_0_0/0.5)_0%,rgb(0_0_0/0.42)_45%,rgb(0_0_0/0.22)_72%,rgb(0_0_0/0)_100%)] lg:bg-[radial-gradient(ellipse_50%_56%_at_50%_47%,rgb(0_0_0/0.68)_0%,rgb(0_0_0/0.6)_48%,rgb(0_0_0/0.32)_74%,rgb(0_0_0/0)_100%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_62%_46%_at_50%_52%,rgb(0_0_0/0.64)_0%,rgb(0_0_0/0.56)_45%,rgb(0_0_0/0.3)_72%,rgb(0_0_0/0)_100%)] lg:bg-[radial-gradient(ellipse_50%_56%_at_50%_47%,rgb(0_0_0/0.77)_0%,rgb(0_0_0/0.7)_48%,rgb(0_0_0/0.38)_74%,rgb(0_0_0/0)_100%)]"
       />
       <div className="relative z-10 mx-auto flex max-w-[1180px] flex-col items-center px-4 text-center sm:px-8">
         {/* H1 (owner-approved 2026-11-04, real text): "Animated explainer videos that drive demos and sign-ups." Pacifico accents: pink "explainer", sky blue "sign-ups" (kept on one line); every other word white DM Sans. */}
@@ -53,13 +53,13 @@ export function Hero({ reel, reelTitle }: { reel?: string; reelTitle?: string })
           className="max-w-[1100px] text-white [text-wrap:balance] lg:[text-shadow:0_2px_22px_rgb(13_13_30/0.45)]"
           style={{
             fontSize: "clamp(52px, min(calc(27px + 6.9vw), calc(16.1vh - 39px)), 108px)",
-            lineHeight: 1,
+            lineHeight: 1.1,
             WebkitTextStroke: "1px rgb(13 13 30 / 0.55)",
             paintOrder: "stroke fill",
           }}
         >
-          Animated <span className="font-serif text-pink">explainer</span> videos that drive demos and{" "}
-          <span className="relative inline-block whitespace-nowrap font-serif text-[#60a5f5]">
+          Animated <span className="font-serif text-pink" style={{ lineHeight: "inherit" }}>explainer</span> videos that drive demos and{" "}
+          <span className="relative inline-block whitespace-nowrap font-serif text-[#60a5f5]" style={{ lineHeight: "inherit" }}>
             sign-ups.
             {/* One hand-drawn underline that draws on once (static under reduced motion). */}
             <svg aria-hidden viewBox="0 0 400 24" preserveAspectRatio="none" className="absolute -bottom-[0.06em] left-[2%] h-[0.2em] w-[94%] overflow-visible">
@@ -78,7 +78,7 @@ export function Hero({ reel, reelTitle }: { reel?: string; reelTitle?: string })
         <p className="mt-6 max-w-[760px] text-[20px] leading-relaxed text-white [text-shadow:0_1px_14px_rgb(13_13_30/0.55)] lg:text-[24px]">{copy.hero.sub}
         </p>
         <div className="mt-9 flex w-full flex-col items-center gap-3 sm:w-auto sm:flex-row sm:gap-5">
-          <PrimaryCta className="!min-h-[52px] w-full !bg-[#fbef6e] !px-9 text-[18px] !text-ink sm:w-auto lg:!min-h-16 lg:text-[19px]">{copy.hero.primary}</PrimaryCta>
+          <PrimaryCta className="!min-h-[52px] w-full !bg-[#fff259] !px-9 text-[18px] !text-ink sm:w-auto lg:!min-h-16 lg:text-[19px]">{copy.hero.primary}</PrimaryCta>
           {reel && (
             <ReelButton
               embed={reel}
@@ -96,7 +96,7 @@ export function Hero({ reel, reelTitle }: { reel?: string; reelTitle?: string })
           )}
         </div>
         <p className="mt-6 text-[17px] text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">
-          <span aria-hidden className="text-[#fbef6e]">★</span> <strong className="text-white">5.0</strong> on Google · Delivered in{" "}
+          <span aria-hidden className="text-[#fff259]">★</span> <strong className="text-white">5.0</strong> on Google · Delivered in{" "}
           <strong className="whitespace-nowrap text-white">3–4 weeks</strong>
         </p>
       </div>

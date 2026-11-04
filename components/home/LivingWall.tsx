@@ -103,7 +103,8 @@ export function LivingWall({ columns }: { columns: WallTile[][] }) {
                   className="relative w-full shrink-0 overflow-hidden rounded-[22px] border-[1.5px] border-white/30"
                   style={{ aspectRatio: String(RATIO[t.shape]), background: t.tone }}
                 >
-                  {ready && c < shown && (
+                  {/* First 2 tiles per visible column load immediately (low priority, over their tint); the rest after load. */}
+                  {c < shown && (ready || i < 2) && (
                     // Decorative, pre-sized AVIF/WebP pair (not next/image, which would route through the optimizer).
                     <picture>
                       <source type="image/avif" srcSet={`${t.img}-240.avif 240w, ${t.img}-360.avif 360w, ${t.img}-720.avif 720w`} sizes="(min-width: 1536px) 20vw, (min-width: 1024px) 25vw, 33vw" />
@@ -112,7 +113,7 @@ export function LivingWall({ columns }: { columns: WallTile[][] }) {
                         srcSet={`${t.img}-240.webp 240w, ${t.img}-360.webp 360w, ${t.img}-720.webp 720w`}
                         sizes="(min-width: 1536px) 20vw, (min-width: 1024px) 25vw, 33vw"
                         alt=""
-                        loading="lazy"
+                        loading={i < 2 ? undefined : "lazy"}
                         fetchPriority="low"
                         decoding="async"
                         className="absolute inset-0 size-full object-cover"

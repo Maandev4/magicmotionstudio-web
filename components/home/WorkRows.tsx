@@ -132,8 +132,8 @@ export function WorkRows({ rows, heading, footer }: { rows: WorkRow[]; heading: 
   return (
     <section id="work" className="bg-ink text-white">
       {/* Heading scrolls with the section (not sticky, owner 2026-11-04). */}
-      <div className="px-4 pb-8 pt-16 text-center sm:px-8 lg:pb-10 lg:pt-20">{heading}</div>
-      <div className="mx-auto flex max-w-[1400px] flex-col gap-16 px-4 pb-20 sm:px-8 lg:gap-24 lg:pb-28">
+      <div className="px-4 pb-8 pt-14 text-center sm:px-8 lg:px-16 lg:pb-10 lg:pt-16">{heading}</div>
+      <div className="mx-auto flex max-w-[1400px] flex-col gap-14 px-4 pb-16 sm:px-8 lg:gap-14 lg:px-16 lg:pb-16">
         {rows.map((r, i) => {
           const dim = effects && i !== focus;
           const shown = reduce || seen.has(i);
@@ -154,13 +154,13 @@ export function WorkRows({ rows, heading, footer }: { rows: WorkRow[]; heading: 
               </div>
               {/* Left: result headline, story, 2 stat boxes. */}
               <div className="flex flex-col lg:order-1">
-                <h3 className="text-[26px] font-black leading-[1.1] tracking-[-0.02em] lg:text-[28px]">{r.headline}</h3>
-                <p className="mt-3 text-[16px] leading-relaxed text-white/80">{r.story}</p>
+                <h3 className="text-[28px] !font-black leading-[1.1] tracking-[-0.02em] lg:text-[32px]">{r.headline}</h3>
+                <p className="mt-3 text-[18px] leading-relaxed text-white/80">{r.story}</p>
                 <dl className="mt-6 grid grid-cols-2 gap-3 lg:mt-auto lg:pt-6">
                   {r.stats.slice(0, 2).map((s) => (
                     <div key={s.label} className="flex flex-col-reverse rounded-[14px] border border-white/20 p-4">
-                      <dt className="mt-1 text-[13px] leading-snug text-white/75">{s.label}</dt>
-                      <dd className="font-[family-name:var(--font-display)] text-[24px] font-black leading-none tracking-[-0.02em]">{s.value}</dd>
+                      <dt className="mt-1 text-[14px] leading-snug text-white/75">{s.label}</dt>
+                      <dd className="font-[family-name:var(--font-display)] text-[28px] font-black leading-none tracking-[-0.02em]">{s.value}</dd>
                     </div>
                   ))}
                 </dl>
@@ -171,15 +171,15 @@ export function WorkRows({ rows, heading, footer }: { rows: WorkRow[]; heading: 
                   // eslint-disable-next-line @next/next/no-img-element -- real client logo (white)
                   <img src={r.logo.src} alt={r.name} width={r.logo.w} height={r.logo.h} loading="lazy" className="h-9 w-auto self-start" />
                 ) : (
-                  <p className="font-[family-name:var(--font-display)] text-[20px] font-bold">{r.name}</p>
+                  <p className="font-[family-name:var(--font-display)] text-[21px] font-bold">{r.name}</p>
                 )}
                 {r.quote ? (
                   <figure className="mt-5">
-                    <blockquote className="text-[17px] leading-relaxed text-white/90">{r.quote.text}</blockquote>
-                    <figcaption className="mt-3 text-[14px] text-white/70">{r.quote.who}</figcaption>
+                    <blockquote className="text-[18px] leading-relaxed text-white/90">{r.quote.text}</blockquote>
+                    <figcaption className="mt-3 text-[15px] text-white/70">{r.quote.who}</figcaption>
                   </figure>
                 ) : (
-                  <ul className="mt-5 flex flex-col gap-3 text-[16px] text-white/90">
+                  <ul className="mt-5 flex flex-col gap-3 text-[17px] text-white/90">
                     {(r.bullets ?? []).slice(0, 2).map((b) => (
                       <li key={b} className="flex gap-3">
                         <span aria-hidden className="mt-2 size-1.5 shrink-0 rounded-full bg-[#fff259]" />
@@ -190,7 +190,7 @@ export function WorkRows({ rows, heading, footer }: { rows: WorkRow[]; heading: 
                 )}
                 <Link
                   href={r.href}
-                  className="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-[#fff259] px-6 font-[family-name:var(--font-display)] font-bold text-ink transition hover:brightness-95 lg:mt-auto"
+                  className="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full border-2 border-white px-6 font-[family-name:var(--font-display)] font-bold text-white transition hover:border-[#fff259] hover:bg-[#fff259] hover:text-ink focus-visible:border-[#fff259] focus-visible:bg-[#fff259] focus-visible:text-ink lg:mt-auto"
                 >
                   {r.href === "/animation-portfolio/" ? "View in portfolio →" : "Read case study →"}
                 </Link>

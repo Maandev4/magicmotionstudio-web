@@ -14,7 +14,7 @@ import { RevealHeading } from "@/components/RevealHeading";
 import { allWork } from "@/lib/work";
 import { QuotePanel } from "@/components/QuotePanel";
 import { StickyCta } from "@/components/StickyCta";
-import { PrimaryCta, SecondaryCta } from "@/components/Button";
+import { PrimaryCta } from "@/components/Button";
 import { stripHeldClaims } from "@/lib/render";
 
 export const dynamic = "force-static";
@@ -116,7 +116,9 @@ export default function Home() {
   // Held claim (owner, 2026-11-02): drop the FAQ paragraph citing "96%" until a source is confirmed.
   const faq = h.faq.items.map((f) => ({ ...f, a: stripHeldClaims(f.a) }));
   return (
-    <>
+    // One yellow on the homepage (owner 2026-11-04): re-point the older gold (#FFC42F) and star colour to lemon
+    // for everything rendered by this page (incl. QuotePanel + StickyCta). Other pages keep the token as is.
+    <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
       {/* 1. Hero (opening shot) */}
       <Hero reel={h.work.reel} reelTitle={h.work.reelTitle} />
 
@@ -140,6 +142,19 @@ export default function Home() {
           </>
         }
       />
+
+      {/* Mid-page CTA strip after Work (owner 2026-11-04; the only extra CTA). */}
+      <section aria-label="Get a price" className="bg-[var(--color-lemon)] text-ink">
+        <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-5 px-4 py-9 text-center sm:flex-row sm:px-8 sm:text-left lg:py-10">
+          <p className="font-[family-name:var(--font-display)] text-[28px] font-black tracking-[-0.025em] lg:text-[36px]">Want a video like these?</p>
+          <a
+            href="#book"
+            className="inline-flex min-h-[52px] w-full items-center justify-center rounded-full bg-ink px-8 font-[family-name:var(--font-display)] text-[18px] font-bold text-white transition hover:bg-ink-2 sm:w-auto"
+          >
+            Get a price in 24h <span aria-hidden className="ml-2">→</span>
+          </a>
+        </div>
+      </section>
 
       {/* 5. Reel Selector + Industries (white, ink text; owner 2026-11-04) */}
       <ReelSelector
@@ -196,18 +211,13 @@ export default function Home() {
             </Sub>
           </>
         }
-        cta={
-          <div className="flex flex-wrap gap-3">
-            <PrimaryCta />
-            <SecondaryCta />
-          </div>
-        }
+        cta={<PrimaryCta />}
       />
 
       {/* 8. Reviews (live reviews, verbatim) */}
       <div className="stage stage-glow stage-in [--gx:15%] [--gy:0%]">
       {/* No content-visibility here: axe/Lighthouse misread the stage background in skipped sections. */}
-      <section className="mx-auto max-w-[1200px] px-4 py-[72px] sm:px-8 lg:py-[120px]">
+      <section className="mx-auto max-w-[1200px] px-4 py-16 sm:px-8 lg:py-20">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <H2 a={copy.reviews.h2} b={copy.reviews.h2Accent} />
           <p className="text-sm text-on-stage-muted">
@@ -296,30 +306,40 @@ export default function Home() {
       </div>
 
       {/* 9. FAQ (answers in the DOM) + blog links */}
-      <section className="mx-auto max-w-[960px] px-4 py-[72px] [contain-intrinsic-size:auto_1400px] [content-visibility:auto] sm:px-8 lg:py-[120px]">
+      <section className="mx-auto max-w-[960px] px-4 py-16 [contain-intrinsic-size:auto_1050px] [content-visibility:auto] sm:px-8 lg:py-20">
         <H2 a={copy.faq.h2} b={copy.faq.h2Accent} className="text-center" />
-        <div className="mt-10 flex flex-col gap-3">
-          {faq.map((f) => (
-            <details
-              key={f.q}
-              className="group rounded-2xl border border-line bg-panel"
-            >
+        {(() => {
+          // Top 5 buyer questions visible (cost, timeline, ownership, revisions, getting started); the rest stay in the
+          // HTML behind "More questions" (owner 2026-11-04). Answers are the live copy, unchanged.
+          const TOP = [1, 3, 5, 8, 9];
+          const item = (f: (typeof faq)[number]) => (
+            <details key={f.q} className="group rounded-2xl border border-line bg-panel">
               <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-5 px-6 py-5 text-lg font-medium [&::-webkit-details-marker]:hidden">
                 <h3>{f.q}</h3>
-                <span
-                  aria-hidden
-                  className="text-faint transition group-open:rotate-45"
-                >
+                <span aria-hidden className="text-faint transition group-open:rotate-45">
                   +
                 </span>
               </summary>
-              <div
-                className="prose-live px-6 pb-5 text-base leading-relaxed text-muted"
-                dangerouslySetInnerHTML={{ __html: f.a }}
-              />
+              <div className="prose-live px-6 pb-5 text-base leading-relaxed text-muted" dangerouslySetInnerHTML={{ __html: f.a }} />
             </details>
-          ))}
-        </div>
+          );
+          const top = TOP.map((i) => faq[i]).filter(Boolean);
+          const rest = faq.filter((_, i) => !TOP.includes(i));
+          return (
+            <div className="mt-10 flex flex-col gap-3">
+              {top.map(item)}
+              {rest.length > 0 && (
+                <details className="group/more mt-2">
+                  <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 self-start font-[family-name:var(--font-display)] font-bold underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden">
+                    More questions ({rest.length})
+                    <span aria-hidden className="transition group-open/more:rotate-45">+</span>
+                  </summary>
+                  <div className="mt-3 flex flex-col gap-3">{rest.map(item)}</div>
+                </details>
+              )}
+            </div>
+          );
+        })()}
         <div className="mt-10 rounded-2xl border border-line p-6">
           <p className="text-sm font-semibold uppercase tracking-[0.08em] text-faint">
             Learn before you buy
@@ -348,18 +368,18 @@ export default function Home() {
       </section>
       {/* Closing: booking stage (runs into the stage footer) */}
       <section id="book" className="stage stage-glow stage-in [--gx:50%] [--gy:100%]">
-        <div className="mx-auto max-w-[1200px] px-4 py-20 sm:px-8 lg:py-28">
+        <div className="mx-auto max-w-[1200px] px-4 py-14 sm:px-8 lg:py-16">
           <h2 className="text-center text-[clamp(38px,4.4vw,64px)] font-semibold tracking-[-0.04em]">
             {copy.book.h2} <Accent>{copy.book.h2Accent}</Accent>
           </h2>
           <p className="mx-auto mt-4 max-w-[60ch] text-center text-[17px] text-on-stage-muted">
             {copy.book.sub}
           </p>
-          <QuotePanel calendly={site.calendly} proof />
+          <QuotePanel calendly={site.calendly} proof needs={["Explainer", "Anime", "2D animation", "Not sure"]} submitLabel="Get my price" />
         </div>
       </section>
 
       <StickyCta />
-    </>
+    </div>
   );
 }

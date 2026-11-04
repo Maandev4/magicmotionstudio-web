@@ -33,12 +33,12 @@ export function NoSurprises({ cta }: { cta: React.ReactNode }) {
   const anim = "transition-[opacity,transform] duration-700 ease-[var(--ease-out)] motion-reduce:!translate-y-0 motion-reduce:!opacity-100 motion-reduce:transition-none";
   return (
     <section aria-labelledby="no-surprises" className="bg-ink text-white">
-      <div className="mx-auto max-w-[1200px] px-4 py-[72px] sm:px-8 lg:py-32">
+      <div className="mx-auto max-w-[1200px] px-4 py-16 sm:px-8 lg:py-24">
         <h2 id="no-surprises" className="!text-[clamp(56px,6.2vw,88px)] !leading-[1]">
           No <span className="font-serif text-[#fff259]">surprises.</span>
         </h2>
         <p className="mt-5 max-w-[640px] text-[20px] leading-relaxed text-white/75 lg:text-[22px]">Everything you need to know before you say yes.</p>
-        <ol ref={list} className="mt-14 lg:mt-20">
+        <ol ref={list} className="mt-12 lg:mt-14">
           {ROWS.map((r, i) => (
             <li key={r.promise} className="group relative">
               {/* 1.5px rule at ~20% white, drawn left→right on entry. */}
@@ -48,7 +48,7 @@ export function NoSurprises({ cta }: { cta: React.ReactNode }) {
                 style={{ transitionDelay: `${i * 140}ms` }}
               />
               <div
-                className={`grid gap-3 py-8 lg:grid-cols-[96px_minmax(0,1fr)_minmax(0,460px)] lg:items-baseline lg:gap-10 lg:py-10 ${anim} ${on ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"}`}
+                className={`grid gap-3 py-7 lg:grid-cols-[96px_minmax(0,1fr)_minmax(0,460px)] lg:items-baseline lg:gap-10 lg:py-8 ${anim} ${on ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"}`}
                 style={{ transitionDelay: `${i * 140}ms` }}
               >
                 <span aria-hidden className="font-serif text-[30px] leading-none text-[#fff259]/80 transition-colors duration-300 group-hover:text-[#fff259] lg:text-[40px]">
