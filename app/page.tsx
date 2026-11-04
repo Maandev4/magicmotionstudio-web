@@ -8,7 +8,7 @@ import {
   WorkShowcase,
   type ShowcaseItem,
 } from "@/components/home/WorkShowcase";
-import { Hero, type HeroVariant } from "@/components/home/Hero";
+import { Hero } from "@/components/home/Hero";
 import { ProofBand } from "@/components/home/ProofBand";
 import { ReelSelector, type ReelService } from "@/components/home/ReelSelector";
 import { WhyBento } from "@/components/home/WhyBento";
@@ -24,9 +24,6 @@ export const dynamic = "force-static";
 export function generateMetadata() {
   return toMetadata(getHome().doc);
 }
-
-// Hero variant for the owner's comparison: "stage" (A, dark cinematic) or "paper" (B, flat ivory).
-const HERO_VARIANT: HeroVariant = "paper";
 
 // Reel Selector media: the most commercial approved clip per service, captioned with the real project.
 const CLIP: Record<string, { clip: string; caption: string; tone: string }> = {
@@ -186,9 +183,9 @@ export default function Home() {
   return (
     <>
       {/* 1. Hero (opening shot) */}
-      <Hero variant={HERO_VARIANT} />
+      <Hero reel={h.work.reel} reelTitle={h.work.reelTitle} />
 
-      {/* 2. Proof Band (stage) */}
+      {/* 2. Proof Band (paper: the stage hero above is already dark) */}
       <ProofBand eyebrow="Trusted by startups, product teams and educators across the US" />
 
       {/* 4. Work: featured case + grid; one CTA + See all work underneath */}

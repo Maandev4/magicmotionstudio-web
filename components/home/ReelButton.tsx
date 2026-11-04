@@ -8,10 +8,14 @@ export function ReelButton({
   embed,
   title,
   label,
+  className = "inline-flex min-h-12 items-center rounded-full border border-line-3 bg-paper px-6 font-medium hover:border-ink",
+  children,
 }: {
   embed: string;
   title: string;
   label: string;
+  className?: string;
+  children?: React.ReactNode; // custom visual (e.g. an icon-only play control); label then becomes the accessible name
 }) {
   const [open, setOpen] = useState(false);
   const close = useRef<HTMLButtonElement>(null);
@@ -43,9 +47,10 @@ export function ReelButton({
           track("video_play", { label: "studio_reel", location: "hero" });
           setOpen(true);
         }}
-        className="inline-flex min-h-12 items-center rounded-full border border-line-3 bg-paper px-6 font-medium hover:border-ink"
+        className={className}
+        aria-label={children ? label : undefined}
       >
-        ▶ {label}
+        {children ?? <>▶ {label}</>}
       </button>
       {open && (
         <div
