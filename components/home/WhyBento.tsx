@@ -147,7 +147,7 @@ export function WhyBento({ heading }: { heading: React.ReactNode }) {
               loading="lazy"
               className={`absolute inset-0 size-full object-cover transition-opacity duration-700 ${finalShown ? "opacity-100" : "opacity-0"}`}
             />
-            <span className="absolute left-3 top-3 rounded-full bg-paper/95 px-3 py-1 text-xs font-semibold tabular-nums">
+            <span className="absolute left-3 top-3 rounded-full bg-paper/95 px-3 py-1 text-[13px] font-semibold tabular-nums">
               SC005 · {finalShown ? "Final" : "Animatic"}
             </span>
           </div>
@@ -168,16 +168,16 @@ export function WhyBento({ heading }: { heading: React.ReactNode }) {
           <p className="mt-1 text-[15px] text-muted">
             Source files, rigs and stems. No licensing fees.
           </p>
-          <ul className="group relative mt-6 h-20">
+          {/* Chips fan out in a wrapping row (never stacked on top of each other, readable at any width). */}
+          <ul className="mt-6 flex flex-wrap gap-2">
             {["MP4", "PRJ", "PSD", "WAV", "Rigs"].map((f, i) => (
               <li
                 key={f}
-                className="absolute top-2 rounded-xl border border-line-2 bg-paper px-3 py-2 text-sm font-semibold shadow-[0_6px_16px_rgb(18_18_20/0.08)] transition-transform duration-700 ease-[var(--ease-out)]"
+                className="rounded-xl border border-line-2 bg-paper px-3 py-2 text-sm font-semibold shadow-[0_6px_16px_rgb(18_18_20/0.08)] transition duration-700 ease-[var(--ease-out)] motion-reduce:transition-none"
                 style={{
-                  left: `${go ? i * 19 : 30}%`,
-                  transform: `rotate(${go ? (i - 2) * 6 : 0}deg)`,
+                  opacity: go ? 1 : 0,
+                  transform: `translateY(${go ? 0 : 8}px) rotate(${go ? (i - 2) * 3 : 0}deg)`,
                   transitionDelay: `${i * 60}ms`,
-                  transitionProperty: "left, transform",
                 }}
               >
                 {f}
@@ -194,7 +194,7 @@ export function WhyBento({ heading }: { heading: React.ReactNode }) {
               style={{ width: go ? "100%" : "0%" }}
             />
           </div>
-          <ol className="mt-2 flex justify-between text-xs text-faint">
+          <ol className="mt-2 flex justify-between text-[13px] text-muted">
             {["Week 1", "Week 2", "Week 3", "Week 4"].map((w) => (
               <li key={w}>{w}</li>
             ))}
@@ -285,7 +285,7 @@ export function WhyBento({ heading }: { heading: React.ReactNode }) {
                     />
                   )}
                 </div>
-                <figcaption className="mt-1.5 text-xs text-faint">
+                <figcaption className="mt-1.5 text-[13px] text-muted">
                   {v.label}
                 </figcaption>
               </figure>
@@ -319,7 +319,7 @@ export function WhyBento({ heading }: { heading: React.ReactNode }) {
                 </span>
               )}
             </dt>
-            <dd className="mt-1.5 text-sm text-faint">{s.label}</dd>
+            <dd className="mt-1.5 text-sm text-muted">{s.label}</dd>
           </div>
         ))}
       </dl>

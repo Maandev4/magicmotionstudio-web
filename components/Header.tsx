@@ -31,7 +31,7 @@ export function Header() {
             compact ? "w-auto" : "w-full max-w-[1100px] md:w-auto"
           }`}
         >
-          <Link href="/" aria-label="Magic Motion Studio home" className="mr-2 shrink-0">
+          <Link href="/" aria-label="Magic Motion Studio home" className="mr-2 inline-flex min-h-11 shrink-0 items-center">
             <Image src="/brand/logo-ink.png" alt="Magic Motion Studio" width={104} height={26} priority className="h-[26px] w-auto" />
           </Link>
           <ul className={`items-center overflow-hidden transition-all duration-300 ${compact ? "hidden" : "hidden md:flex"}`}>
@@ -46,7 +46,7 @@ export function Header() {
                     <ul className="absolute left-0 top-full mt-2 w-56 rounded-2xl border border-line-2 bg-paper p-2 shadow-[0_20px_50px_rgb(18_18_20/0.1)]">
                       {item.children.map((c) => (
                         <li key={c.href}>
-                          <Link href={c.href} className="block rounded-xl px-3 py-2.5 text-sm hover:bg-panel">
+                          <Link href={c.href} className="block rounded-xl px-3 py-3 text-sm hover:bg-panel">
                             {c.label}
                           </Link>
                         </li>

@@ -30,7 +30,7 @@ function Row({
         <Link
           href={s.href}
           tabIndex={hidden ? -1 : undefined}
-          className={`px-6 text-[clamp(34px,4.6vw,68px)] leading-none tracking-[-0.03em] text-ink hover:text-pink-ink ${i % 2 ? "font-serif italic" : "font-sans font-semibold"}`}
+          className={`inline-flex min-h-11 items-center px-6 text-[clamp(34px,4.6vw,68px)] leading-none tracking-[-0.03em] text-ink hover:text-pink-ink ${i % 2 ? "font-serif italic" : "font-sans font-semibold"}`}
         >
           {s.label}
         </Link>

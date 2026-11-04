@@ -25,6 +25,7 @@ import { RevealHeading } from "@/components/RevealHeading";
 import { allWork } from "@/lib/work";
 import { QuotePanel } from "@/components/QuotePanel";
 import { StickyCta } from "@/components/StickyCta";
+import { PrimaryCta, SecondaryCta, TextLink } from "@/components/Button";
 import { stripHeldClaims } from "@/lib/render";
 
 export const dynamic = "force-static";
@@ -114,7 +115,7 @@ function TileView({ t, eager }: { t: Tile; eager: boolean }) {
         <span className="text-[24px] font-semibold leading-none tracking-[-0.03em] sm:text-[40px]">
           {t.big}
         </span>
-        <span className="mt-2 text-xs sm:text-sm">{t.label}</span>
+        <span className="mt-2 text-[13px] sm:text-sm">{t.label}</span>
       </div>
     );
   if (t.kind === "video")
@@ -317,18 +318,8 @@ export default function Home() {
             {copy.hero.sub}
           </p>
           <div className="flex flex-wrap gap-3">
-            <a
-              href="#book"
-              className="inline-flex min-h-12 items-center rounded-full bg-yellow px-6 font-semibold text-ink hover:brightness-95"
-            >
-              {copy.hero.primary}
-            </a>
-            <a
-              href={site.calendly}
-              className="inline-flex min-h-12 items-center rounded-full border border-line-3 bg-paper px-6 font-medium hover:border-ink"
-            >
-              Book a call
-            </a>
+            <PrimaryCta>{copy.hero.primary}</PrimaryCta>
+            <SecondaryCta />
           </div>
           <p className="text-sm text-muted">
             <span aria-hidden className="text-star">
@@ -381,18 +372,8 @@ export default function Home() {
         }
         footer={
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
-            <a
-              href="#book"
-              className="inline-flex min-h-12 items-center rounded-full bg-ink px-6 py-3 text-center font-semibold leading-snug text-paper hover:bg-ink-2"
-            >
-              Want results like these? Get a price in 24h
-            </a>
-            <Link
-              href="/animation-portfolio/"
-              className="inline-flex min-h-12 items-center font-semibold underline-offset-4 hover:underline"
-            >
-              See all work →
-            </Link>
+            <PrimaryCta />
+            <TextLink href="/animation-portfolio/">See all work</TextLink>
           </div>
         }
       />
@@ -497,12 +478,10 @@ export default function Home() {
           </>
         }
         cta={
-          <a
-            href="#book"
-            className="inline-flex min-h-12 items-center rounded-full bg-ink px-6 font-semibold text-paper hover:bg-ink-2"
-          >
-            Start your film
-          </a>
+          <div className="flex flex-wrap gap-3">
+            <PrimaryCta />
+            <SecondaryCta />
+          </div>
         }
       />
 
@@ -601,9 +580,9 @@ export default function Home() {
           {faq.map((f) => (
             <details
               key={f.q}
-              className="group rounded-2xl border border-line bg-panel px-6 py-5"
+              className="group rounded-2xl border border-line bg-panel"
             >
-              <summary className="flex cursor-pointer list-none justify-between gap-5 text-lg font-medium [&::-webkit-details-marker]:hidden">
+              <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-5 px-6 py-5 text-lg font-medium [&::-webkit-details-marker]:hidden">
                 <h3>{f.q}</h3>
                 <span
                   aria-hidden
@@ -613,7 +592,7 @@ export default function Home() {
                 </span>
               </summary>
               <div
-                className="prose-live mt-3.5 text-base leading-relaxed text-muted"
+                className="prose-live px-6 pb-5 text-base leading-relaxed text-muted"
                 dangerouslySetInnerHTML={{ __html: f.a }}
               />
             </details>
@@ -628,7 +607,7 @@ export default function Home() {
               <li key={b.href}>
                 <Link
                   href={b.href}
-                  className="font-medium underline-offset-4 hover:underline"
+                  className="inline-flex min-h-11 items-center font-medium underline-offset-4 hover:underline"
                 >
                   {b.title} →
                 </Link>
@@ -637,7 +616,7 @@ export default function Home() {
             <li>
               <Link
                 href={h.blog.all.href}
-                className="text-sm text-muted underline underline-offset-4"
+                className="inline-flex min-h-11 items-center text-sm text-muted underline underline-offset-4"
               >
                 {h.blog.all.label}
               </Link>

@@ -51,10 +51,22 @@ function Monitor({
   useEffect(() => {
     const v = video.current;
     if (!v) return;
-    if (step === 3 && playing) {
-      if (!v.src) v.src = v.dataset.src!;
-      v.play().catch(() => {});
-    } else v.pause();
+    const calm =
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
+    if (step !== 3 || !playing || calm) {
+      v.pause();
+      return;
+    }
+    // Load + play only while on screen (the stacked mobile view mounts every monitor at once).
+    const io = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) {
+        if (!v.src) v.src = v.dataset.src!;
+        v.play().catch(() => {});
+      } else v.pause();
+    }, { threshold: 0.25 });
+    io.observe(v);
+    return () => io.disconnect();
   }, [step, playing]);
   const layer = (i: number) =>
     `absolute inset-0 transition-opacity duration-700 ${step === i ? "opacity-100" : "opacity-0"}`;
@@ -153,7 +165,7 @@ function Monitor({
             aria-hidden
             className="relative size-full object-cover"
           />
-          <span className="absolute bottom-4 right-4 rounded-full bg-paper px-3 py-1.5 text-xs font-semibold">
+          <span className="absolute bottom-4 right-4 rounded-full bg-paper px-3 py-1.5 text-[13px] font-semibold">
             Final_cut_v1.mp4 ✓
           </span>
         </div>
