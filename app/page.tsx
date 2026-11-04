@@ -9,7 +9,6 @@ import {
   type ShowcaseItem,
 } from "@/components/home/WorkShowcase";
 import { Hero } from "@/components/home/Hero";
-import type { StripTile } from "@/components/home/Filmstrip";
 import { ProofBand } from "@/components/home/ProofBand";
 import { ReelSelector, type ReelService } from "@/components/home/ReelSelector";
 import { WhyBento } from "@/components/home/WhyBento";
@@ -25,24 +24,6 @@ export const dynamic = "force-static";
 export function generateMetadata() {
   return toMetadata(getHome().doc);
 }
-
-// Living Filmstrip (hero): still banners only, cut from our own masters (public/strip/*, AVIF + WebP, 1x/2x).
-// Commercial work first, then range; proof tiles carry verified figures only, 210K+ sits next to BitBrawl.
-// Order avoids two similar tiles side by side, including across the loop seam.
-const S = "/strip";
-const STRIP: StripTile[] = [
-  { kind: "work", name: "Bitzer AG", type: "2D explainer", href: "/bitzer-ag-animated-explainer-video/", img: `${S}/bitzer`, shape: "wide", tone: "#cfe3ee" },
-  { kind: "proof", tone: "lemon", big: "5.0", label: "\u2605\u2605\u2605\u2605\u2605 Google rating" },
-  { kind: "work", name: "Enter Tech", type: "Explainer series", href: "/educational-animation-series/", img: `${S}/entertech`, shape: "wide", tone: "#182848" },
-  { kind: "work", name: "BitBrawl", type: "Anime game trailer", href: "/bitbrawl/", img: `${S}/bitbrawl`, shape: "portrait", tone: "#c87850" },
-  { kind: "proof", tone: "grey", big: "210K+", label: "views on X for the BitBrawl launch" },
-  { kind: "work", name: "Larry N\u2019 Leonard", type: "Adult comedy pilot", href: "/larry-n-leonard-adult-animated-comedy-pilot/", img: `${S}/larry`, shape: "wide", tone: "#d8d8d8" },
-  { kind: "work", name: "Hyper", type: "Animated series", href: "/work/hyper-episode-2/", img: `${S}/hyper`, shape: "portrait", tone: "#0e2a33" },
-  { kind: "work", name: "Bee-Bot", type: "Educational 2D series", href: "/bee-bot-educational-animation/", img: `${S}/beebot`, shape: "wide", tone: "#58b8e8" },
-  { kind: "proof", tone: "lemon", big: "1,000+", label: "videos delivered" },
-  { kind: "work", name: "Sweden Rock Festival", type: "Noir action short", href: "/work/sweden-rock-festival/", img: `${S}/noir`, shape: "wide", tone: "#2a0a0a" },
-  { kind: "proof", tone: "grey", big: "3M+", label: "views across client videos" },
-];
 
 // Reel Selector media: the most commercial approved clip per service, captioned with the real project.
 const CLIP: Record<string, { clip: string; caption: string; tone: string }> = {
