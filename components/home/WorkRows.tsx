@@ -63,8 +63,8 @@ function Player({ row, active, onPlay }: { row: WorkRow; active: boolean; onPlay
   );
 }
 
-// Work (owner brief 2026-11-04): full-bleed ink section; heading pinned under the nav on desktop while the rows
-// scroll normally in one column (no stacking, no hijack). The row nearest the viewport centre is in focus; others
+// Work (owner brief 2026-11-04): full-bleed ink section; the heading scrolls with the section (not sticky) and the
+// rows scroll normally in one column (no stacking, no hijack). The row nearest the viewport centre is in focus; others
 // dim to 35% / scale .98 (desktop, motion allowed). Rows rise 24px once on first entry. Mobile: plain flow.
 export function WorkRows({ rows, heading, footer }: { rows: WorkRow[]; heading: React.ReactNode; footer: React.ReactNode }) {
   const [playing, setPlaying] = useState(-1);
