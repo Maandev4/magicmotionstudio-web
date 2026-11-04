@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import data from "@/content/clients.json";
 
-// Proof Band (owner brief 2026-11-04): full-bleed lemon #FFF259, ink #0D0D1E only, hard edge under the hero.
+// Proof Band (owner brief 2026-11-04; background changed to white by owner): full-bleed white, ink #0D0D1E only, hard edge under the hero.
 // Verified figures only. Statement reveals word by word once; stats count up once; logo marquee drifts ~40px/s
 // (slower on phones), pauses on hover/focus. Reduced motion: no reveal, no count-up, no drift (static logo grid).
 const STATS = [
@@ -92,7 +92,7 @@ export function ProofBand({ eyebrow }: { eyebrow: string }) {
   const word = `inline-block transition-[opacity,transform] duration-700 ease-[var(--ease-out)] motion-reduce:!translate-y-0 motion-reduce:!opacity-100 motion-reduce:transition-none ${reveal ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"}`;
 
   return (
-    <section ref={box} aria-label="Proof" className="bg-[#fff259] text-ink">
+    <section ref={box} aria-label="Proof" className="bg-white text-ink">
       <div className="mx-auto max-w-[1200px] px-4 py-16 sm:px-8 lg:py-28">
         <p className="font-[family-name:var(--font-display)] text-[17px] font-bold">{eyebrow}</p>
         {/* Statement: DM Sans 900, one Pacifico accent (ink), word-by-word reveal once. */}
