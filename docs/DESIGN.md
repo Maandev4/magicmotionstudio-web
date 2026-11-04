@@ -1,6 +1,33 @@
 # Design system: Magic Motion Studio
 
-> **CURRENT DIRECTION v5: "The Screening Room" (owner-approved 2026-11-04). Overrides v4's light-only rule, the
+> **CURRENT DIRECTION v6: brand update (owner, 2026-11-04). Overrides v5's palette and type; v5 layout rules still apply.**
+>
+> **Colour** (`app/globals.css` `@theme`):
+> | Token | Value | Use / contrast |
+> |---|---|---|
+> | `paper` | `#FFFFFF` | all page backgrounds. No ivory/cream anywhere, no tinted hero/form panels |
+> | `panel` | `#F5F5F7` | quiet surfaces only (cards, form fields area) |
+> | `ink` = `stage` | `#0D0D1E` (live-site navy) | text; dark "stage" sections; footer. `stage-2` `#17172B` raised cards on stage |
+> | `on-stage` / `on-stage-muted` | `#F5F5F7` / `#A9A9BC` | 17.6:1 / 8.3:1 on stage |
+> | `pink` | `#FF3FAC` | Pacifico accent words. **Large display only on white (3.2:1)**; 6.0:1 on stage |
+> | `pink-ink` | `#C2127E` | any small pink text on white (5.7:1) |
+> | `yellow` | `#FFC42F` (live CTA gold) | primary CTA fill only (ink on yellow 12:1). **Never text on white (1.6:1)**; fine as text on stage (12:1) |
+> | glow | yellow→pink at ≤10% / 5% | stage sections only, very subtle. White panels are flat |
+>
+> **Type** (self-hosted via `next/font`, latin subset, `display: optional` + metric-adjusted fallbacks = no CLS):
+> - Headings: **DM Sans 900** (one variable file). h1 `clamp(40px, 5.4vw, 78px)`, tracking −0.025em; h2 `clamp(32px, 3.4vw, 47px)`, −0.04em; h3/h4 DM Sans 700.
+>   Set globally (unlayered CSS) so every template follows it.
+> - Accent: **Pacifico**, solid colour, never italic, no gradient; **one accent per heading**; own line-height (1.25) so descenders don't clip.
+>   The `font-serif` utility now maps to Pacifico. Long text is never set in Pacifico (quotes use DM Sans 700).
+> - Body + subheads: **Roboto** 400/500 (subhead 20–22px). Nav + buttons: DM Sans 700, sentence case.
+> - Removed: Hanken Grotesk, Newsreader.
+>
+> **Hero:** "Living Filmstrip": centred copy on white, then a full-bleed draggable work ribbon (400px tiles desktop, 18px gaps,
+> soft edge fade, develop zone at centre). Real storyboard stages only (BitBrawl SC017). No third-party IP.
+
+---
+
+> **SUPERSEDED v5 (layout rules still apply):: "The Screening Room" (owner-approved 2026-11-04). Overrides v4's light-only rule, the
 > 2026-11-02 "black only in the footer" decision, and everything below where they conflict.**
 > Paper-light sections for reading; dark cinematic "stage" sections for proof and work. Must not resemble Zelios
 > (no black + violet look, no purple gradients). Type unchanged: Hanken Grotesk 600 headings/body, Newsreader italic for accent words.

@@ -45,7 +45,7 @@ export function StickyCta() {
         onClick={() =>
           track("cta_click", { label: "book_call", location: "sticky_bar" })
         }
-        className="flex min-h-12 flex-1 items-center justify-center rounded-full border border-[rgb(245_239_230/0.28)] bg-ink font-semibold text-paper shadow-[0_10px_30px_rgb(18_18_20/0.18)]"
+        className="flex min-h-12 flex-1 items-center justify-center rounded-full border border-[rgb(245_245_247/0.28)] bg-ink font-semibold text-paper shadow-[0_10px_30px_rgb(18_18_20/0.18)]"
       >
         Book call
       </a>

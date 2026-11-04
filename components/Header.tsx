@@ -82,7 +82,7 @@ export function Header() {
                         </Link>
                       </li>
                     ) : (
-                      <li key={i.label} className="px-3 pt-3 text-xs font-medium uppercase tracking-wider text-faint">
+                      <li key={i.label} className="px-3 pt-3 text-[13px] font-semibold text-muted">
                         {i.label}
                       </li>
                     ),

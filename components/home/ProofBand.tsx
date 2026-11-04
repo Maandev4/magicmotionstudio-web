@@ -53,14 +53,14 @@ export function ProofBand({ eyebrow }: { eyebrow: string }) {
       <div className="mx-auto max-w-[1200px] px-4 py-20 sm:px-8 lg:py-28">
         <p className="text-sm text-on-stage-muted">{eyebrow}</p>
         <div className="mt-6 grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:items-end lg:gap-16">
-          <p className="text-[clamp(40px,5vw,72px)] font-semibold leading-[1.02] tracking-[-0.04em]">
+          <p className="font-[family-name:var(--font-display)] text-[clamp(40px,4.6vw,64px)] font-black leading-[1.04] tracking-[-0.04em]">
             Every frame made to <span className="font-serif font-normal italic text-pink">earn attention.</span>
           </p>
           <dl className="grid grid-cols-2 border-l border-t hair">
             {STATS.map((s) => (
               <div key={s.label} className="flex flex-col-reverse border-b border-r hair p-5 sm:p-7">
                 <dt className="mt-3 text-sm text-on-stage-muted">{s.label}</dt>
-                <dd className="text-[clamp(36px,4vw,56px)] font-semibold leading-none tracking-[-0.04em] tabular-nums">
+                <dd className="font-[family-name:var(--font-display)] text-[clamp(36px,4vw,56px)] font-black leading-none tracking-[-0.04em] tabular-nums">
                   <Count value={s.value} run={run} />
                 </dd>
               </div>

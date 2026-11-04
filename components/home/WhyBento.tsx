@@ -227,7 +227,7 @@ export function WhyBento({ heading }: { heading: React.ReactNode }) {
 
         <Tile className="lg:col-span-2" glow>
           <TileTitle>Scripts built for one action</TileTitle>
-          <p className="mt-4 min-h-[3.2em] font-serif text-[22px] italic leading-snug">
+          <p className="mt-4 min-h-[3.2em] text-[21px] font-medium leading-snug">
             <span className="sr-only">{full}</span>
             <span aria-hidden>
               {lead.slice(0, Math.min(shown, lead.length))}

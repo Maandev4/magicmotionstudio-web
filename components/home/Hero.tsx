@@ -28,7 +28,7 @@ export function Hero({ tiles, reel, reelTitle }: { tiles: StripTile[]; reel?: st
             </svg>
           </span>
         </h1>
-        <p className="mt-6 max-w-[640px] text-lg leading-relaxed text-muted">{copy.hero.sub}</p>
+        <p className="mt-6 max-w-[640px] text-[20px] leading-relaxed text-muted lg:text-[22px]">{copy.hero.sub}</p>
         <div className="mt-8 flex w-full flex-col items-center gap-3 sm:w-auto sm:flex-row sm:gap-6">
           <PrimaryCta className="w-full sm:w-auto">{copy.hero.primary}</PrimaryCta>
           {reel && (

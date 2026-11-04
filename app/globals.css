@@ -1,33 +1,34 @@
 @import "tailwindcss";
 
-/* Design tokens: docs/DESIGN.md v5 "The Screening Room" (paper for reading, stage for proof + work). */
+/* Design tokens: docs/DESIGN.md v6 (brand update 2026-11-04): white paper, navy stage, live-site type. */
 @theme {
-  --color-paper: #f6f1e8;
-  --color-panel: #fbf8f3;
-  --color-panel-2: #efe8dc;
-  --color-line: #e6dfd3;
-  --color-line-2: #ddd5c8;
-  --color-line-3: #c9bfb0;
+  --color-paper: #ffffff;
+  --color-panel: #f5f5f7; /* quiet surfaces only (cards) */
+  --color-panel-2: #ececf0;
+  --color-line: #e8e8ee;
+  --color-line-2: #dcdce4;
+  --color-line-3: #c4c4cf;
   /* Stage (dark cinematic sections). Text tokens pass AA on stage and stage-2. */
-  --color-stage: #120d18;
-  --color-stage-2: #1c1524;
-  --color-on-stage: #f5efe6;
-  --color-on-stage-muted: #a99fb0;
-  --color-amber: #ffb547;
-  --color-rose: #e8246f;
-  --color-ink: #121214;
+  --color-stage: #0d0d1e; /* = ink, live-site navy */
+  --color-stage-2: #17172b;
+  --color-on-stage: #f5f5f7;
+  --color-on-stage-muted: #a9a9bc; /* 8.3:1 on stage, 7.6:1 on stage-2 */
+  --color-amber: #ffc42f; /* stage highlights = brand yellow (12:1 on navy) */
+  --color-rose: #ff3fac;
+  --color-ink: #0d0d1e;
   --color-ink-2: #3a3840;
   --color-muted: #55535b;
   --color-faint: #6b6872;
-  --color-yellow: #ffc531;
-  --color-yellow-tint: #fff6db;
-  --color-pink: #e8246f; /* accent words on paper (3.8:1, large text only) */
-  --color-pink-ink: #c8155f; /* small pink text + pink tiles (5.0:1 on paper) */
-  --color-pink-tint: #fff0f6;
+  --color-yellow: #ffc42f; /* live CTA gold: fill only, never text on white (1.6:1) */
+  --color-yellow-tint: #f5f5f7;
+  --color-pink: #ff3fac; /* accent words: large display only on white (3.2:1); 6.0:1 on stage */
+  --color-pink-ink: #c2127e; /* small pink text + pink tiles (5.7:1 on white) */
+  --color-pink-tint: #fff0f8;
   --color-star: #e8a600;
 
-  --font-sans: var(--font-hanken), system-ui, sans-serif;
-  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-sans: var(--font-roboto), system-ui, sans-serif;
+  --font-display: var(--font-dm), system-ui, sans-serif;
+  --font-serif: var(--font-pacifico), cursive; /* accent script (class name kept for reuse) */
 
   --radius-card: 20px;
   --radius-panel: 28px;
@@ -63,34 +64,26 @@
 
 @layer components {
   /* Signature yellow→pink glow rising from the bottom of a panel. */
-  .glow {
-    background:
-      radial-gradient(110% 75% at 15% 115%, rgb(255 181 71 / 0.42) 0%, rgb(232 36 111 / 0.16) 40%, rgb(255 255 255 / 0) 72%),
-      var(--color-panel);
-  }
-  .glow-center {
-    background:
-      radial-gradient(80% 70% at 50% 120%, rgb(255 181 71 / 0.5) 0%, rgb(232 36 111 / 0.2) 42%, rgb(255 255 255 / 0) 78%),
-      var(--color-panel);
-  }
+  /* v6: no tinted panels on white (the old warm glow read as cream). Plain quiet surface. */
+  .glow { background: var(--color-panel); }
+  .glow-center { background: var(--color-panel); }
   /* v5 stage: full-bleed dark section. No shadows on stage; hairlines + light only. */
   .stage {
-    --color-pink: #ff3d8b; /* brighter brand pink on stage (5.7:1) */
     background: var(--color-stage);
     color: var(--color-on-stage);
-    --hair: rgb(245 239 230 / 0.12);
+    --hair: rgb(245 245 247 / 0.12);
   }
   /* One soft amber→pink light per stage section (at most once). Position via --gx/--gy. */
   .stage-glow {
     background:
-      radial-gradient(60% 55% at var(--gx, 85%) var(--gy, 0%), rgb(255 181 71 / 0.16) 0%, rgb(232 36 111 / 0.09) 45%, rgb(18 13 24 / 0) 75%),
+      radial-gradient(60% 55% at var(--gx, 85%) var(--gy, 0%), rgb(255 196 47 / 0.10) 0%, rgb(255 63 172 / 0.05) 45%, rgb(13 13 30 / 0) 75%),
       var(--color-stage);
   }
   .stage :focus-visible { outline-color: var(--color-amber); }
   /* Paper→stage edge: no blur or gradient. The stage panel rises over the paper with large rounded top corners. */
   .stage-in { border-radius: 28px 28px 0 0; }
   @media (min-width: 1024px) { .stage-in { border-radius: 48px 48px 0 0; } }
-  .hair { border-color: var(--hair, rgb(245 239 230 / 0.12)); }
+  .hair { border-color: var(--hair, rgb(245 245 247 / 0.12)); }
   .smallcaps { font-variant-caps: all-small-caps; letter-spacing: 0.14em; }
   /* Animated underline for inline links on stage. */
   .uline { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size 600ms var(--ease-out); }
@@ -181,9 +174,22 @@
 @keyframes wordin { from { opacity: 0.25; } to { opacity: 1; } }
 
 /* Home: the booking stage runs straight into the footer (one continuous stage). */
-body:has(#book.stage) footer { margin-top: 0; border-top: 1px solid rgb(245 239 230 / 0.12); }
+body:has(#book.stage) footer { margin-top: 0; border-top: 1px solid rgb(245 245 247 / 0.12); }
 
 /* Hero: hand-drawn underline draws on once. */
 .draw-on { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw-on 900ms var(--ease-out) 350ms forwards; }
 @keyframes draw-on { to { stroke-dashoffset: 0; } }
 @media (prefers-reduced-motion: reduce) { .draw-on { animation: none; stroke-dashoffset: 0; } }
+
+/* v6 type system (unlayered on purpose so it wins over per-component utility weights/sizes). */
+h1, h2, h3, h4 { font-family: var(--font-display); }
+h1, h2 { font-weight: 900; }
+h3, h4 { font-weight: 700; }
+main h1 { font-size: clamp(40px, 5.4vw, 78px); letter-spacing: -0.025em; line-height: 1.04; }
+main h2 { font-size: clamp(32px, 3.4vw, 47px); letter-spacing: -0.04em; line-height: 1.08; }
+footer h2 { font-weight: 700; }
+/* Pacifico accent: solid colour, never italic/synthesised, own line-height so descenders never clip. */
+.font-serif { font-style: normal !important; font-weight: 400 !important; letter-spacing: 0 !important; line-height: 1.25; }
+h1 .font-serif, h2 .font-serif { padding-bottom: 0.06em; }
+/* Nav + buttons: DM Sans 700, sentence case. */
+header a, header summary, a.rounded-full, button.rounded-full, .btn { font-family: var(--font-display); font-weight: 700; }

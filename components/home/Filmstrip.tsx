@@ -12,7 +12,7 @@ export type StripWork = {
   still: string; // poster webp (full); "-sm" variant is used on small tiles/screens when present
   stillSm?: string;
   board?: string; // REAL storyboard frame aligned to the shot (only where one exists)
-  ratio: "wide" | "std"; // 16:9 or 4:3
+  ratio: "wide" | "std" | "portrait"; // 16:9, 4:3 or 4:5
   tone: string; // poster colour fallback
 };
 export type StripProof = { kind: "proof"; tone: "ink" | "ivory"; big: string; label: string; quote?: boolean };
@@ -93,18 +93,54 @@ export function Filmstrip({ tiles }: { tiles: StripTile[] }) {
     const box = root.current;
     if (!el || !box) return;
     let x = shift.current; // resume where it stopped (hover/pause re-runs this effect)
+    // Drag / swipe with momentum (pointer events; touch keeps vertical page scroll via touch-action: pan-y).
+    let dragging = false;
+    let lastX = 0;
+    let lastT = 0;
+    let vel = 0; // px per ms
+    let moved = 0;
+    const down = (e: PointerEvent) => {
+      dragging = true;
+      moved = 0;
+      vel = 0;
+      lastX = e.clientX;
+      lastT = performance.now();
+    };
+    const move = (e: PointerEvent) => {
+      if (!dragging) return;
+      const now = performance.now();
+      const dx = e.clientX - lastX;
+      if (Math.abs(dx) > 0 && moved < 6 && Math.abs(moved + dx) >= 6) el.setPointerCapture?.(e.pointerId);
+      moved += Math.abs(dx);
+      x += dx;
+      vel = dx / Math.max(1, now - lastT);
+      lastX = e.clientX;
+      lastT = now;
+    };
+    const up = () => (dragging = false);
+    // A drag must not also follow the tile link.
+    const click = (e: MouseEvent) => moved > 6 && (e.preventDefault(), e.stopPropagation());
+    el.addEventListener("pointerdown", down);
+    el.addEventListener("pointermove", move);
+    el.addEventListener("pointerup", up);
+    el.addEventListener("pointercancel", up);
+    el.addEventListener("click", click, true);
     let last = 0;
     let raf = 0;
     let visible = true;
     let lastDev = 0;
-    const speed = 28; // px per second: slow
+    const speed = 30; // px per second: slow
     const frame = (t: number) => {
       const dt = last ? Math.min(64, t - last) : 16;
       last = t;
-      if (!paused && !hold && visible && !document.hidden) {
+      if (visible && !document.hidden) {
         const half = el.scrollWidth / 2;
-        x -= (speed * dt) / 1000;
+        if (!dragging && Math.abs(vel) > 0.01) {
+          x += vel * dt; // momentum after a fling
+          vel *= Math.pow(0.94, dt / 16);
+        } else if (!dragging && !paused && !hold) x -= (speed * dt) / 1000;
         if (-x >= half) x += half;
+        if (x > 0) x -= half;
         el.style.transform = `translate3d(${x}px,0,0)`;
         shift.current = x;
       }
@@ -125,6 +161,11 @@ export function Filmstrip({ tiles }: { tiles: StripTile[] }) {
       cancelAnimationFrame(raf);
       window.removeEventListener("load", go);
       io.disconnect();
+      el.removeEventListener("pointerdown", down);
+      el.removeEventListener("pointermove", move);
+      el.removeEventListener("pointerup", up);
+      el.removeEventListener("pointercancel", up);
+      el.removeEventListener("click", click, true);
     };
   }, [drift, paused, hold, develop]);
 
@@ -190,19 +231,25 @@ export function Filmstrip({ tiles }: { tiles: StripTile[] }) {
       onFocusCapture={() => setHold(true)}
       onBlurCapture={() => setHold(false)}
     >
-      <div className={drift ? "overflow-hidden" : "snap-x snap-mandatory overflow-x-auto overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"}>
+      <div className={drift ? "overflow-hidden md:[mask-image:linear-gradient(90deg,transparent,#000_7%,#000_93%,transparent)]" : "snap-x snap-mandatory overflow-x-auto overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"}>
         <div
           ref={track}
           role={drift ? undefined : "list"}
           aria-label={drift ? undefined : "Recent work"}
-          className="flex w-max gap-4 px-[9vw] will-change-transform md:px-8"
+          className="flex w-max touch-pan-y gap-[18px] px-[9vw] will-change-transform select-none md:px-8"
         >
           {list.map((t, i) => {
             const clone = i >= n;
             const on = i === active;
             // Sizing is CSS-only by breakpoint (never by JS mode), so hydration can't change the strip height (CLS 0).
-            const common = `relative shrink-0 snap-center overflow-hidden rounded-[24px] aspect-video w-[82vw] max-w-[520px] md:aspect-auto md:max-w-none md:h-[300px] lg:h-[340px] ${
-              t.kind === "proof" ? "md:w-[240px] lg:w-[260px]" : t.ratio === "wide" ? "md:w-[533px] lg:w-[604px]" : "md:w-[400px] lg:w-[453px]"
+            const common = `relative shrink-0 snap-center overflow-hidden rounded-[24px] aspect-video w-[82vw] max-w-[520px] md:aspect-auto md:max-w-none md:h-[340px] lg:h-[400px] ${
+              t.kind === "proof"
+                ? "md:w-[320px] lg:w-[380px]"
+                : t.ratio === "wide"
+                  ? "md:w-[604px] lg:w-[711px]"
+                  : t.ratio === "portrait"
+                    ? "md:w-[272px] lg:w-[320px]"
+                    : "md:w-[453px] lg:w-[533px]"
             }`;
             const props = {
               ref: (el: HTMLElement | null) => {
@@ -213,13 +260,18 @@ export function Filmstrip({ tiles }: { tiles: StripTile[] }) {
             };
             if (t.kind === "proof")
               return (
-                <div key={i} {...props} role={drift ? undefined : "listitem"} className={`${common} flex flex-col justify-end p-6 ${t.tone === "ink" ? "bg-ink text-paper" : "border border-line-2 bg-panel text-ink"}`}>
+                <div key={i} {...props} role={drift ? undefined : "listitem"} className={`${common} flex flex-col justify-between p-7 ${t.tone === "ink" ? "bg-ink text-paper" : "border border-line-2 bg-panel text-ink"}`}>
+                  <p className={`text-[15px] font-medium ${t.tone === "ink" ? "text-on-stage-muted" : "text-muted"}`}>
+                    {t.quote ? "Client review" : t.label}
+                  </p>
                   {t.quote ? (
-                    <p className="font-serif text-[22px] italic leading-snug">{t.big}</p>
+                    <div>
+                      <p className="text-[19px] font-medium leading-snug lg:text-[22px]">{t.big}</p>
+                      <p className="mt-3 text-sm text-muted">{t.label}</p>
+                    </div>
                   ) : (
-                    <p className="text-[56px] font-semibold leading-none tracking-[-0.04em]">{t.big}</p>
+                    <p className="font-[family-name:var(--font-display)] text-[72px] font-black leading-none tracking-[-0.04em] lg:text-[104px]">{t.big}</p>
                   )}
-                  <p className={`mt-3 text-sm ${t.tone === "ink" ? "text-on-stage-muted" : "text-muted"}`}>{t.label}</p>
                 </div>
               );
             const showBoard = !!t.board && !on;
@@ -239,7 +291,7 @@ export function Filmstrip({ tiles }: { tiles: StripTile[] }) {
                         alt=""
                         loading="lazy"
                         decoding="async"
-                        className={`absolute inset-0 size-full object-cover transition-[filter,opacity] duration-700 ease-[var(--ease-out)] motion-reduce:transition-none ${on || stillsOnly && !drift ? "" : "[filter:saturate(.15)_brightness(1.02)]"} ${showBoard ? "opacity-0" : "opacity-100"}`}
+                        className={`absolute inset-0 size-full object-cover transition-[filter,opacity] duration-700 ease-[var(--ease-out)] motion-reduce:transition-none ${on || stillsOnly && !drift ? "" : "[filter:saturate(.8)]"} ${showBoard ? "opacity-0" : "opacity-100"}`}
                       />
                       {t.board && (
                         // Real storyboard frame for this exact shot (BitBrawl SC017). Fades to the final as it develops.
