@@ -17,18 +17,18 @@
       "og:site_name": "Magic Motion Studio",
       "article:section": "Explainer",
       "og:updated_time": "2026-10-25T11:03:08+00:00",
-      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/07/Explainer-Video-Cost-USA-2026-1024x732.jpg",
-      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/07/Explainer-Video-Cost-USA-2026-1024x732.jpg",
-      "og:image:width": "1024",
-      "og:image:height": "732",
-      "og:image:alt": "how much does an explainer video cost",
-      "og:image:type": "image/jpeg",
+      "og:image": "https://magicmotionstudio.com/blog/explainer-video-pricing.webp",
+      "og:image:secure_url": "https://magicmotionstudio.com/blog/explainer-video-pricing.webp",
+      "og:image:width": "1600",
+      "og:image:height": "900",
+      "og:image:alt": "Price tag reading $3k to $10k above a slider with that price range highlighted",
+      "og:image:type": "image/webp",
       "article:published_time": "2026-07-16T11:26:48+00:00",
       "article:modified_time": "2026-10-25T11:03:08+00:00",
       "twitter:card": "summary_large_image",
       "twitter:title": "How Much Does an Explainer Video Cost in 2026? Honest Breakdown",
       "twitter:description": "How Much Does an Explainer Video Cost in 2026? We analyzed 100+ real studio quotes. Explainer video production costs $500 to $25k in 2026. Full breakdown.",
-      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/07/Explainer-Video-Cost-USA-2026-1024x732.jpg",
+      "twitter:image": "https://magicmotionstudio.com/blog/explainer-video-pricing.webp",
       "twitter:label1": "Written by",
       "twitter:data1": "magicmotionstudio.com",
       "twitter:label2": "Time to read",
@@ -67,11 +67,12 @@
         },
         {
           "@type": "ImageObject",
-          "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/07/Explainer-Video-Cost-USA-2026.jpg",
-          "url": "https://magicmotionstudio.com/wp-content/uploads/2026/07/Explainer-Video-Cost-USA-2026.jpg",
-          "width": "200",
-          "height": "200",
-          "inLanguage": "en-US"
+          "@id": "https://magicmotionstudio.com/blog/explainer-video-pricing.webp",
+          "url": "https://magicmotionstudio.com/blog/explainer-video-pricing.webp",
+          "width": "1600",
+          "height": "900",
+          "inLanguage": "en-US",
+          "caption": "Price tag reading $3k to $10k above a slider with that price range highlighted"
         },
         {
           "@type": "WebPage",
@@ -84,7 +85,7 @@
             "@id": "https://magicmotionstudio.com/#website"
           },
           "primaryImageOfPage": {
-            "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/07/Explainer-Video-Cost-USA-2026.jpg"
+            "@id": "https://magicmotionstudio.com/blog/explainer-video-pricing.webp"
           },
           "inLanguage": "en-US"
         },
@@ -128,7 +129,7 @@
             "@id": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/#webpage"
           },
           "image": {
-            "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/07/Explainer-Video-Cost-USA-2026.jpg"
+            "@id": "https://magicmotionstudio.com/blog/explainer-video-pricing.webp"
           },
           "inLanguage": "en-US",
           "mainEntityOfPage": {
@@ -482,7 +483,7 @@
     "uncategorized"
   ],
   "featuredImage": {
-    "src": "/wp-content/uploads/2026/07/Explainer-Video-Cost-USA-2026-1024x732.jpg",
-    "alt": "how much does an explainer video cost"
+    "src": "/blog/explainer-video-pricing.webp",
+    "alt": "Price tag reading $3k to $10k above a slider with that price range highlighted"
   }
 }

@@ -77,3 +77,6 @@ Every rewrite: before/after title, H1, meta. Status: DRAFT (owner reviewing) · 
 | Work rows | 8 projects | Bitzer AG, INCO Academy, BitBrawl, Larry N' Leonard; rest on /animation-portfolio/ |
 | Form stat / Calendly list | "1 day" / "Reply in 24h (US business days)" | "1 business day" / "Reply within 1 business day" |
 | Hero | No price line | "Explainers from $___" (PLACEHOLDER: owner to supply number before launch) |
+
+## Blog images · 2026-11-09 · owner brief
+Featured image, og:image and twitter:image changed to new illustrations in /blog/ on /how-long-should-an-explainer-video-be/, /how-to-write-an-explainer-video-script/ and /how-much-does-an-explainer-video-really-cost-in-2026/. Needs a seo:parity allow-list entry (head parity).

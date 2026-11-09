@@ -79,9 +79,6 @@ export function BlogFeature({ hrefs, allHref }: { hrefs: string[]; allHref: stri
                   ) : (
                     <Placeholder index={i} />
                   )}
-                  <span className="absolute left-2.5 top-2.5 rounded bg-ink/85 px-2 py-1 font-mono text-[11px] tracking-[0.06em] text-white">
-                    FRAME {String(i + 1).padStart(2, "0")}
-                  </span>
                 </span>
                 <span className="flex flex-1 flex-col px-2 pb-2 pt-4">
                   {CHIP[d.path] && (

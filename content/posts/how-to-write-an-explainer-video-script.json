@@ -17,18 +17,18 @@
       "og:site_name": "Magic Motion Studio",
       "article:section": "Explainer",
       "og:updated_time": "2026-10-25T11:03:18+00:00",
-      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
-      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
-      "og:image:width": "1152",
-      "og:image:height": "576",
-      "og:image:alt": "explainer video script",
-      "og:image:type": "image/png",
+      "og:image": "https://magicmotionstudio.com/blog/explainer-video-script.webp",
+      "og:image:secure_url": "https://magicmotionstudio.com/blog/explainer-video-script.webp",
+      "og:image:width": "1600",
+      "og:image:height": "900",
+      "og:image:alt": "Explainer video script page with highlighted lines and a pen, next to a storyboard sketch of the scenes",
+      "og:image:type": "image/webp",
       "article:published_time": "2026-05-01T16:39:54+00:00",
       "article:modified_time": "2026-10-25T11:03:18+00:00",
       "twitter:card": "summary_large_image",
       "twitter:title": "How to Write an Explainer Video Script (With Template)",
       "twitter:description": "Step-by-step guide to How to Write an Explainer Video Script. Includes a free copy-paste template, word count table, and 7 mistakes to avoid",
-      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:image": "https://magicmotionstudio.com/blog/explainer-video-script.webp",
       "twitter:label1": "Written by",
       "twitter:data1": "Usman",
       "twitter:label2": "Time to read",
@@ -67,11 +67,12 @@
         },
         {
           "@type": "ImageObject",
-          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
-          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
-          "width": "1152",
-          "height": "576",
-          "inLanguage": "en-US"
+          "@id": "https://magicmotionstudio.com/blog/explainer-video-script.webp",
+          "url": "https://magicmotionstudio.com/blog/explainer-video-script.webp",
+          "width": "1600",
+          "height": "900",
+          "inLanguage": "en-US",
+          "caption": "Explainer video script page with highlighted lines and a pen, next to a storyboard sketch of the scenes"
         },
         {
           "@type": "WebPage",
@@ -84,7 +85,7 @@
             "@id": "https://magicmotionstudio.com/#website"
           },
           "primaryImageOfPage": {
-            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+            "@id": "https://magicmotionstudio.com/blog/explainer-video-script.webp"
           },
           "inLanguage": "en-US"
         },
@@ -125,7 +126,7 @@
             "@id": "https://magicmotionstudio.com/how-to-write-an-explainer-video-script/#webpage"
           },
           "image": {
-            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+            "@id": "https://magicmotionstudio.com/blog/explainer-video-script.webp"
           },
           "inLanguage": "en-US",
           "mainEntityOfPage": {
@@ -352,7 +353,7 @@
     "explainer"
   ],
   "featuredImage": {
-    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
-    "alt": "explainer video script"
+    "src": "/blog/explainer-video-script.webp",
+    "alt": "Explainer video script page with highlighted lines and a pen, next to a storyboard sketch of the scenes"
   }
 }

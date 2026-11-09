@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import * as cheerio from "cheerio";
 import type { Doc } from "@/lib/content";
@@ -56,6 +57,9 @@ export function PostPage({ doc }: { doc: Doc }) {
           <p className="mt-6 rounded-2xl border border-line bg-panel px-5 py-4 text-sm text-ink-2">
             <strong>Typical industry ranges.</strong> Figures on this page describe the wider animation market, not a Magic Motion Studio quote. For your project, get a custom anime quote.
           </p>
+        )}
+        {doc.featuredImage?.src.startsWith("/blog/") && (
+          <Image src={doc.featuredImage.src} alt={doc.featuredImage.alt} width={1600} height={900} priority sizes="(min-width: 1100px) 1036px, 100vw" className="mt-8 w-full rounded-[20px]" />
         )}
       </header>
       <div className="mx-auto grid max-w-[1100px] grid-cols-[minmax(0,1fr)] gap-12 px-4 pt-10 sm:px-8 lg:grid-cols-[minmax(0,1fr)_240px]">
