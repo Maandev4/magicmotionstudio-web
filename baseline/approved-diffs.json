@@ -258,12 +258,6 @@
    "path": "/explainer-video-production/",
    "reason": "Unverifiable/fabricated claim removed (testimonials, never missed a deadline, Fortune 500, one of the only US studios, city pricing paragraph, 8x Get in touch); Pro extras and revision counts now from pricing.json; review dates not shown.",
    "source": "owner brief 2026-11-09 (service master template)"
-  },
-  {
-   "check": "h1",
-   "path": "/explainer-video-production/",
-   "reason": "owner-approved CRO edit, core keyword kept",
-   "source": "owner brief 2026-11-09 (quote-first hero)"
   }
  ]
 }

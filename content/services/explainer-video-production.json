@@ -5,9 +5,9 @@
   "preselect": "Explainer",
   "breadcrumb": "Explainer Video Production",
   "hero": {
-    "eyebrow": "Explainer video production company",
+    "eyebrow": "Animated Explainer Video Company",
     "h1": {
-      "before": "Explainer video production built to",
+      "before": "An explainer video production company built to",
       "accent": "convert."
     },
     "subHtml": "Magic Motion Studio produces animated explainer videos for startups, SaaS companies and enterprise brands. Script, voiceover, animation and sound design all included, with <a href=\"/explainer-video-pricing/\">pricing published upfront</a>.",
@@ -26,8 +26,7 @@
       "height": 720,
       "duration": "PT36S",
       "uploadDate": "2026-11-09"
-    },
-    "promise": "60–90 second animated explainers that turn visitors into demos. From {{standard}}, delivered in 3–4 weeks."
+    }
   },
   "inShort": "Magic Motion Studio makes custom animated explainer videos for startups, SaaS companies and enterprise brands. The Standard plan is {{standard}} for a 60-second video with script, design, animation, voiceover, sound design and {{revisions}}; source files are available for a fee. Pro is {{pro}} for up to 90 seconds and adds 15-second and 30-second cutdowns, 9:16 and 1:1 versions, source files and licensed music. Series, 3D or longer runtimes are custom projects from $8,000. Delivery takes 3 to 4 weeks from kickoff.",
   "featured": {
