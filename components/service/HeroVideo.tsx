@@ -5,7 +5,6 @@ import { track } from "@/lib/track";
 
 export type HeroVideoData = {
   name: string;
-  caption: string;
   label: string;
   description: string;
   base: string; // e.g. /work/llc-booster/llc-booster-saas-launch
@@ -84,7 +83,6 @@ export function HeroVideo({ v }: { v: HeroVideoData }) {
           ▶
         </span>
       </button>
-      <figcaption className="mt-3 text-[15px] font-semibold text-ink-2">{v.caption}</figcaption>
 
       {open && (
         <div role="dialog" aria-modal="true" aria-label={v.label} className="fixed inset-0 z-[100] flex items-center justify-center bg-ink/80 p-4" onClick={() => setOpen(false)}>
