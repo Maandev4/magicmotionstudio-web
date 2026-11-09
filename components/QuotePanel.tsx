@@ -28,6 +28,7 @@ export function QuotePanel({
   needs = NEEDS,
   submitLabel = "Send: get my price",
   marks = "yellow",
+  assurance,
 }: {
   calendly: string;
   preselect?: string;
@@ -35,6 +36,7 @@ export function QuotePanel({
   needs?: string[];
   submitLabel?: string;
   marks?: "yellow" | "ink"; // small marks (tick, step numbers) on the white cards: "ink" where yellow would fail AA
+  assurance?: string;
 }) {
   const mark = marks === "ink" ? "bg-ink text-white" : "bg-yellow text-ink";
   // Any value not offered as a chip maps to a safe one, so submissions always carry a valid "need".
@@ -187,6 +189,7 @@ export function QuotePanel({
           >
             {state === "sending" ? "Sending…" : submitLabel}
           </button>
+          {assurance && <p className="text-center text-[13px] leading-snug text-muted">{assurance}</p>}
           {state === "error" && (
             <p
               role="alert"

@@ -63,3 +63,10 @@ Every rewrite: before/after title, H1, meta. Status: DRAFT (owner reviewing) · 
 | Hero stat tile | "$2,500 starting price" | "10+ yrs in production" |
 | "Why teams pick us" | 3 stat boxes (incl. "$2,500 starting price") + 4 text cards | Animated bento grid + stat strip (1,000+ videos · 5.0 on Google · 20+ languages · 3M+ views) |
 | Title / meta / canonical | unchanged ("From $2,500" remains in the live meta description: head parity) | unchanged |
+
+## / (homepage) · 2026-11-09 · owner brief ("No surprises" removed)
+| Field | Before | After |
+|---|---|---|
+| "No surprises" section | Separate section | Removed; summary line added under the "Get my price" button |
+| FAQ: "Do I own the files…" (+ stored schema) | 100% ownership incl. source files, rigs, stems | Full rights once paid; source files on request for an additional fee |
+| FAQ: "Do you offer revisions…" (+ stored schema) | Unlimited revisions | Up to 3 rounds per stage: script, storyboard, animation |

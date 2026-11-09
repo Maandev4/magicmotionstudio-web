@@ -8,7 +8,6 @@ import { WorkRows, type WorkRow } from "@/components/home/WorkRows";
 import { Hero } from "@/components/home/Hero";
 import { ProofBand } from "@/components/home/ProofBand";
 import { ReelSelector, type ReelService } from "@/components/home/ReelSelector";
-import { NoSurprises } from "@/components/home/NoSurprises";
 import { MakingOf } from "@/components/home/MakingOf";
 import { RevealHeading } from "@/components/RevealHeading";
 import { allWork } from "@/lib/work";
@@ -183,18 +182,6 @@ export default function Home() {
               </p>
             </nav>
           </>
-        }
-      />
-
-      {/* 6. No surprises (replaces "Why teams pick us"; WhyBento.tsx kept unused for its Animatic→Final comparison) */}
-      <NoSurprises
-        cta={
-          <a
-            href="#book"
-            className="inline-flex min-h-14 w-full items-center justify-center rounded-full bg-[#fff259] px-8 font-[family-name:var(--font-display)] text-[18px] font-bold text-ink transition hover:brightness-95 lg:w-auto"
-          >
-            Get a price in 24h <span aria-hidden className="ml-2">→</span>
-          </a>
         }
       />
 
@@ -374,7 +361,7 @@ export default function Home() {
           <p className="mx-auto mt-4 max-w-[60ch] text-center text-[17px] text-on-stage-muted">
             {copy.book.sub}
           </p>
-          <QuotePanel calendly={site.calendly} proof needs={["Explainer", "Anime", "2D animation", "Not sure"]} submitLabel="Get my price" marks="ink" />
+          <QuotePanel calendly={site.calendly} proof needs={["Explainer", "Anime", "2D animation", "Not sure"]} submitLabel="Get my price" marks="ink" assurance="Full rights to your video · 3 revision rounds · 3–4 weeks · One team, no handoffs" />
         </div>
       </section>
 
