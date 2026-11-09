@@ -90,25 +90,9 @@ export default function Home() {
       stats: [{ value: "7", label: "episodes" }, { value: "1 career", label: "per episode" }],
     }),
     row("bitbrawl", { name: "BitBrawl", headline: "210K+ views. Two launch videos.", story: "A cinematic 2D fight scene and trailer for a game launch.", poster: "/video/bitbrawl-skyline-poster.webp", stats: [{ value: "210K+", label: "views on X across 2 launch videos" }, { value: "1 min", label: "trailer + 10s and 15s teasers" }] }),
-    row("bee-bot", { name: "Bee-Bot", headline: "Coding lessons kids actually watch.", story: "A 6-session series teaching ages 3 to 7 the basics of coding.", stats: [{ value: "6", label: "sessions" }, { value: "Ages 3\u20137", label: "early childhood" }] }),
     row("larry-n-leonard", { name: "Larry N\u2019 Leonard", headline: "A pilot episode, built from a script.", story: "An adult comedy pilot, from the writer\u2019s script to final cut.", stats: [{ value: "1:06", label: "pilot episode" }, { value: "7 + 7", label: "characters \u00b7 backgrounds" }] }),
-    row("sweden-rock-festival", { name: "Sweden Rock Festival", headline: "62 seconds of noir action.", story: "A noir action short in a high-contrast graphic style, plus a vertical cut.", stats: [{ value: "1:02", label: "short film" }, { value: "4K", label: "film + vertical cut" }] }),
-    row("hyper-episode-2", { name: "Hyper", headline: "A neon city, episode by episode.", story: "Episode 2 of an animated series, from animatic to a finished night city.", stats: [{ value: "1:28", label: "finished episode" }, { value: "23", label: "background paintings" }] }),
-    {
-      name: "Lobee Learning",
-      href: "/animation-portfolio/",
-      headline: "A kids\u2019 learning series, episode one.",
-      story: "Character designs, scripts and storyboards, then finished episodes for a kids\u2019 education brand.",
-      stats: [
-        { value: "1:54", label: "episode 1" },
-        { value: "10", label: "storyboards" },
-      ],
-      poster: "/video/lobee-video-01-poster.webp",
-      youtube: "NAr6JLkMdpo",
-      bullets: ["Space-lab lesson with recurring characters", "Scripts for the first 6 episodes"],
-    },
   ];
-  // Row order (owner, confirmed 2026-11-04): Bitzer AG, INCO Academy, BitBrawl, Bee-Bot, Larry N' Leonard, Sweden Rock, Hyper, Lobee Learning (array order).
+  // Strongest four only (owner 2026-11-09); the rest live on /animation-portfolio/.
   // Held claim (owner, 2026-11-02): drop the FAQ paragraph citing "96%" until a source is confirmed.
   const faq = h.faq.items.map((f) => ({ ...f, a: stripHeldClaims(f.a) }));
   return (
@@ -129,26 +113,23 @@ export default function Home() {
             Work that <span className="font-serif text-[#fff259]">did a job.</span>
           </h2>
         }
-        footer={
-          <>
-            <PrimaryCta className="!bg-[#fff259] !text-ink">Get a price in 24h</PrimaryCta>
-            <Link href="/animation-portfolio/" className="inline-flex min-h-12 items-center font-[family-name:var(--font-display)] font-bold text-white underline-offset-4 hover:underline">
-              See all work <span aria-hidden className="ml-1.5">→</span>
-            </Link>
-          </>
-        }
       />
 
       {/* Mid-page CTA strip after Work (owner 2026-11-04; the only extra CTA). */}
       <section aria-label="Get a price" className="bg-[var(--color-lemon)] text-ink">
         <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-5 px-4 py-9 text-center sm:flex-row sm:px-8 sm:text-left lg:py-10">
           <p className="font-[family-name:var(--font-display)] text-[28px] font-black tracking-[-0.025em] lg:text-[36px]">Want a video like these?</p>
-          <a
+          <div className="flex w-full flex-col items-center gap-3 sm:w-auto sm:flex-row sm:gap-6">
+            <Link href="/animation-portfolio/" className="order-last inline-flex min-h-11 items-center font-[family-name:var(--font-display)] font-bold underline underline-offset-4 sm:order-none">
+              See all work <span aria-hidden className="ml-1.5">→</span>
+            </Link>
+            <a
             href="#book"
             className="inline-flex min-h-[52px] w-full items-center justify-center rounded-full bg-ink px-8 font-[family-name:var(--font-display)] text-[18px] font-bold text-white transition hover:bg-ink-2 sm:w-auto"
           >
             Get a price in 24h <span aria-hidden className="ml-2">→</span>
           </a>
+          </div>
         </div>
       </section>
 

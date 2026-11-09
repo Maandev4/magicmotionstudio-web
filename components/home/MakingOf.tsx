@@ -246,7 +246,7 @@ export function MakingOf({
 
   if (!pinned)
     return (
-      <section className="mx-auto max-w-[1200px] px-4 py-[72px] sm:px-8 lg:py-[120px]">
+      <section className="mx-auto max-w-[1200px] px-4 pb-[72px] pt-8 sm:px-8 lg:pb-[120px] lg:pt-10">
         {heading}
         {list}
         <div className="mt-12">{cta}</div>
@@ -255,10 +255,10 @@ export function MakingOf({
 
   const s = STEPS[step];
   return (
-    // Pinned stage fills the viewport and centres its content vertically (offset for the fixed header).
+    // Pinned stage fills the viewport, content top-aligned under the fixed header.
     // 4 scenes over ~1 viewport of scroll (200vh total), so no dead space under the stage.
     <section ref={section} className="relative h-[150vh]">
-      <div className="sticky top-0 flex h-screen items-center pt-[72px]">
+      <div className="sticky top-0 flex h-screen items-start pt-[88px]">
         <div className="mx-auto w-full max-w-[1200px] px-8">
           {heading}
           {/* Film-strip progress: 01–04, WK 1 → WK 4 */}

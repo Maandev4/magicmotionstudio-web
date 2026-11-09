@@ -70,3 +70,10 @@ Every rewrite: before/after title, H1, meta. Status: DRAFT (owner reviewing) · 
 | "No surprises" section | Separate section | Removed; summary line added under the "Get my price" button |
 | FAQ: "Do I own the files…" (+ stored schema) | 100% ownership incl. source files, rigs, stems | Full rights once paid; source files on request for an additional fee |
 | FAQ: "Do you offer revisions…" (+ stored schema) | Unlimited revisions | Up to 3 rounds per stage: script, storyboard, animation |
+
+## / (homepage) · 2026-11-09 · owner full-page review
+| Field | Before | After |
+|---|---|---|
+| Work rows | 8 projects | Bitzer AG, INCO Academy, BitBrawl, Larry N' Leonard; rest on /animation-portfolio/ |
+| Form stat / Calendly list | "1 day" / "Reply in 24h (US business days)" | "1 business day" / "Reply within 1 business day" |
+| Hero | No price line | "Explainers from $___" (PLACEHOLDER: owner to supply number before launch) |

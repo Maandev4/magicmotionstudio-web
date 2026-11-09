@@ -125,7 +125,7 @@ export function ReelSelector({ items, heading, after }: { items: ReelService[]; 
 
   return (
     <section ref={root} id="services" className="bg-white text-ink">
-      <div className="mx-auto max-w-[1200px] px-4 py-16 sm:px-8 lg:py-20">
+      <div className="mx-auto max-w-[1200px] px-4 pb-8 pt-16 sm:px-8 lg:pb-6 lg:pt-20">
         {heading}
         {/* Both layouts are in the HTML (CSS picks one), so hydration never shifts layout; JS only drives playback. */}
         <div className="mt-14 hidden grid-cols-[minmax(0,4fr)_minmax(0,6fr)] gap-14 lg:grid">

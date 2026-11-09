@@ -213,7 +213,7 @@ export function QuotePanel({
               {[
                 ["5.0 ★", "Google reviews"],
                 ["3M+", "views across client videos"],
-                ["1 day", "reply (US hours)"],
+                ["1 business day", "reply time"],
               ].map(([v, l]) => (
                 <div key={l}>
                   <dt className="text-xl font-semibold">{v}</dt>
@@ -285,7 +285,7 @@ function CalendarLoading({ calendly, done, mark }: { calendly: string; done: boo
       </a>
       <ol className="mt-2 flex flex-col gap-2.5 text-left text-[15px] text-ink">
         {[
-          "Reply in 24h (US business days)",
+          "Reply within 1 business day",
           "A script idea for your video",
           "A fixed quote, no surprises",
         ].map((t, i) => (

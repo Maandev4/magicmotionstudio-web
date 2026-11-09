@@ -4,12 +4,12 @@ import { useEffect, useRef, useState } from "react";
 import data from "@/content/clients.json";
 
 // Proof Band (owner brief 2026-11-04; background changed to white by owner): full-bleed white, ink #0D0D1E only, hard edge under the hero.
-// Verified figures only. Statement reveals word by word once; stats count up once; logo marquee drifts ~40px/s
-// (slower on phones), pauses on hover/focus. Reduced motion: no reveal, no count-up, no drift (static logo grid).
+// Verified figures only. Statement is always visible; only stats with `count` count up, once; logo marquee drifts ~40px/s
+// (slower on phones), pauses on hover/focus. Reduced motion: no count-up, no drift (static logo grid).
 const STATS = [
   { value: "5.0", label: "Google rating" },
-  { value: "1,000+", label: "videos delivered" },
-  { value: "3M+", label: "views across client work" },
+  { value: "1,000+", label: "videos delivered", count: true },
+  { value: "3M+", label: "views across client work", count: true },
   { value: "210K+", label: "views on X for BitBrawl" },
 ];
 const MIN_LOGOS = 4; // below this the marquee would look broken, so it isn't rendered (see content/clients.json)
@@ -63,7 +63,6 @@ function Logo({ c }: { c: Client }) {
 export function ProofBand({ eyebrow }: { eyebrow: string }) {
   const box = useRef<HTMLElement>(null);
   const [run, setRun] = useState(false);
-  const [reveal, setReveal] = useState(false);
   useEffect(() => {
     const el = box.current;
     if (!el) return;
@@ -72,7 +71,6 @@ export function ProofBand({ eyebrow }: { eyebrow: string }) {
       ([e]) => {
         if (!e.isIntersecting) return;
         setRun(true);
-        setReveal(true);
         io.disconnect();
       },
       { threshold: 0.3 },
@@ -81,7 +79,6 @@ export function ProofBand({ eyebrow }: { eyebrow: string }) {
     return () => io.disconnect();
   }, []);
 
-  const words = ["Every", "frame", "made", "to", "earn"];
   const logos = (data.clients as Client[]).filter((c) => c.logo);
   const strip = (hidden: boolean) =>
     logos.map((c) => (
@@ -89,23 +86,14 @@ export function ProofBand({ eyebrow }: { eyebrow: string }) {
         <Logo c={c} />
       </li>
     ));
-  // Hidden only until the reveal runs; reduced motion (and no-JS) never hides the words.
-  const word = `inline-block transition-[opacity,transform] duration-700 ease-[var(--ease-out)] motion-reduce:!translate-y-0 motion-reduce:!opacity-100 motion-reduce:transition-none ${reveal ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"}`;
 
   return (
     <section ref={box} aria-label="Proof" className="bg-white text-ink">
       <div className="mx-auto max-w-[1200px] px-4 py-14 sm:px-8 lg:py-20">
         <p className="font-[family-name:var(--font-display)] text-[17px] font-bold">{eyebrow}</p>
-        {/* Statement: DM Sans 900, one Pacifico accent (ink), word-by-word reveal once. */}
+        {/* Statement: DM Sans 900, one Pacifico accent (ink). */}
         <p className="mt-6 max-w-[1000px] font-[family-name:var(--font-display)] text-[clamp(48px,6.4vw,92px)] font-black leading-[1.02] tracking-[-0.035em]">
-          {words.map((w, i) => (
-            <span key={w} className={word} style={{ transitionDelay: `${i * 90}ms` }}>
-              {w}&nbsp;
-            </span>
-          ))}
-          <span className={`${word} font-serif text-ink`} style={{ transitionDelay: `${words.length * 90}ms` }}>
-            attention.
-          </span>
+          Every frame made to earn <span className="font-serif text-ink">attention.</span>
         </p>
         {/* Stats: one row of 4 split by 2px ink rules (2×2 on phones), no boxes. */}
         <dl className="mt-12 grid grid-cols-2 lg:mt-14 lg:grid-cols-4">
@@ -116,7 +104,7 @@ export function ProofBand({ eyebrow }: { eyebrow: string }) {
             >
               <dt className="mt-2 text-[16px] lg:text-[17px]">{s.label}</dt>
               <dd className="font-[family-name:var(--font-display)] text-[clamp(48px,5.4vw,78px)] font-black leading-none tracking-[-0.04em] tabular-nums">
-                <Count value={s.value} run={run} />
+                {s.count ? <Count value={s.value} run={run} /> : s.value}
               </dd>
             </div>
           ))}
