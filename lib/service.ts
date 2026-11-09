@@ -1,3 +1,4 @@
+import type { HeroVideoData } from "@/components/service/HeroVideo";
 import "server-only";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -10,7 +11,7 @@ export type ServiceData = {
   pricingCategory: string;
   preselect: string;
   breadcrumb: string;
-  hero: { eyebrow: string; h1: Accent; subHtml: string; proof: string[] };
+  hero: { eyebrow: string; h1: Accent; subHtml: string; proof: string[]; video?: HeroVideoData };
   inShort: string;
   featured: { work: string; headline: string; story: string };
   work: { eyebrow: string; h2: Accent; intro: string; items: { work: string; chip: string }[]; more: { label: string; href: string } };

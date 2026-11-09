@@ -16,6 +16,7 @@ import { QuotePanel } from "@/components/QuotePanel";
 import { StickyCta } from "@/components/StickyCta";
 import { RelatedBlock } from "@/components/RelatedBlock";
 import { ReelButton } from "@/components/home/ReelButton";
+import { HeroVideo } from "@/components/service/HeroVideo";
 import { MakingOf } from "@/components/home/MakingOf";
 import { ReviewCarousel } from "@/components/home/ReviewCarousel";
 import { BlogCard } from "@/components/home/BlogCard";
@@ -67,6 +68,21 @@ function schema(doc: Doc, d: ServiceData) {
         ],
         offers: plans.map((p) => ({ "@type": "Offer", name: `${p.name} plan`, description: p.summary, price: p.price, priceCurrency: "USD", url })),
       },
+      ...(d.hero.video
+        ? [
+            {
+              "@type": "VideoObject",
+              "@id": `${url}#hero-video`,
+              name: d.hero.video.name,
+              description: d.hero.video.description,
+              thumbnailUrl: [`https://magicmotionstudio.com${d.hero.video.base}-poster.jpg`, `https://magicmotionstudio.com${d.hero.video.base}-poster.webp`],
+              uploadDate: d.hero.video.uploadDate,
+              duration: d.hero.video.duration,
+              contentUrl: `https://magicmotionstudio.com${d.hero.video.base}.mp4`,
+              publisher: { "@id": "https://magicmotionstudio.com/#organization" },
+            },
+          ]
+        : []),
       {
         "@type": "FAQPage",
         "@id": `${url}#faq`,
@@ -134,7 +150,9 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
               ))}
             </ul>
           </div>
-          {reelId && (
+          {d.hero.video ? (
+            <HeroVideo v={d.hero.video} />
+          ) : reelId && (
             <ReelButton embed={home.work.reel} title={home.work.reelTitle ?? "Showreel"} label="Watch the showreel" className="group relative block aspect-video w-full overflow-hidden rounded-[20px] border-2 border-ink bg-ink">
               {/* eslint-disable-next-line @next/next/no-img-element -- remote YouTube poster */}
               <img src={`https://i.ytimg.com/vi/${reelId}/maxresdefault.jpg`} alt="" width={1280} height={720} fetchPriority="high" className="size-full object-cover transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transition-none" />
