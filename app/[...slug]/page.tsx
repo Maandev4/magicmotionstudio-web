@@ -9,6 +9,7 @@ import { PortfolioGrid } from "@/components/PortfolioGrid";
 import { ServicePage } from "@/components/ServicePage";
 import { PostPage } from "@/components/PostPage";
 import { QuotePanel } from "@/components/QuotePanel";
+import { PreFooterCta } from "@/components/PreFooterCta";
 import site from "@/content/site.json";
 
 export const dynamicParams = false;
@@ -63,11 +64,14 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
   }
   // Generic template (legal etc.; rollout pending): live H1 + live sections, verbatim.
   return (
-    <article className="mx-auto max-w-[900px] px-4 pt-8 sm:px-8">
-      <h1 className="text-[clamp(36px,4.5vw,64px)] font-semibold leading-[1.02] tracking-[-0.035em]">{doc.h1}</h1>
-      {secs.map((h, i) => (
-        <div key={i} className="cs-live mt-8" dangerouslySetInnerHTML={{ __html: h }} />
-      ))}
-    </article>
+    <>
+      <article className="mx-auto max-w-[900px] px-4 pt-8 sm:px-8">
+        <h1 className="text-[clamp(36px,4.5vw,64px)] font-semibold leading-[1.02] tracking-[-0.035em]">{doc.h1}</h1>
+        {secs.map((h, i) => (
+          <div key={i} className="cs-live mt-8" dangerouslySetInnerHTML={{ __html: h }} />
+        ))}
+      </article>
+      {path !== "/contact/" && <PreFooterCta />}
+    </>
   );
 }

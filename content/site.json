@@ -1,5 +1,6 @@
 {
   "googleReviews": "",
+  "location": "",
   "name": "Magic Motion Studio",
   "email": "info@magicmotionstudio.com",
   "phone": "[US phone]",
@@ -38,31 +39,30 @@
         { "label": "2D Animation", "href": "/2d-animation-studio/" },
         { "label": "Motion Graphics", "href": "/motion-graphics-services/" },
         { "label": "Anime Animation", "href": "/anime-animation-studio/" },
-        { "label": "Corporate Videos", "href": "/corporate-explainer-video/" },
         { "label": "3D Animation", "href": "/3d-animation/" },
-        { "label": "View Pricing", "href": "/explainer-video-pricing/" }
+        { "label": "Corporate Videos", "href": "/corporate-explainer-video/" },
+        { "label": "Pricing", "href": "/explainer-video-pricing/" }
       ]
     },
     {
       "title": "Industries",
       "links": [
-        { "label": "SaaS Explainer", "href": "/saas-explainer-video/" },
-        { "label": "Startup Explainer", "href": "/startup-explainer-video/" },
-        { "label": "Healthcare Explainer", "href": "/healthcare-explainer-video/" },
-        { "label": "Fintech Explainer", "href": "/fintech-explainer-video/" },
-        { "label": "Real Estate Explainer", "href": "/real-estate-explainer-video/" }
+        { "label": "SaaS", "href": "/saas-explainer-video/" },
+        { "label": "Startups", "href": "/startup-explainer-video/" },
+        { "label": "Healthcare", "href": "/healthcare-explainer-video/" },
+        { "label": "Fintech", "href": "/fintech-explainer-video/" },
+        { "label": "Real Estate", "href": "/real-estate-explainer-video/" }
       ]
     },
     {
       "title": "Studio",
       "links": [
-        { "label": "About Us", "href": "/about-us/" },
+        { "label": "About", "href": "/about-us/" },
         { "label": "Case Studies", "href": "/case-studies/" },
         { "label": "Portfolio", "href": "/animation-portfolio/" },
         { "label": "Blog", "href": "/blogs/" },
-        { "label": "Contact", "href": "/contact/" },
-        { "label": "Get a Free Quote", "href": "/contact/" }
-      ]
+        { "label": "Contact", "href": "/contact/" }
+        ]
     }
   ],
   "locations": [

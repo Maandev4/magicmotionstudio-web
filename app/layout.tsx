@@ -3,6 +3,7 @@ import { DM_Sans, Pacifico, Roboto } from "next/font/google";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SITE_URL } from "@/lib/env";
+import site from "@/content/site.json";
 import "./globals.css";
 
 // Self-hosted at build time by next/font (no Google Fonts request from the browser).
@@ -17,10 +18,22 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
 };
 
+const ORGANIZATION = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://magicmotionstudio.com/#organization",
+  name: site.name,
+  url: "https://magicmotionstudio.com",
+  logo: `https://magicmotionstudio.com${site.logo}`,
+  email: site.email,
+  sameAs: site.socials.map((s) => s.href),
+};
+
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en-US" className={`${dmSans.variable} ${roboto.variable} ${pacifico.variable}`} suppressHydrationWarning>
       <body suppressHydrationWarning>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION).replace(/</g, "\\u003c") }} />
         <Header />
         <main id="main">{children}</main>
         <Footer />
