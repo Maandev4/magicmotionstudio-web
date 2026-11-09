@@ -1,6 +1,7 @@
 import "server-only";
 import type { Doc } from "@/lib/content";
 import { stripHeldClaims } from "@/lib/render";
+import { anchorPrice, publishedPrices } from "@/lib/anchor";
 
 type Node = Record<string, unknown>;
 
@@ -34,13 +35,49 @@ export function pageSchema(doc: Doc, drop: string[] = []) {
     seen.add(key);
     return true;
   });
-  if (!keep.length) return null;
+  const service = serviceNode(doc, nodes);
+  if (!keep.length && !service) return null;
   const graph = keep.map((n) => {
     const node = clean(n) as Node;
     delete node["@context"];
     return node;
   });
-  return { "@context": "https://schema.org", "@graph": graph };
+  // Live schema carried stale prices: any Service price not published for this page falls back to the starter offer.
+  const published = publishedPrices(doc.path);
+  for (const n of graph as Node[]) {
+    if (!typesOf(n).includes("Service") || !n.offers) continue;
+    const prices = [...JSON.stringify(n.offers).matchAll(/"(?:price|minPrice|maxPrice|lowPrice|highPrice)":"?([\d.,]+)/g)].map((m) => Number(m[1].replace(/,/g, "")));
+    if (prices.every((p) => published.includes(p))) continue;
+    const price = anchorPrice(doc.path);
+    if (price === null) delete n.offers;
+    else n.offers = { "@type": "Offer", price, priceCurrency: "USD", url: doc.seo.canonical };
+  }
+  // A page's own Service node wins; only what it lacks is added, under one @id.
+  const own = service && (graph as Node[]).find((n) => n["@id"] === service["@id"]);
+  if (own) for (const [k, v] of Object.entries(service)) own[k] ??= v;
+  return { "@context": "https://schema.org", "@graph": service && !own ? [...graph, service] : graph };
+}
+
+/** Service details that lived on the removed LocalBusiness nodes, re-attached with provider = Organization. */
+function serviceNode(doc: Doc, nodes: Node[]) {
+  const source = nodes.find((n) => typesOf(n).includes("LocalBusiness") && (n.offers || n.hasOfferCatalog));
+  if (!source) return null;
+  const price = anchorPrice(doc.path);
+  return {
+    "@type": "Service",
+    "@id": `${doc.seo.canonical}#service`,
+    name: source.serviceType ?? doc.title,
+    url: doc.seo.canonical,
+    provider: { "@id": "https://magicmotionstudio.com/#organization" },
+    ...(source.hasOfferCatalog ? { hasOfferCatalog: stripPrices(source.hasOfferCatalog) } : {}),
+    ...(source.offers && price !== null ? { offers: { "@type": "Offer", price, priceCurrency: "USD", url: doc.seo.canonical } } : {}),
+  };
+}
+
+function stripPrices(value: unknown): unknown {
+  if (Array.isArray(value)) return value.map(stripPrices);
+  if (!value || typeof value !== "object") return value;
+  return Object.fromEntries(Object.entries(value).filter(([k]) => !/price/i.test(k)).map(([k, v]) => [k, stripPrices(v)]));
 }
 
 export const jsonLd = (data: unknown) => ({ __html: JSON.stringify(data).replace(/</g, "\\u003c") });

@@ -1,15 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { allWork, workByPath } from "@/lib/work";
+import { workByPath, workRoutes } from "@/lib/work";
 import { CaseStudy } from "@/components/CaseStudy";
 
 // New case studies (CONTENT-STRATEGY §4): /work/{slug}/. Existing case-study URLs keep their own paths.
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return allWork()
-    .filter((w) => w.path.startsWith("/work/"))
-    .map((w) => ({ slug: w.slug }));
+  return workRoutes().map((w) => ({ slug: w.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -18,6 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: { absolute: w.seo.title },
     description: w.seo.description,
+    ...(w.held ? { robots: { index: false, follow: true } } : {}),
     alternates: { canonical: `https://magicmotionstudio.com${w.path}` },
     openGraph: { type: "article", locale: "en_US", title: w.seo.title, description: w.seo.description, url: `https://magicmotionstudio.com${w.path}`, images: [{ url: w.video.poster }] },
   };

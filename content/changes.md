@@ -88,3 +88,11 @@ Featured image, og:image and twitter:image changed to new illustrations in /blog
 | Page-level JSON-LD | Not rendered | Rendered from live data; sitewide nodes, LocalBusiness, ratings and invalid videos removed |
 | /blogs/page/N/, /category/*, /feed/, /locations.kml, /local-sitemap.xml | 404 | Built |
 | Footer | No location | "LOCATION · USA & Australia" |
+
+## Owner decisions · 2026-11-09
+| Field | Before | After |
+|---|---|---|
+| 6 /work/ projects | Listed with DEMO markers | Held: noindex, unlisted, pages kept (remove "held" from content/work/*.json to publish) |
+| "Unlimited revisions" as our offer | /explainer-video-pricing/, /animation-video-cost/, /explainer-video-production-{austin,canberra,new-york,san-francisco}/, homepage live copy, /what-is-an-explainer-video/ | 3 revision rounds per stage (script, storyboard, animation). Buyer-warning copy kept |
+| Related | 3 "Keep reading" on posts | Related block on posts and service/location pages |
+| Service schema | Lost with LocalBusiness; stale prices | Service with provider = Organization; prices from pricing.json |

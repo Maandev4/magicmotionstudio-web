@@ -2,9 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 import * as cheerio from "cheerio";
 import type { Doc } from "@/lib/content";
-import { allDocs } from "@/lib/content";
 import { liveHtml, readMinutes } from "@/lib/render";
 import { QuotePanel } from "@/components/QuotePanel";
+import { RelatedBlock } from "@/components/RelatedBlock";
 import site from "@/content/site.json";
 
 // Owner decision 2026-11-02: these posts keep their prices as labeled industry education, with an anime quote CTA.
@@ -24,7 +24,6 @@ export function PostPage({ doc }: { doc: Doc }) {
   const anime = /anime|vtuber|manga/.test(doc.path);
   const priceEducation = ANIME_PRICE_POSTS.includes(doc.path);
   const cut = Math.max(1, Math.round(html.length * 0.4));
-  const related = [...allDocs().values()].filter((d) => d.type === "post" && d.path !== doc.path && d.categories.some((c) => doc.categories.includes(c))).slice(0, 3);
   const Cta = () => (
     <aside className="not-prose my-12 rounded-[24px] border border-line bg-yellow-tint p-6 sm:p-8">
       <p className="text-xl font-semibold">{anime ? "Planning an anime project?" : "Need an explainer video?"}</p>
@@ -83,21 +82,7 @@ export function PostPage({ doc }: { doc: Doc }) {
           </nav>
         )}
       </div>
-      {related.length > 0 && (
-        <section className="mx-auto max-w-[1100px] px-4 pt-20 sm:px-8">
-          <h2 className="text-[clamp(26px,2.6vw,36px)] font-semibold tracking-[-0.03em]">Keep reading</h2>
-          <ul className="mt-6 grid gap-4 md:grid-cols-3">
-            {related.map((r) => (
-              <li key={r.path}>
-                <Link href={r.path} className="flex h-full flex-col gap-2 rounded-[20px] border border-line p-6 hover:border-ink">
-                  <span className="font-semibold leading-snug">{r.h1}</span>
-                  <span className="mt-auto text-sm font-semibold text-pink-ink">Read article →</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+      <RelatedBlock doc={doc} />
       <section id="book" className="mx-auto max-w-[1360px] px-4 pt-20 sm:px-8">
         <div className="glow-center rounded-[32px] border border-line px-5 py-14 sm:p-16">
           <h2 className="text-center text-[clamp(32px,3.6vw,52px)] font-semibold tracking-[-0.04em]">

@@ -4,17 +4,15 @@ import { formHead, liveHtml } from "@/lib/render";
 import { matchingWork, ResultsRows } from "@/components/ResultsRows";
 import { PricingTable, Estimator } from "@/components/Pricing";
 import { QuotePanel } from "@/components/QuotePanel";
-import pricing from "@/content/pricing.json";
+import { anchorPrice } from "@/lib/anchor";
+import { RelatedBlock } from "@/components/RelatedBlock";
 import site from "@/content/site.json";
 
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 
-/** "From" price anchor for a page, or null for custom-quote formats (anime, 3D). */
 function anchor(path: string): string | null {
-  if (/anime|3d|vtuber|manga/.test(path)) return null;
-  const cat =
-    /2d-animation|animation-studio-/.test(path) ? "2d" : /saas|tech|app/.test(path) ? "saas" : /motion-graphics/.test(path) ? "motion" : /fintech|healthcare|medical|government/.test(path) ? "regulated" : "explainer";
-  return usd(pricing.categories.find((c) => c.id === cat)!.starter);
+  const price = anchorPrice(path);
+  return price === null ? null : usd(price);
 }
 
 const crumbs = (doc: Doc) => (doc.template === "location" ? [{ href: "/", label: "Home" }, { href: "/explainer-video-production/", label: "Locations" }] : [{ href: "/", label: "Home" }]);
@@ -105,6 +103,8 @@ export function ServicePage({ doc }: { doc: Doc }) {
           <section key={i} className="cs-live mx-auto max-w-[1100px] px-4 pt-16 sm:px-8" dangerouslySetInnerHTML={{ __html: liveHtml(s.html) }} />
         ),
       )}
+
+      <RelatedBlock doc={doc} />
 
       <section id="book" className="mx-auto max-w-[1360px] px-4 pt-24 sm:px-8">
         <div className="glow-center rounded-[32px] border border-line px-5 py-14 sm:p-16">

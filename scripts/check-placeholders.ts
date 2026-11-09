@@ -33,6 +33,8 @@ walk(ROOT);
 const hits = new Map<string, string[]>();
 for (const f of files) {
   const html = readFileSync(f, "utf8");
+  // Held projects: noindex and unlisted until the owner approves them.
+  if (/<meta name="robots" content="[^"]*noindex/.test(html)) continue;
   const key = f.replace(ROOT, "").replace(/\.html$/, "/").replace(/\/index\/$/, "/");
   for (const [name, re] of PATTERNS) {
     const m = html.match(new RegExp(re.source, re.flags.includes("g") ? re.flags : re.flags + "g"));

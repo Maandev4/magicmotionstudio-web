@@ -100,8 +100,8 @@
   {
    "check": "heading-missing",
    "path": "/",
-   "reason": "Homepage section headings replaced in the owner-directed redesign. Keyword contract applies to a top-traffic page. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
-   "source": "owner brief"
+   "reason": "Homepage section headings replaced in the owner-directed redesign. Approved by owner 2026-11-09.",
+   "source": "owner decision 2026-11-09"
   },
   {
    "check": "image-missing",
@@ -141,7 +141,7 @@
   {
    "check": "link-missing",
    "path": "*",
-   "reason": "Old 'You May Also Like' grids and old nav replaced by 3 'Keep reading' links and the new nav/footer. REDUCES internal links. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
+   "reason": "Old 'You May Also Like' grids and old nav replaced by Related blocks and the new nav/footer: specific URLs differ, per-page link counts checked separately. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
    "source": "template change"
   },
   {
@@ -180,14 +180,14 @@
   {
    "check": "text-overlap",
    "path": "/",
-   "reason": "Owner-directed homepage redesign and removed claims. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
-   "source": "owner brief"
+   "reason": "Owner-directed homepage redesign and removed claims. Approved by owner 2026-11-09.",
+   "source": "owner decision 2026-11-09"
   },
   {
    "check": "image-missing",
    "path": "/",
-   "reason": "Old homepage gallery replaced by owner-directed Work and hero. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
-   "source": "owner brief"
+   "reason": "Old homepage gallery replaced by owner-directed Work and hero. Approved by owner 2026-11-09.",
+   "source": "owner decision 2026-11-09"
   },
   {
    "check": "image-missing",

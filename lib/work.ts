@@ -28,12 +28,14 @@ export type Work = {
   credits: string[];
   services: string[];
   related: string[];
+  /** Not approved by the owner: page stays reachable, noindex, listed nowhere. Delete the field to publish. */
+  held?: boolean;
 };
 
 let cache: Work[] | null = null;
 
 /** Case-study data files (content/work/*.json), one per approved project. */
-export function allWork(): Work[] {
+function everyWork(): Work[] {
   if (cache) return cache;
   const dir = join(process.cwd(), "content/work");
   cache = readdirSync(dir)
@@ -42,4 +44,6 @@ export function allWork(): Work[] {
   return cache;
 }
 
-export const workByPath = (path: string) => allWork().find((w) => w.path === path) ?? null;
+export const allWork = () => everyWork().filter((w) => !w.held);
+export const workByPath = (path: string) => everyWork().find((w) => w.path === path) ?? null;
+export const workRoutes = () => everyWork().filter((w) => w.path.startsWith("/work/"));
