@@ -1,28 +1,115 @@
 {
   "_source": "Owner pricing, 2026-11-02. \"From\" prices in USD; the final price is fixed in the quote. Anime and 3D: no prices anywhere.",
   "includes": {
-    "Starter": ["60-second video", "Script", "Design", "Animation", "Voiceover", "Music + sound design", "Up to 3 revision rounds at each stage (script, storyboard, animation)", "Full commercial rights"],
-    "Pro": ["60–90 second video", "Everything in Starter", "Cutdowns", "1:1 and 9:16 social sizes", "Stills and GIFs"]
+    "Starter": [
+      "60-second video",
+      "Script",
+      "Design",
+      "Animation",
+      "Voiceover",
+      "Music + sound design",
+      "Up to 3 revision rounds at each stage (script, storyboard, animation)",
+      "Full commercial rights"
+    ],
+    "Pro": [
+      "60–90 second video",
+      "Everything in Starter",
+      "Cutdowns",
+      "1:1 and 9:16 social sizes",
+      "Stills and GIFs"
+    ]
   },
   "categories": [
-    { "id": "explainer", "label": "Explainer video", "starter": 2500, "pro": 5000 },
-    { "id": "saas", "label": "SaaS / tech / app explainer", "starter": 2500, "pro": 3450 },
-    { "id": "motion", "label": "Motion graphics", "starter": 2500, "pro": 3450 },
-    { "id": "regulated", "label": "Fintech / healthcare / government", "starter": 2950, "pro": 4450 },
-    { "id": "2d", "label": "2D character animation", "starter": 2950, "pro": 4450 }
+    {
+      "id": "explainer",
+      "label": "Explainer video",
+      "starter": 2500,
+      "pro": 5000
+    },
+    {
+      "id": "saas",
+      "label": "SaaS / tech / app explainer",
+      "starter": 2500,
+      "pro": 3450
+    },
+    {
+      "id": "motion",
+      "label": "Motion graphics",
+      "starter": 2500,
+      "pro": 3450
+    },
+    {
+      "id": "regulated",
+      "label": "Fintech / healthcare / government",
+      "starter": 2950,
+      "pro": 4450
+    },
+    {
+      "id": "2d",
+      "label": "2D character animation",
+      "starter": 2950,
+      "pro": 4450
+    }
   ],
   "packs": [
-    { "name": "Launch Pack", "price": 8950 },
-    { "name": "Growth Pack", "price": 12450 },
-    { "name": "Scale Pack", "price": 17950 }
+    {
+      "name": "Launch Pack",
+      "price": 8950
+    },
+    {
+      "name": "Growth Pack",
+      "price": 12450
+    },
+    {
+      "name": "Scale Pack",
+      "price": 17950
+    }
   ],
-  "subscription": { "monthly": 4750, "discount": "15% off for 3+ months" },
-  "customQuote": ["anime", "3d"],
+  "subscription": {
+    "monthly": 4750,
+    "discount": "15% off for 3+ months"
+  },
+  "customQuote": [
+    "anime",
+    "3d"
+  ],
   "revisions": "3 revision rounds per stage (script, storyboard, animation)",
   "plans": [
-    { "name": "Standard", "category": "explainer", "tier": "starter", "summary": "One complete 60-second animated explainer video, finished and delivered.",
-      "includes": ["60 seconds", "Scriptwriting", "Design", "Animation", "Voiceover", "Sound design", "{{revisions}}", "Source files: available for an additional fee"] },
-    { "name": "Pro", "category": "explainer", "tier": "pro", "featured": true, "summary": "The main video plus ad cutdowns and full source files.",
-      "includes": ["Everything in Standard", "Up to 90 seconds", "15-second and 30-second cutdowns", "Source files included"] }
-  ]
+    {
+      "name": "Standard",
+      "category": "explainer",
+      "tier": "starter",
+      "summary": "One complete 60-second animated explainer video, finished and delivered.",
+      "includes": [
+        "60 seconds",
+        "Scriptwriting",
+        "Design",
+        "Animation",
+        "Voiceover",
+        "Sound design",
+        "{{revisions}}",
+        "Source files: available for an additional fee"
+      ]
+    },
+    {
+      "name": "Pro",
+      "category": "explainer",
+      "tier": "pro",
+      "featured": true,
+      "summary": "The main video plus ad cutdowns, social versions, source files and licensed music.",
+      "includes": [
+        "Everything in Standard",
+        "Up to 90 seconds",
+        "15-second and 30-second cutdowns",
+        "9:16 and 1:1 versions",
+        "Source files included",
+        "Licensed music"
+      ],
+      "badge": "Best for ads"
+    }
+  ],
+  "custom": {
+    "from": 8000,
+    "line": "Series, 3D or longer runtimes?"
+  }
 }

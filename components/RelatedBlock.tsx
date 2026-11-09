@@ -2,18 +2,20 @@ import Link from "next/link";
 import type { Doc } from "@/lib/content";
 import { BlogCard } from "@/components/home/BlogCard";
 import { relatedDocs } from "@/lib/related";
+import { getDoc } from "@/lib/content";
 
-export function RelatedBlock({ doc }: { doc: Doc }) {
+export function RelatedBlock({ doc, paths, className = "mx-auto max-w-[1360px] px-4 pt-20 sm:px-8" }: { doc: Doc; paths?: string[]; className?: string }) {
   const isPost = doc.type === "post";
   // Posts lost the old multi-card related grid, so a quiet text row keeps internal links at live levels.
-  const all = relatedDocs(doc, isPost ? 18 : 4);
-  const docs = all.slice(0, 4);
-  const more = all.slice(4);
+  // `paths` pins an explicit sibling list (service template); otherwise topical similarity picks.
+  const all = paths ? paths.flatMap((p) => getDoc(p) ?? []) : relatedDocs(doc, isPost ? 18 : 4);
+  const docs = paths ? all : all.slice(0, 4);
+  const more = paths ? [] : all.slice(4);
   if (!docs.length) return null;
   return (
-    <section aria-label="Related" className="mx-auto max-w-[1360px] px-4 pt-20 sm:px-8">
+    <section aria-label="Related" className={className}>
       <h2 className="text-[clamp(26px,2.6vw,36px)] font-semibold tracking-[-0.03em]">{isPost ? "Related guides" : "Related services"}</h2>
-      <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <ul className={`mt-6 grid gap-4 sm:grid-cols-2 ${paths && docs.length % 3 === 2 ? "lg:grid-cols-3 xl:grid-cols-5" : "lg:grid-cols-4"}`}>
         {docs.map((d, i) => (
           <li key={d.path} className="min-w-0">
             {isPost ? (

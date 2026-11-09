@@ -354,7 +354,8 @@ function extract(html: string, path: string, it: WpItem, categories: string[]) {
 
   // The single H1 lives in doc.h1, not inside sections.
   const h1s = root.find("h1").toArray();
-  let h1 = h1s.length ? norm($(h1s[0]).text()) : "";
+  // <br> counts as a space, so "Production<br>Adelaide" never becomes "ProductionAdelaide" (h1Html keeps the <br>).
+  let h1 = h1s.length ? norm($(h1s[0]).clone().find("br").replaceWith(" ").end().text()) : "";
   if (h1s.length > 1) {
     fixes.push({ path, rule: "D2", detail: `${h1s.length} H1s → 1 (duplicate "${norm($(h1s[1]).text()).slice(0, 60)}" removed)` });
     h1s.slice(1).forEach((h) => {

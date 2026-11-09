@@ -4,7 +4,7 @@ import { RevealHeading } from "@/components/RevealHeading";
 import { BlogCard } from "@/components/home/BlogCard";
 
 // Owner-set order, labels and teasers. WordPress categories are all "explainer", so they can't tell these cards apart.
-const POSTS = [
+export const POSTS = [
   { path: "/how-much-does-an-explainer-video-really-cost-in-2026/", chip: "Pricing", teaser: "What explainer videos cost in 2026, and what moves the price." },
   { path: "/how-long-should-an-explainer-video-be/", chip: "Length", teaser: "60–90 seconds for a homepage, 15–30 for ads. Here's why." },
   { path: "/how-to-write-an-explainer-video-script/", chip: "Scripting", teaser: "A step-by-step method, plus a free script template." },

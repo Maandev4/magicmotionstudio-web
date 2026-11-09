@@ -14,7 +14,7 @@ export type ServiceData = {
   hero: { eyebrow: string; h1: Accent; subHtml: string; proof: string[]; video?: HeroVideoData };
   inShort: string;
   featured: { work: string; headline: string; story: string };
-  work: { eyebrow: string; h2: Accent; intro: string; items: { work: string; chip: string }[]; more: { label: string; href: string } };
+  work: { eyebrow: string; h2: Accent; intro: string; items: { work: string; chip: string; local?: { title: string; summary: string; video: HeroVideoData } }[]; more: { label: string; href: string } };
   pricing: { eyebrow: string; h2: Accent; intro: string; points: string[]; planTitles: Record<string, string>; more: { label: string; href: string } };
   types: { eyebrow: string; h2: Accent; intro: string; items: Card[] };
   why: {
@@ -22,6 +22,7 @@ export type ServiceData = {
     h2: Accent;
     paragraphs: string[];
     benefits: Card[];
+    visible?: number[];
     numbers: {
       eyebrow: string;
       h2: Accent;
@@ -36,6 +37,7 @@ export type ServiceData = {
   industries: { eyebrow: string; h2: Accent; intro: string; items: Card[] };
   faq: { eyebrow: string; h2: Accent; introHtml: string; top: number[]; items: { q: string; a: string }[] };
   articles: string[];
+  relatedServices?: string[];
   book: { eyebrow: string; h2: Accent; sub: string };
 };
 

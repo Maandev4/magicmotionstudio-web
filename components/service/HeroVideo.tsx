@@ -14,15 +14,17 @@ export type HeroVideoData = {
   uploadDate: string;
 };
 
-// Hero preview: poster is the LCP image; the muted loop attaches after window load
-// (skipped for reduced motion / Save-Data). Click opens the full version with sound.
-export function HeroVideo({ v }: { v: HeroVideoData }) {
+// Self-hosted video tile. "hero": the poster is the LCP image and the muted loop attaches after window load
+// (skipped for reduced motion / Save-Data). "card": poster only, lazy. Both open the full version with sound.
+export function HeroVideo({ v, variant = "hero", className = "" }: { v: HeroVideoData; variant?: "hero" | "card"; className?: string }) {
+  const hero = variant === "hero";
   const preview = useRef<HTMLVideoElement>(null);
   const close = useRef<HTMLButtonElement>(null);
   const [live, setLive] = useState(false);
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
+    if (!hero) return;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
     if (reduce || saveData) return;
@@ -30,7 +32,7 @@ export function HeroVideo({ v }: { v: HeroVideoData }) {
     if (document.readyState === "complete") on();
     else window.addEventListener("load", on, { once: true });
     return () => window.removeEventListener("load", on);
-  }, []);
+  }, [hero]);
 
   useEffect(() => {
     const el = preview.current;
@@ -59,28 +61,38 @@ export function HeroVideo({ v }: { v: HeroVideoData }) {
   }, [open, live]);
 
   return (
-    <figure className="min-w-0">
+    <>
       <button
         type="button"
         aria-label={`Play ${v.label} with sound`}
         onClick={() => {
-          track("video_play", { label: "llc_booster", location: "hero" });
+          track("video_play", { label: "llc_booster", location: variant });
           setOpen(true);
         }}
-        className="group relative block aspect-video w-full overflow-hidden rounded-[20px] border-2 border-ink bg-[#dfe9fb]"
+        style={{ aspectRatio: `${v.width} / ${v.height}` }}
+        className={`group relative block w-full cursor-pointer overflow-hidden rounded-[20px] bg-[#dfe9fb] ${className}`}
       >
         <picture>
           <source srcSet={`${v.base}-poster.webp`} type="image/webp" />
-          <img src={`${v.base}-poster.jpg`} alt={v.label} width={v.width} height={v.height} fetchPriority="high" decoding="async" className="absolute inset-0 size-full object-cover" />
+          <img
+            src={`${v.base}-poster.jpg`}
+            alt={v.label}
+            width={v.width}
+            height={v.height}
+            fetchPriority={hero ? "high" : undefined}
+            loading={hero ? undefined : "lazy"}
+            decoding="async"
+            className="absolute inset-0 size-full object-contain"
+          />
         </picture>
         {live && (
-          <video ref={preview} muted loop playsInline preload="metadata" aria-hidden tabIndex={-1} className="absolute inset-0 size-full object-cover">
+          <video ref={preview} muted loop playsInline preload="metadata" aria-hidden tabIndex={-1} className="absolute inset-0 size-full object-contain">
             <source src={`${v.base}-preview.webm`} type="video/webm" />
             <source src={`${v.base}-preview.mp4`} type="video/mp4" />
           </video>
         )}
-        <span aria-hidden className="absolute left-1/2 top-1/2 flex size-[72px] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[var(--color-lemon)] text-xl text-ink transition-transform group-hover:scale-105 motion-reduce:transition-none">
-          ▶
+        <span aria-hidden className="absolute bottom-3 right-3 inline-flex min-h-9 items-center gap-1.5 rounded-full bg-ink/85 px-3.5 text-[13px] font-semibold text-white transition group-hover:bg-ink motion-reduce:transition-none">
+          ▶ Watch with sound
         </span>
       </button>
 
@@ -96,6 +108,6 @@ export function HeroVideo({ v }: { v: HeroVideoData }) {
           </div>
         </div>
       )}
-    </figure>
+    </>
   );
 }

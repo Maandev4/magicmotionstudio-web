@@ -20,6 +20,8 @@ import { HeroVideo } from "@/components/service/HeroVideo";
 import { MakingOf } from "@/components/home/MakingOf";
 import { ReviewCarousel } from "@/components/home/ReviewCarousel";
 import { BlogCard } from "@/components/home/BlogCard";
+import { POSTS } from "@/components/home/BlogFeature";
+import pricingData from "@/content/pricing.json";
 
 const WRAP = "mx-auto max-w-[1200px] px-4 sm:px-8";
 const SECTION = `${WRAP} py-16 lg:py-20`;
@@ -102,6 +104,7 @@ function schema(doc: Doc, d: ServiceData) {
 
 export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData }) {
   const { plans, fill, usd } = servicePricing(d.pricingCategory);
+  const custom = pricingData.custom;
   const home = getHome();
   const reelId = home.work.reel.match(/embed\/([\w-]+)/)?.[1];
   const works = allWork();
@@ -119,60 +122,64 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
     </details>
   );
 
+  const ON_INK_H2 = "[&_h2]:text-white [&_.text-pink]:!text-[var(--color-lemon)]";
+  const INK_EYEBROW = "font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]";
+  const visible = d.why.visible ?? [];
+  const teaser = (path: string) => POSTS.find((p) => p.path === path);
+
   return (
-    <>
+    <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema(doc, d))} />
 
-      {/* 1. Hero */}
-      <section className={`${WRAP} pb-12 pt-6 lg:pb-16`}>
-        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
-          <div className="min-w-0">
-            <p className={EYEBROW}>{d.hero.eyebrow}</p>
-            <h1 className="mt-3">
-              {d.hero.h1.before} <span className="font-serif !font-normal text-pink">{d.hero.h1.accent}</span>
-            </h1>
-            <p className="prose-live mt-5 max-w-[60ch] text-lg leading-relaxed text-muted lg:text-xl" dangerouslySetInnerHTML={{ __html: d.hero.subHtml }} />
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <PrimaryCta className="w-full !bg-[var(--color-lemon)] !px-8 sm:w-auto">Get a price in 24h</PrimaryCta>
-              {reelId && (
-                <ReelButton embed={home.work.reel} title={home.work.reelTitle ?? "Showreel"} label="Watch the reel" className="inline-flex min-h-12 w-full items-center justify-center rounded-full border-2 border-ink px-7 font-semibold hover:bg-ink hover:text-paper sm:w-auto">
-                  Watch the reel
-                </ReelButton>
-              )}
+      {/* 1. Hero: full-bleed ink like the homepage hero; LLC Booster preview loop on the right */}
+      <section className="relative isolate -mt-[84px] overflow-hidden bg-ink pt-[124px] text-white">
+        <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_60%_55%_at_80%_40%,rgb(255_242_89/0.08)_0%,rgb(0_0_0/0)_70%)]" />
+        <div className={`${WRAP} pb-14 lg:pb-20`}>
+          <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:gap-14">
+            <div className="min-w-0">
+              <p className={INK_EYEBROW}>{d.hero.eyebrow}</p>
+              <h1 className="mt-3 text-white">
+                {d.hero.h1.before} <span className="font-serif !font-normal text-[var(--color-lemon)]">{d.hero.h1.accent}</span>
+              </h1>
+              <p className="mt-5 max-w-[60ch] text-lg leading-relaxed text-white/70 lg:text-xl [&_a]:text-white [&_a]:underline [&_a]:underline-offset-4" dangerouslySetInnerHTML={{ __html: d.hero.subHtml }} />
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+                <PrimaryCta className="w-full !bg-[var(--color-lemon)] !px-8 !text-ink sm:w-auto">Get a price in 24h</PrimaryCta>
+                {reelId && (
+                  <ReelButton embed={home.work.reel} title={home.work.reelTitle ?? "Showreel"} label="Watch the reel" className="inline-flex min-h-12 w-full items-center justify-center rounded-full border-2 border-white px-7 font-semibold text-white hover:bg-white hover:text-ink sm:w-auto">
+                    Watch the reel
+                  </ReelButton>
+                )}
+              </div>
+              <ul aria-label="At a glance" className="mt-7 flex flex-wrap gap-x-3 gap-y-1 text-[15px] text-white/70">
+                {d.hero.proof.map((p, i) => (
+                  <li key={p} className="flex items-center gap-3 font-semibold">
+                    {i > 0 && <span aria-hidden className="text-white/30">·</span>}
+                    {/Google/.test(p) && <span aria-hidden className="text-[var(--color-lemon)]">★</span>}
+                    {p}
+                  </li>
+                ))}
+              </ul>
             </div>
-            <ul aria-label="At a glance" className="mt-7 flex flex-wrap gap-x-3 gap-y-1 text-[15px] text-ink-2">
-              {d.hero.proof.map((p, i) => (
-                <li key={p} className="flex items-center gap-3 font-semibold">
-                  {i > 0 && <span aria-hidden className="text-line-3">·</span>}
-                  {/Google/.test(p) && <span aria-hidden className="text-pink-ink">★</span>}
-                  {p}
-                </li>
-              ))}
-            </ul>
+            {d.hero.video && (
+              <div className="min-w-0">
+                <HeroVideo v={d.hero.video} className="shadow-[0_30px_80px_rgb(0_0_0/0.45)]" />
+              </div>
+            )}
           </div>
-          {d.hero.video ? (
-            <HeroVideo v={d.hero.video} />
-          ) : reelId && (
-            <ReelButton embed={home.work.reel} title={home.work.reelTitle ?? "Showreel"} label="Watch the showreel" className="group relative block aspect-video w-full overflow-hidden rounded-[20px] border-2 border-ink bg-ink">
-              {/* eslint-disable-next-line @next/next/no-img-element -- remote YouTube poster */}
-              <img src={`https://i.ytimg.com/vi/${reelId}/maxresdefault.jpg`} alt="" width={1280} height={720} fetchPriority="high" className="size-full object-cover transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transition-none" />
-              <span aria-hidden className="absolute left-1/2 top-1/2 flex size-[72px] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[var(--color-lemon)] text-xl text-ink">▶</span>
-            </ReelButton>
-          )}
-        </div>
 
-        {/* 2. In short (answer box) */}
-        <aside aria-labelledby="in-short" className="mt-10 rounded-[20px] border-2 border-ink bg-white p-6 lg:mt-12 lg:p-8">
-          <h2 id="in-short" className="font-[family-name:var(--font-display)] !text-[15px] !font-bold !tracking-[0.06em] uppercase text-ink">In short</h2>
-          <p className="mt-2 max-w-[80ch] text-[17px] leading-relaxed text-ink lg:text-lg">{d.inShort}</p>
-        </aside>
+          {/* 2. In short (answer box, real text) */}
+          <aside aria-labelledby="in-short" className="mt-12 rounded-[20px] bg-white/5 p-6 lg:mt-16 lg:p-8">
+            <h2 id="in-short" className="font-[family-name:var(--font-display)] !text-[13px] !font-bold !tracking-[0.08em] uppercase text-[var(--color-lemon)]">In short</h2>
+            <p className="mt-2 max-w-[90ch] text-[17px] leading-relaxed text-white/85 lg:text-lg">{d.inShort}</p>
+          </aside>
+        </div>
       </section>
 
-      {/* 3. Proof */}
+      {/* 3. Proof: logos + featured case (white) */}
       <section aria-label="Clients and featured work" className="bg-white">
         <ClientLogos />
         {featured && (
-          <div className={`${WRAP} grid items-center gap-8 py-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:py-16`}>
+          <div className={`${WRAP} grid items-center gap-8 py-16 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:py-20`}>
             {featured.video.youtube ? (
               <YouTubeFacade embed={`https://www.youtube.com/embed/${featured.video.youtube}`} title={`${featured.client ?? featured.title} by Magic Motion Studio`} poster={featured.video.poster} />
             ) : null}
@@ -196,44 +203,62 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         )}
       </section>
 
-      {/* 4. Work */}
-      <section aria-labelledby="work" className={SECTION}>
-        <p className={EYEBROW}>{d.work.eyebrow}</p>
-        <div id="work">
-          <H2 h={d.work.h2} className="mt-2" />
-        </div>
-        <p className="mt-4 max-w-[60ch] text-lg text-muted">{d.work.intro}</p>
-        <ul className="mt-10 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-          {d.work.items.map((it, i) => {
-            const w = work(it.work);
-            if (!w) return null;
-            const name = w.client || w.title;
-            return (
-              <li key={it.work} className="min-w-0">
-                {w.video.youtube ? (
-                  <YouTubeFacade embed={`https://www.youtube.com/embed/${w.video.youtube}`} title={`${name} by Magic Motion Studio`} poster={w.video.poster} />
-                ) : (
-                  <Link href={w.path} className="relative block aspect-video overflow-hidden rounded-[20px] border border-line bg-ink">
-                    <Image src={w.video.poster} alt={`${name} animation still`} fill sizes="(min-width: 1024px) 380px, 90vw" className="object-cover" />
-                  </Link>
-                )}
-                <span className={`mt-4 inline-block rounded-full px-3 py-1 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink ${CHIP[i % 3]}`}>{it.chip}</span>
-                <h3 className="mt-2 !text-[20px] !font-bold !leading-snug">{name}</h3>
-                <p className="mt-1 text-[15px] text-muted">{w.summary}</p>
-                <Link href={w.path} className="mt-2 inline-flex min-h-11 items-center text-[15px] font-semibold underline-offset-4 hover:underline">
-                  View project <span aria-hidden className="ml-1">→</span>
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-        <div className="mt-8">
-          <More {...d.work.more} />
+      {/* 4. Work (full-bleed ink, explainers only) */}
+      <section aria-labelledby="work" className="bg-ink text-white">
+        <div className={SECTION}>
+          <p className={INK_EYEBROW}>{d.work.eyebrow}</p>
+          <div id="work" className={ON_INK_H2}>
+            <H2 h={d.work.h2} className="mt-2" />
+          </div>
+          <p className="mt-4 max-w-[60ch] text-lg text-white/70">{d.work.intro}</p>
+          <ul className="mt-10 grid gap-x-8 gap-y-12 md:grid-cols-2">
+            {d.work.items.map((it, i) => {
+              const w = it.local ? null : work(it.work);
+              if (!it.local && !w) return null;
+              const name = it.local ? it.local.title : w!.client || w!.title;
+              return (
+                <li key={it.work} className="min-w-0">
+                  {it.local ? (
+                    <HeroVideo v={it.local.video} variant="card" />
+                  ) : w!.video.youtube ? (
+                    <YouTubeFacade embed={`https://www.youtube.com/embed/${w!.video.youtube}`} title={`${name} by Magic Motion Studio`} poster={w!.video.poster} />
+                  ) : (
+                    <Link href={w!.path} className="relative block aspect-video overflow-hidden rounded-[20px] bg-black">
+                      <Image src={w!.video.poster} alt={`${name} animation still`} fill sizes="(min-width: 1024px) 560px, 90vw" className="object-cover" />
+                    </Link>
+                  )}
+                  <span className={`mt-4 inline-block rounded-full px-3 py-1 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink ${CHIP[i % 3]}`}>{it.chip}</span>
+                  <h3 className="mt-2 !text-[22px] !font-bold !leading-snug text-white">{name}</h3>
+                  <p className="mt-1 text-[15px] text-white/70">{it.local ? it.local.summary : w!.summary}</p>
+                  {w && (
+                    <Link href={w.path} className="mt-2 inline-flex min-h-11 items-center text-[15px] font-semibold text-white underline-offset-4 hover:underline">
+                      View project <span aria-hidden className="ml-1">→</span>
+                    </Link>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+          <div className="mt-8">
+            <Link href={d.work.more.href} className={`${TEXT_LINK} !text-white`}>
+              {d.work.more.label} <span aria-hidden className="ml-1.5">→</span>
+            </Link>
+          </div>
         </div>
       </section>
 
-      {/* 5. Pricing */}
-      <section aria-labelledby="pricing" className="bg-panel">
+      {/* Lemon CTA band (as on the homepage) */}
+      <section aria-label="Get a price" className="bg-[var(--color-lemon)] text-ink">
+        <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-5 px-4 py-9 text-center sm:flex-row sm:px-8 sm:text-left lg:py-10">
+          <p className="font-[family-name:var(--font-display)] text-[28px] font-black tracking-[-0.025em] lg:text-[36px]">Want a video like these?</p>
+          <a href="#book" className="inline-flex min-h-[52px] w-full items-center justify-center rounded-full bg-ink px-8 font-[family-name:var(--font-display)] text-[18px] font-bold text-white transition hover:bg-ink-2 sm:w-auto">
+            Get a price in 24h <span aria-hidden className="ml-2">→</span>
+          </a>
+        </div>
+      </section>
+
+      {/* 5. Pricing (white) */}
+      <section aria-labelledby="pricing" className="bg-white">
         <div className={SECTION}>
           <p className={EYEBROW}>{d.pricing.eyebrow}</p>
           <div id="pricing">
@@ -243,7 +268,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             {plans.map((p) => (
               <article key={p.name} className={`relative flex flex-col rounded-[24px] border-2 bg-white p-6 lg:p-8 ${p.featured ? "border-ink" : "border-line"}`}>
-                {p.featured && <span className="absolute -top-3.5 left-6 rounded-full bg-ink px-3 py-1 text-[13px] font-semibold text-white">Most chosen plan</span>}
+                {"badge" in p && p.badge && <span className="absolute -top-3.5 left-6 rounded-full bg-ink px-3 py-1 text-[13px] font-semibold text-white">{p.badge}</span>}
                 <p className="font-[family-name:var(--font-display)] text-lg font-bold">{p.name}</p>
                 <h3 className="sr-only">{d.pricing.planTitles[p.name] ?? `${p.name} plan`}</h3>
                 <p className="mt-2 font-[family-name:var(--font-display)] text-[48px] font-black leading-none tracking-[-0.03em]">
@@ -265,6 +290,12 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
               </article>
             ))}
           </div>
+          <p className="mt-6 text-[17px]">
+            {custom.line}{" "}
+            <a href="#book" className="font-[family-name:var(--font-display)] font-bold underline underline-offset-4">
+              Custom projects from {usd(custom.from)} <span aria-hidden>→</span>
+            </a>
+          </p>
           <ul className="mt-8 grid gap-2 sm:grid-cols-2">
             {d.pricing.points.map((x) => (
               <li key={x} className="flex gap-2.5 text-[15px]">
@@ -279,91 +310,110 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         </div>
       </section>
 
-      {/* 6. Types */}
-      <section aria-labelledby="types" className={SECTION}>
-        <p className={EYEBROW}>{d.types.eyebrow}</p>
-        <div id="types">
-          <H2 h={d.types.h2} className="mt-2" />
-        </div>
-        <p className="mt-4 max-w-[64ch] text-lg text-muted">{d.types.intro}</p>
-        <ul className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {d.types.items.map((t, i) => (
-            <li key={t.title} className="min-w-0">
-              <Link href={t.href!} className="group flex h-full flex-col rounded-[20px] border-2 border-line bg-white p-6 transition hover:border-[var(--color-lemon)] motion-safe:hover:-translate-y-1 motion-reduce:transition-none">
+      {/* 6. Styles (light grey); 2-line teasers, full text behind "Read more" */}
+      <section aria-labelledby="types" className="bg-panel">
+        <div className={SECTION}>
+          <p className={EYEBROW}>{d.types.eyebrow}</p>
+          <div id="types">
+            <H2 h={d.types.h2} className="mt-2" />
+          </div>
+          <p className="mt-4 max-w-[64ch] text-lg text-muted">{d.types.intro}</p>
+          <ul className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {d.types.items.map((t, i) => (
+              <li key={t.title} className="flex min-w-0 flex-col rounded-[20px] border-2 border-line bg-white p-6">
                 <span className={`self-start rounded-full px-3 py-1 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink ${CHIP[i % 3]}`}>{t.tag}</span>
                 <h3 className="mt-3 !text-[22px] !font-bold !leading-snug">{t.title}</h3>
-                <p className="mt-2 text-[15px] leading-relaxed text-muted">{t.body}</p>
-                <span className="mt-auto pt-4 font-[family-name:var(--font-display)] font-bold underline-offset-4 group-hover:underline">
-                  {t.cta} <span aria-hidden>→</span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      {/* 7. Why it works */}
-      <section aria-labelledby="why" className="bg-ink text-white">
-        <div className={SECTION}>
-          <p className="font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]">{d.why.eyebrow}</p>
-          <div id="why" className="[&_h2]:text-white [&_.text-pink]:!text-[var(--color-lemon)]">
-            <H2 h={d.why.h2} className="mt-2" />
-          </div>
-          <div className="mt-5 grid gap-4 text-lg leading-relaxed text-white/80 lg:grid-cols-2 lg:gap-10">
-            {d.why.paragraphs.map((p) => (
-              <p key={p.slice(0, 20)}>{p}</p>
-            ))}
-          </div>
-          <ul className="mt-10 grid gap-5 md:grid-cols-3">
-            {d.why.benefits.map((b) => (
-              <li key={b.title} className="rounded-[20px] border border-white/15 bg-white/5 p-6">
-                <h3 className="!text-[20px] !font-bold !leading-snug text-white">{b.title}</h3>
-                <p className="mt-2 text-[15px] leading-relaxed text-white/75">{b.body}</p>
+                <details className="group/rm mt-2 text-[15px] leading-relaxed text-muted">
+                  <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                    <span className="line-clamp-2 group-open/rm:line-clamp-none">{t.body}</span>
+                    <span className="mt-1 inline-flex min-h-11 items-center text-[14px] font-semibold text-ink underline underline-offset-4 group-open/rm:hidden">Read more</span>
+                  </summary>
+                </details>
+                <Link href={t.href!} className="mt-auto inline-flex min-h-11 items-center pt-3 font-[family-name:var(--font-display)] font-bold underline-offset-4 hover:underline">
+                  {t.cta} <span aria-hidden className="ml-1">→</span>
+                </Link>
               </li>
             ))}
           </ul>
-
-          <p className="mt-16 font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]">{d.why.numbers.eyebrow}</p>
-          <div className="[&_h2]:text-white [&_.text-pink]:!text-[var(--color-lemon)]">
-            <H2 h={d.why.numbers.h2} className="mt-2" />
-          </div>
-          <p className="mt-4 max-w-[64ch] text-lg text-white/80">{d.why.numbers.intro}</p>
-          <dl className="mt-8 grid grid-cols-2 border-y border-white/20 lg:grid-cols-4">
-            {d.why.numbers.stats.map((s, i) => (
-              <div key={s.value} className={`flex flex-col-reverse gap-1 py-6 ${i % 2 ? "border-l border-white/20 pl-5" : "pr-5"} ${i >= 2 ? "border-t border-white/20 lg:border-t-0" : ""} lg:px-6 ${i === 2 ? "lg:border-l" : ""} ${i === 0 ? "lg:pl-0" : ""}`}>
-                <dt className="text-[15px] leading-snug text-white/80">
-                  {s.label}
-                  <span className="mt-1 block text-[13px] text-white/60">{s.source}</span>
-                </dt>
-                <dd className="font-[family-name:var(--font-display)] text-[clamp(40px,4.4vw,60px)] font-black leading-none tracking-[-0.03em] text-[var(--color-lemon)]">{s.value}</dd>
-              </div>
-            ))}
-          </dl>
-          <div className="mt-12 grid gap-12 lg:grid-cols-2">
-            <div>
-              <h3 className="!text-[24px] !font-bold text-white">{d.why.numbers.outperforms.h3}</h3>
-              {d.why.numbers.outperforms.paragraphs.map((p) => (
-                <p key={p.slice(0, 20)} className="mt-3 text-[16px] leading-relaxed text-white/80">{p}</p>
-              ))}
-            </div>
-            <div>
-              <h3 className="!text-[24px] !font-bold text-white">{d.why.numbers.does.h3}</h3>
-              <ul className="mt-3 flex flex-col gap-3">
-                {d.why.numbers.does.items.map((x) => (
-                  <li key={x.title} className="flex gap-3 text-[16px] leading-relaxed text-white/80">
-                    <span aria-hidden className="mt-2.5 size-2 shrink-0 rounded-full bg-[var(--color-lemon)]" />
-                    <span>
-                      <strong className="text-white">{x.title}</strong> {x.body}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
         </div>
       </section>
 
-      {/* 8. Process */}
+      {/* 7. Why it works + stats (ink); 4 bullets visible, the rest behind "Read more" */}
+      <section aria-labelledby="why" className="bg-ink text-white">
+        <div className={SECTION}>
+          <p className={INK_EYEBROW}>{d.why.eyebrow}</p>
+          <div id="why" className={ON_INK_H2}>
+            <H2 h={d.why.h2} className="mt-2" />
+          </div>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+            {visible.map((i) => d.why.numbers.does.items[i]).filter(Boolean).map((x) => (
+              <li key={x.title} className="flex gap-3 text-[17px] font-semibold text-white">
+                <span aria-hidden className="mt-2.5 size-2 shrink-0 rounded-full bg-[var(--color-lemon)]" />
+                {x.title}
+              </li>
+            ))}
+          </ul>
+          <details className="group/why mt-6">
+            <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 font-[family-name:var(--font-display)] font-bold text-[var(--color-lemon)] underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden">
+              <span className="group-open/why:hidden">Read more</span>
+              <span className="hidden group-open/why:inline">Show less</span>
+            </summary>
+            <div className="mt-5 grid gap-4 text-lg leading-relaxed text-white/80 lg:grid-cols-2 lg:gap-10">
+              {d.why.paragraphs.map((p) => (
+                <p key={p.slice(0, 20)}>{p}</p>
+              ))}
+            </div>
+            <ul className="mt-8 grid gap-5 md:grid-cols-3">
+              {d.why.benefits.map((b) => (
+                <li key={b.title} className="rounded-[20px] bg-white/5 p-6">
+                  <h3 className="!text-[20px] !font-bold !leading-snug text-white">{b.title}</h3>
+                  <p className="mt-2 text-[15px] leading-relaxed text-white/75">{b.body}</p>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-10 grid gap-12 lg:grid-cols-2">
+              <div>
+                <h3 className="!text-[24px] !font-bold text-white">{d.why.numbers.outperforms.h3}</h3>
+                {d.why.numbers.outperforms.paragraphs.map((p) => (
+                  <p key={p.slice(0, 20)} className="mt-3 text-[16px] leading-relaxed text-white/80">{p}</p>
+                ))}
+              </div>
+              <div>
+                <h3 className="!text-[24px] !font-bold text-white">{d.why.numbers.does.h3}</h3>
+                <ul className="mt-3 flex flex-col gap-3">
+                  {d.why.numbers.does.items.map((x) => (
+                    <li key={x.title} className="flex gap-3 text-[16px] leading-relaxed text-white/80">
+                      <span aria-hidden className="mt-2.5 size-2 shrink-0 rounded-full bg-[var(--color-lemon)]" />
+                      <span>
+                        <strong className="text-white">{x.title}</strong> {x.body}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </details>
+
+          <p className={`mt-16 ${INK_EYEBROW}`}>{d.why.numbers.eyebrow}</p>
+          <div className={ON_INK_H2}>
+            <H2 h={d.why.numbers.h2} className="mt-2" />
+          </div>
+          <p className="mt-4 max-w-[64ch] text-lg text-white/80">{d.why.numbers.intro}</p>
+          <dl className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
+            {d.why.numbers.stats.map((s) => (
+              <div key={s.value} className="flex flex-col rounded-[20px] bg-white/5 p-5 lg:p-6">
+                <dd className="font-[family-name:var(--font-display)] text-[clamp(40px,4.4vw,60px)] font-black leading-none tracking-[-0.03em] text-[var(--color-lemon)]">{s.value}</dd>
+                <dt className="mt-3 flex flex-1 flex-col text-[15px] leading-snug text-white/80">
+                  {s.label}
+                  <span className="mt-auto block pt-3 text-[13px] text-white/60">{s.source}</span>
+                </dt>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+
+      {/* 8. Process (homepage component, white) */}
       <MakingOf
         steps={d.process.steps}
         heading={
@@ -375,7 +425,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         cta={<PrimaryCta className="!bg-[var(--color-lemon)]">Get a price in 24h</PrimaryCta>}
       />
 
-      {/* 9. Reviews (real Google reviews, verbatim) */}
+      {/* 9. Reviews (ink; real Google reviews, verbatim) */}
       <section aria-labelledby="reviews" className="stage">
         <div className={SECTION}>
           <div className="flex flex-wrap items-end justify-between gap-4">
@@ -391,79 +441,74 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         </div>
       </section>
 
-      {/* 10. Industries */}
-      <section aria-labelledby="industries" className={SECTION}>
-        <p className={EYEBROW}>{d.industries.eyebrow}</p>
-        <div id="industries">
-          <H2 h={d.industries.h2} className="mt-2" />
-        </div>
-        <p className="mt-4 max-w-[64ch] text-lg text-muted">{d.industries.intro}</p>
-        <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {d.industries.items.map((x) => {
-            const inner = (
-              <>
-                <h3 className="!text-[18px] !font-bold !leading-snug">{x.title}</h3>
-                <p className="mt-2 text-[14px] leading-relaxed text-muted">{x.body}</p>
-                {x.href && (
-                  <span className="mt-auto pt-3 text-[14px] font-semibold underline-offset-4 group-hover:underline">
-                    See {x.title.split(" ")[0]} explainers <span aria-hidden>→</span>
-                  </span>
-                )}
-              </>
-            );
-            return (
+      {/* 10. Industries (white); one-line descriptions, every card links */}
+      <section aria-labelledby="industries" className="bg-white">
+        <div className={SECTION}>
+          <p className={EYEBROW}>{d.industries.eyebrow}</p>
+          <div id="industries">
+            <H2 h={d.industries.h2} className="mt-2" />
+          </div>
+          <p className="mt-4 max-w-[64ch] text-lg text-muted">{d.industries.intro}</p>
+          <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {d.industries.items.map((x) => (
               <li key={x.title} className="min-w-0">
-                {x.href ? (
-                  <Link href={x.href} className="group flex h-full flex-col rounded-[18px] border-2 border-line bg-white p-5 transition hover:border-[var(--color-lemon)]">
-                    {inner}
-                  </Link>
-                ) : (
-                  <div className="flex h-full flex-col rounded-[18px] border border-line bg-panel p-5">{inner}</div>
-                )}
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-
-      {/* 11. FAQ */}
-      <section aria-labelledby="faq" className={`mx-auto max-w-[960px] px-4 py-16 sm:px-8 lg:py-20`}>
-        <p className={`${EYEBROW} text-center`}>{d.faq.eyebrow}</p>
-        <div id="faq">
-          <H2 h={d.faq.h2} className="mt-2 text-center" />
-        </div>
-        <p className="prose-live mx-auto mt-4 max-w-[60ch] text-center text-[17px] text-muted" dangerouslySetInnerHTML={{ __html: d.faq.introHtml }} />
-        <div className="mt-10 flex flex-col gap-3">
-          {d.faq.top.map((i) => d.faq.items[i]).filter(Boolean).map(faqItem)}
-          {rest.length > 0 && (
-            <details className="group/more mt-2">
-              <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 font-[family-name:var(--font-display)] font-bold underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden">
-                More questions ({rest.length})
-                <span aria-hidden className="transition group-open/more:rotate-45">+</span>
-              </summary>
-              <div className="mt-3 flex flex-col gap-3">{rest.map(faqItem)}</div>
-            </details>
-          )}
-        </div>
-      </section>
-
-      {/* 12. Related articles + related services */}
-      {articles.length > 0 && (
-        <section aria-labelledby="articles" className={`${WRAP} pt-4`}>
-          <h2 id="articles" className="!text-[clamp(26px,2.6vw,36px)]">Related articles</h2>
-          <ul className="mt-6 grid gap-6 md:grid-cols-3">
-            {articles.map((a, i) => (
-              <li key={a.path} className="min-w-0">
-                <BlogCard doc={a} index={i} />
+                <Link href={x.href ?? "#book"} className="group flex h-full flex-col rounded-[18px] border-2 border-line bg-white p-5 transition hover:border-[var(--color-lemon)]">
+                  <h3 className="!text-[18px] !font-bold !leading-snug">{x.title}</h3>
+                  <p className="mt-1.5 line-clamp-1 text-[14px] text-muted">{x.body}</p>
+                  <span className="mt-auto pt-3 text-[14px] font-semibold underline-offset-4 group-hover:underline">
+                    {x.href && x.href !== "#book" ? `See ${x.title.split(" ")[0]} explainers` : "Get a price"} <span aria-hidden>→</span>
+                  </span>
+                </Link>
               </li>
             ))}
           </ul>
-        </section>
-      )}
-      <RelatedBlock doc={doc} />
+        </div>
+      </section>
 
-      {/* 13. Form */}
-      <section id="book" className="stage stage-glow stage-in mt-20 [--gx:50%] [--gy:100%]">
+      {/* 11. FAQ (white, left-aligned) */}
+      <section aria-labelledby="faq" className="bg-white">
+        <div className={`${WRAP} pb-16 lg:pb-20`}>
+          <p className={EYEBROW}>{d.faq.eyebrow}</p>
+          <div id="faq">
+            <H2 h={d.faq.h2} className="mt-2" />
+          </div>
+          <p className="prose-live mt-4 max-w-[60ch] text-[17px] text-muted" dangerouslySetInnerHTML={{ __html: d.faq.introHtml }} />
+          <div className="mt-10 flex max-w-[900px] flex-col gap-3">
+            {d.faq.top.map((i) => d.faq.items[i]).filter(Boolean).map(faqItem)}
+            {rest.length > 0 && (
+              <details className="group/more mt-2">
+                <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 font-[family-name:var(--font-display)] font-bold underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden">
+                  More questions ({rest.length})
+                  <span aria-hidden className="transition group-open/more:rotate-45">+</span>
+                </summary>
+                <div className="mt-3 flex flex-col gap-3">{rest.map(faqItem)}</div>
+              </details>
+            )}
+          </div>
+        </div>
+      </section>
+
+      {/* 12. Related articles + sibling services (light grey) */}
+      <section className="bg-panel">
+        <div className={SECTION}>
+          {articles.length > 0 && (
+            <div aria-labelledby="articles">
+              <h2 id="articles" className="!text-[clamp(26px,2.6vw,36px)]">Related articles</h2>
+              <ul className="mt-6 grid gap-6 md:grid-cols-3">
+                {articles.map((a, i) => (
+                  <li key={a.path} className="min-w-0">
+                    <BlogCard doc={a} index={i} chip={teaser(a.path)?.chip} teaser={teaser(a.path)?.teaser} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          <RelatedBlock doc={doc} paths={d.relatedServices} className="pt-14" />
+        </div>
+      </section>
+
+      {/* 13. Form (ink) */}
+      <section id="book" className="stage stage-glow stage-in [--gx:50%] [--gy:100%]">
         <div className={`${WRAP} py-14 lg:py-16`}>
           <p className="text-center font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]">{d.book.eyebrow}</p>
           <h2 className="mt-2 text-center text-[clamp(38px,4.4vw,64px)] tracking-[-0.04em]">
@@ -482,6 +527,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         </div>
       </section>
       <StickyCta href="#book" />
-    </>
+    </div>
   );
 }
