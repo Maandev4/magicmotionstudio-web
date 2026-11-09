@@ -1,0 +1,155 @@
+{
+  "_note": "Service master template data. Copy is the live page's, verbatim except the owner-approved removals (2026-11-09). Tokens {{standard}}, {{pro}}, {{revisions}} are filled from content/pricing.json.",
+  "path": "/explainer-video-production/",
+  "pricingCategory": "explainer",
+  "preselect": "Explainer",
+  "breadcrumb": "Explainer Video Production",
+  "hero": {
+    "eyebrow": "Animated Explainer Video Company",
+    "h1": { "before": "An explainer video production company built to", "accent": "convert." },
+    "subHtml": "Magic Motion Studio produces animated explainer videos for startups, SaaS companies and enterprise brands. Script, voiceover, animation and sound design all included, with <a href=\"/explainer-video-pricing/\">pricing published upfront</a>.",
+    "proof": ["1,000+ videos", "From {{standard}}", "3–4 weeks", "5.0 Google"]
+  },
+  "inShort": "Magic Motion Studio makes custom animated explainer videos for startups, SaaS companies and enterprise brands. The Standard plan is {{standard}} for a 60-second video; Pro is {{pro}} for up to 90 seconds and adds 15-second and 30-second cutdowns plus source files. Both include the script, design, animation, voiceover, sound design and {{revisions}}. Delivery takes 3 to 4 weeks from kickoff.",
+  "featured": {
+    "work": "bitzer-ag",
+    "headline": "A character-led explainer, scene by scene.",
+    "story": "Eight scenes that walk customers from planning to installation, in German."
+  },
+  "work": {
+    "eyebrow": "Our explainer work",
+    "h2": { "before": "Explainer videos we have", "accent": "produced." },
+    "intro": "A few recent animated explainer videos, scripted, voiced and animated in-house. Press play on any of them.",
+    "items": [
+      { "work": "bitzer-ag", "chip": "2D explainer" },
+      { "work": "enter-tech", "chip": "Tech explainer" },
+      { "work": "homes-by-westbay", "chip": "Motion graphics explainer" },
+      { "work": "bee-bot", "chip": "Educational 2D" },
+      { "work": "bitbrawl", "chip": "Anime launch trailer" },
+      { "work": "larry-n-leonard", "chip": "2D character animation" }
+    ],
+    "more": { "label": "See the full portfolio", "href": "/animation-portfolio/" }
+  },
+  "pricing": {
+    "eyebrow": "Production Pricing",
+    "h2": { "before": "Every explainer video production price,", "accent": "published" },
+    "intro": "We do not run a quote wall. Both production plans are listed in full here and broken down factor by factor on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>. You decide before you speak to anyone.",
+    "points": [
+      "Fixed price agreed before production starts, never revised upward",
+      "Script, design, animation, voiceover and sound design all included",
+      "Full ownership on delivery, with no licensing or renewal fees",
+      "Longer runtimes and series work quoted at a lower rate per minute"
+    ],
+    "planTitles": { "Standard": "Standard production plan", "Pro": "Pro production plan" },
+    "more": { "label": "See the full cost breakdown", "href": "/explainer-video-pricing/" }
+  },
+  "types": {
+    "eyebrow": "Animation Styles",
+    "h2": { "before": "Every type of explainer video we", "accent": "produce." },
+    "intro": "Not every product calls for the same visual style. We match the animation format to your brand, your audience, and your conversion goal. All styles below are included in our Standard and Pro plans.",
+    "items": [
+      { "tag": "Most Popular", "title": "2D Character Animation", "href": "/2d-animation-studio/", "cta": "Explore 2D Animation", "body": "Custom illustrated characters and environments, fluid movement, and a warm visual style that humanizes even the most technical product. 2D animation is the most versatile explainer format. It works for SaaS, healthcare, finance, education, and consumer apps alike. Our character animation style is completely original, built from scratch for each project." },
+      { "tag": "Best for Data", "title": "Motion Graphics", "href": "/motion-graphics-services/", "cta": "Explore Motion Graphics", "body": "Clean, kinetic typography, animated icons, and data visualizations that make abstract concepts immediately tangible. Motion graphics are the ideal format for financial products, analytics platforms, enterprise software, and any brand where clarity and professionalism are the primary visual signals. We design motion graphics that move with intention. Every transition communicates something." },
+      { "tag": "Anime Style", "title": "Anime-Style Animation", "href": "/anime-animation-studio/", "cta": "Explore Anime Animation", "body": "Genuine Japanese anime visual language applied to commercial brand storytelling. Dynamic frame composition, expressive characters, bold color palettes, and cinematic motion, all in a 60 to 90 second explainer format. Ideal for gaming, tech, consumer apps, and brands targeting a Gen Z or Millennial audience." },
+      { "tag": "Enterprise", "title": "Corporate Explainer Video", "href": "/corporate-explainer-video/", "cta": "Explore Corporate Explainers", "body": "Polished, brand-consistent animated videos built for enterprise sales cycles, internal communications, and investor relations. Corporate explainer videos follow stricter brand guidelines, require more precise messaging, and often serve multiple stakeholder audiences simultaneously. Our team has produced corporate explainer videos for healthcare organizations and financial institutions that needed broadcast-quality output aligned with existing brand systems." },
+      { "tag": "Custom Quote", "title": "3D Animation", "href": "/3d-animation/", "cta": "Explore 3D Animation", "body": "Three-dimensional product visualization, architectural walkthroughs, and photorealistic character animation for brands that need depth, realism, and technical precision. 3D animation operates on a separate production pipeline from our 2D and motion graphics work and is priced on a custom quote basis. If you need a product demo that shows your hardware from every angle, a medical animation with anatomical accuracy, or a real estate walkthrough, contact us for a custom scope and timeline." }
+    ]
+  },
+  "why": {
+    "eyebrow": "What Is an Explainer Video",
+    "h2": { "before": "The fastest way to explain", "accent": "anything." },
+    "paragraphs": [
+      "An animated explainer video is a short, professionally produced video, typically 60 to 90 seconds, that uses custom animation, a clear voiceover, and purposeful sound design to explain a product, service, or idea in a way that audiences immediately understand and remember.",
+      "Every frame guides the viewer from confusion to clarity, and from clarity to action. The best explainer videos do not just explain. They sell. Brands use them on homepage heroes, product pages, investor decks, ad campaigns, and onboarding flows. Learn more about video marketing statistics from Wyzowl's annual research."
+    ],
+    "benefits": [
+      { "title": "Clarify complex products in under 90 seconds", "body": "If your sales team spends the first 10 minutes of every call explaining what your product does, an animated explainer video solves that permanently. A 60-second video communicates what a 2,000-word landing page cannot: how your product feels to use, why it matters, and what life looks like after buying it." },
+      { "title": "Increase landing page conversions", "body": "Embedding an animated explainer video on your landing page is one of the highest-ROI marketing investments a brand can make. Video keeps visitors on the page longer, reduces bounce rate, and builds trust faster than any other medium. Brands consistently report higher form completions and lower cost per acquisition." },
+      { "title": "Build lasting brand trust", "body": "A professionally produced animated explainer video signals that your brand is serious. Prospects judge the quality of your product by the quality of the content they see first. A polished, custom-animated video tells them you invest in excellence and that you will bring that same standard to their experience as a customer." }
+    ],
+    "numbers": {
+      "eyebrow": "Why It Works",
+      "h2": { "before": "The numbers behind animated", "accent": "video." },
+      "intro": "Explainer videos are not a nice-to-have. They are one of the most measurable ROI-positive marketing investments available to modern brands.",
+      "stats": [
+        { "value": "91%", "label": "of businesses use video as a marketing tool", "source": "Wyzowl, State of Video Marketing 2024" },
+        { "value": "96%", "label": "of people have watched an explainer video to learn about a product", "source": "Wyzowl, 2024" },
+        { "value": "89%", "label": "of people say watching a video convinced them to buy a product", "source": "Wyzowl, 2024" },
+        { "value": "3–4", "label": "weeks from kickoff to final delivery at Magic Motion Studio", "source": "Magic Motion Studio average" }
+      ],
+      "outperforms": {
+        "h3": "Why animation outperforms every other video format",
+        "paragraphs": [
+          "Live-action video is constrained by what exists in the real world. Animation is constrained only by imagination. When your product is software, an abstract process, or a concept that cannot be filmed, animation is the only format that can bring it to life visually.",
+          "Animation also removes the limitations of live production: no shooting schedule, no location costs, no talent availability conflicts, and no footage that becomes outdated when your product updates. An animated explainer video can be updated, recut, and repurposed across platforms for years.",
+          "Most importantly, animation gives you complete creative control over every visual detail. Your brand colors, your characters, your world. Nothing is generic or stock. According to HubSpot's marketing research, video content generates 1,200% more shares than text and image content combined, and animated content consistently outperforms live-action for B2B brands with complex products."
+        ]
+      },
+      "does": {
+        "h3": "What a great explainer video actually does for your business",
+        "items": [
+          { "title": "Reduces sales cycle length.", "body": "Prospects who watch your explainer video arrive at demos already understanding your core value proposition. Sales conversations start at a higher level." },
+          { "title": "Improves SEO and dwell time.", "body": "Pages with video see significantly lower bounce rates and higher average session duration, two signals Google uses to evaluate page quality and rank content higher." },
+          { "title": "Powers multi-channel campaigns.", "body": "One explainer video becomes your homepage hero, your YouTube pre-roll ad, your LinkedIn organic post, your email signature, and your trade show loop. One production, infinite placements." },
+          { "title": "Accelerates investor pitches.", "body": "A 90-second animated explainer video communicates your product, market, and vision to investors faster and more memorably than any slide deck. Many of our clients use their video as the opening of every pitch." },
+          { "title": "Improves onboarding completion.", "body": "New users who watch an animated onboarding video activate features faster, have higher 30-day retention, and submit fewer support tickets. Video is the most efficient onboarding format that exists." }
+        ]
+      }
+    }
+  },
+  "process": {
+    "h2": { "before": "From brief to final file in 3 to", "accent": "4 weeks." },
+    "sub": "Five structured stages. You approve every milestone before we move forward. Nothing is a surprise.",
+    "steps": [
+      { "n": "01", "week": "WK 1", "scene": 0, "title": "Strategy Call", "caption": "We learn your product, audience, and conversion goal before writing a single word. The strategy session is what makes the final video convert, not just look good." },
+      { "n": "02", "week": "WK 1", "scene": 0, "title": "Script Writing", "caption": "Our creative team writes a conversion-focused script from scratch. You review and approve it in writing before a single frame of animation is planned." },
+      { "n": "03", "week": "WK 1–2", "scene": 1, "title": "Storyboard & Design", "caption": "Every scene is laid out in a full storyboard with style frames at final resolution. You see the video before we animate it. No surprises in production." },
+      { "n": "04", "week": "WK 2–4", "scene": 2, "title": "Animation, Voiceover & Sound", "caption": "Characters, scenes, and motion are built. Voiceover is recorded with professional talent. Original music and SFX are mixed to picture. Full draft delivered for review." },
+      { "n": "05", "week": "WK 4", "scene": 3, "title": "Final Delivery", "caption": "Approved files are exported and delivered via private download link within 24 hours. MP4, MOV, HD + 4K. Full ownership transfers on final payment. No ongoing fees, ever." }
+    ]
+  },
+  "reviews": { "h2": { "before": "What clients say after we", "accent": "deliver." } },
+  "industries": {
+    "eyebrow": "Industries",
+    "h2": { "before": "We have animated it", "accent": "all." },
+    "intro": "Over 1,000 completed projects across every major industry. We understand the compliance requirements, audience expectations, and conversion mechanics that vary by sector.",
+    "items": [
+      { "title": "SaaS & Software", "href": "/saas-explainer-video/", "body": "Product demos, onboarding videos, and feature explainers for B2B and B2C software companies. We specialize in making complex software feel simple and compelling on first view." },
+      { "title": "Healthcare & Medical", "href": "/healthcare-explainer-video/", "body": "Medical device explainers, patient education videos, and healthcare platform demos. We understand HIPAA-adjacent communication requirements and medical accuracy standards." },
+      { "title": "Fintech & Finance", "href": "/fintech-explainer-video/", "body": "Payment platform explainers, investment product videos, and banking app demos that communicate trust and security without sacrificing engagement. Motion graphics are the dominant format in this sector." },
+      { "title": "Real Estate & PropTech", "href": "/real-estate-explainer-video/", "body": "Property platform explainers, development launch videos, and investment opportunity animations that communicate value to buyers, renters, and investors across every deal size." },
+      { "title": "E-Commerce & Retail", "body": "Product launch videos, brand story animations, and category explainers that drive add-to-cart conversion and reduce return rates by setting accurate expectations before purchase." },
+      { "title": "Education & EdTech", "body": "Online course promos, LMS platform demos, and curriculum explainers for education startups, universities, and corporate training programs. Animated explainers increase course enrollment rates significantly." },
+      { "title": "Gaming & Entertainment", "body": "Cinematic anime-style trailers, game mechanic explainers, and character introduction videos. Our anime animation style is purpose-built for gaming brands and entertainment audiences who demand high visual standards." },
+      { "title": "Nonprofits & NGOs", "body": "Mission explainers, fundraising campaign videos, and impact report animations for nonprofit organizations. We offer nonprofit pricing on a case-by-case basis. Contact us to discuss your project." }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "h2": { "before": "Questions about explainer", "accent": "videos." },
+    "introHtml": "Everything you need to know before starting your project. Still have a question? Email us at <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a> and we will reply within one business day.",
+    "top": [1, 2, 6, 4, 7],
+    "items": [
+      { "q": "What is an animated explainer video and do I actually need one?", "a": "<p>An animated explainer video is a short, professionally produced video, typically 60 to 90 seconds, that uses custom animation, voiceover, and sound design to explain your product or service clearly and compellingly. If your product is complex, if your sales team spends time explaining what you do before they can sell, or if your homepage bounce rate is high, you need one. A well-produced explainer video solves all three of those problems simultaneously. It does the explaining so your team can focus on closing. It keeps visitors on your page longer. And it communicates your value proposition in the first 30 seconds before a reader decides to leave.</p>" },
+      { "q": "How much does an animated explainer video cost?", "a": "<p>A complete animated explainer video from Magic Motion Studio starts at <strong>{{standard}}</strong> for the Standard plan and <strong>{{pro}}</strong> for the Pro plan. Both prices are all-inclusive: script, voiceover, animation, sound design, and delivery are all included at that price. There are no add-ons, no hidden fees, and no change orders unless you request scope changes after production has begun. The market range for a comparable quality explainer video from a mid-market studio typically runs from $3,000 to $15,000. We are able to offer competitive pricing because of our streamlined production process and 10+ years of operational efficiency. <a href=\"/explainer-video-pricing/\">View our full pricing page</a> for a complete breakdown of what each plan includes.</p>" },
+      { "q": "How long does it take to produce an explainer video?", "a": "<p>Magic Motion Studio delivers completed animated explainer videos in 3 to 4 weeks from project kickoff. The timeline is structured as follows: Week 1 covers the strategy call, script writing, and your written script approval. Weeks 1 to 2 cover storyboard production and your visual approval before animation begins. Weeks 2 to 4 cover full animation production, professional voiceover recording, sound design, and final delivery. Most of our competitors quote 6 to 12 weeks for the same process. We have invested heavily in our production workflow specifically to cut that timeline in half without compromising quality.</p>" },
+      { "q": "What animation styles do you offer?", "a": "<p>Magic Motion Studio produces <a href=\"/2d-animation-studio/\">2D character animation</a>, <a href=\"/motion-graphics-services/\">motion graphics</a>, <a href=\"/anime-animation-studio/\">anime-style animation</a>, and corporate explainer videos. All four styles are available at the Standard ({{standard}}) and Pro ({{pro}}) price points. 3D animation is available on a custom quote basis due to its separate rendering pipeline. Each style is built from scratch for your project; we do not use stock templates or pre-made assets from other projects. The visual language is entirely original and specific to your brand.</p>" },
+      { "q": "Do I own the animated video after it is delivered?", "a": "<p>Yes. Full file ownership transfers to you upon final payment. You receive the completed animation in MP4 and MOV format at HD and 4K resolution. Pro plan clients also receive the complete source project files in the native animation software format. There are no licensing fees, no usage restrictions, no platform limitations, and no ongoing costs of any kind. You can use the video on your website, in paid advertising, on social media, in investor presentations, at trade shows, and anywhere else you choose, forever.</p>" },
+      { "q": "Do you write the script or do I need to provide one?", "a": "<p>We write the script for you. Custom scriptwriting is included in both the Standard and Pro plans at no additional cost. Our creative team writes a conversion-focused script based on what we learn in your strategy session. We study your product, your audience, your competitors, and your goal for the video before writing a single word. If you already have a script you are happy with, we can work from it, but in our experience, scripts written by our team that go through our internal revision process outperform client-written scripts in conversion testing. You review and approve the script before any production begins, and you can request changes at that stage.</p>" },
+      { "q": "How many revisions are included?", "a": "<p>The Standard and Pro plans both include {{revisions}}. We do not move forward from one stage to the next without your written approval. Additional revision rounds beyond your plan limit can be added at a flat rate per round. In practice, most of our projects are completed within the included revision rounds because our structured approval process at each milestone catches issues before they compound into larger changes later in production.</p>" },
+      { "q": "What information do you need to get started?", "a": "<p>To start your project, we need a basic understanding of your product or service, your target audience, and your goal for the video. Everything else (the script, the visual concept, the voiceover direction, and the animation style) is developed collaboratively during your strategy session. You do not need to provide a script, a storyboard, or any creative assets before we begin. If you have existing brand assets such as a logo, color palette, or brand guidelines, we will incorporate them. If you do not, we will create a visual language from scratch. The best way to start is to <a href=\"/contact/\">fill out our project brief</a> and book a free 30-minute strategy call.</p>" },
+      { "q": "Can I use the explainer video for paid advertising?", "a": "<p>Yes, and it is one of the highest-performing uses of an explainer video. The completed video is yours to use on any platform including YouTube, Meta, Google Display, LinkedIn, TikTok, and connected TV. Pro plan clients also receive 15-second and 30-second cutdowns that are pre-formatted for paid advertising platforms. These shorter versions follow the same visual language as the main video and are optimized for the first 5-second hook that determines whether a viewer skips your ad. If you plan to run paid video campaigns, we strongly recommend the Pro plan specifically for the cutdowns.</p>" },
+      { "q": "Do you offer discounts for multiple videos or series?", "a": "<p>Yes. Series discounts are available for clients booking three or more videos at the same time. The discount structure depends on the total scope, animation style, and whether the videos share visual assets such as characters, environments, or design systems. If you are planning a multi-video campaign, an onboarding video series, or an investor content package, <a href=\"/contact/\">contact us</a> with the details and we will provide a custom quote that reflects the bundled scope. Series projects also benefit from a unified visual language across all videos, which reduces production time and cost per video significantly.</p>" }
+    ]
+  },
+  "articles": [
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
+  ],
+  "book": {
+    "eyebrow": "Free strategy call. No obligations.",
+    "h2": { "before": "Ready to start your explainer", "accent": "video?" },
+    "sub": "Tell us about your project and we will get back to you within 24 hours with a scope, timeline, and fixed price. No commitments until you approve everything."
+  }
+}

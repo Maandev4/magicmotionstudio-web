@@ -12,6 +12,8 @@ import { QuotePanel } from "@/components/QuotePanel";
 import { PreFooterCta } from "@/components/PreFooterCta";
 import site from "@/content/site.json";
 import { jsonLd, pageSchema } from "@/lib/schema";
+import { getService } from "@/lib/service";
+import { ServiceTemplate } from "@/components/service/ServiceTemplate";
 import type { Doc } from "@/lib/content";
 
 export const dynamicParams = false;
@@ -42,6 +44,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
       </>
     );
   }
+  const service = getService(path);
+  if (service) return <ServiceTemplate doc={doc} data={service} />;
   const schema = pageSchema(doc);
   return (
     <>

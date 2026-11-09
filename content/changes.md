@@ -104,3 +104,11 @@ Featured image, og:image and twitter:image changed to new illustrations in /blog
 | Sweden Rock logo | In Proof Band | Removed (project held) |
 | Explainer Pro price | $4,950 in pricing.json, /explainer-video-pricing/, /explainer-video-production/; $3,000 on /explainer-video-production/ | $5,000 everywhere; postbuild check-pro-price fails on any mismatch |
 | Duplicate Offer tiers | LA, Startup | One Offer per price; stale prices map to the nearest published price |
+
+## /explainer-video-production/ · 2026-11-09 · service master template
+| Field | Before | After |
+|---|---|---|
+| Layout | Imported sections | content/services/explainer-video-production.json + components/service/ServiceTemplate.tsx |
+| Removed (unverifiable/fabricated) | Sarah Mitchell / James Okafor / Rachel Chen testimonials, "never missed a client deadline", "Fortune 500 vendors", "one of the only US-based animation studios", city-name pricing paragraph, 8x "Get in touch" | Gone |
+| Plans | Standard 2 rounds, Pro 5 rounds, Pro 60–90s with resizes/GIFs/stills, price shown as "view our pricing" in FAQ | From pricing.json: Standard $2,500 / Pro $5,000, 3 revision rounds per stage, Pro up to 90s + 15s/30s cutdowns + source files |
+| Schema | Live LocalBusiness/Service/FAQ | Service + 2 Offers, FAQPage, BreadcrumbList matching the page |

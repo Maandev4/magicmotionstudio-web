@@ -6,7 +6,7 @@ import site from "@/content/site.json";
 import { track } from "@/lib/track";
 
 // Mobile sticky CTA bar: appears once the hero is scrolled past, hides while the booking section (#book) is on screen.
-export function StickyCta() {
+export function StickyCta({ href = "/#book" }: { href?: string }) {
   const [past, setPast] = useState(false);
   const [atBook, setAtBook] = useState(false);
   useEffect(() => {
@@ -30,7 +30,7 @@ export function StickyCta() {
       aria-hidden={!show || undefined}
     >
       <Link
-        href="/#book"
+        href={href}
         tabIndex={show ? undefined : -1}
         onClick={() =>
           track("cta_click", { label: "get_price", location: "sticky_bar" })

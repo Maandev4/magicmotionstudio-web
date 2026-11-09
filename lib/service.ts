@@ -1,0 +1,63 @@
+import "server-only";
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import pricing from "@/content/pricing.json";
+
+type Accent = { before: string; accent: string };
+type Card = { title: string; body: string; href?: string; tag?: string; cta?: string };
+export type ServiceData = {
+  path: string;
+  pricingCategory: string;
+  preselect: string;
+  breadcrumb: string;
+  hero: { eyebrow: string; h1: Accent; subHtml: string; proof: string[] };
+  inShort: string;
+  featured: { work: string; headline: string; story: string };
+  work: { eyebrow: string; h2: Accent; intro: string; items: { work: string; chip: string }[]; more: { label: string; href: string } };
+  pricing: { eyebrow: string; h2: Accent; intro: string; points: string[]; planTitles: Record<string, string>; more: { label: string; href: string } };
+  types: { eyebrow: string; h2: Accent; intro: string; items: Card[] };
+  why: {
+    eyebrow: string;
+    h2: Accent;
+    paragraphs: string[];
+    benefits: Card[];
+    numbers: {
+      eyebrow: string;
+      h2: Accent;
+      intro: string;
+      stats: { value: string; label: string; source: string }[];
+      outperforms: { h3: string; paragraphs: string[] };
+      does: { h3: string; items: Card[] };
+    };
+  };
+  process: { h2: Accent; sub: string; steps: { n: string; week: string; scene: number; title: string; caption: string }[] };
+  reviews: { h2: Accent };
+  industries: { eyebrow: string; h2: Accent; intro: string; items: Card[] };
+  faq: { eyebrow: string; h2: Accent; introHtml: string; top: number[]; items: { q: string; a: string }[] };
+  articles: string[];
+  book: { eyebrow: string; h2: Accent; sub: string };
+};
+
+const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
+
+/** Prices, plan names and revision policy for a service, all from content/pricing.json. */
+export function servicePricing(category: string) {
+  const cat = pricing.categories.find((c) => c.id === category)!;
+  const plans = pricing.plans
+    .filter((p) => p.category === category)
+    .map((p) => ({ ...p, price: p.tier === "pro" ? cat.pro : cat.starter }));
+  const tokens: Record<string, string> = { standard: usd(cat.starter), pro: usd(cat.pro), revisions: pricing.revisions };
+  const fill = (s: string) => s.replace(/\{\{(\w+)\}\}/g, (m, k: string) => tokens[k] ?? m);
+  return { plans, fill, usd };
+}
+
+const slugOf = (path: string) => path.split("/").filter(Boolean).join("/");
+
+/** Per-page data for the service master template, or null when a page has not been moved to it yet. */
+export function getService(path: string): ServiceData | null {
+  const file = join(process.cwd(), "content/services", `${slugOf(path)}.json`);
+  if (!existsSync(file)) return null;
+  const raw = JSON.parse(readFileSync(file, "utf8")) as ServiceData;
+  const { fill } = servicePricing(raw.pricingCategory);
+  return JSON.parse(fill(JSON.stringify(raw))) as ServiceData;
+}

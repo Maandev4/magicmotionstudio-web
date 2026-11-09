@@ -238,6 +238,26 @@
    "path": "/animation-portfolio/",
    "reason": "Only 3 run-together nav tokens missing from a short page",
    "source": "manual sample"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production/",
+   "match": "^h3: (Product|Brand|Service|Story-led|Software development|Coding platform|SaaS product) explainer",
+   "reason": "Generic video titles replaced by real, named project work.",
+   "source": "owner brief 2026-11-09 (service master template)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production/",
+   "match": "^h2: What our clients say about their explainer videos\\.",
+   "reason": "Unverifiable/fabricated claim removed: testimonial block (Sarah Mitchell, James Okafor, Rachel Chen).",
+   "source": "owner brief 2026-11-09 (service master template)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-production/",
+   "reason": "Unverifiable/fabricated claim removed (testimonials, never missed a deadline, Fortune 500, one of the only US studios, city pricing paragraph, 8x Get in touch); Pro extras and revision counts now from pricing.json; review dates not shown.",
+   "source": "owner brief 2026-11-09 (service master template)"
   }
  ]
 }

@@ -17,5 +17,12 @@
     { "name": "Scale Pack", "price": 17950 }
   ],
   "subscription": { "monthly": 4750, "discount": "15% off for 3+ months" },
-  "customQuote": ["anime", "3d"]
+  "customQuote": ["anime", "3d"],
+  "revisions": "3 revision rounds per stage (script, storyboard, animation)",
+  "plans": [
+    { "name": "Standard", "category": "explainer", "tier": "starter", "summary": "One complete 60-second animated explainer video, finished and delivered.",
+      "includes": ["60 seconds", "Scriptwriting", "Design", "Animation", "Voiceover", "Sound design", "{{revisions}}", "Source files: available for an additional fee"] },
+    { "name": "Pro", "category": "explainer", "tier": "pro", "featured": true, "summary": "The main video plus ad cutdowns and full source files.",
+      "includes": ["Everything in Standard", "Up to 90 seconds", "15-second and 30-second cutdowns", "Source files included"] }
+  ]
 }

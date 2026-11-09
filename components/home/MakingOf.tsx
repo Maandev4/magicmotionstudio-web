@@ -10,7 +10,9 @@ const sub = (cb: () => void) => {
   return () => mq.removeEventListener("change", cb);
 };
 
-export const STEPS = [
+export type Step = { n: string; week: string; title: string; caption: string; scene?: number };
+
+export const STEPS: Step[] = [
   {
     n: "01",
     week: "WK 1",
@@ -188,10 +190,14 @@ function Monitor({
 export function MakingOf({
   heading,
   cta,
+  steps = STEPS,
 }: {
   heading: React.ReactNode;
   cta: React.ReactNode;
+  steps?: Step[];
 }) {
+  // Pages with more than 4 steps map each step onto one of the 4 monitor scenes.
+  const scene = (i: number) => steps[i].scene ?? i;
   const pinned = useSyncExternalStore(
     sub,
     () => window.matchMedia(QUERY).matches,
@@ -214,22 +220,22 @@ export function MakingOf({
               Math.max(1, s.offsetHeight - window.innerHeight),
           ),
         );
-        const i = Math.floor(p * 4);
+        const i = Math.floor(p * steps.length);
         setStep((prev) => (prev === i ? prev : i));
       }
       raf = requestAnimationFrame(frame);
     };
     raf = requestAnimationFrame(frame);
     return () => cancelAnimationFrame(raf);
-  }, [pinned]);
+  }, [pinned, steps.length]);
 
   const list = (
     <ol className={pinned ? "sr-only" : "mt-10 flex flex-col gap-14"}>
-      {STEPS.map((s, i) => (
+      {steps.map((s, i) => (
         <li key={s.n}>
           {!pinned && (
             <div className="mb-5">
-              <Monitor step={i} playing only />
+              <Monitor step={scene(i)} playing only />
             </div>
           )}
           <p className="font-[family-name:var(--font-display)] text-[15px] font-bold text-ink">
@@ -253,7 +259,7 @@ export function MakingOf({
       </section>
     );
 
-  const s = STEPS[step];
+  const s = steps[step];
   return (
     // Pinned stage fills the viewport, content top-aligned under the fixed header.
     // 4 scenes over ~1 viewport of scroll (200vh total), so no dead space under the stage.
@@ -265,7 +271,7 @@ export function MakingOf({
           <div aria-hidden className="mt-8 flex items-center gap-4">
             <span className="font-[family-name:var(--font-display)] text-[14px] font-bold text-ink">WK 1</span>
             <ol className="flex flex-1 gap-1.5 rounded-full border-2 border-ink bg-white p-1.5">
-              {STEPS.map((x, i) => (
+              {steps.map((x, i) => (
                 <li
                   key={x.n}
                   className={`flex-1 rounded-full py-1.5 text-center font-[family-name:var(--font-display)] text-[14px] font-black transition-colors duration-500 ${i === step ? "bg-ink text-white" : i < step ? "bg-[#fff259] text-ink" : "bg-white text-ink/70"}`}
@@ -293,7 +299,7 @@ export function MakingOf({
               <p className="mt-4 font-[family-name:var(--font-display)] text-[15px] font-bold text-muted">{s.week}</p>
               <div className="mt-8">{cta}</div>
             </div>
-            <Monitor step={step} playing />
+            <Monitor step={scene(step)} playing />
           </div>
           {list}
         </div>
