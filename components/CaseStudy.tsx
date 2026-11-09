@@ -7,7 +7,6 @@ import { allWork, type Work } from "@/lib/work";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { PreviewVideo } from "@/components/PreviewVideo";
 import { QuotePanel } from "@/components/QuotePanel";
-import { Demo } from "@/components/Demo";
 import site from "@/content/site.json";
 
 const SITE = "https://magicmotionstudio.com";
@@ -83,7 +82,7 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
           <div className={`relative overflow-hidden rounded-[20px] border border-line bg-ink ${vertical ? "mx-auto aspect-[9/16] max-w-[420px]" : "aspect-video"}`}>
             <PreviewVideo src={work.video.preview} poster={work.video.poster} label={`${work.title} preview`} className="absolute inset-0 size-full object-cover" />
             <p className="absolute bottom-3 left-3 rounded-full bg-paper/95 px-3 py-1.5 text-xs font-semibold">
-              <Demo note="full film: YouTube upload pending (content/youtube-uploads.md)">Preview · full film on YouTube soon</Demo>
+              Preview
             </p>
           </div>
         )}

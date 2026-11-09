@@ -96,3 +96,11 @@ Featured image, og:image and twitter:image changed to new illustrations in /blog
 | "Unlimited revisions" as our offer | /explainer-video-pricing/, /animation-video-cost/, /explainer-video-production-{austin,canberra,new-york,san-francisco}/, homepage live copy, /what-is-an-explainer-video/ | 3 revision rounds per stage (script, storyboard, animation). Buyer-warning copy kept |
 | Related | 3 "Keep reading" on posts | Related block on posts and service/location pages |
 | Service schema | Lost with LocalBusiness; stale prices | Service with provider = Organization; prices from pricing.json |
+
+## Owner decisions · 2026-11-09 (2)
+| Field | Before | After |
+|---|---|---|
+| Hyper (/work/hyper-episode-2/) | Held | Published; back in homepage Work. "Full film on YouTube soon" caption → "Preview" |
+| Sweden Rock logo | In Proof Band | Removed (project held) |
+| Explainer Pro price | $4,950 in pricing.json, /explainer-video-pricing/, /explainer-video-production/; $3,000 on /explainer-video-production/ | $5,000 everywhere; postbuild check-pro-price fails on any mismatch |
+| Duplicate Offer tiers | LA, Startup | One Offer per price; stale prices map to the nearest published price |

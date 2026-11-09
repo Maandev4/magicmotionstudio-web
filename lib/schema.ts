@@ -73,12 +73,28 @@ function dropUnpublished(value: unknown, published: number[]) {
   if (Array.isArray(value)) return value.forEach((v) => dropUnpublished(v, published));
   if (!value || typeof value !== "object") return;
   const node = value as Node;
+  const old = Object.keys(node).filter((k) => PRICE_KEY.test(k)).map((k) => Number(String(node[k]).replace(/,/g, "")))[0];
   const stale = Object.keys(node).some((k) => PRICE_KEY.test(k) && !published.includes(Number(String(node[k]).replace(/,/g, ""))));
   if (stale) {
     for (const k of Object.keys(node)) if (/price/i.test(k)) delete node[k];
-    if (typesOf(node).includes("Offer") && published.length) Object.assign(node, { price: published[0], priceCurrency: "USD" });
+    // Nearest published price, so an old Pro price maps to today's Pro, not to Starter.
+    if (typesOf(node).includes("Offer") && published.length)
+      Object.assign(node, { price: published.reduce((b, p) => (Math.abs(p - old) < Math.abs(b - old) ? p : b)), priceCurrency: "USD" });
   }
   Object.values(node).forEach((v) => dropUnpublished(v, published));
+  // Stale tiers can collapse onto the same published price: keep one Offer per price.
+  for (const [k, v] of Object.entries(node)) {
+    if (!Array.isArray(v)) continue;
+    const seen = new Set<string>();
+    node[k] = v.filter((o) => {
+      const offer = (o as Node)?.["@type"] === "Offer" ? (o as Node) : null;
+      if (!offer || offer.price === undefined) return true;
+      const key = String(offer.price);
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  }
 }
 
 function stripPrices(value: unknown): unknown {

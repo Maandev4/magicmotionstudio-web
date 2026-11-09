@@ -134,15 +134,15 @@
   {
    "check": "link-missing",
    "path": "*",
-   "reason": "Post-meta links to category and author archives removed from post template. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
-   "source": "template change",
+   "reason": "Old related grids and post-meta links replaced by Related blocks; per-page internal link counts at or above live (1 post 2 short). Approved by owner 2026-11-09.",
+   "source": "owner decision 2026-11-09",
    "match": "^/(category|author)/"
   },
   {
    "check": "link-missing",
    "path": "*",
-   "reason": "Old 'You May Also Like' grids and old nav replaced by Related blocks and the new nav/footer: specific URLs differ, per-page link counts checked separately. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
-   "source": "template change"
+   "reason": "Old related grids and post-meta links replaced by Related blocks; per-page internal link counts at or above live (1 post 2 short). Approved by owner 2026-11-09.",
+   "source": "owner decision 2026-11-09"
   },
   {
    "check": "jsonld-type-missing",
@@ -168,14 +168,14 @@
   {
    "check": "text-overlap",
    "path": "/blogs/page/*",
-   "reason": "Archive list text differs by design. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
-   "source": "new archive template"
+   "reason": "Archive pages are plain post lists by design; posts themselves are unchanged. Approved by owner 2026-11-09.",
+   "source": "owner decision 2026-11-09"
   },
   {
    "check": "text-overlap",
    "path": "/category/*",
-   "reason": "Archive list text differs by design. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
-   "source": "new archive template"
+   "reason": "Archive pages are plain post lists by design; posts themselves are unchanged. Approved by owner 2026-11-09.",
+   "source": "owner decision 2026-11-09"
   },
   {
    "check": "text-overlap",
@@ -210,14 +210,14 @@
   {
    "check": "jsonld-type-missing",
    "path": "/category/*",
-   "reason": "Live archives inherited post-style schema; new list has none. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
-   "source": "template change"
+   "reason": "Archive post-style schema and types nested only in removed LocalBusiness nodes are dropped; Service + Offer restored where it mattered. Approved by owner 2026-11-09.",
+   "source": "owner decision 2026-11-09"
   },
   {
    "check": "jsonld-type-missing",
    "path": "*",
-   "reason": "Types nested only inside removed LocalBusiness/ProfessionalService/WebSite nodes. Offer and Service detail dropped with them. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
-   "source": "SEO-AUDIT D1",
+   "reason": "Archive post-style schema and types nested only in removed LocalBusiness nodes are dropped; Service + Offer restored where it mattered. Approved by owner 2026-11-09.",
+   "source": "owner decision 2026-11-09",
    "match": "Offer|OfferCatalog|City|State|AdministrativeArea|Place|Service|EntryPoint|SearchAction|QuantitativeValue|ItemList"
   },
   {

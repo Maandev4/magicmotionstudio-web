@@ -5,7 +5,7 @@
     "Pro": ["60–90 second video", "Everything in Starter", "Cutdowns", "1:1 and 9:16 social sizes", "Stills and GIFs"]
   },
   "categories": [
-    { "id": "explainer", "label": "Explainer video", "starter": 2500, "pro": 4950 },
+    { "id": "explainer", "label": "Explainer video", "starter": 2500, "pro": 5000 },
     { "id": "saas", "label": "SaaS / tech / app explainer", "starter": 2500, "pro": 3450 },
     { "id": "motion", "label": "Motion graphics", "starter": 2500, "pro": 3450 },
     { "id": "regulated", "label": "Fintech / healthcare / government", "starter": 2950, "pro": 4450 },
