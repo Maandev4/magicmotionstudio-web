@@ -1,0 +1,196 @@
+"use client";
+
+import { useCallback, useEffect, useRef, useState } from "react";
+
+type Review = { name: string; role: string; text: string };
+
+// One marked phrase per review; each must be an exact substring of the verbatim text.
+const PHRASES = [
+  "surpassed all expectations",
+  "delivered on time",
+  "Wouldn't hire any one else",
+  "Incredibly talented animator",
+  "ability to make required adjustments",
+  "really good animators",
+  "great attention to detail",
+];
+
+const MARK = "bg-[linear-gradient(var(--color-lemon),var(--color-lemon))] bg-[length:100%_3px] bg-[position:0_100%] bg-no-repeat [box-decoration-break:clone]";
+
+function Quote({ text }: { text: string }) {
+  const phrase = PHRASES.find((p) => text.includes(p));
+  if (!phrase) return <>{text}</>;
+  const at = text.indexOf(phrase);
+  return (
+    <>
+      {text.slice(0, at)}
+      <span className={MARK}>{phrase}</span>
+      {text.slice(at + phrase.length)}
+    </>
+  );
+}
+
+const Stars = () => (
+  <span aria-label="5 out of 5 stars" role="img" className="tracking-[2px] text-star">
+    ★★★★★
+  </span>
+);
+
+function FullReview({ r, onClose }: { r: Review; onClose: () => void }) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    dialog.current?.showModal();
+  }, []);
+  return (
+    <dialog
+      ref={dialog}
+      aria-label={`Review from ${r.name}`}
+      onClose={onClose}
+      onClick={(e) => {
+        if (e.target === dialog.current) dialog.current.close();
+      }}
+      className="m-auto max-h-[85dvh] w-[calc(100%-32px)] max-w-[640px] overflow-y-auto rounded-[20px] border border-[var(--color-lemon)] bg-stage-2 text-on-stage backdrop:bg-ink/80"
+    >
+      <div className="p-6 lg:p-8">
+        <div className="flex items-center justify-between gap-4">
+          <Stars />
+          <button
+            type="button"
+            autoFocus
+            aria-label="Close review"
+            onClick={() => dialog.current?.close()}
+            className="flex size-11 shrink-0 items-center justify-center rounded-full border-2 border-[var(--color-lemon)] text-[var(--color-lemon)] transition hover:bg-[var(--color-lemon)] hover:text-ink"
+          >
+            <span aria-hidden className="text-[28px] leading-none">×</span>
+          </button>
+        </div>
+        <p className="mt-4 font-[family-name:var(--font-display)] text-[19px] font-medium leading-[1.5]">
+          <Quote text={r.text} />
+        </p>
+        <p className="mt-6 text-sm">
+          <strong className="font-semibold">{r.name}</strong>
+          <span className="block text-on-stage-muted">{r.role}</span>
+        </p>
+      </div>
+    </dialog>
+  );
+}
+
+function Card({ r }: { r: Review }) {
+  const quote = useRef<HTMLQuoteElement>(null);
+  const [clamped, setClamped] = useState(false);
+  const [open, setOpen] = useState(false);
+  useEffect(() => {
+    const el = quote.current;
+    if (!el) return;
+    const measure = () => setClamped(el.scrollHeight > el.clientHeight + 1);
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    document.fonts?.ready.then(measure);
+    return () => ro.disconnect();
+  }, []);
+  return (
+    <figure className="relative flex h-[320px] flex-col overflow-hidden rounded-[20px] border hair bg-stage-2 p-6 transition duration-200 hover:!border-[var(--color-lemon)] motion-safe:hover:-translate-y-1">
+      <span aria-hidden className="pointer-events-none absolute right-5 top-1 font-serif text-[88px] leading-none text-[var(--color-lemon)] opacity-20">
+        “
+      </span>
+      <Stars />
+      <blockquote ref={quote} className="mt-4 line-clamp-4 font-[family-name:var(--font-display)] text-[19px] font-medium leading-[1.45] text-on-stage">
+        <Quote text={r.text} />
+      </blockquote>
+      {clamped && (
+        <button
+          type="button"
+          aria-label={`Read more of the review from ${r.name}`}
+          onClick={() => setOpen(true)}
+          className="-my-2 inline-flex min-h-11 items-center self-start text-[15px] font-semibold text-[var(--color-lemon)] underline underline-offset-4"
+        >
+          Read more
+        </button>
+      )}
+      <figcaption className="mt-auto text-sm">
+        <strong className="font-semibold">{r.name}</strong>
+        <span className="block text-on-stage-muted">{r.role}</span>
+      </figcaption>
+      {open && <FullReview r={r} onClose={() => setOpen(false)} />}
+    </figure>
+  );
+}
+
+const ARROW = "flex size-12 items-center justify-center rounded-full border-2 border-[var(--color-lemon)] text-[20px] text-[var(--color-lemon)] transition hover:bg-[var(--color-lemon)] hover:text-ink disabled:pointer-events-none disabled:opacity-35";
+
+export function ReviewCarousel({ reviews }: { reviews: Review[] }) {
+  const track = useRef<HTMLUListElement>(null);
+  const [index, setIndex] = useState(0);
+  const [stops, setStops] = useState(reviews.length);
+
+  const step = () => {
+    const el = track.current;
+    const first = el?.children[0] as HTMLElement | undefined;
+    const second = el?.children[1] as HTMLElement | undefined;
+    return first && second ? second.offsetLeft - first.offsetLeft : 1;
+  };
+  const sync = useCallback(() => {
+    const el = track.current;
+    if (!el) return;
+    const s = step();
+    const max = Math.ceil((el.scrollWidth - el.clientWidth - 1) / s);
+    setStops(max + 1);
+    setIndex(el.scrollLeft >= el.scrollWidth - el.clientWidth - 1 ? max : Math.round(el.scrollLeft / s));
+  }, []);
+  useEffect(() => {
+    const el = track.current;
+    if (!el) return;
+    sync();
+    const ro = new ResizeObserver(sync);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [sync]);
+  const go = (i: number) => {
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    track.current?.scrollTo({ left: i * step(), behavior: reduce ? "auto" : "smooth" });
+  };
+
+  return (
+    <div role="group" aria-roledescription="carousel" aria-label="Client reviews" className="mt-6">
+      {/* Vertical padding keeps the hover lift from being clipped by the scroll container. */}
+      <ul
+        ref={track}
+        tabIndex={0}
+        aria-label="Client reviews, scrollable"
+        onScroll={sync}
+        className="-mx-1 flex snap-x snap-mandatory scroll-px-1 gap-4 overflow-x-auto px-1 py-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      >
+        {reviews.map((r) => (
+          <li key={r.name} className="min-w-0 shrink-0 basis-[85%] snap-start md:basis-[calc((100%-16px)/2)] lg:basis-[calc((100%-32px)/3)]">
+            <Card r={r} />
+          </li>
+        ))}
+      </ul>
+      <div className="mt-4 flex items-center justify-between gap-4">
+        <div className="flex flex-wrap items-center">
+          {Array.from({ length: stops }, (_, i) => (
+            <button
+              key={i}
+              type="button"
+              aria-label={`Go to review ${i + 1} of ${stops}`}
+              aria-current={i === index ? "true" : undefined}
+              onClick={() => go(i)}
+              className="flex size-6 items-center justify-center"
+            >
+              <span aria-hidden className={`size-2.5 rounded-full transition-colors ${i === index ? "bg-[var(--color-lemon)]" : "bg-white/35"}`} />
+            </button>
+          ))}
+        </div>
+        <div className="flex shrink-0 gap-3">
+          <button type="button" aria-label="Previous review" disabled={index === 0} onClick={() => go(index - 1)} className={ARROW}>
+            <span aria-hidden>←</span>
+          </button>
+          <button type="button" aria-label="Next review" disabled={index >= stops - 1} onClick={() => go(index + 1)} className={ARROW}>
+            <span aria-hidden>→</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}

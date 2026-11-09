@@ -9,6 +9,7 @@ import { Hero } from "@/components/home/Hero";
 import { ProofBand } from "@/components/home/ProofBand";
 import { ReelSelector, type ReelService } from "@/components/home/ReelSelector";
 import { MakingOf } from "@/components/home/MakingOf";
+import { ReviewCarousel } from "@/components/home/ReviewCarousel";
 import { RevealHeading } from "@/components/RevealHeading";
 import { allWork } from "@/lib/work";
 import { QuotePanel } from "@/components/QuotePanel";
@@ -195,23 +196,11 @@ export default function Home() {
           </p>
         </div>
         {(() => {
-          // Real reviews, verbatim and never trimmed. One pulled out large; three short ones as support;
-          // the rest stay in the DOM (text parity) behind a disclosure.
+          // Real reviews, verbatim and never trimmed: one pulled out large, all others in the carousel (full text in the DOM).
           const all = h.reviews.items;
           const pick = (n: string) => all.find((r) => r.name.startsWith(n));
           const lead = pick("Angelo");
-          const support = ["Tiny Pixel", "Azhar", "Ulmeken"].map(pick).filter(Boolean) as typeof all;
-          const more = all.filter((r) => r !== lead && !support.includes(r));
-          const Card = ({ r }: { r: (typeof all)[number] }) => (
-            <figure className="flex h-full flex-col gap-4 rounded-[20px] border hair bg-stage-2 p-6">
-              <span aria-label="5 out of 5 stars" className="tracking-[2px] text-star">★★★★★</span>
-              <blockquote className="text-[15px] leading-relaxed">{r.text}</blockquote>
-              <figcaption className="mt-auto text-sm">
-                <strong className="font-semibold">{r.name}</strong>
-                <span className="block text-on-stage-muted">{r.role}</span>
-              </figcaption>
-            </figure>
-          );
+          const others = [...["Tiny Pixel", "Azhar", "Ulmeken"].map(pick).filter((r) => r !== undefined), ...all.filter((r) => r !== lead && !/^(Tiny Pixel|Azhar|Ulmeken)/.test(r.name))];
           return (
             <>
               {lead && (
@@ -244,28 +233,7 @@ export default function Home() {
                   </Link>
                 </figure>
               )}
-              <ul className="mt-4 grid gap-4 md:grid-cols-3">
-                {support.map((r) => (
-                  <li key={r.name}>
-                    <Card r={r} />
-                  </li>
-                ))}
-              </ul>
-              {more.length > 0 && (
-                <details className="group mt-4">
-                  <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 font-semibold underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden">
-                    More reviews ({more.length})
-                    <span aria-hidden className="transition group-open:rotate-45">+</span>
-                  </summary>
-                  <ul className="mt-4 grid gap-4 md:grid-cols-2">
-                    {more.map((r) => (
-                      <li key={r.name}>
-                        <Card r={r} />
-                      </li>
-                    ))}
-                  </ul>
-                </details>
-              )}
+              <ReviewCarousel reviews={others} />
             </>
           );
         })()}
