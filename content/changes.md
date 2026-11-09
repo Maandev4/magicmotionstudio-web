@@ -80,3 +80,11 @@ Every rewrite: before/after title, H1, meta. Status: DRAFT (owner reviewing) · 
 
 ## Blog images · 2026-11-09 · owner brief
 Featured image, og:image and twitter:image changed to new illustrations in /blog/ on /how-long-should-an-explainer-video-be/, /how-to-write-an-explainer-video-script/ and /how-much-does-an-explainer-video-really-cost-in-2026/. Needs a seo:parity allow-list entry (head parity).
+
+## Parity pass · 2026-11-09 · owner brief
+| Field | Before | After |
+|---|---|---|
+| H1 on 6 posts | Another article's title (import error) | The post's own title |
+| Page-level JSON-LD | Not rendered | Rendered from live data; sitewide nodes, LocalBusiness, ratings and invalid videos removed |
+| /blogs/page/N/, /category/*, /feed/, /locations.kml, /local-sitemap.xml | 404 | Built |
+| Footer | No location | "LOCATION · USA & Australia" |

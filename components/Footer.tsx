@@ -120,13 +120,7 @@ export function Footer() {
             ))}
           </ul>
           <div className="mt-5">
-          {site.googleReviews ? (
-            <a href={site.googleReviews} rel="noopener" className={`${badge} ${FOCUS}`}>
-              {google}
-            </a>
-          ) : (
-            <span className={badge}>{google}</span>
-          )}
+          <span className={badge}>{google}</span>
           </div>
         </div>
         {site.footer.map((c) => (

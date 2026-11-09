@@ -17,6 +17,8 @@ import { QuotePanel } from "@/components/QuotePanel";
 import { StickyCta } from "@/components/StickyCta";
 import { PrimaryCta } from "@/components/Button";
 import { stripHeldClaims } from "@/lib/render";
+import * as cheerio from "cheerio";
+import { jsonLd, pageSchema } from "@/lib/schema";
 
 export const dynamic = "force-static";
 export function generateMetadata() {
@@ -87,6 +89,15 @@ export default function Home() {
   // Order set by owner 2026-11-09; every other project lives on /animation-portfolio/.
   // Held claim (owner, 2026-11-02): drop the FAQ paragraph citing "96%" until a source is confirmed.
   const faq = h.faq.items.map((f) => ({ ...f, a: stripHeldClaims(f.a) }));
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((f) => {
+      const $ = cheerio.load(f.a, null, false);
+      const text = $("p").toArray().map((p) => $(p).text().replace(/\s+/g, " ").trim()).join(" ");
+      return { "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text } };
+    }),
+  };
   return (
     // One yellow on the homepage (owner 2026-11-04): re-point the older gold (#FFC42F) and star colour to lemon
     // for everything rendered by this page (incl. QuotePanel + StickyCta). Other pages keep the token as is.
@@ -232,6 +243,8 @@ export default function Home() {
       </div>
 
       {/* 9. FAQ (answers in the DOM) */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqSchema)} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(pageSchema(h.doc, ["FAQPage", "Question", "Answer"]))} />
       <section className="mx-auto max-w-[960px] px-4 py-16 [contain-intrinsic-size:auto_1050px] [content-visibility:auto] sm:px-8 lg:py-20">
         <H2 a={copy.faq.h2} b={copy.faq.h2Accent} className="text-center" />
         {(() => {
@@ -269,7 +282,7 @@ export default function Home() {
       </section>
 
       {/* 10. Blog feature */}
-      <BlogFeature hrefs={h.blog.items.map((b) => b.href)} allHref={h.blog.all.href} />
+      <BlogFeature allHref={h.blog.all.href} />
 
       {/* Closing: booking stage (runs into the stage footer) */}
       <section id="book" className="stage stage-glow stage-in [--gx:50%] [--gy:100%]">

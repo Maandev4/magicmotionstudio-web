@@ -1,3 +1,4 @@
+import type { Doc } from "@/lib/content";
 import "server-only";
 import * as cheerio from "cheerio";
 import blocked from "@/content/blocked-media.json";
@@ -173,3 +174,8 @@ export function textOnly(html: string): string {
 
 /** The same owner-approved wording rules for plain strings (meta descriptions, OG text). */
 export const rewriteText = (t: string) => REWRITE.reduce((acc, [re, to]) => acc.replace(re, to), t);
+
+export const readMinutes = (doc: Doc) => {
+  const text = cheerio.load(doc.sections.map((s) => liveHtml(s.html)).join(" ")).root().text();
+  return Math.max(1, Math.round(text.split(/\s+/).length / 230));
+};

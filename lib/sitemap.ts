@@ -15,10 +15,17 @@ export function urlset(type?: Doc["type"]) {
   return xml(`<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows.join("\n")}\n</urlset>`);
 }
 
+const LOCATIONS_MODIFIED = "2025-11-29T21:11:19+00:00";
+
+export function localSitemap() {
+  return xml(`<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${SITE_URL}/locations.kml</loc><lastmod>${LOCATIONS_MODIFIED}</lastmod></url>\n</urlset>`);
+}
+
 export function sitemapIndex() {
   const docs = indexable();
   const rows = (["post", "page"] as const).map(
     (t) => `  <sitemap><loc>${SITE_URL}/${t}-sitemap.xml</loc><lastmod>${latest(docs.filter((d) => d.type === t))}</lastmod></sitemap>`,
   );
+  rows.push(`  <sitemap><loc>${SITE_URL}/local-sitemap.xml</loc><lastmod>${LOCATIONS_MODIFIED}</lastmod></sitemap>`);
   return xml(`<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows.join("\n")}\n</sitemapindex>`);
 }

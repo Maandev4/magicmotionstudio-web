@@ -1,25 +1,18 @@
 import Image from "next/image";
 import Link from "next/link";
-import { getDoc, type Doc } from "@/lib/content";
+import { getDoc } from "@/lib/content";
 import { RevealHeading } from "@/components/RevealHeading";
+import { readMinutes } from "@/lib/render";
 
-// Editorial labels: WordPress categories are all "explainer", so they can't tell these cards apart.
-const CHIP: Record<string, string> = {
-  "/how-long-should-an-explainer-video-be/": "Length",
-  "/how-to-write-an-explainer-video-script/": "Scripting",
-  "/how-much-does-an-explainer-video-really-cost-in-2026/": "Pricing",
-};
+// Owner-set order, labels and teasers. WordPress categories are all "explainer", so they can't tell these cards apart.
+const POSTS = [
+  { path: "/how-much-does-an-explainer-video-really-cost-in-2026/", chip: "Pricing", teaser: "What explainer videos cost in 2026, and what moves the price." },
+  { path: "/how-long-should-an-explainer-video-be/", chip: "Length", teaser: "60–90 seconds for a homepage, 15–30 for ads. Here's why." },
+  { path: "/how-to-write-an-explainer-video-script/", chip: "Scripting", teaser: "A step-by-step method, plus a free script template." },
+];
 const CHIP_COLOUR = ["bg-[var(--color-lemon)]", "bg-pink", "bg-[#78d8d8]"];
 const TILT = ["-rotate-1", "rotate-1", "-rotate-1"];
 const SITE_LOGO = "/wp-content/uploads/2020/06/Magicmotionstudiologo.png";
-
-// Meta descriptions often open by repeating the title as a question; the teaser is the first sentence after that.
-function teaser(description: string) {
-  const sentences = description.match(/[^.?!]+(?:\.(?=\d)[^.?!]*)*[.?!]+/g) ?? [description];
-  return (sentences.find((s) => !s.trim().endsWith("?")) ?? description).trim();
-}
-
-const readTime = (doc: Doc) => doc.seo.og["twitter:data2"]?.replace(/\s*minutes?$/i, " min read");
 
 function Placeholder({ index }: { index: number }) {
   const accent = ["#fff259", "#ff3fac", "#78d8d8"][index % 3];
@@ -36,13 +29,16 @@ function Placeholder({ index }: { index: number }) {
   );
 }
 
-export function BlogFeature({ hrefs, allHref }: { hrefs: string[]; allHref: string }) {
-  const posts = hrefs.map((h) => getDoc(h)).filter((d): d is Doc => Boolean(d));
+export function BlogFeature({ allHref }: { allHref: string }) {
+  const posts = POSTS.flatMap((p) => {
+    const doc = getDoc(p.path);
+    return doc ? [{ ...p, doc }] : [];
+  });
   const schema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name: "Learn before you buy",
-    itemListElement: posts.map((d, i) => ({
+    itemListElement: posts.map(({ doc: d }, i) => ({
       "@type": "ListItem",
       position: i + 1,
       url: d.seo.canonical,
@@ -58,9 +54,8 @@ export function BlogFeature({ hrefs, allHref }: { hrefs: string[]; allHref: stri
       <p className="mt-4 text-lg leading-relaxed text-muted">Straight answers from the people who make the videos.</p>
       {/* Padding gives tilted and lifted cards room inside the scroll container. */}
       <ul className="-mx-4 mt-6 flex snap-x snap-mandatory scroll-px-4 gap-4 overflow-x-auto px-4 py-4 [scrollbar-width:none] sm:-mx-8 sm:scroll-px-8 sm:px-8 lg:mx-0 lg:grid lg:grid-cols-3 lg:gap-8 lg:overflow-visible lg:px-0 [&::-webkit-scrollbar]:hidden">
-        {posts.map((d, i) => {
+        {posts.map(({ doc: d, chip, teaser }, i) => {
           const img = d.featuredImage && d.featuredImage.src !== SITE_LOGO ? d.featuredImage : null;
-          const time = readTime(d);
           return (
             <li key={d.path} className="min-w-0 shrink-0 basis-[85%] snap-start sm:basis-[60%] lg:basis-auto">
               <Link
@@ -81,18 +76,16 @@ export function BlogFeature({ hrefs, allHref }: { hrefs: string[]; allHref: stri
                   )}
                 </span>
                 <span className="flex flex-1 flex-col px-2 pb-2 pt-4">
-                  {CHIP[d.path] && (
-                    <span className={`self-start rounded-full px-3 py-1 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink ${CHIP_COLOUR[i % 3]}`}>
-                      {CHIP[d.path]}
+                  <span className={`self-start rounded-full px-3 py-1 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink ${CHIP_COLOUR[i % 3]}`}>
+                      {chip}
                     </span>
-                  )}
                   <h3 className="mt-3 line-clamp-3 font-[family-name:var(--font-display)] text-[22px] font-bold leading-[1.2] tracking-[-0.015em] text-ink">
                     {d.title}
                   </h3>
                   <span className="mt-3 block text-[15px] leading-snug text-muted">
-                    {time && <strong className="font-semibold text-ink">{time}</strong>}
-                    {time && <span aria-hidden> · </span>}
-                    {teaser(d.seo.description)}
+                    <strong className="font-semibold text-ink">{readMinutes(d)} min read</strong>
+                    <span aria-hidden> · </span>
+                    {teaser}
                   </span>
                   <span className="mt-auto pt-4 font-[family-name:var(--font-display)] font-bold text-ink underline-offset-4 group-hover:underline">
                     Read article <span aria-hidden>→</span>

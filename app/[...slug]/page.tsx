@@ -11,6 +11,8 @@ import { PostPage } from "@/components/PostPage";
 import { QuotePanel } from "@/components/QuotePanel";
 import { PreFooterCta } from "@/components/PreFooterCta";
 import site from "@/content/site.json";
+import { jsonLd, pageSchema } from "@/lib/schema";
+import type { Doc } from "@/lib/content";
 
 export const dynamicParams = false;
 
@@ -31,7 +33,25 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
   const doc = getDoc(path);
   if (!doc) notFound();
   const work = workByPath(path);
-  if (work) return <CaseStudy doc={doc} work={work} />;
+  if (work) {
+    const caseSchema = pageSchema(doc, ["VideoObject"]);
+    return (
+      <>
+        {caseSchema && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(caseSchema)} />}
+        <CaseStudy doc={doc} work={work} />
+      </>
+    );
+  }
+  const schema = pageSchema(doc);
+  return (
+    <>
+      {schema && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema)} />}
+      <Body path={path} doc={doc} />
+    </>
+  );
+}
+
+function Body({ path, doc }: { path: string; doc: Doc }) {
   const grid = path === "/animation-portfolio/" || path === "/case-studies/";
   if (!grid && (doc.template === "service" || doc.template === "location")) return <ServicePage doc={doc} />;
   if (doc.template === "post") return <PostPage doc={doc} />;

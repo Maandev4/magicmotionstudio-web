@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { track } from "@/lib/track";
-import site from "@/content/site.json";
 
 const NEEDS = [
   "Explainer",
@@ -236,14 +235,14 @@ export function QuotePanel({
           {proof && (
             <dl className="grid grid-cols-3 divide-x divide-line border-t border-line pt-4 text-center">
               {[
-                { v: "5.0 ★", l: "Google reviews", href: site.googleReviews },
+                { v: "5.0 ★", l: "Google reviews" },
                 { v: "3M+", l: "views on client videos" },
                 { v: "1 day", l: "reply time" },
-              ].map(({ v, l, href }) => (
+              ].map(({ v, l }) => (
                 <div key={l} className="flex flex-col-reverse px-1.5">
                   <dt className="mt-0.5 text-[13px] leading-snug text-muted">{l}</dt>
                   <dd className="font-[family-name:var(--font-display)] text-[22px] font-black leading-tight tracking-[-0.02em] text-ink">
-                    {href ? <a href={href} className="underline-offset-4 hover:underline">{v}</a> : v}
+                    {v}
                   </dd>
                 </div>
               ))}

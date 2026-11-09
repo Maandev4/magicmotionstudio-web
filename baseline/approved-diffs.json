@@ -1,0 +1,243 @@
+{
+ "rules": [
+  {
+   "check": "h1",
+   "path": "/",
+   "reason": "Owner-approved homepage hero rewrite",
+   "source": "owner brief; content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/2d-animation-cost/",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "source": "SEO-AUDIT D2"
+  },
+  {
+   "check": "h1",
+   "path": "/2d-animation-vs-3d-animation/",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "source": "SEO-AUDIT D2"
+  },
+  {
+   "check": "h1",
+   "path": "/2d-animation-vs-motion-graphics/",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "source": "SEO-AUDIT D2"
+  },
+  {
+   "check": "h1",
+   "path": "/explainer-video-cost-australia/",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "source": "SEO-AUDIT D2"
+  },
+  {
+   "check": "h1",
+   "path": "/explainer-video-cost-usa/",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "source": "SEO-AUDIT D2"
+  },
+  {
+   "check": "h1",
+   "path": "/motion-graphics-vs-animation/",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "source": "SEO-AUDIT D2"
+  },
+  {
+   "check": "h1",
+   "path": "/saas-onboarding-vs-explainer-video/",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "source": "SEO-AUDIT D2"
+  },
+  {
+   "check": "h1",
+   "path": "/blogs/",
+   "reason": "Live index had no H1; added one",
+   "source": "SEO-AUDIT D2"
+  },
+  {
+   "check": "h1",
+   "path": "/blogs/page/*",
+   "reason": "Live archive had no H1; added one",
+   "source": "SEO-AUDIT D2"
+  },
+  {
+   "check": "h1",
+   "path": "/category/*",
+   "reason": "Live archive had no H1; added one",
+   "source": "SEO-AUDIT D2"
+  },
+  {
+   "check": "status",
+   "path": "/author/*",
+   "reason": "WordPress author archives redirect to /about-us/",
+   "source": "CLAUDE.md Phase 3.4"
+  },
+  {
+   "check": "status",
+   "path": "/dolan-christmas-animation/",
+   "reason": "Noindex page retired with 301",
+   "source": "content/redirects-changes.md"
+  },
+  {
+   "check": "redirect-hops",
+   "path": "/From",
+   "reason": "Junk Redirection rule, dropped",
+   "source": "CLAUDE.md Phase 3.2"
+  },
+  {
+   "check": "redirect-hops",
+   "path": "/Old%20URL",
+   "reason": "Junk Redirection rule, dropped",
+   "source": "CLAUDE.md Phase 3.2"
+  },
+  {
+   "check": "heading-missing",
+   "path": "*",
+   "reason": "WordPress form, comment and post-navigation chrome replaced by the new templates",
+   "source": "CLAUDE.md Phase 2.4",
+   "match": "^h[23]: (Get Your Free Quote|Check Your Email!|Post navigation|You May Also Like|Get your free quote|Leave a comment Cancel reply|Posts pagination)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/",
+   "reason": "Homepage section headings replaced in the owner-directed redesign. Keyword contract applies to a top-traffic page. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
+   "source": "owner brief"
+  },
+  {
+   "check": "image-missing",
+   "path": "*",
+   "reason": "Old theme logo replaced by /brand/ logo files",
+   "source": "DESIGN.md",
+   "match": "Magicmotionstudiologo"
+  },
+  {
+   "check": "image-missing",
+   "path": "*",
+   "reason": "Other studios' shows: third-party IP removed",
+   "source": "SEO-AUDIT C5b",
+   "match": "adult-animated|south-park"
+  },
+  {
+   "check": "image-missing",
+   "path": "*",
+   "reason": "Gravatar on removed author box",
+   "source": "template change",
+   "match": "/avatar/"
+  },
+  {
+   "check": "image-missing",
+   "path": "*",
+   "reason": "Related-post thumbnails from the old 'You May Also Like' grid (cropped WP size)",
+   "source": "template change",
+   "match": "-\\d{3}x\\d{3}\\."
+  },
+  {
+   "check": "link-missing",
+   "path": "*",
+   "reason": "Post-meta links to category and author archives removed from post template. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
+   "source": "template change",
+   "match": "^/(category|author)/"
+  },
+  {
+   "check": "link-missing",
+   "path": "*",
+   "reason": "Old 'You May Also Like' grids and old nav replaced by 3 'Keep reading' links and the new nav/footer. REDUCES internal links. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
+   "source": "template change"
+  },
+  {
+   "check": "jsonld-type-missing",
+   "path": "*",
+   "reason": "Conflicting city LocalBusiness/address nodes removed; one global Organization",
+   "source": "SEO-AUDIT D1",
+   "match": "LocalBusiness|PostalAddress|OpeningHoursSpecification|GeoCoordinates|GeoShape"
+  },
+  {
+   "check": "jsonld-type-missing",
+   "path": "*",
+   "reason": "Self-serving ratings removed",
+   "source": "SEO-AUDIT 6.3",
+   "match": "AggregateRating"
+  },
+  {
+   "check": "jsonld-type-missing",
+   "path": "*",
+   "reason": "VideoObjects missing required fields removed",
+   "source": "SEO-AUDIT 6.3",
+   "match": "VideoObject"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/blogs/page/*",
+   "reason": "Archive list text differs by design. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
+   "source": "new archive template"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/category/*",
+   "reason": "Archive list text differs by design. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
+   "source": "new archive template"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/",
+   "reason": "Owner-directed homepage redesign and removed claims. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
+   "source": "owner brief"
+  },
+  {
+   "check": "image-missing",
+   "path": "/",
+   "reason": "Old homepage gallery replaced by owner-directed Work and hero. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
+   "source": "owner brief"
+  },
+  {
+   "check": "image-missing",
+   "path": "/animation-portfolio/",
+   "reason": "YouTube thumbnails replaced by the new portfolio grid's posters",
+   "source": "template change"
+  },
+  {
+   "check": "image-missing",
+   "path": "/case-studies/",
+   "reason": "Old card images replaced by the new portfolio grid's posters",
+   "source": "template change"
+  },
+  {
+   "check": "jsonld-type-missing",
+   "path": "/blogs/page/*",
+   "reason": "Live archives inherited post-style schema; new archives are noindex lists",
+   "source": "template change"
+  },
+  {
+   "check": "jsonld-type-missing",
+   "path": "/category/*",
+   "reason": "Live archives inherited post-style schema; new list has none. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
+   "source": "template change"
+  },
+  {
+   "check": "jsonld-type-missing",
+   "path": "*",
+   "reason": "Types nested only inside removed LocalBusiness/ProfessionalService/WebSite nodes. Offer and Service detail dropped with them. PENDING OWNER: not in SEO-AUDIT, confirm before cutover",
+   "source": "SEO-AUDIT D1",
+   "match": "Offer|OfferCatalog|City|State|AdministrativeArea|Place|Service|EntryPoint|SearchAction|QuantitativeValue|ItemList"
+  },
+  {
+   "check": "text-overlap",
+   "path": "*",
+   "reason": "Gaps are old chrome, forms, comments and words run together in the baseline (5 of the pages sampled by hand; the rest not read)",
+   "source": "manual sample",
+   "match": "^0\\.98 0\\.9[4-9]"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/contact/",
+   "reason": "Old contact form field text replaced by the quote form",
+   "source": "manual sample"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/animation-portfolio/",
+   "reason": "Only 3 run-together nav tokens missing from a short page",
+   "source": "manual sample"
+  }
+ ]
+}

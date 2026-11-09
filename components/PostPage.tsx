@@ -3,7 +3,7 @@ import Link from "next/link";
 import * as cheerio from "cheerio";
 import type { Doc } from "@/lib/content";
 import { allDocs } from "@/lib/content";
-import { liveHtml } from "@/lib/render";
+import { liveHtml, readMinutes } from "@/lib/render";
 import { QuotePanel } from "@/components/QuotePanel";
 import site from "@/content/site.json";
 
@@ -15,7 +15,6 @@ const fmt = (iso: string) => new Date(iso).toLocaleDateString("en-US", { month: 
 // Blog post template: title → meta (published, updated, read time, author) → TOC → prose with an inline CTA at ~40% → related → CTA.
 export function PostPage({ doc }: { doc: Doc }) {
   const html = doc.sections.map((s) => liveHtml(s.html));
-  const words = cheerio.load(html.join(" ")).root().text().split(/\s+/).length;
   const toc = html.flatMap((h) =>
     cheerio
       .load(h, null, false)("h2")
@@ -51,7 +50,7 @@ export function PostPage({ doc }: { doc: Doc }) {
           <span aria-hidden>·</span>
           <time dateTime={doc.modified}>Updated {fmt(doc.modified)}</time>
           <span aria-hidden>·</span>
-          <span>{Math.max(1, Math.round(words / 230))} min read</span>
+          <span>{readMinutes(doc)} min read</span>
         </p>
         {priceEducation && (
           <p className="mt-6 rounded-2xl border border-line bg-panel px-5 py-4 text-sm text-ink-2">

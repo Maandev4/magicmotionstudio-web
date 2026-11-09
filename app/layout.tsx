@@ -19,21 +19,33 @@ export const metadata: Metadata = {
 };
 
 const ORGANIZATION = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": ["Organization", "ProfessionalService"],
   "@id": "https://magicmotionstudio.com/#organization",
   name: site.name,
   url: "https://magicmotionstudio.com",
   logo: `https://magicmotionstudio.com${site.logo}`,
   email: site.email,
+  areaServed: [
+    { "@type": "Country", name: "United States" },
+    { "@type": "Country", name: "Australia" },
+  ],
+  contactPoint: { "@type": "ContactPoint", email: site.email, contactType: "sales" },
   sameAs: site.socials.map((s) => s.href),
 };
+const WEBSITE = {
+  "@type": "WebSite",
+  "@id": "https://magicmotionstudio.com/#website",
+  url: "https://magicmotionstudio.com",
+  name: site.name,
+  publisher: { "@id": ORGANIZATION["@id"] },
+};
+const GRAPH = { "@context": "https://schema.org", "@graph": [ORGANIZATION, WEBSITE] };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en-US" className={`${dmSans.variable} ${roboto.variable} ${pacifico.variable}`} suppressHydrationWarning>
       <body suppressHydrationWarning>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(GRAPH).replace(/</g, "\\u003c") }} />
         <Header />
         <main id="main">{children}</main>
         <Footer />

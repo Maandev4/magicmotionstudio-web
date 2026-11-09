@@ -95,7 +95,7 @@ export function Hero({ reel, reelTitle }: { reel?: string; reelTitle?: string })
             </ReelButton>
           )}
         </div>
-        <p className="mt-4 font-[family-name:var(--font-display)] text-[17px] font-bold text-white [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">Explainers from $___</p>
+        <p className="mt-4 font-[family-name:var(--font-display)] text-[17px] font-bold text-white [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">Explainers from $2,500</p>
         <p className="mt-2 text-[17px] text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">
           <span aria-hidden className="text-[#fff259]">★</span> <strong className="text-white">5.0</strong> on Google · Delivered in{" "}
           <strong className="whitespace-nowrap text-white">3–4 weeks</strong>

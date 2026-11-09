@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "seo:baseline": "tsx scripts/seo-baseline.ts",
+    "seo:parity": "tsx scripts/seo-parity.ts",
     "typecheck": "tsc --noEmit",
     "prepare": "husky",
     "validate": "tsx scripts/validate-content.ts",

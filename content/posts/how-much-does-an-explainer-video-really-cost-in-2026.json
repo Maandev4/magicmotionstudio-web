@@ -21,7 +21,7 @@
       "og:image:secure_url": "https://magicmotionstudio.com/blog/explainer-video-pricing.webp",
       "og:image:width": "1600",
       "og:image:height": "900",
-      "og:image:alt": "Price tag reading $3k to $10k above a slider with that price range highlighted",
+      "og:image:alt": "Price tag reading From $2,500 above a price range slider",
       "og:image:type": "image/webp",
       "article:published_time": "2026-07-16T11:26:48+00:00",
       "article:modified_time": "2026-10-25T11:03:08+00:00",
@@ -72,7 +72,7 @@
           "width": "1600",
           "height": "900",
           "inLanguage": "en-US",
-          "caption": "Price tag reading $3k to $10k above a slider with that price range highlighted"
+          "caption": "Price tag reading From $2,500 above a price range slider"
         },
         {
           "@type": "WebPage",
@@ -484,6 +484,6 @@
   ],
   "featuredImage": {
     "src": "/blog/explainer-video-pricing.webp",
-    "alt": "Price tag reading $3k to $10k above a slider with that price range highlighted"
+    "alt": "Price tag reading From $2,500 above a price range slider"
   }
 }
