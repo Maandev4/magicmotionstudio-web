@@ -23,7 +23,7 @@ const Col = ({ title, links }: { title: string; links: L[] }) => (
     <h2 className={HEADING}>{title}</h2>
     <ul className="mt-2 flex flex-col text-[15px] lg:mt-3">
       {links.map((l) => (
-        <li key={l.href}>
+        <li key={l.label}>
           <Link href={l.href} className={`inline-flex min-h-11 items-center text-white/70 transition-colors hover:text-white lg:min-h-0 lg:py-1.5 ${FOCUS}`}>
             {l.label}
           </Link>
@@ -90,9 +90,8 @@ export function Footer() {
   const badge = "inline-flex h-14 items-center gap-2 rounded-xl bg-white px-5 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink";
   return (
     <footer className="mt-36 bg-stage text-white">
-      {/* Newsletter column is held until the owner picks a backend, so there is no form that pretends to subscribe. */}
-      <div className={`${WRAP} grid grid-cols-2 gap-x-6 gap-y-10 py-14 lg:grid-cols-[1.7fr_repeat(3,minmax(0,1fr))] lg:gap-x-10 lg:py-16`}>
-        <div className="col-span-2 flex flex-col items-start lg:col-span-1">
+      <div className={`${WRAP} grid grid-cols-2 gap-x-6 gap-y-10 py-14 md:grid-cols-3 lg:grid-cols-[1.5fr_repeat(3,minmax(0,0.85fr))_1.35fr] lg:gap-x-8 lg:py-16`}>
+        <div className="col-span-2 flex flex-col items-start md:col-span-3 lg:col-span-1">
           <Image src="/brand/logo-white.png" alt="Magic Motion Studio" width={192} height={48} className="h-12 w-auto" />
           <p className="mt-4 max-w-[34ch] text-[15px] leading-relaxed text-white/70">Animated explainer videos that drive demos and sign-ups.</p>
           <a href={`mailto:${site.email}`} className={`mt-2 inline-flex min-h-11 items-center text-[15px] text-white hover:text-[var(--color-lemon)] ${FOCUS}`}>
@@ -120,14 +119,7 @@ export function Footer() {
               </li>
             ))}
           </ul>
-        </div>
-        {site.footer.map((c) => (
-          <Col key={c.title} {...c} />
-        ))}
-      </div>
-      {/* Only verified badges belong here. */}
-      <div className={WRAP}>
-        <div className="flex flex-wrap items-center justify-center gap-3 border-t border-white/10 py-6">
+          <div className="mt-5">
           {site.googleReviews ? (
             <a href={site.googleReviews} rel="noopener" className={`${badge} ${FOCUS}`}>
               {google}
@@ -135,7 +127,26 @@ export function Footer() {
           ) : (
             <span className={badge}>{google}</span>
           )}
+          </div>
         </div>
+        {site.footer.map((c) => (
+          <Col key={c.title} {...c} />
+        ))}
+        <div className="col-span-2 flex flex-col items-start self-start rounded-[20px] border border-white/15 bg-stage-2 p-5 md:col-span-3 lg:col-span-1">
+          <h2 className={HEADING}>Start a project</h2>
+          <p className="mt-2 text-[15px] leading-snug text-white/70">Price in 24h. Reply within 1 business day.</p>
+          <Link
+            href="/contact/"
+            className={`mt-4 inline-flex min-h-12 w-full items-center justify-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-3 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink transition hover:brightness-95 ${FOCUS}`}
+          >
+            Get a price in 24h <span aria-hidden className="ml-1.5">→</span>
+          </Link>
+          <a href={site.calendly} className={`mt-1 inline-flex min-h-11 items-center self-center text-[15px] text-white underline underline-offset-4 hover:text-[var(--color-lemon)] ${FOCUS}`}>
+            or book a 30-min call
+          </a>
+        </div>
+      </div>
+      <div className={WRAP}>
         <Locations />
       </div>
       <div className="bg-[#07070f]">
