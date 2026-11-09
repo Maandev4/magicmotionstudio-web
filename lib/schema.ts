@@ -42,16 +42,9 @@ export function pageSchema(doc: Doc, drop: string[] = []) {
     delete node["@context"];
     return node;
   });
-  // Live schema carried stale prices: any Service price not published for this page falls back to the starter offer.
+  // Live schema carried stale prices, some deep in offer catalogs: only prices published for this page survive.
   const published = publishedPrices(doc.path);
-  for (const n of graph as Node[]) {
-    if (!typesOf(n).includes("Service") || !n.offers) continue;
-    const prices = [...JSON.stringify(n.offers).matchAll(/"(?:price|minPrice|maxPrice|lowPrice|highPrice)":"?([\d.,]+)/g)].map((m) => Number(m[1].replace(/,/g, "")));
-    if (prices.every((p) => published.includes(p))) continue;
-    const price = anchorPrice(doc.path);
-    if (price === null) delete n.offers;
-    else n.offers = { "@type": "Offer", price, priceCurrency: "USD", url: doc.seo.canonical };
-  }
+  for (const n of graph as Node[]) if (typesOf(n).includes("Service")) dropUnpublished(n, published);
   // A page's own Service node wins; only what it lacks is added, under one @id.
   const own = service && (graph as Node[]).find((n) => n["@id"] === service["@id"]);
   if (own) for (const [k, v] of Object.entries(service)) own[k] ??= v;
@@ -72,6 +65,20 @@ function serviceNode(doc: Doc, nodes: Node[]) {
     ...(source.hasOfferCatalog ? { hasOfferCatalog: stripPrices(source.hasOfferCatalog) } : {}),
     ...(source.offers && price !== null ? { offers: { "@type": "Offer", price, priceCurrency: "USD", url: doc.seo.canonical } } : {}),
   };
+}
+
+const PRICE_KEY = /^(price|minPrice|maxPrice|lowPrice|highPrice)$/;
+
+function dropUnpublished(value: unknown, published: number[]) {
+  if (Array.isArray(value)) return value.forEach((v) => dropUnpublished(v, published));
+  if (!value || typeof value !== "object") return;
+  const node = value as Node;
+  const stale = Object.keys(node).some((k) => PRICE_KEY.test(k) && !published.includes(Number(String(node[k]).replace(/,/g, ""))));
+  if (stale) {
+    for (const k of Object.keys(node)) if (/price/i.test(k)) delete node[k];
+    if (typesOf(node).includes("Offer") && published.length) Object.assign(node, { price: published[0], priceCurrency: "USD" });
+  }
+  Object.values(node).forEach((v) => dropUnpublished(v, published));
 }
 
 function stripPrices(value: unknown): unknown {

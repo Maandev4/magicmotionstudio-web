@@ -6,7 +6,7 @@ import { relatedDocs } from "@/lib/related";
 export function RelatedBlock({ doc }: { doc: Doc }) {
   const isPost = doc.type === "post";
   // Posts lost the old multi-card related grid, so a quiet text row keeps internal links at live levels.
-  const all = relatedDocs(doc, isPost ? 14 : 4);
+  const all = relatedDocs(doc, isPost ? 18 : 4);
   const docs = all.slice(0, 4);
   const more = all.slice(4);
   if (!docs.length) return null;
