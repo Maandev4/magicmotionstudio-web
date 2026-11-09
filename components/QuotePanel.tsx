@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { track } from "@/lib/track";
+import site from "@/content/site.json";
 
 const NEEDS = [
   "Explainer",
@@ -12,7 +13,7 @@ const NEEDS = [
   "Healthcare",
   "Not sure",
 ];
-const BUDGETS = ["Under $3k", "$3k–6k", "$6k–12k", "$12k+"];
+const BUDGETS = ["$2,500–5k", "$5k–10k", "$10k–20k", "$20k+"];
 
 // Two paths side by side (DESIGN v4 §8): short quote form + inline Calendly.
 // The form posts to /api/contact (integration step 8.2); Calendly's script loads only when asked for.
@@ -28,7 +29,7 @@ export function QuotePanel({
   needs = NEEDS,
   submitLabel = "Send: get my price",
   marks = "yellow",
-  assurance,
+  guarantees,
 }: {
   calendly: string;
   preselect?: string;
@@ -36,7 +37,7 @@ export function QuotePanel({
   needs?: string[];
   submitLabel?: string;
   marks?: "yellow" | "ink"; // small marks (tick, step numbers) on the white cards: "ink" where yellow would fail AA
-  assurance?: string;
+  guarantees?: string[];
 }) {
   const mark = marks === "ink" ? "bg-ink text-white" : "bg-yellow text-ink";
   // Any value not offered as a chip maps to a safe one, so submissions always carry a valid "need".
@@ -174,6 +175,16 @@ export function QuotePanel({
               ))}
             </select>
           </label>
+          <label className="text-sm font-medium text-ink-2">
+            Tell us about your project <span className="font-normal text-muted">(optional)</span>
+            <textarea
+              name="message"
+              rows={4}
+              maxLength={2000}
+              placeholder="What's the product, who's it for, and when do you need it?"
+              className="mt-1 block w-full resize-y rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-2 text-base text-ink placeholder:text-muted focus:border-pink focus:bg-panel focus:outline-none"
+            />
+          </label>
           <input
             type="text"
             name="website"
@@ -189,7 +200,18 @@ export function QuotePanel({
           >
             {state === "sending" ? "Sending…" : submitLabel}
           </button>
-          {assurance && <p className="text-center text-[13px] leading-snug text-muted">{assurance}</p>}
+          {guarantees && (
+            <ul className="grid grid-cols-1 gap-x-3 gap-y-2 min-[360px]:grid-cols-2">
+              {guarantees.map((g) => (
+                <li key={g} className="flex items-start gap-2 text-[13px] font-bold leading-snug text-ink">
+                  <span aria-hidden className="mt-px flex size-[18px] shrink-0 items-center justify-center rounded-full bg-ink text-[var(--color-lemon)]">
+                    <svg viewBox="0 0 12 12" className="size-2.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M2.5 6.5 5 9l4.5-6" /></svg>
+                  </span>
+                  {g}
+                </li>
+              ))}
+            </ul>
+          )}
           {state === "error" && (
             <p
               role="alert"
@@ -203,22 +225,25 @@ export function QuotePanel({
             </p>
           )}
           <p className="text-[13px] text-muted">
+            {proof && (
+              <svg aria-hidden viewBox="0 0 16 16" className="mr-1 inline size-3.5 -translate-y-px" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><rect x="3" y="7" width="10" height="7" rx="1.5" /><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" /></svg>
+            )}
             Reply within 1 business day (US hours). We never share your details.{" "}
             <Link href="/privacy-policy/" className="underline">
               Privacy policy
             </Link>
           </p>
           {proof && (
-            <dl className="mt-4 grid grid-cols-3 gap-2 border-t border-line pt-5 text-center">
+            <dl className="grid grid-cols-3 divide-x divide-line border-t border-line pt-4 text-center">
               {[
-                ["5.0 ★", "Google reviews"],
-                ["3M+", "views across client videos"],
-                ["1 business day", "reply time"],
-              ].map(([v, l]) => (
-                <div key={l}>
-                  <dt className="text-xl font-semibold">{v}</dt>
-                  <dd className="mt-0.5 text-[13px] leading-snug text-muted">
-                    {l}
+                { v: "5.0 ★", l: "Google reviews", href: site.googleReviews },
+                { v: "3M+", l: "views on client videos" },
+                { v: "1 day", l: "reply time" },
+              ].map(({ v, l, href }) => (
+                <div key={l} className="flex flex-col-reverse px-1.5">
+                  <dt className="mt-0.5 text-[13px] leading-snug text-muted">{l}</dt>
+                  <dd className="font-[family-name:var(--font-display)] text-[22px] font-black leading-tight tracking-[-0.02em] text-ink">
+                    {href ? <a href={href} className="underline-offset-4 hover:underline">{v}</a> : v}
                   </dd>
                 </div>
               ))}
