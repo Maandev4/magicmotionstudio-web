@@ -109,10 +109,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
 
       {/* 1. Hero */}
       <section className={`${WRAP} pb-12 pt-6 lg:pb-16`}>
-        <nav aria-label="Breadcrumb" className="text-sm text-muted">
-          <Link href="/" className="hover:text-ink">Home</Link> <span aria-hidden>›</span> <span className="text-ink-2">{d.breadcrumb}</span>
-        </nav>
-        <div className="mt-6 grid items-center gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
           <div className="min-w-0">
             <p className={EYEBROW}>{d.hero.eyebrow}</p>
             <h1 className="mt-3">
