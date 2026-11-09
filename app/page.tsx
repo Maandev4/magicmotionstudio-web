@@ -9,6 +9,7 @@ import { Hero } from "@/components/home/Hero";
 import { ProofBand } from "@/components/home/ProofBand";
 import { ReelSelector, type ReelService } from "@/components/home/ReelSelector";
 import { MakingOf } from "@/components/home/MakingOf";
+import { BlogFeature } from "@/components/home/BlogFeature";
 import { ReviewCarousel } from "@/components/home/ReviewCarousel";
 import { RevealHeading } from "@/components/RevealHeading";
 import { allWork } from "@/lib/work";
@@ -240,7 +241,7 @@ export default function Home() {
       </section>
       </div>
 
-      {/* 9. FAQ (answers in the DOM) + blog links */}
+      {/* 9. FAQ (answers in the DOM) */}
       <section className="mx-auto max-w-[960px] px-4 py-16 [contain-intrinsic-size:auto_1050px] [content-visibility:auto] sm:px-8 lg:py-20">
         <H2 a={copy.faq.h2} b={copy.faq.h2Accent} className="text-center" />
         {(() => {
@@ -275,32 +276,11 @@ export default function Home() {
             </div>
           );
         })()}
-        <div className="mt-10 rounded-2xl border border-line p-6">
-          <p className="text-sm font-semibold uppercase tracking-[0.08em] text-faint">
-            Learn before you buy
-          </p>
-          <ul className="mt-3 flex flex-col gap-2">
-            {h.blog.items.map((b) => (
-              <li key={b.href}>
-                <Link
-                  href={b.href}
-                  className="inline-flex min-h-11 items-center font-medium underline-offset-4 hover:underline"
-                >
-                  {b.title} →
-                </Link>
-              </li>
-            ))}
-            <li>
-              <Link
-                href={h.blog.all.href}
-                className="inline-flex min-h-11 items-center text-sm text-muted underline underline-offset-4"
-              >
-                {h.blog.all.label}
-              </Link>
-            </li>
-          </ul>
-        </div>
       </section>
+
+      {/* 10. Blog feature */}
+      <BlogFeature hrefs={h.blog.items.map((b) => b.href)} allHref={h.blog.all.href} />
+
       {/* Closing: booking stage (runs into the stage footer) */}
       <section id="book" className="stage stage-glow stage-in [--gx:50%] [--gy:100%]">
         <div className="mx-auto max-w-[1200px] px-4 py-14 sm:px-8 lg:py-16">
