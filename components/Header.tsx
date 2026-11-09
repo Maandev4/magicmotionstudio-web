@@ -2,22 +2,53 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import site from "@/content/site.json";
 
 type NavItem = { label: string; href?: string; children?: { label: string; href: string }[] };
 
-// Full pill nav at the top; past 120px it collapses into a compact solid pill (logo + Book a call, menu on mobile).
-// The header keeps a fixed-height slot so content never jumps, and the pill is opaque enough that nothing shows through.
+// Full pill nav at the top; scrolled down it collapses to logo + Book a call + menu. Links collapse through grid columns
+// (animatable) instead of display:none; hysteresis (80px down / 40px up) stops flicker at the threshold.
 export function Header() {
   const nav = site.nav as NavItem[];
   const [compact, setCompact] = useState(false);
+  const [desktop, setDesktop] = useState(false);
+  // Links may overflow (dropdown) only once the expand has finished.
+  const [settled, setSettled] = useState(true);
+  const state = useRef(false);
   useEffect(() => {
-    const on = () => setCompact(window.scrollY > 120);
-    on();
+    let frame = 0;
+    const read = () => {
+      frame = 0;
+      const y = window.scrollY;
+      const next = state.current ? y >= 40 : y > 80;
+      if (next === state.current) return;
+      state.current = next;
+      setSettled(false);
+      setCompact(next);
+    };
+    const on = () => {
+      if (!frame) frame = requestAnimationFrame(read);
+    };
+    read();
     window.addEventListener("scroll", on, { passive: true });
-    return () => window.removeEventListener("scroll", on);
+    const mq = window.matchMedia("(min-width: 768px)");
+    const size = () => setDesktop(mq.matches);
+    size();
+    mq.addEventListener("change", size);
+    return () => {
+      window.removeEventListener("scroll", on);
+      mq.removeEventListener("change", size);
+      cancelAnimationFrame(frame);
+    };
   }, []);
+  useEffect(() => {
+    if (settled) return;
+    const t = setTimeout(() => setSettled(true), 400);
+    return () => clearTimeout(t);
+  }, [settled, compact]);
+  const linksOpen = desktop && !compact;
+  const menuOpen = !desktop || compact;
   return (
     <>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-paper">
@@ -27,14 +58,14 @@ export function Header() {
       <header className="pointer-events-none fixed inset-x-0 top-0 z-50 flex justify-center px-4 pt-4">
         <nav
           aria-label="Main"
-          className={`pointer-events-auto flex items-center gap-1 rounded-full border border-line-2 bg-paper/95 py-2 pl-5 pr-2 shadow-[0_8px_30px_rgb(18_18_20/0.10)] backdrop-blur-md transition-all duration-300 ease-[var(--ease-out)] ${
-            compact ? "w-auto" : "w-full max-w-[1100px] md:w-auto"
-          }`}
+          data-compact={compact}
+          className="nav-pill pointer-events-auto flex w-full max-w-[1100px] items-center rounded-full border border-line-2 bg-paper/95 backdrop-blur-md md:w-auto"
         >
           <Link href="/" aria-label="Magic Motion Studio home" className="mr-2 inline-flex min-h-11 shrink-0 items-center">
             <Image src="/brand/logo-ink.png" alt="Magic Motion Studio" width={104} height={26} priority className="h-[26px] w-auto" />
           </Link>
-          <ul className={`items-center overflow-hidden transition-all duration-300 ${compact ? "hidden" : "hidden md:flex"}`}>
+          <div className="nav-collapse max-md:!hidden" data-open={linksOpen} data-settled={settled} inert={!linksOpen} aria-hidden={!linksOpen}>
+          <ul className="nav-fade flex items-center">
             {nav.map((item) =>
               item.children ? (
                 <li key={item.label} className="relative">
@@ -63,10 +94,12 @@ export function Header() {
               ),
             )}
           </ul>
+          </div>
           <Link href="/#book" className="ml-auto inline-flex min-h-11 items-center whitespace-nowrap rounded-full bg-ink px-5 text-sm font-semibold text-paper hover:bg-ink-2 md:ml-2">
             Book a call
           </Link>
-          <details className={compact ? "" : "md:hidden"}>
+          <div className="nav-collapse" data-open={menuOpen} data-settled={settled} inert={!menuOpen} aria-hidden={!menuOpen}>
+          <details className="nav-fade">
             <summary aria-label="Menu" className="ml-1 flex size-11 cursor-pointer list-none items-center justify-center rounded-full border border-line-2 [&::-webkit-details-marker]:hidden">
               <span aria-hidden className="text-lg leading-none">☰</span>
             </summary>
@@ -90,6 +123,7 @@ export function Header() {
               </ul>
             </div>
           </details>
+          </div>
         </nav>
       </header>
     </>
