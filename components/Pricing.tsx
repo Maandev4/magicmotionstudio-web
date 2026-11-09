@@ -29,7 +29,7 @@ export function PricingTable() {
           <div key={tier} className={`flex flex-col gap-5 rounded-[24px] border p-7 ${tier === "Pro" ? "border-2 border-ink glow-center" : "border-line bg-paper"}`}>
             <div className="flex items-baseline justify-between">
               <h3 className="text-2xl font-semibold">{tier}</h3>
-              {tier === "Pro" && <span className="rounded-full bg-yellow px-3 py-1 text-xs font-semibold">Most chosen</span>}
+              {tier === "Pro" && <span className="rounded-full bg-yellow px-3 py-1 text-xs font-semibold">Best for ads</span>}
             </div>
             <p>
               <span className="text-sm text-faint">from </span>

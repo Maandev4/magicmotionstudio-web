@@ -15,16 +15,16 @@ import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { QuotePanel } from "@/components/QuotePanel";
 import { StickyCta } from "@/components/StickyCta";
 import { RelatedBlock } from "@/components/RelatedBlock";
-import { ReelButton } from "@/components/home/ReelButton";
 import { HeroVideo } from "@/components/service/HeroVideo";
-import { MakingOf } from "@/components/home/MakingOf";
+import { HeroQuoteCard } from "@/components/service/HeroQuoteCard";
+import clientData from "@/content/clients.json";
 import { ReviewCarousel } from "@/components/home/ReviewCarousel";
 import { BlogCard } from "@/components/home/BlogCard";
 import { POSTS } from "@/components/home/BlogFeature";
 import pricingData from "@/content/pricing.json";
 
 const WRAP = "mx-auto max-w-[1200px] px-4 sm:px-8";
-const SECTION = `${WRAP} py-16 lg:py-20`;
+const SECTION = `${WRAP} py-14 lg:py-16`;
 const EYEBROW = "font-[family-name:var(--font-display)] text-[15px] font-bold text-pink-ink";
 const TEXT_LINK = "inline-flex min-h-11 items-center font-[family-name:var(--font-display)] font-bold text-ink underline-offset-4 hover:underline";
 const CHIP = ["bg-[var(--color-lemon)]", "bg-pink", "bg-[#78d8d8]"];
@@ -106,7 +106,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
   const { plans, fill, usd } = servicePricing(d.pricingCategory);
   const custom = pricingData.custom;
   const home = getHome();
-  const reelId = home.work.reel.match(/embed\/([\w-]+)/)?.[1];
   const works = allWork();
   const work = (slug: string) => works.find((w) => w.slug === slug);
   const featured = work(d.featured.work);
@@ -125,59 +124,88 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
   const ON_INK_H2 = "[&_h2]:text-white [&_.text-pink]:!text-[var(--color-lemon)]";
   const INK_EYEBROW = "font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]";
   const visible = d.why.visible ?? [];
+  const heroLogos = (clientData.clients as { name: string; logo?: string; w?: number; h?: number }[]).filter((c) => c.logo).slice(0, 4);
   const teaser = (path: string) => POSTS.find((p) => p.path === path);
 
   return (
     <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema(doc, d))} />
 
-      {/* 1. Hero: full-bleed ink like the homepage hero; LLC Booster preview loop on the right */}
-      <section className="relative isolate -mt-[84px] overflow-hidden bg-ink pt-[124px] text-white">
+      {/* 1. Hero: quote-first. Left = promise + proof, right = 3-field quote card. Mobile: copy, card, proof. */}
+      <section className="relative isolate -mt-[84px] overflow-hidden bg-ink pt-[116px] text-white lg:pt-[132px]">
         <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_60%_55%_at_80%_40%,rgb(255_242_89/0.08)_0%,rgb(0_0_0/0)_70%)]" />
         <div className={`${WRAP} pb-14 lg:pb-20`}>
-          <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:gap-14">
-            <div className="min-w-0">
-              <p className={INK_EYEBROW}>{d.hero.eyebrow}</p>
-              <h1 className="mt-3 text-white">
+          <div className="grid gap-8 lg:grid-cols-[minmax(0,55fr)_minmax(0,45fr)] lg:gap-x-14 lg:gap-y-8">
+            <div className="min-w-0 lg:col-start-1 lg:row-start-1 lg:self-end">
+              <p className="font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.1em] text-[var(--color-lemon)]">{d.hero.eyebrow}</p>
+              <h1 className="mt-3 !text-[clamp(40px,4.8vw,70px)] !leading-[1.02] text-white">
                 {d.hero.h1.before} <span className="font-serif !font-normal text-[var(--color-lemon)]">{d.hero.h1.accent}</span>
               </h1>
-              <p className="mt-5 max-w-[60ch] text-lg leading-relaxed text-white/70 lg:text-xl [&_a]:text-white [&_a]:underline [&_a]:underline-offset-4" dangerouslySetInnerHTML={{ __html: d.hero.subHtml }} />
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-                <PrimaryCta className="w-full !bg-[var(--color-lemon)] !px-8 !text-ink sm:w-auto">Get a price in 24h</PrimaryCta>
-                {reelId && (
-                  <ReelButton embed={home.work.reel} title={home.work.reelTitle ?? "Showreel"} label="Watch the reel" className="inline-flex min-h-12 w-full items-center justify-center rounded-full border-2 border-white px-7 font-semibold text-white hover:bg-white hover:text-ink sm:w-auto">
-                    Watch the reel
-                  </ReelButton>
-                )}
-              </div>
-              <ul aria-label="At a glance" className="mt-7 flex flex-wrap gap-x-3 gap-y-1 text-[15px] text-white/70">
-                {d.hero.proof.map((p, i) => (
-                  <li key={p} className="flex items-center gap-3 font-semibold">
-                    {i > 0 && <span aria-hidden className="text-white/30">·</span>}
-                    {/Google/.test(p) && <span aria-hidden className="text-[var(--color-lemon)]">★</span>}
-                    {p}
+              {d.hero.promise && <p className="mt-5 max-w-[46ch] text-lg leading-relaxed text-white/80 lg:text-xl">{d.hero.promise}</p>}
+            </div>
+            <div className="min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center">
+              <HeroQuoteCard calendly={site.calendly} />
+            </div>
+            <div className="min-w-0 lg:col-start-1 lg:row-start-2 lg:self-start">
+              <figure className="flex flex-col gap-1.5 text-[15px] sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-4">
+                <p className="font-semibold text-white">
+                  <span aria-hidden className="mr-1.5 tracking-[2px] text-[var(--color-lemon)]">★★★★★</span>5.0 Google reviews
+                </p>
+                <blockquote className="text-white/75">
+                  &ldquo;By far my best experience.&rdquo; <figcaption className="inline text-white/55">— Angelo C., Larry N&rsquo; Leonard</figcaption>
+                </blockquote>
+              </figure>
+              <ul aria-label="Clients" className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-4">
+                {heroLogos.map((c) => (
+                  <li key={c.name}>
+                    <picture>
+                      <source type="image/webp" srcSet={`${c.logo}.webp`} />
+                      <img src={`${c.logo}.png`} alt={c.name} width={c.w} height={c.h} loading="lazy" decoding="async" className="h-6 w-auto opacity-60 brightness-0 invert lg:h-7" />
+                    </picture>
                   </li>
                 ))}
               </ul>
+              {d.hero.video && (
+                <HeroVideo v={d.hero.video} variant="link" className="mt-5 inline-flex min-h-11 items-center gap-2 font-semibold text-white underline-offset-4 hover:underline">
+                  <span aria-hidden className="text-[var(--color-lemon)]">▶</span> Watch a 36-sec example
+                </HeroVideo>
+              )}
             </div>
-            {d.hero.video && (
-              <div className="min-w-0">
-                <HeroVideo v={d.hero.video} className="shadow-[0_30px_80px_rgb(0_0_0/0.45)]" />
-              </div>
-            )}
           </div>
+        </div>
+      </section>
 
-          {/* 2. In short (answer box, real text) */}
-          <aside aria-labelledby="in-short" className="mt-12 rounded-[20px] bg-white/5 p-6 lg:mt-16 lg:p-8">
+      {/* 2. Logo marquee */}
+      <section aria-label="Clients" className="bg-white">
+        <ClientLogos />
+      </section>
+
+      {/* 2b. See what you get + In short (ink) */}
+      <section aria-labelledby="see" className="bg-ink text-white">
+        <div className={SECTION}>
+          {d.hero.video && (
+            <>
+              <h2 id="see" className="!text-[clamp(30px,3.4vw,48px)] text-white">See what you get</h2>
+              <div className="mt-8 max-w-[880px]">
+                <HeroVideo v={d.hero.video} variant="card" className="shadow-[0_30px_80px_rgb(0_0_0/0.45)]" />
+              </div>
+              <div className="mt-5 flex max-w-[880px] flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <p className="text-[17px] text-white/75">A 36-second SaaS launch explainer. This is what Standard gets you.</p>
+                <a href="#hero-quote" className="inline-flex min-h-12 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-[family-name:var(--font-display)] font-bold text-ink hover:brightness-95">
+                  Get a price in 24h <span aria-hidden className="ml-2">→</span>
+                </a>
+              </div>
+            </>
+          )}
+          <aside aria-labelledby="in-short" className="mt-12 lg:mt-14">
             <h2 id="in-short" className="font-[family-name:var(--font-display)] !text-[13px] !font-bold !tracking-[0.08em] uppercase text-[var(--color-lemon)]">In short</h2>
-            <p className="mt-2 max-w-[90ch] text-[17px] leading-relaxed text-white/85 lg:text-lg">{d.inShort}</p>
+            <p className="mt-2 line-clamp-3 max-w-[90ch] text-[16px] leading-relaxed text-white/70 sm:line-clamp-none lg:text-[17px]">{d.inShort}</p>
           </aside>
         </div>
       </section>
 
       {/* 3. Proof: logos + featured case (white) */}
-      <section aria-label="Clients and featured work" className="bg-white">
-        <ClientLogos />
+      <section aria-label="Featured work" className="bg-white">
         {featured && (
           <div className={`${WRAP} grid items-center gap-8 py-16 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:py-20`}>
             {featured.video.youtube ? (
@@ -211,7 +239,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             <H2 h={d.work.h2} className="mt-2" />
           </div>
           <p className="mt-4 max-w-[60ch] text-lg text-white/70">{d.work.intro}</p>
-          <ul className="mt-10 grid gap-x-8 gap-y-12 md:grid-cols-2">
+          <ul className="mt-10 grid gap-x-6 gap-y-10 md:grid-cols-2 lg:grid-cols-4">
             {d.work.items.map((it, i) => {
               const w = it.local ? null : work(it.work);
               if (!it.local && !w) return null;
@@ -318,7 +346,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             <H2 h={d.types.h2} className="mt-2" />
           </div>
           <p className="mt-4 max-w-[64ch] text-lg text-muted">{d.types.intro}</p>
-          <ul className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
             {d.types.items.map((t, i) => (
               <li key={t.title} className="flex min-w-0 flex-col rounded-[20px] border-2 border-line bg-white p-6">
                 <span className={`self-start rounded-full px-3 py-1 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink ${CHIP[i % 3]}`}>{t.tag}</span>
@@ -413,17 +441,27 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         </div>
       </section>
 
-      {/* 8. Process (homepage component, white) */}
-      <MakingOf
-        steps={d.process.steps}
-        heading={
-          <>
+      {/* 8. Process: compact 5-card row (this page only; homepage keeps the pinned MakingOf) */}
+      <section aria-labelledby="process" className="bg-white">
+        <div className={SECTION}>
+          <div id="process">
             <H2 h={d.process.h2} />
-            <p className="mt-4 max-w-[56ch] text-lg leading-relaxed text-muted">{d.process.sub}</p>
-          </>
-        }
-        cta={<PrimaryCta className="!bg-[var(--color-lemon)]">Get a price in 24h</PrimaryCta>}
-      />
+          </div>
+          <p className="mt-4 max-w-[56ch] text-lg leading-relaxed text-muted">{d.process.sub}</p>
+          <ol className="mt-10 grid gap-4 md:grid-cols-5">
+            {d.process.steps.map((st) => (
+              <li key={st.n} className="flex min-w-0 flex-col rounded-[20px] border-2 border-line bg-white p-5">
+                <span className="self-start rounded-full bg-[var(--color-lemon)] px-2.5 py-0.5 font-[family-name:var(--font-display)] text-[12px] font-bold text-ink">{st.week}</span>
+                <h3 className="mt-3 !text-[18px] !font-bold !leading-snug">{st.title}</h3>
+                <p className="mt-1.5 line-clamp-2 text-[14px] leading-snug text-muted">{st.caption}</p>
+              </li>
+            ))}
+          </ol>
+          <div className="mt-8">
+            <PrimaryCta className="!bg-[var(--color-lemon)]">Get a price in 24h</PrimaryCta>
+          </div>
+        </div>
+      </section>
 
       {/* 9. Reviews (ink; real Google reviews, verbatim) */}
       <section aria-labelledby="reviews" className="stage">

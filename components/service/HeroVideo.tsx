@@ -16,7 +16,7 @@ export type HeroVideoData = {
 
 // Self-hosted video tile. "hero": the poster is the LCP image and the muted loop attaches after window load
 // (skipped for reduced motion / Save-Data). "card": poster only, lazy. Both open the full version with sound.
-export function HeroVideo({ v, variant = "hero", className = "" }: { v: HeroVideoData; variant?: "hero" | "card"; className?: string }) {
+export function HeroVideo({ v, variant = "hero", className = "", children }: { v: HeroVideoData; variant?: "hero" | "card" | "link"; className?: string; children?: React.ReactNode }) {
   const hero = variant === "hero";
   const preview = useRef<HTMLVideoElement>(null);
   const close = useRef<HTMLButtonElement>(null);
@@ -62,6 +62,11 @@ export function HeroVideo({ v, variant = "hero", className = "" }: { v: HeroVide
 
   return (
     <>
+      {variant === "link" ? (
+        <button type="button" onClick={() => { track("video_play", { label: "llc_booster", location: "hero_link" }); setOpen(true); }} className={className}>
+          {children}
+        </button>
+      ) : (
       <button
         type="button"
         aria-label={`Play ${v.label} with sound`}
@@ -95,6 +100,7 @@ export function HeroVideo({ v, variant = "hero", className = "" }: { v: HeroVide
           ▶ Watch with sound
         </span>
       </button>
+      )}
 
       {open && (
         <div role="dialog" aria-modal="true" aria-label={v.label} className="fixed inset-0 z-[100] flex items-center justify-center bg-ink/80 p-4" onClick={() => setOpen(false)}>
