@@ -253,41 +253,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         cta={<EstimateButton location="service-process" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-semibold text-ink">Get my estimate <span aria-hidden className="ml-1.5">→</span></EstimateButton>}
       />
 
-      {/* 9. Reviews (ink; real Google reviews, verbatim) */}
-      <section aria-labelledby="reviews" className="stage">
-        <div className={SECTION}>
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <h2 id="reviews">
-              {d.reviews.h2.before} <span className="font-serif text-[var(--color-lemon)]">{d.reviews.h2.accent}</span>
-            </h2>
-            <p className="text-sm text-on-stage-muted">
-              <span aria-hidden className="mr-1.5 tracking-[2px] text-star">★★★★★</span>
-              <strong className="text-on-stage">5.0</strong> Google reviews
-            </p>
-          </div>
-          <ReviewCarousel reviews={home.reviews.items} />
-          {d.reviews.videos.length > 0 && (
-            <ul aria-label="Video testimonials" className="mt-10 grid gap-6 md:grid-cols-2">
-              {d.reviews.videos.map((v) => (
-                <li key={v.youtube}>
-                  <YouTubeFacade embed={`https://www.youtube.com/embed/${v.youtube}`} title={v.title} />
-                </li>
-              ))}
-            </ul>
-          )}
-        </div>
-      </section>
-
-      {/* Lemon CTA band (as on the homepage) */}
-      <section aria-label="Get a price" className="bg-[var(--color-lemon)] text-ink">
-        <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-5 px-4 py-9 text-center sm:flex-row sm:px-8 sm:text-left lg:py-10">
-          <p className="font-[family-name:var(--font-display)] text-[28px] font-black tracking-[-0.025em] lg:text-[36px]">{d.band.text}</p>
-          <EstimateButton location="service-band" className="inline-flex min-h-[52px] w-full items-center justify-center rounded-full bg-ink px-8 font-[family-name:var(--font-display)] text-[18px] font-bold text-white transition hover:bg-ink-2 sm:w-auto">
-            {d.band.cta} <span aria-hidden className="ml-2">→</span>
-          </EstimateButton>
-        </div>
-      </section>
-
       {/* 5. Pricing: short copy + two link cards on the left, one switchable plan card on the right */}
       <section aria-labelledby="pricing" className="bg-white">
         <div className={`${WRAP} py-10 lg:py-14`}>
@@ -326,6 +291,41 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
               }))}
             />
           </div>
+        </div>
+      </section>
+
+      {/* 9. Reviews (ink; real Google reviews, verbatim) */}
+      <section aria-labelledby="reviews" className="stage">
+        <div className={SECTION}>
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <h2 id="reviews">
+              {d.reviews.h2.before} <span className="font-serif text-[var(--color-lemon)]">{d.reviews.h2.accent}</span>
+            </h2>
+            <p className="text-sm text-on-stage-muted">
+              <span aria-hidden className="mr-1.5 tracking-[2px] text-star">★★★★★</span>
+              <strong className="text-on-stage">5.0</strong> Google reviews
+            </p>
+          </div>
+          <ReviewCarousel reviews={home.reviews.items} />
+          {d.reviews.videos.length > 0 && (
+            <ul aria-label="Video testimonials" className="mt-10 grid gap-6 md:grid-cols-2">
+              {d.reviews.videos.map((v) => (
+                <li key={v.youtube}>
+                  <YouTubeFacade embed={`https://www.youtube.com/embed/${v.youtube}`} title={v.title} />
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      </section>
+
+      {/* Lemon CTA band (as on the homepage) */}
+      <section aria-label="Get a price" className="bg-[var(--color-lemon)] text-ink">
+        <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-5 px-4 py-9 text-center sm:flex-row sm:px-8 sm:text-left lg:py-10">
+          <p className="font-[family-name:var(--font-display)] text-[28px] font-black tracking-[-0.025em] lg:text-[36px]">{d.band.text}</p>
+          <EstimateButton location="service-band" className="inline-flex min-h-[52px] w-full items-center justify-center rounded-full bg-ink px-8 font-[family-name:var(--font-display)] text-[18px] font-bold text-white transition hover:bg-ink-2 sm:w-auto">
+            {d.band.cta} <span aria-hidden className="ml-2">→</span>
+          </EstimateButton>
         </div>
       </section>
 
