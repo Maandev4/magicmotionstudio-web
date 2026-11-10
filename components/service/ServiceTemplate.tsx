@@ -8,7 +8,6 @@ import { allWork } from "@/lib/work";
 import { jsonLd, pageSchema } from "@/lib/schema";
 import { servicePricing, type ServiceData } from "@/lib/service";
 import site from "@/content/site.json";
-import { PrimaryCta } from "@/components/Button";
 import { RevealHeading } from "@/components/RevealHeading";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { QuotePanel } from "@/components/QuotePanel";
@@ -16,7 +15,9 @@ import { StickyCta } from "@/components/StickyCta";
 import { RelatedBlock } from "@/components/RelatedBlock";
 import { ReelButton } from "@/components/home/ReelButton";
 import { HeroVideo } from "@/components/service/HeroVideo";
-import { HeroCapture } from "@/components/service/HeroCapture";
+import { EstimateButton, EstimateQuiz } from "@/components/EstimateQuiz";
+import { VideoLightboxButton } from "@/components/service/VideoLightboxButton";
+import { FilterGrid } from "@/components/service/FilterGrid";
 import { WorkWall } from "@/components/service/WorkWall";
 import clients from "@/content/clients.json";
 import { ProcessSteps } from "@/components/service/ProcessSteps";
@@ -108,6 +109,14 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
   const { plans, fill, usd } = servicePricing(d.pricingCategory);
   const custom = pricingData.custom;
   const home = getHome();
+  const workFilters = d.work.filters;
+  const quizPricing = {
+    categories: pricingData.categories,
+    revisions: pricingData.revisions,
+    standardIncludes: d.quiz.standardIncludes.map(fill),
+    proIncludes: d.quiz.proIncludes.map(fill),
+    calendly: site.calendly,
+  };
   const heroLogos = d.hero.logos.flatMap((n) => clients.clients.filter((c) => c.name === n && c.logo) as { name: string; logo: string; w: number; h: number }[]);
   const reelId = home.work.reel.match(/embed\/([\w-]+)/)?.[1];
   const works = allWork();
@@ -143,7 +152,15 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
               {d.hero.h1.before} <span className="font-serif !font-normal text-[var(--color-lemon)]">{d.hero.h1.accent}</span>
             </h1>
             <p className="mt-5 max-w-[46ch] text-[19px] leading-relaxed text-white/75 lg:text-[20px]">{d.hero.sub}</p>
-            <HeroCapture preselect={d.preselect} />
+            <div id="hero-ctas" className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <EstimateButton location="service-hero" className="inline-flex min-h-14 items-center justify-center rounded-full bg-[var(--color-lemon)] px-8 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95 w-full sm:w-auto">
+                Get my estimate <span aria-hidden className="ml-2">→</span>
+              </EstimateButton>
+              <VideoLightboxButton src={d.featured.video.base + ".mp4"} title={d.featured.video.name} className="inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-full border-2 border-white/60 px-7 text-[17px] font-semibold text-white transition hover:border-white sm:w-auto">
+                <span aria-hidden className="text-[var(--color-lemon)]">▶</span> Watch a recent project
+              </VideoLightboxButton>
+            </div>
+            <p className="mt-3 text-[13px] text-white/60">{d.hero.microcopy}</p>
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
               <p className="flex items-center gap-2 text-[15px]">
                 <span aria-hidden className="tracking-[2px] text-[var(--color-lemon)]">★★★★★</span>
@@ -165,7 +182,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
               </ReelButton>
             )}
           </div>
-          <WorkWall tiles={d.hero.wall} caption={d.hero.wallCaption} />
+          <WorkWall tiles={d.hero.wall} />
         </div>
       </section>
 
@@ -213,13 +230,15 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             <H2 h={d.work.h2} className="mt-2" />
           </div>
           <p className="mt-4 max-w-[60ch] text-lg text-white/70">{d.work.intro}</p>
-          <ul className="mt-10 grid gap-x-8 gap-y-12 md:grid-cols-2">
-            {d.work.items.map((it, i) => {
+          <FilterGrid
+            filters={workFilters}
+            className="mt-8 grid gap-x-8 gap-y-12 md:grid-cols-2"
+            items={d.work.items.flatMap((it, i) => {
               const w = it.local ? null : work(it.work);
-              if (!it.local && !w) return null;
+              if (!it.local && !w) return [];
               const name = it.local ? it.local.title : w!.client || w!.title;
-              return (
-                <li key={it.work} className="min-w-0">
+                return [{ key: it.work, tag: w?.industry ?? "", node: (
+                <>
                   {it.local ? (
                     <HeroVideo v={it.local.video} variant="card" />
                   ) : w!.video.youtube ? (
@@ -237,10 +256,10 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
                       View project <span aria-hidden className="ml-1">→</span>
                     </Link>
                   )}
-                </li>
-              );
+                </>
+              ) }];
             })}
-          </ul>
+          />
           <div className="mt-8">
             <Link href={d.work.more.href} className={`${TEXT_LINK} !text-white`}>
               {d.work.more.label} <span aria-hidden className="ml-1.5">→</span>
@@ -249,13 +268,44 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         </div>
       </section>
 
+      {/* Typical studio vs Magic Motion Studio */}
+      <section aria-labelledby="compare" className="bg-white">
+        <div className={SECTION}>
+          <p className={EYEBROW}>{d.compare.eyebrow}</p>
+          <div id="compare">
+            <H2 h={d.compare.h2} className="mt-2" />
+          </div>
+          <div className="mt-8 overflow-hidden rounded-[20px] border-2 border-line">
+            <table className="w-full table-fixed border-collapse text-left text-[15px]">
+              <caption className="sr-only">Typical studio compared with Magic Motion Studio</caption>
+              <thead>
+                <tr className="bg-panel font-[family-name:var(--font-display)] text-[14px]">
+                  <th scope="col" className="w-[26%] p-3 sm:p-4"><span className="sr-only">Topic</span></th>
+                  <th scope="col" className="p-3 font-bold text-muted sm:p-4">Typical studio</th>
+                  <th scope="col" className="bg-ink p-3 font-bold text-white sm:p-4">Magic Motion Studio</th>
+                </tr>
+              </thead>
+              <tbody>
+                {d.compare.rows.map((r) => (
+                  <tr key={r.topic} className="border-t border-line align-top">
+                    <th scope="row" className="p-3 font-[family-name:var(--font-display)] font-bold sm:p-4">{r.topic}</th>
+                    <td className="p-3 text-muted sm:p-4">{r.typical}</td>
+                    <td className="bg-[var(--color-lemon)]/25 p-3 font-semibold sm:p-4">{r.mms}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
       {/* Lemon CTA band (as on the homepage) */}
       <section aria-label="Get a price" className="bg-[var(--color-lemon)] text-ink">
         <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-5 px-4 py-9 text-center sm:flex-row sm:px-8 sm:text-left lg:py-10">
           <p className="font-[family-name:var(--font-display)] text-[28px] font-black tracking-[-0.025em] lg:text-[36px]">Want a video like these?</p>
-          <a href="#book" className="inline-flex min-h-[52px] w-full items-center justify-center rounded-full bg-ink px-8 font-[family-name:var(--font-display)] text-[18px] font-bold text-white transition hover:bg-ink-2 sm:w-auto">
+          <EstimateButton location="service-band" className="inline-flex min-h-[52px] w-full items-center justify-center rounded-full bg-ink px-8 font-[family-name:var(--font-display)] text-[18px] font-bold text-white transition hover:bg-ink-2 sm:w-auto">
             Get a price in 24h <span aria-hidden className="ml-2">→</span>
-          </a>
+          </EstimateButton>
         </div>
       </section>
 
@@ -286,7 +336,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
                   ))}
                 </ul>
                 <div className="mt-auto flex flex-col gap-1 pt-8 sm:flex-row sm:items-center sm:gap-5">
-                  <PrimaryCta className={`!px-7 ${p.featured ? "!bg-[var(--color-lemon)]" : "!bg-ink !text-white"}`}>Get a price in 24h</PrimaryCta>
+                  <EstimateButton location="service-pricing" className={`inline-flex min-h-12 items-center justify-center rounded-full px-7 font-semibold ${p.featured ? "bg-[var(--color-lemon)] text-ink" : "bg-ink text-white"}`}>Get a price in 24h</EstimateButton>
                   <a href={site.calendly} className="inline-flex min-h-11 items-center text-[15px] underline underline-offset-4">or book a call</a>
                 </div>
               </article>
@@ -296,6 +346,12 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             {custom.line}{" "}
             <a href="#book" className="font-[family-name:var(--font-display)] font-bold underline underline-offset-4">
               Custom projects from {usd(custom.from)} <span aria-hidden>→</span>
+            </a>
+          </p>
+          <p className="mt-3 text-[15px] text-muted">
+            Prefer to talk first?{" "}
+            <a href={site.calendly} className="font-semibold text-ink underline underline-offset-4">
+              Book a 30-min intro call <span aria-hidden>→</span>
             </a>
           </p>
           <ul className="mt-8 grid gap-2 sm:grid-cols-2">
@@ -427,7 +483,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             <p className="mt-4 max-w-[56ch] text-lg leading-relaxed text-muted">{d.process.sub}</p>
           </>
         }
-        cta={<PrimaryCta className="!bg-[var(--color-lemon)]">Get a price in 24h</PrimaryCta>}
+        cta={<EstimateButton location="service-process" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-semibold text-ink">Get a price in 24h</EstimateButton>}
       />
 
       {/* 9. Reviews (ink; real Google reviews, verbatim) */}
@@ -443,6 +499,15 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             </p>
           </div>
           <ReviewCarousel reviews={home.reviews.items} />
+          {d.reviews.videos.length > 0 && (
+            <ul aria-label="Video testimonials" className="mt-10 grid gap-6 md:grid-cols-2">
+              {d.reviews.videos.map((v) => (
+                <li key={v.youtube}>
+                  <YouTubeFacade embed={`https://www.youtube.com/embed/${v.youtube}`} title={v.title} />
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
       </section>
 
@@ -531,7 +596,8 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
           />
         </div>
       </section>
-      <StickyCta href="#book" hideOn={["hero-email", "book"]} />
+      <StickyCta href="#book" hideOn={["hero-ctas", "book"]} />
+      <EstimateQuiz pricing={quizPricing} />
     </div>
   );
 }

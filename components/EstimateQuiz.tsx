@@ -1,0 +1,201 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { track } from "@/lib/track";
+
+export type QuizPricing = {
+  categories: { id: string; starter: number; pro: number }[];
+  revisions: string;
+  standardIncludes: string[];
+  proIncludes: string[];
+  calendly: string;
+};
+
+const NEEDS = [
+  { label: "Explainer", category: "explainer" },
+  { label: "2D animation", category: "2d" },
+  { label: "Motion graphics", category: "motion" },
+  { label: "Not sure", category: "explainer" },
+];
+const LENGTHS = ["30s", "60s", "90s", "Not sure"];
+const WHEN = ["ASAP", "Within a month", "2+ months"];
+const OPEN_EVENT = "mms:estimate";
+const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
+
+/** Any element can open the quiz: <EstimateButton> or window.dispatchEvent(new Event("mms:estimate")). */
+export function EstimateButton({ children, className, location }: { children: React.ReactNode; className?: string; location: string }) {
+  return (
+    <button
+      type="button"
+      className={className}
+      onClick={() => {
+        track("cta_click", { label: "estimate", location });
+        window.dispatchEvent(new Event(OPEN_EVENT));
+      }}
+    >
+      {children}
+    </button>
+  );
+}
+
+// 3 questions, an instant estimate from pricing.json, then name + email to the existing /api/contact endpoint.
+export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: QuizPricing; source?: string }) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const [step, setStep] = useState(0);
+  const [need, setNeed] = useState("");
+  const [length, setLength] = useState("");
+  const [when, setWhen] = useState("");
+  const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
+
+  useEffect(() => {
+    const open = () => {
+      setStep(0);
+      setState("idle");
+      dialog.current?.showModal();
+    };
+    window.addEventListener(OPEN_EVENT, open);
+    return () => window.removeEventListener(OPEN_EVENT, open);
+  }, []);
+
+  const cat = pricing.categories.find((c) => c.id === (NEEDS.find((n) => n.label === need)?.category ?? "explainer"))!;
+  const pro = length === "90s";
+  const unsure = need === "Not sure" || length === "Not sure";
+  const price = unsure ? `${usd(cat.starter)}–${usd(cat.pro)}` : pro ? `${usd(cat.pro)} Pro` : `From ${usd(cat.starter)}`;
+  const timeline = when === "ASAP" ? "3–4 weeks as standard; ask us about rush timing" : "ready in 3–4 weeks";
+  const bullets = pro ? pricing.proIncludes : pricing.standardIncludes;
+  const estimate = `${price} · ${timeline}`;
+
+  const send = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const f = new FormData(e.currentTarget);
+    f.set("need", need === "Not sure" ? "Not sure" : need);
+    f.set("budget", price);
+    f.set("message", `Estimate quiz: ${need}, ${length}, ${when}. Shown: ${estimate}.`);
+    f.set("source", source);
+    setState("sending");
+    try {
+      const res = await fetch("/api/contact", { method: "POST", body: f, headers: { Accept: "application/json" } });
+      if (!res.ok) throw new Error(String(res.status));
+      track("generate_lead", { need, location: source });
+      setState("sent");
+    } catch {
+      setState("error");
+    }
+  };
+
+  const questions = [
+    { title: "What do you need?", options: NEEDS.map((n) => n.label), value: need, set: setNeed },
+    { title: "How long?", options: LENGTHS, value: length, set: setLength },
+    { title: "When do you need it?", options: WHEN, value: when, set: setWhen },
+  ];
+  const q = questions[step];
+  const total = 5;
+  const opt = (on: boolean) =>
+    `min-h-14 w-full rounded-2xl border-2 px-5 text-left text-[17px] font-semibold transition-colors ${on ? "border-ink bg-ink text-white" : "border-line-3 bg-white text-ink hover:border-ink"}`;
+
+  return (
+    <dialog
+      ref={dialog}
+      aria-labelledby="quiz-title"
+      onClick={(e) => e.target === dialog.current && dialog.current.close()}
+      className="m-0 h-full max-h-none w-full max-w-none bg-white text-ink backdrop:bg-ink/80 sm:m-auto sm:h-auto sm:max-h-[90dvh] sm:w-[calc(100%-32px)] sm:max-w-[520px] sm:rounded-[24px]"
+    >
+      <div className="flex min-h-full flex-col p-6 sm:p-8">
+        <div className="flex items-center justify-between gap-4">
+          <ol aria-label={`Step ${Math.min(step + 1, total)} of ${total}`} className="flex gap-1.5">
+            {Array.from({ length: total }, (_, i) => (
+              <li key={i} aria-hidden className={`h-2 rounded-full transition-all motion-reduce:transition-none ${i === step ? "w-6 bg-ink" : i < step ? "w-2 bg-ink" : "w-2 bg-line-3"}`} />
+            ))}
+          </ol>
+          <button type="button" aria-label="Close" onClick={() => dialog.current?.close()} className="flex size-11 items-center justify-center rounded-full border border-line-3 text-xl">
+            <span aria-hidden>×</span>
+          </button>
+        </div>
+
+        {step < 3 && (
+          <fieldset className="mt-6">
+            <legend id="quiz-title" className="font-[family-name:var(--font-display)] text-[28px] font-black leading-tight">
+              {q.title}
+            </legend>
+            <div className="mt-5 flex flex-col gap-2.5">
+              {q.options.map((o) => (
+                <button
+                  key={o}
+                  type="button"
+                  aria-pressed={q.value === o}
+                  onClick={() => {
+                    q.set(o);
+                    setStep(step + 1);
+                  }}
+                  className={opt(q.value === o)}
+                >
+                  {o}
+                </button>
+              ))}
+            </div>
+          </fieldset>
+        )}
+
+        {step === 3 && (
+          <div className="mt-6" aria-live="polite">
+            <p id="quiz-title" className="text-[15px] font-semibold text-muted">
+              Your estimate · {need}, {length}
+            </p>
+            <p className="mt-2 font-[family-name:var(--font-display)] text-[40px] font-black leading-none tracking-[-0.03em]">{price}</p>
+            <p className="mt-2 text-[17px] text-ink-2">{timeline[0].toUpperCase() + timeline.slice(1)}</p>
+            <ul className="mt-5 flex flex-col gap-2">
+              {bullets.map((b) => (
+                <li key={b} className="flex gap-2.5 text-[15px]">
+                  <span aria-hidden className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-ink text-[11px] text-[var(--color-lemon)]">✓</span>
+                  {b}
+                </li>
+              ))}
+            </ul>
+            <button type="button" onClick={() => setStep(4)} className="mt-7 min-h-14 w-full rounded-full bg-[var(--color-lemon)] font-[family-name:var(--font-display)] text-[17px] font-bold">
+              Get your fixed quote in 24h <span aria-hidden>→</span>
+            </button>
+          </div>
+        )}
+
+        {step === 4 &&
+          (state === "sent" ? (
+            <div role="status" className="mt-6">
+              <h2 id="quiz-title" className="!text-[28px] !font-black">Thanks, we have your brief.</h2>
+              <p className="mt-2 text-muted">You will get a fixed quote within 1 business day (US hours).</p>
+              <a href={pricing.calendly} className="mt-5 inline-flex min-h-12 items-center rounded-full bg-ink px-6 font-semibold text-white">
+                Book a 30-min call
+              </a>
+            </div>
+          ) : (
+            <form onSubmit={send} className="mt-6">
+              <h2 id="quiz-title" className="!text-[28px] !font-black !leading-tight">Get your fixed quote in 24h</h2>
+              <p className="mt-1 text-[15px] text-muted">Estimate: {estimate}</p>
+              <label className="mt-5 block text-sm font-medium text-ink-2">
+                Name
+                <input name="name" required autoComplete="name" className="mt-1 block w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-3 text-base focus:border-pink focus:outline-none" />
+              </label>
+              <label className="mt-4 block text-sm font-medium text-ink-2">
+                Work email
+                <input name="email" type="email" required autoComplete="email" className="mt-1 block w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-3 text-base focus:border-pink focus:outline-none" />
+              </label>
+              <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />
+              <button type="submit" disabled={state === "sending"} className="mt-6 min-h-14 w-full rounded-full bg-[var(--color-lemon)] font-[family-name:var(--font-display)] text-[17px] font-bold disabled:opacity-60">
+                {state === "sending" ? "Sending…" : "Send my quote request →"}
+              </button>
+              {state === "error" && (
+                <p role="alert" className="mt-4 rounded-xl border border-[#b0124f]/30 bg-pink-tint px-4 py-3 text-sm font-medium text-[#b0124f]">
+                  That didn&apos;t go through. Please try again, or email info@magicmotionstudio.com.
+                </p>
+              )}
+            </form>
+          ))}
+
+        {step > 0 && state !== "sent" && (
+          <button type="button" onClick={() => setStep(step - 1)} className="mt-6 inline-flex min-h-11 items-center self-start text-[15px] font-semibold underline underline-offset-4">
+            <span aria-hidden className="mr-1">←</span> Back
+          </button>
+        )}
+      </div>
+    </dialog>
+  );
+}

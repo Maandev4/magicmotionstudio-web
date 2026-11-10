@@ -7,7 +7,7 @@ export type WallTile = { name: string; poster: string; loop?: string; full?: str
 
 // Hero work wall: posters first; muted loops attach only after window load (never for reduced motion / Save-Data).
 // Desktop: two drifting columns, rotated as a group. Mobile: one auto-scrolling strip. Click a tile: full video with sound.
-export function WorkWall({ tiles, caption }: { tiles: WallTile[]; caption: string }) {
+export function WorkWall({ tiles, caption }: { tiles: WallTile[]; caption?: string }) {
   const [live, setLive] = useState(false);
   const [open, setOpen] = useState<WallTile | null>(null);
   const close = useRef<HTMLButtonElement>(null);
@@ -91,7 +91,7 @@ export function WorkWall({ tiles, caption }: { tiles: WallTile[]; caption: strin
           ))}
         </div>
       </div>
-      <p className="mt-3 text-center text-[13px] text-white/60 lg:mt-1">{caption}</p>
+      {caption && <p className="mt-3 text-center text-[13px] text-white/60 lg:mt-1">{caption}</p>}
 
       {open && (
         <div

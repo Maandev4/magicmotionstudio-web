@@ -22,7 +22,6 @@
       "Lobee Learning"
     ],
     "reelLabel": "Watch the showreel",
-    "wallCaption": "Recent explainers · Script, voice & animation in-house",
     "wall": [
       {
         "name": "LLC Booster",
@@ -53,7 +52,8 @@
         "loop": "/video/wall/bee-bot.mp4",
         "youtube": "xNGYuMAsJ7k"
       }
-    ]
+    ],
+    "microcopy": "Instant estimate · Fixed quote in 24h · Full rights to your video"
   },
   "inShort": "Magic Motion Studio makes custom animated explainer videos for startups, SaaS companies and enterprise brands. The Standard plan is {{standard}} for a 60-second video with script, design, animation, voiceover, sound design and {{revisions}}; source files are available for a fee. Pro is {{pro}} for up to 90 seconds and adds 15-second and 30-second cutdowns, 9:16 and 1:1 versions, source files and licensed music. Series, 3D or longer runtimes are custom projects from $8,000. Delivery takes 3 to 4 weeks from kickoff.",
   "featured": {
@@ -113,7 +113,21 @@
     "more": {
       "label": "See the full portfolio",
       "href": "/animation-portfolio/"
-    }
+    },
+    "filters": [
+      {
+        "id": "education",
+        "label": "Education"
+      },
+      {
+        "id": "real-estate",
+        "label": "Real estate"
+      },
+      {
+        "id": "home-services",
+        "label": "Home services"
+      }
+    ]
   },
   "pricing": {
     "eyebrow": "Production Pricing",
@@ -331,7 +345,9 @@
     "h2": {
       "before": "What clients say after we",
       "accent": "deliver."
-    }
+    },
+    "videos": [],
+    "_videosNote": "Add { youtube, title } entries to show real video testimonials; the slot stays hidden while empty."
   },
   "industries": {
     "eyebrow": "Industries",
@@ -477,5 +493,56 @@
       "label": "Delivery",
       "value": "3–4 weeks"
     }
-  ]
+  ],
+  "compare": {
+    "eyebrow": "Why teams switch",
+    "h2": {
+      "before": "Typical studio vs",
+      "accent": "Magic Motion Studio."
+    },
+    "rows": [
+      {
+        "topic": "Price",
+        "typical": "Hidden until a sales call",
+        "mms": "Published, from {{standard}}"
+      },
+      {
+        "topic": "Timeline",
+        "typical": "6–8 weeks",
+        "mms": "3–4 weeks"
+      },
+      {
+        "topic": "Revisions",
+        "typical": "Vague or unlimited",
+        "mms": "3 rounds per stage"
+      },
+      {
+        "topic": "Ownership",
+        "typical": "Licensing fees",
+        "mms": "Full rights on delivery"
+      },
+      {
+        "topic": "Ad cutdowns",
+        "typical": "Extra cost",
+        "mms": "Included in Pro"
+      },
+      {
+        "topic": "Process",
+        "typical": "Handoffs between vendors",
+        "mms": "One team, start to finish"
+      }
+    ]
+  },
+  "quiz": {
+    "standardIncludes": [
+      "Script, design and animation",
+      "Professional voiceover and sound design",
+      "{{revisions}}"
+    ],
+    "proIncludes": [
+      "Everything in Standard, up to 90 seconds",
+      "15-second and 30-second ad cutdowns",
+      "Source files included"
+    ]
+  }
 }
