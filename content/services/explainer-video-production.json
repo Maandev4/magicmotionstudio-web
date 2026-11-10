@@ -340,35 +340,45 @@
         "week": "WK 1",
         "scene": 0,
         "title": "Strategy Call",
-        "caption": "We learn your product, audience, and conversion goal before writing a single word. The strategy session is what makes the final video convert, not just look good."
+        "caption": "We learn your product, audience, and conversion goal before writing a single word. The strategy session is what makes the final video convert, not just look good.",
+        "image": "/work-assets/process/1-brief.webp",
+        "alt": "Bee-Bot character reference agreed at the start of the project"
       },
       {
         "n": "02",
         "week": "WK 1",
         "scene": 0,
         "title": "Script Writing",
-        "caption": "Our creative team writes a conversion-focused script from scratch. You review and approve it in writing before a single frame of animation is planned."
+        "caption": "Our creative team writes a conversion-focused script from scratch. You review and approve it in writing before a single frame of animation is planned.",
+        "image": "/work-assets/process/2-script.webp",
+        "alt": "Bee-Bot script lines written under each storyboard panel"
       },
       {
         "n": "03",
         "week": "WK 1–2",
         "scene": 1,
         "title": "Storyboard & Design",
-        "caption": "Every scene is laid out in a full storyboard with style frames at final resolution. You see the video before we animate it. No surprises in production."
+        "caption": "Every scene is laid out in a full storyboard with style frames at final resolution. You see the video before we animate it. No surprises in production.",
+        "image": "/work-assets/process/3-storyboard.webp",
+        "alt": "BitBrawl storyboard frame, scene SC017"
       },
       {
         "n": "04",
         "week": "WK 2–4",
         "scene": 2,
         "title": "Animation, Voiceover & Sound",
-        "caption": "Characters, scenes, and motion are built. Voiceover is recorded with professional talent. Original music and SFX are mixed to picture. Full draft delivered for review."
+        "caption": "Characters, scenes, and motion are built. Voiceover is recorded with professional talent. Original music and SFX are mixed to picture. Full draft delivered for review.",
+        "image": "/work-assets/process/4-animation.webp",
+        "alt": "Bitzer AG animation frame: a family in a renovated bathroom"
       },
       {
         "n": "05",
         "week": "WK 4",
         "scene": 3,
         "title": "Final Delivery",
-        "caption": "Approved files are exported and delivered via private download link within 24 hours. MP4, MOV, HD + 4K. Full ownership transfers on final payment. No ongoing fees, ever."
+        "caption": "Approved files are exported and delivered via private download link within 24 hours. MP4, MOV, HD + 4K. Full ownership transfers on final payment. No ongoing fees, ever.",
+        "image": "/work-assets/process/5-final.webp",
+        "alt": "LLC Booster final cut: the product dashboard"
       }
     ]
   },
@@ -498,7 +508,13 @@
       "before": "Ready to start your explainer",
       "accent": "video?"
     },
-    "sub": "Tell us about your project and we will get back to you within 24 hours with a scope, timeline, and fixed price. No commitments until you approve everything."
+    "sub": "Tell us about your project and we will get back to you within 24 hours with a scope, timeline, and fixed price. No commitments until you approve everything.",
+    "stats": [
+      "1,000+ videos",
+      "5.0 on Google",
+      "3–4 weeks",
+      "USA & Australia"
+    ]
   },
   "relatedServices": [
     "/2d-animation-studio/",
@@ -528,8 +544,8 @@
   "compare": {
     "eyebrow": "Why teams switch",
     "h2": {
-      "before": "Typical studio vs",
-      "accent": "Magic Motion Studio."
+      "before": "What changes when you",
+      "accent": "work with us."
     },
     "rows": [
       {
@@ -562,7 +578,25 @@
         "typical": "Handoffs between vendors",
         "mms": "One team, start to finish"
       }
-    ]
+    ],
+    "before": {
+      "title": "Typical studio",
+      "items": [
+        "Price only after a sales call",
+        "Weeks without an update",
+        "Revisions with unclear limits",
+        "Extra invoices for changes and formats"
+      ]
+    },
+    "after": {
+      "title": "Magic Motion Studio",
+      "items": [
+        "Price published, from {{standard}}",
+        "You approve every stage",
+        "3 revision rounds per stage",
+        "Fixed price, ad versions in Growth"
+      ]
+    }
   },
   "quiz": {
     "standardIncludes": [

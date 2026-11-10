@@ -12,6 +12,7 @@ const NEEDS = [
   "Healthcare",
   "Not sure",
 ];
+export const HEARD = ["Google search", "ChatGPT / Gemini / AI search", "YouTube", "Referral", "Social media", "Other"];
 const BUDGETS = ["$2,500–5k", "$5k–10k", "$10k–20k", "$20k+"];
 
 // Two paths side by side (DESIGN v4 §8): short quote form + inline Calendly.
@@ -173,6 +174,15 @@ export function QuotePanel({
               <option value="">Not sure yet</option>
               {BUDGETS.map((b) => (
                 <option key={b}>{b}</option>
+              ))}
+            </select>
+          </label>
+          <label className="text-sm font-medium text-ink-2">
+            How did you hear about us? <span className="font-normal text-muted">(optional)</span>
+            <select name="heard" defaultValue="" className="mt-1 block min-h-11 w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-2 text-base text-ink focus:border-pink focus:bg-pink-tint/40 focus:outline-none">
+              <option value="">Choose one</option>
+              {HEARD.map((h) => (
+                <option key={h}>{h}</option>
               ))}
             </select>
           </label>

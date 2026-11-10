@@ -35,16 +35,16 @@ export type ServiceData = {
       does: { h3: string; items: Card[] };
     };
   };
-  process: { h2: Accent; sub: string; steps: { n: string; week: string; scene: number; title: string; caption: string }[] };
+  process: { h2: Accent; sub: string; steps: { n: string; week: string; scene: number; title: string; caption: string; image?: string; alt?: string }[] };
   reviews: { h2: Accent; videos: { youtube: string; title: string }[] };
   band: { text: string; cta: string };
-  compare: { eyebrow: string; h2: Accent; rows: { topic: string; typical: string; mms: string }[] };
+  compare: { eyebrow: string; h2: Accent; before: { title: string; items: string[] }; after: { title: string; items: string[] }; rows: { topic: string; typical: string; mms: string }[] };
   quiz: { standardIncludes: string[]; proIncludes: string[] };
   industries: { eyebrow: string; h2: Accent; intro: string; items: Card[] };
   faq: { eyebrow: string; h2: Accent; introHtml: string; top: number[]; items: { q: string; a: string }[] };
   articles: string[];
   relatedServices?: string[];
-  book: { eyebrow: string; h2: Accent; sub: string };
+  book: { eyebrow: string; h2: Accent; sub: string; stats: string[] };
 };
 
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;

@@ -25,6 +25,7 @@ export async function POST(req: Request) {
     budget: get("budget") || "Not sure",
     message: String(form.get("message") ?? "").trim().slice(0, 2000),
     source: get("source") || "site",
+    heard: get("heard") || "(not given)",
   };
   if (!lead.name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lead.email))
     return reply(false, 400);
@@ -43,7 +44,7 @@ export async function POST(req: Request) {
       to,
       reply_to: lead.email,
       subject: `New quote request: ${lead.need} (${lead.budget})`,
-      text: `Name: ${lead.name}\nEmail: ${lead.email}\nNeed: ${lead.need}\nBudget: ${lead.budget}\nSource: ${lead.source}\n\nMessage:\n${lead.message || "(none)"}`,
+      text: `Name: ${lead.name}\nEmail: ${lead.email}\nNeed: ${lead.need}\nBudget: ${lead.budget}\nSource: ${lead.source}\nHeard about us: ${lead.heard}\n\nMessage:\n${lead.message || "(none)"}`,
     }),
   });
   return reply(res.ok, res.ok ? 200 : 502);

@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { track } from "@/lib/track";
+import { HEARD } from "@/components/QuotePanel";
 
 export type QuizPricing = {
   categories: { id: string; starter: number; pro: number }[];
@@ -213,6 +214,15 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
               <label className="mt-4 block text-sm font-medium text-ink-2">
                 Work email
                 <input name="email" type="email" required autoComplete="email" className="mt-1 block w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-3 text-base focus:border-pink focus:outline-none" />
+              </label>
+              <label className="mt-4 block text-sm font-medium text-ink-2">
+                How did you hear about us? <span className="font-normal text-muted">(optional)</span>
+                <select name="heard" defaultValue="" className="mt-1 block min-h-11 w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-2 text-base focus:border-pink focus:outline-none">
+                  <option value="">Choose one</option>
+                  {HEARD.map((h) => (
+                    <option key={h}>{h}</option>
+                  ))}
+                </select>
               </label>
               <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />
               <button type="submit" disabled={state === "sending"} className="mt-6 min-h-14 w-full rounded-full bg-[var(--color-lemon)] font-[family-name:var(--font-display)] text-[17px] font-bold disabled:opacity-60">

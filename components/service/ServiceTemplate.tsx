@@ -16,6 +16,7 @@ import { HeroVideo } from "@/components/service/HeroVideo";
 import { EstimateButton, EstimateQuiz } from "@/components/EstimateQuiz";
 import { VideoLightboxButton } from "@/components/service/VideoLightboxButton";
 import { FilterGrid } from "@/components/service/FilterGrid";
+import { Scroller } from "@/components/service/Scroller";
 import { PlanCards } from "@/components/PlanCards";
 import { WorkWall } from "@/components/service/WorkWall";
 import clients from "@/content/clients.json";
@@ -251,7 +252,35 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
           <div id="compare">
             <H2 h={d.compare.h2} className="mt-2" />
           </div>
-          <div className="mt-8 overflow-hidden rounded-[20px] border-2 border-line">
+          <div className="mt-8 grid gap-4 md:grid-cols-2">
+            <div className="rounded-[20px] bg-panel p-6 lg:p-8">
+              <h3 className="font-[family-name:var(--font-display)] !text-[20px] !font-bold text-muted">{d.compare.before.title}</h3>
+              <ul className="mt-4 flex flex-col gap-3">
+                {d.compare.before.items.map((x) => (
+                  <li key={x} className="flex gap-3 text-[16px] text-muted">
+                    <span aria-hidden className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-line text-[13px] font-bold text-muted">✕</span>
+                    {x}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="rounded-[20px] bg-ink p-6 text-white lg:p-8">
+              <h3 className="font-[family-name:var(--font-display)] !text-[20px] !font-bold text-white">{d.compare.after.title}</h3>
+              <ul className="mt-4 flex flex-col gap-3">
+                {d.compare.after.items.map((x) => (
+                  <li key={x} className="flex gap-3 text-[16px] font-semibold">
+                    <span aria-hidden className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] text-[13px] font-bold text-ink">✓</span>
+                    {x}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+          <details className="group/cmp mt-5">
+            <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 font-[family-name:var(--font-display)] font-bold underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden">
+              See side by side <span aria-hidden className="transition group-open/cmp:rotate-45">+</span>
+            </summary>
+          <div className="mt-4 overflow-hidden rounded-[20px] border-2 border-line">
             <table className="w-full table-fixed border-collapse text-left text-[15px]">
               <caption className="sr-only">Typical studio compared with Magic Motion Studio</caption>
               <thead>
@@ -272,6 +301,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
               </tbody>
             </table>
           </div>
+          </details>
         </div>
       </section>
 
@@ -339,9 +369,9 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             <H2 h={d.types.h2} className="mt-2" />
           </div>
           <p className="mt-4 max-w-[64ch] text-lg text-muted">{d.types.intro}</p>
-          <ul className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <Scroller label="Explainer video styles">
             {d.types.items.map((t, i) => (
-              <li key={t.title} className="flex min-w-0 flex-col rounded-[20px] border-2 border-line bg-white p-6">
+              <li key={t.title} className="flex w-[78vw] max-w-[320px] shrink-0 snap-start flex-col rounded-[20px] border-2 border-line bg-white p-5 sm:w-[300px]">
                 <span className={`self-start rounded-full px-3 py-1 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink ${CHIP[i % 3]}`}>{t.tag}</span>
                 <h3 className="mt-3 !text-[22px] !font-bold !leading-snug">{t.title}</h3>
                 <details className="group/rm mt-2 text-[15px] leading-relaxed text-muted">
@@ -355,7 +385,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
                 </Link>
               </li>
             ))}
-          </ul>
+          </Scroller>
         </div>
       </section>
 
@@ -533,6 +563,14 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             {d.book.h2.before} <span className="font-serif font-normal text-[var(--color-lemon)]">{d.book.h2.accent}</span>
           </h2>
           <p className="mx-auto mt-4 max-w-[60ch] text-center text-[17px] text-on-stage-muted">{d.book.sub}</p>
+          <ul aria-label="At a glance" className="mx-auto mt-8 grid max-w-[880px] grid-cols-2 gap-px overflow-hidden rounded-[18px] bg-white/10 text-center sm:grid-cols-4">
+            {d.book.stats.map((x) => (
+              <li key={x} className="bg-stage px-3 py-4 font-[family-name:var(--font-display)] text-[16px] font-bold text-white">
+                {/Google/.test(x) && <span aria-hidden className="mr-1 text-[var(--color-lemon)]">★</span>}
+                {x}
+              </li>
+            ))}
+          </ul>
           <QuotePanel
             calendly={site.calendly}
             proof
