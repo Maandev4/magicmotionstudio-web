@@ -240,3 +240,7 @@ One style so every set reads as one family (generator: `scripts/illustrations.cj
 - Same stroke width (8 at 1600×900) and corner radius (18) across a set.
 - **No text baked in** (abstract bars and pills stand in for words). Price tags are the only exception and need owner sign-off.
 - **16:9**, authored at 1600×900 as **SVG**, exported as a **1280×720 WebP** for the page. Every image gets descriptive alt text.
+- **Trust band after the hero:** service pages use the homepage trust band (`components/home/ProofBand.tsx`, data-driven) right
+  after the hero: page-specific label + one plain summary sentence (price and timeline from `pricing.json`), 4 equal stat
+  columns (rating shown as its final value, never counted up), then the client logo marquee. No separate "In short" block;
+  the full summary paragraph sits in the Pricing intro. The hero carries no logo row (the marquee follows it).

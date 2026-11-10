@@ -14,9 +14,9 @@ export type ServiceData = {
   pricingCategory: string;
   preselect: string;
   breadcrumb: string;
-  hero: { eyebrow?: string; h1: Accent; sub: string; subHtml?: string; proof: string[]; video?: HeroVideoData; logos: string[]; microcopy: string; wall: WallTile[] };
+  hero: { eyebrow?: string; h1: Accent; sub: string; subHtml?: string; proof: string[]; video?: HeroVideoData; microcopy: string; wall: WallTile[] };
   inShort: string;
-  inShortFacts: { label: string; value: string }[];
+  trust: { label: string; heading: Accent; summary: string; stats: { value: string; label: string; count?: boolean }[] };
   featured: { work?: string; label: string; headline: string; story: string; facts: { value: string; label: string }[]; video: HeroVideoData; more: { label: string; href: string } };
   work: { industryLinks: { label: string; links: { label: string; href: string }[] }; eyebrow: string; h2: Accent; intro: string; filters: { id: string; label: string }[]; items: { work: string; chip: string; industry?: string; featured?: { label: string; headline: string; story: string; fact: { value: string; label: string } }; local?: { title: string; summary: string; video: HeroVideoData } }[]; more: { label: string; href: string } };
   pricing: { eyebrow: string; h2: Accent; intro: string; points: string[]; planTitles: Record<string, string>; more: { label: string; href: string } };

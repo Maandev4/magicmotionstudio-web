@@ -16,11 +16,6 @@
       "5.0 Google"
     ],
     "sub": "Animated explainers that make complex products click, and turn visitors into demos. From {{standard}}, delivered in 3–4 weeks.",
-    "logos": [
-      "INCO Academy",
-      "Codestrap",
-      "Lobee Learning"
-    ],
     "wall": [
       {
         "name": "LLC Booster",
@@ -497,24 +492,6 @@
       "USA & Australia"
     ]
   },
-  "inShortFacts": [
-    {
-      "label": "Price",
-      "value": "From {{standard}}"
-    },
-    {
-      "label": "Length",
-      "value": "60–90 sec"
-    },
-    {
-      "label": "Revisions",
-      "value": "3 rounds per stage"
-    },
-    {
-      "label": "Delivery",
-      "value": "3–4 weeks"
-    }
-  ],
   "compare": {
     "eyebrow": "Why teams switch",
     "h2": {
@@ -589,5 +566,33 @@
   "band": {
     "text": "Fixed price from {{standard}}.",
     "cta": "Get my estimate in 60 seconds"
+  },
+  "trust": {
+    "label": "Explainer videos for startups, SaaS and product teams across the US & Australia",
+    "heading": {
+      "before": "Every frame made to earn",
+      "accent": "attention."
+    },
+    "summary": "Custom animated explainer videos from {{standard}}, delivered in 3–4 weeks with script, voiceover, animation and sound included.",
+    "stats": [
+      {
+        "value": "5.0",
+        "label": "Google rating"
+      },
+      {
+        "value": "1,000+",
+        "label": "videos delivered",
+        "count": true
+      },
+      {
+        "value": "3M+",
+        "label": "views across client work",
+        "count": true
+      },
+      {
+        "value": "3–4 weeks",
+        "label": "brief to final"
+      }
+    ]
   }
 }

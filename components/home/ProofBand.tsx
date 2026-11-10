@@ -6,7 +6,9 @@ import { ClientLogos } from "@/components/ClientLogos";
 // Proof Band (owner brief 2026-11-04; background changed to white by owner): full-bleed white, ink #0D0D1E only, hard edge under the hero.
 // Verified figures only. Statement is always visible; only stats with `count` count up, once; logo marquee drifts ~40px/s
 // (slower on phones), pauses on hover/focus. Reduced motion: no count-up, no drift (static logo grid).
-const STATS = [
+export type ProofStat = { value: string; label: string; count?: boolean };
+
+const STATS: ProofStat[] = [
   { value: "5.0", label: "Google rating" },
   { value: "1,000+", label: "videos delivered", count: true },
   { value: "3M+", label: "views across client work", count: true },
@@ -40,7 +42,20 @@ function Count({ value, run }: { value: string; run: boolean }) {
 }
 
 
-export function ProofBand({ eyebrow }: { eyebrow: string }) {
+export function ProofBand({
+  eyebrow,
+  heading = { before: "Every frame made to earn", accent: "attention." },
+  headingAs = "p",
+  summary,
+  stats = STATS,
+}: {
+  eyebrow: string;
+  heading?: { before: string; accent: string };
+  headingAs?: "p" | "h2";
+  summary?: string;
+  stats?: ProofStat[];
+}) {
+  const Heading = headingAs;
   const box = useRef<HTMLElement>(null);
   const [run, setRun] = useState(false);
   useEffect(() => {
@@ -65,18 +80,19 @@ export function ProofBand({ eyebrow }: { eyebrow: string }) {
       <div className="mx-auto max-w-[1200px] px-4 py-14 sm:px-8 lg:py-20">
         <p className="font-[family-name:var(--font-display)] text-[17px] font-bold">{eyebrow}</p>
         {/* Statement: DM Sans 900, one Pacifico accent (ink). */}
-        <p className="mt-6 max-w-[1000px] font-[family-name:var(--font-display)] text-[clamp(48px,6.4vw,92px)] font-black leading-[1.02] tracking-[-0.035em]">
-          Every frame made to earn <span className="font-serif text-ink">attention.</span>
-        </p>
+        <Heading className="mt-6 max-w-[1000px] font-[family-name:var(--font-display)] !text-[clamp(48px,6.4vw,92px)] !font-black !leading-[1.02] !tracking-[-0.035em] text-ink">
+          {heading.before} <span className="font-serif !font-normal text-ink">{heading.accent}</span>
+        </Heading>
+        {summary && <p className="mt-6 max-w-[64ch] text-[18px] leading-relaxed text-ink-2 lg:text-[20px]">{summary}</p>}
         {/* Stats: one row of 4 split by 2px ink rules (2×2 on phones), no boxes. */}
         <dl className="mt-12 grid grid-cols-2 lg:mt-14 lg:grid-cols-4">
-          {STATS.map((s, i) => (
+          {stats.map((s, i) => (
             <div
               key={s.label}
-              className={`flex flex-col-reverse py-6 lg:py-2 ${i % 2 ? "border-l-2 border-ink pl-5 lg:pl-8" : "pr-5 lg:pr-0"} ${i >= 2 ? "border-t-2 border-ink lg:border-t-0" : ""} ${i === 2 ? "lg:border-l-2 lg:pl-8" : ""}`}
+              className={`flex min-w-0 flex-col-reverse px-5 py-6 lg:px-8 lg:py-2 ${i % 2 ? "border-l-2 border-ink" : ""} ${i >= 2 ? "border-t-2 border-ink lg:border-t-0" : ""} ${i === 2 ? "lg:border-l-2" : ""}`}
             >
               <dt className="mt-2 text-[16px] lg:text-[17px]">{s.label}</dt>
-              <dd className="font-[family-name:var(--font-display)] text-[clamp(48px,5.4vw,78px)] font-black leading-none tracking-[-0.04em] tabular-nums">
+              <dd className="font-[family-name:var(--font-display)] text-[clamp(38px,4.4vw,64px)] font-black leading-none tracking-[-0.04em] tabular-nums">
                 {s.count ? <Count value={s.value} run={run} /> : s.value}
               </dd>
             </div>

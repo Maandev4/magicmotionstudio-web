@@ -19,9 +19,9 @@ import { FilterGrid } from "@/components/service/FilterGrid";
 import { Scroller } from "@/components/service/Scroller";
 import { PlanCards } from "@/components/PlanCards";
 import { WorkWall } from "@/components/service/WorkWall";
-import clients from "@/content/clients.json";
 import { ProcessSteps } from "@/components/service/ProcessSteps";
 import { ReviewCarousel } from "@/components/home/ReviewCarousel";
+import { ProofBand } from "@/components/home/ProofBand";
 import { BlogCard } from "@/components/home/BlogCard";
 import { POSTS } from "@/components/home/BlogFeature";
 
@@ -101,7 +101,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
   const home = getHome();
   const workFilters = d.work.filters;
   const quizPricing = quizPricingFor(d.pricingCategory);
-  const heroLogos = d.hero.logos.flatMap((n) => clients.clients.filter((c) => c.name === n && c.logo) as { name: string; logo: string; w: number; h: number }[]);
   const works = allWork();
   const work = (slug: string) => works.find((w) => w.slug === slug);
   const articles = d.articles.flatMap((p) => getDoc(p) ?? []);
@@ -148,37 +147,14 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
                 <span aria-hidden className="tracking-[2px] text-[var(--color-lemon)]">★★★★★</span>
                 <strong className="font-semibold text-white">5.0 on Google</strong>
               </p>
-              <span aria-hidden className="hidden h-5 w-px bg-white/25 sm:block" />
-              <ul aria-label="Clients" className="flex flex-wrap items-center gap-x-5 gap-y-3">
-                {heroLogos.map((c) => (
-                  <li key={c.name}>
-                    {/* eslint-disable-next-line @next/next/no-img-element -- pre-sized single-tone logo, recoloured white */}
-                    <img src={`${c.logo}.png`} alt={c.name} width={c.w} height={c.h} loading="lazy" decoding="async" className="h-[22px] w-auto opacity-60 [filter:brightness(0)_invert(1)]" />
-                  </li>
-                ))}
-              </ul>
             </div>
           </div>
           <WorkWall tiles={d.hero.wall} />
         </div>
       </section>
 
-      {/* 3. In short (white) */}
-      <section aria-label="In short" className="bg-white">
-        {/* 2. In short: facts grid, then the full answer sentence as real text */}
-        <div className={`${WRAP} py-14`}>
-          <h2 className="font-[family-name:var(--font-display)] !text-[13px] !font-bold !tracking-[0.08em] uppercase text-pink-ink">In short</h2>
-          <dl className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
-            {d.inShortFacts.map((f) => (
-              <div key={f.label} className="flex flex-col-reverse rounded-[18px] border-2 border-line p-4 lg:p-5">
-                <dt className="mt-1 text-[14px] text-muted">{f.label}</dt>
-                <dd className="font-[family-name:var(--font-display)] text-[clamp(20px,2vw,26px)] font-black leading-tight tracking-[-0.02em] text-ink">{f.value}</dd>
-              </div>
-            ))}
-          </dl>
-          <p className="mt-4 max-w-[90ch] text-[15px] leading-relaxed text-muted">{d.inShort}</p>
-        </div>
-      </section>
+      {/* 2. Trust band (homepage component, page-specific label + summary) */}
+      <ProofBand eyebrow={d.trust.label} heading={d.trust.heading} headingAs="h2" summary={d.trust.summary} stats={d.trust.stats} />
 
       {/* 4. Work (full-bleed ink, explainers only) */}
       <section aria-labelledby="work" className="bg-ink text-white">
@@ -360,6 +336,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             <H2 h={d.pricing.h2} className="mt-2" />
           </div>
           <p className="prose-live mt-4 max-w-[64ch] text-lg text-muted" dangerouslySetInnerHTML={{ __html: d.pricing.intro }} />
+          <p className="mt-3 max-w-[64ch] text-[16px] leading-relaxed text-muted">{d.inShort}</p>
           <PlanCards category={d.pricingCategory} titles={d.pricing.planTitles} />
           <p className="mt-4 text-[15px] text-muted">
             Prefer to talk first?{" "}
