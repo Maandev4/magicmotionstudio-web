@@ -66,7 +66,11 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
       dialog.current?.showModal();
     };
     window.addEventListener(OPEN_EVENT, open);
-    return () => window.removeEventListener(OPEN_EVENT, open);
+    document.documentElement.setAttribute("data-estimate-quiz", "");
+    return () => {
+      window.removeEventListener(OPEN_EVENT, open);
+      document.documentElement.removeAttribute("data-estimate-quiz");
+    };
   }, []);
 
   const cat = pricing.categories.find((c) => c.id === (NEEDS.find((n) => n.label === need)?.category ?? "explainer"))!;

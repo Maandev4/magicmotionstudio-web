@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import site from "@/content/site.json";
+import { FooterEstimate } from "@/components/FooterEstimate";
 
 type L = { label: string; href: string };
 
@@ -129,12 +130,7 @@ export function Footer() {
         <div className="col-span-2 flex flex-col items-start self-start rounded-[20px] border border-white/15 bg-stage-2 p-5 md:col-span-3 lg:col-span-1">
           <h2 className={HEADING}>Start a project</h2>
           <p className="mt-2 text-[15px] leading-snug text-white/70">Price in 24h. Reply within 1 business day.</p>
-          <Link
-            href="/contact/"
-            className={`mt-4 inline-flex min-h-12 w-full items-center justify-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-3 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink transition hover:brightness-95 ${FOCUS}`}
-          >
-            Get a price in 24h <span aria-hidden className="ml-1.5">→</span>
-          </Link>
+          <FooterEstimate className={`mt-4 inline-flex min-h-12 w-full items-center justify-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-3 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink transition hover:brightness-95 ${FOCUS}`} />
           <a href={site.calendly} className={`mt-1 inline-flex min-h-11 items-center self-center text-[15px] text-white underline underline-offset-4 hover:text-[var(--color-lemon)] ${FOCUS}`}>
             or book a 30-min call
           </a>

@@ -370,7 +370,23 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
           <div id="why" className={ON_INK_H2}>
             <H2 h={d.why.h2} className="mt-2" />
           </div>
-          <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+          <dl className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
+            {d.why.numbers.stats.map((s) => (
+              <div key={s.value} className="flex flex-col rounded-[20px] bg-white/5 p-5 lg:p-6">
+                <dd className="font-[family-name:var(--font-display)] text-[clamp(40px,4.4vw,60px)] font-black leading-none tracking-[-0.03em] text-[var(--color-lemon)]">{s.value}</dd>
+                <dt className="mt-3 flex flex-1 flex-col text-[15px] leading-snug text-white/80">
+                  {s.label}
+                  <span className="mt-auto block pt-3 text-[13px] text-white/60">{s.source}</span>
+                </dt>
+              </div>
+            ))}
+          </dl>
+          <details className="group/why mt-6">
+            <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 font-[family-name:var(--font-display)] font-bold text-[var(--color-lemon)] underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden">
+              <span className="group-open/why:hidden">Read more</span>
+              <span className="hidden group-open/why:inline">Show less</span>
+            </summary>
+          <ul className="mt-6 grid gap-4 sm:grid-cols-2">
             {visible.map((i) => d.why.numbers.does.items[i]).filter(Boolean).map((x) => (
               <li key={x.title} className="flex gap-3">
                 <span aria-hidden className="mt-2.5 size-2 shrink-0 rounded-full bg-[var(--color-lemon)]" />
@@ -381,11 +397,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
               </li>
             ))}
           </ul>
-          <details className="group/why mt-6">
-            <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 font-[family-name:var(--font-display)] font-bold text-[var(--color-lemon)] underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden">
-              <span className="group-open/why:hidden">Read more</span>
-              <span className="hidden group-open/why:inline">Show less</span>
-            </summary>
             <div className="mt-5 grid gap-4 text-lg leading-relaxed text-white/80 lg:grid-cols-2 lg:gap-10">
               {d.why.paragraphs.map((p) => (
                 <p key={p.slice(0, 20)}>{p}</p>
@@ -420,24 +431,12 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
                 </ul>
               </div>
             </div>
-          </details>
-
-          <p className={`mt-16 ${INK_EYEBROW}`}>{d.why.numbers.eyebrow}</p>
+          <p className={`mt-10 ${INK_EYEBROW}`}>{d.why.numbers.eyebrow}</p>
           <div className={ON_INK_H2}>
             <H2 h={d.why.numbers.h2} className="mt-2" />
           </div>
           <p className="mt-4 max-w-[64ch] text-lg text-white/80">{d.why.numbers.intro}</p>
-          <dl className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
-            {d.why.numbers.stats.map((s) => (
-              <div key={s.value} className="flex flex-col rounded-[20px] bg-white/5 p-5 lg:p-6">
-                <dd className="font-[family-name:var(--font-display)] text-[clamp(40px,4.4vw,60px)] font-black leading-none tracking-[-0.03em] text-[var(--color-lemon)]">{s.value}</dd>
-                <dt className="mt-3 flex flex-1 flex-col text-[15px] leading-snug text-white/80">
-                  {s.label}
-                  <span className="mt-auto block pt-3 text-[13px] text-white/60">{s.source}</span>
-                </dt>
-              </div>
-            ))}
-          </dl>
+          </details>
         </div>
       </section>
 
@@ -461,16 +460,14 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             <H2 h={d.industries.h2} className="mt-2" />
           </div>
           <p className="mt-4 max-w-[64ch] text-lg text-muted">{d.industries.intro}</p>
-          <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="mt-6 flex flex-wrap gap-2.5">
             {d.industries.items.map((x) => (
-              <li key={x.title} className="min-w-0">
-                <Link href={x.href ?? "#book"} className="group flex h-full flex-col rounded-[18px] border-2 border-line bg-white p-5 transition hover:border-[var(--color-lemon)]">
-                  <h3 className="!text-[18px] !font-bold !leading-snug">{x.title}</h3>
-                  <p className="mt-1.5 line-clamp-1 text-[14px] text-muted">{x.body}</p>
-                  <span className="mt-auto pt-3 text-[14px] font-semibold underline-offset-4 group-hover:underline">
-                    {x.href && x.href !== "#book" ? `See ${x.title.split(" ")[0]} explainers` : "Get a price"} <span aria-hidden>→</span>
-                  </span>
+              <li key={x.title}>
+                <Link href={x.href ?? "#book"} title={x.body} className="inline-flex min-h-11 items-center rounded-full border-2 border-line bg-white px-4 text-[15px] font-semibold transition hover:border-ink">
+                  <h3 className="!text-[15px] !font-semibold !leading-none !tracking-normal">{x.title}</h3>
+                  <span aria-hidden className="ml-1.5">→</span>
                 </Link>
+                <span className="sr-only">{x.body}</span>
               </li>
             ))}
           </ul>
