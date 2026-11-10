@@ -1,3 +1,5 @@
+import { Scroller } from "@/components/service/Scroller";
+
 export type ProcessStep = {
   n: string;
   week: string;
@@ -15,33 +17,35 @@ export type ProcessStep = {
 
 /**
  * The process section for all service, industry, location and anime pages (docs/DESIGN.md §5).
- * Cards share grid rows (subgrid), so image, number/week, title and description line up across a row.
+ * Large cards in a snap carousel (arrows on desktop, swipe on mobile); a fixed title block keeps descriptions aligned.
  */
 export function ProcessSteps({ heading, steps, cta }: { heading: React.ReactNode; steps: ProcessStep[]; cta: React.ReactNode }) {
   return (
     <section aria-label="Process" className="bg-white">
       <div className="mx-auto max-w-[1200px] px-4 py-14 sm:px-8 lg:py-16">
         {heading}
-        <ol className="mt-10 grid gap-x-4 gap-y-6 md:grid-cols-2 lg:grid-cols-5">
+        <div className="mt-6">
+        <Scroller label="Production steps">
           {steps.map((s) => (
-            <li key={s.n} className="row-span-4 grid min-w-0 grid-rows-subgrid gap-0 overflow-hidden rounded-[20px] border-2 border-line bg-white">
+            <li key={s.n} aria-label={`Step ${s.n}`} className="relative flex w-[82vw] max-w-[380px] shrink-0 snap-start flex-col overflow-hidden rounded-[24px] border-2 border-line bg-white sm:w-[360px]">
               {/* eslint-disable-next-line @next/next/no-img-element -- 1280×720 WebP illustration, sized by the card */}
               <img src={s.image} alt={s.alt} width={1280} height={720} loading="lazy" decoding="async" className="aspect-video w-full object-cover" />
-              <p className="flex items-center justify-between px-5 pt-4 font-[family-name:var(--font-display)] text-[13px] font-bold">
-                <span className="font-serif text-[22px] font-normal text-pink">{s.n}</span>
+              <p className="flex items-center justify-between px-6 pt-5 font-[family-name:var(--font-display)] text-[14px] font-bold">
+                <span className="font-serif text-[26px] font-normal text-pink">{s.n}</span>
                 <span className="rounded-full bg-ink px-2.5 py-1 text-white">{s.week}</span>
               </p>
-              <h3 className="px-5 pt-3 !text-[19px] !font-bold !leading-snug" title={s.fullTitle}>
+              <h3 className="flex min-h-[2.6em] items-start px-6 pt-3 !text-[23px] !font-bold !leading-[1.25]" title={s.fullTitle}>
                 {s.title}
                 {s.fullTitle && s.fullTitle !== s.title && <span className="sr-only"> ({s.fullTitle})</span>}
               </h3>
-              <p className="px-5 pb-5 pt-1.5 text-[15px] leading-snug text-muted">
+              <p className="px-6 pb-6 pt-2 text-[17px] leading-snug text-muted">
                 {s.line}
                 {s.caption && <span className="sr-only"> {s.caption}</span>}
               </p>
             </li>
           ))}
-        </ol>
+        </Scroller>
+        </div>
         <div className="mt-10">{cta}</div>
       </div>
     </section>
