@@ -535,12 +535,12 @@
       },
       {
         "topic": "Revisions",
-        "typical": "Vague or unlimited",
+        "typical": "Unclear limits, extra fees",
         "mms": "3 rounds per stage"
       },
       {
         "topic": "Ownership",
-        "typical": "Licensing fees",
+        "typical": "Often licensed, not owned",
         "mms": "Full rights on delivery"
       },
       {
@@ -568,5 +568,9 @@
       "15s + 30s cutdowns",
       "Source files + licensed music"
     ]
+  },
+  "band": {
+    "text": "Fixed price from {{standard}}.",
+    "cta": "Get my estimate in 60 seconds"
   }
 }

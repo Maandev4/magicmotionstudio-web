@@ -37,6 +37,7 @@ export type ServiceData = {
   };
   process: { h2: Accent; sub: string; steps: { n: string; week: string; scene: number; title: string; caption: string }[] };
   reviews: { h2: Accent; videos: { youtube: string; title: string }[] };
+  band: { text: string; cta: string };
   compare: { eyebrow: string; h2: Accent; rows: { topic: string; typical: string; mms: string }[] };
   quiz: { standardIncludes: string[]; proIncludes: string[] };
   industries: { eyebrow: string; h2: Accent; intro: string; items: Card[] };

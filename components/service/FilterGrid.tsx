@@ -3,7 +3,7 @@
 import { useState } from "react";
 
 /** Client-side filter over server-rendered items. Hidden items stay in the HTML (crawlable). */
-export function FilterGrid({ filters, items, className }: { filters: { id: string; label: string }[]; items: { key: string; tag: string; node: React.ReactNode }[]; className?: string }) {
+export function FilterGrid({ filters, items, className }: { filters: { id: string; label: string }[]; items: { key: string; tag: string; wide?: boolean; node: React.ReactNode }[]; className?: string }) {
   const [active, setActive] = useState("all");
   const all = [{ id: "all", label: "All" }, ...filters];
   const shown = items.filter((i) => active === "all" || i.tag === active).length;
@@ -27,7 +27,7 @@ export function FilterGrid({ filters, items, className }: { filters: { id: strin
       </p>
       <ul className={className}>
         {items.map((i) => (
-          <li key={i.key} hidden={active !== "all" && i.tag !== active} className="min-w-0">
+          <li key={i.key} hidden={active !== "all" && i.tag !== active} className={`min-w-0 ${i.wide && active === "all" ? "md:col-span-2" : ""}`}>
             {i.node}
           </li>
         ))}

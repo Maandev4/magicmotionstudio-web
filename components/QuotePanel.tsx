@@ -29,6 +29,7 @@ export function QuotePanel({
   submitLabel = "Send: get my price",
   marks = "yellow",
   guarantees,
+  title = "Get a price in 24h",
 }: {
   calendly: string;
   preselect?: string;
@@ -37,6 +38,7 @@ export function QuotePanel({
   submitLabel?: string;
   marks?: "yellow" | "ink"; // small marks (tick, step numbers) on the white cards: "ink" where yellow would fail AA
   guarantees?: string[];
+  title?: string;
 }) {
   const mark = marks === "ink" ? "bg-ink text-white" : "bg-yellow text-ink";
   // Any value not offered as a chip maps to a safe one, so submissions always carry a valid "need".
@@ -116,7 +118,7 @@ export function QuotePanel({
           onSubmit={submit}
           className="flex flex-col gap-4 rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] in-[.stage]:shadow-none in-[.stage]:text-ink sm:p-8"
         >
-          <h3 className="text-xl font-semibold">Get a price in 24h</h3>
+          <h3 className="text-xl font-semibold">{title}</h3>
           <input type="hidden" name="need" value={need} />
           <div
             role="group"

@@ -12,7 +12,6 @@ import { RevealHeading } from "@/components/RevealHeading";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { QuotePanel } from "@/components/QuotePanel";
 import { StickyCta } from "@/components/StickyCta";
-import { RelatedBlock } from "@/components/RelatedBlock";
 import { HeroVideo } from "@/components/service/HeroVideo";
 import { EstimateButton, EstimateQuiz } from "@/components/EstimateQuiz";
 import { VideoLightboxButton } from "@/components/service/VideoLightboxButton";
@@ -26,7 +25,7 @@ import { BlogCard } from "@/components/home/BlogCard";
 import { POSTS } from "@/components/home/BlogFeature";
 
 const WRAP = "mx-auto max-w-[1200px] px-4 sm:px-8";
-const SECTION = `${WRAP} py-16 lg:py-20`;
+const SECTION = `${WRAP} py-14 lg:py-16`;
 const EYEBROW = "font-[family-name:var(--font-display)] text-[15px] font-bold text-pink-ink";
 const TEXT_LINK = "inline-flex min-h-11 items-center font-[family-name:var(--font-display)] font-bold text-ink underline-offset-4 hover:underline";
 const CHIP = ["bg-[var(--color-lemon)]", "bg-pink", "bg-[#78d8d8]"];
@@ -39,13 +38,6 @@ const More = ({ href, label }: { href: string; label: string }) => (
   <Link href={href} className={TEXT_LINK}>
     {label} <span aria-hidden className="ml-1.5">→</span>
   </Link>
-);
-const Check = () => (
-  <span aria-hidden className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-ink text-[var(--color-lemon)]">
-    <svg viewBox="0 0 12 12" className="size-3" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M2.5 6.5 5 9l4.5-6" />
-    </svg>
-  </span>
 );
 
 /** Service + Offer + FAQPage + BreadcrumbList from the facts shown on the page; other live nodes kept. */
@@ -107,6 +99,7 @@ function schema(doc: Doc, d: ServiceData) {
 export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData }) {
   const home = getHome();
   const workFilters = d.work.filters;
+  const relatedServices = (d.relatedServices ?? []).flatMap((p) => getDoc(p) ?? []);
   const quizPricing = quizPricingFor(d.pricingCategory);
   const heroLogos = d.hero.logos.flatMap((n) => clients.clients.filter((c) => c.name === n && c.logo) as { name: string; logo: string; w: number; h: number }[]);
   const works = allWork();
@@ -217,13 +210,13 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
           <p className="mt-4 max-w-[60ch] text-lg text-white/70">{d.work.intro}</p>
           <FilterGrid
             filters={workFilters}
-            className="mt-8 grid gap-x-8 gap-y-12 md:grid-cols-2"
+            className="mt-8 grid gap-x-6 gap-y-10 md:grid-cols-2 lg:grid-cols-3"
             items={d.work.items.flatMap((it, i) => {
               const w = it.local ? null : work(it.work);
               if (!it.local && !w) return [];
               const name = it.local ? it.local.title : w!.client || w!.title;
-                return [{ key: it.work, tag: it.industry ?? w?.industry ?? "", node: (
-                <>
+                return [{ key: it.work, wide: i === 0, tag: it.industry ?? w?.industry ?? "", node: (
+                <div className={i === 0 ? "lg:grid lg:grid-cols-[3fr_2fr] lg:items-center lg:gap-6" : ""}>
                   {it.local ? (
                     <HeroVideo v={it.local.video} variant="card" />
                   ) : w!.video.youtube ? (
@@ -233,15 +226,17 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
                       <Image src={w!.video.poster} alt={`${name} animation still`} fill sizes="(min-width: 1024px) 560px, 90vw" className="object-cover" />
                     </Link>
                   )}
+                  <div className="min-w-0">
                   <span className={`mt-4 inline-block rounded-full px-3 py-1 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink ${CHIP[i % 3]}`}>{it.chip}</span>
-                  <h3 className="mt-2 !text-[22px] !font-bold !leading-snug text-white">{name}</h3>
-                  <p className="mt-1 text-[15px] text-white/70">{it.local ? it.local.summary : w!.summary}</p>
+                  <h3 className="mt-2 !text-[19px] !font-bold !leading-snug text-white">{name}</h3>
+                  <p className="mt-1 line-clamp-2 text-[15px] text-white/70">{it.local ? it.local.summary : w!.summary}</p>
                   {w && (
                     <Link href={w.path} className="mt-2 inline-flex min-h-11 items-center text-[15px] font-semibold text-white underline-offset-4 hover:underline">
                       View project <span aria-hidden className="ml-1">→</span>
                     </Link>
                   )}
-                </>
+                  </div>
+                </div>
               ) }];
             })}
           />
@@ -265,7 +260,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
               <caption className="sr-only">Typical studio compared with Magic Motion Studio</caption>
               <thead>
                 <tr className="bg-panel font-[family-name:var(--font-display)] text-[14px]">
-                  <th scope="col" className="w-[26%] p-3 sm:p-4"><span className="sr-only">Topic</span></th>
+                  <th scope="col" className="w-[26%] px-3 py-2.5 sm:px-4 sm:py-3"><span className="sr-only">Topic</span></th>
                   <th scope="col" className="p-3 font-bold text-muted sm:p-4">Typical studio</th>
                   <th scope="col" className="bg-ink p-3 font-bold text-white sm:p-4">Magic Motion Studio</th>
                 </tr>
@@ -284,12 +279,37 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         </div>
       </section>
 
+      {/* 9. Reviews (ink; real Google reviews, verbatim) */}
+      <section aria-labelledby="reviews" className="stage">
+        <div className={SECTION}>
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <h2 id="reviews">
+              {d.reviews.h2.before} <span className="font-serif text-[var(--color-lemon)]">{d.reviews.h2.accent}</span>
+            </h2>
+            <p className="text-sm text-on-stage-muted">
+              <span aria-hidden className="mr-1.5 tracking-[2px] text-star">★★★★★</span>
+              <strong className="text-on-stage">5.0</strong> Google reviews
+            </p>
+          </div>
+          <ReviewCarousel reviews={home.reviews.items} />
+          {d.reviews.videos.length > 0 && (
+            <ul aria-label="Video testimonials" className="mt-10 grid gap-6 md:grid-cols-2">
+              {d.reviews.videos.map((v) => (
+                <li key={v.youtube}>
+                  <YouTubeFacade embed={`https://www.youtube.com/embed/${v.youtube}`} title={v.title} />
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      </section>
+
       {/* Lemon CTA band (as on the homepage) */}
       <section aria-label="Get a price" className="bg-[var(--color-lemon)] text-ink">
         <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-5 px-4 py-9 text-center sm:flex-row sm:px-8 sm:text-left lg:py-10">
-          <p className="font-[family-name:var(--font-display)] text-[28px] font-black tracking-[-0.025em] lg:text-[36px]">Want a video like these?</p>
+          <p className="font-[family-name:var(--font-display)] text-[28px] font-black tracking-[-0.025em] lg:text-[36px]">{d.band.text}</p>
           <EstimateButton location="service-band" className="inline-flex min-h-[52px] w-full items-center justify-center rounded-full bg-ink px-8 font-[family-name:var(--font-display)] text-[18px] font-bold text-white transition hover:bg-ink-2 sm:w-auto">
-            Get a price in 24h <span aria-hidden className="ml-2">→</span>
+            {d.band.cta} <span aria-hidden className="ml-2">→</span>
           </EstimateButton>
         </div>
       </section>
@@ -309,14 +329,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
               Book a 30-min intro call <span aria-hidden>→</span>
             </a>
           </p>
-          <ul className="mt-8 grid gap-2 sm:grid-cols-2">
-            {d.pricing.points.map((x) => (
-              <li key={x} className="flex gap-2.5 text-[15px]">
-                <Check />
-                {x}
-              </li>
-            ))}
-          </ul>
           <div className="mt-6">
             <More {...d.pricing.more} />
           </div>
@@ -438,33 +450,8 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             <p className="mt-4 max-w-[56ch] text-lg leading-relaxed text-muted">{d.process.sub}</p>
           </>
         }
-        cta={<EstimateButton location="service-process" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-semibold text-ink">Get a price in 24h</EstimateButton>}
+        cta={<EstimateButton location="service-process" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-semibold text-ink">Get my estimate <span aria-hidden className="ml-1.5">→</span></EstimateButton>}
       />
-
-      {/* 9. Reviews (ink; real Google reviews, verbatim) */}
-      <section aria-labelledby="reviews" className="stage">
-        <div className={SECTION}>
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <h2 id="reviews">
-              {d.reviews.h2.before} <span className="font-serif text-[var(--color-lemon)]">{d.reviews.h2.accent}</span>
-            </h2>
-            <p className="text-sm text-on-stage-muted">
-              <span aria-hidden className="mr-1.5 tracking-[2px] text-star">★★★★★</span>
-              <strong className="text-on-stage">5.0</strong> Google reviews
-            </p>
-          </div>
-          <ReviewCarousel reviews={home.reviews.items} />
-          {d.reviews.videos.length > 0 && (
-            <ul aria-label="Video testimonials" className="mt-10 grid gap-6 md:grid-cols-2">
-              {d.reviews.videos.map((v) => (
-                <li key={v.youtube}>
-                  <YouTubeFacade embed={`https://www.youtube.com/embed/${v.youtube}`} title={v.title} />
-                </li>
-              ))}
-            </ul>
-          )}
-        </div>
-      </section>
 
       {/* 10. Industries (white); one-line descriptions, every card links */}
       <section aria-labelledby="industries" className="bg-white">
@@ -528,7 +515,20 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
               </ul>
             </div>
           )}
-          <RelatedBlock doc={doc} paths={d.relatedServices} className="pt-14" />
+          {relatedServices.length > 0 && (
+            <nav aria-labelledby="related-services" className="pt-10">
+              <h2 id="related-services" className="font-[family-name:var(--font-display)] !text-[15px] !font-bold uppercase !tracking-[0.06em] text-muted">Related services</h2>
+              <ul className="mt-3 flex flex-wrap gap-2">
+                {relatedServices.map((r) => (
+                  <li key={r.path}>
+                    <Link href={r.path} className="inline-flex min-h-11 items-center rounded-full border-2 border-line bg-white px-4 text-[15px] font-semibold hover:border-ink">
+                      {r.h1 || r.title} <span aria-hidden className="ml-1.5">→</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
         </div>
       </section>
 
@@ -546,12 +546,13 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             preselect={d.preselect}
             needs={["Explainer", "Anime", "2D animation", "Not sure"]}
             submitLabel="Get my price"
+            title="Get my estimate"
             marks="ink"
             guarantees={["Full rights to your video", "3 revision rounds", "3–4 weeks, brief to final", "One team, no handoffs"]}
           />
         </div>
       </section>
-      <StickyCta href="#book" hideOn={["hero-ctas", "book"]} />
+      <StickyCta href="#book" hideOn={["hero-ctas", "book"]} quiz />
       <EstimateQuiz pricing={quizPricing} />
     </div>
   );

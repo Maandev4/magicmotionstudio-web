@@ -33,7 +33,7 @@ export function PlanCards({ category, titles }: { category: string; titles?: Rec
                     </ul>
                     <div className="mt-auto flex flex-col gap-1 pt-8 sm:flex-row sm:items-center sm:gap-5">
                       <EstimateButton location="service-pricing" preset={{ need: "Explainer", length: p.tier === "pro" ? "90s" : "60s" }} className={`inline-flex min-h-12 items-center justify-center whitespace-nowrap rounded-full px-7 font-[family-name:var(--font-display)] font-bold ${dark ? "bg-[var(--color-lemon)] text-ink" : "bg-ink text-white"}`}>
-                        Get my estimate <span aria-hidden className="ml-1.5">→</span>
+                        Start with {p.name} <span aria-hidden className="ml-1.5">→</span>
                       </EstimateButton>
                       <a href={site.calendly} className={`inline-flex min-h-11 items-center text-[15px] underline underline-offset-4 ${dark ? "text-white" : ""}`}>or book a call</a>
                     </div>

@@ -6,7 +6,7 @@ import site from "@/content/site.json";
 import { track } from "@/lib/track";
 
 // Mobile sticky CTA bar: appears once the hero is scrolled past, hides while the booking section (#book) is on screen.
-export function StickyCta({ href = "/#book", hideOn = ["book"] }: { href?: string; hideOn?: string[] }) {
+export function StickyCta({ href = "/#book", hideOn = ["book"], quiz = false }: { href?: string; hideOn?: string[]; quiz?: boolean }) {
   const ids = hideOn.join(" ");
   const [past, setPast] = useState(false);
   const [atBook, setAtBook] = useState(false);
@@ -37,6 +37,19 @@ export function StickyCta({ href = "/#book", hideOn = ["book"] }: { href?: strin
       className={`fixed inset-x-3 bottom-3 z-40 flex gap-2 transition duration-300 md:hidden ${show ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-6 opacity-0"}`}
       aria-hidden={!show || undefined}
     >
+      {quiz ? (
+        <button
+          type="button"
+          tabIndex={show ? undefined : -1}
+          onClick={() => {
+            track("cta_click", { label: "estimate", location: "sticky_bar" });
+            window.dispatchEvent(new Event("mms:estimate"));
+          }}
+          className="flex min-h-12 flex-1 items-center justify-center rounded-full bg-yellow font-semibold text-ink shadow-[0_10px_30px_rgb(18_18_20/0.18)]"
+        >
+          Get my estimate
+        </button>
+      ) : (
       <Link
         href={href}
         tabIndex={show ? undefined : -1}
@@ -47,6 +60,7 @@ export function StickyCta({ href = "/#book", hideOn = ["book"] }: { href?: strin
       >
         Get a price
       </Link>
+      )}
       <a
         href={site.calendly}
         tabIndex={show ? undefined : -1}
@@ -55,7 +69,7 @@ export function StickyCta({ href = "/#book", hideOn = ["book"] }: { href?: strin
         }
         className="flex min-h-12 flex-1 items-center justify-center rounded-full border border-[rgb(245_245_247/0.28)] bg-ink font-semibold text-paper shadow-[0_10px_30px_rgb(18_18_20/0.18)]"
       >
-        Book call
+        {quiz ? "Book a call" : "Book call"}
       </a>
     </div>
   );
