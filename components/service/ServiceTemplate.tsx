@@ -245,6 +245,18 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         </div>
       </section>
 
+      {/* 8. Process (homepage component, white) */}
+      <ProcessSteps
+        steps={d.process.steps}
+        heading={
+          <>
+            <H2 h={d.process.h2} />
+            <p className="mt-4 max-w-[56ch] text-lg leading-relaxed text-muted">{d.process.sub}</p>
+          </>
+        }
+        cta={<EstimateButton location="service-process" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-semibold text-ink">Get my estimate <span aria-hidden className="ml-1.5">→</span></EstimateButton>}
+      />
+
       {/* 9. Reviews (ink; real Google reviews, verbatim) */}
       <section aria-labelledby="reviews" className="stage">
         <div className={SECTION}>
@@ -406,18 +418,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
           </details>
         </div>
       </section>
-
-      {/* 8. Process (homepage component, white) */}
-      <ProcessSteps
-        steps={d.process.steps}
-        heading={
-          <>
-            <H2 h={d.process.h2} />
-            <p className="mt-4 max-w-[56ch] text-lg leading-relaxed text-muted">{d.process.sub}</p>
-          </>
-        }
-        cta={<EstimateButton location="service-process" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-semibold text-ink">Get my estimate <span aria-hidden className="ml-1.5">→</span></EstimateButton>}
-      />
 
       {/* 11. FAQ (white, left-aligned) */}
       <section aria-labelledby="faq" className="bg-white">
