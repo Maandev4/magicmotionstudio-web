@@ -611,16 +611,18 @@
         "Weeks without an update",
         "Revisions with unclear limits",
         "Extra invoices for changes and formats"
-      ]
+      ],
+      "subhead": "Slow, vague and over budget:"
     },
     "after": {
-      "title": "Magic Motion Studio",
+      "title": "The Magic Motion way",
       "items": [
         "Price published, from {{standard}}",
         "You approve every stage",
         "3 revision rounds per stage",
         "Fixed price, ad versions in Growth"
-      ]
+      ],
+      "subhead": "Published price, fixed timeline, one team."
     }
   },
   "quiz": {

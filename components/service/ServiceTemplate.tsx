@@ -206,39 +206,47 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
       {/* Typical studio vs Magic Motion Studio */}
       <section aria-labelledby="compare" className="bg-white">
         <div className={SECTION}>
-          <p className={EYEBROW}>{d.compare.eyebrow}</p>
-          <div id="compare">
-            <H2 h={d.compare.h2} className="mt-2" />
+          <div className="text-center">
+            <p className={EYEBROW}>{d.compare.eyebrow}</p>
+            <div id="compare">
+              <H2 h={d.compare.h2} className="mt-2" />
+            </div>
           </div>
-          <div className="mt-8 grid gap-4 md:grid-cols-2">
-            <div className="rounded-[20px] bg-panel p-6 lg:p-8">
-              <h3 className="font-[family-name:var(--font-display)] !text-[20px] !font-bold text-muted">{d.compare.before.title}</h3>
-              <ul className="mt-4 flex flex-col gap-3">
+          <div className="mx-auto mt-12 grid max-w-[1000px] gap-12 md:grid-cols-2 md:gap-0 md:divide-x md:divide-line">
+            <div className="md:pr-12">
+              <p className="inline-flex items-center gap-2 rounded-full bg-panel px-4 py-2 font-[family-name:var(--font-display)] text-[15px] font-bold">
+                {d.compare.before.title} <span aria-hidden className="text-[#b0124f]">✕</span>
+              </p>
+              <h3 className="mt-6 !text-[clamp(24px,2.4vw,32px)] !font-bold !leading-tight text-muted">{d.compare.before.subhead}</h3>
+              <ul className="mt-6 flex flex-col gap-4">
                 {d.compare.before.items.map((x) => (
-                  <li key={x} className="flex gap-3 text-[16px] text-muted">
-                    <span aria-hidden className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-line text-[13px] font-bold text-muted">✕</span>
+                  <li key={x} className="flex gap-3 text-[17px] text-muted">
+                    <span aria-hidden className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full border-[1.5px] border-line-3 text-[12px] text-faint">✕</span>
                     {x}
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="rounded-[20px] bg-ink p-6 text-white lg:p-8">
-              <h3 className="font-[family-name:var(--font-display)] !text-[20px] !font-bold text-white">{d.compare.after.title}</h3>
-              <ul className="mt-4 flex flex-col gap-3">
+            <div className="md:pl-12">
+              <p className="inline-flex items-center gap-2 rounded-full bg-[var(--color-lemon)] px-4 py-2 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink">
+                {d.compare.after.title} <span aria-hidden>✓</span>
+              </p>
+              <h3 className="mt-6 !text-[clamp(24px,2.4vw,32px)] !font-black !leading-tight text-ink">{d.compare.after.subhead}</h3>
+              <ul className="mt-6 flex flex-col gap-4">
                 {d.compare.after.items.map((x) => (
-                  <li key={x} className="flex gap-3 text-[16px] font-semibold">
-                    <span aria-hidden className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] text-[13px] font-bold text-ink">✓</span>
+                  <li key={x} className="flex gap-3 text-[17px] font-semibold text-ink">
+                    <span aria-hidden className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-ink text-[12px] text-[var(--color-lemon)]">✓</span>
                     {x}
                   </li>
                 ))}
               </ul>
             </div>
           </div>
-          <details className="group/cmp mt-5">
+          <details className="group/cmp mx-auto mt-10 max-w-[1000px] text-center">
             <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 font-[family-name:var(--font-display)] font-bold underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden">
               See side by side <span aria-hidden className="transition group-open/cmp:rotate-45">+</span>
             </summary>
-          <div className="mt-4 overflow-hidden rounded-[20px] border-2 border-line">
+          <div className="mt-4 overflow-hidden rounded-[20px] border-2 border-line text-left">
             <table className="w-full table-fixed border-collapse text-left text-[15px]">
               <caption className="sr-only">Typical studio compared with Magic Motion Studio</caption>
               <thead>
