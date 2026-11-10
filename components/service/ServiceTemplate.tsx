@@ -174,35 +174,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
       {/* 2. Trust band (homepage component, page-specific label + summary) */}
       <ProofBand eyebrow={d.trust.label} heading={d.trust.heading} headingAs="h2" summary={d.trust.summary} stats={d.trust.stats} />
 
-      {/* 4. Work: the homepage "Work that did a job" rows, with industry tabs */}
-      <WorkRows
-        location="service_work"
-        filters={workFilters}
-        rows={workRows}
-        heading={
-          <>
-            <p className={INK_EYEBROW}>{d.work.eyebrow}</p>
-            <div className={ON_INK_H2}>
-              <H2 h={d.work.h2} className="mt-2" />
-            </div>
-            <p className="mx-auto mt-4 max-w-[60ch] text-lg text-white/70">{d.work.intro}</p>
-          </>
-        }
-        afterTabs={
-          <p className="mt-4 text-[14px] text-white/70">
-            {d.work.industryLinks.label}{" "}
-            {d.work.industryLinks.links.map((l, i) => (
-              <span key={l.href}>
-                {i > 0 && <span aria-hidden> · </span>}
-                <Link href={l.href} className="underline-offset-4 transition-colors hover:text-[var(--color-lemon)] hover:underline">
-                  {l.label}
-                </Link>
-              </span>
-            ))}
-          </p>
-        }
-      />
-
       {/* Typical studio vs Magic Motion Studio */}
       <section aria-labelledby="compare" className="bg-white">
         <div className={SECTION}>
@@ -244,6 +215,35 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
           </div>
         </div>
       </section>
+
+      {/* 4. Work: the homepage "Work that did a job" rows, with industry tabs */}
+      <WorkRows
+        location="service_work"
+        filters={workFilters}
+        rows={workRows}
+        heading={
+          <>
+            <p className={INK_EYEBROW}>{d.work.eyebrow}</p>
+            <div className={ON_INK_H2}>
+              <H2 h={d.work.h2} className="mt-2" />
+            </div>
+            <p className="mx-auto mt-4 max-w-[60ch] text-lg text-white/70">{d.work.intro}</p>
+          </>
+        }
+        afterTabs={
+          <p className="mt-4 text-[14px] text-white/70">
+            {d.work.industryLinks.label}{" "}
+            {d.work.industryLinks.links.map((l, i) => (
+              <span key={l.href}>
+                {i > 0 && <span aria-hidden> · </span>}
+                <Link href={l.href} className="underline-offset-4 transition-colors hover:text-[var(--color-lemon)] hover:underline">
+                  {l.label}
+                </Link>
+              </span>
+            ))}
+          </p>
+        }
+      />
 
       {/* 8. Process (homepage component, white) */}
       <ProcessSteps
