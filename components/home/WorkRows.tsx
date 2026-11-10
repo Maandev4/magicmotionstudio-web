@@ -16,6 +16,8 @@ export type WorkRow = {
   preview?: string; // local clip, used when no full upload exists
   quote?: { text: string; who: string };
   bullets?: string[]; // 2 deliverables when there is no real quote
+  tag?: string; // industry id for the optional tabs
+  cta?: string; // card button label (defaults by link target)
 };
 
 const EFFECTS = "(min-width: 1024px) and (prefers-reduced-motion: no-preference)";
@@ -66,7 +68,22 @@ function Player({ row, active, onPlay }: { row: WorkRow; active: boolean; onPlay
 // Work (owner brief 2026-11-04): full-bleed ink section; the heading scrolls with the section (not sticky) and the
 // rows scroll normally in one column (no stacking, no hijack). The row nearest the viewport centre is in focus; others
 // dim to 35% / scale .98 (desktop, motion allowed). Rows rise 24px once on first entry. Mobile: plain flow.
-export function WorkRows({ rows, heading }: { rows: WorkRow[]; heading: React.ReactNode }) {
+export function WorkRows({
+  rows,
+  heading,
+  filters,
+  afterTabs,
+  location = "home_work",
+}: {
+  rows: WorkRow[];
+  heading: React.ReactNode;
+  /** Optional industry tabs (service pages). Hidden rows stay in the HTML. */
+  filters?: { id: string; label: string }[];
+  afterTabs?: React.ReactNode;
+  location?: string;
+}) {
+  const [tab, setTab] = useState("all");
+  const visible = (r: WorkRow) => tab === "all" || r.tag === tab;
   const [playing, setPlaying] = useState(-1);
   const [focus, setFocus] = useState(0);
   const [seen, setSeen] = useState<Set<number>>(() => new Set());
@@ -125,14 +142,36 @@ export function WorkRows({ rows, heading }: { rows: WorkRow[]; heading: React.Re
   }, [effects]);
 
   const play = (i: number) => {
-    track("video_play", { label: rows[i].name, location: "home_work" });
+    track("video_play", { label: rows[i].name, location });
     setPlaying(i);
   };
 
   return (
     <section id="work" className="bg-ink text-white">
       {/* Heading scrolls with the section. Not sticky (owner, final 2026-11-04). */}
-      <div className="px-4 pb-8 pt-14 text-center sm:px-8 lg:px-16 lg:pb-10 lg:pt-16">{heading}</div>
+      <div className="px-4 pb-8 pt-14 text-center sm:px-8 lg:px-16 lg:pb-10 lg:pt-16">
+        {heading}
+        {filters && (
+          <div role="tablist" aria-label="Filter work by industry" className="mt-8 flex flex-wrap justify-center gap-2">
+            {[{ id: "all", label: "All" }, ...filters].map((f) => (
+              <button
+                key={f.id}
+                type="button"
+                role="tab"
+                aria-selected={tab === f.id}
+                onClick={() => {
+                  setTab(f.id);
+                  setPlaying(-1);
+                }}
+                className={`min-h-11 rounded-full border-2 px-5 font-[family-name:var(--font-display)] text-[15px] font-bold transition-colors ${tab === f.id ? "border-[#fff259] bg-[#fff259] text-ink" : "border-white/25 text-white hover:border-white"}`}
+              >
+                {f.label}
+              </button>
+            ))}
+          </div>
+        )}
+        {afterTabs}
+      </div>
       <div className="mx-auto flex max-w-[1400px] flex-col gap-14 px-4 pb-16 sm:px-8 lg:gap-14 lg:px-16 lg:pb-16">
         {rows.map((r, i) => {
           const dim = effects && i !== focus;
@@ -141,6 +180,7 @@ export function WorkRows({ rows, heading }: { rows: WorkRow[]; heading: React.Re
             <article
               key={r.href + r.name}
               data-i={i}
+              hidden={!visible(r)}
               ref={(el) => {
                 refs.current[i] = el;
               }}
@@ -192,7 +232,7 @@ export function WorkRows({ rows, heading }: { rows: WorkRow[]; heading: React.Re
                   href={r.href}
                   className="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full border-2 border-white px-6 font-[family-name:var(--font-display)] font-bold text-white transition hover:border-[#fff259] hover:bg-[#fff259] hover:text-ink focus-visible:border-[#fff259] focus-visible:bg-[#fff259] focus-visible:text-ink lg:mt-auto"
                 >
-                  {r.href === "/animation-portfolio/" ? "View in portfolio →" : "Read case study →"}
+                  {r.cta ?? (r.href === "/animation-portfolio/" ? "View in portfolio →" : "Read case study →")}
                 </Link>
               </div>
             </article>

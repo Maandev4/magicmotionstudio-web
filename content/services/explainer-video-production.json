@@ -113,23 +113,97 @@
             "value": "36s",
             "label": "runtime"
           }
+        },
+        "row": {
+          "headline": "A SaaS launch, explained in 36 seconds.",
+          "story": "A product launch explainer for LLC Booster: company formation, EIN and compliance deadlines, shown in one dashboard.",
+          "stats": [
+            {
+              "value": "36s",
+              "label": "runtime"
+            },
+            {
+              "value": "SaaS",
+              "label": "product launch"
+            }
+          ],
+          "bullets": [
+            "Product walkthrough of the LLC Booster dashboard",
+            "Formation, EIN and compliance in one story"
+          ]
         }
       },
       {
         "work": "bitzer-ag",
-        "chip": "2D explainer"
+        "chip": "2D explainer",
+        "row": {
+          "headline": "A character-led explainer, scene by scene.",
+          "story": "Eight scenes that walk customers from planning to installation, in German.",
+          "stats": [
+            {
+              "value": "8",
+              "label": "scenes"
+            },
+            {
+              "value": "German",
+              "label": "voiceover + subtitles"
+            }
+          ]
+        }
       },
       {
         "work": "enter-tech",
-        "chip": "Tech explainer"
+        "chip": "Tech explainer",
+        "row": {
+          "headline": "Seven IT careers, explained.",
+          "story": "An explainer series for adult learners, one complete IT career per episode.",
+          "stats": [
+            {
+              "value": "7",
+              "label": "episodes"
+            },
+            {
+              "value": "1 career",
+              "label": "per episode"
+            }
+          ]
+        }
       },
       {
         "work": "homes-by-westbay",
-        "chip": "Motion graphics explainer"
+        "chip": "Motion graphics explainer",
+        "row": {
+          "headline": "Mortgage tips for new home buyers.",
+          "story": "A motion graphics explainer that walks new home buyers through mortgage tips for Tampa Bay's new home builder, with agency partner Cole Media.",
+          "stats": [
+            {
+              "value": "Motion",
+              "label": "graphics explainer"
+            },
+            {
+              "value": "Cole Media",
+              "label": "agency partner"
+            }
+          ]
+        }
       },
       {
         "work": "bee-bot",
-        "chip": "Educational 2D"
+        "chip": "Educational 2D",
+        "row": {
+          "headline": "Coding lessons kids actually watch.",
+          "story": "A 6-session series teaching ages 3 to 7 the basics of coding.",
+          "stats": [
+            {
+              "value": "6",
+              "label": "sessions"
+            },
+            {
+              "value": "Ages 3–7",
+              "label": "early childhood"
+            }
+          ]
+        }
       }
     ],
     "more": {

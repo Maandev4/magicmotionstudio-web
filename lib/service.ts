@@ -18,7 +18,7 @@ export type ServiceData = {
   inShort: string;
   trust: { label: string; heading: Accent; summary: string; stats: { value: string; label: string; count?: boolean }[] };
   featured: { work?: string; label: string; headline: string; story: string; facts: { value: string; label: string }[]; video: HeroVideoData; more: { label: string; href: string } };
-  work: { industryLinks: { label: string; links: { label: string; href: string }[] }; eyebrow: string; h2: Accent; intro: string; filters: { id: string; label: string }[]; items: { work: string; chip: string; industry?: string; featured?: { label: string; headline: string; story: string; fact: { value: string; label: string } }; local?: { title: string; summary: string; video: HeroVideoData } }[]; more: { label: string; href: string } };
+  work: { industryLinks: { label: string; links: { label: string; href: string }[] }; eyebrow: string; h2: Accent; intro: string; filters: { id: string; label: string }[]; items: { work: string; chip: string; industry?: string; row: { headline: string; story: string; stats?: { value: string; label: string }[]; bullets?: string[] }; featured?: { label: string; headline: string; story: string; fact: { value: string; label: string } }; local?: { title: string; summary: string; video: HeroVideoData } }[]; more: { label: string; href: string } };
   pricing: { eyebrow: string; h2: Accent; intro: string; points: string[]; planTitles: Record<string, string>; more: { label: string; href: string } };
   types: { eyebrow: string; h2: Accent; intro: string; items: Card[] };
   why: {

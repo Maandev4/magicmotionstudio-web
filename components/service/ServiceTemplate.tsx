@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import * as cheerio from "cheerio";
 import type { Doc } from "@/lib/content";
@@ -12,16 +11,15 @@ import { RevealHeading } from "@/components/RevealHeading";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { QuotePanel } from "@/components/QuotePanel";
 import { StickyCta } from "@/components/StickyCta";
-import { HeroVideo } from "@/components/service/HeroVideo";
 import { EstimateButton, EstimateQuiz } from "@/components/EstimateQuiz";
 import { VideoLightboxButton } from "@/components/service/VideoLightboxButton";
-import { FilterGrid } from "@/components/service/FilterGrid";
 import { Scroller } from "@/components/service/Scroller";
 import { PlanCards } from "@/components/PlanCards";
 import { WorkWall } from "@/components/service/WorkWall";
 import { ProcessSteps } from "@/components/service/ProcessSteps";
 import { ReviewCarousel } from "@/components/home/ReviewCarousel";
 import { ProofBand } from "@/components/home/ProofBand";
+import { WorkRows, type WorkRow } from "@/components/home/WorkRows";
 import { BlogCard } from "@/components/home/BlogCard";
 import { POSTS } from "@/components/home/BlogFeature";
 
@@ -103,6 +101,26 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
   const quizPricing = quizPricingFor(d.pricingCategory);
   const works = allWork();
   const work = (slug: string) => works.find((w) => w.slug === slug);
+  const workRows: WorkRow[] = d.work.items.flatMap((it) => {
+    const w = it.local ? null : work(it.work);
+    if (!it.local && !w) return [];
+    return [
+      {
+        name: it.local ? it.local.title : w!.client || w!.title,
+        href: w ? w.path : d.work.more.href,
+        cta: w ? undefined : "See more explainers →",
+        headline: it.row.headline,
+        story: it.row.story,
+        stats: it.row.stats ?? w?.metrics ?? [],
+        bullets: it.row.bullets ?? (w?.facts ?? []).slice(0, 2),
+        poster: it.local ? `${it.local.video.base}-poster.jpg` : w!.video.poster,
+        youtube: w?.video.youtube || undefined,
+        preview: it.local ? `${it.local.video.base}.mp4` : w?.video.preview || undefined,
+        quote: w?.quote ? { text: w.quote.text, who: w.quote.who } : undefined,
+        tag: it.industry ?? w?.industry,
+      },
+    ];
+  });
   const articles = d.articles.flatMap((p) => getDoc(p) ?? []);
   const rest = d.faq.items.filter((_, i) => !d.faq.top.includes(i));
   const faqItem = (f: { q: string; a: string }) => (
@@ -156,82 +174,34 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
       {/* 2. Trust band (homepage component, page-specific label + summary) */}
       <ProofBand eyebrow={d.trust.label} heading={d.trust.heading} headingAs="h2" summary={d.trust.summary} stats={d.trust.stats} />
 
-      {/* 4. Work (full-bleed ink, explainers only) */}
-      <section aria-labelledby="work" className="bg-ink text-white">
-        <div className={SECTION}>
-          <p className={INK_EYEBROW}>{d.work.eyebrow}</p>
-          <div id="work" className={ON_INK_H2}>
-            <H2 h={d.work.h2} className="mt-2" />
-          </div>
-          <p className="mt-4 max-w-[60ch] text-lg text-white/70">{d.work.intro}</p>
-          <FilterGrid
-            filters={workFilters}
-            afterChips={
-              <p className="mt-4 text-[14px] text-white/70">
-                {d.work.industryLinks.label}{" "}
-                {d.work.industryLinks.links.map((l, i) => (
-                  <span key={l.href}>
-                    {i > 0 && <span aria-hidden> · </span>}
-                    <Link href={l.href} className="underline-offset-4 transition-colors hover:text-[var(--color-lemon)] hover:underline">
-                      {l.label}
-                    </Link>
-                  </span>
-                ))}
-              </p>
-            }
-            className="mt-8 grid gap-x-6 gap-y-10 md:grid-cols-2 lg:grid-cols-3"
-            items={d.work.items.flatMap((it, i) => {
-              const w = it.local ? null : work(it.work);
-              if (!it.local && !w) return [];
-              const name = it.local ? it.local.title : w!.client || w!.title;
-                return [{ key: it.work, wide: i === 0, tag: it.industry ?? w?.industry ?? "", node: (
-                <div className={i === 0 ? "lg:grid lg:grid-cols-[3fr_2fr] lg:items-center lg:gap-6" : ""}>
-                  {it.local ? (
-                    <HeroVideo v={it.local.video} variant="card" />
-                  ) : w!.video.youtube ? (
-                    <YouTubeFacade embed={`https://www.youtube.com/embed/${w!.video.youtube}`} title={`${name} by Magic Motion Studio`} poster={w!.video.poster} />
-                  ) : (
-                    <Link href={w!.path} className="relative block aspect-video overflow-hidden rounded-[20px] bg-black">
-                      <Image src={w!.video.poster} alt={`${name} animation still`} fill sizes="(min-width: 1024px) 560px, 90vw" className="object-cover" />
-                    </Link>
-                  )}
-                  {it.featured ? (
-                    <div className="min-w-0">
-                      <p className="mt-4 font-[family-name:var(--font-display)] text-[14px] font-bold text-[var(--color-lemon)] lg:mt-0">{it.featured.label}</p>
-                      <h3 className="mt-2 !text-[clamp(22px,2.2vw,28px)] !font-black !leading-tight text-white">{it.featured.headline}</h3>
-                      <p className="mt-2 text-[15px] leading-relaxed text-white/75">{it.featured.story}</p>
-                      <p className="mt-3 inline-flex items-baseline gap-1.5 rounded-full bg-white/10 px-3 py-1 text-[14px] text-white/80">
-                        <strong className="font-[family-name:var(--font-display)] text-white">{it.featured.fact.value}</strong> {it.featured.fact.label}
-                      </p>
-                      {it.local && (
-                        <VideoLightboxButton src={it.local.video.base + ".mp4"} title={it.local.video.name} className="mt-3 flex min-h-11 items-center gap-2 text-[15px] font-semibold text-white underline-offset-4 hover:underline">
-                          <span aria-hidden className="text-[var(--color-lemon)]">▶</span> Play with sound
-                        </VideoLightboxButton>
-                      )}
-                    </div>
-                  ) : (
-                    <div className="min-w-0">
-                    <span className={`mt-4 inline-block rounded-full px-3 py-1 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink ${CHIP[i % 3]}`}>{it.chip}</span>
-                    <h3 className="mt-2 !text-[19px] !font-bold !leading-snug text-white">{name}</h3>
-                    <p className="mt-1 line-clamp-2 text-[15px] text-white/70">{it.local ? it.local.summary : w!.summary}</p>
-                    {w && (
-                      <Link href={w.path} className="mt-2 inline-flex min-h-11 items-center text-[15px] font-semibold text-white underline-offset-4 hover:underline">
-                        View project <span aria-hidden className="ml-1">→</span>
-                      </Link>
-                    )}
-                    </div>
-                    )}
-                </div>
-              ) }];
-            })}
-          />
-          <div className="mt-8">
-            <Link href={d.work.more.href} className={`${TEXT_LINK} !text-white`}>
-              {d.work.more.label} <span aria-hidden className="ml-1.5">→</span>
-            </Link>
-          </div>
-        </div>
-      </section>
+      {/* 4. Work: the homepage "Work that did a job" rows, with industry tabs */}
+      <WorkRows
+        location="service_work"
+        filters={workFilters}
+        rows={workRows}
+        heading={
+          <>
+            <p className={INK_EYEBROW}>{d.work.eyebrow}</p>
+            <div className={ON_INK_H2}>
+              <H2 h={d.work.h2} className="mt-2" />
+            </div>
+            <p className="mx-auto mt-4 max-w-[60ch] text-lg text-white/70">{d.work.intro}</p>
+          </>
+        }
+        afterTabs={
+          <p className="mt-4 text-[14px] text-white/70">
+            {d.work.industryLinks.label}{" "}
+            {d.work.industryLinks.links.map((l, i) => (
+              <span key={l.href}>
+                {i > 0 && <span aria-hidden> · </span>}
+                <Link href={l.href} className="underline-offset-4 transition-colors hover:text-[var(--color-lemon)] hover:underline">
+                  {l.label}
+                </Link>
+              </span>
+            ))}
+          </p>
+        }
+      />
 
       {/* Typical studio vs Magic Motion Studio */}
       <section aria-labelledby="compare" className="bg-white">
