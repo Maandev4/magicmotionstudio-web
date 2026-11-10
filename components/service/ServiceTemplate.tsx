@@ -242,32 +242,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
               </ul>
             </div>
           </div>
-          <details className="group/cmp mx-auto mt-10 max-w-[1000px] text-center">
-            <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 font-[family-name:var(--font-display)] font-bold underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden">
-              See side by side <span aria-hidden className="transition group-open/cmp:rotate-45">+</span>
-            </summary>
-          <div className="mt-4 overflow-hidden rounded-[20px] border-2 border-line text-left">
-            <table className="w-full table-fixed border-collapse text-left text-[15px]">
-              <caption className="sr-only">Typical studio compared with Magic Motion Studio</caption>
-              <thead>
-                <tr className="bg-panel font-[family-name:var(--font-display)] text-[14px]">
-                  <th scope="col" className="w-[26%] px-3 py-2.5 sm:px-4 sm:py-3"><span className="sr-only">Topic</span></th>
-                  <th scope="col" className="p-3 font-bold text-muted sm:p-4">Typical studio</th>
-                  <th scope="col" className="bg-ink p-3 font-bold text-white sm:p-4">Magic Motion Studio</th>
-                </tr>
-              </thead>
-              <tbody>
-                {d.compare.rows.map((r) => (
-                  <tr key={r.topic} className="border-t border-line align-top">
-                    <th scope="row" className="p-3 font-[family-name:var(--font-display)] font-bold sm:p-4">{r.topic}</th>
-                    <td className="p-3 text-muted sm:p-4">{r.typical}</td>
-                    <td className="bg-[var(--color-lemon)]/25 p-3 font-semibold sm:p-4">{r.mms}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          </details>
         </div>
       </section>
 

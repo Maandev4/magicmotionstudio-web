@@ -572,45 +572,16 @@
       "before": "What changes when you",
       "accent": "work with us."
     },
-    "rows": [
-      {
-        "topic": "Price",
-        "typical": "Hidden until a sales call",
-        "mms": "Published, from {{standard}}"
-      },
-      {
-        "topic": "Timeline",
-        "typical": "6–8 weeks",
-        "mms": "3–4 weeks"
-      },
-      {
-        "topic": "Revisions",
-        "typical": "Unclear limits, extra fees",
-        "mms": "3 rounds per stage"
-      },
-      {
-        "topic": "Ownership",
-        "typical": "Often licensed, not owned",
-        "mms": "Full rights on delivery"
-      },
-      {
-        "topic": "Ad cutdowns",
-        "typical": "Extra cost",
-        "mms": "Included in Growth"
-      },
-      {
-        "topic": "Process",
-        "typical": "Handoffs between vendors",
-        "mms": "One team, start to finish"
-      }
-    ],
     "before": {
       "title": "Typical studio",
       "items": [
         "Price only after a sales call",
+        "No fixed timeline, often 6–8 weeks",
         "Weeks without an update",
-        "Revisions with unclear limits",
-        "Extra invoices for changes and formats"
+        "Revisions with unclear limits and extra fees",
+        "Video often licensed, not owned",
+        "Ad cutdowns and formats billed extra",
+        "Handoffs between script, design and animation vendors"
       ],
       "subhead": "Slow, vague and over budget:"
     },
@@ -618,9 +589,12 @@
       "title": "The Magic Motion way",
       "items": [
         "Price published, from {{standard}}",
-        "You approve every stage",
+        "Fixed 3–4 week timeline with clear milestones",
+        "You approve every stage before we move on",
         "3 revision rounds per stage",
-        "Fixed price, ad versions in Growth"
+        "Full rights to your video on delivery",
+        "Ad cutdowns and social versions included in Growth",
+        "One team from script to final cut"
       ],
       "subhead": "Published price, fixed timeline, one team."
     }

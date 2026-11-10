@@ -39,7 +39,7 @@ export type ServiceData = {
   process: { h2: Accent; sub: string; steps: (ProcessStep & { scene: number })[] };
   reviews: { h2: Accent; videos: { youtube: string; title: string }[] };
   band: { text: string; cta: string };
-  compare: { eyebrow: string; h2: Accent; before: { title: string; subhead: string; items: string[] }; after: { title: string; subhead: string; items: string[] }; rows: { topic: string; typical: string; mms: string }[] };
+  compare: { eyebrow: string; h2: Accent; before: { title: string; subhead: string; items: string[] }; after: { title: string; subhead: string; items: string[] } };
   quiz: { standardIncludes: string[]; proIncludes: string[] };
   faq: { eyebrow: string; h2: Accent; introHtml: string; top: number[]; items: { q: string; a: string }[] };
   articles: string[];
