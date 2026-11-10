@@ -10,7 +10,6 @@ import { servicePricing, type ServiceData } from "@/lib/service";
 import site from "@/content/site.json";
 import { PrimaryCta } from "@/components/Button";
 import { RevealHeading } from "@/components/RevealHeading";
-import { ClientLogos } from "@/components/ClientLogos";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { QuotePanel } from "@/components/QuotePanel";
 import { StickyCta } from "@/components/StickyCta";
@@ -20,7 +19,7 @@ import { HeroVideo } from "@/components/service/HeroVideo";
 import { HeroCapture } from "@/components/service/HeroCapture";
 import { WorkWall } from "@/components/service/WorkWall";
 import clients from "@/content/clients.json";
-import { MakingOf } from "@/components/home/MakingOf";
+import { ProcessSteps } from "@/components/service/ProcessSteps";
 import { ReviewCarousel } from "@/components/home/ReviewCarousel";
 import { BlogCard } from "@/components/home/BlogCard";
 import { POSTS } from "@/components/home/BlogFeature";
@@ -113,7 +112,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
   const reelId = home.work.reel.match(/embed\/([\w-]+)/)?.[1];
   const works = allWork();
   const work = (slug: string) => works.find((w) => w.slug === slug);
-  const featured = work(d.featured.work);
+  const featuredCase = d.featured.work ? work(d.featured.work) : undefined;
   const articles = d.articles.flatMap((p) => getDoc(p) ?? []);
   const rest = d.faq.items.filter((_, i) => !d.faq.top.includes(i));
   const faqItem = (f: { q: string; a: string }) => (
@@ -172,35 +171,38 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
 
       {/* 3. Proof: logos + featured case (white) */}
       <section aria-label="Clients and featured work" className="bg-white">
-        <ClientLogos />
-        {/* 2. In short: plain answer text for AI and skimmers */}
-        <div className={`${WRAP} pt-12`}>
+        {/* 2. In short: facts grid, then the full answer sentence as real text */}
+        <div className={`${WRAP} pt-14`}>
           <h2 className="font-[family-name:var(--font-display)] !text-[13px] !font-bold !tracking-[0.08em] uppercase text-pink-ink">In short</h2>
-          <p className="mt-2 max-w-[80ch] text-[17px] leading-relaxed text-ink-2 lg:text-lg">{d.inShort}</p>
-        </div>
-        {featured && (
-          <div className={`${WRAP} grid items-center gap-8 py-16 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:py-20`}>
-            {featured.video.youtube ? (
-              <YouTubeFacade embed={`https://www.youtube.com/embed/${featured.video.youtube}`} title={`${featured.client ?? featured.title} by Magic Motion Studio`} poster={featured.video.poster} />
-            ) : null}
-            <div className="min-w-0">
-              <p className={EYEBROW}>Featured project · {featured.client ?? featured.title}</p>
-              <h2 className="mt-2 !text-[clamp(28px,3vw,40px)]">{d.featured.headline}</h2>
-              <p className="mt-3 text-lg text-muted">{d.featured.story}</p>
-              <dl className="mt-6 grid grid-cols-2 gap-3">
-                {featured.metrics.map((m) => (
-                  <div key={m.label} className="rounded-2xl border border-line p-4">
-                    <dd className="font-[family-name:var(--font-display)] text-[28px] font-black leading-none">{m.value}</dd>
-                    <dt className="mt-1 text-sm text-muted">{m.label}</dt>
-                  </div>
-                ))}
-              </dl>
-              <div className="mt-5">
-                <More href={featured.path} label="Read the case study" />
+          <dl className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
+            {d.inShortFacts.map((f) => (
+              <div key={f.label} className="flex flex-col-reverse rounded-[18px] border-2 border-line p-4 lg:p-5">
+                <dt className="mt-1 text-[14px] text-muted">{f.label}</dt>
+                <dd className="font-[family-name:var(--font-display)] text-[clamp(20px,2vw,26px)] font-black leading-tight tracking-[-0.02em] text-ink">{f.value}</dd>
               </div>
+            ))}
+          </dl>
+          <p className="mt-4 max-w-[90ch] text-[15px] leading-relaxed text-muted">{d.inShort}</p>
+        </div>
+        <div className={`${WRAP} grid items-center gap-8 py-16 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:py-20`}>
+          <HeroVideo v={d.featured.video} variant="card" />
+          <div className="min-w-0">
+            <p className={EYEBROW}>Featured project · {d.featured.label}</p>
+            <h2 className="mt-2 !text-[clamp(28px,3vw,40px)]">{d.featured.headline}</h2>
+            <p className="mt-3 text-lg text-muted">{d.featured.story}</p>
+            <dl className="mt-6 grid grid-cols-2 gap-3">
+              {d.featured.facts.map((m) => (
+                <div key={m.label} className="flex flex-col-reverse rounded-2xl border border-line p-4">
+                  <dt className="mt-1 text-sm text-muted">{m.label}</dt>
+                  <dd className="font-[family-name:var(--font-display)] text-[28px] font-black leading-none">{m.value}</dd>
+                </div>
+              ))}
+            </dl>
+            <div className="mt-5">
+              <More href={featuredCase?.path ?? d.featured.more.href} label={featuredCase ? "Read the case study" : d.featured.more.label} />
             </div>
           </div>
-        )}
+        </div>
       </section>
 
       {/* 4. Work (full-bleed ink, explainers only) */}
@@ -347,9 +349,12 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
           </div>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2">
             {visible.map((i) => d.why.numbers.does.items[i]).filter(Boolean).map((x) => (
-              <li key={x.title} className="flex gap-3 text-[17px] font-semibold text-white">
+              <li key={x.title} className="flex gap-3">
                 <span aria-hidden className="mt-2.5 size-2 shrink-0 rounded-full bg-[var(--color-lemon)]" />
-                {x.title}
+                <span>
+                  <span className="block text-[17px] font-semibold text-white">{x.title}</span>
+                  <span className="mt-1 block text-[15px] leading-snug text-white/70">{x.body.match(/^.*?[.!?](?=\s|$)/)?.[0] ?? x.body}</span>
+                </span>
               </li>
             ))}
           </ul>
@@ -414,7 +419,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
       </section>
 
       {/* 8. Process (homepage component, white) */}
-      <MakingOf
+      <ProcessSteps
         steps={d.process.steps}
         heading={
           <>
@@ -526,7 +531,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
           />
         </div>
       </section>
-      <StickyCta href="#book" />
+      <StickyCta href="#book" hideOn={["hero-email", "book"]} />
     </div>
   );
 }

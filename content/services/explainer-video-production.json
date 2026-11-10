@@ -9,31 +9,19 @@
       "before": "Explainer video production built to",
       "accent": "convert."
     },
-    "subHtml": "Magic Motion Studio produces animated explainer videos for startups, SaaS companies and enterprise brands. Script, voiceover, animation and sound design all included, with <a href=\"/explainer-video-pricing/\">pricing published upfront</a>.",
     "proof": [
       "1,000+ videos",
       "From {{standard}}",
       "3–4 weeks",
       "5.0 Google"
     ],
-    "video": {
-      "name": "LLC Booster: SaaS product launch video",
-      "label": "LLC Booster SaaS product launch video: animated walkthrough of the LLC Booster dashboard for company formation, EIN and compliance deadlines",
-      "description": "A 36-second animated SaaS product launch video for LLC Booster by Magic Motion Studio, showing how US and international founders manage company formation, EIN applications and compliance deadlines in one dashboard.",
-      "base": "/work/llc-booster/llc-booster-saas-launch",
-      "width": 1280,
-      "height": 720,
-      "duration": "PT36S",
-      "uploadDate": "2026-11-09"
-    },
     "sub": "Animated explainers that make complex products click, and turn visitors into demos. From {{standard}}, delivered in 3–4 weeks.",
     "logos": [
       "INCO Academy",
       "Codestrap",
-      "Lobee Learning",
-      "Codafication"
+      "Lobee Learning"
     ],
-    "reelLabel": "See 1,000+ videos in 90 seconds",
+    "reelLabel": "Watch the showreel",
     "wallCaption": "Recent explainers · Script, voice & animation in-house",
     "wall": [
       {
@@ -69,9 +57,33 @@
   },
   "inShort": "Magic Motion Studio makes custom animated explainer videos for startups, SaaS companies and enterprise brands. The Standard plan is {{standard}} for a 60-second video with script, design, animation, voiceover, sound design and {{revisions}}; source files are available for a fee. Pro is {{pro}} for up to 90 seconds and adds 15-second and 30-second cutdowns, 9:16 and 1:1 versions, source files and licensed music. Series, 3D or longer runtimes are custom projects from $8,000. Delivery takes 3 to 4 weeks from kickoff.",
   "featured": {
-    "work": "bitzer-ag",
-    "headline": "A character-led explainer, scene by scene.",
-    "story": "Eight scenes that walk customers from planning to installation, in German."
+    "label": "LLC Booster",
+    "headline": "A SaaS launch, explained in 36 seconds.",
+    "story": "A product launch explainer for LLC Booster: company formation, EIN and compliance deadlines, shown in one dashboard.",
+    "facts": [
+      {
+        "value": "36s",
+        "label": "runtime"
+      },
+      {
+        "value": "SaaS",
+        "label": "product launch"
+      }
+    ],
+    "video": {
+      "name": "LLC Booster: SaaS product launch video",
+      "label": "LLC Booster SaaS product launch video: animated walkthrough of the LLC Booster dashboard for company formation, EIN and compliance deadlines",
+      "description": "A 36-second animated SaaS product launch video for LLC Booster by Magic Motion Studio, showing how US and international founders manage company formation, EIN applications and compliance deadlines in one dashboard.",
+      "base": "/work/llc-booster/llc-booster-saas-launch",
+      "width": 1280,
+      "height": 720,
+      "duration": "PT36S",
+      "uploadDate": "2026-11-09"
+    },
+    "more": {
+      "label": "See more explainers",
+      "href": "/animation-portfolio/"
+    }
   },
   "work": {
     "eyebrow": "Our explainer work",
@@ -82,22 +94,8 @@
     "intro": "A few recent animated explainer videos, scripted, voiced and animated in-house. Press play on any of them.",
     "items": [
       {
-        "work": "llc-booster",
-        "chip": "SaaS launch",
-        "local": {
-          "title": "LLC Booster",
-          "summary": "A 36-second SaaS product launch video: company formation, EIN and compliance deadlines in one dashboard.",
-          "video": {
-            "name": "LLC Booster: SaaS product launch video",
-            "label": "LLC Booster SaaS product launch video: animated walkthrough of the LLC Booster dashboard for company formation, EIN and compliance deadlines",
-            "description": "A 36-second animated SaaS product launch video for LLC Booster by Magic Motion Studio, showing how US and international founders manage company formation, EIN applications and compliance deadlines in one dashboard.",
-            "base": "/work/llc-booster/llc-booster-saas-launch",
-            "width": 1280,
-            "height": 720,
-            "duration": "PT36S",
-            "uploadDate": "2026-11-09"
-          }
-        }
+        "work": "bitzer-ag",
+        "chip": "2D explainer"
       },
       {
         "work": "enter-tech",
@@ -148,7 +146,7 @@
     "intro": "Not every product calls for the same visual style. We match the animation format to your brand, your audience, and your conversion goal. All styles below are included in our Standard and Pro plans.",
     "items": [
       {
-        "tag": "Most Popular",
+        "tag": "Most versatile",
         "title": "2D Character Animation",
         "href": "/2d-animation-studio/",
         "cta": "Explore 2D Animation",
@@ -461,5 +459,23 @@
     "/anime-animation-studio/",
     "/3d-animation/",
     "/corporate-explainer-video/"
+  ],
+  "inShortFacts": [
+    {
+      "label": "Price",
+      "value": "From {{standard}}"
+    },
+    {
+      "label": "Length",
+      "value": "60–90 sec"
+    },
+    {
+      "label": "Revisions",
+      "value": "3 rounds per stage"
+    },
+    {
+      "label": "Delivery",
+      "value": "3–4 weeks"
+    }
   ]
 }

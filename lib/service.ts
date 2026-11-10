@@ -14,7 +14,8 @@ export type ServiceData = {
   breadcrumb: string;
   hero: { eyebrow?: string; h1: Accent; sub: string; subHtml?: string; proof: string[]; video?: HeroVideoData; logos: string[]; reelLabel: string; wallCaption: string; wall: WallTile[] };
   inShort: string;
-  featured: { work: string; headline: string; story: string };
+  inShortFacts: { label: string; value: string }[];
+  featured: { work?: string; label: string; headline: string; story: string; facts: { value: string; label: string }[]; video: HeroVideoData; more: { label: string; href: string } };
   work: { eyebrow: string; h2: Accent; intro: string; items: { work: string; chip: string; local?: { title: string; summary: string; video: HeroVideoData } }[]; more: { label: string; href: string } };
   pricing: { eyebrow: string; h2: Accent; intro: string; points: string[]; planTitles: Record<string, string>; more: { label: string; href: string } };
   types: { eyebrow: string; h2: Accent; intro: string; items: Card[] };

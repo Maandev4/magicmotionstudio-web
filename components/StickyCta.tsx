@@ -6,23 +6,31 @@ import site from "@/content/site.json";
 import { track } from "@/lib/track";
 
 // Mobile sticky CTA bar: appears once the hero is scrolled past, hides while the booking section (#book) is on screen.
-export function StickyCta({ href = "/#book" }: { href?: string }) {
+export function StickyCta({ href = "/#book", hideOn = ["book"] }: { href?: string; hideOn?: string[] }) {
+  const ids = hideOn.join(" ");
   const [past, setPast] = useState(false);
   const [atBook, setAtBook] = useState(false);
   useEffect(() => {
     const on = () => setPast(window.scrollY > window.innerHeight * 0.8);
     on();
     window.addEventListener("scroll", on, { passive: true });
-    const book = document.getElementById("book");
-    const io = book
-      ? new IntersectionObserver(([e]) => setAtBook(e.isIntersecting))
-      : null;
-    if (book) io!.observe(book);
+    const seen = new Set<Element>();
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (e.isIntersecting) seen.add(e.target);
+        else seen.delete(e.target);
+      }
+      setAtBook(seen.size > 0);
+    });
+    for (const id of ids.split(" ")) {
+      const el = document.getElementById(id);
+      if (el) io.observe(el);
+    }
     return () => {
       window.removeEventListener("scroll", on);
-      io?.disconnect();
+      io.disconnect();
     };
-  }, []);
+  }, [ids]);
   const show = past && !atBook;
   return (
     <div
