@@ -104,7 +104,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
   const heroLogos = d.hero.logos.flatMap((n) => clients.clients.filter((c) => c.name === n && c.logo) as { name: string; logo: string; w: number; h: number }[]);
   const works = allWork();
   const work = (slug: string) => works.find((w) => w.slug === slug);
-  const featuredCase = d.featured.work ? work(d.featured.work) : undefined;
   const articles = d.articles.flatMap((p) => getDoc(p) ?? []);
   const rest = d.faq.items.filter((_, i) => !d.faq.top.includes(i));
   const faqItem = (f: { q: string; a: string }) => (
@@ -164,10 +163,10 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         </div>
       </section>
 
-      {/* 3. Proof: logos + featured case (white) */}
-      <section aria-label="Clients and featured work" className="bg-white">
+      {/* 3. In short (white) */}
+      <section aria-label="In short" className="bg-white">
         {/* 2. In short: facts grid, then the full answer sentence as real text */}
-        <div className={`${WRAP} pt-14`}>
+        <div className={`${WRAP} py-14`}>
           <h2 className="font-[family-name:var(--font-display)] !text-[13px] !font-bold !tracking-[0.08em] uppercase text-pink-ink">In short</h2>
           <dl className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
             {d.inShortFacts.map((f) => (
@@ -178,25 +177,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             ))}
           </dl>
           <p className="mt-4 max-w-[90ch] text-[15px] leading-relaxed text-muted">{d.inShort}</p>
-        </div>
-        <div className={`${WRAP} grid items-center gap-8 py-16 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:py-20`}>
-          <HeroVideo v={d.featured.video} variant="card" />
-          <div className="min-w-0">
-            <p className={EYEBROW}>Featured project · {d.featured.label}</p>
-            <h2 className="mt-2 !text-[clamp(28px,3vw,40px)]">{d.featured.headline}</h2>
-            <p className="mt-3 text-lg text-muted">{d.featured.story}</p>
-            <dl className="mt-6 grid grid-cols-2 gap-3">
-              {d.featured.facts.map((m) => (
-                <div key={m.label} className="flex flex-col-reverse rounded-2xl border border-line p-4">
-                  <dt className="mt-1 text-sm text-muted">{m.label}</dt>
-                  <dd className="font-[family-name:var(--font-display)] text-[28px] font-black leading-none">{m.value}</dd>
-                </div>
-              ))}
-            </dl>
-            <div className="mt-5">
-              <More href={featuredCase?.path ?? d.featured.more.href} label={featuredCase ? "Read the case study" : d.featured.more.label} />
-            </div>
-          </div>
         </div>
       </section>
 
@@ -226,16 +206,32 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
                       <Image src={w!.video.poster} alt={`${name} animation still`} fill sizes="(min-width: 1024px) 560px, 90vw" className="object-cover" />
                     </Link>
                   )}
-                  <div className="min-w-0">
-                  <span className={`mt-4 inline-block rounded-full px-3 py-1 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink ${CHIP[i % 3]}`}>{it.chip}</span>
-                  <h3 className="mt-2 !text-[19px] !font-bold !leading-snug text-white">{name}</h3>
-                  <p className="mt-1 line-clamp-2 text-[15px] text-white/70">{it.local ? it.local.summary : w!.summary}</p>
-                  {w && (
-                    <Link href={w.path} className="mt-2 inline-flex min-h-11 items-center text-[15px] font-semibold text-white underline-offset-4 hover:underline">
-                      View project <span aria-hidden className="ml-1">→</span>
-                    </Link>
-                  )}
-                  </div>
+                  {it.featured ? (
+                    <div className="min-w-0">
+                      <p className="mt-4 font-[family-name:var(--font-display)] text-[14px] font-bold text-[var(--color-lemon)] lg:mt-0">{it.featured.label}</p>
+                      <h3 className="mt-2 !text-[clamp(22px,2.2vw,28px)] !font-black !leading-tight text-white">{it.featured.headline}</h3>
+                      <p className="mt-2 text-[15px] leading-relaxed text-white/75">{it.featured.story}</p>
+                      <p className="mt-3 inline-flex items-baseline gap-1.5 rounded-full bg-white/10 px-3 py-1 text-[14px] text-white/80">
+                        <strong className="font-[family-name:var(--font-display)] text-white">{it.featured.fact.value}</strong> {it.featured.fact.label}
+                      </p>
+                      {it.local && (
+                        <VideoLightboxButton src={it.local.video.base + ".mp4"} title={it.local.video.name} className="mt-3 flex min-h-11 items-center gap-2 text-[15px] font-semibold text-white underline-offset-4 hover:underline">
+                          <span aria-hidden className="text-[var(--color-lemon)]">▶</span> Play with sound
+                        </VideoLightboxButton>
+                      )}
+                    </div>
+                  ) : (
+                    <div className="min-w-0">
+                    <span className={`mt-4 inline-block rounded-full px-3 py-1 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink ${CHIP[i % 3]}`}>{it.chip}</span>
+                    <h3 className="mt-2 !text-[19px] !font-bold !leading-snug text-white">{name}</h3>
+                    <p className="mt-1 line-clamp-2 text-[15px] text-white/70">{it.local ? it.local.summary : w!.summary}</p>
+                    {w && (
+                      <Link href={w.path} className="mt-2 inline-flex min-h-11 items-center text-[15px] font-semibold text-white underline-offset-4 hover:underline">
+                        View project <span aria-hidden className="ml-1">→</span>
+                      </Link>
+                    )}
+                    </div>
+                    )}
                 </div>
               ) }];
             })}

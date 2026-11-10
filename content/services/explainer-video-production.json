@@ -109,6 +109,15 @@
             "duration": "PT36S",
             "uploadDate": "2026-11-09"
           }
+        },
+        "featured": {
+          "label": "Featured · SaaS launch",
+          "headline": "A SaaS launch, explained in 36 seconds.",
+          "story": "A product launch explainer for LLC Booster: company formation, EIN and compliance deadlines, shown in one dashboard.",
+          "fact": {
+            "value": "36s",
+            "label": "runtime"
+          }
         }
       },
       {
