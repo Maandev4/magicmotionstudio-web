@@ -17,6 +17,9 @@ import { StickyCta } from "@/components/StickyCta";
 import { RelatedBlock } from "@/components/RelatedBlock";
 import { ReelButton } from "@/components/home/ReelButton";
 import { HeroVideo } from "@/components/service/HeroVideo";
+import { HeroCapture } from "@/components/service/HeroCapture";
+import { WorkWall } from "@/components/service/WorkWall";
+import clients from "@/content/clients.json";
 import { MakingOf } from "@/components/home/MakingOf";
 import { ReviewCarousel } from "@/components/home/ReviewCarousel";
 import { BlogCard } from "@/components/home/BlogCard";
@@ -106,6 +109,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
   const { plans, fill, usd } = servicePricing(d.pricingCategory);
   const custom = pricingData.custom;
   const home = getHome();
+  const heroLogos = d.hero.logos.flatMap((n) => clients.clients.filter((c) => c.name === n && c.logo) as { name: string; logo: string; w: number; h: number }[]);
   const reelId = home.work.reel.match(/embed\/([\w-]+)/)?.[1];
   const works = allWork();
   const work = (slug: string) => works.find((w) => w.slug === slug);
@@ -131,53 +135,49 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
     <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema(doc, d))} />
 
-      {/* 1. Hero: full-bleed ink like the homepage hero; LLC Booster preview loop on the right */}
-      <section className="relative isolate -mt-[84px] overflow-hidden bg-ink pt-[124px] text-white">
-        <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_60%_55%_at_80%_40%,rgb(255_242_89/0.08)_0%,rgb(0_0_0/0)_70%)]" />
-        <div className={`${WRAP} pb-14 lg:pb-20`}>
-          <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:gap-14">
-            <div className="min-w-0">
-              <p className={INK_EYEBROW}>{d.hero.eyebrow}</p>
-              <h1 className="mt-3 text-white">
-                {d.hero.h1.before} <span className="font-serif !font-normal text-[var(--color-lemon)]">{d.hero.h1.accent}</span>
-              </h1>
-              <p className="mt-5 max-w-[60ch] text-lg leading-relaxed text-white/70 lg:text-xl [&_a]:text-white [&_a]:underline [&_a]:underline-offset-4" dangerouslySetInnerHTML={{ __html: d.hero.subHtml }} />
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-                <PrimaryCta className="w-full !bg-[var(--color-lemon)] !px-8 !text-ink sm:w-auto">Get a price in 24h</PrimaryCta>
-                {reelId && (
-                  <ReelButton embed={home.work.reel} title={home.work.reelTitle ?? "Showreel"} label="Watch the reel" className="inline-flex min-h-12 w-full items-center justify-center rounded-full border-2 border-white px-7 font-semibold text-white hover:bg-white hover:text-ink sm:w-auto">
-                    Watch the reel
-                  </ReelButton>
-                )}
-              </div>
-              <ul aria-label="At a glance" className="mt-7 flex flex-wrap gap-x-3 gap-y-1 text-[15px] text-white/70">
-                {d.hero.proof.map((p, i) => (
-                  <li key={p} className="flex items-center gap-3 font-semibold">
-                    {i > 0 && <span aria-hidden className="text-white/30">·</span>}
-                    {/Google/.test(p) && <span aria-hidden className="text-[var(--color-lemon)]">★</span>}
-                    {p}
+      {/* 1. Hero: quote-first. LCP is the H1 text; the wall shows posters first and loops only after load. */}
+      <section className="relative isolate -mt-[84px] flex min-h-[min(100svh,900px)] items-center overflow-hidden bg-ink pb-10 pt-[100px] text-white lg:h-[100svh] lg:max-h-[900px] lg:pb-6">
+        <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_55%_60%_at_78%_45%,rgb(255_242_89/0.07)_0%,rgb(0_0_0/0)_70%)]" />
+        <div className={`${WRAP} grid w-full items-center gap-8 lg:grid-cols-[minmax(0,45fr)_minmax(0,55fr)] lg:gap-10`}>
+          <div className="min-w-0">
+            <h1 className="!text-[clamp(40px,4.3vw,62px)] !leading-[1.04] text-white">
+              {d.hero.h1.before} <span className="font-serif !font-normal text-[var(--color-lemon)]">{d.hero.h1.accent}</span>
+            </h1>
+            <p className="mt-5 max-w-[46ch] text-[19px] leading-relaxed text-white/75 lg:text-[20px]">{d.hero.sub}</p>
+            <HeroCapture preselect={d.preselect} />
+            <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
+              <p className="flex items-center gap-2 text-[15px]">
+                <span aria-hidden className="tracking-[2px] text-[var(--color-lemon)]">★★★★★</span>
+                <strong className="font-semibold text-white">5.0 on Google</strong>
+              </p>
+              <span aria-hidden className="hidden h-5 w-px bg-white/25 sm:block" />
+              <ul aria-label="Clients" className="flex flex-wrap items-center gap-x-5 gap-y-3">
+                {heroLogos.map((c) => (
+                  <li key={c.name}>
+                    {/* eslint-disable-next-line @next/next/no-img-element -- pre-sized single-tone logo, recoloured white */}
+                    <img src={`${c.logo}.png`} alt={c.name} width={c.w} height={c.h} loading="lazy" decoding="async" className="h-[22px] w-auto opacity-60 [filter:brightness(0)_invert(1)]" />
                   </li>
                 ))}
               </ul>
             </div>
-            {d.hero.video && (
-              <div className="min-w-0">
-                <HeroVideo v={d.hero.video} className="shadow-[0_30px_80px_rgb(0_0_0/0.45)]" />
-              </div>
+            {reelId && (
+              <ReelButton embed={home.work.reel} title={home.work.reelTitle ?? "Showreel"} label={d.hero.reelLabel} className="mt-4 inline-flex min-h-11 items-center gap-2 text-[15px] font-semibold text-white underline-offset-4 hover:text-[var(--color-lemon)] hover:underline">
+                <span aria-hidden className="text-[var(--color-lemon)]">▶</span> {d.hero.reelLabel}
+              </ReelButton>
             )}
           </div>
-
-          {/* 2. In short (answer box, real text) */}
-          <aside aria-labelledby="in-short" className="mt-12 rounded-[20px] bg-white/5 p-6 lg:mt-16 lg:p-8">
-            <h2 id="in-short" className="font-[family-name:var(--font-display)] !text-[13px] !font-bold !tracking-[0.08em] uppercase text-[var(--color-lemon)]">In short</h2>
-            <p className="mt-2 max-w-[90ch] text-[17px] leading-relaxed text-white/85 lg:text-lg">{d.inShort}</p>
-          </aside>
+          <WorkWall tiles={d.hero.wall} caption={d.hero.wallCaption} />
         </div>
       </section>
 
       {/* 3. Proof: logos + featured case (white) */}
       <section aria-label="Clients and featured work" className="bg-white">
         <ClientLogos />
+        {/* 2. In short: plain answer text for AI and skimmers */}
+        <div className={`${WRAP} pt-12`}>
+          <h2 className="font-[family-name:var(--font-display)] !text-[13px] !font-bold !tracking-[0.08em] uppercase text-pink-ink">In short</h2>
+          <p className="mt-2 max-w-[80ch] text-[17px] leading-relaxed text-ink-2 lg:text-lg">{d.inShort}</p>
+        </div>
         {featured && (
           <div className={`${WRAP} grid items-center gap-8 py-16 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:py-20`}>
             {featured.video.youtube ? (

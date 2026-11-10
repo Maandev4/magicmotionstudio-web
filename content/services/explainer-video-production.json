@@ -5,9 +5,8 @@
   "preselect": "Explainer",
   "breadcrumb": "Explainer Video Production",
   "hero": {
-    "eyebrow": "Animated Explainer Video Company",
     "h1": {
-      "before": "An explainer video production company built to",
+      "before": "Explainer video production built to",
       "accent": "convert."
     },
     "subHtml": "Magic Motion Studio produces animated explainer videos for startups, SaaS companies and enterprise brands. Script, voiceover, animation and sound design all included, with <a href=\"/explainer-video-pricing/\">pricing published upfront</a>.",
@@ -26,7 +25,47 @@
       "height": 720,
       "duration": "PT36S",
       "uploadDate": "2026-11-09"
-    }
+    },
+    "sub": "Animated explainers that make complex products click, and turn visitors into demos. From {{standard}}, delivered in 3–4 weeks.",
+    "logos": [
+      "INCO Academy",
+      "Codestrap",
+      "Lobee Learning",
+      "Codafication"
+    ],
+    "reelLabel": "See 1,000+ videos in 90 seconds",
+    "wallCaption": "Recent explainers · Script, voice & animation in-house",
+    "wall": [
+      {
+        "name": "LLC Booster",
+        "poster": "/video/wall/llc-booster-poster.webp",
+        "loop": "/video/wall/llc-booster.mp4",
+        "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+      },
+      {
+        "name": "Bitzer AG",
+        "poster": "/video/wall/bitzer-ag-poster.webp",
+        "loop": "/video/wall/bitzer-ag.mp4",
+        "youtube": "tHPLhVwOXhg"
+      },
+      {
+        "name": "INCO Academy",
+        "poster": "/video/wall/inco-academy-poster.webp",
+        "loop": "/video/wall/inco-academy.mp4",
+        "youtube": "qxxNJQgj1L8"
+      },
+      {
+        "name": "Homes by WestBay",
+        "poster": "/video/wall/homes-by-westbay-poster.webp",
+        "youtube": "p7Cm0RlP62o"
+      },
+      {
+        "name": "Bee-Bot",
+        "poster": "/video/wall/bee-bot-poster.webp",
+        "loop": "/video/wall/bee-bot.mp4",
+        "youtube": "xNGYuMAsJ7k"
+      }
+    ]
   },
   "inShort": "Magic Motion Studio makes custom animated explainer videos for startups, SaaS companies and enterprise brands. The Standard plan is {{standard}} for a 60-second video with script, design, animation, voiceover, sound design and {{revisions}}; source files are available for a fee. Pro is {{pro}} for up to 90 seconds and adds 15-second and 30-second cutdowns, 9:16 and 1:1 versions, source files and licensed music. Series, 3D or longer runtimes are custom projects from $8,000. Delivery takes 3 to 4 weeks from kickoff.",
   "featured": {

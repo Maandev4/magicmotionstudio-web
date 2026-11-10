@@ -1,4 +1,5 @@
 import type { HeroVideoData } from "@/components/service/HeroVideo";
+import type { WallTile } from "@/components/service/WorkWall";
 import "server-only";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -11,7 +12,7 @@ export type ServiceData = {
   pricingCategory: string;
   preselect: string;
   breadcrumb: string;
-  hero: { eyebrow: string; h1: Accent; subHtml: string; proof: string[]; video?: HeroVideoData };
+  hero: { eyebrow?: string; h1: Accent; sub: string; subHtml?: string; proof: string[]; video?: HeroVideoData; logos: string[]; reelLabel: string; wallCaption: string; wall: WallTile[] };
   inShort: string;
   featured: { work: string; headline: string; story: string };
   work: { eyebrow: string; h2: Accent; intro: string; items: { work: string; chip: string; local?: { title: string; summary: string; video: HeroVideoData } }[]; more: { label: string; href: string } };
