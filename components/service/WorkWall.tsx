@@ -60,6 +60,7 @@ export function WorkWall({ tiles, caption }: { tiles: WallTile[]; caption?: stri
   );
 
   // Every column carries the full set (offset order), so it is always full; rendering it twice makes the -50% loop seamless.
+  // Column 2 = order rotated by 2 and shifted half a tile; both drift together, so a tile never sits beside its twin.
   const cols = [tiles, [...tiles.slice(2), ...tiles.slice(0, 2)]];
   const fade = "[mask-image:linear-gradient(to_bottom,transparent,black_14%,black_86%,transparent)]";
 
@@ -69,9 +70,9 @@ export function WorkWall({ tiles, caption }: { tiles: WallTile[]; caption?: stri
       <div aria-label="Recent explainer videos" role="group" className={`relative hidden h-[min(560px,calc(100svh-260px))] overflow-hidden lg:block ${fade}`}>
         <div className="absolute inset-x-[4%] -inset-y-[20%] grid -rotate-[4deg] grid-cols-2 gap-5">
           {cols.map((col, c) => (
-            <div key={c} className="group/col overflow-visible">
+            <div key={c} className="group/col overflow-visible" style={c ? { marginTop: "calc(-0.5 * (56.25% + 1.25rem))" } : undefined}>
               <div
-                className={`flex flex-col gap-5 group-hover/col:[animation-play-state:paused] motion-reduce:!animate-none ${c ? "animate-[wall-down_46s_linear_infinite] [animation-delay:-17s]" : "animate-[wall-up_40s_linear_infinite]"}`}
+                className={`flex flex-col gap-5 group-hover/col:[animation-play-state:paused] motion-reduce:!animate-none animate-[wall-up_44s_linear_infinite]`}
               >
                 {[...col, ...col].map((t, i) => (
                   <Tile key={`${t.name}-${i}`} t={t} copy={i >= col.length} />

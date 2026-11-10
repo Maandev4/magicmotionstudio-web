@@ -46,9 +46,16 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
   const [length, setLength] = useState("");
   const [when, setWhen] = useState("");
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  // The answered button unmounts with its step, so move focus to the new step's heading instead of losing it.
+  const stepFocus = useRef(false);
+  useEffect(() => {
+    if (!stepFocus.current) return;
+    dialog.current?.querySelector<HTMLElement>("[data-step-focus]")?.focus();
+  }, [step, state]);
 
   useEffect(() => {
     const open = () => {
+      stepFocus.current = false;
       setStep(0);
       setState("idle");
       dialog.current?.showModal();
@@ -98,15 +105,31 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
       ref={dialog}
       aria-labelledby="quiz-title"
       onClick={(e) => e.target === dialog.current && dialog.current.close()}
+      onKeyDown={(e) => {
+        // Keep Tab inside the quiz (the native modal lets focus escape to the browser UI).
+        if (e.key !== "Tab" || !dialog.current) return;
+        const f = [...dialog.current.querySelectorAll<HTMLElement>("button, input, a[href]")].filter((x) => !x.hidden && x.offsetParent !== null);
+        if (!f.length) return;
+        const first = f[0];
+        const last = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }}
       className="m-0 h-full max-h-none w-full max-w-none bg-white text-ink backdrop:bg-ink/80 sm:m-auto sm:h-auto sm:max-h-[90dvh] sm:w-[calc(100%-32px)] sm:max-w-[520px] sm:rounded-[24px]"
     >
       <div className="flex min-h-full flex-col p-6 sm:p-8">
         <div className="flex items-center justify-between gap-4">
-          <ol aria-label={`Step ${Math.min(step + 1, total)} of ${total}`} className="flex gap-1.5">
+          <p className="sr-only" aria-live="polite">{`Step ${Math.min(step + 1, total)} of ${total}`}</p>
+          <div aria-hidden className="flex gap-1.5">
             {Array.from({ length: total }, (_, i) => (
-              <li key={i} aria-hidden className={`h-2 rounded-full transition-all motion-reduce:transition-none ${i === step ? "w-6 bg-ink" : i < step ? "w-2 bg-ink" : "w-2 bg-line-3"}`} />
+              <span key={i} className={`h-2 rounded-full transition-all motion-reduce:transition-none ${i === step ? "w-6 bg-ink" : i < step ? "w-2 bg-ink" : "w-2 bg-line-3"}`} />
             ))}
-          </ol>
+          </div>
           <button type="button" aria-label="Close" onClick={() => dialog.current?.close()} className="flex size-11 items-center justify-center rounded-full border border-line-3 text-xl">
             <span aria-hidden>×</span>
           </button>
@@ -114,7 +137,7 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
 
         {step < 3 && (
           <fieldset className="mt-6">
-            <legend id="quiz-title" className="font-[family-name:var(--font-display)] text-[28px] font-black leading-tight">
+            <legend id="quiz-title" data-step-focus tabIndex={-1} className="font-[family-name:var(--font-display)] text-[28px] font-black leading-tight">
               {q.title}
             </legend>
             <div className="mt-5 flex flex-col gap-2.5">
@@ -125,6 +148,7 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
                   aria-pressed={q.value === o}
                   onClick={() => {
                     q.set(o);
+                    stepFocus.current = true;
                     setStep(step + 1);
                   }}
                   className={opt(q.value === o)}
@@ -138,7 +162,7 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
 
         {step === 3 && (
           <div className="mt-6" aria-live="polite">
-            <p id="quiz-title" className="text-[15px] font-semibold text-muted">
+            <p id="quiz-title" data-step-focus tabIndex={-1} className="text-[15px] font-semibold text-muted">
               Your estimate · {need}, {length}
             </p>
             <p className="mt-2 font-[family-name:var(--font-display)] text-[40px] font-black leading-none tracking-[-0.03em]">{price}</p>
@@ -151,7 +175,10 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
                 </li>
               ))}
             </ul>
-            <button type="button" onClick={() => setStep(4)} className="mt-7 min-h-14 w-full rounded-full bg-[var(--color-lemon)] font-[family-name:var(--font-display)] text-[17px] font-bold">
+            <button type="button" onClick={() => {
+                stepFocus.current = true;
+                setStep(4);
+              }} className="mt-7 min-h-14 w-full rounded-full bg-[var(--color-lemon)] font-[family-name:var(--font-display)] text-[17px] font-bold">
               Get your fixed quote in 24h <span aria-hidden>→</span>
             </button>
           </div>
@@ -160,7 +187,7 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
         {step === 4 &&
           (state === "sent" ? (
             <div role="status" className="mt-6">
-              <h2 id="quiz-title" className="!text-[28px] !font-black">Thanks, we have your brief.</h2>
+              <h2 id="quiz-title" data-step-focus tabIndex={-1} className="!text-[28px] !font-black">Thanks, we have your brief.</h2>
               <p className="mt-2 text-muted">You will get a fixed quote within 1 business day (US hours).</p>
               <a href={pricing.calendly} className="mt-5 inline-flex min-h-12 items-center rounded-full bg-ink px-6 font-semibold text-white">
                 Book a 30-min call
@@ -168,7 +195,7 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
             </div>
           ) : (
             <form onSubmit={send} className="mt-6">
-              <h2 id="quiz-title" className="!text-[28px] !font-black !leading-tight">Get your fixed quote in 24h</h2>
+              <h2 id="quiz-title" data-step-focus tabIndex={-1} className="!text-[28px] !font-black !leading-tight">Get your fixed quote in 24h</h2>
               <p className="mt-1 text-[15px] text-muted">Estimate: {estimate}</p>
               <label className="mt-5 block text-sm font-medium text-ink-2">
                 Name
@@ -191,7 +218,10 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
           ))}
 
         {step > 0 && state !== "sent" && (
-          <button type="button" onClick={() => setStep(step - 1)} className="mt-6 inline-flex min-h-11 items-center self-start text-[15px] font-semibold underline underline-offset-4">
+          <button type="button" onClick={() => {
+              stepFocus.current = true;
+              setStep(step - 1);
+            }} className="mt-6 inline-flex min-h-11 items-center self-start text-[15px] font-semibold underline underline-offset-4">
             <span aria-hidden className="mr-1">←</span> Back
           </button>
         )}

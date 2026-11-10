@@ -13,7 +13,6 @@ import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { QuotePanel } from "@/components/QuotePanel";
 import { StickyCta } from "@/components/StickyCta";
 import { RelatedBlock } from "@/components/RelatedBlock";
-import { ReelButton } from "@/components/home/ReelButton";
 import { HeroVideo } from "@/components/service/HeroVideo";
 import { EstimateButton, EstimateQuiz } from "@/components/EstimateQuiz";
 import { VideoLightboxButton } from "@/components/service/VideoLightboxButton";
@@ -118,7 +117,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
     calendly: site.calendly,
   };
   const heroLogos = d.hero.logos.flatMap((n) => clients.clients.filter((c) => c.name === n && c.logo) as { name: string; logo: string; w: number; h: number }[]);
-  const reelId = home.work.reel.match(/embed\/([\w-]+)/)?.[1];
   const works = allWork();
   const work = (slug: string) => works.find((w) => w.slug === slug);
   const featuredCase = d.featured.work ? work(d.featured.work) : undefined;
@@ -152,12 +150,12 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
               {d.hero.h1.before} <span className="font-serif !font-normal text-[var(--color-lemon)]">{d.hero.h1.accent}</span>
             </h1>
             <p className="mt-5 max-w-[46ch] text-[19px] leading-relaxed text-white/75 lg:text-[20px]">{d.hero.sub}</p>
-            <div id="hero-ctas" className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <EstimateButton location="service-hero" className="inline-flex min-h-14 items-center justify-center rounded-full bg-[var(--color-lemon)] px-8 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95 w-full sm:w-auto">
+            <div id="hero-ctas" className="mt-7 flex flex-col gap-3 min-[480px]:flex-row min-[480px]:items-center">
+              <EstimateButton location="service-hero" className="inline-flex min-h-14 w-full items-center justify-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-6 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95 min-[480px]:w-auto lg:px-5 lg:text-[16px] xl:px-7 xl:text-[17px]">
                 Get my estimate <span aria-hidden className="ml-2">→</span>
               </EstimateButton>
-              <VideoLightboxButton src={d.featured.video.base + ".mp4"} title={d.featured.video.name} className="inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-full border-2 border-white/60 px-7 text-[17px] font-semibold text-white transition hover:border-white sm:w-auto">
-                <span aria-hidden className="text-[var(--color-lemon)]">▶</span> Watch a recent project
+              <VideoLightboxButton src={d.featured.video.base + ".mp4"} title={d.featured.video.name} className="inline-flex min-h-14 w-full items-center justify-center gap-2 whitespace-nowrap rounded-full border-2 border-white/60 px-6 text-[17px] font-semibold text-white transition hover:border-white min-[480px]:w-auto lg:px-5 lg:text-[16px] xl:px-7 xl:text-[17px]">
+                <span aria-hidden className="text-[var(--color-lemon)]">▶</span> Watch an example
               </VideoLightboxButton>
             </div>
             <p className="mt-3 text-[13px] text-white/60">{d.hero.microcopy}</p>
@@ -176,11 +174,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
                 ))}
               </ul>
             </div>
-            {reelId && (
-              <ReelButton embed={home.work.reel} title={home.work.reelTitle ?? "Showreel"} label={d.hero.reelLabel} className="mt-4 inline-flex min-h-11 items-center gap-2 text-[15px] font-semibold text-white underline-offset-4 hover:text-[var(--color-lemon)] hover:underline">
-                <span aria-hidden className="text-[var(--color-lemon)]">▶</span> {d.hero.reelLabel}
-              </ReelButton>
-            )}
           </div>
           <WorkWall tiles={d.hero.wall} />
         </div>
@@ -237,7 +230,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
               const w = it.local ? null : work(it.work);
               if (!it.local && !w) return [];
               const name = it.local ? it.local.title : w!.client || w!.title;
-                return [{ key: it.work, tag: w?.industry ?? "", node: (
+                return [{ key: it.work, tag: it.industry ?? w?.industry ?? "", node: (
                 <>
                   {it.local ? (
                     <HeroVideo v={it.local.video} variant="card" />
