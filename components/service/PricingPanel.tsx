@@ -1,0 +1,64 @@
+"use client";
+
+import { useState } from "react";
+import { EstimateButton } from "@/components/EstimateQuiz";
+
+export type PanelPlan = { name: string; tier: string; badge?: string; price: string; who: string; includes: string[]; srTitle?: string };
+
+/** One plan card with a Launch / Growth switch. Both plans stay in the HTML; the switch only toggles which is shown. */
+export function PricingPanel({ title, plans, calendly }: { title: string; plans: PanelPlan[]; calendly: string }) {
+  const [active, setActive] = useState(Math.max(0, plans.findIndex((p) => p.tier === "starter")));
+  return (
+    <div className="rounded-[28px] bg-white p-6 shadow-[0_20px_60px_rgb(13_13_30/0.08)] lg:p-9">
+      <p className="font-[family-name:var(--font-display)] text-[26px] font-black tracking-[-0.02em]">{title}</p>
+      <div role="tablist" aria-label="Plans" className="mt-5 inline-flex rounded-full border-2 border-line p-1">
+        {plans.map((p, i) => (
+          <button
+            key={p.name}
+            type="button"
+            role="tab"
+            id={`plan-tab-${i}`}
+            aria-selected={active === i}
+            aria-controls={`plan-panel-${i}`}
+            onClick={() => setActive(i)}
+            className={`min-h-11 rounded-full px-5 font-[family-name:var(--font-display)] text-[15px] font-bold transition-colors ${active === i ? "bg-ink text-white" : "text-ink hover:bg-panel"}`}
+          >
+            {p.name}
+            {p.badge && <span className={`ml-2 rounded-full px-2 py-0.5 text-[11px] ${active === i ? "bg-[var(--color-lemon)] text-ink" : "bg-[var(--color-lemon)] text-ink"}`}>{p.badge}</span>}
+          </button>
+        ))}
+      </div>
+      {plans.map((p, i) => (
+        <div key={p.name} role="tabpanel" id={`plan-panel-${i}`} aria-labelledby={`plan-tab-${i}`} hidden={active !== i}>
+          {p.srTitle && <h3 className="sr-only">{p.srTitle}</h3>}
+          <p className="mt-6 font-[family-name:var(--font-display)] text-[clamp(44px,4.4vw,56px)] font-black leading-none tracking-[-0.03em]">
+            {p.price} <span className="text-[15px] font-semibold tracking-normal text-muted">USD · fixed price</span>
+          </p>
+          <p className="mt-3 text-[17px] text-muted">{p.who}</p>
+          <hr className="my-6 border-line" />
+          <p className="font-[family-name:var(--font-display)] text-[19px] font-bold">What&apos;s included</p>
+          <ul className="mt-4 grid gap-x-8 gap-y-3 sm:grid-cols-2">
+            {p.includes.map((x) => (
+              <li key={x} className="flex gap-2.5 text-[16px]">
+                <span aria-hidden className="mt-2 size-2 shrink-0 rounded-full bg-pink" />
+                {x}
+              </li>
+            ))}
+          </ul>
+          <div className="mt-8 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-6">
+            <EstimateButton
+              location="service-pricing"
+              preset={{ need: "Explainer", length: p.tier === "pro" ? "90s" : "60s" }}
+              className="inline-flex min-h-14 flex-1 items-center justify-center rounded-full bg-[var(--color-lemon)] px-8 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95"
+            >
+              Start with {p.name} <span aria-hidden className="ml-1.5">→</span>
+            </EstimateButton>
+            <a href={calendly} className="inline-flex min-h-11 items-center justify-center font-semibold underline underline-offset-4">
+              or book a call
+            </a>
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}

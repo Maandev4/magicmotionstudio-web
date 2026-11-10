@@ -251,7 +251,7 @@
     }
   },
   "pricing": {
-    "eyebrow": "Production Pricing",
+    "eyebrow": "Pricing",
     "h2": {
       "before": "Every explainer video production price,",
       "accent": "published"
@@ -270,7 +270,8 @@
     "more": {
       "label": "See the full cost breakdown",
       "href": "/explainer-video-pricing/"
-    }
+    },
+    "short": "Two fixed-price plans, published in full. You decide before you speak to anyone."
   },
   "types": {
     "eyebrow": "Animation Styles",

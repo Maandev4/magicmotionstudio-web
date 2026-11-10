@@ -14,7 +14,8 @@ import { StickyCta } from "@/components/StickyCta";
 import { EstimateButton, EstimateQuiz } from "@/components/EstimateQuiz";
 import { VideoLightboxButton } from "@/components/service/VideoLightboxButton";
 import { Scroller } from "@/components/service/Scroller";
-import { PlanCards } from "@/components/PlanCards";
+import { PricingPanel } from "@/components/service/PricingPanel";
+import pricingData from "@/content/pricing.json";
 import { WorkWall } from "@/components/service/WorkWall";
 import { ProcessSteps } from "@/components/service/ProcessSteps";
 import { ReviewCarousel } from "@/components/home/ReviewCarousel";
@@ -26,18 +27,12 @@ import { POSTS } from "@/components/home/BlogFeature";
 const WRAP = "mx-auto max-w-[1200px] px-4 sm:px-8";
 const SECTION = `${WRAP} py-14 lg:py-16`;
 const EYEBROW = "font-[family-name:var(--font-display)] text-[15px] font-bold text-pink-ink";
-const TEXT_LINK = "inline-flex min-h-11 items-center font-[family-name:var(--font-display)] font-bold text-ink underline-offset-4 hover:underline";
 const CHIP = ["bg-[var(--color-lemon)]", "bg-pink", "bg-[#78d8d8]"];
 const plain = (html: string) => cheerio.load(html, null, false).root().text().replace(/\s+/g, " ").trim();
 
 function H2({ h, className = "" }: { h: { before: string; accent: string }; className?: string }) {
   return <RevealHeading a={h.before} b={h.accent} className={className} />;
 }
-const More = ({ href, label }: { href: string; label: string }) => (
-  <Link href={href} className={TEXT_LINK}>
-    {label} <span aria-hidden className="ml-1.5">→</span>
-  </Link>
-);
 
 /** Service + Offer + FAQPage + BreadcrumbList from the facts shown on the page; other live nodes kept. */
 function schema(doc: Doc, d: ServiceData) {
@@ -97,6 +92,7 @@ function schema(doc: Doc, d: ServiceData) {
 
 export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData }) {
   const home = getHome();
+  const { plans, usd } = servicePricing(d.pricingCategory);
   const workFilters = d.work.filters;
   const quizPricing = quizPricingFor(d.pricingCategory);
   const works = allWork();
@@ -292,24 +288,43 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         </div>
       </section>
 
-      {/* 5. Pricing (white) */}
+      {/* 5. Pricing: short copy + two link cards on the left, one switchable plan card on the right */}
       <section aria-labelledby="pricing" className="bg-white">
-        <div className={SECTION}>
-          <p className={EYEBROW}>{d.pricing.eyebrow}</p>
-          <div id="pricing">
-            <H2 h={d.pricing.h2} className="mt-2" />
-          </div>
-          <p className="prose-live mt-4 max-w-[64ch] text-lg text-muted" dangerouslySetInnerHTML={{ __html: d.pricing.intro }} />
-          <p className="mt-3 max-w-[64ch] text-[16px] leading-relaxed text-muted">{d.inShort}</p>
-          <PlanCards category={d.pricingCategory} titles={d.pricing.planTitles} />
-          <p className="mt-4 text-[15px] text-muted">
-            Prefer to talk first?{" "}
-            <a href={site.calendly} className="font-semibold text-ink underline underline-offset-4">
-              Book a 30-min intro call <span aria-hidden>→</span>
-            </a>
-          </p>
-          <div className="mt-6">
-            <More {...d.pricing.more} />
+        <div className={`${WRAP} py-10 lg:py-14`}>
+          <div className="grid items-start gap-10 rounded-[32px] bg-panel p-6 sm:p-10 lg:grid-cols-2 lg:gap-12 lg:p-14">
+            <div className="flex h-full flex-col">
+              <p className="self-start rounded-full border-2 border-line-3 bg-white px-4 py-1.5 font-[family-name:var(--font-display)] text-[15px] font-bold">{d.pricing.eyebrow}</p>
+              <div id="pricing">
+                <H2 h={d.pricing.h2} className="mt-5" />
+              </div>
+              <p className="mt-4 max-w-[46ch] text-[17px] leading-relaxed text-muted">{d.pricing.short}</p>
+              <div className="mt-8 flex flex-col gap-4 lg:mt-auto lg:pt-10">
+                {[
+                  { href: site.calendly, title: "Book a 30-min intro call", body: "Talk it through with the team before you decide." },
+                  { href: "#book", title: `Custom projects from ${usd(pricingData.custom.from)}`, body: "Series, 3D or longer runtimes, quoted to scope." },
+                  { href: d.pricing.more.href, title: "See the full cost breakdown", body: "Every factor that moves an explainer video's price." },
+                ].map((c) => (
+                  <a key={c.title} href={c.href} className="group relative block rounded-[20px] border-2 border-line bg-white/60 p-5 pr-14 transition hover:border-ink hover:bg-white">
+                    <span className="block font-[family-name:var(--font-display)] text-[19px] font-bold text-pink-ink">{c.title}</span>
+                    <span className="mt-1 block text-[15px] text-muted">{c.body}</span>
+                    <span aria-hidden className="absolute right-5 top-5 text-[22px] text-pink-ink transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5">↗</span>
+                  </a>
+                ))}
+              </div>
+            </div>
+            <PricingPanel
+              title="Explainer video cost"
+              calendly={site.calendly}
+              plans={plans.map((p) => ({
+                name: p.name,
+                tier: p.tier,
+                badge: p.badge,
+                price: usd(p.price),
+                who: p.who,
+                srTitle: d.pricing.planTitles[p.name],
+                includes: [p.headline, ...p.includes.filter((x) => !/^Everything in/.test(x)), ...(p.tier === "starter" ? ["Sound design"] : ["Everything in Launch"])],
+              }))}
+            />
           </div>
         </div>
       </section>
