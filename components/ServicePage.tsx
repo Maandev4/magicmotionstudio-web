@@ -3,6 +3,10 @@ import type { Doc } from "@/lib/content";
 import { formHead, liveHtml } from "@/lib/render";
 import { matchingWork, ResultsRows } from "@/components/ResultsRows";
 import { PricingTable, Estimator } from "@/components/Pricing";
+import { PlanCards } from "@/components/PlanCards";
+import { EstimateQuiz } from "@/components/EstimateQuiz";
+import { quizPricingFor } from "@/lib/service";
+import * as cheerio from "cheerio";
 import { QuotePanel } from "@/components/QuotePanel";
 import { anchorPrice } from "@/lib/anchor";
 import { RelatedBlock } from "@/components/RelatedBlock";
@@ -16,6 +20,17 @@ function anchor(path: string): string | null {
 }
 
 const crumbs = (doc: Doc) => (doc.template === "location" ? [{ href: "/", label: "Home" }, { href: "/explainer-video-production/", label: "Locations" }] : [{ href: "/", label: "Home" }]);
+
+// The pricing page's imported plan block (old names and inclusions) is replaced by <PlanCards> fed from pricing.json.
+function withoutPlanCards(html: string) {
+  if (!html.includes("Choose your plan")) return html;
+  const $ = cheerio.load(html, null, false);
+  $("div")
+    .filter((_, e) => $(e).children().length === 0 && $(e).text().trim() === "Choose your plan")
+    .parent()
+    .remove();
+  return $.html();
+}
 
 // Service + location template: hero → matching case studies → (pricing) → live sections verbatim → booking panel.
 export function ServicePage({ doc }: { doc: Doc }) {
@@ -84,6 +99,8 @@ export function ServicePage({ doc }: { doc: Doc }) {
           <h2 className="mb-8 text-[clamp(30px,3.4vw,50px)] font-semibold tracking-[-0.035em]">
             Published <span className="font-serif font-normal italic text-pink">pricing.</span>
           </h2>
+          <PlanCards category="explainer" />
+          <h3 className="mb-6 mt-16 text-[clamp(24px,2.4vw,32px)] font-semibold tracking-[-0.03em]">Prices by video type</h3>
           <PricingTable />
           <div className="mt-10">
             <Estimator />
@@ -100,11 +117,12 @@ export function ServicePage({ doc }: { doc: Doc }) {
             </div>
           </section>
         ) : (
-          <section key={i} className="cs-live mx-auto max-w-[1100px] px-4 pt-16 sm:px-8" dangerouslySetInnerHTML={{ __html: liveHtml(s.html) }} />
+          <section key={i} className="cs-live mx-auto max-w-[1100px] px-4 pt-16 sm:px-8" dangerouslySetInnerHTML={{ __html: isPricing ? withoutPlanCards(liveHtml(s.html)) : liveHtml(s.html) }} />
         ),
       )}
 
       <RelatedBlock doc={doc} />
+      {isPricing && <EstimateQuiz pricing={quizPricingFor("explainer")} />}
 
       <section id="book" className="mx-auto max-w-[1360px] px-4 pt-24 sm:px-8">
         <div className="glow-center rounded-[32px] border border-line px-5 py-14 sm:p-16">

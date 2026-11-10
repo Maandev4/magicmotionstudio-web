@@ -23,14 +23,14 @@ const OPEN_EVENT = "mms:estimate";
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 
 /** Any element can open the quiz: <EstimateButton> or window.dispatchEvent(new Event("mms:estimate")). */
-export function EstimateButton({ children, className, location }: { children: React.ReactNode; className?: string; location: string }) {
+export function EstimateButton({ children, className, location, preset }: { children: React.ReactNode; className?: string; location: string; preset?: { need: string; length: string } }) {
   return (
     <button
       type="button"
       className={className}
       onClick={() => {
         track("cta_click", { label: "estimate", location });
-        window.dispatchEvent(new Event(OPEN_EVENT));
+        window.dispatchEvent(new CustomEvent(OPEN_EVENT, { detail: preset }));
       }}
     >
       {children}
@@ -54,9 +54,14 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
   }, [step, state]);
 
   useEffect(() => {
-    const open = () => {
+    const open = (e: Event) => {
+      const preset = (e as CustomEvent<{ need: string; length: string } | undefined>).detail;
       stepFocus.current = false;
-      setStep(0);
+      if (preset) {
+        setNeed(preset.need);
+        setLength(preset.length);
+      }
+      setStep(preset ? 2 : 0);
       setState("idle");
       dialog.current?.showModal();
     };
@@ -67,7 +72,7 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
   const cat = pricing.categories.find((c) => c.id === (NEEDS.find((n) => n.label === need)?.category ?? "explainer"))!;
   const pro = length === "90s";
   const unsure = need === "Not sure" || length === "Not sure";
-  const price = unsure ? `${usd(cat.starter)}–${usd(cat.pro)}` : pro ? `${usd(cat.pro)} Pro` : `From ${usd(cat.starter)}`;
+  const price = unsure ? `${usd(cat.starter)}–${usd(cat.pro)}` : pro ? `${usd(cat.pro)} · Growth` : `From ${usd(cat.starter)} · Launch`;
   const timeline = when === "ASAP" ? "3–4 weeks as standard; ask us about rush timing" : "ready in 3–4 weeks";
   const bullets = pro ? pricing.proIncludes : pricing.standardIncludes;
   const estimate = `${price} · ${timeline}`;

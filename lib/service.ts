@@ -4,6 +4,7 @@ import "server-only";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import pricing from "@/content/pricing.json";
+import site from "@/content/site.json";
 
 type Accent = { before: string; accent: string };
 type Card = { title: string; body: string; href?: string; tag?: string; cta?: string };
@@ -50,12 +51,24 @@ const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 /** Prices, plan names and revision policy for a service, all from content/pricing.json. */
 export function servicePricing(category: string) {
   const cat = pricing.categories.find((c) => c.id === category)!;
-  const plans = pricing.plans
+  const plans = (pricing.plans as { name: string; category: string; tier: string; featured?: boolean; badge?: string; who: string; headline: string; summary: string; includes: string[] }[])
     .filter((p) => p.category === category)
     .map((p) => ({ ...p, price: p.tier === "pro" ? cat.pro : cat.starter }));
   const tokens: Record<string, string> = { standard: usd(cat.starter), pro: usd(cat.pro), revisions: pricing.revisions };
   const fill = (s: string) => s.replace(/\{\{(\w+)\}\}/g, (m, k: string) => tokens[k] ?? m);
   return { plans, fill, usd };
+}
+
+/** Props for the estimate quiz: category prices, plan inclusions and the booking link. */
+export function quizPricingFor(category: string) {
+  const { plans } = servicePricing(category);
+  return {
+    categories: pricing.categories,
+    revisions: pricing.revisions,
+    standardIncludes: plans.find((p) => p.tier === "starter")?.includes ?? [],
+    proIncludes: plans.find((p) => p.tier === "pro")?.includes ?? [],
+    calendly: site.calendly,
+  };
 }
 
 const slugOf = (path: string) => path.split("/").filter(Boolean).join("/");

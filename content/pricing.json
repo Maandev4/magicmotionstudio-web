@@ -1,24 +1,5 @@
 {
   "_source": "Owner pricing, 2026-11-02. \"From\" prices in USD; the final price is fixed in the quote. Anime and 3D: no prices anywhere.",
-  "includes": {
-    "Starter": [
-      "60-second video",
-      "Script",
-      "Design",
-      "Animation",
-      "Voiceover",
-      "Music + sound design",
-      "Up to 3 revision rounds at each stage (script, storyboard, animation)",
-      "Full commercial rights"
-    ],
-    "Pro": [
-      "60–90 second video",
-      "Everything in Starter",
-      "Cutdowns",
-      "1:1 and 9:16 social sizes",
-      "Stills and GIFs"
-    ]
-  },
   "categories": [
     {
       "id": "explainer",
@@ -76,40 +57,50 @@
   "revisions": "3 revision rounds per stage (script, storyboard, animation)",
   "plans": [
     {
-      "name": "Standard",
+      "name": "Launch",
       "category": "explainer",
       "tier": "starter",
-      "summary": "One complete 60-second animated explainer video, finished and delivered.",
+      "who": "Your first explainer, for your homepage or a product launch.",
+      "headline": "One 60-second explainer",
+      "summary": "One 60-second explainer: 16:9 master in HD + 4K, script and storyboard, professional voiceover, 3 revision rounds per stage.",
       "includes": [
-        "60 seconds",
-        "Scriptwriting",
-        "Design",
-        "Animation",
-        "Voiceover",
-        "Sound design",
-        "{{revisions}}",
-        "Source files: available for an additional fee"
+        "16:9 master in HD + 4K",
+        "Script & storyboard",
+        "Professional voiceover",
+        "3 revision rounds per stage"
       ]
     },
     {
-      "name": "Pro",
+      "name": "Growth",
       "category": "explainer",
       "tier": "pro",
       "featured": true,
-      "summary": "The main video plus ad cutdowns, social versions, source files and licensed music.",
+      "badge": "Best for ads",
+      "who": "One video, rolled out across your site, ads and social.",
+      "headline": "One 90-second explainer + 4 ad-ready versions",
+      "summary": "One 90-second explainer plus 9:16 and 1:1 versions, 15s and 30s cutdowns, source files and licensed music.",
       "includes": [
-        "Everything in Standard",
-        "Up to 90 seconds",
-        "15-second and 30-second cutdowns",
+        "Everything in Launch",
         "9:16 and 1:1 versions",
-        "Source files included",
-        "Licensed music"
-      ],
-      "badge": "Best for ads"
+        "15s + 30s cutdowns",
+        "Source files + licensed music"
+      ]
     }
   ],
   "custom": {
     "from": 8000,
-    "line": "Series, 3D or longer runtimes?"
-  }
+    "line": "Series, 3D or longer runtimes?",
+    "cta": "Talk to us"
+  },
+  "includedInEvery": [
+    "Scriptwriting",
+    "Storyboard",
+    "Custom illustration",
+    "Animation",
+    "Voiceover",
+    "Sound design",
+    "Full ownership",
+    "3–4 week delivery"
+  ],
+  "promise": "Fixed price. If the scope changes, we tell you before we start, never after."
 }

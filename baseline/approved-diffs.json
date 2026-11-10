@@ -264,6 +264,26 @@
    "path": "/explainer-video-production/",
    "reason": "Owner-approved CRO edit, core keyword kept.",
    "source": "owner brief 2026-11-10"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-pricing/",
+   "match": "^h3: (Standard|Pro) explainer video plan",
+   "reason": "Owner-approved plan rename (Standard → Launch, Pro → Growth).",
+   "source": "owner brief 2026-11-10 (pricing packages)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production/",
+   "match": "^h3: (Standard|Pro) production plan",
+   "reason": "Owner-approved plan rename (Standard → Launch, Pro → Growth).",
+   "source": "owner brief 2026-11-10 (pricing packages)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-pricing/",
+   "reason": "Owner-approved plan rename; the old imported plan block (2/5 rounds, GIFs, marketing advice) replaced by plan cards from pricing.json.",
+   "source": "owner brief 2026-11-10 (pricing packages)"
   }
  ]
 }

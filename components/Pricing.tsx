@@ -5,7 +5,7 @@ import pricing from "@/content/pricing.json";
 
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 
-// Owner pricing (content/pricing.json): Starter / Pro per category, packs, subscription. Anime + 3D never priced.
+// Owner pricing (content/pricing.json): Launch / Growth per category, packs, subscription. Anime + 3D never priced.
 export function PricingTable() {
   const [cat, setCat] = useState(pricing.categories[0].id);
   const c = pricing.categories.find((x) => x.id === cat)!;
@@ -25,25 +25,25 @@ export function PricingTable() {
         ))}
       </div>
       <div className="mt-8 grid gap-5 md:grid-cols-2">
-        {(["Starter", "Pro"] as const).map((tier) => (
-          <div key={tier} className={`flex flex-col gap-5 rounded-[24px] border p-7 ${tier === "Pro" ? "border-2 border-ink glow-center" : "border-line bg-paper"}`}>
+        {(["Launch", "Growth"] as const).map((tier) => (
+          <div key={tier} className={`flex flex-col gap-5 rounded-[24px] border p-7 ${tier === "Growth" ? "border-2 border-ink glow-center" : "border-line bg-paper"}`}>
             <div className="flex items-baseline justify-between">
               <h3 className="text-2xl font-semibold">{tier}</h3>
-              {tier === "Pro" && <span className="rounded-full bg-yellow px-3 py-1 text-xs font-semibold">Most chosen</span>}
+              {tier === "Growth" && <span className="rounded-full bg-yellow px-3 py-1 text-xs font-semibold">Best for ads</span>}
             </div>
             <p>
               <span className="text-sm text-faint">from </span>
-              <span className="text-5xl font-semibold tracking-[-0.03em]">{usd(tier === "Starter" ? c.starter : c.pro)}</span>
+              <span className="text-5xl font-semibold tracking-[-0.03em]">{usd(tier === "Launch" ? c.starter : c.pro)}</span>
             </p>
             <ul className="flex flex-col gap-2 text-[15px]">
-              {pricing.includes[tier].map((i) => (
+              {pricing.plans.find((p) => p.name === tier)!.includes.map((i) => (
                 <li key={i} className="flex gap-2.5">
                   <span aria-hidden className="font-bold text-pink-ink">✓</span>
                   {i}
                 </li>
               ))}
             </ul>
-            <a href="#estimate" className={`mt-auto min-h-12 rounded-full px-6 py-3 text-center font-semibold ${tier === "Pro" ? "bg-yellow text-ink" : "bg-ink text-paper"}`}>
+            <a href="#estimate" className={`mt-auto min-h-12 rounded-full px-6 py-3 text-center font-semibold ${tier === "Growth" ? "bg-yellow text-ink" : "bg-ink text-paper"}`}>
               Get my {tier} quote
             </a>
           </div>
@@ -66,7 +66,7 @@ export function Estimator({ onPick }: { onPick?: (need: string) => void }) {
   const [cat, setCat] = useState(pricing.categories[0].id);
   const [len, setLen] = useState("60");
   const c = pricing.categories.find((x) => x.id === cat)!;
-  const tier = len === "90" ? "Pro" : len === "120" ? null : "Starter";
+  const tier = len === "90" ? "Growth" : len === "120" ? null : "Launch";
   return (
     <div id="estimate" className="rounded-[28px] border border-line bg-panel p-6 sm:p-10">
       <h2 className="text-[clamp(28px,3vw,42px)] font-semibold tracking-[-0.03em]">
@@ -101,7 +101,7 @@ export function Estimator({ onPick }: { onPick?: (need: string) => void }) {
               <span className="block text-sm text-faint">
                 {c.label} · {tier}
               </span>
-              <span className="text-4xl font-semibold">from {usd(tier === "Starter" ? c.starter : c.pro)}</span>
+              <span className="text-4xl font-semibold">from {usd(tier === "Launch" ? c.starter : c.pro)}</span>
             </>
           ) : (
             <>

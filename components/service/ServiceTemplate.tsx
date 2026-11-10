@@ -6,7 +6,7 @@ import { getDoc } from "@/lib/content";
 import { getHome } from "@/lib/home";
 import { allWork } from "@/lib/work";
 import { jsonLd, pageSchema } from "@/lib/schema";
-import { servicePricing, type ServiceData } from "@/lib/service";
+import { quizPricingFor, servicePricing, type ServiceData } from "@/lib/service";
 import site from "@/content/site.json";
 import { RevealHeading } from "@/components/RevealHeading";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
@@ -17,13 +17,13 @@ import { HeroVideo } from "@/components/service/HeroVideo";
 import { EstimateButton, EstimateQuiz } from "@/components/EstimateQuiz";
 import { VideoLightboxButton } from "@/components/service/VideoLightboxButton";
 import { FilterGrid } from "@/components/service/FilterGrid";
+import { PlanCards } from "@/components/PlanCards";
 import { WorkWall } from "@/components/service/WorkWall";
 import clients from "@/content/clients.json";
 import { ProcessSteps } from "@/components/service/ProcessSteps";
 import { ReviewCarousel } from "@/components/home/ReviewCarousel";
 import { BlogCard } from "@/components/home/BlogCard";
 import { POSTS } from "@/components/home/BlogFeature";
-import pricingData from "@/content/pricing.json";
 
 const WRAP = "mx-auto max-w-[1200px] px-4 sm:px-8";
 const SECTION = `${WRAP} py-16 lg:py-20`;
@@ -70,7 +70,7 @@ function schema(doc: Doc, d: ServiceData) {
           { "@type": "Country", name: "United States" },
           { "@type": "Country", name: "Australia" },
         ],
-        offers: plans.map((p) => ({ "@type": "Offer", name: `${p.name} plan`, description: p.summary, price: p.price, priceCurrency: "USD", url })),
+        offers: plans.map((p) => ({ "@type": "Offer", name: `${p.name} plan`, description: `${p.headline}. ${p.who}`, price: p.price, priceCurrency: "USD", url })),
       },
       ...(d.hero.video
         ? [
@@ -105,17 +105,9 @@ function schema(doc: Doc, d: ServiceData) {
 }
 
 export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData }) {
-  const { plans, fill, usd } = servicePricing(d.pricingCategory);
-  const custom = pricingData.custom;
   const home = getHome();
   const workFilters = d.work.filters;
-  const quizPricing = {
-    categories: pricingData.categories,
-    revisions: pricingData.revisions,
-    standardIncludes: d.quiz.standardIncludes.map(fill),
-    proIncludes: d.quiz.proIncludes.map(fill),
-    calendly: site.calendly,
-  };
+  const quizPricing = quizPricingFor(d.pricingCategory);
   const heroLogos = d.hero.logos.flatMap((n) => clients.clients.filter((c) => c.name === n && c.logo) as { name: string; logo: string; w: number; h: number }[]);
   const works = allWork();
   const work = (slug: string) => works.find((w) => w.slug === slug);
@@ -310,38 +302,8 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             <H2 h={d.pricing.h2} className="mt-2" />
           </div>
           <p className="prose-live mt-4 max-w-[64ch] text-lg text-muted" dangerouslySetInnerHTML={{ __html: d.pricing.intro }} />
-          <div className="mt-10 grid gap-6 md:grid-cols-2">
-            {plans.map((p) => (
-              <article key={p.name} className={`relative flex flex-col rounded-[24px] border-2 bg-white p-6 lg:p-8 ${p.featured ? "border-ink" : "border-line"}`}>
-                {"badge" in p && p.badge && <span className="absolute -top-3.5 left-6 rounded-full bg-ink px-3 py-1 text-[13px] font-semibold text-white">{p.badge}</span>}
-                <p className="font-[family-name:var(--font-display)] text-lg font-bold">{p.name}</p>
-                <h3 className="sr-only">{d.pricing.planTitles[p.name] ?? `${p.name} plan`}</h3>
-                <p className="mt-2 font-[family-name:var(--font-display)] text-[48px] font-black leading-none tracking-[-0.03em]">
-                  {usd(p.price)} <span className="text-base font-semibold tracking-normal text-muted">USD</span>
-                </p>
-                <p className="mt-3 text-[16px] text-muted">{p.summary}</p>
-                <ul className="mt-6 flex flex-col gap-2.5">
-                  {p.includes.map((x) => (
-                    <li key={x} className="flex gap-2.5 text-[15px] leading-snug">
-                      <Check />
-                      {fill(x)}
-                    </li>
-                  ))}
-                </ul>
-                <div className="mt-auto flex flex-col gap-1 pt-8 sm:flex-row sm:items-center sm:gap-5">
-                  <EstimateButton location="service-pricing" className={`inline-flex min-h-12 items-center justify-center rounded-full px-7 font-semibold ${p.featured ? "bg-[var(--color-lemon)] text-ink" : "bg-ink text-white"}`}>Get a price in 24h</EstimateButton>
-                  <a href={site.calendly} className="inline-flex min-h-11 items-center text-[15px] underline underline-offset-4">or book a call</a>
-                </div>
-              </article>
-            ))}
-          </div>
-          <p className="mt-6 text-[17px]">
-            {custom.line}{" "}
-            <a href="#book" className="font-[family-name:var(--font-display)] font-bold underline underline-offset-4">
-              Custom projects from {usd(custom.from)} <span aria-hidden>→</span>
-            </a>
-          </p>
-          <p className="mt-3 text-[15px] text-muted">
+          <PlanCards category={d.pricingCategory} titles={d.pricing.planTitles} />
+          <p className="mt-4 text-[15px] text-muted">
             Prefer to talk first?{" "}
             <a href={site.calendly} className="font-semibold text-ink underline underline-offset-4">
               Book a 30-min intro call <span aria-hidden>→</span>
