@@ -158,7 +158,28 @@
         "id": "home-services",
         "label": "Home services"
       }
-    ]
+    ],
+    "industryLinks": {
+      "label": "Explainers for:",
+      "links": [
+        {
+          "label": "SaaS",
+          "href": "/saas-explainer-video/"
+        },
+        {
+          "label": "Healthcare",
+          "href": "/healthcare-explainer-video/"
+        },
+        {
+          "label": "Fintech",
+          "href": "/fintech-explainer-video/"
+        },
+        {
+          "label": "Real estate",
+          "href": "/real-estate-explainer-video/"
+        }
+      ]
+    }
   },
   "pricing": {
     "eyebrow": "Production Pricing",
@@ -339,46 +360,56 @@
         "n": "01",
         "week": "WK 1",
         "scene": 0,
-        "title": "Strategy Call",
+        "title": "Strategy call",
+        "fullTitle": "Strategy Call",
+        "line": "We learn your product, audience and goal before writing a word.",
         "caption": "We learn your product, audience, and conversion goal before writing a single word. The strategy session is what makes the final video convert, not just look good.",
-        "image": "/work-assets/process/1-brief.webp",
-        "alt": "Bee-Bot character reference agreed at the start of the project"
+        "image": "/process/01-strategy-call.webp",
+        "alt": "Video call window, two speech bubbles and a bullseye target"
       },
       {
         "n": "02",
         "week": "WK 1",
         "scene": 0,
-        "title": "Script Writing",
+        "title": "Script",
+        "fullTitle": "Script Writing",
+        "line": "A conversion-focused script, written from scratch. You approve it.",
         "caption": "Our creative team writes a conversion-focused script from scratch. You review and approve it in writing before a single frame of animation is planned.",
-        "image": "/work-assets/process/2-script.webp",
-        "alt": "Bee-Bot script lines written under each storyboard panel"
+        "image": "/process/02-script-writing.webp",
+        "alt": "Script page with highlighted lines and a pen"
       },
       {
         "n": "03",
         "week": "WK 1–2",
         "scene": 1,
-        "title": "Storyboard & Design",
+        "title": "Storyboard & design",
+        "fullTitle": "Storyboard & Design",
+        "line": "Every scene laid out with style frames before animation starts.",
         "caption": "Every scene is laid out in a full storyboard with style frames at final resolution. You see the video before we animate it. No surprises in production.",
-        "image": "/work-assets/process/3-storyboard.webp",
-        "alt": "BitBrawl storyboard frame, scene SC017"
+        "image": "/process/03-storyboard-design.webp",
+        "alt": "Storyboard grid of six sketched frames, one coloured in"
       },
       {
         "n": "04",
         "week": "WK 2–4",
         "scene": 2,
-        "title": "Animation, Voiceover & Sound",
+        "title": "Animation & sound",
+        "fullTitle": "Animation, Voiceover & Sound",
+        "line": "Characters, voiceover, music and sound, built and mixed.",
         "caption": "Characters, scenes, and motion are built. Voiceover is recorded with professional talent. Original music and SFX are mixed to picture. Full draft delivered for review.",
-        "image": "/work-assets/process/4-animation.webp",
-        "alt": "Bitzer AG animation frame: a family in a renovated bathroom"
+        "image": "/process/04-animation-sound.webp",
+        "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
       },
       {
         "n": "05",
         "week": "WK 4",
         "scene": 3,
-        "title": "Final Delivery",
+        "title": "Delivery",
+        "fullTitle": "Final Delivery",
+        "line": "Final files in 4K via private link, full ownership on payment.",
         "caption": "Approved files are exported and delivered via private download link within 24 hours. MP4, MOV, HD + 4K. Full ownership transfers on final payment. No ongoing fees, ever.",
-        "image": "/work-assets/process/5-final.webp",
-        "alt": "LLC Booster final cut: the product dashboard"
+        "image": "/process/05-final-delivery.webp",
+        "alt": "Video file flying out of a folder, format tags and a check badge"
       }
     ]
   },
@@ -389,56 +420,6 @@
     },
     "videos": [],
     "_videosNote": "Add { youtube, title } entries to show real video testimonials; the slot stays hidden while empty."
-  },
-  "industries": {
-    "eyebrow": "Industries",
-    "h2": {
-      "before": "We have animated it",
-      "accent": "all."
-    },
-    "intro": "Over 1,000 completed projects across every major industry. We understand the compliance requirements, audience expectations, and conversion mechanics that vary by sector.",
-    "items": [
-      {
-        "title": "SaaS & Software",
-        "href": "/saas-explainer-video/",
-        "body": "Product demos, onboarding videos, and feature explainers for B2B and B2C software companies. We specialize in making complex software feel simple and compelling on first view."
-      },
-      {
-        "title": "Healthcare & Medical",
-        "href": "/healthcare-explainer-video/",
-        "body": "Medical device explainers, patient education videos, and healthcare platform demos. We work to medical accuracy standards and clear patient-facing language."
-      },
-      {
-        "title": "Fintech & Finance",
-        "href": "/fintech-explainer-video/",
-        "body": "Payment platform explainers, investment product videos, and banking app demos that communicate trust and security without sacrificing engagement. Motion graphics are the dominant format in this sector."
-      },
-      {
-        "title": "Real Estate & PropTech",
-        "href": "/real-estate-explainer-video/",
-        "body": "Property platform explainers, development launch videos, and investment opportunity animations that communicate value to buyers, renters, and investors across every deal size."
-      },
-      {
-        "title": "E-Commerce & Retail",
-        "body": "Product launch videos, brand story animations, and category explainers that drive add-to-cart conversion and reduce return rates by setting accurate expectations before purchase.",
-        "href": "#book"
-      },
-      {
-        "title": "Education & EdTech",
-        "body": "Online course promos, LMS platform demos, and curriculum explainers for education startups, universities, and corporate training programs. Animated explainers increase course enrollment rates significantly.",
-        "href": "#book"
-      },
-      {
-        "title": "Gaming & Entertainment",
-        "body": "Cinematic anime-style trailers, game mechanic explainers, and character introduction videos. Our anime animation style is purpose-built for gaming brands and entertainment audiences who demand high visual standards.",
-        "href": "#book"
-      },
-      {
-        "title": "Nonprofits & NGOs",
-        "body": "Mission explainers, fundraising campaign videos, and impact report animations for nonprofit organizations. We offer nonprofit pricing on a case-by-case basis. Contact us to discuss your project.",
-        "href": "#book"
-      }
-    ]
   },
   "faq": {
     "eyebrow": "FAQ",
@@ -516,13 +497,6 @@
       "USA & Australia"
     ]
   },
-  "relatedServices": [
-    "/2d-animation-studio/",
-    "/motion-graphics-services/",
-    "/anime-animation-studio/",
-    "/3d-animation/",
-    "/corporate-explainer-video/"
-  ],
   "inShortFacts": [
     {
       "label": "Price",

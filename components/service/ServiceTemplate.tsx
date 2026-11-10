@@ -100,7 +100,6 @@ function schema(doc: Doc, d: ServiceData) {
 export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData }) {
   const home = getHome();
   const workFilters = d.work.filters;
-  const relatedServices = (d.relatedServices ?? []).flatMap((p) => getDoc(p) ?? []);
   const quizPricing = quizPricingFor(d.pricingCategory);
   const heroLogos = d.hero.logos.flatMap((n) => clients.clients.filter((c) => c.name === n && c.logo) as { name: string; logo: string; w: number; h: number }[]);
   const works = allWork();
@@ -191,6 +190,19 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
           <p className="mt-4 max-w-[60ch] text-lg text-white/70">{d.work.intro}</p>
           <FilterGrid
             filters={workFilters}
+            afterChips={
+              <p className="mt-4 text-[14px] text-white/70">
+                {d.work.industryLinks.label}{" "}
+                {d.work.industryLinks.links.map((l, i) => (
+                  <span key={l.href}>
+                    {i > 0 && <span aria-hidden> · </span>}
+                    <Link href={l.href} className="underline-offset-4 transition-colors hover:text-[var(--color-lemon)] hover:underline">
+                      {l.label}
+                    </Link>
+                  </span>
+                ))}
+              </p>
+            }
             className="mt-8 grid gap-x-6 gap-y-10 md:grid-cols-2 lg:grid-cols-3"
             items={d.work.items.flatMap((it, i) => {
               const w = it.local ? null : work(it.work);
@@ -478,28 +490,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         cta={<EstimateButton location="service-process" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-semibold text-ink">Get my estimate <span aria-hidden className="ml-1.5">→</span></EstimateButton>}
       />
 
-      {/* 10. Industries (white); one-line descriptions, every card links */}
-      <section aria-labelledby="industries" className="bg-white">
-        <div className={SECTION}>
-          <p className={EYEBROW}>{d.industries.eyebrow}</p>
-          <div id="industries">
-            <H2 h={d.industries.h2} className="mt-2" />
-          </div>
-          <p className="mt-4 max-w-[64ch] text-lg text-muted">{d.industries.intro}</p>
-          <ul className="mt-6 flex flex-wrap gap-2.5">
-            {d.industries.items.map((x) => (
-              <li key={x.title}>
-                <Link href={x.href ?? "#book"} title={x.body} className="inline-flex min-h-11 items-center rounded-full border-2 border-line bg-white px-4 text-[15px] font-semibold transition hover:border-ink">
-                  <h3 className="!text-[15px] !font-semibold !leading-none !tracking-normal">{x.title}</h3>
-                  <span aria-hidden className="ml-1.5">→</span>
-                </Link>
-                <span className="sr-only">{x.body}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
       {/* 11. FAQ (white, left-aligned) */}
       <section aria-labelledby="faq" className="bg-white">
         <div className={`${WRAP} pb-16 lg:pb-20`}>
@@ -523,7 +513,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         </div>
       </section>
 
-      {/* 12. Related articles + sibling services (light grey) */}
+      {/* 12. Related articles (light grey) */}
       <section className="bg-panel">
         <div className={SECTION}>
           {articles.length > 0 && (
@@ -537,20 +527,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
                 ))}
               </ul>
             </div>
-          )}
-          {relatedServices.length > 0 && (
-            <nav aria-labelledby="related-services" className="pt-10">
-              <h2 id="related-services" className="font-[family-name:var(--font-display)] !text-[15px] !font-bold uppercase !tracking-[0.06em] text-muted">Related services</h2>
-              <ul className="mt-3 flex flex-wrap gap-2">
-                {relatedServices.map((r) => (
-                  <li key={r.path}>
-                    <Link href={r.path} className="inline-flex min-h-11 items-center rounded-full border-2 border-line bg-white px-4 text-[15px] font-semibold hover:border-ink">
-                      {r.h1 || r.title} <span aria-hidden className="ml-1.5">→</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </nav>
           )}
         </div>
       </section>

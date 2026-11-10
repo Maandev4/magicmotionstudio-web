@@ -215,3 +215,28 @@ live site**, including all city links; they pass internal link equity. Socials, 
 - Visible focus rings (2px accent offset 3px). Skip link. Landmarks. All icons have labels.
 - No layout shift: every media has an aspect-ratio box.
 - Dark only at launch (the brand is dark). Light-section inversions are intentional, not a theme toggle.
+
+---
+
+## 9. Service template standards (owner, 2026-11-10)
+
+The service master template (`components/service/ServiceTemplate.tsx` + one data file per page in `content/services/`) is the
+template for every **service, industry, location and anime page**. Defaults:
+
+- **Process section:** always `components/service/ProcessSteps.tsx`, data-driven (`steps`: number, week label, short title of
+  max 2 lines, one ~70-character line, illustration + alt; the original live title and copy go in `fullTitle` / `caption`, kept
+  in the HTML only). Cards share grid rows (subgrid) so image, number/week, title and description line up. Never use
+  screenshots or project stills here; use the process illustration set in `public/process/` (or new ones in the same style).
+- **No "Related services" or "Industries" sections** on service pages. Sibling services are linked from the Styles cards; industry
+  pages are linked from one compact line inside the Work section, under the filter chips ("Explainers for: SaaS · …").
+- Related **articles** (blog cards) stay.
+
+### Illustrations (blog cards, process steps, any new set)
+
+One style so every set reads as one family (generator: `scripts/illustrations.cjs`):
+
+- Flat 2D, simple geometric shapes, **ink background** `#0d0d1e`; raised panels `#17172b`.
+- Accents only from the palette: lemon `#fff259`, pink `#ff3fac`, blue `#78d8d8`, off-white `#f5f5f7`; muted `#3a3a55` / `#6a6a88`.
+- Same stroke width (8 at 1600×900) and corner radius (18) across a set.
+- **No text baked in** (abstract bars and pills stand in for words). Price tags are the only exception and need owner sign-off.
+- **16:9**, authored at 1600×900 as **SVG**, exported as a **1280×720 WebP** for the page. Every image gets descriptive alt text.

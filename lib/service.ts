@@ -1,5 +1,6 @@
 import type { HeroVideoData } from "@/components/service/HeroVideo";
 import type { WallTile } from "@/components/service/WorkWall";
+import type { ProcessStep } from "@/components/service/ProcessSteps";
 import "server-only";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -17,7 +18,7 @@ export type ServiceData = {
   inShort: string;
   inShortFacts: { label: string; value: string }[];
   featured: { work?: string; label: string; headline: string; story: string; facts: { value: string; label: string }[]; video: HeroVideoData; more: { label: string; href: string } };
-  work: { eyebrow: string; h2: Accent; intro: string; filters: { id: string; label: string }[]; items: { work: string; chip: string; industry?: string; featured?: { label: string; headline: string; story: string; fact: { value: string; label: string } }; local?: { title: string; summary: string; video: HeroVideoData } }[]; more: { label: string; href: string } };
+  work: { industryLinks: { label: string; links: { label: string; href: string }[] }; eyebrow: string; h2: Accent; intro: string; filters: { id: string; label: string }[]; items: { work: string; chip: string; industry?: string; featured?: { label: string; headline: string; story: string; fact: { value: string; label: string } }; local?: { title: string; summary: string; video: HeroVideoData } }[]; more: { label: string; href: string } };
   pricing: { eyebrow: string; h2: Accent; intro: string; points: string[]; planTitles: Record<string, string>; more: { label: string; href: string } };
   types: { eyebrow: string; h2: Accent; intro: string; items: Card[] };
   why: {
@@ -35,15 +36,13 @@ export type ServiceData = {
       does: { h3: string; items: Card[] };
     };
   };
-  process: { h2: Accent; sub: string; steps: { n: string; week: string; scene: number; title: string; caption: string; image?: string; alt?: string }[] };
+  process: { h2: Accent; sub: string; steps: (ProcessStep & { scene: number })[] };
   reviews: { h2: Accent; videos: { youtube: string; title: string }[] };
   band: { text: string; cta: string };
   compare: { eyebrow: string; h2: Accent; before: { title: string; items: string[] }; after: { title: string; items: string[] }; rows: { topic: string; typical: string; mms: string }[] };
   quiz: { standardIncludes: string[]; proIncludes: string[] };
-  industries: { eyebrow: string; h2: Accent; intro: string; items: Card[] };
   faq: { eyebrow: string; h2: Accent; introHtml: string; top: number[]; items: { q: string; a: string }[] };
   articles: string[];
-  relatedServices?: string[];
   book: { eyebrow: string; h2: Accent; sub: string; stats: string[] };
 };
 

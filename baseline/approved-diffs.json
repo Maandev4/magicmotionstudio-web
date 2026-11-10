@@ -284,6 +284,13 @@
    "path": "/explainer-video-pricing/",
    "reason": "Owner-approved plan rename; the old imported plan block (2/5 rounds, GIFs, marketing advice) replaced by plan cards from pricing.json.",
    "source": "owner brief 2026-11-10 (pricing packages)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production/",
+   "match": "^h2: We have animated it all",
+   "reason": "Owner-approved section removal; industry links kept in Work section.",
+   "source": "owner brief 2026-11-10"
   }
  ]
 }
