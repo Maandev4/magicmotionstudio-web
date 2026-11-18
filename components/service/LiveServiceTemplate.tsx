@@ -70,7 +70,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     hero: <LiveHero key="hero" h1Html={doc.h1Html} hero={hero} ok={heroOk} wall={data.wall} />,
     trust: (
       <div key="trust" data-block="added">
-        <ProofBand compact eyebrow={shared.trust.label} heading={shared.trust.heading} headingAs="p" summary={shared.trust.summary} stats={shared.trust.stats} />
+        <ProofBand compact eyebrow={shared.trust.label} heading={data.trustHeading ?? shared.trust.heading} headingAs="p" summary={shared.trust.summary} stats={shared.trust.stats} />
       </div>
     ),
     process: procOk ? (
@@ -103,6 +103,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         short={shared.pricing.short}
         moreHref={shared.pricing.more.href}
         plans={toPanelPlans(plans)}
+        title={data.pricingTitle}
       />
     ),
     faq:
@@ -138,7 +139,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       cfg.layout === "compare" && pb.head && covers(pb.source, [...textOf(pb.head), ...pb.cards.flatMap((c) => [c.label ?? "", c.h3, ...c.bodyHtml, ...c.tags]), pb.tableHtml ?? "", ...pb.links.map((l) => l.text)]) ? (
         <CompareSection key={key} b={pb} accent={cfg.accent} label={key} />
       ) : (
-        <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} />
+        <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} flushTop={cfg.flushTop} />
       );
   }
   // Work: live heading, then the shared work rows (added), then the live project cards and portfolio link.

@@ -8,7 +8,7 @@ import { parseBlock, parseFaq, parseHero, parseProcess } from "@/lib/liveSection
  * follows from the classes. A page config may override any field.
  */
 export type SectionKind = "decor" | "hero" | "faq" | "process" | "compare" | "work" | "uses" | "content" | "closing";
-type Block = { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; layout?: "compare"; accent?: string; mobileInitial?: number; carousel?: boolean };
+type Block = { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; layout?: "compare"; accent?: string; mobileInitial?: number; carousel?: boolean; flushTop?: boolean };
 export type AutoLayout = {
   kinds: SectionKind[];
   sections: { hero: number; process: number; faq: number; decor: number[] };
@@ -56,7 +56,7 @@ export function autoLayout(sections: { html: string }[]): AutoLayout {
     else if (k === "closing") blocks.cta = { section: i, tone: "ink" };
     else if (k === "uses") {
       const key = uses.length ? `uses${uses.length + 1}` : "uses";
-      blocks[key] = { section: i, tone: "white", cols: 2, carousel: true };
+      blocks[key] = { section: i, tone: "white", cols: 2, mobileInitial: 2, flushTop: true };
       uses.push(key);
     } else if (k === "content") {
       const key = content.length ? `content${content.length + 1}` : "what";

@@ -87,7 +87,7 @@ export function Raw({ html, dark, label }: { html: string; dark?: boolean; label
 }
 
 /** Generic live block: heading, optional stats/table, cards, stand-alone links. */
-export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel }: { b: Block; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean }) {
+export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop }: { b: Block; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean }) {
   const pieces = [
     ...textOf(b.head),
     ...b.cards.flatMap((c) => [c.label ?? "", c.h3, ...c.bodyHtml, ...c.tags]),
@@ -107,10 +107,10 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
   const bg = dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white";
   return (
     <section data-block="live" data-live={label} className={bg}>
-      <div className={hideHead ? `${WRAP} pb-14 lg:pb-20` : SECTION}>
+      <div className={hideHead ? `${WRAP} pb-14 lg:pb-20` : flushTop ? `${WRAP} pb-14 pt-2 lg:pb-20 lg:pt-4` : SECTION}>
         <div className={side ? "grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_420px] lg:gap-16" : ""}>
           <div>
-            {!hideHead && <SectionHead h={b.head} dark={dark} lead={side} split={!side && b.cards.length >= 3} />}
+            {!hideHead && <SectionHead h={b.head} dark={dark} lead={side} />}
             {b.ticks.length > 0 && (
               <ul className="mt-7 flex flex-col gap-3">
                 {b.ticks.map((t) => (

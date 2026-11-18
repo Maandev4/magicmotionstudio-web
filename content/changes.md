@@ -293,3 +293,14 @@ Section library in components/service/sections/ (docs/TEMPLATE.md); both templat
 | Pricing card | Explainer category: Launch $2,500 / Growth $5,000 | SaaS category from pricing.json ("SaaS / tech / app explainer"): Launch $2,500 / Growth $3,450, same plan contents. Matches the page's published-price set (lib/anchor: saas) and the pricing page's SaaS row |
 | lib/service.ts | Plans only for categories with their own plan definitions | Categories without plans (saas) use the explainer Launch/Growth plans, priced from their own row |
 | Structured data | Offer without a price | Unchanged |
+
+## /saas-explainer-video/ + shared template · 2026-11-18 · owner design fixes 9–14
+| Field | Before | After |
+|---|---|---|
+| Comparison header (shared) | Sticky header | Sticky only within the table: header bottom never passes the table's bottom edge (measured every 40px of scroll: 0px overhang) |
+| Use cases (shared) | Carousel | Desktop 2×2 grid; 390: first 2 + "Show more"; heading, H2 and intro stacked left; no double top padding after a white section |
+| Process (shared, also /explainer-video-production/) | Carousel | All steps visible: 5 columns at xl, 3/2 columns on smaller screens; 390: first 2 + "Show all 5 steps" |
+| Pricing card | Title "Explainer video cost"; bullet "3 revision rounds per stage" | SaaS title "SaaS explainer video cost" (config `pricingTitle`); bullet "Up to 3 revision rounds per stage" in pricing.json (all pages: SaaS, explainer, pricing page, estimate quiz) |
+| Trust band (SaaS) | "Every frame made to earn attention." | "Explainers for SaaS teams, from seed to Series B." ("SaaS teams" in Pacifico); stats, logos and summary unchanged; compact size on phones |
+| Reason cards (shared) | Full text | H3 24px, body 17px / 1.6, 6 lines visible, rest behind "Read more" (in the HTML) |
+| Page height 1440 / 390 | 12,351 / 17,716px | 12,696 / 18,723px (process and use cases no longer carousels) |

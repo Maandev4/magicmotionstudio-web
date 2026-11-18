@@ -51,7 +51,7 @@ export function ProofBand({
   compact = false,
 }: {
   eyebrow: string;
-  heading?: { before: string; accent: string };
+  heading?: { before: string; accent: string; after?: string };
   headingAs?: "p" | "h2";
   summary?: string;
   stats?: ProofStat[];
@@ -84,7 +84,7 @@ export function ProofBand({
         <p className="font-[family-name:var(--font-display)] text-[17px] font-bold">{eyebrow}</p>
         {/* Statement: DM Sans 900, one Pacifico accent (ink). */}
         <Heading className={`mt-6 max-w-[1000px] font-[family-name:var(--font-display)] ${compact ? "max-sm:!text-[36px] max-sm:!leading-[1.05]" : ""} !text-[clamp(48px,6.4vw,92px)] !font-black !leading-[1.02] !tracking-[-0.035em] text-ink`}>
-          {heading.before} <span className="font-serif !font-normal text-ink">{heading.accent}</span>
+          {heading.before} <span className="font-serif !font-normal text-ink">{heading.accent}</span>{heading.after}
         </Heading>
         {summary && <p className="mt-6 max-w-[64ch] text-[18px] leading-relaxed text-ink-2 lg:text-[20px]">{summary}</p>}
         {/* Stats: one row of 4 split by 2px ink rules (2×2 on phones), no boxes. */}

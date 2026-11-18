@@ -85,7 +85,7 @@ export type LiveServiceData = {
   pricingCategory: string;
   preselect: string;
   sections: { hero: number; process: number; faq: number; decor: number[] };
-  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; layout?: "compare"; accent?: string; mobileInitial?: number; carousel?: boolean }>;
+  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; layout?: "compare"; accent?: string; mobileInitial?: number; carousel?: boolean; flushTop?: boolean }>;
   order: string[];
   processImages: { image: string; alt: string }[];
   /** Hero wall stills (homepage frame rules: our work only, no close-ups, no cut-off text). */
@@ -108,6 +108,10 @@ export type LiveServiceData = {
   closing?: string;
   /** Pricing card heading, pattern "[Topic] explainer video pricing, published." (owner 2026-11-18). */
   pricingHeading?: { before: string; accent: string };
+  /** Plan card title, e.g. "SaaS explainer video cost". */
+  pricingTitle?: string;
+  /** Trust band statement, e.g. "Explainers for <SaaS teams>, from seed to Series B." */
+  trustHeading?: { before: string; accent: string; after?: string };
 };
 
 const normQ = (q: string) => q.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\b(the|a|an|their|my|our|your)\b/g, "").replace(/s\b/g, "").replace(/\s+/g, " ").trim();

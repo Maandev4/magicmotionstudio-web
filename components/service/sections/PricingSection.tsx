@@ -31,6 +31,7 @@ export function PricingSection({
   labelledBy,
   added,
   textClass = "text-ink-2",
+  title = "Explainer video cost",
 }: {
   eyebrow: string;
   heading: React.ReactNode;
@@ -43,6 +44,8 @@ export function PricingSection({
   added?: boolean;
   /** Secondary text colour token (curated page keeps text-muted). */
   textClass?: string;
+  /** Plan card title (page wording, e.g. "SaaS explainer video cost"). */
+  title?: string;
 }) {
   const links = [
     { href: site.calendly, title: "Book a 30-min intro call", body: "Talk it through with the team before you decide." },
@@ -72,7 +75,7 @@ export function PricingSection({
               ))}
             </ul>
           </div>
-          <PricingPanel title="Explainer video cost" calendly={site.calendly} plans={plans} />
+          <PricingPanel title={title} calendly={site.calendly} plans={plans} />
         </div>
       </div>
     </section>

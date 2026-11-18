@@ -1,7 +1,7 @@
 import * as cheerio from "cheerio";
 import type { Block } from "@/lib/liveSections";
 import { EstimateButton } from "@/components/EstimateQuiz";
-import { CompareToggle, MobileMore } from "./Mobile";
+import { ClampText, CompareToggle, MobileMore } from "./Mobile";
 
 /**
  * "Why choose us" layout for the live-content variant (owner brief 2026-11-18, /saas-explainer-video/).
@@ -55,7 +55,7 @@ export function CompareSection({ b, accent, label }: { b: Block; accent?: string
 
         {t && (
           <CompareToggle>
-          <table className="svc-compare mt-12 w-full border-separate border-spacing-0 text-left text-[16px]">
+          <table className="svc-compare relative mt-12 w-full border-separate border-spacing-0 text-left text-[16px]">
             <thead>
               <tr>
                 {t.head.map((h, i) => (
@@ -104,9 +104,12 @@ export function CompareSection({ b, accent, label }: { b: Block; accent?: string
                     </p>
                   )}
                   <h3 className="mt-4 font-[family-name:var(--font-display)] !text-[24px] !font-black !leading-[1.15] !tracking-[-0.02em] text-ink">{c.h3}</h3>
-                  {c.bodyHtml.map((p, i) => (
-                    <p key={i} className="prose-live mt-3 text-[17px] leading-relaxed text-ink-2 lg:text-[18px] [&_a]:font-medium [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4 hover:[&_a]:text-pink-ink" dangerouslySetInnerHTML={{ __html: p }} />
-                  ))}
+                  {/* Body 17px / 1.6, max 6 lines visible; the rest behind "Read more" (stays in the HTML). */}
+                  <ClampText lines={6} lineHeight={27.2} className="mt-3">
+                    {c.bodyHtml.map((p, i) => (
+                      <p key={i} className="prose-live text-[17px] leading-[1.6] text-ink-2 [&_a]:font-medium [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4 hover:[&_a]:text-pink-ink" dangerouslySetInnerHTML={{ __html: p }} />
+                    ))}
+                  </ClampText>
                 </div>
               ))}
             </MobileMore>

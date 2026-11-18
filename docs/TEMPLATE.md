@@ -19,11 +19,11 @@ Two content sources feed the same library:
 | Trust band | `ProofBand compact` (components/home) | Verified stats only (5.0 Google, 1,000+ videos, 3M+ views, 3–4 weeks). `compact` = smaller statement on phones. |
 | Portfolio rows | `PortfolioSection` → `WorkRows` | Explainer-page rows, industry tabs, "Explainers for:" line (self-link omitted). 3 rows desktop / 1 row mobile, rest behind "See more work" (rows stay in the HTML). Live project cards follow as a horizontal scroller on mobile. |
 | Content (text + aside) | `ContentSection` | Live heading (eyebrow, H2, intro, links), first paragraph as a 20px lead + sticky aside: stat tiles, numbered list as an ink card with lemon step numbers, or timeline. |
-| Use-case cards | `ContentSection` with `carousel` | Carousel at every width (`Scroller`: arrows on desktop, swipe on mobile), equal-height cards. Label "Use Case 01: Highest ROI" shows as number + lemon tag; 24px DM Sans 900 H3; outlined chips under a divider; split header (heading left, intro right). |
-| Process | `ProcessSteps` | Live steps in full (week, number, title, paragraph, tags) + process illustrations (added). |
+| Use-case cards | `ContentSection` (`cols: 2`, `mobileInitial: 2`, `flushTop`) | Desktop 2×2 grid; 390: first 2 + "Show more". Label "Use Case 01: Highest ROI" shows as number + lemon tag; 24px DM Sans 900 H3; outlined chips under a divider; heading, H2 and intro stacked left. No carousels on desktop. |
+| Process | `ProcessSteps` | All steps visible on desktop (5 columns at xl, 3/2 on smaller screens); 390: first 2 + "Show all steps". Live steps in full + process illustrations (added). |
 | Pricing card | `PricingSection` + `PricingPanel` | Launch/Growth from `pricing.json` (`toPanelPlans`). Heading "[Topic] explainer video pricing, published." (config `pricingHeading`); /explainer-video-production/ keeps "Every explainer video production price, published". Mobile: link cards become a compact link list. Anime and 3D: custom-quote variant (to build with Batch B). |
 | Comparison table | `CompareSection` | Real `<table>`, Magic Motion Studio column highlighted (lemon header, tint, check). Mobile: stacked cards with the MMS value; other columns behind "Compare with other options". |
-| Numbered reason cards | `CompareSection` | 3/2/1 grid, Pacifico index, 24px DM Sans 900 H3. Mobile: first 3, then "Show 3 more". Centred lemon "Get a price in 24h" (added). |
+| Numbered reason cards | `CompareSection` | 3/2/1 grid, Pacifico index, 24px DM Sans 900 H3, body 17px / 1.6 clamped to 6 lines with "Read more" (`ClampText`). Mobile: first 3, then "Show 3 more". Centred lemon "Get a price in 24h" (added). Comparison header is sticky only within the table. |
 | FAQ (two-column) | `FaqSection` + `FaqList` | Sticky intro + contact card left (xl+), rows right. One FAQ list = live accordion + schema-only questions, duplicates merged (`liveFaq`); the FAQPage schema is generated from the same list (`withOneFaq`). |
 | Related | `RelatedServices` (live) · related articles in ServiceTemplate | Same links the generic page carried. |
 | Closing + form | `ClosingSection` (full or slim) | Live CTA section and the form as one ending: heading, intro, ticks, one lemon button + live links left; live card(s) (stand-alone links inside the first card) + week timeline right (timeline behind a disclosure on mobile); homepage form below (4 chips, "Get my price", no "heard" field). **Slim** when the live closing has only a heading and intro (SaaS: repeated ticks, links, card and timeline removed by owner): centred heading + intro, then the form. |
@@ -40,7 +40,7 @@ Each live section is classified by content, in this order:
 5. **compare**: a `<table>` plus 3+ H3 cards.
 6. **work**: 3+ H3 cards with no body text and a link to /animation-portfolio/.
 7. **closing**: one of the last two sections, with heading links and a tick list or timeline.
-8. **uses**: 3+ H3 cards that all carry tag chips → carousel.
+8. **uses**: 3+ H3 cards that all carry tag chips → 2×2 grid.
 9. **content**: everything else (text + optional aside).
 
 Order: hero → trust (added) → work → content → use cases → process → pricing (added) → compare → FAQ → related → closing + form.
@@ -56,7 +56,8 @@ renders raw in template styling (`Raw`), never dropped. The strict check (live w
 | Field | Purpose |
 |---|---|
 | `variant: "live"`, `pricingCategory`, `preselect` | Template, pricing category, form chip |
-| `pricingHeading` | "[Topic] explainer video pricing, published." |
+| `pricingHeading`, `pricingTitle` | "[Topic] explainer video pricing, published." · "[Topic] explainer video cost" |
+| `trustHeading` | Trust band statement from approved copy ({before, accent, after}) |
 | `wall` | 8–12 distinct stills (`public/wall/`, `public/wall/stills/`) |
 | `workRows`, `workTabs`, `workPosters` | Portfolio rows (explainer-page items), tabs, poster overrides |
 | `edits` | Owner-approved claim fixes, exact match, applied to copy and structured data; the build fails if one stops matching |
