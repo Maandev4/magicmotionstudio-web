@@ -13,6 +13,9 @@ export type ProcessStep = {
   /** Original live title and copy: kept in the HTML for search and screen readers. */
   fullTitle?: string;
   caption?: string;
+  /** Live-content variant: the live step paragraph shown in full (replaces `line`), plus its tag chips. */
+  bodyHtml?: string;
+  tags?: string[];
 };
 
 /**
@@ -38,10 +41,21 @@ export function ProcessSteps({ heading, steps, cta }: { heading: React.ReactNode
                 {s.title}
                 {s.fullTitle && s.fullTitle !== s.title && <span className="sr-only"> ({s.fullTitle})</span>}
               </h3>
-              <p className="px-6 pb-6 pt-2 text-[17px] leading-snug text-muted">
-                {s.line}
-                {s.caption && <span className="sr-only"> {s.caption}</span>}
-              </p>
+              {s.bodyHtml ? (
+                <p className="px-6 pt-2 text-[16px] leading-snug text-muted" dangerouslySetInnerHTML={{ __html: s.bodyHtml }} />
+              ) : (
+                <p className="px-6 pb-6 pt-2 text-[17px] leading-snug text-muted">
+                  {s.line}
+                  {s.caption && <span className="sr-only"> {s.caption}</span>}
+                </p>
+              )}
+              {s.tags && s.tags.length > 0 && (
+                <ul className="flex flex-wrap gap-2 px-6 pb-6 pt-4">
+                  {s.tags.map((t) => (
+                    <li key={t} className="rounded-full bg-panel px-3 py-1 text-[13px] font-medium text-ink-2">{t}</li>
+                  ))}
+                </ul>
+              )}
             </li>
           ))}
         </Scroller>

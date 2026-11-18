@@ -76,10 +76,29 @@ export function quizPricingFor(category: string) {
 const slugOf = (path: string) => path.split("/").filter(Boolean).join("/");
 
 /** Per-page data for the service master template, or null when a page has not been moved to it yet. */
+/** Live-content variant: layout from the template, every word from the live page (content/pages). */
+export type LiveServiceData = {
+  variant: "live";
+  pricingCategory: string;
+  preselect: string;
+  sections: { hero: number; process: number; faq: number; decor: number[] };
+  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3 }>;
+  order: string[];
+  processImages: { image: string; alt: string }[];
+};
+
+export function getLiveService(path: string): LiveServiceData | null {
+  const file = join(process.cwd(), "content/services", `${slugOf(path)}.json`);
+  if (!existsSync(file)) return null;
+  const raw = JSON.parse(readFileSync(file, "utf8"));
+  return raw.variant === "live" ? (raw as LiveServiceData) : null;
+}
+
 export function getService(path: string): ServiceData | null {
   const file = join(process.cwd(), "content/services", `${slugOf(path)}.json`);
   if (!existsSync(file)) return null;
   const raw = JSON.parse(readFileSync(file, "utf8")) as ServiceData;
+  if ((raw as unknown as { variant?: string }).variant === "live") return null;
   const { fill } = servicePricing(raw.pricingCategory);
   return JSON.parse(fill(JSON.stringify(raw))) as ServiceData;
 }

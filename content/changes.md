@@ -146,3 +146,16 @@ Featured image, og:image and twitter:image changed to new illustrations in /blog
 
 ## Owner confirmation · 2026-11-18
 Testimonials, including the "James M." 34% quote and the unnamed New York SaaS testimonial, are confirmed real by the owner. Keep them; no longer pending.
+
+## /saas-explainer-video/ · 2026-11-18 · service template rollout, pilot (feat/service-template-rollout)
+| Field | Before | After |
+|---|---|---|
+| Template | Generic imported layout (ServicePage) | Service template, live-content variant (`components/service/LiveServiceTemplate.tsx`, config `content/services/saas-explainer-video.json`) |
+| Title / meta / canonical / robots / OG / H1 / H2 / H3 | – | Unchanged (rendered from the live page) |
+| Body copy, links, anchor text, image alt | – | Unchanged; strict check: all 2,534 live words present, 0 missing |
+| Structured data | – | Byte-identical to before (same `pageSchema`) |
+| Section order | hero, work, use cases, what is, why, process, FAQ, CTA | hero, work, what is, use cases, process, why, FAQ, CTA |
+| Added shared blocks (`data-block="added"`) | – | Trust band (verified stats: 5.0 Google, 1,000+ videos, 3M+ views, 3–4 weeks), pricing card (pricing.json), work wall in hero, process illustrations, "Get a price in 24h" buttons |
+| Removed (generic-layout additions, not live copy) | "Recent work" rows (Bitzer, INCO), visible breadcrumb, "100% file ownership" hero line | Gone |
+| Live decorative pattern images | In the hero | Moved to the closing CTA section, lazy-loaded (same src + alt) |
+| Claims-audit conflicts | – | Listed for owner approval; not changed |

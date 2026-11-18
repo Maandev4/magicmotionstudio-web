@@ -1,0 +1,71 @@
+{
+  "variant": "live",
+  "pricingCategory": "explainer",
+  "preselect": "SaaS demo",
+  "sections": {
+    "hero": 1,
+    "process": 6,
+    "faq": 7,
+    "decor": [
+      0,
+      9
+    ]
+  },
+  "blocks": {
+    "work": {
+      "section": 2,
+      "tone": "ink"
+    },
+    "what": {
+      "section": 4,
+      "tone": "white"
+    },
+    "uses": {
+      "section": 3,
+      "tone": "white",
+      "cols": 2
+    },
+    "why": {
+      "section": 5,
+      "tone": "white"
+    },
+    "cta": {
+      "section": 8,
+      "tone": "ink"
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "work",
+    "what",
+    "uses",
+    "process",
+    "pricing",
+    "why",
+    "faq",
+    "cta"
+  ],
+  "processImages": [
+    {
+      "image": "/process/02-script-writing.webp",
+      "alt": "Script page with highlighted lines and a pen"
+    },
+    {
+      "image": "/process/03-storyboard-design.webp",
+      "alt": "Storyboard grid of six sketched frames, one coloured in"
+    },
+    {
+      "image": "/process/04-animation-sound.webp",
+      "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+    },
+    {
+      "image": "/process/04-animation-sound.webp",
+      "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+    },
+    {
+      "image": "/process/05-final-delivery.webp",
+      "alt": "Video file flying out of a folder, format tags and a check badge"
+    }
+  ]
+}

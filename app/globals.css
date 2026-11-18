@@ -235,3 +235,17 @@ header a, header summary, a.rounded-full, button.rounded-full, .btn { font-famil
   .nav-pill, .nav-collapse { transition: none; }
   .nav-collapse > .nav-fade { transform: none !important; transition: opacity 150ms linear !important; }
 }
+
+/* Live-content service variant: raw fallback sections and live tables in template styling. */
+.svc-raw h2 { margin-top: 0; font-weight: 900; color: var(--color-ink); }
+.svc-raw h2 span { font-family: var(--font-serif); font-weight: 400; color: var(--color-pink); }
+.svc-raw p, .svc-raw span, .svc-raw div { color: inherit; }
+.svc-raw-dark { color: rgb(255 255 255 / 0.8); }
+.svc-raw-dark h2, .svc-raw-dark h3, .svc-raw-dark strong { color: #fff; }
+.svc-raw-dark h2 span { color: var(--color-lemon); }
+.svc-raw-dark a { color: var(--color-lemon) !important; }
+.svc-table table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 16px; }
+.svc-table th, .svc-table td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--color-line); color: var(--color-ink-2); }
+.svc-table th { background: var(--color-ink); color: #fff; font-family: var(--font-display); font-weight: 700; }
+.svc-table td:nth-child(2) { font-weight: 700; color: var(--color-ink); background: rgb(255 242 89 / 0.35); }
+.svc-table tr:last-child td { border-bottom: 0; }
