@@ -52,3 +52,6 @@ baseline/*.raw/
 baseline/_originals/
 shots/
 .next-prod/
+
+# Local credentials (Search Console service-account key etc.): never commit
+.secrets/

@@ -23,7 +23,8 @@
     "placeholders": "tsx scripts/check-placeholders.ts",
     "shot:window": "tsx scripts/shot-window.ts",
     "shot:bento": "tsx scripts/shot-bento.ts",
-    "shot:polish": "tsx scripts/shot-polish.ts"
+    "shot:polish": "tsx scripts/shot-polish.ts",
+    "gsc:pull": "tsx scripts/gsc-pull.ts"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
