@@ -43,7 +43,7 @@ const Check = () => (
 );
 const Dot = () => <span aria-hidden className="mr-2.5 inline-block h-[2px] w-3 shrink-0 rounded-full bg-[#9a98a3]" />;
 
-export function CompareSection({ b, accent, label }: { b: Block; accent?: string; label: string }) {
+export function CompareSection({ b, accent, label, button = true }: { b: Block; accent?: string; label: string; /** Only the last comparison/reasons block on a page carries the button. */ button?: boolean }) {
   const t = b.tableHtml ? parseTable(b.tableHtml) : null;
   return (
     <section data-block="live" data-live={label} className="bg-white">
@@ -129,11 +129,11 @@ export function CompareSection({ b, accent, label }: { b: Block; accent?: string
           </p>
         )}
 
-        <div data-block="added" className="mt-12 flex justify-center">
+        {button && <div data-block="added" className="mt-12 flex justify-center">
           <EstimateButton location="service-why" className="inline-flex min-h-14 items-center justify-center rounded-full bg-[var(--color-lemon)] px-8 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink">
             Get a price in 24h
           </EstimateButton>
-        </div>
+        </div>}
       </div>
     </section>
   );

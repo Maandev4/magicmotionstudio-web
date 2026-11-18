@@ -40,10 +40,10 @@ Each live section is classified by content, in this order:
 5. **compare**: a `<table>` plus 3+ H3 cards.
 6. **work**: 3+ H3 cards with no body text and a link to /animation-portfolio/.
 7. **closing**: one of the last two sections, with heading links and a tick list or timeline.
-8. **uses**: 3+ H3 cards that all carry tag chips → carousel (3 visible on desktop), after pricing.
+8. **uses**: 3+ H3 cards that all carry tag chips or notes ("The fix", "What it replaces") → carousel (3 visible on desktop), after pricing.
 9. **content**: everything else (text + optional aside).
 
-Order: hero → trust (added) → work → content → process → pricing (added) → use cases → compare → FAQ → related → closing + form.
+Order: hero → trust (added) → work → content → process → pricing (added) → use cases → comparison table → numbered reasons (one "Get a price in 24h" after the last) → reviews → FAQ → related → closing + form. **Same design on every page** (owner 2026-11-18): closings are slim (heading, intro, form); repeated closing links, badges, ticks and cards are removed by page-scoped edits.
 
 A page config can override any part (`sections`, `order`, `closing`, or a `blocks.<key>` field such as `accent`).
 The SaaS page needs only `blocks.why.accent = "choose"`; the automatic mapping reproduces the rest exactly.

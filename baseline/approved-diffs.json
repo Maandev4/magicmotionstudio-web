@@ -354,6 +354,13 @@
    "match": "^0\\.98 0\\.9[0-3]",
    "reason": "Approved claim fixes (14 days → 3–4 weeks incl. Day labels → Week labels, 500+ → 1,000+ videos, 'guarantee' → 'ensure'). Strict check: every remaining live word present.",
    "source": "owner brief 2026-11-18 (rollout claims patterns)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/healthcare-explainer-video/",
+   "match": "^h3: The more clinical context you share",
+   "reason": "Owner 2026-11-18: same design as SaaS, slim closing (repeated closing content removed).",
+   "source": "owner brief 2026-11-18"
   }
  ]
 }

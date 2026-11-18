@@ -35,7 +35,7 @@ export function classify(html: string, index: number, total: number, heroFound: 
   // The last live section (decor aside) with heading links is the closing call to action.
   if (index === lastContent && (b.head?.links.length ?? 0) > 0) return "closing";
   if (b.cards.length >= 3 && b.cards.every((c) => /^\d{1,2}$/.test(c.label ?? ""))) return "reasons";
-  if (b.cards.length >= 3 && b.cards.every((c) => c.tags.length > 0)) return "uses";
+  if (b.cards.length >= 3 && (b.cards.every((c) => c.tags.length > 0) || b.cards.every((c) => c.notes.length > 0))) return "uses";
   return "content";
 }
 
@@ -62,7 +62,9 @@ export function autoLayout(sections: { html: string }[]): AutoLayout {
     else if (k === "compare" || k === "reasons") {
       const key = compare.length ? `why${compare.length + 1}` : "why";
       blocks[key] = { section: i, tone: "white", layout: "compare" };
-      compare.push(key);
+      // Same order as SaaS: the comparison table first, then the numbered reasons.
+      if (k === "compare") compare.unshift(key);
+      else compare.push(key);
     } else if (k === "reviews") {
       const key = reviews.length ? `reviews${reviews.length + 1}` : "reviews";
       blocks[key] = { section: i, tone: "ink" };

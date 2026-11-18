@@ -374,3 +374,12 @@ Rule for the rest of the rollout: live hero stat rows are removed the same way.
 | /startup-explainer-video/ | "What you get · A startup explainer video that works on every channel." + 6 ticks + "View Pricing" | Removed (page-scoped edit) |
 | /healthcare-explainer-video/ | No hero list | – |
 Hero is now eyebrow, H1, lead, "Get a price in 24h" + one live text link. /explainer-video-pricing/ stays linked elsewhere on each page. Rule for the rest of the rollout.
+
+## Same design as SaaS · 2026-11-18 · owner brief (startup + healthcare)
+| Field | Before | After |
+|---|---|---|
+| Card groups with notes (startup "Every startup gets 60 seconds…" pain cards, "7 places…") | Plain grids before the process | Use-case carousel cards after pricing (same as SaaS "One video. Four channels.") |
+| Comparison + reasons (startup) | Reasons first, then the table; two "Get a price in 24h" buttons | Table first, then reason cards, one button after the last block (same as SaaS) |
+| Closing (startup, page-scoped edit) | "Get a Free Quote" / "View Pricing" + badges "3–4 week turnaround · 1,000+ videos delivered · 5.0 client rating · 50+ industries served · Full commercial rights" | Slim closing: heading, intro, form (as SaaS) |
+| Closing (healthcare, page-scoped edit) | "Tell Us What You Need" / "See Pricing" + 4 ticks + "What to include in your brief" card (H3 "The more clinical context you share, the better our first draft.", 5 ticks, "Start the Brief") + "What happens next" (3 ticks) | Slim closing (approved-diffs: H3 removed) |
+Order now on every live page: hero → trust → work → what → process → pricing → use cases → comparison → reasons → reviews → FAQ → related → closing.

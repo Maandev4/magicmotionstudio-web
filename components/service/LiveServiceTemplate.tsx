@@ -135,6 +135,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         <Raw key="faq" html={S[data.sections.faq]} label="faq" />
       ),
   };
+  const lastCompare = [...data.order].reverse().find((k) => data.blocks[k]?.layout === "compare");
   for (const [key, cfg] of Object.entries(data.blocks)) {
     if (key.startsWith("reviews")) {
       const tr = parseTestimonials(S[cfg.section]);
@@ -145,7 +146,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     const pb = parseBlock(S[cfg.section]);
     blocks[key] =
       cfg.layout === "compare" && pb.head && covers(pb.source, blockPieces(pb)) ? (
-        <CompareSection key={key} b={pb} accent={cfg.accent} label={key} />
+        <CompareSection key={key} b={pb} accent={cfg.accent} label={key} button={key === lastCompare} />
       ) : (
         <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} flushTop={cfg.flushTop} />
       );
