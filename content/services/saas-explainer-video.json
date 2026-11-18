@@ -371,5 +371,9 @@
     ]
   ],
   "workInitial": 3,
-  "closing": "cta"
+  "closing": "cta",
+  "pricingHeading": {
+    "before": "SaaS explainer video pricing,",
+    "accent": "published."
+  }
 }

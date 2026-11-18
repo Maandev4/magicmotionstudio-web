@@ -236,3 +236,21 @@ Layout only (`components/service/CompareBlock.tsx`, enabled by `blocks.why.layou
 | Work rows (both pages) | All 5 rows shown | 3 rows + "See more work" (all rows stay in the HTML); 1440 section height 1,704px (SaaS), 1,657px (explainer) |
 | FAQ (SaaS) | Two FAQPage nodes (10 + 7), duplicates on page | One FAQPage = the 13 visible questions. Merged: "How long does SaaS explainer video production take?" → "How long does it take to produce a SaaS explainer video?"; "Where should SaaS companies use explainer videos?" and "Where should I use my SaaS explainer video?" → "Where should SaaS companies use their explainer video?" (live answers kept) |
 | Refund (SaaS, page + schema) | "…we will rework it completely at no additional cost or issue a full refund. We have never had a client request a refund — but the guarantee exists…" | Removed. Answer now: "Every project includes up to 3 revision rounds per stage." |
+
+## Step 0 decisions · 2026-11-18 · owner brief
+| Page | Before | After |
+|---|---|---|
+| /saas-explainer-video/ pricing card heading (not an H2) | "Every explainer video production price, published" | "SaaS explainer video pricing, published." (pattern "[Topic] explainer video pricing, published." for every new page; /explainer-video-production/ keeps its heading) |
+| / (homepage) form | "How did you hear about us?" field | Removed (homepage only) |
+| /explainer-video-production/ hidden FAQ data (schemaLive, not rendered) | "We offer a 100% satisfaction guarantee. Every project includes two full revision rounds. If the final video does not meet the agreed brief after revisions, we will rework it or refund your investment." | "Every project includes up to 3 revision rounds per stage." |
+| /2d-animation-studio/ FAQ schema | "…and maintain a 5-star client rating with 100% satisfaction guarantee." | "…and maintain a 5-star client rating." |
+| /2d-animation-studio/ trust row | "3 to 4 week delivery guarantee" | "3 to 4 week delivery" |
+| /explainer-video-cost-usa/ comparison | Row "Satisfaction guarantee · Rare · Full refund policy" | Row removed |
+| /explainer-video-cost-australia/ comparison | Row "Satisfaction guarantee · Rare · Full refund policy" | Row removed |
+| /explainer-video-cost-australia/ CTA | "…within 24 hours. No calls required. 14-day delivery guaranteed." | "…within 24 hours. No calls required." |
+| /how-much-does-an-explainer-video-really-cost-in-2026/ red flags | "No clear satisfaction guarantee or refund policy" (followed by "None of these apply to Magic Motion Studio.") | Item removed |
+| /how-much-does-an-explainer-video-really-cost-in-2026/ comparison | Row "Satisfaction guarantee · Rare · Full refund if not satisfied" | Row removed |
+| /how-much-does-an-explainer-video-really-cost-in-2026/ ticks | "100% satisfaction guarantee." | Removed |
+| /explainer-video-production/ contrast | Pink accent on grey panels ("published", "produce.") 2.94:1 | pink-ink (AA) on those two panels |
+| Kept | /terms/ refund policy; "refund requests" retail example on /explainer-videos-for-startups-and-investors/; competitor descriptions ("no timeline guarantee", "no delivery guarantee") | Unchanged |
+Side effect: "min read" on 5 related-post cards dropped from 11 to 10 (shorter articles). seo:parity 0 failing.

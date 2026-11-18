@@ -262,7 +262,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             <div className="flex h-full flex-col">
               <p className="self-start rounded-full border-2 border-line-3 bg-white px-4 py-1.5 font-[family-name:var(--font-display)] text-[15px] font-bold">{d.pricing.eyebrow}</p>
               <div id="pricing">
-                <H2 h={d.pricing.h2} className="mt-5" />
+                <H2 h={d.pricing.h2} className="[&_.text-pink]:!text-pink-ink mt-5" />
               </div>
               <p className="mt-4 max-w-[46ch] text-[17px] leading-relaxed text-muted">{d.pricing.short}</p>
               <div className="mt-8 flex flex-col gap-4 lg:mt-auto lg:pt-10">
@@ -337,7 +337,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         <div className={SECTION}>
           <p className={EYEBROW}>{d.types.eyebrow}</p>
           <div id="types">
-            <H2 h={d.types.h2} className="mt-2" />
+            <H2 h={d.types.h2} className="[&_.text-pink]:!text-pink-ink mt-2" />
           </div>
           <p className="mt-4 max-w-[64ch] text-lg text-muted">{d.types.intro}</p>
           <Scroller label="Explainer video styles">

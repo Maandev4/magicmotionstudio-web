@@ -104,6 +104,8 @@ export type LiveServiceData = {
   workInitial?: number;
   /** Block key of the live CTA section merged with the form into the closing section. */
   closing?: string;
+  /** Pricing card heading, pattern "[Topic] explainer video pricing, published." (owner 2026-11-18). */
+  pricingHeading?: { before: string; accent: string };
 };
 
 const normQ = (q: string) => q.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\b(the|a|an|their|my|our|your)\b/g, "").replace(/s\b/g, "").replace(/\s+/g, " ").trim();

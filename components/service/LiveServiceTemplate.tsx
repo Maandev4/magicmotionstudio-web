@@ -327,7 +327,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
             <div className="flex h-full flex-col">
               <p className="self-start rounded-full border-2 border-line-3 bg-white px-4 py-1.5 font-[family-name:var(--font-display)] text-[15px] font-bold">{shared.pricing.eyebrow}</p>
               <p className={`${H2} mt-5 font-[family-name:var(--font-display)] text-[clamp(32px,3.4vw,47px)] font-black leading-[1.05] tracking-[-0.04em] [&_span]:text-pink-ink`}>
-                {shared.pricing.h2.before} <span>{shared.pricing.h2.accent}</span>
+                {(data.pricingHeading ?? shared.pricing.h2).before} <span>{(data.pricingHeading ?? shared.pricing.h2).accent}</span>
               </p>
               <p className="mt-4 max-w-[46ch] text-[17px] leading-relaxed text-ink-2">{shared.pricing.short}</p>
               <div className="mt-8 flex flex-col gap-4 lg:mt-auto lg:pt-10">
