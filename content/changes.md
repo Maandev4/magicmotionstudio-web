@@ -254,3 +254,22 @@ Layout only (`components/service/CompareBlock.tsx`, enabled by `blocks.why.layou
 | /explainer-video-production/ contrast | Pink accent on grey panels ("published", "produce.") 2.94:1 | pink-ink (AA) on those two panels |
 | Kept | /terms/ refund policy; "refund requests" retail example on /explainer-videos-for-startups-and-investors/; competitor descriptions ("no timeline guarantee", "no delivery guarantee") | Unchanged |
 Side effect: "min read" on 5 related-post cards dropped from 11 to 10 (shorter articles). seo:parity 0 failing.
+
+## Founding year + cost guide · 2026-11-18 · owner brief
+| Page | Before | After |
+|---|---|---|
+| /saas-explainer-video/ hero bullet | "B2B SaaS specialists since 2014. We understand…" | "B2B SaaS specialists for 10+ years. We understand…" |
+| /saas-explainer-video/ hero bullet | "1,000+ videos produced for US SaaS and tech companies since 2014" | "…over 10+ years" |
+| /saas-explainer-video/ comparison table | "12 years, 1,000+ SaaS videos" | "10+ years, 1,000+ SaaS videos" |
+| /saas-explainer-video/ H3 (reason 03) | "B2B SaaS specialists since 2014" | "B2B SaaS specialists for 10+ years" (approved-diffs entry) |
+| /saas-explainer-video/ closing tick | "1,000+ videos produced for B2B SaaS and tech companies since 2014." | "…over 10+ years." |
+| /how-much-does-an-explainer-video-really-cost-in-2026/ | "Source files always included." | "Source files available on request for an additional fee." |
+| Other pages | 61 files carry year/founding claims | Converted to "10+ years" as each page goes through the rollout |
+
+## Template lock · 2026-11-18 · owner brief (Step 1)
+Section library in components/service/sections/ (docs/TEMPLATE.md); both templates compose from it; live pages get their layout from the automatic section mapping (lib/serviceLayout.ts), the SaaS config now only overrides the "choose" accent.
+| Field | Before | After |
+|---|---|---|
+| Desktop (1440) | – | No visible change on either page except the founding-year text (pixel diff: nav/logo anti-aliasing, SaaS table column widths from the new "10+ years" text) |
+| Mobile rules (390, content stays in the HTML) | – | Portfolio 1 row + "See more work"; live project cards scroll horizontally; comparison shows the MMS value with "Compare with other options"; reason cards 3 + "Show 3 more"; use cases 2 + "Show more"; week timeline behind "What happens after you brief us"; pricing link cards as a compact list; smaller trust statement |
+| 390 page height | SaaS 25,425px · explainer 17,508px | SaaS 19,334px · explainer 15,504px |

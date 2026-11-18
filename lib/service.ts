@@ -6,6 +6,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import pricing from "@/content/pricing.json";
 import { parseFaq } from "@/lib/liveSections";
+import { autoLayout } from "@/lib/serviceLayout";
 import site from "@/content/site.json";
 
 type Accent = { before: string; accent: string };
@@ -83,7 +84,7 @@ export type LiveServiceData = {
   pricingCategory: string;
   preselect: string;
   sections: { hero: number; process: number; faq: number; decor: number[] };
-  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; layout?: "compare"; accent?: string }>;
+  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; layout?: "compare"; accent?: string; mobileInitial?: number }>;
   order: string[];
   processImages: { image: string; alt: string }[];
   /** Hero wall stills (homepage frame rules: our work only, no close-ups, no cut-off text). */
@@ -165,11 +166,20 @@ export function applyEdits<T extends { sections: { html: string }[]; schemaLive:
   return out;
 }
 
-export function getLiveService(path: string): LiveServiceData | null {
+/**
+ * Live-content page config, with the layout (sections, blocks, order, closing) filled in by the automatic section mapping
+ * (lib/serviceLayout.ts). Config fields override the automatic ones; `blocks` merge per key.
+ */
+export function getLiveService(path: string, sections?: { html: string }[]): LiveServiceData | null {
   const file = join(process.cwd(), "content/services", `${slugOf(path)}.json`);
   if (!existsSync(file)) return null;
   const raw = JSON.parse(readFileSync(file, "utf8"));
-  return raw.variant === "live" ? (raw as LiveServiceData) : null;
+  if (raw.variant !== "live") return null;
+  if (!sections) return raw as LiveServiceData;
+  const auto = autoLayout(sections);
+  const blocks = { ...auto.blocks };
+  for (const [k, v] of Object.entries((raw.blocks ?? {}) as Record<string, object>)) blocks[k] = { ...blocks[k], ...v } as (typeof blocks)[string];
+  return { ...raw, sections: raw.sections ?? auto.sections, order: raw.order ?? auto.order, closing: raw.closing ?? auto.closing, blocks } as LiveServiceData;
 }
 
 export function getService(path: string): ServiceData | null {

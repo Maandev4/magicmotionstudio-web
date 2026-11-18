@@ -1,6 +1,7 @@
 import * as cheerio from "cheerio";
 import type { Block } from "@/lib/liveSections";
 import { EstimateButton } from "@/components/EstimateQuiz";
+import { CompareToggle, MobileMore } from "./Mobile";
 
 /**
  * "Why choose us" layout for the live-content variant (owner brief 2026-11-18, /saas-explainer-video/).
@@ -41,7 +42,7 @@ const Check = () => (
 );
 const Dot = () => <span aria-hidden className="mr-2.5 inline-block h-[2px] w-3 shrink-0 rounded-full bg-[#9a98a3]" />;
 
-export function CompareBlock({ b, accent, label }: { b: Block; accent?: string; label: string }) {
+export function CompareSection({ b, accent, label }: { b: Block; accent?: string; label: string }) {
   const t = b.tableHtml ? parseTable(b.tableHtml) : null;
   return (
     <section data-block="live" data-live={label} className="bg-white">
@@ -53,6 +54,7 @@ export function CompareBlock({ b, accent, label }: { b: Block; accent?: string; 
         ))}
 
         {t && (
+          <CompareToggle>
           <table className="svc-compare mt-12 w-full border-separate border-spacing-0 text-left text-[16px]">
             <thead>
               <tr>
@@ -88,24 +90,27 @@ export function CompareBlock({ b, accent, label }: { b: Block; accent?: string; 
               ))}
             </tbody>
           </table>
+          </CompareToggle>
         )}
 
         {b.cards.length > 0 && (
-          <ul className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {b.cards.map((c) => (
-              <li key={c.h3} className="group flex flex-col rounded-[24px] border border-line bg-white p-8 transition duration-200 hover:-translate-y-1 hover:border-ink motion-reduce:transition-none motion-reduce:hover:translate-y-0">
-                {c.label && (
-                  <p className="-ml-3 self-start rounded-full px-3 py-1.5 font-serif text-[26px] leading-none text-pink transition-colors group-hover:bg-ink group-hover:text-[var(--color-lemon)] motion-reduce:transition-none">
-                    {c.label}
-                  </p>
-                )}
-                <h3 className="mt-4 font-[family-name:var(--font-display)] !text-[24px] !font-black !leading-[1.15] !tracking-[-0.02em] text-ink">{c.h3}</h3>
-                {c.bodyHtml.map((p, i) => (
-                  <p key={i} className="prose-live mt-3 text-[17px] leading-relaxed text-ink-2 lg:text-[18px] [&_a]:font-medium [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4 hover:[&_a]:text-pink-ink" dangerouslySetInnerHTML={{ __html: p }} />
-                ))}
-              </li>
-            ))}
-          </ul>
+          <div className="mt-14">
+            <MobileMore initial={3} more="Show 3 more" less="Show fewer" className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3" itemClassName="group flex flex-col rounded-[24px] border border-line bg-white p-8 transition duration-200 hover:-translate-y-1 hover:border-ink motion-reduce:transition-none motion-reduce:hover:translate-y-0">
+              {b.cards.map((c) => (
+                <div key={c.h3} className="contents">
+                  {c.label && (
+                    <p className="-ml-3 self-start rounded-full px-3 py-1.5 font-serif text-[26px] leading-none text-pink transition-colors group-hover:bg-ink group-hover:text-[var(--color-lemon)] motion-reduce:transition-none">
+                      {c.label}
+                    </p>
+                  )}
+                  <h3 className="mt-4 font-[family-name:var(--font-display)] !text-[24px] !font-black !leading-[1.15] !tracking-[-0.02em] text-ink">{c.h3}</h3>
+                  {c.bodyHtml.map((p, i) => (
+                    <p key={i} className="prose-live mt-3 text-[17px] leading-relaxed text-ink-2 lg:text-[18px] [&_a]:font-medium [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4 hover:[&_a]:text-pink-ink" dangerouslySetInnerHTML={{ __html: p }} />
+                  ))}
+                </div>
+              ))}
+            </MobileMore>
+          </div>
         )}
 
         {b.links.length > 0 && (

@@ -14,14 +14,14 @@ import { StickyCta } from "@/components/StickyCta";
 import { EstimateButton, EstimateQuiz } from "@/components/EstimateQuiz";
 import { VideoLightboxButton } from "@/components/service/VideoLightboxButton";
 import { Scroller } from "@/components/service/Scroller";
-import { PricingPanel } from "@/components/service/PricingPanel";
-import pricingData from "@/content/pricing.json";
 import { WorkWall } from "@/components/service/WorkWall";
 import { ProcessSteps } from "@/components/service/ProcessSteps";
-import { FaqList } from "@/components/service/FaqList";
 import { ReviewCarousel } from "@/components/home/ReviewCarousel";
 import { ProofBand } from "@/components/home/ProofBand";
-import { WorkRows, type WorkRow } from "@/components/home/WorkRows";
+import { type WorkRow } from "@/components/home/WorkRows";
+import { PortfolioSection } from "@/components/service/sections/PortfolioSection";
+import { PricingSection, toPanelPlans } from "@/components/service/sections/PricingSection";
+import { FaqSection } from "@/components/service/sections/FaqSection";
 import { BlogCard } from "@/components/home/BlogCard";
 import { POSTS } from "@/components/home/BlogFeature";
 
@@ -93,7 +93,7 @@ function schema(doc: Doc, d: ServiceData) {
 
 export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData }) {
   const home = getHome();
-  const { plans, usd } = servicePricing(d.pricingCategory);
+  const { plans } = servicePricing(d.pricingCategory);
   const workFilters = d.work.filters;
   const quizPricing = quizPricingFor(d.pricingCategory);
   const works = allWork();
@@ -169,7 +169,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
       </section>
 
       {/* 2. Trust band (homepage component, page-specific label + summary) */}
-      <ProofBand eyebrow={d.trust.label} heading={d.trust.heading} headingAs="h2" summary={d.trust.summary} stats={d.trust.stats} />
+      <ProofBand compact eyebrow={d.trust.label} heading={d.trust.heading} headingAs="h2" summary={d.trust.summary} stats={d.trust.stats} />
 
       {/* Typical studio vs Magic Motion Studio */}
       <section aria-labelledby="compare" className="bg-white">
@@ -213,12 +213,12 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         </div>
       </section>
 
-      {/* 4. Work: the homepage "Work that did a job" rows, with industry tabs */}
-      <WorkRows
-        location="service_work"
-        initial={3}
-        filters={workFilters}
+      {/* 4. Work: portfolio rows (library), industry tabs + "Explainers for:" line */}
+      <PortfolioSection
         rows={workRows}
+        filters={workFilters}
+        industryLinks={d.work.industryLinks}
+        currentPath={doc.path}
         heading={
           <>
             <p className={INK_EYEBROW}>{d.work.eyebrow}</p>
@@ -227,19 +227,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             </div>
             <p className="mx-auto mt-4 max-w-[60ch] text-lg text-white/70">{d.work.intro}</p>
           </>
-        }
-        afterTabs={
-          <p className="mt-4 text-[14px] text-white/70">
-            {d.work.industryLinks.label}{" "}
-            {d.work.industryLinks.links.map((l, i) => (
-              <span key={l.href}>
-                {i > 0 && <span aria-hidden> · </span>}
-                <Link href={l.href} className="underline-offset-4 transition-colors hover:text-[var(--color-lemon)] hover:underline">
-                  {l.label}
-                </Link>
-              </span>
-            ))}
-          </p>
         }
       />
 
@@ -255,47 +242,20 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         cta={<EstimateButton location="service-process" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-semibold text-ink">Get my estimate <span aria-hidden className="ml-1.5">→</span></EstimateButton>}
       />
 
-      {/* 5. Pricing: short copy + two link cards on the left, one switchable plan card on the right */}
-      <section aria-labelledby="pricing" className="bg-white">
-        <div className={`${WRAP} py-10 lg:py-14`}>
-          <div className="grid items-start gap-10 rounded-[32px] bg-panel p-6 sm:p-10 lg:grid-cols-2 lg:gap-12 lg:p-14">
-            <div className="flex h-full flex-col">
-              <p className="self-start rounded-full border-2 border-line-3 bg-white px-4 py-1.5 font-[family-name:var(--font-display)] text-[15px] font-bold">{d.pricing.eyebrow}</p>
-              <div id="pricing">
-                <H2 h={d.pricing.h2} className="[&_.text-pink]:!text-pink-ink mt-5" />
-              </div>
-              <p className="mt-4 max-w-[46ch] text-[17px] leading-relaxed text-muted">{d.pricing.short}</p>
-              <div className="mt-8 flex flex-col gap-4 lg:mt-auto lg:pt-10">
-                {[
-                  { href: site.calendly, title: "Book a 30-min intro call", body: "Talk it through with the team before you decide." },
-                  { href: "#book", title: `Custom projects from ${usd(pricingData.custom.from)}`, body: "Series, 3D or longer runtimes, quoted to scope." },
-                  { href: d.pricing.more.href, title: "See the full cost breakdown", body: "Every factor that moves an explainer video's price." },
-                ].map((c) => (
-                  <a key={c.title} href={c.href} className="group relative block rounded-[20px] border-2 border-line bg-white/60 p-5 pr-14 transition hover:border-ink hover:bg-white">
-                    <span className="block font-[family-name:var(--font-display)] text-[19px] font-bold text-pink-ink">{c.title}</span>
-                    <span className="mt-1 block text-[15px] text-muted">{c.body}</span>
-                    <span aria-hidden className="absolute right-5 top-5 text-[22px] text-pink-ink transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5">↗</span>
-                  </a>
-                ))}
-              </div>
-            </div>
-            <PricingPanel
-              title="Explainer video cost"
-              calendly={site.calendly}
-              plans={plans.map((p) => ({
-                name: p.name,
-                tier: p.tier,
-                badge: p.badge,
-                price: usd(p.price),
-                who: p.who,
-                srTitle: d.pricing.planTitles[p.name],
-                note: p.note,
-                includes: [p.headline, ...p.includes.filter((x) => !/^Everything in/.test(x)), ...(p.tier === "starter" ? ["Sound design"] : ["Everything in Launch"])],
-              }))}
-            />
+      {/* 5. Pricing (library): short copy + link cards left, switchable plan card right */}
+      <PricingSection
+        labelledBy="pricing"
+        eyebrow={d.pricing.eyebrow}
+        heading={
+          <div id="pricing">
+            <H2 h={d.pricing.h2} className="[&_.text-pink]:!text-pink-ink mt-5" />
           </div>
-        </div>
-      </section>
+        }
+        short={d.pricing.short}
+        moreHref={d.pricing.more.href}
+        textClass="text-muted"
+        plans={toPanelPlans(plans, d.pricing.planTitles)}
+      />
 
       {/* 9. Reviews (ink; real Google reviews, verbatim) */}
       <section aria-labelledby="reviews" className="stage">
@@ -437,23 +397,19 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         </div>
       </section>
 
-      {/* 11. FAQ (white): sticky intro left, question rows right (xl+); single column below */}
-      <section aria-labelledby="faq" className="bg-white">
-        <div className={`${WRAP} py-20 xl:grid xl:grid-cols-[42fr_58fr] xl:gap-16 xl:py-28`}>
-          <div className="xl:sticky xl:top-28 xl:self-start">
-            <p className="font-[family-name:var(--font-display)] text-[15px] font-bold uppercase tracking-[0.12em] text-ink">{d.faq.eyebrow}</p>
-            <div id="faq">
-              <H2 h={d.faq.h2} className="mt-3 !text-[40px] xl:!text-[56px]" />
-            </div>
-            <p className="prose-live mt-5 max-w-[40ch] text-[18px] text-ink-2" dangerouslySetInnerHTML={{ __html: d.faq.introHtml }} />
-            {faqCard("mt-10 hidden xl:block")}
+      {/* 11. FAQ (library): sticky intro left, question rows right (xl+); single column below */}
+      <FaqSection
+        eyebrow={d.faq.eyebrow}
+        heading={
+          <div id="faq">
+            <H2 h={d.faq.h2} className="mt-3 !text-[40px] xl:!text-[56px]" />
           </div>
-          <div className="mt-10 xl:mt-0">
-            <FaqList top={d.faq.top.map((i) => d.faq.items[i]).filter(Boolean)} rest={rest} />
-            {faqCard("mt-12 xl:hidden")}
-          </div>
-        </div>
-      </section>
+        }
+        introHtml={[d.faq.introHtml]}
+        top={d.faq.top.map((i) => d.faq.items[i]).filter(Boolean)}
+        rest={rest}
+        card={faqCard}
+      />
 
       {/* 12. Related articles (light grey) */}
       <section className="bg-panel">

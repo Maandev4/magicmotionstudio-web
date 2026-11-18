@@ -2,52 +2,11 @@
   "variant": "live",
   "pricingCategory": "explainer",
   "preselect": "SaaS demo",
-  "sections": {
-    "hero": 1,
-    "process": 6,
-    "faq": 7,
-    "decor": [
-      0,
-      9
-    ]
-  },
   "blocks": {
-    "work": {
-      "section": 2,
-      "tone": "ink"
-    },
-    "what": {
-      "section": 4,
-      "tone": "white"
-    },
-    "uses": {
-      "section": 3,
-      "tone": "white",
-      "cols": 2
-    },
     "why": {
-      "section": 5,
-      "tone": "white",
-      "layout": "compare",
       "accent": "choose"
-    },
-    "cta": {
-      "section": 8,
-      "tone": "ink"
     }
   },
-  "order": [
-    "hero",
-    "trust",
-    "work",
-    "what",
-    "uses",
-    "process",
-    "pricing",
-    "why",
-    "faq",
-    "cta"
-  ],
   "processImages": [
     {
       "image": "/process/02-script-writing.webp",
@@ -354,6 +313,31 @@
       "find": " If the final video does not meet the agreed brief after revisions, we will rework it completely at no additional cost or issue a full refund. We have never had a client request a refund — but the guarantee exists because we stand behind the quality of every video we produce.",
       "replace": "",
       "note": "Refund promise removed (owner 2026-11-18); the accurate part (up to 3 revision rounds per stage) stays"
+    },
+    {
+      "find": "<strong>B2B SaaS specialists</strong> since 2014. We understand",
+      "replace": "<strong>B2B SaaS specialists</strong> for 10+ years. We understand",
+      "note": "Founding claim: '10+ years' (owner 2026-11-18)"
+    },
+    {
+      "find": "<strong>1,000+ videos</strong> produced for US SaaS and tech companies since 2014",
+      "replace": "<strong>1,000+ videos</strong> produced for US SaaS and tech companies over 10+ years",
+      "note": "Founding claim: '10+ years' (owner 2026-11-18)"
+    },
+    {
+      "find": "<span>12 years, 1,000+ SaaS videos</span>",
+      "replace": "<span>10+ years, 1,000+ SaaS videos</span>",
+      "note": "Founding claim: '10+ years' (owner 2026-11-18)"
+    },
+    {
+      "find": "<h3>B2B SaaS specialists since 2014</h3>",
+      "replace": "<h3>B2B SaaS specialists for 10+ years</h3>",
+      "note": "Founding claim: '10+ years' (owner 2026-11-18) (H3 change, approved-diffs entry)"
+    },
+    {
+      "find": "1,000+ videos produced for B2B SaaS and tech companies since 2014.",
+      "replace": "1,000+ videos produced for B2B SaaS and tech companies over 10+ years.",
+      "note": "Founding claim: '10+ years' (owner 2026-11-18)"
     }
   ],
   "faqMerge": [
@@ -371,7 +355,6 @@
     ]
   ],
   "workInitial": 3,
-  "closing": "cta",
   "pricingHeading": {
     "before": "SaaS explainer video pricing,",
     "accent": "published."

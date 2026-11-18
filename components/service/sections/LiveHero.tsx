@@ -1,0 +1,77 @@
+import { EstimateButton } from "@/components/EstimateQuiz";
+import { WorkWall, type WallTile } from "@/components/service/WorkWall";
+import type { parseHero } from "@/lib/liveSections";
+import { WRAP, EYEBROW } from "./ui";
+
+/**
+ * Hero for live-content pages (ink): live eyebrow, H1 (pink + sky-blue Pacifico accents), lead, one lemon
+ * "Get a price in 24h" + live links (no /contact/ link in the hero), proof bullets, work wall, optional stat row.
+ * `ok = false` (parsers could not reproduce every word) renders the live hero raw under the H1.
+ */
+export function LiveHero({ h1Html, hero, ok, wall }: { h1Html: string; hero: ReturnType<typeof parseHero>; ok: boolean; wall: WallTile[] }) {
+  return (
+    <section data-block="live" data-live="hero" className="relative isolate -mt-[84px] overflow-hidden bg-ink pb-14 pt-[120px] text-white lg:pb-16">
+      <div className={`${WRAP} grid w-full items-center gap-10 lg:grid-cols-[minmax(0,52fr)_minmax(0,48fr)]`}>
+        <div className="min-w-0">
+          {ok && <p className={`${EYEBROW} text-[var(--color-lemon)]`}>{hero.eyebrow}</p>}
+          <h1
+            className="mt-3 !text-[clamp(40px,4.6vw,66px)] !leading-[1.04] text-white [&_span]:font-serif [&_span]:!font-normal [&_span:first-of-type]:text-pink [&_span:last-of-type]:text-[#60A5F5]"
+            dangerouslySetInnerHTML={{ __html: h1Html }}
+          />
+          {ok ? (
+            <>
+              <p
+                className="prose-live mt-5 max-w-[52ch] text-[19px] leading-relaxed text-white/80 [&_a]:ml-1.5 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_a]:underline-offset-4 [&_strong]:font-semibold [&_strong]:text-white"
+                dangerouslySetInnerHTML={{ __html: hero.leadHtml }}
+              />
+              <div className="mt-7 flex flex-col gap-3 min-[480px]:flex-row min-[480px]:flex-wrap min-[480px]:items-center">
+                <span data-block="added">
+                  <EstimateButton
+                    location="service-hero"
+                    className="inline-flex min-h-14 w-full items-center justify-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-7 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95 min-[480px]:w-auto"
+                  >
+                    Get a price in 24h
+                  </EstimateButton>
+                </span>
+                {/* Owner 2026-11-18: hero keeps "Get a price in 24h" + other live links as text links; "Start a Project" (/contact/) only in the closing. */}
+                {hero.ctas
+                  .filter((c) => c.href !== "/contact/")
+                  .map((c) => (
+                    <a key={c.href} href={c.href} className="inline-flex min-h-12 items-center justify-center px-2 text-[17px] font-semibold text-white underline underline-offset-4 hover:text-[var(--color-lemon)]">
+                      {c.text}
+                    </a>
+                  ))}
+              </div>
+              <ul className="mt-8 flex flex-col gap-3">
+                {hero.bullets.map((b) => (
+                  <li key={b} className="flex gap-3 text-[16px] leading-snug text-white/80 [&_a]:ml-1.5 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_strong]:text-white">
+                    <span aria-hidden className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] text-[11px] text-ink">✓</span>
+                    <span dangerouslySetInnerHTML={{ __html: b }} />
+                  </li>
+                ))}
+              </ul>
+            </>
+          ) : (
+            <div className="cs-live svc-raw svc-raw-dark mt-6" dangerouslySetInnerHTML={{ __html: hero.source }} />
+          )}
+        </div>
+        <div data-block="added" className="hidden lg:block">
+          <WorkWall tiles={wall} />
+        </div>
+      </div>
+      {ok && hero.stats.length > 0 && (
+        <div className={`${WRAP} mt-14`}>
+          {hero.statsTitle && <p className={`${EYEBROW} text-white/70`}>{hero.statsTitle}</p>}
+          <dl className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
+            {hero.stats.map((s) => (
+              <div key={s.value + s.label} className="flex flex-col-reverse rounded-[20px] bg-stage-2 p-5">
+                <dt className="mt-2 text-[14px] leading-snug text-white/75">{s.label}</dt>
+                <dd className="font-[family-name:var(--font-display)] text-[36px] font-black leading-none tracking-[-0.03em] text-white">{s.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      )}
+    </section>
+  );
+}

@@ -1,0 +1,80 @@
+import site from "@/content/site.json";
+import pricingData from "@/content/pricing.json";
+import { PricingPanel, type PanelPlan } from "@/components/service/PricingPanel";
+import { WRAP, usd } from "./ui";
+
+/** Launch/Growth plans from pricing.json → plan-card rows (headline first, "Everything in Launch" last on Growth). */
+export function toPanelPlans(plans: { name: string; tier: string; badge?: string; price: number; who: string; headline: string; includes: string[]; note?: string }[], titles: Record<string, string> = {}): PanelPlan[] {
+  return plans.map((p) => ({
+    name: p.name,
+    tier: p.tier,
+    badge: p.badge,
+    price: usd(p.price),
+    who: p.who,
+    srTitle: titles[p.name],
+    note: p.note,
+    includes: [p.headline, ...p.includes.filter((x) => !/^Everything in/.test(x)), ...(p.tier === "starter" ? ["Sound design"] : ["Everything in Launch"])],
+  }));
+}
+
+/**
+ * Pricing card (Launch/Growth from pricing.json): short copy + link cards left, one switchable plan card right.
+ * Under lg the link cards collapse to a compact link list (owner mobile rule 2026-11-18).
+ * `heading` is page wording: "[Topic] explainer video pricing, published." on new pages.
+ */
+export function PricingSection({
+  eyebrow,
+  heading,
+  short,
+  plans,
+  moreHref,
+  labelledBy,
+  added,
+  textClass = "text-ink-2",
+}: {
+  eyebrow: string;
+  heading: React.ReactNode;
+  short: string;
+  plans: PanelPlan[];
+  moreHref: string;
+  /** id of the heading when it is a real H2 (curated pages). */
+  labelledBy?: string;
+  /** Live-content pages: the whole section is a shared (added) block. */
+  added?: boolean;
+  /** Secondary text colour token (curated page keeps text-muted). */
+  textClass?: string;
+}) {
+  const links = [
+    { href: site.calendly, title: "Book a 30-min intro call", body: "Talk it through with the team before you decide." },
+    { href: "#book", title: `Custom projects from ${usd(pricingData.custom.from)}`, body: "Series, 3D or longer runtimes, quoted to scope." },
+    { href: moreHref, title: "See the full cost breakdown", body: "Every factor that moves an explainer video's price." },
+  ];
+  return (
+    <section aria-labelledby={labelledBy} aria-label={labelledBy ? undefined : "Pricing"} data-block={added ? "added" : undefined} className="bg-white">
+      <div className={`${WRAP} py-10 lg:py-14`}>
+        <div className="grid items-start gap-10 rounded-[32px] bg-panel p-6 sm:p-10 lg:grid-cols-2 lg:gap-12 lg:p-14">
+          <div className="flex h-full flex-col">
+            <p className="self-start rounded-full border-2 border-line-3 bg-white px-4 py-1.5 font-[family-name:var(--font-display)] text-[15px] font-bold">{eyebrow}</p>
+            {heading}
+            <p className={`mt-4 max-w-[46ch] text-[17px] leading-relaxed ${textClass}`}>{short}</p>
+            <ul className="mt-6 flex flex-col lg:mt-auto lg:gap-4 lg:pt-10">
+              {links.map((c) => (
+                <li key={c.title} className="max-lg:border-b max-lg:border-line-3 max-lg:last:border-b-0">
+                  <a
+                    href={c.href}
+                    className="group relative flex min-h-12 items-center justify-between gap-4 py-2 lg:block lg:rounded-[20px] lg:border-2 lg:border-line lg:bg-white/60 lg:p-5 lg:pr-14 lg:transition lg:hover:border-ink lg:hover:bg-white"
+                  >
+                    <span className="block font-[family-name:var(--font-display)] text-[17px] font-bold text-pink-ink lg:text-[19px]">{c.title}</span>
+                    <span className={`mt-1 hidden text-[15px] lg:block ${textClass}`}>{c.body}</span>
+                    <span aria-hidden className="text-[20px] text-pink-ink lg:absolute lg:right-5 lg:top-5 lg:text-[22px] lg:transition lg:group-hover:-translate-y-0.5 lg:group-hover:translate-x-0.5">↗</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <PricingPanel title="Explainer video cost" calendly={site.calendly} plans={plans} />
+        </div>
+      </div>
+    </section>
+  );
+}

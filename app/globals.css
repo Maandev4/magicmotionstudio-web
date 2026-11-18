@@ -263,3 +263,6 @@ header a, header summary, a.rounded-full, button.rounded-full, .btn { font-famil
   .svc-compare td:nth-child(2) { margin: 0 10px 8px; padding: 12px 14px; border-radius: 14px !important; font-size: 16px; }
   .svc-compare td:last-child { padding-bottom: 16px; }
 }
+@media (max-width: 767px) {
+  .svc-compare-wrap:not([data-open]) .svc-compare td:nth-child(n + 3) { display: none; }
+}

@@ -75,6 +75,7 @@ export function WorkRows({
   afterTabs,
   location = "home_work",
   initial,
+  initialMobile,
 }: {
   rows: WorkRow[];
   heading: React.ReactNode;
@@ -84,12 +85,17 @@ export function WorkRows({
   location?: string;
   /** Service pages: show this many rows (of the active tab) and put the rest behind "See more work". All rows stay in the HTML. */
   initial?: number;
+  /** Rows shown under md before "See more work" (defaults to `initial`). */
+  initialMobile?: number;
 }) {
   const [tab, setTab] = useState("all");
   const [more, setMore] = useState(false);
   const inTab = (r: WorkRow) => tab === "all" || r.tag === tab;
   const tabRows = rows.filter(inTab);
   const visible = (r: WorkRow) => inTab(r) && (!initial || more || tabRows.indexOf(r) < initial);
+  const mobileHidden = (r: WorkRow) => initialMobile !== undefined && !more && tabRows.indexOf(r) >= initialMobile;
+  const moreDesktop = initial !== undefined && tabRows.length > initial;
+  const moreMobile = (initialMobile ?? initial) !== undefined && tabRows.length > (initialMobile ?? initial)!;
   const [playing, setPlaying] = useState(-1);
   const [focus, setFocus] = useState(0);
   const [seen, setSeen] = useState<Set<number>>(() => new Set());
@@ -191,7 +197,7 @@ export function WorkRows({
               ref={(el) => {
                 refs.current[i] = el;
               }}
-              className={`grid gap-6 transition-[opacity,transform] duration-700 ease-[var(--ease-out)] focus-within:!scale-100 focus-within:!opacity-100 motion-reduce:transition-none md:grid-cols-2 lg:grid-cols-[26fr_48fr_26fr] lg:items-stretch lg:gap-8 ${
+              className={`${mobileHidden(r) ? "max-md:hidden" : ""} grid gap-6 transition-[opacity,transform] duration-700 ease-[var(--ease-out)] focus-within:!scale-100 focus-within:!opacity-100 motion-reduce:transition-none md:grid-cols-2 lg:grid-cols-[26fr_48fr_26fr] lg:items-stretch lg:gap-8 ${
                 shown ? (dim ? "scale-[0.98] opacity-35" : "scale-100 opacity-100") : "translate-y-6 opacity-0"
               }`}
             >
@@ -245,12 +251,12 @@ export function WorkRows({
             </article>
           );
         })}
-        {initial !== undefined && tabRows.length > initial && (
+        {(moreDesktop || moreMobile) && (
           <button
             type="button"
             aria-expanded={more}
             onClick={() => setMore((m) => !m)}
-            className="mx-auto inline-flex min-h-12 items-center justify-center rounded-full border-2 border-white px-8 font-[family-name:var(--font-display)] font-bold text-white transition hover:border-[#fff259] hover:bg-[#fff259] hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#fff259]"
+            className={`${moreDesktop ? "" : "md:hidden"} mx-auto inline-flex min-h-12 items-center justify-center rounded-full border-2 border-white px-8 font-[family-name:var(--font-display)] font-bold text-white transition hover:border-[#fff259] hover:bg-[#fff259] hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#fff259]`}
           >
             {more ? "Show less work" : "See more work"}
           </button>

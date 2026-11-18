@@ -47,7 +47,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
   }
   const service = getService(path);
   if (service) return <ServiceTemplate doc={doc} data={service} />;
-  const live = getLiveService(path);
+  const live = getLiveService(path, doc.sections);
   // Live-content variant: same structured data pipeline as the generic page (pageSchema), with the page's approved edits.
   if (live) {
     const edited = applyEdits(doc, live.edits);
