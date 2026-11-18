@@ -278,3 +278,11 @@ Section library in components/service/sections/ (docs/TEMPLATE.md); both templat
 | Field | Before | After |
 |---|---|---|
 | Work section | Portfolio rows + 5 live project cards (SaaS product explainer · SaaS explainer, SaaS onboarding explainer · SaaS explainer, SaaS platform walkthrough · Product demo, Software development explainer · Tech explainer, Coding platform explainer · Tech explainer) + "See the full portfolio" | Portfolio rows only (page-scoped edit; 5 H3s and the link removed; /animation-portfolio/ still linked 6× elsewhere on the page). approved-diffs: 5 heading-missing, text-overlap now 0.84–0.89 |
+
+## /saas-explainer-video/ · 2026-11-18 · owner brief (section design, carousel, closing repetition)
+| Field | Before | After |
+|---|---|---|
+| "What Is a SaaS Explainer Video" (ContentSection, template-wide) | Heading + paragraphs, formula in a bordered card | First paragraph as a 20px lead; formula as a sticky ink card with lemon step numbers and a connecting line. Same words |
+| Use-case cards (template-wide) | 2×2 grid; mobile 2 + "Show more" | Carousel at every width (arrows on desktop, swipe on mobile), equal-height cards; label split into "Use Case 01" + lemon tag; 24px DM Sans 900 H3; outlined chips under a divider; split header (heading left, intro right) |
+| Closing (page-scoped edit) | Heading, intro, "Start a Project" / "See Pricing", 4 ticks, "Launching a product or raising a round?" card with "Brief Us Today", week timeline, then the form | Heading, intro, form (removed content repeated the hero, process and pricing). approved-diffs: H3 removed, text-overlap 0.75–0.89 |
+| 390 / 1440 page height | 19,334 / 13,374px | 17,716 / 12,351px |

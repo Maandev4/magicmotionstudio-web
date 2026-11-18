@@ -1,6 +1,7 @@
 import { liveHtml } from "@/lib/render";
 import { covers, type Block, type Head } from "@/lib/liveSections";
 import { MobileMore } from "./Mobile";
+import { Scroller } from "@/components/service/Scroller";
 import { WRAP, SECTION_LG as SECTION, EYEBROW, H2_LIVE as H2 } from "./ui";
 
 /**
@@ -10,21 +11,38 @@ import { WRAP, SECTION_LG as SECTION, EYEBROW, H2_LIVE as H2 } from "./ui";
  */
 export const textOf = (h: Head | null) => (h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text)] : []);
 
-export function SectionHead({ h, dark, center, noLinks }: { h: Head; dark?: boolean; center?: boolean; noLinks?: boolean }) {
-  return (
-    <div className={center ? "mx-auto text-center" : ""}>
+export function SectionHead({ h, dark, center, noLinks, lead, split }: { h: Head; dark?: boolean; center?: boolean; noLinks?: boolean; /** First intro paragraph as a 20px lead. */ lead?: boolean; /** lg+: eyebrow + H2 left, intro right (card-grid sections). */ split?: boolean }) {
+  const intro = h.introHtml.map((p, i) => (
+    <p
+      key={i}
+      className={`prose-live ${split ? "lg:mt-0" : ""} mt-4 max-w-[66ch] leading-relaxed ${center ? "mx-auto" : ""} [&_a]:underline [&_a]:underline-offset-4 ${
+        lead && i === 0 ? `text-[19px] lg:text-[21px] ${dark ? "text-white" : "text-ink"}` : `text-[18px] ${dark ? "text-white/80" : "text-ink-2"}`
+      } ${dark ? "[&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "[&_strong]:text-ink"}`}
+      dangerouslySetInnerHTML={{ __html: p }}
+    />
+  ));
+  const top = (
+    <>
       {h.eyebrow && <p className={`${EYEBROW} ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`}>{h.eyebrow}</p>}
       <h2
         className={`${H2} mt-2 ${center ? "mx-auto" : ""} ${dark ? "text-white [&_span]:text-[var(--color-lemon)]" : "[&_span]:text-pink"}`}
         dangerouslySetInnerHTML={{ __html: h.h2Html }}
       />
-      {h.introHtml.map((p, i) => (
-        <p
-          key={i}
-          className={`prose-live mt-4 max-w-[66ch] text-[18px] leading-relaxed ${center ? "mx-auto" : ""} [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2"}`}
-          dangerouslySetInnerHTML={{ __html: p }}
-        />
-      ))}
+    </>
+  );
+  return (
+    <div className={center ? "mx-auto text-center" : ""}>
+      {split ? (
+        <div className="grid gap-x-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-end">
+          <div>{top}</div>
+          <div>{intro}</div>
+        </div>
+      ) : (
+        <>
+          {top}
+          {intro}
+        </>
+      )}
       {!noLinks && h.links.length > 0 && (
         <p className={`mt-7 flex flex-col gap-3 min-[480px]:flex-row min-[480px]:flex-wrap min-[480px]:items-center ${center ? "justify-center" : ""}`}>
           {h.links.map((l, i) => (
@@ -69,7 +87,7 @@ export function Raw({ html, dark, label }: { html: string; dark?: boolean; label
 }
 
 /** Generic live block: heading, optional stats/table, cards, stand-alone links. */
-export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller }: { b: Block; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean }) {
+export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel }: { b: Block; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean }) {
   const pieces = [
     ...textOf(b.head),
     ...b.cards.flatMap((c) => [c.label ?? "", c.h3, ...c.bodyHtml, ...c.tags]),
@@ -90,9 +108,9 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
   return (
     <section data-block="live" data-live={label} className={bg}>
       <div className={hideHead ? `${WRAP} pb-14 lg:pb-20` : SECTION}>
-        <div className={side ? "grid gap-10 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-16" : ""}>
+        <div className={side ? "grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_420px] lg:gap-16" : ""}>
           <div>
-            {!hideHead && <SectionHead h={b.head} dark={dark} />}
+            {!hideHead && <SectionHead h={b.head} dark={dark} lead={side} split={!side && b.cards.length >= 3} />}
             {b.ticks.length > 0 && (
               <ul className="mt-7 flex flex-col gap-3">
                 {b.ticks.map((t) => (
@@ -105,7 +123,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
             )}
           </div>
           {side && (
-            <div className="flex flex-col gap-6">
+            <div className="flex flex-col gap-6 lg:sticky lg:top-28">
               {b.statsTitle && <p className={`${EYEBROW} -mb-3 ${dark ? "text-white/70" : "text-ink-2"}`}>{b.statsTitle}</p>}
               <dl className={`grid grid-cols-2 gap-3 ${b.stats.length ? "" : "hidden"}`}>
                 {b.stats.map((s) => (
@@ -116,15 +134,17 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
                 ))}
               </dl>
               {b.steps && (
-                <div className={`rounded-[24px] p-6 ${dark ? "bg-stage-2" : "border-2 border-line"}`}>
-                  {b.steps.title && <p className={`${EYEBROW} ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`}>{b.steps.title}</p>}
-                  <ol className="mt-4 flex flex-col gap-4">
-                    {b.steps.items.map((x) => (
-                      <li key={x.n} className="flex gap-4">
-                        <span className="font-serif text-[26px] leading-none text-pink">{x.n}</span>
-                        <span>
-                          <span className={`block font-[family-name:var(--font-display)] text-[17px] font-bold ${dark ? "text-white" : "text-ink"}`}>{x.title}</span>
-                          <span className={`mt-1 block text-[15px] leading-snug ${dark ? "text-white/75" : "text-ink-2"}`}>{x.text}</span>
+                // Numbered list (e.g. "The SaaS Explainer Video Formula"): ink card, lemon step numbers joined by a line.
+                <div className="rounded-[28px] bg-ink p-7 text-white lg:p-8">
+                  {b.steps.title && <p className={`${EYEBROW} text-[var(--color-lemon)]`}>{b.steps.title}</p>}
+                  <ol className="mt-6 flex flex-col">
+                    {b.steps.items.map((x, i) => (
+                      <li key={x.n} className="relative flex gap-4 pb-6 last:pb-0">
+                        {i < b.steps!.items.length - 1 && <span aria-hidden className="absolute bottom-0 left-[17px] top-10 w-px bg-white/20" />}
+                        <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] font-[family-name:var(--font-display)] text-[16px] font-black text-ink">{x.n}</span>
+                        <span className="pt-1">
+                          <span className="block font-[family-name:var(--font-display)] text-[18px] font-bold leading-snug text-white">{x.title}</span>
+                          <span className="mt-1 block text-[15px] leading-snug text-white/75">{x.text}</span>
                         </span>
                       </li>
                     ))}
@@ -151,24 +171,53 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
           <div className="svc-table mt-10 overflow-x-auto rounded-[20px] border-2 border-line" dangerouslySetInnerHTML={{ __html: b.tableHtml }} />
         )}
         {b.cards.length > 0 && (() => {
-          const cardCls = `flex h-full flex-col rounded-[24px] p-6 lg:p-7 ${dark ? "bg-stage-2" : tone === "panel" ? "bg-white" : "border-2 border-line"}`;
-          const grid = `${hideHead ? "" : "mt-10"} grid gap-5 sm:grid-cols-2 ${cardsCols === 3 ? "lg:grid-cols-3" : ""}`;
+          // Light cards: hairline border, hover lift (as the reason cards). Ink cards keep the raised stage surface.
+          const cardCls = dark
+            ? "flex h-full flex-col rounded-[24px] bg-stage-2 p-6 lg:p-8"
+            : `group flex h-full flex-col rounded-[24px] border border-line p-6 transition duration-200 hover:-translate-y-1 hover:border-ink motion-reduce:transition-none motion-reduce:hover:translate-y-0 lg:p-8 ${tone === "panel" ? "bg-white" : "bg-white"}`;
+          const grid = `${hideHead ? "" : "mt-12"} grid gap-6 sm:grid-cols-2 ${cardsCols === 3 ? "lg:grid-cols-3" : ""}`;
+          // "Use Case 01: Highest ROI" → number + lemon tag (same words; the colon stays for screen readers).
+          const label = (l: string) => {
+            const m = l.match(/^(.*?\d+)\s*:\s*(.+)$/);
+            if (!m || dark) return <p className={`${EYEBROW} text-[13px] ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`}>{l}</p>;
+            return (
+              <p className="flex flex-wrap items-center gap-2.5">
+                <span className="font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.1em] text-ink-2">{m[1]}</span>
+                <span className="sr-only">: </span>
+                <span className="rounded-full bg-[var(--color-lemon)] px-3 py-1 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink">{m[2]}</span>
+              </p>
+            );
+          };
           const body = (c: (typeof b.cards)[number]) => (
             <>
-                {c.label && <p className={`${EYEBROW} text-[13px] ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`}>{c.label}</p>}
-                <h3 className={`mt-2 !text-[22px] !font-bold !leading-snug ${dark ? "text-white" : ""}`}>{c.h3}</h3>
+                {c.label && label(c.label)}
+                <h3 className={`mt-4 font-[family-name:var(--font-display)] !text-[22px] !font-black !leading-[1.2] !tracking-[-0.015em] lg:!text-[24px] ${dark ? "text-white" : "text-ink"}`}>{c.h3}</h3>
                 {c.bodyHtml.map((p, i) => (
-                  <p key={i} className={`prose-live mt-3 text-[16px] leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/75 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2"}`} dangerouslySetInnerHTML={{ __html: p }} />
+                  <p key={i} className={`prose-live mt-3 text-[16px] leading-relaxed lg:text-[17px] [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/75 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2"}`} dangerouslySetInnerHTML={{ __html: p }} />
                 ))}
                 {c.tags.length > 0 && (
-                  <ul className="mt-auto flex flex-wrap gap-2 pt-5">
-                    {c.tags.map((t) => (
-                      <li key={t} className={`rounded-full px-3 py-1 text-[13px] font-medium ${dark ? "bg-white/10 text-white" : "bg-panel text-ink-2"}`}>{t}</li>
-                    ))}
-                  </ul>
+                  <div className="mt-auto pt-6">
+                    <ul className={`flex flex-wrap gap-2 ${dark ? "" : "border-t border-line pt-5"}`}>
+                      {c.tags.map((t) => (
+                        <li key={t} className={`rounded-full px-3 py-1 text-[13px] font-medium ${dark ? "bg-white/10 text-white" : "border border-line-3 text-ink-2"}`}>{t}</li>
+                      ))}
+                    </ul>
+                  </div>
                 )}
             </>
           );
+          if (carousel)
+            return (
+              <div className={hideHead ? "" : "mt-10"}>
+                <Scroller label={b.head?.h2Html.replace(/<[^>]+>/g, "").trim() || "Cards"}>
+                  {b.cards.map((c) => (
+                    <li key={c.h3} className={`${cardCls} !h-auto w-[84vw] max-w-[460px] shrink-0 snap-start self-stretch sm:w-[440px]`}>
+                      {body(c)}
+                    </li>
+                  ))}
+                </Scroller>
+              </div>
+            );
           if (mobileInitial !== undefined)
             return (
               <MobileMore initial={mobileInitial} more="Show more" className={grid} itemClassName={cardCls} buttonClassName={dark ? "border-white/70 text-white" : ""}>

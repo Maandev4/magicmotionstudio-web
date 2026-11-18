@@ -11,6 +11,28 @@ import { WRAP, EYEBROW, H2_LIVE as H2 } from "./ui";
  */
 export function ClosingSection({ b, form, decor }: { b: Block; form: React.ReactNode; decor: string[] }) {
   const h = b.head!;
+  // Slim closing: only a heading and intro (other closing content removed as repetition): centred, then the form.
+  const slim = !b.ticks.length && !b.cards.length && !b.timeline && !h.links.length && !b.links.length;
+  if (slim)
+    return (
+      <section id="book" data-block="live" data-live="closing" aria-labelledby="closing-h" className="stage relative isolate overflow-hidden">
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0 -z-10 opacity-[0.07] [&_img]:absolute [&_img]:h-auto [&_img]:w-[420px] [&_img:first-child]:-left-28 [&_img:first-child]:-top-10 [&_img:last-child]:-bottom-24 [&_img:last-child]:-right-28"
+          dangerouslySetInnerHTML={{ __html: decor.join("") }}
+        />
+        <div className={`${WRAP} py-16 lg:py-24`}>
+          <div className="mx-auto max-w-[760px] text-center">
+            {h.eyebrow && <p className={`${EYEBROW} text-[var(--color-lemon)]`}>{h.eyebrow}</p>}
+            <h2 id="closing-h" className={`${H2} mx-auto mt-2 text-white [&_span]:text-[var(--color-lemon)]`} dangerouslySetInnerHTML={{ __html: h.h2Html }} />
+            {h.introHtml.map((p, i) => (
+              <p key={i} className="prose-live mx-auto mt-4 max-w-[60ch] text-[18px] leading-relaxed text-white/80 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_a]:underline-offset-4 [&_strong]:text-white" dangerouslySetInnerHTML={{ __html: p }} />
+            ))}
+          </div>
+          <div className="mt-12 rounded-[32px] bg-white p-5 text-ink sm:p-10">{form}</div>
+        </div>
+      </section>
+    );
   return (
     <section id="book" data-block="live" data-live="closing" aria-labelledby="closing-h" className="stage relative isolate overflow-hidden">
       <div

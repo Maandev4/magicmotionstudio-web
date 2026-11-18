@@ -138,7 +138,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       cfg.layout === "compare" && pb.head && covers(pb.source, [...textOf(pb.head), ...pb.cards.flatMap((c) => [c.label ?? "", c.h3, ...c.bodyHtml, ...c.tags]), pb.tableHtml ?? "", ...pb.links.map((l) => l.text)]) ? (
         <CompareSection key={key} b={pb} accent={cfg.accent} label={key} />
       ) : (
-        <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} />
+        <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} />
       );
   }
   // Work: live heading, then the shared work rows (added), then the live project cards and portfolio link.
