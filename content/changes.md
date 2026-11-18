@@ -314,3 +314,26 @@ Section library in components/service/sections/ (docs/TEMPLATE.md); both templat
 | Field | Before | After |
 |---|---|---|
 | Use cases (template default, all live pages) | 2×2 grid before the process | Carousel showing 3 cards on desktop (arrows), 1 on mobile (swipe); placed after the pricing card. Order now: hero, trust, work, content, process, pricing, use cases, comparison, FAQ, closing |
+
+## /startup-explainer-video/ · 2026-11-18 · rollout batch A, page 1 (template rebuild + approved claim patterns)
+Template: live-content variant (auto layout). Page config `content/services/startup-explainer-video.json`. Title, meta, canonical, OG, H1 unchanged. Structured data from the same pipeline; FAQ = one FAQPage matching the 10 visible questions.
+| Claim fix (approved pattern) | Before | After |
+|---|---|---|
+| Hero lead | "…all in 14 business days." | "…all in 3 to 4 weeks." |
+| Hero stat | "14-day · Turnaround" | "3–4 weeks · Turnaround" |
+| Hero list | "Social cuts: 1:1 square and 9:16 vertical" | "…on the Growth plan" |
+| Problem card 1 | "EverString saw a 27% increase in signups after adding a homepage explainer to their site." | Held (removed: unsourced third-party result) |
+| Use case 01 | "EverString saw a 27% lift in signups from adding an explainer video to their homepage, replacing a static headline and product screenshot." | Held (removed) |
+| Reason 06 | "Our 14-business-day production timeline…" | "Our 3 to 4 week production timeline…" |
+| Use case 07 | "Source files are delivered with every enterprise package for future updates." | "Source files are available on request for an additional fee, for future updates." |
+| Process step 05 | "…delivered in all formats within 3 to 4 weeks from kickoff." | "…delivered within 3 to 4 weeks from kickoff." |
+| Comparison table | "Production timeline: 14 business days"; "Yes — square and vertical cuts included" | "3 to 4 weeks"; "Yes — square and vertical cuts on the Growth plan" |
+| FAQ timeline | "…14 business days… (Days 1 to 2)… (Days 13 to 14)." | "…3 to 4 weeks… This covers the discovery call, script and voiceover, style frames and storyboard, full animation, revision rounds, and final delivery." |
+| FAQ formats | "Every package includes: MP4…, MOV…, 1:1…, 9:16…, and a subtitle SRT file." | "Every package includes: MP4…, MOV… and a subtitle SRT file. The Growth plan adds a 1:1… and a 9:16…" |
+| FAQ formats | "Enterprise packages also include full source files transferred to your team." | "Source files are available on request for an additional fee." |
+| Closing H2 | "Your startup explainer video in 14 days." | "…in 3 to 4 weeks." (approved-diffs entry) |
+| Closing intro | "Brief us today and your startup explainer video is in production by Monday. We handle…" | "Brief us today. We handle…" |
+| Closing badge | "14-day turnaround" | "3–4 week turnaround" |
+| Schema (WebPage description; FAQ answers, not visible) | "…14 days."; "The Pro package at $5,000 includes… source files."; "…14 business days…"; "…1:1… 9:16… Pro packages include full source files." | "…3 to 4 weeks."; "The Growth plan at $5,000 includes… and social media cuts; source files are available on request for an additional fee."; "3 to 4 weeks"; Growth formats + source files on request |
+Template additions (shared, reused by every page): testimonials carousel, "Quick Answer" callouts, card numbers + "What it replaces" notes, stat sources, closing badges, hero "What you get" list, numbered reasons without a table, table-only comparisons, process without week labels, portfolio rows with the approved shared heading when a page has no live work section, explicit related services. Wall: 10 business stills; desktop wall slightly shorter at 1024–1279 so no frame repeats.
+approved-diffs: H2 "…in 14 days" → "…in 3 to 4 weeks"; text-overlap 0.90–0.93 (claim fixes).

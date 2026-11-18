@@ -1,13 +1,13 @@
 import "server-only";
 import * as cheerio from "cheerio";
-import { parseBlock, parseFaq, parseHero, parseProcess } from "@/lib/liveSections";
+import { parseBlock, parseFaq, parseHero, parseProcess, parseTestimonials } from "@/lib/liveSections";
 
 /**
  * Automatic section mapping for live-content service pages (docs/TEMPLATE.md §Mapping).
  * Each live section is classified by content type; the page layout (which library section renders it, in which order)
  * follows from the classes. A page config may override any field.
  */
-export type SectionKind = "decor" | "hero" | "faq" | "process" | "compare" | "work" | "uses" | "content" | "closing";
+export type SectionKind = "decor" | "hero" | "faq" | "reviews" | "process" | "compare" | "reasons" | "work" | "uses" | "content" | "closing";
 type Block = { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; layout?: "compare"; accent?: string; mobileInitial?: number; carousel?: boolean; flushTop?: boolean };
 export type AutoLayout = {
   kinds: SectionKind[];
@@ -19,20 +19,22 @@ export type AutoLayout = {
 
 const text = (html: string) => cheerio.load(html.replace(/<[^>]+>/g, " "), null, false).root().text().replace(/\s+/g, " ").trim();
 
-export function classify(html: string, index: number, total: number, heroFound: boolean): SectionKind {
+export function classify(html: string, index: number, total: number, heroFound: boolean, lastContent = total - 1): SectionKind {
   const $ = cheerio.load(html, null, false);
   const words = text(html).split(" ").filter(Boolean).length;
   if (words < 3) return "decor";
   const hasH2 = $("h2").length > 0;
   if (!hasH2 && !heroFound) return "hero";
   if (parseFaq(html).items.length >= 3) return "faq";
+  if (parseTestimonials(html).items.length >= 2) return "reviews";
   if (parseProcess(html).steps.length >= 3) return "process";
   const b = parseBlock(html);
-  if (b.tableHtml && b.cards.length >= 3) return "compare";
+  if (b.tableHtml) return "compare";
   // Project cards: titles + chips only, linking to the portfolio.
   if (b.cards.length >= 3 && b.cards.every((c) => c.bodyHtml.length === 0) && $('a[href="/animation-portfolio/"]').length) return "work";
-  // The last live section with links, ticks or a timeline is the closing call to action.
-  if (index >= total - 2 && (b.ticks.length || b.timeline) && (b.head?.links.length ?? 0) > 0) return "closing";
+  // The last live section (decor aside) with heading links is the closing call to action.
+  if (index === lastContent && (b.head?.links.length ?? 0) > 0) return "closing";
+  if (b.cards.length >= 3 && b.cards.every((c) => /^\d{1,2}$/.test(c.label ?? ""))) return "reasons";
   if (b.cards.length >= 3 && b.cards.every((c) => c.tags.length > 0)) return "uses";
   return "content";
 }
@@ -41,8 +43,11 @@ export function classify(html: string, index: number, total: number, heroFound: 
 export function autoLayout(sections: { html: string }[]): AutoLayout {
   const kinds: SectionKind[] = [];
   let heroFound = false;
+  const words = (h: string) => text(h).split(" ").filter(Boolean).length;
+  let lastContent = sections.length - 1;
+  while (lastContent > 0 && words(sections[lastContent].html) < 3) lastContent--;
   sections.forEach((s, i) => {
-    const k = classify(s.html, i, sections.length, heroFound);
+    const k = classify(s.html, i, sections.length, heroFound, lastContent);
     if (k === "hero") heroFound = !!parseHero(s.html).leadHtml || true;
     kinds.push(k);
   });
@@ -50,9 +55,19 @@ export function autoLayout(sections: { html: string }[]): AutoLayout {
   const blocks: Record<string, Block> = {};
   const content: string[] = [];
   const uses: string[] = [];
+  const compare: string[] = [];
+  const reviews: string[] = [];
   kinds.forEach((k, i) => {
     if (k === "work") blocks.work = { section: i, tone: "ink" };
-    else if (k === "compare") blocks.why = { section: i, tone: "white", layout: "compare" };
+    else if (k === "compare" || k === "reasons") {
+      const key = compare.length ? `why${compare.length + 1}` : "why";
+      blocks[key] = { section: i, tone: "white", layout: "compare" };
+      compare.push(key);
+    } else if (k === "reviews") {
+      const key = reviews.length ? `reviews${reviews.length + 1}` : "reviews";
+      blocks[key] = { section: i, tone: "ink" };
+      reviews.push(key);
+    }
     else if (k === "closing") blocks.cta = { section: i, tone: "ink" };
     else if (k === "uses") {
       const key = uses.length ? `uses${uses.length + 1}` : "uses";
@@ -67,13 +82,14 @@ export function autoLayout(sections: { html: string }[]): AutoLayout {
   const order = [
     "hero",
     "trust",
-    ...(blocks.work ? ["work"] : []),
+    "work",
     ...content,
     ...(idx("process") >= 0 ? ["process"] : []),
     "pricing",
     // Use cases follow pricing (owner 2026-11-18).
     ...uses,
-    ...(blocks.why ? ["why"] : []),
+    ...compare,
+    ...reviews,
     ...(idx("faq") >= 0 ? ["faq"] : []),
     ...(blocks.cta ? ["cta"] : []),
   ];

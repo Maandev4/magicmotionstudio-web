@@ -105,7 +105,7 @@ export function CompareToggle({ children, label = "Compare with other options" }
  * Clamp long text to `lines` (at the given line height in px) with "Read more". The full text stays in the HTML;
  * the button only appears when the text actually overflows.
  */
-export function ClampText({ children, lines = 6, lineHeight = 27.2, className = "" }: { children: React.ReactNode; lines?: number; lineHeight?: number; className?: string }) {
+export function ClampText({ children, lines = 6, lineHeight = 27.2, className = "", dark = false }: { children: React.ReactNode; lines?: number; lineHeight?: number; className?: string; dark?: boolean }) {
   const [open, setOpen] = useState(false);
   const [over, setOver] = useState(false);
   const id = useId();
@@ -131,7 +131,7 @@ export function ClampText({ children, lines = 6, lineHeight = 27.2, className = 
           aria-expanded={open}
           aria-controls={id}
           onClick={() => setOpen((v) => !v)}
-          className="mt-2 inline-flex min-h-11 items-center font-[family-name:var(--font-display)] text-[15px] font-bold text-ink underline underline-offset-4 hover:text-pink-ink"
+          className={`mt-2 inline-flex min-h-11 items-center font-[family-name:var(--font-display)] text-[15px] font-bold underline underline-offset-4 ${dark ? "text-[var(--color-lemon)]" : "text-ink hover:text-pink-ink"}`}
         >
           {open ? "Show less" : "Read more"}
         </button>

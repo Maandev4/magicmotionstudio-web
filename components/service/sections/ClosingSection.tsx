@@ -12,7 +12,7 @@ import { WRAP, EYEBROW, H2_LIVE as H2 } from "./ui";
 export function ClosingSection({ b, form, decor }: { b: Block; form: React.ReactNode; decor: string[] }) {
   const h = b.head!;
   // Slim closing: only a heading and intro (other closing content removed as repetition): centred, then the form.
-  const slim = !b.ticks.length && !b.cards.length && !b.timeline && !h.links.length && !b.links.length;
+  const slim = !b.ticks.length && !b.badges.length && !b.cards.length && !b.timeline && !h.links.length && !b.links.length;
   if (slim)
     return (
       <section id="book" data-block="live" data-live="closing" aria-labelledby="closing-h" className="stage relative isolate overflow-hidden">
@@ -55,6 +55,13 @@ export function ClosingSection({ b, form, decor }: { b: Block; form: React.React
                     <span aria-hidden className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] text-[11px] text-ink">✓</span>
                     <span dangerouslySetInnerHTML={{ __html: t }} />
                   </li>
+                ))}
+              </ul>
+            )}
+            {b.badges.length > 0 && (
+              <ul className="mt-7 flex flex-wrap gap-2">
+                {b.badges.map((x) => (
+                  <li key={x} className="rounded-full bg-white/10 px-4 py-2 font-[family-name:var(--font-display)] text-[14px] font-bold text-white">{x}</li>
                 ))}
               </ul>
             )}

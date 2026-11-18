@@ -1,5 +1,5 @@
 import type { Doc } from "@/lib/content";
-import { covers, parseBlock, parseHero, parseProcess } from "@/lib/liveSections";
+import { blockPieces, covers, parseBlock, parseHero, parseProcess, parseTestimonials } from "@/lib/liveSections";
 import { liveFaq, servicePricing, type LiveServiceData, type ServiceData } from "@/lib/service";
 import site from "@/content/site.json";
 import { EstimateButton, EstimateQuiz } from "@/components/EstimateQuiz";
@@ -12,6 +12,8 @@ import { CompareSection } from "@/components/service/sections/CompareSection";
 import { LiveHero } from "@/components/service/sections/LiveHero";
 import { ClosingSection } from "@/components/service/sections/ClosingSection";
 import { RelatedServices } from "@/components/service/sections/RelatedSection";
+import { TestimonialsSection } from "@/components/service/sections/TestimonialsSection";
+import { getDoc } from "@/lib/content";
 import { PricingSection, toPanelPlans } from "@/components/service/sections/PricingSection";
 import { FaqSection } from "@/components/service/sections/FaqSection";
 import { PortfolioSection } from "@/components/service/sections/PortfolioSection";
@@ -32,7 +34,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   const S = doc.sections.map((s) => s.html);
   const { plans } = servicePricing(data.pricingCategory);
   const hero = parseHero(S[data.sections.hero]);
-  const heroOk = covers(hero.source, [hero.eyebrow, hero.leadHtml, ...hero.ctas.map((c) => c.text), ...hero.bullets, hero.statsTitle ?? "", ...hero.stats.flatMap((s) => [s.value, s.label])]);
+  const heroOk = covers(hero.source, [hero.eyebrow, hero.leadHtml, ...hero.ctas.map((c) => c.text), ...hero.bullets, ...hero.items, hero.itemsTitle ?? "", hero.itemsSub ?? "", ...hero.links.map((l) => l.text), hero.statsTitle ?? "", ...hero.stats.flatMap((s) => [s.value, s.label])]);
   const proc = parseProcess(S[data.sections.process]);
   const procOk = proc.head && covers(proc.source, [...textOf(proc.head), ...proc.steps.flatMap((s) => [s.week, s.n, s.title, s.bodyHtml, ...s.tags])]);
   // One FAQ list (live accordion + schema-only questions, duplicates merged); the FAQPage schema is built from the same list.
@@ -65,7 +67,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   // Live decorative pattern images (kept for parity: same src + alt), lazy and faint in the closing ink section so they never become the LCP.
   const decor = data.sections.decor.flatMap((i) => [...S[i].matchAll(/<img[^>]*>/g)].map((m) => m[0].replace(/\sloading="[^"]*"/, "").replace("<img", '<img loading="lazy" decoding="async"')));
 
-  const related = relatedDocs(doc, 4).slice(0, 4);
+  const related = data.related ? data.related.flatMap((p) => getDoc(p) ?? []) : relatedDocs(doc, 4).slice(0, 4);
   const blocks: Record<string, React.ReactNode> = {
     hero: <LiveHero key="hero" h1Html={doc.h1Html} hero={hero} ok={heroOk} wall={data.wall} />,
     trust: (
@@ -134,9 +136,15 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       ),
   };
   for (const [key, cfg] of Object.entries(data.blocks)) {
+    if (key.startsWith("reviews")) {
+      const tr = parseTestimonials(S[cfg.section]);
+      const ok = tr.head && covers(tr.source, [...textOf(tr.head), ...tr.items.flatMap((r) => [r.name, r.role ?? "", ...r.meta, r.quoteHtml]), ...Array((tr.source.match(/>\s*Read more\s*</g) ?? []).length).fill("Read more")]);
+      blocks[key] = ok ? <TestimonialsSection key={key} head={tr.head!} items={tr.items} label={key} /> : <Raw key={key} html={S[cfg.section]} dark label={key} />;
+      continue;
+    }
     const pb = parseBlock(S[cfg.section]);
     blocks[key] =
-      cfg.layout === "compare" && pb.head && covers(pb.source, [...textOf(pb.head), ...pb.cards.flatMap((c) => [c.label ?? "", c.h3, ...c.bodyHtml, ...c.tags]), pb.tableHtml ?? "", ...pb.links.map((l) => l.text)]) ? (
+      cfg.layout === "compare" && pb.head && covers(pb.source, blockPieces(pb)) ? (
         <CompareSection key={key} b={pb} accent={cfg.accent} label={key} />
       ) : (
         <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} flushTop={cfg.flushTop} />
@@ -144,7 +152,16 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   }
   // Work: live heading, then the shared work rows (added), then the live project cards and portfolio link.
   const wb = data.blocks.work && parseBlock(S[data.blocks.work.section]);
-  if (wb?.head && rows.length)
+  if (rows.length) {
+    const sharedHead = (
+      <div data-block="added">
+        <p className={`font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]`}>{shared.work.eyebrow}</p>
+        <h2 className="mt-2 text-white">
+          {shared.work.h2.before} <span className="font-serif !font-normal text-[var(--color-lemon)]">{shared.work.h2.accent}</span>
+        </h2>
+        <p className="mx-auto mt-4 max-w-[60ch] text-lg text-white/70">{shared.work.intro}</p>
+      </div>
+    );
     blocks.work = (
       <div key="work" data-block="added">
         <PortfolioSection
@@ -152,25 +169,17 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
           filters={data.workTabs ? shared.work.filters : undefined}
           industryLinks={data.workTabs ? shared.work.industryLinks : undefined}
           currentPath={doc.path}
-          heading={<div data-block="live" data-live="work-head"><SectionHead h={wb.head} dark center /></div>}
-          after={wb.cards.length || wb.links.length ? <LiveBlock b={wb} tone="ink" label="work" hideHead scroller /> : undefined}
+          heading={wb?.head ? <div data-block="live" data-live="work-head"><SectionHead h={wb.head} dark center /></div> : sharedHead}
+          after={wb && (wb.cards.length || wb.links.length) ? <LiveBlock b={wb} tone="ink" label="work" hideHead scroller /> : undefined}
         />
       </div>
     );
+  }
   // Closing: the live CTA section merged with the form into one ending (owner 2026-11-18). Falls back to the
   // generic block + separate form if the live section cannot be reproduced word for word.
   const closingKey = data.closing;
   const cb = closingKey ? parseBlock(S[data.blocks[closingKey].section]) : null;
-  const closingOk =
-    !!cb?.head &&
-    covers(cb.source, [
-      ...textOf(cb.head),
-      ...cb.cards.flatMap((c) => [c.label ?? "", c.h3, ...c.bodyHtml, ...c.tags]),
-      ...cb.links.map((l) => l.text),
-      ...cb.ticks,
-      cb.timeline?.title ?? "",
-      ...(cb.timeline?.items ?? []).flatMap((x) => [x.when, x.text]),
-    ]);
+  const closingOk = !!cb?.head && covers(cb.source, blockPieces(cb));
   const form = (
     <QuotePanel
       calendly={site.calendly}

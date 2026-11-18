@@ -67,7 +67,7 @@ export function WorkWall({ tiles, caption }: { tiles: WallTile[]; caption?: stri
   return (
     <div className="min-w-0">
       {/* Desktop mosaic */}
-      <div aria-label="Recent explainer videos" role="group" className={`relative hidden h-[min(560px,calc(100svh-260px))] overflow-hidden lg:block ${fade}`}>
+      <div aria-label="Recent explainer videos" role="group" className={`relative hidden h-[min(460px,calc(100svh-260px))] overflow-hidden lg:block xl:h-[min(560px,calc(100svh-260px))] ${fade}`}>
         <div className="absolute inset-x-[4%] -inset-y-[20%] grid -rotate-[4deg] grid-cols-2 gap-5">
           {cols.map((col, c) => (
             <div key={c} className="group/col overflow-visible" style={c ? { marginTop: "calc(-0.5 * (56.25% + 1.25rem))" } : undefined}>

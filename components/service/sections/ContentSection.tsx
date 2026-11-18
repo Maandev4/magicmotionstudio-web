@@ -1,5 +1,5 @@
 import { liveHtml } from "@/lib/render";
-import { covers, type Block, type Head } from "@/lib/liveSections";
+import { blockPieces, covers, type Block, type Head } from "@/lib/liveSections";
 import { MobileMore } from "./Mobile";
 import { Scroller } from "@/components/service/Scroller";
 import { WRAP, SECTION_LG as SECTION, EYEBROW, H2_LIVE as H2 } from "./ui";
@@ -9,7 +9,22 @@ import { WRAP, SECTION_LG as SECTION, EYEBROW, H2_LIVE as H2 } from "./ui";
  * table, card grid (use cases / reasons / project cards) and stand-alone links.
  * If the parsed pieces do not contain every live word, the section renders raw in template styling (never dropped).
  */
-export const textOf = (h: Head | null) => (h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text)] : []);
+export const textOf = (h: Head | null) => (h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []);
+
+/** Answer box, e.g. "Quick Answer": a short direct answer under the heading. */
+export function Callouts({ items, dark }: { items: Head["callouts"]; dark?: boolean }) {
+  if (!items.length) return null;
+  return (
+    <div className="mt-6 flex flex-col gap-3">
+      {items.map((c) => (
+        <div key={c.text.slice(0, 30)} className={`max-w-[760px] rounded-[20px] border-l-4 border-[var(--color-lemon)] p-5 lg:p-6 ${dark ? "bg-white/5" : "bg-[rgb(255_242_89/0.18)]"}`}>
+          <p className={`font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.1em] ${dark ? "text-[var(--color-lemon)]" : "text-ink"}`}>{c.label}</p>
+          <p className={`mt-2 text-[17px] leading-relaxed ${dark ? "text-white" : "text-ink"}`}>{c.text}</p>
+        </div>
+      ))}
+    </div>
+  );
+}
 
 export function SectionHead({ h, dark, center, noLinks, lead, split }: { h: Head; dark?: boolean; center?: boolean; noLinks?: boolean; /** First intro paragraph as a 20px lead. */ lead?: boolean; /** lg+: eyebrow + H2 left, intro right (card-grid sections). */ split?: boolean }) {
   const intro = h.introHtml.map((p, i) => (
@@ -43,6 +58,7 @@ export function SectionHead({ h, dark, center, noLinks, lead, split }: { h: Head
           {intro}
         </>
       )}
+      <Callouts items={h.callouts} dark={dark} />
       {!noLinks && h.links.length > 0 && (
         <p className={`mt-7 flex flex-col gap-3 min-[480px]:flex-row min-[480px]:flex-wrap min-[480px]:items-center ${center ? "justify-center" : ""}`}>
           {h.links.map((l, i) => (
@@ -88,19 +104,7 @@ export function Raw({ html, dark, label }: { html: string; dark?: boolean; label
 
 /** Generic live block: heading, optional stats/table, cards, stand-alone links. */
 export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop }: { b: Block; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean }) {
-  const pieces = [
-    ...textOf(b.head),
-    ...b.cards.flatMap((c) => [c.label ?? "", c.h3, ...c.bodyHtml, ...c.tags]),
-    b.tableHtml ?? "",
-    b.statsTitle ?? "",
-    ...b.stats.flatMap((s) => [s.value, s.label]),
-    ...b.links.map((l) => l.text),
-    ...b.ticks,
-    b.steps?.title ?? "",
-    ...(b.steps?.items ?? []).flatMap((x) => [x.n, x.title, x.text]),
-    b.timeline?.title ?? "",
-    ...(b.timeline?.items ?? []).flatMap((x) => [x.when, x.text]),
-  ];
+  const pieces = blockPieces(b);
   const side = b.stats.length > 0 || !!b.steps || !!b.timeline;
   const dark = tone === "ink";
   if (!b.head || !covers(b.source, pieces)) return <Raw html={b.source} dark={dark} label={label} />;
@@ -121,6 +125,13 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
                 ))}
               </ul>
             )}
+            {b.badges.length > 0 && (
+              <ul className="mt-7 flex flex-wrap gap-2">
+                {b.badges.map((x) => (
+                  <li key={x} className={`rounded-full px-4 py-2 font-[family-name:var(--font-display)] text-[14px] font-bold ${dark ? "bg-white/10 text-white" : "bg-panel text-ink"}`}>{x}</li>
+                ))}
+              </ul>
+            )}
           </div>
           {side && (
             <div className="flex flex-col gap-6 lg:sticky lg:top-28">
@@ -128,7 +139,10 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
               <dl className={`grid grid-cols-2 gap-3 ${b.stats.length ? "" : "hidden"}`}>
                 {b.stats.map((s) => (
                   <div key={s.value + s.label} className={`flex flex-col-reverse rounded-[20px] p-5 ${dark ? "bg-stage-2" : "bg-panel"}`}>
-                    <dt className={`mt-2 text-[14px] leading-snug ${dark ? "text-white/75" : "text-ink-2"}`}>{s.label}</dt>
+                    <dt className={`mt-2 text-[14px] leading-snug ${dark ? "text-white/75" : "text-ink-2"}`}>
+                      {s.label}
+                      {s.sourceHtml && <span className={`mt-2 block text-[12px] [&_a]:underline ${dark ? "text-white/60" : "text-ink-2"}`} dangerouslySetInnerHTML={{ __html: s.sourceHtml }} />}
+                    </dt>
                     <dd className="font-[family-name:var(--font-display)] text-[34px] font-black leading-none tracking-[-0.03em]">{s.value}</dd>
                   </div>
                 ))}
@@ -190,10 +204,21 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
           };
           const body = (c: (typeof b.cards)[number]) => (
             <>
-                {c.label && label(c.label)}
+                {(c.num || c.label) && (
+                  <div className="flex items-center gap-3">
+                    {c.num && <span className="font-serif text-[24px] leading-none text-pink">{c.num}</span>}
+                    {c.label && label(c.label)}
+                  </div>
+                )}
                 <h3 className={`mt-4 font-[family-name:var(--font-display)] !text-[22px] !font-black !leading-[1.2] !tracking-[-0.015em] lg:!text-[24px] ${dark ? "text-white" : "text-ink"}`}>{c.h3}</h3>
                 {c.bodyHtml.map((p, i) => (
                   <p key={i} className={`prose-live mt-3 text-[16px] leading-relaxed lg:text-[17px] [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/75 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2"}`} dangerouslySetInnerHTML={{ __html: p }} />
+                ))}
+                {c.notes.map((n) => (
+                  <p key={n.label + n.text} className={`mt-4 rounded-[14px] p-4 text-[15px] leading-snug ${dark ? "bg-white/5 text-white/80" : "bg-panel text-ink-2"}`}>
+                    <span className={`block font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.08em] ${dark ? "text-[var(--color-lemon)]" : "text-ink"}`}>{n.label}</span>
+                    {n.text}
+                  </p>
                 ))}
                 {c.tags.length > 0 && (
                   <div className="mt-auto pt-6">

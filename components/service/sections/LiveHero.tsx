@@ -42,14 +42,29 @@ export function LiveHero({ h1Html, hero, ok, wall }: { h1Html: string; hero: Ret
                     </a>
                   ))}
               </div>
-              <ul className="mt-8 flex flex-col gap-3">
-                {hero.bullets.map((b) => (
+              {(hero.itemsTitle || hero.itemsSub) && (
+                <p className="mt-8 text-[15px] text-white/70">
+                  {hero.itemsTitle && <span className={`${EYEBROW} block text-[var(--color-lemon)]`}>{hero.itemsTitle}</span>}
+                  {hero.itemsSub && <span className="mt-1 block text-[17px] font-semibold text-white">{hero.itemsSub}</span>}
+                </p>
+              )}
+              <ul className={`${hero.itemsTitle || hero.itemsSub ? "mt-4" : "mt-8"} flex flex-col gap-3`}>
+                {[...hero.bullets, ...hero.items].map((b) => (
                   <li key={b} className="flex gap-3 text-[16px] leading-snug text-white/80 [&_a]:ml-1.5 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_strong]:text-white">
                     <span aria-hidden className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] text-[11px] text-ink">✓</span>
                     <span dangerouslySetInnerHTML={{ __html: b }} />
                   </li>
                 ))}
               </ul>
+              {hero.links.length > 0 && (
+                <p className="mt-5 flex flex-wrap gap-x-5">
+                  {hero.links.map((l) => (
+                    <a key={l.href + l.text} href={l.href} className="inline-flex min-h-11 items-center text-[15px] font-semibold text-[var(--color-lemon)] underline underline-offset-4">
+                      {l.text}
+                    </a>
+                  ))}
+                </p>
+              )}
             </>
           ) : (
             <div className="cs-live svc-raw svc-raw-dark mt-6" dangerouslySetInnerHTML={{ __html: hero.source }} />

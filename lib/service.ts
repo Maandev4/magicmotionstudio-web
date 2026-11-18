@@ -108,6 +108,8 @@ export type LiveServiceData = {
   closing?: string;
   /** Pricing card heading, pattern "[Topic] explainer video pricing, published." (owner 2026-11-18). */
   pricingHeading?: { before: string; accent: string };
+  /** Related services: explicit paths (pricing, hub, related industries). */
+  related?: string[];
   /** Plan card title, e.g. "SaaS explainer video cost". */
   pricingTitle?: string;
   /** Trust band statement, e.g. "Explainers for <SaaS teams>, from seed to Series B." */

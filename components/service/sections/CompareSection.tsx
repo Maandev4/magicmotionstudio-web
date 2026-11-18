@@ -2,6 +2,7 @@ import * as cheerio from "cheerio";
 import type { Block } from "@/lib/liveSections";
 import { EstimateButton } from "@/components/EstimateQuiz";
 import { ClampText, CompareToggle, MobileMore } from "./Mobile";
+import { Callouts } from "./ContentSection";
 
 /**
  * "Why choose us" layout for the live-content variant (owner brief 2026-11-18, /saas-explainer-video/).
@@ -53,6 +54,7 @@ export function CompareSection({ b, accent, label }: { b: Block; accent?: string
           <p key={i} className="prose-live mt-5 max-w-[760px] text-[20px] leading-relaxed text-ink-2 [&_a]:font-medium [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4" dangerouslySetInnerHTML={{ __html: p }} />
         ))}
 
+        {b.head && <Callouts items={b.head.callouts} />}
         {t && (
           <CompareToggle>
           <table className="svc-compare relative mt-12 w-full border-separate border-spacing-0 text-left text-[16px]">

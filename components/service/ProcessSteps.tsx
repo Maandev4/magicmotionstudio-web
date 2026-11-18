@@ -36,7 +36,7 @@ export function ProcessSteps({ heading, steps, cta }: { heading: React.ReactNode
               <img src={s.image} alt={s.alt} width={1280} height={720} loading="lazy" decoding="async" className="aspect-video w-full object-cover" />
               <p className="flex items-center justify-between px-6 pt-5 font-[family-name:var(--font-display)] text-[14px] font-bold">
                 <span className="font-serif text-[26px] font-normal text-pink">{s.n}</span>
-                <span className="rounded-full bg-ink px-2.5 py-1 text-white">{s.week}</span>
+                {s.week && <span className="rounded-full bg-ink px-2.5 py-1 text-white">{s.week}</span>}
               </p>
               <h3 className="flex min-h-[2.6em] items-start px-6 pt-3 !text-[23px] !font-bold !leading-[1.25]" title={s.fullTitle}>
                 {s.title}

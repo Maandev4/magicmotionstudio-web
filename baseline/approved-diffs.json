@@ -326,6 +326,20 @@
    "match": "^h3: Launching a product or raising a round\\?",
    "reason": "Owner-approved removal of repeated closing content on /saas-explainer-video/ (card, ticks, timeline, CTA links).",
    "source": "owner brief 2026-11-18"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/startup-explainer-video/",
+   "match": "^h2: Your startup explainer ?video in 14 days",
+   "reason": "Approved claim pattern: delivery 3–4 weeks (H2 now 'Your startup explainer video in 3 to 4 weeks.').",
+   "source": "owner brief 2026-11-18 (rollout claims patterns)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/startup-explainer-video/",
+   "match": "^0\\.98 0\\.9[0-3]",
+   "reason": "Approved claim fixes (14 days → 3–4 weeks incl. day-by-day schedule, EverString result held, 'by Monday' removed). Strict check: every remaining live word present.",
+   "source": "owner brief 2026-11-18 (rollout claims patterns)"
   }
  ]
 }
