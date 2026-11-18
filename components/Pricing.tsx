@@ -29,7 +29,7 @@ export function PricingTable() {
           <div key={tier} className={`flex flex-col gap-5 rounded-[24px] border p-7 ${tier === "Growth" ? "border-2 border-ink glow-center" : "border-line bg-paper"}`}>
             <div className="flex items-baseline justify-between">
               <h3 className="text-2xl font-semibold">{tier}</h3>
-              {tier === "Growth" && <span className="rounded-full bg-yellow px-3 py-1 text-xs font-semibold">Best for ads</span>}
+              {tier === "Growth" && <span className="rounded-full bg-[var(--color-lemon)] px-3 py-1 text-xs font-semibold text-ink">Best for ads</span>}
             </div>
             <p>
               <span className="text-sm text-faint">from </span>
@@ -47,7 +47,7 @@ export function PricingTable() {
               const note = (pricing.plans.find((p) => p.name === tier) as { note?: string } | undefined)?.note;
               return note ? <p className="-mt-2 text-[15px] text-ink-2">{note}</p> : null;
             })()}
-            <a href="#estimate" className={`mt-auto min-h-12 rounded-full px-6 py-3 text-center font-semibold ${tier === "Growth" ? "bg-yellow text-ink" : "bg-ink text-paper"}`}>
+            <a href="#estimate" className={`mt-auto min-h-12 rounded-full px-6 py-3 text-center font-semibold ${tier === "Growth" ? "bg-[var(--color-lemon)] text-ink" : "bg-ink text-paper"}`}>
               Get my {tier} quote
             </a>
           </div>

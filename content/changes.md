@@ -134,3 +134,15 @@ Featured image, og:image and twitter:image changed to new illustrations in /blog
 | Pricing page FAQPage schema (same question) | "There are no licensing fees, no usage restrictions, and no ongoing costs of any kind." | "No ongoing fees for your final video. Third-party licences (music, stock and fonts) are included in your quote or invoiced separately. There are no usage restrictions." |
 | og:description (pricing page) | contains "no licensing fees of any kind" | unchanged (head parity; needs owner approval + approved-diffs entry) |
 | Scope check | – | Full 194-page rendered-text diff: only these two pages changed |
+
+## /explainer-video-pricing/ · 2026-11-18 · owner brief (finish pricing page)
+| Field | Before | After |
+|---|---|---|
+| og:description (owner-approved head change; seo:parity does not compare OG) | "…No hourly rates, no surprise invoices, no licensing fees of any kind. …" | "…No hourly rates, no surprise invoices, and no ongoing fees for your final video. …" (rest unchanged; still 338 chars, see note) |
+| FAQ "Do I own the video files after it's complete?" (+ FAQPage schema) | "Growth plan clients also receive the full source project files in the native Toon Boom Harmony or After Effects format." (schema: "…in the native animation format.") | "Source project files are available on request for an additional fee." |
+| Checklist | "Full file ownership from day one." | "You own the final video once it's paid for." |
+| Second pricing card (Growth) button + badge | `#FFC42F` yellow | lemon `#FFF259`, ink text |
+| Scope check | – | 194-page rendered-text diff: only /explainer-video-pricing/ changed |
+
+## Owner confirmation · 2026-11-18
+Testimonials, including the "James M." 34% quote and the unnamed New York SaaS testimonial, are confirmed real by the owner. Keep them; no longer pending.
