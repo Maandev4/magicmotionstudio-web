@@ -249,3 +249,17 @@ header a, header summary, a.rounded-full, button.rounded-full, .btn { font-famil
 .svc-table th { background: var(--color-ink); color: #fff; font-family: var(--font-display); font-weight: 700; }
 .svc-table td:nth-child(2) { font-weight: 700; color: var(--color-ink); background: rgb(255 242 89 / 0.35); }
 .svc-table tr:last-child td { border-bottom: 0; }
+
+/* Live-content "why" comparison table: under md each row becomes a stacked card (same <table>, CSS only). */
+@media (max-width: 767px) {
+  .svc-compare, .svc-compare tbody, .svc-compare tr, .svc-compare th, .svc-compare td { display: block; }
+  .svc-compare thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .svc-compare tbody { display: grid; gap: 12px; }
+  .svc-compare tr { border: 1px solid var(--color-line); border-radius: 20px; overflow: hidden; background: #fff; }
+  .svc-compare tr > * { height: auto !important; border: 0 !important; border-radius: 0 !important; }
+  .svc-compare th[scope="row"] { padding: 16px 18px 10px; font-size: 17px; }
+  .svc-compare td { padding: 6px 18px; font-size: 14px; }
+  .svc-compare td::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 600; color: var(--color-ink-2); margin-bottom: 2px; }
+  .svc-compare td:nth-child(2) { margin: 0 10px 8px; padding: 12px 14px; border-radius: 14px !important; font-size: 16px; }
+  .svc-compare td:last-child { padding-bottom: 16px; }
+}

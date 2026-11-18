@@ -216,3 +216,13 @@ approved-diffs: heading-missing (H3 "Every format delivered, no extra cost") and
 |---|---|---|
 | Work rows (added, shared) | Bitzer AG, INCO Academy, LLC Booster | Same as /explainer-video-production/: LLC Booster, Bitzer AG, INCO Academy, Homes by WestBay, Bee-Bot, with the industry tabs (All · SaaS · Education · Real estate · Home services) and "Explainers for:" line (self-link to SaaS omitted) |
 | Live heading, live project cards, "See the full portfolio" | – | Unchanged |
+
+## /saas-explainer-video/ · 2026-11-18 · owner brief ("Why SaaS companies choose" layout)
+Layout only (`components/service/CompareBlock.tsx`, enabled by `blocks.why.layout = "compare"`). All live text, headings, links and structured data unchanged (strict check 0 missing; JSON-LD byte-identical).
+| Field | Before | After |
+|---|---|---|
+| H2 accent | Pacifico on "Magic Motion Studio." | Pacifico pink on "choose" (same words) |
+| Comparison table | Generic table | Same `<table>`: lemon "Magic Motion Studio" header + tinted column with check icons, muted other columns, sticky header (desktop), stacked cards under 768px (CSS only); factor cells now `<th scope="row">` |
+| Reason cards 01–06 | Generic cards | 3/2/1 grid, Pacifico index, 24px DM Sans 900 H3, hover lift |
+| Added | – | Centred lemon "Get a price in 24h" button (shared block) |
+| approved-diffs | text-overlap 0.87–0.89 | 0.85–0.89 (token artifacts only) |

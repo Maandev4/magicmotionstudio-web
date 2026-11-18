@@ -13,6 +13,7 @@ import { WorkWall } from "@/components/service/WorkWall";
 import { ProcessSteps } from "@/components/service/ProcessSteps";
 import { PricingPanel } from "@/components/service/PricingPanel";
 import { FaqList } from "@/components/service/FaqList";
+import { CompareBlock } from "@/components/service/CompareBlock";
 import Link from "next/link";
 import { WorkRows, type WorkRow } from "@/components/home/WorkRows";
 import { allWork } from "@/lib/work";
@@ -405,7 +406,13 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       ),
   };
   for (const [key, cfg] of Object.entries(data.blocks)) {
-    blocks[key] = <LiveBlock key={key} b={parseBlock(S[cfg.section])} tone={cfg.tone} label={key} cardsCols={cfg.cols} />;
+    const pb = parseBlock(S[cfg.section]);
+    blocks[key] =
+      cfg.layout === "compare" && pb.head && covers(pb.source, [...textOf(pb.head), ...pb.cards.flatMap((c) => [c.label ?? "", c.h3, ...c.bodyHtml, ...c.tags]), pb.tableHtml ?? "", ...pb.links.map((l) => l.text)]) ? (
+        <CompareBlock key={key} b={pb} accent={cfg.accent} label={key} />
+      ) : (
+        <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} />
+      );
   }
   // Work: live heading, then the shared work rows (added), then the live project cards and portfolio link.
   const wb = data.blocks.work && parseBlock(S[data.blocks.work.section]);

@@ -1,0 +1,129 @@
+import * as cheerio from "cheerio";
+import type { Block } from "@/lib/liveSections";
+import { EstimateButton } from "@/components/EstimateQuiz";
+
+/**
+ * "Why choose us" layout for the live-content variant (owner brief 2026-11-18, /saas-explainer-video/).
+ * Layout only: the live heading, comparison <table>, reason cards and links render word for word.
+ * The table stays a real <table>; under md each row restyles into a stacked card with CSS (no duplicate list).
+ */
+const EYEBROW = "font-[family-name:var(--font-display)] text-[15px] font-bold text-pink-ink";
+
+type Cell = { html: string; text: string };
+
+function parseTable(html: string) {
+  const $ = cheerio.load(html, null, false);
+  const head = $("thead th").map((_, th) => $(th).text().trim()).get();
+  const rows = $("tbody tr")
+    .map((_, tr) => [$(tr).children("td").map((_, td): Cell => ({ html: ($(td).children("span").length === 1 && $(td).children().length === 1 ? $(td).children("span").html() : $(td).html()) ?? "", text: $(td).text().trim() })).get()])
+    .get() as Cell[][];
+  return { head, rows };
+}
+
+/** H2 from the live text with the accent moved to `accent` (same words, only the styled word changes). */
+function accentH2(h2Html: string, accent?: string) {
+  const text = cheerio.load(h2Html, null, false).root().text().replace(/\s+/g, " ").trim();
+  const i = accent ? text.indexOf(accent) : -1;
+  if (i < 0) return <h2 className="max-w-[24ch]" dangerouslySetInnerHTML={{ __html: h2Html }} />;
+  return (
+    <h2 className="max-w-[24ch]">
+      {text.slice(0, i)}
+      <span className="font-serif !font-normal text-pink">{accent}</span>
+      {text.slice(i + accent!.length)}
+    </h2>
+  );
+}
+
+const Check = () => (
+  <span aria-hidden className="mr-2.5 inline-flex size-6 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] text-[12px] font-bold text-ink ring-1 ring-ink/15">
+    ✓
+  </span>
+);
+const Dot = () => <span aria-hidden className="mr-2.5 inline-block h-[2px] w-3 shrink-0 rounded-full bg-[#9a98a3]" />;
+
+export function CompareBlock({ b, accent, label }: { b: Block; accent?: string; label: string }) {
+  const t = b.tableHtml ? parseTable(b.tableHtml) : null;
+  return (
+    <section data-block="live" data-live={label} className="bg-white">
+      <div className="mx-auto max-w-[1200px] px-4 py-14 sm:px-8 lg:py-20">
+        {b.head?.eyebrow && <p className={EYEBROW}>{b.head.eyebrow}</p>}
+        <div className="mt-2">{b.head && accentH2(b.head.h2Html, accent)}</div>
+        {b.head?.introHtml.map((p, i) => (
+          <p key={i} className="prose-live mt-5 max-w-[760px] text-[20px] leading-relaxed text-ink-2 [&_a]:font-medium [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4" dangerouslySetInnerHTML={{ __html: p }} />
+        ))}
+
+        {t && (
+          <table className="svc-compare mt-12 w-full border-separate border-spacing-0 text-left text-[16px]">
+            <thead>
+              <tr>
+                {t.head.map((h, i) => (
+                  <th key={h} scope="col" className={`sticky top-[84px] z-10 border-b border-line px-5 py-4 font-[family-name:var(--font-display)] text-[15px] font-bold ${i === 0 ? "rounded-tl-[24px] border-l bg-white text-ink" : ""} ${i === 1 ? "bg-[var(--color-lemon)] text-ink" : ""} ${i > 1 ? "bg-white text-ink-2" : ""} ${i === t.head.length - 1 ? "rounded-tr-[24px] border-r" : ""} border-t`}>
+                    {h}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {t.rows.map((r, ri) => (
+                <tr key={ri}>
+                  {r.map((c, ci) => {
+                    const last = ri === t.rows.length - 1;
+                    const edge = `${ci === 0 ? "border-l" : ""} ${ci === r.length - 1 ? "border-r" : ""} ${last && ci === 0 ? "rounded-bl-[24px]" : ""} ${last && ci === r.length - 1 ? "rounded-br-[24px]" : ""}`;
+                    if (ci === 0)
+                      return (
+                        <th key={ci} scope="row" className={`h-16 border-b border-line px-5 font-[family-name:var(--font-display)] font-bold text-ink ${edge}`}>
+                          {c.text}
+                        </th>
+                      );
+                    return (
+                      <td key={ci} data-label={t.head[ci]} className={`h-16 border-b border-line px-5 ${ci === 1 ? "bg-[rgb(255_242_89/0.18)] font-semibold text-ink" : "text-ink-2"} ${edge}`}>
+                        <span className="flex items-center">
+                          {ci === 1 ? <Check /> : <Dot />}
+                          <span className="[&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4" dangerouslySetInnerHTML={{ __html: c.html }} />
+                        </span>
+                      </td>
+                    );
+                  })}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )}
+
+        {b.cards.length > 0 && (
+          <ul className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {b.cards.map((c) => (
+              <li key={c.h3} className="group flex flex-col rounded-[24px] border border-line bg-white p-8 transition duration-200 hover:-translate-y-1 hover:border-ink motion-reduce:transition-none motion-reduce:hover:translate-y-0">
+                {c.label && (
+                  <p className="-ml-3 self-start rounded-full px-3 py-1.5 font-serif text-[26px] leading-none text-pink transition-colors group-hover:bg-ink group-hover:text-[var(--color-lemon)] motion-reduce:transition-none">
+                    {c.label}
+                  </p>
+                )}
+                <h3 className="mt-4 font-[family-name:var(--font-display)] !text-[24px] !font-black !leading-[1.15] !tracking-[-0.02em] text-ink">{c.h3}</h3>
+                {c.bodyHtml.map((p, i) => (
+                  <p key={i} className="prose-live mt-3 text-[17px] leading-relaxed text-ink-2 lg:text-[18px] [&_a]:font-medium [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4 hover:[&_a]:text-pink-ink" dangerouslySetInnerHTML={{ __html: p }} />
+                ))}
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {b.links.length > 0 && (
+          <p className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
+            {b.links.map((l) => (
+              <a key={l.href + l.text} href={l.href} className="inline-flex min-h-11 items-center font-[family-name:var(--font-display)] font-bold text-ink underline underline-offset-4">
+                {l.text}
+              </a>
+            ))}
+          </p>
+        )}
+
+        <div data-block="added" className="mt-12 flex justify-center">
+          <EstimateButton location="service-why" className="inline-flex min-h-14 items-center justify-center rounded-full bg-[var(--color-lemon)] px-8 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink">
+            Get a price in 24h
+          </EstimateButton>
+        </div>
+      </div>
+    </section>
+  );
+}

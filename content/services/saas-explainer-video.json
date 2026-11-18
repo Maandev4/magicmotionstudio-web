@@ -27,7 +27,9 @@
     },
     "why": {
       "section": 5,
-      "tone": "white"
+      "tone": "white",
+      "layout": "compare",
+      "accent": "choose"
     },
     "cta": {
       "section": 8,
