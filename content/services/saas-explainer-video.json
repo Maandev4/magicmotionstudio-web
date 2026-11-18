@@ -67,5 +67,243 @@
       "image": "/process/05-final-delivery.webp",
       "alt": "Video file flying out of a folder, format tags and a check badge"
     }
+  ],
+  "wall": [
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/bitzer-720.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "INCO Academy",
+      "poster": "/video/wall/inco-academy-poster.webp",
+      "youtube": "qxxNJQgj1L8"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/beebot-720.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/larry-720.webp",
+      "youtube": "tF6wMh8M2Bw"
+    }
+  ],
+  "workRows": [
+    "bitzer-ag",
+    "enter-tech",
+    "llc-booster"
+  ],
+  "workPosters": {
+    "bitzer-ag": "/wall/bitzer-720.webp"
+  },
+  "faqFromSchema": true,
+  "edits": [
+    {
+      "find": "<div>SaaS Video Performance Data</div><div><div><div>96<span>%</span></div><div>Have watched an explainer video to learn about a product or service</div></div><div><div>80<span>%</span></div><div>Higher conversion rate on landing pages with video vs without</div></div><div><div>14<span> days</span></div><div>MMS delivery vs 6 to 10 weeks at a typical animation studio</div></div><div><div>82<span>%</span></div><div>Of marketers report positive ROI from video marketing</div></div></div>",
+      "replace": "",
+      "note": "Hero stat panel held: 96%, 80% and 82% have no source on file, and the remaining 14-days tile is replaced by 3–4 weeks in the trust band"
+    },
+    {
+      "find": "<p>According to Wyzowl's 2026 State of Video Marketing report, 96% of people have watched an explainer video to learn about a product or service. Landing pages with video convert 80% higher than pages without. Homepage explainer videos convert 25 to 45% of visitors versus 8 to 15% without video.</p>",
+      "replace": "",
+      "note": "Held third-party stats (no source on file)"
+    },
+    {
+      "find": "<div><div>60<span>–90s</span></div><div>Optimal length, based on analysis of 1,200+ SaaS explainer videos</div></div><div><div>80<span>%</span></div><div>Higher conversion on landing pages that include video</div></div>",
+      "replace": "",
+      "note": "Held stat tiles: 1,200+ analysis, 80% (no source on file)"
+    },
+    {
+      "find": " A 60-second explainer in the hero section converts 25 to 45% of visitors versus 8 to 15% without video.",
+      "replace": "",
+      "note": "Held third-party stat"
+    },
+    {
+      "find": " Based on analysis of 1,200+ SaaS explainer videos, viewer retention drops sharply after 90 seconds for top-of-funnel product videos.",
+      "replace": "",
+      "note": "Held third-party stat"
+    },
+    {
+      "find": " Analysis of 1,200+ SaaS videos consistently points to this range for homepage and top-of-funnel videos.",
+      "replace": "",
+      "note": "Held third-party stat (schema)"
+    },
+    {
+      "find": "According to Wyzowl's 2026 State of Video Marketing report, 82% of marketers report positive ROI from video. Landing pages with video convert 80% higher than pages without. Homepage explainer videos convert 25 to 45% of visitors compared to 8 to 15% without video. ",
+      "replace": "",
+      "note": "Held third-party stats"
+    },
+    {
+      "find": "According to Wyzowl's 2026 State of Video Marketing report, 82% of marketers report positive ROI from video. Landing pages with video convert 80% higher than those without. Homepage explainer videos convert 25 to 45% of visitors compared to 8 to 15% without video. ",
+      "replace": "",
+      "note": "Held third-party stats (schema)"
+    },
+    {
+      "find": "Studios like Vidico and Explainify produce excellent work",
+      "replace": "Many studios produce excellent work",
+      "note": "Competitors unnamed"
+    },
+    {
+      "find": "<th>Vidico / Explainify</th>",
+      "replace": "<th>Many studios</th>",
+      "note": "Competitors unnamed"
+    },
+    {
+      "find": "<td>8 to 12 weeks standard</td>",
+      "replace": "<td>Often much longer</td>",
+      "note": "No competitor timelines"
+    },
+    {
+      "find": "<td>4 to 10 weeks, often slips</td>",
+      "replace": "<td>Varies, often slips</td>",
+      "note": "No competitor timelines"
+    },
+    {
+      "find": "Vidico, Explainify, and most SaaS video agencies hide pricing",
+      "replace": "Many SaaS video agencies hide pricing",
+      "note": "Competitors unnamed"
+    },
+    {
+      "find": "Vidico and Explainify take 8 to 12 weeks. That timeline",
+      "replace": "Many studios take much longer. That timeline",
+      "note": "Competitors unnamed, no timelines"
+    },
+    {
+      "find": "Premium SaaS video agencies like Vidico and Explainify charge premium rates",
+      "replace": "Many premium SaaS video agencies charge premium rates",
+      "note": "Competitors unnamed"
+    },
+    {
+      "find": "Premium agencies like Vidico and Explainify charge premium rates",
+      "replace": "Many premium agencies charge premium rates",
+      "note": "Competitors unnamed (schema)"
+    },
+    {
+      "find": "Most animation studios take 6 to 10 weeks. Vidico and Explainify typically quote 8 to 12 weeks. That timeline",
+      "replace": "Many studios take much longer. That timeline",
+      "note": "Competitors unnamed, no timelines"
+    },
+    {
+      "find": "Most animation studios take 6 to 10 weeks to produce a SaaS explainer video. Premium agencies like Vidico and Explainify typically quote 8 to 12 weeks. ",
+      "replace": "Many studios take much longer to produce a SaaS explainer video. ",
+      "note": "Competitors unnamed, no timelines (schema)"
+    },
+    {
+      "find": "Most animation studios take 8 to 12 weeks.",
+      "replace": "Many studios take much longer.",
+      "note": "No competitor timelines"
+    },
+    {
+      "find": ", including what is included at each tier and what add-ons cost.",
+      "replace": ", including what is included at each tier.",
+      "note": "No add-ons are listed on the pricing page"
+    },
+    {
+      "find": "with script, voiceover, and social cuts included, delivered in",
+      "replace": "with script and voiceover included (social cuts on the Growth plan), delivered in",
+      "note": "Social cuts are Growth only"
+    },
+    {
+      "find": "<strong>Script, voiceover, and social cuts included.</strong>",
+      "replace": "<strong>Script and voiceover included, social cuts on Growth.</strong>",
+      "note": "Social cuts are Growth only"
+    },
+    {
+      "find": "<span>Included in every package</span>",
+      "replace": "<span>Included on the Growth plan</span>",
+      "note": "Social cuts are Growth only"
+    },
+    {
+      "find": "<h3>Every format delivered, no extra cost</h3>",
+      "replace": "<h3>Every format delivered on the Growth plan</h3>",
+      "note": "Social cuts are Growth only (H3 change, approved-diffs entry)"
+    },
+    {
+      "find": "Your SaaS explainer video ships in every format you need:",
+      "replace": "On the Growth plan, your SaaS explainer video ships in every format you need:",
+      "note": "Social cuts are Growth only"
+    },
+    {
+      "find": "All three are included in every Magic Motion Studio package.",
+      "replace": "All three are included on the Growth plan.",
+      "note": "Social cuts are Growth only"
+    },
+    {
+      "find": "Script, voiceover, animation, and social cuts. See the full breakdown",
+      "replace": "Script, voiceover and animation, plus social cuts on Growth. See the full breakdown",
+      "note": "Social cuts are Growth only"
+    },
+    {
+      "find": "are all produced from the same source video with no additional production cost.",
+      "replace": "are all produced from the same source video on the Growth plan.",
+      "note": "Social cuts are Growth only"
+    },
+    {
+      "find": "can be repurposed into a 16:9 homepage embed, a 1:1 LinkedIn cut, and a 9:16 vertical ad with no additional production cost.",
+      "replace": "can be repurposed into a 16:9 homepage embed, a 1:1 LinkedIn cut, and a 9:16 vertical ad on the Growth plan.",
+      "note": "Social cuts are Growth only (schema)"
+    },
+    {
+      "find": "sound design, and all format cuts.",
+      "replace": "sound design and, on the Growth plan, all format cuts.",
+      "note": "Social cuts are Growth only"
+    },
+    {
+      "find": "including script, voiceover, full animation, and social format cuts.",
+      "replace": "including script, voiceover and full animation, with social format cuts on the Growth plan.",
+      "note": "Social cuts are Growth only (schema)"
+    },
+    {
+      "find": "All four formats (16:9, 1:1, 9:16, and subtitled) are included in every Magic Motion Studio package. One production, four distribution channels, no additional cost.",
+      "replace": "All four formats (16:9, 1:1, 9:16, and subtitled) are included on the Growth plan. One production, four distribution channels.",
+      "note": "Social cuts are Growth only"
+    },
+    {
+      "find": "Final MP4 files delivered in every format: 16:9 for homepage and YouTube, 1:1 for LinkedIn, 9:16 for Instagram and TikTok. Subtitled versions and full source files included.",
+      "replace": "Final MP4 files delivered: 16:9 for homepage and YouTube, plus 1:1 for LinkedIn and 9:16 for Instagram and TikTok on the Growth plan. Subtitled versions included. Source files available on request for an additional fee.",
+      "note": "Social cuts Growth only; source files on request for a fee"
+    },
+    {
+      "find": "Two rounds of revision on the animation.",
+      "replace": "Up to 3 rounds of revision on the animation.",
+      "note": "Up to 3 revisions per stage"
+    },
+    {
+      "find": "We write the full 60-to-90-second script the same day, built around",
+      "replace": "We write the full 60-to-90-second script, built around",
+      "note": "'Same day' not in the Terms"
+    },
+    {
+      "find": "Brief us today and your SaaS explainer video is in production by Monday. Custom 2D animation, script, voiceover, and all-format social cuts included.",
+      "replace": "Brief us today. Custom 2D animation, script and voiceover included, with all-format social cuts on the Growth plan.",
+      "note": "'By Monday' not in the Terms; social cuts Growth only"
+    },
+    {
+      "find": "3 to 4 week delivery. Script, voiceover, animation, and all-format cuts included.",
+      "replace": "3 to 4 week delivery. Script, voiceover and animation included; all-format cuts on Growth.",
+      "note": "Social cuts are Growth only"
+    },
+    {
+      "find": "All packages include professional scriptwriting, voiceover, animation, music, sound design, social media cuts, and full commercial rights.",
+      "replace": "All packages include professional scriptwriting, voiceover, animation, music, sound design and full commercial rights; social media cuts come with the Growth plan.",
+      "note": "Social cuts are Growth only (schema FAQ, now visible)"
+    },
+    {
+      "find": "sound design, and two revision rounds.",
+      "replace": "sound design, and up to 3 revision rounds per stage.",
+      "note": "Up to 3 revisions per stage (schema FAQ, now visible)"
+    },
+    {
+      "find": "Every package includes social media cuts optimised for all major ad formats",
+      "replace": "The Growth plan includes social media cuts optimised for all major ad formats",
+      "note": "Social cuts are Growth only (schema FAQ, now visible)"
+    },
+    {
+      "find": "Every project includes two full revision rounds.",
+      "replace": "Every project includes up to 3 revision rounds per stage.",
+      "note": "Up to 3 revisions per stage (schema FAQ, now visible)"
+    }
   ]
 }

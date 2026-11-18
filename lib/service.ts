@@ -85,7 +85,34 @@ export type LiveServiceData = {
   blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3 }>;
   order: string[];
   processImages: { image: string; alt: string }[];
+  /** Hero wall stills (homepage frame rules: our work only, no close-ups, no cut-off text). */
+  wall: WallTile[];
+  /** Shared work rows (from the explainer page's work items), in this order. */
+  workRows: string[];
+  /** Per-project poster overrides for the work rows (e.g. a business-context frame). */
+  workPosters?: Record<string, string>;
+  /** Owner-approved, page-scoped text edits (claims fixes, held stats). Applied to sections and structured data. */
+  edits: { find: string; replace: string; note: string }[];
+  /** Render FAQ schema questions that are not visible on the live page, behind "Show more". */
+  faqFromSchema?: boolean;
 };
+
+/** Apply page-scoped edits to the live sections and structured data. Throws if an edit no longer matches (copy drifted). */
+export function applyEdits<T extends { sections: { html: string }[]; schemaLive: unknown }>(doc: T, edits: LiveServiceData["edits"]): T {
+  const hits = new Map<string, number>();
+  const run = (s: string) =>
+    edits.reduce((acc, e) => {
+      if (!acc.includes(e.find)) return acc;
+      hits.set(e.find, (hits.get(e.find) ?? 0) + 1);
+      return acc.split(e.find).join(e.replace);
+    }, s);
+  const walk = (n: unknown): unknown =>
+    typeof n === "string" ? run(n) : Array.isArray(n) ? n.map(walk) : n && typeof n === "object" ? Object.fromEntries(Object.entries(n).map(([k, v]) => [k, walk(v)])) : n;
+  const out = { ...doc, sections: doc.sections.map((x) => ({ ...x, html: run(x.html) })), schemaLive: walk(doc.schemaLive) };
+  const stale = edits.filter((e) => !hits.has(e.find));
+  if (stale.length) throw new Error(`Live edits no longer match: ${stale.map((e) => e.find.slice(0, 60)).join(" | ")}`);
+  return out;
+}
 
 export function getLiveService(path: string): LiveServiceData | null {
   const file = join(process.cwd(), "content/services", `${slugOf(path)}.json`);

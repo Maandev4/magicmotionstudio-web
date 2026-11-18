@@ -159,3 +159,54 @@ Testimonials, including the "James M." 34% quote and the unnamed New York SaaS t
 | Removed (generic-layout additions, not live copy) | "Recent work" rows (Bitzer, INCO), visible breadcrumb, "100% file ownership" hero line | Gone |
 | Live decorative pattern images | In the hero | Moved to the closing CTA section, lazy-loaded (same src + alt) |
 | Claims-audit conflicts | – | Listed for owner approval; not changed |
+
+## /saas-explainer-video/ · 2026-11-18 · pilot approved + owner changes (claims, hero, FAQ, work, related)
+Owner-approved page-scoped edits live in `content/services/saas-explainer-video.json` → `edits` (exact match, applied to the copy AND the structured data; the build fails if one stops matching). `content/pages/saas-explainer-video.json` (the imported live copy) is unchanged.
+
+| # | Before | After | Why |
+|---|---|---|---|
+| 1 | SaaS Video Performance Data · 96 % · Have watched an explainer video to learn about a product or service · 80 % · Higher conversion rate on landing pages with video vs without · 14 days · MMS delivery vs 6 to 10 weeks at a typical animation studio · 82 % · Of marketers report positive ROI from video marketing | (held, removed) | Hero stat panel held: 96%, 80% and 82% have no source on file, and the remaining 14-days tile is replaced by 3–4 weeks in the trust band |
+| 2 | According to Wyzowl's 2026 State of Video Marketing report, 96% of people have watched an explainer video to learn about a product or service. Landing pages with video convert 80% higher than pages without. Homepage explainer videos convert 25 to 45% of visitors versus 8 to 15% without video. | (held, removed) | Held third-party stats (no source on file) |
+| 3 | 60 –90s · Optimal length, based on analysis of 1,200+ SaaS explainer videos · 80 % · Higher conversion on landing pages that include video | (held, removed) | Held stat tiles: 1,200+ analysis, 80% (no source on file) |
+| 4 | A 60-second explainer in the hero section converts 25 to 45% of visitors versus 8 to 15% without video. | (held, removed) | Held third-party stat |
+| 5 | Based on analysis of 1,200+ SaaS explainer videos, viewer retention drops sharply after 90 seconds for top-of-funnel product videos. | (held, removed) | Held third-party stat |
+| 6 | Analysis of 1,200+ SaaS videos consistently points to this range for homepage and top-of-funnel videos. | (held, removed) | Held third-party stat (schema) |
+| 7 | According to Wyzowl's 2026 State of Video Marketing report, 82% of marketers report positive ROI from video. Landing pages with video convert 80% higher than pages without. Homepage explainer videos convert 25 to 45% of visitors compared to 8 to 15% without video. | (held, removed) | Held third-party stats |
+| 8 | According to Wyzowl's 2026 State of Video Marketing report, 82% of marketers report positive ROI from video. Landing pages with video convert 80% higher than those without. Homepage explainer videos convert 25 to 45% of visitors compared to 8 to 15% without video. | (held, removed) | Held third-party stats (schema) |
+| 9 | Studios like Vidico and Explainify produce excellent work | Many studios produce excellent work | Competitors unnamed |
+| 10 | Vidico / Explainify | Many studios | Competitors unnamed |
+| 11 | 8 to 12 weeks standard | Often much longer | No competitor timelines |
+| 12 | 4 to 10 weeks, often slips | Varies, often slips | No competitor timelines |
+| 13 | Vidico, Explainify, and most SaaS video agencies hide pricing | Many SaaS video agencies hide pricing | Competitors unnamed |
+| 14 | Vidico and Explainify take 8 to 12 weeks. That timeline | Many studios take much longer. That timeline | Competitors unnamed, no timelines |
+| 15 | Premium SaaS video agencies like Vidico and Explainify charge premium rates | Many premium SaaS video agencies charge premium rates | Competitors unnamed |
+| 16 | Premium agencies like Vidico and Explainify charge premium rates | Many premium agencies charge premium rates | Competitors unnamed (schema) |
+| 17 | Most animation studios take 6 to 10 weeks. Vidico and Explainify typically quote 8 to 12 weeks. That timeline | Many studios take much longer. That timeline | Competitors unnamed, no timelines |
+| 18 | Most animation studios take 6 to 10 weeks to produce a SaaS explainer video. Premium agencies like Vidico and Explainify typically quote 8 to 12 weeks. | Many studios take much longer to produce a SaaS explainer video. | Competitors unnamed, no timelines (schema) |
+| 19 | Most animation studios take 8 to 12 weeks. | Many studios take much longer. | No competitor timelines |
+| 20 | , including what is included at each tier and what add-ons cost. | , including what is included at each tier. | No add-ons are listed on the pricing page |
+| 21 | with script, voiceover, and social cuts included, delivered in | with script and voiceover included (social cuts on the Growth plan), delivered in | Social cuts are Growth only |
+| 22 | Script, voiceover, and social cuts included. | Script and voiceover included, social cuts on Growth. | Social cuts are Growth only |
+| 23 | Included in every package | Included on the Growth plan | Social cuts are Growth only |
+| 24 | Every format delivered, no extra cost | Every format delivered on the Growth plan | Social cuts are Growth only (H3 change, approved-diffs entry) |
+| 25 | Your SaaS explainer video ships in every format you need: | On the Growth plan, your SaaS explainer video ships in every format you need: | Social cuts are Growth only |
+| 26 | All three are included in every Magic Motion Studio package. | All three are included on the Growth plan. | Social cuts are Growth only |
+| 27 | Script, voiceover, animation, and social cuts. See the full breakdown | Script, voiceover and animation, plus social cuts on Growth. See the full breakdown | Social cuts are Growth only |
+| 28 | are all produced from the same source video with no additional production cost. | are all produced from the same source video on the Growth plan. | Social cuts are Growth only |
+| 29 | can be repurposed into a 16:9 homepage embed, a 1:1 LinkedIn cut, and a 9:16 vertical ad with no additional production cost. | can be repurposed into a 16:9 homepage embed, a 1:1 LinkedIn cut, and a 9:16 vertical ad on the Growth plan. | Social cuts are Growth only (schema) |
+| 30 | sound design, and all format cuts. | sound design and, on the Growth plan, all format cuts. | Social cuts are Growth only |
+| 31 | including script, voiceover, full animation, and social format cuts. | including script, voiceover and full animation, with social format cuts on the Growth plan. | Social cuts are Growth only (schema) |
+| 32 | All four formats (16:9, 1:1, 9:16, and subtitled) are included in every Magic Motion Studio package. One production, four distribution channels, no additional cost. | All four formats (16:9, 1:1, 9:16, and subtitled) are included on the Growth plan. One production, four distribution channels. | Social cuts are Growth only |
+| 33 | Final MP4 files delivered in every format: 16:9 for homepage and YouTube, 1:1 for LinkedIn, 9:16 for Instagram and TikTok. Subtitled versions and full source files included. | Final MP4 files delivered: 16:9 for homepage and YouTube, plus 1:1 for LinkedIn and 9:16 for Instagram and TikTok on the Growth plan. Subtitled versions included. Source files available on request for an additional fee. | Social cuts Growth only; source files on request for a fee |
+| 34 | Two rounds of revision on the animation. | Up to 3 rounds of revision on the animation. | Up to 3 revisions per stage |
+| 35 | We write the full 60-to-90-second script the same day, built around | We write the full 60-to-90-second script, built around | 'Same day' not in the Terms |
+| 36 | Brief us today and your SaaS explainer video is in production by Monday. Custom 2D animation, script, voiceover, and all-format social cuts included. | Brief us today. Custom 2D animation, script and voiceover included, with all-format social cuts on the Growth plan. | 'By Monday' not in the Terms; social cuts Growth only |
+| 37 | 3 to 4 week delivery. Script, voiceover, animation, and all-format cuts included. | 3 to 4 week delivery. Script, voiceover and animation included; all-format cuts on Growth. | Social cuts are Growth only |
+| 38 | All packages include professional scriptwriting, voiceover, animation, music, sound design, social media cuts, and full commercial rights. | All packages include professional scriptwriting, voiceover, animation, music, sound design and full commercial rights; social media cuts come with the Growth plan. | Social cuts are Growth only (schema FAQ, now visible) |
+| 39 | sound design, and two revision rounds. | sound design, and up to 3 revision rounds per stage. | Up to 3 revisions per stage (schema FAQ, now visible) |
+| 40 | Every package includes social media cuts optimised for all major ad formats | The Growth plan includes social media cuts optimised for all major ad formats | Social cuts are Growth only (schema FAQ, now visible) |
+| 41 | Every project includes two full revision rounds. | Every project includes up to 3 revision rounds per stage. | Up to 3 revisions per stage (schema FAQ, now visible) |
+
+Layout/styling (no text change): hero CTAs = "Get a price in 24h" + "See Pricing" text link ("Start a Project" kept in the closing CTA only); white `<strong>` text on ink (0 low-contrast elements at 390/1440); hero wall = homepage stills only (Bitzer van, INCO Academy, Bee-Bot, Larry N' Leonard; no loops, no LLC Booster text frames, no Bitzer bathrobe frame); work rows added (Bitzer AG, INCO Academy, LLC Booster; Bitzer row uses the business-context frame); FAQ shows all 17 schema questions (7 live + 10 from schema, behind "Show 11 more questions"); Related services restyled, same 4 links.
+Founding year ("since 2014", "12 years") unchanged pending owner confirmation.
+approved-diffs: heading-missing (H3 "Every format delivered, no extra cost") and text-overlap 0.87–0.89 for this path, both owner-approved claims fixes.

@@ -12,7 +12,7 @@ import { QuotePanel } from "@/components/QuotePanel";
 import { PreFooterCta } from "@/components/PreFooterCta";
 import site from "@/content/site.json";
 import { jsonLd, pageSchema } from "@/lib/schema";
-import { getLiveService, getService } from "@/lib/service";
+import { applyEdits, getLiveService, getService } from "@/lib/service";
 import { ServiceTemplate } from "@/components/service/ServiceTemplate";
 import { LiveServiceTemplate } from "@/components/service/LiveServiceTemplate";
 import type { Doc } from "@/lib/content";
@@ -47,16 +47,19 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
   }
   const service = getService(path);
   if (service) return <ServiceTemplate doc={doc} data={service} />;
-  const schema = pageSchema(doc);
   const live = getLiveService(path);
-  // Live-content variant: same structured data as the generic page (pageSchema), template layout.
-  if (live)
+  // Live-content variant: same structured data pipeline as the generic page (pageSchema), with the page's approved edits.
+  if (live) {
+    const edited = applyEdits(doc, live.edits);
+    const liveSchema = pageSchema(edited);
     return (
       <>
-        {schema && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema)} />}
-        <LiveServiceTemplate doc={doc} data={live} shared={getService("/explainer-video-production/")!} />
+        {liveSchema && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(liveSchema)} />}
+        <LiveServiceTemplate doc={edited} data={live} shared={getService("/explainer-video-production/")!} />
       </>
     );
+  }
+  const schema = pageSchema(doc);
   return (
     <>
       {schema && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema)} />}

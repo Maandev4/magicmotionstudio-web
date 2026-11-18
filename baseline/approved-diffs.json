@@ -291,6 +291,20 @@
    "match": "^h2: We have animated it all",
    "reason": "Owner-approved section removal; industry links kept in Work section.",
    "source": "owner brief 2026-11-10"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/saas-explainer-video/",
+   "match": "^h3: Every format delivered, no extra cost",
+   "reason": "Owner-approved claims fix: 1:1 and 9:16 cuts are on the Growth plan only (H3 now 'Every format delivered on the Growth plan').",
+   "source": "owner brief 2026-11-18 (SaaS pilot claims fixes)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/saas-explainer-video/",
+   "match": "^0\\.98 0\\.8[7-9]",
+   "reason": "Owner-approved claims fixes 2026-11-18: third-party stats held (96%, 80%, 82%, 25-45%, 1,200+), competitor names and timelines removed, 'by Monday' and 'add-ons' removed. Every other live word present (strict check).",
+   "source": "owner brief 2026-11-18 (SaaS pilot claims fixes)"
   }
  ]
 }

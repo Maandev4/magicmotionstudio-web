@@ -7,13 +7,16 @@ import pricingData from "@/content/pricing.json";
 import { EstimateButton, EstimateQuiz } from "@/components/EstimateQuiz";
 import { quizPricingFor } from "@/lib/service";
 import { QuotePanel } from "@/components/QuotePanel";
-import { RelatedBlock } from "@/components/RelatedBlock";
 import { StickyCta } from "@/components/StickyCta";
 import { ProofBand } from "@/components/home/ProofBand";
 import { WorkWall } from "@/components/service/WorkWall";
 import { ProcessSteps } from "@/components/service/ProcessSteps";
 import { PricingPanel } from "@/components/service/PricingPanel";
 import { FaqList } from "@/components/service/FaqList";
+import Link from "next/link";
+import { WorkRows, type WorkRow } from "@/components/home/WorkRows";
+import { allWork } from "@/lib/work";
+import { relatedDocs } from "@/lib/related";
 
 /**
  * Service template, live-content variant (rollout pilot 2026-11-18).
@@ -29,7 +32,7 @@ const H2 = "max-w-[24ch] [&_span]:font-serif [&_span]:!font-normal";
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 const textOf = (h: Head | null) => (h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text)] : []);
 
-function SectionHead({ h, dark, center }: { h: Head; dark?: boolean; center?: boolean }) {
+function SectionHead({ h, dark, center, noLinks }: { h: Head; dark?: boolean; center?: boolean; noLinks?: boolean }) {
   return (
     <div className={center ? "mx-auto text-center" : ""}>
       {h.eyebrow && <p className={`${EYEBROW} ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`}>{h.eyebrow}</p>}
@@ -40,10 +43,27 @@ function SectionHead({ h, dark, center }: { h: Head; dark?: boolean; center?: bo
       {h.introHtml.map((p, i) => (
         <p
           key={i}
-          className={`prose-live mt-4 max-w-[66ch] text-[18px] leading-relaxed ${center ? "mx-auto" : ""} [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)]" : "text-ink-2"}`}
+          className={`prose-live mt-4 max-w-[66ch] text-[18px] leading-relaxed ${center ? "mx-auto" : ""} [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2"}`}
           dangerouslySetInnerHTML={{ __html: p }}
         />
       ))}
+      {!noLinks && h.links.length > 0 && (
+        <p className={`mt-7 flex flex-col gap-3 min-[480px]:flex-row min-[480px]:flex-wrap min-[480px]:items-center ${center ? "justify-center" : ""}`}>
+          {h.links.map((l, i) => (
+            <a
+              key={l.href + l.text}
+              href={l.href}
+              className={
+                i === 0
+                  ? `inline-flex min-h-12 items-center justify-center rounded-full border-2 px-7 font-[family-name:var(--font-display)] text-[17px] font-bold transition ${dark ? "border-white/70 text-white hover:border-white" : "border-ink text-ink hover:bg-[var(--color-lemon)]"}`
+                  : `inline-flex min-h-12 items-center px-2 text-[17px] font-semibold underline underline-offset-4 ${dark ? "text-white hover:text-[var(--color-lemon)]" : "text-ink hover:text-pink-ink"}`
+              }
+            >
+              {l.text}
+            </a>
+          ))}
+        </p>
+      )}
     </div>
   );
 }
@@ -71,7 +91,7 @@ function Raw({ html, dark, label }: { html: string; dark?: boolean; label: strin
 }
 
 /** Generic live block: heading, optional stats/table, cards, stand-alone links. */
-function LiveBlock({ b, tone, label, cardsCols = 3 }: { b: Block; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3 }) {
+function LiveBlock({ b, tone, label, cardsCols = 3, hideHead }: { b: Block; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean }) {
   const pieces = [
     ...textOf(b.head),
     ...b.cards.flatMap((c) => [c.label ?? "", c.h3, ...c.bodyHtml, ...c.tags]),
@@ -91,14 +111,14 @@ function LiveBlock({ b, tone, label, cardsCols = 3 }: { b: Block; tone: "white" 
   const bg = dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white";
   return (
     <section data-block="live" data-live={label} className={bg}>
-      <div className={SECTION}>
+      <div className={hideHead ? `${WRAP} pb-14 lg:pb-20` : SECTION}>
         <div className={side ? "grid gap-10 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-16" : ""}>
           <div>
-            <SectionHead h={b.head} dark={dark} />
+            {!hideHead && <SectionHead h={b.head} dark={dark} />}
             {b.ticks.length > 0 && (
               <ul className="mt-7 flex flex-col gap-3">
                 {b.ticks.map((t) => (
-                  <li key={t} className={`flex gap-3 text-[16px] leading-snug [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/85 [&_a]:text-[var(--color-lemon)]" : "text-ink-2"}`}>
+                  <li key={t} className={`flex gap-3 text-[16px] leading-snug [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/85 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2"}`}>
                     <span aria-hidden className={`mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full text-[11px] ${dark ? "bg-[var(--color-lemon)] text-ink" : "bg-ink text-[var(--color-lemon)]"}`}>✓</span>
                     <span dangerouslySetInnerHTML={{ __html: t }} />
                   </li>
@@ -153,13 +173,13 @@ function LiveBlock({ b, tone, label, cardsCols = 3 }: { b: Block; tone: "white" 
           <div className="svc-table mt-10 overflow-x-auto rounded-[20px] border-2 border-line" dangerouslySetInnerHTML={{ __html: b.tableHtml }} />
         )}
         {b.cards.length > 0 && (
-          <ul className={`mt-10 grid gap-5 sm:grid-cols-2 ${cardsCols === 3 ? "lg:grid-cols-3" : ""}`}>
+          <ul className={`${hideHead ? "" : "mt-10"} grid gap-5 sm:grid-cols-2 ${cardsCols === 3 ? "lg:grid-cols-3" : ""}`}>
             {b.cards.map((c) => (
               <li key={c.h3} className={`flex flex-col rounded-[24px] p-6 lg:p-7 ${dark ? "bg-stage-2" : tone === "panel" ? "bg-white" : "border-2 border-line"}`}>
                 {c.label && <p className={`${EYEBROW} text-[13px] ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`}>{c.label}</p>}
                 <h3 className={`mt-2 !text-[22px] !font-bold !leading-snug ${dark ? "text-white" : ""}`}>{c.h3}</h3>
                 {c.bodyHtml.map((p, i) => (
-                  <p key={i} className={`prose-live mt-3 text-[16px] leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/75 [&_a]:text-[var(--color-lemon)]" : "text-ink-2"}`} dangerouslySetInnerHTML={{ __html: p }} />
+                  <p key={i} className={`prose-live mt-3 text-[16px] leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/75 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2"}`} dangerouslySetInnerHTML={{ __html: p }} />
                 ))}
                 {c.tags.length > 0 && (
                   <ul className="mt-auto flex flex-wrap gap-2 pt-5">
@@ -186,9 +206,43 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   const proc = parseProcess(S[data.sections.process]);
   const procOk = proc.head && covers(proc.source, [...textOf(proc.head), ...proc.steps.flatMap((s) => [s.week, s.n, s.title, s.bodyHtml, ...s.tags])]);
   const faq = parseFaq(S[data.sections.faq]);
+  // FAQ schema questions not shown in the live accordion (owner 2026-11-18: visible content must match the schema).
+  const shown = new Set(faq.items.map((x) => x.q));
+  const schemaFaq = data.faqFromSchema
+    ? (doc.schemaLive as unknown[]).flat(4).flatMap((b) => ((b as { "@graph"?: unknown[] })["@graph"] ?? [b]) as { "@type"?: string; mainEntity?: { name: string; acceptedAnswer: { text: string } }[] }[])
+        .filter((n) => n["@type"] === "FAQPage")
+        .flatMap((n) => n.mainEntity ?? [])
+        .filter((q) => !shown.has(q.name) && (shown.add(q.name), true))
+        .map((q) => ({ q: q.name, a: q.acceptedAnswer.text }))
+    : [];
+  const faqItems = [...faq.items, ...schemaFaq];
+  // Shared work rows (added): the explainer page's verified rows for the listed projects.
+  const works = allWork();
+  const rows: WorkRow[] = data.workRows.flatMap((slug) => {
+    const it = shared.work.items.find((x) => x.work === slug);
+    if (!it) return [];
+    const w = it.local ? null : works.find((x) => x.slug === it.work);
+    if (!it.local && !w) return [];
+    return [
+      {
+        name: it.local ? it.local.title : w!.client || w!.title,
+        href: w ? w.path : shared.work.more.href,
+        cta: w ? undefined : "See more explainers →",
+        headline: it.row.headline,
+        story: it.row.story,
+        stats: it.row.stats ?? w?.metrics ?? [],
+        bullets: it.row.bullets ?? (w?.facts ?? []).slice(0, 2),
+        poster: data.workPosters?.[slug] ?? (it.local ? `${it.local.video.base}-poster.jpg` : w!.video.poster),
+        youtube: w?.video.youtube || undefined,
+        preview: it.local ? `${it.local.video.base}.mp4` : w?.video.preview || undefined,
+        quote: w?.quote ? { text: w.quote.text, who: w.quote.who } : undefined,
+      },
+    ];
+  });
   // Live decorative pattern images (kept for parity: same src + alt), lazy and faint in the closing ink section so they never become the LCP.
   const decor = data.sections.decor.flatMap((i) => [...S[i].matchAll(/<img[^>]*>/g)].map((m) => m[0].replace(/\sloading="[^"]*"/, "").replace("<img", '<img loading="lazy" decoding="async"')));
 
+  const related = relatedDocs(doc, 4).slice(0, 4);
   const blocks: Record<string, React.ReactNode> = {
     hero: (
       <section key="hero" data-block="live" data-live="hero" className="relative isolate -mt-[84px] overflow-hidden bg-ink pb-14 pt-[120px] text-white lg:pb-16">
@@ -201,18 +255,21 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
             />
             {heroOk ? (
               <>
-                <p className="prose-live mt-5 max-w-[52ch] text-[19px] leading-relaxed text-white/80 [&_a]:ml-1.5 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_a]:underline-offset-4" dangerouslySetInnerHTML={{ __html: hero.leadHtml }} />
+                <p className="prose-live mt-5 max-w-[52ch] text-[19px] leading-relaxed text-white/80 [&_a]:ml-1.5 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_a]:underline-offset-4 [&_strong]:font-semibold [&_strong]:text-white" dangerouslySetInnerHTML={{ __html: hero.leadHtml }} />
                 <div className="mt-7 flex flex-col gap-3 min-[480px]:flex-row min-[480px]:flex-wrap min-[480px]:items-center">
                   <span data-block="added">
                     <EstimateButton location="service-hero" className="inline-flex min-h-14 w-full items-center justify-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-7 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95 min-[480px]:w-auto">
                       Get a price in 24h
                     </EstimateButton>
                   </span>
-                  {hero.ctas.map((c, i) => (
-                    <a key={c.href} href={c.href} className={i === 0 ? "inline-flex min-h-14 items-center justify-center rounded-full border-2 border-white/60 px-7 text-[17px] font-semibold text-white transition hover:border-white" : "inline-flex min-h-12 items-center px-2 text-[17px] font-semibold text-white underline underline-offset-4 hover:text-[var(--color-lemon)]"}>
-                      {c.text}
-                    </a>
-                  ))}
+                  {/* Owner 2026-11-18: hero keeps "Get a price in 24h" + "See Pricing" as a text link; "Start a Project" stays in the closing CTA only. */}
+                  {hero.ctas
+                    .filter((c) => c.href !== "/contact/")
+                    .map((c) => (
+                      <a key={c.href} href={c.href} className="inline-flex min-h-12 items-center justify-center px-2 text-[17px] font-semibold text-white underline underline-offset-4 hover:text-[var(--color-lemon)]">
+                        {c.text}
+                      </a>
+                    ))}
                 </div>
                 <ul className="mt-8 flex flex-col gap-3">
                   {hero.bullets.map((b) => (
@@ -228,7 +285,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
             )}
           </div>
           <div data-block="added" className="hidden lg:block">
-            <WorkWall tiles={shared.hero.wall} />
+            <WorkWall tiles={data.wall} />
           </div>
         </div>
         {heroOk && hero.stats.length > 0 && (
@@ -329,7 +386,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
               </div>
             </div>
             <div className="mt-10 xl:mt-0">
-              <FaqList top={faq.items.slice(0, 5)} rest={faq.items.slice(5)} />
+              <FaqList top={faqItems.slice(0, 5)} rest={faqItems.slice(5)} />
               <div className="mt-12 rounded-[20px] bg-ink p-7 text-white xl:hidden">
                 {faq.head.links.map((l) => (
                   <a key={l.href} href={l.href} className="font-[family-name:var(--font-display)] text-[20px] font-bold underline underline-offset-4">
@@ -348,6 +405,17 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   for (const [key, cfg] of Object.entries(data.blocks)) {
     blocks[key] = <LiveBlock key={key} b={parseBlock(S[cfg.section])} tone={cfg.tone} label={key} cardsCols={cfg.cols} />;
   }
+  // Work: live heading, then the shared work rows (added), then the live project cards and portfolio link.
+  const wb = data.blocks.work && parseBlock(S[data.blocks.work.section]);
+  if (wb?.head && rows.length)
+    blocks.work = (
+      <div key="work" className="stage">
+        <div data-block="added">
+          <WorkRows location="service_work" rows={rows} heading={<div data-block="live" data-live="work-head"><SectionHead h={wb.head} dark center /></div>} />
+        </div>
+        <LiveBlock b={wb} tone="ink" label="work" hideHead />
+      </div>
+    );
   const last = data.order[data.order.length - 1];
   blocks[last] = (
     <div key={last} className="relative isolate overflow-hidden">
@@ -359,7 +427,26 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   return (
     <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
       {data.order.map((k) => blocks[k])}
-      <RelatedBlock doc={doc} />
+      {related.length > 0 && (
+        <section aria-label="Related" className="bg-white">
+          <div className={`${WRAP} pt-14 lg:pt-20`}>
+            <h2 className="!text-[clamp(28px,2.8vw,40px)]">Related services</h2>
+            <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {related.map((r) => (
+                <li key={r.path} className="min-w-0">
+                  <Link href={r.path} className="group flex h-full flex-col rounded-[24px] border-2 border-line bg-white p-6 transition hover:border-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink">
+                    <h3 className="font-[family-name:var(--font-display)] !text-[20px] !font-bold !leading-[1.2] text-ink">{r.h1 || r.title}</h3>
+                    <span className="mt-2 line-clamp-3 text-[15px] leading-snug text-ink-2">{r.seo.description}</span>
+                    <span className="mt-auto pt-5 font-[family-name:var(--font-display)] font-bold text-pink-ink group-hover:underline group-hover:underline-offset-4">
+                      See service <span aria-hidden>→</span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
       <section id="book" className="mx-auto max-w-[1360px] px-4 pt-24 sm:px-8">
         <div className="rounded-[32px] border-2 border-line px-5 py-14 sm:p-16">
           <h2 className="text-center text-[clamp(34px,4vw,58px)] tracking-[-0.04em]">
