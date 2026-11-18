@@ -51,7 +51,7 @@ const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 /** Prices, plan names and revision policy for a service, all from content/pricing.json. */
 export function servicePricing(category: string) {
   const cat = pricing.categories.find((c) => c.id === category)!;
-  const plans = (pricing.plans as { name: string; category: string; tier: string; featured?: boolean; badge?: string; who: string; headline: string; summary: string; includes: string[] }[])
+  const plans = (pricing.plans as { name: string; category: string; tier: string; featured?: boolean; badge?: string; who: string; headline: string; summary: string; includes: string[]; note?: string }[])
     .filter((p) => p.category === category)
     .map((p) => ({ ...p, price: p.tier === "pro" ? cat.pro : cat.starter }));
   const tokens: Record<string, string> = { standard: usd(cat.starter), pro: usd(cat.pro), revisions: pricing.revisions };

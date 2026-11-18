@@ -288,6 +288,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
                 price: usd(p.price),
                 who: p.who,
                 srTitle: d.pricing.planTitles[p.name],
+                note: p.note,
                 includes: [p.headline, ...p.includes.filter((x) => !/^Everything in/.test(x)), ...(p.tier === "starter" ? ["Sound design"] : ["Everything in Launch"])],
               }))}
             />

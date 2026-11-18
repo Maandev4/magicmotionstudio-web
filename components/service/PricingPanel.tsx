@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { EstimateButton } from "@/components/EstimateQuiz";
 
-export type PanelPlan = { name: string; tier: string; badge?: string; price: string; who: string; includes: string[]; srTitle?: string };
+export type PanelPlan = { name: string; tier: string; badge?: string; price: string; who: string; includes: string[]; note?: string; srTitle?: string };
 
 /** One plan card with a Launch / Growth switch. Both plans stay in the HTML; the switch only toggles which is shown. */
 export function PricingPanel({ title, plans, calendly }: { title: string; plans: PanelPlan[]; calendly: string }) {
@@ -45,6 +45,7 @@ export function PricingPanel({ title, plans, calendly }: { title: string; plans:
               </li>
             ))}
           </ul>
+          {p.note && <p className="mt-4 text-[15px] text-ink-2">{p.note}</p>}
           <div className="mt-8 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-6">
             <EstimateButton
               location="service-pricing"
