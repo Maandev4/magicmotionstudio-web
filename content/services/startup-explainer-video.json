@@ -209,6 +209,11 @@
       "find": "<div><div><div>1,000<span>+</span></div><div>Videos delivered</div></div><div><div>3–4<span> weeks</span></div><div>Turnaround</div></div><div><div>5.0<span>★</span></div><div>Client rating</div></div><div><div>50<span>+</span></div><div>Industries served</div></div></div>",
       "replace": "",
       "note": "Owner 2026-11-18: hero stats row removed (repeats the trust band)"
+    },
+    {
+      "find": "<div><div><div>What you get</div><div>A startup explainer video that works on every channel.</div></div><div><div><div><svg><polyline></polyline></svg></div> Professional scriptwriting included </div><div><div><svg><polyline></polyline></svg></div> Custom 2D animation, no templates </div><div><div><svg><polyline></polyline></svg></div> Professional voiceover in 20+ languages </div><div><div><svg><polyline></polyline></svg></div> Social cuts: 1:1 square and 9:16 vertical on the Growth plan </div><div><div><svg><polyline></polyline></svg></div> Full commercial rights transferred </div><div><div><svg><polyline></polyline></svg></div> Investor-ready MP4 for pitch decks </div></div><a href=\"/explainer-video-pricing/\"> View Pricing <svg><path></path></svg></a></div>",
+      "replace": "",
+      "note": "Owner 2026-11-18: hero list removed so the hero stays clean (eyebrow, H1, lead, CTA)"
     }
   ]
 }

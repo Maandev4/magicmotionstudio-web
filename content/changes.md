@@ -366,3 +366,11 @@ Template additions (shared): leftover-text safety net (every live word in templa
 | /healthcare-explainer-video/ | Hero stat row "1,000+ Videos Produced · 3–4 weeks Standard Delivery · 50+ Brands Served · Published Pricing. No Surprises." | Removed (page-scoped edit) |
 | /saas-explainer-video/ | – | Already removed earlier (hero stat panel held) |
 Rule for the rest of the rollout: live hero stat rows are removed the same way.
+
+## Hero lists removed · 2026-11-18 · owner brief ("so it looks clean")
+| Page | Before | After |
+|---|---|---|
+| /saas-explainer-video/ | 5 tick bullets: "Custom 2D animation built for your SaaS product…", "Script and voiceover included, social cuts on Growth. view pricing", "3 to 4 week delivery…", "B2B SaaS specialists for 10+ years…", "1,000+ videos produced for US SaaS and tech companies over 10+ years" | Removed (page-scoped edit) |
+| /startup-explainer-video/ | "What you get · A startup explainer video that works on every channel." + 6 ticks + "View Pricing" | Removed (page-scoped edit) |
+| /healthcare-explainer-video/ | No hero list | – |
+Hero is now eyebrow, H1, lead, "Get a price in 24h" + one live text link. /explainer-video-pricing/ stays linked elsewhere on each page. Rule for the rest of the rollout.
