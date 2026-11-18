@@ -78,18 +78,58 @@
     },
     {
       "name": "INCO Academy",
-      "poster": "/video/wall/inco-academy-poster.webp",
+      "poster": "/wall/stills/inco-presenter.webp",
       "youtube": "qxxNJQgj1L8"
     },
     {
       "name": "Bee-Bot",
-      "poster": "/wall/beebot-720.webp",
+      "poster": "/wall/stills/beebot-backpack.webp",
       "youtube": "xNGYuMAsJ7k"
     },
     {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
       "name": "Larry N' Leonard",
-      "poster": "/wall/larry-720.webp",
+      "poster": "/wall/stills/larry-pair.webp",
       "youtube": "tF6wMh8M2Bw"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/stills/bitzer-house.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-island.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard-2.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-closeup.webp",
+      "youtube": "tF6wMh8M2Bw"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/bitbrawl-island-720.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Hyper",
+      "poster": "/wall/stills/hyper-alley.webp",
+      "full": "/video/hyper-ep02-preview.mp4"
     }
   ],
   "workRows": [
@@ -309,6 +349,27 @@
       "find": "Every project includes two full revision rounds.",
       "replace": "Every project includes up to 3 revision rounds per stage.",
       "note": "Up to 3 revisions per stage (schema FAQ, now visible)"
+    },
+    {
+      "find": " If the final video does not meet the agreed brief after revisions, we will rework it completely at no additional cost or issue a full refund. We have never had a client request a refund — but the guarantee exists because we stand behind the quality of every video we produce.",
+      "replace": "",
+      "note": "Refund promise removed (owner 2026-11-18); the accurate part (up to 3 revision rounds per stage) stays"
     }
-  ]
+  ],
+  "faqMerge": [
+    [
+      "How long does it take to produce a SaaS explainer video?",
+      "How long does SaaS explainer video production take?"
+    ],
+    [
+      "Where should SaaS companies use their explainer video?",
+      "Where should SaaS companies use explainer videos?"
+    ],
+    [
+      "Where should SaaS companies use their explainer video?",
+      "Where should I use my SaaS explainer video?"
+    ]
+  ],
+  "workInitial": 3,
+  "closing": "cta"
 }

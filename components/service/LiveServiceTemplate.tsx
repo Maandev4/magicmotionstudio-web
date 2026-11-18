@@ -1,7 +1,7 @@
 import type { Doc } from "@/lib/content";
 import { liveHtml } from "@/lib/render";
-import { covers, parseBlock, parseFaq, parseHero, parseProcess, type Block, type Head } from "@/lib/liveSections";
-import { servicePricing, type LiveServiceData, type ServiceData } from "@/lib/service";
+import { covers, parseBlock, parseHero, parseProcess, type Block, type Head } from "@/lib/liveSections";
+import { liveFaq, servicePricing, type LiveServiceData, type ServiceData } from "@/lib/service";
 import site from "@/content/site.json";
 import pricingData from "@/content/pricing.json";
 import { EstimateButton, EstimateQuiz } from "@/components/EstimateQuiz";
@@ -206,17 +206,9 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   const heroOk = covers(hero.source, [hero.eyebrow, hero.leadHtml, ...hero.ctas.map((c) => c.text), ...hero.bullets, hero.statsTitle ?? "", ...hero.stats.flatMap((s) => [s.value, s.label])]);
   const proc = parseProcess(S[data.sections.process]);
   const procOk = proc.head && covers(proc.source, [...textOf(proc.head), ...proc.steps.flatMap((s) => [s.week, s.n, s.title, s.bodyHtml, ...s.tags])]);
-  const faq = parseFaq(S[data.sections.faq]);
-  // FAQ schema questions not shown in the live accordion (owner 2026-11-18: visible content must match the schema).
-  const shown = new Set(faq.items.map((x) => x.q));
-  const schemaFaq = data.faqFromSchema
-    ? (doc.schemaLive as unknown[]).flat(4).flatMap((b) => ((b as { "@graph"?: unknown[] })["@graph"] ?? [b]) as { "@type"?: string; mainEntity?: { name: string; acceptedAnswer: { text: string } }[] }[])
-        .filter((n) => n["@type"] === "FAQPage")
-        .flatMap((n) => n.mainEntity ?? [])
-        .filter((q) => !shown.has(q.name) && (shown.add(q.name), true))
-        .map((q) => ({ q: q.name, a: q.acceptedAnswer.text }))
-    : [];
-  const faqItems = [...faq.items, ...schemaFaq];
+  // One FAQ list (live accordion + schema-only questions, duplicates merged); the FAQPage schema is built from the same list.
+  const faq = liveFaq(doc, data);
+  const faqItems = faq.items;
   // Shared work rows (added): the explainer page's verified rows for the listed projects.
   const works = allWork();
   const rows: WorkRow[] = data.workRows.flatMap((slug) => {
@@ -370,7 +362,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       </section>
     ),
     faq:
-      faq.head && faq.items.length ? (
+      faq.head && faqItems.length ? (
         <section key="faq" data-block="live" data-live="faq" aria-labelledby="faq" className="bg-white">
           <div className={`${WRAP} py-20 xl:grid xl:grid-cols-[42fr_58fr] xl:gap-16 xl:py-28`}>
             <div className="xl:sticky xl:top-28 xl:self-start">
@@ -423,6 +415,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
           <WorkRows
             location="service_work"
             rows={rows}
+            initial={data.workInitial}
             filters={data.workTabs ? shared.work.filters : undefined}
             heading={<div data-block="live" data-live="work-head"><SectionHead h={wb.head} dark center /></div>}
             afterTabs={
@@ -445,17 +438,114 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         <LiveBlock b={wb} tone="ink" label="work" hideHead />
       </div>
     );
-  const last = data.order[data.order.length - 1];
-  blocks[last] = (
-    <div key={last} className="relative isolate overflow-hidden">
-      {blocks[last]}
-      <div aria-hidden className="pointer-events-none absolute inset-0 opacity-[0.07] [&_img]:absolute [&_img]:h-auto [&_img]:w-[420px] [&_img:first-child]:-left-28 [&_img:first-child]:-top-10 [&_img:last-child]:-bottom-24 [&_img:last-child]:-right-28" dangerouslySetInnerHTML={{ __html: decor.join("") }} />
-    </div>
+  // Closing: the live CTA section merged with the form into one ending (owner 2026-11-18). Falls back to the
+  // generic block + separate form if the live section cannot be reproduced word for word.
+  const closingKey = data.closing;
+  const cb = closingKey ? parseBlock(S[data.blocks[closingKey].section]) : null;
+  const closingOk =
+    !!cb?.head &&
+    covers(cb.source, [
+      ...textOf(cb.head),
+      ...cb.cards.flatMap((c) => [c.label ?? "", c.h3, ...c.bodyHtml, ...c.tags]),
+      ...cb.links.map((l) => l.text),
+      ...cb.ticks,
+      cb.timeline?.title ?? "",
+      ...(cb.timeline?.items ?? []).flatMap((x) => [x.when, x.text]),
+    ]);
+  const form = (
+    <QuotePanel
+      calendly={site.calendly}
+      proof
+      preselect={data.preselect}
+      needs={["Explainer", "Anime", "2D animation", "Not sure"]}
+      submitLabel="Get my price"
+      marks="ink"
+      heard={false}
+      guarantees={["Full rights to your video", "3 revision rounds", "3–4 weeks, brief to final", "One team, no handoffs"]}
+    />
   );
+  const decorLayer = <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 opacity-[0.07] [&_img]:absolute [&_img]:h-auto [&_img]:w-[420px] [&_img:first-child]:-left-28 [&_img:first-child]:-top-10 [&_img:last-child]:-bottom-24 [&_img:last-child]:-right-28" dangerouslySetInnerHTML={{ __html: decor.join("") }} />;
+  const closing =
+    cb && closingOk ? (
+      <section key="closing" id="book" data-block="live" data-live="closing" aria-labelledby="closing-h" className="stage relative isolate overflow-hidden">
+        {decorLayer}
+        <div className={`${WRAP} py-16 lg:py-24`}>
+          <div className="grid gap-10 lg:grid-cols-2 lg:gap-14">
+            <div className="flex flex-col">
+              {cb.head!.eyebrow && <p className={`${EYEBROW} text-[var(--color-lemon)]`}>{cb.head!.eyebrow}</p>}
+              <h2 id="closing-h" className={`${H2} mt-2 text-white [&_span]:text-[var(--color-lemon)]`} dangerouslySetInnerHTML={{ __html: cb.head!.h2Html }} />
+              {cb.head!.introHtml.map((p, i) => (
+                <p key={i} className="prose-live mt-4 max-w-[56ch] text-[18px] leading-relaxed text-white/80 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_a]:underline-offset-4 [&_strong]:text-white" dangerouslySetInnerHTML={{ __html: p }} />
+              ))}
+              {cb.ticks.length > 0 && (
+                <ul className="mt-7 flex flex-col gap-3">
+                  {cb.ticks.map((t) => (
+                    <li key={t} className="flex gap-3 text-[16px] leading-snug text-white/85 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_a]:underline-offset-4 [&_strong]:text-white">
+                      <span aria-hidden className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] text-[11px] text-ink">✓</span>
+                      <span dangerouslySetInnerHTML={{ __html: t }} />
+                    </li>
+                  ))}
+                </ul>
+              )}
+              <div className="mt-9 flex flex-col gap-3 min-[480px]:flex-row min-[480px]:flex-wrap min-[480px]:items-center">
+                <span data-block="added">
+                  <EstimateButton location="service-closing" className="inline-flex min-h-14 w-full items-center justify-center rounded-full bg-[var(--color-lemon)] px-8 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95 min-[480px]:w-auto">
+                    Get a price in 24h
+                  </EstimateButton>
+                </span>
+                {cb.head!.links.map((l) => (
+                  <a key={l.href + l.text} href={l.href} className="inline-flex min-h-12 items-center px-2 text-[17px] font-semibold text-white underline underline-offset-4 hover:text-[var(--color-lemon)]">
+                    {l.text}
+                  </a>
+                ))}
+              </div>
+            </div>
+            <div className="flex flex-col gap-5">
+              {cb.cards.map((c, ci) => (
+                <div key={c.h3} className="rounded-[24px] bg-stage-2 p-7">
+                  {c.label && <p className={`${EYEBROW} text-[13px] text-[var(--color-lemon)]`}>{c.label}</p>}
+                  <h3 className="mt-2 !text-[24px] !font-black !leading-snug text-white">{c.h3}</h3>
+                  {c.bodyHtml.map((p, i) => (
+                    <p key={i} className="prose-live mt-3 text-[16px] leading-relaxed text-white/75 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_strong]:text-white" dangerouslySetInnerHTML={{ __html: p }} />
+                  ))}
+                  {/* The block's stand-alone links (e.g. "Brief Us Today") belong to its card: no orphan links. */}
+                  {ci === 0 &&
+                    cb.links.map((l) => (
+                      <a key={l.href + l.text} href={l.href} className="mt-4 inline-flex min-h-11 items-center font-[family-name:var(--font-display)] font-bold text-[var(--color-lemon)] underline underline-offset-4">
+                        {l.text} <span aria-hidden className="ml-1.5">→</span>
+                      </a>
+                    ))}
+                </div>
+              ))}
+              {cb.timeline && (
+                <div className="rounded-[24px] border border-white/15 p-7">
+                  {cb.timeline.title && <p className={`${EYEBROW} text-[var(--color-lemon)]`}>{cb.timeline.title}</p>}
+                  <ol className="mt-4 flex flex-col gap-3">
+                    {cb.timeline.items.map((x) => (
+                      <li key={x.when + x.text} className="grid grid-cols-[72px_1fr] gap-3 text-[15px] leading-snug">
+                        <span className="font-[family-name:var(--font-display)] font-bold text-[var(--color-lemon)]">{x.when}</span>
+                        <span className="text-white/80">{x.text}</span>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              )}
+            </div>
+          </div>
+          <div className="mt-14 rounded-[32px] bg-white p-5 text-ink sm:p-10">{form}</div>
+        </div>
+      </section>
+    ) : (
+      <div key="closing" className="relative isolate">
+        {closingKey && blocks[closingKey]}
+        <section id="book" className="mx-auto max-w-[1200px] px-4 py-16 sm:px-8">{form}</section>
+        {decorLayer}
+      </div>
+    );
 
   return (
     <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
-      {data.order.map((k) => blocks[k])}
+      {data.order.filter((k) => k !== closingKey).map((k) => blocks[k])}
       {related.length > 0 && (
         <section aria-label="Related" className="bg-white">
           <div className={`${WRAP} pt-14 lg:pt-20`}>
@@ -476,15 +566,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
           </div>
         </section>
       )}
-      <section id="book" className="mx-auto max-w-[1360px] px-4 pt-24 sm:px-8">
-        <div className="rounded-[32px] border-2 border-line px-5 py-14 sm:p-16">
-          <h2 className="text-center text-[clamp(34px,4vw,58px)] tracking-[-0.04em]">
-            Let&apos;s make <span className="font-serif !font-normal text-pink">yours.</span>
-          </h2>
-          <p className="mx-auto mt-4 max-w-[60ch] text-center text-[17px] text-ink-2">Two ways in. Both free. Reply within 1 business day (US hours).</p>
-          <QuotePanel calendly={site.calendly} preselect={data.preselect} />
-        </div>
-      </section>
+      {closing}
       <EstimateQuiz pricing={quizPricingFor(data.pricingCategory)} />
       <StickyCta href="#book" hideOn={["book"]} quiz />
     </div>

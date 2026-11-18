@@ -226,3 +226,13 @@ Layout only (`components/service/CompareBlock.tsx`, enabled by `blocks.why.layou
 | Reason cards 01–06 | Generic cards | 3/2/1 grid, Pacifico index, 24px DM Sans 900 H3, hover lift |
 | Added | – | Centred lemon "Get a price in 24h" button (shared block) |
 | approved-diffs | text-overlap 0.87–0.89 | 0.85–0.89 (token artifacts only) |
+
+## /saas-explainer-video/ + /explainer-video-production/ · 2026-11-18 · owner brief (shared template fixes)
+| Field | Before | After |
+|---|---|---|
+| Closing (live-content variant) | CTA section, Related services, then a separate "Let's make yours." form section | One ending: live CTA heading, intro, bullets, "Launching a product…" card (with "Brief Us Today") and week timeline in two columns, one lemon "Get a price in 24h" + live "Start a Project" / "See Pricing" links, form below. "Let's make yours." block removed (template chrome, not live copy) |
+| Form (both pages) | "How did you hear about us?" field; SaaS used default chips + "Send: get my price" | Homepage form: Explainer · Anime · 2D animation · Not sure, "Get my price", no "heard" field, designed Calendly loading state. Homepage unchanged (keeps its field) |
+| Hero wall (both pages) | 4–5 tiles, frames repeated in view; explainer page used Bitzer bathroom + LLC kinetic-text loops | 12 distinct stills, columns get disjoint halves; 0 duplicate frames visible at 390–1920 (sampled over time). New stills in public/wall/stills/ from our own published work |
+| Work rows (both pages) | All 5 rows shown | 3 rows + "See more work" (all rows stay in the HTML); 1440 section height 1,704px (SaaS), 1,657px (explainer) |
+| FAQ (SaaS) | Two FAQPage nodes (10 + 7), duplicates on page | One FAQPage = the 13 visible questions. Merged: "How long does SaaS explainer video production take?" → "How long does it take to produce a SaaS explainer video?"; "Where should SaaS companies use explainer videos?" and "Where should I use my SaaS explainer video?" → "Where should SaaS companies use their explainer video?" (live answers kept) |
+| Refund (SaaS, page + schema) | "…we will rework it completely at no additional cost or issue a full refund. We have never had a client request a refund — but the guarantee exists…" | Removed. Answer now: "Every project includes up to 3 revision rounds per stage." |

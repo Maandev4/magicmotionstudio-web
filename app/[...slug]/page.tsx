@@ -12,7 +12,7 @@ import { QuotePanel } from "@/components/QuotePanel";
 import { PreFooterCta } from "@/components/PreFooterCta";
 import site from "@/content/site.json";
 import { jsonLd, pageSchema } from "@/lib/schema";
-import { applyEdits, getLiveService, getService } from "@/lib/service";
+import { applyEdits, getLiveService, getService, liveFaq, withOneFaq } from "@/lib/service";
 import { ServiceTemplate } from "@/components/service/ServiceTemplate";
 import { LiveServiceTemplate } from "@/components/service/LiveServiceTemplate";
 import type { Doc } from "@/lib/content";
@@ -51,7 +51,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
   // Live-content variant: same structured data pipeline as the generic page (pageSchema), with the page's approved edits.
   if (live) {
     const edited = applyEdits(doc, live.edits);
-    const liveSchema = pageSchema(edited);
+    const liveSchema = withOneFaq(pageSchema(edited), edited.seo.canonical, liveFaq(edited, live).items);
     return (
       <>
         {liveSchema && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(liveSchema)} />}

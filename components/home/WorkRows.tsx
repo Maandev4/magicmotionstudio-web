@@ -74,6 +74,7 @@ export function WorkRows({
   filters,
   afterTabs,
   location = "home_work",
+  initial,
 }: {
   rows: WorkRow[];
   heading: React.ReactNode;
@@ -81,9 +82,14 @@ export function WorkRows({
   filters?: { id: string; label: string }[];
   afterTabs?: React.ReactNode;
   location?: string;
+  /** Service pages: show this many rows (of the active tab) and put the rest behind "See more work". All rows stay in the HTML. */
+  initial?: number;
 }) {
   const [tab, setTab] = useState("all");
-  const visible = (r: WorkRow) => tab === "all" || r.tag === tab;
+  const [more, setMore] = useState(false);
+  const inTab = (r: WorkRow) => tab === "all" || r.tag === tab;
+  const tabRows = rows.filter(inTab);
+  const visible = (r: WorkRow) => inTab(r) && (!initial || more || tabRows.indexOf(r) < initial);
   const [playing, setPlaying] = useState(-1);
   const [focus, setFocus] = useState(0);
   const [seen, setSeen] = useState<Set<number>>(() => new Set());
@@ -162,6 +168,7 @@ export function WorkRows({
                 onClick={() => {
                   setTab(f.id);
                   setPlaying(-1);
+                  setMore(false);
                 }}
                 className={`min-h-11 rounded-full border-2 px-5 font-[family-name:var(--font-display)] text-[15px] font-bold transition-colors ${tab === f.id ? "border-[#fff259] bg-[#fff259] text-ink" : "border-white/25 text-white hover:border-white"}`}
               >
@@ -238,6 +245,16 @@ export function WorkRows({
             </article>
           );
         })}
+        {initial !== undefined && tabRows.length > initial && (
+          <button
+            type="button"
+            aria-expanded={more}
+            onClick={() => setMore((m) => !m)}
+            className="mx-auto inline-flex min-h-12 items-center justify-center rounded-full border-2 border-white px-8 font-[family-name:var(--font-display)] font-bold text-white transition hover:border-[#fff259] hover:bg-[#fff259] hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#fff259]"
+          >
+            {more ? "Show less work" : "See more work"}
+          </button>
+        )}
       </div>
     </section>
   );

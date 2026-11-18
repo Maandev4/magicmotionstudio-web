@@ -5,6 +5,7 @@ import "server-only";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import pricing from "@/content/pricing.json";
+import { parseFaq } from "@/lib/liveSections";
 import site from "@/content/site.json";
 
 type Accent = { before: string; accent: string };
@@ -97,7 +98,53 @@ export type LiveServiceData = {
   edits: { find: string; replace: string; note: string }[];
   /** Render FAQ schema questions that are not visible on the live page, behind "Show more". */
   faqFromSchema?: boolean;
+  /** [question kept (visible), duplicate dropped] pairs merged in the FAQ list and the FAQ structured data. */
+  faqMerge?: [string, string][];
+  /** Work rows shown before "See more work". */
+  workInitial?: number;
+  /** Block key of the live CTA section merged with the form into the closing section. */
+  closing?: string;
 };
+
+const normQ = (q: string) => q.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\b(the|a|an|their|my|our|your)\b/g, "").replace(/s\b/g, "").replace(/\s+/g, " ").trim();
+
+/**
+ * One FAQ list for a live-content page: the live accordion first, then structured-data questions not already shown,
+ * with exact/near-duplicate questions and the configured merges collapsed. The page and its FAQPage schema both use it.
+ */
+export function liveFaq(doc: { sections: { html: string }[]; schemaLive: unknown }, data: LiveServiceData) {
+  const live = parseFaq(doc.sections[data.sections.faq].html);
+  const drop = new Set((data.faqMerge ?? []).map(([, d]) => normQ(d)));
+  const seen = new Set(live.items.map((x) => normQ(x.q)));
+  const fromSchema = data.faqFromSchema
+    ? (doc.schemaLive as unknown[])
+        .flat(4)
+        .flatMap((b) => ((b as { "@graph"?: unknown[] })["@graph"] ?? [b]) as { "@type"?: string; mainEntity?: { name: string; acceptedAnswer: { text: string } }[] }[])
+        .filter((n) => n["@type"] === "FAQPage")
+        .flatMap((n) => n.mainEntity ?? [])
+        .filter((q) => {
+          const k = normQ(q.name);
+          if (seen.has(k) || drop.has(k)) return false;
+          seen.add(k);
+          return true;
+        })
+        .map((q) => ({ q: q.name, a: q.acceptedAnswer.text }))
+    : [];
+  return { head: live.head, items: [...live.items, ...fromSchema] };
+}
+
+/** Replace every FAQPage node in a page graph with one FAQPage that matches the visible list exactly. */
+export function withOneFaq<T extends { "@graph"?: unknown[] } | null>(schema: T, url: string, items: { q: string; a: string }[]): T {
+  if (!schema?.["@graph"] || !items.length) return schema;
+  const plainText = (h: string) => h.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
+  const graph = (schema["@graph"] as { "@type"?: string }[]).filter((n) => n["@type"] !== "FAQPage");
+  graph.push({
+    "@type": "FAQPage",
+    "@id": `${url}#faq`,
+    mainEntity: items.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: plainText(x.a) } })),
+  } as never);
+  return { ...schema, "@graph": graph };
+}
 
 /** Apply page-scoped edits to the live sections and structured data. Throws if an edit no longer matches (copy drifted). */
 export function applyEdits<T extends { sections: { html: string }[]; schemaLive: unknown }>(doc: T, edits: LiveServiceData["edits"]): T {

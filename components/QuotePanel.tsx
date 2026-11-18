@@ -31,6 +31,7 @@ export function QuotePanel({
   marks = "yellow",
   guarantees,
   title = "Get a price in 24h",
+  heard = true,
 }: {
   calendly: string;
   preselect?: string;
@@ -40,6 +41,8 @@ export function QuotePanel({
   marks?: "yellow" | "ink"; // small marks (tick, step numbers) on the white cards: "ink" where yellow would fail AA
   guarantees?: string[];
   title?: string;
+  /** "How did you hear about us?" field (homepage keeps it; service templates hide it, owner 2026-11-18). */
+  heard?: boolean;
 }) {
   const mark = marks === "ink" ? "bg-ink text-white" : "bg-yellow text-ink";
   // Any value not offered as a chip maps to a safe one, so submissions always carry a valid "need".
@@ -177,6 +180,7 @@ export function QuotePanel({
               ))}
             </select>
           </label>
+{heard && (
           <label className="text-sm font-medium text-ink-2">
             How did you hear about us? <span className="font-normal text-muted">(optional)</span>
             <select name="heard" defaultValue="" className="mt-1 block min-h-11 w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-2 text-base text-ink focus:border-pink focus:bg-pink-tint/40 focus:outline-none">
@@ -186,6 +190,7 @@ export function QuotePanel({
               ))}
             </select>
           </label>
+          )}
           <label className="text-sm font-medium text-ink-2">
             Tell us about your project <span className="font-normal text-muted">(optional)</span>
             <textarea

@@ -59,9 +59,9 @@ export function WorkWall({ tiles, caption }: { tiles: WallTile[]; caption?: stri
     </button>
   );
 
-  // Every column carries the full set (offset order), so it is always full; rendering it twice makes the -50% loop seamless.
-  // Column 2 = order rotated by 2 and shifted half a tile; both drift together, so a tile never sits beside its twin.
-  const cols = [tiles, [...tiles.slice(2), ...tiles.slice(0, 2)]];
+  // Rendering a column twice makes the -50% loop seamless. With 8+ frames the two columns get disjoint halves
+  // (even / odd), so no frame is ever visible twice (owner rule 2026-11-18); with fewer, column 2 is the set rotated by 2.
+  const cols = tiles.length >= 8 ? [tiles.filter((_, i) => i % 2 === 0), tiles.filter((_, i) => i % 2 === 1)] : [tiles, [...tiles.slice(2), ...tiles.slice(0, 2)]];
   const fade = "[mask-image:linear-gradient(to_bottom,transparent,black_14%,black_86%,transparent)]";
 
   return (

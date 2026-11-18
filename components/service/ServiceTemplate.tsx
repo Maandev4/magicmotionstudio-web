@@ -216,6 +216,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
       {/* 4. Work: the homepage "Work that did a job" rows, with industry tabs */}
       <WorkRows
         location="service_work"
+        initial={3}
         filters={workFilters}
         rows={workRows}
         heading={
@@ -495,6 +496,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             needs={["Explainer", "Anime", "2D animation", "Not sure"]}
             submitLabel="Get my price"
             title="Get my estimate"
+            heard={false}
             marks="ink"
             guarantees={["Full rights to your video", "3 revision rounds", "3–4 weeks, brief to final", "One team, no handoffs"]}
           />

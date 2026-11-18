@@ -18,33 +18,64 @@
     "sub": "Animated explainers that make complex products click, and turn visitors into demos. From {{standard}}, delivered in 3–4 weeks.",
     "wall": [
       {
-        "name": "LLC Booster",
-        "poster": "/video/wall/llc-booster-poster.webp",
-        "loop": "/video/wall/llc-booster.mp4",
-        "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
-      },
-      {
         "name": "Bitzer AG",
-        "poster": "/video/wall/bitzer-ag-poster.webp",
-        "loop": "/video/wall/bitzer-ag.mp4",
+        "poster": "/wall/bitzer-720.webp",
         "youtube": "tHPLhVwOXhg"
       },
       {
         "name": "INCO Academy",
-        "poster": "/video/wall/inco-academy-poster.webp",
-        "loop": "/video/wall/inco-academy.mp4",
+        "poster": "/wall/stills/inco-presenter.webp",
         "youtube": "qxxNJQgj1L8"
       },
       {
-        "name": "Homes by WestBay",
-        "poster": "/video/wall/homes-by-westbay-poster.webp",
-        "youtube": "p7Cm0RlP62o"
+        "name": "Bee-Bot",
+        "poster": "/wall/stills/beebot-backpack.webp",
+        "youtube": "xNGYuMAsJ7k"
+      },
+      {
+        "name": "LLC Booster",
+        "poster": "/wall/stills/llc-dashboard.webp",
+        "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+      },
+      {
+        "name": "Larry N' Leonard",
+        "poster": "/wall/stills/larry-pair.webp",
+        "youtube": "tF6wMh8M2Bw"
+      },
+      {
+        "name": "BitBrawl",
+        "poster": "/wall/stills/bitbrawl-mech.webp",
+        "youtube": "mxRJSxHpsD4"
+      },
+      {
+        "name": "Bitzer AG",
+        "poster": "/wall/stills/bitzer-house.webp",
+        "youtube": "tHPLhVwOXhg"
       },
       {
         "name": "Bee-Bot",
-        "poster": "/video/wall/bee-bot-poster.webp",
-        "loop": "/video/wall/bee-bot.mp4",
+        "poster": "/wall/stills/beebot-island.webp",
         "youtube": "xNGYuMAsJ7k"
+      },
+      {
+        "name": "LLC Booster",
+        "poster": "/wall/stills/llc-dashboard-2.webp",
+        "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+      },
+      {
+        "name": "Larry N' Leonard",
+        "poster": "/wall/stills/larry-closeup.webp",
+        "youtube": "tF6wMh8M2Bw"
+      },
+      {
+        "name": "BitBrawl",
+        "poster": "/wall/bitbrawl-island-720.webp",
+        "youtube": "mxRJSxHpsD4"
+      },
+      {
+        "name": "Hyper",
+        "poster": "/wall/stills/hyper-alley.webp",
+        "full": "/video/hyper-ep02-preview.mp4"
       }
     ],
     "microcopy": "Instant estimate · Fixed quote in 24h · Full rights to your video"
