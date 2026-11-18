@@ -91,10 +91,13 @@
     }
   ],
   "workRows": [
+    "llc-booster",
     "bitzer-ag",
     "enter-tech",
-    "llc-booster"
+    "homes-by-westbay",
+    "bee-bot"
   ],
+  "workTabs": true,
   "workPosters": {
     "bitzer-ag": "/wall/bitzer-720.webp"
   },

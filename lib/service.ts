@@ -89,6 +89,8 @@ export type LiveServiceData = {
   wall: WallTile[];
   /** Shared work rows (from the explainer page's work items), in this order. */
   workRows: string[];
+  /** Show the explainer page's industry tabs and "Explainers for:" links line above the work rows. */
+  workTabs?: boolean;
   /** Per-project poster overrides for the work rows (e.g. a business-context frame). */
   workPosters?: Record<string, string>;
   /** Owner-approved, page-scoped text edits (claims fixes, held stats). Applied to sections and structured data. */

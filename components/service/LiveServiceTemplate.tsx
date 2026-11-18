@@ -236,9 +236,11 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         youtube: w?.video.youtube || undefined,
         preview: it.local ? `${it.local.video.base}.mp4` : w?.video.preview || undefined,
         quote: w?.quote ? { text: w.quote.text, who: w.quote.who } : undefined,
+        tag: it.industry ?? w?.industry,
       },
     ];
   });
+  const industryLinks = shared.work.industryLinks.links.filter((l) => l.href !== doc.path);
   // Live decorative pattern images (kept for parity: same src + alt), lazy and faint in the closing ink section so they never become the LCP.
   const decor = data.sections.decor.flatMap((i) => [...S[i].matchAll(/<img[^>]*>/g)].map((m) => m[0].replace(/\sloading="[^"]*"/, "").replace("<img", '<img loading="lazy" decoding="async"')));
 
@@ -411,7 +413,27 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     blocks.work = (
       <div key="work" className="stage">
         <div data-block="added">
-          <WorkRows location="service_work" rows={rows} heading={<div data-block="live" data-live="work-head"><SectionHead h={wb.head} dark center /></div>} />
+          <WorkRows
+            location="service_work"
+            rows={rows}
+            filters={data.workTabs ? shared.work.filters : undefined}
+            heading={<div data-block="live" data-live="work-head"><SectionHead h={wb.head} dark center /></div>}
+            afterTabs={
+              data.workTabs && industryLinks.length > 0 ? (
+                <p className="mt-4 text-[14px] text-white/70">
+                  {shared.work.industryLinks.label}{" "}
+                  {industryLinks.map((l, i) => (
+                    <span key={l.href}>
+                      {i > 0 && <span aria-hidden> · </span>}
+                      <Link href={l.href} className="underline-offset-4 transition-colors hover:text-[var(--color-lemon)] hover:underline">
+                        {l.label}
+                      </Link>
+                    </span>
+                  ))}
+                </p>
+              ) : undefined
+            }
+          />
         </div>
         <LiveBlock b={wb} tone="ink" label="work" hideHead />
       </div>

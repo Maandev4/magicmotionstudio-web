@@ -210,3 +210,9 @@ Owner-approved page-scoped edits live in `content/services/saas-explainer-video.
 Layout/styling (no text change): hero CTAs = "Get a price in 24h" + "See Pricing" text link ("Start a Project" kept in the closing CTA only); white `<strong>` text on ink (0 low-contrast elements at 390/1440); hero wall = homepage stills only (Bitzer van, INCO Academy, Bee-Bot, Larry N' Leonard; no loops, no LLC Booster text frames, no Bitzer bathrobe frame); work rows added (Bitzer AG, INCO Academy, LLC Booster; Bitzer row uses the business-context frame); FAQ shows all 17 schema questions (7 live + 10 from schema, behind "Show 11 more questions"); Related services restyled, same 4 links.
 Founding year ("since 2014", "12 years") unchanged pending owner confirmation.
 approved-diffs: heading-missing (H3 "Every format delivered, no extra cost") and text-overlap 0.87–0.89 for this path, both owner-approved claims fixes.
+
+## /saas-explainer-video/ · 2026-11-18 · owner brief (work section = explainer page portfolio)
+| Field | Before | After |
+|---|---|---|
+| Work rows (added, shared) | Bitzer AG, INCO Academy, LLC Booster | Same as /explainer-video-production/: LLC Booster, Bitzer AG, INCO Academy, Homes by WestBay, Bee-Bot, with the industry tabs (All · SaaS · Education · Real estate · Home services) and "Explainers for:" line (self-link to SaaS omitted) |
+| Live heading, live project cards, "See the full portfolio" | – | Unchanged |
