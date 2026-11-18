@@ -18,15 +18,15 @@ Two content sources feed the same library:
 | Hero with work wall | `LiveHero` (live) · curated hero in ServiceTemplate | Ink. H1 from the live page (pink + sky-blue Pacifico accents). One lemon "Get a price in 24h"; no /contact/ link in the hero. Wall: `WorkWall`, 8+ distinct stills, the two columns get disjoint halves so no frame shows twice (390–1920). Stills only, our published work, no text near edges, no Bitzer bathrobe frames. |
 | Trust band | `ProofBand compact` (components/home) | Verified stats only (5.0 Google, 1,000+ videos, 3M+ views, 3–4 weeks). `compact` = smaller statement on phones. |
 | Portfolio rows | `PortfolioSection` → `WorkRows` | Explainer-page rows, industry tabs, "Explainers for:" line (self-link omitted). 3 rows desktop / 1 row mobile, rest behind "See more work" (rows stay in the HTML). Live project cards follow as a horizontal scroller on mobile. |
-| Content (text + aside) | `ContentSection` | Live heading (eyebrow, H2, intro, links) + aside: stat tiles, numbered list, timeline. |
-| Use-case grid | `ContentSection` with `cols: 2`, `mobileInitial: 2` | Cards with label, H3, body, tag chips. Mobile: first 2, then "Show more". |
+| Content (text + aside) | `ContentSection` | Live heading (eyebrow, H2, intro, links), first paragraph as a 20px lead + sticky aside: stat tiles, numbered list as an ink card with lemon step numbers, or timeline. |
+| Use-case cards | `ContentSection` with `carousel` | Carousel at every width (`Scroller`: arrows on desktop, swipe on mobile), equal-height cards. Label "Use Case 01: Highest ROI" shows as number + lemon tag; 24px DM Sans 900 H3; outlined chips under a divider; split header (heading left, intro right). |
 | Process | `ProcessSteps` | Live steps in full (week, number, title, paragraph, tags) + process illustrations (added). |
 | Pricing card | `PricingSection` + `PricingPanel` | Launch/Growth from `pricing.json` (`toPanelPlans`). Heading "[Topic] explainer video pricing, published." (config `pricingHeading`); /explainer-video-production/ keeps "Every explainer video production price, published". Mobile: link cards become a compact link list. Anime and 3D: custom-quote variant (to build with Batch B). |
 | Comparison table | `CompareSection` | Real `<table>`, Magic Motion Studio column highlighted (lemon header, tint, check). Mobile: stacked cards with the MMS value; other columns behind "Compare with other options". |
 | Numbered reason cards | `CompareSection` | 3/2/1 grid, Pacifico index, 24px DM Sans 900 H3. Mobile: first 3, then "Show 3 more". Centred lemon "Get a price in 24h" (added). |
 | FAQ (two-column) | `FaqSection` + `FaqList` | Sticky intro + contact card left (xl+), rows right. One FAQ list = live accordion + schema-only questions, duplicates merged (`liveFaq`); the FAQPage schema is generated from the same list (`withOneFaq`). |
 | Related | `RelatedServices` (live) · related articles in ServiceTemplate | Same links the generic page carried. |
-| Closing + form | `ClosingSection` | Live CTA section and the form as one ending: heading, intro, ticks, one lemon button + live links left; live card(s) (stand-alone links inside the first card) + week timeline right (timeline behind a disclosure on mobile); homepage form below (4 chips, "Get my price", no "heard" field). |
+| Closing + form | `ClosingSection` (full or slim) | Live CTA section and the form as one ending: heading, intro, ticks, one lemon button + live links left; live card(s) (stand-alone links inside the first card) + week timeline right (timeline behind a disclosure on mobile); homepage form below (4 chips, "Get my price", no "heard" field). **Slim** when the live closing has only a heading and intro (SaaS: repeated ticks, links, card and timeline removed by owner): centred heading + intro, then the form. |
 | Mobile helpers | `sections/Mobile.tsx` | `MobileMore`, `MobileDisclosure`, `CompareToggle`: CSS-hidden under md, always shown md+, content stays in the HTML. |
 
 ## Mapping rules (`lib/serviceLayout.ts`)
@@ -40,7 +40,7 @@ Each live section is classified by content, in this order:
 5. **compare**: a `<table>` plus 3+ H3 cards.
 6. **work**: 3+ H3 cards with no body text and a link to /animation-portfolio/.
 7. **closing**: one of the last two sections, with heading links and a tick list or timeline.
-8. **uses**: 3+ H3 cards that all carry tag chips.
+8. **uses**: 3+ H3 cards that all carry tag chips → carousel.
 9. **content**: everything else (text + optional aside).
 
 Order: hero → trust (added) → work → content → use cases → process → pricing (added) → compare → FAQ → related → closing + form.
