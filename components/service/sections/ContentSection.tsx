@@ -1,6 +1,6 @@
 import { liveHtml } from "@/lib/render";
 import { blockPieces, covers, type Block, type Head } from "@/lib/liveSections";
-import { MobileMore } from "./Mobile";
+import { ClampText, MobileMore } from "./Mobile";
 import { Scroller } from "@/components/service/Scroller";
 import { WRAP, SECTION_LG as SECTION, EYEBROW, H2_LIVE as H2 } from "./ui";
 
@@ -117,8 +117,13 @@ export function Raw({ html, dark, label }: { html: string; dark?: boolean; label
 /** Generic live block: heading, optional stats/table, cards, stand-alone links. */
 export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop }: { b: Block; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean }) {
   const pieces = blockPieces(b);
-  const side = b.stats.length > 0 || !!b.steps || !!b.timeline;
+  const words = (h: string) => h.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
+  // Short feature lists (≤5 items, ≤40 words each) sit in a sticky ink aside beside the prose, like the SaaS formula card.
+  const featureAside = b.features.length > 0 && b.features.length <= 5 && b.features.every((f) => words(f.textHtml) <= 40) && !b.steps;
+  const side = b.stats.length > 0 || !!b.steps || !!b.timeline || featureAside;
   const dark = tone === "ink";
+  // Short tick items (≤6 words) read as pills, not a list.
+  const pillTicks = b.ticks.length > 0 && b.ticks.length <= 5 && b.ticks.every((t) => words(t) <= 6);
   if (!b.head || !covers(b.source, pieces)) return <Raw html={b.source} dark={dark} label={label} />;
   const bg = dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white";
   return (
@@ -127,7 +132,18 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
         <div className={side ? "grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_420px] lg:gap-16" : ""}>
           <div>
             {!hideHead && <SectionHead h={b.head} dark={dark} lead={side} />}
-            {b.ticks.length > 0 && (
+            {featureAside && <Extras items={b.extraHtml} dark={dark} className="mt-4" />}
+            {pillTicks && (
+              <ul className="mt-7 flex flex-wrap gap-2">
+                {b.ticks.map((t) => (
+                  <li key={t} className={`flex items-center gap-2 rounded-full px-4 py-2 font-[family-name:var(--font-display)] text-[15px] font-bold ${dark ? "bg-white/10 text-white" : "bg-[rgb(255_242_89/0.35)] text-ink"}`}>
+                    <span aria-hidden className="flex size-5 items-center justify-center rounded-full bg-ink text-[11px] text-[var(--color-lemon)]">✓</span>
+                    <span dangerouslySetInnerHTML={{ __html: t }} />
+                  </li>
+                ))}
+              </ul>
+            )}
+            {!pillTicks && b.ticks.length > 0 && (
               <ul className="mt-7 flex flex-col gap-3">
                 {b.ticks.map((t) => (
                   <li key={t} className={`flex gap-3 text-[16px] leading-snug [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/85 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2"}`}>
@@ -159,6 +175,19 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
                   </div>
                 ))}
               </dl>
+              {featureAside && (
+                <div className="rounded-[28px] bg-ink p-7 text-white lg:p-8">
+                  {b.featuresTitle && <p className={`${EYEBROW} text-[var(--color-lemon)]`}>{b.featuresTitle}</p>}
+                  <ul className="mt-5 flex flex-col divide-y divide-white/15">
+                    {b.features.map((x) => (
+                      <li key={x.title} className="py-4 first:pt-0 last:pb-0">
+                        <span className="block font-[family-name:var(--font-display)] text-[18px] font-bold leading-snug text-white">{x.title}</span>
+                        <span className="prose-live mt-1 block text-[15px] leading-snug text-white/75 [&_a]:text-[var(--color-lemon)] [&_a]:underline" dangerouslySetInnerHTML={{ __html: x.textHtml }} />
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
               {b.steps && (
                 // Numbered list (e.g. "The SaaS Explainer Video Formula"): ink card, lemon step numbers joined by a line.
                 <div className="rounded-[28px] bg-ink p-7 text-white lg:p-8">
@@ -193,17 +222,20 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
             </div>
           )}
         </div>
-        {b.features.length > 0 && (
-          <div className="mt-10">
+        {b.features.length > 0 && !featureAside && (
+          // Longer feature lists: the reason-card style (as the SaaS "Why choose" cards).
+          <div className="mt-12">
             {b.featuresTitle && <p className={`${EYEBROW} mb-4 ${dark ? "text-[var(--color-lemon)]" : "text-ink"}`}>{b.featuresTitle}</p>}
-            <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <MobileMore initial={3} more="Show 3 more" less="Show fewer" className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3" itemClassName={`group flex flex-col rounded-[24px] p-8 transition duration-200 motion-reduce:transition-none ${dark ? "bg-stage-2" : "border border-line bg-white hover:-translate-y-1 hover:border-ink motion-reduce:hover:translate-y-0"}`} buttonClassName={dark ? "border-white/70 text-white" : ""}>
               {b.features.map((x) => (
-                <li key={x.title} className={`rounded-[24px] p-6 ${dark ? "bg-stage-2" : "border border-line bg-white"}`}>
-                  <p className={`font-[family-name:var(--font-display)] text-[19px] font-bold leading-snug ${dark ? "text-white" : "text-ink"}`}>{x.title}</p>
-                  <p className={`prose-live mt-2 text-[16px] leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/75" : "text-ink-2"}`} dangerouslySetInnerHTML={{ __html: x.textHtml }} />
-                </li>
+                <div key={x.title} className="contents">
+                  <p className={`font-[family-name:var(--font-display)] text-[22px] font-black leading-[1.2] tracking-[-0.015em] lg:text-[24px] ${dark ? "text-white" : "text-ink"}`}>{x.title}</p>
+                  <ClampText lines={6} lineHeight={27.2} className="mt-3" dark={dark}>
+                    <p className={`prose-live text-[17px] leading-[1.6] [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/75 [&_a]:text-[var(--color-lemon)]" : "text-ink-2 [&_a]:text-ink"}`} dangerouslySetInnerHTML={{ __html: x.textHtml }} />
+                  </ClampText>
+                </div>
               ))}
-            </ul>
+            </MobileMore>
           </div>
         )}
         {b.tableHtml && (
@@ -291,7 +323,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
             </ul>
           );
         })()}
-        <Extras items={b.extraHtml} dark={dark} />
+        {!featureAside && <Extras items={b.extraHtml} dark={dark} />}
         <Links links={b.links} dark={dark} />
       </div>
     </section>

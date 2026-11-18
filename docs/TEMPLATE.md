@@ -18,7 +18,7 @@ Two content sources feed the same library:
 | Hero with work wall | `LiveHero` (live) · curated hero in ServiceTemplate | **Clean hero** (owner 2026-11-18): eyebrow, H1, lead, "Get a price in 24h" + live text link only. Live hero stat rows and bullet/"What you get" lists are removed by page-scoped edits; verified stats live in the trust band. Ink. H1 from the live page (pink + sky-blue Pacifico accents). One lemon "Get a price in 24h"; no /contact/ link in the hero. Wall: `WorkWall`, 8+ distinct stills, the two columns get disjoint halves so no frame shows twice (390–1920). Stills only, our published work, no text near edges, no Bitzer bathrobe frames. |
 | Trust band | `ProofBand compact` (components/home) | Verified stats only (5.0 Google, 1,000+ videos, 3M+ views, 3–4 weeks). `compact` = smaller statement on phones. |
 | Portfolio rows | `PortfolioSection` → `WorkRows` | Explainer-page rows, industry tabs, "Explainers for:" line (self-link omitted). 3 rows desktop / 1 row mobile, rest behind "See more work" (rows stay in the HTML). Live project cards follow as a horizontal scroller on mobile. |
-| Content (text + aside) | `ContentSection` | Live heading (eyebrow, H2, intro, links), first paragraph as a 20px lead + sticky aside: stat tiles, numbered list as an ink card with lemon step numbers, or timeline. |
+| Content (text + aside) | `ContentSection` (short feature lists ≤5 items → sticky ink aside; longer feature lists → reason-style cards; short ticks → lemon pills) | Live heading (eyebrow, H2, intro, links), first paragraph as a 20px lead + sticky aside: stat tiles, numbered list as an ink card with lemon step numbers, or timeline. |
 | Use-case cards | `ContentSection` (`carousel`) | Carousel showing 3 cards on desktop (arrows), swipe on mobile; equal-height cards. Placed after the pricing card. Label "Use Case 01: Highest ROI" shows as number + lemon tag; 24px DM Sans 900 H3; outlined chips under a divider; heading, H2 and intro stacked left. |
 | Process | `ProcessSteps` | **Locked design (owner 2026-11-18):** large cards in a snap carousel at every width (arrows on desktop, swipe on mobile): illustration, Pacifico number, week chip, title, full live step text, tag chips. Same on every page; not changed per page. |
 | Pricing card | `PricingSection` + `PricingPanel` | Launch/Growth from `pricing.json` (`toPanelPlans`). Heading "[Topic] explainer video pricing, published." (config `pricingHeading`); /explainer-video-production/ keeps "Every explainer video production price, published". Mobile: link cards become a compact link list. Anime and 3D: custom-quote variant (to build with Batch B). |
@@ -66,7 +66,7 @@ renders raw in template styling (`Raw`), never dropped. The strict check (live w
 
 ## Approved claim-fix patterns (applied as `edits`, logged in content/changes.md)
 
-3–4 weeks (never 14 days); up to 3 revision rounds per stage; source files on request for an additional fee; social
+No em dashes (house style: "A — B" → "A, B", applied automatically in `applyEdits`); 3–4 weeks (never 14 days); up to 3 revision rounds per stage; source files on request for an additional fee; social
 cuts (1:1, 9:16) on the Growth plan; no named competitors or competitor timelines; unsourced third-party stats held;
 no "same day" / "by Monday"; no refund, satisfaction-guarantee or "rework it" promises; founding claims as "10+ years".
 Anything else goes to the owner.

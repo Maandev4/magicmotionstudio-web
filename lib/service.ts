@@ -159,12 +159,21 @@ export function withOneFaq<T extends { "@graph"?: unknown[] } | null>(schema: T,
 /** Apply page-scoped edits to the live sections and structured data. Throws if an edit no longer matches (copy drifted). */
 export function applyEdits<T extends { sections: { html: string }[]; schemaLive: unknown }>(doc: T, edits: LiveServiceData["edits"]): T {
   const hits = new Map<string, number>();
+  // House style (owner 2026-11-18): no em dashes. "A — B" becomes "A, B"; punctuation only, no words change.
+  const noEmDash = (t: string) =>
+    t
+      .replace(/\s*\u2014\s*/g, ", ")
+      .replace(/,\s*([.,;:!?])/g, "$1")
+      .replace(/(^|>)\s*,\s*/g, "$1")
+      .replace(/,\s*(<\/)/g, "$1");
   const run = (s: string) =>
-    edits.reduce((acc, e) => {
-      if (!acc.includes(e.find)) return acc;
-      hits.set(e.find, (hits.get(e.find) ?? 0) + 1);
-      return acc.split(e.find).join(e.replace);
-    }, s);
+    noEmDash(
+      edits.reduce((acc, e) => {
+        if (!acc.includes(e.find)) return acc;
+        hits.set(e.find, (hits.get(e.find) ?? 0) + 1);
+        return acc.split(e.find).join(e.replace);
+      }, s),
+    );
   const walk = (n: unknown): unknown =>
     typeof n === "string" ? run(n) : Array.isArray(n) ? n.map(walk) : n && typeof n === "object" ? Object.fromEntries(Object.entries(n).map(([k, v]) => [k, walk(v)])) : n;
   const out = { ...doc, sections: doc.sections.map((x) => ({ ...x, html: run(x.html) })), schemaLive: walk(doc.schemaLive) };

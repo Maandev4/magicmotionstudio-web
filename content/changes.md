@@ -383,3 +383,11 @@ Hero is now eyebrow, H1, lead, "Get a price in 24h" + one live text link. /expla
 | Closing (startup, page-scoped edit) | "Get a Free Quote" / "View Pricing" + badges "3–4 week turnaround · 1,000+ videos delivered · 5.0 client rating · 50+ industries served · Full commercial rights" | Slim closing: heading, intro, form (as SaaS) |
 | Closing (healthcare, page-scoped edit) | "Tell Us What You Need" / "See Pricing" + 4 ticks + "What to include in your brief" card (H3 "The more clinical context you share, the better our first draft.", 5 ticks, "Start the Brief") + "What happens next" (3 ticks) | Slim closing (approved-diffs: H3 removed) |
 Order now on every live page: hero → trust → work → what → process → pricing → use cases → comparison → reasons → reviews → FAQ → related → closing.
+
+## No em dashes + healthcare section design · 2026-11-18 · owner brief
+| Field | Before | After |
+|---|---|---|
+| Em dashes (all live-content pages, copy + structured data) | e.g. "…onboarding flows — all in 3 to 4 weeks"; table "No — works from brief"; SaaS FAQ answers from the schema | "A — B" → "A, B" in the shared edit pipeline (punctuation only). 0 em dashes on SaaS, startup, healthcare and the explainer hub |
+| Healthcare "Clinical clarity. Without compromise." | Plain check list + basic feature grid | Checks as lemon pills; six features as reason-style cards (24px titles, 17px body, 6 lines + "Read more", "Show 3 more" on mobile) |
+| Healthcare "What is a healthcare explainer video?" | Format cards grid, then prose | SaaS "What is" layout: prose in the main column, "Four healthcare explainer video formats" in a sticky ink aside card |
+Both layouts are shared rules (short feature lists ≤5 items → ink aside; longer → reason cards; short ticks → pills).
