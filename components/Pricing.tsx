@@ -43,6 +43,10 @@ export function PricingTable() {
                 </li>
               ))}
             </ul>
+            {(() => {
+              const note = (pricing.plans.find((p) => p.name === tier) as { note?: string } | undefined)?.note;
+              return note ? <p className="-mt-2 text-[15px] text-ink-2">{note}</p> : null;
+            })()}
             <a href="#estimate" className={`mt-auto min-h-12 rounded-full px-6 py-3 text-center font-semibold ${tier === "Growth" ? "bg-yellow text-ink" : "bg-ink text-paper"}`}>
               Get my {tier} quote
             </a>

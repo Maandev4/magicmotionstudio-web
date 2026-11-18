@@ -67,6 +67,8 @@ export function quizPricingFor(category: string) {
     revisions: pricing.revisions,
     standardIncludes: plans.find((p) => p.tier === "starter")?.includes ?? [],
     proIncludes: plans.find((p) => p.tier === "pro")?.includes ?? [],
+    standardNote: plans.find((p) => p.tier === "starter")?.note,
+    proNote: plans.find((p) => p.tier === "pro")?.note,
     calendly: site.calendly,
   };
 }

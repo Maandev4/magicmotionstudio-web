@@ -9,6 +9,8 @@ export type QuizPricing = {
   revisions: string;
   standardIncludes: string[];
   proIncludes: string[];
+  standardNote?: string;
+  proNote?: string;
   calendly: string;
 };
 
@@ -80,6 +82,7 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
   const price = unsure ? `${usd(cat.starter)}–${usd(cat.pro)}` : pro ? `${usd(cat.pro)} · Growth` : `From ${usd(cat.starter)} · Launch`;
   const timeline = when === "ASAP" ? "3–4 weeks as standard; ask us about rush timing" : "ready in 3–4 weeks";
   const bullets = pro ? pricing.proIncludes : pricing.standardIncludes;
+  const note = pro ? pricing.proNote : pricing.standardNote;
   const estimate = `${price} · ${timeline}`;
 
   const send = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -185,6 +188,7 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
                 </li>
               ))}
             </ul>
+            {note && <p className="mt-3 text-[15px] text-ink-2">{note}</p>}
             <button type="button" onClick={() => {
                 stepFocus.current = true;
                 setStep(4);
