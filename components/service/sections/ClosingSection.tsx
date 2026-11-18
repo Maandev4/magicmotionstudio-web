@@ -1,6 +1,7 @@
 import { EstimateButton } from "@/components/EstimateQuiz";
 import type { Block } from "@/lib/liveSections";
 import { MobileDisclosure } from "./Mobile";
+import { Extras } from "./ContentSection";
 import { WRAP, EYEBROW, H2_LIVE as H2 } from "./ui";
 
 /**
@@ -28,6 +29,7 @@ export function ClosingSection({ b, form, decor }: { b: Block; form: React.React
             {h.introHtml.map((p, i) => (
               <p key={i} className="prose-live mx-auto mt-4 max-w-[60ch] text-[18px] leading-relaxed text-white/80 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_a]:underline-offset-4 [&_strong]:text-white" dangerouslySetInnerHTML={{ __html: p }} />
             ))}
+            <Extras items={b.extraHtml} dark className="mx-auto mt-5 text-left" />
           </div>
           <div className="mt-12 rounded-[32px] bg-white p-5 text-ink sm:p-10">{form}</div>
         </div>
@@ -48,6 +50,7 @@ export function ClosingSection({ b, form, decor }: { b: Block; form: React.React
             {h.introHtml.map((p, i) => (
               <p key={i} className="prose-live mt-4 max-w-[56ch] text-[18px] leading-relaxed text-white/80 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_a]:underline-offset-4 [&_strong]:text-white" dangerouslySetInnerHTML={{ __html: p }} />
             ))}
+            <Extras items={b.extraHtml} dark className="mt-5" />
             {b.ticks.length > 0 && (
               <ul className="mt-7 flex flex-col gap-3">
                 {b.ticks.map((t) => (

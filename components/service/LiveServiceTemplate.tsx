@@ -19,7 +19,7 @@ import { FaqSection } from "@/components/service/sections/FaqSection";
 import { PortfolioSection } from "@/components/service/sections/PortfolioSection";
 import { H2_LIVE as H2 } from "@/components/service/sections/ui";
 import { type WorkRow } from "@/components/home/WorkRows";
-import { ContentSection as LiveBlock, Raw, SectionHead, textOf } from "@/components/service/sections/ContentSection";
+import { ContentSection as LiveBlock, Extras, Raw, SectionHead, textOf } from "@/components/service/sections/ContentSection";
 import { allWork } from "@/lib/work";
 import { relatedDocs } from "@/lib/related";
 
@@ -34,9 +34,9 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   const S = doc.sections.map((s) => s.html);
   const { plans } = servicePricing(data.pricingCategory);
   const hero = parseHero(S[data.sections.hero]);
-  const heroOk = covers(hero.source, [hero.eyebrow, hero.leadHtml, ...hero.ctas.map((c) => c.text), ...hero.bullets, ...hero.items, hero.itemsTitle ?? "", hero.itemsSub ?? "", ...hero.links.map((l) => l.text), hero.statsTitle ?? "", ...hero.stats.flatMap((s) => [s.value, s.label])]);
+  const heroOk = covers(hero.source, [hero.eyebrow, hero.leadHtml, ...hero.ctas.map((c) => c.text), ...hero.bullets, ...hero.items, hero.itemsTitle ?? "", hero.itemsSub ?? "", ...hero.links.map((l) => l.text), hero.statsTitle ?? "", ...hero.stats.flatMap((s) => [s.value, s.label]), ...hero.extraHtml]);
   const proc = parseProcess(S[data.sections.process]);
-  const procOk = proc.head && covers(proc.source, [...textOf(proc.head), ...proc.steps.flatMap((s) => [s.week, s.n, s.title, s.bodyHtml, ...s.tags])]);
+  const procOk = proc.head && covers(proc.source, [...textOf(proc.head), ...proc.steps.flatMap((s) => [s.week, s.n, s.title, s.bodyHtml, ...s.tags]), ...proc.extraHtml]);
   // One FAQ list (live accordion + schema-only questions, duplicates merged); the FAQPage schema is built from the same list.
   const faq = liveFaq(doc, data);
   const faqItems = faq.items;
@@ -78,7 +78,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     process: procOk ? (
       <div key="process" data-block="live" data-live="process">
         <ProcessSteps
-          heading={<SectionHead h={proc.head!} />}
+          heading={<><SectionHead h={proc.head!} /><Extras items={proc.extraHtml} className="mt-4" /></>}
           steps={proc.steps.map((s, i) => ({ n: s.n, week: s.week, title: s.title, line: "", bodyHtml: s.bodyHtml, tags: s.tags, ...data.processImages[i % data.processImages.length] }))}
           cta={
             <span data-block="added">
@@ -138,8 +138,8 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   for (const [key, cfg] of Object.entries(data.blocks)) {
     if (key.startsWith("reviews")) {
       const tr = parseTestimonials(S[cfg.section]);
-      const ok = tr.head && covers(tr.source, [...textOf(tr.head), ...tr.items.flatMap((r) => [r.name, r.role ?? "", ...r.meta, r.quoteHtml]), ...Array((tr.source.match(/>\s*Read more\s*</g) ?? []).length).fill("Read more")]);
-      blocks[key] = ok ? <TestimonialsSection key={key} head={tr.head!} items={tr.items} label={key} /> : <Raw key={key} html={S[cfg.section]} dark label={key} />;
+      const ok = tr.head && covers(tr.source, [...textOf(tr.head), ...tr.items.flatMap((r) => [r.initials ?? "", r.name, r.role ?? "", ...r.meta, r.quoteHtml]), ...tr.stats.flatMap((x) => [x.value, x.label]), ...tr.extraHtml, ...Array((tr.source.match(/>\s*Read more\s*</g) ?? []).length).fill("Read more")]);
+      blocks[key] = ok ? <TestimonialsSection key={key} head={tr.head!} items={tr.items} stats={tr.stats} extras={tr.extraHtml} label={key} /> : <Raw key={key} html={S[cfg.section]} dark label={key} />;
       continue;
     }
     const pb = parseBlock(S[cfg.section]);

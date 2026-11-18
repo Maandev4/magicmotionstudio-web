@@ -39,11 +39,36 @@ const leafDivText = ($: cheerio.CheerioAPI, el: cheerio.Cheerio<AnyNode>) =>
 const inlineOnly = ($: cheerio.CheerioAPI, el: cheerio.Cheerio<AnyNode>) => el.is("div") && el.children().length > 0 && el.children().filter((_, c) => !$(c).is("b, strong, span, em, svg")).length === 0 && el.children().filter((_, c) => !$(c).is("svg")).length > 0;
 
 export type Head = { eyebrow?: string; h2Html: string; introHtml: string[]; links: { href: string; text: string }[]; callouts: { label: string; text: string }[] };
-export type Card = { label?: string; num?: string; h3: string; bodyHtml: string[]; tags: string[]; notes: { label: string; text: string }[] };
+export type Card = { label?: string; num?: string; h3: string; bodyHtml: string[]; tags: string[]; notes: { label: string; text: string }[]; links: { href: string; text: string }[] };
 export type Stat = { value: string; label: string; sourceHtml?: string };
 export type Steps = { title?: string; items: { n: string; title: string; text: string }[] };
 export type Timeline = { title?: string; items: { when: string; text: string }[] };
-export type Block = { head: Head | null; cards: Card[]; tableHtml?: string; stats: Stat[]; statsTitle?: string; links: { href: string; text: string }[]; ticks: string[]; badges: string[]; steps: Steps | null; timeline: Timeline | null; extraHtml: string[]; source: string };
+export type Feature = { title: string; textHtml: string };
+export type Block = { head: Head | null; cards: Card[]; features: Feature[]; featuresTitle?: string; tableHtml?: string; stats: Stat[]; statsTitle?: string; links: { href: string; text: string }[]; ticks: string[]; badges: string[]; steps: Steps | null; timeline: Timeline | null; extraHtml: string[]; source: string };
+
+const textKey = (h: string) => cheerio.load(h.replace(/<[^>]+>/g, " "), null, false).root().text().toLowerCase().replace(/[\s|]+/g, "");
+
+/**
+ * Leftover live text (safety net): text blocks the structured pieces do not already contain, in document order.
+ * Rendered as plain template text so a section never falls back to raw markup and no word is lost.
+ */
+export function leftovers(source: string, pieces: string[]): string[] {
+  const $ = cheerio.load(source, null, false);
+  const covered = textKey(pieces.join(" | "));
+  const out: string[] = [];
+  const INLINE = "a, b, strong, em, i, span, br, svg, sup, sub, small, u";
+  $("p, li, h4, h5, div, span").each((_, e) => {
+    const el = $(e);
+    if (el.closest("table").length || !norm(el.text())) return;
+    if (el.children().filter((_, c) => !$(c).is(INLINE)).length) return; // not a leaf text block
+    if (el.parents().filter((_, a) => out.includes(norm($.html($(a).contents()) ?? ""))).length) return;
+    const key = textKey($.html(el) ?? "");
+    if (!key || covered.includes(key) || !/[\p{L}\p{N}]/u.test(key)) return; // covered, or decorative symbols only
+    if (el.is("span") && el.parent().children().filter((_, c) => !$(c).is(INLINE)).length === 0 && norm(el.parent().text()) !== norm(el.text())) return; // part of a larger leaf
+    out.push(norm($.html(el.contents()) ?? ""));
+  });
+  return out;
+}
 
 /** Section heading block: eyebrow (leaf div before the H2), H2, the paragraphs and links that follow it. */
 function head($: cheerio.CheerioAPI): Head | null {
@@ -57,7 +82,7 @@ function head($: cheerio.CheerioAPI): Head | null {
   h2.nextAll().each((_, e) => {
     const n = $(e);
     const k = n.children();
-    if (n.is("div") && k.length === 2 && k.filter((_, c) => $(c).is("div") && !$(c).children().length).length === 2) {
+    if (n.is("div") && k.length === 2 && k.filter((_, c) => $(c).is("div") && !$(c).children().length).length === 2 && n.siblings().filter((_, x) => $(x).children().length === 2).length < 2) {
       // Callout box, e.g. "Quick Answer" + its text.
       callouts.push({ label: norm(k.eq(0).text()), text: norm(k.eq(1).text()) });
       return;
@@ -76,6 +101,7 @@ function head($: cheerio.CheerioAPI): Head | null {
     const label = norm(k.eq(0).text());
     const text = norm(k.eq(1).text());
     if (label.split(" ").length > 4 || text.split(" ").length < 12 || callouts.some((c) => c.text === text)) return;
+    if (d.siblings().filter((_, x) => $(x).children().length === 2).length >= 2) return; // part of a feature group
     callouts.push({ label, text });
   });
   return { eyebrow, h2Html: inner($, h2), introHtml, links, callouts };
@@ -99,7 +125,14 @@ function cards($: cheerio.CheerioAPI): Card[] {
         .filter((_, d) => $(d).children().length === 2 && $(d).children().filter((_, c) => $(c).is("div") && !$(c).children().length).length === 2)
         .map((_, d) => ({ label: norm($(d).children().eq(0).text()), text: norm($(d).children().eq(1).text()) }))
         .get();
-      return { label, num, h3: norm(h3.text()), bodyHtml, tags, notes };
+      // Card call-to-action links (not inside the body text).
+      const links = wrap
+        .find("a")
+        .add(wrap.nextAll("a"))
+        .filter((_, a) => !$(a).closest("p, h3").length)
+        .map((_, a) => ({ href: $(a).attr("href") ?? "#", text: norm($(a).text()) }))
+        .get();
+      return { label, num, h3: norm(h3.text()), bodyHtml, tags, notes, links };
     })
     .get();
 }
@@ -108,17 +141,26 @@ function cards($: cheerio.CheerioAPI): Card[] {
 function stats($: cheerio.CheerioAPI): { title?: string; items: Stat[] } {
   const items: Stat[] = [];
   let title: string | undefined;
+  const pair = (d: cheerio.Cheerio<AnyNode>) => {
+    const kids = d.children();
+    // value + label, optionally + a source line ("Source: …", may be a link). Value may hold a unit <span>.
+    if ((kids.length !== 2 && kids.length !== 3) || kids.filter((_, k) => !$(k).is("div, span")).length) return null;
+    if (kids.eq(1).children().length) return null;
+    if (kids.length === 3 && !/^source\b/i.test(norm(kids.eq(2).text()))) return null;
+    if (kids.eq(0).children().filter((_, c) => !$(c).is("span")).length) return null;
+    return { value: norm(kids.eq(0).text()), label: norm(kids.eq(1).text()), sourceHtml: kids.length === 3 ? inner($, kids.eq(2)) : undefined };
+  };
+  const numeric = (v: string) => /^[\d.,]+\s*\S*/.test(v);
   $("div").each((_, e) => {
     const d = $(e);
-    const kids = d.children();
-    // value + label, optionally + a source line ("Source: …", may be a link).
-    if ((kids.length !== 2 && kids.length !== 3) || kids.filter((_, k) => !$(k).is("div")).length) return;
-    const v = norm(kids.eq(0).text());
-    if (!/^[\d.,]+\s*\S*/.test(v) || kids.eq(1).children().length) return;
-    if (kids.length === 3 && !/^source\b/i.test(norm(kids.eq(2).text()))) return;
-    items.push({ value: v, label: norm(kids.eq(1).text()), sourceHtml: kids.length === 3 ? inner($, kids.eq(2)) : undefined });
-    const group = d.parent();
-    const t = leafDivText($, group.prev());
+    const x = pair(d);
+    if (!x) return;
+    // A non-numeric pair counts only inside a group with 2+ numeric siblings (e.g. "Published · Pricing. No Surprises.").
+    const sibs = d.parent().children().toArray().map((c) => pair($(c))).filter(Boolean) as { value: string }[];
+    if (!numeric(x.value) && sibs.filter((y) => numeric(y.value)).length < 2) return;
+    if (x.value.length > 24) return;
+    items.push(x);
+    const t = leafDivText($, d.parent().prev());
     if (t && !title) title = t;
   });
   return { title, items };
@@ -144,7 +186,7 @@ function ticks($: cheerio.CheerioAPI): string[] {
   const spans = $("span")
     .filter((_, e) => {
       const prev = $(e).prev();
-      return prev.is("div") && !norm(prev.text()) && !prev.children().length;
+      return prev.is("div, span") && !norm(prev.text()) && !prev.children().length;
     })
     .map((_, e) => inner($, $(e)))
     .get();
@@ -160,6 +202,29 @@ function ticks($: cheerio.CheerioAPI): string[] {
     })
     .get();
   return [...spans, ...divs];
+}
+
+/** Feature list: 3+ sibling items, each [optional icon] + short title + text (no H3). Groups of 3+ label/text callouts too. */
+function features($: cheerio.CheerioAPI): { title?: string; items: Feature[] } {
+  let best: { title?: string; items: Feature[] } = { items: [] };
+  $("div").each((_, g) => {
+    const kids = $(g).children();
+    if (kids.length < 3) return;
+    const items: Feature[] = [];
+    kids.each((_, k) => {
+      const parts = $(k).children().filter((_, c) => !$(c).is("svg") && !($(c).is("div") && !norm($(c).text())));
+      if (parts.length !== 2) return;
+      const [a, b] = [parts.eq(0), parts.eq(1)];
+      if (!a.is("div") || a.children().length || !b.is("div")) return;
+      if (b.children().filter((_, c) => !$(c).is("a, b, strong, em, span, br")).length) return;
+      const t = norm(a.text());
+      if (!t || t.split(" ").length > 8 || norm(b.text()).split(" ").length < 6) return;
+      items.push({ title: t, textHtml: inner($, b) });
+    });
+    if (items.length >= 3 && items.length === kids.filter((_, k) => !!norm($(k).text())).length && items.length > best.items.length)
+      best = { title: leafDivText($, $(g).prev()) || undefined, items };
+  });
+  return best;
 }
 
 /** Badges: a div whose 3+ children are all short leaf divs (e.g. "14-day turnaround · 1,000+ videos delivered"). */
@@ -194,12 +259,22 @@ export function parseBlock(html: string): Block {
   const taken = new Set((h?.links ?? []).map((l) => l.href + l.text));
   // Stand-alone links (not inside a paragraph, table or the heading block), e.g. "See the full portfolio".
   const links = $("a")
-    .filter((_, a) => !$(a).closest("p, table, h2, h3, span").length)
+    .filter((_, a) => {
+      if ($(a).closest("p, table, h2, h3, span").length) return false;
+      if ($(a).parent().find("h3").length || $(a).parent().prevAll().find("h3").length && $(a).parent().parent().find("h3").length === 1) return false; // card link
+      // Inline link inside a sentence (its parent is a text block with more text): rendered with that text, not on its own.
+      const par = $(a).parent();
+      const inlineParent = par.children().filter((_, c) => !$(c).is("a, b, strong, em, i, span, br, svg")).length === 0;
+      return !(inlineParent && norm(par.text()) !== norm($(a).text()));
+    })
     .map((_, a) => ({ href: $(a).attr("href") ?? "#", text: norm($(a).text()) }))
     .get()
     .filter((l) => l.text && !taken.has(l.href + l.text) && !/^source\b/i.test(l.text));
   const s = stats($);
-  return { head: h, cards: cards($), tableHtml: table.length ? $.html(table) : undefined, stats: s.items, statsTitle: s.title, links, ticks: ticks($), badges: badges($), steps: steps($), timeline: timeline($), extraHtml: [], source };
+  const f = features($);
+  const b: Block = { head: h, cards: cards($), features: f.items, featuresTitle: f.title, tableHtml: table.length ? $.html(table) : undefined, stats: s.items, statsTitle: s.title, links, ticks: ticks($), badges: badges($), steps: steps($), timeline: timeline($), extraHtml: [], source };
+  b.extraHtml = leftovers(source, blockPieces(b));
+  return b;
 }
 
 /** Hero: eyebrow span, lead paragraph, CTA links, proof bullets (<strong> lead-ins) and the stat panel. */
@@ -215,7 +290,7 @@ export function parseHero(html: string) {
     .get();
   const s = stats($);
   // Aside list ("What you get" + subtitle + tick items), and links outside the lead / CTA row (e.g. "View Pricing").
-  const items = ticks($);
+  const items = ticks($).filter((t) => norm(t.replace(/<[^>]+>/g, " ")) !== eyebrow);
   const firstTick = $("div").filter((_, e) => {
     const k = $(e).children();
     return k.length === 1 && k.first().is("div") && k.first().children().filter((_, c) => !$(c).is("svg")).length === 0 && !norm(k.first().text()) && !!norm($(e).text());
@@ -227,7 +302,9 @@ export function parseHero(html: string) {
     .filter((_, a) => !$(a).closest("p").length && !ctaRow.find(a).length && !$(a).closest("h1, h2, h3").length)
     .map((_, a) => ({ href: $(a).attr("href") ?? "#", text: norm($(a).text()) }))
     .get();
-  return { eyebrow, leadHtml: lead.length ? inner($, lead) : "", ctas, bullets, items: firstTick.length ? items : [], itemsTitle: titles[0], itemsSub: titles[1], links, stats: s.items, statsTitle: s.title, source };
+  const out = { eyebrow, leadHtml: lead.length ? inner($, lead) : "", ctas, bullets, items: firstTick.length ? items : [], itemsTitle: titles[0], itemsSub: titles[1], links, stats: s.items, statsTitle: s.title, extraHtml: [] as string[], source };
+  out.extraHtml = leftovers(source, [out.eyebrow, out.leadHtml, ...out.ctas.map((c) => c.text), ...out.bullets, ...out.items, out.itemsTitle ?? "", out.itemsSub ?? "", ...out.links.map((l) => l.text), out.statsTitle ?? "", ...out.stats.flatMap((x) => [x.value, x.label])]);
+  return out;
 }
 
 /** Process: week label, number, title, paragraph and tag chips per step. */
@@ -235,17 +312,20 @@ export function parseProcess(html: string) {
   const source = liveHtml(html);
   const $ = cheerio.load(source, null, false);
   const steps = $("p")
-    .filter((_, p) => $(p).prevAll("div").length >= 2)
+    .filter((_, p) => $(p).prevAll("div, span").length >= 2)
     .map((_, p) => {
       const el = $(p);
-      const prev = el.prevAll("div").get().reverse().map((d) => norm($(d).text()));
+      const prev = el.prevAll("div, span").get().reverse().map((d) => norm($(d).text()));
       const [week, n, title] = prev.length >= 3 ? prev.slice(-3) : ["", ...prev.slice(-2)];
       const tags = el.next("div").children("span").map((_, s) => norm($(s).text())).get();
       return { week, n, title, bodyHtml: inner($, el), tags };
     })
     .get();
   const valid = steps.filter((x) => /^\d{1,2}$/.test(x.n) || /^(week|day|step)\b/i.test(x.week));
-  return { head: head($), steps: valid.length === steps.length ? steps : [], source };
+  const h = head($);
+  const st = valid.length === steps.length ? steps : [];
+  const pieces = [...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []), ...st.flatMap((x) => [x.week, x.n, x.title, x.bodyHtml, ...x.tags])];
+  return { head: h, steps: st, extraHtml: leftovers(source, pieces), source };
 }
 
 /** FAQ: live accordion buttons (question span) followed by the answer div. */
@@ -261,7 +341,7 @@ export function parseFaq(html: string) {
 }
 
 
-export type Review = { name: string; role?: string; meta: string[]; quoteHtml: string };
+export type Review = { name: string; initials?: string; role?: string; meta: string[]; quoteHtml: string };
 
 /** Testimonials: cards that hold a quoted paragraph (“…”), with name / role / date / project / source lines. */
 export function parseTestimonials(html: string) {
@@ -274,22 +354,29 @@ export function parseTestimonials(html: string) {
       const lines: string[] = [];
       let name = "";
       let role: string | undefined;
+      let initials: string | undefined;
       card.children().each((_, c) => {
         const el = $(c);
         if (el.is("p, button")) return;
         const leafs = el.find("div").filter((_, d) => !$(d).children().length && !!norm($(d).text()));
         if (!name && leafs.length >= 1 && el.find("div").length > 1) {
-          name = norm(leafs.eq(0).text());
-          role = leafs.length > 1 ? norm(leafs.eq(1).text()) : undefined;
+          const ls = leafs.map((_, x) => norm($(x).text())).get();
+          if (/^[A-Z]{1,3}$/.test(ls[0]) && ls.length > 1) initials = ls.shift();
+          name = ls[0];
+          role = ls[1];
+          if (ls.length > 2) lines.push(...ls.slice(2));
           return;
         }
         const t = norm(el.text());
         if (t) lines.push(t);
       });
-      return { name, role, meta: lines, quoteHtml: inner($, $(p)) };
+      return { name, initials, role, meta: lines, quoteHtml: inner($, $(p)) };
     })
     .get();
-  return { head: head($), items, source };
+  const h = head($);
+  const st = stats($);
+  const pieces = [...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []), ...items.flatMap((r) => [r.initials ?? "", r.name, r.role ?? "", ...r.meta, r.quoteHtml]), ...st.items.flatMap((x) => [x.value, x.label])];
+  return { head: h, items, stats: st.items, extraHtml: leftovers(source, pieces), source };
 }
 
 
@@ -298,7 +385,9 @@ export function blockPieces(b: Block): string[] {
   const h = b.head;
   return [
     ...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []),
-    ...b.cards.flatMap((c) => [c.label ?? "", c.num ?? "", c.h3, ...c.bodyHtml, ...c.tags, ...c.notes.flatMap((n) => [n.label, n.text])]),
+    ...b.cards.flatMap((c) => [c.label ?? "", c.num ?? "", c.h3, ...c.bodyHtml, ...c.tags, ...c.notes.flatMap((n) => [n.label, n.text]), ...c.links.map((l) => l.text)]),
+    b.featuresTitle ?? "",
+    ...b.features.flatMap((x) => [x.title, x.textHtml]),
     b.tableHtml ?? "",
     b.statsTitle ?? "",
     ...b.stats.flatMap((s) => [s.value, s.label, s.sourceHtml ?? ""]),
@@ -309,5 +398,6 @@ export function blockPieces(b: Block): string[] {
     ...(b.steps?.items ?? []).flatMap((x) => [x.n, x.title, x.text]),
     b.timeline?.title ?? "",
     ...(b.timeline?.items ?? []).flatMap((x) => [x.when, x.text]),
+    ...b.extraHtml,
   ];
 }

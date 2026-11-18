@@ -11,6 +11,18 @@ import { WRAP, SECTION_LG as SECTION, EYEBROW, H2_LIVE as H2 } from "./ui";
  */
 export const textOf = (h: Head | null) => (h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []);
 
+/** Leftover live text in template styling (safety net: every word stays, never raw markup). */
+export function Extras({ items, dark, className = "mt-8" }: { items: string[]; dark?: boolean; className?: string }) {
+  if (!items.length) return null;
+  return (
+    <div className={`${className} flex max-w-[72ch] flex-col gap-3`}>
+      {items.map((x, i) => (
+        <p key={i} className={`prose-live text-[17px] leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2 [&_strong]:text-ink"}`} dangerouslySetInnerHTML={{ __html: x }} />
+      ))}
+    </div>
+  );
+}
+
 /** Answer box, e.g. "Quick Answer": a short direct answer under the heading. */
 export function Callouts({ items, dark }: { items: Head["callouts"]; dark?: boolean }) {
   if (!items.length) return null;
@@ -181,6 +193,19 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
             </div>
           )}
         </div>
+        {b.features.length > 0 && (
+          <div className="mt-10">
+            {b.featuresTitle && <p className={`${EYEBROW} mb-4 ${dark ? "text-[var(--color-lemon)]" : "text-ink"}`}>{b.featuresTitle}</p>}
+            <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {b.features.map((x) => (
+                <li key={x.title} className={`rounded-[24px] p-6 ${dark ? "bg-stage-2" : "border border-line bg-white"}`}>
+                  <p className={`font-[family-name:var(--font-display)] text-[19px] font-bold leading-snug ${dark ? "text-white" : "text-ink"}`}>{x.title}</p>
+                  <p className={`prose-live mt-2 text-[16px] leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/75" : "text-ink-2"}`} dangerouslySetInnerHTML={{ __html: x.textHtml }} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
         {b.tableHtml && (
           <div className="svc-table mt-10 overflow-x-auto rounded-[20px] border-2 border-line" dangerouslySetInnerHTML={{ __html: b.tableHtml }} />
         )}
@@ -219,6 +244,11 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
                     <span className={`block font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.08em] ${dark ? "text-[var(--color-lemon)]" : "text-ink"}`}>{n.label}</span>
                     {n.text}
                   </p>
+                ))}
+                {c.links.map((l) => (
+                  <a key={l.href + l.text} href={l.href} className={`mt-4 inline-flex min-h-11 items-center self-start font-[family-name:var(--font-display)] text-[15px] font-bold underline underline-offset-4 ${dark ? "text-[var(--color-lemon)]" : "text-ink hover:text-pink-ink"}`}>
+                    {l.text}
+                  </a>
                 ))}
                 {c.tags.length > 0 && (
                   <div className="mt-auto pt-6">
@@ -261,6 +291,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
             </ul>
           );
         })()}
+        <Extras items={b.extraHtml} dark={dark} />
         <Links links={b.links} dark={dark} />
       </div>
     </section>

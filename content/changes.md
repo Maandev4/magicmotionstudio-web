@@ -337,3 +337,24 @@ Template: live-content variant (auto layout). Page config `content/services/star
 | Schema (WebPage description; FAQ answers, not visible) | "…14 days."; "The Pro package at $5,000 includes… source files."; "…14 business days…"; "…1:1… 9:16… Pro packages include full source files." | "…3 to 4 weeks."; "The Growth plan at $5,000 includes… and social media cuts; source files are available on request for an additional fee."; "3 to 4 weeks"; Growth formats + source files on request |
 Template additions (shared, reused by every page): testimonials carousel, "Quick Answer" callouts, card numbers + "What it replaces" notes, stat sources, closing badges, hero "What you get" list, numbered reasons without a table, table-only comparisons, process without week labels, portfolio rows with the approved shared heading when a page has no live work section, explicit related services. Wall: 10 business stills; desktop wall slightly shorter at 1024–1279 so no frame repeats.
 approved-diffs: H2 "…in 14 days" → "…in 3 to 4 weeks"; text-overlap 0.90–0.93 (claim fixes).
+
+## /healthcare-explainer-video/ · 2026-11-18 · rollout batch A, page 2 (template rebuild + approved claim patterns)
+Template: live-content variant (auto layout). Config `content/services/healthcare-explainer-video.json` (pricing category `regulated`: $2,950 / $4,450). Title, meta, canonical, OG, H1 unchanged. FAQ = one FAQPage matching the 11 visible questions.
+| Claim fix (approved pattern) | Before | After |
+|---|---|---|
+| Hero lead (+ schema descriptions) | "…14-day delivery. Published pricing." | "…3 to 4 week delivery. Published pricing." |
+| Hero stat | "14 days · Standard Delivery" | "3–4 weeks · Standard Delivery" |
+| Hero + reviews stat | "500+ · Videos Produced" | "1,000+ · Videos Produced" |
+| Why section | "It is delivered in 14 days." | "It is delivered in 3 to 4 weeks." |
+| Why chips | "14-Day Delivery" | "3–4 Week Delivery" |
+| Why feature | "This is the only way to guarantee clinical accuracy…" | "…to ensure clinical accuracy…" |
+| Why feature | "14-Day Standard Delivery · From approved brief to final delivery in 14 days." | "3–4 Week Standard Delivery · …in 3 to 4 weeks." |
+| Why feature | "…delivered in 16:9 for web, 1:1 and 9:16 for social, and MP4 for embedding." | "…16:9 for web and MP4 for embedding; 1:1 and 9:16 for social come with the Growth plan." |
+| Why feature | "…has produced over 500 animated videos…" | "…over 1,000 animated videos…" |
+| Process H2 | "From brief to delivery in 14 days." | "…in 3 to 4 weeks." (approved-diffs entry) |
+| Process labels | Day 1 · Day 3 · Day 6 · Day 10 · Day 14 | Week 1 · Week 1 · Week 2 · Week 3 · Week 4 |
+| Process step 04 | "Two rounds of revisions included." | "Up to 3 rounds of revisions per stage included." |
+| Process step 05 | "…16:9 web master, 1:1 and 9:16 social cuts, MP4 for web, and ProRes master." | "…16:9 web master, MP4 for web and ProRes master, plus 1:1 and 9:16 social cuts on the Growth plan." |
+| FAQ (+ schema) | "Our standard timeline is 14 days…" | "…3 to 4 weeks…" |
+| Closing tick | "14-day standard delivery. Extended script review windows available." | "3–4 week standard delivery. …" |
+Template additions (shared): leftover-text safety net (every live word in template styling, never raw), feature lists and label/text groups as cards, span stats and span process labels, span-marker chips, card CTA links inside their cards, reviewer initials, stats inside reviews. approved-diffs: H2 "…in 14 days"; text-overlap 0.90–0.93.

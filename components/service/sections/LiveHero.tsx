@@ -56,6 +56,13 @@ export function LiveHero({ h1Html, hero, ok, wall }: { h1Html: string; hero: Ret
                   </li>
                 ))}
               </ul>
+              {hero.extraHtml.length > 0 && (
+                <div className="mt-5 flex flex-col gap-2">
+                  {hero.extraHtml.map((x, i) => (
+                    <p key={i} className="text-[15px] leading-snug text-white/75 [&_strong]:text-white" dangerouslySetInnerHTML={{ __html: x }} />
+                  ))}
+                </div>
+              )}
               {hero.links.length > 0 && (
                 <p className="mt-5 flex flex-wrap gap-x-5">
                   {hero.links.map((l) => (

@@ -23,8 +23,8 @@ void _c;
 a.kinds.forEach((k, i) => {
   const html = d.sections[i].html;
   if (["decor", "faq", "hero", "process", "reviews"].includes(k)) {
-    if (k === "hero") { const h = parseHero(html); const m = missing(h.source, [h.eyebrow, h.leadHtml, ...h.ctas.map((c) => c.text), ...h.bullets, ...h.items, h.itemsTitle ?? "", h.itemsSub ?? "", ...h.links.map((l) => l.text), h.statsTitle ?? "", ...h.stats.flatMap((s) => [s.value, s.label])]); console.log("cover", i, k, m.length ? m.slice(0, 25).join(" ") : "OK"); }
-    if (k === "process") { const pr = parseProcess(html); const m = missing(pr.source, [...(pr.head ? [pr.head.eyebrow ?? "", pr.head.h2Html, ...pr.head.introHtml, ...pr.head.links.map((l) => l.text), ...pr.head.callouts.flatMap((c) => [c.label, c.text])] : []), ...pr.steps.flatMap((s) => [s.week, s.n, s.title, s.bodyHtml, ...s.tags])]); console.log("cover", i, k, m.length ? m.slice(0, 25).join(" ") : "OK"); }
+    if (k === "hero") { const h = parseHero(html); const m = missing(h.source, [h.eyebrow, h.leadHtml, ...h.ctas.map((c) => c.text), ...h.bullets, ...h.items, h.itemsTitle ?? "", h.itemsSub ?? "", ...h.links.map((l) => l.text), h.statsTitle ?? "", ...h.stats.flatMap((s) => [s.value, s.label]), ...h.extraHtml]); console.log("cover", i, k, m.length ? m.slice(0, 25).join(" ") : "OK"); }
+    if (k === "process") { const pr = parseProcess(html); const m = missing(pr.source, [...(pr.head ? [pr.head.eyebrow ?? "", pr.head.h2Html, ...pr.head.introHtml, ...pr.head.links.map((l) => l.text), ...pr.head.callouts.flatMap((c) => [c.label, c.text])] : []), ...pr.steps.flatMap((s) => [s.week, s.n, s.title, s.bodyHtml, ...s.tags]), ...pr.extraHtml]); console.log("cover", i, k, m.length ? m.slice(0, 25).join(" ") : "OK"); }
     return;
   }
   const b = parseBlock(html);
