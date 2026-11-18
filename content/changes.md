@@ -273,3 +273,8 @@ Section library in components/service/sections/ (docs/TEMPLATE.md); both templat
 | Desktop (1440) | – | No visible change on either page except the founding-year text (pixel diff: nav/logo anti-aliasing, SaaS table column widths from the new "10+ years" text) |
 | Mobile rules (390, content stays in the HTML) | – | Portfolio 1 row + "See more work"; live project cards scroll horizontally; comparison shows the MMS value with "Compare with other options"; reason cards 3 + "Show 3 more"; use cases 2 + "Show more"; week timeline behind "What happens after you brief us"; pricing link cards as a compact list; smaller trust statement |
 | 390 page height | SaaS 25,425px · explainer 17,508px | SaaS 19,334px · explainer 15,504px |
+
+## /saas-explainer-video/ · 2026-11-18 · owner brief (remove live project cards)
+| Field | Before | After |
+|---|---|---|
+| Work section | Portfolio rows + 5 live project cards (SaaS product explainer · SaaS explainer, SaaS onboarding explainer · SaaS explainer, SaaS platform walkthrough · Product demo, Software development explainer · Tech explainer, Coding platform explainer · Tech explainer) + "See the full portfolio" | Portfolio rows only (page-scoped edit; 5 H3s and the link removed; /animation-portfolio/ still linked 6× elsewhere on the page). approved-diffs: 5 heading-missing, text-overlap now 0.84–0.89 |

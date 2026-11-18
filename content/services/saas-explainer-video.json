@@ -338,6 +338,11 @@
       "find": "1,000+ videos produced for B2B SaaS and tech companies since 2014.",
       "replace": "1,000+ videos produced for B2B SaaS and tech companies over 10+ years.",
       "note": "Founding claim: '10+ years' (owner 2026-11-18)"
+    },
+    {
+      "find": "<div><div><div><video></video></div><div><h3>SaaS product explainer</h3><span>SaaS explainer</span></div></div><div><div><video></video></div><div><h3>SaaS onboarding explainer</h3><span>SaaS explainer</span></div></div><div><div><video></video></div><div><h3>SaaS platform walkthrough</h3><span>Product demo</span></div></div><div><div><video></video></div><div><h3>Software development explainer</h3><span>Tech explainer</span></div></div><div><div><video></video></div><div><h3>Coding platform explainer</h3><span>Tech explainer</span></div></div></div><div></div><div><a href=\"/animation-portfolio/\">See the full portfolio</a></div>",
+      "replace": "",
+      "note": "Owner 2026-11-18: live project cards (SaaS product explainer, SaaS onboarding explainer, SaaS platform walkthrough, Software development explainer, Coding platform explainer) and 'See the full portfolio' removed from the SaaS page; the portfolio rows above replace them"
     }
   ],
   "faqMerge": [

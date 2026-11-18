@@ -152,7 +152,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
           industryLinks={data.workTabs ? shared.work.industryLinks : undefined}
           currentPath={doc.path}
           heading={<div data-block="live" data-live="work-head"><SectionHead h={wb.head} dark center /></div>}
-          after={<LiveBlock b={wb} tone="ink" label="work" hideHead scroller />}
+          after={wb.cards.length || wb.links.length ? <LiveBlock b={wb} tone="ink" label="work" hideHead scroller /> : undefined}
         />
       </div>
     );
