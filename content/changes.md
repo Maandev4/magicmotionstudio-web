@@ -309,3 +309,8 @@ Section library in components/service/sections/ (docs/TEMPLATE.md); both templat
 | Field | Before | After |
 |---|---|---|
 | Process (all pages: SaaS, explainer, every rollout page) | 5-column grid (fix 10) | Reverted to the previous design: large cards in a snap carousel at every width; locked in docs/TEMPLATE.md and the component |
+
+## Use cases · 2026-11-18 · owner brief (carousel, after pricing)
+| Field | Before | After |
+|---|---|---|
+| Use cases (template default, all live pages) | 2×2 grid before the process | Carousel showing 3 cards on desktop (arrows), 1 on mobile (swipe); placed after the pricing card. Order now: hero, trust, work, content, process, pricing, use cases, comparison, FAQ, closing |

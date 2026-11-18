@@ -211,7 +211,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
               <div className={hideHead ? "" : "mt-10"}>
                 <Scroller label={b.head?.h2Html.replace(/<[^>]+>/g, "").trim() || "Cards"}>
                   {b.cards.map((c) => (
-                    <li key={c.h3} className={`${cardCls} !h-auto w-[84vw] max-w-[460px] shrink-0 snap-start self-stretch sm:w-[440px]`}>
+                    <li key={c.h3} className={`${cardCls} !h-auto w-[84vw] max-w-[460px] shrink-0 snap-start self-stretch sm:w-[440px] lg:w-[calc((100%-40px)/3)] lg:max-w-none`}>
                       {body(c)}
                     </li>
                   ))}

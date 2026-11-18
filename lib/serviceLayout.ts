@@ -37,7 +37,7 @@ export function classify(html: string, index: number, total: number, heroFound: 
   return "content";
 }
 
-/** Layout from live sections: hero, trust, work, content (text + aside), use cases, process, pricing, compare, FAQ, closing. */
+/** Layout from live sections: hero, trust, work, content (text + aside), process, pricing, use cases, compare, FAQ, closing. */
 export function autoLayout(sections: { html: string }[]): AutoLayout {
   const kinds: SectionKind[] = [];
   let heroFound = false;
@@ -56,7 +56,7 @@ export function autoLayout(sections: { html: string }[]): AutoLayout {
     else if (k === "closing") blocks.cta = { section: i, tone: "ink" };
     else if (k === "uses") {
       const key = uses.length ? `uses${uses.length + 1}` : "uses";
-      blocks[key] = { section: i, tone: "white", cols: 2, mobileInitial: 2, flushTop: true };
+      blocks[key] = { section: i, tone: "white", carousel: true };
       uses.push(key);
     } else if (k === "content") {
       const key = content.length ? `content${content.length + 1}` : "what";
@@ -69,9 +69,10 @@ export function autoLayout(sections: { html: string }[]): AutoLayout {
     "trust",
     ...(blocks.work ? ["work"] : []),
     ...content,
-    ...uses,
     ...(idx("process") >= 0 ? ["process"] : []),
     "pricing",
+    // Use cases follow pricing (owner 2026-11-18).
+    ...uses,
     ...(blocks.why ? ["why"] : []),
     ...(idx("faq") >= 0 ? ["faq"] : []),
     ...(blocks.cta ? ["cta"] : []),

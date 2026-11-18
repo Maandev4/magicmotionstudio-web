@@ -19,7 +19,7 @@ Two content sources feed the same library:
 | Trust band | `ProofBand compact` (components/home) | Verified stats only (5.0 Google, 1,000+ videos, 3M+ views, 3–4 weeks). `compact` = smaller statement on phones. |
 | Portfolio rows | `PortfolioSection` → `WorkRows` | Explainer-page rows, industry tabs, "Explainers for:" line (self-link omitted). 3 rows desktop / 1 row mobile, rest behind "See more work" (rows stay in the HTML). Live project cards follow as a horizontal scroller on mobile. |
 | Content (text + aside) | `ContentSection` | Live heading (eyebrow, H2, intro, links), first paragraph as a 20px lead + sticky aside: stat tiles, numbered list as an ink card with lemon step numbers, or timeline. |
-| Use-case cards | `ContentSection` (`cols: 2`, `mobileInitial: 2`, `flushTop`) | Desktop 2×2 grid; 390: first 2 + "Show more". Label "Use Case 01: Highest ROI" shows as number + lemon tag; 24px DM Sans 900 H3; outlined chips under a divider; heading, H2 and intro stacked left. (The process carousel is the one locked exception to "no desktop carousels".) |
+| Use-case cards | `ContentSection` (`carousel`) | Carousel showing 3 cards on desktop (arrows), swipe on mobile; equal-height cards. Placed after the pricing card. Label "Use Case 01: Highest ROI" shows as number + lemon tag; 24px DM Sans 900 H3; outlined chips under a divider; heading, H2 and intro stacked left. |
 | Process | `ProcessSteps` | **Locked design (owner 2026-11-18):** large cards in a snap carousel at every width (arrows on desktop, swipe on mobile): illustration, Pacifico number, week chip, title, full live step text, tag chips. Same on every page; not changed per page. |
 | Pricing card | `PricingSection` + `PricingPanel` | Launch/Growth from `pricing.json` (`toPanelPlans`). Heading "[Topic] explainer video pricing, published." (config `pricingHeading`); /explainer-video-production/ keeps "Every explainer video production price, published". Mobile: link cards become a compact link list. Anime and 3D: custom-quote variant (to build with Batch B). |
 | Comparison table | `CompareSection` | Real `<table>`, Magic Motion Studio column highlighted (lemon header, tint, check). Mobile: stacked cards with the MMS value; other columns behind "Compare with other options". |
@@ -40,10 +40,10 @@ Each live section is classified by content, in this order:
 5. **compare**: a `<table>` plus 3+ H3 cards.
 6. **work**: 3+ H3 cards with no body text and a link to /animation-portfolio/.
 7. **closing**: one of the last two sections, with heading links and a tick list or timeline.
-8. **uses**: 3+ H3 cards that all carry tag chips → 2×2 grid.
+8. **uses**: 3+ H3 cards that all carry tag chips → carousel (3 visible on desktop), after pricing.
 9. **content**: everything else (text + optional aside).
 
-Order: hero → trust (added) → work → content → use cases → process → pricing (added) → compare → FAQ → related → closing + form.
+Order: hero → trust (added) → work → content → process → pricing (added) → use cases → compare → FAQ → related → closing + form.
 
 A page config can override any part (`sections`, `order`, `closing`, or a `blocks.<key>` field such as `accent`).
 The SaaS page needs only `blocks.why.accent = "choose"`; the automatic mapping reproduces the rest exactly.
