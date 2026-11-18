@@ -3,6 +3,7 @@
  * simple geometric shapes, no text, 16:9. Writes SVG + a 1280×720 WebP per illustration.
  * Usage: node scripts/illustrations.cjs process   (needs the repo's playwright + sharp)
  */
+/* eslint-disable @typescript-eslint/no-require-imports -- plain CommonJS script run with node; require() is correct here */
 const fs = require("fs");
 const path = require("path");
 const { chromium } = require("playwright");
