@@ -286,3 +286,10 @@ Section library in components/service/sections/ (docs/TEMPLATE.md); both templat
 | Use-case cards (template-wide) | 2×2 grid; mobile 2 + "Show more" | Carousel at every width (arrows on desktop, swipe on mobile), equal-height cards; label split into "Use Case 01" + lemon tag; 24px DM Sans 900 H3; outlined chips under a divider; split header (heading left, intro right) |
 | Closing (page-scoped edit) | Heading, intro, "Start a Project" / "See Pricing", 4 ticks, "Launching a product or raising a round?" card with "Brief Us Today", week timeline, then the form | Heading, intro, form (removed content repeated the hero, process and pricing). approved-diffs: H3 removed, text-overlap 0.75–0.89 |
 | 390 / 1440 page height | 19,334 / 13,374px | 17,716 / 12,351px |
+
+## /saas-explainer-video/ · 2026-11-18 · owner brief (SaaS pricing)
+| Field | Before | After |
+|---|---|---|
+| Pricing card | Explainer category: Launch $2,500 / Growth $5,000 | SaaS category from pricing.json ("SaaS / tech / app explainer"): Launch $2,500 / Growth $3,450, same plan contents. Matches the page's published-price set (lib/anchor: saas) and the pricing page's SaaS row |
+| lib/service.ts | Plans only for categories with their own plan definitions | Categories without plans (saas) use the explainer Launch/Growth plans, priced from their own row |
+| Structured data | Offer without a price | Unchanged |
