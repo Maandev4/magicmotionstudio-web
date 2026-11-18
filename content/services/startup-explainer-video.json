@@ -204,6 +204,11 @@
       "find": "<span>Yes — square and vertical cuts included</span>",
       "replace": "<span>Yes — square and vertical cuts on the Growth plan</span>",
       "note": "Social cuts on Growth (comparison table)"
+    },
+    {
+      "find": "<div><div><div>1,000<span>+</span></div><div>Videos delivered</div></div><div><div>3–4<span> weeks</span></div><div>Turnaround</div></div><div><div>5.0<span>★</span></div><div>Client rating</div></div><div><div>50<span>+</span></div><div>Industries served</div></div></div>",
+      "replace": "",
+      "note": "Owner 2026-11-18: hero stats row removed (repeats the trust band)"
     }
   ]
 }

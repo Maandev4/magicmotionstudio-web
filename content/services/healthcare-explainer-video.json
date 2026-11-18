@@ -199,6 +199,11 @@
       "find": "<span>14-day standard delivery. Extended script review windows available.</span>",
       "replace": "<span>3–4 week standard delivery. Extended script review windows available.</span>",
       "note": "Delivery 3–4 weeks (closing)"
+    },
+    {
+      "find": "<div><div><span>1,000<span>+</span></span><span>Videos Produced</span></div><div><span>3–4<span> weeks</span></span><span>Standard Delivery</span></div><div><span>50<span>+</span></span><span>Brands Served</span></div><div><span>Published</span><span>Pricing. No Surprises.</span></div></div>",
+      "replace": "",
+      "note": "Owner 2026-11-18: hero stats row removed (repeats the trust band)"
     }
   ]
 }

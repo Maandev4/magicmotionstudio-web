@@ -358,3 +358,11 @@ Template: live-content variant (auto layout). Config `content/services/healthcar
 | FAQ (+ schema) | "Our standard timeline is 14 days…" | "…3 to 4 weeks…" |
 | Closing tick | "14-day standard delivery. Extended script review windows available." | "3–4 week standard delivery. …" |
 Template additions (shared): leftover-text safety net (every live word in template styling, never raw), feature lists and label/text groups as cards, span stats and span process labels, span-marker chips, card CTA links inside their cards, reviewer initials, stats inside reviews. approved-diffs: H2 "…in 14 days"; text-overlap 0.90–0.93.
+
+## Hero stats removed · 2026-11-18 · owner brief
+| Page | Before | After |
+|---|---|---|
+| /startup-explainer-video/ | Hero stat row "1,000+ Videos delivered · 3–4 weeks Turnaround · 5.0★ Client rating · 50+ Industries served" | Removed (page-scoped edit; the trust band carries the verified stats) |
+| /healthcare-explainer-video/ | Hero stat row "1,000+ Videos Produced · 3–4 weeks Standard Delivery · 50+ Brands Served · Published Pricing. No Surprises." | Removed (page-scoped edit) |
+| /saas-explainer-video/ | – | Already removed earlier (hero stat panel held) |
+Rule for the rest of the rollout: live hero stat rows are removed the same way.

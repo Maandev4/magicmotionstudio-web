@@ -15,7 +15,8 @@ Two content sources feed the same library:
 
 | Section | Component | Notes |
 |---|---|---|
-| Hero with work wall | `LiveHero` (live) · curated hero in ServiceTemplate | Ink. H1 from the live page (pink + sky-blue Pacifico accents). One lemon "Get a price in 24h"; no /contact/ link in the hero. Wall: `WorkWall`, 8+ distinct stills, the two columns get disjoint halves so no frame shows twice (390–1920). Stills only, our published work, no text near edges, no Bitzer bathrobe frames. |
+| Hero with work wall | `LiveHero` (live) · curated hero in ServiceTemplate | **No stat row in the hero** (owner 2026-11-18): a live hero stat row is removed by a page-scoped edit; verified stats live in the trust band. |
+| _(hero, continued)_ | | Ink. H1 from the live page (pink + sky-blue Pacifico accents). One lemon "Get a price in 24h"; no /contact/ link in the hero. Wall: `WorkWall`, 8+ distinct stills, the two columns get disjoint halves so no frame shows twice (390–1920). Stills only, our published work, no text near edges, no Bitzer bathrobe frames. |
 | Trust band | `ProofBand compact` (components/home) | Verified stats only (5.0 Google, 1,000+ videos, 3M+ views, 3–4 weeks). `compact` = smaller statement on phones. |
 | Portfolio rows | `PortfolioSection` → `WorkRows` | Explainer-page rows, industry tabs, "Explainers for:" line (self-link omitted). 3 rows desktop / 1 row mobile, rest behind "See more work" (rows stay in the HTML). Live project cards follow as a horizontal scroller on mobile. |
 | Content (text + aside) | `ContentSection` | Live heading (eyebrow, H2, intro, links), first paragraph as a 20px lead + sticky aside: stat tiles, numbered list as an ink card with lemon step numbers, or timeline. |
