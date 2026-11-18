@@ -18,6 +18,7 @@ import { PricingPanel } from "@/components/service/PricingPanel";
 import pricingData from "@/content/pricing.json";
 import { WorkWall } from "@/components/service/WorkWall";
 import { ProcessSteps } from "@/components/service/ProcessSteps";
+import { FaqList } from "@/components/service/FaqList";
 import { ReviewCarousel } from "@/components/home/ReviewCarousel";
 import { ProofBand } from "@/components/home/ProofBand";
 import { WorkRows, type WorkRow } from "@/components/home/WorkRows";
@@ -119,14 +120,14 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
   });
   const articles = d.articles.flatMap((p) => getDoc(p) ?? []);
   const rest = d.faq.items.filter((_, i) => !d.faq.top.includes(i));
-  const faqItem = (f: { q: string; a: string }) => (
-    <details key={f.q} className="group rounded-2xl border border-line bg-panel">
-      <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-5 px-6 py-5 text-lg font-medium [&::-webkit-details-marker]:hidden">
-        <h3>{f.q}</h3>
-        <span aria-hidden className="text-faint transition group-open:rotate-45">+</span>
-      </summary>
-      <div className="prose-live px-6 pb-5 text-base leading-relaxed text-muted" dangerouslySetInnerHTML={{ __html: f.a }} />
-    </details>
+  const faqCard = (cls: string) => (
+    <div className={`rounded-[20px] bg-ink p-7 text-white ${cls}`}>
+      <p className="font-[family-name:var(--font-display)] text-[20px] font-bold">Talk it through</p>
+      <a href={`mailto:${site.email}`} className="mt-2 block w-fit text-[17px] text-white/85 underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-lemon)]">{site.email}</a>
+      <EstimateButton location="service-faq" className="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-[var(--color-lemon)] px-6 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-lemon)] sm:w-auto">
+        Get a price in 24h
+      </EstimateButton>
+    </div>
   );
 
   const ON_INK_H2 = "[&_h2]:text-white [&_.text-pink]:!text-[var(--color-lemon)]";
@@ -434,25 +435,20 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         </div>
       </section>
 
-      {/* 11. FAQ (white, left-aligned) */}
+      {/* 11. FAQ (white): sticky intro left, question rows right (xl+); single column below */}
       <section aria-labelledby="faq" className="bg-white">
-        <div className={`${WRAP} pb-16 lg:pb-20`}>
-          <p className={EYEBROW}>{d.faq.eyebrow}</p>
-          <div id="faq">
-            <H2 h={d.faq.h2} className="mt-2" />
+        <div className={`${WRAP} py-20 xl:grid xl:grid-cols-[42fr_58fr] xl:gap-16 xl:py-28`}>
+          <div className="xl:sticky xl:top-28 xl:self-start">
+            <p className="font-[family-name:var(--font-display)] text-[15px] font-bold uppercase tracking-[0.12em] text-ink">{d.faq.eyebrow}</p>
+            <div id="faq">
+              <H2 h={d.faq.h2} className="mt-3 !text-[40px] xl:!text-[56px]" />
+            </div>
+            <p className="prose-live mt-5 max-w-[40ch] text-[18px] text-ink-2" dangerouslySetInnerHTML={{ __html: d.faq.introHtml }} />
+            {faqCard("mt-10 hidden xl:block")}
           </div>
-          <p className="prose-live mt-4 max-w-[60ch] text-[17px] text-muted" dangerouslySetInnerHTML={{ __html: d.faq.introHtml }} />
-          <div className="mt-10 flex max-w-[900px] flex-col gap-3">
-            {d.faq.top.map((i) => d.faq.items[i]).filter(Boolean).map(faqItem)}
-            {rest.length > 0 && (
-              <details className="group/more mt-2">
-                <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 font-[family-name:var(--font-display)] font-bold underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden">
-                  More questions ({rest.length})
-                  <span aria-hidden className="transition group-open/more:rotate-45">+</span>
-                </summary>
-                <div className="mt-3 flex flex-col gap-3">{rest.map(faqItem)}</div>
-              </details>
-            )}
+          <div className="mt-10 xl:mt-0">
+            <FaqList top={d.faq.top.map((i) => d.faq.items[i]).filter(Boolean)} rest={rest} />
+            {faqCard("mt-12 xl:hidden")}
           </div>
         </div>
       </section>

@@ -112,3 +112,10 @@ Featured image, og:image and twitter:image changed to new illustrations in /blog
 | Removed (unverifiable/fabricated) | Sarah Mitchell / James Okafor / Rachel Chen testimonials, "never missed a client deadline", "Fortune 500 vendors", "one of the only US-based animation studios", city-name pricing paragraph, 8x "Get in touch" | Gone |
 | Plans | Standard 2 rounds, Pro 5 rounds, Pro 60–90s with resizes/GIFs/stills, price shown as "view our pricing" in FAQ | From pricing.json: Standard $2,500 / Pro $5,000, 3 revision rounds per stage, Pro up to 90s + 15s/30s cutdowns + source files |
 | Schema | Live LocalBusiness/Service/FAQ | Service + 2 Offers, FAQPage, BreadcrumbList matching the page |
+
+## /explainer-video-production/ · 2026-11-18 · owner brief (FAQ section)
+| Field | Before | After |
+|---|---|---|
+| FAQ layout | Grey boxed `<details>` list | Sticky intro + contact card left, divider rows right (xl); single column below |
+| FAQ intro | "Everything you need to know before starting your project. Still have a question? Email us at … and we will reply within one business day." | "Still have a question? We reply within one business day." (email moved to the contact card) |
+| FAQ "How much does an animated explainer video cost?" (+ FAQPage schema) | "…9:16 and 1:1 versions, source files and licensed music." | "…9:16 and 1:1 versions and licensed music. Source files available on request for an additional fee." |
