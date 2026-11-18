@@ -304,3 +304,8 @@ Section library in components/service/sections/ (docs/TEMPLATE.md); both templat
 | Trust band (SaaS) | "Every frame made to earn attention." | "Explainers for SaaS teams, from seed to Series B." ("SaaS teams" in Pacifico); stats, logos and summary unchanged; compact size on phones |
 | Reason cards (shared) | Full text | H3 24px, body 17px / 1.6, 6 lines visible, rest behind "Read more" (in the HTML) |
 | Page height 1440 / 390 | 12,351 / 17,716px | 12,696 / 18,723px (process and use cases no longer carousels) |
+
+## Process section · 2026-11-18 · owner brief (revert + lock)
+| Field | Before | After |
+|---|---|---|
+| Process (all pages: SaaS, explainer, every rollout page) | 5-column grid (fix 10) | Reverted to the previous design: large cards in a snap carousel at every width; locked in docs/TEMPLATE.md and the component |
