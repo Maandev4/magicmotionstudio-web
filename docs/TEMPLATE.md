@@ -102,3 +102,9 @@ duplicate frame visible · Lighthouse mobile 90+ · only the target page changes
 - Case studies: `components/CaseStudy.tsx`, ink hero with the film, meta row, challenge/approach/result, `clips` groups (episodes, animatic vs final), frames, live copy (lazy media), credits, more work, slim closing.
 - `notFeatured` on a work keeps it out of service/city/home auto-features (Dolan). `video.heroPoster` overrides the poster on the case study and grid only.
 - Every new page: run `scripts/live-check.ts` first (live vs stored), then `scripts/content-check.ts` (every stored live word on the built page).
+
+## Custom quote and non-explainer services (2026-11-20)
+- `pricingCategory` in `pricing.json` `customQuote` (3D, anime): no pricing card, no price quiz (`QuoteRedirect`: every "Get a price in 24h" scrolls to the form), trust band without the explainer summary and timeline stat. Put the live cost section where pricing would sit (`order`).
+- Non-explainer priced services (motion graphics): their own plans in `pricing.json` named "Motion graphics, Launch"; the tab shows "Launch", the card shows the full name. `trustLabel: ""` hides the shared explainer label and summary.
+- Every price names its service: generic pages say "2D character animation from $2,950" / "Explainer video from $2,500"; category cards "2D character animation, Growth".
+- Process illustrations: `node scripts/illustrations.cjs 3d` (3D pipeline set, `public/process/3d-*`).

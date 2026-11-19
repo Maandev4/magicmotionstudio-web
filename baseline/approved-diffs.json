@@ -454,6 +454,20 @@
    "match": "^0\\.98 0\\.9[0-3]",
    "reason": "Owner 2026-11-19: no Fiverr/Upwork mentions (4 phrases).",
    "source": "owner brief 2026-11-19"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/motion-graphics-services/",
+   "match": "^h3: The more detail you share",
+   "reason": "Owner 2026-11-18: same design as SaaS, slim closing (repeated closing content removed).",
+   "source": "owner brief 2026-11-20"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/motion-graphics-services/",
+   "match": "^0\\.98 0\\.(8[0-9]|9[0-7])",
+   "reason": "Clean hero (stat row), slim closing, homepage review set (unconfirmed reviews and review stats held), social cuts on Growth. Strict check: every remaining live word present.",
+   "source": "owner brief 2026-11-20"
   }
  ]
 }

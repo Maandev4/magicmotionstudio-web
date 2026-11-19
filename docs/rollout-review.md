@@ -80,3 +80,19 @@ Screenshots (390 + 1440, full page): `review/batch-2/` (git-ignored). Live check
 - Pricing: 2D character animation ($2,950 / $4,450) and motion graphics ($2,500 / $3,450) kept; the one-price rule was applied to explainer, SaaS and fintech/healthcare/government.
 - Lauren K. and Daniel P. (healthcare, fintech): held until confirmed real.
 - Owner action: upload rows 15–24 of content/youtube-uploads.md and send the IDs; until then those cards play the 7 s preview.
+
+## Batch 3: 3D animation and motion graphics (2026-11-20)
+Screenshots: `review/batch-3/` (390 + 1440). Live check: both unchanged since import. Homepage, explainer, pricing and all rebuilt pages: markup identical.
+
+| Page | Parity | Live content | Contrast | Lighthouse mobile (P/A/BP) | FAQ |
+|---|---|---|---|---|---|
+| /3d-animation/ | 0 failing | 2,837/2,837 | 0 | 99/100/100 | 11 = visible |
+| /motion-graphics-services/ | 0 failing | all except the held reviews/review stats | 0 | 100/100/100 | 7 = visible |
+
+### For approval
+- Motion graphics plan wording (pricing card + quiz): explainer plan deliverables with "motion graphics video" ("One 60-second motion graphics video", "One 90-second motion graphics video + 4 ad-ready versions", same inclusions).
+- Motion trust line: "Motion graphics for brands and SaaS teams."
+- 3D: "full commercial rights" (hero, FAQ) and "No stock assets, no outsourced sequences" / "Nothing is handed to a subcontractor" kept as live.
+- Motion FAQ: "A short social motion graphics ad can be produced in 5 to 7 days." (shorter than 3–4 weeks; kept as live). Meta description "…every social format, delivered in 3 to 4 weeks" (social cuts are Growth only; head kept as live).
+- Motion: two small group labels ("What we bring to every project", "Animation styles we produce") show as plain lines under the cards.
+- Still open from you: Lauren K. / Daniel P. (hidden), Larry card credit (unchanged).

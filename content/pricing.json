@@ -86,6 +86,37 @@
         "Licensed music"
       ],
       "note": "Source files available on request for an additional fee"
+    },
+    {
+      "name": "Motion graphics, Launch",
+      "category": "motion",
+      "tier": "starter",
+      "who": "Your first motion graphics video, for your homepage or a product launch.",
+      "headline": "One 60-second motion graphics video",
+      "summary": "One 60-second motion graphics video: 16:9 master in HD + 4K, script and storyboard, professional voiceover, 3 revision rounds per stage.",
+      "includes": [
+        "16:9 master in HD + 4K",
+        "Script & storyboard",
+        "Professional voiceover",
+        "Up to 3 revision rounds per stage"
+      ]
+    },
+    {
+      "name": "Motion graphics, Growth",
+      "category": "motion",
+      "tier": "pro",
+      "featured": true,
+      "badge": "Best for ads",
+      "who": "One video, rolled out across your site, ads and social.",
+      "headline": "One 90-second motion graphics video + 4 ad-ready versions",
+      "summary": "One 90-second motion graphics video plus 9:16 and 1:1 versions, 15s and 30s cutdowns and licensed music. Source files available on request for an additional fee.",
+      "includes": [
+        "Everything in Launch",
+        "9:16 and 1:1 versions",
+        "15s + 30s cutdowns",
+        "Licensed music"
+      ],
+      "note": "Source files available on request for an additional fee"
     }
   ],
   "custom": {

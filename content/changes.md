@@ -511,3 +511,41 @@ Live check before building (scripts/live-check.ts → baseline/live-check.json):
 | /larry-n-leonard-…/ | Character designs + backgrounds | + "Character turnarounds": Larry, Leonard, Erica, Ms. Gilfy, Rodrigo, Leroy the spider, Tommy the hamster, size lineup. Pitch-deck pages held for the owner (creator's name and story text; the live page already shows them) |
 | /dolan-christmas-animation/ | 301 → /2d-animation-studio/ (owner D-4) | 200, published (owner plan 2026-11-20), same head as live (indexed). Redirect removed (content/redirects.json, build-redirects.ts); Meme4_ and dolan-final unblocked (they are the Dolan film and animatic, re-encoded at the same /wp-content/uploads/ URLs); `notFeatured`: never auto-shown on service, city or home pages; share image stays the empty living room |
 | /homes-by-westbay-…/ hero | 1024 px PNG poster | webp hero poster (`video.heroPoster`); the work rows on service pages keep their poster |
+
+## Owner decisions on batch 2 · 2026-11-20
+| Item | Decision / change |
+|---|---|
+| Price naming (generic pages: 2D studio, 26 city pages, 16 explainer city pages, pricing page category switcher) | Hero line "From $2,950" → "2D character animation from $2,950" ("Explainer video from $2,500" on explainer pages); category cards "Launch" → "2D character animation, Launch" etc. Prices unchanged: one-price rule = explainer Launch/Growth only |
+| Lauren K., Daniel P. | Brief left blank: still hidden until confirmed |
+| Larry pitch-deck pages | Stay on the Larry case study exactly as live; not in the portfolio gallery (no change needed) |
+| Larry card credit "created for director Michael Lovasco" | Brief left blank: unchanged (live wording) |
+| Portfolio headings, case-study headings, anime clip titles | Approved; none of them makes a claim |
+| Pricing page studio list (Netflix, Cartoon Network, Nickelodeon) | Stays removed |
+| Em-dash rule fix (lib/service.ts) | The 2026-11-18 clean-up also removed real commas next to tags; now only text that had an em dash changes. Restored live commas on /saas-explainer-video/ and /real-estate-explainer-video/ (e.g. "…a quote wall, and shows you a…", ", according to Wistia research…") |
+
+## Batch 3: /3d-animation/ and /motion-graphics-services/ · 2026-11-20
+Live check first: both unchanged on WordPress since the import.
+
+**/3d-animation/** (custom quote: no price card, no price quiz; "Get a price in 24h" opens the quote form)
+| Field | Before | After |
+|---|---|---|
+| Hero | Lead "…with full commercial rights and source files included."; stat row "1,000+ Videos delivered · 10+ Years in production · 50+ Industries served · 100% In-house 3D team"; reel video | "…with full commercial rights; source files on request for an additional fee."; stat row removed (clean hero); work wall of 10 stills from the 3D reel (frame with another company's slate/logo excluded) |
+| Trust band | – | Shared heading; no explainer label, no explainer price summary, no "3–4 weeks" stat (custom quote) |
+| "Studio expertise. Indie speed." | Card "Your happiness, our guarantee. We review at every stage … will not finalise the video until every detail meets your approval."; "Full file ownership: Rendered files plus models, rigs and scene files transfer to you on final payment. No licensing fees, ever." | Guarantee card removed; "Rendered files transfer to you on final payment; models, rigs and scene files are available on request for an additional fee. No ongoing fees for your final video. Third-party licences (music, stock and fonts) are included in your quote or invoiced separately." (approved pricing-page wording) |
+| FAQ "Do I own the 3D animation and the source files?" (+ schema) | "…source files … are available so your animation can be extended…" | "…are available on request for an additional fee, so your animation can be extended…" |
+| Pipeline | 8 stages as text | Locked process carousel; 5 new 3D illustrations (character design, modelling, texturing, rigging, lighting) + 3 existing |
+| Closing | Two buttons + 4 ticks ("Source files included", "Full commercial rights"…) | Slim closing |
+| Reviews | None | Homepage review set |
+
+**/motion-graphics-services/** (motion graphics prices unchanged: $2,500 / $3,450)
+| Field | Before | After |
+|---|---|---|
+| Pricing card (added) | – | "Motion graphics video cost": tabs Launch / Growth, card line "Motion graphics, Launch" / "Motion graphics, Growth"; plan wording from the explainer plans with "explainer" → "motion graphics video" (content/pricing.json, for approval) |
+| Hero | Stat row "500+ Videos Produced · 10+ Years · 50+ Brands Served · 4 styles" | Removed (clean hero) |
+| "All-Format Delivery" | "Every project is delivered in 16:9, 1:1, 9:16, and subtitled versions as standard." | "Every project is delivered in 16:9 and subtitled versions as standard; 1:1 and 9:16 come with the Growth plan." |
+| Formats: Social Ad | "…15 to 30 second cut. 1:1 and 9:16." | "…1:1 and 9:16 on the Growth plan." |
+| Process step 5 | "MP4 in 16:9, 1:1, and 9:16." | "MP4 in 16:9, plus 1:1 and 9:16 on the Growth plan." |
+| Reviews | Lauren K. / James M. / Daniel P. + 4.9 · 98% · 500+ · 85% | Homepage set + James M. (confirmed); others held |
+| Closing | Two buttons, 4 ticks ("…since 2014", "all formats included"), brief card (H3 "The more detail you share, the better our response."), next-steps | Slim closing (approved-diffs H3) |
+| Trust band | – | "Motion graphics for brands and SaaS teams." (for approval); no explainer label or summary |
+Template additions (shared, rebuilt pages' markup unchanged): custom-quote mode, "01 · phase · title" and "Phase 1 of 5" process steps, in-card lists as chips, links beside a card grid, block anchor ids, trust label/summary override, plan label + short tab.
