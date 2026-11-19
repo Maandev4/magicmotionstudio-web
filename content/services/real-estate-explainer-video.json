@@ -1,0 +1,231 @@
+{
+  "variant": "live",
+  "pricingCategory": "explainer",
+  "preselect": "Explainer",
+  "pricingHeading": {
+    "before": "Real estate explainer video pricing,",
+    "accent": "published."
+  },
+  "pricingTitle": "Real estate explainer video cost",
+  "trustHeading": {
+    "before": "Explainers for",
+    "accent": "real estate teams",
+    "after": ", from listings to investor briefs."
+  },
+  "wall": [
+    {
+      "name": "INCO Academy",
+      "poster": "/wall/stills/inco-presenter.webp",
+      "youtube": "qxxNJQgj1L8"
+    },
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/bitzer-720.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "Homes by WestBay",
+      "poster": "/video/wall/homes-by-westbay-poster.webp",
+      "youtube": "p7Cm0RlP62o"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-backpack.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-founder.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/stills/bitzer-house.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-island.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard-2.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-hello.webp",
+      "youtube": "xNGYuMAsJ7k"
+    }
+  ],
+  "workRows": [
+    "homes-by-westbay",
+    "bitzer-ag",
+    "llc-booster",
+    "enter-tech",
+    "bee-bot"
+  ],
+  "workTabs": true,
+  "workPosters": {
+    "bitzer-ag": "/wall/bitzer-720.webp"
+  },
+  "related": [
+    "/explainer-video-pricing/",
+    "/explainer-video-production/",
+    "/corporate-explainer-video/",
+    "/startup-explainer-video/"
+  ],
+  "processImages": [
+    {
+      "image": "/process/01-strategy-call.webp",
+      "alt": "Video call window, two speech bubbles and a bullseye target"
+    },
+    {
+      "image": "/process/02-script-writing.webp",
+      "alt": "Script page with highlighted lines and a pen"
+    },
+    {
+      "image": "/process/04-animation-sound.webp",
+      "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+    },
+    {
+      "image": "/process/05-final-delivery.webp",
+      "alt": "Video file flying out of a folder, format tags and a check badge"
+    }
+  ],
+  "faqFromSchema": true,
+  "closing": "content4",
+  "blocks": {
+    "content4": {
+      "tone": "ink"
+    }
+  },
+  "edits": [
+    {
+      "find": "Delivered in 14 days.</p>",
+      "replace": "Delivered in 3 to 4 weeks.</p>",
+      "note": "Delivery 3–4 weeks (hero)"
+    },
+    {
+      "find": "<div>14</div><div>Business days from brief to delivery</div>",
+      "replace": "<div>3–4</div><div>Weeks from brief to delivery</div>",
+      "note": "Delivery 3–4 weeks"
+    },
+    {
+      "find": "Our 14-day production timeline is a standard we have maintained across 1,000+ productions. Script approved on Day 3. Storyboard on Day 6. Final video delivered on Day 14.",
+      "replace": "Our 3 to 4 week production timeline is a standard we have maintained across 1,000+ productions. Script approved in week 1. Storyboard in week 2. Final video delivered in week 4.",
+      "note": "Delivery 3–4 weeks"
+    },
+    {
+      "find": "<h2>Your real estate explainer video<br>in <span>14 days.</span></h2>",
+      "replace": "<h2>Your real estate explainer video<br>in <span>3 to 4 weeks.</span></h2>",
+      "note": "Delivery 3–4 weeks (H2 change, approved-diffs entry)"
+    },
+    {
+      "find": "Four milestones, 14 days, one fixed price",
+      "replace": "Four milestones, 3 to 4 weeks, one fixed price",
+      "note": "Delivery 3–4 weeks"
+    },
+    {
+      "find": "<div>Day 1 to 2</div>",
+      "replace": "<div>Week 1</div>",
+      "note": "Delivery 3–4 weeks (process labels)"
+    },
+    {
+      "find": "<div>Day 3 to 5</div>",
+      "replace": "<div>Week 1</div>",
+      "note": "Delivery 3–4 weeks (process labels)"
+    },
+    {
+      "find": "<div>Day 6 to 12</div>",
+      "replace": "<div>Week 2 to 3</div>",
+      "note": "Delivery 3–4 weeks (process labels)"
+    },
+    {
+      "find": "<div>Day 14</div><div>Final delivery</div>",
+      "replace": "<div>Week 4</div><div>Final delivery</div>",
+      "note": "Delivery 3–4 weeks (process labels)"
+    },
+    {
+      "find": "timeline is 14 business days from approved brief to final delivery. Script is approved on Day 3, storyboard on Day 6, animation completed on Day 12, and the final file is delivered on Day 14.",
+      "replace": "timeline is 3 to 4 weeks from approved brief to final delivery. Script is approved in week 1, storyboard in week 2, animation completed in week 3, and the final file is delivered in week 4.",
+      "note": "Delivery 3–4 weeks (FAQ)"
+    },
+    {
+      "find": "Our standard timeline is 14 business days from approved brief to final video delivery. Script is approved on Day 3, storyboard on Day 6, animation on Day 12, and the final file is delivered on Day 14.",
+      "replace": "Our standard timeline is 3 to 4 weeks from approved brief to final video delivery. Script is approved in week 1, storyboard in week 2, animation in week 3, and the final file is delivered in week 4.",
+      "note": "Delivery 3–4 weeks (FAQ schema)"
+    },
+    {
+      "find": "No quote wall. 14 business days. Get in touch",
+      "replace": "No quote wall. 3 to 4 weeks. Get in touch",
+      "note": "Delivery 3–4 weeks (schema description)"
+    },
+    {
+      "find": "Real Estate Explainer Video | Proven 14-Day Delivery",
+      "replace": "Real Estate Explainer Video | Proven 3–4 Week Delivery",
+      "note": "Delivery 3–4 weeks (schema name/headline; title fixed in content/edits.json)"
+    },
+    {
+      "find": "Script, voiceover, and animation delivered in 14 days.",
+      "replace": "Script, voiceover, and animation delivered in 3 to 4 weeks.",
+      "note": "Delivery 3–4 weeks (schema)"
+    },
+    {
+      "find": "<div>3</div><div>Social formats delivered in one production run</div><p>Every real estate explainer video is delivered in three aspect ratios — 16:9 for website and YouTube, 1:1 for Facebook and Instagram feed, and 9:16 for Instagram Stories and Reels — at no additional cost. All formats are delivered simultaneously on Day 14. No resizing fee, no separate production pass.",
+      "replace": "<div>3</div><div>Social formats from one production run</div><p>Every real estate explainer video is delivered in 16:9 for website and YouTube. On the Growth plan it also comes in 1:1 for Facebook and Instagram feed and 9:16 for Instagram Stories and Reels, delivered together in week 4. No resizing fee, no separate production pass.",
+      "note": "Social cuts on Growth"
+    },
+    {
+      "find": "final delivery in MP4 (16:9, 1:1, and 9:16 formats), and 100% ownership of all files on delivery. Nothing is charged separately.",
+      "replace": "final delivery in MP4 (16:9, plus 1:1 and 9:16 on the Growth plan), and full ownership of the final video once paid. Source files are available on request for an additional fee.",
+      "note": "Social cuts on Growth; final video owned once paid; source files on request for a fee"
+    },
+    {
+      "find": "16:9 for websites and YouTube, 1:1 for LinkedIn and Instagram, and 9:16 for Stories and Reels. All source files included.",
+      "replace": "16:9 for websites and YouTube, plus 1:1 for LinkedIn and Instagram and 9:16 for Stories and Reels on the Growth plan. Source files on request for an additional fee.",
+      "note": "Social cuts on Growth; source files on request for a fee (process step 4)"
+    },
+    {
+      "find": "Every real estate explainer video we produce includes social format exports: 16:9 for websites and YouTube, 1:1 for Instagram and LinkedIn, and 9:16 for Stories and Reels.",
+      "replace": "Every real estate explainer video we produce includes a 16:9 master for websites and YouTube; the Growth plan adds 1:1 for Instagram and LinkedIn and 9:16 for Stories and Reels.",
+      "note": "Social cuts on Growth (FAQ)"
+    },
+    {
+      "find": "Every real estate explainer video we produce includes social format exports: 16:9 for YouTube and websites, 1:1 for Instagram and LinkedIn, and 9:16 for Stories and Reels.",
+      "replace": "Every real estate explainer video we produce includes a 16:9 master for YouTube and websites; the Growth plan adds 1:1 for Instagram and LinkedIn and 9:16 for Stories and Reels.",
+      "note": "Social cuts on Growth (FAQ schema)"
+    },
+    {
+      "find": "starts at $1,500 for a 60-second animated video.",
+      "replace": "starts at $2,500 for a 60-second animated video.",
+      "note": "Owner 2026-11-19: published plan price (pricing.json; the schema answer already says $2,500)"
+    },
+    {
+      "find": "Real Estate Explainer Video · Since 2014 · 1,000+ Videos Delivered",
+      "replace": "Real Estate Explainer Video · 10+ Years · 1,000+ Videos Delivered",
+      "note": "Founding claims as '10+ years' (hero eyebrow)"
+    },
+    {
+      "find": "<div>2014</div><div>A decade of animated video production</div><p>Founded in New York in 2014, Magic Motion Studio has spent over a decade",
+      "replace": "<div>10+</div><div>A decade of animated video production</div><p>Magic Motion Studio has spent over a decade",
+      "note": "Founding claims as '10+ years'"
+    },
+    {
+      "find": "<div><div><span><span>403%</span></span><span>more inquiries for listings with video</span><span>Source: Wistia / NAR</span></div><div><span><span>86%</span></span><span>higher conversion on landing pages with video</span><span>Source: HubSpot 2025</span></div><div><span>20%</span><span>faster sale for properties with video marketing</span><span>Source: NAR 2025</span></div><div><span>14</span><span>business days from brief to final delivery</span><span>Magic Motion Studio standard</span></div></div>",
+      "replace": "",
+      "note": "Owner 2026-11-18 clean hero: hero stats row removed (unverified third-party stats held; delivery days)"
+    },
+    {
+      "find": "<div><div><div></div>Response within 24 hours. No obligation.</div><div><div></div>Fixed-price quote before any work begins.</div><div><div></div>14-day delivery from approved brief.</div><div><div></div>Pricing published at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a></div><div><div></div>100% file ownership on delivery.</div></div></div><div><div><span>Free quote · No calls required</span><div>What are you looking to create?</div><div data-form=\"rev_form\"><p>No spam. We only reply about your project.</p></div><div><div><svg width=\"22\" height=\"22\"><path></path></svg></div><div>Brief received.</div><p>We will review your project and reply within 24 hours with a recommendation and fixed-price quote.</p></div></div>",
+      "replace": "",
+      "note": "Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form); ticks and the live form card removed"
+    }
+  ]
+}

@@ -337,8 +337,8 @@
   {
    "check": "text-overlap",
    "path": "/startup-explainer-video/",
-   "match": "^0\\.98 0\\.9[0-3]",
-   "reason": "Approved claim fixes (14 days → 3–4 weeks incl. day-by-day schedule, EverString result held, 'by Monday' removed). Strict check: every remaining live word present.",
+   "match": "^0\\.98 0\\.(8[0-9]|9[0-3])",
+   "reason": "Approved claim fixes (14 days → 3–4 weeks incl. day-by-day schedule, EverString result held, 'by Monday' removed). Strict check: every remaining live word present. 2026-11-19: live reviews replaced by the homepage review set (owner: reviews on every page).",
    "source": "owner brief 2026-11-18 (rollout claims patterns)"
   },
   {
@@ -351,8 +351,8 @@
   {
    "check": "text-overlap",
    "path": "/healthcare-explainer-video/",
-   "match": "^0\\.98 0\\.9[0-3]",
-   "reason": "Approved claim fixes (14 days → 3–4 weeks incl. Day labels → Week labels, 500+ → 1,000+ videos, 'guarantee' → 'ensure'). Strict check: every remaining live word present.",
+   "match": "^0\\.98 0\\.(8[0-9]|9[0-3])",
+   "reason": "Approved claim fixes (14 days → 3–4 weeks incl. Day labels → Week labels, 500+ → 1,000+ videos, 'guarantee' → 'ensure'). Strict check: every remaining live word present. 2026-11-19: live reviews replaced by the homepage review set (owner: reviews on every page).",
    "source": "owner brief 2026-11-18 (rollout claims patterns)"
   },
   {
@@ -361,6 +361,111 @@
    "match": "^h3: The more clinical context you share",
    "reason": "Owner 2026-11-18: same design as SaaS, slim closing (repeated closing content removed).",
    "source": "owner brief 2026-11-18"
+  },
+  {
+   "check": "title",
+   "path": "/startup-explainer-video/",
+   "match": "^Startup Explainer Video Production in 14 Days",
+   "reason": "Owner 2026-11-19: '14 Days' in the title → '3–4 Weeks' (accuracy fix).",
+   "source": "owner brief 2026-11-19"
+  },
+  {
+   "check": "description",
+   "path": "/startup-explainer-video/",
+   "match": "^Custom 2D animated explainer videos",
+   "reason": "Owner-approved 3–4 weeks pattern: '14 days.' → '3 to 4 weeks.' in the meta description.",
+   "source": "owner brief 2026-11-19"
+  },
+  {
+   "check": "description",
+   "path": "/healthcare-explainer-video/",
+   "match": "^Healthcare Explainer Video production",
+   "reason": "Owner-approved 3–4 weeks pattern: '14-day delivery' → '3 to 4 week delivery' in the meta description.",
+   "source": "owner brief 2026-11-19"
+  },
+  {
+   "check": "description",
+   "path": "/fintech-explainer-video/",
+   "match": "^Fintech Explainer Video for payment",
+   "reason": "Owner-approved 3–4 weeks pattern in the meta description.",
+   "source": "owner brief 2026-11-19"
+  },
+  {
+   "check": "title",
+   "path": "/real-estate-explainer-video/",
+   "match": "^Real Estate Explainer Video \\| Proven 14-Day Delivery",
+   "reason": "Same accuracy fix as the startup title (owner 2026-11-19): 'Proven 3–4 Week Delivery'.",
+   "source": "owner brief 2026-11-19"
+  },
+  {
+   "check": "description",
+   "path": "/real-estate-explainer-video/",
+   "match": "^Real Estate Explainer Video Production",
+   "reason": "Owner-approved 3–4 weeks pattern in the meta description.",
+   "source": "owner brief 2026-11-19"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/fintech-explainer-video/",
+   "match": "^h2: From brief to delivery ?in 14 days",
+   "reason": "Approved claim pattern: delivery 3–4 weeks (H2 now 'From brief to delivery in 3 to 4 weeks.').",
+   "source": "owner brief 2026-11-19"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/fintech-explainer-video/",
+   "match": "^h3: The more product detail you share",
+   "reason": "Owner 2026-11-18: same design as SaaS, slim closing (repeated closing content removed).",
+   "source": "owner brief 2026-11-19"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/real-estate-explainer-video/",
+   "match": "^h2: Your real estate explainer video ?in 14 days",
+   "reason": "Approved claim pattern: delivery 3–4 weeks (H2 now '…in 3 to 4 weeks.').",
+   "source": "owner brief 2026-11-19"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/corporate-explainer-video/",
+   "match": "^h3: (Get a scoping call|Brief received)",
+   "reason": "Owner 2026-11-18 clean hero: the embedded scoping-form card and its success state removed (the form is in the closing).",
+   "source": "owner brief 2026-11-19"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/how-much-does-anime-animation-cost/",
+   "match": "^h3: Freelancers on Fiverr and Upwork",
+   "reason": "Owner 2026-11-19: no Fiverr/Upwork mentions (H3 now 'Freelancers ($200 to $1,500)').",
+   "source": "owner brief 2026-11-19"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/fintech-explainer-video/",
+   "match": "^0\\.98 0\\.(8[0-9]|9[0-7])",
+   "reason": "Approved claim fixes (3–4 weeks, social cuts on Growth, 1,000+ videos), clean hero, slim closing, homepage review set. Strict check: every remaining live word present.",
+   "source": "owner brief 2026-11-19"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/real-estate-explainer-video/",
+   "match": "^0\\.98 0\\.(8[0-9]|9[0-7])",
+   "reason": "Approved claim fixes (3–4 weeks, published price, social cuts on Growth, source files on request, 10+ years), clean hero (third-party stats held), slim closing, homepage review set.",
+   "source": "owner brief 2026-11-19"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/corporate-explainer-video/",
+   "match": "^0\\.98 0\\.(8[5-9]|9[0-7])",
+   "reason": "Clean hero (form card removed), style marquee stat tiles held (decor; TV-show stills blocked), duplicate live section shown once, slim closing, homepage review set.",
+   "source": "owner brief 2026-11-19"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/vtuber-animation-cost/",
+   "match": "^0\\.98 0\\.9[0-3]",
+   "reason": "Owner 2026-11-19: no Fiverr/Upwork mentions (4 phrases).",
+   "source": "owner brief 2026-11-19"
   }
  ]
 }

@@ -34,7 +34,7 @@ export function covers(sourceHtml: string, pieces: string[]): boolean {
 
 const inner = ($: cheerio.CheerioAPI, el: cheerio.Cheerio<AnyNode>) => norm($.html(el.contents()) ?? "");
 const leafDivText = ($: cheerio.CheerioAPI, el: cheerio.Cheerio<AnyNode>) =>
-  el.length && el.is("div, p") && el.children().length === 0 ? norm(el.text()) : el.length && el.is("div") && el.children("span").length === el.children().length ? norm(el.text()) : "";
+  el.length && el.is("div, p, span") && el.children().length === 0 ? norm(el.text()) : el.length && el.is("div") && el.children("span").length === el.children().length ? norm(el.text()) : "";
 /** A div holding only inline text (b, strong, span, em), e.g. a rating line "5.0 from 8 verified client reviews". */
 const inlineOnly = ($: cheerio.CheerioAPI, el: cheerio.Cheerio<AnyNode>) => el.is("div") && el.children().length > 0 && el.children().filter((_, c) => !$(c).is("b, strong, span, em, svg")).length === 0 && el.children().filter((_, c) => !$(c).is("svg")).length > 0;
 
@@ -311,19 +311,34 @@ export function parseHero(html: string) {
 export function parseProcess(html: string) {
   const source = liveHtml(html);
   const $ = cheerio.load(source, null, false);
-  const steps = $("p")
-    .filter((_, p) => $(p).prevAll("div, span").length >= 2)
-    .map((_, p) => {
-      const el = $(p);
-      const prev = el.prevAll("div, span").get().reverse().map((d) => norm($(d).text()));
-      const [week, n, title] = prev.length >= 3 ? prev.slice(-3) : ["", ...prev.slice(-2)];
-      const tags = el.next("div").children("span").map((_, s) => norm($(s).text())).get();
-      return { week, n, title, bodyHtml: inner($, el), tags };
-    })
-    .get();
-  const valid = steps.filter((x) => /^\d{1,2}$/.test(x.n) || /^(week|day|step)\b/i.test(x.week));
+  const read = (sel: string) =>
+    $("p")
+      .filter((_, p) => $(p).prevAll(sel).length >= 2)
+      .map((_, p) => {
+        const el = $(p);
+        const prev = el.prevAll(sel).get().reverse().map((d) => norm($(d).text()));
+        const parts = prev.length >= 3 ? prev.slice(-3) : ["", ...prev.slice(-2)];
+        let [week, n] = parts;
+        const title = parts[2];
+        // "Day 1 to 2" label + title inside a step whose number sits outside (real estate page): label = week, number from the step.
+        if (!week && /^(week|day)\b/i.test(n)) {
+          const num = norm(el.parent().prevAll("div").first().text());
+          week = n;
+          n = /^\d{1,2}$/.test(num) ? num : "";
+        }
+        const tags = el.next("div").children("span").map((_, s) => norm($(s).text())).get();
+        return { week, n, title, bodyHtml: inner($, el), tags };
+      })
+      .get();
+  const ok = (xs: ReturnType<typeof read>) => xs.length > 0 && xs.every((x) => /^\d{1,2}$/.test(x.n) || /^(week|day|step)\b/i.test(x.week));
+  // Default: label/number/title divs before each step paragraph. Fallback (corporate page): "Stage 01" label + H3 title.
+  let steps = read("div, span");
+  if (!ok(steps)) {
+    const staged = read("div, span, h3");
+    if (staged.length && staged.every((x) => /^stage \d{1,2}$/i.test(x.n))) steps = staged;
+  }
   const h = head($);
-  const st = valid.length === steps.length ? steps : [];
+  const st = ok(steps) || (steps.length > 0 && steps.every((x) => /^stage \d{1,2}$/i.test(x.n))) ? steps : [];
   const pieces = [...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []), ...st.flatMap((x) => [x.week, x.n, x.title, x.bodyHtml, ...x.tags])];
   return { head: h, steps: st, extraHtml: leftovers(source, pieces), source };
 }
@@ -337,7 +352,17 @@ export function parseFaq(html: string) {
     .get()
     .filter((x) => x.q && x.a);
   const $ = cheerio.load(liveHtml(html), null, false);
-  return { head: head($), items, source: html };
+  const h = head($);
+  // Question cards (corporate page): H3 questions ending in "?", each followed by its answer paragraph, in a section
+  // whose eyebrow or H2 marks it as the FAQ. Only when there is no accordion.
+  if (!items.length && /\b(faq|questions?)\b/i.test(`${h?.eyebrow ?? ""} ${raw("h2").first().text()}`)) {
+    raw("h3").each((_, q) => {
+      const t = norm(raw(q).text());
+      const a = raw(q).next("p").length ? raw(q).next("p") : raw(q).parent().next("p");
+      if (t.endsWith("?") && a.length) items.push({ q: t, a: stripHeldClaims(norm(raw.html(a.contents()) ?? "")) });
+    });
+  }
+  return { head: h, items, source: html };
 }
 
 

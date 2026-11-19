@@ -1,0 +1,32 @@
+import { getHome } from "@/lib/home";
+import copy from "@/content/copy/home.json";
+import { ReviewsSection, LARRY_PROJECT } from "@/components/reviews/ReviewsSection";
+
+/**
+ * The homepage review set on the locked testimonial design (owner 2026-11-19: "reviews on every page", one verified set).
+ * Same reviews and order everywhere: Angelo C. pulled out large with the Larry N' Leonard card, then Tiny Pixel, Azhar,
+ * Ulmeken and the rest. Reviews are verbatim from the homepage. A page may keep its own live heading and eyebrow.
+ */
+export function HomeReviews({ heading, eyebrow, after, labelledBy = "reviews" }: { heading?: React.ReactNode; eyebrow?: string; after?: React.ReactNode; labelledBy?: string }) {
+  const all = getHome().reviews.items;
+  const pick = (n: string) => all.find((r) => r.name.startsWith(n));
+  const lead = pick("Angelo");
+  const first = ["Tiny Pixel", "Azhar", "Ulmeken"];
+  const others = [...first.map(pick).filter((r) => r !== undefined), ...all.filter((r) => r !== lead && !first.some((f) => r.name.startsWith(f)))];
+  return (
+    <ReviewsSection
+      labelledBy={labelledBy}
+      eyebrow={eyebrow}
+      heading={
+        heading ?? (
+          <>
+            {copy.reviews.h2} <span className="font-serif text-[var(--color-lemon)]">{copy.reviews.h2Accent}</span>
+          </>
+        )
+      }
+      lead={lead && { ...lead, project: LARRY_PROJECT }}
+      reviews={others}
+      after={after}
+    />
+  );
+}

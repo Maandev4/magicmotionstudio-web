@@ -1,0 +1,149 @@
+{
+  "_about": "Owner-approved, page-scoped text edits for imported pages that are not on the live service template (those use content/services/<slug>.json). Exact match, applied to the page copy and its structured data by lib/content.ts; the build fails if an edit stops matching. Every edit is logged in content/changes.md.",
+  "/animation-video-cost/": [
+    {
+      "find": "<strong>Freelance platforms (Fiverr etc.)</strong>",
+      "replace": "<strong>Freelance platforms</strong>",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "Freelancers on Fiverr or Upwork are the next tier",
+      "replace": "Freelancers are the next tier",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions (structured data)"
+    }
+  ],
+  "/anime-pilot-production-studio/": [
+    {
+      "find": "Upwork freelancers offer individual production skills",
+      "replace": "Freelancers offer individual production skills",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    }
+  ],
+  "/2d-animation-cost/": [
+    {
+      "find": "<td>Freelancer (platforms like Fiverr, Upwork)</td>",
+      "replace": "<td>Freelancer (freelance platforms)</td>",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    }
+  ],
+  "/explainer-video-cost-usa/": [
+    {
+      "find": "<p>Upwork and Fiverr animators. ",
+      "replace": "<p>Freelance animators. ",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    }
+  ],
+  "/explainer-video-cost-australia/": [
+    {
+      "find": "<p>Upwork and Airtasker animators. ",
+      "replace": "<p>Airtasker and other freelance animators. ",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions (Airtasker kept: outside the brief)"
+    },
+    {
+      "find": "The risk with offshore Fiverr-level studios is",
+      "replace": "The risk with offshore budget studios is",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    }
+  ],
+  "/how-much-does-an-explainer-video-really-cost-in-2026/": [
+    {
+      "find": "whether they are using Fiverr templates or Toon Boom Harmony animators",
+      "replace": "whether they are using cheap templates or Toon Boom Harmony animators",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "<div>Upwork and Fiverr animators. ",
+      "replace": "<div>Freelance animators. ",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "freelancers on Fiverr or Upwork ($500-2,000)",
+      "replace": "freelancers ($500-2,000)",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions (structured data)"
+    }
+  ],
+  "/how-much-does-anime-animation-cost/": [
+    {
+      "find": "<h3>Freelancers on Fiverr and Upwork ($200 to $1,500)</h3>",
+      "replace": "<h3>Freelancers ($200 to $1,500)</h3>",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "Freelance anime animation cost on platforms like Fiverr starts at",
+      "replace": "Freelance anime animation cost starts at",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    }
+  ],
+  "/vtuber-animation-cost/": [
+    {
+      "find": "quote Fiverr prices without context",
+      "replace": "quote freelancer prices without context",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "<td><strong>Fiverr freelancer</strong></td>",
+      "replace": "<td><strong>Freelancer</strong></td>",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "freelance rates on Fiverr and Upwork start lower",
+      "replace": "freelance rates start lower",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions (structured data)"
+    }
+  ],
+  "/startup-explainer-video/": [
+    {
+      "find": "Startup Explainer Video Production in 14 Days",
+      "replace": "Startup Explainer Video Production in 3–4 Weeks",
+      "in": "head",
+      "note": "Owner 2026-11-19: '14 Days' in the title → '3–4 Weeks' (accuracy fix; same approved 3–4 weeks pattern as the body) (title, og:title, twitter:title)"
+    },
+    {
+      "find": "Pricing upfront. 14 days.",
+      "replace": "Pricing upfront. 3 to 4 weeks.",
+      "in": "head",
+      "note": "Meta description: same wording as the already-approved body/schema edit"
+    },
+    {
+      "find": "Startup Explainer Video Production in 14 Days",
+      "replace": "Startup Explainer Video Production in 3–4 Weeks",
+      "note": "Same title fix in the structured data (WebPage/Article name, headline)"
+    }
+  ],
+  "/healthcare-explainer-video/": [
+    {
+      "find": "14-day delivery. Published pricing.",
+      "replace": "3 to 4 week delivery. Published pricing.",
+      "in": "head",
+      "note": "Meta description: same wording as the already-approved hero/schema edit"
+    }
+  ],
+  "/fintech-explainer-video/": [
+    {
+      "find": "fixed pricing, 14-day delivery.",
+      "replace": "fixed pricing, 3 to 4 week delivery.",
+      "in": "head",
+      "note": "Meta description: same 3–4 weeks wording as the approved body/schema edit"
+    }
+  ],
+  "/real-estate-explainer-video/": [
+    {
+      "find": "Real Estate Explainer Video | Proven 14-Day Delivery",
+      "replace": "Real Estate Explainer Video | Proven 3–4 Week Delivery",
+      "in": "head",
+      "note": "Same accuracy fix as the startup title (owner 2026-11-19): title, twitter:title"
+    },
+    {
+      "find": "No quote wall. 14 business days. Get in touch",
+      "replace": "No quote wall. 3 to 4 weeks. Get in touch",
+      "in": "head",
+      "note": "Meta description: 3–4 weeks"
+    },
+    {
+      "find": "Real Estate Explainer Video · Since 2014 · 1,000+ Videos Delivered",
+      "replace": "Real Estate Explainer Video · 10+ Years · 1,000+ Videos Delivered",
+      "in": "head",
+      "note": "og:description: same founding fix as the body"
+    }
+  ]
+}

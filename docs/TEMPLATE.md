@@ -33,7 +33,7 @@ Two content sources feed the same library:
 
 | Section | Component | Locked design |
 |---|---|---|
-| Testimonials | `components/reviews/ReviewsSection.tsx` (homepage, explainer page, every live page via `TestimonialsSection`) | Homepage "What clients say after we deliver.": ink stage, H2 + rating line, one review pulled out large (Angelo C. with the Larry N' Leonard project card when present), the rest in the 3-up card carousel (stars, quote mark, highlighted phrase, "Read more", dots + arrows). Reviews verbatim; live pages keep their own heading, eyebrow, rating line, names, roles and meta. Locked 2026-11-19. |
+| Testimonials | `components/reviews/ReviewsSection.tsx`, filled by `components/reviews/HomeReviews.tsx` (homepage, explainer page, every live page) | Homepage "What clients say after we deliver.": ink stage, H2 + rating line, one review pulled out large (Angelo C. with the Larry N' Leonard project card), the rest in the 3-up card carousel (stars, quote mark, highlighted phrase, "Read more", dots + arrows). Locked 2026-11-19. **One review set everywhere** (owner 2026-11-19): the homepage reviews, verbatim, same order. A live page keeps its own review heading and eyebrow; its live reviews, rating line and review stats are replaced. Pages with no live review section get the set before the FAQ. Not on blog posts, legal pages or contact. |
 | Process | `components/service/ProcessSteps.tsx` | The /explainer-video-production/ process: large cards in a snap carousel (arrows desktop, swipe mobile), 16:9 illustration, Pacifico pink number, ink week chip, 23px title, 17px muted text, lemon CTA below. Live pages keep full step text + tag chips in the same card. Locked 2026-11-18/19. |
 | Hero | `LiveHero` | Clean hero: eyebrow, H1, lead, "Get a price in 24h" + one live text link, work wall (8–12 distinct business stills, no repeats). No stats row, no lists. |
 | Closing | `ClosingSection` (slim) | Heading, intro, homepage form. |
@@ -45,8 +45,8 @@ Each live section is classified by content, in this order:
 
 1. **decor**: fewer than 3 words (decorative images). Kept for image parity, rendered faint and lazy in the closing.
 2. **hero**: first section with text and no H2.
-3. **faq**: 3+ accordion questions (button + answer).
-4. **process**: 3+ week/number/title/paragraph steps.
+3. **faq**: 3+ accordion questions (button + answer), or 3+ H3 questions ending in "?" with answer paragraphs in a section whose eyebrow/H2 says FAQ or questions.
+4. **process**: 3+ week/number/title/paragraph steps (also "Day 1 to 2" label + title with the number outside, and "Stage 01" label + H3 title).
 5. **compare**: a `<table>` plus 3+ H3 cards.
 6. **work**: 3+ H3 cards with no body text and a link to /animation-portfolio/.
 7. **closing**: one of the last two sections, with heading links and a tick list or timeline.
@@ -56,6 +56,9 @@ Each live section is classified by content, in this order:
 Order: hero → trust (added) → work → content → process → pricing (added) → use cases → comparison table → numbered reasons (one "Get a price in 24h" after the last) → reviews → FAQ → related → closing + form. **Same design on every page** (owner 2026-11-18): closings are slim (heading, intro, form); repeated closing links, badges, ticks and cards are removed by page-scoped edits.
 
 A page config can override any part (`sections`, `order`, `closing`, or a `blocks.<key>` field such as `accent`).
+Examples: corporate sets `sections.process` (the "Stage" section, not the numbered style cards), `sections.decor` (style marquee
+and "Get in touch" ticker), an explicit `order` (drops the live duplicate section) and a `styles` block; real estate sets
+`closing` because its closing has no heading links. Eyebrows are the leaf `div`, `p` or `span` right before the H2.
 The SaaS page needs only `blocks.why.accent = "choose"`; the automatic mapping reproduces the rest exactly.
 
 **Never lose text.** Every parser is checked word for word (`covers()`); if a section cannot be reproduced exactly it
@@ -74,9 +77,16 @@ renders raw in template styling (`Raw`), never dropped. The strict check (live w
 | `faqFromSchema`, `faqMerge` | Show schema-only FAQ questions; merge duplicates |
 | `blocks` | Per-section overrides (`accent`, `tone`, `cols`, `mobileInitial`) |
 
+## Edits on imported pages that are not on this template
+
+`content/edits.json` (path → edits): same exact-match rules, applied in `lib/content.ts` to copy and structured data, or
+with `"in": "head"` to the head tags only (title, description, OG/Twitter). Used for the Fiverr/Upwork removals on the cost
+pages and for head fixes on live pages (their copy edits stay in `content/services/<slug>.json`). The build fails if one stops matching.
+
 ## Approved claim-fix patterns (applied as `edits`, logged in content/changes.md)
 
-Never mention Upwork as a review source (owner 2026-11-19); no em dashes (house style: "A — B" → "A, B", applied automatically in `applyEdits`); 3–4 weeks (never 14 days); up to 3 revision rounds per stage; source files on request for an additional fee; social
+Never mention Upwork or Fiverr (owner 2026-11-19: as a review source and as a freelancer example; generic "freelancers" / "freelance platforms" instead);
+"14 days" in titles and meta descriptions → "3–4 weeks" (owner 2026-11-19); FAQ prices → the published plan prices from pricing.json; no em dashes (house style: "A — B" → "A, B", applied automatically in `applyEdits`); 3–4 weeks (never 14 days); up to 3 revision rounds per stage; source files on request for an additional fee; social
 cuts (1:1, 9:16) on the Growth plan; no named competitors or competitor timelines; unsourced third-party stats held;
 no "same day" / "by Monday"; no refund, satisfaction-guarantee or "rework it" promises; founding claims as "10+ years".
 Anything else goes to the owner.

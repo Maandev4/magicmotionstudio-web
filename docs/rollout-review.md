@@ -7,8 +7,20 @@ Checks per page: seo:parity (whole site) 0 failing · strict live-content check 
 |---|---|---|---|---|---|---|---|---|
 | /startup-explainer-video/ | 08c14d4 (+ shared fixes in A2) | 0 failing | 3,489/3,489 | 10 = visible | 0 | no repeats | 98/100/100 | 17,093 / 25,850 |
 | /healthcare-explainer-video/ | A2 | 0 failing | 2,315/2,315 | 11 = visible | 0 | no repeats | 98/100/100 | 14,202 / 19,935 |
+| /fintech-explainer-video/ | B1 | 0 failing | all live words except the replaced reviews | 11 = visible | 0 | no repeats | 97/100/100 | – |
+| /corporate-explainer-video/ | B1 | 0 failing | all except replaced/held items (marquee tiles, hero form card, duplicate section once) | 12 = visible | 0 | no repeats | 99/100/100 | – |
+| /real-estate-explainer-video/ | B1 | 0 failing | 2,509/2,509 | 8 = visible | 0 | no repeats | 100/100/100 | – |
+
+## Resolved 2026-11-19 (owner)
+Startup title → "3–4 Weeks"; startup FAQ $3,500/$7,000 → published Launch $2,500 / Growth $5,000; reviews: the homepage set on
+every page (healthcare's 4.9/98%/85% stats and the Lauren K./James M./Daniel P. reviews are gone with it); no Fiverr/Upwork anywhere.
+Still open: Warner Bros/Disney claim (keep with proof, or remove); the single Growth amount if it should differ from the
+category prices.
 
 ## Trust band lines (for approval)
+- Fintech: "Explainers for *fintech teams*, from payment apps to neobanks."
+- Corporate: "Explainers for *corporate teams*, from onboarding to investor films."
+- Real estate: "Explainers for *real estate teams*, from listings to investor briefs."
 - Startup: "Explainers for *startup teams*, from idea to Series A."
 - Healthcare: "Explainers for *healthcare teams*, from patient education to clinical launches."
 
@@ -34,3 +46,13 @@ Checks per page: seo:parity (whole site) 0 failing · strict live-content check 
 
 ## Screenshots
 Scratchpad: rollout-startup-explainer-video-{1440,390}.png, rollout-healthcare-explainer-video-{1440,390}.png
+
+### Fintech (left unchanged)
+- "No script … includes financial advice, investment promises, guaranteed returns" (compliance wording, not a guarantee to clients).
+### Corporate (left unchanged)
+- "100% Animated in house, never brokered to a third party" and "6 Animation disciplines" (own claims).
+- "One reply, within a business day" (response-time promise).
+### Real estate (left unchanged)
+- Sourced third-party stats in "What is a real estate explainer video": 403% (Wistia/NAR), 86% (HubSpot 2025), 20% (NAR 2025), 85% (Google/NAR).
+- "Rush timelines can be discussed…" (FAQ + schema).
+- "…across 30+ countries"; schema foundingDate "2014".

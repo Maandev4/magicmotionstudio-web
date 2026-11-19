@@ -411,3 +411,74 @@ Locked designs recorded in docs/TEMPLATE.md ("Locked designs") and in project me
 | /startup-explainer-video/ reviews | "5.0 from 8 verified client reviews on Upwork"; 8× "Upwork · Verified client review"; "“This was by far my best experience on Upwork. Communicative…"; "Reviews copied from our Upwork contracts." | "5.0 from 8 verified client reviews"; "Verified client review"; "“This was by far my best experience. Communicative…" (homepage wording); "Reviews copied from our client contracts." |
 | Homepage, explainer, SaaS, healthcare | – | 0 mentions (checked in the built HTML) |
 Not changed (listed for the owner): generic freelancer-market mentions on /animation-video-cost/, /anime-pilot-production-studio/, /2d-animation-cost/, /explainer-video-cost-usa/, /explainer-video-cost-australia/, /how-much-does-an-explainer-video-really-cost-in-2026/, /how-much-does-anime-animation-cost/, /vtuber-animation-cost/ (e.g. "freelancers on Fiverr or Upwork"). Rule for the rollout: remove Upwork as a review source on every page.
+
+## Reviews on every page · 2026-11-19 · owner brief (item 1 approved)
+| Page | Before | After |
+|---|---|---|
+| /saas-explainer-video/, /corporate-explainer-video/, /real-estate-explainer-video/ | No review section | Homepage review set (HomeReviews) before the FAQ |
+| /startup-explainer-video/ | Its own 8 reviews (same people as the homepage, with dates/projects/"Verified client review"), rating "5.0 from 8 verified client reviews" | Homepage review set; live heading "What clients say after we deliver." and eyebrow kept; rating line "5.0 Google reviews" |
+| /healthcare-explainer-video/, /fintech-explainer-video/ | Lauren K. ("studios in LA that charged four times more…"), James M. ("Conversions went up 34% in the first month."), Daniel P.; stats 4.9/5 Average Rating · 98% On-Time Delivery · 500+ Videos Produced · 85% Client Return Rate | Homepage review set; live heading "What clients say about working with us." and eyebrow kept. Unverified stats and the three page-only reviews removed |
+| Homepage, /explainer-video-production/ | Homepage set | Unchanged (same component, identical output) |
+
+## No Fiverr / Upwork mentions · 2026-11-19 · owner brief (item 2 approved) · content/edits.json
+| Page | Before | After |
+|---|---|---|
+| /animation-video-cost/ | Table row "Freelance platforms (Fiverr etc.)"; schema answer "Freelancers on Fiverr or Upwork are the next tier" | "Freelance platforms"; "Freelancers are the next tier" |
+| /anime-pilot-production-studio/ | "Upwork freelancers offer individual production skills…" | "Freelancers offer individual production skills…" |
+| /2d-animation-cost/ | "Freelancer (platforms like Fiverr, Upwork)" | "Freelancer (freelance platforms)" |
+| /explainer-video-cost-usa/ | "Upwork and Fiverr animators." | "Freelance animators." |
+| /explainer-video-cost-australia/ | "Upwork and Airtasker animators."; "offshore Fiverr-level studios" | "Airtasker and other freelance animators." (Airtasker kept, outside the brief); "offshore budget studios" |
+| /how-much-does-an-explainer-video-really-cost-in-2026/ | "Fiverr templates"; "Upwork and Fiverr animators."; schema "freelancers on Fiverr or Upwork ($500-2,000)" | "cheap templates"; "Freelance animators."; "freelancers ($500-2,000)" |
+| /how-much-does-anime-animation-cost/ | H3 "Freelancers on Fiverr and Upwork ($200 to $1,500)"; "cost on platforms like Fiverr starts at" | H3 "Freelancers ($200 to $1,500)" (approved-diffs); "cost starts at" |
+| /vtuber-animation-cost/ | "quote Fiverr prices"; table "Fiverr freelancer"; schema "freelance rates on Fiverr and Upwork start lower" | "quote freelancer prices"; "Freelancer"; "freelance rates start lower" |
+
+## Startup + healthcare sign-off · 2026-11-19 · owner brief
+| Field | Before | After |
+|---|---|---|
+| /startup-explainer-video/ title, og/twitter title, schema name/headline | "Startup Explainer Video Production in 14 Days" | "Startup Explainer Video Production in 3–4 Weeks" |
+| /startup-explainer-video/ meta description | "…Pricing upfront. 14 days." | "…Pricing upfront. 3 to 4 weeks." (same wording as the approved schema edit) |
+| /healthcare-explainer-video/ meta description | "…14-day delivery. Published pricing." | "…3 to 4 week delivery. Published pricing." |
+| /startup-explainer-video/ FAQ "How much does a startup explainer video cost?" | "Seed-stage packages with custom character design start at $3,500 for up to 120 seconds. Enterprise packages for Series A companies with source files start at $7,000." | "The Launch plan starts at $2,500 for one 60-second explainer. The Growth plan starts at $5,000." (pricing.json, explainer category) |
+| Warner Bros / Disney claim | – | Not changed: the brief left keep/remove open |
+
+## Batch 1: fintech, corporate, real estate on the live template · 2026-11-19
+Same design as SaaS (locked hero, trust band, work rows, process carousel, pricing card, use-case carousels, table then reasons, homepage reviews, two-column FAQ, slim closing). Every claim fix below is an approved pattern; all page-scoped edits are in `content/services/<slug>.json` (head fixes in `content/edits.json`).
+
+**/fintech-explainer-video/** (pricing category regulated: $2,950 / $4,450)
+| Field | Before | After |
+|---|---|---|
+| Title / H1 | unchanged | unchanged |
+| Meta description, schema descriptions | "…fixed pricing, 14-day delivery." / "…understandable. 14-day delivery." | "3 to 4 week delivery" |
+| Hero | Lead "…14-day delivery." + stat row "500+ Videos Produced · 14 days Standard Delivery · 50+ Brands Served · Published Pricing. No Surprises." | Lead "…3 to 4 week delivery."; stat row removed (clean hero) |
+| Process | H2 "From brief to delivery in 14 days."; Day 1/3/6/10/14; "Two rounds of revisions included."; step 05 "16:9 web master, 1:1 and 9:16 social cuts, MP4 for web, ProRes master for broadcast." | H2 "…in 3 to 4 weeks." (approved-diffs); Week 1/1/2/3/4; "Up to 3 rounds of revisions per stage included."; "…MP4 for web and ProRes master for broadcast, plus 1:1 and 9:16 social cuts on the Growth plan." |
+| Features | "14-Day Delivery"; "14-Day Standard Delivery … in 14 days. Script on Day 3, storyboard on Day 6, animation on Day 10, final cut on Day 14."; "All Formats Included … 1:1 and 9:16 for social … Social ad cuts … included as standard, not as extras."; "Over 500 animated videos" | "3–4 Week Delivery"; "3–4 Week Standard Delivery … in 3 to 4 weeks. Script in week 1, storyboard in week 2, animation in week 3, final cut in week 4."; "…1:1 and 9:16 for social come with the Growth plan. Social ad cuts … come with the Growth plan."; "Over 1,000 animated videos" |
+| Body / FAQ (+ schema) | "deliver the finished video in 14 days"; "final delivery in 14 days"; "Paid Social Ad … 1:1 and 9:16 formats included."; FAQ "timeline is 14 days … Script on Day 3…Day 14." | "3 to 4 weeks"; "…1:1 and 9:16 formats on the Growth plan."; "3 to 4 weeks … Script in week 1 … final delivery in week 4." |
+| Reviews | Lauren K. / James M. / Daniel P. + 4.9 · 98% · 500+ · 85% stats | Homepage review set |
+| Closing | Two buttons, 4 ticks (incl. "14-day standard delivery"), "What to include in your brief" card (H3 "The more product detail you share, the clearer our first draft.") | Slim closing (approved-diffs H3) |
+
+**/corporate-explainer-video/** (pricing category explainer: $2,500 / $5,000)
+| Field | Before | After |
+|---|---|---|
+| Hero | Scoping-form card (H3 "Get a scoping call", "Brief received" success state) + "1,000+ videos · 10+ years" | Removed (clean hero; the form is in the closing). approved-diffs for both H3s |
+| Style marquee (s1) | Image marquee with tiles "1000+ Videos Delivered · 5 Stars Flawless Google rating · ✓ Verified Studio 100% Client Satisfaction · 50+ Industries · 10yrs+ · Our Promise Every style, beautifully." and TV-show stills | Decoration only (faint, lazy, in the closing); tiles not shown (100% Client Satisfaction is unverified; verified stats are in the trust band); blocked TV-show stills never render |
+| "Get in touch →" ticker (s2) | 8 repeated links | Decoration (dropped; /contact/ is linked elsewhere) |
+| "Why companies choose…" | Live page carries the section twice (desktop + mobile copy) | Shown once |
+| Process | "Stage 01–06" cards | Locked process carousel (6 stages; Style frames reuses the storyboard illustration) |
+| "Masters and source files handed over." | – | "Masters handed over; source files on request for an additional fee." |
+| Closing | Two buttons, 3 ticks, "Related:" line (5 links) | Slim closing; related links in the Related section |
+| Reviews | None | Homepage review set |
+
+**/real-estate-explainer-video/** (pricing category explainer: $2,500 / $5,000)
+| Field | Before | After |
+|---|---|---|
+| Title, twitter:title, schema name/headline | "Real Estate Explainer Video \| Proven 14-Day Delivery" | "…\| Proven 3–4 Week Delivery" (same accuracy fix as startup) |
+| Meta description, schema | "…No quote wall. 14 business days." / "…delivered in 14 days." | "3 to 4 weeks" |
+| Hero eyebrow (+ og:description) | "Real Estate Explainer Video · Since 2014 · 1,000+ Videos Delivered" | "· 10+ Years ·" |
+| Hero | "Delivered in 14 days." + stats "403% more inquiries (Wistia / NAR) · 86% higher conversion (HubSpot 2025) · 20% faster sale (NAR 2025) · 14 business days" | "Delivered in 3 to 4 weeks."; stat row removed (clean hero; third-party stats held) |
+| Expertise tiles | "2014 … Founded in New York in 2014, Magic Motion Studio has spent over a decade…"; "14 Business days … Our 14-day production timeline … Day 3 … Day 6 … Day 14."; "3 Social formats … three aspect ratios … at no additional cost. … on Day 14." | "10+ … Magic Motion Studio has spent over a decade…"; "3–4 Weeks … 3 to 4 week … week 1 … week 2 … week 4."; "16:9 … On the Growth plan it also comes in 1:1 … and 9:16 …, delivered together in week 4." |
+| Process | H2 "…in 14 days."; "Four milestones, 14 days"; Day 1 to 2 / 3 to 5 / 6 to 12 / Day 14; "…final delivery in MP4 (16:9, 1:1, and 9:16 formats), and 100% ownership of all files on delivery. Nothing is charged separately."; "All source files included." | H2 "…in 3 to 4 weeks." (approved-diffs); "3 to 4 weeks"; Week 1 / Week 1 / Week 2 to 3 / Week 4; "…(16:9, plus 1:1 and 9:16 on the Growth plan), and full ownership of the final video once paid. Source files are available on request for an additional fee."; "Source files on request for an additional fee." |
+| FAQ (+ schema) | "starts at $1,500"; "14 business days … Day 3 … Day 14"; "includes social format exports: 16:9 …, 1:1 …, and 9:16 …" | "$2,500" (pricing.json; the schema already said $2,500); "3 to 4 weeks … week 1 … week 4"; "16:9 master …; the Growth plan adds 1:1 … and 9:16 …" |
+| Closing | 5 ticks (incl. "14-day delivery", "100% file ownership on delivery") + live form card | Slim closing |
+| Reviews | None | Homepage review set |
+Not changed, for the owner: the sourced stat tiles and sentence in "What is a real estate explainer video" (403% / 86% / 20% / 85%, Wistia, NAR, HubSpot, Google); "Rush timelines can be discussed" (FAQ); "across 30+ countries"; schema foundingDate 2014.
+Template changes (shared): FAQ from H3 question cards; process from "Day 1 to 2" labels and "Stage 01" + H3 steps; span eyebrows; blocked and duplicate decor images filtered; review set added where a page has none. Site-wide rendered-text diff: only the 14 pages above changed.

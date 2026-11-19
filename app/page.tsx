@@ -9,7 +9,7 @@ import { ProofBand } from "@/components/home/ProofBand";
 import { ReelSelector, type ReelService } from "@/components/home/ReelSelector";
 import { MakingOf } from "@/components/home/MakingOf";
 import { BlogFeature } from "@/components/home/BlogFeature";
-import { ReviewsSection, LARRY_PROJECT } from "@/components/reviews/ReviewsSection";
+import { HomeReviews } from "@/components/reviews/HomeReviews";
 import { RevealHeading } from "@/components/RevealHeading";
 import { allWork } from "@/lib/work";
 import { QuotePanel } from "@/components/QuotePanel";
@@ -182,24 +182,7 @@ export default function Home() {
       />
 
       {/* 8. Reviews (live reviews, verbatim): the locked testimonial design (components/reviews/ReviewsSection). */}
-      {(() => {
-        // Real reviews, verbatim and never trimmed: one pulled out large, all others in the carousel (full text in the DOM).
-        const all = h.reviews.items;
-        const pick = (n: string) => all.find((r) => r.name.startsWith(n));
-        const lead = pick("Angelo");
-        const others = [...["Tiny Pixel", "Azhar", "Ulmeken"].map(pick).filter((r) => r !== undefined), ...all.filter((r) => r !== lead && !/^(Tiny Pixel|Azhar|Ulmeken)/.test(r.name))];
-        return (
-          <ReviewsSection
-            heading={
-              <>
-                {copy.reviews.h2} <span className="font-serif text-[var(--color-lemon)]">{copy.reviews.h2Accent}</span>
-              </>
-            }
-            lead={lead && { ...lead, project: LARRY_PROJECT }}
-            reviews={others}
-          />
-        );
-      })()}
+      <HomeReviews />
 
       {/* 9. FAQ (answers in the DOM) */}
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqSchema)} />

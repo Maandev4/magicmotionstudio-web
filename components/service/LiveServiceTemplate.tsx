@@ -12,7 +12,7 @@ import { CompareSection } from "@/components/service/sections/CompareSection";
 import { LiveHero } from "@/components/service/sections/LiveHero";
 import { ClosingSection } from "@/components/service/sections/ClosingSection";
 import { RelatedServices } from "@/components/service/sections/RelatedSection";
-import { TestimonialsSection } from "@/components/service/sections/TestimonialsSection";
+import { HomeReviews } from "@/components/reviews/HomeReviews";
 import { getDoc } from "@/lib/content";
 import { PricingSection, toPanelPlans } from "@/components/service/sections/PricingSection";
 import { FaqSection } from "@/components/service/sections/FaqSection";
@@ -21,6 +21,7 @@ import { H2_LIVE as H2 } from "@/components/service/sections/ui";
 import { type WorkRow } from "@/components/home/WorkRows";
 import { ContentSection as LiveBlock, Extras, Raw, SectionHead, textOf } from "@/components/service/sections/ContentSection";
 import { allWork } from "@/lib/work";
+import { isBlocked } from "@/lib/render";
 import { relatedDocs } from "@/lib/related";
 
 /**
@@ -65,7 +66,8 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     ];
   });
   // Live decorative pattern images (kept for parity: same src + alt), lazy and faint in the closing ink section so they never become the LCP.
-  const decor = data.sections.decor.flatMap((i) => [...S[i].matchAll(/<img[^>]*>/g)].map((m) => m[0].replace(/\sloading="[^"]*"/, "").replace("<img", '<img loading="lazy" decoding="async"')));
+  // Blocked files (owner exclusions, content/blocked-media.json) never render; marquee clones appear once.
+  const decor = [...new Set(data.sections.decor.flatMap((i) => [...S[i].matchAll(/<img[^>]*>/g)].map((m) => m[0]).filter((t) => !isBlocked(t))))].map((t) => t.replace(/\sloading="[^"]*"/, "").replace("<img", '<img loading="lazy" decoding="async"'));
 
   const related = data.related ? data.related.flatMap((p) => getDoc(p) ?? []) : relatedDocs(doc, 4).slice(0, 4);
   const blocks: Record<string, React.ReactNode> = {
@@ -79,7 +81,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       <div key="process" data-block="live" data-live="process">
         <ProcessSteps
           heading={<><SectionHead h={proc.head!} /><Extras items={proc.extraHtml} className="mt-4" /></>}
-          steps={proc.steps.map((s, i) => ({ n: s.n, week: s.week, title: s.title, line: "", bodyHtml: s.bodyHtml, tags: s.tags, ...data.processImages[i % data.processImages.length] }))}
+          steps={proc.steps.map((s, i) => ({ ...(/^stage \d{1,2}$/i.test(s.n) ? { n: s.n.replace(/\D/g, ""), week: s.n } : { n: s.n, week: s.week }), title: s.title, line: "", bodyHtml: s.bodyHtml, tags: s.tags, ...data.processImages[i % data.processImages.length] }))}
           cta={
             <span data-block="added">
               <EstimateButton location="service-process" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-[family-name:var(--font-display)] font-bold text-ink">
@@ -135,12 +137,29 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         <Raw key="faq" html={S[data.sections.faq]} label="faq" />
       ),
   };
+  // Pages whose live copy has no review section get the homepage set before the FAQ (owner 2026-11-19).
+  const order = data.order.some((k) => k.startsWith("reviews")) ? data.order : data.order.flatMap((k) => (k === "faq" ? ["reviews", k] : [k]));
+  if (!Object.keys(data.blocks).some((k) => k.startsWith("reviews")))
+    blocks.reviews = (
+      <div key="reviews" data-block="added">
+        <HomeReviews />
+      </div>
+    );
   const lastCompare = [...data.order].reverse().find((k) => data.blocks[k]?.layout === "compare");
   for (const [key, cfg] of Object.entries(data.blocks)) {
     if (key.startsWith("reviews")) {
-      const tr = parseTestimonials(S[cfg.section]);
-      const ok = tr.head && covers(tr.source, [...textOf(tr.head), ...tr.items.flatMap((r) => [r.initials ?? "", r.name, r.role ?? "", ...r.meta, r.quoteHtml]), ...tr.stats.flatMap((x) => [x.value, x.label]), ...tr.extraHtml, ...Array((tr.source.match(/>\s*Read more\s*</g) ?? []).length).fill("Read more")]);
-      blocks[key] = ok ? <TestimonialsSection key={key} head={tr.head!} items={tr.items} stats={tr.stats} extras={tr.extraHtml} label={key} /> : <Raw key={key} html={S[cfg.section]} dark label={key} />;
+      // Owner 2026-11-19: the homepage review set on every page. The live heading and eyebrow stay; the live reviews,
+      // rating line and review stats are replaced (logged in content/changes.md).
+      const head = parseTestimonials(S[cfg.section]).head;
+      blocks[key] = (
+        <div key={key} data-block="added" data-live={key}>
+          <HomeReviews
+            labelledBy={`${key}-h`}
+            eyebrow={head?.eyebrow}
+            heading={head ? <span className="[&_span]:font-serif [&_span]:text-[var(--color-lemon)]" dangerouslySetInnerHTML={{ __html: head.h2Html }} /> : undefined}
+          />
+        </div>
+      );
       continue;
     }
     const pb = parseBlock(S[cfg.section]);
@@ -205,7 +224,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
 
   return (
     <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
-      {data.order.filter((k) => k !== closingKey).map((k) => blocks[k])}
+      {order.filter((k) => k !== closingKey).map((k) => blocks[k])}
       <RelatedServices docs={related} />
       {closing}
       <EstimateQuiz pricing={quizPricingFor(data.pricingCategory)} />

@@ -2,7 +2,6 @@ import Link from "next/link";
 import * as cheerio from "cheerio";
 import type { Doc } from "@/lib/content";
 import { getDoc } from "@/lib/content";
-import { getHome } from "@/lib/home";
 import { allWork } from "@/lib/work";
 import { jsonLd, pageSchema } from "@/lib/schema";
 import { quizPricingFor, servicePricing, type ServiceData } from "@/lib/service";
@@ -16,7 +15,7 @@ import { VideoLightboxButton } from "@/components/service/VideoLightboxButton";
 import { Scroller } from "@/components/service/Scroller";
 import { WorkWall } from "@/components/service/WorkWall";
 import { ProcessSteps } from "@/components/service/ProcessSteps";
-import { ReviewsSection, LARRY_PROJECT } from "@/components/reviews/ReviewsSection";
+import { HomeReviews } from "@/components/reviews/HomeReviews";
 import { ProofBand } from "@/components/home/ProofBand";
 import { type WorkRow } from "@/components/home/WorkRows";
 import { PortfolioSection } from "@/components/service/sections/PortfolioSection";
@@ -92,7 +91,6 @@ function schema(doc: Doc, d: ServiceData) {
 }
 
 export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData }) {
-  const home = getHome();
   const { plans } = servicePricing(d.pricingCategory);
   const workFilters = d.work.filters;
   const quizPricing = quizPricingFor(d.pricingCategory);
@@ -258,35 +256,24 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
       />
 
       {/* 9. Reviews: the locked testimonial design (components/reviews/ReviewsSection), same reviews and order as the homepage */}
-      {(() => {
-        const all = home.reviews.items;
-        const pick = (n: string) => all.find((r) => r.name.startsWith(n));
-        const lead = pick("Angelo");
-        const others = [...["Tiny Pixel", "Azhar", "Ulmeken"].map(pick).filter((r) => r !== undefined), ...all.filter((r) => r !== lead && !/^(Tiny Pixel|Azhar|Ulmeken)/.test(r.name))];
-        return (
-          <ReviewsSection
-            labelledBy="reviews"
-            heading={
-              <>
-                {d.reviews.h2.before} <span className="font-serif text-[var(--color-lemon)]">{d.reviews.h2.accent}</span>
-              </>
-            }
-            lead={lead && { ...lead, project: LARRY_PROJECT }}
-            reviews={others}
-            after={
-              d.reviews.videos.length > 0 && (
-                <ul aria-label="Video testimonials" className="mt-10 grid gap-6 md:grid-cols-2">
-                  {d.reviews.videos.map((v) => (
-                    <li key={v.youtube}>
-                      <YouTubeFacade embed={`https://www.youtube.com/embed/${v.youtube}`} title={v.title} />
-                    </li>
-                  ))}
-                </ul>
-              )
-            }
-          />
-        );
-      })()}
+      <HomeReviews
+        heading={
+          <>
+            {d.reviews.h2.before} <span className="font-serif text-[var(--color-lemon)]">{d.reviews.h2.accent}</span>
+          </>
+        }
+        after={
+          d.reviews.videos.length > 0 && (
+            <ul aria-label="Video testimonials" className="mt-10 grid gap-6 md:grid-cols-2">
+              {d.reviews.videos.map((v) => (
+                <li key={v.youtube}>
+                  <YouTubeFacade embed={`https://www.youtube.com/embed/${v.youtube}`} title={v.title} />
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      />
 
       {/* Lemon CTA band (as on the homepage) */}
       <section aria-label="Get a price" className="bg-[var(--color-lemon)] text-ink">
