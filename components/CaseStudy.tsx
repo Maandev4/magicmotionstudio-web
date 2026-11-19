@@ -6,8 +6,10 @@ import { dedupeClones, stripBlocked, stripH1Marker } from "@/lib/render";
 import { allWork, type Work } from "@/lib/work";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { PreviewVideo } from "@/components/PreviewVideo";
-import { QuotePanel } from "@/components/QuotePanel";
-import site from "@/content/site.json";
+import { EstimateButton } from "@/components/EstimateQuiz";
+import { WorkGrid } from "@/components/portfolio/WorkGrid";
+import { SlimClosing } from "@/components/portfolio/SlimClosing";
+import { WRAP, EYEBROW, H2_LIVE as H2 } from "@/components/service/sections/ui";
 
 const SITE = "https://magicmotionstudio.com";
 
@@ -18,7 +20,9 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
   const works = allWork();
   const yt = work.video.youtube;
   const sameVideo = yt ? new RegExp(`<iframe[^>]*${yt}[^>]*>\\s*</iframe>`, "g") : null;
-  const live = doc ? doc.sections.map((s) => dedupeClones(stripBlocked(stripH1Marker(s.html))).html.replace(sameVideo ?? /$^/, "")) : [];
+  // Live copy below the fold: embedded players and images load lazily (same elements, same src/alt; loading hints only).
+  const lazy = (h: string) => h.replace(/<iframe(?![^>]*\bloading=)/g, '<iframe loading="lazy"').replace(/<img(?![^>]*\bloading=)/g, '<img loading="lazy" decoding="async"');
+  const live = doc ? doc.sections.map((s) => lazy(dedupeClones(stripBlocked(stripH1Marker(s.html))).html.replace(sameVideo ?? /$^/, ""))) : [];
   const related = work.related
     .map((p) => works.find((w) => w.path === p) ?? (docs.get(p) ? { path: p, title: docs.get(p)!.h1, video: { poster: docs.get(p)!.featuredImage?.src ?? "" } } : null))
     .filter(Boolean) as { path: string; title: string; video: { poster: string } }[];
@@ -62,30 +66,46 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
     ],
   };
   const vertical = work.video.aspect === "9/16";
+  const hero = work.video.heroPoster ?? work.video.poster;
   return (
     <article>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      <header className="mx-auto max-w-[1360px] px-4 pt-6 sm:px-8">
-        <nav aria-label="Breadcrumb" className="text-sm text-faint">
-          <Link href="/" className="hover:text-ink">Home</Link> <span aria-hidden>›</span>{" "}
-          <Link href="/case-studies/" className="hover:text-ink">Case studies</Link> <span aria-hidden>›</span> <span className="text-ink-2">{work.title}</span>
-        </nav>
-        <p className="mt-6 text-[13px] font-medium uppercase tracking-[0.08em] text-faint">Case study · {work.tags.join(" · ")}</p>
-        <h1 className="mt-3 max-w-[20ch] text-[clamp(42px,5.4vw,84px)] font-semibold leading-[0.98] tracking-[-0.04em]">{doc?.h1 ?? work.title}</h1>
-        <p className="mt-4 max-w-[60ch] text-lg leading-relaxed text-muted">{work.summary}</p>
-      </header>
+      {/* Locked design (2026-11-20): ink hero like the service pages, the film on the right instead of the work wall. */}
+      <section data-block="added" className="relative isolate -mt-[84px] overflow-hidden bg-ink pb-14 pt-[120px] text-white lg:pb-16">
+        <div className={`${WRAP} grid w-full items-center gap-10 lg:grid-cols-[minmax(0,44fr)_minmax(0,56fr)]`}>
+          <div className="min-w-0">
+            <nav aria-label="Breadcrumb" className="text-sm text-white/60">
+              <Link href="/" className="hover:text-white">Home</Link> <span aria-hidden>›</span>{" "}
+              <Link href="/case-studies/" className="hover:text-white">Case studies</Link> <span aria-hidden>›</span> <span className="text-white/85">{work.title}</span>
+            </nav>
+            <p className={`${EYEBROW} mt-6 text-[var(--color-lemon)]`}>Case study · {work.tags.join(" · ")}</p>
+            <h1 className="mt-3 !text-[clamp(40px,4.6vw,66px)] !leading-[1.04] text-white">{doc?.h1 ?? work.title}</h1>
+            <p className="mt-5 max-w-[52ch] text-[19px] leading-relaxed text-white/80">{work.summary}</p>
+            <div className="mt-7">
+              <EstimateButton
+                location="case-study-hero"
+                className="inline-flex min-h-14 w-full items-center justify-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-7 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95 min-[480px]:w-auto"
+              >
+                Get a price in 24h
+              </EstimateButton>
+            </div>
+          </div>
+          <div className="min-w-0">
+            {yt ? (
+              <YouTubeFacade embed={`https://www.youtube.com/embed/${yt}`} title={`${work.title} by Magic Motion Studio`} poster={hero} posterSm={/-poster\.(webp|jpg)$/.test(hero) ? hero.replace(/-poster\.(webp|jpg)$/, "-poster-sm.webp") : undefined} priority />
+            ) : (
+              <div className={`relative overflow-hidden rounded-[20px] bg-stage-2 ${vertical ? "mx-auto aspect-[9/16] max-w-[420px]" : "aspect-video"}`}>
+                {/* eslint-disable-next-line @next/next/no-img-element -- above-the-fold poster under the preview loop (LCP) */}
+                <img src={work.video.poster} alt="" width={1280} height={720} fetchPriority="high" className="absolute inset-0 size-full object-cover" />
+                <PreviewVideo src={work.video.preview} poster={work.video.poster} label={`${work.title} preview`} className="absolute inset-0 size-full object-cover" />
+                <p className="absolute bottom-3 left-3 rounded-full bg-paper px-3 py-1.5 text-xs font-semibold text-ink">Preview</p>
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
 
       <div className="mx-auto mt-10 max-w-[1360px] px-4 sm:px-8">
-        {yt ? (
-          <YouTubeFacade embed={`https://www.youtube.com/embed/${yt}`} title={`${work.title} by Magic Motion Studio`} poster={work.video.poster} />
-        ) : (
-          <div className={`relative overflow-hidden rounded-[20px] border border-line bg-ink ${vertical ? "mx-auto aspect-[9/16] max-w-[420px]" : "aspect-video"}`}>
-            <PreviewVideo src={work.video.preview} poster={work.video.poster} label={`${work.title} preview`} className="absolute inset-0 size-full object-cover" />
-            <p className="absolute bottom-3 left-3 rounded-full bg-paper/95 px-3 py-1.5 text-xs font-semibold">
-              Preview
-            </p>
-          </div>
-        )}
         <dl className="mt-6 grid grid-cols-[repeat(auto-fit,minmax(140px,1fr))] gap-px overflow-hidden rounded-2xl border border-line bg-line">
           {meta.map(([k, v]) => (
             <div key={k} className="bg-paper p-4">
@@ -112,6 +132,23 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
             </div>
           ))}
       </section>
+
+      {(work.clips ?? []).map((g) => (
+        <section key={g.id} id={g.id} aria-labelledby={`${g.id}-h`} className="stage mt-20" data-block="added">
+          <div className={`${WRAP} py-16 lg:py-20`}>
+            <h2 id={`${g.id}-h`} className={`${H2} text-white [&_span]:font-serif [&_span]:!font-normal [&_span]:text-[var(--color-lemon)]`}>
+              {g.title} <span>{g.accent}</span>
+            </h2>
+            <div className="mt-10">
+              <WorkGrid
+                filter={false}
+                label={g.title}
+                items={g.items.map((c) => ({ title: c.title, sub: `${work.title} · ${c.duration}`, tags: [], poster: c.poster, posterSm: c.posterSm, preview: c.preview, youtube: c.youtube || undefined, alt: `${work.title}: ${c.title}`, duration: c.duration }))}
+              />
+            </div>
+          </div>
+        </section>
+      ))}
 
       {Object.entries(work.frames ?? {}).map(([group, imgs]) => (
         <section key={group} className="mx-auto max-w-[1360px] px-4 pt-20 sm:px-8">
@@ -183,16 +220,6 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
         </div>
       </section>
 
-      <section id="book" className="mx-auto max-w-[1360px] px-4 pt-20 sm:px-8">
-        <div className="glow-center rounded-[32px] border border-line px-5 py-14 sm:p-16">
-          <h2 className="text-center text-[clamp(34px,4vw,58px)] font-semibold tracking-[-0.04em]">
-            Start a <span className="font-serif font-normal italic text-pink">similar project.</span>
-          </h2>
-          <p className="mx-auto mt-4 max-w-[60ch] text-center text-[17px] text-muted">Tell us about your idea. Reply within 1 business day (US hours).</p>
-          <QuotePanel calendly={site.calendly} preselect={work.format === "anime" ? "Anime" : work.format === "explainer" ? "Explainer" : "Not sure"} />
-        </div>
-      </section>
-
       <section className="mx-auto max-w-[1360px] px-4 pt-20 sm:px-8">
         <h2 className="text-[clamp(28px,3vw,42px)] font-semibold tracking-[-0.03em]">More work</h2>
         <ul className="mt-8 grid gap-5 sm:grid-cols-3">
@@ -211,6 +238,14 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
           ))}
         </ul>
       </section>
+      <div className="mt-20">
+        <SlimClosing
+          heading={<>Start a <span>similar project.</span></>}
+          intro="Tell us about your idea. Reply within 1 business day (US hours)."
+          needs={["Explainer", "Anime", "2D animation", "Not sure"]}
+          preselect={work.format === "anime" ? "Anime" : work.format === "explainer" ? "Explainer" : "Not sure"}
+        />
+      </div>
     </article>
   );
 }

@@ -7,7 +7,7 @@ const formatFor = (path: string): Work["format"] | null =>
 
 /** Case studies for a service/city page: explicit service links first, then same format. */
 export function matchingWork(path: string, max = 3): Work[] {
-  const all = allWork();
+  const all = allWork().filter((w) => !w.notFeatured);
   const direct = all.filter((w) => w.services.includes(path));
   const f = formatFor(path);
   const byFormat = all.filter((w) => !direct.includes(w) && f && w.format === f);
