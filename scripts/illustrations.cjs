@@ -1,7 +1,7 @@
 /**
  * Brand illustrations (blog cards + process steps): flat 2D, ink background, lemon / pink / blue accents,
  * simple geometric shapes, no text, 16:9. Writes SVG + a 1280×720 WebP per illustration.
- * Usage: node scripts/illustrations.cjs process   (needs the repo's playwright + sharp)
+ * Usage: node scripts/illustrations.cjs process | 3d   (needs the repo's playwright + sharp)
  */
 /* eslint-disable @typescript-eslint/no-require-imports -- plain CommonJS script run with node; require() is correct here */
 const fs = require("fs");
@@ -82,22 +82,81 @@ const processSet = {
   },
 };
 
+// 3D pipeline set (3D animation page, 2026-11-20): same palette, strokes and radius as the process set.
+const threeDSet = {
+  // Character turnaround: the same figure from front, side and back, with a lemon guide line.
+  "3d-01-character-design": () => {
+    let s = line("M200 720h1200", C.faint, 6);
+    [[420, C.blue], [800, C.pink], [1180, C.blue]].forEach(([x, c], i) => {
+      s += `<circle cx="${x}" cy="300" r="${i === 1 ? 70 : 78}" fill="${c}"/>`;
+      s += `<rect x="${x - (i === 1 ? 55 : 95)}" y="390" width="${i === 1 ? 110 : 190}" height="200" rx="${R}" fill="${C.panel}" stroke="${c}" stroke-width="${SW}"/>`;
+      s += line(`M${x - (i === 1 ? 30 : 55)} 590v130M${x + (i === 1 ? 30 : 55)} 590v130`, c, 14);
+    });
+    s += line("M200 230h1200", C.lemon, 6) + `<circle cx="200" cy="230" r="14" fill="${C.lemon}"/><circle cx="1400" cy="230" r="14" fill="${C.lemon}"/>`;
+    return svg(s);
+  },
+  // Wireframe model: a cube mesh with vertices and a pink selected face.
+  "3d-02-modelling": () => {
+    const P = { a: [560, 330], b: [900, 250], c: [1160, 380], d: [820, 470], e: [560, 650], f: [820, 790], g: [1160, 690] };
+    let s = `<path d="M${P.a} L${P.b} L${P.c} L${P.d}Z" fill="${C.pink}" opacity="0.85"/>`;
+    s += line(`M${P.a}L${P.b}L${P.c}L${P.d}ZM${P.a}L${P.e}L${P.f}L${P.g}L${P.c}M${P.d}L${P.f}`, C.blue);
+    s += line(`M690 290L690 720M1030 315L1030 740M560 490L820 630L1160 535`, C.faint, 5);
+    s += Object.values(P).map(([x, y]) => `<circle cx="${x}" cy="${y}" r="16" fill="${C.lemon}"/>`).join("");
+    s += box(170, 180, 240, 300, C.faint, C.panel, 6) + [240, 300, 360, 420].map((y, i) => line(`M215 ${y}h${i === 1 ? 150 : 110}`, i === 1 ? C.lemon : C.muted, 14)).join("");
+    return svg(s);
+  },
+  // Texturing: a sphere with a checker UV map beside its flat swatch grid.
+  "3d-03-texturing": () => {
+    let s = `<clipPath id="ball"><circle cx="560" cy="450" r="240"/></clipPath><g clip-path="url(#ball)"><rect x="320" y="210" width="480" height="480" fill="${C.blue}"/>`;
+    for (let r = 0; r < 6; r++) for (let c = 0; c < 6; c++) if ((r + c) % 2) s += `<rect x="${320 + c * 80}" y="${210 + r * 80}" width="80" height="80" fill="${C.panel}"/>`;
+    s += `</g><circle cx="560" cy="450" r="240" fill="none" stroke="${C.white}" stroke-width="${SW}"/><circle cx="480" cy="360" r="40" fill="${C.white}" opacity="0.5"/>`;
+    s += box(960, 230, 460, 440, C.faint);
+    [C.pink, C.lemon, C.blue, C.muted].forEach((col, i) => (s += `<rect x="${1000 + (i % 2) * 200}" y="${270 + Math.floor(i / 2) * 200}" width="180" height="180" rx="${R}" fill="${col}"/>`));
+    return svg(s);
+  },
+  // Rigging: a jointed skeleton with lemon joints and a pink control circle.
+  "3d-04-rigging": () => {
+    const J = { head: [800, 210], neck: [800, 320], hip: [800, 520], ls: [660, 360], le: [560, 470], lh: [500, 580], rs: [940, 360], re: [1040, 450], rh: [1140, 380], lk: [720, 650], lf: [700, 780], rk: [880, 650], rf: [920, 780] };
+    let s = `<circle cx="${J.head[0]}" cy="${J.head[1]}" r="70" fill="none" stroke="${C.blue}" stroke-width="${SW}"/>`;
+    s += line(`M${J.neck}L${J.hip}M${J.ls}L${J.rs}M${J.ls}L${J.le}L${J.lh}M${J.rs}L${J.re}L${J.rh}M${J.hip}L${J.lk}L${J.lf}M${J.hip}L${J.rk}L${J.rf}`, C.blue, 12);
+    s += Object.entries(J).filter(([k]) => k !== "head").map(([, [x, y]]) => `<circle cx="${x}" cy="${y}" r="20" fill="${C.lemon}"/>`).join("");
+    s += `<circle cx="1140" cy="380" r="70" fill="none" stroke="${C.pink}" stroke-width="${SW}" stroke-dasharray="20 16"/>`;
+    s += line("M330 300c60-80 160-80 220 0", C.pink, 10) + line("M520 280l30 20-36 14", C.pink, 10);
+    return svg(s);
+  },
+  // Lighting and rendering: a spotlight cone onto a shaded sphere inside a render frame.
+  "3d-05-lighting": () => {
+    let s = box(560, 200, 840, 520, C.faint);
+    s += `<path d="M300 210l90-40 40 90-90 40z" fill="${C.lemon}"/><path d="M400 250L980 420L760 640Z" fill="${C.lemon}" opacity="0.18"/>`;
+    s += `<circle cx="980" cy="500" r="150" fill="${C.pink}"/><path d="M980 350a150 150 0 0 1 0 300a110 150 0 0 0 0-300z" fill="${C.panel}" opacity="0.45"/>`;
+    s += `<ellipse cx="1010" cy="670" rx="170" ry="26" fill="${C.muted}"/><circle cx="930" cy="440" r="34" fill="${C.white}" opacity="0.6"/>`;
+    s += [0, 1, 2].map((i) => `<rect x="${620 + i * 70}" y="240" width="50" height="16" rx="8" fill="${i === 0 ? C.lemon : C.muted}"/>`).join("");
+    return svg(s);
+  },
+};
+
 const ALT = {
   "01-strategy-call": "Video call window, two speech bubbles and a bullseye target",
   "02-script-writing": "Script page with highlighted lines and a pen",
   "03-storyboard-design": "Storyboard grid of six sketched frames, one coloured in",
   "04-animation-sound": "Animation timeline with keyframes, a microphone and a sound waveform",
   "05-final-delivery": "Video file flying out of a folder, format tags and a check badge",
+  "3d-01-character-design": "Character turnaround: the same figure from the front, side and back",
+  "3d-02-modelling": "Wireframe cube mesh with vertices and one selected face",
+  "3d-03-texturing": "Sphere wrapped in a checker texture beside a grid of material swatches",
+  "3d-04-rigging": "Jointed character skeleton with a control circle on one hand",
+  "3d-05-lighting": "Spotlight shining on a shaded sphere inside a render frame",
 };
 
 (async () => {
   const set = process.argv[2] ?? "process";
-  if (set !== "process") throw new Error(`unknown set ${set}`);
+  const sets = { process: processSet, "3d": threeDSet };
+  if (!sets[set]) throw new Error(`unknown set ${set}`);
   const out = path.join(__dirname, "..", "public", "process");
   fs.mkdirSync(out, { recursive: true });
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1600, height: 900 } });
-  for (const [name, draw] of Object.entries(processSet)) {
+  for (const [name, draw] of Object.entries(sets[set])) {
     const markup = draw();
     fs.writeFileSync(path.join(out, `${name}.svg`), markup);
     await p.setContent(`<!doctype html><style>*{margin:0}svg{display:block}</style>${markup}`);
@@ -108,4 +167,4 @@ const ALT = {
   await b.close();
 })();
 
-module.exports = { processSet, ALT };
+module.exports = { processSet, threeDSet, ALT };
