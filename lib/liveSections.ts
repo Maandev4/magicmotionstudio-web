@@ -114,7 +114,10 @@ function cards($: cheerio.CheerioAPI): Card[] {
       const h3 = $(e);
       const label = leafDivText($, h3.prev()) || undefined;
       const bodyHtml = h3.nextAll("p").map((_, p) => inner($, $(p))).get();
-      const tags = h3.parent().find("span").filter((_, s) => $(s).children().length === 0 && !$(s).closest("h3, p").length).map((_, s) => norm($(s).text())).get();
+      const spanTags = h3.parent().find("span").filter((_, s) => $(s).children().length === 0 && !$(s).closest("h3, p").length).map((_, s) => norm($(s).text())).get();
+      // A short capability list inside the card (3D page: <ul><li>Character and creature animation</li>…) shows as its chips.
+      const listTags = h3.nextAll("ul").find("li").filter((_, li) => $(li).children().length === 0 && norm($(li).text()).split(" ").length <= 7).map((_, li) => norm($(li).text())).get();
+      const tags = spanTags.length ? spanTags : listTags;
       // Card number in a leaf div before the H3's wrapper ("01"), and label/text note pairs after it ("What it replaces").
       const wrap = h3.parent();
       const numEl = wrap.prev();
@@ -261,7 +264,8 @@ export function parseBlock(html: string): Block {
   const links = $("a")
     .filter((_, a) => {
       if ($(a).closest("p, table, h2, h3, span").length) return false;
-      if ($(a).parent().find("h3").length || $(a).parent().prevAll().find("h3").length && $(a).parent().parent().find("h3").length === 1) return false; // card link
+      // Card link: its parent is one card (exactly one H3). A link beside a whole card grid is stand-alone (3D "Start a Project").
+      if ($(a).parent().find("h3").length === 1 || ($(a).parent().prevAll().find("h3").length && $(a).parent().parent().find("h3").length === 1)) return false;
       // Inline link inside a sentence (its parent is a text block with more text): rendered with that text, not on its own.
       const par = $(a).parent();
       const inlineParent = par.children().filter((_, c) => !$(c).is("a, b, strong, em, i, span, br, svg")).length === 0;
@@ -320,6 +324,8 @@ export function parseProcess(html: string) {
         const parts = prev.length >= 3 ? prev.slice(-3) : ["", ...prev.slice(-2)];
         let [week, n] = parts;
         const title = parts[2];
+        // "01" + phase label ("Pre-production") + title (3D pipeline): the number is the step number, the phase is the chip.
+        if (/^\d{1,2}$/.test(week) && n && !/^\d{1,2}$/.test(n)) [week, n] = [n, week];
         // "Day 1 to 2" label + title inside a step whose number sits outside (real estate page): label = week, number from the step.
         if (!week && /^(week|day)\b/i.test(n)) {
           const num = norm(el.parent().prevAll("div").first().text());
@@ -337,8 +343,21 @@ export function parseProcess(html: string) {
     const staged = read("div, span, h3");
     if (staged.length && staged.every((x) => /^stage \d{1,2}$/i.test(x.n))) steps = staged;
   }
+  // Fallback (motion graphics page): "Phase 1 of 5" label beside a block holding the H3 title and the step paragraph.
+  if (!ok(steps) && !(steps.length && steps.every((x) => /^stage \d{1,2}$/i.test(x.n)))) {
+    const phased = $("h3")
+      .filter((_, h) => $(h).next("p").length > 0)
+      .map((_, h) => {
+        const label = norm($(h).parent().prevAll("span, div").first().text());
+        const m = label.match(/^phase (\d{1,2}) of \d{1,2}$/i);
+        return m ? { week: label, n: m[1].padStart(2, "0"), title: norm($(h).text()), bodyHtml: inner($, $(h).next("p")), tags: [] as string[] } : null;
+      })
+      .get()
+      .filter(Boolean) as ReturnType<typeof read>;
+    if (phased.length >= 3) steps = phased;
+  }
   const h = head($);
-  const st = ok(steps) || (steps.length > 0 && steps.every((x) => /^stage \d{1,2}$/i.test(x.n))) ? steps : [];
+  const st = ok(steps) || (steps.length > 0 && steps.every((x) => /^stage \d{1,2}$/i.test(x.n) || /^phase \d{1,2} of \d{1,2}$/i.test(x.week))) ? steps : [];
   const pieces = [...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []), ...st.flatMap((x) => [x.week, x.n, x.title, x.bodyHtml, ...x.tags])];
   return { head: h, steps: st, extraHtml: leftovers(source, pieces), source };
 }

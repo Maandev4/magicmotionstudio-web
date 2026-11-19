@@ -8,7 +8,7 @@ import { EstimateQuiz } from "@/components/EstimateQuiz";
 import { quizPricingFor } from "@/lib/service";
 import * as cheerio from "cheerio";
 import { QuotePanel } from "@/components/QuotePanel";
-import { anchorPrice } from "@/lib/anchor";
+import { anchorLabel, anchorPrice } from "@/lib/anchor";
 import { RelatedBlock } from "@/components/RelatedBlock";
 import site from "@/content/site.json";
 
@@ -72,7 +72,7 @@ export function ServicePage({ doc }: { doc: Doc }) {
             </a>
           </div>
           <ul className="mt-7 flex flex-wrap gap-x-4 gap-y-2 text-sm text-muted">
-            <li>{price ? <>From <strong className="text-ink">{price}</strong></> : <strong className="text-ink">Custom quote</strong>}</li>
+            <li>{price ? <>{anchorLabel(doc.path)} from <strong className="text-ink">{price}</strong></> : <strong className="text-ink">Custom quote</strong>}</li>
             <li aria-hidden className="text-line-3">|</li>
             <li>
               <strong className="text-ink">3–4 week</strong> delivery

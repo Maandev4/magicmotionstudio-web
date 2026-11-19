@@ -3,7 +3,13 @@
 import { useState } from "react";
 import { EstimateButton } from "@/components/EstimateQuiz";
 
-export type PanelPlan = { name: string; tier: string; badge?: string; price: string; who: string; includes: string[]; note?: string; srTitle?: string };
+export type PanelPlan = {
+  name: string;
+  /** Service + plan ("Motion graphics, Growth"), shown above the price when the card is not the explainer plan. */
+  label?: string;
+  /** Short tab text when the name carries the service ("Growth"); defaults to the name. */
+  tab?: string;
+  tier: string; badge?: string; price: string; who: string; includes: string[]; note?: string; srTitle?: string };
 
 /** One plan card with a Launch / Growth switch. Both plans stay in the HTML; the switch only toggles which is shown. */
 export function PricingPanel({ title, plans, calendly }: { title: string; plans: PanelPlan[]; calendly: string }) {
@@ -23,7 +29,7 @@ export function PricingPanel({ title, plans, calendly }: { title: string; plans:
             onClick={() => setActive(i)}
             className={`min-h-11 rounded-full px-5 font-[family-name:var(--font-display)] text-[15px] font-bold transition-colors ${active === i ? "bg-ink text-white" : "text-ink hover:bg-panel"}`}
           >
-            {p.name}
+            {p.tab ?? p.name}
             {p.badge && <span className={`ml-2 rounded-full px-2 py-0.5 text-[11px] ${active === i ? "bg-[var(--color-lemon)] text-ink" : "bg-[var(--color-lemon)] text-ink"}`}>{p.badge}</span>}
           </button>
         ))}
@@ -31,6 +37,7 @@ export function PricingPanel({ title, plans, calendly }: { title: string; plans:
       {plans.map((p, i) => (
         <div key={p.name} role="tabpanel" id={`plan-panel-${i}`} aria-labelledby={`plan-tab-${i}`} hidden={active !== i}>
           {p.srTitle && <h3 className="sr-only">{p.srTitle}</h3>}
+          {p.label && <p className="-mb-3 mt-6 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink-2">{p.label}</p>}
           <p className="mt-6 font-[family-name:var(--font-display)] text-[clamp(44px,4.4vw,56px)] font-black leading-none tracking-[-0.03em]">
             {p.price} <span className="text-[15px] font-semibold tracking-normal text-muted">USD · fixed price</span>
           </p>

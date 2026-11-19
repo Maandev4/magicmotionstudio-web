@@ -50,7 +50,8 @@ export function ProofBand({
   stats = STATS,
   compact = false,
 }: {
-  eyebrow: string;
+  /** Omitted on pages where the shared explainer label does not fit (3D, motion graphics). */
+  eyebrow?: string;
   heading?: { before: string; accent: string; after?: string };
   headingAs?: "p" | "h2";
   summary?: string;
@@ -81,7 +82,7 @@ export function ProofBand({
   return (
     <section ref={box} aria-label="Proof" className="bg-white text-ink">
       <div className="mx-auto max-w-[1200px] px-4 py-14 sm:px-8 lg:py-20">
-        <p className="font-[family-name:var(--font-display)] text-[17px] font-bold">{eyebrow}</p>
+        {eyebrow && <p className="font-[family-name:var(--font-display)] text-[17px] font-bold">{eyebrow}</p>}
         {/* Statement: DM Sans 900, one Pacifico accent (ink). */}
         <Heading className={`mt-6 max-w-[1000px] font-[family-name:var(--font-display)] ${compact ? "max-sm:!text-[36px] max-sm:!leading-[1.05]" : ""} !text-[clamp(48px,6.4vw,92px)] !font-black !leading-[1.02] !tracking-[-0.035em] text-ink`}>
           {heading.before} <span className="font-serif !font-normal text-ink">{heading.accent}</span>{heading.after}

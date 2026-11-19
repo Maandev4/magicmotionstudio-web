@@ -2,6 +2,8 @@ import type { Doc } from "@/lib/content";
 import { blockPieces, covers, parseBlock, parseHero, parseProcess, parseTestimonials } from "@/lib/liveSections";
 import { liveFaq, servicePricing, type LiveServiceData, type ServiceData } from "@/lib/service";
 import site from "@/content/site.json";
+import pricingData from "@/content/pricing.json";
+import { QuoteRedirect } from "@/components/service/QuoteRedirect";
 import { EstimateButton, EstimateQuiz } from "@/components/EstimateQuiz";
 import { quizPricingFor } from "@/lib/service";
 import { QuotePanel } from "@/components/QuotePanel";
@@ -34,7 +36,9 @@ import { relatedDocs } from "@/lib/related";
 
 export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: LiveServiceData; shared: ServiceData }) {
   const S = doc.sections.map((s) => s.html);
-  const { plans } = servicePricing(data.pricingCategory);
+  // Custom-quote formats (pricing.json customQuote: anime, 3D): no price card, no price quiz; buttons open the quote form.
+  const custom = (pricingData.customQuote as string[]).includes(data.pricingCategory);
+  const { plans } = custom ? { plans: [] } : servicePricing(data.pricingCategory);
   const hero = parseHero(S[data.sections.hero]);
   const heroOk = covers(hero.source, [hero.eyebrow, hero.leadHtml, ...hero.ctas.map((c) => c.text), ...hero.bullets, ...hero.items, hero.itemsTitle ?? "", hero.itemsSub ?? "", ...hero.links.map((l) => l.text), hero.statsTitle ?? "", ...hero.stats.flatMap((s) => [s.value, s.label]), ...hero.extraHtml]);
   const proc = parseProcess(S[data.sections.process]);
@@ -75,7 +79,8 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     hero: <LiveHero key="hero" h1Html={doc.h1Html} hero={hero} ok={heroOk} wall={data.wall} />,
     trust: (
       <div key="trust" data-block="added">
-        <ProofBand compact eyebrow={shared.trust.label} heading={data.trustHeading ?? shared.trust.heading} headingAs="p" summary={shared.trust.summary} stats={shared.trust.stats} />
+        {/* Custom-quote and non-explainer pages (trustLabel ""): no explainer summary; custom quote: no timeline stat. */}
+        <ProofBand compact eyebrow={data.trustLabel === undefined ? shared.trust.label : data.trustLabel || undefined} heading={data.trustHeading ?? shared.trust.heading} headingAs="p" summary={custom || data.trustLabel === "" ? undefined : shared.trust.summary} stats={custom ? shared.trust.stats.filter((x) => !/week/i.test(`${x.value} ${x.label}`)) : shared.trust.stats} />
       </div>
     ),
     process: procOk ? (
@@ -95,7 +100,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     ) : (
       <Raw key="process" html={S[data.sections.process]} label="process" />
     ),
-    pricing: (
+    pricing: custom ? null : (
       <PricingSection
         key="pricing"
         added
@@ -176,6 +181,8 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       ) : (
         <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} flushTop={cfg.flushTop} />
       );
+    // Live in-page anchors (hero "See the 3D Work" → #our-3d-work): only pages that set one get the wrapper.
+    if (cfg.id) blocks[key] = <div key={key} id={cfg.id} className="scroll-mt-24">{blocks[key]}</div>;
   }
   // Work: live heading, then the shared work rows (added), then the live project cards and portfolio link.
   const wb = data.blocks.work && parseBlock(S[data.blocks.work.section]);
@@ -234,8 +241,8 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       {order.filter((k) => k !== closingKey).map((k) => blocks[k])}
       <RelatedServices docs={related} />
       {closing}
-      <EstimateQuiz pricing={quizPricingFor(data.pricingCategory)} />
-      <StickyCta href="#book" hideOn={["book"]} quiz />
+      {custom ? <QuoteRedirect /> : <EstimateQuiz pricing={quizPricingFor(data.pricingCategory)} />}
+      <StickyCta href="#book" hideOn={["book"]} quiz={!custom} />
     </div>
   );
 }

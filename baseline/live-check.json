@@ -245,5 +245,59 @@
    "onlyStoredSample": ""
   },
   "checked": "2026-11-19T19:23:26.627Z"
+ },
+ "/3d-animation/": {
+  "path": "/3d-animation/",
+  "live": {
+   "status": 200,
+   "title": "3D Animation Studio | 3D Animation Services | Magic Motion Studio",
+   "description": "3D animation studio producing character animation, kids and family content, commercials and 3D explainer video. Modelled, rigged and rendered in-house. Free quote in 24 hours.",
+   "canonical": "https://magicmotionstudio.com/3d-animation/",
+   "modified": "2026-10-24T09:47:00+00:00",
+   "h1": "3D animation services built around character and story.",
+   "words": 2863
+  },
+  "stored": {
+   "file": "content/pages/3d-animation.json",
+   "modified": "2026-10-24T09:47:00Z",
+   "words": 2855,
+   "title": "3D Animation Studio | 3D Animation Services | Magic Motion Studio",
+   "description": "3D animation studio producing character animation, kids and family content, commercials and 3D explainer video. Modelled, rigged and rendered in-house. Free quote in 24 hours.",
+   "h1": "3D animation services built around character and story."
+  },
+  "diff": {
+   "onlyLive": 8,
+   "onlyStored": 0,
+   "onlyLiveSample": "3d animation services built around character and story",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-19T20:13:13.886Z"
+ },
+ "/motion-graphics-services/": {
+  "path": "/motion-graphics-services/",
+  "live": {
+   "status": 200,
+   "title": "Motion Graphics Video Production | Magic Motion Studio",
+   "description": "Custom motion graphics video for brands, SaaS and broadcast. Script, voiceover, animation and every social format, delivered in 3 to 4 weeks. Free quote in 24 hours.",
+   "canonical": "https://magicmotionstudio.com/motion-graphics-services/",
+   "modified": "2026-10-25T08:57:32+00:00",
+   "h1": "Motion graphics that explain what words can't.",
+   "words": 1684
+  },
+  "stored": {
+   "file": "content/pages/motion-graphics-services.json",
+   "modified": "2026-10-25T08:57:32Z",
+   "words": 1676,
+   "title": "Motion Graphics Video Production | Magic Motion Studio",
+   "description": "Custom motion graphics video for brands, SaaS and broadcast. Script, voiceover, animation and every social format, delivered in 3 to 4 weeks. Free quote in 24 hours.",
+   "h1": "Motion graphics that explain what words can't."
+  },
+  "diff": {
+   "onlyLive": 8,
+   "onlyStored": 0,
+   "onlyLiveSample": "motion graphics that explain what words can t",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-19T20:13:13.887Z"
  }
 }

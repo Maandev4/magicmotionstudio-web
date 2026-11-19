@@ -7,6 +7,8 @@ import { WRAP, usd } from "./ui";
 export function toPanelPlans(plans: { name: string; tier: string; badge?: string; price: number; who: string; headline: string; includes: string[]; note?: string }[], titles: Record<string, string> = {}): PanelPlan[] {
   return plans.map((p) => ({
     name: p.name,
+    // "Motion graphics, Growth": the tab says "Growth", the card names the service (owner 2026-11-20).
+    ...(p.name.includes(", ") ? { label: p.name, tab: p.name.split(", ").pop() } : {}),
     tier: p.tier,
     badge: p.badge,
     price: usd(p.price),

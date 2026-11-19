@@ -85,7 +85,7 @@ export type LiveServiceData = {
   pricingCategory: string;
   preselect: string;
   sections: { hero: number; process: number; faq: number; decor: number[] };
-  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; layout?: "compare"; accent?: string; mobileInitial?: number; carousel?: boolean; flushTop?: boolean }>;
+  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; layout?: "compare"; accent?: string; mobileInitial?: number; carousel?: boolean; flushTop?: boolean; /** In-page anchor kept from the live page (e.g. "our-3d-work"). */ id?: string }>;
   order: string[];
   processImages: { image: string; alt: string }[];
   /** Hero wall stills (homepage frame rules: our work only, no close-ups, no cut-off text). */
@@ -113,6 +113,8 @@ export type LiveServiceData = {
   /** Plan card title, e.g. "SaaS explainer video cost". */
   pricingTitle?: string;
   /** Trust band statement, e.g. "Explainers for <SaaS teams>, from seed to Series B." */
+  /** Trust band eyebrow; "" hides the shared explainer label (3D, motion graphics). */
+  trustLabel?: string;
   trustHeading?: { before: string; accent: string; after?: string };
 };
 
@@ -160,12 +162,13 @@ export function withOneFaq<T extends { "@graph"?: unknown[] } | null>(schema: T,
 export function applyEdits<T extends { sections: { html: string }[]; schemaLive: unknown }>(doc: T, edits: LiveServiceData["edits"]): T {
   const hits = new Map<string, number>();
   // House style (owner 2026-11-18): no em dashes. "A — B" becomes "A, B"; punctuation only, no words change.
+  // Only text that had an em dash changes (fixed 2026-11-20: the old clean-up also removed real commas next to tags).
   const noEmDash = (t: string) =>
     t
-      .replace(/\s*\u2014\s*/g, ", ")
-      .replace(/,\s*([.,;:!?])/g, "$1")
-      .replace(/(^|>)\s*,\s*/g, "$1")
-      .replace(/,\s*(<\/)/g, "$1");
+      .replace(/(^|>)\s*\u2014\s*/g, "$1")
+      .replace(/\s*\u2014\s*(<\/)/g, "$1")
+      .replace(/\s*\u2014\s*(?=[.,;:!?])/g, "")
+      .replace(/\s*\u2014\s*/g, ", ");
   const run = (s: string) =>
     noEmDash(
       edits.reduce((acc, e) => {

@@ -28,7 +28,9 @@ export function PricingTable() {
         {(["Launch", "Growth"] as const).map((tier) => (
           <div key={tier} className={`flex flex-col gap-5 rounded-[24px] border p-7 ${tier === "Growth" ? "border-2 border-ink glow-center" : "border-line bg-paper"}`}>
             <div className="flex items-baseline justify-between">
-              <h3 className="text-2xl font-semibold">{tier}</h3>
+              <h3 className="text-2xl font-semibold">
+                {c.label}, {tier}
+              </h3>
               {tier === "Growth" && <span className="rounded-full bg-[var(--color-lemon)] px-3 py-1 text-xs font-semibold text-ink">Best for ads</span>}
             </div>
             <p>
