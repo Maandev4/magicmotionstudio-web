@@ -219,6 +219,26 @@
       "find": "<div><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a><a href=\"/explainer-video-pricing/\">View Pricing</a></div><div><div>3–4 week turnaround</div><div>1,000+ videos delivered</div><div>5.0 client rating</div><div>50+ industries served</div><div>Full commercial rights</div></div>",
       "replace": "",
       "note": "Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form); repeated links, badges, ticks and cards removed"
+    },
+    {
+      "find": "<span>from 8 verified client reviews on Upwork</span>",
+      "replace": "<span>from 8 verified client reviews</span>",
+      "note": "Owner 2026-11-19: no Upwork mentions"
+    },
+    {
+      "find": "<div><span>Upwork</span> Verified client review</div>",
+      "replace": "<div>Verified client review</div>",
+      "note": "Owner 2026-11-19: no Upwork mentions (8 review source lines)"
+    },
+    {
+      "find": "“This was by far my best experience on Upwork. Communicative",
+      "replace": "“This was by far my best experience. Communicative",
+      "note": "Owner 2026-11-19: no Upwork mentions (same wording as the homepage)"
+    },
+    {
+      "find": "Reviews copied from our Upwork contracts.",
+      "replace": "Reviews copied from our client contracts.",
+      "note": "Owner 2026-11-19: no Upwork mentions"
     }
   ]
 }

@@ -76,7 +76,7 @@ renders raw in template styling (`Raw`), never dropped. The strict check (live w
 
 ## Approved claim-fix patterns (applied as `edits`, logged in content/changes.md)
 
-No em dashes (house style: "A — B" → "A, B", applied automatically in `applyEdits`); 3–4 weeks (never 14 days); up to 3 revision rounds per stage; source files on request for an additional fee; social
+Never mention Upwork as a review source (owner 2026-11-19); no em dashes (house style: "A — B" → "A, B", applied automatically in `applyEdits`); 3–4 weeks (never 14 days); up to 3 revision rounds per stage; source files on request for an additional fee; social
 cuts (1:1, 9:16) on the Growth plan; no named competitors or competitor timelines; unsourced third-party stats held;
 no "same day" / "by Monday"; no refund, satisfaction-guarantee or "rework it" promises; founding claims as "10+ years".
 Anything else goes to the owner.

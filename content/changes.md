@@ -404,3 +404,10 @@ Both layouts are shared rules (short feature lists ≤5 items → ink aside; lon
 | Healthcare reviews | Avatar initials "LK", "JM", "DP" | Removed (decorative, page-scoped edit); review text unchanged |
 | Process (every page) | Live pages: 16px step text | Locked explainer-page card style: 23px title, 17px muted text, week chip; live tag chips kept at the card bottom |
 Locked designs recorded in docs/TEMPLATE.md ("Locked designs") and in project memory.
+
+## No Upwork mentions · 2026-11-19 · owner brief
+| Page | Before | After |
+|---|---|---|
+| /startup-explainer-video/ reviews | "5.0 from 8 verified client reviews on Upwork"; 8× "Upwork · Verified client review"; "“This was by far my best experience on Upwork. Communicative…"; "Reviews copied from our Upwork contracts." | "5.0 from 8 verified client reviews"; "Verified client review"; "“This was by far my best experience. Communicative…" (homepage wording); "Reviews copied from our client contracts." |
+| Homepage, explainer, SaaS, healthcare | – | 0 mentions (checked in the built HTML) |
+Not changed (listed for the owner): generic freelancer-market mentions on /animation-video-cost/, /anime-pilot-production-studio/, /2d-animation-cost/, /explainer-video-cost-usa/, /explainer-video-cost-australia/, /how-much-does-an-explainer-video-really-cost-in-2026/, /how-much-does-anime-animation-cost/, /vtuber-animation-cost/ (e.g. "freelancers on Fiverr or Upwork"). Rule for the rollout: remove Upwork as a review source on every page.
