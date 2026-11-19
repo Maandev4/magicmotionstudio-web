@@ -1,0 +1,38 @@
+{
+  "slug": "dolan-christmas-animation",
+  "path": "/dolan-christmas-animation/",
+  "title": "Dolan Christmas Animation",
+  "industry": "entertainment",
+  "format": "2d",
+  "tags": [
+    "2D",
+    "Entertainment"
+  ],
+  "year": 2025,
+  "duration": "0:19",
+  "source": "portfoliomms/DOLAN (final + animatic); live page /dolan-christmas-animation/",
+  "summary": "A 2D animated Christmas short for the DOLAN Solana meme coin, built for community sharing on X, Telegram and Discord.",
+  "metrics": [],
+  "facts": [
+    "Animatic to final 2D animation",
+    "Built for social sharing"
+  ],
+  "video": {
+    "preview": "/video/dolan-christmas-animation-preview.mp4",
+    "poster": "/video/dolan-christmas-animation-poster.webp",
+    "durationISO": "PT19S",
+    "aspect": "16/9"
+  },
+  "credits": [
+    "Animatic, animation and sound: Magic Motion Studio"
+  ],
+  "services": [
+    "/2d-animation-studio/"
+  ],
+  "related": [
+    "/bitbrawl/",
+    "/larry-n-leonard-adult-animated-comedy-pilot/",
+    "/bee-bot-educational-animation/"
+  ],
+  "notFeatured": true
+}

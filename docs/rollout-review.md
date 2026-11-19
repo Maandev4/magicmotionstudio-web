@@ -56,3 +56,27 @@ Scratchpad: rollout-startup-explainer-video-{1440,390}.png, rollout-healthcare-e
 - Sourced third-party stats in "What is a real estate explainer video": 403% (Wistia/NAR), 86% (HubSpot 2025), 20% (NAR 2025), 85% (Google/NAR).
 - "Rush timelines can be discussed…" (FAQ + schema).
 - "…across 30+ countries"; schema foundingDate "2014".
+
+## Batch 2: portfolio and case studies (2026-11-20)
+Screenshots (390 + 1440, full page): `review/batch-2/` (git-ignored). Live check: 9/9 unchanged since import.
+
+| Page | Parity | Live content | Contrast | Lighthouse mobile (P/A/BP) | Structured data |
+|---|---|---|---|---|---|
+| /animation-portfolio/ | 0 failing | all words except the "Get in touch" ticker and the held hero stat row | 0 | 94/100/100 | CollectionPage, WebPage ✓ |
+| /case-studies/ | 0 failing | all except the ticker | 0 | 99/100/100 | ✓ |
+| /bitbrawl/ | 0 failing | 1,323/1,323 | 0* | 90/100/100 | VideoObject, CreativeWork ✓ |
+| /bee-bot-educational-animation/ | 0 failing | 1,619/1,619 | 0* | 90/100/96 | ✓ |
+| /bitzer-ag-animated-explainer-video/ | 0 failing | 2,427/2,427 | 0* | 90/100/100 | ✓ |
+| /educational-animation-series/ | 0 failing | 2,588/2,588 | 0* | 90/100/100 | ✓ |
+| /larry-n-leonard-adult-animated-comedy-pilot/ | 0 failing | 1,452/1,452 | 0* | 91/100/100 | ✓ |
+| /homes-by-westbay-real-estate-explainer-video/ | 0 failing | 1,597/1,597 | 0* | 90/100/100 | ✓ |
+| /dolan-christmas-animation/ | 0 failing | 1,697/1,697 | 0 | 90/100/100 | CreativeWork (no VideoObject until a YouTube ID) |
+\* The checker flags the ink "▶" on the 95%-white play circle of the shared YouTube facade (it reads through the transparency to the ink hero); real contrast is ~17:1. Left as is: the facade is shared with the explainer page.
+
+### For approval
+- Added headings: portfolio "Every project, in one place." (+ "28 films and clips"); case-study footage headings "The series / 8 episodes", "From animatic / to final"; working titles of the 8 anime clips (content/portfolio.json).
+- Larry pitch-deck pages (6): add to the gallery? They show the creator's full name and his story text (already visible in the live copy).
+- /case-studies/ live card for Larry says "created for director Michael Lovasco"; the review and inventory name Angelo C. as creator. Left unchanged.
+- Pricing: 2D character animation ($2,950 / $4,450) and motion graphics ($2,500 / $3,450) kept; the one-price rule was applied to explainer, SaaS and fintech/healthcare/government.
+- Lauren K. and Daniel P. (healthcare, fintech): held until confirmed real.
+- Owner action: upload rows 15–24 of content/youtube-uploads.md and send the IDs; until then those cards play the 7 s preview.

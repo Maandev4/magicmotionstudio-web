@@ -212,7 +212,7 @@ Generated 2026-11-02 by `scripts/build-redirects.ts`. 917 rules total: 373 uncha
 
 | Source | Live today | New |
 |---|---|---|
-| `/dolan-christmas-animation/` | 200 (noindex) | 301 → `/2d-animation-studio/` |
+| `/dolan-christmas-animation/` | 200 (noindex) | ~~301 → `/2d-animation-studio/`~~ 200, published (owner plan 2026-11-20) |
 
 ## owner: dead internal link (1)
 

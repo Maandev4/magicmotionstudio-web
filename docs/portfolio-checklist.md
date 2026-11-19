@@ -5,6 +5,8 @@ Prepared 2026-11-19. Nothing is built or copied yet. Desktop folders are read-on
 **Owner confirmed 2026-11-19: all work listed here was made by MMS.** That clears authorship. Two separate checks still apply per item:
 client permission (NDA / white-label) and third-party look-alike characters.
 
+**Built 2026-11-20 (batch 2):** A1–A7, B1–B12 and B14 are on the site; B6 (TG, low-res) and B13 (BITRAWL copy) skipped; C1–C9 held. C8 "Meme4" turned out to be the Dolan film and animatic, so it is published with Dolan.
+
 **Owner decisions 2026-11-19:** B4 to B12 go up without client names. Dolan: publish (restore `/dolan-christmas-animation/`, remove its 301; still kept off hero, ads and OG images per the video manifest). Order: build after the 3 remaining explainer pages (fintech, corporate, real estate).
 
 How to answer: change the `Proposed` column if you disagree, or just reply "approve all proposed".

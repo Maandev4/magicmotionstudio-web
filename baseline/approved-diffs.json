@@ -73,12 +73,6 @@
    "source": "CLAUDE.md Phase 3.4"
   },
   {
-   "check": "status",
-   "path": "/dolan-christmas-animation/",
-   "reason": "Noindex page retired with 301",
-   "source": "content/redirects-changes.md"
-  },
-  {
    "check": "redirect-hops",
    "path": "/From",
    "reason": "Junk Redirection rule, dropped",
@@ -193,12 +187,6 @@
    "check": "image-missing",
    "path": "/animation-portfolio/",
    "reason": "YouTube thumbnails replaced by the new portfolio grid's posters",
-   "source": "template change"
-  },
-  {
-   "check": "image-missing",
-   "path": "/case-studies/",
-   "reason": "Old card images replaced by the new portfolio grid's posters",
    "source": "template change"
   },
   {

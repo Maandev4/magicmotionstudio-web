@@ -496,3 +496,18 @@ Template changes (shared): FAQ from H3 question cards; process from "Day 1 to 2"
 | /explainer-video-pricing/ | "…Toon Boom Harmony and After Effects — the same pipeline used by Warner Bros and Disney."; "Produced in Toon Boom Harmony, the same package used by Netflix, Disney, Cartoon Network and Nickelodeon." | "…Toon Boom Harmony and After Effects."; "Produced in Toon Boom Harmony." |
 | /explainer-video-cost-australia/ | "Airtasker and other freelance animators." (2026-11-19) | "Freelance animators." |
 Kept, per the plan: "30+ countries"; SaaS "The 3 to 4 week timeline is not a rush option…" (states there is no rush option); fintech/real estate "no … guaranteed returns" / "without financial guarantees" (compliance wording, not a promise).
+
+## Batch 2: portfolio and case studies · 2026-11-20 · docs/REVAMP-PLAN.md Phase 1.2
+Live check before building (scripts/live-check.ts → baseline/live-check.json): all 9 URLs unchanged on WordPress since the import (same modified time, title, meta, H1; same body words). Homepage, explainer page, pricing page and the six rebuilt service pages: rendered markup identical before/after (checked).
+
+| Page | Before | After |
+|---|---|---|
+| /animation-portfolio/ | Old grid design; live intro + stat row as text; videos as a YouTube-thumbnail grid | Locked design: clean hero (eyebrow "Our Work", H1, live lead, "Get a price in 24h", live link "Our Case Studies →"; stat row "1,000+ · 10+ · 50+ Industries served · 5 ★ Average client rating" removed per the clean-hero rule, content/edits.json), trust band, one filterable grid of 28 films and clips, slim closing "Let's make yours." with the homepage form. "Get in touch →" ticker dropped (decoration) |
+| Portfolio grid content | 9 case studies + Lobee | + LLC Booster, Dolan, 8 Enter Tech episodes, the BitBrawl animatic, 8 anime clips (no client names), the 3D reel (YouTube S6VMDkNB4bI) |
+| /case-studies/ | Live cards as plain text over the old grid | Locked design: clean hero (live eyebrow + lead), trust band, the live cards (same category, title, text, "View Case Study", images, links) on the ink stage, slim closing "Start a similar project." |
+| Case-study template (/bitbrawl/, /bee-bot-…/, /bitzer-ag-…/, /educational-animation-series/, /larry-n-leonard-…/, /homes-by-westbay-…/, /dolan-…/, /work/*) | Light header, film below | Ink hero with breadcrumb, eyebrow, H1, summary, "Get a price in 24h" and the film beside it; slim closing with the homepage form after "More work". Live copy unchanged (embedded players and images now load lazily) |
+| /educational-animation-series/ | One episode | "The series 8 episodes": Introduction, AI, Coding, Cybersecurity, Data Analytics, Game Design, Software Development, UX Design (7 s previews until the YouTube IDs arrive) |
+| /bitbrawl/ | Final film only | "From animatic to final": animatic (preview) + final film |
+| /larry-n-leonard-…/ | Character designs + backgrounds | + "Character turnarounds": Larry, Leonard, Erica, Ms. Gilfy, Rodrigo, Leroy the spider, Tommy the hamster, size lineup. Pitch-deck pages held for the owner (creator's name and story text; the live page already shows them) |
+| /dolan-christmas-animation/ | 301 → /2d-animation-studio/ (owner D-4) | 200, published (owner plan 2026-11-20), same head as live (indexed). Redirect removed (content/redirects.json, build-redirects.ts); Meme4_ and dolan-final unblocked (they are the Dolan film and animatic, re-encoded at the same /wp-content/uploads/ URLs); `notFeatured`: never auto-shown on service, city or home pages; share image stays the empty living room |
+| /homes-by-westbay-…/ hero | 1024 px PNG poster | webp hero poster (`video.heroPoster`); the work rows on service pages keep their poster |

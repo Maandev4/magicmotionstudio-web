@@ -96,3 +96,9 @@ Anything else goes to the owner.
 `npm run seo:parity` 0 failing (page-specific allow-list entries only for approved heading/overlap changes) · strict
 live-content check · FAQ schema = visible questions · contrast audit 0 at 390 and 1440 (expanders opened) · wall: no
 duplicate frame visible · Lighthouse mobile 90+ · only the target page changes in the site-wide rendered-text diff.
+
+## Portfolio and case studies (2026-11-20)
+- `/animation-portfolio/` and `/case-studies/`: `components/portfolio/PortfolioPages.tsx` (LiveHero + trust band + grid/cards + `SlimClosing`). Grid: `components/portfolio/WorkGrid.tsx` (filter chips, hover previews, lightbox: YouTube, self-hosted full video, or the 7 s preview). Items: `lib/portfolio.ts` = case studies (content/work) + LLC Booster + `content/portfolio.json` clips + each case study's `clips`.
+- Case studies: `components/CaseStudy.tsx`, ink hero with the film, meta row, challenge/approach/result, `clips` groups (episodes, animatic vs final), frames, live copy (lazy media), credits, more work, slim closing.
+- `notFeatured` on a work keeps it out of service/city/home auto-features (Dolan). `video.heroPoster` overrides the poster on the case study and grid only.
+- Every new page: run `scripts/live-check.ts` first (live vs stored), then `scripts/content-check.ts` (every stored live word on the built page).
