@@ -16,7 +16,7 @@ import { VideoLightboxButton } from "@/components/service/VideoLightboxButton";
 import { Scroller } from "@/components/service/Scroller";
 import { WorkWall } from "@/components/service/WorkWall";
 import { ProcessSteps } from "@/components/service/ProcessSteps";
-import { ReviewCarousel } from "@/components/home/ReviewCarousel";
+import { ReviewsSection, LARRY_PROJECT } from "@/components/reviews/ReviewsSection";
 import { ProofBand } from "@/components/home/ProofBand";
 import { type WorkRow } from "@/components/home/WorkRows";
 import { PortfolioSection } from "@/components/service/sections/PortfolioSection";
@@ -257,30 +257,36 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         plans={toPanelPlans(plans, d.pricing.planTitles)}
       />
 
-      {/* 9. Reviews (ink; real Google reviews, verbatim) */}
-      <section aria-labelledby="reviews" className="stage">
-        <div className={SECTION}>
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <h2 id="reviews">
-              {d.reviews.h2.before} <span className="font-serif text-[var(--color-lemon)]">{d.reviews.h2.accent}</span>
-            </h2>
-            <p className="text-sm text-on-stage-muted">
-              <span aria-hidden className="mr-1.5 tracking-[2px] text-star">★★★★★</span>
-              <strong className="text-on-stage">5.0</strong> Google reviews
-            </p>
-          </div>
-          <ReviewCarousel reviews={home.reviews.items} />
-          {d.reviews.videos.length > 0 && (
-            <ul aria-label="Video testimonials" className="mt-10 grid gap-6 md:grid-cols-2">
-              {d.reviews.videos.map((v) => (
-                <li key={v.youtube}>
-                  <YouTubeFacade embed={`https://www.youtube.com/embed/${v.youtube}`} title={v.title} />
-                </li>
-              ))}
-            </ul>
-          )}
-        </div>
-      </section>
+      {/* 9. Reviews: the locked testimonial design (components/reviews/ReviewsSection), same reviews and order as the homepage */}
+      {(() => {
+        const all = home.reviews.items;
+        const pick = (n: string) => all.find((r) => r.name.startsWith(n));
+        const lead = pick("Angelo");
+        const others = [...["Tiny Pixel", "Azhar", "Ulmeken"].map(pick).filter((r) => r !== undefined), ...all.filter((r) => r !== lead && !/^(Tiny Pixel|Azhar|Ulmeken)/.test(r.name))];
+        return (
+          <ReviewsSection
+            labelledBy="reviews"
+            heading={
+              <>
+                {d.reviews.h2.before} <span className="font-serif text-[var(--color-lemon)]">{d.reviews.h2.accent}</span>
+              </>
+            }
+            lead={lead && { ...lead, project: LARRY_PROJECT }}
+            reviews={others}
+            after={
+              d.reviews.videos.length > 0 && (
+                <ul aria-label="Video testimonials" className="mt-10 grid gap-6 md:grid-cols-2">
+                  {d.reviews.videos.map((v) => (
+                    <li key={v.youtube}>
+                      <YouTubeFacade embed={`https://www.youtube.com/embed/${v.youtube}`} title={v.title} />
+                    </li>
+                  ))}
+                </ul>
+              )
+            }
+          />
+        );
+      })()}
 
       {/* Lemon CTA band (as on the homepage) */}
       <section aria-label="Get a price" className="bg-[var(--color-lemon)] text-ink">

@@ -396,3 +396,11 @@ Both layouts are shared rules (short feature lists ≤5 items → ink aside; lon
 | Field | Before | After |
 |---|---|---|
 | Pinned "making of" stage (desktop) | Stage always a full screen tall (h-screen); on tall screens a large white band under Scene 04 before the reviews | Stage is as tall as its content, pinned under the header while a 60vh spacer scrolls past; the next section follows directly (gap 0px at the end of the pin at 1440×900 and 1464×1507). Same four scenes and progress bar; mobile/reduced-motion layout unchanged |
+
+## Locked designs: testimonials + process · 2026-11-19 · owner brief
+| Field | Before | After |
+|---|---|---|
+| Testimonials (homepage, /explainer-video-production/, every live page) | Homepage section inline; explainer page carousel only; live pages own ink carousel | One component `components/reviews/ReviewsSection.tsx` = the homepage design (H2 + rating, one review pulled out large with the Larry N' Leonard project card when Angelo C. is present, others in the 3-up carousel). Homepage text and order unchanged; explainer page now leads with Angelo C. like the homepage; live pages keep their own heading, eyebrow, rating line and verbatim reviews |
+| Healthcare reviews | Avatar initials "LK", "JM", "DP" | Removed (decorative, page-scoped edit); review text unchanged |
+| Process (every page) | Live pages: 16px step text | Locked explainer-page card style: 23px title, 17px muted text, week chip; live tag chips kept at the card bottom |
+Locked designs recorded in docs/TEMPLATE.md ("Locked designs") and in project memory.

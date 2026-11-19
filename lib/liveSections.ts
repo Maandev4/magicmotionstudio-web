@@ -368,7 +368,7 @@ export function parseTestimonials(html: string) {
           return;
         }
         const t = norm(el.text());
-        if (t) lines.push(t);
+        if (t && /[\p{L}\p{N}]/u.test(t)) lines.push(t); // skip decorative glyph-only lines
       });
       return { name, initials, role, meta: lines, quoteHtml: inner($, $(p)) };
     })

@@ -29,6 +29,16 @@ Two content sources feed the same library:
 | Closing + form | `ClosingSection` (full or slim) | Live CTA section and the form as one ending: heading, intro, ticks, one lemon button + live links left; live card(s) (stand-alone links inside the first card) + week timeline right (timeline behind a disclosure on mobile); homepage form below (4 chips, "Get my price", no "heard" field). **Slim** when the live closing has only a heading and intro (SaaS: repeated ticks, links, card and timeline removed by owner): centred heading + intro, then the form. |
 | Mobile helpers | `sections/Mobile.tsx` | `MobileMore`, `MobileDisclosure`, `CompareToggle`: CSS-hidden under md, always shown md+, content stays in the HTML. |
 
+## Locked designs (owner, do not change per page)
+
+| Section | Component | Locked design |
+|---|---|---|
+| Testimonials | `components/reviews/ReviewsSection.tsx` (homepage, explainer page, every live page via `TestimonialsSection`) | Homepage "What clients say after we deliver.": ink stage, H2 + rating line, one review pulled out large (Angelo C. with the Larry N' Leonard project card when present), the rest in the 3-up card carousel (stars, quote mark, highlighted phrase, "Read more", dots + arrows). Reviews verbatim; live pages keep their own heading, eyebrow, rating line, names, roles and meta. Locked 2026-11-19. |
+| Process | `components/service/ProcessSteps.tsx` | The /explainer-video-production/ process: large cards in a snap carousel (arrows desktop, swipe mobile), 16:9 illustration, Pacifico pink number, ink week chip, 23px title, 17px muted text, lemon CTA below. Live pages keep full step text + tag chips in the same card. Locked 2026-11-18/19. |
+| Hero | `LiveHero` | Clean hero: eyebrow, H1, lead, "Get a price in 24h" + one live text link, work wall (8–12 distinct business stills, no repeats). No stats row, no lists. |
+| Closing | `ClosingSection` (slim) | Heading, intro, homepage form. |
+| Use cases | `ContentSection` carousel | 3 cards on desktop, after pricing. |
+
 ## Mapping rules (`lib/serviceLayout.ts`)
 
 Each live section is classified by content, in this order:

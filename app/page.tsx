@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { getHome } from "@/lib/home";
 import { toMetadata } from "@/lib/seo";
@@ -10,7 +9,7 @@ import { ProofBand } from "@/components/home/ProofBand";
 import { ReelSelector, type ReelService } from "@/components/home/ReelSelector";
 import { MakingOf } from "@/components/home/MakingOf";
 import { BlogFeature } from "@/components/home/BlogFeature";
-import { ReviewCarousel } from "@/components/home/ReviewCarousel";
+import { ReviewsSection, LARRY_PROJECT } from "@/components/reviews/ReviewsSection";
 import { RevealHeading } from "@/components/RevealHeading";
 import { allWork } from "@/lib/work";
 import { QuotePanel } from "@/components/QuotePanel";
@@ -182,65 +181,25 @@ export default function Home() {
         cta={<PrimaryCta />}
       />
 
-      {/* 8. Reviews (live reviews, verbatim). Flat ink, straight edges, lemon accent (owner 2026-11-04). */}
-      <div className="stage">
-      {/* No content-visibility here: axe/Lighthouse misread the stage background in skipped sections. */}
-      <section className="mx-auto max-w-[1200px] px-4 py-16 sm:px-8 lg:py-20">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <h2>
-            {copy.reviews.h2} <span className="font-serif text-[var(--color-lemon)]">{copy.reviews.h2Accent}</span>
-          </h2>
-          <p className="text-sm text-on-stage-muted">
-            <span aria-hidden className="mr-1.5 tracking-[2px] text-star">
-              ★★★★★
-            </span>
-            <strong className="text-on-stage">5.0</strong> Google reviews
-          </p>
-        </div>
-        {(() => {
-          // Real reviews, verbatim and never trimmed: one pulled out large, all others in the carousel (full text in the DOM).
-          const all = h.reviews.items;
-          const pick = (n: string) => all.find((r) => r.name.startsWith(n));
-          const lead = pick("Angelo");
-          const others = [...["Tiny Pixel", "Azhar", "Ulmeken"].map(pick).filter((r) => r !== undefined), ...all.filter((r) => r !== lead && !/^(Tiny Pixel|Azhar|Ulmeken)/.test(r.name))];
-          return (
-            <>
-              {lead && (
-                <figure className="mt-10 grid items-center gap-8 border-y hair py-10 sm:py-14 lg:grid-cols-[minmax(0,8fr)_minmax(0,4fr)] lg:gap-12">
-                  <div>
-                    <span aria-label="5 out of 5 stars" className="text-lg tracking-[3px] text-star">★★★★★</span>
-                    <blockquote className="mt-4 font-[family-name:var(--font-display)] text-[clamp(24px,2.6vw,36px)] font-bold leading-[1.2] tracking-[-0.02em] text-on-stage">
-                      {lead.text}
-                    </blockquote>
-                    <figcaption className="mt-6 text-base">
-                      <strong className="font-semibold">{lead.name}</strong>
-                      <span className="text-on-stage-muted"> · {lead.role}</span>
-                    </figcaption>
-                  </div>
-                  <Link
-                    href="/larry-n-leonard-adult-animated-comedy-pilot/"
-                    className="group block overflow-hidden rounded-[16px] border hair bg-[#d8d8d8]"
-                  >
-                    <Image
-                      src="/video/larry-n-leonard-poster.webp"
-                      alt="Larry N' Leonard pilot, the project behind this review"
-                      width={640}
-                      height={360}
-                      sizes="(min-width: 1024px) 380px, 90vw"
-                      className="aspect-video w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                    />
-                    <span className="flex min-h-11 items-center justify-between bg-stage-2 px-4 py-3 text-sm font-semibold text-on-stage">
-                      See the project <span aria-hidden>→</span>
-                    </span>
-                  </Link>
-                </figure>
-              )}
-              <ReviewCarousel reviews={others} />
-            </>
-          );
-        })()}
-      </section>
-      </div>
+      {/* 8. Reviews (live reviews, verbatim): the locked testimonial design (components/reviews/ReviewsSection). */}
+      {(() => {
+        // Real reviews, verbatim and never trimmed: one pulled out large, all others in the carousel (full text in the DOM).
+        const all = h.reviews.items;
+        const pick = (n: string) => all.find((r) => r.name.startsWith(n));
+        const lead = pick("Angelo");
+        const others = [...["Tiny Pixel", "Azhar", "Ulmeken"].map(pick).filter((r) => r !== undefined), ...all.filter((r) => r !== lead && !/^(Tiny Pixel|Azhar|Ulmeken)/.test(r.name))];
+        return (
+          <ReviewsSection
+            heading={
+              <>
+                {copy.reviews.h2} <span className="font-serif text-[var(--color-lemon)]">{copy.reviews.h2Accent}</span>
+              </>
+            }
+            lead={lead && { ...lead, project: LARRY_PROJECT }}
+            reviews={others}
+          />
+        );
+      })()}
 
       {/* 9. FAQ (answers in the DOM) */}
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqSchema)} />

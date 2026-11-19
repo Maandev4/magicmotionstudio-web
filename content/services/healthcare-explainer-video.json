@@ -209,6 +209,21 @@
       "find": "<div><a href=\"/contact/\"> Tell Us What You Need <svg><path></path></svg></a><a href=\"/explainer-video-pricing/\">See Pricing</a></div><div><div><div></div><span>We respond to every brief within 24 hours, no obligation.</span></div><div><div></div><span>3–4 week standard delivery. Extended script review windows available.</span></div><div><div></div><span>Script approved by your team before animation begins.</span></div><div><div></div><span>Published pricing at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. No hidden fees.</span></div></div></div><div><div><div>What to include in your brief</div><h3>The more clinical context you share, the better our first draft.</h3><div><div><div></div><span>What your product is and what it does clinically</span></div><div><div></div><span>Who the target audience is (patient, HCP, buyer, investor)</span></div><div><div></div><span>Where the video will be used and in what format</span></div><div><div></div><span>Any compliance, regulatory, or legal review requirements</span></div><div><div></div><span>Your deadline and any existing brand or style guidelines</span></div></div><a href=\"/contact/\">Start the Brief</a></div><div><div>What happens next</div><div><div><div><svg><path></path></svg></div><span>We review your brief and respond within 24 hours</span></div><div><div><svg><path></path></svg></div><span>We share a creative approach, timeline, and quote</span></div><div><div><svg><path></path></svg></div><span>You approve the scope. Script goes to your team first.</span></div></div></div></div>",
       "replace": "</div>",
       "note": "Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form); repeated links, badges, ticks and cards removed"
+    },
+    {
+      "find": "<div><div>LK</div><div><div>Lauren K.</div>",
+      "replace": "<div><div><div>Lauren K.</div>",
+      "note": "Decorative avatar initials removed (not content); review text unchanged"
+    },
+    {
+      "find": "<div><div>JM</div><div><div>James M.</div>",
+      "replace": "<div><div><div>James M.</div>",
+      "note": "Decorative avatar initials removed (not content); review text unchanged"
+    },
+    {
+      "find": "<div><div>DP</div><div><div>Daniel P.</div>",
+      "replace": "<div><div><div>Daniel P.</div>",
+      "note": "Decorative avatar initials removed (not content); review text unchanged"
     }
   ]
 }

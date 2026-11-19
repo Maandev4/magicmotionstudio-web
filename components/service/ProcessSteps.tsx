@@ -20,8 +20,10 @@ export type ProcessStep = {
 
 /**
  * The process section for all service, industry, location and anime pages (docs/DESIGN.md §5).
- * LOCKED design (owner 2026-11-18, docs/TEMPLATE.md): large cards in a snap carousel at every width (arrows on desktop,
- * swipe on mobile); a fixed title block keeps descriptions aligned. Do not change per page.
+ * LOCKED design (owner 2026-11-18/19, docs/TEMPLATE.md): the /explainer-video-production/ process. Large cards in a snap
+ * carousel at every width (arrows on desktop, swipe on mobile): 16:9 illustration, Pacifico pink step number, ink week chip,
+ * 23px title, 17px muted text; lemon CTA below. Live pages keep their full step text and tag chips in the same card.
+ * Every page that describes the process uses this component. Do not change per page.
  */
 export function ProcessSteps({ heading, steps, cta }: { heading: React.ReactNode; steps: ProcessStep[]; cta: React.ReactNode }) {
   return (
@@ -43,7 +45,7 @@ export function ProcessSteps({ heading, steps, cta }: { heading: React.ReactNode
                 {s.fullTitle && s.fullTitle !== s.title && <span className="sr-only"> ({s.fullTitle})</span>}
               </h3>
               {s.bodyHtml ? (
-                <p className="px-6 pt-2 text-[16px] leading-snug text-muted" dangerouslySetInnerHTML={{ __html: s.bodyHtml }} />
+                <p className={`px-6 pt-2 text-[17px] leading-snug text-muted ${s.tags?.length ? "" : "pb-6"}`} dangerouslySetInnerHTML={{ __html: s.bodyHtml }} />
               ) : (
                 <p className="px-6 pb-6 pt-2 text-[17px] leading-snug text-muted">
                   {s.line}
@@ -51,7 +53,7 @@ export function ProcessSteps({ heading, steps, cta }: { heading: React.ReactNode
                 </p>
               )}
               {s.tags && s.tags.length > 0 && (
-                <ul className="flex flex-wrap gap-2 px-6 pb-6 pt-4">
+                <ul className="mt-auto flex flex-wrap gap-2 px-6 pb-6 pt-4">
                   {s.tags.map((t) => (
                     <li key={t} className="rounded-full bg-panel px-3 py-1 text-[13px] font-medium text-ink-2">{t}</li>
                   ))}
