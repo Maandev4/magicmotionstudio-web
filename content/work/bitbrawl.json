@@ -47,5 +47,30 @@
     "/larry-n-leonard-adult-animated-comedy-pilot/",
     "/work/sweden-rock-festival/",
     "/work/anime-style-ad/"
+  ],
+  "clips": [
+    {
+      "id": "animatic",
+      "title": "From animatic",
+      "accent": "to final",
+      "items": [
+        {
+          "title": "Animatic",
+          "poster": "/video/bitbrawl-animatic-poster.webp",
+          "posterSm": "/video/bitbrawl-animatic-poster-sm.webp",
+          "preview": "/video/bitbrawl-animatic-preview.mp4",
+          "youtube": "",
+          "duration": "1:10"
+        },
+        {
+          "title": "Final animation",
+          "poster": "/video/bitbrawl-final-poster.webp",
+          "posterSm": "/video/bitbrawl-final-poster-sm.webp",
+          "preview": "/video/bitbrawl-final-preview.mp4",
+          "youtube": "mxRJSxHpsD4",
+          "duration": "1:15"
+        }
+      ]
+    }
   ]
 }

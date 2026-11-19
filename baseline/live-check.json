@@ -1,0 +1,249 @@
+{
+ "/animation-portfolio/": {
+  "path": "/animation-portfolio/",
+  "live": {
+   "status": 200,
+   "title": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+   "description": "Animation portfolio with 1,000+ explainer videos, anime shorts, educational series, and corporate animation. 10+ years. 50+ industries. See the work.",
+   "canonical": "https://magicmotionstudio.com/animation-portfolio/",
+   "modified": "2026-10-24T08:43:58+00:00",
+   "h1": "Work we're proud of.",
+   "words": 67
+  },
+  "stored": {
+   "file": "content/pages/animation-portfolio.json",
+   "modified": "2026-10-24T08:43:58Z",
+   "words": 62,
+   "title": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+   "description": "Animation portfolio with 1,000+ explainer videos, anime shorts, educational series, and corporate animation. 10+ years. 50+ industries. See the work.",
+   "h1": "Work we're proud of."
+  },
+  "diff": {
+   "onlyLive": 5,
+   "onlyStored": 0,
+   "onlyLiveSample": "work we re proud of",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-19T19:23:26.626Z"
+ },
+ "/case-studies/": {
+  "path": "/case-studies/",
+  "live": {
+   "status": 200,
+   "title": "Animation Case Studies | Magic Motion Studio",
+   "description": "Behind the scenes of our best projects. Explainer videos, anime action shorts, educational series, adult animation pilots, and more — built for real clients.",
+   "canonical": "https://magicmotionstudio.com/case-studies/",
+   "modified": "2026-07-17T11:20:08+00:00",
+   "h1": "Projects we've built.",
+   "words": 260
+  },
+  "stored": {
+   "file": "content/pages/case-studies.json",
+   "modified": "2026-07-17T11:20:08Z",
+   "words": 256,
+   "title": "Animation Case Studies | Magic Motion Studio",
+   "description": "Behind the scenes of our best projects. Explainer videos, anime action shorts, educational series, adult animation pilots, and more — built for real clients.",
+   "h1": "Projects we've built."
+  },
+  "diff": {
+   "onlyLive": 4,
+   "onlyStored": 0,
+   "onlyLiveSample": "projects we ve built",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-19T19:23:26.627Z"
+ },
+ "/bitbrawl/": {
+  "path": "/bitbrawl/",
+  "live": {
+   "status": 200,
+   "title": "BitBrawl: 2D Fight Scene Animation | Magic Motion Studio",
+   "description": "Cinematic fight scene animation produced by Magic Motion Studio. BitBrawl is a 2D action short featuring expert fight choreography, character design, and broadcast-quality delivery.",
+   "canonical": "https://magicmotionstudio.com/bitbrawl/",
+   "modified": "2026-07-17T11:17:10+00:00",
+   "h1": "BitBrawl",
+   "words": 1366
+  },
+  "stored": {
+   "file": "content/pages/bitbrawl.json",
+   "modified": "2026-07-17T11:17:10Z",
+   "words": 1364,
+   "title": "BitBrawl: 2D Fight Scene Animation | Magic Motion Studio",
+   "description": "Cinematic fight scene animation produced by Magic Motion Studio. BitBrawl is a 2D action short featuring expert fight choreography, character design, and broadcast-quality delivery.",
+   "h1": "BitBrawl"
+  },
+  "diff": {
+   "onlyLive": 2,
+   "onlyStored": 0,
+   "onlyLiveSample": "bit brawl",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-19T19:23:26.627Z"
+ },
+ "/bee-bot-educational-animation/": {
+  "path": "/bee-bot-educational-animation/",
+  "live": {
+   "status": 200,
+   "title": "Bee-Bot Educational Animation Series | Magic Motion Studio",
+   "description": "Bee-Bot Educational Animation is a 6-session educational animation series for early childhood coding by Magic Motion Studio. For EYFS, KS1, and CSTA K–2 classrooms.",
+   "canonical": "https://magicmotionstudio.com/bee-bot-educational-animation/",
+   "modified": "2026-07-17T11:16:55+00:00",
+   "h1": "Bee-BotAnimation",
+   "words": 1640
+  },
+  "stored": {
+   "file": "content/pages/bee-bot-educational-animation.json",
+   "modified": "2026-07-17T11:16:55Z",
+   "words": 1637,
+   "title": "Bee-Bot Educational Animation Series | Magic Motion Studio",
+   "description": "Bee-Bot Educational Animation is a 6-session educational animation series for early childhood coding by Magic Motion Studio. For EYFS, KS1, and CSTA K–2 classrooms.",
+   "h1": "Bee-Bot Animation"
+  },
+  "diff": {
+   "h1": {
+    "live": "Bee-BotAnimation",
+    "stored": "Bee-Bot Animation"
+   },
+   "onlyLive": 3,
+   "onlyStored": 0,
+   "onlyLiveSample": "animation bee bot",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-19T19:23:26.627Z"
+ },
+ "/bitzer-ag-animated-explainer-video/": {
+  "path": "/bitzer-ag-animated-explainer-video/",
+  "live": {
+   "status": 200,
+   "title": "Bitzer AG Animated Explainer Video | Magic Motion Studio",
+   "description": "An 8-scene 2D animated explainer video for Bitzer AG, a Swiss bathroom renovation company. Character-led, German-language, produced by Magic Motion Studio.",
+   "canonical": "https://magicmotionstudio.com/bitzer-ag-animated-explainer-video/",
+   "modified": "2026-10-05T08:10:39+00:00",
+   "h1": "Bitzer AG",
+   "words": 2493
+  },
+  "stored": {
+   "file": "content/pages/bitzer-ag-animated-explainer-video.json",
+   "modified": "2026-10-05T08:10:39Z",
+   "words": 2491,
+   "title": "Bitzer AG Animated Explainer Video | Magic Motion Studio",
+   "description": "An 8-scene 2D animated explainer video for Bitzer AG, a Swiss bathroom renovation company. Character-led, German-language, produced by Magic Motion Studio.",
+   "h1": "Bitzer AG"
+  },
+  "diff": {
+   "onlyLive": 2,
+   "onlyStored": 0,
+   "onlyLiveSample": "bitzer ag",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-19T19:23:26.627Z"
+ },
+ "/educational-animation-series/": {
+  "path": "/educational-animation-series/",
+  "live": {
+   "status": 200,
+   "title": "Enter Tech Educational Animation Series | Magic Motion Studio",
+   "description": "7-episode educational animation series for INCO Academy covering Cybersecurity, AI, Game Design, UX Design, Software Development, Data Analytics, and Coding.",
+   "canonical": "https://magicmotionstudio.com/educational-animation-series/",
+   "modified": "2026-07-17T11:21:37+00:00",
+   "h1": "EnterTech",
+   "words": 2629
+  },
+  "stored": {
+   "file": "content/pages/educational-animation-series.json",
+   "modified": "2026-07-17T11:21:37Z",
+   "words": 2627,
+   "title": "Enter Tech Educational Animation Series | Magic Motion Studio",
+   "description": "7-episode educational animation series for INCO Academy covering Cybersecurity, AI, Game Design, UX Design, Software Development, Data Analytics, and Coding.",
+   "h1": "EnterTech"
+  },
+  "diff": {
+   "onlyLive": 2,
+   "onlyStored": 0,
+   "onlyLiveSample": "tech enter",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-19T19:23:26.627Z"
+ },
+ "/larry-n-leonard-adult-animated-comedy-pilot/": {
+  "path": "/larry-n-leonard-adult-animated-comedy-pilot/",
+  "live": {
+   "status": 200,
+   "title": "Larry N Leonard: Adult Animated Comedy Pilot | Magic Motion Studio",
+   "description": "Larry N Leonard is a complete adult animated comedy pilot by Magic Motion Studio. Original cast, full 2D animation, and pitch-ready delivery for network or streaming submission.",
+   "canonical": "https://magicmotionstudio.com/larry-n-leonard-adult-animated-comedy-pilot/",
+   "modified": "2026-07-17T11:29:50+00:00",
+   "h1": "Larry N Leonard",
+   "words": 1568
+  },
+  "stored": {
+   "file": "content/pages/larry-n-leonard-adult-animated-comedy-pilot.json",
+   "modified": "2026-07-17T11:29:50Z",
+   "words": 1565,
+   "title": "Larry N Leonard: Adult Animated Comedy Pilot | Magic Motion Studio",
+   "description": "Larry N Leonard is a complete adult animated comedy pilot by Magic Motion Studio. Original cast, full 2D animation, and pitch-ready delivery for network or streaming submission.",
+   "h1": "Larry N Leonard"
+  },
+  "diff": {
+   "onlyLive": 3,
+   "onlyStored": 0,
+   "onlyLiveSample": "larry n leonard",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-19T19:23:26.627Z"
+ },
+ "/homes-by-westbay-real-estate-explainer-video/": {
+  "path": "/homes-by-westbay-real-estate-explainer-video/",
+  "live": {
+   "status": 200,
+   "title": "Homes By Westbay Real Estate Explainer Video | Magic Motion Studio",
+   "description": "Homes By Westbay Real Estate Explainer Video",
+   "canonical": "https://magicmotionstudio.com/homes-by-westbay-real-estate-explainer-video/",
+   "modified": "2026-07-21T11:29:05+00:00",
+   "h1": "Homes by WestBay",
+   "words": 1618
+  },
+  "stored": {
+   "file": "content/pages/homes-by-westbay-real-estate-explainer-video.json",
+   "modified": "2026-07-21T11:29:05Z",
+   "words": 1615,
+   "title": "Homes By Westbay Real Estate Explainer Video | Magic Motion Studio",
+   "description": "Homes By Westbay Real Estate Explainer Video",
+   "h1": "Homes by WestBay"
+  },
+  "diff": {
+   "onlyLive": 3,
+   "onlyStored": 0,
+   "onlyLiveSample": "homes by westbay",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-19T19:23:26.627Z"
+ },
+ "/dolan-christmas-animation/": {
+  "path": "/dolan-christmas-animation/",
+  "live": {
+   "status": 200,
+   "title": "Dolan Christmas Animation | Magic Motion Studio",
+   "description": "Dolan Christmas animation produced by Magic Motion Studio for the DOLAN Solana meme coin. A 2D animated short built for crypto community sharing on X, Telegram, and Discord.",
+   "canonical": "https://magicmotionstudio.com/dolan-christmas-animation/",
+   "modified": "2026-07-17T11:21:13+00:00",
+   "h1": "DolanChristmas",
+   "words": 1735
+  },
+  "stored": {
+   "file": "content/retired/dolan-christmas-animation.json",
+   "modified": "2026-07-17T11:21:13Z",
+   "words": 1733,
+   "title": "Dolan Christmas Animation | Magic Motion Studio",
+   "description": "Dolan Christmas animation produced by Magic Motion Studio for the DOLAN Solana meme coin. A 2D animated short built for crypto community sharing on X, Telegram, and Discord.",
+   "h1": "DolanChristmas"
+  },
+  "diff": {
+   "onlyLive": 2,
+   "onlyStored": 0,
+   "onlyLiveSample": "christmas dolan",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-19T19:23:26.627Z"
+ }
+}

@@ -23,14 +23,19 @@ export type Work = {
   metrics: { value: string; label: string }[];
   quote?: { text: string; who: string; source: string };
   facts?: string[];
-  video: { youtube?: string; preview: string; poster: string; durationISO: string; uploadDate?: string; aspect?: "16/9" | "9/16" };
+  video: { youtube?: string; preview: string; poster: string; /** Case-study hero + portfolio card only (webp with a -sm size); `poster` stays for work rows elsewhere. */ heroPoster?: string; durationISO: string; uploadDate?: string; aspect?: "16/9" | "9/16" };
   frames?: Record<string, Frame[]>;
   credits: string[];
   services: string[];
   related: string[];
   /** Not approved by the owner: page stays reachable, noindex, listed nowhere. Delete the field to publish. */
   held?: boolean;
+  /** Published, but only in the portfolio and on its own page: never auto-featured on service, city or home pages (Dolan, owner 2026-11-20). */
+  notFeatured?: boolean;
+  /** Extra footage groups on the case study (series episodes, animatic vs final). youtube is filled in after the owner's upload. */
+  clips?: { id: string; title: string; accent: string; items: Clip[] }[];
 };
+export type Clip = { title: string; poster: string; posterSm: string; preview: string; youtube: string; duration: string; alt?: string; tags?: string[] };
 
 let cache: Work[] | null = null;
 

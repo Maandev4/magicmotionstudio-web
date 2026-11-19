@@ -55,3 +55,6 @@ shots/
 
 # Local credentials (Search Console service-account key etc.): never commit
 .secrets/
+
+# local review screenshots
+/review/

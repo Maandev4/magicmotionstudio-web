@@ -47,5 +47,78 @@
     "/bee-bot-educational-animation/",
     "/bitzer-ag-animated-explainer-video/",
     "/homes-by-westbay-real-estate-explainer-video/"
+  ],
+  "clips": [
+    {
+      "id": "episodes",
+      "title": "The series",
+      "accent": "8 episodes",
+      "items": [
+        {
+          "title": "Introduction",
+          "poster": "/video/enter-tech-introduction-poster.webp",
+          "posterSm": "/video/enter-tech-introduction-poster-sm.webp",
+          "preview": "/video/enter-tech-introduction-preview.mp4",
+          "youtube": "",
+          "duration": "0:33"
+        },
+        {
+          "title": "Artificial Intelligence Specialist",
+          "poster": "/video/enter-tech-artificial-intelligence-poster.webp",
+          "posterSm": "/video/enter-tech-artificial-intelligence-poster-sm.webp",
+          "preview": "/video/enter-tech-artificial-intelligence-preview.mp4",
+          "youtube": "",
+          "duration": "0:46"
+        },
+        {
+          "title": "Coding",
+          "poster": "/video/enter-tech-coding-poster.webp",
+          "posterSm": "/video/enter-tech-coding-poster-sm.webp",
+          "preview": "/video/enter-tech-coding-preview.mp4",
+          "youtube": "",
+          "duration": "0:43"
+        },
+        {
+          "title": "Cybersecurity Specialist",
+          "poster": "/video/enter-tech-cybersecurity-poster.webp",
+          "posterSm": "/video/enter-tech-cybersecurity-poster-sm.webp",
+          "preview": "/video/enter-tech-cybersecurity-preview.mp4",
+          "youtube": "",
+          "duration": "0:46"
+        },
+        {
+          "title": "Data Analysts",
+          "poster": "/video/enter-tech-data-analytics-poster.webp",
+          "posterSm": "/video/enter-tech-data-analytics-poster-sm.webp",
+          "preview": "/video/enter-tech-data-analytics-preview.mp4",
+          "youtube": "",
+          "duration": "0:47"
+        },
+        {
+          "title": "Game Designers",
+          "poster": "/video/enter-tech-game-design-poster.webp",
+          "posterSm": "/video/enter-tech-game-design-poster-sm.webp",
+          "preview": "/video/enter-tech-game-design-preview.mp4",
+          "youtube": "",
+          "duration": "0:43"
+        },
+        {
+          "title": "Software Developers",
+          "poster": "/video/enter-tech-software-development-poster.webp",
+          "posterSm": "/video/enter-tech-software-development-poster-sm.webp",
+          "preview": "/video/enter-tech-software-development-preview.mp4",
+          "youtube": "",
+          "duration": "0:45"
+        },
+        {
+          "title": "UX Designers",
+          "poster": "/video/enter-tech-ux-design-poster.webp",
+          "posterSm": "/video/enter-tech-ux-design-poster-sm.webp",
+          "preview": "/video/enter-tech-ux-design-preview.mp4",
+          "youtube": "",
+          "duration": "0:45"
+        }
+      ]
+    }
   ]
 }

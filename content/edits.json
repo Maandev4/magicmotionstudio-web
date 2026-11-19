@@ -184,5 +184,12 @@
       "replace": "Produced in Toon Boom Harmony.",
       "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no Warner Bros or Disney claim (whole studio list removed with it)"
     }
+  ],
+  "/animation-portfolio/": [
+    {
+      "find": "<div><div><div>1,000+</div><div>Videos produced</div></div><div><div>10+</div><div>Years in production</div></div><div><div>50+</div><div>Industries served</div></div><div><div>5 ★</div><div>Average client rating</div></div></div>",
+      "replace": "",
+      "note": "Owner 2026-11-18 clean hero: hero stat row removed (the trust band carries the verified stats; 50+ industries unverified)"
+    }
   ]
 }
