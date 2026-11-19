@@ -204,6 +204,7 @@ export function MakingOf({
     () => false,
   );
   const section = useRef<HTMLElement>(null);
+  const stage = useRef<HTMLDivElement>(null);
   const [step, setStep] = useState(0);
 
   useEffect(() => {
@@ -211,14 +212,12 @@ export function MakingOf({
     let raf = 0;
     const frame = () => {
       const s = section.current;
-      if (s) {
+      const st = stage.current;
+      if (s && st) {
+        // Progress over the pinned distance: the stage sticks under the header (88px) for the spacer's height.
         const p = Math.min(
           0.999,
-          Math.max(
-            0,
-            (0 - s.getBoundingClientRect().top) /
-              Math.max(1, s.offsetHeight - window.innerHeight),
-          ),
+          Math.max(0, (88 - s.getBoundingClientRect().top) / Math.max(1, s.offsetHeight - st.offsetHeight)),
         );
         const i = Math.floor(p * steps.length);
         setStep((prev) => (prev === i ? prev : i));
@@ -261,10 +260,10 @@ export function MakingOf({
 
   const s = steps[step];
   return (
-    // Pinned stage fills the viewport, content top-aligned under the fixed header.
-    // 4 scenes over ~1 viewport of scroll (200vh total), so no dead space under the stage.
-    <section ref={section} className="relative h-[150vh]">
-      <div className="sticky top-0 flex h-screen items-start pt-[88px]">
+    // Pinned stage is only as tall as its content (owner 2026-11-19: no white band under the last scene on tall screens).
+    // It sticks under the fixed header while the 60vh spacer scrolls past, then the next section follows directly.
+    <section ref={section} className="relative">
+      <div ref={stage} className="sticky top-[88px] flex items-start pb-10 pt-4">
         <div className="mx-auto w-full max-w-[1200px] px-8">
           {heading}
           {/* Film-strip progress: 01–04, WK 1 → WK 4 */}
@@ -304,6 +303,7 @@ export function MakingOf({
           {list}
         </div>
       </div>
+      <div aria-hidden className="h-[60vh]" />
     </section>
   );
 }

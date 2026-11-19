@@ -391,3 +391,8 @@ Order now on every live page: hero → trust → work → what → process → p
 | Healthcare "Clinical clarity. Without compromise." | Plain check list + basic feature grid | Checks as lemon pills; six features as reason-style cards (24px titles, 17px body, 6 lines + "Read more", "Show 3 more" on mobile) |
 | Healthcare "What is a healthcare explainer video?" | Format cards grid, then prose | SaaS "What is" layout: prose in the main column, "Four healthcare explainer video formats" in a sticky ink aside card |
 Both layouts are shared rules (short feature lists ≤5 items → ink aside; longer → reason cards; short ticks → pills).
+
+## / (homepage) · 2026-11-19 · owner brief (white space under "The making of your film")
+| Field | Before | After |
+|---|---|---|
+| Pinned "making of" stage (desktop) | Stage always a full screen tall (h-screen); on tall screens a large white band under Scene 04 before the reviews | Stage is as tall as its content, pinned under the header while a 60vh spacer scrolls past; the next section follows directly (gap 0px at the end of the pin at 1440×900 and 1464×1507). Same four scenes and progress bar; mobile/reduced-motion layout unchanged |
