@@ -224,6 +224,11 @@
       "find": "<div><div>DP</div><div><div>Daniel P.</div>",
       "replace": "<div><div><div>Daniel P.</div>",
       "note": "Decorative avatar initials removed (not content); review text unchanged"
+    },
+    {
+      "find": " Rush timelines are available on request.",
+      "replace": "",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no rush wording"
     }
   ]
 }

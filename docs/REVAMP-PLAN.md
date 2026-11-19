@@ -1,0 +1,107 @@
+# Revamp plan (owner, 2026-11-20)
+
+Do not push or merge without the owner's approval.
+
+## Goal
+Move magicmotionstudio.com from WordPress to the new design without losing rankings, then grow explainer video enquiries through SEO.
+
+## Ground rules
+Keep three kinds of change separate, never on the same page at the same time:
+
+1. **New design, same words (the launch).** Every URL, title, meta, H1, heading, body, link, anchor, alt text and structured data as on the live site. The live site is the source of truth: fetch it before building each page and report differences from the stored copy.
+2. **Accuracy fixes (at launch, logged):**
+   - 3–4 week delivery; up to 3 revision rounds per stage; source files on request for an additional fee; social cuts on Growth.
+   - "10+ years"; "1,000+ videos".
+   - One Growth price, $5,000 (Launch $2,500).
+   - No refund, guarantee or "rush" wording; no named competitors; no Fiverr, Upwork or Airtasker; no Warner Bros or Disney claim.
+   - Hold unsourced stats.
+   - Keep "30+ countries" and the confirmed real testimonials (including James M.'s 34% quote).
+   - Anything new goes to the owner, unchanged.
+3. **SEO improvements:** only after launch, in small batches.
+
+Log every title, meta, H1 and claim change in `content/changes.md` with before and after.
+
+## Decisions in place
+- Homepage reviews on every service page, alongside each page's own real reviews.
+- Launch only when every page has the new design.
+- Top-traffic pages get design only at launch.
+- Anime clips without client names.
+- Dolan published at /dolan-christmas-animation/ (no redirect), kept off the homepage hero, ads and share images.
+
+## Phase 1: every page on the new design (batches of 3–5, stop after each batch)
+1. Finish batch 1 fixes (fintech, corporate, real estate) if not done.
+2. Portfolio and case studies.
+3. /3d-animation/ and /motion-graphics-services/ (custom-quote pricing variant).
+4. The 7 anime style pages.
+5. Blog posts (about 100): same words, new design.
+6. City pages (about 40): New York first as a pilot, then the rest.
+7. Last, design only: /2d-animation-studio/, /anime-animation-studio/, /frame-by-frame-anime-animation/, /animation-video-cost/, /explainer-video-pricing/.
+
+**Checks per page:**
+- `seo:parity` 0 unapproved differences
+- 100% live-content parity
+- contrast 0 issues
+- Lighthouse mobile 90+
+- valid structured data
+- FAQ schema matching visible questions
+
+**Per page:** one commit, and screenshots at 390 and 1440. **Per batch:** a review sheet.
+
+## Phase 2: staging (about 1 week)
+Push to the password-protected, noindex staging site only when the owner says. It must pass all of these:
+- every old URL works or redirects in one step
+- titles, metas and structured data match live (except logged fixes)
+- sitemaps and robots are correct
+- Rich Results on key pages
+- Lighthouse mobile 90+
+- the form delivers a real email
+
+WordPress stays untouched for 14 days after launch for fast rollback.
+
+## Phase 3: launch and monitoring (2–3 weeks)
+- Launch on a Monday or Tuesday and submit the sitemaps.
+- Track the top 20 pages and top 50 searches daily for 14 days.
+- Any page dropping more than 3 places: review and partly revert.
+- No SEO changes in this window.
+
+## Phase 4: SEO growth, explainer first (batches of 5 pages, each watched 14 days)
+Keyword data (Semrush US, monthly searches, KD):
+
+| Keyword | Searches | KD |
+|---|---|---|
+| explainer video production | 1,900 | 45 |
+| explainer video company | 1,600 | 55 |
+| explainer video production company | 1,000 | 53 |
+| explainer video services | 1,000 | 43 |
+| explainer video cost | 320 | 12 |
+| explainer video pricing | 210 | 7 |
+| SaaS explainer video | 170 | 3 |
+| healthcare explainer video | 110 | 7 |
+| startup explainer video | 70 | 13 |
+
+**Order:**
+1. Quick wins: /explainer-video-pricing/ owns cost and pricing; SaaS; startup; healthcare; New York.
+2. The hub /explainer-video-production/ for the big keywords, with every explainer page and guide linking to it.
+3. Fintech, corporate, real estate, Los Angeles.
+4. Explainer guides linking to the hub, pricing and industry pages.
+5. Fix cannibalisation.
+
+**Per page:**
+- a new title and meta
+- a 40–60 word direct answer near the top
+- FAQs from real searches (Search Console API)
+- schema
+- internal links
+
+At most 3 new pages, only with search demand. Write the plan to `docs/seo-plan.md` for approval first.
+
+Also in Phase 4: a general /pricing/ page (one-off plans plus monthly plans counted in videos), with monthly plans behind a config flag until the owner confirms the Terms cover them.
+
+## Waiting on the owner
+- Search Console API setup
+- Vercel staging variables
+- Manual actions check
+- Bitzer logo
+- One B2B case study
+- Monthly plan prices and capacity
+- Lawyer review of the monthly Terms

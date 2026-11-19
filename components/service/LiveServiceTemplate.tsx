@@ -13,6 +13,7 @@ import { LiveHero } from "@/components/service/sections/LiveHero";
 import { ClosingSection } from "@/components/service/sections/ClosingSection";
 import { RelatedServices } from "@/components/service/sections/RelatedSection";
 import { HomeReviews } from "@/components/reviews/HomeReviews";
+import confirmed from "@/content/reviews-confirmed.json";
 import { getDoc } from "@/lib/content";
 import { PricingSection, toPanelPlans } from "@/components/service/sections/PricingSection";
 import { FaqSection } from "@/components/service/sections/FaqSection";
@@ -148,13 +149,19 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   const lastCompare = [...data.order].reverse().find((k) => data.blocks[k]?.layout === "compare");
   for (const [key, cfg] of Object.entries(data.blocks)) {
     if (key.startsWith("reviews")) {
-      // Owner 2026-11-19: the homepage review set on every page. The live heading and eyebrow stay; the live reviews,
-      // rating line and review stats are replaced (logged in content/changes.md).
-      const head = parseTestimonials(S[cfg.section]).head;
+      // Owner 2026-11-19/20: the homepage review set on every page, alongside the page's own confirmed reviews. The live
+      // heading and eyebrow stay; unconfirmed live reviews, the rating line and review stats are held (content/changes.md).
+      const live = parseTestimonials(S[cfg.section]);
+      const head = live.head;
+      // The page's own reviews that the owner confirmed real (owner plan 2026-11-20) lead the carousel, verbatim.
+      const own = live.items
+        .filter((r) => confirmed.names.includes(r.name))
+        .map((r) => ({ name: r.name, role: [r.role, ...r.meta].filter(Boolean).join(" · "), text: r.quoteHtml.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/\s+/g, " ").trim() }));
       blocks[key] = (
         <div key={key} data-block="added" data-live={key}>
           <HomeReviews
             labelledBy={`${key}-h`}
+            extra={own}
             eyebrow={head?.eyebrow}
             heading={head ? <span className="[&_span]:font-serif [&_span]:text-[var(--color-lemon)]" dangerouslySetInnerHTML={{ __html: head.h2Html }} /> : undefined}
           />

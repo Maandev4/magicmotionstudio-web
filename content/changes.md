@@ -482,3 +482,17 @@ Same design as SaaS (locked hero, trust band, work rows, process carousel, prici
 | Reviews | None | Homepage review set |
 Not changed, for the owner: the sourced stat tiles and sentence in "What is a real estate explainer video" (403% / 86% / 20% / 85%, Wistia, NAR, HubSpot, Google); "Rush timelines can be discussed" (FAQ); "across 30+ countries"; schema foundingDate 2014.
 Template changes (shared): FAQ from H3 question cards; process from "Day 1 to 2" labels and "Stage 01" + H3 steps; span eyebrows; blocked and duplicate decor images filtered; review set added where a page has none. Site-wide rendered-text diff: only the 14 pages above changed.
+
+## Batch 1 fixes: owner plan rules · 2026-11-20 · docs/REVAMP-PLAN.md
+| Page | Before | After |
+|---|---|---|
+| content/pricing.json (pricing cards, quiz, Offer schema on pages using these categories) | SaaS $2,500 / $3,450; fintech/healthcare/government $2,950 / $4,450 | One explainer price: Launch $2,500 / Growth $5,000 (explainer, SaaS, fintech/healthcare/government). 2D character animation ($2,950 / $4,450) and motion graphics ($2,500 / $3,450) unchanged, for the owner |
+| /saas-explainer-video/, /healthcare-explainer-video/, /fintech-explainer-video/ pricing card | $3,450 · $2,950 / $4,450 · $2,950 / $4,450 | $2,500 / $5,000 |
+| /healthcare-explainer-video/, /fintech-explainer-video/ reviews | Homepage set only | Homepage set plus the page's confirmed review: James M., Founder, Series A SaaS, "Magic Motion Studio delivered something our entire sales team now uses on every demo call. Conversions went up 34% in the first month." (content/reviews-confirmed.json). Lauren K. and Daniel P. held until confirmed |
+| / (homepage) | "…without cutting corners on quality. Rush delivery is available for hard-deadline campaigns."; FAQ schema "…Rush delivery options are available for campaigns with hard deadlines."; VideoObject descriptions "…delivered in 14 days from $1,500." / "Packages from $1,500 with 14-day turnaround." / "Packages from $1,500." | Rush sentences removed; "…delivered in 3 to 4 weeks from $2,500." / "Packages from $2,500 with a 3 to 4 week turnaround." / "Packages from $2,500." |
+| /startup-explainer-video/ | "…Toon Boom Harmony and After Effects — the same pipeline used by Warner Bros and Disney."; FAQ (+ schema) "Rush 7-day delivery is available on request." | "…Toon Boom Harmony and After Effects."; rush sentence removed |
+| /healthcare-explainer-video/ | "Rush timelines are available on request." | Removed |
+| /real-estate-explainer-video/ | FAQ "Rush timelines can be discussed for time-sensitive campaign launches." (schema: "…if your launch or campaign date requires faster delivery.") | Removed |
+| /explainer-video-pricing/ | "…Toon Boom Harmony and After Effects — the same pipeline used by Warner Bros and Disney."; "Produced in Toon Boom Harmony, the same package used by Netflix, Disney, Cartoon Network and Nickelodeon." | "…Toon Boom Harmony and After Effects."; "Produced in Toon Boom Harmony." |
+| /explainer-video-cost-australia/ | "Airtasker and other freelance animators." (2026-11-19) | "Freelance animators." |
+Kept, per the plan: "30+ countries"; SaaS "The 3 to 4 week timeline is not a rush option…" (states there is no rush option); fintech/real estate "no … guaranteed returns" / "without financial guarantees" (compliance wording, not a promise).

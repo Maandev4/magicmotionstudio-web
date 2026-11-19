@@ -244,6 +244,16 @@
       "find": "Seed-stage packages with custom character design start at $3,500 for up to 120 seconds. Enterprise packages for Series A companies with source files start at $7,000.",
       "replace": "The Launch plan starts at $2,500 for one 60-second explainer. The Growth plan starts at $5,000.",
       "note": "Owner 2026-11-19: FAQ prices $3,500/$7,000 replaced with the published plan prices (pricing.json, explainer category)"
+    },
+    {
+      "find": "Toon Boom Harmony and After Effects — the same pipeline used by Warner Bros and Disney.",
+      "replace": "Toon Boom Harmony and After Effects.",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no Warner Bros or Disney claim"
+    },
+    {
+      "find": " Rush 7-day delivery is available on request.",
+      "replace": "",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no rush wording"
     }
   ]
 }

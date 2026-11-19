@@ -1,13 +1,14 @@
 import { getHome } from "@/lib/home";
 import copy from "@/content/copy/home.json";
-import { ReviewsSection, LARRY_PROJECT } from "@/components/reviews/ReviewsSection";
+import { ReviewsSection, LARRY_PROJECT, type ReviewItem } from "@/components/reviews/ReviewsSection";
 
 /**
  * The homepage review set on the locked testimonial design (owner 2026-11-19: "reviews on every page", one verified set).
  * Same reviews and order everywhere: Angelo C. pulled out large with the Larry N' Leonard card, then Tiny Pixel, Azhar,
- * Ulmeken and the rest. Reviews are verbatim from the homepage. A page may keep its own live heading and eyebrow.
+ * Ulmeken and the rest. Reviews are verbatim from the homepage. A page may keep its own live heading and eyebrow, and its own
+ * confirmed reviews (`extra`, content/reviews-confirmed.json) lead the carousel.
  */
-export function HomeReviews({ heading, eyebrow, after, labelledBy = "reviews" }: { heading?: React.ReactNode; eyebrow?: string; after?: React.ReactNode; labelledBy?: string }) {
+export function HomeReviews({ heading, eyebrow, after, extra = [], labelledBy = "reviews" }: { heading?: React.ReactNode; eyebrow?: string; after?: React.ReactNode; extra?: ReviewItem[]; labelledBy?: string }) {
   const all = getHome().reviews.items;
   const pick = (n: string) => all.find((r) => r.name.startsWith(n));
   const lead = pick("Angelo");
@@ -25,7 +26,7 @@ export function HomeReviews({ heading, eyebrow, after, labelledBy = "reviews" }:
         )
       }
       lead={lead && { ...lead, project: LARRY_PROJECT }}
-      reviews={others}
+      reviews={[...extra.filter((x) => !all.some((r) => r.name === x.name)), ...others]}
       after={after}
     />
   );

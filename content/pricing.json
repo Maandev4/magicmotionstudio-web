@@ -1,5 +1,5 @@
 {
-  "_source": "Owner pricing, 2026-11-02. \"From\" prices in USD; the final price is fixed in the quote. Anime and 3D: no prices anywhere.",
+  "_source": "Owner pricing, 2026-11-02. \"From\" prices in USD; the final price is fixed in the quote. Anime and 3D: no prices anywhere. 2026-11-20 (owner plan): one explainer price (explainer, SaaS, fintech/healthcare/government), Launch $2,500 / Growth $5,000. 2D character animation and motion graphics unchanged pending owner.",
   "categories": [
     {
       "id": "explainer",
@@ -11,7 +11,7 @@
       "id": "saas",
       "label": "SaaS / tech / app explainer",
       "starter": 2500,
-      "pro": 3450
+      "pro": 5000
     },
     {
       "id": "motion",
@@ -22,8 +22,8 @@
     {
       "id": "regulated",
       "label": "Fintech / healthcare / government",
-      "starter": 2950,
-      "pro": 4450
+      "starter": 2500,
+      "pro": 5000
     },
     {
       "id": "2d",

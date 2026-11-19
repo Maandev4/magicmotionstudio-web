@@ -36,8 +36,8 @@
   "/explainer-video-cost-australia/": [
     {
       "find": "<p>Upwork and Airtasker animators. ",
-      "replace": "<p>Airtasker and other freelance animators. ",
-      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions (Airtasker kept: outside the brief)"
+      "replace": "<p>Freelance animators. ",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no Fiverr, Upwork or Airtasker"
     },
     {
       "find": "The risk with offshore Fiverr-level studios is",
@@ -144,6 +144,45 @@
       "replace": "Real Estate Explainer Video · 10+ Years · 1,000+ Videos Delivered",
       "in": "head",
       "note": "og:description: same founding fix as the body"
+    }
+  ],
+  "/": [
+    {
+      "find": " Rush delivery is available for hard-deadline campaigns.",
+      "replace": "",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no rush wording"
+    },
+    {
+      "find": " Rush delivery options are available for campaigns with hard deadlines.",
+      "replace": "",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no rush wording (structured data)"
+    },
+    {
+      "find": "delivered in 14 days from $1,500.",
+      "replace": "delivered in 3 to 4 weeks from $2,500.",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): 3–4 weeks; Launch $2,500 (VideoObject description)"
+    },
+    {
+      "find": "Packages from $1,500 with 14-day turnaround.",
+      "replace": "Packages from $2,500 with a 3 to 4 week turnaround.",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): 3–4 weeks; Launch $2,500 (structured data)"
+    },
+    {
+      "find": "Packages from $1,500.",
+      "replace": "Packages from $2,500.",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): Launch $2,500 (structured data)"
+    }
+  ],
+  "/explainer-video-pricing/": [
+    {
+      "find": "Toon Boom Harmony and After Effects — the same pipeline used by Warner Bros and Disney.",
+      "replace": "Toon Boom Harmony and After Effects.",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no Warner Bros or Disney claim"
+    },
+    {
+      "find": "Produced in Toon Boom Harmony, the same package used by Netflix, Disney, Cartoon Network and Nickelodeon.",
+      "replace": "Produced in Toon Boom Harmony.",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no Warner Bros or Disney claim (whole studio list removed with it)"
     }
   ]
 }

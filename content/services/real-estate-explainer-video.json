@@ -226,6 +226,16 @@
       "find": "<div><div><div></div>Response within 24 hours. No obligation.</div><div><div></div>Fixed-price quote before any work begins.</div><div><div></div>14-day delivery from approved brief.</div><div><div></div>Pricing published at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a></div><div><div></div>100% file ownership on delivery.</div></div></div><div><div><span>Free quote · No calls required</span><div>What are you looking to create?</div><div data-form=\"rev_form\"><p>No spam. We only reply about your project.</p></div><div><div><svg width=\"22\" height=\"22\"><path></path></svg></div><div>Brief received.</div><p>We will review your project and reply within 24 hours with a recommendation and fixed-price quote.</p></div></div>",
       "replace": "",
       "note": "Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form); ticks and the live form card removed"
+    },
+    {
+      "find": " Rush timelines can be discussed for time-sensitive campaign launches.",
+      "replace": "",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no rush wording"
+    },
+    {
+      "find": " Rush timelines can be discussed if your launch or campaign date requires faster delivery.",
+      "replace": "",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no rush wording (structured data)"
     }
   ]
 }
