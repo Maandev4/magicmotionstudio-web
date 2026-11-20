@@ -77,7 +77,7 @@ export function CompareSection({ b, accent, label, button = true }: { b: Block; 
                     if (ci === 0)
                       return (
                         <th key={ci} scope="row" className={`h-16 border-b border-line px-5 font-[family-name:var(--font-display)] font-bold text-ink ${edge}`}>
-                          {c.text}
+                          {/<[a-z]/i.test(c.html) ? <span className="[&_div]:mt-1 [&_div]:text-[13px] [&_div]:font-medium [&_div]:text-muted" dangerouslySetInnerHTML={{ __html: c.html }} /> : c.text}
                         </th>
                       );
                     return (
@@ -113,10 +113,62 @@ export function CompareSection({ b, accent, label, button = true }: { b: Block; 
                       <p key={i} className="prose-live text-[17px] leading-[1.6] text-ink-2 [&_a]:font-medium [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4 hover:[&_a]:text-pink-ink" dangerouslySetInnerHTML={{ __html: p }} />
                     ))}
                   </ClampText>
+                  {c.notes.map((n) => (
+                    <p key={n.label} className="mt-3 text-[15px] leading-snug text-ink-2">
+                      <strong className="font-semibold text-ink">{n.label}</strong> {n.text}
+                    </p>
+                  ))}
+                  {c.tags.length > 0 && (
+                    <ul className="mt-auto flex flex-wrap gap-2 border-t border-line pt-5">
+                      {c.tags.map((t) => (
+                        <li key={t} className="rounded-full border border-line-3 px-3 py-1 text-[13px] font-medium text-ink-2">
+                          {t}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               ))}
             </MobileMore>
           </div>
+        )}
+
+        {/* Parts some live comparison sections also carry (anime pages, 2026-11-20): shown only when present. */}
+        {b.stats.length > 0 && (
+          <div className="mt-12">
+            {b.statsTitle && <p className={`${EYEBROW} mb-4 text-ink-2`}>{b.statsTitle}</p>}
+            <dl className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {b.stats.map((x) => (
+                <div key={x.value + x.label} className="flex flex-col-reverse rounded-[20px] border border-line bg-white p-5">
+                  <dt className="mt-2 text-[15px] leading-snug text-ink-2">
+                    {x.label}
+                    {x.sourceHtml && <span className="mt-2 block text-[13px] text-muted" dangerouslySetInnerHTML={{ __html: x.sourceHtml }} />}
+                  </dt>
+                  <dd className="font-[family-name:var(--font-display)] text-[34px] font-black leading-none tracking-[-0.03em] text-ink">{x.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        )}
+        {b.features.length > 0 && (
+          <div className="mt-12">
+            {b.featuresTitle && <p className={`${EYEBROW} mb-4 text-ink-2`}>{b.featuresTitle}</p>}
+            <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {b.features.map((x) => (
+                <li key={x.title} className="rounded-[24px] border border-line bg-white p-6">
+                  <p className="font-[family-name:var(--font-display)] text-[19px] font-bold leading-snug text-ink">{x.title}</p>
+                  <p className="prose-live mt-2 text-[16px] leading-relaxed text-ink-2 [&_a]:underline [&_a]:underline-offset-4" dangerouslySetInnerHTML={{ __html: x.textHtml }} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+        {b.ticks.length > 0 && (
+          <ul className="mt-10 flex flex-wrap gap-2.5">
+            {b.ticks.map((t) => (
+              <li key={t} className="rounded-full bg-[var(--color-lemon)] px-4 py-2 text-[15px] font-semibold text-ink [&_a]:underline" dangerouslySetInnerHTML={{ __html: t }} />
+            ))}
+          </ul>
         )}
 
         {b.links.length > 0 && (

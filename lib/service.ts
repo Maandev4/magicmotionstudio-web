@@ -85,7 +85,7 @@ export type LiveServiceData = {
   pricingCategory: string;
   preselect: string;
   sections: { hero: number; process: number; faq: number; decor: number[] };
-  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; layout?: "compare"; accent?: string; mobileInitial?: number; carousel?: boolean; flushTop?: boolean; /** In-page anchor kept from the live page (e.g. "our-3d-work"). */ id?: string }>;
+  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; layout?: "compare" | "videos"; accent?: string; mobileInitial?: number; carousel?: boolean; flushTop?: boolean; /** In-page anchor kept from the live page (e.g. "our-3d-work"). */ id?: string }>;
   order: string[];
   processImages: { image: string; alt: string }[];
   /** Hero wall stills (homepage frame rules: our work only, no close-ups, no cut-off text). */
@@ -198,7 +198,18 @@ export function getLiveService(path: string, sections?: { html: string }[]): Liv
   const auto = autoLayout(sections);
   const blocks = { ...auto.blocks };
   for (const [k, v] of Object.entries((raw.blocks ?? {}) as Record<string, object>)) blocks[k] = { ...blocks[k], ...v } as (typeof blocks)[string];
-  return { ...raw, sections: raw.sections ?? auto.sections, order: raw.order ?? auto.order, closing: raw.closing ?? auto.closing, blocks } as LiveServiceData;
+  const out = { ...raw, sections: raw.sections ?? auto.sections, order: raw.order ?? auto.order, closing: raw.closing ?? auto.closing, blocks } as LiveServiceData;
+  // Guard (2026-11-20): an explicit order must place every live block, so a section can never drop out silently when the
+  // automatic mapping changes. Blocks may instead be the closing, decoration, or listed in `skip` (e.g. a duplicate section).
+  if (raw.order) {
+    const placed = new Set<string>([...out.order, ...(out.closing ? [out.closing] : []), ...((raw.skip as string[] | undefined) ?? [])]);
+    const lost = Object.entries(out.blocks).filter(([k, b]) => !placed.has(k) && !out.sections.decor.includes(b.section)).map(([k, b]) => `${k} (s${b.section})`);
+    if (lost.length) throw new Error(`${path}: live sections missing from the config order: ${lost.join(", ")}`);
+    const known = new Set(["hero", "trust", "work", "pricing", "process", "faq", "reviews", ...Object.keys(out.blocks)]);
+    const stale = out.order.filter((k) => !known.has(k));
+    if (stale.length) throw new Error(`${path}: config order names sections that no longer exist: ${stale.join(", ")}`);
+  }
+  return out;
 }
 
 export function getService(path: string): ServiceData | null {

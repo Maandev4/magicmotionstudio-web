@@ -16,9 +16,14 @@ export function Extras({ items, dark, className = "mt-8" }: { items: string[]; d
   if (!items.length) return null;
   return (
     <div className={`${className} flex max-w-[72ch] flex-col gap-3`}>
-      {items.map((x, i) => (
+      {items.map((x, i) =>
+        // A line that is only links ("Los Angeles", "New York" … with no separators) shows as a row of link chips.
+        /^(\s*<a [^>]*>[^<]*<\/a>\s*){2,}$/.test(x) ? (
+          <p key={i} className={`flex flex-wrap gap-2 [&_a]:inline-flex [&_a]:min-h-11 [&_a]:items-center [&_a]:rounded-full [&_a]:border [&_a]:px-4 [&_a]:text-[15px] [&_a]:font-semibold ${dark ? "[&_a]:border-white/30 [&_a]:text-white hover:[&_a]:border-white" : "[&_a]:border-line-3 [&_a]:text-ink hover:[&_a]:border-ink"}`} dangerouslySetInnerHTML={{ __html: x }} />
+        ) : (
         <p key={i} className={`prose-live text-[17px] leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2 [&_strong]:text-ink"}`} dangerouslySetInnerHTML={{ __html: x }} />
-      ))}
+        ),
+      )}
     </div>
   );
 }
@@ -171,7 +176,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
                       {s.label}
                       {s.sourceHtml && <span className={`mt-2 block text-[12px] [&_a]:underline ${dark ? "text-white/60" : "text-ink-2"}`} dangerouslySetInnerHTML={{ __html: s.sourceHtml }} />}
                     </dt>
-                    <dd className="font-[family-name:var(--font-display)] text-[34px] font-black leading-none tracking-[-0.03em]">{s.value}</dd>
+                    <dd className={/\p{L}{10,}/u.test(s.value) ? "break-words font-[family-name:var(--font-display)] text-[22px] font-black leading-tight tracking-[-0.03em]" : "font-[family-name:var(--font-display)] text-[34px] font-black leading-none tracking-[-0.03em]"}>{s.value}</dd>
                   </div>
                 ))}
               </dl>

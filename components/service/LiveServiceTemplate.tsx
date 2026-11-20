@@ -1,5 +1,6 @@
 import type { Doc } from "@/lib/content";
-import { blockPieces, covers, parseBlock, parseHero, parseProcess, parseTestimonials } from "@/lib/liveSections";
+import { blockPieces, covers, parseBlock, parseHero, parseProcess, parseTestimonials, parseVideos } from "@/lib/liveSections";
+import { VideosSection } from "@/components/service/sections/VideosSection";
 import { liveFaq, servicePricing, type LiveServiceData, type ServiceData } from "@/lib/service";
 import site from "@/content/site.json";
 import pricingData from "@/content/pricing.json";
@@ -172,6 +173,11 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
           />
         </div>
       );
+      continue;
+    }
+    if (cfg.layout === "videos") {
+      const v = parseVideos(S[cfg.section]);
+      blocks[key] = v.head && v.items.length && covers(v.source, [...textOf(v.head), ...v.items.flatMap((i) => [i.category, i.name]), ...v.links.map((l) => l.text), ...v.extraHtml]) ? <VideosSection key={key} v={v} label={key} /> : <Raw key={key} html={S[cfg.section]} dark label={key} />;
       continue;
     }
     const pb = parseBlock(S[cfg.section]);

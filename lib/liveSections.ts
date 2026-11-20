@@ -118,16 +118,84 @@ function cardsTitle($: cheerio.CheerioAPI): string | undefined {
   return t && t.split(" ").length <= 8 ? t : undefined;
 }
 
+/** Format cards with no H3 (anime trailer types): [div [title div, chip span], p…], 3+ siblings. */
+function formatCards($: cheerio.CheerioAPI): Card[] {
+  const isCard = (e: cheerio.Cheerio<AnyNode>) => {
+    const k = e.children();
+    const d = k.first();
+    const dk = d.children();
+    return k.length >= 2 && d.is("div") && dk.length === 2 && dk.eq(0).is("div") && !dk.eq(0).children().length && dk.eq(1).is("span") && !dk.eq(1).children().length && k.eq(1).is("p") && !e.find("h3").length;
+  };
+  const found = $("div").filter((_, e) => isCard($(e)));
+  if (found.length < 3) return [];
+  return found
+    .map((_, e) => {
+      const d = $(e).children().first();
+      // Chips: the duration span, then a following row of "best for" spans.
+      const chips = $(e).children("div").filter((_, x) => $(x).children().length > 0 && $(x).children().toArray().every((c) => $(c).is("span") && !$(c).children().length)).find("span").map((_, x) => norm($(x).text())).get();
+      return { h3: norm(d.children().eq(0).text()), bodyHtml: $(e).children("p").map((_, p) => inner($, $(p))).get(), tags: [norm(d.children().eq(1).text()), ...chips], notes: [], links: [] } as Card;
+    })
+    .get();
+}
+
+/**
+ * Case-study cards with no H3 (anime "what they prove" sections): [header [ [title, subtitle], tag span ], body div,
+ * "Production lesson" label + its text, footer [marker, meta span]], 3+ siblings.
+ */
+function caseCards($: cheerio.CheerioAPI): Card[] {
+  const isCase = (e: cheerio.Cheerio<AnyNode>) => {
+    const hd = e.children().first();
+    const hk = hd.children();
+    return hd.is("div") && hk.length === 2 && hk.eq(0).is("div") && hk.eq(0).children().length === 2 && hk.eq(0).children().toArray().every((c) => $(c).is("div") && !$(c).children().length) && hk.eq(1).is("span") && !hk.eq(1).children().length && !e.find("h3").length;
+  };
+  const found = $("div").filter((_, e) => isCase($(e)));
+  if (found.length < 3) return [];
+  return found
+    .map((_, e) => {
+      const el = $(e);
+      const hd = el.children().first().children();
+      const rest = el.children().slice(1);
+      const notes: Card["notes"] = [];
+      const bodyHtml: string[] = [];
+      const tags = [norm(hd.eq(1).text())];
+      rest.each((i, x) => {
+        const c = $(x);
+        const t = norm(c.text());
+        if (!t) return;
+        const prev = rest.eq(i - 1);
+        if (c.children().length && c.children().toArray().every((k) => $(k).is("span"))) return void tags.push(norm(c.children().last().text()));
+        if (!c.children().length && t.split(" ").length <= 4 && rest.eq(i + 1).length) return; // note label, read with its text
+        if (i > 0 && !prev.children().length && norm(prev.text()).split(" ").length <= 4 && norm(prev.text())) return void notes.push({ label: norm(prev.text()), text: t });
+        bodyHtml.push(inner($, c));
+      });
+      // Number beside the card (opening page: [marker div, "03", card]).
+      const num = norm(el.prev("div").text());
+      return { label: norm(hd.eq(0).children().eq(1).text()), ...( /^\d{1,2}$/.test(num) ? { num } : {}), h3: norm(hd.eq(0).children().eq(0).text()), bodyHtml, tags, notes, links: [] } as Card;
+    })
+    .get();
+}
+
 function cards($: cheerio.CheerioAPI): Card[] {
+  const fmt = formatCards($);
+  if (fmt.length) return fmt;
+  const cases = caseCards($);
+  if (cases.length) return cases;
   return $("h3")
     .map((_, e) => {
       const h3 = $(e);
       const label = leafDivText($, h3.prev()) || undefined;
-      const bodyHtml = h3.nextAll("p").map((_, p) => inner($, $(p))).get();
-      const spanTags = h3.parent().find("span").filter((_, s) => $(s).children().length === 0 && !$(s).closest("h3, p").length).map((_, s) => norm($(s).text())).get();
+      // Credit line between the title and the paragraph (anime case cards: "Folium / Daisuke Chiba · 2025 · …") leads the body.
+      const meta = h3.nextUntil("p").filter((_, x) => $(x).is("div") && !$(x).children().length && !!norm($(x).text())).map((_, x) => inner($, $(x))).get();
+      const bodyHtml = [...meta, ...h3.nextAll("p").map((_, p) => inner($, $(p))).get()];
+      const spanTags = h3.parent().find("span").filter((_, s) => $(s).children().length === 0 && !$(s).closest("h3, p").length && !!norm($(s).text())).map((_, s) => norm($(s).text())).get();
       // A short capability list inside the card (3D page: <ul><li>Character and creature animation</li>…) shows as its chips.
       const listTags = h3.nextAll("ul").find("li").filter((_, li) => $(li).children().length === 0 && norm($(li).text()).split(" ").length <= 7).map((_, li) => norm($(li).text())).get();
-      const tags = spanTags.length ? spanTags : listTags;
+      // Card footer lines after the paragraph: "<span></span>Track A: Motion Manga PV" → chip; "↗ $878,000+ raised…" → text.
+      const after = h3.nextAll("p").length ? h3.nextAll("p").last().nextAll("div") : h3.nextAll("div").slice(0, 0);
+      const footTags = after.filter((_, x) => { const k = $(x).children(); return k.length === 1 && k.first().is("span") && !norm(k.first().text()) && !!norm($(x).text()); }).map((_, x) => norm($(x).text())).get();
+      const results = after.filter((_, x) => { const k = $(x).children(); return k.length === 2 && k.eq(0).is("span") && /^[↗→✓]$/.test(norm(k.eq(0).text())) && k.eq(1).is("span"); }).map((_, x) => `${norm($(x).children().eq(0).text())} ${inner($, $(x).children().eq(1))}`).get();
+      bodyHtml.push(...results);
+      const tags = [...(spanTags.length ? spanTags : listTags), ...footTags];
       // Card number in a leaf div before the H3's wrapper ("01"), and label/text note pairs after it ("What it replaces").
       const wrap = h3.parent();
       const numEl = wrap.prev();
@@ -159,18 +227,21 @@ function stats($: cheerio.CheerioAPI): { title?: string; items: Stat[] } {
     // value + label, optionally + a source line ("Source: …", may be a link). Value may hold a unit <span>.
     if ((kids.length !== 2 && kids.length !== 3) || kids.filter((_, k) => !$(k).is("div, span")).length) return null;
     if (kids.eq(1).children().length) return null;
-    if (kids.length === 3 && !/^source\b/i.test(norm(kids.eq(2).text()))) return null;
+    const cite = norm(kids.eq(2).text());
+    if (kids.length === 3 && !/^source\b/i.test(cite) && !(/\b(19|20)\d{2}$/.test(cite) && cite.split(" ").length <= 8)) return null;
     if (kids.eq(0).children().filter((_, c) => !$(c).is("span")).length) return null;
     return { value: norm(kids.eq(0).text()), label: norm(kids.eq(1).text()), sourceHtml: kids.length === 3 ? inner($, kids.eq(2)) : undefined };
   };
-  const numeric = (v: string) => /^[\d.,]+\s*\S*/.test(v);
+  const numeric = (v: string) => /^[~≈<>+$¥€£]?[\d.,]+\s*\S*/.test(v);
   $("div").each((_, e) => {
     const d = $(e);
     const x = pair(d);
     if (!x) return;
     // A non-numeric pair counts only inside a group with 2+ numeric siblings (e.g. "Published · Pricing. No Surprises.").
     const sibs = d.parent().children().toArray().map((c) => pair($(c))).filter(Boolean) as { value: string }[];
-    if (!numeric(x.value) && sibs.filter((y) => numeric(y.value)).length < 2) return;
+    // Fact rows (case-study cards: "2022 · Netflix premiere", "Studio Mir · Production studio") are 3+ short pairs with a number.
+    const factRow = sibs.length >= 3 && sibs.some((y) => numeric(y.value)) && sibs.every((y) => y.value.split(" ").length <= 3);
+    if (!numeric(x.value) && sibs.filter((y) => numeric(y.value)).length < 2 && !factRow) return;
     if (x.value.length > 24) return;
     items.push(x);
     // Group label: the leaf div before the group, or (motion graphics page) its first child when that is not a tile.
@@ -193,6 +264,21 @@ function steps($: cheerio.CheerioAPI): Steps | null {
     items.push({ n: norm(k.eq(0).text()), title: norm(t.eq(0).text()), text: norm(t.eq(1).text()) });
     title ??= leafDivText($, $(e).parent().prev()) || undefined;
   });
+  // List form (anime opening "7-beat" list): <ul><li><span>1</span><span><strong>Title</strong> · text</span></li>…</ul>, titled by the label above.
+  if (!items.length)
+    $("ul").each((_, u) => {
+      const lis = $(u).children("li");
+      const ok = lis.length >= 3 && lis.toArray().every((li) => { const k = $(li).children(); return k.length === 2 && k.eq(0).is("span") && /^\d+$/.test(norm(k.eq(0).text())) && k.eq(1).is("span"); });
+      if (!ok || items.length) return;
+      lis.each((_, li) => {
+        const body = $(li).children().eq(1);
+        const strong = body.children("strong").first();
+        const rest = body.clone();
+        rest.children("strong").first().remove();
+        items.push({ n: norm($(li).children().eq(0).text()), title: norm(strong.text()), text: norm(rest.text()) });
+      });
+      title = leafDivText($, $(u).prev()) || undefined;
+    });
   return items.length ? { title, items } : null;
 }
 
@@ -208,7 +294,9 @@ function ticks($: cheerio.CheerioAPI): string[] {
   const divs = $("div")
     .filter((_, e) => {
       const k = $(e).children();
-      return k.length === 1 && k.first().is("div") && k.first().children().filter((_, c) => !$(c).is("svg")).length === 0 && !norm(k.first().text()) && !!norm($(e).text());
+      // Span markers count only outside cards (a card's "Fastest · Most on-brand" tag line is not a tick).
+      if (k.first().is("span") && $(e).parent().children("h3").length) return false;
+      return k.length === 1 && k.first().is("div, span") && k.first().children().filter((_, c) => !$(c).is("svg")).length === 0 && !norm(k.first().text()) && !!norm($(e).text());
     })
     .map((_, e) => {
       const c = $(e).clone();
@@ -288,7 +376,9 @@ export function parseBlock(html: string): Block {
     .filter((l) => l.text && !taken.has(l.href + l.text) && !/^source\b/i.test(l.text));
   const s = stats($);
   const f = features($);
-  const b: Block = { head: h, cards: cards($), cardsTitle: cardsTitle($), features: f.items, featuresTitle: f.title, tableHtml: table.length ? $.html(table) : undefined, stats: s.items, statsTitle: s.title, links, ticks: ticks($), badges: badges($), steps: steps($), timeline: timeline($), extraHtml: [], source };
+  const cardList = cards($);
+  const chipText = new Set(cardList.flatMap((c) => c.tags));
+  const b: Block = { head: h, cards: cardList, cardsTitle: cardsTitle($), features: f.items, featuresTitle: f.title, tableHtml: table.length ? $.html(table) : undefined, stats: s.items, statsTitle: s.title, links, ticks: ticks($).filter((t) => !chipText.has(norm(t.replace(/<[^>]+>/g, " ")))), badges: badges($), steps: steps($), timeline: timeline($), extraHtml: [], source };
   b.extraHtml = leftovers(source, blockPieces(b));
   return b;
 }
@@ -368,6 +458,34 @@ export function parseProcess(html: string) {
       .filter(Boolean) as ReturnType<typeof read>;
     if (phased.length >= 3) steps = phased;
   }
+  // Fallback (anime pages): [number div] + H3 title + label lines (Japanese stage term, "Day 1") + paragraph + optional note
+  // span. The day label is the chip, other labels become tags, the note follows the paragraph. "Stage 1: …" titles carry the number.
+  if (!(steps.length && steps.every((x) => /^stage \d{1,2}$/i.test(x.n) || /^phase /i.test(x.week)))) {
+    const anime = $("h3")
+      .map((_, e) => {
+        const h3 = $(e);
+        const inWrap = !h3.nextAll("p").length && h3.parent().next("p").length > 0;
+        const body = inWrap ? h3.parent().next("p") : h3.nextAll("p").first();
+        if (!body.length) return null;
+        const labels = (inWrap ? h3.nextAll("span, div") : h3.nextUntil("p")).filter((_, x) => !$(x).children().length && !!norm($(x).text())).map((_, x) => norm($(x).text())).get();
+        const num = norm(h3.prev("div").text());
+        const title = norm(h3.text());
+        const m = title.match(/^stage (\d{1,2})\b/i);
+        const n = /^\d{1,2}$/.test(num) ? num : m ? m[1].padStart(2, "0") : "";
+        const day = labels.filter((l) => /^(day|week)s?\b/i.test(l)).pop() ?? labels[labels.length - 1] ?? "";
+        const note = body.next("span").filter((_, x) => !$(x).children().length);
+        const bodyHtml = inner($, body) + (note.length ? `<br><br>${inner($, note)}` : "");
+        // Track header ("Track A · Motion Manga PV Pipeline · 60–120 sec | 3–8 weeks") before a group of steps: chips on its first step.
+        const card = inWrap ? h3.parent().parent() : h3.parent();
+        const hd = card.index() === 0 ? card.parent().prev() : null;
+        const group = hd && hd.is("div") && hd.children().length >= 2 && hd.children().toArray().every((c) => $(c).is("div") && !$(c).children().length) ? hd.children().map((_, c) => norm($(c).text())).get() : [];
+        return n ? { week: day, n, title, bodyHtml, tags: [...group, ...labels.filter((l) => l !== day)] } : null;
+      })
+      .get()
+      .filter(Boolean) as ReturnType<typeof read>;
+    // Only when every step has its day/week label (keeps numbered reason cards, which have none, out).
+    if (anime.length >= 3 && anime.every((x) => x.week) && anime.some((x) => /^(day|week)s?\b/i.test(x.week))) steps = anime;
+  }
   const h = head($);
   const st = ok(steps) || (steps.length > 0 && steps.every((x) => /^stage \d{1,2}$/i.test(x.n) || /^phase \d{1,2} of \d{1,2}$/i.test(x.week))) ? steps : [];
   const pieces = [...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []), ...st.flatMap((x) => [x.week, x.n, x.title, x.bodyHtml, ...x.tags])];
@@ -384,6 +502,17 @@ export function parseFaq(html: string) {
     .filter((x) => x.q && x.a);
   const $ = cheerio.load(liveHtml(html), null, false);
   const h = head($);
+  // Div accordions (anime pages): <div><span>Question?</span><span><svg/></span></div><div>answer</div>, in a FAQ-marked section.
+  if (!items.length && /\b(faq|questions?)\b/i.test(`${h?.eyebrow ?? ""} ${raw("h2").first().text()}`)) {
+    raw("div").each((_, q) => {
+      const kids = raw(q).children();
+      const first = kids.first();
+      if (!first.is("span") || first.children().length || !norm(first.text()).endsWith("?")) return;
+      if (kids.length > 2 || (kids.length === 2 && norm(kids.eq(1).text()))) return;
+      const a = raw(q).next("div");
+      if (a.length) items.push({ q: norm(first.text()), a: stripHeldClaims(norm(raw.html(a.children().length === 1 && a.children().first().is("div") ? a.children().first().contents() : a.contents()) ?? "")) });
+    });
+  }
   // Question cards (corporate page): H3 questions ending in "?", each followed by its answer paragraph, in a section
   // whose eyebrow or H2 marks it as the FAQ. Only when there is no accordion.
   if (!items.length && /\b(faq|questions?)\b/i.test(`${h?.eyebrow ?? ""} ${raw("h2").first().text()}`)) {
@@ -457,4 +586,26 @@ export function blockPieces(b: Block): string[] {
     ...(b.timeline?.items ?? []).flatMap((x) => [x.when, x.text]),
     ...b.extraHtml,
   ];
+}
+
+/** Video section (anime pages): head + YouTube embeds, each with a category and a name line, then closing text and links. */
+export function parseVideos(html: string) {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  const items = $("iframe")
+    .map((_, f) => {
+      const id = ($(f).attr("src") ?? "").match(/embed\/([\w-]+)/)?.[1];
+      const labels = $(f).parent().next("div").children().map((_, x) => norm($(x).text())).get();
+      return id ? { youtube: id, title: $(f).attr("title") ?? "", category: labels[0] ?? "", name: labels[1] ?? "" } : null;
+    })
+    .get()
+    .filter(Boolean) as { youtube: string; title: string; category: string; name: string }[];
+  const h = head($);
+  const links = $("a")
+    .filter((_, a) => !$(a).closest("p, h2").length)
+    .map((_, a) => ({ href: $(a).attr("href") ?? "#", text: norm($(a).text()) }))
+    .get()
+    .filter((l) => l.text && !(h?.links ?? []).some((x) => x.href === l.href && x.text === l.text));
+  const pieces = [...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []), ...items.flatMap((i) => [i.category, i.name]), ...links.map((l) => l.text)];
+  return { head: h, items, links, extraHtml: leftovers(source, pieces), source };
 }

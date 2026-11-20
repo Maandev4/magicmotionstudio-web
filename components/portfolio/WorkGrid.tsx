@@ -84,7 +84,7 @@ export function WorkGrid({ items, tags, filter = true, label = "Work" }: { items
                   decoding="async"
                   className="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                 />
-                <video aria-hidden data-src={i.preview} muted loop playsInline preload="none" className="absolute inset-0 size-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100" />
+                {i.preview && <video aria-hidden data-src={i.preview} muted loop playsInline preload="none" className="absolute inset-0 size-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100" />}
                 {i.duration && <span className="absolute bottom-3 right-3 rounded-full bg-ink/80 px-2.5 py-1 text-xs font-semibold text-white">{i.duration}</span>}
                 {!i.href && (
                   <span aria-hidden className="absolute left-3 top-3 flex size-10 items-center justify-center rounded-full bg-[var(--color-lemon)] text-ink">

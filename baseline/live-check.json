@@ -299,5 +299,167 @@
    "onlyStoredSample": ""
   },
   "checked": "2026-11-19T20:13:13.887Z"
+ },
+ "/anime-trailer-production/": {
+  "path": "/anime-trailer-production/",
+  "live": {
+   "status": 200,
+   "title": "Anime Trailer Production | Magic Motion Studio",
+   "description": "Professional anime trailer production for series launches, game reveals, crowdfunding, and conventions. Frame-by-frame animation. Full IP ownership on delivery.",
+   "canonical": "https://magicmotionstudio.com/anime-trailer-production/",
+   "modified": "2026-09-13T10:38:59+00:00",
+   "h1": "Your project deserves a trailer that hits like an animereveal.",
+   "words": 4085
+  },
+  "stored": {
+   "file": "content/pages/anime-trailer-production.json",
+   "modified": "2026-09-13T10:38:59Z",
+   "words": 4074,
+   "title": "Anime Trailer Production | Magic Motion Studio",
+   "description": "Professional anime trailer production for series launches, game reveals, crowdfunding, and conventions. Frame-by-frame animation. Full IP ownership on delivery.",
+   "h1": "Your project deserves a trailer that hits like an animereveal."
+  },
+  "diff": {
+   "onlyLive": 11,
+   "onlyStored": 0,
+   "onlyLiveSample": "your project deserves a trailer that hits like an anime reveal",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-20T06:09:36.701Z"
+ },
+ "/anime-pilot-production-studio/": {
+  "path": "/anime-pilot-production-studio/",
+  "live": {
+   "status": 200,
+   "title": "Anime Pilot Production Studio | Magic Motion Studio",
+   "description": "Frame-by-frame anime pilot production studio for creators, crowdfunding campaigns, and streaming pitches. Full Japanese pipeline from kikaku to shiage.",
+   "canonical": "https://magicmotionstudio.com/anime-pilot-production-studio/",
+   "modified": "2026-09-13T10:21:46+00:00",
+   "h1": "Your story deserves a pilot that gets you funded.",
+   "words": 4576
+  },
+  "stored": {
+   "file": "content/pages/anime-pilot-production-studio.json",
+   "modified": "2026-09-13T10:21:46Z",
+   "words": 4567,
+   "title": "Anime Pilot Production Studio | Magic Motion Studio",
+   "description": "Frame-by-frame anime pilot production studio for creators, crowdfunding campaigns, and streaming pitches. Full Japanese pipeline from kikaku to shiage.",
+   "h1": "Your story deserves a pilot that gets you funded."
+  },
+  "diff": {
+   "onlyLive": 9,
+   "onlyStored": 0,
+   "onlyLiveSample": "your story deserves a pilot that gets you funded",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-20T06:09:36.701Z"
+ },
+ "/anime-opening-animation-studio/": {
+  "path": "/anime-opening-animation-studio/",
+  "live": {
+   "status": 200,
+   "title": "Anime Opening Animation Studio | Magic Motion Studio",
+   "description": "Frame-by-frame anime opening animation studio. 90-second OP sequences, approximately 1,080 hand-drawn frames. Original series, games, and VTubers. Full IP on delivery.",
+   "canonical": "https://magicmotionstudio.com/anime-opening-animation-studio/",
+   "modified": "2026-09-12T13:49:03+00:00",
+   "h1": "Your series has a world. We open it in anime. Frame by frame.",
+   "words": 3427
+  },
+  "stored": {
+   "file": "content/pages/anime-opening-animation-studio.json",
+   "modified": "2026-09-12T13:49:03Z",
+   "words": 3414,
+   "title": "Anime Opening Animation Studio | Magic Motion Studio",
+   "description": "Frame-by-frame anime opening animation studio. 90-second OP sequences, approximately 1,080 hand-drawn frames. Original series, games, and VTubers. Full IP on delivery.",
+   "h1": "Your series has a world. We open it in anime. Frame by frame."
+  },
+  "diff": {
+   "onlyLive": 13,
+   "onlyStored": 0,
+   "onlyLiveSample": "your series has a world we open it in anime frame frame by",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-20T06:09:36.701Z"
+ },
+ "/manga-animation-studio/": {
+  "path": "/manga-animation-studio/",
+  "live": {
+   "status": 200,
+   "title": "Manga Animation Studio | Magic Motion Studio",
+   "description": "Manga animation studio for webtoon and manga adaptation into frame-by-frame anime. Full settei, genga, and douga pipeline. Series pilots, shorts, full episodes.",
+   "canonical": "https://magicmotionstudio.com/manga-animation-studio/",
+   "modified": "2026-09-13T10:56:16+00:00",
+   "h1": "Your manga has a world. We bring it to life frame by frame.",
+   "words": 4619
+  },
+  "stored": {
+   "file": "content/pages/manga-animation-studio.json",
+   "modified": "2026-09-13T10:56:16Z",
+   "words": 4606,
+   "title": "Manga Animation Studio | Magic Motion Studio",
+   "description": "Manga animation studio for webtoon and manga adaptation into frame-by-frame anime. Full settei, genga, and douga pipeline. Series pilots, shorts, full episodes.",
+   "h1": "Your manga has a world. We bring it to life frame by frame."
+  },
+  "diff": {
+   "onlyLive": 13,
+   "onlyStored": 0,
+   "onlyLiveSample": "your manga has a world we bring it to life frame frame by",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-20T06:09:36.701Z"
+ },
+ "/anime-music-video-production/": {
+  "path": "/anime-music-video-production/",
+  "live": {
+   "status": 200,
+   "title": "Anime Music Video Production | Magic Motion Studio",
+   "description": "Original frame-by-frame anime music video production for musicians, K-pop and J-pop artists, and record labels. Five formats. Full IP ownership on delivery.",
+   "canonical": "https://magicmotionstudio.com/anime-music-video-production/",
+   "modified": "2026-09-12T12:58:43+00:00",
+   "h1": "Your music has a story. We draw it in anime.",
+   "words": 4801
+  },
+  "stored": {
+   "file": "content/pages/anime-music-video-production.json",
+   "modified": "2026-09-12T12:58:43Z",
+   "words": 4791,
+   "title": "Anime Music Video Production | Magic Motion Studio",
+   "description": "Original frame-by-frame anime music video production for musicians, K-pop and J-pop artists, and record labels. Five formats. Full IP ownership on delivery.",
+   "h1": "Your music has a story. We draw it in anime."
+  },
+  "diff": {
+   "onlyLive": 10,
+   "onlyStored": 0,
+   "onlyLiveSample": "your music has a story we draw it in anime",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-20T06:09:36.701Z"
+ },
+ "/anime-style-marketing-video/": {
+  "path": "/anime-style-marketing-video/",
+  "live": {
+   "status": 200,
+   "title": "Anime Style Marketing Video | Magic Motion Studio",
+   "description": "Frame-by-frame anime style marketing videos for brands, product launches, and social campaigns. Full production from brief to final composite. Written quote in 24 hours.",
+   "canonical": "https://magicmotionstudio.com/anime-style-marketing-video/",
+   "modified": "2026-09-13T10:27:10+00:00",
+   "h1": "Your brand has a story. Tell it in anime people actually watch.",
+   "words": 4379
+  },
+  "stored": {
+   "file": "content/pages/anime-style-marketing-video.json",
+   "modified": "2026-09-13T10:27:10Z",
+   "words": 4367,
+   "title": "Anime Style Marketing Video | Magic Motion Studio",
+   "description": "Frame-by-frame anime style marketing videos for brands, product launches, and social campaigns. Full production from brief to final composite. Written quote in 24 hours.",
+   "h1": "Your brand has a story. Tell it in anime people actually watch."
+  },
+  "diff": {
+   "onlyLive": 12,
+   "onlyStored": 0,
+   "onlyLiveSample": "your brand has a story tell it in anime people actually watch",
+   "onlyStoredSample": ""
+  },
+  "checked": "2026-11-20T06:09:36.701Z"
  }
 }
