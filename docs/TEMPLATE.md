@@ -115,3 +115,9 @@ duplicate frame visible · Lighthouse mobile 90+ · only the target page changes
 - Cards without H3s: format cards (title + duration chip + "best for" chips) and case-study cards (title, subtitle, tag, body, labelled lesson note, footer chip). Card lines after the paragraph: marker lines → chips, "↗" results → text.
 - Comparison/reasons sections also render card chips/notes, stats (with citations), feature items and ticks when present.
 - Guard: when a config sets `order`, every live section must be in it, be the closing, be decoration, or be listed in `skip`; order keys must exist. The build fails otherwise (regenerate the order after parser changes).
+
+## Blog posts (2026-11-21)
+- Template: `components/post/PostTemplate.tsx`; posts switch over when listed in `content/blog-rollout.json` (by batch).
+- `lib/postChunks.ts` splits each live section into one chunk per H2 (every word kept, checked on all 75 posts). Chunks with cards/stats/tiles/steps (no images or video) render with `ContentSection`; others as `.post-prose` (globals.css), with `lib/postProse.ts` adding classes to stat strips, label/description lists, labels and chip rows (no text changes).
+- One FAQ per post (`faqChunkIndex`: the "Frequently asked…" chunk), service FAQ design; FAQPage schema only where the live post has one, listing the visible questions. Content after the FAQ in that chunk renders after it.
+- Copy rules: page-scoped edits in `content/edits.json`; house-style em dashes via `applyEdits(doc, [])` (visible text only).

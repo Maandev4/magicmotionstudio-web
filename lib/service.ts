@@ -163,12 +163,19 @@ export function applyEdits<T extends { sections: { html: string }[]; schemaLive:
   const hits = new Map<string, number>();
   // House style (owner 2026-11-18): no em dashes. "A — B" becomes "A, B"; punctuation only, no words change.
   // Only text that had an em dash changes (fixed 2026-11-20: the old clean-up also removed real commas next to tags).
-  const noEmDash = (t: string) =>
-    t
-      .replace(/(^|>)\s*\u2014\s*/g, "$1")
-      .replace(/\s*\u2014\s*(<\/)/g, "$1")
-      .replace(/\s*\u2014\s*(?=[.,;:!?])/g, "")
-      .replace(/\s*\u2014\s*/g, ", ");
+  // Text between tags only (fixed 2026-11-21: attribute values such as image alt text stay exactly as live).
+  const noEmDash = (t: string) => {
+    const parts = t.split(/(<[^>]*>)/);
+    return parts
+      .map((p, i) => {
+        if (i % 2 === 1 || !p.includes("\u2014")) return p;
+        let x = p;
+        x = x.replace(/^\s*\u2014\s*/, ""); // at the start of the string or right after a tag
+        if ((parts[i + 1] ?? "").startsWith("</")) x = x.replace(/\s*\u2014\s*$/, ""); // right before a closing tag
+        return x.replace(/\s*\u2014\s*(?=[.,;:!?])/g, "").replace(/\s*\u2014\s*/g, ", ");
+      })
+      .join("");
+  };
   const run = (s: string) =>
     noEmDash(
       edits.reduce((acc, e) => {

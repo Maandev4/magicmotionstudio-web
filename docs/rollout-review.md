@@ -113,3 +113,38 @@ Screenshots: `review/batch-4/` (390 + 1440). Live check: 6/6 unchanged since imp
 - Named competitors replaced with generic wording (pilot, music video, style marketing): see content/changes.md for each sentence.
 - Repeated process call to action ("Ready to start…? Written quote within 24 hours… Get a Free Quote") removed on all six (the process ends with "Get a price in 24h").
 - Kept as live: third-party case studies and market figures (Under the Dog, ASOS × D'ART Shtajio, Variety/Billboard/ANN), the Sweden Rock Festival and Patchy films in the video grid, the opening page's mismatched structured-data FAQ is replaced by the visible questions (as on every page).
+
+## Batch 5a: blog pilot, 8 posts (2026-11-21)
+Inventory: `docs/blog-inventory.md` (75 blog posts, ordered by Search Console clicks; the 12 /2d-animation-services-in-{city}/ WordPress posts are city pages, step 6). Screenshots: `review/batch-5a/` (390 + 1440).
+Template: `components/post/PostTemplate.tsx` (ink hero, live sections one per H2 in the service-page type, service FAQ design, related reading, one closing call to action). Posts not in batch 5a keep the earlier template (`content/blog-rollout.json` lists rolled-out posts).
+
+| Post | Parity | Live words | FAQ schema = visible | Contrast | Lighthouse mobile (P/A/BP) |
+|---|---|---|---|---|---|
+| /what-software-do-anime-studios-use/ | 0 failing | 4,334/4,334 | 6 = 6 | 0 | 99/100/100 |
+| /2d-animation-styles/ | 0 failing | 5,947/5,947 | 7 = 7 | 0 | 99/100/100 |
+| /how-long-does-2d-animation-take/ | 0 failing | 4,709/4,709 | 7 = 7 | 0 | 99/100/100 |
+| /best-explainer-video-examples-2026/ | 0 failing | 2,792/2,792 | no FAQ schema on live (none added) | 0 | 100/100/100 |
+| /toon-boom-harmony-vs-clip-studio-paint/ | 0 failing | 3,058/3,058 | 6 = 6 | 0 | 100/100/100 |
+| /what-is-frame-by-frame-animation/ | 0 failing | 5,215/5,215 | 6 = 6 | 0 | 100/99/100 |
+| /what-is-anime-animation/ | 0 failing | 4,932/4,932 | 6 = 6 | 0 | 99/97/100 |
+| /best-anime-animation-studios-usa/ | 0 failing | 3,989/3,989 | 6 = 6 | 0 | 100/99/100 |
+
+Held from 5a: /2d-animation-cost/ and /2d-animation-vs-motion-graphics/ pass every check except Lighthouse performance (87–91 across runs). Their LCP is the infographic under the hero; real LCP is 0.3 s, but the simulated slow connection shares bandwidth with the five site-wide font files (~150 KB). They keep the earlier template (their approved copy fixes already apply there). See open question 6.
+Accessibility 97–99 on three posts: Lighthouse's touch-target spacing flag on the FAQ question buttons (the locked FAQ component; in a real 390 px browser the buttons fit with no overlap).
+Pages from batches 1–4: markup unchanged (one extra shared stylesheet link from the build only). Other posts outside 5a: unchanged, except /2d-animation-vs-motion-graphics/, which now shows its approved "14 days → 3–4 weeks" copy fixes on its current template.
+
+### Checks that needed a fix
+- Em-dash rule was also rewriting image alt text (attribute values): it now changes visible text between tags only. The anime video grid's generated alt text applies the house style itself, so batch 4 output is unchanged.
+- An infographic sat in a section rendered with the section components, which do not show inline images: sections with images or video now render as prose.
+- FAQ formats in posts (question as button text with an icon "+", paragraph pairs) and call-to-action boxes inside a FAQ section (now shown after the FAQ).
+- 2D styles post overflowed at 390 px (a row of brand names with no spaces): rendered as chips.
+- Section splitting dropped loose text in one post (explainer company New York, not in 5a): fixed before any post was migrated (all 75 posts split with every word kept).
+
+### Open questions (Batch 5a, not changed)
+1. /how-long-does-2d-animation-take/: the "Rush Delivery: When Speed Is Worth the Trade-Off" section (H2 + paragraphs + "When rush delivery makes sense" list) and the FAQ answer "Rush timelines below 10 business days are possible but limit the animation style…". Rush is the subject of that section, so removing it changes the article. Remove, rewrite, or keep?
+2. Same post: industry timelines "10–14 business days" (fast-track table, "As few as 10 to 14 business days for a 30-second flat design animation…"). These describe the market, not Magic Motion Studio. Keep?
+3. Same post: with Magic Motion Studio now at 3 to 4 weeks, the post still frames the studio as faster than "fast-track" (fast-track is also 3–4 weeks in its own table) and says "Here is how we do it without cutting corners". Keep the framing, or soften it?
+4. /best-anime-animation-studios-usa/: a studio comparison list that names other studios. The "no named competitors" rule would empty the article. Keep as an industry list?
+5. /best-explainer-video-examples-2026/: market range "Most high-performing explainer videos are produced in the $1,500 to $10,000 range." Kept as industry context. OK?
+6. /2d-animation-cost/ and /2d-animation-vs-motion-graphics/ (held): to get them over 90, either (a) accept 87–91 for these two (real LCP 0.3 s), or (b) approve a site-wide font trim (fewer font files/weights preloaded; touches the head of every page, so it needs its own check pass), or (c) keep them on the old template for now.
+7. Posts: every "Get a price" button now opens the closing form (one call to action); the price quiz dialog is not loaded on posts. OK?

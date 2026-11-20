@@ -1,0 +1,14 @@
+{
+  "_about": "Blog posts on the new post template (Phase 1 step 5), by batch. Posts not listed keep the earlier post template until their batch is approved. Order: docs/blog-inventory.md.",
+  "5a": [
+    "/what-software-do-anime-studios-use/",
+    "/2d-animation-styles/",
+    "/how-long-does-2d-animation-take/",
+    "/best-explainer-video-examples-2026/",
+    "/toon-boom-harmony-vs-clip-studio-paint/",
+    "/what-is-frame-by-frame-animation/",
+    "/what-is-anime-animation/",
+    "/best-anime-animation-studios-usa/"
+  ],
+  "_held": "Held from 5a (owner decision needed): /2d-animation-cost/ and /2d-animation-vs-motion-graphics/ score 87-91 on Lighthouse mobile (simulated LCP of the infographic under the hero, held back by the site-wide font files; real LCP 0.3 s). They keep the earlier template until then."
+}

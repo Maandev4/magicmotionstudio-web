@@ -524,6 +524,20 @@
    "match": "^0\\.98 0\\.(8[5-9]|9[0-7])",
    "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
    "source": "owner brief 2026-11-20"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/best-explainer-video-examples-2026/",
+   "match": "^h3: [^—]+ — ",
+   "reason": "House style (owner 2026-11-18): no em dashes in headings; 'A — B' → 'A, B' (punctuation only).",
+   "source": "owner brief 2026-11-21 (batch 5a)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/how-long-does-2d-animation-take/",
+   "match": "^h3: Need a 60-second video in 14 business days",
+   "reason": "Owner rule: no '14 days'; H3 now 'Need a 60-second video in 3 to 4 weeks?'.",
+   "source": "owner brief 2026-11-21 (batch 5a)"
   }
  ]
 }

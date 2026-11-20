@@ -266,3 +266,43 @@ header a, header summary, a.rounded-full, button.rounded-full, .btn { font-famil
 @media (max-width: 767px) {
   .svc-compare-wrap:not([data-open]) .svc-compare td:nth-child(n + 3) { display: none; }
 }
+
+/* Blog post prose (Phase 1 step 5, 2026-11-21): live narrative sections in the service-page type. Scoped to .post-prose. */
+.post-prose { color: var(--color-ink-2); font-size: 18px; line-height: 1.7; }
+.post-prose > :first-child, .post-prose > div > :first-child { margin-top: 0; }
+.post-prose h2 { margin: 1.6em 0 0.5em; color: var(--color-ink); font-family: var(--font-display); font-size: clamp(30px, 3.2vw, 44px); font-weight: 900; line-height: 1.08; letter-spacing: -0.03em; max-width: 24ch; scroll-margin-top: 110px; }
+.post-prose h2 span { font-family: var(--font-serif); font-weight: 400; color: var(--color-pink); }
+.post-prose h3 { margin: 1.6em 0 0.4em; color: var(--color-ink); font-family: var(--font-display); font-size: 22px; font-weight: 700; line-height: 1.25; }
+.post-prose h4 { margin: 1.3em 0 0.3em; color: var(--color-ink); font-family: var(--font-display); font-size: 18px; font-weight: 700; }
+.post-prose p { margin: 0.9em 0 0; }
+.post-prose a { color: var(--color-ink); text-decoration: underline; text-underline-offset: 4px; }
+.post-prose a:hover { color: var(--color-pink-ink); }
+.post-prose strong, .post-prose b { color: var(--color-ink); font-weight: 700; }
+.post-prose ul, .post-prose ol { margin: 0.9em 0 0; padding-left: 1.3em; }
+.post-prose ul { list-style: disc; }
+.post-prose ol { list-style: decimal; }
+.post-prose li { margin-top: 0.4em; }
+.post-prose li::marker { color: var(--color-pink); }
+.post-prose img { display: block; max-width: 100%; height: auto; margin-top: 1.2em; border-radius: 20px; }
+.post-prose iframe, .post-prose video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin-top: 1.2em; border: 0; border-radius: 20px; background: var(--color-ink); }
+.post-prose blockquote { margin: 1.2em 0 0; padding: 0.4em 0 0.4em 1.1em; border-left: 4px solid var(--color-lemon); color: var(--color-ink); font-family: var(--font-display); font-size: 20px; font-weight: 700; line-height: 1.4; }
+.post-prose table { display: block; width: 100%; max-width: 100%; overflow-x: auto; margin-top: 1.2em; border-collapse: collapse; font-size: 16px; line-height: 1.5; }
+.post-prose th, .post-prose td { padding: 12px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-line); }
+.post-prose th { background: var(--color-ink); color: #fff; font-family: var(--font-display); font-weight: 700; white-space: nowrap; }
+.post-prose details { margin-top: 12px; padding: 16px 20px; border: 1px solid var(--color-line); border-radius: 16px; }
+.post-prose summary { cursor: pointer; color: var(--color-ink); font-family: var(--font-display); font-weight: 700; }
+.post-prose svg { max-width: 100%; height: auto; }
+.post-prose button { display: none; }
+.post-prose .pp-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 1.4em; }
+.post-prose .pp-stat { display: flex; flex-direction: column; gap: 6px; padding: 18px; border: 1px solid var(--color-line); border-radius: 20px; background: #fff; }
+.post-prose .pp-stat-value { color: var(--color-ink); font-family: var(--font-display); font-size: 30px; font-weight: 900; line-height: 1; letter-spacing: -0.03em; overflow-wrap: anywhere; }
+.post-prose .pp-stat-label { font-size: 15px; line-height: 1.45; }
+.post-prose .pp-defs { display: grid; grid-template-columns: minmax(0, 1fr); margin-top: 1.2em; border-top: 1px solid var(--color-line); }
+.post-prose .pp-def-title { padding-top: 14px; color: var(--color-ink); font-family: var(--font-display); font-weight: 700; }
+.post-prose .pp-def-text { padding: 4px 0 14px; border-bottom: 1px solid var(--color-line); font-size: 17px; }
+.post-prose .pp-label { margin-top: 1.4em; color: var(--color-pink-ink); font-family: var(--font-display); font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.post-prose .pp-label + p, .post-prose .pp-label + .pp-text { margin-top: 0.3em; }
+.post-prose .pp-text { margin-top: 0.9em; }
+.post-prose .pp-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 1em; }
+.post-prose .pp-chips > span { padding: 4px 12px; border: 1px solid var(--color-line-3); border-radius: 999px; color: var(--color-ink-2); font-size: 14px; font-weight: 500; }
+.post-prose .pp-label { overflow-wrap: anywhere; }

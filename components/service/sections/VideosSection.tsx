@@ -24,7 +24,8 @@ export function VideosSection({ v, label }: { v: ReturnType<typeof parseVideos>;
               posterSm: `https://i.ytimg.com/vi/${i.youtube}/hqdefault.jpg`,
               preview: "",
               youtube: i.youtube,
-              alt: i.title || i.name,
+              // Generated from the embed title; house style: "A — B" reads "A, B".
+              alt: (i.title || i.name).replace(/\s*\u2014\s*/g, ", "),
             }))}
           />
         </div>

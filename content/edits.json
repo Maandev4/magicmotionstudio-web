@@ -199,5 +199,83 @@
       "in": "head",
       "note": "Owner 2026-11-20: social formats come with the Growth plan (accuracy fix) (meta, og/twitter description)"
     }
+  ],
+  "/2d-animation-styles/": [
+    {
+      "find": "<div>14 days</div><div>standard delivery at Magic Motion Studio</div>",
+      "replace": "<div>3–4 weeks</div><div>standard delivery at Magic Motion Studio</div>",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks (stat tile)"
+    }
+  ],
+  "/how-long-does-2d-animation-take/": [
+    {
+      "find": "explainer videos</a> delivered in 14 business days.",
+      "replace": "explainer videos</a> delivered in 3 to 4 weeks.",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
+    },
+    {
+      "find": "<h3>Need a 60-second video in 14 business days?</h3>",
+      "replace": "<h3>Need a 60-second video in 3 to 4 weeks?</h3>",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks (H3)"
+    },
+    {
+      "find": "and 14 business days at Magic Motion Studio.",
+      "replace": "and 3 to 4 weeks at Magic Motion Studio.",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
+    },
+    {
+      "find": "<strong>MMS delivery</strong>14 business days",
+      "replace": "<strong>MMS delivery</strong>3–4 weeks",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
+    },
+    {
+      "find": "At Magic Motion Studio, 60-second 2D animations are delivered in 14 business days.",
+      "replace": "At Magic Motion Studio, 60-second 2D animations are delivered in 3 to 4 weeks.",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers 60-second 2D animations in 14 business days",
+      "replace": "Magic Motion Studio delivers 60-second 2D animations in 3 to 4 weeks",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks (body + FAQ schema)"
+    },
+    {
+      "find": "Magic Motion Studio's standard delivery for 60-second animations is 14 business days.",
+      "replace": "Magic Motion Studio's standard delivery for 60-second animations is 3 to 4 weeks.",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio's standard delivery is 14 business days for 60-second animations.",
+      "replace": "Magic Motion Studio's standard delivery is 3 to 4 weeks for 60-second animations.",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks (FAQ schema)"
+    }
+  ],
+  "/best-explainer-video-examples-2026/": [
+    {
+      "find": "Script, storyboard, and finished animation in 14 days.",
+      "replace": "Script, storyboard, and finished animation in 3 to 4 weeks.",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
+    },
+    {
+      "find": "Packages from $1,500. Delivered in 14 days.",
+      "replace": "Explainer packages from $2,500. Delivered in 3 to 4 weeks.",
+      "note": "Batch 5a (owner rules, 2026-11-21): explainer price Launch $2,500, named; 3–4 weeks"
+    }
+  ],
+  "/2d-animation-vs-motion-graphics/": [
+    {
+      "find": "Magic Motion Studio delivers both styles in 14 days from brief to delivery, with no rush fee.",
+      "replace": "Magic Motion Studio delivers both styles in 3 to 4 weeks from brief to delivery, with no rush fee.",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers both styles in 14 business days from approved brief to final delivery",
+      "replace": "Magic Motion Studio delivers both styles in 3 to 4 weeks from approved brief to final delivery",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks (body + FAQ schema)"
+    },
+    {
+      "find": "Published pricing, 14-day delivery, no discovery call required.",
+      "replace": "Published pricing, 3–4 week delivery, no discovery call required.",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
+    }
   ]
 }

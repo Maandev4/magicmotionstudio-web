@@ -495,9 +495,25 @@ export function parseProcess(html: string) {
 /** FAQ: live accordion buttons (question span) followed by the answer div. */
 export function parseFaq(html: string) {
   const raw = cheerio.load(html, null, false);
+  // Accordion buttons: the question in the button's first span, or (blog posts) as the button's own text ending in "?",
+  // followed by the answer div (a single wrapping div is unwrapped).
+  const question = (b: AnyNode) => {
+    const span = norm(raw(b).children("span").first().text());
+    if (/\p{L}/u.test(span)) return span;
+    // Question as the button's own text; icon spans ("+", "›") are not part of it.
+    const c = raw(b).clone();
+    c.children("span, svg").filter((_, x) => !/\p{L}/u.test(raw(x).text())).remove();
+    const own = norm(c.text());
+    return own.endsWith("?") ? own : "";
+  };
+  const answer = (b: AnyNode) => {
+    const d = raw(b).next("div");
+    const inner1 = d.children().length === 1 && d.children().first().is("div") && !d.contents().filter((_, n) => n.type === "text" && !!norm((n as unknown as { data: string }).data)).length ? d.children().first() : d;
+    return stripHeldClaims(norm(raw.html(inner1.contents()) ?? ""));
+  };
   const items = raw("button")
-    .filter((_, b) => raw(b).children("span").length > 0)
-    .map((_, b) => ({ q: norm(raw(b).children("span").first().text()), a: stripHeldClaims(norm(raw.html(raw(b).next("div").contents()) ?? "")) }))
+    .filter((_, b) => /\p{L}/u.test(norm(raw(b).children("span").first().text())) || norm(raw(b).text()).replace(/[^\p{L}\p{N}?]+$/u, "").endsWith("?"))
+    .map((_, b) => ({ q: question(b), a: answer(b) }))
     .get()
     .filter((x) => x.q && x.a);
   const $ = cheerio.load(liveHtml(html), null, false);
@@ -511,6 +527,13 @@ export function parseFaq(html: string) {
       if (kids.length > 2 || (kids.length === 2 && norm(kids.eq(1).text()))) return;
       const a = raw(q).next("div");
       if (a.length) items.push({ q: norm(first.text()), a: stripHeldClaims(norm(raw.html(a.children().length === 1 && a.children().first().is("div") ? a.children().first().contents() : a.contents()) ?? "")) });
+    });
+  }
+  // Paragraph pairs (blog posts): <div><p>Question?</p><p>Answer</p></div>, in a FAQ-marked section.
+  if (!items.length && /\b(faq|questions?)\b/i.test(`${h?.eyebrow ?? ""} ${raw("h2").first().text()}`)) {
+    raw("div").each((_, q) => {
+      const k = raw(q).children();
+      if (k.length === 2 && k.eq(0).is("p") && k.eq(1).is("p") && norm(k.eq(0).text()).endsWith("?")) items.push({ q: norm(k.eq(0).text()), a: stripHeldClaims(norm(raw.html(k.eq(1).contents()) ?? "")) });
     });
   }
   // Question cards (corporate page): H3 questions ending in "?", each followed by its answer paragraph, in a section

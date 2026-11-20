@@ -13,6 +13,9 @@ import { applyEdits, getLiveService, getService, liveFaq, withOneFaq } from "@/l
 import { ServiceTemplate } from "@/components/service/ServiceTemplate";
 import { CaseStudiesIndex, PortfolioPage } from "@/components/portfolio/PortfolioPages";
 import { LiveServiceTemplate } from "@/components/service/LiveServiceTemplate";
+import { PostTemplate } from "@/components/post/PostTemplate";
+import { postFaqItems } from "@/lib/postChunks";
+import blogRollout from "@/content/blog-rollout.json";
 import type { Doc } from "@/lib/content";
 
 export const dynamicParams = false;
@@ -57,6 +60,20 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
       </>
     );
   }
+  // Blog posts on the new template (Phase 1 step 5, content/blog-rollout.json): house-style punctuation (em dashes) and
+  // one FAQPage that matches the visible questions.
+  if (doc.template === "post" && rolledOutPosts.has(path)) {
+    const edited = applyEdits(doc, []);
+    // FAQPage only where the live post has one (no new structured data before launch); it then lists the visible questions.
+    const base = pageSchema(edited);
+    const postSchema = /"FAQPage"/.test(JSON.stringify(base)) ? withOneFaq(base, edited.seo.canonical, postFaqItems(edited.sections.map((s) => s.html))) : base;
+    return (
+      <>
+        {postSchema && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(postSchema)} />}
+        <PostTemplate doc={edited} />
+      </>
+    );
+  }
   const schema = pageSchema(doc);
   return (
     <>
@@ -65,6 +82,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
     </>
   );
 }
+
+const rolledOutPosts = new Set(Object.entries(blogRollout).flatMap(([k, v]) => (k.startsWith("_") ? [] : (v as string[]))));
 
 function Body({ path, doc }: { path: string; doc: Doc }) {
   // Portfolio + case-study index on the locked design (2026-11-20): every video in one filterable grid.

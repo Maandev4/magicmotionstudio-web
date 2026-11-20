@@ -6,7 +6,7 @@ import { WRAP, H2_LIVE as H2 } from "@/components/service/sections/ui";
  * The locked slim closing (same markup and form as ClosingSection's slim variant on the live service pages), for pages
  * whose live copy has no closing section of its own: centred heading (+ optional intro), then the homepage form.
  */
-export function SlimClosing({ heading, intro, needs, preselect }: { heading: React.ReactNode; intro?: string; needs: string[]; preselect: string }) {
+export function SlimClosing({ heading, intro, after, needs, preselect }: { heading: React.ReactNode; intro?: string; /** Under the intro (blog posts: the related service link). */ after?: React.ReactNode; needs: string[]; preselect: string }) {
   return (
     <section id="book" data-block="added" aria-labelledby="closing-h" className="stage relative isolate overflow-hidden">
       <div className={`${WRAP} py-16 lg:py-24`}>
@@ -15,6 +15,7 @@ export function SlimClosing({ heading, intro, needs, preselect }: { heading: Rea
             {heading}
           </h2>
           {intro && <p className="mx-auto mt-4 max-w-[60ch] text-[18px] leading-relaxed text-white/80">{intro}</p>}
+          {after}
         </div>
         <div className="mt-12 rounded-[32px] bg-white p-5 text-ink sm:p-10">
           <QuotePanel
