@@ -1,0 +1,143 @@
+{
+  "variant": "live",
+  "pricingCategory": "anime",
+  "preselect": "Anime",
+  "trustLabel": "",
+  "wall": [
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Anime: neon city chase",
+      "poster": "/video/anime-neon-city-poster.webp",
+      "loop": "/video/anime-neon-city-preview.mp4"
+    },
+    {
+      "name": "Japanese style 2D animation",
+      "poster": "/video/Japanese-Style-Animation_2-poster.webp",
+      "youtube": "8AusteXObgw"
+    },
+    {
+      "name": "Anime: reaching for the stars",
+      "poster": "/video/anime-constellation-poster.webp",
+      "loop": "/video/anime-constellation-preview.mp4"
+    },
+    {
+      "name": "Hyper",
+      "poster": "/wall/stills/hyper-alley.webp"
+    },
+    {
+      "name": "Anime: future city",
+      "poster": "/video/anime-future-city-poster.webp",
+      "loop": "/video/anime-future-city-preview.mp4"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/video/bitbrawl-final-poster.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Anime: city in flames",
+      "poster": "/video/anime-city-in-flames-poster.webp",
+      "loop": "/video/anime-city-in-flames-preview.mp4"
+    },
+    {
+      "name": "Anime style ad",
+      "poster": "/video/Japan-Style-Anime-poster.webp"
+    },
+    {
+      "name": "Anime: historical ensemble",
+      "poster": "/video/anime-historical-ensemble-poster.webp",
+      "loop": "/video/anime-historical-ensemble-preview.mp4"
+    }
+  ],
+  "workRows": [],
+  "related": [
+    "/anime-animation-studio/",
+    "/anime-pilot-production-studio/",
+    "/anime-opening-animation-studio/",
+    "/manga-animation-studio/"
+  ],
+  "processImages": [
+    {
+      "image": "/process/01-strategy-call.webp",
+      "alt": "Video call window, two speech bubbles and a bullseye target"
+    },
+    {
+      "image": "/process/04-animation-sound.webp",
+      "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+    },
+    {
+      "image": "/process/03-storyboard-design.webp",
+      "alt": "Storyboard grid of six sketched frames, one coloured in"
+    },
+    {
+      "image": "/process/04-animation-sound.webp",
+      "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+    },
+    {
+      "image": "/process/3d-05-lighting.webp",
+      "alt": "Spotlight shining on a shaded sphere inside a render frame"
+    },
+    {
+      "image": "/process/05-final-delivery.webp",
+      "alt": "Video file flying out of a folder, format tags and a check badge"
+    }
+  ],
+  "faqFromSchema": false,
+  "sections": {
+    "hero": 0,
+    "process": 5,
+    "faq": 8,
+    "decor": [
+      1
+    ]
+  },
+  "blocks": {
+    "content2": {
+      "layout": "videos"
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "content2",
+    "process",
+    "uses",
+    "uses2",
+    "why",
+    "why2",
+    "reviews",
+    "faq",
+    "cta"
+  ],
+  "edits": [
+    {
+      "find": "are transferred on request.",
+      "replace": "are available on request for an additional fee.",
+      "note": "Owner plan 2026-11-20 (approved patterns): source files on request for an additional fee"
+    },
+    {
+      "find": "<span>Rush delivery available for crowdfunding launch dates and convention deadlines.</span>",
+      "replace": "",
+      "note": "Owner plan 2026-11-20 (approved patterns): no rush wording"
+    },
+    {
+      "find": " Rush delivery is available for fixed launch dates, crowdfunding campaigns, and convention deadlines.",
+      "replace": "",
+      "note": "Owner plan 2026-11-20 (approved patterns): no rush wording"
+    },
+    {
+      "find": "<div><div> Ready to start your anime trailer production? <span>Written quote within 24 hours. No calls required. Full IP transfer on delivery.</span></div><a href=\"/contact/\">Get a Free Quote</a></div>",
+      "replace": "",
+      "note": "Owner 2026-11-18: repeated call to action removed (the process ends with \"Get a price in 24h\")"
+    },
+    {
+      "find": "<div><a href=\"/contact/\">Get a Free Quote</a><a href=\"/anime-animation-studio/\">View Anime Portfolio</a></div>",
+      "replace": "",
+      "note": "Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form)"
+    }
+  ]
+}
