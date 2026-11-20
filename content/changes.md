@@ -556,3 +556,81 @@ Template additions (shared, rebuilt pages' markup unchanged): custom-quote mode,
 | /motion-graphics-services/ meta description, og/twitter description, schema description | "…Script, voiceover, animation and every social format, delivered in 3 to 4 weeks. Free quote in 24 hours." | "…Script, voiceover and animation delivered in 3 to 4 weeks, with social formats on the Growth plan. Free quote in 24 hours." (also shows in the Related cards on /3d-animation/ and /corporate-explainer-video/) |
 | Motion group labels "What we bring to every project", "Animation styles we produce" | Plain lines under the cards | Template subheadings above their card grid / style tiles (shared rule: a short label line right before a card grid or tile group; no other page affected) |
 | Motion plan wording, "No outsourced sequences" (3D), motion FAQ "5 to 7 days" | – | Brief left the choices blank: kept as they are |
+
+## Batch 4: the six anime style pages on the live template · 2026-11-20 · docs/REVAMP-PLAN.md Phase 1.4
+Live check first: all six unchanged on WordPress since the import. /frame-by-frame-anime-animation/ (the seventh anime style page) is a top-traffic page and stays for the design-only step 7.
+Custom quote (no price card, no price quiz; "Get a price in 24h" opens the form). Same design as the other service pages: clean hero with an anime wall, trust band, the live "Watch our anime animation studio work" films as a video grid, process carousel, use cases, comparison/reasons, homepage reviews, FAQ, related, slim closing. The style marquee (stat tiles incl. "100% Client Satisfaction"; TV-show stills blocked) is decoration, as on corporate.
+
+**/anime-trailer-production/**
+| Rule | Before | After |
+|---|---|---|
+| source files on request for an additional fee | "are transferred on request." | "are available on request for an additional fee." |
+| no rush wording | "Rush delivery available for crowdfunding launch dates and convention deadlines." | (removed) |
+| no rush wording | "Rush delivery is available for fixed launch dates, crowdfunding campaigns, and convention deadlines." | (removed) |
+| Owner 2026-11-18: repeated call to action removed (the process ends with "Get a price in 24h") | "Ready to start your anime trailer production? Written quote within 24 hours. No calls required. Full IP transfer on delivery. Get a Free Quote" | (removed) |
+| Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form) | "Get a Free Quote View Anime Portfolio" | (removed) |
+
+**/anime-pilot-production-studio/**
+| Rule | Before | After |
+|---|---|---|
+| source files on request for an additional fee | "are transferred on request." | "are available on request for an additional fee." |
+| source files on request for an additional fee | "the series, the characters, the world, the animation, and all source files." | "the series, the characters, the world and the animation. Source files are available on request for an additional fee." |
+| up to 3 revision rounds per stage | "Two rounds of storyboard revisions are included" | "Up to 3 rounds of storyboard revisions are included" |
+| no rush wording | "Rush delivery available for campaign launch and convention deadlines." | (removed) |
+| no rush wording | "Rush timelines are available for campaigns with fixed launch dates." | (removed) |
+| no rush wording | "Rush timelines are available for fixed crowdfunding launch dates and convention deadlines." | (removed) |
+| no named competitors | "Austin Visuals is a commercial animation studio serving broadcast, corporate, and government clients:" | "Some are commercial animation studios serving broadcast, corporate, and government clients:" |
+| no named competitors | "Pixune Studios is a Poland-based studio producing 3D animation, kids animation, game art, and 2D anime under the same roof:" | "Others produce 3D animation, kids animation, game art, and 2D anime under the same roof:" |
+| Owner 2026-11-18: repeated call to action removed (the process ends with "Get a price in 24h") | "Ready to start your anime pilot production? Written quote within 24 hours. No calls required. Full IP on delivery. Get a Free Quote" | (removed) |
+| Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form) | "Get a Free Quote View All Anime Services" | (removed) |
+
+**/anime-opening-animation-studio/**
+| Rule | Before | After |
+|---|---|---|
+| source files on request for an additional fee | "are transferred on request." | "are available on request for an additional fee." |
+| source files on request for an additional fee | "composited video, and working source files." | "and composited video. Working source files are available on request for an additional fee." |
+| no rush wording | "Rush delivery available for fixed launch dates and convention deadlines." | (removed) |
+| no rush wording | "Rush delivery is available for fixed launch or convention deadlines." | (removed) |
+| no rush wording | "Rush timelines are available for fixed release dates, album drops, and tour announcement windows." | (removed) |
+| Owner 2026-11-18: repeated call to action removed (the process ends with "Get a price in 24h") | "Ready to start production on your anime opening? Written quote within 24 hours. No calls. Full IP transfer on delivery. Get a Free Quote" | (removed) |
+| Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form) | "Get a Free Quote View Anime Portfolio" | (removed) |
+
+**/manga-animation-studio/**
+| Rule | Before | After |
+|---|---|---|
+| source files on request for an additional fee | "are transferred on request." | "are available on request for an additional fee." |
+| up to 3 revision rounds per stage | "Two rounds of storyboard revisions are included" | "Up to 3 rounds of storyboard revisions are included" |
+| no rush wording | "Rush timelines are available for fixed volume release dates, crowdfunding launch dates, and convention deadlines." | (removed) |
+| Owner 2026-11-18: repeated call to action removed (the process ends with "Get a price in 24h") | "Ready to start your manga animation studio project? Written quote within 24 hours. No calls required. Both tracks available. Get a Free Quote" | (removed) |
+| Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form) | "Get a Free Quote View All Anime Services" | (removed) |
+
+**/anime-music-video-production/**
+| Rule | Before | After |
+|---|---|---|
+| source files on request for an additional fee | "are transferred on request." | "are available on request for an additional fee." |
+| source files on request for an additional fee | "composited video, and working source files." | "and composited video. Working source files are available on request for an additional fee." |
+| up to 3 revision rounds per stage | "Two rounds of storyboard revisions are included" | "Up to 3 rounds of storyboard revisions are included" |
+| no rush wording | "Rush delivery available for fixed release dates." | (removed) |
+| no rush wording | "Rush timelines are available for fixed release dates and album drop windows — contact the studio with your release date and the format you need, and a written quote will be returned within 24 hours." | (removed) |
+| no rush wording | "Rush timelines are available for fixed release dates, album drops, and tour announcement windows." | (removed) |
+| no named competitors | "Pixune Studios is a Poland-based animation studio that lists animated music videos among its services alongside" | "Some animation studios list animated music videos among their services alongside" |
+| no named competitors | "Advids is a video production agency that outsources animation projects to third-party studios — it does not operate an in-house animation pipeline and cannot" | "Some video production agencies outsource animation projects to third-party studios; they do not operate an in-house animation pipeline and cannot" |
+| no named competitors | "Anideos is a commercial animation studio serving brand, corporate, and marketing clients — anime music video production is a service category" | "Other commercial animation studios serve brand, corporate, and marketing clients; anime music video production is a service category" |
+| Owner 2026-11-18: repeated call to action removed (the process ends with "Get a price in 24h") | "Ready to start your anime music video production? Written quote within 24 hours. No calls required. Full IP on delivery. Get a Free Quote" | (removed) |
+| Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form) | "Get a Free Quote View All Anime Services" | (removed) |
+
+**/anime-style-marketing-video/**
+| Rule | Before | After |
+|---|---|---|
+| source files on request for an additional fee | "are transferred on request." | "are available on request for an additional fee." |
+| no rush wording | "Rush delivery available for fixed campaign and convention deadlines." | (removed) |
+| no rush wording | "Rush delivery is available for fixed campaign launch dates and convention deadlines." | (removed) |
+| no named competitors | "Richter Studios in Highland Park, Hatch Studios, Ajax Creative, and Calabash Animation (founded 1985) all produce commercial and corporate animation across multiple styles. Anime appears in none of their portfolios." | "Many of them produce commercial and corporate animation across multiple styles, and anime appears in none of their portfolios." |
+| no named competitors | "CATACI is a Japan-based broker connecting global brands with Japanese illustrators; it does not operate its own frame-by-frame animation pipeline." | "Some are brokers connecting global brands with illustrators, without their own frame-by-frame animation pipeline." |
+| no named competitors | "Pixune Studios is a Poland-based studio producing 3D animation, kids animation, game art, and anime-style video under one roof, with anime being one menu option among many." | "Others produce 3D animation, kids animation, game art, and anime-style video under one roof, with anime being one menu option among many." |
+| no named competitors | "Advids, Vidico, and Superside produce animated marketing videos in any style a client requests," | "Many agencies produce animated marketing videos in any style a client requests," |
+| Owner 2026-11-18: repeated call to action removed (the process ends with "Get a price in 24h") | "Ready to start your anime style marketing video? Written quote within 24 hours. No calls required. Full IP transfer on delivery. Get a Free Quote" | (removed) |
+| Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form) | "Get a Free Quote View All Anime Services" | (removed) |
+
+Kept as live (named sources about other companies, not claims about Magic Motion Studio): Under the Dog Kickstarter figures, ASOS × D'ART Shtajio, Variety / Billboard / ANN figures, Warner Bros. × WEBTOON adaptation example, platform names (Netflix, Crunchyroll, Kickstarter). The video grid keeps the live films, including Sweden Rock Festival 2025 and Patchy (already published on these pages).
+Template additions (shared; rebuilt pages' markup unchanged): video section, anime process steps (number + H3 + day label + note, "Stage N:" titles, track headers as chips), div-accordion FAQs, format cards and case-study cards without H3s, card credit/footer/result lines, stat citations and fact rows, numbered <ul> lists, span-marker ticks outside cards, comparison sections now show card chips/notes/stats/features/ticks, table row labels, link-only lines as link chips, long words in stat tiles wrap, review sections need real reviewer names, and a build guard: an explicit section order must place every live section (corporate: duplicate section listed in `skip`).

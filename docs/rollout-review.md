@@ -96,3 +96,20 @@ Screenshots: `review/batch-3/` (390 + 1440). Live check: both unchanged since im
 - Motion FAQ: "A short social motion graphics ad can be produced in 5 to 7 days." (shorter than 3–4 weeks; kept as live). Meta description "…every social format, delivered in 3 to 4 weeks" (social cuts are Growth only; head kept as live).
 - Motion: two small group labels ("What we bring to every project", "Animation styles we produce") show as plain lines under the cards.
 - Still open from you: Lauren K. / Daniel P. (hidden), Larry card credit (unchanged).
+
+## Batch 4: anime style pages (2026-11-20)
+Screenshots: `review/batch-4/` (390 + 1440). Live check: 6/6 unchanged since import. All rebuilt pages: markup identical.
+
+| Page | Parity | Live content (outside decoration) | Contrast | Lighthouse mobile (P/A/BP) | FAQ |
+|---|---|---|---|---|---|
+| /anime-trailer-production/ | 0 failing | 100% | 0 | 99/100/100 | 6 = visible |
+| /anime-pilot-production-studio/ | 0 failing | 100% | 0 | 100/100/100 | 6 = visible |
+| /anime-opening-animation-studio/ | 0 failing | 100% | 0 | 99/100/100 | 6 = visible |
+| /manga-animation-studio/ | 0 failing | 100% | 0 | 98–99/100/100 (one run 77 under machine load) | 6 = visible |
+| /anime-music-video-production/ | 0 failing | 100% | 0 | 99/100/100 | 6 = visible |
+| /anime-style-marketing-video/ | 0 failing | 100% | 0 | 99/100/100 (one run 75 under machine load) | 6 = visible |
+
+### For approval
+- Named competitors replaced with generic wording (pilot, music video, style marketing): see content/changes.md for each sentence.
+- Repeated process call to action ("Ready to start…? Written quote within 24 hours… Get a Free Quote") removed on all six (the process ends with "Get a price in 24h").
+- Kept as live: third-party case studies and market figures (Under the Dog, ASOS × D'ART Shtajio, Variety/Billboard/ANN), the Sweden Rock Festival and Patchy films in the video grid, the opening page's mismatched structured-data FAQ is replaced by the visible questions (as on every page).

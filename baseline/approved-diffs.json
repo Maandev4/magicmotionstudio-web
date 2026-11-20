@@ -475,6 +475,55 @@
    "match": "^Custom motion graphics video for brands",
    "reason": "Owner 2026-11-20: 'every social format' → social formats on the Growth plan (accuracy fix).",
    "source": "owner brief 2026-11-20"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/anime-music-video-production/",
+   "match": "^h3: [^—]+ — ",
+   "reason": "House style (owner 2026-11-18): no em dashes; 'A — B' → 'A, B' in the H3s (punctuation only).",
+   "source": "owner brief 2026-11-20"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/anime-trailer-production/",
+   "match": "^0\\.98 0\\.(8[5-9]|9[0-7])",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "source": "owner brief 2026-11-20"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/anime-pilot-production-studio/",
+   "match": "^0\\.98 0\\.(8[5-9]|9[0-7])",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "source": "owner brief 2026-11-20"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/anime-opening-animation-studio/",
+   "match": "^0\\.98 0\\.(8[5-9]|9[0-7])",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "source": "owner brief 2026-11-20"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/manga-animation-studio/",
+   "match": "^0\\.98 0\\.(8[5-9]|9[0-7])",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "source": "owner brief 2026-11-20"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/anime-music-video-production/",
+   "match": "^0\\.98 0\\.(8[5-9]|9[0-7])",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "source": "owner brief 2026-11-20"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/anime-style-marketing-video/",
+   "match": "^0\\.98 0\\.(8[5-9]|9[0-7])",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "source": "owner brief 2026-11-20"
   }
  ]
 }

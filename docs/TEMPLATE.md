@@ -108,3 +108,10 @@ duplicate frame visible · Lighthouse mobile 90+ · only the target page changes
 - Non-explainer priced services (motion graphics): their own plans in `pricing.json` named "Motion graphics, Launch"; the tab shows "Launch", the card shows the full name. `trustLabel: ""` hides the shared explainer label and summary.
 - Every price names its service: generic pages say "2D character animation from $2,950" / "Explainer video from $2,500"; category cards "2D character animation, Growth".
 - Process illustrations: `node scripts/illustrations.cjs 3d` (3D pipeline set, `public/process/3d-*`).
+
+## Anime style pages and the order guard (2026-11-20)
+- `blocks.<key>.layout: "videos"` renders a live YouTube section as the portfolio grid (lightbox play), with the live heading, closing line and links.
+- Anime processes: number + H3 + label lines ("Day 1", Japanese stage term) + paragraph + note; "Stage N:" titles; track headers become chips on the first step of each track.
+- Cards without H3s: format cards (title + duration chip + "best for" chips) and case-study cards (title, subtitle, tag, body, labelled lesson note, footer chip). Card lines after the paragraph: marker lines → chips, "↗" results → text.
+- Comparison/reasons sections also render card chips/notes, stats (with citations), feature items and ticks when present.
+- Guard: when a config sets `order`, every live section must be in it, be the closing, be decoration, or be listed in `skip`; order keys must exist. The build fails otherwise (regenerate the order after parser changes).
