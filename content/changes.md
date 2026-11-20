@@ -549,3 +549,10 @@ Live check first: both unchanged on WordPress since the import.
 | Closing | Two buttons, 4 ticks ("…since 2014", "all formats included"), brief card (H3 "The more detail you share, the better our response."), next-steps | Slim closing (approved-diffs H3) |
 | Trust band | – | "Motion graphics for brands and SaaS teams." (for approval); no explainer label or summary |
 Template additions (shared, rebuilt pages' markup unchanged): custom-quote mode, "01 · phase · title" and "Phase 1 of 5" process steps, in-card lists as chips, links beside a card grid, block anchor ids, trust label/summary override, plan label + short tab.
+
+## Batch 3 decisions · 2026-11-20 · owner brief
+| Item | Before | After |
+|---|---|---|
+| /motion-graphics-services/ meta description, og/twitter description, schema description | "…Script, voiceover, animation and every social format, delivered in 3 to 4 weeks. Free quote in 24 hours." | "…Script, voiceover and animation delivered in 3 to 4 weeks, with social formats on the Growth plan. Free quote in 24 hours." (also shows in the Related cards on /3d-animation/ and /corporate-explainer-video/) |
+| Motion group labels "What we bring to every project", "Animation styles we produce" | Plain lines under the cards | Template subheadings above their card grid / style tiles (shared rule: a short label line right before a card grid or tile group; no other page affected) |
+| Motion plan wording, "No outsourced sequences" (3D), motion FAQ "5 to 7 days" | – | Brief left the choices blank: kept as they are |

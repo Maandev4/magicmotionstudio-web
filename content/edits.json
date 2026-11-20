@@ -191,5 +191,13 @@
       "replace": "",
       "note": "Owner 2026-11-18 clean hero: hero stat row removed (the trust band carries the verified stats; 50+ industries unverified)"
     }
+  ],
+  "/motion-graphics-services/": [
+    {
+      "find": "Script, voiceover, animation and every social format, delivered in 3 to 4 weeks.",
+      "replace": "Script, voiceover and animation delivered in 3 to 4 weeks, with social formats on the Growth plan.",
+      "in": "head",
+      "note": "Owner 2026-11-20: social formats come with the Growth plan (accuracy fix) (meta, og/twitter description)"
+    }
   ]
 }

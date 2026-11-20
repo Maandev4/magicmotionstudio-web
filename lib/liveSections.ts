@@ -44,7 +44,7 @@ export type Stat = { value: string; label: string; sourceHtml?: string };
 export type Steps = { title?: string; items: { n: string; title: string; text: string }[] };
 export type Timeline = { title?: string; items: { when: string; text: string }[] };
 export type Feature = { title: string; textHtml: string };
-export type Block = { head: Head | null; cards: Card[]; features: Feature[]; featuresTitle?: string; tableHtml?: string; stats: Stat[]; statsTitle?: string; links: { href: string; text: string }[]; ticks: string[]; badges: string[]; steps: Steps | null; timeline: Timeline | null; extraHtml: string[]; source: string };
+export type Block = { head: Head | null; cards: Card[]; /** Label line right before the card grid ("What we bring to every project"). */ cardsTitle?: string; features: Feature[]; featuresTitle?: string; tableHtml?: string; stats: Stat[]; statsTitle?: string; links: { href: string; text: string }[]; ticks: string[]; badges: string[]; steps: Steps | null; timeline: Timeline | null; extraHtml: string[]; source: string };
 
 const textKey = (h: string) => cheerio.load(h.replace(/<[^>]+>/g, " "), null, false).root().text().toLowerCase().replace(/[\s|]+/g, "");
 
@@ -108,6 +108,16 @@ function head($: cheerio.CheerioAPI): Head | null {
 }
 
 /** Cards: each H3 with its label (leaf div before it), paragraphs and tag chips. */
+/** The leaf label right before the card grid, when every card sits in that one grid. */
+function cardsTitle($: cheerio.CheerioAPI): string | undefined {
+  const grids = new Set($("h3").map((_, h) => $(h).parent().parent().get(0)).get());
+  if (grids.size !== 1 || $("h3").length < 2) return undefined;
+  const prev = $([...grids][0] as AnyNode).prev();
+  // Only a short label div/span (never the section's intro paragraph).
+  const t = prev.is("div, span") && !prev.children().length ? norm(prev.text()) : "";
+  return t && t.split(" ").length <= 8 ? t : undefined;
+}
+
 function cards($: cheerio.CheerioAPI): Card[] {
   return $("h3")
     .map((_, e) => {
@@ -163,7 +173,9 @@ function stats($: cheerio.CheerioAPI): { title?: string; items: Stat[] } {
     if (!numeric(x.value) && sibs.filter((y) => numeric(y.value)).length < 2) return;
     if (x.value.length > 24) return;
     items.push(x);
-    const t = leafDivText($, d.parent().prev());
+    // Group label: the leaf div before the group, or (motion graphics page) its first child when that is not a tile.
+    const first = d.parent().children().first();
+    const t = leafDivText($, d.parent().prev()) || (pair(first) ? "" : leafDivText($, first));
     if (t && !title) title = t;
   });
   return { title, items };
@@ -276,7 +288,7 @@ export function parseBlock(html: string): Block {
     .filter((l) => l.text && !taken.has(l.href + l.text) && !/^source\b/i.test(l.text));
   const s = stats($);
   const f = features($);
-  const b: Block = { head: h, cards: cards($), features: f.items, featuresTitle: f.title, tableHtml: table.length ? $.html(table) : undefined, stats: s.items, statsTitle: s.title, links, ticks: ticks($), badges: badges($), steps: steps($), timeline: timeline($), extraHtml: [], source };
+  const b: Block = { head: h, cards: cards($), cardsTitle: cardsTitle($), features: f.items, featuresTitle: f.title, tableHtml: table.length ? $.html(table) : undefined, stats: s.items, statsTitle: s.title, links, ticks: ticks($), badges: badges($), steps: steps($), timeline: timeline($), extraHtml: [], source };
   b.extraHtml = leftovers(source, blockPieces(b));
   return b;
 }
@@ -431,6 +443,7 @@ export function blockPieces(b: Block): string[] {
     ...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []),
     ...b.cards.flatMap((c) => [c.label ?? "", c.num ?? "", c.h3, ...c.bodyHtml, ...c.tags, ...c.notes.flatMap((n) => [n.label, n.text]), ...c.links.map((l) => l.text)]),
     b.featuresTitle ?? "",
+    b.cardsTitle ?? "",
     ...b.features.flatMap((x) => [x.title, x.textHtml]),
     b.tableHtml ?? "",
     b.statsTitle ?? "",
