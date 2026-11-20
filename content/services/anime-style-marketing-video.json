@@ -1,0 +1,164 @@
+{
+  "variant": "live",
+  "pricingCategory": "anime",
+  "preselect": "Anime",
+  "trustLabel": "",
+  "wall": [
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Anime: neon city chase",
+      "poster": "/video/anime-neon-city-poster.webp",
+      "loop": "/video/anime-neon-city-preview.mp4"
+    },
+    {
+      "name": "Japanese style 2D animation",
+      "poster": "/video/Japanese-Style-Animation_2-poster.webp",
+      "youtube": "8AusteXObgw"
+    },
+    {
+      "name": "Anime: reaching for the stars",
+      "poster": "/video/anime-constellation-poster.webp",
+      "loop": "/video/anime-constellation-preview.mp4"
+    },
+    {
+      "name": "Hyper",
+      "poster": "/wall/stills/hyper-alley.webp"
+    },
+    {
+      "name": "Anime: future city",
+      "poster": "/video/anime-future-city-poster.webp",
+      "loop": "/video/anime-future-city-preview.mp4"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/video/bitbrawl-final-poster.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Anime: city in flames",
+      "poster": "/video/anime-city-in-flames-poster.webp",
+      "loop": "/video/anime-city-in-flames-preview.mp4"
+    },
+    {
+      "name": "Anime style ad",
+      "poster": "/video/Japan-Style-Anime-poster.webp"
+    },
+    {
+      "name": "Anime: historical ensemble",
+      "poster": "/video/anime-historical-ensemble-poster.webp",
+      "loop": "/video/anime-historical-ensemble-preview.mp4"
+    }
+  ],
+  "workRows": [],
+  "related": [
+    "/anime-animation-studio/",
+    "/anime-trailer-production/",
+    "/anime-pilot-production-studio/",
+    "/anime-opening-animation-studio/"
+  ],
+  "processImages": [
+    {
+      "image": "/process/01-strategy-call.webp",
+      "alt": "Video call window, two speech bubbles and a bullseye target"
+    },
+    {
+      "image": "/process/3d-01-character-design.webp",
+      "alt": "Character turnaround: the same figure from the front, side and back"
+    },
+    {
+      "image": "/process/03-storyboard-design.webp",
+      "alt": "Storyboard grid of six sketched frames, one coloured in"
+    },
+    {
+      "image": "/process/04-animation-sound.webp",
+      "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+    },
+    {
+      "image": "/process/3d-05-lighting.webp",
+      "alt": "Spotlight shining on a shaded sphere inside a render frame"
+    },
+    {
+      "image": "/process/05-final-delivery.webp",
+      "alt": "Video file flying out of a folder, format tags and a check badge"
+    }
+  ],
+  "faqFromSchema": false,
+  "sections": {
+    "hero": 0,
+    "process": 7,
+    "faq": 9,
+    "decor": [
+      1
+    ]
+  },
+  "blocks": {
+    "content2": {
+      "layout": "videos"
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "content2",
+    "process",
+    "uses",
+    "uses2",
+    "why",
+    "why2",
+    "why3",
+    "reviews",
+    "faq",
+    "cta"
+  ],
+  "edits": [
+    {
+      "find": "are transferred on request.",
+      "replace": "are available on request for an additional fee.",
+      "note": "Owner plan 2026-11-20 (approved patterns): source files on request for an additional fee"
+    },
+    {
+      "find": "<span>Rush delivery available for fixed campaign and convention deadlines.</span>",
+      "replace": "",
+      "note": "Owner plan 2026-11-20 (approved patterns): no rush wording"
+    },
+    {
+      "find": " Rush delivery is available for fixed campaign launch dates and convention deadlines.",
+      "replace": "",
+      "note": "Owner plan 2026-11-20 (approved patterns): no rush wording"
+    },
+    {
+      "find": "Richter Studios in Highland Park, Hatch Studios, Ajax Creative, and Calabash Animation (founded 1985) all produce commercial and corporate animation across multiple styles. Anime appears in none of their portfolios.",
+      "replace": "Many of them produce commercial and corporate animation across multiple styles, and anime appears in none of their portfolios.",
+      "note": "Owner plan 2026-11-20 (approved patterns): no named competitors"
+    },
+    {
+      "find": "CATACI is a Japan-based broker connecting global brands with Japanese illustrators; it does not operate its own frame-by-frame animation pipeline.",
+      "replace": "Some are brokers connecting global brands with illustrators, without their own frame-by-frame animation pipeline.",
+      "note": "Owner plan 2026-11-20 (approved patterns): no named competitors"
+    },
+    {
+      "find": "Pixune Studios is a Poland-based studio producing 3D animation, kids animation, game art, and anime-style video under one roof, with anime being one menu option among many.",
+      "replace": "Others produce 3D animation, kids animation, game art, and anime-style video under one roof, with anime being one menu option among many.",
+      "note": "Owner plan 2026-11-20 (approved patterns): no named competitors"
+    },
+    {
+      "find": "Advids, Vidico, and Superside produce animated marketing videos in any style a client requests,",
+      "replace": "Many agencies produce animated marketing videos in any style a client requests,",
+      "note": "Owner plan 2026-11-20 (approved patterns): no named competitors"
+    },
+    {
+      "find": "<div><div> Ready to start your anime style marketing video? <span>Written quote within 24 hours. No calls required. Full IP transfer on delivery.</span></div><a href=\"/contact/\">Get a Free Quote</a></div>",
+      "replace": "",
+      "note": "Owner 2026-11-18: repeated call to action removed (the process ends with \"Get a price in 24h\")"
+    },
+    {
+      "find": "<div><a href=\"/contact/\">Get a Free Quote</a><a href=\"/anime-animation-studio/\">View All Anime Services</a></div>",
+      "replace": "",
+      "note": "Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form)"
+    }
+  ]
+}
