@@ -219,3 +219,20 @@ Held: /anime-animation-studio-pricing-breakdown/ (open question 1 below).
 
 ### Open questions (Batch 5c, not changed)
 1. Anime pricing and timeline posts: /anime-animation-studio-pricing-breakdown/ (5c), /how-much-does-anime-animation-cost/ and /motion-manga-pv-vs-full-anime-trailer-cost/ (5d), /how-long-does-anime-animation-take/ (5e). Their subject is our own anime prices, delivery days and rush options, including in the meta descriptions. R5/R1/R2 would leave pricing pages with no prices. Options: (a) remove anyway, (b) rewrite as honest market ranges, (c) keep as they are until after launch (recommended). Held on the earlier template, unchanged.
+
+## Batch 5d: blog, 8 posts (2026-11-21)
+Posts 31–40 by Search Console clicks; 8 on the new template, 2 held (anime pricing, batch 5c open question 1). Rules R1–R6 applied; "500+ videos" → "1,000+" (owner). Screenshots: `review/batch-5d/` (390 + 1440).
+
+| Post | Parity | Live words | FAQ schema = visible | Contrast | Lighthouse mobile (P/A/BP) |
+|---|---|---|---|---|---|
+| /anime-style-video-for-brands/ | 0 failing | 3,754/3,754 | 6 = 6 | 0 | 99/97/100 |
+| /how-to-explain-a-complex-saas-product/ | 0 failing | 6,362/6,362 | 7 = 7 | 0 | 100/100/100 |
+| /voiceover-for-explainer-videos/ | 0 failing | 4,598/4,598 | 5 = 5 | 0 | 99/100/100 |
+| /animated-real-estate-video/ | 0 failing | 4,366/4,366 | 6 = 6 | 0 | 99/100/100 |
+| /how-to-use-explainer-videos-in-a-sales-funnel/ | 0 failing | 4,930/4,930 | 6 = 6 | 0 | 99/100/100 |
+| /explainer-videos-for-healthcare/ | 0 failing | 5,086/5,086 | 6 = 6 | 0 | 99/100/100 |
+| /explainer-videos-for-startups-and-investors/ | 0 failing | 3,918/3,918 | 6 = 6 | 0 | 98/100/100 |
+| /how-much-does-an-explainer-video-really-cost-in-2026/ | 0 failing (text overlap approved: baseline words run together) | 3,206/3,206 | 7 = 7 | 0 | 100, 100, 100 /100/100 (first run 86) |
+
+Also changed: /explainer-video-production-austin/ (city page, still on its current template): "over 500 animated videos" → "over 1,000"; every live word present; nothing else in its markup changed.
+Earlier batches: markup unchanged.

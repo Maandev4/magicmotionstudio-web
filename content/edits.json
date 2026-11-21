@@ -85,6 +85,56 @@
       "find": "freelancers on Fiverr or Upwork ($500-2,000)",
       "replace": "freelancers ($500-2,000)",
       "note": "Owner 2026-11-19: no Fiverr/Upwork mentions (structured data)"
+    },
+    {
+      "find": "<div><div>14 days</div><div>Magic Motion Studio delivery vs 6–8 wk industry avg</div></div>",
+      "replace": "<div><div>3–4 weeks</div><div>Magic Motion Studio delivery vs 6–8 wk industry avg</div></div>",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (stat tile)"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 days standard with no rush fee. Most studios charge",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks as standard. Tell us your deadline on the form and we'll confirm what's possible. Most studios charge",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R1, R2"
+    },
+    {
+      "find": "Magic Motion Studio's standard timeline is 14 days, so there is no rush fee for that window.",
+      "replace": "Magic Motion Studio's standard timeline is 3 to 4 weeks. Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R1, R2"
+    },
+    {
+      "find": "<td>Delivery time</td><td>6–8 weeks</td><td><strong>14 days</strong></td>",
+      "replace": "<td>Delivery time</td><td>6–8 weeks</td><td><strong>3–4 weeks</strong></td>",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (comparison)"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 days from approved brief to final video,",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from approved brief to final video,",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (body + FAQ schema)"
+    },
+    {
+      "find": "Rush delivery under one week is available at most studios for a 25 to 50 percent premium above the standard rate.",
+      "replace": "Some studios offer delivery under one week for a 25 to 50 percent premium above the standard rate.",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R1, R3: market, not our offer (body + FAQ schema)"
+    },
+    {
+      "find": "<div>Published pricing. 14-day delivery. No discovery call required.</div>",
+      "replace": "<div>Published pricing. 3 to 4 week delivery. No discovery call required.</div>",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "After producing 500+ videos for clients",
+      "replace": "After producing 1,000+ videos for clients",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): Owner 2026-11-21: video count is 1,000+ (as the homepage)"
+    },
+    {
+      "find": "<div>500+ videos &nbsp;·&nbsp; 30+ countries",
+      "replace": "<div>1,000+ videos &nbsp;·&nbsp; 30+ countries",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): Owner 2026-11-21: video count is 1,000+"
+    },
+    {
+      "find": "14-day delivery. No rush fees.</div>",
+      "replace": "3 to 4 week delivery. Tell us your deadline on the form and we'll confirm what's possible.</div>",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R1, R2"
     }
   ],
   "/how-much-does-anime-animation-cost/": [
@@ -515,6 +565,44 @@
       "find": "Rushed timelines below 10 weeks are possible but typically require",
       "replace": "Some studios offer timelines below 10 weeks, but they typically require",
       "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R1, R3 consistency on a batch 5b post: not our offer (body + FAQ schema)"
+    }
+  ],
+  "/how-to-explain-a-complex-saas-product/": [
+    {
+      "find": "for SaaS companies in 14 business days, with a complexity-first",
+      "replace": "for SaaS companies in 3 to 4 weeks, with a complexity-first",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<h3>14-business-day delivery</h3><p>Script, storyboard, illustration, animation, sound, and final delivery in 14 business days.",
+      "replace": "<h3>3 to 4 week delivery</h3><p>Script, storyboard, illustration, animation, sound, and final delivery in 3 to 4 weeks.",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (H3 + text)"
+    },
+    {
+      "find": "produces animated explainer videos for SaaS companies in 14 business days. We start",
+      "replace": "produces animated explainer videos for SaaS companies in 3 to 4 weeks. We start",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    }
+  ],
+  "/voiceover-for-explainer-videos/": [
+    {
+      "find": "Rush turnarounds of 24 hours are available at a premium.",
+      "replace": "Some voice actors offer 24-hour turnarounds at a premium.",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R1, R3: market, not our offer (body + FAQ schema)"
+    }
+  ],
+  "/anime-style-video-for-brands/": [
+    {
+      "find": "A 60 to 90 second anime style brand video with full character design and frame-by-frame animation typically takes 8 to 14 weeks from brief to delivery.",
+      "replace": "Across the market, a 60 to 90 second anime style brand video with full character design and frame-by-frame animation typically takes 8 to 14 weeks from brief to delivery.",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R3: market timeline framed as market (body + FAQ schema)"
+    }
+  ],
+  "/explainer-video-production-austin/": [
+    {
+      "find": "has produced over 500 animated videos",
+      "replace": "has produced over 1,000 animated videos",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): Owner 2026-11-21: video count is 1,000+ (as /healthcare-explainer-video/)"
     }
   ]
 }

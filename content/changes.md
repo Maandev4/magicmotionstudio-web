@@ -726,3 +726,20 @@ Kept as written (R3/R6): market tiers and city/industry ranges in the AU cost po
 Held, unchanged on the earlier template (open question): /anime-animation-studio-pricing-breakdown/.
 Defect fix (5c): /explainer-video-examples-that-convert/ YouTube iframe title "HubSpot <a href=" (the live auto-linker put a link inside the title attribute, so the rest of the title became hidden fallback text) → "HubSpot Animated Explainer Video: Inbound Marketing". Nothing visible changes.
 Lighthouse exception (5c, owner rule 87–89 → migrate and log): /explainer-video-cost-australia/ 89, 90, 89.
+
+## Batch 5d: blog, 8 posts on the new template (2 held) · 2026-11-21
+Posts: /anime-style-video-for-brands/, /how-to-explain-a-complex-saas-product/, /voiceover-for-explainer-videos/, /animated-real-estate-video/, /how-to-use-explainer-videos-in-a-sales-funnel/, /explainer-videos-for-healthcare/, /explainer-videos-for-startups-and-investors/, /how-much-does-an-explainer-video-really-cost-in-2026/. Rules R1–R6 applied without asking.
+
+| Page | Rule | Before | After |
+|---|---|---|---|
+| /how-to-explain-a-complex-saas-product/ | R2 (×3, incl. H3) | "…for SaaS companies in 14 business days…"; H3 "14-business-day delivery" + "…final delivery in 14 business days." | "…in 3 to 4 weeks…"; H3 "3 to 4 week delivery" + "…final delivery in 3 to 4 weeks." |
+| /voiceover-for-explainer-videos/ | R1, R3 | FAQ "Rush turnarounds of 24 hours are available at a premium." | "Some voice actors offer 24-hour turnarounds at a premium." (body + FAQ schema) |
+| /anime-style-video-for-brands/ | R3 | FAQ "A 60 to 90 second anime style brand video… typically takes 8 to 14 weeks…" | "Across the market, a 60 to 90 second anime style brand video…" (body + FAQ schema) |
+| /how-much-does-an-explainer-video-really-cost-in-2026/ | R2 | stat "14 days / Magic Motion Studio delivery vs 6–8 wk industry avg"; comparison "Delivery time … 14 days"; "Published pricing. 14-day delivery."; FAQ "…delivers in 14 days from approved brief…" | "3–4 weeks"; "3–4 weeks"; "3 to 4 week delivery"; "…delivers in 3 to 4 weeks from approved brief…" (body + FAQ schema) |
+| /how-much-does-an-explainer-video-really-cost-in-2026/ | R1, R2 | "Magic Motion Studio delivers in 14 days standard with no rush fee." / "…standard timeline is 14 days, so there is no rush fee for that window." / "14-day delivery. No rush fees." | "…delivers in 3 to 4 weeks as standard. Tell us your deadline on the form and we'll confirm what's possible." / "…standard timeline is 3 to 4 weeks. Tell us your deadline…" / "3 to 4 week delivery. Tell us your deadline…" |
+| /how-much-does-an-explainer-video-really-cost-in-2026/ | R1, R3 | FAQ "Rush delivery under one week is available at most studios for a 25 to 50 percent premium…" | "Some studios offer delivery under one week for a 25 to 50 percent premium…" (body + FAQ schema) |
+| /how-much-does-an-explainer-video-really-cost-in-2026/ | owner 2026-11-21 | "After producing 500+ videos…"; "500+ videos · 30+ countries · 4.9 / 5 rating" | "After producing 1,000+ videos…"; "1,000+ videos · 30+ countries · 4.9 / 5 rating" |
+| /explainer-video-production-austin/ (city page, step 6) | owner 2026-11-21 | "Magic Motion Studio has produced over 500 animated videos…" | "…over 1,000 animated videos…" (as /healthcare-explainer-video/) |
+
+Kept as written (R3/R6): market tiers, city and industry ranges in the 2026 cost post (framed as studio/market rates); "Most studios charge 25 to 50 percent… for delivery under two weeks" (market); Crunchyroll, Netflix, Ufotable, Trigger, Ghibli as industry/style references; voice-actor "two to four business days" (market voiceover timing). /about-us/ "2019 · 500 videos milestone" kept (a dated milestone).
+Held, unchanged on the earlier template (open question 1 of batch 5c): /how-much-does-anime-animation-cost/, /motion-manga-pv-vs-full-anime-trailer-cost/.

@@ -592,6 +592,19 @@
    "match": "^h2: Animated Explainer Video Examples That Convert, Delivered in 14 Business Days",
    "reason": "Owner rule R2: H2 now '…Delivered in 3 to 4 Weeks'.",
    "source": "owner rules R1-R6 2026-11-21 (batch 5c)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/how-to-explain-a-complex-saas-product/",
+   "match": "^h3: 14-business-day delivery",
+   "reason": "Owner rule R2: H3 now '3 to 4 week delivery'.",
+   "source": "owner rules R1-R6 2026-11-21 (batch 5d)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/how-much-does-an-explainer-video-really-cost-in-2026/",
+   "reason": "Baseline text runs words together across tags ('$8ksweet', '2026nexthow'); the new template separates them. Remaining gaps are owner-approved edits (Fiverr, 14 days, rush fees) and the old comment form. Content check: every live word present.",
+   "source": "batch 5d check 2026-11-21"
   }
  ]
 }
