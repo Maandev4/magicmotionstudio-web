@@ -259,3 +259,17 @@ Earlier batches: markup unchanged, except Brisbane's meta description showing as
 
 ### Open questions (Batch 5e, not changed)
 - None new. Still open: batch 5c question 1 (anime pricing and timeline posts, 4 held).
+
+## Anime pricing posts (2026-11-21)
+Owner: prices stay as estimates, delivery times and rush removed. Screenshots: `review/batch-anime-pricing/`.
+
+| Post | Parity | Live words | FAQ schema = visible | Contrast | Lighthouse mobile (P/A/BP) |
+|---|---|---|---|---|---|
+| /anime-animation-studio-pricing-breakdown/ | 0 failing | 2,871/2,871 | 6 = 6 (after section-split fix) | 0 | 100/100/100 |
+| /how-much-does-anime-animation-cost/ | 0 failing (overlap approved: removed timeline column) | 2,290/2,290 | 6 = 6 | 0 | 99/100/100 |
+| /motion-manga-pv-vs-full-anime-trailer-cost/ | 0 failing (meta description + overlap approved) | 2,827/2,827 | 6 = 6 | 0 | 99/100/100 |
+
+Earlier batches: unchanged, except the motion manga post's meta description shown as a card excerpt on 3 listing/related pages.
+### Open questions
+1. /how-long-does-anime-animation-take/ (held): its subject is delivery time. A: label the timelines as estimates and remove only the rush section; B: remove all timelines; C: keep on the earlier template.
+2. /how-to-get-your-manga-animated/: its anime prices were removed in the 5a+5b follow-ups (R5). Restore them as estimates (delivery still removed)?

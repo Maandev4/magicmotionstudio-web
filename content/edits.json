@@ -147,6 +147,26 @@
       "find": "Freelance anime animation cost on platforms like Fiverr starts at",
       "replace": "Freelance anime animation cost starts at",
       "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "<table><thead><tr><th>Project Type</th><th>Length</th><th>Cost Range</th><th>Timeline</th></tr></thead><tbody><tr><td>Motion Manga PV</td><td>60-90 seconds</td><td>$800 – $3,500</td><td>7-14 days</td></tr><tr><td><a href=\"/anime-trailer-production/\">Anime Trailer</a> (Clip Studio Paint)</td><td>30 seconds</td><td>$2,500 – $6,000</td><td>4-5 weeks</td></tr><tr><td>Anime Trailer (Toon Boom Harmony)</td><td>30 seconds</td><td>$5,000 – $12,000</td><td>5-6 weeks</td></tr><tr><td>VTuber Debut Animation</td><td>60-90 seconds</td><td>$1,200 – $4,000</td><td>2-4 weeks</td></tr><tr><td>Anime Character Animation (standalone)</td><td>15-30 seconds</td><td>$600 – $2,500</td><td>1-3 weeks</td></tr><tr><td>Indie Game Cutscene</td><td>30-60 seconds</td><td>$2,000 – $7,000</td><td>3-5 weeks</td></tr><tr><td>Full TV Anime Episode (context only)</td><td>24 minutes</td><td>$160,000 – $320,000+</td><td>6-12 months</td></tr></tbody></table>",
+      "replace": "<table><thead><tr><th>Project Type</th><th>Length</th><th>Cost Range</th></tr></thead><tbody><tr><td>Motion Manga PV</td><td>60-90 seconds</td><td>$800 – $3,500</td></tr><tr><td><a href=\"/anime-trailer-production/\">Anime Trailer</a> (Clip Studio Paint)</td><td>30 seconds</td><td>$2,500 – $6,000</td></tr><tr><td>Anime Trailer (Toon Boom Harmony)</td><td>30 seconds</td><td>$5,000 – $12,000</td></tr><tr><td>VTuber Debut Animation</td><td>60-90 seconds</td><td>$1,200 – $4,000</td></tr><tr><td>Anime Character Animation (standalone)</td><td>15-30 seconds</td><td>$600 – $2,500</td></tr><tr><td>Indie Game Cutscene</td><td>30-60 seconds</td><td>$2,000 – $7,000</td></tr><tr><td>Full TV Anime Episode (context only)</td><td>24 minutes</td><td>$160,000 – $320,000+</td></tr></tbody></table>",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2: Timeline column removed from the project-type table (prices kept)"
+    },
+    {
+      "find": " The right-hand column (timeline) assumes a complete brief and approved character sheets are delivered before production begins.",
+      "replace": "",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2: note about the removed timeline column"
+    },
+    {
+      "find": "a fixed-price contract with a guaranteed delivery date,",
+      "replace": "a fixed-price contract with a confirmed delivery date,",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): no guarantee wording; delivery date confirmed (body)"
+    },
+    {
+      "find": "costs between $800 and $3,500 and can be delivered in 7 to 14 days.",
+      "replace": "costs between $800 and $3,500, with the timeline confirmed in your quote.",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2 (body + FAQ schema)"
     }
   ],
   "/vtuber-animation-cost/": [
@@ -759,6 +779,82 @@
       "find": "Magic Motion Studio delivers 60-second motion graphics in 14 business days through",
       "replace": "Magic Motion Studio delivers 60-second motion graphics in 3 to 4 weeks through",
       "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (body + FAQ schema)"
+    }
+  ],
+  "/anime-animation-studio-pricing-breakdown/": [
+    {
+      "find": "<p><strong>A short timeline.</strong> A rushed schedule compresses production and may require overtime rates or priority placement in the queue. Standard timelines of four to six weeks for a 30 second trailer are priced at standard rates. Delivery inside two to three weeks typically adds 20 to 35 percent.</p>",
+      "replace": "<p><strong>A short timeline.</strong> Tell us your deadline on the form and we'll confirm what's possible.</p>",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R1, R2: rush surcharge and our standard timeline removed"
+    }
+  ],
+  "/motion-manga-pv-vs-full-anime-trailer-cost/": [
+    {
+      "find": "<strong>$800 to $3,500</strong> and delivers in 7 to 14 days.",
+      "replace": "<strong>$800 to $3,500</strong>.",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2: delivery time removed"
+    },
+    {
+      "find": "<strong>$2,500 to $12,000</strong> and takes 4 to 6 weeks.",
+      "replace": "<strong>$2,500 to $12,000</strong>.",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2"
+    },
+    {
+      "find": "This is why a professional motion manga PV can be delivered in 7 to 14 days and costs a fraction of what a full anime trailer requires.",
+      "replace": "This is why a professional motion manga PV costs a fraction of what a full anime trailer requires.",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2"
+    },
+    {
+      "find": "<div>60-90 seconds · 7-14 days</div>",
+      "replace": "<div>60-90 seconds</div>",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2 (card)"
+    },
+    {
+      "find": "<div>30 seconds · 4-6 weeks</div>",
+      "replace": "<div>30 seconds</div>",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2 (card)"
+    },
+    {
+      "find": "<tr><td>Delivery timeline</td><td>7 – 14 days</td><td>4 – 6 weeks</td></tr>",
+      "replace": "",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2: table row removed"
+    },
+    {
+      "find": "<tr><td>Rush delivery possible?</td><td>Yes (4-5 days, +25%)</td><td>Limited</td></tr>",
+      "replace": "",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R1: table row removed"
+    },
+    {
+      "find": "Delivery is typically 7 to 14 days from approved panel delivery. ",
+      "replace": "The timeline is confirmed in your quote. ",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2"
+    },
+    {
+      "find": "platforms like Fiverr",
+      "replace": "freelance marketplaces",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R6"
+    },
+    {
+      "find": "The motion manga PV costs 40 to 70 percent less and delivers 3 to 4 times faster.",
+      "replace": "The motion manga PV costs 40 to 70 percent less.",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2: delivery comparison removed"
+    },
+    {
+      "find": "A professional motion manga PV takes 7 to 14 days from delivery of approved manga panels. This assumes the brief is clear, panel selection is confirmed, and music direction is agreed before production begins. Rush delivery within 4 to 5 days is sometimes available at additional cost. A full anime trailer by comparison takes 4 to 6 weeks for a 30-second production.",
+      "replace": "For both a motion manga PV and a full anime trailer, the timeline is confirmed in your quote, counted from delivery of approved manga panels. This assumes the brief is clear, panel selection is confirmed, and music direction is agreed before production begins. Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R1, R2 (body + FAQ schema)"
+    },
+    {
+      "find": "Motion manga PV costs $800–$3,500 and delivers in 7–14 days. Full anime trailer costs $2,500–$12,000 in 4–6 weeks.",
+      "replace": "Motion manga PV costs $800–$3,500. Full anime trailer costs $2,500–$12,000.",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2 (meta description)",
+      "in": "head"
+    },
+    {
+      "find": "costs $800 to $3,500 and delivers in 7 to 14 days. A full",
+      "replace": "costs $800 to $3,500. A full",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2 (og:description)",
+      "in": "head"
     }
   ]
 }

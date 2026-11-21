@@ -619,6 +619,25 @@
    "match": "^Brisbane explainer video company",
    "reason": "Owner rule R2: '14 business days' → '3 to 4 weeks' in the meta description.",
    "source": "owner rules R1-R6 2026-11-21 (batch 5e)"
+  },
+  {
+   "check": "description",
+   "path": "/motion-manga-pv-vs-full-anime-trailer-cost/",
+   "match": "^Motion manga PV costs",
+   "reason": "Owner 2026-11-21: delivery times removed from the anime pricing posts (prices kept as estimates).",
+   "source": "owner 2026-11-21"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/how-much-does-anime-animation-cost/",
+   "reason": "Owner 2026-11-21: delivery times, the timeline column/rows and rush removed (prices kept as estimates). Other gaps: baseline words run together across tags, the old comment form, Fiverr (R6). Content check: every remaining live word present.",
+   "source": "owner 2026-11-21"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/motion-manga-pv-vs-full-anime-trailer-cost/",
+   "reason": "Owner 2026-11-21: delivery times, the timeline column/rows and rush removed (prices kept as estimates). Other gaps: baseline words run together across tags, the old comment form, Fiverr (R6). Content check: every remaining live word present.",
+   "source": "owner 2026-11-21"
   }
  ]
 }

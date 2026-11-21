@@ -42,17 +42,24 @@ export function postChunks(sections: string[]): string[] {
     const [before, after] = shell.html().split(marker);
     const text = (h: string) => cheerio.load(h, null, false).root().text().trim();
     if (before && text(before)) out.push(before);
+    // A group that still holds 2+ H2s one level down (e.g. a quote section and the FAQ in one wrapper) is split again.
+    const push = (h: string) => {
+      if (cheerio.load(h, null, false)("h2").length < 2) return out.push(h);
+      const parts = postChunks([h]);
+      if (parts.length > 1) out.push(...parts);
+      else out.push(h);
+    };
     let group: string[] = [];
     $(container as AnyNode)
       .contents()
       .each((_, c) => {
         if (hasH2(c) && group.length) {
-          out.push(`<div>${group.join("")}</div>`);
+          push(`<div>${group.join("")}</div>`);
           group = [];
         }
         group.push($.html(c));
       });
-    if (group.length) out.push(`<div>${group.join("")}</div>`);
+    if (group.length) push(`<div>${group.join("")}</div>`);
     if (after && text(after)) out.push(after);
   }
   return out;
