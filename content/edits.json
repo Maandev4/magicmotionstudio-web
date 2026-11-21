@@ -22,8 +22,8 @@
   "/2d-animation-cost/": [
     {
       "find": "<td>Freelancer (platforms like Fiverr, Upwork)</td>",
-      "replace": "<td>Freelancer (freelance platforms)</td>",
-      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+      "replace": "<td>Freelancer (freelance marketplaces)</td>",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions · 2026-11-21 R6 wording: \"freelance marketplaces\""
     }
   ],
   "/explainer-video-cost-usa/": [
@@ -247,6 +247,41 @@
       "find": "Magic Motion Studio's standard delivery is 14 business days for 60-second animations.",
       "replace": "Magic Motion Studio's standard delivery is 3 to 4 weeks for 60-second animations.",
       "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks (FAQ schema)"
+    },
+    {
+      "find": "<div><h2>Rush Delivery: When Speed Is Worth the Trade-Off</h2><p>Clients often ask how long does 2D animation take when they have a fixed launch date that the standard timeline cannot meet. Rush production is possible, but the trade-offs are real. Here is when it makes sense and what you give up.</p><div><div><h3>When rush delivery makes sense</h3><ul><li>Product launch with a fixed public date that cannot move</li><li>Trade show or conference deadline that was set externally</li><li>Paid campaign with a booked start date and media budget committed</li><li>Time-sensitive brand response to a market event or competitor move</li><li>You have an existing asset library and only need a new edit or cut-down</li></ul></div><div><h3>What you sacrifice on a rush timeline</h3><ul><li>Revision rounds are reduced: typically one round per phase instead of two</li><li>Style options narrow to flat design and motion graphics only</li><li>Custom music composition is replaced by licensed library tracks</li><li>Complex character animation and frame-by-frame are off the table</li><li>Any client feedback delay immediately pushes the delivery date back</li></ul></div></div><p>Rush delivery works best when the scope is simple and the brief is complete on Day 1. How long does 2D animation take on a rush timeline? As few as 10 to 14 business days for a 30-second flat design animation with a finalised script. Asking how long does 2D animation take under rush conditions without a locked script will always produce an honest answer: we cannot know until the script is approved. For anything more complex, the honest answer is that rushing animation past a certain threshold produces a video that underperforms against what a standard timeline would have delivered. For a full breakdown of what investment levels look like across timeline options, see our <a href=\"/animation-video-cost/\">2D animation cost guide</a>, <a href=\"/explainer-video-pricing/\">explainer video pricing</a>, and our guide on <a href=\"/how-to-measure-explainer-video-roi/\">how to measure explainer video ROI</a>.</p>",
+      "replace": "<div><p>For a full breakdown of what investment levels look like across timeline options, see our <a href=\"/animation-video-cost/\">2D animation cost guide</a>, <a href=\"/explainer-video-pricing/\">explainer video pricing</a>, and our guide on <a href=\"/how-to-measure-explainer-video-roi/\">how to measure explainer video ROI</a>.</p>",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5a decision 1 / R1: rush section removed (H2, two H3 lists, paragraphs); its cost-guide links kept"
+    },
+    {
+      "find": "<h2>14 Business Day Delivery. No Compromise on Quality.</h2>",
+      "replace": "<h2>3 to 4 Week Delivery. No Compromise on Quality.</h2>",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): R2: no \"14 days\" (H2 missed in batch 5a)"
+    },
+    {
+      "find": "The follow-up is always \"can it be done faster?\" At Magic Motion Studio, 60-second 2D animations are delivered in 3 to 4 weeks. Here is how we do it without cutting corners.",
+      "replace": "At Magic Motion Studio, 60-second 2D animations are delivered in 3 to 4 weeks. Here is how we keep that timeline without cutting corners.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5a decision 3 / R4: \"faster\" framing removed"
+    },
+    {
+      "find": "The fastest realistic timeline for a 30-second flat design animation is 10 to 14 business days, provided the script is finalised, brand guidelines are supplied, and there is one approver available to give feedback within 24 hours at each stage. Magic Motion Studio's standard delivery for 60-second animations is 3 to 4 weeks. Rush timelines below 10 business days are possible but limit the animation style to simple motion graphics and remove custom music.",
+      "replace": "Across the market, the fastest realistic timeline for a 30-second flat design animation is 10 to 14 business days, provided the script is finalised, brand guidelines are supplied, and there is one approver available to give feedback within 24 hours at each stage. Magic Motion Studio's standard delivery for 60-second animations is 3 to 4 weeks. Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5a decisions 1-2 / R1, R3: rush sentence replaced by the deadline line; market timeline framed as market (body + FAQ schema)"
+    },
+    {
+      "find": "The table below is the quickest answer to how long does 2D animation take at each video length.",
+      "replace": "The table below is the quickest answer to how long does 2D animation take at each video length, using typical market timelines.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5a decision 2 / R3: table framed as market"
+    },
+    {
+      "find": "Six to eight weeks at standard pace, 3 to 4 weeks on fast-track, and 3 to 4 weeks at Magic Motion Studio.",
+      "replace": "Across the market, six to eight weeks at standard pace and 3 to 4 weeks on fast-track; at Magic Motion Studio, 3 to 4 weeks.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5a decision 2 / R3: market framing"
+    },
+    {
+      "find": "A social ad and a training module both involve 2D animation but have completely different scope, revision requirements, and delivery timelines.</p>",
+      "replace": "A social ad and a training module both involve 2D animation but have completely different scope, revision requirements, and delivery timelines. The standard and fast-track figures below are typical market timelines.</p>",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5a decision 2 / R3: card figures framed as market"
     }
   ],
   "/best-explainer-video-examples-2026/": [
@@ -259,6 +294,11 @@
       "find": "Packages from $1,500. Delivered in 14 days.",
       "replace": "Explainer packages from $2,500. Delivered in 3 to 4 weeks.",
       "note": "Batch 5a (owner rules, 2026-11-21): explainer price Launch $2,500, named; 3–4 weeks"
+    },
+    {
+      "find": "Most high-performing explainer videos are produced in the $1,500 to $10,000 range.",
+      "replace": "Across the market, most high-performing explainer videos are produced in the $1,500 to $10,000 range.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5a decision 5 / R3: framed as market range"
     }
   ],
   "/2d-animation-vs-motion-graphics/": [
@@ -288,6 +328,21 @@
       "find": " Rush 7-day delivery is available on some packages.",
       "replace": "",
       "note": "Batch 5b (owner rules, 2026-11-21): no rush (same as /startup-explainer-video/ 2026-11-19): rush sentence removed"
+    },
+    {
+      "find": "Here is what to expect from a professional <a href=\"/explainer-video-production/\">animated explainer video production</a> timeline:",
+      "replace": "Here are typical market ranges for a professional <a href=\"/explainer-video-production/\">animated explainer video production</a> timeline:",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 4 / R3: table labelled as typical market ranges"
+    },
+    {
+      "find": "<th>Approx. Cost</th>",
+      "replace": "<th>Typical market cost</th>",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 4 / R3"
+    },
+    {
+      "find": "video takes 10 to 14 business days to produce from approved script to final delivery.",
+      "replace": "video from Magic Motion Studio takes 3 to 4 weeks to produce from approved script to final delivery.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 4 / R2: our delivery 3–4 weeks (body + FAQ schema)"
     }
   ],
   "/how-to-write-an-explainer-video-script/": [
@@ -305,6 +360,70 @@
       "find": "script development is included in all packages starting at $1,500 for a complete 60-second animated video.",
       "replace": "script development is included in all explainer packages, starting at $2,500 for a complete 60-second animated video.",
       "note": "Batch 5b (owner rules, 2026-11-21): explainer price Launch $2,500 (one 60-second explainer), named"
+    },
+    {
+      "find": "Total production time from approved script to final delivery is typically 10-18 business days depending on complexity and package tier.",
+      "replace": "At Magic Motion Studio, total production time from approved script to final delivery is 3 to 4 weeks.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 5 / R2: our delivery 3–4 weeks"
+    }
+  ],
+  "/how-to-get-a-vtuber-model-made/": [
+    {
+      "find": "<div><div>Fiverr</div><p>A large general freelance marketplace with a substantial VTuber modelling and rigging section. The lower end of Fiverr's VTuber listings",
+      "replace": "<div><div>Freelance marketplaces</div><p>Large general freelance marketplaces with substantial VTuber modelling and rigging sections. The lower end of their VTuber listings",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 1 / R6: marketplace not named"
+    },
+    {
+      "find": "packages from established Fiverr sellers",
+      "replace": "packages from established marketplace sellers",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 1 / R6"
+    },
+    {
+      "find": "Fiverr (a general freelance marketplace with a large VTuber section)",
+      "replace": "general freelance marketplaces (with large VTuber sections)",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 1 / R6 (body + FAQ schema)"
+    }
+  ],
+  "/how-to-get-your-manga-animated/": [
+    {
+      "find": "The full process takes 7 to 14 days for a motion manga PV and 4 to 6 weeks for a frame-by-frame anime trailer.",
+      "replace": "Both formats are custom quote, with the timeline confirmed in your quote.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 3 / R2: our delivery, custom quote"
+    },
+    {
+      "find": "It delivers in 7 to 14 days and costs $800 to $3,500.",
+      "replace": "It is custom quote, with the timeline confirmed in your quote.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decisions 2-3 / R2, R5: no anime prices, timeline in the quote"
+    },
+    {
+      "find": "It takes 4 to 6 weeks and costs $2,500 to $12,000.",
+      "replace": "It is custom quote, with the timeline confirmed in your quote.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decisions 2-3 / R2, R5"
+    },
+    {
+      "find": "<div>$800 – $3,500</div><ul><li>Delivers in 7 – 14 days</li>",
+      "replace": "<div>Custom quote</div><ul><li>Timeline confirmed in your quote</li>",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decisions 2-3 / R2, R5 (price card)"
+    },
+    {
+      "find": "<div>$2,500 – $12,000</div><ul><li>Delivers in 4 – 6 weeks</li>",
+      "replace": "<div>Custom quote</div><ul><li>Timeline confirmed in your quote</li>",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decisions 2-3 / R2, R5 (price card)"
+    },
+    {
+      "find": "Getting your manga animated starts at $800 to $3,500 for a professional motion manga PV (60 to 90 seconds), which animates your existing panels without drawing new frames. A full frame-by-frame anime trailer costs $2,500 to $12,000 for 30 seconds of finished animation.",
+      "replace": "Getting your manga animated is custom quote at Magic Motion Studio, for both a professional motion manga PV (60 to 90 seconds), which animates your existing panels without drawing new frames, and a full frame-by-frame anime trailer. <a href=\"#book\">Tell us about your project on the form</a> for a fixed-price quote.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 2 / R5: no anime prices; custom quote + form link (body + FAQ schema)"
+    },
+    {
+      "find": "A professional motion manga PV starts at $800 and is the most budget-efficient way",
+      "replace": "A professional motion manga PV is the most budget-efficient way",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 2 / R5 (body + FAQ schema)"
+    },
+    {
+      "find": "A motion manga PV takes 7 to 14 days from delivery of approved panels. A full frame-by-frame anime trailer takes 4 to 6 weeks for a 30-second production.",
+      "replace": "For both a motion manga PV and a full frame-by-frame anime trailer, the timeline is confirmed in your quote, counted from delivery of approved panels.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 3 / R2 (body + FAQ schema)"
     }
   ]
 }

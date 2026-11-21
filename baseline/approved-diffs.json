@@ -545,6 +545,39 @@
    "match": "^h2: Skip the Script and Get a Video in 14 Days",
    "reason": "Owner rule: no '14 days'; H2 now 'Skip the Script and Get a Video in 3 to 4 Weeks'.",
    "source": "owner brief 2026-11-21 (batch 5b)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/how-long-does-2d-animation-take/",
+   "match": "^h2: Rush Delivery: When Speed Is Worth the Trade-Off",
+   "reason": "Owner rule R1 (no rush offer): rush section removed.",
+   "source": "owner decisions 2026-11-21 (5a+5b follow-ups)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/how-long-does-2d-animation-take/",
+   "match": "^h3: (When rush delivery makes sense|What you sacrifice on a rush timeline)",
+   "reason": "Owner rule R1 (no rush offer): rush section removed.",
+   "source": "owner decisions 2026-11-21 (5a+5b follow-ups)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/how-long-does-2d-animation-take/",
+   "match": "^h2: 14 Business Day Delivery",
+   "reason": "Owner rule R2: H2 now '3 to 4 Week Delivery. No Compromise on Quality.'",
+   "source": "owner decisions 2026-11-21 (5a+5b follow-ups)"
+  },
+  {
+   "check": "status",
+   "path": "/category/uncategorized/*",
+   "reason": "Owner 2026-11-21: /category/uncategorized/ (0 clicks, 6 impressions in 16 months) and its pages 301 to /blogs/; out of the sitemap.",
+   "source": "owner decisions 2026-11-21 (5a+5b follow-ups)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/how-long-does-2d-animation-take/",
+   "reason": "Owner rule R1 (2026-11-21): the rush section (about 270 words) was removed; every other live word is present (content check).",
+   "source": "owner decisions 2026-11-21 (5a+5b follow-ups)"
   }
  ]
 }

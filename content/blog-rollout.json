@@ -8,7 +8,9 @@
     "/toon-boom-harmony-vs-clip-studio-paint/",
     "/what-is-frame-by-frame-animation/",
     "/what-is-anime-animation/",
-    "/best-anime-animation-studios-usa/"
+    "/best-anime-animation-studios-usa/",
+    "/2d-animation-cost/",
+    "/2d-animation-vs-motion-graphics/"
   ],
   "5b": [
     "/how-much-does-an-anime-opening-cost/",
@@ -19,7 +21,8 @@
     "/how-long-should-an-explainer-video-be/",
     "/anime-vs-cartoon-animation/",
     "/anime-vs-2d-animation/",
-    "/how-to-write-an-explainer-video-script/"
+    "/how-to-write-an-explainer-video-script/",
+    "/motion-graphics-vs-animation/"
   ],
-  "_held": "Held (owner decision needed, open question 6 of batch 5a): /2d-animation-cost/ and /2d-animation-vs-motion-graphics/ (5a, Lighthouse mobile 87-91) and /motion-graphics-vs-animation/ (5b, 83-87). Simulated LCP of the infographic under the hero, held back by the site-wide font files. They keep the earlier template until then."
+  "_held": "2026-11-21: the three held posts (/2d-animation-cost/, /2d-animation-vs-motion-graphics/, /motion-graphics-vs-animation/) migrated as owner-approved Lighthouse exceptions (median 88-89, rule: 87-89 migrate and log). Posts held for owner decisions are listed in docs/rollout-review.md."
 }

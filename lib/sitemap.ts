@@ -8,10 +8,16 @@ const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 
 const indexable = () => [...allDocs().values()].filter((d) => !/noindex/i.test(d.seo.robots));
 const latest = (docs: Doc[]) => docs.map((d) => d.modified).sort().at(-1);
+const CATEGORY_SITEMAP = ["anime", "explainer"] as const;
 
 export function urlset(type?: Doc["type"]) {
   const docs = indexable().filter((d) => !type || d.type === type);
   const rows = docs.map((d) => `  <url><loc>${esc(d.seo.canonical)}</loc><lastmod>${d.modified}</lastmod></url>`);
+  // /sitemap.xml (submitted in Search Console) also lists the category archives, as on live; Rank Math's
+  // post/page sitemaps do not. /category/uncategorized/ now redirects to /blogs/ (owner 2026-11-21) and is left out.
+  if (!type)
+    for (const cat of CATEGORY_SITEMAP)
+      rows.push(`  <url><loc>${SITE_URL}/category/${cat}/</loc><lastmod>${latest(docs.filter((d) => d.type === "post" && d.categories.includes(cat)))}</lastmod></url>`);
   return xml(`<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows.join("\n")}\n</urlset>`);
 }
 

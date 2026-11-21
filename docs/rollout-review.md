@@ -178,3 +178,22 @@ Pages from batches 1–4 and every other post: markup unchanged, except the "min
 3. Same post: "7 to 14 days" for a motion manga PV (Quick Answer, price card, FAQ answer + schema). The no-"14 days" rule is absolute, but this is a different service from the explainer. Change (to what?) or keep?
 4. /how-long-should-an-explainer-video-be/: a length table ("30 seconds, 7 to 10 days, From $800 / 60 seconds, 10 to 14 days, From $1,500 / 90 seconds, 14 to 18 days, From $2,500 / 2 minutes, 18 to 24 days, From $3,500") and the FAQ answer "A professional 60-second animated explainer video takes 10 to 14 business days" (+ schema). Read as Magic Motion Studio's prices they break the one explainer price (Launch $2,500 for 60 s, Growth $5,000 for 90 s) and 3–4 weeks. Replace with Launch/Growth and 3–4 weeks, relabel as market ranges, or keep?
 5. /how-to-write-an-explainer-video-script/: "Total production time from approved script to final delivery is typically 10-18 business days depending on complexity and package tier." Change to 3 to 4 weeks, or keep?
+
+## Batch 5a + 5b follow-ups (2026-11-21)
+Owner decisions applied (standing rules R1–R6 in `content/changes.md`; wording table there). Screenshots: `review/batch-5ab-followups/` (390 + 1440).
+
+| Post | Parity | Live words (after edits) | FAQ schema = visible | Contrast | Lighthouse mobile (P/A/BP) |
+|---|---|---|---|---|---|
+| /how-long-does-2d-animation-take/ | 0 failing (text overlap 0.918 approved: rush section removed) | 4,441/4,441 | 7 = 7 | 0 | 97/100/100 |
+| /best-explainer-video-examples-2026/ | 0 failing | 2,795/2,795 | no FAQ schema on live | 0 | 99/100/100 |
+| /how-to-get-a-vtuber-model-made/ | 0 failing | 4,435/4,435 | 6 = 6 | 0 | 97/97/100 |
+| /how-to-get-your-manga-animated/ | 0 failing | 2,381/2,381 | 6 = 6 | 0 | 90/100/100 |
+| /how-long-should-an-explainer-video-be/ | 0 failing | 2,705/2,705 | 10 = 10 | 0 | 92/100/100 |
+| /how-to-write-an-explainer-video-script/ | 0 failing | 2,604/2,604 | no FAQ schema on live | 0 | 100/99/100 |
+| /2d-animation-cost/ (migrated) | 0 failing | 3,667/3,667 | 6 = 6 | 0 | 91, 88, 88 /100/100 (approved exception) |
+| /2d-animation-vs-motion-graphics/ (migrated) | 0 failing | 3,388/3,388 | 7 = 7 | 0 | 89, 91, 89 /100/100 (approved exception) |
+| /motion-graphics-vs-animation/ (migrated) | 0 failing | 4,538/4,538 | 6 = 6 | 0 | 88, 88, 91 /100/100 (approved exception) |
+
+Sitemap: /category/uncategorized/ (+ /page/2–5/) 301 → /blogs/; /404-2/ 404 + noindex; /sitemap.xml 155 URLs incl. /category/anime/ and /category/explainer/; page 66, post 87.
+Everything else: markup unchanged except blog-card read times (from the edits) and the removed uncategorized archive pages.
+Not done (needs the root layout): preloading only above-the-fold fonts on posts.
