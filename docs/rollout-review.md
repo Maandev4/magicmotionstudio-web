@@ -197,3 +197,25 @@ Owner decisions applied (standing rules R1–R6 in `content/changes.md`; wording
 Sitemap: /category/uncategorized/ (+ /page/2–5/) 301 → /blogs/; /404-2/ 404 + noindex; /sitemap.xml 155 URLs incl. /category/anime/ and /category/explainer/; page 66, post 87.
 Everything else: markup unchanged except blog-card read times (from the edits) and the removed uncategorized archive pages.
 Not done (needs the root layout): preloading only above-the-fold fonts on posts.
+
+## Batch 5c: blog, 9 posts (2026-11-21)
+Posts 21–30 by Search Console clicks (`docs/blog-inventory.md`); 9 on the new template, 1 held. Rules R1–R6 applied (wording: `content/changes.md`, batch 5c). Screenshots: `review/batch-5c/` (390 + 1440).
+
+| Post | Parity | Live words | FAQ schema = visible | Contrast | Lighthouse mobile (P/A/BP) |
+|---|---|---|---|---|---|
+| /best-explainer-video-companies-in-australia/ | 0 failing | 4,043/4,043 | 7 = 7 | 0 | 99/100/100 |
+| /2d-animation-for-marketing/ | 0 failing | 4,605/4,605 | 5 = 5 | 0 | 100/100/100 |
+| /how-to-commission-anime-animation/ | 0 failing | 5,398/5,398 | 6 = 6 | 0 | 90/99/100 |
+| /healthcare-explainer-video-examples/ | 0 failing | 4,345/4,345 | 6 = 6 | 0 | 91, 92, 100 /100/100 (first run 85) |
+| /how-to-brief-an-anime-studio/ | 0 failing | 5,543/5,543 | 6 = 6 | 0 | 99/99/100 |
+| /explainer-video-examples-that-convert/ | 0 failing | 6,491/6,491 | 7 = 7 | 0 (after iframe title fix) | 99, 100, 100 /100/100 |
+| /explainer-video-cost-australia/ | 0 failing | 2,852/2,852 | no FAQ schema on live (5 visible) | 0 | 89, 90, 89 /100/100 (approved 87–89 exception) |
+| /2d-animation-vs-3d-animation/ | 0 failing | 4,755/4,755 | 7 = 7 | 0 | 91/100/100 |
+| /how-much-do-motion-graphics-cost/ | 0 failing | 5,365/5,365 | 6 = 6 | 0 | 100/100/100 |
+
+Also re-checked (R1 consistency edits): /how-much-does-an-anime-opening-cost/ 5,287 words, 6 = 6; /2d-animation-vs-motion-graphics/ 3,408 words, 7 = 7.
+Earlier batches: markup unchanged except blog-card read times (from the edits).
+Held: /anime-animation-studio-pricing-breakdown/ (open question 1 below).
+
+### Open questions (Batch 5c, not changed)
+1. Anime pricing and timeline posts: /anime-animation-studio-pricing-breakdown/ (5c), /how-much-does-anime-animation-cost/ and /motion-manga-pv-vs-full-anime-trailer-cost/ (5d), /how-long-does-anime-animation-take/ (5e). Their subject is our own anime prices, delivery days and rush options, including in the meta descriptions. R5/R1/R2 would leave pricing pages with no prices. Options: (a) remove anyway, (b) rewrite as honest market ranges, (c) keep as they are until after launch (recommended). Held on the earlier template, unchanged.
