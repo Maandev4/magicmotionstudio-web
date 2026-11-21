@@ -277,5 +277,34 @@
       "replace": "Published pricing, 3–4 week delivery, no discovery call required.",
       "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
     }
+  ],
+  "/how-long-should-an-explainer-video-be/": [
+    {
+      "find": "channel then deliver it in 14 days. Packages from $1,500.",
+      "replace": "channel then deliver it in 3 to 4 weeks. Explainer packages from $2,500.",
+      "note": "Batch 5b (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks; explainer price Launch $2,500, named"
+    },
+    {
+      "find": " Rush 7-day delivery is available on some packages.",
+      "replace": "",
+      "note": "Batch 5b (owner rules, 2026-11-21): no rush (same as /startup-explainer-video/ 2026-11-19): rush sentence removed"
+    }
+  ],
+  "/how-to-write-an-explainer-video-script/": [
+    {
+      "find": "Skip the Script and Get a Video in 14 Days",
+      "replace": "Skip the Script and Get a Video in 3 to 4 Weeks",
+      "note": "Batch 5b (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks (H2)"
+    },
+    {
+      "find": "finished 2D animated video in as little as 14 days. Packages from $1,500.",
+      "replace": "finished 2D animated video in 3 to 4 weeks. Explainer packages from $2,500.",
+      "note": "Batch 5b (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks; explainer price Launch $2,500, named"
+    },
+    {
+      "find": "script development is included in all packages starting at $1,500 for a complete 60-second animated video.",
+      "replace": "script development is included in all explainer packages, starting at $2,500 for a complete 60-second animated video.",
+      "note": "Batch 5b (owner rules, 2026-11-21): explainer price Launch $2,500 (one 60-second explainer), named"
+    }
   ]
 }

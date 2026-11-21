@@ -10,5 +10,16 @@
     "/what-is-anime-animation/",
     "/best-anime-animation-studios-usa/"
   ],
-  "_held": "Held from 5a (owner decision needed): /2d-animation-cost/ and /2d-animation-vs-motion-graphics/ score 87-91 on Lighthouse mobile (simulated LCP of the infographic under the hero, held back by the site-wide font files; real LCP 0.3 s). They keep the earlier template until then."
+  "5b": [
+    "/how-much-does-an-anime-opening-cost/",
+    "/motion-graphics-for-social-media/",
+    "/how-to-get-a-vtuber-model-made/",
+    "/how-to-get-your-manga-animated/",
+    "/how-to-make-an-anime-pilot/",
+    "/how-long-should-an-explainer-video-be/",
+    "/anime-vs-cartoon-animation/",
+    "/anime-vs-2d-animation/",
+    "/how-to-write-an-explainer-video-script/"
+  ],
+  "_held": "Held (owner decision needed, open question 6 of batch 5a): /2d-animation-cost/ and /2d-animation-vs-motion-graphics/ (5a, Lighthouse mobile 87-91) and /motion-graphics-vs-animation/ (5b, 83-87). Simulated LCP of the infographic under the hero, held back by the site-wide font files. They keep the earlier template until then."
 }

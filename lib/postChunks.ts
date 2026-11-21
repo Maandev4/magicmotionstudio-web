@@ -82,7 +82,7 @@ export function faqRemainder(html: string): string {
   if (!f.items.length) return "";
   const norm = (t: string) => t.replace(/\s+/g, " ").trim();
   // Question elements: accordion buttons, paragraph pairs or H3 questions, as parseFaq reads them.
-  const qs = $("button, p, h3").filter((_, e) => f.items.some((it) => norm($(e).text()).replace(/[^\p{L}\p{N}?]+$/u, "") === it.q || norm($(e).text()).startsWith(it.q))).toArray();
+  const qs = $("button, p, h3, div:not(:has(*))").filter((_, e) => f.items.some((it) => norm($(e).text()).replace(/[^\p{L}\p{N}?]+$/u, "") === it.q || norm($(e).text()).startsWith(it.q))).toArray();
   if (!qs.length) return "";
   // Their common container: the closest element that holds all of them.
   let box = $(qs[0]).parent();

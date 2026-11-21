@@ -538,6 +538,13 @@
    "match": "^h3: Need a 60-second video in 14 business days",
    "reason": "Owner rule: no '14 days'; H3 now 'Need a 60-second video in 3 to 4 weeks?'.",
    "source": "owner brief 2026-11-21 (batch 5a)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/how-to-write-an-explainer-video-script/",
+   "match": "^h2: Skip the Script and Get a Video in 14 Days",
+   "reason": "Owner rule: no '14 days'; H2 now 'Skip the Script and Get a Video in 3 to 4 Weeks'.",
+   "source": "owner brief 2026-11-21 (batch 5b)"
   }
  ]
 }

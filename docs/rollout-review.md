@@ -148,3 +148,33 @@ Pages from batches 1–4: markup unchanged (one extra shared stylesheet link fro
 5. /best-explainer-video-examples-2026/: market range "Most high-performing explainer videos are produced in the $1,500 to $10,000 range." Kept as industry context. OK?
 6. /2d-animation-cost/ and /2d-animation-vs-motion-graphics/ (held): to get them over 90, either (a) accept 87–91 for these two (real LCP 0.3 s), or (b) approve a site-wide font trim (fewer font files/weights preloaded; touches the head of every page, so it needs its own check pass), or (c) keep them on the old template for now.
 7. Posts: every "Get a price" button now opens the closing form (one call to action); the price quiz dialog is not loaded on posts. OK?
+
+## Batch 5b: blog, 9 posts (2026-11-21)
+Next 10 posts by Search Console clicks (`docs/blog-inventory.md`, batch 5b); 9 on the new template, 1 held. Screenshots: `review/batch-5b/` (390 + 1440). Template and house style as batch 5a. Wording changes: `content/changes.md` (batch 5b).
+
+| Post | Parity | Live words | FAQ schema = visible | Contrast | Lighthouse mobile (P/A/BP) |
+|---|---|---|---|---|---|
+| /how-much-does-an-anime-opening-cost/ | 0 failing | 5,286/5,286 | 6 = 6 | 0 | 97/99/100 |
+| /motion-graphics-for-social-media/ | 0 failing | 5,390/5,390 | 5 = 5 | 0 | 99/100/100 |
+| /how-to-get-a-vtuber-model-made/ | 0 failing | 4,440/4,440 | 6 = 6 | 0 | 99/97/100 |
+| /how-to-get-your-manga-animated/ | 0 failing | 2,405/2,405 | 6 = 6 | 0 | 99/100/100 |
+| /how-to-make-an-anime-pilot/ | 0 failing | 5,648/5,648 | 6 = 6 | 0 | 100/99/100 |
+| /how-long-should-an-explainer-video-be/ | 0 failing | 2,701/2,701 | 10 = 10 | 0 | 99/100/100 |
+| /anime-vs-cartoon-animation/ | 0 failing | 4,704/4,704 | 6 = 6 | 0 | 99/97/100 |
+| /anime-vs-2d-animation/ | 0 failing | 4,871/4,871 | 6 = 6 | 0 | 99/96/100 |
+| /how-to-write-an-explainer-video-script/ | 0 failing | 2,607/2,607 | no FAQ schema on live (none added; 10 visible questions) | 0 | 99/99/100 |
+
+Held: /motion-graphics-vs-animation/ passes every check except Lighthouse performance (83–87 across 3 runs; LCP is the infographic under the hero, same cause as the two held 5a posts). It keeps the earlier template. See batch 5a open question 6.
+Accessibility 96–99: Lighthouse touch-target spacing on links in prose lists/tables, and heading order where the live post goes from H2 to H4 (live heading levels kept for parity).
+Pages from batches 1–4 and every other post: markup unchanged, except the "min read" figure on one blog card on the homepage and /explainer-video-production/ (11 → 10 for /how-long-should-an-explainer-video-be/, from its logged rush-sentence removal).
+
+### Checks that needed a fix
+- Two posts write FAQ questions as a plain text div followed by the answer paragraph; the FAQ design did not pick them up (schema 5–6, visible 0). The parser now reads that format; FAQ schema = visible on both.
+- /motion-graphics-vs-animation/ Lighthouse performance under 90: held (above).
+
+### Open questions (Batch 5b, not changed)
+1. /how-to-get-a-vtuber-model-made/: Fiverr is one of the "three main platforms" (a platform card with pros and cons, two body sentences, a FAQ answer and its schema). The no-Fiverr rule would remove a third of the platform advice. Remove, generalise to "general freelance marketplaces", or keep?
+2. /how-to-get-your-manga-animated/: price cards that read as Magic Motion Studio's own options ("Motion Manga PV $800 – $3,500", "Anime Trailer $2,500 – $12,000"), repeated in the Quick Answer, a FAQ answer and the FAQ schema. The pricing rule says no anime prices anywhere. Remove the prices, or keep as written?
+3. Same post: "7 to 14 days" for a motion manga PV (Quick Answer, price card, FAQ answer + schema). The no-"14 days" rule is absolute, but this is a different service from the explainer. Change (to what?) or keep?
+4. /how-long-should-an-explainer-video-be/: a length table ("30 seconds, 7 to 10 days, From $800 / 60 seconds, 10 to 14 days, From $1,500 / 90 seconds, 14 to 18 days, From $2,500 / 2 minutes, 18 to 24 days, From $3,500") and the FAQ answer "A professional 60-second animated explainer video takes 10 to 14 business days" (+ schema). Read as Magic Motion Studio's prices they break the one explainer price (Launch $2,500 for 60 s, Growth $5,000 for 90 s) and 3–4 weeks. Replace with Launch/Growth and 3–4 weeks, relabel as market ranges, or keep?
+5. /how-to-write-an-explainer-video-script/: "Total production time from approved script to final delivery is typically 10-18 business days depending on complexity and package tier." Change to 3 to 4 weeks, or keep?

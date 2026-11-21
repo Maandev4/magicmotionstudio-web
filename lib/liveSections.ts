@@ -529,11 +529,13 @@ export function parseFaq(html: string) {
       if (a.length) items.push({ q: norm(first.text()), a: stripHeldClaims(norm(raw.html(a.children().length === 1 && a.children().first().is("div") ? a.children().first().contents() : a.contents()) ?? "")) });
     });
   }
-  // Paragraph pairs (blog posts): <div><p>Question?</p><p>Answer</p></div>, in a FAQ-marked section.
+  // Paragraph pairs (blog posts): <div><p>Question?</p><p>Answer</p></div>, or the question as a plain text div
+  // (<div><div>Question?</div><p>Answer</p></div>), in a FAQ-marked section.
   if (!items.length && /\b(faq|questions?)\b/i.test(`${h?.eyebrow ?? ""} ${raw("h2").first().text()}`)) {
     raw("div").each((_, q) => {
       const k = raw(q).children();
-      if (k.length === 2 && k.eq(0).is("p") && k.eq(1).is("p") && norm(k.eq(0).text()).endsWith("?")) items.push({ q: norm(k.eq(0).text()), a: stripHeldClaims(norm(raw.html(k.eq(1).contents()) ?? "")) });
+      const qEl = k.eq(0).is("p") || (k.eq(0).is("div") && !k.eq(0).children().length);
+      if (k.length === 2 && qEl && k.eq(1).is("p") && norm(k.eq(0).text()).endsWith("?")) items.push({ q: norm(k.eq(0).text()), a: stripHeldClaims(norm(raw.html(k.eq(1).contents()) ?? "")) });
     });
   }
   // Question cards (corporate page): H3 questions ending in "?", each followed by its answer paragraph, in a section
