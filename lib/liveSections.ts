@@ -530,12 +530,14 @@ export function parseFaq(html: string) {
     });
   }
   // Paragraph pairs (blog posts): <div><p>Question?</p><p>Answer</p></div>, or the question as a plain text div
-  // (<div><div>Question?</div><p>Answer</p></div>), in a FAQ-marked section.
+  // (<div><div>Question?</div><p>Answer</p></div>) and the answer as an inline-only div, in a FAQ-marked section.
   if (!items.length && /\b(faq|questions?)\b/i.test(`${h?.eyebrow ?? ""} ${raw("h2").first().text()}`)) {
     raw("div").each((_, q) => {
       const k = raw(q).children();
       const qEl = k.eq(0).is("p") || (k.eq(0).is("div") && !k.eq(0).children().length);
-      if (k.length === 2 && qEl && k.eq(1).is("p") && norm(k.eq(0).text()).endsWith("?")) items.push({ q: norm(k.eq(0).text()), a: stripHeldClaims(norm(raw.html(k.eq(1).contents()) ?? "")) });
+      // Answer: a paragraph, or (city posts) a div holding only inline content.
+      const aEl = k.eq(1).is("p") || (k.eq(1).is("div") && k.eq(1).children().filter((_, c) => !raw(c).is("a, strong, b, em, i, span, br")).length === 0);
+      if (k.length === 2 && qEl && aEl && norm(k.eq(0).text()).endsWith("?")) items.push({ q: norm(k.eq(0).text()), a: stripHeldClaims(norm(raw.html(k.eq(1).contents()) ?? "")) });
     });
   }
   // Question cards (corporate page): H3 questions ending in "?", each followed by its answer paragraph, in a section

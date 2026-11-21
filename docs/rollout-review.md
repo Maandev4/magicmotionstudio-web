@@ -236,3 +236,26 @@ Posts 31–40 by Search Console clicks; 8 on the new template, 2 held (anime pri
 
 Also changed: /explainer-video-production-austin/ (city page, still on its current template): "over 500 animated videos" → "over 1,000"; every live word present; nothing else in its markup changed.
 Earlier batches: markup unchanged.
+
+## Batch 5e: blog, 9 posts (2026-11-21)
+Posts 41–50 by Search Console clicks; 9 on the new template, 1 held (/how-long-does-anime-animation-take/, batch 5c open question 1). The four AU city posts (Brisbane, Melbourne, Sydney, Perth) use the same post design (owner). Rules R1–R6 applied. Screenshots: `review/batch-5e/` (390 + 1440).
+
+| Post | Parity | Live words | FAQ schema = visible | Contrast | Lighthouse mobile (P/A/BP) |
+|---|---|---|---|---|---|
+| /what-is-an-explainer-video/ | 0 failing | 6,155/6,155 | 7 = 7 | 0 | 99/100/100 |
+| /explainer-video-company-in-brisbane/ | 0 failing (meta description approved) | 5,769/5,769 | 8 = 8 | 0 | 99, 99, 88 /100/100 (first run 88) |
+| /what-are-motion-graphics/ | 0 failing | 5,700/5,700 | 7 = 7 | 0 | 90, 100, 90 /100/100 (first run 89) |
+| /explainer-video-company-in-melbourne/ | 0 failing | 4,837/4,837 | 8 = 8 | 0 | 100/100/100 |
+| /explainer-videos-for-saas-companies/ | 0 failing | 6,980/6,980 | 6 = 6 | 0 | 90/100/100 |
+| /medical-device-explainer-videos/ | 0 failing | 4,900/4,900 | 6 = 6 | 0 | 90/100/100 |
+| /explainer-video-company-in-sydney/ | 0 failing | 5,260/5,260 | 8 = 8 | 0 | 99/100/100 |
+| /explainer-video-company-in-perth/ | 0 failing | 5,188/5,188 | 8 = 8 (after FAQ fix) | 0 | 99, 100, 99 /100/100 |
+| /explainer-videos-for-fintech-and-financial-services/ | 0 failing | 5,368/5,368 | 7 = 7 | 0 | 91/100/100 |
+
+Earlier batches: markup unchanged, except Brisbane's meta description showing as its card excerpt on 12 listing/related pages ("14 business days" → "3 to 4 weeks", the approved edit).
+
+### Checks that needed a fix
+- Perth writes FAQ answers as an inline-only div: the FAQ design did not pick them up (schema 8, visible 0). The parser now reads that format; no other page changed.
+
+### Open questions (Batch 5e, not changed)
+- None new. Still open: batch 5c question 1 (anime pricing and timeline posts, 4 held).

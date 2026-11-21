@@ -605,6 +605,20 @@
    "path": "/how-much-does-an-explainer-video-really-cost-in-2026/",
    "reason": "Baseline text runs words together across tags ('$8ksweet', '2026nexthow'); the new template separates them. Remaining gaps are owner-approved edits (Fiverr, 14 days, rush fees) and the old comment form. Content check: every live word present.",
    "source": "batch 5d check 2026-11-21"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/what-are-motion-graphics/",
+   "match": "^h3: 14 business day delivery",
+   "reason": "Owner rule R2: H3 now '3 to 4 week delivery'.",
+   "source": "owner rules R1-R6 2026-11-21 (batch 5e)"
+  },
+  {
+   "check": "description",
+   "path": "/explainer-video-company-in-brisbane/",
+   "match": "^Brisbane explainer video company",
+   "reason": "Owner rule R2: '14 business days' → '3 to 4 weeks' in the meta description.",
+   "source": "owner rules R1-R6 2026-11-21 (batch 5e)"
   }
  ]
 }

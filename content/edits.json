@@ -604,5 +604,161 @@
       "replace": "has produced over 1,000 animated videos",
       "note": "Batch 5d (owner rules R1-R6, 2026-11-21): Owner 2026-11-21: video count is 1,000+ (as /healthcare-explainer-video/)"
     }
+  ],
+  "/explainer-video-company-in-brisbane/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 14 business days.",
+      "replace": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "explainer videos in <strong>14 business days</strong> from approved brief",
+      "replace": "explainer videos in <strong>3 to 4 weeks</strong> from approved brief",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "Custom 2D animated explainer videos delivered in 14 business days.",
+      "replace": "Custom 2D animated explainer videos delivered in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Custom animation",
+      "replace": "<div>3 to 4 week delivery · Custom animation",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<table><thead><tr><th>Stage</th><th>What Happens</th><th>Timeline</th></tr></thead><tbody><tr><td>Creative Brief</td><td>Audience, key message, call to action, tone, style direction, and platform requirements confirmed in writing and signed off by both parties</td><td>Day 1</td></tr><tr><td>Script</td><td>First draft written to brief with key message front-loaded in the opening ten seconds. Client review, feedback, revisions, script locked before storyboard begins</td><td>Days 2–4</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, every scene reviewed and approved by client before animation begins</td><td>Days 4–6</td></tr><tr><td>Voiceover</td><td>Talent shortlist presented, client selects preferred voice, professional recording session completed and mixed to the approved script</td><td>Days 5–7</td></tr><tr><td>Character and Scene Design</td><td>Custom characters, environments, brand colour system, and all illustration assets designed, reviewed, and approved</td><td>Days 6–9</td></tr><tr><td>Animation</td><td>Full motion production completed and synced to the approved voiceover track, including all scene sequences and transitions</td><td>Days 9–12</td></tr><tr><td>Sound Design and Music</td><td>Music selection, sound effects, and full audio master completed</td><td>Day 12</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds completed, final render produced, export in all agreed file formats including social media cuts</td><td>Days 13–14</td></tr></tbody></table>",
+      "replace": "<table><thead><tr><th>Stage</th><th>What Happens</th></tr></thead><tbody><tr><td>Creative Brief</td><td>Audience, key message, call to action, tone, style direction, and platform requirements confirmed in writing and signed off by both parties</td></tr><tr><td>Script</td><td>First draft written to brief with key message front-loaded in the opening ten seconds. Client review, feedback, revisions, script locked before storyboard begins</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, every scene reviewed and approved by client before animation begins</td></tr><tr><td>Voiceover</td><td>Talent shortlist presented, client selects preferred voice, professional recording session completed and mixed to the approved script</td></tr><tr><td>Character and Scene Design</td><td>Custom characters, environments, brand colour system, and all illustration assets designed, reviewed, and approved</td></tr><tr><td>Animation</td><td>Full motion production completed and synced to the approved voiceover track, including all scene sequences and transitions</td></tr><tr><td>Sound Design and Music</td><td>Music selection, sound effects, and full audio master completed</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds completed, final render produced, export in all agreed file formats including social media cuts</td></tr></tbody></table>",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: our schedule was stated in day counts; the Timeline column is removed (stages and what happens kept)"
+    },
+    {
+      "find": "producing custom 2D animation in 14 business days.",
+      "replace": "producing custom 2D animation in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (meta description)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-company-in-melbourne/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 14 business days.",
+      "replace": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "explainer videos in <strong>14 business days</strong> from approved brief",
+      "replace": "explainer videos in <strong>3 to 4 weeks</strong> from approved brief",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "Custom 2D animated explainer videos delivered in 14 business days.",
+      "replace": "Custom 2D animated explainer videos delivered in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Custom animation",
+      "replace": "<div>3 to 4 week delivery · Custom animation",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<table><thead><tr><th>Stage</th><th>What Happens</th><th>Timeline</th></tr></thead><tbody><tr><td>Brief and Strategy</td><td>Audience definition, key message, call to action, tone, animation style direction</td><td>1-2 days</td></tr><tr><td>Script</td><td>First draft written to brief, client feedback, revisions, script lock</td><td>2-3 days</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client approval before animation begins</td><td>2-3 days</td></tr><tr><td>Voiceover</td><td>Talent selection from shortlist, studio recording, delivery</td><td>1-2 days</td></tr><tr><td>Character and Scene Design</td><td>Visual style, custom characters and environments designed to brand</td><td>2-3 days</td></tr><tr><td>Animation</td><td>Full motion production synced to approved voiceover track</td><td>3-5 days</td></tr><tr><td>Sound Design and Music</td><td>Soundtrack selection, sound effects, full audio mix</td><td>1 day</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, file export in all required formats</td><td>1-2 days</td></tr></tbody></table>",
+      "replace": "<table><thead><tr><th>Stage</th><th>What Happens</th></tr></thead><tbody><tr><td>Brief and Strategy</td><td>Audience definition, key message, call to action, tone, animation style direction</td></tr><tr><td>Script</td><td>First draft written to brief, client feedback, revisions, script lock</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client approval before animation begins</td></tr><tr><td>Voiceover</td><td>Talent selection from shortlist, studio recording, delivery</td></tr><tr><td>Character and Scene Design</td><td>Visual style, custom characters and environments designed to brand</td></tr><tr><td>Animation</td><td>Full motion production synced to approved voiceover track</td></tr><tr><td>Sound Design and Music</td><td>Soundtrack selection, sound effects, full audio mix</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, file export in all required formats</td></tr></tbody></table>",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: our schedule was stated in day counts; the Timeline column is removed (stages and what happens kept)"
+    }
+  ],
+  "/explainer-video-company-in-sydney/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 14 business days.",
+      "replace": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "explainer videos in <strong>14 business days</strong> from approved brief",
+      "replace": "explainer videos in <strong>3 to 4 weeks</strong> from approved brief",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "Custom 2D animated explainer videos delivered in 14 business days.",
+      "replace": "Custom 2D animated explainer videos delivered in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Custom animation",
+      "replace": "<div>3 to 4 week delivery · Custom animation",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<table><thead><tr><th>Stage</th><th>What Happens</th><th>Timeline</th></tr></thead><tbody><tr><td>Creative Brief</td><td>Audience, key message, call to action, tone, style direction, and platform requirements confirmed in writing</td><td>Day 1</td></tr><tr><td>Script</td><td>First draft written to brief, client feedback, revisions, script locked before animation begins</td><td>Days 2–4</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client reviews and approves before animation begins</td><td>Days 4–6</td></tr><tr><td>Voiceover</td><td>Talent shortlist presented, client selects, professional studio recording completed</td><td>Days 5–7</td></tr><tr><td>Character and Scene Design</td><td>Custom characters, environments, and brand visual system designed and approved</td><td>Days 6–9</td></tr><tr><td>Animation</td><td>Full motion production completed, synced to approved voiceover track</td><td>Days 9–12</td></tr><tr><td>Sound Design and Music</td><td>Music selection, sound effects, full audio mix</td><td>Day 12</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, export in all agreed file formats</td><td>Days 13–14</td></tr></tbody></table>",
+      "replace": "<table><thead><tr><th>Stage</th><th>What Happens</th></tr></thead><tbody><tr><td>Creative Brief</td><td>Audience, key message, call to action, tone, style direction, and platform requirements confirmed in writing</td></tr><tr><td>Script</td><td>First draft written to brief, client feedback, revisions, script locked before animation begins</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client reviews and approves before animation begins</td></tr><tr><td>Voiceover</td><td>Talent shortlist presented, client selects, professional studio recording completed</td></tr><tr><td>Character and Scene Design</td><td>Custom characters, environments, and brand visual system designed and approved</td></tr><tr><td>Animation</td><td>Full motion production completed, synced to approved voiceover track</td></tr><tr><td>Sound Design and Music</td><td>Music selection, sound effects, full audio mix</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, export in all agreed file formats</td></tr></tbody></table>",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: our schedule was stated in day counts; the Timeline column is removed (stages and what happens kept)"
+    },
+    {
+      "find": "For full pricing details and rush delivery options, <a",
+      "replace": "For full pricing details, <a",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R1: no rush offer"
+    }
+  ],
+  "/explainer-video-company-in-perth/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "A standard 60 to 90 second explainer video takes four to six weeks from confirmed brief to final delivery. Rush production timelines of two to three weeks are available for time-sensitive requirements such as investor roadshows, conference presentations, or AUKUS tender submissions.",
+      "replace": "A standard 60 to 90 second explainer video from Magic Motion Studio takes 3 to 4 weeks from confirmed brief to final delivery. For time-sensitive requirements such as investor roadshows, conference presentations, or AUKUS tender submissions, tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R1, R2: our timeline 3–4 weeks; deadline line instead of the rush offer (body + FAQ schema)"
+    }
+  ],
+  "/what-are-motion-graphics/": [
+    {
+      "find": "Magic Motion Studio delivers 60-second motion graphics videos in 14 business days.",
+      "replace": "Magic Motion Studio delivers 60-second motion graphics videos in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (as /motion-graphics-services/)"
+    },
+    {
+      "find": "Magic Motion Studio compresses this to 14 business days through parallel production",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks through parallel production",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "delivered in 14 business days.",
+      "replace": "delivered in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<h3>14 business day delivery</h3>",
+      "replace": "<h3>3 to 4 week delivery</h3>",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (H3)"
+    },
+    {
+      "find": "17 to 34 business days under standard conditions.",
+      "replace": "17 to 34 business days under typical market conditions.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R3: the phase table is the market standard; framed as market"
+    },
+    {
+      "find": "Magic Motion Studio delivers the same quality in 14 business days",
+      "replace": "Magic Motion Studio delivers the same quality in 3 to 4 weeks",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers 60-second motion graphics in 14 business days through",
+      "replace": "Magic Motion Studio delivers 60-second motion graphics in 3 to 4 weeks through",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (body + FAQ schema)"
+    }
   ]
 }

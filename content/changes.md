@@ -743,3 +743,21 @@ Posts: /anime-style-video-for-brands/, /how-to-explain-a-complex-saas-product/, 
 
 Kept as written (R3/R6): market tiers, city and industry ranges in the 2026 cost post (framed as studio/market rates); "Most studios charge 25 to 50 percent… for delivery under two weeks" (market); Crunchyroll, Netflix, Ufotable, Trigger, Ghibli as industry/style references; voice-actor "two to four business days" (market voiceover timing). /about-us/ "2019 · 500 videos milestone" kept (a dated milestone).
 Held, unchanged on the earlier template (open question 1 of batch 5c): /how-much-does-anime-animation-cost/, /motion-manga-pv-vs-full-anime-trailer-cost/.
+
+## Batch 5e: blog, 9 posts on the new template (1 held) · 2026-11-21
+Posts: /what-is-an-explainer-video/, /explainer-video-company-in-brisbane/, /what-are-motion-graphics/, /explainer-video-company-in-melbourne/, /explainer-videos-for-saas-companies/, /medical-device-explainer-videos/, /explainer-video-company-in-sydney/, /explainer-video-company-in-perth/, /explainer-videos-for-fintech-and-financial-services/. Rules R1–R6 applied without asking. The four AU city posts get the same post design (owner 2026-11-21).
+
+| Page | Rule | Before | After |
+|---|---|---|---|
+| /explainer-video-company-in-brisbane/, -melbourne/, -sydney/, -perth/ | R2 | "…service: fixed published pricing and 14-day delivery." | "…and 3 to 4 week delivery." |
+| Brisbane, Melbourne, Sydney | R2 (×4 each) | "…delivers broadcast-quality animated explainer videos in 14 business days." / "…explainer videos in **14 business days** from approved brief…" / "Custom 2D animated explainer videos delivered in 14 business days." / "14-day delivery · Custom animation · …" | "…in 3 to 4 weeks." / "…in **3 to 4 weeks** from approved brief…" / "…delivered in 3 to 4 weeks." / "3 to 4 week delivery · Custom animation · …" |
+| Brisbane, Melbourne, Sydney | R2 | production schedule table "Stage / What Happens / Timeline" with our schedule in day counts (Day 1 … Days 13–14; 1-2 days … 1-2 days) | Timeline column removed; stages and what happens kept |
+| /explainer-video-company-in-brisbane/ | R2 (meta description) | "…producing custom 2D animation in 14 business days." | "…in 3 to 4 weeks." |
+| /explainer-video-company-in-sydney/ | R1 | "For full pricing details and rush delivery options, view our published pricing here." | "For full pricing details, view our published pricing here." |
+| /explainer-video-company-in-perth/ | R1, R2 | FAQ "A standard 60 to 90 second explainer video takes four to six weeks… Rush production timelines of two to three weeks are available for time-sensitive requirements such as investor roadshows, conference presentations, or AUKUS tender submissions." | "A standard 60 to 90 second explainer video from Magic Motion Studio takes 3 to 4 weeks… For time-sensitive requirements such as investor roadshows, conference presentations, or AUKUS tender submissions, tell us your deadline on the form and we'll confirm what's possible." (body + FAQ schema) |
+| /what-are-motion-graphics/ | R2 (×5, incl. H3) | "…in 14 business days" (CTA box, intro, H3 "14 business day delivery" card, FAQ); "Magic Motion Studio compresses this to 14 business days…" | "…in 3 to 4 weeks" (as /motion-graphics-services/); H3 "3 to 4 week delivery"; "Magic Motion Studio delivers in 3 to 4 weeks…" |
+| /what-are-motion-graphics/ | R3 | "Total… 17 to 34 business days under standard conditions." | "…under typical market conditions." |
+
+Kept as written (R3/R6): "Specialist (boutique) studios… can deliver in 14 business days" and "…within 14 business days for standard brief types" (framed as other studios); Vyond/Powtoon as template tools; source lines (Vidico, Global Pictures, Wyzowl); city economic statistics; "Australian-owned studio" (owner 2026-11-21: confirmed); Perth "Complex technical animations… may take eight to ten weeks" (scope-dependent, not a standard delivery claim).
+Held, unchanged on the earlier template (open question 1 of batch 5c): /how-long-does-anime-animation-take/.
+Template fix found by the checks (5e): FAQ answers written as an inline-only div (Perth) are now read as the FAQ (lib/liveSections.ts parseFaq, paragraph-pair branch). No other page changed.
