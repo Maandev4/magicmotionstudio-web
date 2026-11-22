@@ -77,7 +77,30 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   const decor = [...new Set(data.sections.decor.flatMap((i) => [...S[i].matchAll(/<img[^>]*>/g)].map((m) => m[0]).filter((t) => !isBlocked(t))))].map((t) => t.replace(/\sloading="[^"]*"/, "").replace("<img", '<img loading="lazy" decoding="async"'));
 
   const related = data.related ? data.related.flatMap((p) => getDoc(p) ?? []) : relatedDocs(doc, 4).slice(0, 4);
+  // Australian line on the pricing page (owner 2026-11-23): published AU amounts and the GST note, straight from pricing.json.
+  const au = data.auLine ? pricesIn(data.pricingCategory, "AUD") : null;
+  const auBlock = au ? (
+    <section key="auLine" data-block="added" className="bg-white">
+      <div className="mx-auto max-w-[1200px] px-4 pb-10 sm:px-8">
+        <div className="rounded-[24px] border-2 border-line bg-panel p-6 sm:p-8">
+          <p className="font-[family-name:var(--font-display)] text-[19px] font-bold text-ink">
+            Australian pricing: Launch {au.money(au.starter)} / Growth {au.money(au.pro)}
+          </p>
+          <p className="mt-2 text-[16px] text-muted">
+            {au.note}. See{" "}
+            <a className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-sydney/">Sydney</a>,{" "}
+            <a className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-melbourne/">Melbourne</a>,{" "}
+            <a className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-brisbane/">Brisbane</a>,{" "}
+            <a className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-perth/">Perth</a>,{" "}
+            <a className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-adelaide/">Adelaide</a> and{" "}
+            <a className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-canberra/">Canberra</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  ) : null;
   const blocks: Record<string, React.ReactNode> = {
+    auLine: auBlock,
     hero: <LiveHero key="hero" h1Html={doc.h1Html} hero={hero} ok={heroOk} wall={data.wall} />,
     trust: (
       <div key="trust" data-block="added">

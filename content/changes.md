@@ -1116,3 +1116,20 @@ The live "500+ / Videos Produced" in those stat rows already renders as "1,000+"
 No other copy edit was needed: none of the three states a day count, a held stat or an unapproved price. /anime-animation-studio/ and /frame-by-frame-anime-animation/ are custom quote, so neither shows a price card (R5). /2d-animation-studio/ keeps the approved 2D prices ($2,950 Launch, $4,450 Growth) in the shared card.
 
 Rendering notes: /2d-animation-studio/ renders its "Our Work" section as live markup, because the video treatment dropped three live images (a corporate explainer still, a screenshot and the Bee-Bot character). /frame-by-frame-anime-animation/ renders its "Frame-by-Frame vs Rigged Animation" section as live markup, because neither the comparison nor the generic block layout reproduced it word for word. Both now keep every live word and image. /2d-animation-studio/ has two FAQPage nodes on live; as on every rolled-out page they become one, listing exactly the 15 visible questions. Its James L., Sarah K. and Marcus R. reviews show with the headlines and project lines un-held yesterday.
+
+## Step 7 group B: the money pages · 2026-11-23
+/animation-video-cost/ and /explainer-video-pricing/ move to the service template, live-content variant.
+
+| Rule | Change | Page |
+|---|---|---|
+| R2 | "Magic Motion Studio's standard turnaround is 14 business days for approved projects" becomes "…is 3 to 4 weeks for approved projects" (body + FAQ schema) | /animation-video-cost/ |
+
+### The Australian line (new, owner 2026-11-23)
+/explainer-video-pricing/ keeps USD as its main price and gains one added block under the plans: "Australian pricing: Launch AU$3,950 / Growth AU$7,900. No GST applies." followed by links to the six AU explainer city pages. The amounts, the symbol and the GST note all come from `content/pricing.json` ("currencies"), so the line and the AU city pages can never drift apart. It is marked `data-block="added"` like the other shared blocks, and a page opts in with `"auLine": true`.
+
+Kept as written on /animation-video-cost/: every market figure in its six comparison tables, each already framed as the market ("All prices below are for a 60-second video at professional studio rates", "Who you hire changes the animation video cost", the Australian market section, the freelancer and DIY columns, the budget tiers). Our own prices in that guide are the approved ones and each names its service.
+
+Rendering notes: three sections of /animation-video-cost/ render as live markup, because the parsers dropped content from them: the work section (three live images), the "Studio vs Freelancer vs DIY" section (its "See Pricing and Packages" link) and the budget-tier section (the Magic Motion Studio package comparison paragraph). /explainer-video-pricing/ skips its live form shell, as every rolled-out page does, and its Google review cards show without their dates and "Posted on Google" lines, as on the other pages carrying that review set.
+
+### Open question (step 7)
+- /animation-video-cost/ calls our plans "Starter and Pro" ("Magic Motion Studio's Starter and Pro packages cover the first two tiers above. The Starter package includes…"). The approved plan names are Launch and Growth. Left as live, since renaming is a copy change: confirm and I will rename them wherever the old names appear.

@@ -1,0 +1,114 @@
+{
+  "variant": "live",
+  "pricingCategory": "explainer",
+  "preselect": "Explainer",
+  "wall": [
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/bitzer-720.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "INCO Academy",
+      "poster": "/wall/stills/inco-presenter.webp",
+      "youtube": "qxxNJQgj1L8"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-backpack.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-pair.webp",
+      "youtube": "tF6wMh8M2Bw"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/stills/bitzer-house.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-island.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard-2.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-closeup.webp",
+      "youtube": "tF6wMh8M2Bw"
+    }
+  ],
+  "workRows": [],
+  "related": [
+    "/bitzer-ag-animated-explainer-video/",
+    "/educational-animation-series/",
+    "/bee-bot-educational-animation/",
+    "/animation-portfolio/"
+  ],
+  "processImages": [],
+  "sections": {
+    "hero": 0,
+    "process": -1,
+    "faq": 14,
+    "decor": []
+  },
+  "blocks": {
+    "content2": {
+      "section": 2,
+      "tone": "white",
+      "layout": "raw"
+    },
+    "why4": {
+      "section": 8,
+      "tone": "white",
+      "layout": "raw"
+    },
+    "uses2": {
+      "section": 12,
+      "tone": "white",
+      "layout": "raw"
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "what",
+    "content2",
+    "why",
+    "content3",
+    "content4",
+    "why2",
+    "why3",
+    "why4",
+    "content5",
+    "why5",
+    "uses",
+    "uses2",
+    "faq"
+  ],
+  "skip": [],
+  "closing": "content6",
+  "edits": [
+    {
+      "find": "Magic Motion Studio's standard turnaround is 14 business days for approved projects",
+      "replace": "Magic Motion Studio's standard turnaround is 3 to 4 weeks for approved projects",
+      "note": "Owner rules R1-R11 (step 7): R2, our delivery is 3 to 4 weeks (body + FAQ schema)"
+    }
+  ]
+}

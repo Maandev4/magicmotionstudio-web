@@ -140,6 +140,8 @@ export type LiveServiceData = {
   trustHeading?: { before: string; accent: string; after?: string };
   /** Published prices in another currency (the AU city pages use "AUD"); the amounts live in content/pricing.json. */
   currency?: "AUD";
+  /** Adds the Australian pricing line (the pricing page); amounts and the GST note come from content/pricing.json. */
+  auLine?: boolean;
 };
 
 const normQ = (q: string) => q.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\b(the|a|an|their|my|our|your)\b/g, "").replace(/s\b/g, "").replace(/\s+/g, " ").trim();
@@ -238,7 +240,7 @@ export function getLiveService(path: string, sections?: { html: string }[]): Liv
     if (lost.length) throw new Error(`${path}: live sections missing from the config order: ${lost.join(", ")}`);
     // A live process section must be placed too: it is not a block, so the check above cannot see it (step 6 pilot).
     if (out.sections.process >= 0 && !out.order.includes("process")) throw new Error(`${path}: live process section (s${out.sections.process}) missing from the config order`);
-    const known = new Set(["hero", "trust", "work", "pricing", "process", "faq", "reviews", ...Object.keys(out.blocks)]);
+    const known = new Set(["hero", "trust", "work", "pricing", "process", "faq", "reviews", "auLine", ...Object.keys(out.blocks)]);
     const stale = out.order.filter((k) => !known.has(k));
     if (stale.length) throw new Error(`${path}: config order names sections that no longer exist: ${stale.join(", ")}`);
   }
