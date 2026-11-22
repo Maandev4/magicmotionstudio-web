@@ -685,6 +685,7 @@ Side effect of the logged edits: the blog card for /how-long-should-an-explainer
 - R4. Never claim we're faster than fast-track.
 - R5. Our prices: only the approved ones, each naming its service. Anime, manga and 3D prices: none shown, custom quote only.
 - R6. Marketplaces (Fiverr/Upwork/Airtasker) never named; use "freelance marketplaces". Other studios may be named only in industry/list content, never in sales copy.
+- R7 (owner, 2026-11-22). When a post states prices or timelines for anime/manga work, keep them only as estimates: label them "estimated" and add "your exact price/timeline is confirmed in your quote." This replaces R5 for blog posts (and R2's anime/manga part); service pages stay custom quote with no prices. Rush offers still go under R1; 3D prices stay under R5.
 
 ## Batch 5a + 5b follow-ups (owner decisions) · 2026-11-21
 | Page | Rule | Before | After |
@@ -795,3 +796,29 @@ Still held: /how-long-does-anime-animation-take/ (its subject is delivery time; 
 Kept as written: the timeline post's meta description (it lists the timelines, which option A keeps); its FAQ timeline answers; "47+ anime animation projects" and "10 years" (existing claims, not covered by R1–R6).
 
 Template: a section emptied by an approved edit is skipped instead of rendering a blank band. Earlier batches unchanged.
+
+## Timeline post meta description (owner 2026-11-22, approval of 9befcc6, item 1)
+| Page | Before | After |
+|---|---|---|
+| /how-long-does-anime-animation-take/ (meta description; twitter:description and WebPage schema carry the same text) | "How Long Does Anime Animation Take? motion manga PV (7–14 days), anime trailer (4–6 weeks), VTuber debut (2–4 weeks). Plan your schedule right." | "How Long Does Anime Animation Take? Estimated: motion manga PV (7–14 days), anime trailer (4–6 weeks), VTuber debut (2–4 weeks). Plan your schedule right." (154 characters; approved SEO difference) |
+
+Kept as on live: og:description (an auto excerpt of the Quick Answer).
+
+## Batch 5f: blog, 9 posts on the new template · 2026-11-22
+Posts: /explainer-video-company-in-miami/, /startup-explainer-video-examples/, /explainer-video-storyboard/, /explainer-video-company-in-chicago/, /explainer-video-cost-usa/, /explainer-video-company-in-austin/, /explainer-videos-for-employee-onboarding/, /what-is-2d-animation/, /how-to-measure-explainer-video-roi/. No copy edits needed: storyboard, onboarding, ROI.
+
+| Page | Rule | Before | After |
+|---|---|---|---|
+| /explainer-video-company-in-miami/, /explainer-video-company-in-austin/ | R2 | "…fixed published pricing and 14-day delivery."; "…delivers broadcast-quality animated explainer videos in 14 business days."; "…in **14 business days** from approved brief…"; "Custom 2D animated explainer videos delivered in 14 business days."; "14-day delivery · …" | "3 to 4 week delivery" / "in 3 to 4 weeks" (same sentences otherwise) |
+| /explainer-video-company-in-miami/, /explainer-video-company-in-austin/ | R2 | process table with a "Typical Duration" column (1-2 days … 1-2 days, adding up to our 14 days) | column removed; stages and what happens kept (as the 5e city posts) |
+| /explainer-video-company-in-chicago/ | R2 | stat "14 / Business Day Delivery"; "…fixed published pricing and 14-day delivery."; "14-day turnaround."; "Standard delivery… is 14 business days…"; "…delivers standard 60-second animated explainer videos in 14 business days…"; "Get a Broadcast-Quality Explainer Video in 14 Business Days"; "We deliver… in 14 business days with…" | "3–4 / Week Delivery"; "3 to 4 week delivery"; "3 to 4 week turnaround."; "…is 3 to 4 weeks…"; "…in 3 to 4 weeks…" (×3) |
+| /explainer-video-company-in-chicago/ | R3 | format table with a "Timeline" column (7–28 days), unframed | lead-in adds "Timelines in the table below are typical market ranges." |
+| /explainer-video-cost-usa/ | R2 | stat "14 / Days: MMS vs 6–8 wk US studio average"; "…same rate and 14-day timeline."; comparison "Delivery time: 14 days"; "All US cities, same 14-day timeline…" | "3–4 / Weeks: MMS vs 6–8 wk…"; "3 to 4 week timeline"; "3–4 weeks"; "same 3 to 4 week timeline" |
+| /explainer-video-cost-usa/ | R1, R2 | "Magic Motion Studio's standard is 14 days with no rush fee and no timeline negotiation required."; "Magic Motion Studio's standard is 14 days with no rush fee." | "…standard is 3 to 4 weeks, with no timeline negotiation required."; "…standard is 3 to 4 weeks." |
+| /explainer-video-cost-usa/ | R2 | "…delivers in 14 business days from script approval, with structured milestones at Day 3 (script), Day 6 (storyboard), Day 12 (draft animation), and Day 14 (final delivery)." | "…delivers in 3 to 4 weeks from script approval, with structured milestones for script, storyboard, draft animation and final delivery." |
+| /what-is-2d-animation/ | R2 | stat "14 days / standard delivery…"; H3 "14 Business Days"; "…standard delivery is 14 business days for a finished explainer video…" | "3–4 weeks"; H3 "3 to 4 Weeks"; "…3 to 4 weeks…" |
+| /startup-explainer-video-examples/ | accessibility | 11 empty thumbnail links (`<a href="youtube…"><div></div></a>`, no text or image) beside each card's "Play ▶" link | empty links removed; every "Play ▶" link to the same video kept (Lighthouse accessibility 94 → 97) |
+
+Kept as written (market framing or not covered by R1–R7): "Fast-turnaround (specialist) studios (can) deliver in 14 business days" (Miami, Austin FAQ); cost-usa's US tiers, city and style price tables, "Most US studios add 25–50% for delivery under two weeks", the "Rush Delivery Premiums" hidden-cost section (market rush fees, no offer from us) and the Vidico / CRFT Video data-source line; Miami's "bilingual adds 1-2 days per language" (process table, stage description); "Faster than the industry average" (what-is-2d, true at 3–4 weeks vs the 4–8 weeks it cites); "5.0 ★ Client Rating" (Chicago); Wyzowl citations.
+
+Template fix found by the checks: FAQ written as native `<details><summary>` accordions (Chicago) is now read as the FAQ (lib/liveSections.ts parseFaq; lib/postChunks.ts faqRemainder). Earlier batches unchanged.

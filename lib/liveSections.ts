@@ -516,6 +516,16 @@ export function parseFaq(html: string) {
     .map((_, b) => ({ q: question(b), a: answer(b) }))
     .get()
     .filter((x) => x.q && x.a);
+  // Native accordions (city posts): <details><summary>Question? <span><svg/></span></summary><div>answer</div></details>.
+  if (!items.length)
+    raw("details").each((_, d) => {
+      const s = raw(d).children("summary").first().clone();
+      s.children("span, svg").filter((_, x) => !/\p{L}/u.test(raw(x).text())).remove();
+      const q = norm(s.text());
+      const a = raw(d).children("summary").first().next("div");
+      const inner = a.children().length === 1 && a.children().first().is("div") ? a.children().first() : a;
+      if (q.endsWith("?") && a.length) items.push({ q, a: stripHeldClaims(norm(raw.html(inner.contents()) ?? "")) });
+    });
   const $ = cheerio.load(liveHtml(html), null, false);
   const h = head($);
   // Div accordions (anime pages): <div><span>Question?</span><span><svg/></span></div><div>answer</div>, in a FAQ-marked section.

@@ -31,6 +31,41 @@
       "find": "<p>Upwork and Fiverr animators. ",
       "replace": "<p>Freelance animators. ",
       "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "<div><div>14</div><div>Days: MMS vs 6–8 wk US studio average</div></div>",
+      "replace": "<div><div>3–4</div><div>Weeks: MMS vs 6–8 wk US studio average</div></div>",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (stat)"
+    },
+    {
+      "find": "at the same rate and 14-day timeline.",
+      "replace": "at the same rate and 3 to 4 week timeline.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio's standard is 14 days with no rush fee and no timeline negotiation required.",
+      "replace": "Magic Motion Studio's standard is 3 to 4 weeks, with no timeline negotiation required.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R1, R2: 3–4 weeks; \"no rush fee\" removed"
+    },
+    {
+      "find": "Magic Motion Studio's standard is 14 days with no rush fee.</p>",
+      "replace": "Magic Motion Studio's standard is 3 to 4 weeks.</p>",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R1, R2"
+    },
+    {
+      "find": "<div>Delivery time</div><div>6–10 weeks</div><div>14 days</div>",
+      "replace": "<div>Delivery time</div><div>6–10 weeks</div><div>3–4 weeks</div>",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (comparison)"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 business days from script approval, with structured milestones at Day 3 (script), Day 6 (storyboard), Day 12 (draft animation), and Day 14 (final delivery).",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from script approval, with structured milestones for script, storyboard, draft animation and final delivery.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks; day-numbered milestones removed"
+    },
+    {
+      "find": "All US cities, same 14-day timeline, published pricing.",
+      "replace": "All US cities, same 3 to 4 week timeline, published pricing.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
     }
   ],
   "/explainer-video-cost-australia/": [
@@ -902,6 +937,192 @@
       "find": "Yes, within limits. Rush production is generally available at a 20 to 35 percent premium on the standard rate, and typically compresses the timeline by 30 to 40 percent. A standard 5-week anime trailer could potentially be delivered in 3 to 3.5 weeks under a rush arrangement. ",
       "replace": "Tell us your deadline on the form and we'll confirm what's possible. ",
       "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): R1 (FAQ schema wording)"
+    },
+    {
+      "find": "How Long Does Anime Animation Take? motion manga PV (7–14 days)",
+      "replace": "How Long Does Anime Animation Take? Estimated: motion manga PV (7–14 days)",
+      "note": "Owner 2026-11-22 (9befcc6 follow-up 1): meta description labels the timelines as estimated, matching the page (also twitter:description and WebPage schema, same text)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-company-in-miami/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 14 business days.",
+      "replace": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 3 to 4 weeks.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<table><thead><tr><th>Stage</th><th>What Happens</th><th>Typical Duration</th></tr></thead><tbody><tr><td>Brief and Strategy</td><td>Audience definition, key message, call to action, tone, style direction</td><td>1-2 days</td></tr><tr><td>Script</td><td>First draft written, client feedback, revisions, script lock</td><td>2-3 days</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client approval</td><td>2-3 days</td></tr><tr><td>Voiceover</td><td>Talent selection, recording, delivery, bilingual adds 1-2 days per language</td><td>1-2 days</td></tr><tr><td>Character and Scene Design</td><td>Visual style, characters, environments designed to brand</td><td>2-3 days</td></tr><tr><td>Animation</td><td>Full motion production synced to voiceover</td><td>3-5 days</td></tr><tr><td>Sound Design and Music</td><td>Soundtrack, sound effects, audio mix</td><td>1 day</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, file export</td><td>1-2 days</td></tr></tbody></table>",
+      "replace": "<table><thead><tr><th>Stage</th><th>What Happens</th></tr></thead><tbody><tr><td>Brief and Strategy</td><td>Audience definition, key message, call to action, tone, style direction</td></tr><tr><td>Script</td><td>First draft written, client feedback, revisions, script lock</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client approval</td></tr><tr><td>Voiceover</td><td>Talent selection, recording, delivery, bilingual adds 1-2 days per language</td></tr><tr><td>Character and Scene Design</td><td>Visual style, characters, environments designed to brand</td></tr><tr><td>Animation</td><td>Full motion production synced to voiceover</td></tr><tr><td>Sound Design and Music</td><td>Soundtrack, sound effects, audio mix</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, file export</td></tr></tbody></table>",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: the process table's day counts add up to our 14-day delivery; the Typical Duration column is removed (stages and what happens kept)"
+    },
+    {
+      "find": "explainer videos in <strong>14 business days</strong> from approved brief",
+      "replace": "explainer videos in <strong>3 to 4 weeks</strong> from approved brief",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Custom 2D animated explainer videos delivered in 14 business days.",
+      "replace": "Custom 2D animated explainer videos delivered in 3 to 4 weeks.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · ",
+      "replace": "<div>3 to 4 week delivery · ",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    }
+  ],
+  "/explainer-video-company-in-austin/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 14 business days.",
+      "replace": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 3 to 4 weeks.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<table><thead><tr><th>Stage</th><th>What Happens</th><th>Typical Duration</th></tr></thead><tbody><tr><td>Brief and Strategy</td><td>Audience definition, key message, call to action, tone, animation style direction</td><td>1-2 days</td></tr><tr><td>Script</td><td>First draft written, client feedback incorporated, revisions, script lock</td><td>2-3 days</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client approval before animation begins</td><td>2-3 days</td></tr><tr><td>Voiceover</td><td>Talent selection, studio recording, delivery</td><td>1-2 days</td></tr><tr><td>Character and Scene Design</td><td>Visual style, custom characters, environments designed to brand</td><td>2-3 days</td></tr><tr><td>Animation</td><td>Full motion production synced to voiceover track</td><td>3-5 days</td></tr><tr><td>Sound Design and Music</td><td>Soundtrack selection, sound effects, full audio mix</td><td>1 day</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, file export in all required formats</td><td>1-2 days</td></tr></tbody></table>",
+      "replace": "<table><thead><tr><th>Stage</th><th>What Happens</th></tr></thead><tbody><tr><td>Brief and Strategy</td><td>Audience definition, key message, call to action, tone, animation style direction</td></tr><tr><td>Script</td><td>First draft written, client feedback incorporated, revisions, script lock</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client approval before animation begins</td></tr><tr><td>Voiceover</td><td>Talent selection, studio recording, delivery</td></tr><tr><td>Character and Scene Design</td><td>Visual style, custom characters, environments designed to brand</td></tr><tr><td>Animation</td><td>Full motion production synced to voiceover track</td></tr><tr><td>Sound Design and Music</td><td>Soundtrack selection, sound effects, full audio mix</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, file export in all required formats</td></tr></tbody></table>",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: the process table's day counts add up to our 14-day delivery; the Typical Duration column is removed (stages and what happens kept)"
+    },
+    {
+      "find": "explainer videos in <strong>14 business days</strong> from approved brief",
+      "replace": "explainer videos in <strong>3 to 4 weeks</strong> from approved brief",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Custom 2D animated explainer videos delivered in 14 business days.",
+      "replace": "Custom 2D animated explainer videos delivered in 3 to 4 weeks.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · ",
+      "replace": "<div>3 to 4 week delivery · ",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    }
+  ],
+  "/explainer-video-company-in-chicago/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div><div>14</div><div>Business Day Delivery</div></div>",
+      "replace": "<div><div>3–4</div><div>Week Delivery</div></div>",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (stat)"
+    },
+    {
+      "find": "a video that does not perform.</p><div><table><thead><tr><th>Format</th>",
+      "replace": "a video that does not perform. Timelines in the table below are typical market ranges.</p><div><table><thead><tr><th>Format</th>",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R3: format timelines framed as market"
+    },
+    {
+      "find": "Script-first process. 14-day turnaround.",
+      "replace": "Script-first process. 3 to 4 week turnaround.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Standard delivery for a 60-second animated explainer is 14 business days from an approved brief",
+      "replace": "Standard delivery for a 60-second animated explainer is 3 to 4 weeks from an approved brief",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers standard 60-second animated explainer videos in 14 business days from an approved brief.",
+      "replace": "Magic Motion Studio delivers standard 60-second animated explainer videos in 3 to 4 weeks from an approved brief.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Get a Broadcast-Quality Explainer Video in 14 Business Days",
+      "replace": "Get a Broadcast-Quality Explainer Video in 3 to 4 Weeks",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "We deliver animated explainer videos in 14 business days with",
+      "replace": "We deliver animated explainer videos in 3 to 4 weeks with",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    }
+  ],
+  "/what-is-2d-animation/": [
+    {
+      "find": "<div><div>14 days</div><div>standard delivery for a professional 2D animation",
+      "replace": "<div><div>3–4 weeks</div><div>standard delivery for a professional 2D animation",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (stat)"
+    },
+    {
+      "find": "<h3>14 Business Days</h3>",
+      "replace": "<h3>3 to 4 Weeks</h3>",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (H3)"
+    },
+    {
+      "find": "At Magic Motion Studio, standard delivery is 14 business days for a finished explainer video",
+      "replace": "At Magic Motion Studio, standard delivery is 3 to 4 weeks for a finished explainer video",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    }
+  ],
+  "/startup-explainer-video-examples/": [
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=4z7LaNdTgZU\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=POM5zRV8rmI\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=W38Xhg0afWs\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=ZUG9qYTJMsI\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=dCtNzAcCw5M\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=jNQl3X0JlxQ\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=oufeciODPuo\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=q19RtuCHt1Q\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=r0lsyTaAuJE\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=sjCGgQggKgs\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=uGKnc6zVluw\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
     }
   ]
 }

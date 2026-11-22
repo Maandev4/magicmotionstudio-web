@@ -644,6 +644,26 @@
    "path": "/how-long-does-anime-animation-take/",
    "reason": "Owner 2026-11-22 (option A): rush section removed (H2 \"Can Anime Animation Be Rushed?\" and four paragraphs), rush offers in the FAQ replaced by the deadline line, timelines labelled as estimates. Other gaps: baseline words run together across tags. Content check: every remaining live word present.",
    "source": "owner 2026-11-22"
+  },
+  {
+   "check": "description",
+   "path": "/how-long-does-anime-animation-take/",
+   "match": "Take\\? Estimated: motion manga",
+   "reason": "Owner 2026-11-22: \"Estimated:\" added before the day counts so the meta description matches the page's estimate labels (154 characters; rest as on live).",
+   "source": "owner 2026-11-22"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/what-is-2d-animation/",
+   "match": "^h3: 14 Business Days",
+   "reason": "Batch 5f, R2 (owner 2026-11-21): H3 \"14 Business Days\" now reads \"3 to 4 Weeks\".",
+   "source": "owner 2026-11-21 (R2)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-company-in-miami/",
+   "reason": "Batch 5f, R2: the process table's Typical Duration column removed (its day counts added up to our 14-day delivery). Other gaps: the held \"96% of people\" claim (stripped site-wide) and baseline words run together across tags. Content check: every remaining live word present.",
+   "source": "owner 2026-11-21 (R2)"
   }
  ]
 }

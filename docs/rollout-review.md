@@ -285,3 +285,28 @@ Owner answers to the open questions above: 1 = option A (timelines kept, labelle
 Earlier batches: unchanged, except the timeline post's read time on its card on /vtuber-animation-cost/ (9 → 8 min).
 ### Open questions
 - None. Nothing is held: 50 of 75 posts are on the new template; 25 remain for 5f–5h.
+
+## Batch 5f: blog, 9 posts (2026-11-22)
+Rules R1–R7. Screenshots: `review/batch-5f/`. Also in this commit: the timeline post's meta description now starts "…Take? Estimated: motion manga PV (7–14 days)…" (approved SEO difference).
+
+| Post | Parity | Live words | FAQ schema = visible | Contrast | Lighthouse mobile (P/A/BP) |
+|---|---|---|---|---|---|
+| /explainer-video-company-in-miami/ | 0 failing (overlap approved: duration column) | 3,522/3,522 | 8 = 8 | 0 | 100/100/100 |
+| /startup-explainer-video-examples/ | 0 failing | 4,922/4,922 | 5 = 5 | 0 | 97/97/100 (after removing empty links) |
+| /explainer-video-storyboard/ | 0 failing | 4,847/4,847 | 6 = 6 | 0 | 98/100/100 |
+| /explainer-video-company-in-chicago/ | 0 failing | 5,457/5,457 | 5 = 5 (after FAQ fix) | 0 | 99/100/100 |
+| /explainer-video-cost-usa/ | 0 failing | 2,835/2,835 | live has none; 0 | 0 | 90/100/100 |
+| /explainer-video-company-in-austin/ | 0 failing | 5,134/5,134 | 8 = 8 | 0 | 99/100/100 |
+| /explainer-videos-for-employee-onboarding/ | 0 failing | 4,503/4,503 | 6 = 6 | 0 | 100/100/100 |
+| /what-is-2d-animation/ | 0 failing (H3 approved) | 4,124/4,124 | 8 = 8 | 0 | 99/100/100 |
+| /how-to-measure-explainer-video-roi/ | 0 failing | 4,539/4,539 | 6 = 6 | 0 | 100/100/100 |
+
+Earlier batches: markup unchanged, except the timeline post's new meta description shown as its card excerpt on 8 listing/related pages.
+
+### Checks that needed a fix
+- Chicago writes its FAQ as `<details><summary>` accordions: the FAQ design did not pick them up (schema 5, visible 0). The parser now reads that format; no other page changed.
+- /startup-explainer-video-examples/ accessibility 94: empty YouTube thumbnail links had no name. Removed (the Play links stay).
+- Note: Miami's "96% of people…" sentence does not render; it is a held claim stripped site-wide since 2026-11-03 (lib/render.ts), not a template loss.
+
+### Open questions (Batch 5f, not changed)
+- None new.
