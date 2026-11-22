@@ -634,3 +634,19 @@ How it works: `content/pricing.json` gains a "currencies" block holding the publ
 2. **/explainer-video-pricing/ is still USD-only**, and all six AU pages link to it, so an Australian buyer sees AU$3,950 on the city page and $2,500 on the pricing page. That page is in step 7 (design only), so the AU prices would need their own section or a currency switch there.
 3. **The quote form's budget brackets** ("$2,500–5k", "$5k–10k", "$10k–20k") are shared site-wide and still read as USD on the AU pages.
 4. **The AU 2D posts** quote AU market ranges in their own copy and show no price card, so they are consistent as they stand.
+
+## Geo currency switching: decided against for now (2026-11-22)
+Owner decision: no IP detection and no currency toggle. Each page keeps its own published currency, so the six AU explainer city pages show AUD and everything else shows USD. To revisit after Step 7 and before staging.
+
+The options, for when it comes back:
+
+| Approach | How | Cost |
+|---|---|---|
+| Geo-defaulted toggle (preferred) | Middleware reads `x-vercel-ip-country`, sets a cookie, a small USD/AUD control next to the price defaults from it and remembers the choice | Keeps static caching, no cloaking question, visitors can correct a wrong guess |
+| Silent geo swap | Same cookie, no visible control | The price changes after hydration (visible flicker and a layout-shift risk, since "$2,500" and "AU$3,950" differ in width) and a wrong guess cannot be corrected |
+| Prerendered /au/ variants | Middleware rewrites AU visitors to Australian copies of the price pages | No flicker, schema correct per country, but it doubles every price page and needs canonical and hreflang work |
+| Dynamic rendering | Price pages render per request | Cleanest output, but gives up the static cache on the pages that convert |
+
+Two constraints to carry forward. Google crawls from US IP addresses, so geo-switching changes what visitors see, not what gets indexed: it is a conversion feature. And the JSON-LD price has to match the visible one, so structured data should stay in each page's own published currency rather than being swapped client-side.
+
+Scope when it happens: the middleware country read, a client currency provider, the toggle, and price formatting in the price card, the estimate quiz, the trust band summary and the quote form's budget brackets, plus the homepage hero's "Explainers from $2,500" and /explainer-video-pricing/.

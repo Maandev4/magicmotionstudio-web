@@ -27,6 +27,10 @@ Log every title, meta, H1 and claim change in `content/changes.md` with before a
 - Top-traffic pages get design only at launch.
 - Anime clips without client names.
 - Dolan published at /dolan-christmas-animation/ (no redirect), kept off the homepage hero, ads and share images.
+- Rating (2026-11-22): one figure site-wide, "4.9 from 100+ Google reviews", held in `content/site.json`. Structured data carries ratingValue 4.9, reviewCount 100, bestRating 5.
+- The Woodhaven, Queens studio is a confirmed real location (2026-11-22). Live New York wording stays as written; only /animation-studio-new-york/, which denied it, was corrected.
+- Australian prices (2026-11-22): the six /explainer-video-production-{city}/ AU pages publish AU$3,950 Launch and AU$7,900 Growth, held in `content/pricing.json` ("currencies") and opted into per page with `"currency": "AUD"`. Published prices, not a live conversion, so they do not move with the exchange rate.
+- Geo currency switching: **decided against for now** (2026-11-22). No IP detection, no currency toggle; each page keeps its own published currency. To revisit after Step 7 and before staging, with the geo-defaulted toggle as the preferred shape if it goes ahead (the four options and their trade-offs are in docs/rollout-review.md). Google crawls from US IP addresses, so this is a conversion feature, not an SEO one.
 
 ## Phase 1: every page on the new design (batches of 3–5, stop after each batch)
 1. Finish batch 1 fixes (fintech, corporate, real estate) if not done.
