@@ -12,6 +12,8 @@ export function postChunks(sections: string[]): string[] {
   const out: string[] = [];
   for (const html of sections) {
     const $ = cheerio.load(html, null, false);
+    // A section emptied by an approved edit (e.g. a removed rush section) renders nothing, not a blank band.
+    if (!$.root().text().trim() && !$("img, iframe, video").length) continue;
     if ($("h2").length < 2) {
       out.push(html);
       continue;

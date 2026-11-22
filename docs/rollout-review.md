@@ -273,3 +273,15 @@ Earlier batches: unchanged, except the motion manga post's meta description show
 ### Open questions
 1. /how-long-does-anime-animation-take/ (held): its subject is delivery time. A: label the timelines as estimates and remove only the rush section; B: remove all timelines; C: keep on the earlier template.
 2. /how-to-get-your-manga-animated/: its anime prices were removed in the 5a+5b follow-ups (R5). Restore them as estimates (delivery still removed)?
+
+## Timeline post and manga prices (2026-11-22)
+Owner answers to the open questions above: 1 = option A (timelines kept, labelled as estimates, rush section removed); 2 = manga prices restored as estimates, delivery still removed. Screenshots: `review/batch-anime-pricing/`.
+
+| Post | Parity | Live words | FAQ schema = visible | Contrast | Lighthouse mobile (P/A/BP) |
+|---|---|---|---|---|---|
+| /how-long-does-anime-animation-take/ | 0 failing (overlap approved: rush section removed) | 1,977/1,977 | 6 = 6 | 0 | 99/100/100 |
+| /how-to-get-your-manga-animated/ | 0 failing | 2,363/2,363 | 6 = 6 | 0 | 90, 99, 99 /100/100 |
+
+Earlier batches: unchanged, except the timeline post's read time on its card on /vtuber-animation-cost/ (9 → 8 min).
+### Open questions
+- None. Nothing is held: 50 of 75 posts are on the new template; 25 remain for 5f–5h.

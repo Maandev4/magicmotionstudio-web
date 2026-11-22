@@ -776,3 +776,22 @@ Prices stay as written (estimates; overrides R5 for these posts). Our delivery t
 
 Template fix found by the checks: a section wrapper holding two H2s one level down (the pricing breakdown's quote section and FAQ) is now split again, so its FAQ uses the FAQ design. Checked on all 75 posts: only that post's sections changed.
 Still held: /how-long-does-anime-animation-take/ (its subject is delivery time; owner question).
+
+## Timeline post and manga prices (owner 2026-11-22: "1. go with the estimates. 2. Put them back as they are estimates") · 2026-11-22
+
+/how-long-does-anime-animation-take/ moves to the new template (option A: timelines kept, labelled as estimates; rush section removed). /how-to-get-your-manga-animated/ gets its anime price estimates back; its delivery times stay out.
+
+| Page | Before | After |
+|---|---|---|
+| /how-long-does-anime-animation-take/ | Quick Answer "Anime animation takes 7 to 14 days…" | "Anime animation takes an estimated 7 to 14 days…" |
+| /how-long-does-anime-animation-take/ | "Every timeline in this guide reflects real production experience, not estimates from a rate card." | "Every timeline in this guide reflects real production experience. They are estimates: your exact timeline is confirmed in your quote." |
+| /how-long-does-anime-animation-take/ | "These are the production timelines at Magic Motion Studio for standard delivery — not rush, not extended scope."; table header "Timeline"; "Here is an exact breakdown…" | "These are estimated production timelines at Magic Motion Studio for standard scope. Your exact timeline is confirmed in your quote."; "Estimated timeline"; "Here is an estimated breakdown…" |
+| /how-long-does-anime-animation-take/ | Section "Can Anime Animation Be Rushed?" (H2 + four paragraphs: rush in 4 to 5 days, 20 to 30 percent premium, 3 to 3.5 weeks, capacity) and its contents entry "What shortens the anime animation timeline" | removed (R1) |
+| /how-long-does-anime-animation-take/ | "…whether standard delivery is possible, whether a rush arrangement is needed, or whether…" | "…whether standard delivery is possible or whether…" |
+| /how-long-does-anime-animation-take/ | FAQ "Rush delivery in 4 to 5 days is sometimes available at an additional cost of 20 to 35 percent."; FAQ "Can anime animation be rushed?" answer "Yes, within limits. Rush production is generally available at a 20 to 35 percent premium… Motion manga PVs can be rushed to 4 to 5 days." | "Tell us your deadline on the form and we'll confirm what's possible." (both; question and the frame-limit explanation kept; body + FAQ schema) |
+| /how-to-get-your-manga-animated/ | (follow-ups) "custom quote" wording in place of $800 to $3,500 / $2,500 to $12,000 in the Quick Answer, body, price cards and FAQ | live prices back: "It costs $800 to $3,500.", "It costs $2,500 to $12,000.", cards "$800 – $3,500" / "$2,500 – $12,000", FAQ cost answer and "starts at $800" as on live |
+| /how-to-get-your-manga-animated/ | delivery: "The full process takes 7 to 14 days… 4 to 6 weeks…"; card lines "Delivers in 7 – 14 days" / "Delivers in 4 – 6 weeks" | "The timeline for both formats is confirmed in your quote."; card delivery lines removed (FAQ timeline answer stays as in the follow-ups) |
+
+Kept as written: the timeline post's meta description (it lists the timelines, which option A keeps); its FAQ timeline answers; "47+ anime animation projects" and "10 years" (existing claims, not covered by R1–R6).
+
+Template: a section emptied by an approved edit is skipped instead of rendering a blank band. Earlier batches unchanged.

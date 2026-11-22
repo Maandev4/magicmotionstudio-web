@@ -638,6 +638,12 @@
    "path": "/motion-manga-pv-vs-full-anime-trailer-cost/",
    "reason": "Owner 2026-11-21: delivery times, the timeline column/rows and rush removed (prices kept as estimates). Other gaps: baseline words run together across tags, the old comment form, Fiverr (R6). Content check: every remaining live word present.",
    "source": "owner 2026-11-21"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/how-long-does-anime-animation-take/",
+   "reason": "Owner 2026-11-22 (option A): rush section removed (H2 \"Can Anime Animation Be Rushed?\" and four paragraphs), rush offers in the FAQ replaced by the deadline line, timelines labelled as estimates. Other gaps: baseline words run together across tags. Content check: every remaining live word present.",
+   "source": "owner 2026-11-22"
   }
  ]
 }

@@ -492,38 +492,28 @@
   "/how-to-get-your-manga-animated/": [
     {
       "find": "The full process takes 7 to 14 days for a motion manga PV and 4 to 6 weeks for a frame-by-frame anime trailer.",
-      "replace": "Both formats are custom quote, with the timeline confirmed in your quote.",
-      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 3 / R2: our delivery, custom quote"
+      "replace": "The timeline for both formats is confirmed in your quote.",
+      "note": "Owner 2026-11-22 (manga prices restored as estimates, delivery stays out): R2: our delivery"
     },
     {
       "find": "It delivers in 7 to 14 days and costs $800 to $3,500.",
-      "replace": "It is custom quote, with the timeline confirmed in your quote.",
-      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decisions 2-3 / R2, R5: no anime prices, timeline in the quote"
+      "replace": "It costs $800 to $3,500.",
+      "note": "Owner 2026-11-22 (manga prices restored as estimates, delivery stays out): R2: delivery removed, price estimate kept"
     },
     {
       "find": "It takes 4 to 6 weeks and costs $2,500 to $12,000.",
-      "replace": "It is custom quote, with the timeline confirmed in your quote.",
-      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decisions 2-3 / R2, R5"
+      "replace": "It costs $2,500 to $12,000.",
+      "note": "Owner 2026-11-22 (manga prices restored as estimates, delivery stays out): R2"
     },
     {
       "find": "<div>$800 – $3,500</div><ul><li>Delivers in 7 – 14 days</li>",
-      "replace": "<div>Custom quote</div><ul><li>Timeline confirmed in your quote</li>",
-      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decisions 2-3 / R2, R5 (price card)"
+      "replace": "<div>$800 – $3,500</div><ul>",
+      "note": "Owner 2026-11-22 (manga prices restored as estimates, delivery stays out): R2: card delivery line removed"
     },
     {
       "find": "<div>$2,500 – $12,000</div><ul><li>Delivers in 4 – 6 weeks</li>",
-      "replace": "<div>Custom quote</div><ul><li>Timeline confirmed in your quote</li>",
-      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decisions 2-3 / R2, R5 (price card)"
-    },
-    {
-      "find": "Getting your manga animated starts at $800 to $3,500 for a professional motion manga PV (60 to 90 seconds), which animates your existing panels without drawing new frames. A full frame-by-frame anime trailer costs $2,500 to $12,000 for 30 seconds of finished animation.",
-      "replace": "Getting your manga animated is custom quote at Magic Motion Studio, for both a professional motion manga PV (60 to 90 seconds), which animates your existing panels without drawing new frames, and a full frame-by-frame anime trailer. <a href=\"#book\">Tell us about your project on the form</a> for a fixed-price quote.",
-      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 2 / R5: no anime prices; custom quote + form link (body + FAQ schema)"
-    },
-    {
-      "find": "A professional motion manga PV starts at $800 and is the most budget-efficient way",
-      "replace": "A professional motion manga PV is the most budget-efficient way",
-      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 2 / R5 (body + FAQ schema)"
+      "replace": "<div>$2,500 – $12,000</div><ul>",
+      "note": "Owner 2026-11-22 (manga prices restored as estimates, delivery stays out): R2: card delivery line removed"
     },
     {
       "find": "A motion manga PV takes 7 to 14 days from delivery of approved panels. A full frame-by-frame anime trailer takes 4 to 6 weeks for a 30-second production.",
@@ -855,6 +845,63 @@
       "replace": "costs $800 to $3,500. A full",
       "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2 (og:description)",
       "in": "head"
+    }
+  ],
+  "/how-long-does-anime-animation-take/": [
+    {
+      "find": "<p>Anime animation takes <strong>7 to 14 days</strong>",
+      "replace": "<p>Anime animation takes an estimated <strong>7 to 14 days</strong>",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): estimate label (Quick Answer)"
+    },
+    {
+      "find": "Every timeline in this guide reflects real production experience, not estimates from a rate card.",
+      "replace": "Every timeline in this guide reflects real production experience. They are estimates: your exact timeline is confirmed in your quote.",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): estimate label (replaces \"not estimates from a rate card\")"
+    },
+    {
+      "find": "<li><a href=\"#speeds-up\">What shortens the anime animation timeline</a></li>",
+      "replace": "",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): R1: contents entry for the removed rush section"
+    },
+    {
+      "find": "These are the production timelines at Magic Motion Studio for standard delivery — not rush, not extended scope.",
+      "replace": "These are estimated production timelines at Magic Motion Studio for standard scope. Your exact timeline is confirmed in your quote.",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): estimate label; R1: \"not rush\" removed"
+    },
+    {
+      "find": "<th>Length</th><th>Timeline</th>",
+      "replace": "<th>Length</th><th>Estimated timeline</th>",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): estimate label (table header)"
+    },
+    {
+      "find": "Here is an exact breakdown of how long anime animation takes",
+      "replace": "Here is an estimated breakdown of how long anime animation takes",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): estimate label"
+    },
+    {
+      "find": "<div><h2>Can Anime Animation Be Rushed?</h2><p>Rush delivery is possible for most project types at Magic Motion Studio, but within limits set by the physical reality of frame-by-frame production.</p><p>For a motion manga PV, rush delivery in 4 to 5 days is achievable because the primary labor is compositing and sound production, not drawing hundreds of individual frames. A 20 to 30 percent premium applies.</p><p>For a full anime trailer, rush delivery compresses the timeline by 30 to 40 percent at most. A standard 5-week production might deliver in 3 to 3.5 weeks under rush conditions. The constraint is that key animators and cleanup artists have physical drawing speed limits — there is a point beyond which rushing produces visible quality degradation, and we do not accept rush commissions that require us to cross that line.</p><p>Rush commissions are accepted based on current studio capacity. The earlier you communicate a deadline, the more options exist for accommodating it without a premium. Contact us about your timeline before assuming rush rates apply.</p></div>",
+      "replace": "",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): R1: rush section removed (H2 \"Can Anime Animation Be Rushed?\" and its four paragraphs)"
+    },
+    {
+      "find": "whether standard delivery is possible, whether a rush arrangement is needed, or whether",
+      "replace": "whether standard delivery is possible or whether",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): R1"
+    },
+    {
+      "find": "Rush delivery in 4 to 5 days is sometimes available at an additional cost of 20 to 35 percent.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): R1 (FAQ body + schema)"
+    },
+    {
+      "find": "Yes, within limits. Rush production is generally available at a 20 to 35 percent premium and can compress the timeline by 30 to 40 percent. A standard 5-week anime trailer could potentially deliver in 3 to 3.5 weeks under a rush arrangement. Motion manga PVs can be rushed to 4 to 5 days. ",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible. ",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): R1: rush offer replaced by the deadline line (FAQ); question and the frame-limit explanation kept"
+    },
+    {
+      "find": "Yes, within limits. Rush production is generally available at a 20 to 35 percent premium on the standard rate, and typically compresses the timeline by 30 to 40 percent. A standard 5-week anime trailer could potentially be delivered in 3 to 3.5 weeks under a rush arrangement. ",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible. ",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): R1 (FAQ schema wording)"
     }
   ]
 }
