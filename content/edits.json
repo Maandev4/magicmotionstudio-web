@@ -1597,5 +1597,427 @@
       "replace": "",
       "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: process step day label"
     }
+  ],
+  "/2d-animation-services-in-adelaide/": [
+    {
+      "find": "Rush timelines are possible but attract a premium because they require rescheduling other active projects.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R1: no rush offer; deadlines go through the form"
+    },
+    {
+      "find": "Here is how the two formats compare across the criteria that matter most to Adelaide buyers sourcing 2D animation services.",
+      "replace": "Here is how the two formats compare across the criteria that matter most to Adelaide buyers sourcing 2D animation services. The costs and timelines below are typical market ranges.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the 2D versus 3D table is framed as the market"
+    }
+  ],
+  "/2d-animation-services-in-canberra/": [
+    {
+      "find": "Rush timelines of two to three weeks are available for Senate committee deadlines, budget announcement communications, or ministerial office requirements, but require the client to be available for same-day approvals at key milestones.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R1 (precedent: /explainer-video-company-in-canberra/, batch 5g)"
+    },
+    {
+      "find": "Here is the honest comparison.",
+      "replace": "Here is the honest comparison. The costs and timelines below are typical market ranges.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the 2D versus 3D table is framed as the market"
+    }
+  ],
+  "/2d-animation-services-in-perth/": [
+    {
+      "find": "4 to 6 weeks for 60 to 90 seconds. Rush options available.",
+      "replace": "4 to 6 weeks for 60 to 90 seconds.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R1: rush offer removed from the comparison table"
+    },
+    {
+      "find": "Rush production of two to three weeks is available for time-sensitive requirements such as investor roadshows, conference presentations, or AUKUS tender submissions. Always request a milestone schedule with confirmed dates at each production stage before signing any contract.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible. Always request a milestone schedule with confirmed dates at each production stage before signing any contract.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R1 (precedent: /explainer-video-company-in-canberra/, batch 5g)"
+    },
+    {
+      "find": "This comparison covers the key decision factors for Perth's dominant industries.",
+      "replace": "This comparison covers the key decision factors for Perth's dominant industries. The costs and timelines below are typical market ranges.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the 2D versus 3D table is framed as the market"
+    }
+  ],
+  "/2d-animation-services-in-austin/": [
+    {
+      "find": "<div>1 – 2 days</div>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<div>2 – 4 days</div>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<div>3 – 5 days</div>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<div>1 – 3 days</div>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<div>4 – 6 days</div>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "Austin represents one of the best-value professional animation markets in the country.",
+      "replace": "Austin represents one of the best-value professional animation markets in the country. The prices and timelines in the table below are typical market ranges.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the style table's production times are framed as typical market ranges"
+    },
+    {
+      "find": "semiconductor, clean energy, and HealthTech companies in 14 business days.",
+      "replace": "semiconductor, clean energy, and HealthTech companies in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "launch dates, 14-day delivery is achievable at full professional quality.",
+      "replace": "launch dates, 3 to 4 week delivery is achievable at full professional quality.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Delivered in 14 business days. Pricing published upfront, no discovery call required.",
+      "replace": "Delivered in 3 to 4 weeks. Pricing published upfront, no discovery call required.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Script to final file · Full commercial rights included</div>",
+      "replace": "<div>3 to 4 week delivery · Script to final file · Full commercial rights included</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    }
+  ],
+  "/2d-animation-services-in-brisbane/": [
+    {
+      "find": "<td>Days 2–4</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 4–6</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 5–7</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 6–9</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 9–12</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 13–14</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "delivers broadcast-quality 2D animated videos in 14 business days.",
+      "replace": "delivers broadcast-quality 2D animated videos in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "<td>14–21 business days for a 60–90 second video with a specialist boutique studio</td>",
+      "replace": "<td>3 to 4 weeks for a 60–90 second video with a specialist boutique studio</td>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "delivers completed 2D animated videos in <strong>14 business days</strong> from approved brief to final files",
+      "replace": "delivers completed 2D animated videos in <strong>3 to 4 weeks</strong> from approved brief to final files",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "For more information and rush delivery options, see our ",
+      "replace": "For more information, see our ",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R1: no rush offer"
+    },
+    {
+      "find": "Custom 2D animated videos delivered in 14 business days.",
+      "replace": "Custom 2D animated videos delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Custom 2D animation · Full commercial rights · Australian-owned studio</div>",
+      "replace": "<div>3 to 4 week delivery · Custom 2D animation · Full commercial rights · Australian-owned studio</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    }
+  ],
+  "/2d-animation-services-in-chicago/": [
+    {
+      "find": "<span>Days 1–2</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 2–4</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 4–7</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 7–8</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 8–12</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 12–14</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<div>Toon Boom Harmony studio. Script-first process. 14-day delivery. Full commercial rights and source files on every project.</div>",
+      "replace": "<div>Toon Boom Harmony studio. Script-first process. 3 to 4 week delivery. Full commercial rights and source files on every project.</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Standard delivery for a 60-second animated video is 14 business days from an approved brief",
+      "replace": "Standard delivery for a 60-second animated video is 3 to 4 weeks from an approved brief",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "delivers standard 60-second animated videos in 14 business days from an approved brief",
+      "replace": "delivers standard 60-second animated videos in 3 to 4 weeks from an approved brief",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "delivering animated video in 14 business days with voiceover in 20+ languages",
+      "replace": "delivering animated video in 3 to 4 weeks with voiceover in 20+ languages",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Choosing the right style for your objective is the first production decision and the one with the most downstream impact on how your content performs.",
+      "replace": "Choosing the right style for your objective is the first production decision and the one with the most downstream impact on how your content performs. The production times in the table below are typical market ranges.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the style table's production times are framed as typical market ranges"
+    }
+  ],
+  "/2d-animation-services-in-los-angeles/": [
+    {
+      "find": "<span>Days 1–2</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 2–4</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 4–8</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 7–9</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 9–10</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 10–14</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "14-day turnaround. Full commercial rights on every project.",
+      "replace": "3 to 4 week turnaround. Full commercial rights on every project.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Standard delivery for a 60-second 2D animated explainer video is 14 business days from an approved brief.",
+      "replace": "Standard delivery for a 60-second 2D animated explainer video is 3 to 4 weeks from an approved brief.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "delivers standard 60-second 2D animated explainer videos in 14 business days from an approved brief.",
+      "replace": "delivers standard 60-second 2D animated explainer videos in 3 to 4 weeks from an approved brief.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "explainer videos in 14 business days with professional voiceover in 20+ languages",
+      "replace": "explainer videos in 3 to 4 weeks with professional voiceover in 20+ languages",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "It is the production standard that Los Angeles sets and the format that distinguishes studios with genuine entertainment production experience from agencies that produce commercial animation only.",
+      "replace": "It is the production standard that Los Angeles sets and the format that distinguishes studios with genuine entertainment production experience from agencies that produce commercial animation only. The production times in the table below are typical market ranges.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the style table's production times are framed as typical market ranges"
+    }
+  ],
+  "/2d-animation-services-in-melbourne/": [
+    {
+      "find": "<td>Days 2-4</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 4-6</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 5-7</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 6-9</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 9-12</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 13-14</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "produces fully custom 2D animation in 14 business days.",
+      "replace": "produces fully custom 2D animation in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "delivers completed 2D animation projects in <strong>14 business days</strong> from approved brief to final files.",
+      "replace": "delivers completed 2D animation projects in <strong>3 to 4 weeks</strong> from approved brief to final files.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Rush delivery in 7 business days is available for time-critical campaigns. For pricing details on 2D animation packages and rush delivery, ",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible. For pricing details on 2D animation packages, ",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R1: no rush offer; deadlines go through the form"
+    },
+    {
+      "find": "Custom 2D animated videos delivered in 14 business days.",
+      "replace": "Custom 2D animated videos delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Custom animation · Full commercial rights · Australian-owned studio</div>",
+      "replace": "<div>3 to 4 week delivery · Custom animation · Full commercial rights · Australian-owned studio</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    }
+  ],
+  "/2d-animation-services-in-miami/": [
+    {
+      "find": "Magic Motion Studio delivers the same output in 14 business days on its standard timeline",
+      "replace": "Magic Motion Studio delivers the same output in 3 to 4 weeks on its standard timeline",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "delivers custom 2D animation in 14 business days. Bilingual English and Spanish production available.",
+      "replace": "delivers custom 2D animation in 3 to 4 weeks. Bilingual English and Spanish production available.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Custom 2D animation delivered in 14 business days.",
+      "replace": "Custom 2D animation delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Bilingual production · Full commercial rights included</div>",
+      "replace": "<div>3 to 4 week delivery · Bilingual production · Full commercial rights included</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    }
+  ],
+  "/2d-animation-services-in-san-francisco/": [
+    {
+      "find": "fintech, and biotech companies in 14 business days. Pricing published upfront.",
+      "replace": "fintech, and biotech companies in 3 to 4 weeks. Pricing published upfront.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "deadlines, 14-day delivery is achievable without quality compromise.",
+      "replace": "deadlines, 3 to 4 week delivery is achievable without quality compromise.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Delivered in 14 business days. Every style from motion graphics to full character animation.",
+      "replace": "Delivered in 3 to 4 weeks. Every style from motion graphics to full character animation.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Script to final file · Full commercial rights included</div>",
+      "replace": "<div>3 to 4 week delivery · Script to final file · Full commercial rights included</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    }
+  ],
+  "/2d-animation-services-in-sydney/": [
+    {
+      "find": "<td>Days 2–4</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 4–6</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 5–7</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 6–9</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 9–12</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 13–14</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "delivers broadcast-quality 2D animation in 14 business days.",
+      "replace": "delivers broadcast-quality 2D animation in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "delivers completed 2D animated videos in <strong>14 business days</strong> from approved brief to final files",
+      "replace": "delivers completed 2D animated videos in <strong>3 to 4 weeks</strong> from approved brief to final files",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Custom 2D animated videos delivered in 14 business days.",
+      "replace": "Custom 2D animated videos delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Custom 2D animation · Full commercial rights · Australian-owned studio</div>",
+      "replace": "<div>3 to 4 week delivery · Custom 2D animation · Full commercial rights · Australian-owned studio</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    }
   ]
 }

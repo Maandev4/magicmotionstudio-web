@@ -509,3 +509,27 @@ So the links run one way: the animation-studio page feeds the other three and ge
 5. **Trust band on /explainer-video-production-new-york/.** The shared band needs one line; I used "Explainers for *New York teams*, from startups to enterprise.", following the approved pattern for the industry pages. Approve or reword.
 6. **The shared work rows.** I left them off all four pages (`workRows: []`), so each page shows only its own live work. The explainer industry pages do show them. Add our five verified project rows to city pages, or keep city pages to their own content?
 7. **Trust band timeline stat on /animation-studio-new-york/.** The shared band shows "3–4 weeks, brief to final" on every non-custom-quote page. This page sells 2D, motion graphics, 3D and anime, and anime and 3D are custom quote. Keep the shared band as is, or drop the timeline stat on the multi-format city pages?
+
+## Batch 6-2d: the 11 remaining 2D city posts (2026-11-22)
+All 12 `/2d-animation-services-in-{city}/` posts are now on the post template. Screenshots: `review/batch-6-2d/` (390 + 1440). Wording changes: `content/changes.md` ("Batch 6-2d").
+
+| Post | Parity | Live words | FAQ schema = visible | a11y (contrast, links, alt, names) | 390 px h-scroll |
+|---|---|---|---|---|---|
+| /2d-animation-services-in-adelaide/ | 0 failing | 4,581/4,581 | 8 = 8 | 0 | none |
+| /2d-animation-services-in-austin/ | 0 failing | 5,380/5,380 | 8 = 8 | 0 | none |
+| /2d-animation-services-in-brisbane/ | 0 failing | 5,812/5,812 | 8 = 8 | 0 | none |
+| /2d-animation-services-in-canberra/ | 0 failing | 5,387/5,387 | 7 = 7 | 0 | none |
+| /2d-animation-services-in-chicago/ | 0 failing | 6,246/6,246 | 5 = 5 | 0 | none |
+| /2d-animation-services-in-los-angeles/ | 0 failing | 5,824/5,824 | 5 = 5 | 0 | none |
+| /2d-animation-services-in-melbourne/ | 0 failing | 4,364/4,364 | 8 = 8 | 0 | none |
+| /2d-animation-services-in-miami/ | 0 failing | 4,574/4,574 | 8 = 8 | 0 | none |
+| /2d-animation-services-in-perth/ | 0 failing | 4,627/4,627 | 8 = 8 | 0 | none |
+| /2d-animation-services-in-san-francisco/ | 0 failing | 5,573/5,573 | 8 = 8 | 0 | none |
+| /2d-animation-services-in-sydney/ | 0 failing | 5,551/5,551 | 8 = 8 | 0 | none |
+
+Whole site: parity 1,148 URLs, 3,805 diffs, 3,805 approved, 0 failing (no new approved diff was needed). Markup compare: only these 11 pages changed; the single other difference is the position of Next's own `next-size-adjust` meta tag on /3d-animation/, which the build emits in a different order between runs. The earlier two 2D posts (Adelaide and Canberra) turned out not to be truncated after all: they carry 4,581 and 5,387 words in two section wrappers instead of nine to thirteen.
+
+Not re-run: Lighthouse, for the reason in the New York pilot section (the machine is loaded and the controls measure 10 to 15 points below their batch-time scores). The post template is unchanged in this batch, so the pilot's numbers stand.
+
+### Open questions (Batch 6-2d)
+- None new.
