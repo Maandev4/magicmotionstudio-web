@@ -1051,3 +1051,16 @@ Kept as written:
 - The live review block on Atlanta, Boston, Dallas, Portland and Seattle (James L., Co-Founder and CEO of a SaaS Platform in New York; Sarah K., Head of L&D at a Financial Services Group in London; Marcus R., VP Marketing at a HealthTech Company in San Francisco) is held until you confirm the reviewers, as on every page so far; the homepage set shows instead.
 
 R8: none of the 12 claims a local office, address, local team or local phone number. R10: no LocalBusiness, PostalAddress, geo or telephone node exists on any of them and none was added; only Houston's live FAQPage is emitted, with the visible questions. R11: no link block was added.
+
+## Batch 6-anime: the 5 remaining /anime-animation-studio-{city}/ pages · 2026-11-22
+Chicago, Los Angeles, San Francisco, Seattle, Texas, all on the service template (live-content variant), custom quote like the rest of the anime work: no price card, the buttons open the quote form.
+
+| Rule | Change | Pages |
+|---|---|---|
+| R1 | "Rush delivery is available for campaigns with fixed launch dates or convention deadlines…", "Rush delivery is available for time-sensitive campaigns." and "Rush delivery options are available for campaigns with hard deadlines." removed, the surrounding sentences kept (body and FAQ schema), exactly as on the six anime style pages in batch 4 | all 5 |
+| R1 | "Chicago clients with convention deadlines get dedicated rush slots." and "Seattle clients with Sakura-Con or convention deadlines get dedicated rush slots." become "Tell us your deadline on the form and we'll confirm what's possible." | Chicago, Seattle |
+| the one rating | "5.0 ★ / Client Rating" becomes "4.9 / from 100+ Google reviews" through the site-wide rewrite | all 5 |
+
+Kept as written: the stage timelines in the six-step process ("Timeline: 24 hours", "1 to 2 weeks", "2 to 8 weeks", "3 to 7 days", "Agreed date") and the FAQ ranges ("2 weeks for a short VTuber debut animation to 8 to 16 weeks for a full anime opening or pilot episode", "6 to 10 weeks through the full pipeline", "12 to 20 weeks" for a pilot), which are stage durations and ranges rather than a stated delivery date, as approved for the anime style pages in batch 4; every market figure with its source (the $34.9B global anime market growing to $66.7B, Anime Expo's 422,000 visitors and $115M impact, Crunchyroll subscriber data, the Texas game-studio statistics); and the named third parties in industry context (Crunchyroll, Nintendo of America, Sentai Filmworks, Take-Two), which R6 allows outside sales copy.
+
+R8: none of the 5 claims a local office, address, local team or local phone number. R10: no LocalBusiness, PostalAddress, geo or telephone node exists on any of them and none was added; each live FAQPage is emitted with its visible questions. R11: no link block was added.

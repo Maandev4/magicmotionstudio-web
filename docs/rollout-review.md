@@ -585,3 +585,32 @@ Whole site: parity 1,148 URLs, 3,843 diffs, 3,843 approved, 0 failing (5 new app
 ### Open questions (Batch 6-studio)
 1. **Three more reviewers to confirm or drop.** Atlanta, Boston, Dallas, Portland and Seattle all carry the same three live reviews: James L. (Co-Founder and CEO, SaaS Platform, New York), Sarah K. (Head of L&D, Financial Services Group, London) and Marcus R. (VP Marketing, HealthTech Company, San Francisco), each with a quote and a project line. They are held until you confirm them. They read as composites rather than named clients, unlike the eight Google reviews you confirmed, so they may be the same case as the three names dropped from the rebuild on 2026-11-09.
 2. **Still no price card on this family**, for the reason in the pilot: none of the 13 pages states a price. Pilot open question 4 covers all of them.
+
+## Batch 6-anime: the 5 remaining anime city pages (2026-11-22)
+All 6 `/anime-animation-studio-{city}/` pages are now on the service template, live-content variant. Screenshots: `review/batch-6-anime/` (390 + 1440). Wording: `content/changes.md` ("Batch 6-anime").
+
+| Page | Parity | Live words | FAQ schema = visible | a11y | 390 px h-scroll |
+|---|---|---|---|---|---|
+| /anime-animation-studio-chicago/ | 0 failing | 2,591/2,591 | 6 = 6 | 0 | none |
+| /anime-animation-studio-los-angeles/ | 0 failing | 2,465/2,465 | 6 = 6 | 0 | none |
+| /anime-animation-studio-san-francisco/ | 0 failing | 2,818/2,818 | 6 = 6 | 0 | none |
+| /anime-animation-studio-seattle/ | 0 failing | 2,640/2,640 | 6 = 6 | 0 | none |
+| /anime-animation-studio-texas/ | 0 failing | 2,566/2,566 | 6 = 6 | 0 | none |
+
+Whole site: parity 1,148 URLs, 3,848 diffs, 3,848 approved, 0 failing, and no new approved diff was needed: every page is word-for-word complete apart from the rush sentences, which the overlap already tolerates. No title, meta description or heading changed.
+
+**A second content loss the guard did not cover.** Chicago, Seattle and Texas each have two sections the classifier reads as a process, and only one can be `sections.process`; the other had no block and no place in the order, so it would have disappeared (the services list on Chicago and Seattle, the real six-stage process on Texas). Caught before the batch ran by reading the generated configs, and fixed by making the services list a use-case block and pointing `sections.process` at the real process section. Worth a follow-up: `lib/service.ts` should refuse a config that leaves any live section unplaced, not just the process one.
+
+### Open questions (Batch 6-anime)
+- None new.
+
+## Step 6 summary: city pages (2026-11-22)
+All 43 city pages are migrated: 31 on the service template (13 `/animation-studio-{city}/`, 6 `/anime-animation-studio-{city}/`, 12 `/explainer-video-production-{city}/`) and 12 `/2d-animation-services-in-{city}/` on the post template. Commits: 9e38a27 (New York pilot), e4cde30 (2D city posts), 4a742d8 (explainer city pages), dcc77bc (animation studio city pages) and this one. Nothing is pushed.
+
+Final checks: build (tsc + lint) passes; parity 1,148 URLs, 3,848 diffs, all approved, 0 failing; every live word present on every city page apart from the logged R1, R2, R5 and R6 removals and the review blocks held since batch 1; FAQ schema only where the live page has one and always equal to the visible questions; contrast, link-in-text, image-alt, link-name and button-name checks 0 at 390 and 1440, and no horizontal page scroll anywhere. Screenshots: `review/batch-6-ny/`, `review/batch-6-2d/`, `review/batch-6-explainer/`, `review/batch-6-studio/`, `review/batch-6-anime/`.
+
+Lighthouse is the one gate still unverified for step 6: the machine has been at load average 4.8 to 6.4 throughout, and two control pages that scored 99 in their own batches measured 89 and 84 in the same session. One quiet run across the 43 pages would settle it.
+
+Open questions carried forward: the pilot's seven (the New York trust line, the price card on the animation studio family, the shared work rows, the trust band timeline stat, and the one-way sibling links), the explainer family's three (USD prices on the two AU pages, the six changed titles, Austin's held reviews and stats), and the studio family's three held reviewers.
+
+Next: Step 7, design only, on /2d-animation-studio/, /anime-animation-studio/, /frame-by-frame-anime-animation/, /animation-video-cost/ and /explainer-video-pricing/.
