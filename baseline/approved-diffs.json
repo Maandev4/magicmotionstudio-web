@@ -664,6 +664,13 @@
    "path": "/explainer-video-company-in-miami/",
    "reason": "Batch 5f, R2: the process table's Typical Duration column removed (its day counts added up to our 14-day delivery). Other gaps: the held \"96% of people\" claim (stripped site-wide) and baseline words run together across tags. Content check: every remaining live word present.",
    "source": "owner 2026-11-21 (R2)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/2d-animation-styles/",
+   "match": "^h3: 14 Business Days Standard",
+   "reason": "R2 (owner 2026-11-21), missed in its batch and fixed 2026-11-22: H3 \"14 Business Days Standard\" now reads \"3 to 4 Weeks Standard\".",
+   "source": "owner 2026-11-21 (R2)"
   }
  ]
 }

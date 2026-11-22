@@ -822,3 +822,27 @@ Posts: /explainer-video-company-in-miami/, /startup-explainer-video-examples/, /
 Kept as written (market framing or not covered by R1–R7): "Fast-turnaround (specialist) studios (can) deliver in 14 business days" (Miami, Austin FAQ); cost-usa's US tiers, city and style price tables, "Most US studios add 25–50% for delivery under two weeks", the "Rush Delivery Premiums" hidden-cost section (market rush fees, no offer from us) and the Vidico / CRFT Video data-source line; Miami's "bilingual adds 1-2 days per language" (process table, stage description); "Faster than the industry average" (what-is-2d, true at 3–4 weeks vs the 4–8 weeks it cites); "5.0 ★ Client Rating" (Chicago); Wyzowl citations.
 
 Template fix found by the checks: FAQ written as native `<details><summary>` accordions (Chicago) is now read as the FAQ (lib/liveSections.ts parseFaq; lib/postChunks.ts faqRemainder). Earlier batches unchanged.
+
+## Batch 5g: blog, 8 posts on the new template · 2026-11-22
+Posts: /how-to-use-an-explainer-video-on-a-landing-page/, /explainer-video-company-in-adelaide/, /motion-graphics-for-corporate-communication/, /explainer-video-company-in-canberra/, /patient-education-videos-animated-vs-live-action/, /explainer-videos-for-government-and-education/, /explainer-video-company-in-los-angeles/, /internal-comms-video-animated-vs-talking-head/. No copy edits needed: landing page, corporate communication, patient education, government and education, internal comms.
+
+| Page | Rule | Before | After |
+|---|---|---|---|
+| /explainer-video-company-in-adelaide/, /explainer-video-company-in-canberra/, /explainer-video-company-in-los-angeles/ | R2 | "…fixed published pricing and 14-day delivery." | "…3 to 4 week delivery." |
+| /explainer-video-company-in-adelaide/ | R3 | animation style table with an unframed "Timeline" column (3 to 10 weeks) | lead-in adds "Timelines in the table below are typical market ranges." |
+| /explainer-video-company-in-adelaide/ | R1 | FAQ "Rush production of two to three weeks is available for conference presentations, tender submissions, or investor roadshows with fixed deadlines." | "Tell us your deadline on the form and we'll confirm what's possible." (body + FAQ schema) |
+| /explainer-video-company-in-canberra/ | R3 | stage timeline table (Standard Commercial / Government / Research day counts), unframed | lead-in adds "The stage timelines below are typical market ranges." |
+| /explainer-video-company-in-canberra/ | R1 | "A standard 60 to 90 second animation can be produced in two to three weeks with rush production, which compresses the approval window… Rush production should be discussed before brief sign-off…"; FAQ "Rush production timelines of two to three weeks are available for Senate committee deadlines…" | "Tell us your deadline on the form and we'll confirm what's possible." (both; body + FAQ schema) |
+| /explainer-video-company-in-los-angeles/ | R2 | stats "14 / Business Day Delivery" and "14 / Day Delivery"; "14-day turnaround."; "Standard delivery… is 14 business days…"; "…delivers standard 60-second explainer videos in 14 business days…"; "Get a Broadcast-Quality Explainer Video in 14 Business Days"; "We deliver… in 14 business days with…" | "3–4 / Week Delivery" (both); "3 to 4 week turnaround."; "…3 to 4 weeks…" (×4) |
+| /explainer-video-company-in-los-angeles/ | R3 | format table with an unframed "Timeline" column (7–28 days) | lead-in adds "Timelines in the table below are typical market ranges." |
+
+Missed in earlier batches, found by a sweep of all migrated posts for "14 days" while running 5g (fixed here):
+| Page | Rule | Before | After |
+|---|---|---|---|
+| /explainer-video-company-in-chicago/ (5f) | R2 | FAQ stat strip "14 / Day Delivery" | "3–4 / Week Delivery" |
+| /2d-animation-styles/ | R2, R1 | H3 "14 Business Days Standard"; "…Faster than the industry average of 4 to 8 weeks. No rush surcharge at the standard timeline." | H3 "3 to 4 Weeks Standard"; "No rush surcharge…" sentence removed |
+| /how-long-does-2d-animation-take/ (5a) | R2 | stat "14 / Business day delivery at Magic Motion Studio" | "3–4 / Week delivery at Magic Motion Studio" |
+
+Kept as written: Canberra's commercial / government timelines in weeks in its FAQ (four to six, nine to eleven, ten to twelve weeks: general guidance, not our delivery); "Canberra clients regularly tell us that our process is faster and more structured than working with a generalist local studio" (client-feedback claim, not covered by R1–R7: open question); "Vidico produced a widely cited animated explainer for Airwallex…" (another studio named in industry content, allowed by R6); Wyzowl / Vidico statistics.
+
+Template fix found by the checks: a FAQ question written as a div holding a link (Canberra's first question) was skipped, so that Q&A did not render. The parser now accepts inline tags in the question div; no other page changed.

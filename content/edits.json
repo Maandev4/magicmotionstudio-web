@@ -335,6 +335,11 @@
       "find": "<div>14 days</div><div>standard delivery at Magic Motion Studio</div>",
       "replace": "<div>3–4 weeks</div><div>standard delivery at Magic Motion Studio</div>",
       "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks (stat tile)"
+    },
+    {
+      "find": "<h3>14 Business Days Standard</h3><p>Standard delivery for a finished 60 to 90 second explainer. Faster than the industry average of 4 to 8 weeks. No rush surcharge at the standard timeline.</p>",
+      "replace": "<h3>3 to 4 Weeks Standard</h3><p>Standard delivery for a finished 60 to 90 second explainer. Faster than the industry average of 4 to 8 weeks.</p>",
+      "note": "Rule check sweep 2026-11-22 (found while running 5g): R2, R1: H3 \"14 Business Days Standard\" → 3–4 weeks; \"No rush surcharge\" sentence removed (missed in its batch)"
     }
   ],
   "/how-long-does-2d-animation-take/": [
@@ -412,6 +417,11 @@
       "find": "A social ad and a training module both involve 2D animation but have completely different scope, revision requirements, and delivery timelines.</p>",
       "replace": "A social ad and a training module both involve 2D animation but have completely different scope, revision requirements, and delivery timelines. The standard and fast-track figures below are typical market timelines.</p>",
       "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5a decision 2 / R3: card figures framed as market"
+    },
+    {
+      "find": "<div><div>14</div><div>Business day delivery at Magic Motion Studio</div></div>",
+      "replace": "<div><div>3–4</div><div>Week delivery at Magic Motion Studio</div></div>",
+      "note": "Rule check sweep 2026-11-22 (found while running 5g): R2: 3–4 weeks (stat, missed in 5a)"
     }
   ],
   "/best-explainer-video-examples-2026/": [
@@ -1049,6 +1059,11 @@
       "find": "We deliver animated explainer videos in 14 business days with",
       "replace": "We deliver animated explainer videos in 3 to 4 weeks with",
       "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div><div>14</div><div>Day Delivery</div></div>",
+      "replace": "<div><div>3–4</div><div>Week Delivery</div></div>",
+      "note": "Rule check sweep 2026-11-22 (found while running 5g): R2: 3–4 weeks (FAQ stat strip, missed in 5f)"
     }
   ],
   "/what-is-2d-animation/": [
@@ -1123,6 +1138,92 @@
       "find": "<a href=\"https://www.youtube.com/watch?v=uGKnc6zVluw\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
       "replace": "",
       "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    }
+  ],
+  "/explainer-video-company-in-adelaide/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "prevent scope creep during the project.</p><div><table><thead><tr><th>Animation Style</th>",
+      "replace": "prevent scope creep during the project. Timelines in the table below are typical market ranges.</p><div><table><thead><tr><th>Animation Style</th>",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R3: style timelines framed as market"
+    },
+    {
+      "find": "Rush production of two to three weeks is available for conference presentations, tender submissions, or investor roadshows with fixed deadlines.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R1: rush offer replaced by the deadline line (FAQ body + schema)"
+    }
+  ],
+  "/explainer-video-company-in-canberra/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "even when the studio is delivering to schedule.</p><div><table><thead><tr><th>Production Stage</th>",
+      "replace": "even when the studio is delivering to schedule. The stage timelines below are typical market ranges.</p><div><table><thead><tr><th>Production Stage</th>",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R3: stage timelines framed as market"
+    },
+    {
+      "find": "A standard 60 to 90 second animation can be produced in two to three weeks with rush production, which compresses the approval window and may require client availability for same-day feedback at key stages. Rush production should be discussed before brief sign-off, not after the standard timeline proves too long.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R1: rush offer replaced by the deadline line"
+    },
+    {
+      "find": "Rush production timelines of two to three weeks are available for Senate committee deadlines, budget announcement communications, or defence tender submissions with a fixed close date.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R1 (FAQ body + schema)"
+    }
+  ],
+  "/explainer-video-company-in-los-angeles/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div><div>14</div><div>Business Day Delivery</div></div>",
+      "replace": "<div><div>3–4</div><div>Week Delivery</div></div>",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (stat)"
+    },
+    {
+      "find": "<div><div>14</div><div>Day Delivery</div></div>",
+      "replace": "<div><div>3–4</div><div>Week Delivery</div></div>",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (FAQ stat)"
+    },
+    {
+      "find": "rather than tell a story about why it matters.</p><div><table><thead><tr><th>Format</th>",
+      "replace": "rather than tell a story about why it matters. Timelines in the table below are typical market ranges.</p><div><table><thead><tr><th>Format</th>",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R3: format timelines framed as market"
+    },
+    {
+      "find": "1,000+ videos delivered. 14-day turnaround.",
+      "replace": "1,000+ videos delivered. 3 to 4 week turnaround.",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Standard delivery for a 60-second animated explainer is 14 business days from an approved brief",
+      "replace": "Standard delivery for a 60-second animated explainer is 3 to 4 weeks from an approved brief",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers standard 60-second explainer videos in 14 business days from an approved brief.",
+      "replace": "Magic Motion Studio delivers standard 60-second explainer videos in 3 to 4 weeks from an approved brief.",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Get a Broadcast-Quality Explainer Video in 14 Business Days",
+      "replace": "Get a Broadcast-Quality Explainer Video in 3 to 4 Weeks",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "We deliver 60-second animated explainer videos in 14 business days with",
+      "replace": "We deliver 60-second animated explainer videos in 3 to 4 weeks with",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
     }
   ]
 }

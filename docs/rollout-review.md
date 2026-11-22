@@ -310,3 +310,25 @@ Earlier batches: markup unchanged, except the timeline post's new meta descripti
 
 ### Open questions (Batch 5f, not changed)
 - None new.
+
+## Batch 5g: blog, 8 posts (2026-11-22)
+Rules R1–R7. Screenshots: `review/batch-5g/`.
+
+| Post | Parity | Live words | FAQ schema = visible | Contrast | Lighthouse mobile (P/A/BP) |
+|---|---|---|---|---|---|
+| /how-to-use-an-explainer-video-on-a-landing-page/ | 0 failing | 4,871/4,871 | 5 = 5 | 0 | 92/100/100 |
+| /explainer-video-company-in-adelaide/ | 0 failing | 4,339/4,339 | 8 = 8 | 0 | 100/100/100 |
+| /motion-graphics-for-corporate-communication/ | 0 failing | 5,845/5,845 | 6 = 6 | 0 | 97/100/100 |
+| /explainer-video-company-in-canberra/ | 0 failing | 4,616/4,616 (after FAQ fix) | 7 = 7 | 0 | 99/100/100 |
+| /patient-education-videos-animated-vs-live-action/ | 0 failing | 4,844/4,844 | 6 = 6 | 0 | 99/100/100 |
+| /explainer-videos-for-government-and-education/ | 0 failing | 5,390/5,390 | 7 = 7 | 0 | 100/100/100 |
+| /explainer-video-company-in-los-angeles/ | 0 failing | 5,812/5,812 | 5 = 5 | 0 | 99/100/100 |
+| /internal-comms-video-animated-vs-talking-head/ | 0 failing | 4,064/4,064 | 6 = 6 | 0 | 99/100/100 |
+
+Earlier batches: markup unchanged except three missed "14 days" spots now fixed under R2 (Chicago FAQ stat, /2d-animation-styles/ H3 card, /how-long-does-2d-animation-take/ stat; H3 change approved in parity).
+
+### Checks that needed a fix
+- Canberra: the first FAQ question holds a link, so the parser skipped it and the Q&A was missing (content check caught 60+ missing live words). Fixed in the parser; no other page changed.
+
+### Open questions (Batch 5g, not changed)
+1. Canberra FAQ: "Canberra clients regularly tell us that our process is faster and more structured than working with a generalist local studio…" is a client-feedback claim. Keep, or remove unless it can be sourced?
