@@ -678,6 +678,13 @@
    "match": "^h3: 14-business-day delivery",
    "reason": "Batch 5h, R2 (owner 2026-11-21): H3 \"14-business-day delivery\" (twice on live) now reads \"3 to 4 week delivery\".",
    "source": "owner 2026-11-21 (R2)"
+  },
+  {
+   "check": "description",
+   "path": "/vtuber-animation-cost/",
+   "match": "VTuber animation cost estimates",
+   "reason": "Owner 2026-11-22 (step 5 open question 3): the meta description is labelled as estimates (R7); \"by project type\" dropped so it stays under 160 characters (145), and it is already in the title. Rest as on live (also twitter:description, same text).",
+   "source": "owner 2026-11-22"
   }
  ]
 }

@@ -861,3 +861,49 @@ Posts: /vtuber-animation-studio-usa/, /saas-onboarding-vs-explainer-video/, /exp
 | /explainer-video-company-in-san-francisco/ | R2 | "…14-day delivery."; "…for SF tech companies in 14 business days."; "Delivered in 14 business days."; "14-day delivery · …"; process phase durations (1 – 2 days … 1 day) | "3 to 4 week delivery" / "in 3 to 4 weeks"; phase durations removed (phases kept) |
 
 Kept as written: SF's market price table ("SF Market Price Range", with a Timeline column), "The fastest professional studios deliver in 14 business days…" and its rush-premium sentences (market, no offer from us); NY buyer advice "Ask for a guaranteed delivery date in the contract, not an estimate." and "a guaranteed timeline commitment" in its criteria list (advice about any studio: open question); "Toon Boom Harmony, the professional animation software used by Disney, Netflix, and Cartoon Network" (NY; not a certification claim); the VTuber cost meta description (prices without "estimated": open question); the comparison table rows for independent animators and agencies (market).
+
+## Step 5 open questions: owner answers · 2026-11-22
+Owner answers to the five open questions in the Step 5 summary (docs/rollout-review.md). Answers: 1 = yes, add both the
+"estimated" label and the quote line; 2 = VTuber counts as anime work for R7 (confirmed, nothing to change); 3 = shorten the
+VTuber cost meta description; 4 = New York buyer advice changes "guaranteed" to "confirmed"; 5 = keep the Canberra claim.
+
+### 1. R7 on the four anime price posts done before R7
+| Page | Rule | Before | After |
+|---|---|---|---|
+| /anime-animation-studio-pricing-breakdown/ | R7 | pipeline comparison cards "$4,000 to $6,000 / per finished minute" (and CSP, Harmony) | "…/ estimated, per finished minute" (all three cards) |
+| /anime-animation-studio-pricing-breakdown/ | R7 | FAQ "Magic Motion Studio publishes three per-minute ranges: Moho at 4,000 to 6,000 US dollars…"; answer ends "The choice should be driven by where your content is going, not by cost alone." | "…publishes three estimated per-minute ranges…"; answer adds "Your exact price is confirmed in your quote." (body + FAQ schema) |
+| /how-much-does-anime-animation-cost/ | R7 | Quick Answer "Anime animation cost ranges from $800 to $3,500 … This guide breaks down every project type with real numbers." | "Anime animation cost is an estimated $800 to $3,500 … real numbers. The prices in this guide are estimates: your exact price is confirmed in your quote." |
+| /how-much-does-anime-animation-cost/ | R7 | project-type table header "Cost Range" | "Cost Range (estimated)" |
+| /how-much-does-anime-animation-cost/ | R7 | FAQ "…trailer costs between $2,500 and $6,000 when produced in Clip Studio Paint, and $5,000 to $12,000 when produced in Toon Boom Harmony." | "…costs an estimated $2,500 to $6,000 … and an estimated $5,000 to $12,000 … Your exact price is confirmed in your quote." (body + FAQ schema) |
+| /motion-manga-pv-vs-full-anime-trailer-cost/ | R7 | Short Answer "A motion manga PV (60-90 seconds) costs $800 to $3,500. A full anime trailer … costs $2,500 to $12,000." | "…costs an estimated $800 to $3,500. A full anime trailer … costs an estimated $2,500 to $12,000. Your exact price is confirmed in your quote." |
+| /motion-manga-pv-vs-full-anime-trailer-cost/ | R7 | comparison table rows "Starting price", "Professional studio range" | "Starting price (estimated)", "Professional studio range (estimated)" |
+| /motion-manga-pv-vs-full-anime-trailer-cost/ | R7 | FAQ "A professional motion manga PV … from a dedicated studio costs between $800 and $3,500."; "The motion manga PV typically costs $1,500 to $2,500 at this stage" | "…costs an estimated $800 to $3,500. Your exact price is confirmed in your quote." (body + FAQ schema); "…costs an estimated $1,500 to $2,500 at this stage" |
+| /how-to-get-your-manga-animated/ | R7 | "It costs $800 to $3,500."; "It costs $2,500 to $12,000."; price cards "$800 – $3,500" and "$2,500 – $12,000"; "A professional motion manga PV at $1,200 to $2,000 delivers…" | "It costs an estimated $800 to $3,500."; "It costs an estimated $2,500 to $12,000."; cards "$800 – $3,500 estimated" and "$2,500 – $12,000 estimated"; "…at an estimated $1,200 to $2,000 delivers…" |
+| /how-to-get-your-manga-animated/ | R7 | FAQ "Getting your manga animated starts at $800 to $3,500 … A full frame-by-frame anime trailer costs $2,500 to $12,000 for 30 seconds of finished animation."; FAQ "A professional motion manga PV starts at $800 and is the most budget-efficient…" | "…starts at an estimated $800 to $3,500 … costs an estimated $2,500 to $12,000 … Your exact price is confirmed in your quote."; "…starts at an estimated $800 and…" (body + FAQ schema) |
+
+Kept as written on these four: third-party and market figures (Japanese TV episodes at $160,000 to $320,000, freelancer and
+independent-studio tiers, agency ranges, Kickstarter funding targets) under R3; the pricing breakdown's stage percentages and
+line items, which the live copy already frames ("These are estimates, not quotes", "These are representative ranges, not fixed
+prices", "Treat every range as an estimate rather than a fixed quote").
+
+### 2. VTuber and R7
+Confirmed by the owner: VTuber animation counts as anime work for R7. The 5h labels on /vtuber-animation-cost/ and
+/vtuber-animation-studio-usa/ stand. No change.
+
+### 3. VTuber cost meta description (head)
+| Page | Rule | Before | After |
+|---|---|---|---|
+| /vtuber-animation-cost/ | R7 | meta description (151 characters) "VTuber animation cost by project type: debut animations ($1,200–$4,000), lore trailers ($2,500–$7,000), emote packs ($400–$1,200). Professional studio." | "VTuber animation cost estimates: debut animations ($1,200–$4,000), lore trailers ($2,500–$7,000), emote packs ($400–$1,200). Professional studio." (145 characters; also twitter:description, same text) |
+| /vtuber-animation-cost/ | R7 | og:description excerpt "VTuber animation cost starts at $400 to $1,200…" | "…starts at an estimated $400 to $1,200…" (matches the labelled page copy) |
+
+Shortened by dropping "by project type", which the title already carries ("VTuber Animation Cost in 2026: Every Project Type
+Explained"); every other live word in the description stays. Logged in baseline/approved-diffs.json.
+
+### 4. New York buyer advice
+| Page | Rule | Before | After |
+|---|---|---|---|
+| /explainer-video-company-in-new-york/ | no guarantee wording | "Ask for a guaranteed delivery date in the contract, not an estimate."; criteria list "…verified testimonials, a guaranteed timeline commitment, and full commercial rights transfer on delivery." | "Ask for a confirmed delivery date in the contract, not an estimate."; "…a confirmed timeline commitment…" |
+
+### 5. Canberra client-feedback claim
+Owner decision: keep. /explainer-video-company-in-canberra/ FAQ "Canberra clients regularly tell us that our process is faster
+and more structured than working with a generalist local studio…" stays exactly as live. No change.

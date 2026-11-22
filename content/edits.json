@@ -202,6 +202,26 @@
       "find": "costs between $800 and $3,500 and can be delivered in 7 to 14 days.",
       "replace": "costs between $800 and $3,500, with the timeline confirmed in your quote.",
       "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2 (body + FAQ schema)"
+    },
+    {
+      "find": "<p>Anime animation cost ranges from <strong>$800 to $3,500</strong>",
+      "replace": "<p>Anime animation cost is an estimated <strong>$800 to $3,500</strong>",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (quick answer)"
+    },
+    {
+      "find": "This guide breaks down every project type with real numbers.</p>",
+      "replace": "This guide breaks down every project type with real numbers. The prices in this guide are estimates: your exact price is confirmed in your quote.</p>",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (quick answer)"
+    },
+    {
+      "find": "<th>Cost Range</th>",
+      "replace": "<th>Cost Range (estimated)</th>",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (cost table header; applied after the timeline-column edit)"
+    },
+    {
+      "find": "trailer costs between $2,500 and $6,000 when produced in Clip Studio Paint, and $5,000 to $12,000 when produced in Toon Boom Harmony.",
+      "replace": "trailer costs an estimated $2,500 to $6,000 when produced in Clip Studio Paint, and an estimated $5,000 to $12,000 when produced in Toon Boom Harmony. Your exact price is confirmed in your quote.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (FAQ + FAQ schema)"
     }
   ],
   "/vtuber-animation-cost/": [
@@ -254,6 +274,18 @@
       "find": "Rush delivery within 1 to 2 weeks for debut animations is sometimes available at a 20 to 35 percent premium.",
       "replace": "These are estimates: your exact timeline is confirmed in your quote. Tell us your deadline on the form and we'll confirm what's possible.",
       "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7, R1: rush offer replaced by the estimate and deadline lines (FAQ)"
+    },
+    {
+      "find": "VTuber animation cost by project type: debut animations ($1,200–$4,000), lore trailers ($2,500–$7,000), emote packs ($400–$1,200). Professional studio.",
+      "replace": "VTuber animation cost estimates: debut animations ($1,200–$4,000), lore trailers ($2,500–$7,000), emote packs ($400–$1,200). Professional studio.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q3): meta description labelled as estimates; shortened by dropping \"by project type\" (also in the title) to stay under 160 characters (also twitter:description, same text)",
+      "in": "head"
+    },
+    {
+      "find": "VTuber animation cost starts at $400 to $1,200",
+      "replace": "VTuber animation cost starts at an estimated $400 to $1,200",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q3): og:description excerpt labelled to match the page",
+      "in": "head"
     }
   ],
   "/startup-explainer-video/": [
@@ -599,6 +631,41 @@
       "find": "A motion manga PV takes 7 to 14 days from delivery of approved panels. A full frame-by-frame anime trailer takes 4 to 6 weeks for a 30-second production.",
       "replace": "For both a motion manga PV and a full frame-by-frame anime trailer, the timeline is confirmed in your quote, counted from delivery of approved panels.",
       "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 3 / R2 (body + FAQ schema)"
+    },
+    {
+      "find": "It costs $800 to $3,500.",
+      "replace": "It costs an estimated $800 to $3,500.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (applied after the delivery-time edit)"
+    },
+    {
+      "find": "It costs $2,500 to $12,000.",
+      "replace": "It costs an estimated $2,500 to $12,000.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (applied after the delivery-time edit)"
+    },
+    {
+      "find": "<div>$800 – $3,500</div><ul>",
+      "replace": "<div>$800 – $3,500 estimated</div><ul>",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (price card; applied after the delivery-line edit)"
+    },
+    {
+      "find": "<div>$2,500 – $12,000</div><ul>",
+      "replace": "<div>$2,500 – $12,000 estimated</div><ul>",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (price card; applied after the delivery-line edit)"
+    },
+    {
+      "find": "A professional motion manga PV at $1,200 to $2,000 delivers",
+      "replace": "A professional motion manga PV at an estimated $1,200 to $2,000 delivers",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\""
+    },
+    {
+      "find": "Getting your manga animated starts at $800 to $3,500 for a professional motion manga PV (60 to 90 seconds), which animates your existing panels without drawing new frames. A full frame-by-frame anime trailer costs $2,500 to $12,000 for 30 seconds of finished animation.",
+      "replace": "Getting your manga animated starts at an estimated $800 to $3,500 for a professional motion manga PV (60 to 90 seconds), which animates your existing panels without drawing new frames. A full frame-by-frame anime trailer costs an estimated $2,500 to $12,000 for 30 seconds of finished animation. Your exact price is confirmed in your quote.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (FAQ + FAQ schema)"
+    },
+    {
+      "find": "A professional motion manga PV starts at $800 and is the most budget-efficient",
+      "replace": "A professional motion manga PV starts at an estimated $800 and is the most budget-efficient",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (FAQ + FAQ schema)"
     }
   ],
   "/explainer-video-examples-that-convert/": [
@@ -856,6 +923,21 @@
       "find": "<p><strong>A short timeline.</strong> A rushed schedule compresses production and may require overtime rates or priority placement in the queue. Standard timelines of four to six weeks for a 30 second trailer are priced at standard rates. Delivery inside two to three weeks typically adds 20 to 35 percent.</p>",
       "replace": "<p><strong>A short timeline.</strong> Tell us your deadline on the form and we'll confirm what's possible.</p>",
       "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R1, R2: rush surcharge and our standard timeline removed"
+    },
+    {
+      "find": "<div>per finished minute</div>",
+      "replace": "<div>estimated, per finished minute</div>",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (pipeline comparison cards)"
+    },
+    {
+      "find": "Magic Motion Studio publishes three per-minute ranges:",
+      "replace": "Magic Motion Studio publishes three estimated per-minute ranges:",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (FAQ + FAQ schema)"
+    },
+    {
+      "find": "The choice should be driven by where your content is going, not by cost alone.",
+      "replace": "The choice should be driven by where your content is going, not by cost alone. Your exact price is confirmed in your quote.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (FAQ + FAQ schema)"
     }
   ],
   "/motion-manga-pv-vs-full-anime-trailer-cost/": [
@@ -925,6 +1007,31 @@
       "replace": "costs $800 to $3,500. A full",
       "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2 (og:description)",
       "in": "head"
+    },
+    {
+      "find": "costs <strong>$800 to $3,500</strong>. A full anime trailer (30 seconds, frame-by-frame) costs <strong>$2,500 to $12,000</strong>.",
+      "replace": "costs an estimated <strong>$800 to $3,500</strong>. A full anime trailer (30 seconds, frame-by-frame) costs an estimated <strong>$2,500 to $12,000</strong>. Your exact price is confirmed in your quote.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (short answer; applied after the delivery-time edits)"
+    },
+    {
+      "find": "<td>Starting price</td>",
+      "replace": "<td>Starting price (estimated)</td>",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (comparison table)"
+    },
+    {
+      "find": "<td>Professional studio range</td>",
+      "replace": "<td>Professional studio range (estimated)</td>",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (comparison table)"
+    },
+    {
+      "find": "from a dedicated studio costs between $800 and $3,500.",
+      "replace": "from a dedicated studio costs an estimated $800 to $3,500. Your exact price is confirmed in your quote.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (FAQ + FAQ schema)"
+    },
+    {
+      "find": "The motion manga PV typically costs $1,500 to $2,500 at this stage",
+      "replace": "The motion manga PV typically costs an estimated $1,500 to $2,500 at this stage",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\""
     }
   ],
   "/how-long-does-anime-animation-take/": [
@@ -1350,6 +1457,16 @@
       "find": "<span>Days 12–14</span>",
       "replace": "",
       "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "Ask for a guaranteed delivery date in the contract, not an estimate.",
+      "replace": "Ask for a confirmed delivery date in the contract, not an estimate.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q4): buyer advice: \"guaranteed\" becomes \"confirmed\""
+    },
+    {
+      "find": "a guaranteed timeline commitment,",
+      "replace": "a confirmed timeline commitment,",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q4): buyer advice: \"guaranteed\" becomes \"confirmed\""
     }
   ],
   "/explainer-video-company-in-san-francisco/": [

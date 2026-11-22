@@ -418,3 +418,27 @@ URLs and sitemaps
 Structured data: FAQPage is built from the visible questions (same questions as live, answer text follows the logged edits); no other schema type added or removed.
 
 All wording changes (R1–R7 and owner decisions) are logged with before/after in `content/changes.md`.
+
+## Step 5 open questions: answered and applied (2026-11-22)
+Owner answers: 1 = yes (add the "estimated" label and the quote line), 2 = VTuber counts as anime work for R7 (confirmed),
+3 = shorten the VTuber cost meta description, 4 = New York buyer advice changes "guaranteed" to "confirmed", 5 = keep the
+Canberra client-feedback claim. All before/after wording is in `content/changes.md` ("Step 5 open questions: owner answers").
+
+Changed: /anime-animation-studio-pricing-breakdown/, /how-much-does-anime-animation-cost/,
+/motion-manga-pv-vs-full-anime-trailer-cost/, /how-to-get-your-manga-animated/ (R7 price labels),
+/vtuber-animation-cost/ (head only) and /explainer-video-company-in-new-york/ ("confirmed").
+No change: /vtuber-animation-studio-usa/ (Q2 confirms the 5h labels), /explainer-video-company-in-canberra/ (Q5 keep).
+
+| Check | Result |
+|---|---|
+| npm run build (tsc + lint) | passes; 180 pages scanned, 0 unconfirmed content, 0 price mismatches |
+| Markup compare against the previous build | 6 pages changed as intended, plus the VTuber cost meta description shown as its card excerpt on 3 related/listing pages (/2d-animation-cost/, /how-to-get-a-vtuber-model-made/, /vtuber-animation-studio-usa/). Every other page byte-identical after normalising build hashes. Text-only: no element added, removed or changed on any page |
+| scripts/content-check.ts | every live word present on all 7 pages touched or reviewed (2,883 / 2,318 / 2,852 / 2,385 / 2,344 / 6,219 / 4,616) |
+| seo:parity (1,148 URLs) | 3,782 diffs, 3,782 approved, 0 failing (one new approved diff: the VTuber cost meta description) |
+| FAQ schema = visible | 6 / 6 / 6 / 6 / 6 / 10 / 7, each question and answer present in the visible copy |
+| Contrast, Lighthouse mobile | not re-run: the edits change text inside existing elements only (no element, class or style change anywhere, verified in the markup compare), so the 5h and anime-pricing results stand |
+| Screenshots | none (owner: no screenshots for review; Cowork checks visuals) |
+
+Note: `scripts/content-check.ts` needs `npx tsx --conditions react-server` under Next 16, otherwise `lib/content.ts` fails on
+its `server-only` import. A leftover untracked `scripts/tmp-show.ts` was failing lint (prefer-const) and was removed from the
+repo (kept in the session scratchpad).
