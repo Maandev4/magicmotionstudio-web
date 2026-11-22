@@ -332,3 +332,24 @@ Earlier batches: markup unchanged except three missed "14 days" spots now fixed 
 
 ### Open questions (Batch 5g, not changed)
 1. Canberra FAQ: "Canberra clients regularly tell us that our process is faster and more structured than working with a generalist local studio…" is a client-feedback claim. Keep, or remove unless it can be sourced?
+
+## Batch 5h: blog, 8 posts (2026-11-22)
+Rules R1–R7. Screenshots: `review/batch-5h/`.
+
+| Post | Parity | Live words | FAQ schema = visible | Contrast | Lighthouse mobile (P/A/BP) |
+|---|---|---|---|---|---|
+| /vtuber-animation-studio-usa/ | 0 failing | 2,508/2,508 | 6 = 6 | 0 | 99/100/100 |
+| /saas-onboarding-vs-explainer-video/ | 0 failing (H3 approved) | 9,473/9,473 | 7 = 7 | 0 | 100/100/100 |
+| /explainer-videos-for-property-developers/ | 0 failing | 4,348/4,348 | 6 = 6 | 0 | 100/100/100 |
+| /residential-vs-commercial-real-estate-video/ | 0 failing | 4,430/4,430 | 6 = 6 | 0 | 100/100/100 |
+| /investor-relations-video/ | 0 failing | 4,359/4,359 | 6 = 6 | 0 | 99/100/100 |
+| /vtuber-animation-cost/ | 0 failing | 2,344/2,344 | 6 = 6 | 0 | 98/100/100 |
+| /explainer-video-company-in-new-york/ | 0 failing | 6,219/6,219 | 10 = 10 | 0 | 99/100/100 |
+| /explainer-video-company-in-san-francisco/ | 0 failing | 6,005/6,005 | 8 = 8 | 0 | 100/100/100 |
+
+Earlier batches: markup unchanged.
+
+### Open questions (Batch 5h, not changed)
+1. R7 applied to VTuber animation (treated as anime work): /vtuber-animation-cost/ prices and timelines kept and labelled as estimates, /vtuber-animation-studio-usa/ timelines labelled. Confirm VTuber counts as anime work for R7.
+2. /vtuber-animation-cost/ meta description lists prices without "estimated"; adding it would push it past 160 characters unless live words are cut. Leave, or shorten (which words)?
+3. /explainer-video-company-in-new-york/: buyer advice "Ask for a guaranteed delivery date in the contract, not an estimate." and "a guaranteed timeline commitment" (about any studio). Keep, or soften to "confirmed"?

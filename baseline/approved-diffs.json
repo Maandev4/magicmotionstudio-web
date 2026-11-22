@@ -671,6 +671,13 @@
    "match": "^h3: 14 Business Days Standard",
    "reason": "R2 (owner 2026-11-21), missed in its batch and fixed 2026-11-22: H3 \"14 Business Days Standard\" now reads \"3 to 4 Weeks Standard\".",
    "source": "owner 2026-11-21 (R2)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/saas-onboarding-vs-explainer-video/",
+   "match": "^h3: 14-business-day delivery",
+   "reason": "Batch 5h, R2 (owner 2026-11-21): H3 \"14-business-day delivery\" (twice on live) now reads \"3 to 4 week delivery\".",
+   "source": "owner 2026-11-21 (R2)"
   }
  ]
 }

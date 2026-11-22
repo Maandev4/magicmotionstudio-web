@@ -219,6 +219,41 @@
       "find": "freelance rates on Fiverr and Upwork start lower",
       "replace": "freelance rates start lower",
       "note": "Owner 2026-11-19: no Fiverr/Upwork mentions (structured data)"
+    },
+    {
+      "find": "<p>VTuber animation cost starts at <strong>$400 to $1,200</strong>",
+      "replace": "<p>VTuber animation cost starts at an estimated <strong>$400 to $1,200</strong>",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7: prices labelled as estimates (Quick Answer)"
+    },
+    {
+      "find": "Timeline is 1-2 weeks for emotes, 2-4 weeks for debut animations, and 4-6 weeks for lore trailers.</p>",
+      "replace": "Estimated timeline is 1-2 weeks for emotes, 2-4 weeks for debut animations, and 4-6 weeks for lore trailers. Your exact price and timeline are confirmed in your quote.</p>",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7 (Quick Answer)"
+    },
+    {
+      "find": "Here is the complete map before we go into detail on each.</p>",
+      "replace": "Here is the complete map before we go into detail on each. Prices and timelines below are estimates; your exact price and timeline are confirmed in your quote.</p>",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7: price cards labelled as estimates"
+    },
+    {
+      "find": "full pipeline production, guaranteed timelines,",
+      "replace": "full pipeline production, confirmed timelines,",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): no guarantee wording (standing rule)"
+    },
+    {
+      "find": "Rush productions require more communication and sometimes carry a 20 to 35 percent premium on the base VTuber animation cost, but are possible with sufficient notice.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R1: rush offer replaced by the deadline line"
+    },
+    {
+      "find": "An idle animation loop costs $400 to $1,000. These ranges apply to professional studio production.",
+      "replace": "An idle animation loop costs $400 to $1,000. These ranges apply to professional studio production. They are estimates: your exact price is confirmed in your quote.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7 (FAQ)"
+    },
+    {
+      "find": "Rush delivery within 1 to 2 weeks for debut animations is sometimes available at a 20 to 35 percent premium.",
+      "replace": "These are estimates: your exact timeline is confirmed in your quote. Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7, R1: rush offer replaced by the estimate and deadline lines (FAQ)"
     }
   ],
   "/startup-explainer-video/": [
@@ -1224,6 +1259,149 @@
       "find": "We deliver 60-second animated explainer videos in 14 business days with",
       "replace": "We deliver 60-second animated explainer videos in 3 to 4 weeks with",
       "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    }
+  ],
+  "/saas-onboarding-vs-explainer-video/": [
+    {
+      "find": "<h3>14-business-day delivery</h3>",
+      "replace": "<h3>3 to 4 week delivery</h3>",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (H3)"
+    },
+    {
+      "find": "is 14 business days from a locked script.",
+      "replace": "is 3 to 4 weeks from a locked script.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    }
+  ],
+  "/vtuber-animation-studio-usa/": [
+    {
+      "find": "<div>4–12 wks</div><div>Production timeline from brief to delivery</div>",
+      "replace": "<div>4–12 wks</div><div>Estimated production timeline from brief to delivery</div>",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7: timeline labelled as an estimate (stat)"
+    },
+    {
+      "find": "A standard 2D Live2D commission takes 4 to 6 weeks",
+      "replace": "A standard 2D Live2D commission takes an estimated 4 to 6 weeks",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7 (FAQ body + schema)"
+    },
+    {
+      "find": "can take 10 to 12 weeks.",
+      "replace": "can take 10 to 12 weeks. Your exact timeline is confirmed in your quote.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7: quote line (FAQ body + schema)"
+    }
+  ],
+  "/explainer-video-company-in-new-york/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Get your explainer video in 14 business days",
+      "replace": "Get your explainer video in 3 to 4 weeks",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "deliver all platform-ready formats within 14 business days.",
+      "replace": "deliver all platform-ready formats within 3 to 4 weeks.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div>14 days</div><div>Standard delivery</div>",
+      "replace": "<div>3–4 weeks</div><div>Standard delivery</div>",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (stat)"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 business days from approved brief",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from approved brief",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (body + FAQ schema)"
+    },
+    {
+      "find": "Your New York explainer video. 14 business days.",
+      "replace": "Your New York explainer video. 3 to 4 weeks.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<span>Days 1–2</span>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<span>Days 2–4</span>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<span>Days 3–6</span>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<span>Days 4–7</span>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<span>Days 6–12</span>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<span>Days 12–14</span>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    }
+  ],
+  "/explainer-video-company-in-san-francisco/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "for SF tech companies in 14 business days.",
+      "replace": "for SF tech companies in 3 to 4 weeks.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Delivered in 14 business days. Pricing published upfront.",
+      "replace": "Delivered in 3 to 4 weeks. Pricing published upfront.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · ",
+      "replace": "<div>3 to 4 week delivery · ",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div>1 – 2 days</div>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<div>2 – 4 days</div>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<div>3 – 5 days</div>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<div>1 – 3 days</div>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<div>5 – 10 days</div>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<div>1 day</div>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
     }
   ]
 }
