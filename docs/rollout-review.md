@@ -561,3 +561,27 @@ Not re-run: Lighthouse, as in the pilot (loaded machine, controls 10 to 15 point
 1. **Currency on the two AU pages.** Adelaide and Brisbane published unapproved prices: "3 to 4 week delivery from $1,500", a schema priceRange of "AU$1,500 to AU$15,000" and "starts at AU$1,500 for a 60-second custom 2D animated video". R5 allows only the approved prices, so I replaced them with the published $2,500 (Launch) and $5,000 (Growth), which are USD. That means two AU pages now quote USD without saying so. Options: leave as is, add "USD", or publish an AU price pair for these pages.
 2. **Six page titles changed** (Adelaide, Austin, Brisbane, Melbourne, Miami, Sydney) because each one stated a 14-day delivery. R2 required it, and the titles otherwise keep their wording and length, but these are ranking pages, so flagging it: "Explainer Video Production Austin | 14 Days | Magic Motion Studio" now reads "… | 3 to 4 Weeks | …". If you would rather keep the titles untouched until launch, I can revert just the titles and keep the body fixes.
 3. **Austin's held reviews.** Its live review section carries Lauren K. and Daniel P., plus the 98% on-time and 85% return-rate stats, all still held from batch 1. The newly confirmed eight do not appear on this page. Confirm or drop the two names and the two stats.
+
+## Batch 6-studio: the 12 remaining animation studio city pages (2026-11-22)
+All 13 `/animation-studio-{city}/` pages are now on the service template, live-content variant. Screenshots: `review/batch-6-studio/` (390 + 1440). Wording: `content/changes.md` ("Batch 6-studio").
+
+| Page | Parity | Live words | FAQ schema = visible | a11y | 390 px h-scroll |
+|---|---|---|---|---|---|
+| /animation-studio-atlanta/ | 0 failing (1 approved diff) | all but the held review block | live has none; none added | 0 | none |
+| /animation-studio-austin/ | 0 failing | 4,275/4,275 | live has none; none added | 0 | none |
+| /animation-studio-boston/ | 0 failing (1) | all but the held review block | live has none; none added | 0 | none |
+| /animation-studio-chicago/ | 0 failing | 3,939/3,939 | live has none; none added | 0 | none |
+| /animation-studio-dallas/ | 0 failing (1) | all but the held review block | live has none; none added | 0 | none |
+| /animation-studio-houston/ | 0 failing | 3,553/3,553 | 8 = 8 | 0 | none |
+| /animation-studio-los-angeles/ | 0 failing | 4,443/4,443 | live has none; none added | 0 | none |
+| /animation-studio-philadelphia/ | 0 failing | 4,358/4,358 | live has none; none added | 0 | none |
+| /animation-studio-portland/ | 0 failing (1) | all but the held review block | live has none; none added | 0 | none |
+| /animation-studio-san-francisco/ | 0 failing | 4,444/4,444 | live has none; none added | 0 | none |
+| /animation-studio-seattle/ | 0 failing (1) | all but the held review block | live has none; none added | 0 | none |
+| /animation-studio-washington-dc/ | 0 failing | 4,336/4,336 | live has none; none added | 0 | none |
+
+Whole site: parity 1,148 URLs, 3,843 diffs, 3,843 approved, 0 failing (5 new approved diffs, all text-overlap on the pages whose review block is held). Markup compare: this batch touches no shared file, only the 12 new per-page configs, 5 per-page edits and these notes, so no other page can change; the whole-site parity run confirms every other page still matches its baseline. (The automated compare for this batch was inconclusive: `git stash` leaves new untracked config files in place, so the "before" build was identical to the "after" one. Worth using `git stash -u` for the next family.) Seven of the 12 are word-for-word complete; the other five are missing only the held review block. No title, meta description or heading changed on any of the 12.
+
+### Open questions (Batch 6-studio)
+1. **Three more reviewers to confirm or drop.** Atlanta, Boston, Dallas, Portland and Seattle all carry the same three live reviews: James L. (Co-Founder and CEO, SaaS Platform, New York), Sarah K. (Head of L&D, Financial Services Group, London) and Marcus R. (VP Marketing, HealthTech Company, San Francisco), each with a quote and a project line. They are held until you confirm them. They read as composites rather than named clients, unlike the eight Google reviews you confirmed, so they may be the same case as the three names dropped from the rebuild on 2026-11-09.
+2. **Still no price card on this family**, for the reason in the pilot: none of the 13 pages states a price. Pilot open question 4 covers all of them.

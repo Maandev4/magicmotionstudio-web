@@ -1031,3 +1031,23 @@ Adelaide, Austin, Brisbane, Canberra, Chicago, Los Angeles, Melbourne, Miami, Pe
 Kept as written: every market price range and market timeline that is framed as the market ("Most explainer video production Chicago studios charge between $5,000 and $30,000 … with production taking 6 to 8 weeks", the "Typical LA Studio" and "Freelancer" columns, "Often $500 to $2,000 extra" for source files); "Most Sydney studios hide pricing and give no delivery guarantee" (about other studios, not a promise from us); "communicates your product value proposition faster than any text-based landing page" (a format comparison); all local statistics with their sources (TechChicago, Tracxn, Colliers, Beacon Council, StartupAUS, KPMG, Screenwest and the rest); Canberra's and Perth's commercial and government timelines in weeks; and the Woodhaven address in the schema `addressLocality` on the AU pages, which is live and now confirmed real.
 
 R8: none of the 11 claims a local office, local team or local phone number; the only address in any of them is the New York one in the Organization schema, which stays. R10: no LocalBusiness, geo or telephone node was added; the live `aggregateRating` nodes on Canberra and San Francisco now carry the one confirmed figure (4.9 from 100 reviews). R11: no link block was added; related services point only at pages each page already links to on live.
+
+## Batch 6-studio: the 12 remaining /animation-studio-{city}/ pages · 2026-11-22
+Atlanta, Austin, Boston, Chicago, Dallas, Houston, Los Angeles, Philadelphia, Portland, San Francisco, Seattle, Washington DC, all on the service template (live-content variant), same shape as the New York pilot: no price card (none of them states a price), the live form shell replaced by the shared quote form, the buyer's guide rendered as live markup where it is a tabbed panel, and the neighbourhood marquee scrolling inside its own block.
+
+| Rule | Change | Pages |
+|---|---|---|
+| R2 | review-block project line "Character animation, motion graphics, 2 revision rounds, delivered in 14 days" becomes "…delivered in 3 to 4 weeks" | Atlanta, Boston, Dallas, Portland, Seattle |
+| the one rating | "5 Stars / Flawless Google rating" and "5.0 / 5.0 verified client rating" become "4.9 / from 100+ Google reviews" through the site-wide rewrite | all 12 |
+
+No other copy edit was needed: none of the 12 states a price, a rush offer or a day count outside that one review line.
+
+Kept as written:
+- "We are not based in {City} and we do not pretend to be." on all 12. Unlike New York, this is accurate for those cities, so R8 leaves it exactly as live. Only the New York page was corrected.
+- The three "guarantee" sentences on Chicago, Philadelphia and San Francisco, which are about the client's own compliance exposure ("We flag anything that reads as a guarantee, a projection or an implied return while it is still words on a page"), not a promise from us.
+- The rhetorical "faster than" lines on Dallas, Houston and Washington DC ("filters the list of animation studios in Dallas faster than any showreel", "narrows a list … faster than anything else", "far faster than a page of text"), which are not delivery claims.
+- "Money has moved through San Francisco since the gold rush" (not a rush offer).
+- Every city statistic with its source, and the own stats in the shared stat strip ("100% Client Satisfaction", "50+ Industries Served", "10yrs+ In Animation", "Verified Studio"), which are on the items-for-approval list from batch 1.
+- The live review block on Atlanta, Boston, Dallas, Portland and Seattle (James L., Co-Founder and CEO of a SaaS Platform in New York; Sarah K., Head of L&D at a Financial Services Group in London; Marcus R., VP Marketing at a HealthTech Company in San Francisco) is held until you confirm the reviewers, as on every page so far; the homepage set shows instead.
+
+R8: none of the 12 claims a local office, address, local team or local phone number. R10: no LocalBusiness, PostalAddress, geo or telephone node exists on any of them and none was added; only Houston's live FAQPage is emitted, with the visible questions. R11: no link block was added.

@@ -1,0 +1,98 @@
+{
+  "variant": "live",
+  "pricingCategory": "explainer",
+  "preselect": "Not sure",
+  "trustLabel": "",
+  "wall": [
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/bitzer-720.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "INCO Academy",
+      "poster": "/wall/stills/inco-presenter.webp",
+      "youtube": "qxxNJQgj1L8"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-backpack.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-pair.webp",
+      "youtube": "tF6wMh8M2Bw"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/stills/bitzer-house.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-island.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard-2.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-closeup.webp",
+      "youtube": "tF6wMh8M2Bw"
+    }
+  ],
+  "workRows": [],
+  "related": [],
+  "processImages": [],
+  "sections": {
+    "hero": 0,
+    "process": -1,
+    "faq": 15,
+    "decor": []
+  },
+  "blocks": {},
+  "order": [
+    "hero",
+    "trust",
+    "content2",
+    "content3",
+    "content4",
+    "content5",
+    "content6",
+    "content7",
+    "content8",
+    "content9",
+    "content10",
+    "why",
+    "content11",
+    "why2",
+    "content12",
+    "reviews",
+    "faq"
+  ],
+  "skip": [
+    "what"
+  ],
+  "closing": "content13",
+  "edits": [
+    {
+      "find": "2 revision rounds, delivered in 14 days",
+      "replace": "2 revision rounds, delivered in 3 to 4 weeks",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, animation studio city pages): R2: our delivery is 3 to 4 weeks (inside the review block, which is held until the reviewers are confirmed)"
+    }
+  ]
+}
