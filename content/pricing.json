@@ -32,6 +32,18 @@
       "pro": 4450
     }
   ],
+  "currencies": {
+    "_about": "Owner 2026-11-22: published Australian prices for the AU city pages. One USD equalled 1.51 AUD on the day they were set; these are published prices, not a live conversion, so they do not move with the rate.",
+    "AUD": {
+      "symbol": "AU$",
+      "categories": {
+        "explainer": {
+          "starter": 3950,
+          "pro": 7900
+        }
+      }
+    }
+  },
   "packs": [
     {
       "name": "Launch Pack",

@@ -614,3 +614,23 @@ Lighthouse is the one gate still unverified for step 6: the machine has been at 
 Open questions carried forward: the pilot's seven (the New York trust line, the price card on the animation studio family, the shared work rows, the trust band timeline stat, and the one-way sibling links), the explainer family's three (USD prices on the two AU pages, the six changed titles, Austin's held reviews and stats), and the studio family's three held reviewers.
 
 Next: Step 7, design only, on /2d-animation-studio/, /anime-animation-studio/, /frame-by-frame-anime-animation/, /animation-video-cost/ and /explainer-video-pricing/.
+
+## Published Australian prices on the AU city pages (2026-11-22)
+Owner decision: AU$3,950 Launch and AU$7,900 Growth on /explainer-video-production-{adelaide,brisbane,canberra,melbourne,perth,sydney}/. Reasoning and the before/after are in `content/changes.md` ("Published Australian prices").
+
+How it works: `content/pricing.json` gains a "currencies" block holding the published AU amounts, and a page opts in with `"currency": "AUD"`. `servicePricing`, `quizPricingFor` and `toPanelPlans` take that currency, and `localiseMoney` swaps the amounts in shared copy (the trust band summary). Nothing converts at render time, so the published price never drifts with the exchange rate.
+
+| Check | Result |
+|---|---|
+| Price card, quiz and trust band on all 6 AU pages | AU$3,950 / AU$7,900 |
+| US pages unchanged | /explainer-video-production-chicago/ and the rest still read $2,500 / $5,000 |
+| parity (1,148 URLs) | 3,848 diffs, all approved, 0 failing, no new approved diff needed |
+| build (tsc + lint) | passes |
+| a11y and 390 px h-scroll on the 6 pages | 0 violations, no horizontal scroll |
+| Screenshots | `review/batch-6-explainer/` re-taken at 390 and 1440 |
+
+### Follow-ups on the AU prices
+1. **GST.** Australian B2B prices are usually quoted ex GST, and the AU sources above all do. The pages say nothing about GST. Decide whether to add "ex GST" or leave it.
+2. **/explainer-video-pricing/ is still USD-only**, and all six AU pages link to it, so an Australian buyer sees AU$3,950 on the city page and $2,500 on the pricing page. That page is in step 7 (design only), so the AU prices would need their own section or a currency switch there.
+3. **The quote form's budget brackets** ("$2,500–5k", "$5k–10k", "$10k–20k") are shared site-wide and still read as USD on the AU pages.
+4. **The AU 2D posts** quote AU market ranges in their own copy and show no price card, so they are consistent as they stand.

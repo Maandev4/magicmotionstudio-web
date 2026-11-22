@@ -1,7 +1,7 @@
 import type { Doc } from "@/lib/content";
 import { blockPieces, covers, parseBlock, parseHero, parseProcess, parseTestimonials, parseVideos } from "@/lib/liveSections";
 import { VideosSection } from "@/components/service/sections/VideosSection";
-import { liveFaq, servicePricing, type LiveServiceData, type ServiceData } from "@/lib/service";
+import { liveFaq, localiseMoney, servicePricing, type LiveServiceData, type ServiceData } from "@/lib/service";
 import site from "@/content/site.json";
 import pricingData from "@/content/pricing.json";
 import { QuoteRedirect } from "@/components/service/QuoteRedirect";
@@ -39,7 +39,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   const S = doc.sections.map((s) => s.html);
   // Custom-quote formats (pricing.json customQuote: anime, 3D): no price card, no price quiz; buttons open the quote form.
   const custom = (pricingData.customQuote as string[]).includes(data.pricingCategory);
-  const { plans } = custom ? { plans: [] } : servicePricing(data.pricingCategory);
+  const { plans } = custom ? { plans: [] } : servicePricing(data.pricingCategory, data.currency);
   const hero = parseHero(S[data.sections.hero]);
   const heroOk = covers(hero.source, [hero.eyebrow, hero.leadHtml, ...hero.ctas.map((c) => c.text), ...hero.bullets, ...hero.items, hero.itemsTitle ?? "", hero.itemsSub ?? "", ...hero.links.map((l) => l.text), hero.statsTitle ?? "", ...hero.stats.flatMap((s) => [s.value, s.label]), ...hero.extraHtml]);
   // Pages whose live copy has no process section (city pages) set process: -1 and never place "process" in the order.
@@ -82,7 +82,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     trust: (
       <div key="trust" data-block="added">
         {/* Custom-quote and non-explainer pages (trustLabel ""): no explainer summary; custom quote: no timeline stat. */}
-        <ProofBand compact eyebrow={data.trustLabel === undefined ? shared.trust.label : data.trustLabel || undefined} heading={data.trustHeading ?? shared.trust.heading} headingAs="p" summary={custom || data.trustLabel === "" ? undefined : shared.trust.summary} stats={custom ? shared.trust.stats.filter((x) => !/week/i.test(`${x.value} ${x.label}`)) : shared.trust.stats} />
+        <ProofBand compact eyebrow={data.trustLabel === undefined ? shared.trust.label : data.trustLabel || undefined} heading={data.trustHeading ?? shared.trust.heading} headingAs="p" summary={custom || data.trustLabel === "" ? undefined : localiseMoney(data.pricingCategory, data.currency)(shared.trust.summary)} stats={custom ? shared.trust.stats.filter((x) => !/week/i.test(`${x.value} ${x.label}`)) : shared.trust.stats} />
       </div>
     ),
     process: !proc ? null : procOk ? (
@@ -114,7 +114,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         }
         short={shared.pricing.short}
         moreHref={shared.pricing.more.href}
-        plans={toPanelPlans(plans)}
+        plans={toPanelPlans(plans, undefined, data.currency)}
         title={data.pricingTitle}
       />
     ),
@@ -256,7 +256,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       {order.filter((k) => k !== closingKey).map((k) => blocks[k])}
       <RelatedServices docs={related} />
       {closing}
-      {custom ? <QuoteRedirect /> : <EstimateQuiz pricing={quizPricingFor(data.pricingCategory)} />}
+      {custom ? <QuoteRedirect /> : <EstimateQuiz pricing={quizPricingFor(data.pricingCategory, data.currency)} />}
       <StickyCta href="#book" hideOn={["book"]} quiz={!custom} />
     </div>
   );

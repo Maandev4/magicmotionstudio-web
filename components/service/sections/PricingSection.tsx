@@ -4,14 +4,16 @@ import { PricingPanel, type PanelPlan } from "@/components/service/PricingPanel"
 import { WRAP, usd } from "./ui";
 
 /** Launch/Growth plans from pricing.json → plan-card rows (headline first, "Everything in Launch" last on Growth). */
-export function toPanelPlans(plans: { name: string; tier: string; badge?: string; price: number; who: string; headline: string; includes: string[]; note?: string }[], titles: Record<string, string> = {}): PanelPlan[] {
+export function toPanelPlans(plans: { name: string; tier: string; badge?: string; price: number; who: string; headline: string; includes: string[]; note?: string }[], titles: Record<string, string> = {}, currency?: "AUD"): PanelPlan[] {
+  // Published prices in another currency (the AU city pages): the symbol comes from content/pricing.json, never a live conversion.
+  const money = (n: number) => (currency ? `${(pricingData.currencies as unknown as Record<string, { symbol: string }>)[currency].symbol}${n.toLocaleString("en-US")}` : usd(n));
   return plans.map((p) => ({
     name: p.name,
     // "Motion graphics, Growth": the tab says "Growth", the card names the service (owner 2026-11-20).
     ...(p.name.includes(", ") ? { label: p.name, tab: p.name.split(", ").pop() } : {}),
     tier: p.tier,
     badge: p.badge,
-    price: usd(p.price),
+    price: money(p.price),
     who: p.who,
     srTitle: titles[p.name],
     note: p.note,

@@ -50,23 +50,45 @@ export type ServiceData = {
 
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 
+type Currency = "AUD" | undefined;
+const currencies = pricing.currencies as unknown as Record<string, { symbol: string; categories: Record<string, { starter: number; pro: number }> }>;
+/** Published prices in another currency (the AU city pages): set per page in content/pricing.json, never converted at render time. */
+export function pricesIn(category: string, currency: Currency) {
+  const c = currency ? currencies[currency] : undefined;
+  const amounts = c?.categories[category];
+  return amounts ? { ...amounts, money: (n: number) => `${c!.symbol}${n.toLocaleString("en-US")}` } : null;
+}
+
+/** Shared copy (the trust band summary) carries USD amounts; on a page with its own currency, swap in the published local ones. */
+export function localiseMoney(category: string, currency: Currency) {
+  const local = pricesIn(category, currency);
+  const base = pricing.categories.find((c) => c.id === category);
+  if (!local || !base) return (t: string) => t;
+  return (t: string) => t.split(usd(base.starter)).join(local.money(local.starter)).split(usd(base.pro)).join(local.money(local.pro));
+}
+
 /** Prices, plan names and revision policy for a service, all from content/pricing.json. */
-export function servicePricing(category: string) {
-  const cat = pricing.categories.find((c) => c.id === category)!;
+export function servicePricing(category: string, currency?: Currency) {
+  const local = pricesIn(category, currency);
+  const base = pricing.categories.find((c) => c.id === category)!;
+  const cat = local ? { ...base, starter: local.starter, pro: local.pro } : base;
+  const money = local ? local.money : usd;
   const plans = (pricing.plans as { name: string; category: string; tier: string; featured?: boolean; badge?: string; who: string; headline: string; summary: string; includes: string[]; note?: string }[])
     // Categories without their own plan definitions (e.g. "saas") use the explainer Launch/Growth plans, priced from their row.
     .filter((p) => p.category === (pricing.plans.some((x) => x.category === category) ? category : "explainer"))
     .map((p) => ({ ...p, price: p.tier === "pro" ? cat.pro : cat.starter }));
-  const tokens: Record<string, string> = { standard: usd(cat.starter), pro: usd(cat.pro), revisions: pricing.revisions };
+  const tokens: Record<string, string> = { standard: money(cat.starter), pro: money(cat.pro), revisions: pricing.revisions };
   const fill = (s: string) => s.replace(/\{\{(\w+)\}\}/g, (m, k: string) => tokens[k] ?? m);
-  return { plans, fill, usd };
+  return { plans, fill, usd: money };
 }
 
 /** Props for the estimate quiz: category prices, plan inclusions and the booking link. */
-export function quizPricingFor(category: string) {
-  const { plans } = servicePricing(category);
+export function quizPricingFor(category: string, currency?: Currency) {
+  const { plans } = servicePricing(category, currency);
+  const local = pricesIn(category, currency);
   return {
-    categories: pricing.categories,
+    symbol: local && currency ? currencies[currency].symbol : "$",
+    categories: local ? pricing.categories.map((c) => (c.id === category ? { ...c, starter: local.starter, pro: local.pro } : c)) : pricing.categories,
     revisions: pricing.revisions,
     standardIncludes: plans.find((p) => p.tier === "starter")?.includes ?? [],
     proIncludes: plans.find((p) => p.tier === "pro")?.includes ?? [],
@@ -116,6 +138,8 @@ export type LiveServiceData = {
   /** Trust band eyebrow; "" hides the shared explainer label (3D, motion graphics). */
   trustLabel?: string;
   trustHeading?: { before: string; accent: string; after?: string };
+  /** Published prices in another currency (the AU city pages use "AUD"); the amounts live in content/pricing.json. */
+  currency?: "AUD";
 };
 
 const normQ = (q: string) => q.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\b(the|a|an|their|my|our|your)\b/g, "").replace(/s\b/g, "").replace(/\s+/g, " ").trim();

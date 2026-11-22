@@ -177,18 +177,19 @@
     },
     {
       "find": "starts at AU$1,500 for a 60-second custom 2D animated video",
-      "replace": "starts at $2,500 for a 60-second custom 2D animated video",
-      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R5: only the approved price (Launch $2,500)"
+      "replace": "starts at AU$3,950 for a 60-second custom 2D animated video",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R5: only the approved price (Launch $2,500); Owner 2026-11-22 (AUD on the AU city pages): the published Australian prices are AU$3,950 (Launch) and AU$7,900 (Growth) (body + FAQ schema)"
     },
     {
       "find": "3 to 4 week delivery from $1,500.",
-      "replace": "3 to 4 week delivery from $2,500.",
-      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R5: only the approved price (Launch $2,500)"
+      "replace": "3 to 4 week delivery from AU$3,950.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R5: only the approved price (Launch $2,500); Owner 2026-11-22 (AUD on the AU city pages): the published Australian prices are AU$3,950 (Launch) and AU$7,900 (Growth), structured data"
     },
     {
       "find": "AU$1,500 to AU$15,000",
-      "replace": "$2,500 to $5,000",
-      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R5: priceRange replaced with the approved Launch and Growth prices"
+      "replace": "AU$3,950 to AU$7,900",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R5: priceRange replaced with the approved Launch and Growth prices; Owner 2026-11-22 (AUD on the AU city pages): the published Australian prices are AU$3,950 (Launch) and AU$7,900 (Growth): schema priceRange"
     }
-  ]
+  ],
+  "currency": "AUD"
 }

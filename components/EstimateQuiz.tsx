@@ -5,6 +5,8 @@ import { track } from "@/lib/track";
 import { HEARD } from "@/components/QuotePanel";
 
 export type QuizPricing = {
+  /** Currency symbol for the published prices ("$" unless the page sets another currency). */
+  symbol?: string;
   categories: { id: string; starter: number; pro: number }[];
   revisions: string;
   standardIncludes: string[];
@@ -23,7 +25,7 @@ const NEEDS = [
 const LENGTHS = ["30s", "60s", "90s", "Not sure"];
 const WHEN = ["ASAP", "Within a month", "2+ months"];
 const OPEN_EVENT = "mms:estimate";
-const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
+const money = (n: number, symbol = "$") => `${symbol}${n.toLocaleString("en-US")}`;
 
 /** Any element can open the quiz: <EstimateButton> or window.dispatchEvent(new Event("mms:estimate")). */
 export function EstimateButton({ children, className, location, preset }: { children: React.ReactNode; className?: string; location: string; preset?: { need: string; length: string } }) {
@@ -79,7 +81,8 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
   const cat = pricing.categories.find((c) => c.id === (NEEDS.find((n) => n.label === need)?.category ?? "explainer"))!;
   const pro = length === "90s";
   const unsure = need === "Not sure" || length === "Not sure";
-  const price = unsure ? `${usd(cat.starter)}–${usd(cat.pro)}` : pro ? `${usd(cat.pro)} · Growth` : `From ${usd(cat.starter)} · Launch`;
+  const sym = pricing.symbol ?? "$";
+  const price = unsure ? `${money(cat.starter, sym)}–${money(cat.pro, sym)}` : pro ? `${money(cat.pro, sym)} · Growth` : `From ${money(cat.starter, sym)} · Launch`;
   const timeline = when === "ASAP" ? "3–4 weeks as standard; ask us about rush timing" : "ready in 3–4 weeks";
   const bullets = pro ? pricing.proIncludes : pricing.standardIncludes;
   const note = pro ? pricing.proNote : pricing.standardNote;

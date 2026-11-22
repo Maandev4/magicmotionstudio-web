@@ -182,8 +182,8 @@
     },
     {
       "find": "starts at AU$1,500 for a 60-second custom 2D animated video",
-      "replace": "starts at $2,500 for a 60-second custom 2D animated video",
-      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R5: only the approved price (Launch $2,500)"
+      "replace": "starts at AU$3,950 for a 60-second custom 2D animated video",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R5: only the approved price (Launch $2,500); Owner 2026-11-22 (AUD on the AU city pages): the published Australian prices are AU$3,950 (Launch) and AU$7,900 (Growth) (body + FAQ schema)"
     },
     {
       "find": ", faster than any Sydney-based studio quotes.",
@@ -195,5 +195,6 @@
       "replace": "confirms 3 to 4 week delivery",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
     }
-  ]
+  ],
+  "currency": "AUD"
 }

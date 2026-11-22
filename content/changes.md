@@ -1064,3 +1064,20 @@ Chicago, Los Angeles, San Francisco, Seattle, Texas, all on the service template
 Kept as written: the stage timelines in the six-step process ("Timeline: 24 hours", "1 to 2 weeks", "2 to 8 weeks", "3 to 7 days", "Agreed date") and the FAQ ranges ("2 weeks for a short VTuber debut animation to 8 to 16 weeks for a full anime opening or pilot episode", "6 to 10 weeks through the full pipeline", "12 to 20 weeks" for a pilot), which are stage durations and ranges rather than a stated delivery date, as approved for the anime style pages in batch 4; every market figure with its source (the $34.9B global anime market growing to $66.7B, Anime Expo's 422,000 visitors and $115M impact, Crunchyroll subscriber data, the Texas game-studio statistics); and the named third parties in industry context (Crunchyroll, Nintendo of America, Sentai Filmworks, Take-Two), which R6 allows outside sales copy.
 
 R8: none of the 5 claims a local office, address, local team or local phone number. R10: no LocalBusiness, PostalAddress, geo or telephone node exists on any of them and none was added; each live FAQPage is emitted with its visible questions. R11: no link block was added.
+
+## Published Australian prices · 2026-11-22
+Owner decision: the six AU explainer city pages publish Australian prices, AU$3,950 (Launch) and AU$7,900 (Growth). One USD was 1.51 AUD on the day they were set; these are published prices held in `content/pricing.json` ("currencies"), not a conversion done at render time, so they do not move with the rate. A page opts in with `"currency": "AUD"` in its config; every other page is unchanged and still shows $2,500 and $5,000.
+
+Pages: /explainer-video-production-{adelaide,brisbane,canberra,melbourne,perth,sydney}/. On each one the AUD figures now appear in the price card, the estimate quiz and the trust band summary ("Custom animated explainer videos from AU$3,950, delivered in 3-4 weeks…").
+
+Body and structured data (replacing the USD figures put in earlier the same day under R5):
+| Page | Before (live) | Now |
+|---|---|---|
+| /explainer-video-production-adelaide/ | "14-day delivery from $1,500." (Service description) | "3 to 4 week delivery from AU$3,950." |
+| /explainer-video-production-adelaide/ | schema priceRange "AU$1,500 to AU$15,000" | "AU$3,950 to AU$7,900" |
+| /explainer-video-production-adelaide/ | "Explainer video production for Adelaide businesses starts at AU$1,500 for a 60-second custom 2D animated video." | "…starts at AU$3,950…" (body + FAQ schema) |
+| /explainer-video-production-brisbane/ | "Brisbane explainer video production starts at AU$1,500 for a 60-second custom 2D animated video." | "…starts at AU$3,950…" (body + FAQ schema) |
+
+Why these figures: our own AU pages state the market as "professional broadcast quality typically starts from around $5,000 to $10,000 in Australia", freelancers and marketplaces at "$1,500 to $4,000" (Melbourne, Perth) or "$2,000 to $5,000" (Brisbane, Sydney), and boutique studios at "$5,000 to $15,000 per minute". Independent Australian guides put a 60-second 2D explainer at A$3,000 to A$6,000 for template work and A$5,000 to A$20,000 for custom production. AU$3,950 sits above USD parity (US$2,616 at 1.51), below the A$5,000 professional floor our own pages quote, and clear of the freelancer band.
+
+Still in USD on those pages, both noted rather than changed: the related-services card for /explainer-video-pricing/ shows that page's own meta description ("Explainer video pricing from $2,500…"), and the quote form's budget brackets ("$2,500–5k", "$5k–10k", "$10k–20k") are shared site-wide.
