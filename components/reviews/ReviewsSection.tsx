@@ -1,4 +1,5 @@
 import Image from "next/image";
+import site from "@/content/site.json";
 import Link from "next/link";
 import { ReviewCarousel } from "@/components/home/ReviewCarousel";
 
@@ -46,7 +47,7 @@ export function ReviewsSection({
                 <span aria-hidden className="mr-1.5 tracking-[2px] text-star">
                   ★★★★★
                 </span>
-                <strong className="text-on-stage">5.0</strong> Google reviews
+                <strong className="text-on-stage">{site.rating.value}</strong> {site.rating.label}
               </>
             )}
           </p>

@@ -85,7 +85,7 @@ export function Footer() {
   const hasPhone = !/^\[/.test(site.phone);
   const google = (
     <>
-      <span aria-hidden className="tracking-[2px] text-ink">★★★★★</span> 5.0 on Google
+      <span aria-hidden className="tracking-[2px] text-ink">★★★★★</span> {site.rating.value} {site.rating.label}
     </>
   );
   const badge = "inline-flex h-14 items-center gap-2 rounded-xl bg-white px-5 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink";

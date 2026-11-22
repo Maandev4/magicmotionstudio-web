@@ -1,138 +1,377 @@
 {
   "location": "LOCATION · USA & Australia",
   "name": "Magic Motion Studio",
+  "rating": {
+    "_about": "Owner-confirmed 2026-11-22: 4.9 from 100+ Google reviews. One figure for every rating on the site, visible and structured data (reviewCount 100 is the true lower bound).",
+    "value": "4.9",
+    "label": "from 100+ Google reviews",
+    "inline": "4.9 from 100+ Google reviews",
+    "count": 100,
+    "best": 5
+  },
   "email": "info@magicmotionstudio.com",
   "phone": "[US phone]",
   "hours": "[hours ET/PT]",
   "calendly": "https://calendly.com/masoodusman04/30min",
   "logo": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
   "socials": [
-    { "label": "YouTube", "href": "https://www.youtube.com/@magicmotionstudio1" },
-    { "label": "Instagram", "href": "https://www.instagram.com/magicmotionstudio1/" },
-    { "label": "Facebook", "href": "https://www.facebook.com/profile.php?id=61593195283174" },
-    { "label": "X", "href": "https://x.com/MagicmotionStud" },
-    { "label": "LinkedIn", "href": "https://www.linkedin.com/company/magic-motion/" }
+    {
+      "label": "YouTube",
+      "href": "https://www.youtube.com/@magicmotionstudio1"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/magicmotionstudio1/"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://www.facebook.com/profile.php?id=61593195283174"
+    },
+    {
+      "label": "X",
+      "href": "https://x.com/MagicmotionStud"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/company/magic-motion/"
+    }
   ],
   "nav": [
-    { "label": "Work", "href": "/animation-portfolio/" },
-    { "label": "Explainers", "href": "/explainer-video-production/" },
-    { "label": "Anime", "href": "/anime-animation-studio/" },
+    {
+      "label": "Work",
+      "href": "/animation-portfolio/"
+    },
+    {
+      "label": "Explainers",
+      "href": "/explainer-video-production/"
+    },
+    {
+      "label": "Anime",
+      "href": "/anime-animation-studio/"
+    },
     {
       "label": "Industries",
       "children": [
-        { "label": "SaaS", "href": "/saas-explainer-video/" },
-        { "label": "Startups", "href": "/startup-explainer-video/" },
-        { "label": "Fintech", "href": "/fintech-explainer-video/" },
-        { "label": "Healthcare", "href": "/healthcare-explainer-video/" },
-        { "label": "Real estate", "href": "/real-estate-explainer-video/" },
-        { "label": "Corporate", "href": "/corporate-explainer-video/" }
+        {
+          "label": "SaaS",
+          "href": "/saas-explainer-video/"
+        },
+        {
+          "label": "Startups",
+          "href": "/startup-explainer-video/"
+        },
+        {
+          "label": "Fintech",
+          "href": "/fintech-explainer-video/"
+        },
+        {
+          "label": "Healthcare",
+          "href": "/healthcare-explainer-video/"
+        },
+        {
+          "label": "Real estate",
+          "href": "/real-estate-explainer-video/"
+        },
+        {
+          "label": "Corporate",
+          "href": "/corporate-explainer-video/"
+        }
       ]
     },
-    { "label": "Pricing", "href": "/explainer-video-pricing/" }
+    {
+      "label": "Pricing",
+      "href": "/explainer-video-pricing/"
+    }
   ],
   "footer": [
     {
       "title": "Services",
       "links": [
-        { "label": "Explainer Videos", "href": "/explainer-video-production/" },
-        { "label": "2D Animation", "href": "/2d-animation-studio/" },
-        { "label": "Motion Graphics", "href": "/motion-graphics-services/" },
-        { "label": "Anime Animation", "href": "/anime-animation-studio/" },
-        { "label": "3D Animation", "href": "/3d-animation/" },
-        { "label": "Corporate Videos", "href": "/corporate-explainer-video/" },
-        { "label": "View Pricing", "href": "/explainer-video-pricing/" }
+        {
+          "label": "Explainer Videos",
+          "href": "/explainer-video-production/"
+        },
+        {
+          "label": "2D Animation",
+          "href": "/2d-animation-studio/"
+        },
+        {
+          "label": "Motion Graphics",
+          "href": "/motion-graphics-services/"
+        },
+        {
+          "label": "Anime Animation",
+          "href": "/anime-animation-studio/"
+        },
+        {
+          "label": "3D Animation",
+          "href": "/3d-animation/"
+        },
+        {
+          "label": "Corporate Videos",
+          "href": "/corporate-explainer-video/"
+        },
+        {
+          "label": "View Pricing",
+          "href": "/explainer-video-pricing/"
+        }
       ]
     },
     {
       "title": "Industries",
       "links": [
-        { "label": "SaaS Explainer", "href": "/saas-explainer-video/" },
-        { "label": "Startup Explainer", "href": "/startup-explainer-video/" },
-        { "label": "Healthcare Explainer", "href": "/healthcare-explainer-video/" },
-        { "label": "Fintech Explainer", "href": "/fintech-explainer-video/" },
-        { "label": "Real Estate Explainer", "href": "/real-estate-explainer-video/" }
+        {
+          "label": "SaaS Explainer",
+          "href": "/saas-explainer-video/"
+        },
+        {
+          "label": "Startup Explainer",
+          "href": "/startup-explainer-video/"
+        },
+        {
+          "label": "Healthcare Explainer",
+          "href": "/healthcare-explainer-video/"
+        },
+        {
+          "label": "Fintech Explainer",
+          "href": "/fintech-explainer-video/"
+        },
+        {
+          "label": "Real Estate Explainer",
+          "href": "/real-estate-explainer-video/"
+        }
       ]
     },
     {
       "title": "Studio",
       "links": [
-        { "label": "About Us", "href": "/about-us/" },
-        { "label": "Case Studies", "href": "/case-studies/" },
-        { "label": "Portfolio", "href": "/animation-portfolio/" },
-        { "label": "Blog", "href": "/blogs/" },
-        { "label": "Contact", "href": "/contact/" },
-{ "label": "Get a Free Quote", "href": "/contact/" }
-        ]
+        {
+          "label": "About Us",
+          "href": "/about-us/"
+        },
+        {
+          "label": "Case Studies",
+          "href": "/case-studies/"
+        },
+        {
+          "label": "Portfolio",
+          "href": "/animation-portfolio/"
+        },
+        {
+          "label": "Blog",
+          "href": "/blogs/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Get a Free Quote",
+          "href": "/contact/"
+        }
+      ]
     }
   ],
   "locations": [
     {
       "title": "Explainer Video Production Locations",
       "links": [
-        { "label": "New York", "href": "/explainer-video-production-new-york/" },
-        { "label": "Los Angeles", "href": "/explainer-video-production-los-angeles/" },
-        { "label": "San Francisco", "href": "/explainer-video-production-san-francisco/" },
-        { "label": "Chicago", "href": "/explainer-video-production-chicago/" },
-        { "label": "Miami", "href": "/explainer-video-production-miami/" },
-        { "label": "Austin", "href": "/explainer-video-production-austin/" }
+        {
+          "label": "New York",
+          "href": "/explainer-video-production-new-york/"
+        },
+        {
+          "label": "Los Angeles",
+          "href": "/explainer-video-production-los-angeles/"
+        },
+        {
+          "label": "San Francisco",
+          "href": "/explainer-video-production-san-francisco/"
+        },
+        {
+          "label": "Chicago",
+          "href": "/explainer-video-production-chicago/"
+        },
+        {
+          "label": "Miami",
+          "href": "/explainer-video-production-miami/"
+        },
+        {
+          "label": "Austin",
+          "href": "/explainer-video-production-austin/"
+        }
       ]
     },
     {
       "title": "2D Animation Locations",
       "links": [
-        { "label": "New York", "href": "/2d-animation-services-in-new-york/" },
-        { "label": "Los Angeles", "href": "/2d-animation-services-in-los-angeles/" },
-        { "label": "San Francisco", "href": "/2d-animation-services-in-san-francisco/" },
-        { "label": "Chicago", "href": "/2d-animation-services-in-chicago/" },
-        { "label": "Miami", "href": "/2d-animation-services-in-miami/" },
-        { "label": "Austin", "href": "/2d-animation-services-in-austin/" }
+        {
+          "label": "New York",
+          "href": "/2d-animation-services-in-new-york/"
+        },
+        {
+          "label": "Los Angeles",
+          "href": "/2d-animation-services-in-los-angeles/"
+        },
+        {
+          "label": "San Francisco",
+          "href": "/2d-animation-services-in-san-francisco/"
+        },
+        {
+          "label": "Chicago",
+          "href": "/2d-animation-services-in-chicago/"
+        },
+        {
+          "label": "Miami",
+          "href": "/2d-animation-services-in-miami/"
+        },
+        {
+          "label": "Austin",
+          "href": "/2d-animation-services-in-austin/"
+        }
       ]
     },
     {
       "title": "Anime Animation Locations",
       "links": [
-        { "label": "New York", "href": "/anime-animation-studio-new-york/" },
-        { "label": "Los Angeles", "href": "/anime-animation-studio-los-angeles/" },
-        { "label": "San Francisco", "href": "/anime-animation-studio-san-francisco/" },
-        { "label": "Chicago", "href": "/anime-animation-studio-chicago/" },
-        { "label": "Seattle", "href": "/anime-animation-studio-seattle/" },
-        { "label": "Texas (Statewide)", "href": "/anime-animation-studio-texas/" }
+        {
+          "label": "New York",
+          "href": "/anime-animation-studio-new-york/"
+        },
+        {
+          "label": "Los Angeles",
+          "href": "/anime-animation-studio-los-angeles/"
+        },
+        {
+          "label": "San Francisco",
+          "href": "/anime-animation-studio-san-francisco/"
+        },
+        {
+          "label": "Chicago",
+          "href": "/anime-animation-studio-chicago/"
+        },
+        {
+          "label": "Seattle",
+          "href": "/anime-animation-studio-seattle/"
+        },
+        {
+          "label": "Texas (Statewide)",
+          "href": "/anime-animation-studio-texas/"
+        }
       ]
     },
     {
       "title": "Animation Studio Locations",
       "links": [
-        { "label": "Los Angeles", "href": "/animation-studio-los-angeles/" },
-        { "label": "San Francisco", "href": "/animation-studio-san-francisco/" },
-        { "label": "Washington DC", "href": "/animation-studio-washington-dc/" },
-        { "label": "Atlanta", "href": "/animation-studio-atlanta/" },
-        { "label": "Boston", "href": "/animation-studio-boston/" },
-        { "label": "Portland", "href": "/animation-studio-portland/" },
-        { "label": "Philadelphia", "href": "/animation-studio-philadelphia/" },
-        { "label": "Austin", "href": "/animation-studio-austin/" },
-        { "label": "Dallas", "href": "/animation-studio-dallas/" },
-        { "label": "Houston", "href": "/animation-studio-houston/" },
-        { "label": "Seattle", "href": "/animation-studio-seattle/" }
+        {
+          "label": "Los Angeles",
+          "href": "/animation-studio-los-angeles/"
+        },
+        {
+          "label": "San Francisco",
+          "href": "/animation-studio-san-francisco/"
+        },
+        {
+          "label": "Washington DC",
+          "href": "/animation-studio-washington-dc/"
+        },
+        {
+          "label": "Atlanta",
+          "href": "/animation-studio-atlanta/"
+        },
+        {
+          "label": "Boston",
+          "href": "/animation-studio-boston/"
+        },
+        {
+          "label": "Portland",
+          "href": "/animation-studio-portland/"
+        },
+        {
+          "label": "Philadelphia",
+          "href": "/animation-studio-philadelphia/"
+        },
+        {
+          "label": "Austin",
+          "href": "/animation-studio-austin/"
+        },
+        {
+          "label": "Dallas",
+          "href": "/animation-studio-dallas/"
+        },
+        {
+          "label": "Houston",
+          "href": "/animation-studio-houston/"
+        },
+        {
+          "label": "Seattle",
+          "href": "/animation-studio-seattle/"
+        }
       ]
     }
   ],
   "moreLocations": [
-    { "label": "Explainer Sydney", "href": "/explainer-video-production-sydney/" },
-    { "label": "Explainer Melbourne", "href": "/explainer-video-production-melbourne/" },
-    { "label": "Explainer Brisbane", "href": "/explainer-video-production-brisbane/" },
-    { "label": "Explainer Perth", "href": "/explainer-video-production-perth/" },
-    { "label": "Explainer Adelaide", "href": "/explainer-video-production-adelaide/" },
-    { "label": "Explainer Canberra", "href": "/explainer-video-production-canberra/" },
-    { "label": "2D Sydney", "href": "/2d-animation-services-in-sydney/" },
-    { "label": "2D Melbourne", "href": "/2d-animation-services-in-melbourne/" },
-    { "label": "2D Brisbane", "href": "/2d-animation-services-in-brisbane/" },
-    { "label": "2D Perth", "href": "/2d-animation-services-in-perth/" },
-    { "label": "2D Adelaide", "href": "/2d-animation-services-in-adelaide/" },
-    { "label": "2D Canberra", "href": "/2d-animation-services-in-canberra/" }
+    {
+      "label": "Explainer Sydney",
+      "href": "/explainer-video-production-sydney/"
+    },
+    {
+      "label": "Explainer Melbourne",
+      "href": "/explainer-video-production-melbourne/"
+    },
+    {
+      "label": "Explainer Brisbane",
+      "href": "/explainer-video-production-brisbane/"
+    },
+    {
+      "label": "Explainer Perth",
+      "href": "/explainer-video-production-perth/"
+    },
+    {
+      "label": "Explainer Adelaide",
+      "href": "/explainer-video-production-adelaide/"
+    },
+    {
+      "label": "Explainer Canberra",
+      "href": "/explainer-video-production-canberra/"
+    },
+    {
+      "label": "2D Sydney",
+      "href": "/2d-animation-services-in-sydney/"
+    },
+    {
+      "label": "2D Melbourne",
+      "href": "/2d-animation-services-in-melbourne/"
+    },
+    {
+      "label": "2D Brisbane",
+      "href": "/2d-animation-services-in-brisbane/"
+    },
+    {
+      "label": "2D Perth",
+      "href": "/2d-animation-services-in-perth/"
+    },
+    {
+      "label": "2D Adelaide",
+      "href": "/2d-animation-services-in-adelaide/"
+    },
+    {
+      "label": "2D Canberra",
+      "href": "/2d-animation-services-in-canberra/"
+    }
   ],
   "legal": [
-    { "label": "Privacy Policy", "href": "/privacy-policy/" },
-    { "label": "Terms of Service", "href": "/terms/" },
-    { "label": "Sitemap", "href": "/sitemap.xml" }
+    {
+      "label": "Privacy Policy",
+      "href": "/privacy-policy/"
+    },
+    {
+      "label": "Terms of Service",
+      "href": "/terms/"
+    },
+    {
+      "label": "Sitemap",
+      "href": "/sitemap.xml"
+    }
   ]
 }

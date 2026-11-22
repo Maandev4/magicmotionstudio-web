@@ -148,8 +148,8 @@
   {
    "check": "jsonld-type-missing",
    "path": "*",
-   "reason": "Self-serving ratings removed",
-   "source": "SEO-AUDIT 6.3",
+   "reason": "Owner 2026-11-22: the aggregate rating is kept where the live page carries one, normalised to the one confirmed figure (ratingValue 4.9, reviewCount 100, bestRating 5, worstRating 1). It still disappears on pages where live nested it inside an Organization or LocalBusiness node, because those sitewide nodes are replaced by the one global Organization (SEO-AUDIT D1). Individual review nodes stay out (SEO-AUDIT 6.3).",
+   "source": "owner 2026-11-22 (was SEO-AUDIT 6.3)",
    "match": "AggregateRating"
   },
   {
@@ -704,7 +704,7 @@
    "check": "text-overlap",
    "path": "/explainer-video-production-new-york/",
    "match": "^0\\.98 0\\.8[5-9]",
-   "reason": "The eight live Google review cards (Luis S., Kole S., Angelo C. and five more, with their dates, project titles and \"Posted on Google\" lines) are held until the owner confirms them, as on every rolled-out page; the homepage review set shows instead. Plus the R2 and R1 edits (14 business days to 3 to 4 weeks, rush 7-day offer replaced by the deadline line).",
+   "reason": "The eight live Google reviews are confirmed real (owner 2026-11-22) and now show with their names and roles alongside the homepage set; each card's date, project title and \"Posted on Google\" line are not part of the review design, so they do not appear. Plus the R2 and R1 edits (14 business days to 3 to 4 weeks, rush 7-day offer replaced by the deadline line) and the one site-wide rating figure.",
    "source": "owner rules R1-R11 2026-11-22 (step 6 New York pilot)"
   }
  ]

@@ -1,5 +1,6 @@
 "use client";
 
+import site from "@/content/site.json";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { track } from "@/lib/track";
@@ -252,7 +253,7 @@ export function QuotePanel({
           {proof && (
             <dl className="grid grid-cols-3 divide-x divide-line border-t border-line pt-4 text-center">
               {[
-                { v: "5.0 ★", l: "Google reviews" },
+                { v: `${site.rating.value} ★`, l: "Google reviews" },
                 { v: "3M+", l: "views on client videos" },
                 { v: "1 day", l: "reply time" },
               ].map(({ v, l }) => (

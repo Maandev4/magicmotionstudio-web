@@ -1,5 +1,6 @@
 "use client";
 
+import site from "@/content/site.json";
 import { useEffect, useRef, useState } from "react";
 import { ClientLogos } from "@/components/ClientLogos";
 
@@ -9,7 +10,7 @@ import { ClientLogos } from "@/components/ClientLogos";
 export type ProofStat = { value: string; label: string; count?: boolean };
 
 const STATS: ProofStat[] = [
-  { value: "5.0", label: "Google rating" },
+  { value: site.rating.value, label: site.rating.label },
   { value: "1,000+", label: "videos delivered", count: true },
   { value: "3M+", label: "views across client work", count: true },
   { value: "210K+", label: "views on X for BitBrawl" },

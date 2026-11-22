@@ -158,7 +158,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
               <p className="flex items-center gap-2 text-[15px]">
                 <span aria-hidden className="tracking-[2px] text-[var(--color-lemon)]">★★★★★</span>
-                <strong className="font-semibold text-white">5.0 on Google</strong>
+                <strong className="font-semibold text-white">{site.rating.value} {site.rating.label}</strong>
               </p>
             </div>
           </div>

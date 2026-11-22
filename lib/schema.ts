@@ -2,6 +2,7 @@ import "server-only";
 import type { Doc } from "@/lib/content";
 import { stripHeldClaims } from "@/lib/render";
 import { anchorPrice, publishedPrices } from "@/lib/anchor";
+import site from "@/content/site.json";
 
 type Node = Record<string, unknown>;
 
@@ -14,7 +15,13 @@ function clean(value: unknown): unknown {
   if (!value || typeof value !== "object") return value;
   const out: Node = {};
   for (const [k, v] of Object.entries(value)) {
-    if (k === "aggregateRating" || k === "review") continue; // self-serving ratings: SEO-AUDIT 6.3
+    // Individual reviews stay out of the structured data (SEO-AUDIT 6.3). The aggregate rating is the owner's one
+    // confirmed figure (2026-11-22): every live AggregateRating is normalised to it, wherever live carries one.
+    if (k === "review") continue;
+    if (k === "aggregateRating") {
+      out[k] = { "@type": "AggregateRating", ratingValue: site.rating.value, reviewCount: String(site.rating.count), bestRating: String(site.rating.best), worstRating: "1" };
+      continue;
+    }
     out[k] = (value as Node)["@type"] === "Answer" && k === "text" ? stripHeldClaims(String(v)) : clean(v);
   }
   return out;
@@ -29,7 +36,7 @@ export function pageSchema(doc: Doc, drop: string[] = []) {
   const keep = nodes.filter((n) => {
     const t = typesOf(n);
     if (t.some((x) => SITEWIDE.has(x) || drop.includes(x) || x === "undefined")) return false;
-    if (t.includes("AggregateRating") || (t.includes("VideoObject") && !validVideo(n))) return false;
+    if (t.includes("VideoObject") && !validVideo(n)) return false;
     const key = String(n["@id"] ?? `${t.join()}|${n.name ?? n.url ?? JSON.stringify(n).slice(0, 200)}`);
     if (seen.has(key)) return false;
     seen.add(key);

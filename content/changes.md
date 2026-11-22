@@ -686,7 +686,7 @@ Side effect of the logged edits: the blog card for /how-long-should-an-explainer
 - R5. Our prices: only the approved ones, each naming its service. Anime, manga and 3D prices: none shown, custom quote only.
 - R6. Marketplaces (Fiverr/Upwork/Airtasker) never named; use "freelance marketplaces". Other studios may be named only in industry/list content, never in sales copy.
 - R7 (owner, 2026-11-22). When a post states prices or timelines for anime/manga work, keep them only as estimates: label them "estimated" and add "your exact price/timeline is confirmed in your quote." This replaces R5 for blog posts (and R2's anime/manga part); service pages stay custom quote with no prices. Rush offers still go under R1; 3D prices stay under R5.
-- R8 (owner, 2026-11-22, city pages). Local presence: never add or strengthen a claim of a physical office, address, local team or local phone number. Live wording stays as it is. Where live claims a physical office or address in a city, leave it and log the exact sentence under Open questions.
+- R8 (owner, 2026-11-22, city pages, revised the same day). Local presence: never add or strengthen a claim of a physical office, address, local team or local phone number. Live wording stays as it is. The Woodhaven, Queens studio in New York is a confirmed real location, so its address, postcode, hours and travel time stay exactly as live. For every other city, list any address, hours or "based in" claim under Open questions and change nothing.
 - R9 (owner, 2026-11-22, city pages). No new local content: no invented local clients, stats, landmarks or testimonials. Every live word stays; R1-R7 apply as usual.
 - R10 (owner, 2026-11-22, city pages). Schema: keep the live LocalBusiness/Service schema exactly. Never add address, geo or areaServed beyond what live has. Log any schema node that carries an address.
 - R11 (owner, 2026-11-22, city pages). Same-city links: a city page links to its sibling pages in the same city only where live already links them. Add no new internal link blocks yet; list the missing sibling links as a suggestion in the review sheet.
@@ -948,3 +948,41 @@ Kept as written (R8, R9, R10 and the earlier rules):
 - Schema (R10): no LocalBusiness, PostalAddress, geo or telephone node exists on any of the four pages, and none was added. /explainer-video-production-new-york/ carries a live `areaServed` with "addressRegion": "NY" and an `aggregateRating` of 4.9 from 87 reviews; both stay exactly as live (open question, since the pages elsewhere say 5.0).
 - Live reviews (/explainer-video-production-new-york/): the eight Google review cards (Luis S., Kole S., Angelo C. and five more) are held until the owner confirms them, as on every page rolled out so far; the homepage review set shows instead.
 - Internal links (R11): no link block was added. Related-services links were set to pages each page already links to on live.
+
+## Owner decisions: New York address, one rating, confirmed reviews · 2026-11-22
+
+### 1. The New York studio is real (R8 revised)
+The Woodhaven, Queens studio is confirmed. Two consequences.
+
+The page that denied it is corrected:
+
+| Page | Before (live) | After |
+|---|---|---|
+| /animation-studio-new-york/ | "We are not based in New York and we do not pretend to be." | "Our New York studio is in Woodhaven, Queens, and we work with teams across the city." |
+
+And four defensive rewrites added on 2026-11-03, which were quietly replacing the live New York wording site-wide, are removed, so the live wording now renders as written:
+
+| Rewrite removed | Pages it was changing |
+|---|---|
+| "Based in NYC since 2014" became "New York-based distributed studio since 2014" | /explainer-video-production-new-york/ (closing badge) |
+| "Based in NYC" became "New York-based distributed studio" | /explainer-video-production-new-york/ (hero stat) |
+| "Based in New York, we" became "As a New York-based distributed studio, we" | /anime-animation-studio/ |
+| "is a New York-based animation production company" became "is a New York-based distributed studio" | /about-us/ (body and og:description) |
+| "is based in New York but" became "is a New York-based distributed studio, and" | /anime-animation-studio/ (FAQ) |
+| "Based in New York." became "New York-based distributed studio." | /explainer-video-company-in-new-york/ |
+
+Everything else about the Woodhaven address stays exactly as live: the eyebrow, the street address, the postcode, the opening hours, the "30 minutes from Midtown Manhattan by subway" line and the in-person meeting offer.
+
+### 2. One rating site-wide: 4.9 from 100+ Google reviews
+The figure now lives in one place, `content/site.json` ("rating"), and everything reads from it: value 4.9, label "from 100+ Google reviews", structured data ratingValue 4.9, reviewCount 100, bestRating 5, worstRating 1.
+
+Shared surfaces (every page): the footer badge ("★★★★★ 5.0 on Google" becomes "★★★★★ 4.9 from 100+ Google reviews"), the quote form's proof row ("5.0 ★ / Google reviews" becomes "4.9 ★ / Google reviews"), the trust band stat ("5.0 / Google rating" becomes "4.9 / from 100+ Google reviews"), the review section's rating line ("5.0 Google reviews" becomes "4.9 from 100+ Google reviews"), the homepage hero line and the homepage stat strip ("5.0 on Google" becomes "4.9 from 100+ Google reviews"), and the explainer hub's proof chips.
+
+Live copy (site-wide rewrites in lib/render.ts, applied to text nodes): "5 Stars" and "Flawless Google rating" become "4.9" and "from 100+ Google reviews"; "5.0", "5.0 / 5.0", "5.0 / 5" and "5.0★" become "4.9"; "Client Rating", "Client rating", "Client Satisfaction Rating", "Average Rating", "Average client rating", "verified client rating" and "Satisfaction rating" become "from 100+ Google reviews"; "4.9 / 5 Google Rating", "4.9 / 5 rating", "5.0 client rating", "5.0 stars from verified reviews" and "5.0 stars from verified client reviews" become "4.9 from 100+ Google reviews"; "a 5.0 rating across verified reviews" and "a 5-star client rating" become "a 4.9 rating from 100+ Google reviews".
+
+Structured data: every live AggregateRating is normalised to 4.9 / 100 / 5 / 1 instead of being dropped (this reverses SEO-AUDIT 6.3 for the aggregate; individual review nodes still stay out). It renders on the three pages whose live copy nests it inside a node we keep: /explainer-video-production-new-york/, /explainer-video-production-canberra/ and /explainer-video-production-san-francisco/. On the other pages live nested it inside an Organization or LocalBusiness node, and those sitewide nodes are still replaced by the one global Organization (SEO-AUDIT D1). Logged in baseline/approved-diffs.json.
+
+57 pages carried a rating phrase in their own copy: /, /about-us/, /animation-portfolio/, /explainer-video-pricing/, /2d-animation-studio/, /3d-animation/ (schema), /animation-video-cost/, /frame-by-frame-anime-animation/, /anime-animation-studio/, /manga-animation-studio/, /motion-graphics-services/, /corporate-explainer-video/, /fintech-explainer-video/, /healthcare-explainer-video/, /startup-explainer-video/, /saas-explainer-video/ (schema), /explainer-video-production/, the 13 /animation-studio-{city}/ pages, the 6 /anime-animation-studio-{city}/ pages, the 5 anime style pages, /explainer-video-production-{austin,brisbane,canberra,chicago,los-angeles,melbourne,miami,new-york,perth,san-francisco}/, /2d-animation-services-in-{chicago,los-angeles,new-york}/, /explainer-video-company-in-{chicago,los-angeles,new-york}/, /explainer-videos-for-employee-onboarding/, /how-much-does-an-explainer-video-really-cost-in-2026/ and /internal-comms-video-animated-vs-talking-head/. The footer badge changed on all 154 built pages.
+
+### 3. The eight New York Google reviews are confirmed
+Added to content/reviews-confirmed.json, so they show on /explainer-video-production-new-york/ alongside the homepage set, with the names and roles exactly as live: Luis S. (Founder & Creative Director, Coat Studio · Bronx, NY), Kole S. (Client), Angelo C. (Creator, Larry N' Leonard · Tampa, FL), J M. (Client · London, UK), Tiny Pixel Creative (Animation studio), Azhar M. (Learning Roots), Par J. (Client) and Ulmeken N. (Horizon Holdings · Dubai, UAE). Each card's date, project title and "Posted on Google" line are not part of the review design, so they do not appear.

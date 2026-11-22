@@ -1,5 +1,6 @@
 "use client";
 
+import site from "@/content/site.json";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 
 const MOTION = "(prefers-reduced-motion: no-preference)";
@@ -298,7 +299,7 @@ export function WhyBento({ heading }: { heading: React.ReactNode }) {
       <dl className="mt-4 grid grid-cols-2 gap-4 lg:grid-cols-4">
         {[
           { to: 1000, suffix: "+", label: "videos delivered" },
-          { to: 5, suffix: "", decimals: 1, label: "on Google" },
+          { to: Number(site.rating.value), suffix: "", decimals: 1, label: site.rating.label },
           { to: 20, suffix: "+", label: "voiceover languages" },
           { to: 3, suffix: "M+", label: "views across client videos" },
         ].map((s) => (

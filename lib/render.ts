@@ -80,17 +80,25 @@ export function formHead(html: string): string {
 // Owner-held claims (2026-11-02, SEO-AUDIT C5): drop any sentence that makes them until the owner confirms.
 const HELD = [/one of the only US/i, /only ever 5-star/i, /1,?000\+ brands/i, /96% of people/i, /3-minute watch time/i];
 
-// Owner-approved wording (2026-11-03): location line and views claim (sources: content/claims-sources.md).
+// Owner-approved wording (2026-11-03, revised 2026-11-22): location line, views claim and the one site-wide rating
+// (sources: content/claims-sources.md). The Woodhaven, Queens studio is a confirmed real location (owner 2026-11-22),
+// so the live "Based in NYC" wording now stays as written; only the page that denied it is corrected.
 const REWRITE: [RegExp, string][] = [
-  [/We are not based in New York and we do not pretend to be\./g, "We are a New York-based distributed studio."],
-  [/\bBased in NYC since 2014\b/g, "New York-based distributed studio since 2014"],
-  [/\bBased in NYC\b/g, "New York-based distributed studio"],
-  [/\bBased in New York, we\b/g, "As a New York-based distributed studio, we"],
-  [/\bis a New York-based animation production company\b/g, "is a New York-based distributed studio"],
-  [/\bis based in New York but\b/g, "is a New York-based distributed studio, and"],
-  [/\bBased in New York\./g, "New York-based distributed studio."],
+  [/We are not based in New York and we do not pretend to be\./g, "Our New York studio is in Woodhaven, Queens, and we work with teams across the city."],
   [/2M\+/g, "3M+"],
   [/views on client platforms/gi, "views across client videos"],
+  // One rating everywhere (owner 2026-11-22): 4.9 from 100+ Google reviews. These run on text nodes, so a whole-node
+  // pattern rewrites a stat tile's value or label, and the sentence patterns rewrite rating claims in running copy.
+  [/^\s*5\.0\s*(?:\/\s*5(?:\.0)?)?\s*★?\s*$/, "4.9"],
+  [/^\s*5 Stars\s*$/, "4.9"],
+  [/^\s*\/\s*5\s*$/, ""],
+  [/^\s*(?:Flawless Google rating|verified client rating|Average client rating|Average Rating|Client Rating|Client rating|Client Satisfaction Rating|Satisfaction rating)\s*$/, "from 100+ Google reviews"],
+  [/\b4\.9 ?\/ ?5 (?:Google Rating|rating)\b/g, "4.9 from 100+ Google reviews"],
+  [/\b5\.0 ?\/ ?5\.0 verified client rating\b/g, "4.9 from 100+ Google reviews"],
+  [/\b5\.0 ?\/ ?5 verified client rating\b/g, "4.9 from 100+ Google reviews"],
+  [/\b5\.0 (?:client rating|stars from verified client reviews|stars from verified reviews)/g, "4.9 from 100+ Google reviews"],
+  [/\ba 5\.0 rating across verified reviews\b/g, "a 4.9 rating from 100+ Google reviews"],
+  [/\ba 5-star client rating\b/g, "a 4.9 rating from 100+ Google reviews"],
 ];
 const STATUS = /^(You['’]re all set!|Got it\b|Something went wrong)/i;
 
