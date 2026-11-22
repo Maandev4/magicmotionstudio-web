@@ -1105,3 +1105,14 @@ The review stats confirmed in batch 1 now render. Two template additions, both d
 | R2 | Sarah K.'s project line, visible for the first time, "3 languages, cut-out animation, full sound design, delivered in 21 days" becomes "…delivered in 3 to 4 weeks", matching the treatment already applied to James L.'s line on the same cards | /animation-studio-{atlanta,boston,dallas,portland,seattle}/ |
 
 The live "500+ / Videos Produced" in those stat rows already renders as "1,000+" through the standing figure fix. Still not rendered, because the review design has no slot for them: the avatar initials and the "Read full review" link. Still held: "50+ Brands Served", which was not part of the confirmation.
+
+## Step 7 group A: the studio pages · 2026-11-23
+/2d-animation-studio/, /anime-animation-studio/ and /frame-by-frame-anime-animation/ move to the service template, live-content variant. Design only apart from one rule fix.
+
+| Rule | Change | Page |
+|---|---|---|
+| R1 | "Rush delivery available for fixed launch and convention deadlines." (process note) and "Rush delivery is available for fixed launch dates and convention deadlines." (FAQ answer, body + schema) removed, the surrounding sentences kept, as on the six anime style pages in batch 4 | /frame-by-frame-anime-animation/ |
+
+No other copy edit was needed: none of the three states a day count, a held stat or an unapproved price. /anime-animation-studio/ and /frame-by-frame-anime-animation/ are custom quote, so neither shows a price card (R5). /2d-animation-studio/ keeps the approved 2D prices ($2,950 Launch, $4,450 Growth) in the shared card.
+
+Rendering notes: /2d-animation-studio/ renders its "Our Work" section as live markup, because the video treatment dropped three live images (a corporate explainer still, a screenshot and the Bee-Bot character). /frame-by-frame-anime-animation/ renders its "Frame-by-Frame vs Rigged Animation" section as live markup, because neither the comparison nor the generic block layout reproduced it word for word. Both now keep every live word and image. /2d-animation-studio/ has two FAQPage nodes on live; as on every rolled-out page they become one, listing exactly the 15 visible questions. Its James L., Sarah K. and Marcus R. reviews show with the headlines and project lines un-held yesterday.
