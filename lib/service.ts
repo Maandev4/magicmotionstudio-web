@@ -85,7 +85,7 @@ export type LiveServiceData = {
   pricingCategory: string;
   preselect: string;
   sections: { hero: number; process: number; faq: number; decor: number[] };
-  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; layout?: "compare" | "videos"; accent?: string; mobileInitial?: number; carousel?: boolean; flushTop?: boolean; /** In-page anchor kept from the live page (e.g. "our-3d-work"). */ id?: string }>;
+  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; layout?: "compare" | "videos" | "raw"; /** Live rows wider than a phone (neighbourhood marquees): the block scrolls sideways instead of the page. */ scrollX?: boolean; accent?: string; mobileInitial?: number; carousel?: boolean; flushTop?: boolean; /** In-page anchor kept from the live page (e.g. "our-3d-work"). */ id?: string }>;
   order: string[];
   processImages: { image: string; alt: string }[];
   /** Hero wall stills (homepage frame rules: our work only, no close-ups, no cut-off text). */

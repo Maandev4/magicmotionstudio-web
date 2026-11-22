@@ -685,6 +685,27 @@
    "match": "VTuber animation cost estimates",
    "reason": "Owner 2026-11-22 (step 5 open question 3): the meta description is labelled as estimates (R7); \"by project type\" dropped so it stays under 160 characters (145), and it is already in the title. Rest as on live (also twitter:description, same text).",
    "source": "owner 2026-11-22"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-new-york/",
+   "match": "^h3: 14-day delivery",
+   "reason": "R2: H3 \"14-day delivery, not 10 weeks\" becomes \"3 to 4 week delivery, not 10 weeks\" (same change in the structured data).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6 New York pilot)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-new-york/",
+   "match": "^h2: Your New Yorkexplainer video in 14 days",
+   "reason": "R2: closing H2 \"Your New York explainer video in 14 days.\" becomes \"... in 3 to 4 weeks.\"",
+   "source": "owner rules R1-R11 2026-11-22 (step 6 New York pilot)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-production-new-york/",
+   "match": "^0\\.98 0\\.8[5-9]",
+   "reason": "The eight live Google review cards (Luis S., Kole S., Angelo C. and five more, with their dates, project titles and \"Posted on Google\" lines) are held until the owner confirms them, as on every rolled-out page; the homepage review set shows instead. Plus the R2 and R1 edits (14 business days to 3 to 4 weeks, rush 7-day offer replaced by the deadline line).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6 New York pilot)"
   }
  ]
 }

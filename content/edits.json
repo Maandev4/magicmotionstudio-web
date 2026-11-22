@@ -1520,5 +1520,82 @@
       "replace": "",
       "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
     }
+  ],
+  "/2d-animation-services-in-new-york/": [
+    {
+      "find": "<div><div>14</div><div>Business Day Delivery</div></div>",
+      "replace": "<div><div>3–4</div><div>Week Delivery</div></div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: hero stat strip"
+    },
+    {
+      "find": "<div><div>14</div><div>Day Delivery</div></div>",
+      "replace": "<div><div>3–4</div><div>Week Delivery</div></div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: closing stat strip"
+    },
+    {
+      "find": "1,000+ videos. Original assets. 14-day delivery. 5.0 stars from verified reviews.",
+      "replace": "1,000+ videos. Original assets. 3 to 4 week delivery. 5.0 stars from verified reviews.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: studio card"
+    },
+    {
+      "find": "Magic Motion Studio delivers standard 60-second 2D animation projects in 14 business days from approved brief with named milestones at every stage.",
+      "replace": "Magic Motion Studio delivers standard 60-second 2D animation projects in 3 to 4 weeks from approved brief with named milestones at every stage.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2"
+    },
+    {
+      "find": "Standard delivery for a 60-second 2D animation project is 14 business days from an approved brief.",
+      "replace": "Standard delivery for a 60-second 2D animation project is 3 to 4 weeks from an approved brief.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2"
+    },
+    {
+      "find": "Magic Motion Studio delivers standard 60-second projects in 14 business days from an approved brief.",
+      "replace": "Magic Motion Studio delivers standard 60-second projects in 3 to 4 weeks from an approved brief.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2 (body + FAQ schema)"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 business days from an approved brief,",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from an approved brief,",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: FAQ answer in the structured data"
+    },
+    {
+      "find": "<div>Get Broadcast-Quality 2D Animation in 14 Business Days</div>",
+      "replace": "<div>Get Broadcast-Quality 2D Animation in 3 to 4 Weeks</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: closing heading"
+    },
+    {
+      "find": "not simply drawing characters with large eyes.</p>",
+      "replace": "not simply drawing characters with large eyes. The production times in the table below are typical market ranges.</p>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R3: the style table's Production Time column is framed as the market (precedent: Adelaide and Canberra)"
+    },
+    {
+      "find": "<span>Days 1–2</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 2–4</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: process step day label"
+    },
+    {
+      "find": "<span>Days 4–7</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: process step day label"
+    },
+    {
+      "find": "<span>Days 7–8</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: process step day label"
+    },
+    {
+      "find": "<span>Days 8–12</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: process step day label"
+    },
+    {
+      "find": "<span>Days 12–14</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: process step day label"
+    }
   ]
 }

@@ -42,8 +42,9 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   const { plans } = custom ? { plans: [] } : servicePricing(data.pricingCategory);
   const hero = parseHero(S[data.sections.hero]);
   const heroOk = covers(hero.source, [hero.eyebrow, hero.leadHtml, ...hero.ctas.map((c) => c.text), ...hero.bullets, ...hero.items, hero.itemsTitle ?? "", hero.itemsSub ?? "", ...hero.links.map((l) => l.text), hero.statsTitle ?? "", ...hero.stats.flatMap((s) => [s.value, s.label]), ...hero.extraHtml]);
-  const proc = parseProcess(S[data.sections.process]);
-  const procOk = proc.head && covers(proc.source, [...textOf(proc.head), ...proc.steps.flatMap((s) => [s.week, s.n, s.title, s.bodyHtml, ...s.tags]), ...proc.extraHtml]);
+  // Pages whose live copy has no process section (city pages) set process: -1 and never place "process" in the order.
+  const proc = data.sections.process >= 0 ? parseProcess(S[data.sections.process]) : null;
+  const procOk = proc && proc.head && covers(proc.source, [...textOf(proc.head), ...proc.steps.flatMap((s) => [s.week, s.n, s.title, s.bodyHtml, ...s.tags]), ...proc.extraHtml]);
   // One FAQ list (live accordion + schema-only questions, duplicates merged); the FAQPage schema is built from the same list.
   const faq = liveFaq(doc, data);
   const faqItems = faq.items;
@@ -84,7 +85,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         <ProofBand compact eyebrow={data.trustLabel === undefined ? shared.trust.label : data.trustLabel || undefined} heading={data.trustHeading ?? shared.trust.heading} headingAs="p" summary={custom || data.trustLabel === "" ? undefined : shared.trust.summary} stats={custom ? shared.trust.stats.filter((x) => !/week/i.test(`${x.value} ${x.label}`)) : shared.trust.stats} />
       </div>
     ),
-    process: procOk ? (
+    process: !proc ? null : procOk ? (
       <div key="process" data-block="live" data-live="process">
         <ProcessSteps
           heading={<><SectionHead h={proc.head!} /><Extras items={proc.extraHtml} className="mt-4" /></>}
@@ -144,6 +145,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         <Raw key="faq" html={S[data.sections.faq]} label="faq" />
       ),
   };
+
   // Pages whose live copy has no review section get the homepage set before the FAQ (owner 2026-11-19).
   const order = data.order.some((k) => k.startsWith("reviews")) ? data.order : data.order.flatMap((k) => (k === "faq" ? ["reviews", k] : [k]));
   if (!Object.keys(data.blocks).some((k) => k.startsWith("reviews")))
@@ -175,6 +177,11 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       );
       continue;
     }
+    // Sections the parsers cannot reproduce word for word (tabbed buyer's guides, bespoke panels) render as live markup.
+    if (cfg.layout === "raw") {
+      blocks[key] = <Raw key={key} html={S[cfg.section]} label={key} />;
+      continue;
+    }
     if (cfg.layout === "videos") {
       const v = parseVideos(S[cfg.section]);
       blocks[key] = v.head && v.items.length && covers(v.source, [...textOf(v.head), ...v.items.flatMap((i) => [i.category, i.name]), ...v.links.map((l) => l.text), ...v.extraHtml]) ? <VideosSection key={key} v={v} label={key} /> : <Raw key={key} html={S[cfg.section]} dark label={key} />;
@@ -187,6 +194,8 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       ) : (
         <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} flushTop={cfg.flushTop} />
       );
+    // Live rows wider than a phone (the neighbourhood marquees on city pages) scroll inside the block, never the page.
+    if (cfg.scrollX) blocks[key] = <div key={key} className="overflow-x-auto">{blocks[key]}</div>;
     // Live in-page anchors (hero "See the 3D Work" → #our-3d-work): only pages that set one get the wrapper.
     if (cfg.id) blocks[key] = <div key={key} id={cfg.id} className="scroll-mt-24">{blocks[key]}</div>;
   }

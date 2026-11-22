@@ -52,7 +52,9 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
   // Live-content variant: same structured data pipeline as the generic page (pageSchema), with the page's approved edits.
   if (live) {
     const edited = applyEdits(doc, live.edits);
-    const liveSchema = withOneFaq(pageSchema(edited), edited.seo.canonical, liveFaq(edited, live).items);
+    // FAQPage only where the live page has one (no new structured data before launch); it then lists the visible questions.
+    const liveBase = pageSchema(edited);
+    const liveSchema = /"FAQPage"/.test(JSON.stringify(liveBase)) ? withOneFaq(liveBase, edited.seo.canonical, liveFaq(edited, live).items) : liveBase;
     return (
       <>
         {liveSchema && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(liveSchema)} />}
@@ -62,7 +64,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
   }
   // Blog posts on the new template (Phase 1 step 5, content/blog-rollout.json): house-style punctuation (em dashes) and
   // one FAQPage that matches the visible questions.
-  if (doc.template === "post" && rolledOutPosts.has(path)) {
+  // City pages that are WordPress posts (template "location", step 6) use the same post template.
+  if ((doc.template === "post" || doc.template === "location") && rolledOutPosts.has(path)) {
     const edited = applyEdits(doc, []);
     // FAQPage only where the live post has one (no new structured data before launch); it then lists the visible questions.
     const base = pageSchema(edited);

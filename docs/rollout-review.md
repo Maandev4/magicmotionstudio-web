@@ -442,3 +442,70 @@ No change: /vtuber-animation-studio-usa/ (Q2 confirms the 5h labels), /explainer
 Note: `scripts/content-check.ts` needs `npx tsx --conditions react-server` under Next 16, otherwise `lib/content.ts` fails on
 its `server-only` import. A leftover untracked `scripts/tmp-show.ts` was failing lint (prefer-const) and was removed from the
 repo (kept in the session scratchpad).
+
+## Batch 6 New York pilot: 4 city pages (2026-11-22)
+One page from each city family. Screenshots: `review/batch-6-ny/` (390 + 1440, git-ignored). All wording changes with before/after: `content/changes.md` ("Batch 6 New York pilot"). Rules R8-R11 added to the standing rules.
+
+### City page inventory (checked against the sitemaps)
+43 pages carry `template: "location"`, and every one of them is in exactly one sitemap. None is missing from both.
+
+| Family | Pages | Sitemap | Template |
+|---|---|---|---|
+| /animation-studio-{city}/ | 13 | page-sitemap | LiveServiceTemplate |
+| /anime-animation-studio-{city}/ | 6 (incl. texas) | page-sitemap | LiveServiceTemplate |
+| /explainer-video-production-{city}/ | 12 (6 US, 6 AU) | page-sitemap | LiveServiceTemplate |
+| /2d-animation-services-in-{city}/ | 12 (6 US, 6 AU) | post-sitemap | PostTemplate |
+
+13 + 6 + 12 = 31 on the service template and 12 on the post template, which matches the approved split. One correction to the brief: the 12 `/explainer-video-company-in-{city}/` pages are listed there as part of the 31, but they are blog posts that were already migrated to the post template in step 5 (batches 5e, 5f, 5g, 5h). Counting them would make 55 pages, not 43, so step 6 leaves them alone.
+
+### Pages
+
+| Page | Parity | Live words | FAQ schema = visible | Contrast | 390 px page h-scroll | Lighthouse mobile (P/A/BP) |
+|---|---|---|---|---|---|---|
+| /animation-studio-new-york/ | 0 failing | 4,113/4,113 | live has none; none added | 0 | none | 86/100/100 (see the note below) |
+| /anime-animation-studio-new-york/ | 0 failing | all but the removed rush sentence (R1) | 6 = 6 | 0 | none | 85/100/100 |
+| /explainer-video-production-new-york/ | 0 failing (3 approved diffs) | all but the held Google review cards | 10 = 10 | 0 | none | 91/100/100 |
+| /2d-animation-services-in-new-york/ | 0 failing | 4,142/4,142 | 5 = 5 | 0 | none | 84/100/100 |
+
+Whole site: parity 1,148 URLs, 3,787 diffs, 3,787 approved, 0 failing. Markup compare against the previous build: only these 4 pages changed (plus the 9 from the step 5 open-questions commit); every other page is byte-identical once the asset hashes are normalised.
+
+**Lighthouse is not a pass or fail in this run.** The machine was at load average 4.8-6.4 (Word, VS Code and Chrome open), and two pages that scored 99 in their own batches measured 89 (/anime-trailer-production/, batch 4) and 84 (/explainer-video-company-in-new-york/, batch 5h) in the same session. The pilot pages measure level with or above those controls, so there is no sign of a regression, but the 90+ gate is unverified. Worth one quiet re-run before the batch is called done. Accessibility and best practices are 100 on all four.
+
+### Template changes (each checked against every earlier page: no other page's markup changed)
+- FAQPage schema is now added on live-content service pages only where the live page has one, as it already worked for blog posts. /animation-studio-new-york/ has no live FAQPage, so it gets none. Every page rolled out before this had one, so none of them changed.
+- `sections.process: -1` for pages whose live copy has no process section. All 31 city pages are in that position.
+- New block option `layout: "raw"`: renders a live section as its own markup. Used for the tabbed buyer's guide on /animation-studio-new-york/ (six questions, each with "Red flag" and "Where we stand" panels), which the FAQ and block parsers both strip words from.
+- New block option `scrollX`: a live row wider than a phone scrolls inside its block instead of scrolling the page. Used for the two neighbourhood marquees on /animation-studio-new-york/, which otherwise gave the page a horizontal scrollbar at 390 px.
+- Links inside dark live-markup sections are now underlined (`.svc-raw-dark a`). Without it, a lemon link inside grey text failed the Lighthouse "links rely on colour" check (accessibility 97 on /anime-animation-studio-new-york/). Only that one page has such a link, so no other page changed.
+
+### Duplicate content on live, by family
+Share of each page's body text (5-word sequences) that also appears on another page in the same family. Report only, nothing rewritten.
+
+| Family | Mean | New York | Range |
+|---|---|---|---|
+| /anime-animation-studio-{city}/ | 60.6% | 69.1% | 39.6% (texas) to 69.1% (new york) |
+| /animation-studio-{city}/ | 52.8% | 55.1% | 33.0% (washington-dc) to 65.9% (boston) |
+| /explainer-video-production-{city}/ | 28.1% | 27.0% | 2.8% (austin) to 62.1% (chicago) |
+| /explainer-video-company-in-{city}/ (step 5, for comparison) | 17.9% | 4.0% | 3.7% (san-francisco) to 35.8% (melbourne) |
+| /2d-animation-services-in-{city}/ | 15.9% | 13.2% | 3.5% (adelaide) to 35.9% (sydney) |
+
+The two anime and animation-studio families are the templated ones: around half to two thirds of the body text of a typical page in them also sits on a sibling page. The explainer and 2D families are mostly distinct. Word counts: animation-studio about 4,000, anime about 2,600, explainer-production 1,700-3,300, 2D services 4,100-6,300.
+
+### R11: same-city sibling links on live (suggestion only, nothing added)
+| Page | Already links to | Missing sibling links |
+|---|---|---|
+| /animation-studio-new-york/ | all three siblings, plus /explainer-video-company-in-new-york/ | none |
+| /2d-animation-services-in-new-york/ | /explainer-video-production-new-york/, /explainer-video-company-in-new-york/ | /animation-studio-new-york/, /anime-animation-studio-new-york/ |
+| /anime-animation-studio-new-york/ | none | all three |
+| /explainer-video-production-new-york/ | none | all three |
+
+So the links run one way: the animation-studio page feeds the other three and gets nothing back. Suggestion for a later SEO batch (Phase 4, not now): a same-city line on each page pointing at its siblings.
+
+### Open questions (Batch 6, nothing changed)
+1. **R8, the New York address.** /explainer-video-production-new-york/ claims a physical studio in eight places, including a street address, a postcode and opening hours ("Studio Location / Jamaica Ave, Woodhaven, New York, NY 11421 … Mon to Fri, 9:00 AM to 6:00 PM EST", "Woodhaven is 30 minutes from Midtown Manhattan by subway", "in-person briefing sessions … at our Queens studio"). /animation-studio-new-york/ says the opposite on the same site: "We are not based in New York and we do not pretend to be." Both are live wording and both stay until you decide. Which one is right, and should the other change at launch or later?
+2. **R10, the rating in the schema.** /explainer-video-production-new-york/ carries `aggregateRating` 4.9 from 87 reviews in its live structured data, while the visible copy on that page and the rest of the site says 5.0. Keep as live, or align?
+3. **Live Google reviews.** The eight review cards on /explainer-video-production-new-york/ (Luis S., Founder and Creative Director at Coat Studio, Bronx NY; Kole S.; Angelo C., creator of Larry N' Leonard; and five more, each with a date and a project title) are held until you confirm them, as on earlier batches. They are presented as Google reviews, so they should be quick to confirm. Confirm them and I will add the names to content/reviews-confirmed.json so they show alongside the homepage set.
+4. **No price card on /animation-studio-new-york/.** The live page states no prices at all, so I did not add the published Launch/Growth card. But it links to /explainer-video-pricing/ six times and its buyer's guide says "Both plans published in full" and "Source files on the Pro plan". Add the approved $2,500 / $5,000 card, or leave the page price-free? The same question will apply to the other 12 pages in that family.
+5. **Trust band on /explainer-video-production-new-york/.** The shared band needs one line; I used "Explainers for *New York teams*, from startups to enterprise.", following the approved pattern for the industry pages. Approve or reword.
+6. **The shared work rows.** I left them off all four pages (`workRows: []`), so each page shows only its own live work. The explainer industry pages do show them. Add our five verified project rows to city pages, or keep city pages to their own content?
+7. **Trust band timeline stat on /animation-studio-new-york/.** The shared band shows "3–4 weeks, brief to final" on every non-custom-quote page. This page sells 2D, motion graphics, 3D and anime, and anime and 3D are custom quote. Keep the shared band as is, or drop the timeline stat on the multi-format city pages?

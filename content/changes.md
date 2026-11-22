@@ -686,6 +686,10 @@ Side effect of the logged edits: the blog card for /how-long-should-an-explainer
 - R5. Our prices: only the approved ones, each naming its service. Anime, manga and 3D prices: none shown, custom quote only.
 - R6. Marketplaces (Fiverr/Upwork/Airtasker) never named; use "freelance marketplaces". Other studios may be named only in industry/list content, never in sales copy.
 - R7 (owner, 2026-11-22). When a post states prices or timelines for anime/manga work, keep them only as estimates: label them "estimated" and add "your exact price/timeline is confirmed in your quote." This replaces R5 for blog posts (and R2's anime/manga part); service pages stay custom quote with no prices. Rush offers still go under R1; 3D prices stay under R5.
+- R8 (owner, 2026-11-22, city pages). Local presence: never add or strengthen a claim of a physical office, address, local team or local phone number. Live wording stays as it is. Where live claims a physical office or address in a city, leave it and log the exact sentence under Open questions.
+- R9 (owner, 2026-11-22, city pages). No new local content: no invented local clients, stats, landmarks or testimonials. Every live word stays; R1-R7 apply as usual.
+- R10 (owner, 2026-11-22, city pages). Schema: keep the live LocalBusiness/Service schema exactly. Never add address, geo or areaServed beyond what live has. Log any schema node that carries an address.
+- R11 (owner, 2026-11-22, city pages). Same-city links: a city page links to its sibling pages in the same city only where live already links them. Add no new internal link blocks yet; list the missing sibling links as a suggestion in the review sheet.
 
 ## Batch 5a + 5b follow-ups (owner decisions) · 2026-11-21
 | Page | Rule | Before | After |
@@ -907,3 +911,40 @@ Explained"); every other live word in the description stays. Logged in baseline/
 ### 5. Canberra client-feedback claim
 Owner decision: keep. /explainer-video-company-in-canberra/ FAQ "Canberra clients regularly tell us that our process is faster
 and more structured than working with a generalist local studio…" stays exactly as live. No change.
+
+## Batch 6 New York pilot: 4 city pages · 2026-11-22
+Pages: /animation-studio-new-york/, /anime-animation-studio-new-york/, /explainer-video-production-new-york/ (service template, live-content variant) and /2d-animation-services-in-new-york/ (post template). One page from each of the four city families. Rules R1-R11.
+
+| Page | Rule | Before | After |
+|---|---|---|---|
+| /anime-animation-studio-new-york/ | R1 | FAQ "A typical anime opening sequence runs 6 to 10 weeks through the full pipeline… Rush delivery is available for time-sensitive campaigns. Every project receives a delivery date in writing before work begins…" | the rush sentence removed, the rest unchanged (body + FAQ schema), as on the six anime style pages in batch 4 |
+| /explainer-video-production-new-york/ | R2 | "…since 2014, with 14-day delivery and explainer animation production New York clients rely on…" | "…with 3 to 4 week delivery…" |
+| /explainer-video-production-new-york/ | R2 | "…custom-built from scratch, never templated, and completed in 14 business days." | "…completed in 3 to 4 weeks." |
+| /explainer-video-production-new-york/ | R2 | "Magic Motion Studio gives NYC businesses the same custom quality in 14 days from view our pricing." | "…the same custom quality in 3 to 4 weeks from…" |
+| /explainer-video-production-new-york/ | R2 | comparison table row "Delivery timeline / 14 business days" | "3 to 4 weeks" (the "6 to 10 weeks" agency and "4 to 8 weeks" freelancer columns stay: market figures, R3) |
+| /explainer-video-production-new-york/ | R2 | stat tile "14 days / from brief to final delivery, vs 6 to 10 weeks at a typical NYC agency" | "3–4 weeks / …" |
+| /explainer-video-production-new-york/ | R2 | H3 "14-day delivery, not 10 weeks" | "3 to 4 week delivery, not 10 weeks" (body + structured data) |
+| /explainer-video-production-new-york/ | R2 | "…delivers your complete animated explainer video in 14 business days from brief to all-format final delivery…" | "…in 3 to 4 weeks from brief…" |
+| /explainer-video-production-new-york/ | R2 | FAQ "Magic Motion Studio starts from view our pricing with 14-day delivery." | "…with 3 to 4 week delivery." (body + FAQ schema) |
+| /explainer-video-production-new-york/ | R2 | FAQ "…since 2014, with a 5.0 client rating and 14-day delivery." | "…and 3 to 4 week delivery." (body + FAQ schema) |
+| /explainer-video-production-new-york/ | R2, R1 | FAQ "Magic Motion Studio delivers in 14 business days, covering discovery, script, voiceover, style frames, full animation, revisions, and all format deliverables. Rush 7-day delivery is available for NYC clients with hard launch deadlines." | "…delivers in 3 to 4 weeks, covering … all format deliverables. Tell us your deadline on the form and we'll confirm what's possible." (body + FAQ schema) |
+| /explainer-video-production-new-york/ | R2 | closing H2 "Your New York explainer video in 14 days."; "…from our Queens studio to your screen in two weeks."; badge "14-day turnaround" | "…in 3 to 4 weeks."; "…to your screen in 3 to 4 weeks."; "3 to 4 week turnaround" |
+| /explainer-video-production-new-york/ | R2 | structured data: Service description "14-day delivery from approved brief to final video."; FAQ answer "Magic Motion Studio delivers in 14 days from approved brief to final delivery." | "3 to 4 week delivery…"; "…delivers in 3 to 4 weeks…" |
+| /2d-animation-services-in-new-york/ | R2 | stat strips "14 / Business Day Delivery" and "14 / Day Delivery" | "3–4 / Week Delivery" (both) |
+| /2d-animation-services-in-new-york/ | R2 | studio card "1,000+ videos. Original assets. 14-day delivery. 5.0 stars from verified reviews." | "…3 to 4 week delivery…" |
+| /2d-animation-services-in-new-york/ | R2 | "…delivers standard 60-second 2D animation projects in 14 business days from approved brief with named milestones…"; "Standard delivery for a 60-second 2D animation project is 14 business days from an approved brief."; "…delivers standard 60-second projects in 14 business days from an approved brief."; structured data "Magic Motion Studio delivers in 14 business days from an approved brief," | "…in 3 to 4 weeks…" (all four; body + FAQ schema) |
+| /2d-animation-services-in-new-york/ | R2 | closing heading "Get Broadcast-Quality 2D Animation in 14 Business Days" | "…in 3 to 4 Weeks" |
+| /2d-animation-services-in-new-york/ | R2 | process step labels "Days 1–2", "Days 2–4", "Days 4–7", "Days 7–8", "Days 8–12", "Days 12–14" | day labels removed, the six steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h) |
+| /2d-animation-services-in-new-york/ | R3 | style table with an unframed "Production Time" column (10–20 days, 7–14 days, 8–16 days, 14–24 days) | lead-in adds "The production times in the table below are typical market ranges." (precedent: Adelaide, Canberra) |
+
+No copy edits were needed on /animation-studio-new-york/: it states no prices, no day counts and no rush offer.
+
+Kept as written (R8, R9, R10 and the earlier rules):
+- /explainer-video-production-new-york/ states a physical studio throughout: eyebrow "Explainer Video Production New York · Woodhaven, Queens"; "Based in Woodhaven, Queens, we handle explainer video production New York clients across Manhattan, Brooklyn, the Bronx, Staten Island, and New Jersey depend on."; "As an explainer video company in New York operating from Woodhaven, Queens, we keep our cost structure lean."; "04 In-person collaboration in Queens. Woodhaven is 30 minutes from Midtown Manhattan by subway."; "Queens / Our Studio / Woodhaven, Queens, NY 11421"; "Studio Location / Jamaica Ave, Woodhaven, New York, NY 11421 / info@magicmotionstudio.com / Mon to Fri, 9:00 AM to 6:00 PM EST"; FAQ "Magic Motion Studio is based in Woodhaven, Queens, and is available for in-person meetings for NYC area clients…"; badge "Based in NYC since 2014". R8: live wording left exactly as it is, logged as an open question.
+- /animation-studio-new-york/ says the opposite: "We are not based in New York and we do not pretend to be." and "…a Manhattan address adds rent to your quote without adding anything to the video." Also left exactly as live (open question).
+- /animation-studio-new-york/ own stats with no source on file: "5 Stars Flawless Google rating", "100% Client Satisfaction", "50+ Industries Served", "10yrs+ In Animation", "100 ✓ Verified Studio". Its two "guarantee" sentences are about the client's own compliance exposure ("A claim about returns, a simplified risk model, an implied guarantee: each one is a legal exposure", "We flag anything reading as a guarantee, a projection or an implied return"), not a promise from us, so they stay.
+- /anime-animation-studio-new-york/ process stage timelines ("Timeline: 24 hours / 1 to 2 weeks / 2 to 8 weeks / 3 to 7 days / Agreed date") and the FAQ's "2 weeks … 8 to 16 weeks … 6 to 10 weeks" ranges: stage durations and ranges, kept as on the six anime style pages (batch 4), which were approved with their stage timelines intact.
+- /2d-animation-services-in-new-york/ market prices ("2D animation services in New York typically range from $3,000 to $15,000…", framed as the market, R3) and "Production moves faster than character animation" (a format comparison, not a fast-track claim).
+- Schema (R10): no LocalBusiness, PostalAddress, geo or telephone node exists on any of the four pages, and none was added. /explainer-video-production-new-york/ carries a live `areaServed` with "addressRegion": "NY" and an `aggregateRating` of 4.9 from 87 reviews; both stay exactly as live (open question, since the pages elsewhere say 5.0).
+- Live reviews (/explainer-video-production-new-york/): the eight Google review cards (Luis S., Kole S., Angelo C. and five more) are held until the owner confirms them, as on every page rolled out so far; the homepage review set shows instead.
+- Internal links (R11): no link block was added. Related-services links were set to pages each page already links to on live.
