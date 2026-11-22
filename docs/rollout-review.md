@@ -353,3 +353,68 @@ Earlier batches: markup unchanged.
 1. R7 applied to VTuber animation (treated as anime work): /vtuber-animation-cost/ prices and timelines kept and labelled as estimates, /vtuber-animation-studio-usa/ timelines labelled. Confirm VTuber counts as anime work for R7.
 2. /vtuber-animation-cost/ meta description lists prices without "estimated"; adding it would push it past 160 characters unless live words are cut. Leave, or shorten (which words)?
 3. /explainer-video-company-in-new-york/: buyer advice "Ask for a guaranteed delivery date in the contract, not an estimate." and "a guaranteed timeline commitment" (about any studio). Keep, or soften to "confirmed"?
+
+## Step 5 summary: blog (2026-11-22)
+
+### Posts migrated: 75 of 75
+All 75 blog posts are on the new post template (`content/blog-rollout.json`): 5a 10, 5b 10, 5c 9, 5d 8, 5e 9, anime pricing + timeline 4, 5f 9, 5g 8, 5h 8. Nothing is held. Commits: 50d3821 (5a), 777017a (5b), 01bb99c (5a+5b follow-ups), abe8832 (5c), 8406e67 (5d), f1bb133 (5e), 1855000 (anime pricing), 9befcc6 (timeline + manga), 9e0e39d (5f), e71d91f (5g), 9c1518f (5h). Not pushed.
+
+Final checks (after 5h): parity 0 failing (1,148 URLs, 3,781 diffs, all approved); every live word present on every post, apart from the approved removals below and the held "96% of people" claim (stripped site-wide since 2026-11-03); FAQPage schema only where live has one, always equal to the visible questions; contrast 0; Lighthouse mobile performance 90+ on every post except the four exceptions below. Screenshots: `review/batch-5a/` … `review/batch-5h/`, `review/batch-5ab-followups/`, `review/batch-anime-pricing/`.
+
+### Exceptions
+- Lighthouse mobile performance 87–89, migrated as approved exceptions (owner rule "87–89: migrate and log"): /2d-animation-cost/ (91, 88, 88), /2d-animation-vs-motion-graphics/ (89, 91, 89), /motion-graphics-vs-animation/ (88, 88, 91), /explainer-video-cost-australia/ (89, 90, 89). Cause: font files on long posts; the fix (preloading only above-the-fold fonts) needs the root layout, i.e. a site-wide font change, so it was not done ("NO site-wide font change").
+- Template fixes made during step 5, each checked against every earlier page (no other page changed): FAQ parsing for four more live formats (question div + answer paragraph; inline-only answer div; `<details><summary>` accordions; a question div holding a link); splitting a wrapper that holds two H2s; skipping a section emptied by an approved edit.
+- Three "14 days" spots missed in earlier batches were found by a sweep of all migrated posts and fixed in 5g (Chicago FAQ stat, /2d-animation-styles/ H3 card, /how-long-does-2d-animation-take/ stat).
+
+### Open questions (all of step 5, not changed)
+1. R7 on the four anime price posts done before R7 (/anime-animation-studio-pricing-breakdown/, /how-much-does-anime-animation-cost/, /motion-manga-pv-vs-full-anime-trailer-cost/, /how-to-get-your-manga-animated/): their prices show without the "estimated" label and the "your exact price is confirmed in your quote" line. Add both, as on /vtuber-animation-cost/?
+2. R7 and VTuber: I treated VTuber animation as anime work (/vtuber-animation-cost/ prices and timelines labelled as estimates; /vtuber-animation-studio-usa/ timelines labelled). Confirm.
+3. /vtuber-animation-cost/ meta description lists prices without "estimated"; adding it takes the description past 160 characters unless live words are cut. Leave, or shorten (which words)?
+4. /explainer-video-company-in-new-york/: buyer advice "Ask for a guaranteed delivery date in the contract, not an estimate." and "a guaranteed timeline commitment" (about any studio). Keep, or change to "confirmed"?
+5. /explainer-video-company-in-canberra/ FAQ: "Canberra clients regularly tell us that our process is faster and more structured than working with a generalist local studio…" is a client-feedback claim. Keep, or remove unless it can be sourced?
+
+Earlier open questions (5a 1–6, 5b 1–5, 5c 1, timeline post, manga prices) were all answered by the owner and applied.
+
+### Approved SEO differences (full list for step 5)
+Head tags
+| Page | Live | Now |
+|---|---|---|
+| /explainer-video-company-in-brisbane/ (meta description) | "…14 business days…" | "…3 to 4 weeks…" (R2) |
+| /motion-manga-pv-vs-full-anime-trailer-cost/ (meta and og:description) | "Motion manga PV costs $800–$3,500 and delivers in 7–14 days. Full anime trailer costs $2,500–$12,000 in 4–6 weeks. …" | "Motion manga PV costs $800–$3,500. Full anime trailer costs $2,500–$12,000. …" (delivery removed) |
+| /how-long-does-anime-animation-take/ (meta and twitter:description) | "How Long Does Anime Animation Take? motion manga PV (7–14 days)…" | "How Long Does Anime Animation Take? Estimated: motion manga PV (7–14 days)…" (154 characters) |
+
+Titles, H1s and canonicals: unchanged on every post.
+
+Headings
+| Page | Live | Now |
+|---|---|---|
+| /how-long-does-2d-animation-take/ | H3 "Need a 60-second video in 14 business days?"; H2 "14 Business Day Delivery. No Compromise on Quality."; H2 "Rush Delivery: When Speed Is Worth the Trade-Off" + H3s "When rush delivery makes sense", "What you sacrifice on a rush timeline" | "…in 3 to 4 weeks?"; "3 to 4 Week Delivery. No Compromise on Quality."; rush section removed (R1) |
+| /how-to-write-an-explainer-video-script/ | H2 "Skip the Script and Get a Video in 14 Days" | "…in 3 to 4 Weeks" |
+| /explainer-video-examples-that-convert/ | H3 "14-business-day delivery"; H2 "Animated Explainer Video Examples That Convert, Delivered in 14 Business Days" | "3 to 4 week delivery"; "…Delivered in 3 to 4 Weeks" |
+| /how-to-explain-a-complex-saas-product/, /saas-onboarding-vs-explainer-video/ (twice) | H3 "14-business-day delivery" | "3 to 4 week delivery" |
+| /what-are-motion-graphics/ | H3 "14 business day delivery" | "3 to 4 week delivery" |
+| /what-is-2d-animation/ | H3 "14 Business Days" | "3 to 4 Weeks" |
+| /2d-animation-styles/ | H3 "14 Business Days Standard" | "3 to 4 Weeks Standard" |
+| /how-long-does-anime-animation-take/ | H2 "Can Anime Animation Be Rushed?" | section removed (R1); the FAQ question of the same wording stays |
+| /best-explainer-video-examples-2026/ | H3s "A — B" | "A, B" (house style, punctuation only) |
+
+Body text below 98% overlap (approved; everything else on the page is word-for-word live)
+| Page | Why |
+|---|---|
+| /how-long-does-2d-animation-take/ | rush section removed (R1) |
+| /how-much-does-anime-animation-cost/ | timeline column and delivery days removed |
+| /motion-manga-pv-vs-full-anime-trailer-cost/ | delivery days, timeline and rush table rows removed |
+| /how-long-does-anime-animation-take/ | rush section removed, rush offers replaced, estimate labels |
+| /explainer-video-company-in-miami/ | process table duration column removed (R2) |
+| /how-much-does-an-explainer-video-really-cost-in-2026/ | none removed: the baseline runs words together across tags |
+
+URLs and sitemaps
+| Item | Live | Now |
+|---|---|---|
+| /category/uncategorized/ and /page/2–5/ | 200, in /sitemap.xml | 301 → /blogs/, out of the sitemap |
+| /404-2/ | 404, in the sitemaps | 404 + noindex, out of the sitemaps |
+| /sitemap.xml | 157 URLs | 155 URLs (the two above removed; /category/anime/ and /category/explainer/ kept as on live); page-sitemap 66, post-sitemap 87 |
+
+Structured data: FAQPage is built from the visible questions (same questions as live, answer text follows the logged edits); no other schema type added or removed.
+
+All wording changes (R1–R7 and owner decisions) are logged with before/after in `content/changes.md`.
