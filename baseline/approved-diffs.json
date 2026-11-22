@@ -706,6 +706,251 @@
    "match": "^0\\.98 0\\.8[5-9]",
    "reason": "The eight live Google reviews are confirmed real (owner 2026-11-22) and now show with their names and roles alongside the homepage set; each card's date, project title and \"Posted on Google\" line are not part of the review design, so they do not appear. Plus the R2 and R1 edits (14 business days to 3 to 4 weeks, rush 7-day offer replaced by the deadline line) and the one site-wide rating figure.",
    "source": "owner rules R1-R11 2026-11-22 (step 6 New York pilot)"
+  },
+  {
+   "check": "description",
+   "path": "/explainer-video-production-adelaide/",
+   "match": "Explainer\\ Video\\ Production\\ Adelaid",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-production-adelaide/",
+   "match": "ide\\ \\|\\ Proven\\ 14\\-Day\\ Delivery",
+   "reason": "R2: the page title stated our delivery as a day count. \"Explainer Video Production Adelaide | Proven 14-Day Delivery\" becomes \"Explainer Video Production Adelaide | Proven 3 to 4 Week Delivery\".",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-austin/",
+   "match": "^(?:h2:\\ From\\ brief\\ to\\ final\\ cutin\\ 14\\ days\\.)",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h2: From brief to final cutin 14 days.",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-production-austin/",
+   "match": "^0\\.98 0\\.(?:86|87|88|89)",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-production-austin/",
+   "match": "4\\ Days\\ \\|\\ Magic\\ Motion\\ Studio",
+   "reason": "R2: the page title stated our delivery as a day count. \"Explainer Video Production Austin | 14 Days | Magic Motion Studio\" becomes \"Explainer Video Production Austin | 3 to 4 Weeks | Magic Motion Studio\".",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "description",
+   "path": "/explainer-video-production-brisbane/",
+   "match": "Explainer\\ Video\\ Production\\ Brisban",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-brisbane/",
+   "match": "^(?:h3:\\ Fixed\\ 14\\-Day\\ Production\\ Timeline)",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: Fixed 14-Day Production Timeline",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-production-brisbane/",
+   "match": "bane\\|\\ Proven\\ 14\\-Day\\ Delivery",
+   "reason": "R2: the page title stated our delivery as a day count. \"Explainer Video Production Brisbane| Proven 14-Day Delivery\" becomes \"Explainer Video Production Brisbane| Proven 3 to 4 Week Delivery\".",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "description",
+   "path": "/explainer-video-production-canberra/",
+   "match": "Animated\\ explainer\\ video\\ productio",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-canberra/",
+   "match": "^(?:h3:\\ Fixed\\ 14\\-Day\\ Production\\ Timeline)",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: Fixed 14-Day Production Timeline",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-production-canberra/",
+   "match": "^0\\.98 0\\.(?:92|93|94|95)",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "description",
+   "path": "/explainer-video-production-chicago/",
+   "match": "Explainer\\ video\\ production\\ Chicago",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-chicago/",
+   "match": "^(?:h3:\\ 14\\-day\\ delivery\\ fits\\ your\\ sprint\\ cycle|h2:\\ Your\\ Chicago\\ explainervideo\\ in\\ 14\\ days\\.)",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14-day delivery fits your sprint cycle; h2: Your Chicago explainervideo in 14 days.",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-production-chicago/",
+   "match": "^0\\.98 0\\.(?:89|90|91|92)",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "description",
+   "path": "/explainer-video-production-los-angeles/",
+   "match": "Explainer\\ video\\ production\\ Los\\ Ang",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-los-angeles/",
+   "match": "^(?:h3:\\ 14\\-day\\ delivery\\ fits\\ your\\ sprint\\ cycle|h2:\\ Your\\ Los\\ Angeles\\ explainervideo\\ in\\ 14\\ days\\.)",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14-day delivery fits your sprint cycle; h2: Your Los Angeles explainervideo in 14 days.",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-production-los-angeles/",
+   "match": "^0\\.98 0\\.(?:92|93|94|95)",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "description",
+   "path": "/explainer-video-production-melbourne/",
+   "match": "Explainer\\ Video\\ Production\\ Melbour",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-melbourne/",
+   "match": "^(?:h3:\\ Fixed\\ 14\\-Day\\ Melbourne\\ Production\\ Timeline)",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: Fixed 14-Day Melbourne Production Timeline",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-production-melbourne/",
+   "match": "^0\\.98 0\\.(?:92|93|94|95)",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-production-melbourne/",
+   "match": "urne\\|\\ Proven\\ 14\\-Day\\ Delivery",
+   "reason": "R2: the page title stated our delivery as a day count. \"Explainer Video Production Melbourne| Proven 14-Day Delivery\" becomes \"Explainer Video Production Melbourne| Proven 3 to 4 Week Delivery\".",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "description",
+   "path": "/explainer-video-production-miami/",
+   "match": "Custom\\ 2D\\ animated\\ explainer\\ video",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-miami/",
+   "match": "^(?:h3:\\ 14\\-day\\ delivery,\\ no\\ Brickell\\ office\\ rent|h2:\\ Your\\ Miami\\ explainer\\ video\\ in\\ 14\\ days\\.)",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14-day delivery, no Brickell office rent; h2: Your Miami explainer video in 14 days.",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-production-miami/",
+   "match": "^0\\.98 0\\.(?:91|92|93|94)",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-production-miami/",
+   "match": "i\\ \\|\\ 14\\ Days,\\ Pricing\\ Upfront",
+   "reason": "R2: the page title stated our delivery as a day count. \"Explainer Video Production Miami | 14 Days, Pricing Upfront\" becomes \"Explainer Video Production Miami | 3 to 4 Weeks, Pricing Upfront\".",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "description",
+   "path": "/explainer-video-production-perth/",
+   "match": "Explainer\\ Video\\ Production\\ Perth\\ f",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-perth/",
+   "match": "^(?:h3:\\ 14\\-Day\\ Production\\ Timeline)",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14-Day Production Timeline",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-production-perth/",
+   "match": "^0\\.98 0\\.(?:92|93|94|95)",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "description",
+   "path": "/explainer-video-production-san-francisco/",
+   "match": "Explainer\\ Video\\ Production\\ San\\ Fra",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-san-francisco/",
+   "match": "^(?:h3:\\ 14\\ days,\\ no\\ SoMa\\ or\\ Mission\\ District\\ overhead|h2:\\ Your\\ San\\ Francisco\\ explainer\\ video\\ in\\ 14\\ days\\.)",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14 days, no SoMa or Mission District overhead; h2: Your San Francisco explainer video in 14 days.",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-production-san-francisco/",
+   "match": "^0\\.98 0\\.(?:91|92|93|94)",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "description",
+   "path": "/explainer-video-production-sydney/",
+   "match": "Explainer\\ video\\ production\\ Sydney\\ ",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-sydney/",
+   "match": "^(?:h3:\\ 14\\-day\\ delivery,\\ no\\ Sydney\\ CBD\\ overhead|h2:\\ Your\\ Sydney\\ explainer\\ video\\ in\\ 14\\ days\\.)",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14-day delivery, no Sydney CBD overhead; h2: Your Sydney explainer video in 14 days.",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-production-sydney/",
+   "match": "^0\\.98 0\\.(?:92|93|94|95)",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-production-sydney/",
+   "match": "y\\ \\|\\ 14\\ Days,\\ Pricing\\ Upfront",
+   "reason": "R2: the page title stated our delivery as a day count. \"Explainer Video Production Sydney | 14 Days, Pricing Upfront\" becomes \"Explainer Video Production Sydney | 3 to 4 Weeks, Pricing Upfront\".",
+   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
   }
  ]
 }

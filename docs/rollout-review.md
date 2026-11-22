@@ -533,3 +533,31 @@ Not re-run: Lighthouse, for the reason in the New York pilot section (the machin
 
 ### Open questions (Batch 6-2d)
 - None new.
+
+## Batch 6-explainer: the 11 remaining explainer city pages (2026-11-22)
+All 12 `/explainer-video-production-{city}/` pages are now on the service template, live-content variant. Screenshots: `review/batch-6-explainer/` (390 + 1440). Wording changes: `content/changes.md` ("Batch 6-explainer").
+
+| Page | Parity | Live words | FAQ schema = visible | a11y | 390 px h-scroll |
+|---|---|---|---|---|---|
+| /explainer-video-production-adelaide/ | 0 failing (4 approved diffs) | all but the R1, R2 and R5 removals | 7 = 7 | 0 | none |
+| /explainer-video-production-austin/ | 0 failing (4) | all but the removals and the held reviews | 7 = 7 | 0 | none |
+| /explainer-video-production-brisbane/ | 0 failing (4) | all but the removals | 7 = 7 | 0 | none |
+| /explainer-video-production-canberra/ | 0 failing (4) | all but the removals | 7 = 7 | 0 | none |
+| /explainer-video-production-chicago/ | 0 failing (4) | all but the removals and the held reviews | 10 = 10 | 0 | none |
+| /explainer-video-production-los-angeles/ | 0 failing (4) | all but the removals and the held reviews | 10 = 10 | 0 | none |
+| /explainer-video-production-melbourne/ | 0 failing (4) | all but the removals | 7 = 7 | 0 | none |
+| /explainer-video-production-miami/ | 0 failing (4) | all but the removals and the held reviews | 10 = 10 | 0 | none |
+| /explainer-video-production-perth/ | 0 failing (3) | all but the removals | 7 = 7 | 0 | none |
+| /explainer-video-production-san-francisco/ | 0 failing (3) | all but the removals | 10 = 10 | 0 | none |
+| /explainer-video-production-sydney/ | 0 failing (4) | all but the removals | 10 = 10 | 0 | none |
+
+Whole site: parity 1,148 URLs, 3,842 diffs, 3,842 approved, 0 failing (35 new approved diffs: 6 titles, 10 meta descriptions, 10 heading sets, 9 text-overlap). Markup compare: these 11 pages, plus the new meta descriptions showing as card excerpts on /explainer-video-pricing/ and /saas-explainer-video/, plus the `next-size-adjust` meta reordering on /2d-animation-studio/ that the build emits differently between runs. a11y here is the contrast, link-in-text, image-alt, link-name and button-name checks at both widths.
+
+**A content loss the checks caught.** The generated configs placed every live block but not the live process section, which is `sections.process` rather than a block, so the four-phase process section silently disappeared on Austin, Canberra, Melbourne and Perth (the content check showed 60 to 80 missing words each, and parity showed 6 missing headings on Canberra). Fixed by placing "process" in those four orders, and `lib/service.ts` now throws when a page has a live process section that the order does not place, so it cannot happen again on the remaining families.
+
+Not re-run: Lighthouse, as in the pilot (loaded machine, controls 10 to 15 points low).
+
+### Open questions (Batch 6-explainer)
+1. **Currency on the two AU pages.** Adelaide and Brisbane published unapproved prices: "3 to 4 week delivery from $1,500", a schema priceRange of "AU$1,500 to AU$15,000" and "starts at AU$1,500 for a 60-second custom 2D animated video". R5 allows only the approved prices, so I replaced them with the published $2,500 (Launch) and $5,000 (Growth), which are USD. That means two AU pages now quote USD without saying so. Options: leave as is, add "USD", or publish an AU price pair for these pages.
+2. **Six page titles changed** (Adelaide, Austin, Brisbane, Melbourne, Miami, Sydney) because each one stated a 14-day delivery. R2 required it, and the titles otherwise keep their wording and length, but these are ranking pages, so flagging it: "Explainer Video Production Austin | 14 Days | Magic Motion Studio" now reads "… | 3 to 4 Weeks | …". If you would rather keep the titles untouched until launch, I can revert just the titles and keep the body fixes.
+3. **Austin's held reviews.** Its live review section carries Lauren K. and Daniel P., plus the 98% on-time and 85% return-rate stats, all still held from batch 1. The newly confirmed eight do not appear on this page. Confirm or drop the two names and the two stats.

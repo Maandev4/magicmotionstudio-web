@@ -760,6 +760,12 @@
       "find": "has produced over 500 animated videos",
       "replace": "has produced over 1,000 animated videos",
       "note": "Batch 5d (owner rules R1-R6, 2026-11-21): Owner 2026-11-21: video count is 1,000+ (as /healthcare-explainer-video/)"
+    },
+    {
+      "find": "Explainer Video Production Austin | 14 Days | Magic Motion Studio",
+      "replace": "Explainer Video Production Austin | 3 to 4 Weeks | Magic Motion Studio",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
     }
   ],
   "/explainer-video-company-in-brisbane/": [
@@ -2018,6 +2024,146 @@
       "find": "<div>14-day delivery · Custom 2D animation · Full commercial rights · Australian-owned studio</div>",
       "replace": "<div>3 to 4 week delivery · Custom 2D animation · Full commercial rights · Australian-owned studio</div>",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    }
+  ],
+  "/explainer-video-production-adelaide/": [
+    {
+      "find": "Explainer Video Production Adelaide | Proven 14-Day Delivery",
+      "replace": "Explainer Video Production Adelaide | Proven 3 to 4 Week Delivery",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": "Explainer Video Production Adelaide startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 14 business days.",
+      "replace": "Explainer Video Production Adelaide startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": " Adelaide · South Australia · Remote-Friendly Explainer Video ProductionAdelaide Custom animated explainer videos for Adelaide's defence tech, health sciences, Lot Fourteen startups, and South Australian businesses. Script, voiceover, animation, and all social formats. Fixed price. 14-day",
+      "replace": "Adelaide · South Australia · Remote-Friendly Explainer Video ProductionAdelaide Custom animated explainer videos for Adelaide's defence tech, health sciences, Lot Fourteen startups, and South Australian businesses. Script, voiceover, animation, and all social formats. Fixed price. 3 to 4 week",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-brisbane/": [
+    {
+      "find": "Explainer Video Production Brisbane| Proven 14-Day Delivery",
+      "replace": "Explainer Video Production Brisbane| Proven 3 to 4 Week Delivery",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": "Explainer Video Production Brisbane startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 14 business days.",
+      "replace": "Explainer Video Production Brisbane startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": " Brisbane Explainer Video Studio Animated Explainer Videos for Brisbane Businesses Custom 2D animated explainer videos for Brisbane companies in construction, resources, tourism, tech, and professional services. Delivered in 14 business days. ",
+      "replace": "Brisbane Explainer Video Studio Animated Explainer Videos for Brisbane Businesses Custom 2D animated explainer videos for Brisbane companies in construction, resources, tourism, tech, and professional services. Delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-canberra/": [
+    {
+      "find": "Animated explainer video production Canberra for government agencies, defence contractors and research institutions. 14 business days. Fixed pricing.",
+      "replace": "Animated explainer video production Canberra for government agencies, defence contractors and research institutions. 3 to 4 weeks. Fixed pricing.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": " Canberra Explainer Video Studio Animated Explainer Videos for Canberra Organisations Canberra explainer video production for government agencies, defence contractors, research institutions, healthcare providers, and professional services firms. Custom 2D animation, delivered in 14 business days. ",
+      "replace": "Canberra Explainer Video Studio Animated Explainer Videos for Canberra Organisations Canberra explainer video production for government agencies, defence contractors, research institutions, healthcare providers, and professional services firms. Custom 2D animation, delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-chicago/": [
+    {
+      "find": "Explainer video production Chicago businesses, Fulton Market startups, and enterprise brands. Pricing upfront. Delivered in 14 business days.",
+      "replace": "Explainer video production Chicago businesses, Fulton Market startups, and enterprise brands. Pricing upfront. Delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-los-angeles/": [
+    {
+      "find": "Explainer video production Los Angeles startups trust. Custom 2D animated videos for Silicon Beach, LA fintech, and entertainment tech. 14-day delivery.",
+      "replace": "Explainer video production Los Angeles startups trust. Custom 2D animated videos for Silicon Beach, LA fintech, and entertainment tech. 3 to 4 week delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-melbourne/": [
+    {
+      "find": "Explainer Video Production Melbourne| Proven 14-Day Delivery",
+      "replace": "Explainer Video Production Melbourne| Proven 3 to 4 Week Delivery",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": "Explainer Video Production Melbourne for tech companies, fintech startups, and healthcare organisations. 14 business days. Fixed pricing.",
+      "replace": "Explainer Video Production Melbourne for tech companies, fintech startups, and healthcare organisations. 3 to 4 weeks. Fixed pricing.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": " Melbourne Explainer Video Studio Animated Explainer Videos for Melbourne Businesses Explainer Video Production Melbourne for tech companies, fintech startups, healthcare organisations, universities, and professional services firms. Custom 2D animation, delivered in 14 business days. ",
+      "replace": "Melbourne Explainer Video Studio Animated Explainer Videos for Melbourne Businesses Explainer Video Production Melbourne for tech companies, fintech startups, healthcare organisations, universities, and professional services firms. Custom 2D animation, delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-miami/": [
+    {
+      "find": "Explainer Video Production Miami | 14 Days, Pricing Upfront",
+      "replace": "Explainer Video Production Miami | 3 to 4 Weeks, Pricing Upfront",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": "Custom 2D animated explainer videos for Miami businesses. English and Spanish delivery. Pricing published upfront, no quote wall. 14 business days.",
+      "replace": "Custom 2D animated explainer videos for Miami businesses. English and Spanish delivery. Pricing published upfront, no quote wall. 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-perth/": [
+    {
+      "find": "Explainer Video Production Perth for mining, energy, defence, and government organisations. Fixed pricing published upfront. 14-day turnaround, AWST hours.",
+      "replace": "Explainer Video Production Perth for mining, energy, defence, and government organisations. Fixed pricing published upfront. 3 to 4 week turnaround, AWST hours.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": " Perth Explainer Video Studio Animated Explainer Videos for Perth Businesses Explainer Video Production Perth for mining and resources companies, energy firms, defence contractors, technology startups, healthcare organisations, and government agencies. Custom 2D animation, delivered in 14 business days. ",
+      "replace": "Perth Explainer Video Studio Animated Explainer Videos for Perth Businesses Explainer Video Production Perth for mining and resources companies, energy firms, defence contractors, technology startups, healthcare organisations, and government agencies. Custom 2D animation, delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-san-francisco/": [
+    {
+      "find": "Explainer Video Production San Francisco. Custom animation for startups, SaaS, and tech brands. 14-day delivery. Published pricing. No discovery call.",
+      "replace": "Explainer Video Production San Francisco. Custom animation for startups, SaaS, and tech brands. 3 to 4 week delivery. Published pricing. No discovery call.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-sydney/": [
+    {
+      "find": "Explainer Video Production Sydney | 14 Days, Pricing Upfront",
+      "replace": "Explainer Video Production Sydney | 3 to 4 Weeks, Pricing Upfront",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": "Explainer video production Sydney companies trust for custom 2D animation. Pricing published upfront, no quote wall. 14 business days. Magic Motion Studio.",
+      "replace": "Explainer video production Sydney companies trust for custom 2D animation. Pricing published upfront, no quote wall. 3 to 4 weeks. Magic Motion Studio.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
     }
   ]
 }

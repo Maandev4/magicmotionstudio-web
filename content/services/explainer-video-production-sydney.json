@@ -1,0 +1,261 @@
+{
+  "variant": "live",
+  "pricingCategory": "explainer",
+  "preselect": "Explainer",
+  "wall": [
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/bitzer-720.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "INCO Academy",
+      "poster": "/wall/stills/inco-presenter.webp",
+      "youtube": "qxxNJQgj1L8"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-backpack.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-pair.webp",
+      "youtube": "tF6wMh8M2Bw"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/stills/bitzer-house.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-island.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard-2.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-closeup.webp",
+      "youtube": "tF6wMh8M2Bw"
+    }
+  ],
+  "workRows": [],
+  "related": [
+    "/explainer-video-pricing/",
+    "/startup-explainer-video/",
+    "/saas-explainer-video/",
+    "/fintech-explainer-video/"
+  ],
+  "processImages": [],
+  "sections": {
+    "hero": 0,
+    "process": -1,
+    "faq": 6,
+    "decor": []
+  },
+  "blocks": {},
+  "order": [
+    "hero",
+    "trust",
+    "what",
+    "content2",
+    "content3",
+    "pricing",
+    "why",
+    "content4",
+    "faq"
+  ],
+  "closing": "cta",
+  "edits": [
+    {
+      "find": "Magic Motion Studio produces custom 2D animated explainer videos for Sydney startups and businesses, delivering the complete package (script, voiceover, animation, and all-format cuts) in 14 business days.",
+      "replace": "Magic Motion Studio produces custom 2D animated explainer videos for Sydney startups and businesses, delivering the complete package (script, voiceover, animation, and all-format cuts) in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "For Barangaroo startups on fundraising timelines or Surry Hills founders approaching a product launch, the 14-day guarantee is the practical difference between hitting your window and missing it.",
+      "replace": "For Barangaroo startups on fundraising timelines or Surry Hills founders approaching a product launch, the 3 to 4 week guarantee is the practical difference between hitting your window and missing it.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 business days from brief to final file, including script, voiceover, animation, and all-format cuts, faster than any Sydney-based studio quotes.",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from brief to final file, including script, voiceover, animation, and all-format cuts, faster than any Sydney-based studio quotes.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Script, voiceover, animation, and all-format cuts delivered in 14 business days with pricing published at magicmotionstudio.com/explainer-video-pricing/.",
+      "replace": "Script, voiceover, animation, and all-format cuts delivered in 3 to 4 weeks with pricing published at magicmotionstudio.com/explainer-video-pricing/.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 business days from brief to final file, including script, voiceover, animation, and all-format cuts.",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from brief to final file, including script, voiceover, animation, and all-format cuts.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "No in-person meetings, no commute, and delivery in 14 business days, faster than any Sydney-based studio quotes publicly.",
+      "replace": "No in-person meetings, no commute, and delivery in 3 to 4 weeks, faster than any Sydney-based studio quotes publicly.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Magic Motion Studio produces custom 2D animated explainer videos with full delivery in 14 business days.",
+      "replace": "Magic Motion Studio produces custom 2D animated explainer videos with full delivery in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Delivery in 14 business days with pricing published at magicmotionstudio.com/explainer-video-pricing/.",
+      "replace": "Delivery in 3 to 4 weeks with pricing published at magicmotionstudio.com/explainer-video-pricing/.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": ", delivers in 14 business days, and shows you a full portfolio before you commit to anything.",
+      "replace": ", delivers in 3 to 4 weeks, and shows you a full portfolio before you commit to anything.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Magic Motion Studio publishes pricing upfront and guarantees 14-day delivery.",
+      "replace": "Magic Motion Studio publishes pricing upfront and guarantees 3 to 4 week delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Same 14-day process, same pricing, fully remote from wherever you are based.",
+      "replace": "Same 3 to 4 week process, same pricing, fully remote from wherever you are based.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Explainer Video Production Sydney | 14 Days, Pricing Upfront",
+      "replace": "Explainer Video Production Sydney | 3 to 4 Weeks, Pricing Upfront",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": ", guarantees 14-day delivery, and shows a full",
+      "replace": ", guarantees 3 to 4 week delivery, and shows a full",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "guaranteed delivery from brief to final file",
+      "replace": "confirmed delivery from brief to final file",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
+    },
+    {
+      "find": "14-day delivery, no Sydney CBD overhead",
+      "replace": "3 to 4 week delivery, no Sydney CBD overhead",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "and full delivery in 14 business days.",
+      "replace": "and full delivery in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "<strong>14 business days</strong>",
+      "replace": "<strong>3 to 4 weeks</strong>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2"
+    },
+    {
+      "find": "<div>14<span> days</span></div>",
+      "replace": "<div>3 to 4<span> weeks</span></div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: stat tile (and the 500+ to 1,000+ fix)"
+    },
+    {
+      "find": "<span>14 business days</span>",
+      "replace": "<span>3 to 4 weeks</span>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our column in the market comparison table"
+    },
+    {
+      "find": "14-day delivery guarantee,",
+      "replace": "3 to 4 week delivery guarantee,",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14-Day Production Timeline",
+      "replace": "3 to 4 Week Production Timeline",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14 business days.",
+      "replace": "3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "14 days.",
+      "replace": "3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": ">Day 12<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": ">Day 14<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": ">Day 1<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": ">Day 3<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": ">Day 5<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": ">Day 7<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": "<strong>3 to 4 week delivery guarantee,</strong> faster than any Sydney studio quotes",
+      "replace": "<strong>3 to 4 week delivery,</strong>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule and R6"
+    },
+    {
+      "find": ", faster than any Sydney-based studio quotes publicly",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R6: unverifiable speed claim about other studios removed"
+    },
+    {
+      "find": "the 3 to 4 week guarantee is the practical difference",
+      "replace": "the 3 to 4 week timeline is the practical difference",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
+    },
+    {
+      "find": ", faster than any Sydney-based studio quotes.",
+      "replace": ".",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R6: unverifiable speed claim removed"
+    },
+    {
+      "find": "guarantees 3 to 4 week delivery",
+      "replace": "confirms 3 to 4 week delivery",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
+    },
+    {
+      "find": "MMS delivery guarantee vs.",
+      "replace": "MMS delivery vs.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
+    }
+  ]
+}

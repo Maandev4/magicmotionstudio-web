@@ -212,6 +212,8 @@ export function getLiveService(path: string, sections?: { html: string }[]): Liv
     const placed = new Set<string>([...out.order, ...(out.closing ? [out.closing] : []), ...((raw.skip as string[] | undefined) ?? [])]);
     const lost = Object.entries(out.blocks).filter(([k, b]) => !placed.has(k) && !out.sections.decor.includes(b.section)).map(([k, b]) => `${k} (s${b.section})`);
     if (lost.length) throw new Error(`${path}: live sections missing from the config order: ${lost.join(", ")}`);
+    // A live process section must be placed too: it is not a block, so the check above cannot see it (step 6 pilot).
+    if (out.sections.process >= 0 && !out.order.includes("process")) throw new Error(`${path}: live process section (s${out.sections.process}) missing from the config order`);
     const known = new Set(["hero", "trust", "work", "pricing", "process", "faq", "reviews", ...Object.keys(out.blocks)]);
     const stale = out.order.filter((k) => !known.has(k));
     if (stale.length) throw new Error(`${path}: config order names sections that no longer exist: ${stale.join(", ")}`);
