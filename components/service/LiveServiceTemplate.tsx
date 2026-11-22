@@ -165,9 +165,9 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
             )}
           />
         </div>
-      ) : (
+      ) : data.sections.faq >= 0 ? (
         <Raw key="faq" html={S[data.sections.faq]} label="faq" />
-      ),
+      ) : null,
   };
 
   // Pages whose live copy has no review section get the homepage set before the FAQ (owner 2026-11-19).

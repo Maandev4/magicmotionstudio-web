@@ -1133,3 +1133,8 @@ Rendering notes: three sections of /animation-video-cost/ render as live markup,
 
 ### Open question (step 7)
 - /animation-video-cost/ calls our plans "Starter and Pro" ("Magic Motion Studio's Starter and Pro packages cover the first two tiers above. The Starter package includes…"). The approved plan names are Launch and Growth. Left as live, since renaming is a copy change: confirm and I will rename them wherever the old names appear.
+
+## Step 7 group C: /about-us/ · 2026-11-23
+/about-us/ moves to the service template, live-content variant. No copy edit was needed: it states no price, no day count, no rush offer and no held stat. Its live "New York-based animation production company" wording now renders as written, since the Woodhaven studio is confirmed.
+
+The page has no live FAQ section, which no rolled-out page had hit before: `lib/service.ts` and the template now accept `faq: -1` and render no FAQ block rather than crashing, the same shape as the `process: -1` guard.

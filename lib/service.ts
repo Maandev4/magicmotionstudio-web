@@ -151,6 +151,8 @@ const normQ = (q: string) => q.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(
  * with exact/near-duplicate questions and the configured merges collapsed. The page and its FAQPage schema both use it.
  */
 export function liveFaq(doc: { sections: { html: string }[]; schemaLive: unknown }, data: LiveServiceData) {
+  // Pages with no live FAQ section (about us) set faq: -1 and never place "faq" in the order.
+  if (data.sections.faq < 0) return { head: undefined, items: [] as { q: string; a: string }[] };
   const live = parseFaq(doc.sections[data.sections.faq].html);
   const drop = new Set((data.faqMerge ?? []).map(([, d]) => normQ(d)));
   const seen = new Set(live.items.map((x) => normQ(x.q)));
