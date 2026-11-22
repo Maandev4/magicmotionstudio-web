@@ -163,9 +163,16 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       const live = parseTestimonials(S[cfg.section]);
       const head = live.head;
       // The page's own reviews that the owner confirmed real (owner plan 2026-11-20) lead the carousel, verbatim.
+      // Confirmed live reviews keep their own headline and project line (owner 2026-11-23); the review stats row follows the carousel.
       const own = live.items
         .filter((r) => confirmed.names.includes(r.name))
-        .map((r) => ({ name: r.name, role: [r.role, ...r.meta].filter(Boolean).join(" · "), text: r.quoteHtml.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/\s+/g, " ").trim() }));
+        .map((r) => ({
+          name: r.name,
+          role: r.role ?? "",
+          headline: r.headline,
+          meta: r.meta,
+          text: r.quoteHtml.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/\s+/g, " ").trim(),
+        }));
       blocks[key] = (
         <div key={key} data-block="added" data-live={key}>
           <HomeReviews
@@ -173,6 +180,18 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
             extra={own}
             eyebrow={head?.eyebrow}
             heading={head ? <span className="[&_span]:font-serif [&_span]:text-[var(--color-lemon)]" dangerouslySetInnerHTML={{ __html: head.h2Html }} /> : undefined}
+            after={
+              live.stats.length ? (
+                <dl data-block="live" data-live={`${key}-stats`} className="mt-10 grid grid-cols-2 gap-6 border-t hair pt-8 lg:grid-cols-4">
+                  {live.stats.map((x) => (
+                    <div key={x.label}>
+                      <dt className="font-[family-name:var(--font-display)] text-[clamp(28px,3vw,40px)] font-black leading-none tracking-[-0.03em] text-on-stage">{x.value}</dt>
+                      <dd className="mt-2 text-[15px] text-on-stage-muted">{x.label}</dd>
+                    </div>
+                  ))}
+                </dl>
+              ) : undefined
+            }
           />
         </div>
       );

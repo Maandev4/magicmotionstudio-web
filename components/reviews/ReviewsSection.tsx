@@ -9,7 +9,9 @@ import { ReviewCarousel } from "@/components/home/ReviewCarousel";
  * 3-up card carousel (stars, quote mark, highlighted phrase, "Read more", dots + arrows). Every page with testimonials
  * uses this component; reviews are always verbatim.
  */
-export type ReviewItem = { name: string; role: string; text: string };
+export type ReviewItem = { name: string; role: string; text: string;
+  /** Live review cards carry their own headline above the quote and a project line under the name. */
+  headline?: string; meta?: string[] };
 export type LeadReview = ReviewItem & { project?: { href: string; image: string; alt: string } };
 
 export function ReviewsSection({

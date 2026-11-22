@@ -563,7 +563,7 @@ export function parseFaq(html: string) {
 }
 
 
-export type Review = { name: string; initials?: string; role?: string; meta: string[]; quoteHtml: string };
+export type Review = { name: string; initials?: string; role?: string; headline?: string; meta: string[]; quoteHtml: string };
 
 /** Testimonials: cards that hold a quoted paragraph (“…”), with name / role / date / project / source lines. */
 export function parseTestimonials(html: string) {
@@ -577,9 +577,16 @@ export function parseTestimonials(html: string) {
       let name = "";
       let role: string | undefined;
       let initials: string | undefined;
+      let headline: string | undefined;
       card.children().each((_, c) => {
         const el = $(c);
-        if (el.is("p, button")) return;
+        // The card's own headline is a <p> before the quote ("Completion rates up from 61% to 94%").
+        if (el.is("p")) {
+          const t = norm(el.text());
+          if (t && !/^[“"]/.test(t) && !headline) headline = t;
+          return;
+        }
+        if (el.is("button")) return;
         const leafs = el.find("div").filter((_, d) => !$(d).children().length && !!norm($(d).text()));
         if (!name && leafs.length >= 1 && el.find("div").length > 1) {
           const ls = leafs.map((_, x) => norm($(x).text())).get();
@@ -592,12 +599,12 @@ export function parseTestimonials(html: string) {
         const t = norm(el.text());
         if (t && /[\p{L}\p{N}]/u.test(t)) lines.push(t); // skip decorative glyph-only lines
       });
-      return { name, initials, role, meta: lines, quoteHtml: inner($, $(p)) };
+      return { name, initials, role, headline, meta: lines, quoteHtml: inner($, $(p)) };
     })
     .get();
   const h = head($);
   const st = stats($);
-  const pieces = [...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []), ...items.flatMap((r) => [r.initials ?? "", r.name, r.role ?? "", ...r.meta, r.quoteHtml]), ...st.items.flatMap((x) => [x.value, x.label])];
+  const pieces = [...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []), ...items.flatMap((r) => [r.initials ?? "", r.name, r.role ?? "", r.headline ?? "", ...r.meta, r.quoteHtml]), ...st.items.flatMap((x) => [x.value, x.label])];
   return { head: h, items, stats: st.items, extraHtml: leftovers(source, pieces), source };
 }
 

@@ -1093,3 +1093,15 @@ Four parts of each live review card still do not render, because the review desi
 
 ### GST
 Magic Motion Studio is not registered for GST and charges none, so AU$3,950 (Launch) and AU$7,900 (Growth) are the full prices. The line "No GST applies" now sits under the price card on all six AU explainer city pages. It is held with the amounts in `content/pricing.json` ("currencies"), so it travels with any page that opts into AUD. "inc. GST" and "+GST" are never to be written. /explainer-video-pricing/ has no Australian line yet, so there was nothing to add the note to there; step 7 will carry it when the AU line is added.
+
+## Owner decision: review stats un-held · 2026-11-23
+The review stats confirmed in batch 1 now render. Two template additions, both driven by live content and used only where a page has it:
+
+- The live review stat row renders under the review carousel: "4.9 / from 100+ Google reviews", "98% / On-Time Delivery", "1,000+ / Videos Produced" and "85% / Client Return Rate" on /explainer-video-production-austin/, /healthcare-explainer-video/, /fintech-explainer-video/ and /motion-graphics-services/.
+- Each confirmed live review keeps its own card headline above the quote and its project line under the name, so Sarah K.'s "Completion rates up from 61% to 94%", James L.'s "Closed our Series A round within six weeks" and Marcus R.'s headline appear on /animation-studio-{atlanta,boston,dallas,portland,seattle}/, with their project lines.
+
+| Rule | Change | Pages |
+|---|---|---|
+| R2 | Sarah K.'s project line, visible for the first time, "3 languages, cut-out animation, full sound design, delivered in 21 days" becomes "…delivered in 3 to 4 weeks", matching the treatment already applied to James L.'s line on the same cards | /animation-studio-{atlanta,boston,dallas,portland,seattle}/ |
+
+The live "500+ / Videos Produced" in those stat rows already renders as "1,000+" through the standing figure fix. Still not rendered, because the review design has no slot for them: the avatar initials and the "Read full review" link. Still held: "50+ Brands Served", which was not part of the confirmation.

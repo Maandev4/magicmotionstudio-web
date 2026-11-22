@@ -2,7 +2,9 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
-type Review = { name: string; role: string; text: string };
+type Review = { name: string; role: string; text: string;
+  /** Live review cards carry their own headline above the quote and a project line under the name. */
+  headline?: string; meta?: string[] };
 
 // One marked phrase per review; each must be an exact substring of the verbatim text.
 const PHRASES = [
@@ -95,6 +97,7 @@ function Card({ r }: { r: Review }) {
         “
       </span>
       <Stars />
+      {r.headline && <p className="mt-3 font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]">{r.headline}</p>}
       <blockquote ref={quote} className="mt-4 line-clamp-4 font-[family-name:var(--font-display)] text-[19px] font-medium leading-[1.45] text-on-stage">
         <Quote text={r.text} />
       </blockquote>
@@ -111,6 +114,11 @@ function Card({ r }: { r: Review }) {
       <figcaption className="mt-auto text-sm">
         <strong className="font-semibold">{r.name}</strong>
         <span className="block text-on-stage-muted">{r.role}</span>
+        {r.meta?.map((m) => (
+          <span key={m} className="mt-1 block text-[13px] leading-snug text-on-stage-muted">
+            {m}
+          </span>
+        ))}
       </figcaption>
       {open && <FullReview r={r} onClose={() => setOpen(false)} />}
     </figure>
