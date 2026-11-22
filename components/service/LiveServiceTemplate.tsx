@@ -1,7 +1,7 @@
 import type { Doc } from "@/lib/content";
 import { blockPieces, covers, parseBlock, parseHero, parseProcess, parseTestimonials, parseVideos } from "@/lib/liveSections";
 import { VideosSection } from "@/components/service/sections/VideosSection";
-import { liveFaq, localiseMoney, servicePricing, type LiveServiceData, type ServiceData } from "@/lib/service";
+import { liveFaq, localiseMoney, pricesIn, servicePricing, type LiveServiceData, type ServiceData } from "@/lib/service";
 import site from "@/content/site.json";
 import pricingData from "@/content/pricing.json";
 import { QuoteRedirect } from "@/components/service/QuoteRedirect";
@@ -115,6 +115,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         short={shared.pricing.short}
         moreHref={shared.pricing.more.href}
         plans={toPanelPlans(plans, undefined, data.currency)}
+        note={pricesIn(data.pricingCategory, data.currency)?.note}
         title={data.pricingTitle}
       />
     ),

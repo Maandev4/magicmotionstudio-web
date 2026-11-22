@@ -30,6 +30,7 @@ export function PricingSection({
   eyebrow,
   heading,
   short,
+  note,
   plans,
   moreHref,
   labelledBy,
@@ -40,6 +41,8 @@ export function PricingSection({
   eyebrow: string;
   heading: React.ReactNode;
   short: string;
+  /** Small line under the plan card: the GST note on the Australian pages. */
+  note?: string;
   plans: PanelPlan[];
   moreHref: string;
   /** id of the heading when it is a real H2 (curated pages). */
@@ -79,7 +82,10 @@ export function PricingSection({
               ))}
             </ul>
           </div>
-          <PricingPanel title={title} calendly={site.calendly} plans={plans} />
+          <div className="flex flex-col">
+            <PricingPanel title={title} calendly={site.calendly} plans={plans} />
+            {note && <p className={`mt-3 text-[15px] ${textClass}`}>{note}</p>}
+          </div>
         </div>
       </div>
     </section>

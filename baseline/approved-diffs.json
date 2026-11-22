@@ -731,9 +731,9 @@
   {
    "check": "text-overlap",
    "path": "/explainer-video-production-austin/",
-   "match": "^0\\.98 0\\.(?:86|87|88|89)",
-   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
-   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+   "match": "^0\\.98 0\\.9(?:0|1|2)",
+   "reason": "Owner 2026-11-22: Lauren K. and Daniel P. are confirmed, so the live reviews now show; what remains out is the review block's own stats (98% on-time delivery, 85% client return rate), still held as unsourced since batch 1, plus this page's R2 and R1 removals (day counts, the day-by-day timeline, the rush offer). Every other live word is present (scripts/content-check.ts).",
+   "source": "owner 2026-11-22"
   },
   {
    "check": "title",
@@ -951,41 +951,6 @@
    "match": "y\\ \\|\\ 14\\ Days,\\ Pricing\\ Upfront",
    "reason": "R2: the page title stated our delivery as a day count. \"Explainer Video Production Sydney | 14 Days, Pricing Upfront\" becomes \"Explainer Video Production Sydney | 3 to 4 Weeks, Pricing Upfront\".",
    "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
-  },
-  {
-   "check": "text-overlap",
-   "path": "/animation-studio-atlanta/",
-   "match": "^0\\.98 0\\.(?:87|88|89|90)",
-   "reason": "The live review block (James L., Sarah K., Marcus R., with their quotes and project lines) is held until the owner confirms the reviewers, as on every page rolled out so far; the homepage review set shows instead. The live form shell is replaced by the shared quote form. Every other live word is present (scripts/content-check.ts).",
-   "source": "owner rules R1-R11 2026-11-22 (step 6, animation studio city pages)"
-  },
-  {
-   "check": "text-overlap",
-   "path": "/animation-studio-boston/",
-   "match": "^0\\.98 0\\.(?:87|88|89|90)",
-   "reason": "The live review block (James L., Sarah K., Marcus R., with their quotes and project lines) is held until the owner confirms the reviewers, as on every page rolled out so far; the homepage review set shows instead. The live form shell is replaced by the shared quote form. Every other live word is present (scripts/content-check.ts).",
-   "source": "owner rules R1-R11 2026-11-22 (step 6, animation studio city pages)"
-  },
-  {
-   "check": "text-overlap",
-   "path": "/animation-studio-dallas/",
-   "match": "^0\\.98 0\\.(?:87|88|89|90)",
-   "reason": "The live review block (James L., Sarah K., Marcus R., with their quotes and project lines) is held until the owner confirms the reviewers, as on every page rolled out so far; the homepage review set shows instead. The live form shell is replaced by the shared quote form. Every other live word is present (scripts/content-check.ts).",
-   "source": "owner rules R1-R11 2026-11-22 (step 6, animation studio city pages)"
-  },
-  {
-   "check": "text-overlap",
-   "path": "/animation-studio-portland/",
-   "match": "^0\\.98 0\\.(?:86|87|88|89)",
-   "reason": "The live review block (James L., Sarah K., Marcus R., with their quotes and project lines) is held until the owner confirms the reviewers, as on every page rolled out so far; the homepage review set shows instead. The live form shell is replaced by the shared quote form. Every other live word is present (scripts/content-check.ts).",
-   "source": "owner rules R1-R11 2026-11-22 (step 6, animation studio city pages)"
-  },
-  {
-   "check": "text-overlap",
-   "path": "/animation-studio-seattle/",
-   "match": "^0\\.98 0\\.(?:87|88|89|90)",
-   "reason": "The live review block (James L., Sarah K., Marcus R., with their quotes and project lines) is held until the owner confirms the reviewers, as on every page rolled out so far; the homepage review set shows instead. The live form shell is replaced by the shared quote form. Every other live word is present (scripts/content-check.ts).",
-   "source": "owner rules R1-R11 2026-11-22 (step 6, animation studio city pages)"
   }
  ]
 }

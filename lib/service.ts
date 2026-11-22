@@ -51,12 +51,12 @@ export type ServiceData = {
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 
 type Currency = "AUD" | undefined;
-const currencies = pricing.currencies as unknown as Record<string, { symbol: string; categories: Record<string, { starter: number; pro: number }> }>;
+const currencies = pricing.currencies as unknown as Record<string, { symbol: string; note?: string; categories: Record<string, { starter: number; pro: number }> }>;
 /** Published prices in another currency (the AU city pages): set per page in content/pricing.json, never converted at render time. */
 export function pricesIn(category: string, currency: Currency) {
   const c = currency ? currencies[currency] : undefined;
   const amounts = c?.categories[category];
-  return amounts ? { ...amounts, money: (n: number) => `${c!.symbol}${n.toLocaleString("en-US")}` } : null;
+  return amounts ? { ...amounts, note: c!.note, money: (n: number) => `${c!.symbol}${n.toLocaleString("en-US")}` } : null;
 }
 
 /** Shared copy (the trust band summary) carries USD amounts; on a page with its own currency, swap in the published local ones. */

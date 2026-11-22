@@ -1081,3 +1081,15 @@ Body and structured data (replacing the USD figures put in earlier the same day 
 Why these figures: our own AU pages state the market as "professional broadcast quality typically starts from around $5,000 to $10,000 in Australia", freelancers and marketplaces at "$1,500 to $4,000" (Melbourne, Perth) or "$2,000 to $5,000" (Brisbane, Sydney), and boutique studios at "$5,000 to $15,000 per minute". Independent Australian guides put a 60-second 2D explainer at A$3,000 to A$6,000 for template work and A$5,000 to A$20,000 for custom production. AU$3,950 sits above USD parity (US$2,616 at 1.51), below the A$5,000 professional floor our own pages quote, and clear of the freelancer band.
 
 Still in USD on those pages, both noted rather than changed: the related-services card for /explainer-video-pricing/ shows that page's own meta description ("Explainer video pricing from $2,500…"), and the quote form's budget brackets ("$2,500–5k", "$5k–10k", "$10k–20k") are shared site-wide.
+
+## Owner decisions: five reviewers confirmed, and GST · 2026-11-22
+
+### Reviewers confirmed
+James L. (Co-Founder and CEO, SaaS Platform, New York), Sarah K. (Head of L&D, Financial Services Group, London), Marcus R. (VP Marketing, HealthTech Company, San Francisco), Lauren K. and Daniel P. are confirmed real and added to `content/reviews-confirmed.json`, so they show alongside the homepage review set with their quotes, names, roles and project lines.
+
+That un-holds them on ten pages, four more than the ones under review: /animation-studio-{atlanta,boston,dallas,portland,seattle}/ and /2d-animation-studio/ (James L., Sarah K., Marcus R.), and /explainer-video-production-austin/, /fintech-explainer-video/, /healthcare-explainer-video/ and /motion-graphics-services/ (Lauren K., Daniel P.). The last three were held in batches 1 and 3, so this reverses those entries.
+
+Four parts of each live review card still do not render, because the review design has no slot for them: the card headline above the quote (a sentence the quote repeats word for word), the "Read full review" link, the avatar initials, and the per-review result figures. The review *stats* stay held as unsourced, as decided in batch 1: "98% On-Time Delivery", "85% Client Return Rate" and the per-review completion-rate numbers.
+
+### GST
+Magic Motion Studio is not registered for GST and charges none, so AU$3,950 (Launch) and AU$7,900 (Growth) are the full prices. The line "No GST applies" now sits under the price card on all six AU explainer city pages. It is held with the amounts in `content/pricing.json` ("currencies"), so it travels with any page that opts into AUD. "inc. GST" and "+GST" are never to be written. /explainer-video-pricing/ has no Australian line yet, so there was nothing to add the note to there; step 7 will carry it when the AU line is added.
