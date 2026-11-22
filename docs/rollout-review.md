@@ -650,3 +650,53 @@ The options, for when it comes back:
 Two constraints to carry forward. Google crawls from US IP addresses, so geo-switching changes what visitors see, not what gets indexed: it is a conversion feature. And the JSON-LD price has to match the visible one, so structured data should stay in each page's own published currency rather than being swapped client-side.
 
 Scope when it happens: the middleware country read, a client currency provider, the toggle, and price formatting in the price card, the estimate quiz, the trust band summary and the quote form's budget brackets, plus the homepage hero's "Explainers from $2,500" and /explainer-video-pricing/.
+
+## Phase 1 completion summary (2026-11-23)
+
+Every URL in the three sitemaps, with its design status. The sitemaps now hold 155, 66 and 87 URLs; live had 157, 67 and 87, and the difference is the two URLs removed in step 5 and logged there (/category/uncategorized/ and /page/2-5/ now 301 to /blogs/ and are out of the sitemap, /404-2/ is out with a noindex).
+
+| Design | URLs | Count |
+|---|---|---|
+| service template, live-content variant | `/2d-animation-studio/`, `/3d-animation/`, `/about-us/`, `/animation-studio-atlanta/`, `/animation-studio-austin/`, `/animation-studio-boston/`, `/animation-studio-chicago/`, `/animation-studio-dallas/`, `/animation-studio-houston/`, `/animation-studio-los-angeles/`, `/animation-studio-new-york/`, `/animation-studio-philadelphia/`, `/animation-studio-portland/`, `/animation-studio-san-francisco/`, `/animation-studio-seattle/`, `/animation-studio-washington-dc/`, `/animation-video-cost/`, `/anime-animation-studio-chicago/`, `/anime-animation-studio-los-angeles/`, `/anime-animation-studio-new-york/`, `/anime-animation-studio-san-francisco/`, `/anime-animation-studio-seattle/`, `/anime-animation-studio-texas/`, `/anime-animation-studio/`, `/anime-music-video-production/`, `/anime-opening-animation-studio/`, `/anime-pilot-production-studio/`, `/anime-style-marketing-video/`, `/anime-trailer-production/`, `/corporate-explainer-video/`, `/explainer-video-pricing/`, `/explainer-video-production-adelaide/`, `/explainer-video-production-austin/`, `/explainer-video-production-brisbane/`, `/explainer-video-production-canberra/`, `/explainer-video-production-chicago/`, `/explainer-video-production-los-angeles/`, `/explainer-video-production-melbourne/`, `/explainer-video-production-miami/`, `/explainer-video-production-new-york/`, `/explainer-video-production-perth/`, `/explainer-video-production-san-francisco/`, `/explainer-video-production-sydney/`, `/fintech-explainer-video/`, `/frame-by-frame-anime-animation/`, `/healthcare-explainer-video/`, `/manga-animation-studio/`, `/motion-graphics-services/`, `/real-estate-explainer-video/`, `/saas-explainer-video/`, `/startup-explainer-video/` | 51 |
+| post template | `/2d-animation-cost/`, `/2d-animation-for-marketing/`, `/2d-animation-services-in-adelaide/`, `/2d-animation-services-in-austin/`, `/2d-animation-services-in-brisbane/`, `/2d-animation-services-in-canberra/`, `/2d-animation-services-in-chicago/`, `/2d-animation-services-in-los-angeles/`, `/2d-animation-services-in-melbourne/`, `/2d-animation-services-in-miami/`, `/2d-animation-services-in-new-york/`, `/2d-animation-services-in-perth/`, `/2d-animation-services-in-san-francisco/`, `/2d-animation-services-in-sydney/`, `/2d-animation-styles/`, `/2d-animation-vs-3d-animation/`, `/2d-animation-vs-motion-graphics/`, `/animated-real-estate-video/`, `/anime-animation-studio-pricing-breakdown/`, `/anime-style-video-for-brands/`, `/anime-vs-2d-animation/`, `/anime-vs-cartoon-animation/`, `/best-anime-animation-studios-usa/`, `/best-explainer-video-companies-in-australia/`, `/best-explainer-video-examples-2026/`, `/explainer-video-company-in-adelaide/`, `/explainer-video-company-in-austin/`, `/explainer-video-company-in-brisbane/`, `/explainer-video-company-in-canberra/`, `/explainer-video-company-in-chicago/`, `/explainer-video-company-in-los-angeles/`, `/explainer-video-company-in-melbourne/`, `/explainer-video-company-in-miami/`, `/explainer-video-company-in-new-york/`, `/explainer-video-company-in-perth/`, `/explainer-video-company-in-san-francisco/`, `/explainer-video-company-in-sydney/`, `/explainer-video-cost-australia/`, `/explainer-video-cost-usa/`, `/explainer-video-examples-that-convert/`, `/explainer-video-storyboard/`, `/explainer-videos-for-employee-onboarding/`, `/explainer-videos-for-fintech-and-financial-services/`, `/explainer-videos-for-government-and-education/`, `/explainer-videos-for-healthcare/`, `/explainer-videos-for-property-developers/`, `/explainer-videos-for-saas-companies/`, `/explainer-videos-for-startups-and-investors/`, `/healthcare-explainer-video-examples/`, `/how-long-does-2d-animation-take/`, `/how-long-does-anime-animation-take/`, `/how-long-should-an-explainer-video-be/`, `/how-much-do-motion-graphics-cost/`, `/how-much-does-an-anime-opening-cost/`, `/how-much-does-an-explainer-video-really-cost-in-2026/`, `/how-much-does-anime-animation-cost/`, `/how-to-brief-an-anime-studio/`, `/how-to-commission-anime-animation/`, `/how-to-explain-a-complex-saas-product/`, `/how-to-get-a-vtuber-model-made/`, `/how-to-get-your-manga-animated/`, `/how-to-make-an-anime-pilot/`, `/how-to-measure-explainer-video-roi/`, `/how-to-use-an-explainer-video-on-a-landing-page/`, `/how-to-use-explainer-videos-in-a-sales-funnel/`, `/how-to-write-an-explainer-video-script/`, `/internal-comms-video-animated-vs-talking-head/`, `/investor-relations-video/`, `/medical-device-explainer-videos/`, `/motion-graphics-for-corporate-communication/`, `/motion-graphics-for-social-media/`, `/motion-graphics-vs-animation/`, `/motion-manga-pv-vs-full-anime-trailer-cost/`, `/patient-education-videos-animated-vs-live-action/`, `/residential-vs-commercial-real-estate-video/`, `/saas-onboarding-vs-explainer-video/`, `/startup-explainer-video-examples/`, `/toon-boom-harmony-vs-clip-studio-paint/`, `/voiceover-for-explainer-videos/`, `/vtuber-animation-cost/`, `/vtuber-animation-studio-usa/`, `/what-are-motion-graphics/`, `/what-is-2d-animation/`, `/what-is-an-explainer-video/`, `/what-is-anime-animation/`, `/what-is-frame-by-frame-animation/`, `/what-software-do-anime-studios-use/` | 87 |
+| case-study design | `/bee-bot-educational-animation/`, `/bitbrawl/`, `/bitzer-ag-animated-explainer-video/`, `/dolan-christmas-animation/`, `/educational-animation-series/`, `/homes-by-westbay-real-estate-explainer-video/`, `/larry-n-leonard-adult-animated-comedy-pilot/` | 7 |
+| portfolio and case-study designs | `/animation-portfolio/`, `/case-studies/` | 2 |
+| archive list design | `/category/anime/`, `/category/explainer/` | 2 |
+| service template (the reference build) | `/explainer-video-production/` | 1 |
+| homepage, locked design | `/` | 1 |
+
+**Done: 151 of 155.** The four that are not:
+
+| URL | Why it is still on the old template | What it needs |
+|---|---|---|
+| `/blogs/` | blog index still on the import template; its paginated pages use the archive design | Route it to the same `ArchiveList` the paginated pages use. A routing change, not a design one. |
+| `/contact/` | form page still on the import template | A form page, not a service page: the shared quote panel plus the live heading and copy. |
+| `/privacy-policy/` | legal pages render through the generic article template | Long legal text. It renders through the generic article template with the new shell and typography; it needs a decision on whether that counts as done. |
+| `/terms/` | legal pages render through the generic article template | Same as the privacy policy. |
+
+### Approved SEO differences: 141 rules in `baseline/approved-diffs.json`
+
+| Check | Rules | What they cover |
+|---|---|---|
+| heading-missing | 46 | headings that stated a day count, process step day labels, and headings removed with a rush section |
+| text-overlap | 38 | pages whose body differs by more than 2%: R1, R2, R5 and R6 removals, replaced form shells and the review stats held before yesterday |
+| description | 19 | meta descriptions where our delivery was a day count, the VTuber estimate label, and the AU price lines |
+| h1 | 12 | the homepage and service-page H1 rewrites approved in the brief |
+| title | 8 | the six explainer city titles that stated 14 days, plus the two from batch 1 |
+| image-missing | 6 | decorative and held media (blocked files, marquee clones) |
+| jsonld-type-missing | 6 | LocalBusiness and address nodes replaced by the one global Organization, VideoObjects missing required fields, and the aggregate rating where live nested it in a removed node |
+| status | 2 | /404-2/ and the retired category archive |
+| redirect-hops | 2 | the two paths that now reach their target in one hop |
+| link-missing | 2 | links inside sections replaced by a shared block |
+
+### Open questions at the end of Phase 1
+1. **Six explainer city titles changed** (Adelaide, Austin, Brisbane, Melbourne, Miami, Sydney), because each stated a 14-day delivery. R2 required it and the rest of each title is untouched, but these are ranking pages: say the word and I will revert the titles alone and keep the body fixes.
+2. **"Starter and Pro" on /animation-video-cost/.** That page still calls our plans by the old names while the approved ones are Launch and Growth. Left as live, since renaming is a copy change.
+3. **The four URLs above**: /blogs/, /contact/, /privacy-policy/ and /terms/.
+4. **Price card on the 13 animation studio city pages.** None of them states a price, so none shows the card. Pilot question, still open.
+5. **Shared work rows on city pages.** Left off all 43, so each city page shows only its own live work.
+6. **Trust band timeline stat** on the multi-format studio pages, which shows "3-4 weeks, brief to final" while anime and 3D are custom quote.
+7. **One-way sibling links** between the four New York pages, and the same pattern in the other cities. A Phase 4 item.
+8. **"50+ Brands Served"** stays held: it was not part of the review-stat confirmation.
+9. **Lighthouse** has not been verified since the step 6 pilot. The machine has been at load 4.8 to 6.4 throughout, and controls that scored 99 in their own batches measured 84 to 89 in the same sessions. A quiet window would settle every page in one pass.
+10. **The AU prices** reach only the six explainer city pages and the pricing page's Australian line. The quote form's budget brackets are still USD-looking site-wide, and geo currency switching is declined for now.
