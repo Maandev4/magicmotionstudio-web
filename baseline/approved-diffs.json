@@ -715,13 +715,6 @@
    "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
   },
   {
-   "check": "title",
-   "path": "/explainer-video-production-adelaide/",
-   "match": "ide\\ \\|\\ Proven\\ 14\\-Day\\ Delivery",
-   "reason": "R2: the page title stated our delivery as a day count. \"Explainer Video Production Adelaide | Proven 14-Day Delivery\" becomes \"Explainer Video Production Adelaide | Proven 3 to 4 Week Delivery\".",
-   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
-  },
-  {
    "check": "heading-missing",
    "path": "/explainer-video-production-austin/",
    "match": "^(?:h2:\\ From\\ brief\\ to\\ final\\ cutin\\ 14\\ days\\.)",
@@ -736,13 +729,6 @@
    "source": "owner 2026-11-22"
   },
   {
-   "check": "title",
-   "path": "/explainer-video-production-austin/",
-   "match": "4\\ Days\\ \\|\\ Magic\\ Motion\\ Studio",
-   "reason": "R2: the page title stated our delivery as a day count. \"Explainer Video Production Austin | 14 Days | Magic Motion Studio\" becomes \"Explainer Video Production Austin | 3 to 4 Weeks | Magic Motion Studio\".",
-   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
-  },
-  {
    "check": "description",
    "path": "/explainer-video-production-brisbane/",
    "match": "Explainer\\ Video\\ Production\\ Brisban",
@@ -754,13 +740,6 @@
    "path": "/explainer-video-production-brisbane/",
    "match": "^(?:h3:\\ Fixed\\ 14\\-Day\\ Production\\ Timeline)",
    "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: Fixed 14-Day Production Timeline",
-   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
-  },
-  {
-   "check": "title",
-   "path": "/explainer-video-production-brisbane/",
-   "match": "bane\\|\\ Proven\\ 14\\-Day\\ Delivery",
-   "reason": "R2: the page title stated our delivery as a day count. \"Explainer Video Production Brisbane| Proven 14-Day Delivery\" becomes \"Explainer Video Production Brisbane| Proven 3 to 4 Week Delivery\".",
    "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
   },
   {
@@ -848,13 +827,6 @@
    "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
   },
   {
-   "check": "title",
-   "path": "/explainer-video-production-melbourne/",
-   "match": "urne\\|\\ Proven\\ 14\\-Day\\ Delivery",
-   "reason": "R2: the page title stated our delivery as a day count. \"Explainer Video Production Melbourne| Proven 14-Day Delivery\" becomes \"Explainer Video Production Melbourne| Proven 3 to 4 Week Delivery\".",
-   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
-  },
-  {
    "check": "description",
    "path": "/explainer-video-production-miami/",
    "match": "Custom\\ 2D\\ animated\\ explainer\\ video",
@@ -873,13 +845,6 @@
    "path": "/explainer-video-production-miami/",
    "match": "^0\\.98 0\\.(?:91|92|93|94)",
    "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
-   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
-  },
-  {
-   "check": "title",
-   "path": "/explainer-video-production-miami/",
-   "match": "i\\ \\|\\ 14\\ Days,\\ Pricing\\ Upfront",
-   "reason": "R2: the page title stated our delivery as a day count. \"Explainer Video Production Miami | 14 Days, Pricing Upfront\" becomes \"Explainer Video Production Miami | 3 to 4 Weeks, Pricing Upfront\".",
    "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
   },
   {
@@ -943,13 +908,6 @@
    "path": "/explainer-video-production-sydney/",
    "match": "^0\\.98 0\\.(?:92|93|94|95)",
    "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
-   "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
-  },
-  {
-   "check": "title",
-   "path": "/explainer-video-production-sydney/",
-   "match": "y\\ \\|\\ 14\\ Days,\\ Pricing\\ Upfront",
-   "reason": "R2: the page title stated our delivery as a day count. \"Explainer Video Production Sydney | 14 Days, Pricing Upfront\" becomes \"Explainer Video Production Sydney | 3 to 4 Weeks, Pricing Upfront\".",
    "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
   }
  ]

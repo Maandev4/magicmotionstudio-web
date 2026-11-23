@@ -109,6 +109,21 @@
       "find": "Magic Motion Studio's standard turnaround is 14 business days for approved projects",
       "replace": "Magic Motion Studio's standard turnaround is 3 to 4 weeks for approved projects",
       "note": "Owner rules R1-R11 (step 7): R2, our delivery is 3 to 4 weeks (body + FAQ schema)"
+    },
+    {
+      "find": "The Starter package includes",
+      "replace": "The Launch plan includes",
+      "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
+    },
+    {
+      "find": "Starter and Pro packages",
+      "replace": "Launch and Growth plans",
+      "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
+    },
+    {
+      "find": "The Pro package adds",
+      "replace": "The Growth plan adds",
+      "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
     }
   ]
 }

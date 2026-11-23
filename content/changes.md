@@ -1138,3 +1138,33 @@ Rendering notes: three sections of /animation-video-cost/ render as live markup,
 /about-us/ moves to the service template, live-content variant. No copy edit was needed: it states no price, no day count, no rush offer and no held stat. Its live "New York-based animation production company" wording now renders as written, since the Woodhaven studio is confirmed.
 
 The page has no live FAQ section, which no rolled-out page had hit before: `lib/service.ts` and the template now accept `faq: -1` and render no FAQ block rather than crashing, the same shape as the `process: -1` guard.
+
+## Step 7 follow-ups: titles, plan names, "50+ Brands Served" · 2026-11-23
+
+### 1. The six explainer city titles are back to the live wording
+Reverted, so all 155 titles now match live exactly. The R2 fixes in each page's body, meta description, headings and structured data stay.
+
+| Page | Title (live, restored) | Proposed in step 6, now a Phase 4 suggestion |
+|---|---|---|
+| /explainer-video-production-adelaide/ | Explainer Video Production Adelaide \| Proven 14-Day Delivery | "… \| Proven 3 to 4 Week Delivery" |
+| /explainer-video-production-austin/ | Explainer Video Production Austin \| 14 Days \| Magic Motion Studio | "… \| 3 to 4 Weeks \| …" |
+| /explainer-video-production-brisbane/ | Explainer Video Production Brisbane\| Proven 14-Day Delivery | "… \| Proven 3 to 4 Week Delivery" |
+| /explainer-video-production-melbourne/ | Explainer Video Production Melbourne\| Proven 14-Day Delivery | "… \| Proven 3 to 4 Week Delivery" |
+| /explainer-video-production-miami/ | Explainer Video Production Miami \| 14 Days, Pricing Upfront | "… \| 3 to 4 Weeks, Pricing Upfront" |
+| /explainer-video-production-sydney/ | Explainer Video Production Sydney \| 14 Days, Pricing Upfront | "… \| 3 to 4 Weeks, Pricing Upfront" |
+
+The six approved title diffs were removed from baseline/approved-diffs.json, since there is nothing left to approve. Note that each of these titles still promises a 14-day delivery to anyone reading the search result, while the page itself says 3 to 4 weeks.
+
+### 2. Plan names: Launch and Growth everywhere
+| Page | Before (live) | After |
+|---|---|---|
+| /animation-studio-{austin,chicago,los-angeles,new-york,philadelphia,san-francisco,washington-dc}/ | "Source files on the Pro plan." | "Source files on the Growth plan." |
+| /2d-animation-studio/ | "…included in the Pro package and are available as an add-on for the Starter package"; "The Pro package includes source files as standard." | "…included in the Growth plan and are available as an add-on for the Launch plan"; "The Growth plan includes source files as standard." |
+| /animation-video-cost/ | "Magic Motion Studio's Starter and Pro packages cover the first two tiers above. The Starter package includes…. The Pro package adds…" | "…Launch and Growth plans cover…. The Launch plan includes…. The Growth plan adds…" |
+| /best-explainer-video-companies-in-australia/ | "all source files as standard with our Pro package" | "…with our Growth plan" |
+| /how-long-should-an-explainer-video-be/ | "all Growth and Premium packages include multiple aspect ratios" | "all Growth plans include multiple aspect ratios" (we have two plans, so there is no Premium) |
+
+Left alone, because they are market tiers rather than our plans: "Premium tier:" on /explainer-video-company-in-new-york/, "Premium tier ($12,000 to $30,000+ AUD)" on /what-is-an-explainer-video/, "Full (Premium tier)" on /toon-boom-harmony-vs-clip-studio-paint/ (a software licence), and the budget-tier wording "Premium packages add custom music composition…" on /animation-video-cost/.
+
+### 3. "50+ Brands Served" is confirmed and not held
+It renders on /explainer-video-production-austin/. On /healthcare-explainer-video/, /fintech-explainer-video/ and /motion-graphics-services/ it is absent for a different reason: the clean-hero decision of 2026-11-18 removed the whole hero stat row on those pages as a repeat of the trust band. Nothing holds the claim now, so restoring those three hero rows is a design call, not a claims one, and it would also bring back "1,000+ Videos Produced" and "3–4 weeks Standard Delivery" next to the trust band that already carries both.

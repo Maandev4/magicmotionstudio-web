@@ -560,6 +560,11 @@
       "find": "video takes 10 to 14 business days to produce from approved script to final delivery.",
       "replace": "video from Magic Motion Studio takes 3 to 4 weeks to produce from approved script to final delivery.",
       "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 4 / R2: our delivery 3–4 weeks (body + FAQ schema)"
+    },
+    {
+      "find": "all Growth and Premium packages include",
+      "replace": "all Growth plans include",
+      "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
     }
   ],
   "/how-to-write-an-explainer-video-script/": [
@@ -760,12 +765,6 @@
       "find": "has produced over 500 animated videos",
       "replace": "has produced over 1,000 animated videos",
       "note": "Batch 5d (owner rules R1-R6, 2026-11-21): Owner 2026-11-21: video count is 1,000+ (as /healthcare-explainer-video/)"
-    },
-    {
-      "find": "Explainer Video Production Austin | 14 Days | Magic Motion Studio",
-      "replace": "Explainer Video Production Austin | 3 to 4 Weeks | Magic Motion Studio",
-      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
-      "in": "head"
     }
   ],
   "/explainer-video-company-in-brisbane/": [
@@ -2028,12 +2027,6 @@
   ],
   "/explainer-video-production-adelaide/": [
     {
-      "find": "Explainer Video Production Adelaide | Proven 14-Day Delivery",
-      "replace": "Explainer Video Production Adelaide | Proven 3 to 4 Week Delivery",
-      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
-      "in": "head"
-    },
-    {
       "find": "Explainer Video Production Adelaide startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 14 business days.",
       "replace": "Explainer Video Production Adelaide startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 3 to 4 weeks.",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
@@ -2047,12 +2040,6 @@
     }
   ],
   "/explainer-video-production-brisbane/": [
-    {
-      "find": "Explainer Video Production Brisbane| Proven 14-Day Delivery",
-      "replace": "Explainer Video Production Brisbane| Proven 3 to 4 Week Delivery",
-      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
-      "in": "head"
-    },
     {
       "find": "Explainer Video Production Brisbane startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 14 business days.",
       "replace": "Explainer Video Production Brisbane startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 3 to 4 weeks.",
@@ -2098,12 +2085,6 @@
   ],
   "/explainer-video-production-melbourne/": [
     {
-      "find": "Explainer Video Production Melbourne| Proven 14-Day Delivery",
-      "replace": "Explainer Video Production Melbourne| Proven 3 to 4 Week Delivery",
-      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
-      "in": "head"
-    },
-    {
       "find": "Explainer Video Production Melbourne for tech companies, fintech startups, and healthcare organisations. 14 business days. Fixed pricing.",
       "replace": "Explainer Video Production Melbourne for tech companies, fintech startups, and healthcare organisations. 3 to 4 weeks. Fixed pricing.",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
@@ -2117,12 +2098,6 @@
     }
   ],
   "/explainer-video-production-miami/": [
-    {
-      "find": "Explainer Video Production Miami | 14 Days, Pricing Upfront",
-      "replace": "Explainer Video Production Miami | 3 to 4 Weeks, Pricing Upfront",
-      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
-      "in": "head"
-    },
     {
       "find": "Custom 2D animated explainer videos for Miami businesses. English and Spanish delivery. Pricing published upfront, no quote wall. 14 business days.",
       "replace": "Custom 2D animated explainer videos for Miami businesses. English and Spanish delivery. Pricing published upfront, no quote wall. 3 to 4 weeks.",
@@ -2154,16 +2129,17 @@
   ],
   "/explainer-video-production-sydney/": [
     {
-      "find": "Explainer Video Production Sydney | 14 Days, Pricing Upfront",
-      "replace": "Explainer Video Production Sydney | 3 to 4 Weeks, Pricing Upfront",
-      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
-      "in": "head"
-    },
-    {
       "find": "Explainer video production Sydney companies trust for custom 2D animation. Pricing published upfront, no quote wall. 14 business days. Magic Motion Studio.",
       "replace": "Explainer video production Sydney companies trust for custom 2D animation. Pricing published upfront, no quote wall. 3 to 4 weeks. Magic Motion Studio.",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
       "in": "head"
+    }
+  ],
+  "/best-explainer-video-companies-in-australia/": [
+    {
+      "find": "with our Pro package",
+      "replace": "with our Growth plan",
+      "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
     }
   ]
 }
