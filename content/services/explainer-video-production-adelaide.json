@@ -54,7 +54,13 @@
       "youtube": "tF6wMh8M2Bw"
     }
   ],
-  "workRows": [],
+  "workRows": [
+    "bitzer-ag",
+    "enter-tech",
+    "llc-booster",
+    "homes-by-westbay",
+    "bee-bot"
+  ],
   "related": [
     "/animation-portfolio/",
     "/explainer-video-pricing/",
@@ -71,6 +77,7 @@
   "order": [
     "hero",
     "trust",
+    "work",
     "uses",
     "what",
     "content2",

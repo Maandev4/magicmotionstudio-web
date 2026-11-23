@@ -142,6 +142,8 @@ export type LiveServiceData = {
   currency?: "AUD";
   /** Adds the Australian pricing line (the pricing page); amounts and the GST note come from content/pricing.json. */
   auLine?: boolean;
+  /** Drops the trust band's "3-4 weeks" stat on pages that sell custom-quote formats too (owner 2026-11-23). */
+  noTimelineStat?: boolean;
 };
 
 const normQ = (q: string) => q.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\b(the|a|an|their|my|our|your)\b/g, "").replace(/s\b/g, "").replace(/\s+/g, " ").trim();

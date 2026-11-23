@@ -1182,3 +1182,28 @@ It renders on /explainer-video-production-austin/. On /healthcare-explainer-vide
 The live contact form's success and error states ("Message sent!", "Something went wrong…") are dropped by the shared render, as on every other page, because the quote form handles those itself.
 
 **One thing to decide about /blogs/.** The archive design lists posts by date. Live's page 1 opened with a curated set (the cost and anime posts), so seven of its card titles now sit on page 2 instead, and text overlap against the live page is 0.12. Nothing is lost: every post keeps its URL and every title is still linked from the archive, one page further in. Approved as a diff so the build passes, but if you would rather page 1 reproduced live's order, that is a change to `lib/archives.ts` and I can do it.
+
+## Step 7 decisions: titles, work rows, trust stat, blog order · 2026-11-23
+
+### 1. The six city titles, fixed minimally (R2 applies to titles too)
+Only the day count changes; the rest of each title is byte for byte as live.
+
+| Page | Live | Now | Length |
+|---|---|---|---|
+| /explainer-video-production-adelaide/ | Explainer Video Production Adelaide \| Proven 14-Day Delivery | … \| Proven 3–4 Weeks | 54 |
+| /explainer-video-production-brisbane/ | Explainer Video Production Brisbane\| Proven 14-Day Delivery | … \| Proven 3–4 Weeks | 53 |
+| /explainer-video-production-melbourne/ | Explainer Video Production Melbourne\| Proven 14-Day Delivery | … \| Proven 3–4 Weeks | 54 |
+| /explainer-video-production-miami/ | Explainer Video Production Miami \| 14 Days, Pricing Upfront | … \| 3–4 Weeks, Pricing Upfront | 61 |
+| /explainer-video-production-sydney/ | Explainer Video Production Sydney \| 14 Days, Pricing Upfront | … \| 3–4 Weeks, Pricing Upfront | 62 |
+| /explainer-video-production-austin/ | Explainer Video Production Austin \| 14 Days \| Magic Motion Studio | … \| 3–4 Weeks \| Magic Motion Studio | 67 |
+
+Three land at 53 to 54 characters. Miami, Sydney and Austin come out at 61, 62 and 67: "3–4 Weeks" is two characters longer than "14 Days", and Austin's live title was already 65. Getting those three under 60 means dropping live words ("Pricing Upfront", or "| Magic Motion Studio"), which the brief rules out, so they stay slightly long. Logged as approved title diffs.
+
+### 2. Shared work rows on the 12 explainer city pages
+`workRows` set to the five verified projects (Bitzer AG, Enter Tech, LLC Booster, Homes by Westbay, Bee-Bot), placed after the trust band. The multi-format and anime city pages keep only their own live work.
+
+### 3. Trust band timeline stat dropped on the 19 multi-format and anime pages
+The 13 `/animation-studio-{city}/` pages now set `noTimelineStat`, so the shared band shows the rating, the video count and the views, without "3–4 weeks, brief to final". The 6 `/anime-animation-studio-{city}/` pages are custom quote and already dropped it. Note the closing form's guarantee list still reads "3–4 weeks, brief to final" on those pages; say the word if that should go too.
+
+### 4. /blogs/ reproduces live's page 1
+`lib/archives.ts` now orders the blog index by the live page's own link order and, for page 1, lists every post exactly as live did. The paginated pages are unchanged.

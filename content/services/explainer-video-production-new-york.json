@@ -59,7 +59,13 @@
       "youtube": "tF6wMh8M2Bw"
     }
   ],
-  "workRows": [],
+  "workRows": [
+    "bitzer-ag",
+    "enter-tech",
+    "llc-booster",
+    "homes-by-westbay",
+    "bee-bot"
+  ],
   "related": [
     "/explainer-video-pricing/",
     "/fintech-explainer-video/",
@@ -81,6 +87,7 @@
   "order": [
     "hero",
     "trust",
+    "work",
     "reviews",
     "what",
     "content2",

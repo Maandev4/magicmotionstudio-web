@@ -105,7 +105,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     trust: (
       <div key="trust" data-block="added">
         {/* Custom-quote and non-explainer pages (trustLabel ""): no explainer summary; custom quote: no timeline stat. */}
-        <ProofBand compact eyebrow={data.trustLabel === undefined ? shared.trust.label : data.trustLabel || undefined} heading={data.trustHeading ?? shared.trust.heading} headingAs="p" summary={custom || data.trustLabel === "" ? undefined : localiseMoney(data.pricingCategory, data.currency)(shared.trust.summary)} stats={custom ? shared.trust.stats.filter((x) => !/week/i.test(`${x.value} ${x.label}`)) : shared.trust.stats} />
+        <ProofBand compact eyebrow={data.trustLabel === undefined ? shared.trust.label : data.trustLabel || undefined} heading={data.trustHeading ?? shared.trust.heading} headingAs="p" summary={custom || data.trustLabel === "" ? undefined : localiseMoney(data.pricingCategory, data.currency)(shared.trust.summary)} stats={custom || data.noTimelineStat ? shared.trust.stats.filter((x) => !/week/i.test(`${x.value} ${x.label}`)) : shared.trust.stats} />
       </div>
     ),
     process: !proc ? null : procOk ? (
