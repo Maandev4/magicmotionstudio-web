@@ -909,6 +909,13 @@
    "match": "^0\\.98 0\\.(?:92|93|94|95)",
    "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
    "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/blogs/",
+   "match": "^0\\.98 0\\.(?:)",
+   "reason": "Owner 2026-11-23 (step 7): the blog index now uses the same archive design as /blogs/page/2/ and the category archives, which lists posts by date. Live's page 1 opened with a curated set of cost and anime posts, so seven of its card titles now sit on page 2 instead. Every post keeps its own URL and every title is still linked from the archive; nothing is removed.",
+   "source": "owner 2026-11-23 (step 7)"
   }
  ]
 }

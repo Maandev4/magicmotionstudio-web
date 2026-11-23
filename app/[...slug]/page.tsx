@@ -8,6 +8,10 @@ import { workByPath } from "@/lib/work";
 import { ServicePage } from "@/components/ServicePage";
 import { PostPage } from "@/components/PostPage";
 import { PreFooterCta } from "@/components/PreFooterCta";
+import { ArchiveList } from "@/components/ArchiveList";
+import { archivePosts } from "@/lib/archives";
+import { LegalPage } from "@/components/LegalPage";
+import { ContactPage } from "@/components/ContactPage";
 import { jsonLd, pageSchema } from "@/lib/schema";
 import { applyEdits, getLiveService, getService, liveFaq, withOneFaq } from "@/lib/service";
 import { ServiceTemplate } from "@/components/service/ServiceTemplate";
@@ -92,6 +96,11 @@ function Body({ path, doc }: { path: string; doc: Doc }) {
   // Portfolio + case-study index on the locked design (2026-11-20): every video in one filterable grid.
   if (path === "/animation-portfolio/") return <PortfolioPage doc={doc} />;
   if (path === "/case-studies/") return <CaseStudiesIndex doc={doc} />;
+  // The blog index uses the same archive design as /blogs/page/2/ and the category archives (step 7).
+  if (path === "/blogs/") return <ArchiveList title={doc.h1 || "Blogs"} posts={archivePosts("/blogs/", undefined, 1)} />;
+  // Legal pages: one readable column in the new type scale, no sales blocks (step 7).
+  if (doc.template === "legal") return <LegalPage doc={doc} />;
+  if (path === "/contact/") return <ContactPage doc={doc} />;
   if (doc.template === "service" || doc.template === "location") return <ServicePage doc={doc} />;
   if (doc.template === "post") return <PostPage doc={doc} />;
 

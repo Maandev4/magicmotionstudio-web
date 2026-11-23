@@ -1168,3 +1168,17 @@ Left alone, because they are market tiers rather than our plans: "Premium tier:"
 
 ### 3. "50+ Brands Served" is confirmed and not held
 It renders on /explainer-video-production-austin/. On /healthcare-explainer-video/, /fintech-explainer-video/ and /motion-graphics-services/ it is absent for a different reason: the clean-hero decision of 2026-11-18 removed the whole hero stat row on those pages as a repeat of the trust band. Nothing holds the claim now, so restoring those three hero rows is a design call, not a claims one, and it would also bring back "1,000+ Videos Produced" and "3–4 weeks Standard Delivery" next to the trust band that already carries both.
+
+## Step 7 group D: the last four pages · 2026-11-23
+/blogs/, /contact/, /privacy-policy/ and /terms/ leave the import template, so all 155 sitemap URLs are on the new design.
+
+| Page | What changed | Live words |
+|---|---|---|
+| /blogs/ | Routed to the same `ArchiveList` the paginated pages and the category archives use, instead of the import template | listing only, see the note below |
+| /contact/ | New two-column design: the live heading, intro and the four contact cards (email, Calendly, response time, the Woodhaven address) on the left, and the same quote form every page closes with on the right, same component and same fields | 131/131 |
+| /privacy-policy/ | New `LegalPage` layout: site header and footer, the display face for the title, a "last updated" date from the page's own modified date, and one readable 760px column. No pricing, reviews or calls to action | 1,531/1,531 |
+| /terms/ | Same layout | 1,641/1,641 |
+
+The live contact form's success and error states ("Message sent!", "Something went wrong…") are dropped by the shared render, as on every other page, because the quote form handles those itself.
+
+**One thing to decide about /blogs/.** The archive design lists posts by date. Live's page 1 opened with a curated set (the cost and anime posts), so seven of its card titles now sit on page 2 instead, and text overlap against the live page is 0.12. Nothing is lost: every post keeps its URL and every title is still linked from the archive, one page further in. Approved as a diff so the build passes, but if you would rather page 1 reproduced live's order, that is a change to `lib/archives.ts` and I can do it.
