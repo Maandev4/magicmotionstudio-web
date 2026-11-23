@@ -700,3 +700,19 @@ Every URL in the three sitemaps, with its design status. The sitemaps now hold 1
 8. **"50+ Brands Served"** stays held: it was not part of the review-stat confirmation.
 9. **Lighthouse** has not been verified since the step 6 pilot. The machine has been at load 4.8 to 6.4 throughout, and controls that scored 99 in their own batches measured 84 to 89 in the same sessions. A quiet window would settle every page in one pass.
 10. **The AU prices** reach only the six explainer city pages and the pricing page's Australian line. The quote form's budget brackets are still USD-looking site-wide, and geo currency switching is declined for now.
+
+## Phase 1 completion summary: updated to 155/155 (2026-11-23)
+The four URLs listed as outstanding above are done, so every URL in the three sitemaps is on the new design.
+
+| URL | Design now |
+|---|---|
+| `/blogs/` | `ArchiveList`, the same archive design as `/blogs/page/2-5/` and the category archives |
+| `/contact/` | New two-column contact design: live heading, intro and contact cards beside the shared quote form |
+| `/privacy-policy/` | New `LegalPage` layout: site shell, display title, last-updated date, one readable 760px column |
+| `/terms/` | Same `LegalPage` layout |
+
+**Totals: 155 of 155.** 54 on the service template's live-content variant, 87 on the post template, 7 case studies, 2 portfolio and case-study indexes, 4 archive lists (the blog index plus three paginated and category archives), the explainer hub reference build, the homepage, the contact page and the two legal pages.
+
+Also changed since the first summary: the six explainer city titles are back to the live wording, so all 155 titles match live byte for byte, and their approved title diffs are gone. The old plan names (Starter, Pro, Standard, Premium) are renamed to Launch and Growth on 14 pages. Approved SEO difference rules: 136 after the six title rules were removed and the blog index rule added.
+
+One open parity item: the blog index lists posts by date, while live's page 1 opened with a curated set, so its text overlap against live is 0.12 and seven card titles now sit on page 2. Approved and logged; say the word if page 1 should reproduce live's order instead.
