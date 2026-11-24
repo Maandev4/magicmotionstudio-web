@@ -140,7 +140,11 @@ export function Footer() {
         <Locations />
       </div>
       <div className="bg-[#07070f]">
-        <div className={`${WRAP} flex flex-col items-center gap-1 py-4 text-center text-sm text-white/70 lg:flex-row lg:justify-between lg:text-left`}>
+        {/* The mobile sticky CTA bar (48px tall, 12px from the bottom) sat over this row, so the last row clears
+            the bar and the home-button inset underneath it (owner, 2026-11-24). */}
+        <div
+          className={`${WRAP} flex flex-col items-center gap-1 pb-[calc(76px+env(safe-area-inset-bottom))] pt-4 text-center text-sm text-white/70 md:pb-4 lg:flex-row lg:justify-between lg:text-left`}
+        >
           <span>© {new Date().getFullYear()} Magic Motion Studio. All rights reserved.</span>
           <ul className="flex flex-wrap items-center justify-center">
             {site.legal.map((l, i) => (

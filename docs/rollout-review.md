@@ -875,3 +875,36 @@ All of Batch B's findings are fixed. Details and before/after in `content/change
 - `content/media-cdn.txt` deleted: it described a CDN the owner decided against on 2026-11-02.
 
 **Checks:** `npm run uploads` 155 pages, 216 referenced upload URLs, **0 not returning 200** (was 239 / 22). `seo:parity` 1,148 URLs, 3,885 diffs, 3,885 approved, **0 failing**, no unused rule. `tsc --noEmit` and `eslint` clean; `postbuild` passed.
+
+## Batch A: homepage design fixes (owner, 2026-11-24)
+All 12 items applied. Shots at 390 and 1440 plus a close-up per item: `docs/review/homepage/` (`npm run shot:home`, which also reports horizontal overflow and checks every work-row stat value).
+
+| # | Item | What changed | Measured after |
+|---|---|---|---|
+| 1 | Faded work rows unreadable | The out-of-focus row goes to **opacity 0.7**, not 0.35 (`components/home/WorkRows.tsx`) | On ink #0d0d1e: story text (white/80) **6.4:1**, stat labels (white/75) 5.8:1, quote (white/90) 7.5:1, attribution (white/70) **5.0:1**, headline (white, 28-32px) 9.6:1. All pass AA; at 0.35 the worst was 2.1:1. The focused row stays at opacity 1 and scale 1 against 0.7 / 0.98 |
+| 2 | Larry N' Leonard card: no gap above "Read case study →" | The button sits in a wrapper that carries `mt-6 lg:mt-auto lg:pt-5`, so `mt-auto` can no longer collapse to nothing | Gap at 1440: Larry **20px** (was 0), the other three 65-116px |
+| 3 | Calendly: empty grey box | The iframe's `load` event was the readiness signal, and it fires just the same when the request is cancelled or a content blocker steps in: the skeleton hid itself and left the grey panel. **Calendly's own embed handshake** is now the signal (`embed_type=Inline` + `embed_domain` added to the src), and a 4-second timer turns the placeholder into its fallback state | Blocked (request aborted), 390 and 1440: placeholder stays, spinner stops, "The calendar is taking a while." and a lemon **"Open Calendly in a new tab ↗"** (ink on #fff259, ~16:1, full opacity, not greyed). Unblocked: the handshake arrives, the placeholder goes, the calendar shows. Still lazy-loaded (300px rootMargin) |
+| 4 | "episode" alone on a line | `[text-wrap:balance]` on every work-row h3 | At 1440 the Hyper headline breaks "A neon city," / "episode by episode."; all four headlines balance |
+| 5 + 9 | "Ages 3–7" wrapped and clipped | Stat values are `whitespace-nowrap`, sized 22px / 24px (sm) / `clamp(22px, 1.75vw, 26px)` (lg). Between 1024 and 1280 the three-column row leaves a stat box about 68px of text, so there the two boxes stack (`lg:grid-cols-1 xl:grid-cols-2`) | 360, 390, 500, 640, 768, 900, 1024, 1100, 1279, 1280, 1440, 1700: **every stat value one line, nothing clipped, no box overflowed** |
+| 6 | Review carousel cut mid-word | The quote is trimmed to the last whole word that fits the 4 lines and carries its own "…" (measured in a hidden copy of the element at its real width). `line-clamp-4` stays as the safety net and the pre-hydration render still carries the whole review | 390 and 1440: every truncated card ends on a whole word with "…" and keeps "Read more"; the full text is still in the dialog |
+| 7 | Tall empty dark area before the rows fade in | The first row renders visible: before hydration, with no JavaScript and under reduced motion. `rootMargin` was already `0px 0px -10% 0px` | JavaScript off: first row opacity 1. Reduced motion: all rows opacity 1 |
+| 8 | Footer CTA wording | "Get my estimate →" → **"Get my price →"** (`components/FooterEstimate.tsx`) | The homepage no longer contains "Get my estimate"; "Get a price in 24h" and the sticky bar's "Get a price" are untouched |
+| 10 | "·" dangling after an industry | On phones the industries stack one per line with no separators; one line with separators from 640px up | 390px: 7 items, 7 lines, **0 visible separators** |
+| 11 | "in 3–4 weeks" alone on a line | Two centred lines on phones, one line with the separator from 640px up; each half is `whitespace-nowrap` | 390px: "★ 4.9 from 100+ Google reviews" / "Delivered in 3–4 weeks", separator `display: none` |
+| 12 | Sticky bar over the footer links | The footer's legal row clears the bar: `pb-[calc(76px+env(safe-area-inset-bottom))]`, back to `pb-4` from 768px up | 360 and 390, scrolled to the bottom: **0 visible footer links, buttons or summaries under the bar**; the Privacy/Terms/Sitemap row ends 16px above it |
+
+### Checks
+| Check | Result |
+|---|---|
+| Horizontal overflow | **0px at 360, 390 and 1440** |
+| `seo:parity` | 1,148 URLs · 3,885 diffs · 3,885 approved · **0 failing** (no new rules) |
+| `npm run uploads` | 155 pages · 216 upload URLs · **0 not 200** |
+| `npm run headings` | 155 pages, 0 with a skipped level |
+| `npm run targets` | 155 pages, 0 targets under 24px |
+| Lighthouse mobile `/`, production build, 3 runs | **100 / 100 / 100 / 100**, LCP 1.22s, CLS 0.000, TBT 83ms. Before Batch A, same method: 100 / 100 / 100 / 100, LCP 1.22s, CLS 0.000, TBT 68ms. Nothing lower |
+| `tsc --noEmit`, `eslint` | clean |
+| `postbuild` | 180 pages scanned, 0 unconfirmed; price check 0 mismatches |
+
+### Worth knowing
+- **A rebuild into an existing `.next-prod` can leave the prerendered HTML pointing at a CSS chunk the new build renamed**, and `next start` serves the old HTML from its page cache. The homepage then requests a stylesheet that 500s and renders almost unstyled (that is what produced a 968px horizontal overflow mid-batch). Measurement builds are now `rm -rf .next-prod` first, and the server is stopped by port (`lsof -ti tcp:3100`), because `pkill -f "next start"` does not match the running process.
+- The stat boxes stacking between 1024 and 1280 is the one layout change beyond the listed items; the alternative was a 16px stat value in a 68px box.

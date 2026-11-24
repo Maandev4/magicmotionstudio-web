@@ -78,19 +78,59 @@ function FullReview({ r, onClose }: { r: Review; onClose: () => void }) {
   );
 }
 
+/**
+ * The card shows 4 lines of the review. CSS `line-clamp` cuts wherever the fourth line runs out, mid-word
+ * ("...services to anyon\u2026"), so the text is trimmed to the last whole word that fits and carries its own
+ * ellipsis instead (owner, 2026-11-24). Measured in a hidden copy of the element at its real width, so the visible
+ * text is set once: `line-clamp-4` stays as the safety net and for the pre-hydration render, which still carries the
+ * whole review.
+ */
+function fitWords(el: HTMLElement, text: string, lines: number): string | null {
+  const cs = getComputedStyle(el);
+  const lh = parseFloat(cs.lineHeight);
+  if (!el.clientWidth || !lh) return null;
+  const probe = document.createElement("div");
+  probe.setAttribute("aria-hidden", "true");
+  probe.style.cssText = `position:absolute;left:-9999px;top:0;visibility:hidden;white-space:normal;overflow-wrap:${cs.overflowWrap};width:${el.clientWidth}px;font:${cs.fontWeight} ${cs.fontSize}/${cs.lineHeight} ${cs.fontFamily};letter-spacing:${cs.letterSpacing}`;
+  document.body.append(probe);
+  const max = lh * lines + 1;
+  const fits = (t: string) => ((probe.textContent = t), probe.scrollHeight <= max);
+  try {
+    if (fits(text)) return null;
+    const parts = text.split(/(\s+)/);
+    let lo = 1;
+    let hi = parts.length;
+    while (lo < hi) {
+      const mid = Math.ceil((lo + hi) / 2);
+      if (fits(parts.slice(0, mid).join("").trimEnd() + "\u2026")) lo = mid;
+      else hi = mid - 1;
+    }
+    return parts.slice(0, lo).join("").trimEnd().replace(/[,;:.\u2013\u2014-]+$/, "") + "\u2026";
+  } finally {
+    probe.remove();
+  }
+}
+
+const LINES = 4;
+
 function Card({ r }: { r: Review }) {
   const quote = useRef<HTMLQuoteElement>(null);
   const [clamped, setClamped] = useState(false);
+  const [shown, setShown] = useState(r.text);
   const [open, setOpen] = useState(false);
   useEffect(() => {
     const el = quote.current;
     if (!el) return;
-    const measure = () => setClamped(el.scrollHeight > el.clientHeight + 1);
+    const measure = () => {
+      const cut = fitWords(el, r.text, LINES);
+      setShown(cut ?? r.text);
+      setClamped(cut !== null);
+    };
     const ro = new ResizeObserver(measure);
     ro.observe(el);
     document.fonts?.ready.then(measure);
     return () => ro.disconnect();
-  }, []);
+  }, [r.text]);
   return (
     <figure className="relative flex h-[320px] flex-col overflow-hidden rounded-[20px] border hair bg-stage-2 p-6 transition duration-200 hover:!border-[var(--color-lemon)] motion-safe:hover:-translate-y-1">
       <span aria-hidden className="pointer-events-none absolute right-5 top-1 font-serif text-[88px] leading-none text-[var(--color-lemon)] opacity-20">
@@ -99,7 +139,7 @@ function Card({ r }: { r: Review }) {
       <Stars />
       {r.headline && <p className="mt-3 font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]">{r.headline}</p>}
       <blockquote ref={quote} className="mt-4 line-clamp-4 font-[family-name:var(--font-display)] text-[19px] font-medium leading-[1.45] text-on-stage">
-        <Quote text={r.text} />
+        <Quote text={shown} />
       </blockquote>
       {clamped && (
         <button

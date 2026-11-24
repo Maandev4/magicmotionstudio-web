@@ -188,7 +188,9 @@ export function WorkRows({
       <div className="mx-auto flex max-w-[1400px] flex-col gap-14 px-4 pb-16 sm:px-8 lg:gap-14 lg:px-16 lg:pb-16">
         {rows.map((r, i) => {
           const dim = effects && i !== focus;
-          const shown = reduce || seen.has(i);
+          // The first row renders visible: before hydration, with no JS and under reduced motion, so the section is
+          // never a tall empty dark area while the observer waits (owner, 2026-11-24).
+          const shown = reduce || i === 0 || seen.has(i);
           return (
             <article
               key={r.href + r.name}
@@ -198,7 +200,7 @@ export function WorkRows({
                 refs.current[i] = el;
               }}
               className={`${mobileHidden(r) ? "max-md:hidden" : ""} grid gap-6 transition-[opacity,transform] duration-700 ease-[var(--ease-out)] focus-within:!scale-100 focus-within:!opacity-100 motion-reduce:transition-none md:grid-cols-2 lg:grid-cols-[26fr_48fr_26fr] lg:items-stretch lg:gap-8 ${
-                shown ? (dim ? "scale-[0.98] opacity-35" : "scale-100 opacity-100") : "translate-y-6 opacity-0"
+                shown ? (dim ? "scale-[0.98] opacity-70" : "scale-100 opacity-100") : "translate-y-6 opacity-0"
               }`}
             >
               {/* Centre on desktop; first on mobile/tablet (full width on tablet). */}
@@ -207,13 +209,15 @@ export function WorkRows({
               </div>
               {/* Left: result headline, story, 2 stat boxes. */}
               <div className="flex flex-col lg:order-1">
-                <h3 className="text-[28px] !font-black leading-[1.1] tracking-[-0.02em] lg:text-[32px]">{r.headline}</h3>
+                <h3 className="text-[28px] !font-black leading-[1.1] tracking-[-0.02em] [text-wrap:balance] lg:text-[32px]">{r.headline}</h3>
                 <p className="mt-3 text-[18px] leading-relaxed text-white/80">{r.story}</p>
-                <dl className="mt-6 grid grid-cols-2 gap-3 lg:mt-auto lg:pt-6">
+                {/* Two stat boxes side by side, except between 1024 and 1280 where the three-column row leaves each box
+                      about 68px of text: there they stack, so a value like "Ages 3-7" is never squeezed or clipped. */}
+                <dl className="mt-6 grid grid-cols-2 gap-3 lg:mt-auto lg:grid-cols-1 lg:pt-6 xl:grid-cols-2">
                   {r.stats.slice(0, 2).map((s) => (
                     <div key={s.label} className="flex flex-col-reverse rounded-[14px] border border-white/20 p-4">
                       <dt className="mt-1 text-[14px] leading-snug text-white/75">{s.label}</dt>
-                      <dd className="font-[family-name:var(--font-display)] text-[28px] font-black leading-none tracking-[-0.02em]">{s.value}</dd>
+                      <dd className="whitespace-nowrap font-[family-name:var(--font-display)] text-[22px] font-black leading-none tracking-[-0.02em] sm:text-[24px] lg:text-[clamp(22px,1.75vw,26px)]">{s.value}</dd>
                     </div>
                   ))}
                 </dl>
@@ -241,12 +245,16 @@ export function WorkRows({
                     ))}
                   </ul>
                 )}
-                <Link
-                  href={r.href}
-                  className="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full border-2 border-white px-6 font-[family-name:var(--font-display)] font-bold text-white transition hover:border-[#fff259] hover:bg-[#fff259] hover:text-ink focus-visible:border-[#fff259] focus-visible:bg-[#fff259] focus-visible:text-ink lg:mt-auto"
-                >
-                  {r.cta ?? (r.href === "/animation-portfolio/" ? "View in portfolio →" : "Read case study →")}
-                </Link>
+                {/* The wrapper carries the spacing: `mt-auto` alone can leave no gap at all on a tall card
+                    (Larry N' Leonard), so 20px of padding keeps the button clear of the attribution line. */}
+                <div className="mt-6 lg:mt-auto lg:pt-5">
+                  <Link
+                    href={r.href}
+                    className="inline-flex min-h-12 w-full items-center justify-center rounded-full border-2 border-white px-6 font-[family-name:var(--font-display)] font-bold text-white transition hover:border-[#fff259] hover:bg-[#fff259] hover:text-ink focus-visible:border-[#fff259] focus-visible:bg-[#fff259] focus-visible:text-ink"
+                  >
+                    {r.cta ?? (r.href === "/animation-portfolio/" ? "View in portfolio →" : "Read case study →")}
+                  </Link>
+                </div>
               </div>
             </article>
           );

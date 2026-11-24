@@ -97,9 +97,16 @@ export function Hero({ reel, reelTitle }: { reel?: string; reelTitle?: string })
           )}
         </div>
         <p className="mt-4 font-[family-name:var(--font-display)] text-[17px] font-bold text-white [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">Explainers from $2,500</p>
-        <p className="mt-2 text-[17px] text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">
-          <span aria-hidden className="text-[#fff259]">★</span> <strong className="text-white">{site.rating.value}</strong> {site.rating.label} · Delivered in{" "}
-          <strong className="whitespace-nowrap text-white">3–4 weeks</strong>
+        {/* Two centred lines on phones, one line with the separator from 640px up: "Delivered in 3-4 weeks" never
+            breaks, and the "·" is never left at the end of a line (owner, 2026-11-24). */}
+        <p className="mt-2 flex flex-col items-center text-[17px] text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] sm:block lg:text-[18px]">
+          <span className="whitespace-nowrap">
+            <span aria-hidden className="text-[#fff259]">★</span> <strong className="text-white">{site.rating.value}</strong> {site.rating.label}
+          </span>
+          <span aria-hidden className="hidden sm:inline"> · </span>
+          <span className="whitespace-nowrap">
+            Delivered in <strong className="text-white">3–4 weeks</strong>
+          </span>
         </p>
       </div>
     </section>

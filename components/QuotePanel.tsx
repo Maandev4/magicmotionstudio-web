@@ -77,6 +77,9 @@ export function QuotePanel({
   };
   const [cal, setCal] = useState(false);
   const [calReady, setCalReady] = useState(false);
+  // Calendly can be slow, blocked by a content blocker, or load an empty frame. After 4 seconds the placeholder
+  // stops pretending it is still coming and offers the direct link instead (owner, 2026-11-24).
+  const [calSlow, setCalSlow] = useState(false);
   const calBox = useRef<HTMLDivElement>(null);
   // Load the Calendly embed only when the booking card is about to scroll into view.
   useEffect(() => {
@@ -89,6 +92,27 @@ export function QuotePanel({
     io.observe(el);
     return () => io.disconnect();
   }, []);
+  // The iframe's `load` event is not a sign that the calendar is there: it fires just the same when the request was
+  // cancelled or a content blocker stepped in, which is how the panel used to end up an empty grey box. Calendly's
+  // own embed handshake is the signal (`embed_type=Inline` + `embed_domain` on the src make it post these), so the
+  // placeholder only goes away once the widget has spoken.
+  useEffect(() => {
+    const on = (e: MessageEvent) => {
+      try {
+        if (!new URL(e.origin).hostname.endsWith("calendly.com")) return;
+      } catch {
+        return;
+      }
+      if (typeof (e.data as { event?: unknown })?.event === "string") setCalReady(true);
+    };
+    window.addEventListener("message", on);
+    return () => window.removeEventListener("message", on);
+  }, []);
+  useEffect(() => {
+    if (!cal || calReady) return;
+    const t = setTimeout(() => setCalSlow(true), 4000);
+    return () => clearTimeout(t);
+  }, [cal, calReady]);
   return (
     <div className="mt-11 grid gap-5 md:grid-cols-2">
       {state === "sent" ? (
@@ -280,13 +304,12 @@ export function QuotePanel({
           {/* Calendar preview (current month, no invented availability) sits under the live embed until it loads. */}
           {cal && (
             <iframe
-              onLoad={() => setCalReady(true)}
-              src={`${calendly}?hide_gdpr_banner=1&hide_event_type_details=1&primary_color=ffc531&text_color=121214`}
+              src={`${calendly}?hide_gdpr_banner=1&hide_event_type_details=1&primary_color=ffc531&text_color=121214&embed_type=Inline&embed_domain=${encodeURIComponent(window.location.host)}`}
               title="Book a 30-minute call"
               className={`absolute inset-0 h-full w-full border-0 bg-transparent transition-opacity duration-300 ${calReady ? "" : "opacity-0"}`}
             />
           )}
-          <CalendarLoading calendly={calendly} done={calReady} mark={mark} />
+          <CalendarLoading calendly={calendly} done={calReady} slow={calSlow} mark={mark} />
         </div>
         <a
           href={calendly}
@@ -303,27 +326,31 @@ export function QuotePanel({
 
 // Designed loading state for the Calendly embed: reserves the height, explains what is happening and keeps
 // the direct Calendly link prominent, so the panel never reads as broken (also renders before hydration).
-function CalendarLoading({ calendly, done, mark }: { calendly: string; done: boolean; mark: string }) {
+function CalendarLoading({ calendly, done, slow, mark }: { calendly: string; done: boolean; slow: boolean; mark: string }) {
   return (
     <div
       className={`absolute inset-0 flex flex-col items-center justify-center gap-5 bg-panel p-6 text-center transition-opacity duration-300 ${done ? "pointer-events-none opacity-0" : ""}`}
       aria-hidden={done || undefined}
     >
-      <span
-        aria-hidden
-        className="size-9 animate-spin rounded-full border-[3px] border-line-2 border-t-pink motion-reduce:animate-none"
-      />
+      {!slow && (
+        <span
+          aria-hidden
+          className="size-9 animate-spin rounded-full border-[3px] border-line-2 border-t-pink motion-reduce:animate-none"
+        />
+      )}
       <p role="status" className="text-base font-semibold text-ink">
-        Loading calendar…
+        {slow ? "The calendar is taking a while." : "Loading calendar…"}
       </p>
+      {/* The one action in the box. Lemon on ink once the embed is late, so on a phone it reads as the live button
+          it is and never as a disabled one. */}
       <a
         href={calendly}
         target="_blank"
         rel="noopener"
         tabIndex={done ? -1 : undefined}
-        className="inline-flex min-h-12 items-center rounded-full bg-ink px-6 font-semibold text-paper hover:bg-ink-2"
+        className={`inline-flex min-h-12 items-center rounded-full px-6 font-semibold ${slow ? "bg-[var(--color-lemon)] !text-ink hover:brightness-95" : "bg-ink !text-paper hover:bg-ink-2"}`}
       >
-        Open Calendly ↗
+        {slow ? "Open Calendly in a new tab ↗" : "Open Calendly ↗"}
       </a>
       <ol className="mt-2 flex flex-col gap-2.5 text-left text-[15px] text-ink">
         {[

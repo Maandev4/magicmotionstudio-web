@@ -154,12 +154,14 @@ export default function Home() {
             <nav aria-label="Industries" className="mt-16 border-t border-line-3 pt-10">
               <p className="text-[clamp(24px,2.6vw,36px)] font-semibold leading-snug tracking-[-0.02em]">
                 <span className="mr-3 font-serif font-normal italic text-muted">Built for</span>
+                {/* One industry per line on phones, with no separators, so a "·" can never end a line
+                    ("Healthcare & MedTech ·"). One line with separators from 640px up (owner, 2026-11-24). */}
                 {h.industries.items.map((c, i) => (
-                  <span key={c.title}>
+                  <span key={c.title} className="block sm:inline">
                     <Link href={c.href!} className="uline inline-block py-1 hover:text-pink-ink">
                       {c.title}
                     </Link>
-                    {i < h.industries.items.length - 1 && <span aria-hidden className="mx-3 text-muted">·</span>}
+                    {i < h.industries.items.length - 1 && <span aria-hidden className="mx-3 hidden text-muted sm:inline">·</span>}
                   </span>
                 ))}
               </p>
