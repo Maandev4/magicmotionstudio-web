@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Doc } from "@/lib/content";
-import { blockPieces, covers, parseBlock, parseHero, parseProcess, parseTestimonials, parseVideos } from "@/lib/liveSections";
+import { blockPieces, covers, parseBlock, parseHero, parseProcess, parseStepCarousel, parseTestimonials, parseVideos } from "@/lib/liveSections";
 import { VideosSection } from "@/components/service/sections/VideosSection";
 import { liveFaq, localiseMoney, pricesIn, servicePricing, type LiveServiceData, type ServiceData } from "@/lib/service";
 import site from "@/content/site.json";
@@ -232,6 +232,30 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       continue;
     }
     const pb = parseBlock(S[cfg.section]);
+    // A second process block, which the auto-layout files as plain content: 12 city pages and the real-estate page
+    // carry the five-step carousel here and no content shape matched it, so the section rendered as raw markup
+    // (owner's design review, 2026-11-24). Only taken when the content parse would have fallen back anyway.
+    if (!pb.head || !covers(pb.source, blockPieces(pb))) {
+      const pr = parseStepCarousel(S[cfg.section]);
+      if (pr) {
+        blocks[key] = (
+          <div key={key} data-block="live" data-live={key}>
+            <ProcessSteps
+              heading={<SectionHead h={pr.head} />}
+              steps={pr.steps.map((x, i) => ({ ...x, line: "", ...data.processImages[i % data.processImages.length] }))}
+              cta={
+                <span data-block="added">
+                  <EstimateButton location="service-process" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-[family-name:var(--font-display)] font-bold text-ink">
+                    Get a price in 24h
+                  </EstimateButton>
+                </span>
+              }
+            />
+          </div>
+        );
+        continue;
+      }
+    }
     blocks[key] =
       cfg.layout === "compare" && pb.head && covers(pb.source, blockPieces(pb)) ? (
         <CompareSection key={key} b={pb} accent={cfg.accent} label={key} button={key === lastCompare} />

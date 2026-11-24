@@ -7,9 +7,10 @@ export type ProcessStep = {
   title: string;
   /** One short sentence (about 70 characters). */
   line: string;
-  /** Brand illustration from public/process/ (see docs/DESIGN.md, "Illustrations"). */
-  image: string;
-  alt: string;
+  /** Brand illustration from public/process/ (see docs/DESIGN.md, "Illustrations"). Pages whose live process block
+   * has no illustration set (the 12 city pages) render the card without one rather than an empty 16:9 box. */
+  image?: string;
+  alt?: string;
   /** Original live title and copy: kept in the HTML for search and screen readers. */
   fullTitle?: string;
   caption?: string;
@@ -34,9 +35,11 @@ export function ProcessSteps({ heading, steps, cta }: { heading: React.ReactNode
         <Scroller label="Production steps">
           {steps.map((s) => (
             <li key={s.n} aria-label={`Step ${s.n}`} className="relative flex w-[82vw] max-w-[380px] shrink-0 snap-start flex-col overflow-hidden rounded-[24px] border-2 border-line bg-white sm:w-[360px]">
-              {/* eslint-disable-next-line @next/next/no-img-element -- 1280×720 WebP illustration, sized by the card */}
-              <img src={s.image} alt={s.alt} width={1280} height={720} loading="lazy" decoding="async" className="aspect-video w-full object-cover" />
-              <p className="flex items-center justify-between px-6 pt-5 font-[family-name:var(--font-display)] text-[14px] font-bold">
+              {s.image && (
+                // eslint-disable-next-line @next/next/no-img-element -- 1280×720 WebP illustration, sized by the card
+                <img src={s.image} alt={s.alt ?? ""} width={1280} height={720} loading="lazy" decoding="async" className="aspect-video w-full object-cover" />
+              )}
+              <p className={`flex items-center justify-between px-6 font-[family-name:var(--font-display)] text-[14px] font-bold ${s.image ? "pt-5" : "pt-6"}`}>
                 <span className="font-serif text-[26px] font-normal text-pink">{s.n}</span>
                 {s.week && <span className="rounded-full bg-ink px-2.5 py-1 text-white">{s.week}</span>}
               </p>

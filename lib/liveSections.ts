@@ -724,3 +724,35 @@ export function parseStatsMosaic(html: string): StatsMosaic | null {
   const extraHtml = [...new Set(blocks.map((h) => stripHeldClaims(h)))].filter((h) => norm(cheerio.load(h, null, false).root().text()));
   return { tiles, images, extraHtml };
 }
+
+export type StepCarousel = { head: Head; steps: { n: string; week: string; title: string; bodyHtml: string; tags: string[] }[] };
+
+/**
+ * The five-step carousel on the 12 city pages and /real-estate-explainer-video/ (owner's design review 2026-11-24).
+ * Each step is an <article> holding a number div, an H3, its paragraphs, a "Read more" button and a decorative
+ * <svg>; no content shape matched it, so the section rendered as raw markup. Kept out of `parseProcess` on purpose:
+ * `classify()` calls that to decide which sections are the process, and a numbered services list or buyer's guide in
+ * the same markup would be renamed site-wide. Returns null unless the only thing left over is the carousel's own
+ * "01 / 05" counter, so those lists stay where they are.
+ */
+export function parseStepCarousel(html: string): StepCarousel | null {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  const steps = $("article")
+    .map((_, e) => {
+      const art = $(e);
+      const h3 = art.find("h3").first();
+      const body = h3.nextAll("p");
+      const num = norm(art.find("div").filter((_, d) => !$(d).children().length).first().text());
+      if (!h3.length || !body.length || !/^\d{1,2}$/.test(num)) return null;
+      return { n: num, week: "", title: norm(h3.text()), bodyHtml: body.map((_, b) => inner($, $(b))).get().join("<br><br>"), tags: [] as string[] };
+    })
+    .get()
+    .filter(Boolean) as StepCarousel["steps"];
+  const h = head($);
+  if (!h || steps.length < 3) return null;
+  const pieces = [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text]), ...steps.flatMap((x) => [x.n, x.title, x.bodyHtml])];
+  const chrome = /^\s*\d{1,2}\s*\/\s*\d{1,2}\s*$/;
+  if (!leftovers(source, pieces).every((x) => chrome.test(x.replace(/<[^>]+>/g, "")))) return null;
+  return { head: h, steps };
+}

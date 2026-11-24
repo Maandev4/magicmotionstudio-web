@@ -1127,3 +1127,12 @@ So "155/155 on the new design" meant "155 URLs render through the new templates"
 - **`npm run unstyled`**: 531 → **439 findings**, raw-fallback 243 → **220**, emoji-as-icon 27 → 4.
 - **`seo:parity`**: 1,148 URLs, 3,885 diffs, **0 failing**, with 2 new rules. Separating the tiles removes the baseline's own run-together tokens from that block ("1k1000", "starsflawless", "rating100"), which took /anime-animation-studio-los-angeles/ and /anime-animation-studio-seattle/ from 0.942 to 0.938 text overlap, just under the general run-together rule's floor. Every word still renders; only the concatenations are gone.
 - Shots: `docs/review/sections/stats-mosaic-{anime,chicago}-{390,1440}.png`.
+
+### Family 2 of 6: the step carousel (owner approved 2026-11-25)
+13 raw sections gone, on 13 pages: the 12 `/animation-studio-{city}/` pages and `/real-estate-explainer-video/`. Each carried a second process block, which the auto-layout files as plain content, written as a carousel of `<article>` elements (number div, H3, paragraphs, a "Read more" button and a decorative `<svg>`). No content shape matched it, so the section rendered raw. `parseStepCarousel` reads it and the locked `ProcessSteps` design renders it, with the same lemon CTA as the main process block.
+
+- **Kept out of `parseProcess` on purpose.** The first attempt added the shape there, and `classify()` in `lib/serviceLayout.ts` calls that function to decide which section *is* the process: a numbered services list and a buyer's guide in the same markup were reclassified, the auto keys shifted, and `/2d-animation-studio/` failed its build with "config order names sections that no longer exist: why2". The parser is now standalone, only the template's fallback path calls it, and it returns null unless the only leftover is the carousel's own "01 / 05" counter.
+- **`ProcessSteps` illustrations are now optional**: the 12 city pages set none, and the card was rendering an empty 16:9 box. Pages that do set one are unchanged.
+- **`npm run unstyled`**: 439 → **413 findings**, raw-fallback 220 → **207**.
+- **`seo:parity`**: 1,148 URLs, **0 failing**, no new rules.
+- Shots: `docs/review/sections/process-steps-{chicago,realestate}-{390,1440}.png`.
