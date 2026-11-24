@@ -40,8 +40,8 @@ const HERO_SIZES = "(min-width: 860px) 780px, calc(100vw - 32px)";
 /**
  * The post's first image is usually the LCP (the infographic under the hero), so it loads eagerly at high priority
  * with a srcset. Owner 2026-11-24: that srcset used to be the hand-made 640/1080 WebP pair in `public/blog-img/`
- * (scripts/post-images.py), which meant a phone at device pixel ratio 2.625 pulled the 1080 file at 111 KiB and
- * /explainer-video-cost-australia/ took 4.9 s to its LCP. The same file now goes through Next's image route, which
+ * (made by the since-deleted scripts/post-images.py), which meant a phone at device pixel ratio 2.625 pulled the
+ * 1080 file at 111 KiB and /explainer-video-cost-australia/ took 4.9 s to its LCP. The same file now goes through Next's image route, which
  * serves AVIF first (next.config.ts `formats`) at the width the column asks for, exactly as every other live image
  * on the site does. `src`, `alt`, `width`, `height` and `sizes` are untouched, so nothing about the layout moves and
  * `seo:parity` still reads the original path back out of `url=`.

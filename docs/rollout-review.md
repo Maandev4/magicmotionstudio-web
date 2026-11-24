@@ -1058,3 +1058,5 @@ Self-diff after the fix: **0.000% on three runs out of four and 0.106% on the fo
 | `npm run uploads` | 216 referenced upload URLs + 76 unreferenced `public/blog-img/` files · **0 not returning 200** |
 | Lighthouse, gate (devtools), 3 runs, median | /explainer-video-cost-australia/ **96 · LCP 2.18 s**; /what-software-do-anime-studios-use/ **96 · LCP 2.19 s**; CLS 0.000, a11y/BP/SEO 100 |
 | `tsc --noEmit`, `eslint`, `postbuild` | clean |
+
+**`scripts/post-images.py` deleted (owner, 2026-11-24).** It generated the 640/1080 WebP pairs that the hero srcsets no longer use. The 76 files it made stay in `public/blog-img/`, their URLs still return 200, and `npm run uploads` checks them whether a page references them or not. No npm script pointed at it.
