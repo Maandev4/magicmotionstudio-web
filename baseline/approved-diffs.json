@@ -139,6 +139,12 @@
    "source": "owner decision 2026-11-09"
   },
   {
+   "path": "/anime-animation-studio/",
+   "check": "text-overlap",
+   "reason": "Families 1-5 of the unstyled-sections work (owner 2026-11-25): the trust mosaic and the review cards render as structured values and names, so the baseline's own run-together tokens from those blocks (\"1k1000\", \"starsflawless\", \"mmdr\" from the repeated avatar initials, \"kingdom47\", \"delivered5\") no longer exist. 0.936, under the general run-together rule's floor. Every live word still renders.",
+   "source": "owner 2026-11-25 (families 1-5)"
+  },
+  {
    "path": "/anime-animation-studio-san-francisco/",
    "check": "text-overlap",
    "reason": "Families 1-4 of the unstyled-sections work (owner 2026-11-25): the stat tiles and the live stat blocks render as separate values and labels, so the baseline's own run-together tokens from them (\"1k1000\", \"starsflawless\", \"producers150kanimenyc\", \"26bglobal\", \"202654%of\") no longer exist. 0.932 to 0.935, under the general run-together rule's floor. Checked word by word: every live word still renders.",

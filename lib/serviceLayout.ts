@@ -26,8 +26,10 @@ export function classify(html: string, index: number, total: number, heroFound: 
   const hasH2 = $("h2").length > 0;
   if (!hasH2 && !heroFound) return "hero";
   if (parseFaq(html).items.length >= 3) return "faq";
-  // Reviews need real reviewer names ("Lauren K."), not chart figures read as names ("30M", "2025").
-  if (parseTestimonials(html).items.filter((r) => /^[A-Z][a-z]/.test(r.name)).length >= 2) return "reviews";
+  // Reviews need real reviewer names, not chart figures read as names ("30M", "2025"). Initials count: the anime
+  // page's reviewers are "A.B." and "S.K.", and requiring a lowercase second letter left that section out of the
+  // review carousel and in raw markup (owner's design review, 2026-11-24).
+  if (parseTestimonials(html).items.filter((r) => /^[A-Z]/.test(r.name) && !/\d/.test(r.name)).length >= 2) return "reviews";
   if (parseProcess(html).steps.length >= 3) return "process";
   const b = parseBlock(html);
   if (b.tableHtml) return "compare";

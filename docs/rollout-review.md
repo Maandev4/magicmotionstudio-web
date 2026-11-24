@@ -1152,3 +1152,14 @@ So "155/155 on the new design" meant "155 URLs render through the new templates"
 
 - **`seo:parity`**: 1,148 URLs, **0 failing**. Four pages dipped under the general run-together rule's floor as their stat tiles stopped producing concatenated tokens. Checked section by section against the live doc before approving: on /explainer-video-production-sydney/ the only live words absent are the R1/R2/R6 removals this page already has approved ("14 days", the guarantee wording, the unverifiable claims), and on the three anime city pages the absences are all baseline concatenations ("producers150kanimenyc", "26bglobal", "202654%of"). Sydney's existing rule was widened to 0.91 rather than a new one added.
 - Shots: `docs/review/sections/prose-{anime,chicago}-{390,1440}.png`.
+
+### Family 5 of 6: review cards (owner approved 2026-11-25)
+The anime page's reviews now render in the locked testimonial carousel beside the homepage set, with the owner's three confirmed reviewers: **A.B. (Manga Creator, United States)**, **Dr. Myke Merrill (Author, Consultant & Speaker)** and **S.K. (VTuber Debut Client, United Kingdom)**. Not a word of review text changed.
+
+Two bugs, both display:
+1. **The duplicated initials.** `parseTestimonials` drops the avatar block only when it is one to three bare capitals ("AB"), so "A.B" beside "A.B." kept both: the name became "A.B" and the role "A.B.", which pushed the real role off the card. The avatar copy is now dropped whenever it repeats the name ignoring dots, spaces and case. One name per review, as approved.
+2. **The section never reached the carousel.** `classify()` required a lowercase second letter in a reviewer's name to tell a review apart from a chart figure ("30M", "2025"), so a page whose reviewers are "A.B." and "S.K." was not recognised. It now takes any name that starts with a capital and holds no digit. That renamed the auto keys on `/anime-animation-studio/`, whose explicit order had to be renumbered (`content3` became `reviews`, everything after it shifted by one, closing is `content9`); the build's own guard caught it both times.
+- `content/reviews-confirmed.json` matching ignores dots, spaces and case for the same reason.
+- **`npm run unstyled`**: 314 → **310**, raw-fallback 134 → **133**, duplicate-initials **1 → 0**.
+- **`seo:parity`**: 1,148 URLs, **0 failing**, one new rule: /anime-animation-studio/ at 0.936, where the absences are baseline concatenations from the mosaic and the review block ("1k1000", "mmdr" from the repeated initials).
+- Shots: `docs/review/sections/reviews-anime-{390,1440}.png`.

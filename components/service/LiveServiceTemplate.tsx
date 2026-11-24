@@ -189,7 +189,8 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       // The page's own reviews that the owner confirmed real (owner plan 2026-11-20) lead the carousel, verbatim.
       // Confirmed live reviews keep their own headline and project line (owner 2026-11-23); the review stats row follows the carousel.
       const own = live.items
-        .filter((r) => confirmed.names.includes(r.name))
+        // Live markup prints the same person as "A.B" and "A.B.", so the match ignores dots, spaces and case.
+        .filter((r) => confirmed.names.some((n) => n.replace(/[.\s]/g, "").toLowerCase() === r.name.replace(/[.\s]/g, "").toLowerCase()))
         .map((r) => ({
           name: r.name,
           role: r.role ?? "",

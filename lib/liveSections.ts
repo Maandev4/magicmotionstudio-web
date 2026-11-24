@@ -612,7 +612,11 @@ export function parseTestimonials(html: string) {
         const leafs = el.find("div").filter((_, d) => !$(d).children().length && !!norm($(d).text()));
         if (!name && leafs.length >= 1 && el.find("div").length > 1) {
           const ls = leafs.map((_, x) => norm($(x).text())).get();
-          if (/^[A-Z]{1,3}$/.test(ls[0]) && ls.length > 1) initials = ls.shift();
+          // The avatar block repeats the name: "AB" beside "Alex Brown", or "A.B" beside "A.B." on the anime page,
+          // where the dot kept it out of the test above and the name became "A.B" with "A.B." as the role. One name
+          // per review (owner 2026-11-25); the text itself is untouched.
+          const sameName = (a: string, b: string) => a.replace(/[.\s]/g, "").toLowerCase() === b.replace(/[.\s]/g, "").toLowerCase();
+          if (ls.length > 1 && (/^[A-Z]{1,3}$/.test(ls[0]) || sameName(ls[0], ls[1]))) initials = ls.shift();
           name = ls[0];
           role = ls[1];
           if (ls.length > 2) lines.push(...ls.slice(2));
