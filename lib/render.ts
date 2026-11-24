@@ -112,6 +112,15 @@ const opt = (src: string, w: number) => `/_next/image/?url=${encodeURIComponent(
 export const imgSet = (src: string, widths: number[] = IMG_W) => widths.map((w) => `${opt(src, w)} ${w}w`).join(", ");
 
 /**
+ * The widths worth offering for a file of this intrinsic width: every width up to its own, plus the first one above
+ * it, so the layout always has something to pick (and at least the smallest, for a file narrower than every width).
+ */
+export const setWidths = (w: number) => (w ? IMG_W.filter((x, i) => x <= w || i === 0 || IMG_W[i - 1] < w) : IMG_W);
+
+/** Can this src go through the image route at all: a local file the optimiser can read, and not a vector. */
+export const optimisable = (src: string) => src.startsWith("/") && !src.startsWith("/_next/") && !/\.(svg|gif)$/i.test(src);
+
+/**
  * Responsive live images (Lighthouse LCP and image-delivery, 2026-11-24): live copy carries the original WordPress
  * uploads at full size with no srcset (the widest is 3271px / 635 KB), so a phone downloads around ten times the
  * pixels it shows and that download competes with the LCP image for bandwidth. The same files now go through Next's
@@ -124,12 +133,9 @@ export const imgSet = (src: string, widths: number[] = IMG_W) => widths.map((w) 
 export function responsiveLive(html: string, sizes = "(min-width: 860px) 780px, calc(100vw - 32px)"): string {
   return html.replace(/<img\b[^>]*>/g, (tag) => {
     const src = tag.match(/\ssrc="([^"]+)"/)?.[1];
-    if (!src || !src.startsWith("/") || src.startsWith("/_next/") || /\.(svg|gif)$/i.test(src)) return tag;
+    if (!src || !optimisable(src)) return tag;
     if (/\ssrcset=/i.test(tag)) return tag;
-    const w = Number(tag.match(/\swidth="(\d+)"/)?.[1] ?? 0);
-    // Every width up to the file's own, plus the first one above it, so the layout always has something to pick
-    // (and at least the smallest, for a file narrower than every width in the list).
-    const set = w ? IMG_W.filter((x, i) => x <= w || i === 0 || IMG_W[i - 1] < w) : IMG_W;
+    const set = setWidths(Number(tag.match(/\swidth="(\d+)"/)?.[1] ?? 0));
     // Raw HTML, not a React prop, so the query separators are escaped here (React does it itself in imgSet callers).
     const srcset = set.map((x) => `${opt(src, x).replace(/&/g, "&amp;")} ${x}w`).join(", ");
     return tag.replace(/\s*\/?>$/, ` srcset="${srcset}" sizes="${sizes}">`);

@@ -964,3 +964,53 @@ A throttled real browser (Chromium, 1.6 Mbps, 150 ms RTT, 4x CPU) agrees: on /be
 ### Worth knowing
 - **Measure with `--throttling-method=devtools` from now on, or at least alongside.** Every "LCP target not met" in this sheet before today was the simulated number. The real one was always under 2.5 s except on the AU cost page.
 - `npm run lh <base> <out-dir> <path>…` runs Lighthouse mobile 3 times per URL and prints the median of each metric, which is the method the earlier batches used by hand.
+
+## Blog hero AVIF (owner approved, 2026-11-24)
+The 43 posts whose hero image had a hand-made `public/blog-img/` WebP pair now put that image through Next's image route, which serves AVIF first (`next.config.ts` `formats`) at the width the 780px column asks for. `src`, `alt`, `width`, `title` and `sizes` are untouched, the `/blog-img/` files stay in `public/`, and `seo:parity` still reads the original path back out of `url=`.
+
+### What the old srcset was actually doing
+`eagerFirst` in `components/post/PostTemplate.tsx` offered `{base}-640.webp 640w`, `{base}-1080.webp 1080w` and **the original file with the tag's own `width` as its descriptor**. On /explainer-video-cost-australia/ that descriptor is `820w` for a file that is 1,640px wide and 357 KB, so a 1440px desktop at device pixel ratio 1 downloaded **the whole 357 KB original** for a 780px box, and a phone at 2.625 took the 111 KB WebP. Through the image route the same image is **45 KB of AVIF at 828px** for that desktop and **64 KB at 1080px** for the phone.
+
+The srcset now offers 640, 828, 1080 and 1920, not the widths the tag's `width="820"` would allow. Capping at 828 would have handed a high-density phone less resolution than the old 1080 file, which would show; the image route never upscales past the source, so a width above it simply returns the source size.
+
+### Lighthouse: production build, 3 runs, median (gate = real throttling, simulated for reference)
+| Page | **Gate: devtools** perf / LCP | Simulated perf / LCP | Before (gate) |
+|---|---|---|---|
+| /explainer-video-cost-australia/ | **96 · 2.21 s** | 90 · 3.64 s | 79 · 4.9 s |
+| /2d-animation-cost/ | **96 · 2.27 s** | 90 · 3.56 s | 95 · 2.5 s |
+| /2d-animation-vs-motion-graphics/ | **96 · 2.26 s** | 90 · 3.65 s | 94 · 2.5 s |
+| /motion-graphics-vs-animation/ | **95 · 2.28 s** | 89 · 3.79 s | 96 · 2.2 s |
+| **control** /explainer-video-production/ | 94 · 2.20 s | 99 · 1.37 s | - |
+| **control** /what-software-do-anime-studios-use/ | 96 · 2.20 s | 100 · 1.36 s | - |
+
+Accessibility, best practices and SEO are 100 and CLS is 0.000 on all six, in both modes. **The target is met: LCP under 2.5 s and performance 90+ everywhere.** The AU cost page, the one page that genuinely missed, goes from 4.9 s to 2.21 s. Note the second control is itself one of the 43 affected posts, so it is a control for the template, not for this change.
+
+### Pixel diff, 5 affected posts, 390 and 1440 (`npm run pixel-diff`)
+Everything except one page is above the 0.1% line, so here is all of it, with what the differing pixels are:
+
+| Page | 390 | 1440 | mean channel delta |
+|---|---|---|---|
+| /explainer-video-cost-australia/ | 0.231% | 0.721% | 0.06 / 0.33 |
+| /2d-animation-cost/ | 0.196% | 0.399% | 0.05 / 0.11 |
+| /2d-animation-vs-motion-graphics/ | 0.193% | 0.476% | 0.05 / 0.13 |
+| /motion-graphics-vs-animation/ | 0.098% | 0.284% | 0.03 / 0.22 |
+| /what-software-do-anime-studios-use/ | 0.262% | 0.867% | 0.06 / 0.41 |
+
+Taking /explainer-video-cost-australia/ at 1440 apart row by row, the 0.721% is two things and no third:
+1. **The hero's own 502 px band** (its box is 780x521): the same picture re-encoded, AVIF at 828px instead of a JPEG at 1,640px. Raising the tolerance from 8/255 to 48/255 drops the page to 0.149% and the 390px shot to **0.000%**, which is the signature of a re-encode rather than a change: nearly every pixel differs by a level or two and almost none by many.
+2. **A dozen 11-18px bands of body text**, each one line of type moved down by exactly 1px. The `<img>` carries `width` but no `height`, so its rendered height has always come from the aspect ratio of whichever candidate loaded: 1095/1640 gives 520.8px at 780 wide, 553/828 gives 520.9px, and that rounds one section 1px taller, which cascades. The old srcset had the same property (the 640px file is 427/640), so this moved with the chosen candidate before today too. Nothing in the CSS, the markup or the layout changed.
+
+Element geometry was compared directly as well: all 896 elements on the page match between the two builds except the 1px height above.
+
+Artefacts (base, new and a red-on-grey diff per page and width, 39 MB) are in the gitignored `review/blog-avif/`, not committed. Regenerate with `npm run pixel-diff http://localhost:3101 http://localhost:3100 <out-dir> <paths…>` against a pre-change and a post-change build.
+
+### Checks
+| Check | Result |
+|---|---|
+| `seo:parity` | 1,148 URLs · 3,885 diffs · 3,885 approved · **0 failing** |
+| `npm run uploads` (now covers `/blog-img/` too) | 155 pages · 216 referenced upload URLs **+ 76 unreferenced files in `public/blog-img/`** · **0 not returning 200** |
+| `npm run headings` | 155 pages, 0 with a skipped level |
+| `npm run targets` | 155 pages, 0 targets under 24px |
+| `tsc --noEmit`, `eslint`, `postbuild` | clean |
+
+`scripts/post-images.py` and the 76 files it made are left in place: nothing references them now, but the URLs are public and the check above keeps them honest.

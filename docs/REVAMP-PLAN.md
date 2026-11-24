@@ -2,6 +2,17 @@
 
 Do not push or merge without the owner's approval.
 
+## How performance is measured (owner, 2026-11-24)
+**The gate is Lighthouse with real throttling.** `npm run lh <base> <out-dir> <path>…` runs Lighthouse mobile three
+times per URL against a production build (`SITE_ENV=production npm run build`, `npm start`) and reports the median of
+each metric. Pass/fail is the **devtools-throttled** figure (`--throttling-method=devtools`), which throttles the
+browser for real. Record the **simulated** figure (`--throttling-method=simulate`) in its own column, for reference
+only, because that is what PageSpeed Insights reports.
+
+Why: the simulated model replays a fast local load over a modelled network and charges for chains that never delay a
+real paint. Every "LCP target not met" in `docs/rollout-review.md` before 2026-11-24 was a simulated number; measured
+for real, the same pages were at or under 2.5 s. The evidence is in that sheet under "Batch C".
+
 ## Current status (2026-11-24)
 
 **Phase 1 is complete: 155 of 155 URLs are on the new design.** Nothing has been pushed; `main` is untouched and the work sits on the local branch. The last two commits are the navigation fix (`34c77c9`) and "Perf + a11y + SEO fixes from Lighthouse".

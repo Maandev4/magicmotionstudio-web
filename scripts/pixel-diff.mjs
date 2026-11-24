@@ -1,29 +1,33 @@
 /**
  * Pixel diff between two running builds, for a batch that must not change how anything looks.
  * Usage: node scripts/pixel-diff.mjs <base-url> <new-url> <out-dir> <path>...
- * Shoots each path full-page at 390 and 1440 against both, compares pixel by pixel (channel tolerance 8/255) and
- * prints the share of pixels that differ. Writes a red-on-grey diff image for anything above 0.1%.
+ * Shoots each path full-page at 390 and 1440 against both, compares pixel by pixel (channel tolerance 8/255, or
+ * PIXEL_TOL) and prints the share of pixels that differ, plus the mean and worst channel delta. Writes a red-on-grey
+ * diff image for anything above 0.1%. A higher tolerance separates a real visual change from codec noise: a photo
+ * re-encoded as AVIF differs on most of its pixels by a few levels and on none by many.
  */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { chromium } from "playwright";
 import sharp from "sharp";
 
 const [baseUrl, newUrl, out, ...paths] = process.argv.slice(2);
-const TOL = 8;
+const TOL = Number(process.env.PIXEL_TOL ?? 8);
 const WIDTHS = [390, 1440];
 
 const shoot = async (browser, url, path, width) => {
   const page = await browser.newPage({ viewport: { width, height: width < 500 ? 844 : 900 }, deviceScaleFactor: 1, reducedMotion: "reduce" });
   await page.goto(url + path, { waitUntil: "load" });
   await page.evaluate(async () => {
-    for (let y = 0; y < document.body.scrollHeight; y += 600) {
+    for (let y = 0; y < document.body.scrollHeight; y += 400) {
       window.scrollTo(0, y);
-      await new Promise((r) => setTimeout(r, 50));
+      await new Promise((r) => setTimeout(r, 60));
     }
     window.scrollTo(0, 0);
   });
-  await page.waitForFunction(() => [...document.images].every((i) => i.complete)).catch(() => {});
-  await page.waitForTimeout(900);
+  // Every lazy image has to be decoded before the shot, or a half-loaded page reads as a visual change: a mid-load
+  // screenshot once reported 12.6% on a page that really differs by 0.8%.
+  await page.waitForFunction(() => [...document.images].every((i) => i.complete && i.naturalWidth > 0)).catch(() => {});
+  await page.waitForTimeout(2000);
   const png = await page.screenshot({ fullPage: true });
   await page.close();
   return png;
@@ -46,11 +50,15 @@ const shoot = async (browser, url, path, width) => {
       const { width: w, height: h } = ra.info;
       const diff = Buffer.alloc(w * h * 4);
       let bad = 0;
+      let sum = 0;
+      let peak = 0;
       for (let i = 0; i < w * h; i++) {
         const o = i * 4;
         const d = Math.max(Math.abs(ra.data[o] - rb.data[o]), Math.abs(ra.data[o + 1] - rb.data[o + 1]), Math.abs(ra.data[o + 2] - rb.data[o + 2]));
         const off = d > TOL;
         if (off) bad++;
+        sum += d;
+        if (d > peak) peak = d;
         diff[o] = off ? 255 : 220;
         diff[o + 1] = off ? 0 : 220;
         diff[o + 2] = off ? 0 : 220;
@@ -58,7 +66,7 @@ const shoot = async (browser, url, path, width) => {
       }
       const pct = (bad / (w * h)) * 100;
       worst = Math.max(worst, pct);
-      console.log(`${slug}: ${pct.toFixed(3)}% of ${w}x${h} pixels differ`);
+      console.log(`${slug}: ${pct.toFixed(3)}% of ${w}x${h} pixels differ by more than ${TOL}/255 · mean delta ${(sum / (w * h)).toFixed(2)} · worst ${peak}`);
       if (pct > 0.1) {
         writeFileSync(`${out}/${slug}-base.png`, a);
         writeFileSync(`${out}/${slug}-new.png`, b);

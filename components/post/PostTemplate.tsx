@@ -1,11 +1,9 @@
-import { existsSync } from "node:fs";
-import { join } from "node:path";
 import Link from "next/link";
 import { preload } from "react-dom";
 import type { Doc } from "@/lib/content";
 import { getDoc } from "@/lib/content";
 import site from "@/content/site.json";
-import { deferVideo, fixHeadingOrder, liveHtml, readMinutes, responsiveLive, ytFacade } from "@/lib/render";
+import { deferVideo, fixHeadingOrder, imgSet, liveHtml, optimisable, readMinutes, responsiveLive, ytFacade } from "@/lib/render";
 import { blockPieces, covers, parseBlock, parseFaq } from "@/lib/liveSections";
 import { faqChunkIndex, faqRemainder, postChunks } from "@/lib/postChunks";
 import { enhanceProse } from "@/lib/postProse";
@@ -35,19 +33,31 @@ const lazy = (h: string) =>
       ),
     ),
   );
+const HERO_SIZES = "(min-width: 860px) 780px, calc(100vw - 32px)";
+
 /**
- * The post's first image is usually the LCP (infographic under the hero): high priority, and a srcset of the smaller
- * webp versions made by scripts/post-images.py (public/blog-img/). The original src and alt stay exactly as live.
+ * The post's first image is usually the LCP (the infographic under the hero), so it loads eagerly at high priority
+ * with a srcset. Owner 2026-11-24: that srcset used to be the hand-made 640/1080 WebP pair in `public/blog-img/`
+ * (scripts/post-images.py), which meant a phone at device pixel ratio 2.625 pulled the 1080 file at 111 KiB and
+ * /explainer-video-cost-australia/ took 4.9 s to its LCP. The same file now goes through Next's image route, which
+ * serves AVIF first (next.config.ts `formats`) at the width the column asks for, exactly as every other live image
+ * on the site does. `src`, `alt`, `width`, `height` and `sizes` are untouched, so nothing about the layout moves and
+ * `seo:parity` still reads the original path back out of `url=`.
  */
+const heroSrcSet = (attrs: string) => {
+  const src = attrs.match(/\bsrc="([^"]+)"/)?.[1] ?? "";
+  // Every width, not the ones the tag's own `width` allows: that attribute is WordPress's display width (820 on the
+  // Australian cost post), while the file behind it is a 2,560px `-scaled` original. Capping at it would hand a
+  // high-density phone an 828px image where the old pair gave it 1080, which would show. The image route never
+  // upscales past the source, so a width above it simply comes back at the source size.
+  return optimisable(src) ? imgSet(src) : "";
+};
 const eagerFirst = (h: string) =>
   h.replace(/<img\b([^>]*)>/, (tag, attrs: string) => {
-    const src = attrs.match(/\bsrc="([^"]+)"/)?.[1] ?? "";
-    const base = src.split("/").pop()?.replace(/\.[a-z]+$/i, "") ?? "";
-    const set = [640, 1080].filter((w) => existsSync(join(process.cwd(), "public/blog-img", `${base}-${w}.webp`))).map((w) => `/blog-img/${base}-${w}.webp ${w}w`);
-    const width = attrs.match(/\bwidth="(\d+)"/)?.[1];
-    if (set.length && width) set.push(`${src} ${width}w`);
+    const set = heroSrcSet(attrs);
     const clean = attrs.replace(/\s(loading|fetchpriority)="[^"]*"/g, "");
-    return `<img${clean} loading="eager" fetchpriority="high" decoding="async"${set.length ? ` srcset="${set.join(", ")}" sizes="(min-width: 860px) 780px, calc(100vw - 32px)"` : ""}>`;
+    // Raw HTML, not a React prop, so the query separators are escaped here.
+    return `<img${clean} loading="eager" fetchpriority="high" decoding="async"${set ? ` srcset="${set.replace(/&/g, "&amp;")}" sizes="${HERO_SIZES}"` : ""}>`;
   });
 
 /** The one related service a post points to (closing link), by topic. */
@@ -71,8 +81,10 @@ export function PostTemplate({ doc }: { doc: Doc }) {
   const firstTag = chunks.slice(0, 2).join("").match(/<img\b[^>]*>/)?.[0];
   if (firstTag) {
     const src = firstTag.match(/\bsrc="([^"]+)"/)?.[1];
-    const set = eagerFirst(firstTag).match(/\bsrcset="([^"]+)"/)?.[1];
-    if (src) preload(src, { as: "image", fetchPriority: "high", ...(set ? { imageSrcSet: set, imageSizes: "(min-width: 860px) 780px, calc(100vw - 32px)" } : {}) });
+    // The unescaped srcset: React escapes a prop itself, and an "&amp;" inside the URL would preload a second,
+    // different image instead of the one the tag uses.
+    const set = heroSrcSet(firstTag);
+    if (src) preload(src, { as: "image", fetchPriority: "high", ...(set ? { imageSrcSet: set, imageSizes: HERO_SIZES } : {}) });
   }
   const svc = serviceFor(doc.path);
   const serviceDoc = getDoc(svc.href);
