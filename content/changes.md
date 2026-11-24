@@ -1212,3 +1212,19 @@ The 13 `/animation-studio-{city}/` pages now set `noTimelineStat`, so the shared
 1. **Titles over 60 characters stay as they are.** Miami (61), Sydney (62) and Austin (67) keep every live word; only the day count changed.
 2. **The closing form's timeline promise** is hidden on the 19 pages that also drop the trust band's timeline stat: the 13 `/animation-studio-{city}/` pages (via `noTimelineStat`) and the 6 `/anime-animation-studio-{city}/` pages (custom quote). Its guarantee list there reads "Full rights to your video", "3 revision rounds", "One team, no handoffs". The explainer pages keep "3–4 weeks, brief to final".
 3. **The blog index uses live's two card labels.** "Investor Relations Video: 6 Essential Compliance Rules" and "2D Animation for Marketing: Does It Still Work in 2026?" now label those cards, from `content/archive-labels.json`. Archive cards only: both posts keep their own title and H1. The per-word check against the live index reports 0 genuinely missing live tokens, and the remaining text-overlap figure is owner-approved as a baseline artifact (see the review sheet for the evidence).
+
+## Fix: navigation scroll, menu closing, menu contents · 2026-11-24
+Three navigation bugs the owner found. All three were reproduced first with a Playwright script across four page types (home, service, blog post, city page) at 390 and 1440, desktop and touch, then re-run after the fix.
+
+**1. Scroll position on page change.** Nothing in the code was blocking Next's scroll reset: no `scroll={false}`, no custom `scrollRestoration`, no smooth-scroll library, and no element replacing the window as the scroll container. Next's own reset simply lost the race on some routes: measured from 3,000px, two of the eight page-and-width combinations opened the new page still at 3,000. `components/ScrollToTop.tsx` now resets the scroll on every pathname change, with two exceptions kept deliberately: a URL with a hash scrolls to its anchor instead (`html` keeps `scroll-padding-top: 96px` for the fixed nav), and Back or Forward leave the browser's own restoration alone, so `history.scrollRestoration` stays "auto".
+
+**2. The menu panel stayed open.** It was a native `<details>`, which only closes when its own summary is clicked again. Replaced by `components/MenuPanel.tsx`, a controlled panel that closes on a link click, on any route change (the header gives it `key={pathname}`, so it remounts closed), on a click or tap outside it, and on Escape, which returns focus to the ☰ button. While open: `aria-expanded` and `aria-controls` on the button, page scroll locked on phones only, and Tab kept inside the panel.
+
+**3. The menu was missing most of the site.** It listed 10 links, built from the desktop nav. It now lists 17, taken from live's main menu and footer and grouped so the panel stays short:
+- Services: Explainer videos, 2D animation, Anime animation, Motion graphics, 3D animation, Pricing
+- Industries: SaaS, Startups, Fintech, Healthcare, Real estate, Corporate
+- Company: Work, Case studies, Blog, About, Contact
+
+The six that were missing (2D animation, Motion graphics, 3D animation, Blog, About, Contact) are in, along with Case studies. The list lives in `content/site.json` under "menu". The panel caps its height and scrolls inside itself: verified at 1440×600 (bottom 593 of 600) and 390×640 (bottom 633 of 640).
+
+Measured after the fix, all 8 page-and-width combinations: navigation lands at 0, the panel closes on navigation, Back restores the previous position, a same-page `#book` click still scrolls to the anchor and clears the fixed nav (target top 96px). Screenshots of the open panel: `review/nav-fix/`.

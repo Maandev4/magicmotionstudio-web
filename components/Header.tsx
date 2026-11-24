@@ -3,7 +3,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 import site from "@/content/site.json";
+import { MenuPanel } from "@/components/MenuPanel";
 
 type NavItem = { label: string; href?: string; children?: { label: string; href: string }[] };
 
@@ -11,6 +13,8 @@ type NavItem = { label: string; href?: string; children?: { label: string; href:
 // (animatable) instead of display:none; hysteresis (80px down / 40px up) stops flicker at the threshold.
 export function Header() {
   const nav = site.nav as NavItem[];
+  // The ☰ panel remounts (and so closes) on every route change.
+  const pathname = usePathname();
   const [compact, setCompact] = useState(false);
   const [desktop, setDesktop] = useState(false);
   // Links may overflow (dropdown) only once the expand has finished.
@@ -99,30 +103,7 @@ export function Header() {
             Book a call
           </Link>
           <div className="nav-collapse" data-open={menuOpen} data-settled={settled} inert={!menuOpen} aria-hidden={!menuOpen}>
-          <details className="nav-fade">
-            <summary aria-label="Menu" className="ml-1 flex size-11 cursor-pointer list-none items-center justify-center rounded-full border border-line-2 [&::-webkit-details-marker]:hidden">
-              <span aria-hidden className="text-lg leading-none">☰</span>
-            </summary>
-            <div className="fixed inset-x-4 top-20 mx-auto max-w-md rounded-3xl border border-line-2 bg-paper p-4 shadow-[0_20px_50px_rgb(18_18_20/0.12)]">
-              <ul className="flex flex-col">
-                {nav
-                  .flatMap((i): { label: string; href: string }[] => (i.children ? [{ label: i.label, href: "" }, ...i.children] : [{ label: i.label, href: i.href ?? "" }]))
-                  .map((i, n) =>
-                    i.href ? (
-                      <li key={i.href + n}>
-                        <Link href={i.href} className="block rounded-xl px-3 py-3 text-lg">
-                          {i.label}
-                        </Link>
-                      </li>
-                    ) : (
-                      <li key={i.label} className="px-3 pt-3 text-[13px] font-semibold text-muted">
-                        {i.label}
-                      </li>
-                    ),
-                  )}
-              </ul>
-            </div>
-          </details>
+          <MenuPanel key={pathname} />
           </div>
         </nav>
       </header>

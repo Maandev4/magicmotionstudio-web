@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DM_Sans, Pacifico, Roboto } from "next/font/google";
 import { Header } from "@/components/Header";
+import { ScrollToTop } from "@/components/ScrollToTop";
 import { Footer } from "@/components/Footer";
 import { SITE_URL } from "@/lib/env";
 import site from "@/content/site.json";
@@ -46,6 +47,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en-US" className={`${dmSans.variable} ${roboto.variable} ${pacifico.variable}`} suppressHydrationWarning>
       <body suppressHydrationWarning>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(GRAPH).replace(/</g, "\\u003c") }} />
+        <ScrollToTop />
         <Header />
         <main id="main">{children}</main>
         <Footer />

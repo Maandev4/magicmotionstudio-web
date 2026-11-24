@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Doc } from "@/lib/content";
 import { blockPieces, covers, parseBlock, parseHero, parseProcess, parseTestimonials, parseVideos } from "@/lib/liveSections";
 import { VideosSection } from "@/components/service/sections/VideosSection";
@@ -88,12 +89,12 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
           </p>
           <p className="mt-2 text-[16px] text-muted">
             {au.note}. See{" "}
-            <a className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-sydney/">Sydney</a>,{" "}
-            <a className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-melbourne/">Melbourne</a>,{" "}
-            <a className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-brisbane/">Brisbane</a>,{" "}
-            <a className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-perth/">Perth</a>,{" "}
-            <a className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-adelaide/">Adelaide</a> and{" "}
-            <a className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-canberra/">Canberra</a>.
+            <Link className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-sydney/">Sydney</Link>,{" "}
+            <Link className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-melbourne/">Melbourne</Link>,{" "}
+            <Link className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-brisbane/">Brisbane</Link>,{" "}
+            <Link className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-perth/">Perth</Link>,{" "}
+            <Link className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-adelaide/">Adelaide</Link> and{" "}
+            <Link className="underline underline-offset-4 hover:text-ink" href="/explainer-video-production-canberra/">Canberra</Link>.
           </p>
         </div>
       </div>

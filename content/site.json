@@ -83,6 +83,94 @@
       "href": "/explainer-video-pricing/"
     }
   ],
+  "menu": [
+    {
+      "_about": "The ☰ panel: every main page from live's menu and footer, grouped so the panel stays short (owner 2026-11-24)."
+    },
+    {
+      "title": "Services",
+      "links": [
+        {
+          "label": "Explainer videos",
+          "href": "/explainer-video-production/"
+        },
+        {
+          "label": "2D animation",
+          "href": "/2d-animation-studio/"
+        },
+        {
+          "label": "Anime animation",
+          "href": "/anime-animation-studio/"
+        },
+        {
+          "label": "Motion graphics",
+          "href": "/motion-graphics-services/"
+        },
+        {
+          "label": "3D animation",
+          "href": "/3d-animation/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/explainer-video-pricing/"
+        }
+      ]
+    },
+    {
+      "title": "Industries",
+      "links": [
+        {
+          "label": "SaaS",
+          "href": "/saas-explainer-video/"
+        },
+        {
+          "label": "Startups",
+          "href": "/startup-explainer-video/"
+        },
+        {
+          "label": "Fintech",
+          "href": "/fintech-explainer-video/"
+        },
+        {
+          "label": "Healthcare",
+          "href": "/healthcare-explainer-video/"
+        },
+        {
+          "label": "Real estate",
+          "href": "/real-estate-explainer-video/"
+        },
+        {
+          "label": "Corporate",
+          "href": "/corporate-explainer-video/"
+        }
+      ]
+    },
+    {
+      "title": "Company",
+      "links": [
+        {
+          "label": "Work",
+          "href": "/animation-portfolio/"
+        },
+        {
+          "label": "Case studies",
+          "href": "/case-studies/"
+        },
+        {
+          "label": "Blog",
+          "href": "/blogs/"
+        },
+        {
+          "label": "About",
+          "href": "/about-us/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    }
+  ],
   "footer": [
     {
       "title": "Services",
