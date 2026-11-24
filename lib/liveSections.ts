@@ -44,7 +44,7 @@ export type Stat = { value: string; label: string; sourceHtml?: string };
 export type Steps = { title?: string; items: { n: string; title: string; text: string }[] };
 export type Timeline = { title?: string; items: { when: string; text: string }[] };
 export type Feature = { title: string; textHtml: string };
-export type Block = { head: Head | null; cards: Card[]; /** Label line right before the card grid ("What we bring to every project"). */ cardsTitle?: string; features: Feature[]; featuresTitle?: string; tableHtml?: string; stats: Stat[]; statsTitle?: string; links: { href: string; text: string }[]; ticks: string[]; badges: string[]; steps: Steps | null; timeline: Timeline | null; extraHtml: string[]; source: string };
+export type Block = { head: Head | null; cards: Card[]; /** Label line right before the card grid ("What we bring to every project"). */ cardsTitle?: string; features: Feature[]; featuresTitle?: string; tableHtml?: string; stats: Stat[]; statsTitle?: string; links: { href: string; text: string }[]; ticks: string[]; badges: string[]; /** Live images the structured pieces do not already place. */ looseImages: string[]; /** Live <button> labels, e.g. the closing section's "Get your free quote". */ buttons: string[]; steps: Steps | null; timeline: Timeline | null; extraHtml: string[]; source: string };
 
 const textKey = (h: string) => cheerio.load(h.replace(/<[^>]+>/g, " "), null, false).root().text().toLowerCase().replace(/[\s|]+/g, "");
 
@@ -378,8 +378,20 @@ export function parseBlock(html: string): Block {
   const f = features($);
   const cardList = cards($);
   const chipText = new Set(cardList.flatMap((c) => c.tags));
-  const b: Block = { head: h, cards: cardList, cardsTitle: cardsTitle($), features: f.items, featuresTitle: f.title, tableHtml: table.length ? $.html(table) : undefined, stats: s.items, statsTitle: s.title, links, ticks: ticks($).filter((t) => !chipText.has(norm(t.replace(/<[^>]+>/g, " ")))), badges: badges($), steps: steps($), timeline: timeline($), extraHtml: [], source };
+  // Live call-to-action buttons (they open the old site's quote modal). Their label is the only word of these
+  // closing blocks that nothing else accounted for, which is why 12 of them fell back to raw markup.
+  const buttons = [
+    ...new Set(
+      $("button")
+        .filter((_, x) => !$(x).closest("table, h2, h3").length && !$(x).children().filter((_, c) => !$(c).is("svg, span, b, strong, em")).length)
+        .map((_, x) => norm($(x).text()))
+        .get()
+        .filter((t) => t && t.length <= 40 && !/^(read more|show more|less|next|previous|close|menu)$/i.test(t)),
+    ),
+  ];
+  const b: Block = { head: h, buttons, looseImages: [], cards: cardList, cardsTitle: cardsTitle($), features: f.items, featuresTitle: f.title, tableHtml: table.length ? $.html(table) : undefined, stats: s.items, statsTitle: s.title, links, ticks: ticks($).filter((t) => !chipText.has(norm(t.replace(/<[^>]+>/g, " ")))), badges: badges($), steps: steps($), timeline: timeline($), extraHtml: [], source };
   b.extraHtml = leftovers(source, blockPieces(b));
+  b.looseImages = looseImagesOf($, b);
   return b;
 }
 
@@ -610,6 +622,21 @@ export function parseTestimonials(html: string) {
 
 
 /** Every text piece a ContentSection renders for a block (used by the word-for-word coverage check). */
+/** Images of a block that none of its structured pieces carry, so a caller can render them instead of losing them. */
+function looseImagesOf($: cheerio.CheerioAPI, b: Block): string[] {
+  const placed = new Set<string>();
+  const scan = (html: string) => {
+    for (const m of html.matchAll(/<img\b[^>]*>/g)) placed.add(m[0]);
+  };
+  for (const c of b.cards) c.bodyHtml.forEach(scan);
+  for (const f of b.features) scan(f.textHtml);
+  [b.tableHtml ?? "", ...(b.head ? [b.head.h2Html, ...b.head.introHtml] : []), ...b.extraHtml].forEach(scan);
+  return $("img")
+    .map((_, e) => $.html(e) ?? "")
+    .get()
+    .filter((tag) => tag && !placed.has(tag) && !isBlocked(tag));
+}
+
 export function blockPieces(b: Block): string[] {
   const h = b.head;
   return [
@@ -622,6 +649,7 @@ export function blockPieces(b: Block): string[] {
     b.statsTitle ?? "",
     ...b.stats.flatMap((s) => [s.value, s.label, s.sourceHtml ?? ""]),
     ...b.links.map((l) => l.text),
+    ...b.buttons,
     ...b.ticks,
     ...b.badges,
     b.steps?.title ?? "",
@@ -755,4 +783,23 @@ export function parseStepCarousel(html: string): StepCarousel | null {
   const chrome = /^\s*\d{1,2}\s*\/\s*\d{1,2}\s*$/;
   if (!leftovers(source, pieces).every((x) => chrome.test(x.replace(/<[^>]+>/g, "")))) return null;
   return { head: h, steps };
+}
+
+/**
+ * A section whose whole content is one call-to-action link, repeated by the live site's scrolling ticker
+ * ("Get in touch →" eight times inside a single `<a>`): 22 pages carry one. `dedupeClones` collapses the repeats,
+ * but there is no heading and nothing else to parse, so `ContentSection` bailed and it rendered as raw markup
+ * (owner's design review, 2026-11-24). Returns the one link, or null if the section holds anything else.
+ */
+export function parseCtaOnly(html: string): { href: string; text: string } | null {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  if ($("h1, h2, h3, h4, p, img, table, ul, ol, button").length) return null;
+  const links = $("a").map((_, a) => ({ href: $(a).attr("href") ?? "", text: norm($(a).text()) })).get().filter((l) => l.href && l.text);
+  if (!links.length) return null;
+  const [first] = links;
+  if (!links.every((l) => l.href === first.href && l.text === first.text)) return null;
+  // The link's text is all the text there is.
+  if (missing(source, [first.text]).length) return null;
+  return first;
 }

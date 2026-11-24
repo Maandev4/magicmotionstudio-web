@@ -1,6 +1,6 @@
 {
  "base": "http://localhost:3100",
- "total": 3885,
+ "total": 3923,
  "failing": 0,
  "failingByCheck": {},
  "rules": [
@@ -134,7 +134,19 @@
    "path": "*",
    "check": "link-missing",
    "reason": "Old related grids and post-meta links replaced by Related blocks; per-page internal link counts at or above live (1 post 2 short). Approved by owner 2026-11-09.",
-   "hits": 962
+   "hits": 1000
+  },
+  {
+   "path": "/animation-studio-philadelphia/",
+   "check": "text-overlap",
+   "reason": "Family 3 of the unstyled-sections work (owner 2026-11-25): with the closing block rendering through the template, what is left missing is the old site's hidden quote-modal states (\"We've received your details…\", \"Something went wrong\"), which stripPopups removes everywhere, and the baseline's own run-together tokens from the stat tiles (\"1k1000\", \"starsflawless\"). 0.938 and 0.939, just under the general run-together rule's 0.94 floor. Every visible word still renders.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-austin/",
+   "check": "text-overlap",
+   "reason": "Family 3 of the unstyled-sections work (owner 2026-11-25): with the closing block rendering through the template, what is left missing is the old site's hidden quote-modal states (\"We've received your details…\", \"Something went wrong\"), which stripPopups removes everywhere, and the baseline's own run-together tokens from the stat tiles (\"1k1000\", \"starsflawless\"). 0.938 and 0.939, just under the general run-together rule's 0.94 floor. Every visible word still renders.",
+   "hits": 1
   },
   {
    "path": "/anime-animation-studio-seattle/",
@@ -224,7 +236,7 @@
    "path": "*",
    "check": "text-overlap",
    "reason": "Gaps are old chrome, forms, comments and words run together in the baseline (5 of the pages sampled by hand; the rest not read)",
-   "hits": 74
+   "hits": 72
   },
   {
    "path": "/contact/",

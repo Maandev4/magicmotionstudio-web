@@ -1,6 +1,7 @@
 import { fixHeadingOrder, liveHtml, responsiveLive, ytFacade } from "@/lib/render";
-import { blockPieces, covers, type Block, type Head, parseStatsMosaic } from "@/lib/liveSections";
+import { blockPieces, covers, type Block, type Head, parseCtaOnly, parseStatsMosaic } from "@/lib/liveSections";
 import { StatsMosaic } from "@/components/service/sections/StatsMosaic";
+import { EstimateButton } from "@/components/EstimateQuiz";
 import { ClampText, MobileMore } from "./Mobile";
 import { Scroller } from "@/components/service/Scroller";
 import { WRAP, SECTION_LG as SECTION, EYEBROW, H2_LIVE as H2 } from "./ui";
@@ -136,6 +137,18 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
     // can change (owner's design review, 2026-11-24).
     const mosaic = parseStatsMosaic(b.source);
     if (mosaic) return <StatsMosaic m={mosaic} dark={dark} label={label} />;
+    // A section that is nothing but the live CTA ticker: one link, in the site's own button.
+    const cta = parseCtaOnly(b.source);
+    if (cta)
+      return (
+        <section data-block="live" data-live={label} className={dark ? "stage" : "bg-white"}>
+          <div className={`${WRAP} flex justify-center py-10 lg:py-12`}>
+            <a href={cta.href} className={`inline-flex min-h-14 items-center justify-center rounded-full px-9 font-[family-name:var(--font-display)] text-[17px] font-bold transition ${dark ? "bg-[var(--color-lemon)] text-ink hover:brightness-95" : "bg-ink text-white hover:bg-ink-2"}`}>
+              {cta.text}
+            </a>
+          </div>
+        </section>
+      );
     return <Raw html={b.source} dark={dark} label={label} />;
   }
   const bg = dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white";
@@ -145,6 +158,27 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
         <div className={side ? "grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_420px] lg:gap-16" : ""}>
           <div>
             {!hideHead && <SectionHead h={b.head} dark={dark} lead={side} />}
+            {/* A live call-to-action button (the old site's quote modal) becomes this site's quote button, with its
+                own label. Owner's design review 2026-11-24: these labels were the only word of the closing blocks
+                that nothing accounted for, so 12 sections fell back to raw markup. */}
+            {/* Live images the pieces above do not place. Raw markup used to show them, so dropping them here would
+                lose them from the page (seo:parity "image-missing", 52 of them on the city pages). */}
+            {b.looseImages.length > 0 && (
+              <ul className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+                {b.looseImages.map((img) => (
+                  <li key={img} className="overflow-hidden rounded-[14px] [&_img]:aspect-video [&_img]:w-full [&_img]:object-cover" dangerouslySetInnerHTML={{ __html: responsiveLive(img, "(min-width: 1024px) 260px, 45vw") }} />
+                ))}
+              </ul>
+            )}
+            {b.buttons.length > 0 && (
+              <p className="mt-7 flex flex-wrap gap-4" data-block="added">
+                {b.buttons.map((t) => (
+                  <EstimateButton key={t} location={`service-${label}`} className={`inline-flex min-h-12 items-center justify-center rounded-full px-7 font-[family-name:var(--font-display)] font-bold ${dark ? "bg-[var(--color-lemon)] text-ink" : "bg-ink text-white hover:bg-ink-2"}`}>
+                    {t}
+                  </EstimateButton>
+                ))}
+              </p>
+            )}
             {featureAside && <Extras items={b.extraHtml} dark={dark} className="mt-4" />}
             {pillTicks && (
               <ul className="mt-7 flex flex-wrap gap-2">

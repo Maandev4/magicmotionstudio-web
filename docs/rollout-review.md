@@ -1136,3 +1136,13 @@ So "155/155 on the new design" meant "155 URLs render through the new templates"
 - **`npm run unstyled`**: 439 → **413 findings**, raw-fallback 220 → **207**.
 - **`seo:parity`**: 1,148 URLs, **0 failing**, no new rules.
 - Shots: `docs/review/sections/process-steps-{chicago,realestate}-{390,1440}.png`.
+
+### Family 3 of 6: closing CTAs and the bare "Get in touch" ticker (owner approved 2026-11-25)
+62 raw sections gone, 207 → 145, more than the 34 this family named: the first of the two changes unblocked sections across the other families as well.
+
+- **The closing blocks (12 pages).** The only word nothing accounted for was the live `<button>` label, "Get your free quote", so `covers()` failed and the whole block fell back. `parseBlock` now collects live button labels, `blockPieces` counts them, and `ContentSection` renders them as this site's quote button with the live label. On most of those pages the block then classifies as the page's closing and renders the full closing design: heading, intro, trust chips, CTA and the quote form.
+- **The CTA ticker (22 pages).** A section whose whole content is one `<a href="/contact/">` repeated eight times by the live marquee. `parseCtaOnly` returns the single link when there is nothing else in the section, and it renders as one button in a slim band.
+- **A regression parity caught and I fixed before committing.** Counting the button labels let many sections through `covers()` that `ContentSection` renders, and that component never rendered images the parse did not place: 52 images vanished from the city pages. `parseBlock` now returns `looseImages`, the images no structured piece carries, and `ContentSection` renders them as a grid. `seo:parity` went 54 failing → 2.
+- **Live trust chips** (`<span><svg/>Fixed price, always</span>` repeated) ran together inside the templated closing. They are styled as chips now, wherever live copy puts them.
+- **`seo:parity`**: 1,148 URLs, **0 failing**, 2 new rules: /animation-studio-austin/ and /animation-studio-philadelphia/ at 0.938 and 0.939 text overlap, just under the general run-together rule's floor. What is missing there is the old site's hidden quote-modal states, which `stripPopups` removes everywhere, plus the baseline's own run-together stat tokens.
+- Shots: `docs/review/sections/closing-cta-{390,1440}.png`, `docs/review/sections/cta-link-{390,1440}.png`.

@@ -329,3 +329,26 @@ header a, header summary, a.rounded-full, button.rounded-full, .btn { font-famil
    sizing is set here rather than on attributes the importer stripped. */
 .live-wall img { height: 150px; width: auto; flex: none; border-radius: 14px; object-fit: cover; }
 @media (min-width: 1024px) { .live-wall img { height: 190px; } }
+
+/* Live trust chips: the imported markup lists them as bare <span><svg/>Label</span> siblings, which run together
+   ("Fixed price, alwaysYou own all files"). They read as chips wherever live copy puts them (owner 2026-11-25). */
+.prose-live > span:has(svg),
+.cs-live span:has(> svg:first-child):not(:has(p, div, h2, h3)) {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 10px 4px 0;
+  border-radius: 999px;
+  background: var(--color-panel);
+  padding: 6px 14px;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+.prose-live > span:has(svg) svg,
+.cs-live span:has(> svg:first-child) svg { width: 14px; height: 14px; flex: none; }
+.stage .prose-live > span:has(svg), .stage .cs-live span:has(> svg:first-child):not(:has(p, div, h2, h3)) {
+  background: rgb(255 255 255 / 0.12);
+  color: #fff;
+}
