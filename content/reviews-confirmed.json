@@ -1,5 +1,5 @@
 {
-  "_about": "Page-specific live reviews confirmed real by the owner. These show on their pages alongside the homepage review set (owner plan 2026-11-20). Live reviews not listed here are held until confirmed.",
+  "_about": "Page-specific live reviews confirmed real by the owner. These show on their pages alongside the homepage review set (owner plan 2026-11-20). Live reviews not listed here are held until confirmed. Names are matched ignoring case and a trailing dot, because live markup prints the same person as \"A.B\" and \"A.B.\".",
   "names": [
     "James M.",
     "Luis S.",
@@ -14,6 +14,9 @@
     "Sarah K.",
     "Marcus R.",
     "Lauren K.",
-    "Daniel P."
+    "Daniel P.",
+    "A.B.",
+    "Dr. Myke Merrill",
+    "S.K."
   ]
 }

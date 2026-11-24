@@ -1291,3 +1291,19 @@ Every upload is served from the deployment's own `public/`; after the switch the
 | Absolute upload URLs in live copy become root-relative (`localUploads`) | `/dolan-christmas-animation/` (the film and the animatic) | `https://magicmotionstudio.com/wp-content/uploads/…` fetched from WordPress | `/wp-content/uploads/…`, the copies already in `public/`, which is what the other 558 upload tags do |
 | 4 live-referenced favicon files copied into the repo | `public/wp-content/uploads/2026/07/cropped-Magicmotion-Favicon-{32,180,192,270}.png` | served by WordPress only | 32 KB in the repo, same paths, so old references keep working |
 | `content/media-cdn.txt` deleted | - | listed the videos as "served from the media CDN at the same path" | the owner decided against a CDN on 2026-11-02 (`content/video-manifest.md`); the file described a setup that does not exist |
+
+## Owner confirmations, 2026-11-25 (no text changed)
+The owner confirmed these as true, so nothing about them is held or rewritten. Listed here because the earlier batches recorded them as unconfirmed:
+
+| Confirmed | Where it renders |
+|---|---|
+| "47+ anime projects", "10+ years in animation", "30+ countries served", "100% client satisfaction", "Verified Studio" | the stat tiles on /anime-animation-studio/ and the anime city pages |
+| A.B. (Manga Creator, United States), Dr. Myke Merrill (Author, Consultant & Speaker), S.K. (VTuber Debut Client, United Kingdom) | the review cards on /anime-animation-studio/, now listed in `content/reviews-confirmed.json` |
+| Founded in 2016, and the Usman Masood founder quote | the founder block on /anime-animation-studio/ |
+
+Two display fixes are approved with them, and neither changes a value or a word:
+
+| Fix | Before | After |
+|---|---|---|
+| A stat tile shows one value | the live counter badge and the value, side by side: "1K" then "1000+ Videos Delivered" | "1000+ Videos Delivered" |
+| A review shows one name | the avatar initials repeated as the role: name "A.B", role "A.B." | name "A.B.", role "Manga Creator, United States" |
