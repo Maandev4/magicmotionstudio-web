@@ -1,9 +1,11 @@
+import { join } from "node:path";
 import Link from "next/link";
 import { preload } from "react-dom";
 import type { Doc } from "@/lib/content";
 import { getDoc } from "@/lib/content";
 import site from "@/content/site.json";
 import { deferVideo, fixHeadingOrder, imgSet, liveHtml, optimisable, readMinutes, responsiveLive, ytFacade } from "@/lib/render";
+import { imageSize } from "@/lib/imageSize";
 import { blockPieces, covers, parseBlock, parseFaq } from "@/lib/liveSections";
 import { faqChunkIndex, faqRemainder, postChunks } from "@/lib/postChunks";
 import { enhanceProse } from "@/lib/postProse";
@@ -52,12 +54,44 @@ const heroSrcSet = (attrs: string) => {
   // upscales past the source, so a width above it simply comes back at the source size.
   return optimisable(src) ? imgSet(src) : "";
 };
+/**
+ * The hero's box, pinned to the shape of its own file (owner, 2026-11-24). The browser used to take the shape from
+ * whichever srcset candidate arrived, and a candidate whose rounded aspect ratio differed by a thousandth moved every
+ * line below it down by 1px.
+ *
+ * This is `aspect-ratio` rather than a `height` attribute because `.post-prose img` is `height: auto`, so the
+ * attribute does not decide the rendered height: 24 of the 43 hero tags state a height that contradicts their own
+ * file (live says 1200x500 for a 1200x800 image), and the browser already overrules those once the file is in. The
+ * attribute only shapes the box *before* that, so for those 24 it reserves the wrong box and then corrects it.
+ * `aspect-ratio` from the real dimensions reserves the right box for all 43 and keeps it there whatever loads, and it
+ * matches the height the page renders today to within a fraction of a pixel. Live attributes are left untouched.
+ */
+const heroBox = (attrs: string) => {
+  const src = attrs.match(/\bsrc="([^"]+)"/)?.[1] ?? "";
+  const real = src.startsWith("/") ? imageSize(join(process.cwd(), "public", src)) : null;
+  if (!real?.width || !real.height) return { style: "", width: "" };
+  return {
+    style: `aspect-ratio:${real.width}/${real.height}`,
+    // 25 of the 43 hero tags state no width either, and `.post-prose img` is `max-width: 100%` with no width of its
+    // own, so the used width was the *intrinsic* width of whichever candidate loaded, and the browser derives that
+    // from the candidate's srcset descriptor. On /what-software-do-anime-studios-use/ that meant 780px of column at
+    // device pixel ratio 1 and 533px at 2 or more: the picture shrank by a third on exactly the screens that should
+    // show it best. The file's own width, capped by `max-width: 100%`, is the width the column already renders at
+    // ratio 1, so this fixes the dense screens to match and leaves ratio 1 alone.
+    width: /\bwidth="\d+"/.test(attrs) ? "" : ` width="${real.width}"`,
+  };
+};
 const eagerFirst = (h: string) =>
   h.replace(/<img\b([^>]*)>/, (tag, attrs: string) => {
     const set = heroSrcSet(attrs);
-    const clean = attrs.replace(/\s(loading|fetchpriority)="[^"]*"/g, "");
+    const box = heroBox(attrs);
+    // The live tag may already carry a style attribute; this is added to it, never over it.
+    const clean = attrs
+      .replace(/\s(loading|fetchpriority)="[^"]*"/g, "")
+      .replace(/\sstyle="([^"]*)"/, box.style ? ` style="$1;${box.style}"` : ' style="$1"');
+    const style = box.style && !/\sstyle="/.test(attrs) ? ` style="${box.style}"` : "";
     // Raw HTML, not a React prop, so the query separators are escaped here.
-    return `<img${clean} loading="eager" fetchpriority="high" decoding="async"${set ? ` srcset="${set.replace(/&/g, "&amp;")}" sizes="${HERO_SIZES}"` : ""}>`;
+    return `<img${clean}${box.width}${style} loading="eager" fetchpriority="high" decoding="async"${set ? ` srcset="${set.replace(/&/g, "&amp;")}" sizes="${HERO_SIZES}"` : ""}>`;
   });
 
 /** The one related service a post points to (closing link), by topic. */

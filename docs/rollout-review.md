@@ -1014,3 +1014,47 @@ Artefacts (base, new and a red-on-grey diff per page and width, 39 MB) are in th
 | `tsc --noEmit`, `eslint`, `postbuild` | clean |
 
 `scripts/post-images.py` and the 76 files it made are left in place: nothing references them now, but the URLs are public and the check above keeps them honest.
+
+## Blog hero box pinned to the source file (owner, 2026-11-24)
+The hero's box no longer depends on which srcset candidate arrives. `components/post/PostTemplate.tsx` adds an inline `aspect-ratio` from the file's real pixel size, and a `width` attribute where the live tag states none. `lib/imageSize.ts` reads those dimensions from the file's own header at build time (JPEG, PNG, WebP; no dependency, nothing stored to drift; checked against sharp on 126 files, 0 mismatches). Live attributes are never overwritten.
+
+### Why `aspect-ratio` and not a `height` attribute
+`.post-prose img` is `height: auto`, so a `height` attribute does not decide the rendered height; it only shapes the box until the file arrives. **24 of the 43 hero tags state a height that contradicts their own file** (live says 1200x500 for a 1200x800 image), so adding or trusting that attribute would reserve the wrong box and then correct it. `aspect-ratio` from the real dimensions reserves the right box for all 43, and it matches the height the pages render today to within 0.02px.
+
+### A regression the AVIF step introduced, and this fixes
+**25 of the 43 hero tags state no width either.** With no width and `max-width: 100%`, the used width is the *intrinsic* width of whichever candidate loaded, which the browser derives from that candidate's srcset descriptor. On /what-software-do-anime-studios-use/ the AVIF build therefore rendered the hero **780px wide at device pixel ratio 1 and 533px at 2 or more**: a third smaller on exactly the screens that should show it best. The pre-AVIF build did not have this, because its srcset listed the original file under a descriptor that made it win everywhere. The file's own width fixes it.
+
+| Build | dpr 1 | dpr 2 | dpr 3 |
+|---|---|---|---|
+| pre-AVIF | 780.0 x 712.83 | 780.0 x 712.83 | 780.0 x 712.83 |
+| AVIF only | 780.0 x 713.11 | **533.0 x 487.09** | **533.0 x 487.09** |
+| **now** | 780.0 x 712.81 | 780.0 x 712.81 | 780.0 x 712.81 |
+
+/explainer-video-cost-australia/ likewise: 520.78 / 520.72 / 520.72 before, **520.78 at every ratio** now.
+
+### Pixel diff against the pre-AVIF baseline, 5 posts, 390 and 1440
+| Page | 390 | 1440 |
+|---|---|---|
+| /explainer-video-cost-australia/ | 1.853% | 0.583% |
+| /2d-animation-cost/ | 1.746% | 1.574% |
+| /2d-animation-vs-motion-graphics/ | 1.794% (page 1px shorter) | 0.758% |
+| /motion-graphics-vs-animation/ | 2.860% (page 1px taller) | 1.427% |
+| /what-software-do-anime-studios-use/ | 1.362% | 0.695% |
+
+**The variability is gone; a one-time 1px reflow against the old build is not.** Taking the worst, /motion-graphics-vs-animation/ at 390, apart row by row: of the pixels that differ, 179px of rows are the hero's own band, **4,749px are thin bands of 24px or less, one per line of type**, and 294px are four taller blocks in the related-posts and footer area where a 1px offset lands inside a card. There is no fifth thing. The cause is the hero's reserved height now being the exact source ratio: at 390 that is 239.0px where the old candidate's rounding gave 238.9px, and everything below moves down 1px once. It cannot both be pinned and match every old rendering, because the old renderings disagreed with each other between candidates and widths.
+
+### Harness: the earlier pixel-diff numbers were partly noise
+Diffing a build **against itself** exposed up to **12% of pixels differing between two shots of the same page**. Three causes, all now handled in `scripts/pixel-diff.mjs`:
+1. **`content-visibility: auto`** on blog sections after the second one: whether a section had been rendered when the shot was taken was down to timing. Forced to `visible`.
+2. **Off-origin content**: the YouTube facades fetch their poster from i.ytimg.com inside an iframe, and it arrived in some shots and not others. All non-localhost requests are now aborted, so the check is about our own markup and CSS.
+3. **Transitions and animations** that do not honour `prefers-reduced-motion`, caught mid-flight. Pinned to their end state.
+
+Self-diff after the fix: **0.000% on three runs out of four and 0.106% on the fourth**, which is the noise floor the numbers above sit on. A page that is a pixel taller is no longer reported as a 100% change: the shared rows are compared and the height delta is printed beside them.
+
+### Checks
+| Check | Result |
+|---|---|
+| `seo:parity` | 1,148 URLs · 3,885 diffs · 3,885 approved · **0 failing** |
+| `npm run uploads` | 216 referenced upload URLs + 76 unreferenced `public/blog-img/` files · **0 not returning 200** |
+| Lighthouse, gate (devtools), 3 runs, median | /explainer-video-cost-australia/ **96 · LCP 2.18 s**; /what-software-do-anime-studios-use/ **96 · LCP 2.19 s**; CLS 0.000, a11y/BP/SEO 100 |
+| `tsc --noEmit`, `eslint`, `postbuild` | clean |
