@@ -825,7 +825,7 @@ Of the 561 media tags on the new site that point at an upload, 558 are root-rela
 ### The answer: 22 of 239 referenced upload URLs do not return 200, and 6 of those are a regression
 `npm run uploads -- http://localhost:3100` against the production build: **155 pages, 239 referenced upload URLs, 22 not returning 200.** Each was then requested against live WordPress:
 
-**Already 404 on live too (16) — carried over verbatim, no regression.** The schema logo on 88 pages (`/wp-content/uploads/mms-logo.png`), `logo.png` (5 pages), `2024/01/magic-motion-studio-logo.png` (20 pages), `2023/07/magic-motion-studio-logo.svg`, three article `image` values (`animation-video-cost-guide-2026.jpg`, `explainer-video-cost.jpg`, `how-long-explainer-video.jpg`), `2026/06/homes-by-westbay-…scene-01….jpg`, and the 8 `enter-tech-*.mp4` (the "❓ missing" row in the video manifest). All are structured-data fields, not visible images, so nothing looks broken on the page; Rich Results sees a dead `logo`/`image` URL exactly as it does on live today.
+**Already 404 on live too (16), carried over verbatim, no regression.** The schema logo on 88 pages (`/wp-content/uploads/mms-logo.png`), `logo.png` (5 pages), `2024/01/magic-motion-studio-logo.png` (20 pages), `2023/07/magic-motion-studio-logo.svg`, three article `image` values (`animation-video-cost-guide-2026.jpg`, `explainer-video-cost.jpg`, `how-long-explainer-video.jpg`), `2026/06/homes-by-westbay-…scene-01….jpg`, and the 8 `enter-tech-*.mp4` (the "❓ missing" row in the video manifest). All are structured-data fields, not visible images, so nothing looks broken on the page; Rich Results sees a dead `logo`/`image` URL exactly as it does on live today.
 
 **Returns 200 on live and will 404 after the switch (6), all video:**
 
