@@ -26,7 +26,8 @@
     "shot:polish": "tsx scripts/shot-polish.ts",
     "gsc:pull": "tsx scripts/gsc-pull.ts",
     "headings": "tsx scripts/check-headings.ts",
-    "targets": "tsx scripts/check-targets.ts"
+    "targets": "tsx scripts/check-targets.ts",
+    "uploads": "tsx scripts/check-uploads.ts"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

@@ -807,3 +807,59 @@ Heading levels change the tag only. A heading whose level changed carries an `as
 1. **The font preload trim** above: the only route to LCP under 2.5 s on the case studies, and it touches the head of every page.
 2. **`STAGING_BASIC_AUTH` is empty in `.env.local`.** The proxy fails closed, so staging returns 401 to everyone, including you. The staging check above used a temporary value. This is part of "Vercel staging variables" on the waiting-on-the-owner list.
 3. **`unsized-images`** still flags live uploads that carry no `width`/`height` (1,142 of 1,365 live images). Adding them means reading each file's real dimensions at build time. It costs best-practices points on some pages, not accessibility or SEO, and nothing scored under 100 on best practices, so it was left out of this batch.
+
+## Batch B: WordPress uploads after the domain switch (2026-11-24, checked, nothing fixed)
+Question: after magicmotionstudio.com points at Vercel and WordPress is gone, does every `/wp-content/uploads/...` URL still return 200?
+
+### Where the uploads come from today
+Not from WordPress and not from a CDN. `lib/render.ts` (`responsiveLive`) leaves each live `<img src>` exactly as live and adds a srcset through Next's own image route (`/_next/image/?url=/wp-content/uploads/...`), so the optimiser reads the file **from the deployment's own `public/`**. `next.config.ts` configures no `remotePatterns`, `proxy.ts` and `content/redirects.json` carry no `/wp-content/` rule, and `content/media-cdn.txt` ("served from the media CDN") is stale: the owner decided against a CDN on 2026-11-02 (`content/video-manifest.md`).
+
+| | Files | Size |
+|---|---|---|
+| `public/wp-content/uploads/` (committed to git) | 254 | 64 MB |
+| All of `public/` | 705 tracked | 128 MB |
+| Full WordPress mirror, `wp-export/uploads/` (gitignored, local only) | 11,458 (1,090 originals + WP thumbnails) | 1.2 GB (835 MB originals) |
+
+Of the 561 media tags on the new site that point at an upload, 558 are root-relative (same origin, already served from `public/`) and **3 are absolute `https://magicmotionstudio.com/...`**, so those three are fetched from WordPress today and will be served by Vercel after the switch.
+
+### The answer: 22 of 239 referenced upload URLs do not return 200, and 6 of those are a regression
+`npm run uploads -- http://localhost:3100` against the production build: **155 pages, 239 referenced upload URLs, 22 not returning 200.** Each was then requested against live WordPress:
+
+**Already 404 on live too (16) — carried over verbatim, no regression.** The schema logo on 88 pages (`/wp-content/uploads/mms-logo.png`), `logo.png` (5 pages), `2024/01/magic-motion-studio-logo.png` (20 pages), `2023/07/magic-motion-studio-logo.svg`, three article `image` values (`animation-video-cost-guide-2026.jpg`, `explainer-video-cost.jpg`, `how-long-explainer-video.jpg`), `2026/06/homes-by-westbay-…scene-01….jpg`, and the 8 `enter-tech-*.mp4` (the "❓ missing" row in the video manifest). All are structured-data fields, not visible images, so nothing looks broken on the page; Rich Results sees a dead `logo`/`image` URL exactly as it does on live today.
+
+**Returns 200 on live and will 404 after the switch (6), all video:**
+
+| URL | Where | Mirror size |
+|---|---|---|
+| `2024/03/EP-01.mp4` | homepage `VideoObject.contentUrl` (schema only) | 33 MB |
+| `2024/03/Japan-Style-Anime.mp4` | homepage `VideoObject.contentUrl` | 33 MB |
+| `2024/03/Story-animation-Final.mp4` | homepage `VideoObject.contentUrl` | 39 MB |
+| `2024/03/videoplayback_3.mp4` | homepage `VideoObject.contentUrl` | 468 KB |
+| `2025/12/Meme4_Animation-1223.mp4` | homepage `VideoObject.contentUrl` | 35 MB |
+| `2026/06/beebot-session1-animation.mp4` | `/bee-bot-educational-animation/`: a real rendered `<iframe src="https://magicmotionstudio.com/…">` | 62 MB |
+
+Five are schema-only: no visitor sees a broken element, but video rich results lose their `contentUrl`. The sixth is a visible player that goes blank. Two of the five (`Story-animation-Final`, and `Meme4_` under the 2025/12 path) are on the owner's hold/block list for rendering, so the homepage schema is pointing at files the site deliberately does not play.
+
+Note the other two absolute URLs, `/dolan-christmas-animation/`'s `2026/06/Meme4_Animation-1223.mp4` and `Meme4_Animatic_4R-1218.mov`, already have copies in `public/` at the same path, so they switch from WordPress to Vercel without breaking.
+
+### Google Images and external links
+- **External links:** `baseline/gsc-links-external.csv` contains **no** external link to any upload URL, and no upload URL appears anywhere in the GSC page or indexing exports.
+- **Google Images:** live pages reference 297 upload URLs (60 of them WP `-WxH` thumbnail variants); 250 of those are in `public/`, **47 are not**. 25 of the 47 exist in the local mirror (299 MB, mostly the full videos); the other 22 are the already-404 set above. Anything Google crawled beyond what live pages reference (the 11,204 mirror files absent from `public/`, overwhelmingly WP thumbnails) would also 404. Nothing in the current GSC data shows such URLs ranking.
+
+### Proposed fix (not built, waiting on approval)
+**Recommended: fix the 6, do not ship the videos (zero size, zero build cost).** It matches the 2026-11-02 decision (full videos on YouTube, 7 s preview loops in the repo):
+1. Point the five homepage `VideoObject.contentUrl` values at the YouTube URL already in `content/youtube-uploads.md` (and drop the two held files from the schema, since the site does not play them).
+2. Replace the bee-bot `<iframe>` with the `YouTubeFacade` the other case studies use, or with the local preview loop plus poster.
+3. Fix the 16 pre-existing dead schema URLs in the same pass by pointing `logo` and `image` at files that exist. This is a logged content change (`content/changes.md` + an `approved-diffs.json` rule), not a visual one.
+
+**Alternative A: copy the 6 into `public/wp-content/uploads/` at the same paths.** +202 MB in git and in every deployment; large single static files (62 MB) and no benefit over YouTube for playback.
+**Alternative B: copy all 1,090 mirror originals.** +835 MB in git, every clone and every build; covers any Google Images URL that points at an original.
+**Alternative C: blob store (Vercel Blob / R2) behind a rewrite from `/wp-content/uploads/:path*`.** Keeps the repo small and the paths identical, adds a storage bill and one more moving part at launch; worth it only if the owner wants the WP thumbnail space covered too.
+**Rewrites to WordPress are not an option:** WordPress is gone after the switch, and keeping it alive only for uploads re-adds the origin the move removes.
+
+### The new check
+`npm run uploads -- <base>` (`scripts/check-uploads.ts`): crawls every URL in `/sitemap.xml`, collects every upload URL from `src`, `poster`, `srcset`, `href`, `meta content`, `/_next/image?url=` and any inline occurrence (JSON-LD included), then requests each one against the same base and exits non-zero on anything that is not 200. It gates a batch the way `seo:parity`, `headings` and `targets` do.
+
+### Open questions
+1. Which fix for the 6 regressions: the recommended schema + facade change, or copying files (A/B/C)?
+2. The 16 already-dead schema URLs: fix now as a logged change, or leave them matching live until Phase 4?
