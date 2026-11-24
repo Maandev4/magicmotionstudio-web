@@ -863,3 +863,15 @@ Note the other two absolute URLs, `/dolan-christmas-animation/`'s `2026/06/Meme4
 ### Open questions
 1. Which fix for the 6 regressions: the recommended schema + facade change, or copying files (A/B/C)?
 2. The 16 already-dead schema URLs: fix now as a logged change, or leave them matching live until Phase 4?
+
+## Batch B-FIX: applied (owner approved, 2026-11-24)
+All of Batch B's findings are fixed. Details and before/after in `content/changes.md` ("Batch B-FIX"); the lists are data in `content/media-fixes.json`, applied by `lib/schema.ts` (structured data) and `lib/render.ts` (`localUploads`, `uploadEmbeds`).
+
+- **The 6 regressions are gone.** 5 homepage `VideoObject` nodes removed and the bee-bot `<iframe>` now plays the Bee Bot video on YouTube (`xNGYuMAsJ7k`) through the site's click-to-play facade.
+- **None of the five homepage videos has a YouTube upload**, so each node was removed rather than repointed: `EP-01.mp4`, `Japan-Style-Anime.mp4`, `videoplayback_3.mp4` are rows 10, 5 and 9 of `content/youtube-uploads.md`, still "New"; `Story-animation-Final.mp4` is row 14, held because every copy carries a "Preview" watermark; `2025/12/Meme4_Animation-1223.mp4` is the Dolan film, row 13, not uploaded yet. **Send those IDs and the five nodes come back.** The homepage keeps its other 7 VideoObjects.
+- **The 16 already-dead schema URLs are fixed**: four logo URLs now point at `content/site.json`'s logo, the three article `image` values and the Homes by WestBay thumbnail at each page's own image, and the 8 Enter Tech `VideoObject` nodes are removed along with the ItemList that held them (one new parity rule, 145 now).
+- **The 3 absolute upload URLs are root-relative.**
+- **Google Images: the 50 MB budget does not cover it.** The 47 live-referenced uploads missing from `public/` are 4 images (32 KB, all favicon sizes) and 21 videos in the mirror totalling **299 MB**, plus 22 files that are not in the mirror at all and 404 on live today. The 4 images are copied in. **The videos were not copied: 299 MB is over the 50 MB budget.** Nothing on the new site references them; they matter only for old links to the files themselves, and Google Images does not index video files. Say the word if you want them in anyway, or in a blob store.
+- `content/media-cdn.txt` deleted: it described a CDN the owner decided against on 2026-11-02.
+
+**Checks:** `npm run uploads` 155 pages, 216 referenced upload URLs, **0 not returning 200** (was 239 / 22). `seo:parity` 1,148 URLs, 3,885 diffs, 3,885 approved, **0 failing**, no unused rule. `tsc --noEmit` and `eslint` clean; `postbuild` passed.

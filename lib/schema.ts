@@ -3,6 +3,7 @@ import type { Doc } from "@/lib/content";
 import { stripHeldClaims } from "@/lib/render";
 import { anchorPrice, publishedPrices } from "@/lib/anchor";
 import site from "@/content/site.json";
+import mediaFixes from "@/content/media-fixes.json";
 
 type Node = Record<string, unknown>;
 
@@ -10,8 +11,45 @@ type Node = Record<string, unknown>;
 const SITEWIDE = new Set(["Organization", "WebSite", "LocalBusiness", "ProfessionalService"]);
 const typesOf = (n: Node) => [n["@type"]].flat().map(String);
 
+// Batch B-FIX (2026-11-24): the imported live structured data points at uploads that will not exist once the domain
+// moves (WordPress is gone and every upload is served from the deployment's own public/). content/media-fixes.json
+// repoints the dead logo and image URLs at files that do exist and names the videos with no file and no YouTube
+// upload to point at, whose VideoObject is dropped rather than left with a 404 contentUrl. `npm run uploads` fails
+// if either list stops covering the pages.
+const REPLACE = Object.entries(mediaFixes.replaceUrl);
+const DROP_VIDEO: string[] = mediaFixes.dropVideoObject;
+const fixUrls = (s: string) => REPLACE.reduce((acc, [dead, live]) => acc.split(dead).join(live), s);
+const deadVideo = (n: Node) => typesOf(n).includes("VideoObject") && DROP_VIDEO.some((u) => String(n.contentUrl ?? "").includes(u));
+/** A dead VideoObject, or the ListItem that carries one (live lists the 8 episodes as an ItemList of VideoObjects). */
+const deadItem = (v: unknown): boolean => {
+  if (!v || typeof v !== "object") return false;
+  const n = v as Node;
+  return deadVideo(n) || (typesOf(n).includes("ListItem") && deadItem(n.item));
+};
+/** Removes a dead VideoObject wherever it sits, and renumbers the list it came out of. */
+function pruneDeadVideo(value: unknown): unknown {
+  if (Array.isArray(value)) return value.filter((v) => !deadItem(v)).map(pruneDeadVideo);
+  if (!value || typeof value !== "object") return value;
+  const node: Node = {};
+  for (const [k, v] of Object.entries(value as Node)) {
+    if (deadItem(v)) continue;
+    node[k] = pruneDeadVideo(v);
+  }
+  const list = node.itemListElement;
+  if (Array.isArray(list)) {
+    list.forEach((el, i) => {
+      if (el && typeof el === "object" && (el as Node).position !== undefined) (el as Node).position = i + 1;
+    });
+    if (node.numberOfItems !== undefined) node.numberOfItems = list.length;
+  }
+  return node;
+}
+/** An ItemList left with nothing in it says nothing; it goes rather than publish an empty list. */
+const emptyList = (n: Node) => typesOf(n).includes("ItemList") && Array.isArray(n.itemListElement) && !n.itemListElement.length;
+
 function clean(value: unknown): unknown {
   if (Array.isArray(value)) return value.map(clean);
+  if (typeof value === "string") return fixUrls(value);
   if (!value || typeof value !== "object") return value;
   const out: Node = {};
   for (const [k, v] of Object.entries(value)) {
@@ -36,7 +74,7 @@ export function pageSchema(doc: Doc, drop: string[] = []) {
   const keep = nodes.filter((n) => {
     const t = typesOf(n);
     if (t.some((x) => SITEWIDE.has(x) || drop.includes(x) || x === "undefined")) return false;
-    if (t.includes("VideoObject") && !validVideo(n)) return false;
+    if (t.includes("VideoObject") && (!validVideo(n) || deadVideo(n))) return false;
     const key = String(n["@id"] ?? `${t.join()}|${n.name ?? n.url ?? JSON.stringify(n).slice(0, 200)}`);
     if (seen.has(key)) return false;
     seen.add(key);
@@ -44,11 +82,13 @@ export function pageSchema(doc: Doc, drop: string[] = []) {
   });
   const service = serviceNode(doc, nodes);
   if (!keep.length && !service) return null;
-  const graph = keep.map((n) => {
-    const node = clean(n) as Node;
-    delete node["@context"];
-    return node;
-  });
+  const graph = keep
+    .map((n) => {
+      const node = clean(pruneDeadVideo(n)) as Node;
+      delete node["@context"];
+      return node;
+    })
+    .filter((n) => !emptyList(n));
   // Live schema carried stale prices, some deep in offer catalogs: only prices published for this page survive.
   const published = publishedPrices(doc.path);
   for (const n of graph as Node[]) if (typesOf(n).includes("Service")) dropUnpublished(n, published);

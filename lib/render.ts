@@ -2,6 +2,7 @@ import type { Doc } from "@/lib/content";
 import "server-only";
 import * as cheerio from "cheerio";
 import blocked from "@/content/blocked-media.json";
+import mediaFixes from "@/content/media-fixes.json";
 
 /** C1 (SEO-AUDIT §8): carousels render cloned slides. Drop any element that is an exact copy of an earlier sibling. */
 export function dedupeClones(html: string): { html: string; removed: number } {
@@ -146,6 +147,28 @@ export function deferVideo(html: string): string {
 }
 
 /**
+ * Live copy carries a few absolute `https://magicmotionstudio.com/wp-content/uploads/...` media URLs, which fetch from
+ * WordPress today. After the domain switch the host is the new site itself, so the same file is served from `public/`:
+ * root-relative is the same bytes with one fewer origin to resolve, and it is what the other 558 upload tags already
+ * do. Nothing else about the element changes (Batch B-FIX, 2026-11-24).
+ */
+export const localUploads = (html: string) => html.split("https://magicmotionstudio.com/wp-content/uploads/").join("/wp-content/uploads/");
+
+/**
+ * An `<iframe>` whose src is an uploaded video file, not a YouTube embed: the browser loads its own media player for a
+ * file that will not exist after the switch. The same video is on YouTube (content/media-fixes.json), so the src is
+ * repointed at the embed URL and `ytFacade` below turns it into the site's click-to-play facade. Same element, same
+ * place, same video (Batch B-FIX, 2026-11-24).
+ */
+export function uploadEmbeds(html: string): string {
+  return Object.entries(mediaFixes.uploadToYouTube).reduce(
+    (acc, [file, id]) =>
+      acc.replace(new RegExp(`(<iframe\\b[^>]*\\ssrc=")[^"]*${file.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^"]*")`, "g"), `$1https://www.youtube.com/embed/${id}$2`),
+    html,
+  );
+}
+
+/**
  * YouTube embeds in live copy (Lighthouse TBT and byte weight, 2026-11-24): a raw live section can hold a real
  * `<iframe src="youtube.com/embed/...">`, which downloads the YouTube player on load (1.6 MB of script, 0.5 MB of
  * CSS and about 200 ms of blocking time) even when nobody presses play. This is the same facade the rest of the site
@@ -170,7 +193,7 @@ export function ytFacade(html: string): string {
 }
 
 /** Full render pipeline for imported live copy inside a template. */
-export const liveHtml = (html: string) => statTiles(stripHeldClaims(faqToDetails(stripPopups(dedupeClones(stripBlocked(stripH1Marker(html))).html))));
+export const liveHtml = (html: string) => statTiles(stripHeldClaims(faqToDetails(stripPopups(localUploads(dedupeClones(stripBlocked(stripH1Marker(html))).html)))));
 
 /** Live form shells also carry their hidden success/error messages. Keep only the heading and its intro line. */
 export function formHead(html: string): string {

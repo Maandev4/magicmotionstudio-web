@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Doc } from "@/lib/content";
 import { allDocs } from "@/lib/content";
-import { dedupeClones, deferVideo, imgSet, responsiveLive, stripBlocked, stripH1Marker, ytFacade } from "@/lib/render";
+import { dedupeClones, deferVideo, imgSet, localUploads, responsiveLive, stripBlocked, stripH1Marker, uploadEmbeds, ytFacade } from "@/lib/render";
 import { allWork, type Work } from "@/lib/work";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { PreviewVideo } from "@/components/PreviewVideo";
@@ -23,7 +23,7 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
   // Live copy below the fold: embedded players and images load lazily (same elements, same src/alt; loading hints only).
   // Also: frames and stills are the original WordPress uploads (up to 3271px wide), served at the width the 1100px
   // column asks for, and a live YouTube embed becomes the no-JS facade instead of loading the player on page load.
-  const lazy = (h: string) => deferVideo(ytFacade(responsiveLive(h.replace(/<iframe(?![^>]*\bloading=)/g, '<iframe loading="lazy"').replace(/<img(?![^>]*\bloading=)/g, '<img loading="lazy" decoding="async"'), "(min-width: 1140px) 1100px, calc(100vw - 32px)")));
+  const lazy = (h: string) => deferVideo(ytFacade(uploadEmbeds(localUploads(responsiveLive(h.replace(/<iframe(?![^>]*\bloading=)/g, '<iframe loading="lazy"').replace(/<img(?![^>]*\bloading=)/g, '<img loading="lazy" decoding="async"'), "(min-width: 1140px) 1100px, calc(100vw - 32px)")))));
   const live = doc ? doc.sections.map((s) => lazy(dedupeClones(stripBlocked(stripH1Marker(s.html))).html.replace(sameVideo ?? /$^/, ""))) : [];
   const related = work.related
     .map((p) => works.find((w) => w.path === p) ?? (docs.get(p) ? { path: p, title: docs.get(p)!.h1, video: { poster: docs.get(p)!.featuredImage?.src ?? "" } } : null))

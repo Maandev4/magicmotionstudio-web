@@ -139,6 +139,13 @@
    "source": "owner decision 2026-11-09"
   },
   {
+   "path": "/educational-animation-series/",
+   "check": "jsonld-type-missing",
+   "match": "ItemList",
+   "reason": "Batch B-FIX (owner 2026-11-24): live listed the 8 Enter Tech episodes as an ItemList of VideoObjects whose contentUrl files 404 on live WordPress and will not exist after the domain switch. The episodes' VideoObjects are dropped (content/media-fixes.json), which leaves the ItemList empty, so it goes too. The page keeps its own VideoObject and CreativeWork.",
+   "source": "owner 2026-11-24 (Batch B-FIX)"
+  },
+  {
    "check": "jsonld-type-missing",
    "path": "*",
    "reason": "Conflicting city LocalBusiness/address nodes removed; one global Organization",

@@ -1,0 +1,879 @@
+{
+ "base": "http://localhost:3100",
+ "total": 3885,
+ "failing": 0,
+ "failingByCheck": {},
+ "rules": [
+  {
+   "path": "/",
+   "check": "h1",
+   "reason": "Owner-approved homepage hero rewrite",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-cost/",
+   "check": "h1",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-vs-3d-animation/",
+   "check": "h1",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-vs-motion-graphics/",
+   "check": "h1",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-cost-australia/",
+   "check": "h1",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-cost-usa/",
+   "check": "h1",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "hits": 1
+  },
+  {
+   "path": "/motion-graphics-vs-animation/",
+   "check": "h1",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "hits": 1
+  },
+  {
+   "path": "/saas-onboarding-vs-explainer-video/",
+   "check": "h1",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "hits": 1
+  },
+  {
+   "path": "/blogs/",
+   "check": "h1",
+   "reason": "Live index had no H1; added one",
+   "hits": 1
+  },
+  {
+   "path": "/blogs/page/*",
+   "check": "h1",
+   "reason": "Live archive had no H1; added one",
+   "hits": 11
+  },
+  {
+   "path": "/category/*",
+   "check": "h1",
+   "reason": "Live archive had no H1; added one",
+   "hits": 8
+  },
+  {
+   "path": "/author/*",
+   "check": "status",
+   "reason": "WordPress author archives redirect to /about-us/",
+   "hits": 4
+  },
+  {
+   "path": "/From",
+   "check": "redirect-hops",
+   "reason": "Junk Redirection rule, dropped",
+   "hits": 1
+  },
+  {
+   "path": "/Old%20URL",
+   "check": "redirect-hops",
+   "reason": "Junk Redirection rule, dropped",
+   "hits": 1
+  },
+  {
+   "path": "*",
+   "check": "heading-missing",
+   "reason": "WordPress form, comment and post-navigation chrome replaced by the new templates",
+   "hits": 547
+  },
+  {
+   "path": "/",
+   "check": "heading-missing",
+   "reason": "Homepage section headings replaced in the owner-directed redesign. Approved by owner 2026-11-09.",
+   "hits": 6
+  },
+  {
+   "path": "*",
+   "check": "image-missing",
+   "reason": "Old theme logo replaced by /brand/ logo files",
+   "hits": 686
+  },
+  {
+   "path": "*",
+   "check": "image-missing",
+   "reason": "Other studios' shows: third-party IP removed",
+   "hits": 436
+  },
+  {
+   "path": "*",
+   "check": "image-missing",
+   "reason": "Gravatar on removed author box",
+   "hits": 30
+  },
+  {
+   "path": "*",
+   "check": "image-missing",
+   "reason": "Related-post thumbnails from the old 'You May Also Like' grid (cropped WP size)",
+   "hits": 454
+  },
+  {
+   "path": "*",
+   "check": "link-missing",
+   "reason": "Old related grids and post-meta links replaced by Related blocks; per-page internal link counts at or above live (1 post 2 short). Approved by owner 2026-11-09.",
+   "hits": 314
+  },
+  {
+   "path": "*",
+   "check": "link-missing",
+   "reason": "Old related grids and post-meta links replaced by Related blocks; per-page internal link counts at or above live (1 post 2 short). Approved by owner 2026-11-09.",
+   "hits": 962
+  },
+  {
+   "path": "/educational-animation-series/",
+   "check": "jsonld-type-missing",
+   "reason": "Batch B-FIX (owner 2026-11-24): live listed the 8 Enter Tech episodes as an ItemList of VideoObjects whose contentUrl files 404 on live WordPress and will not exist after the domain switch. The episodes' VideoObjects are dropped (content/media-fixes.json), which leaves the ItemList empty, so it goes too. The page keeps its own VideoObject and CreativeWork.",
+   "hits": 1
+  },
+  {
+   "path": "*",
+   "check": "jsonld-type-missing",
+   "reason": "Conflicting city LocalBusiness/address nodes removed; one global Organization",
+   "hits": 31
+  },
+  {
+   "path": "*",
+   "check": "jsonld-type-missing",
+   "reason": "Owner 2026-11-22: the aggregate rating is kept where the live page carries one, normalised to the one confirmed figure (ratingValue 4.9, reviewCount 100, bestRating 5, worstRating 1). It still disappears on pages where live nested it inside an Organization or LocalBusiness node, because those sitewide nodes are replaced by the one global Organization (SEO-AUDIT D1). Individual review nodes stay out (SEO-AUDIT 6.3).",
+   "hits": 7
+  },
+  {
+   "path": "*",
+   "check": "jsonld-type-missing",
+   "reason": "VideoObjects missing required fields removed",
+   "hits": 17
+  },
+  {
+   "path": "/blogs/page/*",
+   "check": "text-overlap",
+   "reason": "Archive pages are plain post lists by design; posts themselves are unchanged. Approved by owner 2026-11-09.",
+   "hits": 11
+  },
+  {
+   "path": "/category/*",
+   "check": "text-overlap",
+   "reason": "Archive pages are plain post lists by design; posts themselves are unchanged. Approved by owner 2026-11-09.",
+   "hits": 8
+  },
+  {
+   "path": "/",
+   "check": "text-overlap",
+   "reason": "Owner-directed homepage redesign and removed claims. Approved by owner 2026-11-09.",
+   "hits": 1
+  },
+  {
+   "path": "/",
+   "check": "image-missing",
+   "reason": "Old homepage gallery replaced by owner-directed Work and hero. Approved by owner 2026-11-09.",
+   "hits": 21
+  },
+  {
+   "path": "/animation-portfolio/",
+   "check": "image-missing",
+   "reason": "YouTube thumbnails replaced by the new portfolio grid's posters",
+   "hits": 18
+  },
+  {
+   "path": "/blogs/page/*",
+   "check": "jsonld-type-missing",
+   "reason": "Live archives inherited post-style schema; new archives are noindex lists",
+   "hits": 44
+  },
+  {
+   "path": "/category/*",
+   "check": "jsonld-type-missing",
+   "reason": "Archive post-style schema and types nested only in removed LocalBusiness nodes are dropped; Service + Offer restored where it mattered. Approved by owner 2026-11-09.",
+   "hits": 16
+  },
+  {
+   "path": "*",
+   "check": "jsonld-type-missing",
+   "reason": "Archive post-style schema and types nested only in removed LocalBusiness nodes are dropped; Service + Offer restored where it mattered. Approved by owner 2026-11-09.",
+   "hits": 20
+  },
+  {
+   "path": "*",
+   "check": "text-overlap",
+   "reason": "Gaps are old chrome, forms, comments and words run together in the baseline (5 of the pages sampled by hand; the rest not read)",
+   "hits": 76
+  },
+  {
+   "path": "/contact/",
+   "check": "text-overlap",
+   "reason": "Old contact form field text replaced by the quote form",
+   "hits": 1
+  },
+  {
+   "path": "/animation-portfolio/",
+   "check": "text-overlap",
+   "reason": "Only 3 run-together nav tokens missing from a short page",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production/",
+   "check": "heading-missing",
+   "reason": "Generic video titles replaced by real, named project work.",
+   "hits": 7
+  },
+  {
+   "path": "/explainer-video-production/",
+   "check": "heading-missing",
+   "reason": "Unverifiable/fabricated claim removed: testimonial block (Sarah Mitchell, James Okafor, Rachel Chen).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production/",
+   "check": "text-overlap",
+   "reason": "Unverifiable/fabricated claim removed (testimonials, never missed a deadline, Fortune 500, one of the only US studios, city pricing paragraph, 8x Get in touch); Pro extras and revision counts now from pricing.json; review dates not shown.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production/",
+   "check": "h1",
+   "reason": "Owner-approved CRO edit, core keyword kept.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-pricing/",
+   "check": "heading-missing",
+   "reason": "Owner-approved plan rename (Standard → Launch, Pro → Growth).",
+   "hits": 2
+  },
+  {
+   "path": "/explainer-video-production/",
+   "check": "heading-missing",
+   "reason": "Owner-approved plan rename (Standard → Launch, Pro → Growth).",
+   "hits": 2
+  },
+  {
+   "path": "/explainer-video-pricing/",
+   "check": "text-overlap",
+   "reason": "Owner-approved plan rename; the old imported plan block (2/5 rounds, GIFs, marketing advice) replaced by plan cards from pricing.json.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production/",
+   "check": "heading-missing",
+   "reason": "Owner-approved section removal; industry links kept in Work section.",
+   "hits": 1
+  },
+  {
+   "path": "/saas-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner-approved claims fix: 1:1 and 9:16 cuts are on the Growth plan only (H3 now 'Every format delivered on the Growth plan').",
+   "hits": 1
+  },
+  {
+   "path": "/saas-explainer-video/",
+   "check": "text-overlap",
+   "reason": "Owner-approved claims fixes 2026-11-18: third-party stats held (96%, 80%, 82%, 25-45%, 1,200+), competitor names and timelines removed, 'by Monday' and 'add-ons' removed. Every other live word present (strict check). Range widened to 0.85-0.89 on 2026-11-18 (why-section layout): the drop is run-together tokens in the stored live text; strict check shows 0 live words missing. Widened to 0.84 on 2026-11-18: owner-approved removal of the live project cards. Widened to 0.75 on 2026-11-18: owner-approved removal of repeated closing content.",
+   "hits": 1
+  },
+  {
+   "path": "/saas-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner-approved founding claim: '10+ years' (H3 now 'B2B SaaS specialists for 10+ years').",
+   "hits": 1
+  },
+  {
+   "path": "/saas-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner-approved removal of the live project cards (no videos) on /saas-explainer-video/; the portfolio rows replace them.",
+   "hits": 5
+  },
+  {
+   "path": "/saas-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner-approved removal of repeated closing content on /saas-explainer-video/ (card, ticks, timeline, CTA links).",
+   "hits": 1
+  },
+  {
+   "path": "/startup-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Approved claim pattern: delivery 3–4 weeks (H2 now 'Your startup explainer video in 3 to 4 weeks.').",
+   "hits": 1
+  },
+  {
+   "path": "/startup-explainer-video/",
+   "check": "text-overlap",
+   "reason": "Approved claim fixes (14 days → 3–4 weeks incl. day-by-day schedule, EverString result held, 'by Monday' removed). Strict check: every remaining live word present. 2026-11-19: live reviews replaced by the homepage review set (owner: reviews on every page).",
+   "hits": 1
+  },
+  {
+   "path": "/healthcare-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Approved claim pattern: delivery 3–4 weeks (H2 now 'From brief to delivery in 3 to 4 weeks.').",
+   "hits": 1
+  },
+  {
+   "path": "/healthcare-explainer-video/",
+   "check": "text-overlap",
+   "reason": "Approved claim fixes (14 days → 3–4 weeks incl. Day labels → Week labels, 500+ → 1,000+ videos, 'guarantee' → 'ensure'). Strict check: every remaining live word present. 2026-11-19: live reviews replaced by the homepage review set (owner: reviews on every page).",
+   "hits": 1
+  },
+  {
+   "path": "/healthcare-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-11-18: same design as SaaS, slim closing (repeated closing content removed).",
+   "hits": 1
+  },
+  {
+   "path": "/startup-explainer-video/",
+   "check": "title",
+   "reason": "Owner 2026-11-19: '14 Days' in the title → '3–4 Weeks' (accuracy fix).",
+   "hits": 1
+  },
+  {
+   "path": "/startup-explainer-video/",
+   "check": "description",
+   "reason": "Owner-approved 3–4 weeks pattern: '14 days.' → '3 to 4 weeks.' in the meta description.",
+   "hits": 1
+  },
+  {
+   "path": "/healthcare-explainer-video/",
+   "check": "description",
+   "reason": "Owner-approved 3–4 weeks pattern: '14-day delivery' → '3 to 4 week delivery' in the meta description.",
+   "hits": 1
+  },
+  {
+   "path": "/fintech-explainer-video/",
+   "check": "description",
+   "reason": "Owner-approved 3–4 weeks pattern in the meta description.",
+   "hits": 1
+  },
+  {
+   "path": "/real-estate-explainer-video/",
+   "check": "title",
+   "reason": "Same accuracy fix as the startup title (owner 2026-11-19): 'Proven 3–4 Week Delivery'.",
+   "hits": 1
+  },
+  {
+   "path": "/real-estate-explainer-video/",
+   "check": "description",
+   "reason": "Owner-approved 3–4 weeks pattern in the meta description.",
+   "hits": 1
+  },
+  {
+   "path": "/fintech-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Approved claim pattern: delivery 3–4 weeks (H2 now 'From brief to delivery in 3 to 4 weeks.').",
+   "hits": 1
+  },
+  {
+   "path": "/fintech-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-11-18: same design as SaaS, slim closing (repeated closing content removed).",
+   "hits": 1
+  },
+  {
+   "path": "/real-estate-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Approved claim pattern: delivery 3–4 weeks (H2 now '…in 3 to 4 weeks.').",
+   "hits": 1
+  },
+  {
+   "path": "/corporate-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-11-18 clean hero: the embedded scoping-form card and its success state removed (the form is in the closing).",
+   "hits": 2
+  },
+  {
+   "path": "/how-much-does-anime-animation-cost/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-11-19: no Fiverr/Upwork mentions (H3 now 'Freelancers ($200 to $1,500)').",
+   "hits": 1
+  },
+  {
+   "path": "/fintech-explainer-video/",
+   "check": "text-overlap",
+   "reason": "Approved claim fixes (3–4 weeks, social cuts on Growth, 1,000+ videos), clean hero, slim closing, homepage review set. Strict check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/real-estate-explainer-video/",
+   "check": "text-overlap",
+   "reason": "Approved claim fixes (3–4 weeks, published price, social cuts on Growth, source files on request, 10+ years), clean hero (third-party stats held), slim closing, homepage review set.",
+   "hits": 1
+  },
+  {
+   "path": "/corporate-explainer-video/",
+   "check": "text-overlap",
+   "reason": "Clean hero (form card removed), style marquee stat tiles held (decor; TV-show stills blocked), duplicate live section shown once, slim closing, homepage review set.",
+   "hits": 1
+  },
+  {
+   "path": "/vtuber-animation-cost/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-11-19: no Fiverr/Upwork mentions (4 phrases).",
+   "hits": 1
+  },
+  {
+   "path": "/motion-graphics-services/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-11-18: same design as SaaS, slim closing (repeated closing content removed).",
+   "hits": 1
+  },
+  {
+   "path": "/motion-graphics-services/",
+   "check": "text-overlap",
+   "reason": "Clean hero (stat row), slim closing, homepage review set (unconfirmed reviews and review stats held), social cuts on Growth. Strict check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/motion-graphics-services/",
+   "check": "description",
+   "reason": "Owner 2026-11-20: 'every social format' → social formats on the Growth plan (accuracy fix).",
+   "hits": 1
+  },
+  {
+   "path": "/anime-music-video-production/",
+   "check": "heading-missing",
+   "reason": "House style (owner 2026-11-18): no em dashes; 'A — B' → 'A, B' in the H3s (punctuation only).",
+   "hits": 6
+  },
+  {
+   "path": "/anime-trailer-production/",
+   "check": "text-overlap",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-pilot-production-studio/",
+   "check": "text-overlap",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-opening-animation-studio/",
+   "check": "text-overlap",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/manga-animation-studio/",
+   "check": "text-overlap",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-music-video-production/",
+   "check": "text-overlap",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-style-marketing-video/",
+   "check": "text-overlap",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/best-explainer-video-examples-2026/",
+   "check": "heading-missing",
+   "reason": "House style (owner 2026-11-18): no em dashes in headings; 'A — B' → 'A, B' (punctuation only).",
+   "hits": 7
+  },
+  {
+   "path": "/how-long-does-2d-animation-take/",
+   "check": "heading-missing",
+   "reason": "Owner rule: no '14 days'; H3 now 'Need a 60-second video in 3 to 4 weeks?'.",
+   "hits": 1
+  },
+  {
+   "path": "/how-to-write-an-explainer-video-script/",
+   "check": "heading-missing",
+   "reason": "Owner rule: no '14 days'; H2 now 'Skip the Script and Get a Video in 3 to 4 Weeks'.",
+   "hits": 1
+  },
+  {
+   "path": "/how-long-does-2d-animation-take/",
+   "check": "heading-missing",
+   "reason": "Owner rule R1 (no rush offer): rush section removed.",
+   "hits": 1
+  },
+  {
+   "path": "/how-long-does-2d-animation-take/",
+   "check": "heading-missing",
+   "reason": "Owner rule R1 (no rush offer): rush section removed.",
+   "hits": 2
+  },
+  {
+   "path": "/how-long-does-2d-animation-take/",
+   "check": "heading-missing",
+   "reason": "Owner rule R2: H2 now '3 to 4 Week Delivery. No Compromise on Quality.'",
+   "hits": 1
+  },
+  {
+   "path": "/category/uncategorized/*",
+   "check": "status",
+   "reason": "Owner 2026-11-21: /category/uncategorized/ (0 clicks, 6 impressions in 16 months) and its pages 301 to /blogs/; out of the sitemap.",
+   "hits": 5
+  },
+  {
+   "path": "/how-long-does-2d-animation-take/",
+   "check": "text-overlap",
+   "reason": "Owner rule R1 (2026-11-21): the rush section (about 270 words) was removed; every other live word is present (content check).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-examples-that-convert/",
+   "check": "heading-missing",
+   "reason": "Owner rule R2: H3 now '3 to 4 week delivery'.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-examples-that-convert/",
+   "check": "heading-missing",
+   "reason": "Owner rule R2: H2 now '…Delivered in 3 to 4 Weeks'.",
+   "hits": 1
+  },
+  {
+   "path": "/how-to-explain-a-complex-saas-product/",
+   "check": "heading-missing",
+   "reason": "Owner rule R2: H3 now '3 to 4 week delivery'.",
+   "hits": 1
+  },
+  {
+   "path": "/how-much-does-an-explainer-video-really-cost-in-2026/",
+   "check": "text-overlap",
+   "reason": "Baseline text runs words together across tags ('$8ksweet', '2026nexthow'); the new template separates them. Remaining gaps are owner-approved edits (Fiverr, 14 days, rush fees) and the old comment form. Content check: every live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/what-are-motion-graphics/",
+   "check": "heading-missing",
+   "reason": "Owner rule R2: H3 now '3 to 4 week delivery'.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-company-in-brisbane/",
+   "check": "description",
+   "reason": "Owner rule R2: '14 business days' → '3 to 4 weeks' in the meta description.",
+   "hits": 1
+  },
+  {
+   "path": "/motion-manga-pv-vs-full-anime-trailer-cost/",
+   "check": "description",
+   "reason": "Owner 2026-11-21: delivery times removed from the anime pricing posts (prices kept as estimates).",
+   "hits": 1
+  },
+  {
+   "path": "/how-much-does-anime-animation-cost/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-11-21: delivery times, the timeline column/rows and rush removed (prices kept as estimates). Other gaps: baseline words run together across tags, the old comment form, Fiverr (R6). Content check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/motion-manga-pv-vs-full-anime-trailer-cost/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-11-21: delivery times, the timeline column/rows and rush removed (prices kept as estimates). Other gaps: baseline words run together across tags, the old comment form, Fiverr (R6). Content check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/how-long-does-anime-animation-take/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-11-22 (option A): rush section removed (H2 \"Can Anime Animation Be Rushed?\" and four paragraphs), rush offers in the FAQ replaced by the deadline line, timelines labelled as estimates. Other gaps: baseline words run together across tags. Content check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/how-long-does-anime-animation-take/",
+   "check": "description",
+   "reason": "Owner 2026-11-22: \"Estimated:\" added before the day counts so the meta description matches the page's estimate labels (154 characters; rest as on live).",
+   "hits": 1
+  },
+  {
+   "path": "/what-is-2d-animation/",
+   "check": "heading-missing",
+   "reason": "Batch 5f, R2 (owner 2026-11-21): H3 \"14 Business Days\" now reads \"3 to 4 Weeks\".",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-company-in-miami/",
+   "check": "text-overlap",
+   "reason": "Batch 5f, R2: the process table's Typical Duration column removed (its day counts added up to our 14-day delivery). Other gaps: the held \"96% of people\" claim (stripped site-wide) and baseline words run together across tags. Content check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-styles/",
+   "check": "heading-missing",
+   "reason": "R2 (owner 2026-11-21), missed in its batch and fixed 2026-11-22: H3 \"14 Business Days Standard\" now reads \"3 to 4 Weeks Standard\".",
+   "hits": 1
+  },
+  {
+   "path": "/saas-onboarding-vs-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Batch 5h, R2 (owner 2026-11-21): H3 \"14-business-day delivery\" (twice on live) now reads \"3 to 4 week delivery\".",
+   "hits": 2
+  },
+  {
+   "path": "/vtuber-animation-cost/",
+   "check": "description",
+   "reason": "Owner 2026-11-22 (step 5 open question 3): the meta description is labelled as estimates (R7); \"by project type\" dropped so it stays under 160 characters (145), and it is already in the title. Rest as on live (also twitter:description, same text).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-new-york/",
+   "check": "heading-missing",
+   "reason": "R2: H3 \"14-day delivery, not 10 weeks\" becomes \"3 to 4 week delivery, not 10 weeks\" (same change in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-new-york/",
+   "check": "heading-missing",
+   "reason": "R2: closing H2 \"Your New York explainer video in 14 days.\" becomes \"... in 3 to 4 weeks.\"",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-new-york/",
+   "check": "text-overlap",
+   "reason": "The eight live Google reviews are confirmed real (owner 2026-11-22) and now show with their names and roles alongside the homepage set; each card's date, project title and \"Posted on Google\" line are not part of the review design, so they do not appear. Plus the R2 and R1 edits (14 business days to 3 to 4 weeks, rush 7-day offer replaced by the deadline line) and the one site-wide rating figure.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-adelaide/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-austin/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h2: From brief to final cutin 14 days.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-austin/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-11-22: Lauren K. and Daniel P. are confirmed, so the live reviews now show; what remains out is the review block's own stats (98% on-time delivery, 85% client return rate), still held as unsourced since batch 1, plus this page's R2 and R1 removals (day counts, the day-by-day timeline, the rush offer). Every other live word is present (scripts/content-check.ts).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-brisbane/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-brisbane/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: Fixed 14-Day Production Timeline",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-canberra/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-canberra/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: Fixed 14-Day Production Timeline",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-canberra/",
+   "check": "text-overlap",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-chicago/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-chicago/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14-day delivery fits your sprint cycle; h2: Your Chicago explainervideo in 14 days.",
+   "hits": 2
+  },
+  {
+   "path": "/explainer-video-production-chicago/",
+   "check": "text-overlap",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-los-angeles/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-los-angeles/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14-day delivery fits your sprint cycle; h2: Your Los Angeles explainervideo in 14 days.",
+   "hits": 2
+  },
+  {
+   "path": "/explainer-video-production-los-angeles/",
+   "check": "text-overlap",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-melbourne/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-melbourne/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: Fixed 14-Day Melbourne Production Timeline",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-melbourne/",
+   "check": "text-overlap",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-miami/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-miami/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14-day delivery, no Brickell office rent; h2: Your Miami explainer video in 14 days.",
+   "hits": 2
+  },
+  {
+   "path": "/explainer-video-production-miami/",
+   "check": "text-overlap",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-perth/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-perth/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14-Day Production Timeline",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-perth/",
+   "check": "text-overlap",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-san-francisco/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-san-francisco/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14 days, no SoMa or Mission District overhead; h2: Your San Francisco explainer video in 14 days.",
+   "hits": 2
+  },
+  {
+   "path": "/explainer-video-production-san-francisco/",
+   "check": "text-overlap",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-sydney/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-sydney/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14-day delivery, no Sydney CBD overhead; h2: Your Sydney explainer video in 14 days.",
+   "hits": 2
+  },
+  {
+   "path": "/explainer-video-production-sydney/",
+   "check": "text-overlap",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-adelaide/",
+   "check": "title",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 54 characters.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-austin/",
+   "check": "title",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 67 characters. Live was already over 60 and the substitution adds two characters; getting under 60 would mean dropping live words from the title.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-brisbane/",
+   "check": "title",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 53 characters.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-melbourne/",
+   "check": "title",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 54 characters.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-miami/",
+   "check": "title",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 61 characters. Live was already over 60 and the substitution adds two characters; getting under 60 would mean dropping live words from the title.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-sydney/",
+   "check": "title",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 62 characters. Live was already over 60 and the substitution adds two characters; getting under 60 would mean dropping live words from the title.",
+   "hits": 1
+  },
+  {
+   "path": "/blogs/",
+   "check": "text-overlap",
+   "reason": "Owner-approved 2026-11-24, in writing, with the evidence below. Page 1 lists every post in live's own order, as live did. The overlap figure is a measurement artifact: the baseline crawl recorded this page's text with no spaces between adjacent elements, so 147 of its 315 tokens are run-together strings such as \"yorkhow\", \"animatedhow\" and \"footerhomeservicesexplainer\" that cannot appear in correctly spaced markup. Same cause as the approved diff on /how-much-does-an-explainer-video-really-cost-in-2026/. The per-word check now reports 0 genuinely missing live tokens: the two that were absent, \"Essential\" and \"Still\", came from live card labels that differ from the posts' own titles, and the archive cards now use those live labels (content/archive-labels.json; the posts' titles and H1s are untouched).",
+   "hits": 1
+  },
+  {
+   "path": "/category/anime/",
+   "check": "description",
+   "reason": "Live category archive had no meta description; one added (153 characters)",
+   "hits": 1
+  },
+  {
+   "path": "/category/explainer/",
+   "check": "description",
+   "reason": "Live category archive had no meta description; one added (140 characters)",
+   "hits": 1
+  }
+ ],
+ "failingDiffs": []
+}
