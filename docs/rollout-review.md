@@ -908,3 +908,59 @@ All 12 items applied. Shots at 390 and 1440 plus a close-up per item: `docs/revi
 ### Worth knowing
 - **A rebuild into an existing `.next-prod` can leave the prerendered HTML pointing at a CSS chunk the new build renamed**, and `next start` serves the old HTML from its page cache. The homepage then requests a stylesheet that 500s and renders almost unstyled (that is what produced a 968px horizontal overflow mid-batch). Measurement builds are now `rm -rf .next-prod` first, and the server is stopped by port (`lsof -ti tcp:3100`), because `pkill -f "next start"` does not match the running process.
 - The stat boxes stacking between 1024 and 1280 is the one layout change beyond the listed items; the alternative was a 16px stat value in a 68px box.
+
+## Batch C: font preload + critical CSS (owner approved, 2026-11-24) — measured, and **not shipped**
+Both approved changes were built and measured. Each one made the pages slower, and the LCP target turns out to be met already once the pages are measured with real throttling instead of Lighthouse's simulation. Nothing was shipped; the tree is as it was after Batch A. Two measurement tools are added: `npm run lh` and `npm run pixel-diff`.
+
+### What was tried, and what each cost
+| Change | Result on the two worst case studies |
+|---|---|
+| **Inline the critical CSS** (`experimental.inlineCss`, which inlines all of it and removes both blocking requests) | **Worse.** /educational-animation-series/ LCP 3.80 s → 3.90 s, perf 89 → 87, TBT 51 → 127 ms. /bee-bot-educational-animation/ LCP 3.66 → 3.82 s, perf 90 → 88, TBT 50 → 104 ms. The stylesheet is 102 KiB raw; inlining puts it in every HTML response instead of one cached file, so the document itself arrives later and parses longer |
+| **Preload only the above-the-fold faces** (`preload: false` on Pacifico, the one face not in the first viewport on these pages; DM Sans and Roboto are) | **No change.** LCP 3.80 → 3.79 s and 3.66 → 3.66 s. It takes 22 KiB off the preload list and moves the same file to the end of the document → CSS → font chain, which the simulation charges for instead |
+| **Preload the subsets the pages actually need** (Roboto latin-ext and symbols, the two files at the end of that chain) | **Worse.** /bee-bot-educational-animation/ LCP 3.66 → 4.08 s, perf 90 → 87. 53 KiB more at High priority competes with the LCP image |
+
+### The target is already met; the 2.65-3.63 s was the simulation
+`--throttling-method=simulate` (what every number in this sheet so far has used) replays a fast local load over a modelled network. `--throttling-method=devtools` throttles the browser for real. Same build, same machine, same Lighthouse:
+
+| Page | Simulated perf / LCP | **Real throttling** perf / LCP |
+|---|---|---|
+| /dolan-christmas-animation/ | 91 · 3.51 s | **95 · 2.1 s** |
+| /bitzer-ag-animated-explainer-video/ | 91 · 3.50 s | **96 · 2.2 s** |
+| /bee-bot-educational-animation/ | 90 · 3.60 s | **93 · 2.5 s** |
+| /bitbrawl/ | 90 · 3.64 s | **96 · 2.2 s** |
+| /educational-animation-series/ | 89 · 3.79 s | **95 · 2.1 s** |
+| /homes-by-westbay-real-estate-explainer-video/ | 91 · 3.51 s | **96 · 2.2 s** |
+| /larry-n-leonard-adult-animated-comedy-pilot/ | 89 · 3.81 s | **95 · 2.3 s** |
+| /2d-animation-cost/ | 89 · 3.71 s | **95 · 2.5 s** |
+| /2d-animation-vs-motion-graphics/ | 88 · 3.95 s | **94 · 2.5 s** |
+| /motion-graphics-vs-animation/ | 87 · 3.95 s | **96 · 2.2 s** |
+| /explainer-video-cost-australia/ | 82 · 4.89 s | **79 · 4.9 s** ← the one real miss |
+| **control** /explainer-video-production/ | 99 · 1.37 s | - |
+| **control** /what-software-do-anime-studios-use/ | 100 · 1.36 s | - |
+| / | 100 · 1.22 s | - |
+
+A throttled real browser (Chromium, 1.6 Mbps, 150 ms RTT, 4x CPU) agrees: on /bee-bot-educational-animation/ **LCP is 1,352 ms and equal to FCP** (the hero poster paints with the first paint), and on /educational-animation-series/ 1,117 ms. The fonts never delay it: all three faces are `display: optional`, so a face that has not arrived is simply not used for that view, and none of them is on the paint path. What the simulation charges for is a three-hop chain, document → stylesheet → font, for the Roboto latin-ext (36 KiB) and symbols (17 KiB) subsets that `next/font` does not preload. Those subsets exist because of the glyphs in the copy: "★" in the review stars, "›" in the breadcrumbs, "–" and "…" in headings.
+
+**10 of the 11 target pages are at or under 2.5 s with 93-96 performance, CLS 0.** So nothing needed changing, and the two approved changes would have cost real users bytes and blocking time for a number that is an artefact.
+
+### The one page that really does miss: /explainer-video-cost-australia/
+4.9 s under both methods, so this one is real. What is left on its critical path:
+
+- FCP is 2.2 s; the LCP element is the hero image `/blog-img/Explainer-Video-Cost-Austrailia-1-scaled-1-1080.webp`, **111 KiB**, and it is the whole gap.
+- It is one of 38 blog hero images in `public/blog-img/` that ship as hand-made 640 and 1080 WebP pairs with their own `srcset`, so `responsiveLive` leaves them alone and they never reach Next's image route. At device pixel ratio 1 the 640 file (44 KiB) is picked and LCP is 1,515 ms; at a phone's 2.625 the 1080 file is picked and LCP is 2,765 ms in a real browser, 4.9 s under Lighthouse's heavier emulation.
+- **Proposed fix, not built:** let these images through Next's image route, or add an AVIF variant beside each WebP. The same picture as AVIF at 1080 is roughly 50 KiB instead of 111 KiB. It touches 38 files and no copy, markup or layout. Say the word.
+
+### Checks
+| Check | Result |
+|---|---|
+| `seo:parity`, full 155-URL / 1,148-URL pass | 1,148 URLs · 3,885 diffs · 3,885 approved · **0 failing** |
+| `npm run uploads` | 155 pages · 216 upload URLs · **0 not 200** |
+| `npm run headings` | 155 pages, 0 with a skipped level |
+| `npm run targets` | 155 pages, 0 targets under 24px |
+| CLS | **0.000 on all 14 pages**, in both throttling modes. Nothing higher anywhere |
+| Pixel diff, 10 pages at 390 and 1440 | Not run: no change was shipped, so there is nothing to diff. `npm run pixel-diff <base-url> <new-url> <out-dir> <path>…` is committed for the next batch that does change something: it shoots both builds full-page at 390 and 1440, compares pixel by pixel with a channel tolerance of 8, prints the share of differing pixels per page and writes base/new/diff images for anything above 0.1% |
+| `tsc --noEmit`, `eslint`, `postbuild` | clean |
+
+### Worth knowing
+- **Measure with `--throttling-method=devtools` from now on, or at least alongside.** Every "LCP target not met" in this sheet before today was the simulated number. The real one was always under 2.5 s except on the AU cost page.
+- `npm run lh <base> <out-dir> <path>…` runs Lighthouse mobile 3 times per URL and prints the median of each metric, which is the method the earlier batches used by hand.
