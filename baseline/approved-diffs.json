@@ -958,6 +958,18 @@
    "match": "^0\\.98 0\\.[4-9]",
    "reason": "Owner-approved 2026-11-24, in writing, with the evidence below. Page 1 lists every post in live's own order, as live did. The overlap figure is a measurement artifact: the baseline crawl recorded this page's text with no spaces between adjacent elements, so 147 of its 315 tokens are run-together strings such as \"yorkhow\", \"animatedhow\" and \"footerhomeservicesexplainer\" that cannot appear in correctly spaced markup. Same cause as the approved diff on /how-much-does-an-explainer-video-really-cost-in-2026/. The per-word check now reports 0 genuinely missing live tokens: the two that were absent, \"Essential\" and \"Still\", came from live card labels that differ from the posts' own titles, and the archive cards now use those live labels (content/archive-labels.json; the posts' titles and H1s are untouched).",
    "source": "owner 2026-11-24 (explicit approval)"
+  },
+  {
+   "check": "description",
+   "path": "/category/anime/",
+   "reason": "Live category archive had no meta description; one added (153 characters)",
+   "source": "owner 2026-11-24 (Lighthouse SEO fixes); content/changes.md"
+  },
+  {
+   "check": "description",
+   "path": "/category/explainer/",
+   "reason": "Live category archive had no meta description; one added (140 characters)",
+   "source": "owner 2026-11-24 (Lighthouse SEO fixes); content/changes.md"
   }
  ]
 }

@@ -1,6 +1,7 @@
 import { EstimateButton } from "@/components/EstimateQuiz";
 import { WorkWall, type WallTile } from "@/components/service/WorkWall";
 import type { parseHero } from "@/lib/liveSections";
+import { fixHeadingOrder } from "@/lib/render";
 import { WRAP, EYEBROW } from "./ui";
 
 /**
@@ -74,7 +75,8 @@ export function LiveHero({ h1Html, hero, ok, wall }: { h1Html: string; hero: Ret
               )}
             </>
           ) : (
-            <div className="cs-live svc-raw svc-raw-dark mt-6" dangerouslySetInnerHTML={{ __html: hero.source }} />
+            /* The raw hero sits directly under the page H1, so its first heading may be no deeper than h2 (heading order). */
+            <div className="cs-live svc-raw svc-raw-dark mt-6" dangerouslySetInnerHTML={{ __html: fixHeadingOrder(hero.source, 2) }} />
           )}
         </div>
         <div data-block="added" className="hidden lg:block">

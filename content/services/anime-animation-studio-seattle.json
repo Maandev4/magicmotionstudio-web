@@ -127,6 +127,36 @@
       "find": " Seattle clients with Sakura-Con or convention deadlines get dedicated rush slots.",
       "replace": " Tell us your deadline on the form and we'll confirm what's possible.",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, anime city pages): R1: no rush offer, as on the six anime style pages in batch 4"
+    },
+    {
+      "find": "<a href=\"/anime-opening-animation-studio/\"> Learn more <svg>",
+      "replace": "<a href=\"/anime-opening-animation-studio/\"> See our anime opening animation service <svg>",
+      "note": "Lighthouse SEO 2026-11-24 (owner-approved): a generic \"Learn more\" anchor describes nothing to a crawler or a screen reader. Anchor text now names the page it points at; the href and everything else are unchanged."
+    },
+    {
+      "find": "<a href=\"/anime-trailer-production/\"> Learn more <svg>",
+      "replace": "<a href=\"/anime-trailer-production/\"> See our anime trailer production service <svg>",
+      "note": "Lighthouse SEO 2026-11-24 (owner-approved): a generic \"Learn more\" anchor describes nothing to a crawler or a screen reader. Anchor text now names the page it points at; the href and everything else are unchanged."
+    },
+    {
+      "find": "<a href=\"/frame-by-frame-anime-animation/\"> Learn more <svg>",
+      "replace": "<a href=\"/frame-by-frame-anime-animation/\"> See our frame-by-frame anime animation service <svg>",
+      "note": "Lighthouse SEO 2026-11-24 (owner-approved): a generic \"Learn more\" anchor describes nothing to a crawler or a screen reader. Anchor text now names the page it points at; the href and everything else are unchanged."
+    },
+    {
+      "find": "<a href=\"/vtuber-animation-studio/\"> Learn more <svg>",
+      "replace": "<a href=\"/vtuber-animation-studio/\"> See our VTuber animation service <svg>",
+      "note": "Lighthouse SEO 2026-11-24 (owner-approved): a generic \"Learn more\" anchor describes nothing to a crawler or a screen reader. Anchor text now names the page it points at; the href and everything else are unchanged."
+    },
+    {
+      "find": "<a href=\"/anime-music-video-production/\"> Learn more <svg>",
+      "replace": "<a href=\"/anime-music-video-production/\"> See our anime music video service <svg>",
+      "note": "Lighthouse SEO 2026-11-24 (owner-approved): a generic \"Learn more\" anchor describes nothing to a crawler or a screen reader. Anchor text now names the page it points at; the href and everything else are unchanged."
+    },
+    {
+      "find": "<a href=\"/how-to-get-your-manga-animated/\"> Learn more <svg>",
+      "replace": "<a href=\"/how-to-get-your-manga-animated/\"> Read our guide to getting your manga animated <svg>",
+      "note": "Lighthouse SEO 2026-11-24 (owner-approved): a generic \"Learn more\" anchor describes nothing to a crawler or a screen reader. Anchor text now names the page it points at; the href and everything else are unchanged."
     }
   ]
 }

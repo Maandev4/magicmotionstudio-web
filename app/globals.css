@@ -306,3 +306,21 @@ header a, header summary, a.rounded-full, button.rounded-full, .btn { font-famil
 .post-prose .pp-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 1em; }
 .post-prose .pp-chips > span { padding: 4px 12px; border: 1px solid var(--color-line-3); border-radius: 999px; color: var(--color-ink-2); font-size: 14px; font-weight: 500; }
 .post-prose .pp-label { overflow-wrap: anywhere; }
+
+/* Heading order (Lighthouse accessibility, 2026-11-24, owner-approved): lib/render.ts fixHeadingOrder changes a live
+   heading's LEVEL where the markup skipped one (h2 to h4, h1 to h3) and marks it `as-h{original}`. These rules give
+   the new tag the full look of the level it had, so nothing on the page changes visually. `.svc-raw` always carries
+   `.cs-live` as well, so the .cs-live rules below cover the raw service sections too; only the dark variant's colours
+   are restated after them. */
+.cs-live .as-h3, .cs-live .as-h4, .cs-live .as-h5 { margin: 28px 0 8px; color: var(--color-ink); font-size: 20px; font-weight: 600; line-height: inherit; letter-spacing: normal; max-width: none; }
+.cs-live .as-h3 span, .cs-live .as-h4 span, .cs-live .as-h5 span { font-family: inherit; font-weight: inherit; color: inherit; }
+.svc-raw-dark .as-h3, .svc-raw-dark .as-h4, .svc-raw-dark .as-h5 { color: #fff; }
+.svc-raw-dark .as-h3 span, .svc-raw-dark .as-h4 span, .svc-raw-dark .as-h5 span { color: #fff; }
+.post-prose .as-h3 { margin: 1.6em 0 0.4em; color: var(--color-ink); font-family: var(--font-display); font-size: 22px; font-weight: 700; line-height: 1.25; letter-spacing: normal; max-width: none; }
+.post-prose .as-h4 { margin: 1.3em 0 0.3em; color: var(--color-ink); font-family: var(--font-display); font-size: 18px; font-weight: 700; line-height: inherit; letter-spacing: normal; max-width: none; }
+.post-prose .as-h3 span, .post-prose .as-h4 span { font-family: inherit; font-weight: inherit; color: inherit; }
+
+/* Touch targets (Lighthouse target-size, 2026-11-24, owner-approved): a stand-alone link in live markup sits on its own
+   line in a plain div, so its box is only the 18-21px line height. Padding takes the tap area past 24px. Inline links
+   inside a paragraph, list item, heading or table cell are exempt from the rule and are left alone. */
+:is(.post-prose, .cs-live) :is(div, section, article, figure) > a { padding-block: 4px; }

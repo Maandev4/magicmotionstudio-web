@@ -92,6 +92,11 @@
       "find": " Rush delivery is available for time-sensitive campaigns.",
       "replace": "",
       "note": "R1 (no rush offer): sentence removed, as on the six anime style pages in batch 4 (body + FAQ schema)"
+    },
+    {
+      "find": "<a href=\"/anime-animation-studio/\"> Learn more <svg>",
+      "replace": "<a href=\"/anime-animation-studio/\"> See our anime animation studio <svg>",
+      "note": "Lighthouse SEO 2026-11-24 (owner-approved): a generic \"Learn more\" anchor describes nothing to a crawler or a screen reader. Anchor text now names the page it points at; the href and everything else are unchanged."
     }
   ]
 }

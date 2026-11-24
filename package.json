@@ -24,7 +24,9 @@
     "shot:window": "tsx scripts/shot-window.ts",
     "shot:bento": "tsx scripts/shot-bento.ts",
     "shot:polish": "tsx scripts/shot-polish.ts",
-    "gsc:pull": "tsx scripts/gsc-pull.ts"
+    "gsc:pull": "tsx scripts/gsc-pull.ts",
+    "headings": "tsx scripts/check-headings.ts",
+    "targets": "tsx scripts/check-targets.ts"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

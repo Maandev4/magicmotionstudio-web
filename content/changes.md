@@ -1228,3 +1228,50 @@ Three navigation bugs the owner found. All three were reproduced first with a Pl
 The six that were missing (2D animation, Motion graphics, 3D animation, Blog, About, Contact) are in, along with Case studies. The list lives in `content/site.json` under "menu". The panel caps its height and scrolls inside itself: verified at 1440×600 (bottom 593 of 600) and 390×640 (bottom 633 of 640).
 
 Measured after the fix, all 8 page-and-width combinations: navigation lands at 0, the panel closes on navigation, Back restores the previous position, a same-page `#book` click still scrolls to the anchor and clears the fixed nav (target top 96px). Screenshots of the open panel: `review/nav-fix/`.
+
+## Perf + a11y + SEO fixes from Lighthouse · 2026-11-24
+Loading hints, heading levels, tap targets and two meta descriptions. **No page's words change**, with one exception, logged below: the anchor text of the "Learn more" links on the six anime city pages, which the owner approved.
+
+### 1. Anchor text: "Learn more" on the 6 anime city pages (owner-approved)
+A generic "Learn more" tells a crawler and a screen reader nothing about where the link goes. Anchor text now names the destination; the `href`, the card, the heading and every other word are unchanged. 21 links on 6 pages, as page-scoped edits in `content/services/anime-animation-studio-{city}.json`.
+
+| Link target | Before | After |
+|---|---|---|
+| /anime-opening-animation-studio/ | Learn more | See our anime opening animation service |
+| /anime-trailer-production/ | Learn more | See our anime trailer production service |
+| /frame-by-frame-anime-animation/ | Learn more | See our frame-by-frame anime animation service |
+| /vtuber-animation-studio/ | Learn more | See our VTuber animation service |
+| /anime-music-video-production/ | Learn more | See our anime music video service |
+| /how-to-get-your-manga-animated/ | Learn more | Read our guide to getting your manga animated |
+| /anime-animation-studio/ | Learn more | See our anime animation studio |
+
+Chicago, Seattle and Texas carry six of these each; Los Angeles, New York and San Francisco one each. The live-content check now reports "learn" and "more" as the only missing live words on those six pages.
+
+### 2. Meta descriptions on the two category archives (owner-approved)
+Live left both empty, so Google wrote its own. Both are under 155 characters, in `content/archives.json`, and both are recorded in `baseline/approved-diffs.json` (check `description`).
+
+| Page | Live | Now | Characters |
+|---|---|---|---|
+| /category/anime/ | (none) | "Anime animation guides from Magic Motion Studio: how openings, trailers, pilots and manga adaptations are made, what they cost and how to brief a studio." | 153 |
+| /category/explainer/ | (none) | "Explainer video guides from Magic Motion Studio: scripts, storyboards, voiceover, cost and timelines, plus examples by industry and by city." | 140 |
+
+The paginated archive pages are `follow, noindex` and were left alone.
+
+### 3. Heading order (owner-approved: levels only, same look)
+11 pages skipped a heading level, which Lighthouse flags and a screen-reader outline reads as a missing section: 9 posts went h2 to h4 inside a section, and `/2d-animation-studio/` and `/contact/` went h1 to h3 because the live hero's form heading sits directly under the H1.
+
+`lib/render.ts fixHeadingOrder` changes the tag only. Where a level changes, the tag keeps an `as-h{original}` class and `app/globals.css` gives it the look of the level it had, so nothing on any page moves or resizes. Headings whose level was already correct are untouched, so the 29 pages with a section that legitimately starts at h3 are unchanged.
+
+Pages fixed: `/2d-animation-services-in-canberra/`, `/2d-animation-studio/`, `/anime-vs-2d-animation/`, `/best-anime-animation-studios-usa/`, `/contact/`, `/how-much-does-an-anime-opening-cost/`, `/how-to-brief-an-anime-studio/`, `/how-to-commission-anime-animation/`, `/how-to-make-an-anime-pilot/`, `/how-to-write-an-explainer-video-script/`, `/what-is-frame-by-frame-animation/`. A sweep of all 155 URLs now finds 0 pages with a skipped level. No heading text changed, and `seo:parity` records no heading difference (the baseline holds H1 to H3 text, and every heading text is still present).
+
+### 4. Tap targets (owner-approved)
+A stand-alone link in live markup sits alone in a plain `div`, so its box was only the 18 to 21px line height, under the 24px minimum. `app/globals.css` adds 4px of vertical padding to those links inside `.post-prose` and `.cs-live`. Inline links inside a paragraph, list item, heading or table cell are exempt from the rule and were left alone, so no line spacing changes.
+
+### 5. Loading hints only, no markup or words changed
+| Change | Where | Why |
+|---|---|---|
+| Live images get a `srcset` and `sizes` through Next's image route (`responsiveLive`) | case studies, blog posts, raw live service sections | The live copy carries the original WordPress uploads: the widest is 3271px and 635 KB, shown at 380px. The same file now arrives as AVIF at the width the layout asks for: 635 KB becomes 17 KB. `src`, `alt`, `title`, `width` and `height` are untouched, and `seo:parity` reads `/_next/image?url=` back to the original path. |
+| `images.formats = ["image/avif", "image/webp"]` | `next.config.ts` | CLAUDE.md Phase 5 ("AVIF/WebP"). |
+| Case-study hero poster gets a `srcset` | `components/CaseStudy.tsx`, `components/YouTubeFacade.tsx` (new `posterSet` prop) | It is the LCP image on all 7 case studies. |
+| Live YouTube embeds become the no-JS facade (`ytFacade`) | raw live sections, posts, case studies | `/animation-video-cost/` held a real `<iframe src="youtube.com/embed/...">`, so every visitor downloaded the YouTube player: 1.6 MB of script, 0.5 MB of CSS and about 200 ms of blocking time, play or no play. `srcdoc` now holds the poster and a play link, and a browser ignores `src` while `srcdoc` is set, so the player loads on the first click. Same element, same place, same title, same video, and no JavaScript of ours. |
+| Live `<video>` gets `preload="none"` (`deferVideo`) | case studies, posts | The Dolan page downloaded 1.1 MB of animatic and film before the hero had painted. The element, its sources and its controls are unchanged; the file downloads on play. |

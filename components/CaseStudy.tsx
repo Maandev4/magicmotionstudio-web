@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Doc } from "@/lib/content";
 import { allDocs } from "@/lib/content";
-import { dedupeClones, stripBlocked, stripH1Marker } from "@/lib/render";
+import { dedupeClones, deferVideo, imgSet, responsiveLive, stripBlocked, stripH1Marker, ytFacade } from "@/lib/render";
 import { allWork, type Work } from "@/lib/work";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { PreviewVideo } from "@/components/PreviewVideo";
@@ -21,7 +21,9 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
   const yt = work.video.youtube;
   const sameVideo = yt ? new RegExp(`<iframe[^>]*${yt}[^>]*>\\s*</iframe>`, "g") : null;
   // Live copy below the fold: embedded players and images load lazily (same elements, same src/alt; loading hints only).
-  const lazy = (h: string) => h.replace(/<iframe(?![^>]*\bloading=)/g, '<iframe loading="lazy"').replace(/<img(?![^>]*\bloading=)/g, '<img loading="lazy" decoding="async"');
+  // Also: frames and stills are the original WordPress uploads (up to 3271px wide), served at the width the 1100px
+  // column asks for, and a live YouTube embed becomes the no-JS facade instead of loading the player on page load.
+  const lazy = (h: string) => deferVideo(ytFacade(responsiveLive(h.replace(/<iframe(?![^>]*\bloading=)/g, '<iframe loading="lazy"').replace(/<img(?![^>]*\bloading=)/g, '<img loading="lazy" decoding="async"'), "(min-width: 1140px) 1100px, calc(100vw - 32px)")));
   const live = doc ? doc.sections.map((s) => lazy(dedupeClones(stripBlocked(stripH1Marker(s.html))).html.replace(sameVideo ?? /$^/, ""))) : [];
   const related = work.related
     .map((p) => works.find((w) => w.path === p) ?? (docs.get(p) ? { path: p, title: docs.get(p)!.h1, video: { poster: docs.get(p)!.featuredImage?.src ?? "" } } : null))
@@ -92,11 +94,11 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
           </div>
           <div className="min-w-0">
             {yt ? (
-              <YouTubeFacade embed={`https://www.youtube.com/embed/${yt}`} title={`${work.title} by Magic Motion Studio`} poster={hero} posterSm={/-poster\.(webp|jpg)$/.test(hero) ? hero.replace(/-poster\.(webp|jpg)$/, "-poster-sm.webp") : undefined} priority />
+              <YouTubeFacade embed={`https://www.youtube.com/embed/${yt}`} title={`${work.title} by Magic Motion Studio`} poster={hero} posterSet={hero.startsWith("/") ? imgSet(hero, [640, 828, 1080]) : undefined} priority />
             ) : (
               <div className={`relative overflow-hidden rounded-[20px] bg-stage-2 ${vertical ? "mx-auto aspect-[9/16] max-w-[420px]" : "aspect-video"}`}>
                 {/* eslint-disable-next-line @next/next/no-img-element -- above-the-fold poster under the preview loop (LCP) */}
-                <img src={work.video.poster} alt="" width={1280} height={720} fetchPriority="high" className="absolute inset-0 size-full object-cover" />
+                <img src={work.video.poster} alt="" width={1280} height={720} fetchPriority="high" srcSet={imgSet(work.video.poster, [640, 828, 1080])} sizes="(min-width: 1024px) 700px, 100vw" className="absolute inset-0 size-full object-cover" />
                 <PreviewVideo src={work.video.preview} poster={work.video.poster} label={`${work.title} preview`} className="absolute inset-0 size-full object-cover" />
                 <p className="absolute bottom-3 left-3 rounded-full bg-paper px-3 py-1.5 text-xs font-semibold text-ink">Preview</p>
               </div>

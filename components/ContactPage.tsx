@@ -1,5 +1,5 @@
 import type { Doc } from "@/lib/content";
-import { liveHtml } from "@/lib/render";
+import { fixHeadingOrder, liveHtml } from "@/lib/render";
 import { QuotePanel } from "@/components/QuotePanel";
 import site from "@/content/site.json";
 
@@ -9,7 +9,8 @@ import site from "@/content/site.json";
  * are dropped by liveHtml, as on every other page, because this form handles them itself.
  */
 export function ContactPage({ doc }: { doc: Doc }) {
-  const live = doc.sections.map((s) => liveHtml(s.html)).join("\n");
+  // The live copy sits directly under the page H1, so its first heading may be no deeper than h2 (heading order).
+  const live = fixHeadingOrder(doc.sections.map((s) => liveHtml(s.html)).join("\n"), 2);
   return (
     <div className="bg-white">
       <section className="mx-auto max-w-[1200px] px-4 pt-12 sm:px-8 lg:pt-20">

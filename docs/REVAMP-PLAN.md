@@ -2,6 +2,35 @@
 
 Do not push or merge without the owner's approval.
 
+## Current status (2026-11-24)
+
+**Phase 1 is complete: 155 of 155 URLs are on the new design.** Nothing has been pushed; `main` is untouched and the work sits on the local branch. The last two commits are the navigation fix (`34c77c9`) and "Perf + a11y + SEO fixes from Lighthouse".
+
+**Where things stand**
+- Parity: `npm run seo:parity -- --base=http://localhost:3100` against a production build gives 1,148 URLs, 3,884 diffs, all approved, **0 failing**. The allow-list in `baseline/approved-diffs.json` holds 144 rules.
+- Lighthouse mobile, production build, 3 runs median: **90+ in every category** on the 18 pages touched in the last batch plus 2 controls. Accessibility, best practices and SEO are 100 on all 20. Table and method: `docs/rollout-review.md`, "Perf + a11y + SEO fixes from Lighthouse (2026-11-24)".
+- Accessibility: 0 pages skip a heading level and 0 tap targets are under 24 px, across all 155 URLs (`npm run headings`, `npm run targets`).
+- Staging mode verified: a plain `npm run build` (SITE_ENV is `staging` in `.env.local`) serves `robots.txt` as `User-agent: *` / `Disallow: /`, puts `X-Robots-Tag: noindex, nofollow` on every response, and returns 401 without basic auth.
+
+**The one target not met**
+LCP is under 2.5 s on most pages but 2.65 to 3.63 s on the 7 case studies. The LCP image is not the cause: it is preloaded, not lazy, and loads in 26 to 65 ms. The remaining time is the shared critical path, 21 KiB of render-blocking CSS and 5 preloaded font files (148 KiB). Fixing it means preloading fewer faces, which is the site-wide font change the brief rules out, so it is waiting on the owner. Same cause as the four 87-89 blog posts in step 5.
+
+**What to pick up next**
+1. Owner decisions still open: the font preload trim above, and the questions at the end of each review-sheet section (the Phase 1 list is "Open questions at the end of Phase 1", items 2 and 4 to 10).
+2. `STAGING_BASIC_AUTH` is empty in `.env.local`, so staging refuses everyone. It is part of "Vercel staging variables" below.
+3. Then Phase 2: push to the password-protected staging site once the owner says, and run the Phase 2 gate list below.
+
+**Commands worth knowing**
+```
+SITE_ENV=production npm run build && SITE_ENV=production PORT=3100 npm start   # what Lighthouse and parity run against
+npm run seo:parity -- --base=http://localhost:3100
+npm run headings -- http://localhost:3100       # heading order, all 155 URLs
+npm run targets  -- http://localhost:3100       # tap targets at 390px, all 155 URLs
+NODE_OPTIONS=--conditions=react-server npx tsx scripts/content-check.ts http://localhost:3100 /path/   # live-content check
+npm run build                                   # staging mode: robots.txt Disallow: /
+```
+On a loaded machine Playwright's bundled Chromium fails its launch handshake; `scripts/check-targets.ts` passes `--single-process` for that reason. Lighthouse must NOT get that flag (it breaks its DevTools socket).
+
 ## Goal
 Move magicmotionstudio.com from WordPress to the new design without losing rankings, then grow explainer video enquiries through SEO.
 

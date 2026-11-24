@@ -5,7 +5,7 @@ import { preload } from "react-dom";
 import type { Doc } from "@/lib/content";
 import { getDoc } from "@/lib/content";
 import site from "@/content/site.json";
-import { liveHtml, readMinutes } from "@/lib/render";
+import { deferVideo, fixHeadingOrder, liveHtml, readMinutes, responsiveLive, ytFacade } from "@/lib/render";
 import { blockPieces, covers, parseBlock, parseFaq } from "@/lib/liveSections";
 import { faqChunkIndex, faqRemainder, postChunks } from "@/lib/postChunks";
 import { enhanceProse } from "@/lib/postProse";
@@ -24,10 +24,17 @@ const fmt = (iso: string) => new Date(iso).toLocaleDateString("en-US", { month: 
 const wordCount = (h: string) => h.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
 /** Below-the-fold media in live copy load lazily (same elements, same src/alt). */
 const lazy = (h: string) =>
-  h
-    .replace(/<iframe(?![^>]*\bloading=)/g, '<iframe loading="lazy"')
-    // Every image except the prioritised first one loads lazily (live copy marks many images loading="eager").
-    .replace(/<img\b[^>]*>/g, (t) => (/fetchpriority="high"/.test(t) ? t : t.replace(/\sloading="[^"]*"/, "").replace("<img", '<img loading="lazy" decoding="async"').replace(/(decoding="async")([^>]*)\sdecoding="async"/, "$1$2")));
+  // Also: live YouTube embeds become the no-JS facade, and the original uploads get a srcset for the 780px column.
+  deferVideo(
+    ytFacade(
+      responsiveLive(
+        h
+          .replace(/<iframe(?![^>]*\bloading=)/g, '<iframe loading="lazy"')
+          // Every image except the prioritised first one loads lazily (live copy marks many images loading="eager").
+          .replace(/<img\b[^>]*>/g, (t) => (/fetchpriority="high"/.test(t) ? t : t.replace(/\sloading="[^"]*"/, "").replace("<img", '<img loading="lazy" decoding="async"').replace(/(decoding="async")([^>]*)\sdecoding="async"/, "$1$2"))),
+      ),
+    ),
+  );
 /**
  * The post's first image is usually the LCP (infographic under the hero): high priority, and a srcset of the smaller
  * webp versions made by scripts/post-images.py (public/blog-img/). The original src and alt stay exactly as live.
@@ -102,7 +109,7 @@ export function PostTemplate({ doc }: { doc: Doc }) {
             const rest = faqRemainder(h);
             return rest ? (
               <div className={`${WRAP} pb-10`}>
-                <div className="post-prose max-w-[780px]" dangerouslySetInnerHTML={{ __html: lazy(enhanceProse(liveHtml(rest))) }} />
+                <div className="post-prose max-w-[780px]" dangerouslySetInnerHTML={{ __html: fixHeadingOrder(lazy(enhanceProse(liveHtml(rest)))) }} />
               </div>
             ) : null;
           })()}
@@ -120,7 +127,7 @@ export function PostTemplate({ doc }: { doc: Doc }) {
       // Below the first two sections, the browser skips layout until a section nears the viewport (long posts).
       <section key={label} data-block="live" data-live={label} className={`bg-white ${i > 1 ? "[content-visibility:auto] [contain-intrinsic-size:auto_900px]" : ""}`}>
         <div className={`${WRAP} py-8 lg:py-10`}>
-          <div className="post-prose max-w-[780px]" dangerouslySetInnerHTML={{ __html: lazy(i === firstImgAt ? eagerFirst(enhanceProse(liveHtml(h))) : enhanceProse(liveHtml(h))) }} />
+          <div className="post-prose max-w-[780px]" dangerouslySetInnerHTML={{ __html: fixHeadingOrder(lazy(i === firstImgAt ? eagerFirst(enhanceProse(liveHtml(h))) : enhanceProse(liveHtml(h)))) }} />
         </div>
       </section>
     );

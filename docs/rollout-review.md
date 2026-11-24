@@ -734,3 +734,76 @@ Approved in writing by the owner, with the evidence below, after the one genuine
 | `contentskip` | "Skip to content" + "Skip to footer" |
 
 This is the same cause as the approved diff on /how-much-does-an-explainer-video-really-cost-in-2026/ ("the baseline runs words together across tags"). The rule is recorded in `baseline/approved-diffs.json` with `source: owner 2026-11-24 (explicit approval)`.
+
+## Perf + a11y + SEO fixes from Lighthouse (2026-11-24)
+Lighthouse mobile, **production build** (`SITE_ENV=production npm run build`, `npm start`), 3 runs per page, **median** below. Next's image cache was warmed first, so the optimiser is not measured cold (on Vercel the CDN serves these). Machine load was 4 to 7 throughout; the spread per page is in the "3 runs" column so you can see the noise. Wording changes: `content/changes.md` ("Perf + a11y + SEO fixes from Lighthouse").
+
+### Results: 90+ in every category on all 20 pages
+
+| Page | Perf (3 runs) | Perf median | A11y | BP | SEO | LCP median | TBT median | Page weight |
+|---|---|---|---|---|---|---|---|---|
+| /dolan-christmas-animation/ | 95, 96, 96 | 96 | 100 | 100 | 100 | 2.72 s | 57 ms | 1,136 KiB |
+| /bitzer-ag-animated-explainer-video/ | 96, 94, 96 | 96 | 100 | 100 | 100 | 2.73 s | 60 ms | 451 KiB |
+| /bee-bot-educational-animation/ | 90, 95, 91 | 91 | 100 | 100 | 100 | 3.47 s | 50 ms | 535 KiB |
+| /bitbrawl/ | 90, 91, 91 | 91 | 100 | 100 | 100 | 3.41 s | 51 ms | 554 KiB |
+| /educational-animation-series/ | 90, 92, 90 | 90 | 100 | 100 | 100 | 3.63 s | 51 ms | 744 KiB |
+| /homes-by-westbay-real-estate-explainer-video/ | 96, 96, 94 | 96 | 100 | 100 | 100 | 2.65 s | 60 ms | 441 KiB |
+| /larry-n-leonard-adult-animated-comedy-pilot/ | 95, 95, 92 | 95 | 100 | 100 | 100 | 2.96 s | 61 ms | 616 KiB |
+| /animation-portfolio/ | 100, 99, 100 | 100 | 100 | 100 | 100 | 1.22 s | 83 ms | 4,125 KiB |
+| /case-studies/ | 100, 100, 100 | 100 | 100 | 100 | 100 | 1.21 s | 84 ms | 6,017 KiB |
+| /animation-video-cost/ | 100, 100, 100 | 100 | 100 | 100 | 100 | 1.37 s | 55 ms | 721 KiB |
+| /anime-animation-studio-chicago/ | 99, 99, 97 | 99 | 100 | 100 | 100 | 1.37 s | 81 ms | 5,382 KiB |
+| /anime-animation-studio-texas/ | 99, 99, 99 | 99 | 100 | 100 | 100 | 1.37 s | 81 ms | 5,382 KiB |
+| /category/anime/ | 99, 99, 99 | 99 | 100 | 100 | 100 | 1.06 s | 110 ms | 1,020 KiB |
+| /category/explainer/ | 77, 100, 100 | 100 | 100 | 100 | 100 | 1.21 s | 53 ms | 751 KiB |
+| /anime-vs-2d-animation/ | 100, 99, 99 | 99 | 100 | 100 | 100 | 1.37 s | 69 ms | 555 KiB |
+| /what-is-frame-by-frame-animation/ | 100, 99, 99 | 99 | 100 | 100 | 100 | 1.36 s | 67 ms | 502 KiB |
+| /2d-animation-studio/ | 99, 100, 99 | 99 | 100 | 100 | 100 | 1.52 s | 69 ms | 696 KiB |
+| /contact/ | 100, 99, 100 | 100 | 100 | 100 | 100 | 1.22 s | 69 ms | 407 KiB |
+| **control** /explainer-video-production/ | 99, 99, 99 | 99 | 100 | 100 | 100 | 1.37 s | 74 ms | 730 KiB |
+| **control** /what-software-do-anime-studios-use/ | 99, 100, 99 | 99 | 100 | 100 | 100 | 1.36 s | 66 ms | 604 KiB |
+
+Both controls are level with their own batch scores, so nothing regressed. The one 77 on /category/explainer/ is a single noisy run; its other two are 100.
+
+### Before and after
+
+| Page | Was | Now | What changed |
+|---|---|---|---|
+| /animation-video-cost/ | 88-91, TBT 195 ms, 2,921 KiB, **SEO 69** | 100, TBT 55 ms, 721 KiB, SEO 100 | A raw live section held a real `<iframe src="youtube.com/embed/...">`, so every visit downloaded the YouTube player: 1,672 KiB of script and 549 KiB of CSS. It is now the no-JS `srcdoc` facade. The SEO 69 was not a page fault: the build under test had been made in staging mode, where robots.txt is `Disallow: /`. |
+| /dolan-christmas-animation/ | 89-94, TBT 150 ms, 2,920 KiB | 96, TBT 57 ms, 1,136 KiB | Live images now carry a srcset through Next's image route (the page's widest upload is 3,271 px / 635 KB, shown at 380 px; the same file is 17 KB of AVIF at 640 w), and its two live `<video>` elements, 1.1 MB of animatic and film, wait for a press of play. |
+| The other 6 case studies | 90-91 | 90-96 | Same two fixes, plus a srcset on the hero poster, which is the LCP image on all 7. |
+| 11 pages with an accessibility flag | 96-99 | 100 | Heading levels and tap targets, below. |
+| /category/anime/, /category/explainer/ | no meta description | 153 and 140 characters | Logged in `content/changes.md`, with rules in `baseline/approved-diffs.json`. |
+
+### LCP: target not met on the 7 case studies, and the reason is the fonts, not the images
+Six of the 20 pages are under 2.5 s; the 7 case studies sit at 2.65 to 3.63 s. The LCP image is no longer the problem on any of them: it is preloaded with `fetchpriority="high"`, is not lazy, and loads in **26 to 65 ms**. What is left is the critical path that every page shares:
+
+- render-blocking CSS: 19 KiB + 2 KiB, about **620 ms** of the simulated budget
+- **5 font files, 148 KiB**, all preloaded in the root layout
+
+FCP is already 1.2 s on these pages, and the element render delay after it is 130 to 220 ms. Getting the case studies under 2.5 s means trimming that shared critical path: preloading only the one or two faces that are above the fold would free roughly 70 to 110 KiB. **That is the site-wide font change the brief rules out ("NO site-wide font change"), so it was not done.** It is the same cause recorded for the four 87-89 blog posts in step 5. Say the word and it becomes its own batch with its own check pass across all 155 URLs.
+
+### Heading order and tap targets
+`npm run headings` and `npm run targets` (new, below) over all 155 URLs: **0 pages with a skipped heading level, 0 targets under 24 px**. Lighthouse accessibility is 100 on all 11 pages that were flagged and on both controls.
+
+Heading levels change the tag only. A heading whose level changed carries an `as-h{original}` class, and the computed look was compared against the level it had: `.post-prose h4` vs `h3.as-h4` match on font size, weight, line height, family, colour, margins, letter spacing and max width; `.cs-live h3` vs `h2.as-h3` likewise (20 px / 600 / 33 px / 28 px-8 px, white in the dark hero, as before). The 29 pages whose live markup legitimately starts a section at h3 are untouched, because only an actual skip is corrected.
+
+### Checks
+| Check | Result |
+|---|---|
+| `seo:parity` (production build) | 1,148 URLs · 3,884 diffs · 3,884 approved · **0 failing** |
+| Approved difference rules | 144 (2 added: the two category meta descriptions) |
+| Live-content check, all 153 pages with a stored doc | The only words missing anywhere that were not already logged are "learn" and "more" on the six anime city pages, from the approved anchor-text change |
+| `npm run headings` | 155 pages, 0 with a skipped level |
+| `npm run targets` | 155 pages, 0 targets under 24 px |
+| `tsc --noEmit`, `eslint` | clean |
+| `postbuild` | 180 pages scanned, 0 unconfirmed; price check 0 mismatches |
+| Staging build | robots.txt is `User-agent: *` / `Disallow: /`; every response carries `X-Robots-Tag: noindex, nofollow`; unauthenticated requests get 401 |
+
+### Two new repeatable checks
+`npm run headings -- <base>` and `npm run targets -- <base>` (default to every URL in `/sitemap.xml`). The tap-target check applies axe's own exceptions: an inline link inside a paragraph, list item, heading or table cell is exempt, and a small target passes when there is 24 px of clear space around it. Both exit non-zero on a failure, so they can gate a batch the way `seo:parity` does.
+
+### Open questions
+1. **The font preload trim** above: the only route to LCP under 2.5 s on the case studies, and it touches the head of every page.
+2. **`STAGING_BASIC_AUTH` is empty in `.env.local`.** The proxy fails closed, so staging returns 401 to everyone, including you. The staging check above used a temporary value. This is part of "Vercel staging variables" on the waiting-on-the-owner list.
+3. **`unsized-images`** still flags live uploads that carry no `width`/`height` (1,142 of 1,365 live images). Adding them means reading each file's real dimensions at build time. It costs best-practices points on some pages, not accessibility or SEO, and nothing scored under 100 on best practices, so it was left out of this batch.

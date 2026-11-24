@@ -3,7 +3,7 @@
 import { useState } from "react";
 
 // lite-youtube pattern: real poster + play button; the iframe loads only on click.
-export function YouTubeFacade({ embed, title, poster, posterSm, priority = false }: { embed: string; title: string; poster?: string; /** 480 px poster for phones. */ posterSm?: string; /** Above the fold (case-study hero): eager, high priority. */ priority?: boolean }) {
+export function YouTubeFacade({ embed, title, poster, posterSm, posterSet, priority = false }: { embed: string; title: string; poster?: string; /** 480 px poster for phones. */ posterSm?: string; /** srcset of the same poster at the widths the box asks for (lib/render.ts imgSet). Wins over posterSm. */ posterSet?: string; /** Above the fold (case-study hero): eager, high priority. */ priority?: boolean }) {
   const [on, setOn] = useState(false);
   const id = embed.match(/embed\/([\w-]+)/)?.[1] ?? "";
   const img = poster ?? `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
@@ -22,8 +22,8 @@ export function YouTubeFacade({ embed, title, poster, posterSm, priority = false
           {/* eslint-disable-next-line @next/next/no-img-element -- remote YouTube poster, sized by the box */}
           <img
             src={img}
-            srcSet={posterSm ? `${posterSm} 480w, ${img} 1280w` : undefined}
-            sizes={posterSm ? "(min-width: 1024px) 700px, 100vw" : undefined}
+            srcSet={posterSet ?? (posterSm ? `${posterSm} 480w, ${img} 1280w` : undefined)}
+            sizes={posterSet || posterSm ? "(min-width: 1024px) 700px, 100vw" : undefined}
             alt=""
             width={1280}
             height={720}

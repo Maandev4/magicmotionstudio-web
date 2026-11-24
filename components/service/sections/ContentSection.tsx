@@ -1,4 +1,4 @@
-import { liveHtml } from "@/lib/render";
+import { fixHeadingOrder, liveHtml, responsiveLive, ytFacade } from "@/lib/render";
 import { blockPieces, covers, type Block, type Head } from "@/lib/liveSections";
 import { ClampText, MobileMore } from "./Mobile";
 import { Scroller } from "@/components/service/Scroller";
@@ -114,7 +114,7 @@ export function Links({ links, dark }: { links: { href: string; text: string }[]
 export function Raw({ html, dark, label }: { html: string; dark?: boolean; label: string }) {
   return (
     <section data-block="live" data-live={label} className={dark ? "stage" : "bg-white"}>
-      <div className={`${SECTION} cs-live svc-raw ${dark ? "svc-raw-dark" : ""}`} dangerouslySetInnerHTML={{ __html: liveHtml(html) }} />
+      <div className={`${SECTION} cs-live svc-raw ${dark ? "svc-raw-dark" : ""}`} dangerouslySetInnerHTML={{ __html: ytFacade(responsiveLive(fixHeadingOrder(liveHtml(html)), "(min-width: 1140px) 1100px, calc(100vw - 32px)")) }} />
     </section>
   );
 }

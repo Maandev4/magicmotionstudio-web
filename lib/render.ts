@@ -61,6 +61,114 @@ export function faqToDetails(html: string): string {
   return $.html();
 }
 
+/**
+ * Heading order (Lighthouse accessibility, 2026-11-24, owner-approved): live markup skips levels, so a section can go
+ * h2 to h4 and a hero can go h1 to h3. Levels only: the tag changes and nothing else. When a level changes, the tag
+ * keeps an `as-h{original}` class so the heading still looks exactly as it did (CSS in app/globals.css).
+ *
+ * Headings never nest, so open and close tags pair up in order. Each heading's depth comes from the stack of levels
+ * above it; the shallowest heading in the fragment anchors the rest. `base` caps that anchor: 2 for a block that sits
+ * directly under the page H1, 0 (the default) to leave the fragment's own top level alone.
+ */
+export function fixHeadingOrder(html: string, base = 0): string {
+  type Tok = { i: number; len: number; close: boolean; lvl: number; attrs: string };
+  const toks: Tok[] = [];
+  const re = /<(\/?)h([1-6])\b([^>]*)>/gi;
+  for (let m = re.exec(html); m; m = re.exec(html)) toks.push({ i: m.index, len: m[0].length, close: m[1] === "/", lvl: +m[2], attrs: m[3] });
+  const opens = toks.filter((t) => !t.close);
+  if (!opens.length) return html;
+  const root = base ? Math.min(Math.min(...opens.map((t) => t.lvl)), base) : Math.min(...opens.map((t) => t.lvl));
+  const stack: number[] = [];
+  const level = new Map<Tok, number>();
+  for (const t of opens) {
+    while (stack.length && stack[stack.length - 1] >= t.lvl) stack.pop();
+    stack.push(t.lvl);
+    level.set(t, Math.min(root + stack.length - 1, 6));
+  }
+  // Rewritten from the end so the earlier offsets stay valid. A close tag takes the level of the open tag before it.
+  let out = html;
+  for (let k = toks.length - 1; k >= 0; k--) {
+    const t = toks[k];
+    const n = t.close ? (level.get(toks.slice(0, k).reverse().find((x) => !x.close) as Tok) ?? t.lvl) : level.get(t)!;
+    if (n === t.lvl) continue;
+    if (t.close) {
+      out = `${out.slice(0, t.i)}</h${n}>${out.slice(t.i + t.len)}`;
+      continue;
+    }
+    const cls = `as-h${t.lvl}`;
+    const attrs = /\bclass="/.test(t.attrs) ? t.attrs.replace(/\bclass="/, `class="${cls} `) : `${t.attrs} class="${cls}"`;
+    out = `${out.slice(0, t.i)}<h${n}${attrs}>${out.slice(t.i + t.len)}`;
+  }
+  return out;
+}
+
+/** Widths Next's image route accepts (images.deviceSizes), smallest first. */
+const IMG_W = [640, 828, 1080, 1920];
+/** The optimised URL for one width. seo:parity reads `url=` back, so the recorded src is unchanged. */
+const opt = (src: string, w: number) => `/_next/image/?url=${encodeURIComponent(src)}&w=${w}&q=75`;
+
+/** srcset for one local image through Next's image route: the same file, as AVIF or WebP, at the width asked for. */
+export const imgSet = (src: string, widths: number[] = IMG_W) => widths.map((w) => `${opt(src, w)} ${w}w`).join(", ");
+
+/**
+ * Responsive live images (Lighthouse LCP and image-delivery, 2026-11-24): live copy carries the original WordPress
+ * uploads at full size with no srcset (the widest is 3271px / 635 KB), so a phone downloads around ten times the
+ * pixels it shows and that download competes with the LCP image for bandwidth. The same files now go through Next's
+ * image route, which serves AVIF or WebP at the width the layout asks for.
+ *
+ * `src`, `alt`, `title`, `width` and `height` stay exactly as live, so seo:parity and the live-content check see no
+ * change; only the bytes the browser downloads change. SVG, GIF, remote files and anything already carrying a srcset
+ * are left alone.
+ */
+export function responsiveLive(html: string, sizes = "(min-width: 860px) 780px, calc(100vw - 32px)"): string {
+  return html.replace(/<img\b[^>]*>/g, (tag) => {
+    const src = tag.match(/\ssrc="([^"]+)"/)?.[1];
+    if (!src || !src.startsWith("/") || src.startsWith("/_next/") || /\.(svg|gif)$/i.test(src)) return tag;
+    if (/\ssrcset=/i.test(tag)) return tag;
+    const w = Number(tag.match(/\swidth="(\d+)"/)?.[1] ?? 0);
+    // Every width up to the file's own, plus the first one above it, so the layout always has something to pick
+    // (and at least the smallest, for a file narrower than every width in the list).
+    const set = w ? IMG_W.filter((x, i) => x <= w || i === 0 || IMG_W[i - 1] < w) : IMG_W;
+    // Raw HTML, not a React prop, so the query separators are escaped here (React does it itself in imgSet callers).
+    const srcset = set.map((x) => `${opt(src, x).replace(/&/g, "&amp;")} ${x}w`).join(", ");
+    return tag.replace(/\s*\/?>$/, ` srcset="${srcset}" sizes="${sizes}">`);
+  });
+}
+
+/**
+ * Self-hosted video in live copy (Lighthouse LCP, 2026-11-24): the case-study pages carry live `<video>` elements with
+ * no preload hint, so a phone downloads 1.1 MB of animatic and film before the hero image has painted and the LCP
+ * image waits behind them for bandwidth. `preload="none"` leaves the element, its sources and its controls exactly as
+ * they are; the file now downloads when the visitor presses play.
+ */
+export function deferVideo(html: string): string {
+  return html.replace(/<video\b[^>]*>/g, (tag) => (/\spreload=|\sautoplay\b/i.test(tag) ? tag : tag.replace(/\s*\/?>$/, ' preload="none">')));
+}
+
+/**
+ * YouTube embeds in live copy (Lighthouse TBT and byte weight, 2026-11-24): a raw live section can hold a real
+ * `<iframe src="youtube.com/embed/...">`, which downloads the YouTube player on load (1.6 MB of script, 0.5 MB of
+ * CSS and about 200 ms of blocking time) even when nobody presses play. This is the same facade the rest of the site
+ * uses, with no JavaScript of ours: `srcdoc` holds the poster and a play link, and a browser ignores `src` while
+ * `srcdoc` is set, so the player loads on the first click instead. Same element, same place, same title, same video.
+ */
+export function ytFacade(html: string): string {
+  return html.replace(/<iframe\b[^>]*>/g, (tag) => {
+    if (/\bsrcdoc=/i.test(tag)) return tag;
+    const id = tag.match(/\ssrc="https?:\/\/(?:www\.)?youtube(?:-nocookie)?\.com\/embed\/([\w-]+)/)?.[1];
+    if (!id) return tag;
+    const label = (tag.match(/\stitle="([^"]*)"/)?.[1] ?? "video").replace(/&quot;/g, "");
+    const doc =
+      "<style>html,body{margin:0;height:100%;background:#0d0d1e}a{display:block;position:relative;height:100%}" +
+      "img{width:100%;height:100%;object-fit:cover;border:0}span{position:absolute;left:50%;top:50%;" +
+      "transform:translate(-50%,-50%);display:flex;width:76px;height:76px;align-items:center;justify-content:center;" +
+      "border-radius:50%;background:rgba(255,255,255,.95);color:#0d0d1e;font:600 20px/1 system-ui}</style>" +
+      `<a href="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&amp;rel=0" aria-label="Play video: ${label}">` +
+      `<img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt=""><span>&#9654;</span></a>`;
+    return tag.replace(/\s*\/?>$/, ` srcdoc="${doc.replace(/"/g, "&quot;")}" loading="lazy">`);
+  });
+}
+
 /** Full render pipeline for imported live copy inside a template. */
 export const liveHtml = (html: string) => statTiles(stripHeldClaims(faqToDetails(stripPopups(dedupeClones(stripBlocked(stripH1Marker(html))).html))));
 
