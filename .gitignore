@@ -58,3 +58,8 @@ shots/
 
 # local review screenshots
 /review/
+
+# Local measurement builds (NEXT_DIST_DIR): never commit
+.next-prod/
+.next-base/
+.next-*/
