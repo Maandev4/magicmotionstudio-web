@@ -1119,3 +1119,11 @@ So "155/155 on the new design" meant "155 URLs render through the new templates"
 
 ### Also fixed now: duplicate React keys
 `/anime-animation-studio/` logged `duplicate key "/contact/Get a Quote"`: eight link lists across five section components keyed on `href + text`, and a section with three "Get a Quote" links produced three identical keys. The key now includes the index. Checked with a real browser on /anime-animation-studio/, /2d-animation-studio/ and /saas-explainer-video/: **no console errors or warnings**.
+
+### Family 1 of 6: the trust mosaic (owner approved 2026-11-25)
+23 raw sections gone, on 23 pages. `parseStatsMosaic` (`lib/liveSections.ts`) reads the tiles, the stills and the "Our Promise" card out of the live markup and `StatsMosaic` (`components/service/sections/StatsMosaic.tsx`) renders them: the stat tiles in the proof band's type with their eyebrow, star row and label, the promise card beside them, and the stills as a wall that drifts and stops for reduced motion, like the client-logo marquee. The parser returns null unless every word of the section is inside a tile, a badge or a leftover block, and it is only tried on the way to the raw fallback, so no section that already renders through a component can change.
+
+- **Display fix applied**: the live counter badge is dropped, so a tile shows one value ("1000+ Videos Delivered", not "1K" beside it). Values and labels are the live text, through `rewriteText`, so the one-rating rule still turns "5 Stars / Flawless Google rating" into "4.9 / from 100+ Google reviews".
+- **`npm run unstyled`**: 531 → **439 findings**, raw-fallback 243 → **220**, emoji-as-icon 27 → 4.
+- **`seo:parity`**: 1,148 URLs, 3,885 diffs, **0 failing**, with 2 new rules. Separating the tiles removes the baseline's own run-together tokens from that block ("1k1000", "starsflawless", "rating100"), which took /anime-animation-studio-los-angeles/ and /anime-animation-studio-seattle/ from 0.942 to 0.938 text overlap, just under the general run-together rule's floor. Every word still renders; only the concatenations are gone.
+- Shots: `docs/review/sections/stats-mosaic-{anime,chicago}-{390,1440}.png`.

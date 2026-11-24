@@ -1,7 +1,7 @@
 import "server-only";
 import * as cheerio from "cheerio";
 import type { AnyNode } from "domhandler";
-import { liveHtml, stripHeldClaims } from "@/lib/render";
+import { isBlocked, liveHtml, rewriteText, stripHeldClaims } from "@/lib/render";
 
 /**
  * Live-content variant of the service template (rollout 2026-11-18).
@@ -652,4 +652,75 @@ export function parseVideos(html: string) {
     .filter((l) => l.text && !(h?.links ?? []).some((x) => x.href === l.href && x.text === l.text));
   const pieces = [...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []), ...items.flatMap((i) => [i.category, i.name]), ...links.map((l) => l.text)];
   return { head: h, items, links, extraHtml: leftovers(source, pieces), source };
+}
+
+export type StatTile = { eyebrow?: string; value: string; label: string; stars?: number };
+export type StatsMosaic = { tiles: StatTile[]; images: string[]; extraHtml: string[] };
+
+/**
+ * The trust mosaic under the hero on 23 service pages: a wall of stills with stat tiles set into it, and no heading
+ * of any kind, so `ContentSection` bailed on the missing `head` and the whole section rendered as raw markup
+ * (owner's design review, 2026-11-24). Each tile in the live markup is
+ *
+ *     <div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div>
+ *
+ * where the `<span>` is the live site's counter badge: a short form of the value that sat beside it and read as a
+ * second, broken number ("1K" next to "1000+", "★★" next to the stars). The owner approved showing one value
+ * (2026-11-25), so the badge is dropped and the value and label are kept exactly as live, through `rewriteText` so
+ * the one-rating rule still applies. The live marquee prints every tile twice; the second copy is dropped the way
+ * `dedupeClones` drops it elsewhere. Returns null unless every word of the section is inside a tile, a badge or one
+ * of the leftover blocks, so no copy can be lost silently.
+ */
+export function parseStatsMosaic(html: string): StatsMosaic | null {
+  const $ = cheerio.load(html, null, false);
+  const tiles: StatTile[] = [];
+  const seen = new Set<string>();
+  const covered: string[] = [];
+  $("div").each((_, el) => {
+    const kids = $(el).children();
+    if (kids.length !== 2 || kids.eq(0).prop("tagName") !== "SPAN" || kids.eq(1).prop("tagName") !== "DIV") return;
+    const badge = norm(kids.eq(0).text());
+    if (!badge || badge.length > 12) return;
+    let stars = 0;
+    const leaves: string[] = [];
+    kids.eq(1).find("*").each((_, n) => {
+      const e = $(n);
+      if (e.children().length) return;
+      const t = norm(e.text());
+      if (!t) return;
+      if (/^[★☆]+$/.test(t)) return void (stars += t.length);
+      leaves.push(t);
+    });
+    if (leaves.length < 2) return;
+    // The tile's markup, not its text: `words()` breaks on tags, and a tile's text runs together ("1K1000+Videos").
+    covered.push($.html(el) ?? "");
+    const key = leaves.join("|");
+    if (seen.has(key)) return;
+    seen.add(key);
+    tiles.push({
+      ...(leaves.length > 2 ? { eyebrow: rewriteText(leaves[0]) } : {}),
+      value: rewriteText(leaves[leaves.length - 2]),
+      label: rewriteText(leaves[leaves.length - 1]),
+      ...(stars ? { stars: Math.min(stars, 5) } : {}),
+    });
+  });
+  if (tiles.length < 3) return null;
+
+  const images: string[] = [];
+  const srcs = new Set<string>();
+  $("img").each((_, el) => {
+    const tag = $.html(el) ?? "";
+    const src = $(el).attr("src") ?? "";
+    if (!src || srcs.has(src) || isBlocked(tag)) return;
+    srcs.add(src);
+    images.push(tag);
+  });
+
+  // Anything else with text in it (the "Our Promise" card), kept verbatim and rendered beside the stats.
+  const rest = html.replace(/<img[^>]*>/g, " ");
+  const blocks = leftovers(rest, covered);
+  // Coverage counts every copy, including the marquee's clones; only the rendered list is deduped.
+  if (missing(rest, [...covered, ...blocks]).length) return null;
+  const extraHtml = [...new Set(blocks.map((h) => stripHeldClaims(h)))].filter((h) => norm(cheerio.load(h, null, false).root().text()));
+  return { tiles, images, extraHtml };
 }

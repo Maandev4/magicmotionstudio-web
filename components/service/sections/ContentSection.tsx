@@ -1,5 +1,6 @@
 import { fixHeadingOrder, liveHtml, responsiveLive, ytFacade } from "@/lib/render";
-import { blockPieces, covers, type Block, type Head } from "@/lib/liveSections";
+import { blockPieces, covers, type Block, type Head, parseStatsMosaic } from "@/lib/liveSections";
+import { StatsMosaic } from "@/components/service/sections/StatsMosaic";
 import { ClampText, MobileMore } from "./Mobile";
 import { Scroller } from "@/components/service/Scroller";
 import { WRAP, SECTION_LG as SECTION, EYEBROW, H2_LIVE as H2 } from "./ui";
@@ -129,7 +130,14 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
   const dark = tone === "ink";
   // Short tick items (≤6 words) read as pills, not a list.
   const pillTicks = b.ticks.length > 0 && b.ticks.length <= 5 && b.ticks.every((t) => words(t) <= 6);
-  if (!b.head || !covers(b.source, pieces)) return <Raw html={b.source} dark={dark} label={label} />;
+  if (!b.head || !covers(b.source, pieces)) {
+    // The trust mosaic has no heading at all, so the parse above can never cover it. It has its own parser, and it
+    // is only tried here, on the way to the raw fallback, so no section that already renders through a component
+    // can change (owner's design review, 2026-11-24).
+    const mosaic = parseStatsMosaic(b.source);
+    if (mosaic) return <StatsMosaic m={mosaic} dark={dark} label={label} />;
+    return <Raw html={b.source} dark={dark} label={label} />;
+  }
   const bg = dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white";
   return (
     <section data-block="live" data-live={label} className={bg}>

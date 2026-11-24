@@ -324,3 +324,8 @@ header a, header summary, a.rounded-full, button.rounded-full, .btn { font-famil
    line in a plain div, so its box is only the 18-21px line height. Padding takes the tap area past 24px. Inline links
    inside a paragraph, list item, heading or table cell are exempt from the rule and are left alone. */
 :is(.post-prose, .cs-live) :is(div, section, article, figure) > a { padding-block: 4px; }
+
+/* Live trust mosaic (components/service/sections/StatsMosaic.tsx): the stills keep their live <img> tags, so their
+   sizing is set here rather than on attributes the importer stripped. */
+.live-wall img { height: 150px; width: auto; flex: none; border-radius: 14px; object-fit: cover; }
+@media (min-width: 1024px) { .live-wall img { height: 190px; } }
