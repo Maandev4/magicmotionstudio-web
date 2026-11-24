@@ -80,7 +80,7 @@ export function SectionHead({ h, dark, center, noLinks, lead, split }: { h: Head
         <p className={`mt-7 flex flex-col gap-3 min-[480px]:flex-row min-[480px]:flex-wrap min-[480px]:items-center ${center ? "justify-center" : ""}`}>
           {h.links.map((l, i) => (
             <a
-              key={l.href + l.text}
+              key={`${l.href}${l.text}${i}`}
               href={l.href}
               className={
                 i === 0
@@ -101,8 +101,8 @@ export function Links({ links, dark }: { links: { href: string; text: string }[]
   if (!links.length) return null;
   return (
     <p className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
-      {links.map((l) => (
-        <a key={l.href + l.text} href={l.href} className={`inline-flex min-h-11 items-center font-[family-name:var(--font-display)] font-bold underline underline-offset-4 ${dark ? "text-white hover:text-[var(--color-lemon)]" : "text-ink hover:text-pink-ink"}`}>
+      {links.map((l, i) => (
+        <a key={`${l.href}${l.text}${i}`} href={l.href} className={`inline-flex min-h-11 items-center font-[family-name:var(--font-display)] font-bold underline underline-offset-4 ${dark ? "text-white hover:text-[var(--color-lemon)]" : "text-ink hover:text-pink-ink"}`}>
           {l.text}
         </a>
       ))}
@@ -284,8 +284,8 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
                     {n.text}
                   </p>
                 ))}
-                {c.links.map((l) => (
-                  <a key={l.href + l.text} href={l.href} className={`mt-4 inline-flex min-h-11 items-center self-start font-[family-name:var(--font-display)] text-[15px] font-bold underline underline-offset-4 ${dark ? "text-[var(--color-lemon)]" : "text-ink hover:text-pink-ink"}`}>
+                {c.links.map((l, i) => (
+                  <a key={`${l.href}${l.text}${i}`} href={l.href} className={`mt-4 inline-flex min-h-11 items-center self-start font-[family-name:var(--font-display)] text-[15px] font-bold underline underline-offset-4 ${dark ? "text-[var(--color-lemon)]" : "text-ink hover:text-pink-ink"}`}>
                     {l.text}
                   </a>
                 ))}

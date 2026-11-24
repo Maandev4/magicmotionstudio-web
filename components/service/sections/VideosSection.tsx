@@ -32,8 +32,8 @@ export function VideosSection({ v, label }: { v: ReturnType<typeof parseVideos>;
         <Extras items={v.extraHtml} dark className="mx-auto mt-10 max-w-[60ch] text-center" />
         {v.links.length > 0 && (
           <p className="mt-6 flex flex-wrap justify-center gap-x-6">
-            {v.links.map((l) => (
-              <a key={l.href + l.text} href={l.href} className="inline-flex min-h-11 items-center text-[17px] font-semibold text-[var(--color-lemon)] underline underline-offset-4">
+            {v.links.map((l, i) => (
+              <a key={`${l.href}${l.text}${i}`} href={l.href} className="inline-flex min-h-11 items-center text-[17px] font-semibold text-[var(--color-lemon)] underline underline-offset-4">
                 {l.text}
               </a>
             ))}

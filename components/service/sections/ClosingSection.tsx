@@ -74,8 +74,8 @@ export function ClosingSection({ b, form, decor }: { b: Block; form: React.React
                   Get a price in 24h
                 </EstimateButton>
               </span>
-              {h.links.map((l) => (
-                <a key={l.href + l.text} href={l.href} className="inline-flex min-h-12 items-center px-2 text-[17px] font-semibold text-white underline underline-offset-4 hover:text-[var(--color-lemon)]">
+              {h.links.map((l, i) => (
+                <a key={`${l.href}${l.text}${i}`} href={l.href} className="inline-flex min-h-12 items-center px-2 text-[17px] font-semibold text-white underline underline-offset-4 hover:text-[var(--color-lemon)]">
                   {l.text}
                 </a>
               ))}
@@ -90,8 +90,8 @@ export function ClosingSection({ b, form, decor }: { b: Block; form: React.React
                   <p key={i} className="prose-live mt-3 text-[16px] leading-relaxed text-white/75 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_strong]:text-white" dangerouslySetInnerHTML={{ __html: p }} />
                 ))}
                 {ci === 0 &&
-                  b.links.map((l) => (
-                    <a key={l.href + l.text} href={l.href} className="mt-4 inline-flex min-h-11 items-center font-[family-name:var(--font-display)] font-bold text-[var(--color-lemon)] underline underline-offset-4">
+                  b.links.map((l, i) => (
+                    <a key={`${l.href}${l.text}${i}`} href={l.href} className="mt-4 inline-flex min-h-11 items-center font-[family-name:var(--font-display)] font-bold text-[var(--color-lemon)] underline underline-offset-4">
                       {l.text} <span aria-hidden className="ml-1.5">→</span>
                     </a>
                   ))}

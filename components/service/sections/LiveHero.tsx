@@ -66,8 +66,8 @@ export function LiveHero({ h1Html, hero, ok, wall }: { h1Html: string; hero: Ret
               )}
               {hero.links.length > 0 && (
                 <p className="mt-5 flex flex-wrap gap-x-5">
-                  {hero.links.map((l) => (
-                    <a key={l.href + l.text} href={l.href} className="inline-flex min-h-11 items-center text-[15px] font-semibold text-[var(--color-lemon)] underline underline-offset-4">
+                  {hero.links.map((l, i) => (
+                    <a key={`${l.href}${l.text}${i}`} href={l.href} className="inline-flex min-h-11 items-center text-[15px] font-semibold text-[var(--color-lemon)] underline underline-offset-4">
                       {l.text}
                     </a>
                   ))}

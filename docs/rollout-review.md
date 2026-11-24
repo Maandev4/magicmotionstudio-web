@@ -1086,3 +1086,36 @@ Two changes in `components/home/WorkRows.tsx`:
 Checked at 360, 390, 500, 768, 1024, 1040, 1080, 1150, 1280, 1366, 1439, 1440, 1441, 1524, 1536, 1700 and 1920px: **every one of the four headlines is two lines, no word alone on a line, and nothing overflows its column** (the widest line sits 8 to 91px inside it). Mobile is untouched at 28px.
 
 Close-ups at 1440 (device pixel ratio 2): `docs/review/homepage/work-row-headline-1-1440.png` … `-4-1440.png`. Checks: `seo:parity` 1,148 / **0 failing**; `npm run targets` 0 under 24px; horizontal overflow 0px at 360, 390 and 1440.
+
+## Unstyled sections on service pages (owner's design review, 2026-11-24)
+`npm run unstyled` (`scripts/check-unstyled.ts`) audits every page for sections that never reached a design component. Full results: `docs/unstyled-audit.md`. **155 pages, 531 findings on 38 pages, every one of them on the service (live) template**; the homepage, the 7 case studies, the 75 blog posts, the archives and the imported pages are clean.
+
+### Why "155 of 155 on the new design" passed these
+`components/service/sections/ContentSection.tsx` ends its parse with `if (!b.head || !covers(b.source, pieces)) return <Raw …>`, and `Raw` is documented as "never loses text": it prints the imported live markup, with its classes stripped at import, inside the template's spacing. **That fallback satisfies every gate we had**, because all of them measure content, not design:
+
+| Gate | Why it passes on a raw section |
+|---|---|
+| `seo:parity` | Title, meta, canonical, H1, every H2/H3, every internal link, every image and alt, every JSON-LD type and 98% text overlap are all still there: it is the same words in the same order |
+| Live-content check | Same reason: it is the live HTML |
+| `npm run headings` | `fixHeadingOrder` runs on the raw HTML too |
+| `npm run targets` | The raw markup's links are full-width block elements, so they pass 24px |
+| Lighthouse | Performance, a11y, best practices and SEO are all 100 or near it on a plain, light page |
+| Screenshots | Only the homepage was shot per batch; service pages were checked by parity, not by eye |
+
+So "155/155 on the new design" meant "155 URLs render through the new templates", not "every section inside them uses a design component". Nothing in the gate list could tell the difference. `npm run unstyled` is that missing gate: it fails while any page renders a `Raw` fallback that `baseline/approved-raw.json` does not approve, and it should run beside `seo:parity` from now on.
+
+### The same six families, 243 raw sections across 38 pages
+| Sections · pages | Family | Proposed component | What the parser needs |
+|---|---|---|---|
+| 23 · 23 | Stats band ("1K / 1000+ Videos Delivered", "★★ Google Rating", "∞ All Styles") | `ProofBand` (the trust band already used under every hero), or the `dl` stat row `HomeReviews` takes as `after` | `parseBlock` already produces `b.stats`; these sections fail `covers()` because the star glyphs and the icon `<svg>` are text the pieces never account for. Teach `blockPieces` to count glyph-only and `<svg>` nodes as covered |
+| 22 · 22 | Bare CTA link, 14 characters ("Get in touch →") | `Links` (already exported from `ContentSection`), or fold it into the next section's CTA row | No heading, so `b.head` is null and the parse bails before it starts. Render a lone link list directly |
+| 13 · 13 | Process steps ("From brief to broadcast-ready in 5 steps.") | `ProcessSteps`, which the template already uses for `process` | These are a second process block that the auto-layout classified as `content`. Classify by shape (ordered "01/02/03" + week labels), not by position |
+| 12 · 12 | Closing CTA ("Ready to brief an animation studio?") | `ClosingSection` | Same classification problem: a closing block that did not land in the `closing` slot |
+| 15 · 15 | Long-form prose explainer ("What is anime animation?") | `ContentSection` prose branch with `enhanceProse`, which the blog template already uses | The prose branch exists; it is skipped because `covers()` fails on inline `<strong>`/link fragments inside paragraphs |
+| 2 · 2 | Review cards ("What clients say…") | `HomeReviews` with the page's own confirmed reviews, which the template already does for `reviews*` keys | The key was auto-named `content3`, so the `reviews` branch never ran. Match on content, not key name |
+| 156 · 30 | Everything else: numbered use cases ("03 Product Onboarding…"), industry lists ("Biotech and life sciences"), software stacks, founder blocks, pipeline comparisons | `ContentSection` cards / `CompareSection` / `PortfolioSection` as each shape dictates | Each needs its own `covers()` gap closed; the numbered use-case blocks are the single biggest group and map onto the existing numbered-card layout |
+
+**Nothing above changes a word of copy.** The two text fixes the owner called out, the duplicated initials and the broken counters, are the stats and reviews they are confirming, so they stay exactly as they are until that comes back.
+
+### Also fixed now: duplicate React keys
+`/anime-animation-studio/` logged `duplicate key "/contact/Get a Quote"`: eight link lists across five section components keyed on `href + text`, and a section with three "Get a Quote" links produced three identical keys. The key now includes the index. Checked with a real browser on /anime-animation-studio/, /2d-animation-studio/ and /saas-explainer-video/: **no console errors or warnings**.
