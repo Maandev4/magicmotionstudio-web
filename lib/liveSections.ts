@@ -10,9 +10,19 @@ import { isBlocked, liveHtml, rewriteText, stripHeldClaims } from "@/lib/render"
  */
 
 const norm = (s: string) => s.replace(/\s+/g, " ").trim();
-/** Words of an HTML fragment; tags count as word breaks so adjacent blocks never merge. */
+/**
+ * Words of an HTML fragment; tags count as word breaks so adjacent blocks never merge. An inline tag *inside* a word
+ * is the exception: live stat values are written "$12<span>B</span>" and "6,151<span>+</span>", so breaking there
+ * would count "12" and "b" in the source against "12b" in the parsed piece and the section would fall back to raw
+ * markup over nothing (owner's design review, 2026-11-24).
+ */
 export const words = (html: string) =>
-  cheerio.load(html.replace(/<[^>]+>/g, " "), null, false).root().text().toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
+  cheerio
+    .load(html.replace(/(\w)<\/?(?:span|b|strong|em|i|sup|sub|u|small)\b[^>]*>(?=\w)/g, "$1").replace(/<[^>]+>/g, " "), null, false)
+    .root()
+    .text()
+    .toLowerCase()
+    .match(/[\p{L}\p{N}]+/gu) ?? [];
 
 /** Words of `sourceHtml` (as a multiset) that `pieces` do not contain. */
 export function missing(sourceHtml: string, pieces: string[]): string[] {

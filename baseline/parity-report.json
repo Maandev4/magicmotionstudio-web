@@ -137,6 +137,24 @@
    "hits": 1000
   },
   {
+   "path": "/anime-animation-studio-san-francisco/",
+   "check": "text-overlap",
+   "reason": "Families 1-4 of the unstyled-sections work (owner 2026-11-25): the stat tiles and the live stat blocks render as separate values and labels, so the baseline's own run-together tokens from them (\"1k1000\", \"starsflawless\", \"producers150kanimenyc\", \"26bglobal\", \"202654%of\") no longer exist. 0.932 to 0.935, under the general run-together rule's floor. Checked word by word: every live word still renders.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-animation-studio-new-york/",
+   "check": "text-overlap",
+   "reason": "Families 1-4 of the unstyled-sections work (owner 2026-11-25): the stat tiles and the live stat blocks render as separate values and labels, so the baseline's own run-together tokens from them (\"1k1000\", \"starsflawless\", \"producers150kanimenyc\", \"26bglobal\", \"202654%of\") no longer exist. 0.932 to 0.935, under the general run-together rule's floor. Checked word by word: every live word still renders.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-animation-studio-chicago/",
+   "check": "text-overlap",
+   "reason": "Families 1-4 of the unstyled-sections work (owner 2026-11-25): the stat tiles and the live stat blocks render as separate values and labels, so the baseline's own run-together tokens from them (\"1k1000\", \"starsflawless\", \"producers150kanimenyc\", \"26bglobal\", \"202654%of\") no longer exist. 0.932 to 0.935, under the general run-together rule's floor. Checked word by word: every live word still renders.",
+   "hits": 1
+  },
+  {
    "path": "/animation-studio-philadelphia/",
    "check": "text-overlap",
    "reason": "Family 3 of the unstyled-sections work (owner 2026-11-25): with the closing block rendering through the template, what is left missing is the old site's hidden quote-modal states (\"We've received your details…\", \"Something went wrong\"), which stripPopups removes everywhere, and the baseline's own run-together tokens from the stat tiles (\"1k1000\", \"starsflawless\"). 0.938 and 0.939, just under the general run-together rule's 0.94 floor. Every visible word still renders.",
@@ -236,7 +254,7 @@
    "path": "*",
    "check": "text-overlap",
    "reason": "Gaps are old chrome, forms, comments and words run together in the baseline (5 of the pages sampled by hand; the rest not read)",
-   "hits": 72
+   "hits": 69
   },
   {
    "path": "/contact/",
@@ -841,7 +859,7 @@
   {
    "path": "/explainer-video-production-sydney/",
    "check": "text-overlap",
-   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Floor widened to 0.91 on 2026-11-25: the trust mosaic's stat tiles now render as separate values, so the baseline's own run-together tokens from that block are gone too. Checked section by section: the only live words absent are the R1/R2/R6 removals.",
    "hits": 1
   },
   {
