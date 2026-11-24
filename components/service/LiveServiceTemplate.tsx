@@ -281,7 +281,8 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       submitLabel="Get my price"
       marks="ink"
       heard={false}
-      guarantees={["Full rights to your video", "3 revision rounds", "3–4 weeks, brief to final", "One team, no handoffs"]}
+      // Same rule as the trust band stat (owner 2026-11-23): pages that sell custom-quote formats do not promise a timeline.
+      guarantees={["Full rights to your video", "3 revision rounds", ...(custom || data.noTimelineStat ? [] : ["3–4 weeks, brief to final"]), "One team, no handoffs"]}
     />
   );
   const closing =

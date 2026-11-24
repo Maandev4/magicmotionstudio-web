@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Doc } from "@/lib/content";
 import { PreFooterCta } from "@/components/PreFooterCta";
+import labels from "@/content/archive-labels.json";
 
 export function ArchiveList({ title, posts }: { title: string; posts: Doc[] }) {
   return (
@@ -11,7 +12,7 @@ export function ArchiveList({ title, posts }: { title: string; posts: Doc[] }) {
           {posts.map((p) => (
             <li key={p.path}>
               <Link href={p.path} className="block py-5 hover:underline">
-                <h2 className="!text-[22px] !font-bold !leading-snug !tracking-normal">{p.h1 || p.title}</h2>
+                <h2 className="!text-[22px] !font-bold !leading-snug !tracking-normal">{(labels as Record<string, string>)[p.path] ?? p.h1 ?? p.title}</h2>
                 <p className="mt-1 text-[15px] text-muted">{p.seo.description}</p>
               </Link>
             </li>

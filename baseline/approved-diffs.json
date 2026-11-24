@@ -911,11 +911,53 @@
    "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
   },
   {
+   "check": "title",
+   "path": "/explainer-video-production-adelaide/",
+   "match": "3–4 Weeks",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 54 characters.",
+   "source": "owner 2026-11-23 (R2 applies to titles too)"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-production-austin/",
+   "match": "3–4 Weeks",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 67 characters. Live was already over 60 and the substitution adds two characters; getting under 60 would mean dropping live words from the title.",
+   "source": "owner 2026-11-23 (R2 applies to titles too)"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-production-brisbane/",
+   "match": "3–4 Weeks",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 53 characters.",
+   "source": "owner 2026-11-23 (R2 applies to titles too)"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-production-melbourne/",
+   "match": "3–4 Weeks",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 54 characters.",
+   "source": "owner 2026-11-23 (R2 applies to titles too)"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-production-miami/",
+   "match": "3–4 Weeks",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 61 characters. Live was already over 60 and the substitution adds two characters; getting under 60 would mean dropping live words from the title.",
+   "source": "owner 2026-11-23 (R2 applies to titles too)"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-production-sydney/",
+   "match": "3–4 Weeks",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 62 characters. Live was already over 60 and the substitution adds two characters; getting under 60 would mean dropping live words from the title.",
+   "source": "owner 2026-11-23 (R2 applies to titles too)"
+  },
+  {
    "check": "text-overlap",
    "path": "/blogs/",
-   "match": "^0\\.98 0\\.(?:)",
-   "reason": "Owner 2026-11-23 (step 7): the blog index now uses the same archive design as /blogs/page/2/ and the category archives, which lists posts by date. Live's page 1 opened with a curated set of cost and anime posts, so seven of its card titles now sit on page 2 instead. Every post keeps its own URL and every title is still linked from the archive; nothing is removed.",
-   "source": "owner 2026-11-23 (step 7)"
+   "match": "^0\\.98 0\\.[4-9]",
+   "reason": "Owner-approved 2026-11-24, in writing, with the evidence below. Page 1 lists every post in live's own order, as live did. The overlap figure is a measurement artifact: the baseline crawl recorded this page's text with no spaces between adjacent elements, so 147 of its 315 tokens are run-together strings such as \"yorkhow\", \"animatedhow\" and \"footerhomeservicesexplainer\" that cannot appear in correctly spaced markup. Same cause as the approved diff on /how-much-does-an-explainer-video-really-cost-in-2026/. The per-word check now reports 0 genuinely missing live tokens: the two that were absent, \"Essential\" and \"Still\", came from live card labels that differ from the posts' own titles, and the archive cards now use those live labels (content/archive-labels.json; the posts' titles and H1s are untouched).",
+   "source": "owner 2026-11-24 (explicit approval)"
   }
  ]
 }

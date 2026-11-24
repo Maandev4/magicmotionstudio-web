@@ -715,4 +715,22 @@ The four URLs listed as outstanding above are done, so every URL in the three si
 
 Also changed since the first summary: the six explainer city titles are back to the live wording, so all 155 titles match live byte for byte, and their approved title diffs are gone. The old plan names (Starter, Pro, Standard, Premium) are renamed to Launch and Growth on 14 pages. Approved SEO difference rules: 136 after the six title rules were removed and the blog index rule added.
 
-One open parity item: the blog index lists posts by date, while live's page 1 opened with a curated set, so its text overlap against live is 0.12 and seven card titles now sit on page 2. Approved and logged; say the word if page 1 should reproduce live's order instead.
+Parity: 1,148 URLs, 0 failing. The blog index now lists every post in live's own order and its text-overlap diff is owner-approved (2026-11-24) as a baseline artifact, with 0 genuinely missing live tokens. See "/blogs/ text-overlap: owner-approved" below for the evidence.
+
+## /blogs/ text-overlap: owner-approved (2026-11-24)
+Approved in writing by the owner, with the evidence below, after the one genuine gap was closed.
+
+**What the page does now.** Page 1 lists every post in live's own order, taken from the live index's link order (`lib/archives.ts`), exactly as live did. The paginated pages are unchanged.
+
+**The one genuine gap, closed.** Two live card labels differ from the posts' own titles: "Investor Relations Video: 6 Essential Compliance Rules" and "2D Animation for Marketing: Does It Still Work in 2026?". The archive cards now use those live labels (`content/archive-labels.json`), and nothing else changed: both posts keep their own title and H1. The per-word check against the live index now reports **0 genuinely missing live tokens** (164 distinct tokens, all present).
+
+**Why the overlap figure stays below the 0.98 gate.** It is a measurement artifact, not missing content. The baseline crawl recorded this page's text with no spaces between adjacent elements, so 147 of the 315 tokens in its record are run-together strings that cannot appear in correctly spaced markup:
+
+| Token in the baseline | What it actually is |
+|---|---|
+| `footerhomeservicesexplainer` | "footer" + "Home" + "Services" + "Explainer…" from the old theme's nav |
+| `yorkhow` | the end of one card title and the start of the next |
+| `animatedhow`, `graphicshow`, `chicagohow` | the same join, between other card titles |
+| `contentskip` | "Skip to content" + "Skip to footer" |
+
+This is the same cause as the approved diff on /how-much-does-an-explainer-video-really-cost-in-2026/ ("the baseline runs words together across tags"). The rule is recorded in `baseline/approved-diffs.json` with `source: owner 2026-11-24 (explicit approval)`.

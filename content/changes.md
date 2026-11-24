@@ -1207,3 +1207,8 @@ The 13 `/animation-studio-{city}/` pages now set `noTimelineStat`, so the shared
 
 ### 4. /blogs/ reproduces live's page 1
 `lib/archives.ts` now orders the blog index by the live page's own link order and, for page 1, lists every post exactly as live did. The paginated pages are unchanged.
+
+## Step 7 final decisions · 2026-11-24
+1. **Titles over 60 characters stay as they are.** Miami (61), Sydney (62) and Austin (67) keep every live word; only the day count changed.
+2. **The closing form's timeline promise** is hidden on the 19 pages that also drop the trust band's timeline stat: the 13 `/animation-studio-{city}/` pages (via `noTimelineStat`) and the 6 `/anime-animation-studio-{city}/` pages (custom quote). Its guarantee list there reads "Full rights to your video", "3 revision rounds", "One team, no handoffs". The explainer pages keep "3–4 weeks, brief to final".
+3. **The blog index uses live's two card labels.** "Investor Relations Video: 6 Essential Compliance Rules" and "2D Animation for Marketing: Does It Still Work in 2026?" now label those cards, from `content/archive-labels.json`. Archive cards only: both posts keep their own title and H1. The per-word check against the live index reports 0 genuinely missing live tokens, and the remaining text-overlap figure is owner-approved as a baseline artifact (see the review sheet for the evidence).
