@@ -10,6 +10,8 @@ export type WorkRow = {
   href: string;
   headline: string;
   story: string;
+  /** A tail of the headline that must never break across lines, e.g. "episode by episode." */
+  nowrap?: string;
   stats: { value: string; label: string }[]; // verified results or honest deliverable stats
   poster: string;
   youtube?: string; // full film (youtube-nocookie, loads on click only)
@@ -18,6 +20,21 @@ export type WorkRow = {
   bullets?: string[]; // 2 deliverables when there is no real quote
   tag?: string; // industry id for the optional tabs
   cta?: string; // card button label (defaults by link target)
+};
+
+/**
+ * A headline with its tail held on one line (owner, 2026-11-24). `text-wrap: balance` alone still broke "A neon city,
+ * episode by episode." into three lines in the 216-283px column the three-column row leaves between 1024 and 1440,
+ * with "episode" alone in the middle.
+ */
+const Headline = ({ text, nowrap }: { text: string; nowrap?: string }) => {
+  if (!nowrap || !text.endsWith(nowrap)) return <>{text}</>;
+  return (
+    <>
+      {text.slice(0, -nowrap.length)}
+      <span className="whitespace-nowrap">{nowrap}</span>
+    </>
+  );
 };
 
 const EFFECTS = "(min-width: 1024px) and (prefers-reduced-motion: no-preference)";
@@ -209,7 +226,15 @@ export function WorkRows({
               </div>
               {/* Left: result headline, story, 2 stat boxes. */}
               <div className="flex flex-col lg:order-1">
-                <h3 className="text-[28px] !font-black leading-[1.1] tracking-[-0.02em] [text-wrap:balance] lg:text-[32px]">{r.headline}</h3>
+                {/* 32px only once the column is wide enough for it. The three-column row leaves the headline 216px at
+                    1024, where 32px type needs four lines, a nowrap tail would not fit, and "Coding lessons kids
+                    actually watch." has no two-line split at all above about 22.6px ("kids actually watch." alone is
+                    220px), so `balance` puts "Coding" on a line of its own. Scaling with the column keeps every
+                    headline to two lines from 1024 up, and the design's 32px is kept from 1440, the width at which
+                    the column is finally wide enough for it (314px against the 305px that line needs). */}
+                <h3 className="text-[28px] !font-black leading-[1.1] tracking-[-0.02em] [text-wrap:balance] lg:text-[clamp(21px,2.1vw,32px)] [@media(min-width:1440px)]:text-[32px]">
+                  <Headline text={r.headline} nowrap={r.nowrap} />
+                </h3>
                 <p className="mt-3 text-[18px] leading-relaxed text-white/80">{r.story}</p>
                 {/* Two stat boxes side by side, except between 1024 and 1280 where the three-column row leaves each box
                       about 68px of text: there they stack, so a value like "Ages 3-7" is never squeezed or clipped. */}

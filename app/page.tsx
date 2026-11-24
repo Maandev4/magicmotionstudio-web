@@ -82,7 +82,7 @@ export default function Home() {
   const workRows: WorkRow[] = [
     row("bitbrawl", { name: "BitBrawl", headline: "210K+ views. Two launch videos.", story: "A cinematic 2D fight scene and trailer for a game launch.", poster: "/video/bitbrawl-skyline-poster.webp", stats: [{ value: "210K+", label: "views on X across 2 launch videos" }, { value: "1 min", label: "trailer + 10s and 15s teasers" }] }),
     row("bee-bot", { name: "Bee-Bot", headline: "Coding lessons kids actually watch.", story: "A 6-session series teaching ages 3 to 7 the basics of coding.", stats: [{ value: "6", label: "sessions" }, { value: "Ages 3\u20137", label: "early childhood" }] }),
-    row("hyper-episode-2", { name: "Hyper", headline: "A neon city, episode by episode.", story: "Episode 2 of an animated series, from animatic to a finished night city.", stats: [{ value: "1:28", label: "finished episode" }, { value: "23", label: "background paintings" }] }),
+    row("hyper-episode-2", { name: "Hyper", headline: "A neon city, episode by episode.", nowrap: "episode by episode.", story: "Episode 2 of an animated series, from animatic to a finished night city.", stats: [{ value: "1:28", label: "finished episode" }, { value: "23", label: "background paintings" }] }),
     row("larry-n-leonard", { name: "Larry N\u2019 Leonard", headline: "A pilot episode, built from a script.", story: "An adult comedy pilot, from the writer\u2019s script to final cut.", stats: [{ value: "1:06", label: "pilot episode" }, { value: "7 + 7", label: "characters \u00b7 backgrounds" }] }),
   ];
   // Order set by owner 2026-11-09; every other project lives on /animation-portfolio/.

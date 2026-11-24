@@ -1075,3 +1075,14 @@ Self-diff after the fix: **0.000% on three runs out of four and 0.106% on the fo
 `git-filter-repo` is not installed here, so this was `git filter-branch --index-filter 'git rm -r --cached --ignore-unmatch .next-base' --prune-empty` over `886b359..HEAD`, then a `--msg-filter` pass to correct one commit message that described removing files the rewrite had just erased ("Stop tracking…" is now "Ignore the local measurement build directories"). `refs/original` was deleted, the reflog expired and the repo garbage collected.
 
 `.gitignore` covers `.next-prod/`, `.next-base/` and `.next-*/`. After the rewrite the tree still builds (`exit 0`, postbuild clean), `seo:parity` is 1,148 / 3,885 approved / **0 failing**, and `npm run uploads` is 216 + 76 / **0 not 200**.
+
+## Batch A item 4 recheck: work-row headlines (owner, 2026-11-24)
+The owner found "A neon city, episode by episode." still breaking into three lines at desktop. My own check had only looked at 1440, where `text-wrap: balance` happens to give two lines; **between 1024 and 1439 the three-column row leaves the headline 216 to 305px and it broke as "A neon city," / "episode" / "by episode."**
+
+Two changes in `components/home/WorkRows.tsx`:
+1. **A `nowrap` field on the row**, rendered as a `whitespace-nowrap` span around the tail of the headline. The Hyper row sets it to "episode by episode."; nothing else needs one.
+2. **The headline scales with its column from 1024**: `clamp(21px, 2.1vw, 32px)`, with the design's 32px kept from 1440 up. 32px cannot work below that: the longest unbreakable run of "Coding lessons kids actually watch." is "kids actually watch." at 305px against a 283px column at 1280, so `balance` was forced into three lines with "Coding" alone. At 1440 the column is 314px and 32px fits again.
+
+Checked at 360, 390, 500, 768, 1024, 1040, 1080, 1150, 1280, 1366, 1439, 1440, 1441, 1524, 1536, 1700 and 1920px: **every one of the four headlines is two lines, no word alone on a line, and nothing overflows its column** (the widest line sits 8 to 91px inside it). Mobile is untouched at 28px.
+
+Close-ups at 1440 (device pixel ratio 2): `docs/review/homepage/work-row-headline-1-1440.png` … `-4-1440.png`. Checks: `seo:parity` 1,148 / **0 failing**; `npm run targets` 0 under 24px; horizontal overflow 0px at 360, 390 and 1440.
