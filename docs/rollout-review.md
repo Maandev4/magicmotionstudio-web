@@ -1060,3 +1060,18 @@ Self-diff after the fix: **0.000% on three runs out of four and 0.106% on the fo
 | `tsc --noEmit`, `eslint`, `postbuild` | clean |
 
 **`scripts/post-images.py` deleted (owner, 2026-11-24).** It generated the 640/1080 WebP pairs that the hero srcsets no longer use. The 76 files it made stay in `public/blog-img/`, their URLs still return 200, and `npm run uploads` checks them whether a page references them or not. No npm script pointed at it.
+
+## History rewrite: .next-base removed from the branch (owner, 2026-11-24)
+| | |
+|---|---|
+| Backup branch | `backup/pre-rewrite` at `586d2bd`, the pre-rewrite HEAD |
+| New HEAD | **`59e8de6`** ("Delete scripts/post-images.py") |
+| Rewritten commits | the 6 from "Batch A" onward; `98aae6c`, `19402f6` and `2dd95e6` were untouched and keep their hashes |
+| Tree after vs tree before | **identical**: `git diff backup/pre-rewrite HEAD` is empty |
+| `.next-base` objects reachable from the branch | **0** |
+| Branch alone, as a fresh clone would carry it | **233.93 MiB → 145.78 MiB** (`git clone --no-hardlinks --single-branch`, then `gc --prune=now`, measured for each branch) |
+| `.git` on this machine | 274.57 MiB → 241 MiB, and it stays there while `backup/pre-rewrite` holds the old objects. Deleting that branch and running `git gc --prune=now` is what reclaims the rest |
+
+`git-filter-repo` is not installed here, so this was `git filter-branch --index-filter 'git rm -r --cached --ignore-unmatch .next-base' --prune-empty` over `886b359..HEAD`, then a `--msg-filter` pass to correct one commit message that described removing files the rewrite had just erased ("Stop tracking…" is now "Ignore the local measurement build directories"). `refs/original` was deleted, the reflog expired and the repo garbage collected.
+
+`.gitignore` covers `.next-prod/`, `.next-base/` and `.next-*/`. After the rewrite the tree still builds (`exit 0`, postbuild clean), `seo:parity` is 1,148 / 3,885 approved / **0 failing**, and `npm run uploads` is 216 + 76 / **0 not 200**.
