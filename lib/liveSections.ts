@@ -821,3 +821,215 @@ export function parseCtaOnly(html: string): { href: string; text: string } | nul
   if (missing(source, [first.text]).length) return null;
   return first;
 }
+
+export type IconCard = { icon?: string; title: string; bodyHtml: string; tags: string[] };
+export type IconCards = { head: Head; cards: IconCard[]; quote: PersonQuote | null; extraHtml: string[] };
+export type PersonQuote = { initials?: string; name: string; role: string; quoteHtml: string };
+
+/**
+ * Live icon cards: an emoji, a title, a paragraph and sometimes a row of chips, repeated three to eight times
+ * ("Anime animation for every creator type", "Why creators choose our anime animation studio", the /about-us/
+ * principles). Neither `cards()` nor `features()` recognises the shape, so the sections rendered as raw markup or as
+ * a column of paragraphs (owner's design review, 2026-11-24). A person's quote card at the end of the group (the
+ * founder block) is returned beside them. Null unless every word is accounted for.
+ */
+export function parseIconCards(html: string): IconCards | null {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  const h = head($);
+  if (!h) return null;
+  const cards: IconCard[] = [];
+  const used: string[] = [];
+  $("div").each((_, el) => {
+    const box = $(el);
+    const kids = box.children();
+    if (kids.length < 3 || kids.length > 4) return;
+    const first = kids.eq(0);
+    const second = kids.eq(1);
+    const body = kids.eq(2);
+    if (!first.is("div") || first.children().length || !second.is("div") || second.children().length) return;
+    if (!body.is("p")) return;
+    const icon = norm(first.text());
+    const title = norm(second.text());
+    if (!icon || !title || icon.length > 6 || title.length > 90) return;
+    const chips = kids.length === 4 ? kids.eq(3).children("span").map((_, s) => norm($(s).text())).get().filter(Boolean) : [];
+    if (kids.length === 4 && !chips.length) return;
+    cards.push({ icon, title, bodyHtml: inner($, body), tags: chips });
+    used.push($.html(el) ?? "");
+  });
+  if (cards.length < 3) return null;
+
+  // The founder block: initials, then a name, a role and a quote.
+  let quote: PersonQuote | null = null;
+  $("div").each((_, el) => {
+    if (quote) return;
+    const box = $(el);
+    const kids = box.children();
+    if (kids.length !== 2 || !kids.eq(0).is("div") || kids.eq(0).children().length || !kids.eq(1).is("div")) return;
+    const inner2 = kids.eq(1).children();
+    if (inner2.length < 3 || !inner2.eq(2).is("p")) return;
+    const initials = norm(kids.eq(0).text());
+    if (!initials || initials.length > 4) return;
+    quote = { initials, name: norm(inner2.eq(0).text()), role: norm(inner2.eq(1).text()), quoteHtml: inner($, inner2.eq(2)) };
+    used.push($.html(el) ?? "");
+  });
+
+  const pieces = [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text]), ...used];
+  const extra = leftovers(source, pieces);
+  if (missing(source, [...pieces, ...extra]).length) return null;
+  return { head: h, cards, quote, extraHtml: extra };
+}
+
+export type ComparePanel = { title: string; subtitle?: string; tagline?: string; bodyHtml: string; features: string[]; footLabel?: string; footText?: string; cta?: { href: string; text: string } };
+export type ComparePanels = { head: Head; panels: ComparePanel[]; extraHtml: string[] };
+
+/**
+ * Two live panels set side by side ("Indie Anime Pipeline / Clip Studio Paint" against "Studio-Grade Pipeline /
+ * Toon Boom Harmony"): a title, the tool, a tagline, a paragraph, a list of what the pipeline includes, a "Best for"
+ * line and a call to action. Nothing in the generic parse matched it, so it rendered as loose lines (owner's design
+ * review, 2026-11-24). Null unless every word is accounted for.
+ */
+export function parseComparePanels(html: string): ComparePanels | null {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  const h = head($);
+  if (!h) return null;
+  const panels: ComparePanel[] = [];
+  const used: string[] = [];
+  $("div").each((_, el) => {
+    const box = $(el);
+    const kids = box.children().filter((_, c) => !!norm($(c).text()) || $(c).children().length > 0);
+    if (kids.length < 5) return;
+    if (!kids.eq(0).is("div") || kids.eq(0).children().length) return;
+    const para = kids.filter((_, c) => $(c).is("p")).first();
+    const list = kids.filter((_, c) => $(c).is("div") && $(c).children("div").length >= 3 && $(c).children("div").toArray().every((d) => !$(d).children().length)).first();
+    if (!para.length || !list.length) return;
+    const lines = kids.toArray().filter((c) => $(c).is("div") && !$(c).children().length).map((c) => norm($(c).text())).filter(Boolean);
+    const a = kids.filter((_, c) => $(c).is("a")).first();
+    const features = list.children("div").map((_, d) => norm($(d).text())).get().filter(Boolean);
+    const [title, subtitle, tagline] = lines;
+    if (!title || features.length < 3) return;
+    panels.push({
+      title,
+      ...(subtitle ? { subtitle } : {}),
+      ...(tagline ? { tagline } : {}),
+      bodyHtml: inner($, para),
+      features,
+      ...(lines[3] ? { footLabel: lines[3] } : {}),
+      ...(lines[4] ? { footText: lines[4] } : {}),
+      ...(a.length ? { cta: { href: a.attr("href") ?? "#", text: norm(a.text()) } } : {}),
+    });
+    used.push($.html(el) ?? "");
+  });
+  if (panels.length !== 2) return null;
+  const pieces = [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text]), ...used];
+  const extra = leftovers(source, pieces);
+  if (missing(source, [...pieces, ...extra]).length) return null;
+  return { head: h, panels, extraHtml: extra };
+}
+
+export type CompareGrid = { head: Head; columns: string[]; rows: { label: string; cells: string[] }[]; extraHtml: string[] };
+
+/**
+ * A comparison written as a grid of divs rather than a <table> ("Motion Manga PV vs. Full Anime Trailer"): a header
+ * row of column names, then one row per attribute. It rendered as loose lines because nothing looks for this shape
+ * (owner's design review, 2026-11-24). Null unless every word is accounted for.
+ */
+export function parseCompareGrid(html: string): CompareGrid | null {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  const h = head($);
+  if (!h) return null;
+  let grid: CompareGrid | null = null;
+  $("div").each((_, el) => {
+    if (grid) return;
+    const rowsEl = $(el).children("div").filter((_, r) => $(r).children("div").length === 3);
+    if (rowsEl.length < 3) return;
+    const read = (r: cheerio.Cheerio<never>) => r.children("div").map((_, c) => norm($(c).text())).get();
+    const all = rowsEl.toArray().map((r) => read($(r) as cheerio.Cheerio<never>));
+    const [header, ...body] = all;
+    if (!header || header[0] || !header[1] || !header[2]) return; // first cell of the header row is empty
+    if (body.some((r) => !r[0])) return;
+    grid = {
+      head: h,
+      columns: [header[1], header[2]],
+      rows: body.map((r) => ({ label: r[0], cells: [r[1], r[2]] })),
+      extraHtml: [],
+    };
+    const pieces = [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text]), $.html(el) ?? ""];
+    const extra = leftovers(source, pieces);
+    if (missing(source, [...pieces, ...extra]).length) grid = null;
+    else grid.extraHtml = extra;
+  });
+  return grid;
+}
+
+export type GuideSection = {
+  head: Head;
+  proseHtml: string[];
+  guidesTitle?: string;
+  links: { href: string; text: string }[];
+  quick?: { label: string; bodyHtml: string };
+  checklist: { title: string; text: string }[];
+  extraHtml: string[];
+};
+
+/**
+ * The definition block at the foot of a service page: a few paragraphs of prose, a second heading with a list of
+ * guide links under it, a "Quick Answer" callout and a checklist of what the thing actually means. It rendered as
+ * raw markup, and its second heading had no section of its own (owner's design review, 2026-11-24; the stray-heading
+ * finding). Null unless every word is accounted for.
+ */
+export function parseGuideSection(html: string): GuideSection | null {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  const h = head($);
+  if (!h) return null;
+  const h2s = $("h2");
+  if (h2s.length < 2) return null;
+  const second = h2s.eq(1);
+  const guidesTitle = norm(second.text());
+  const list = second.nextAll("ul").first();
+  const links = list.find("a").map((_, a) => ({ href: $(a).attr("href") ?? "#", text: norm($(a).text()) })).get().filter((l) => l.text);
+  if (!links.length) return null;
+  // Prose: the paragraphs between the first heading and the second.
+  const proseHtml = second
+    .prevAll("p")
+    .toArray()
+    .reverse()
+    .map((p) => inner($, $(p)))
+    .filter((x) => norm(cheerio.load(x, null, false).root().text()));
+
+  // "Quick Answer": a short label above a paragraph, in its own box.
+  let quick: GuideSection["quick"];
+  $("div").each((_, el) => {
+    if (quick) return;
+    const kids = $(el).children();
+    if (kids.length !== 2 || !kids.eq(0).is("div") || kids.eq(0).children().length || !kids.eq(1).is("p")) return;
+    const label = norm(kids.eq(0).text());
+    if (!label || label.length > 30) return;
+    quick = { label, bodyHtml: inner($, kids.eq(1)) };
+  });
+
+  // Checklist: an icon beside a title and a line of explanation, repeated.
+  const checklist: GuideSection["checklist"] = [];
+  $("div").each((_, el) => {
+    const kids = $(el).children();
+    if (kids.length !== 2 || kids.eq(0).find("svg").length === 0) return;
+    const body = kids.eq(1).children("div");
+    if (body.length !== 2) return;
+    const title = norm(body.eq(0).text());
+    const text = norm(body.eq(1).text());
+    if (!title || !text) return;
+    checklist.push({ title, text });
+  });
+
+  const pieces = [
+    h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text]),
+    ...proseHtml, guidesTitle, ...links.map((l) => l.text),
+    quick?.label ?? "", quick?.bodyHtml ?? "", ...checklist.flatMap((c) => [c.title, c.text]),
+  ];
+  const extra = leftovers(source, pieces);
+  if (missing(source, [...pieces, ...extra]).length) return null;
+  return { head: h, proseHtml, guidesTitle, links, quick, checklist, extraHtml: extra };
+}

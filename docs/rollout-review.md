@@ -1192,3 +1192,20 @@ Two checks added, and the symptom checks now run wherever live markup is rendere
 Chips with an icon are skipped by the run-together check, since those are styled now.
 
 **The real number across all 155: 131 findings on 46 pages** (was reported as 78 on 32). By check: raw-fallback 49, prose-dump 31, raw-stat-value 22, run-together-list 15, emoji-as-icon 11, stray-heading 3. **53 findings and 14 pages had been invisible.** /anime-animation-studio/ now reports all six the owner listed: four raw sections, the prose dump, and the stray heading.
+
+### /anime-animation-studio/: the six sections (owner, 2026-11-25)
+`npm run unstyled` on that page: **0 findings**. Six generic components, built to be reused by the other 45 pages, not written for this one:
+
+| # | Section | Component | Parser |
+|---|---|---|---|
+| 1 | "Anime animation for every creator type" | `FeatureCards` (icon, title, text, chips) | `parseIconCards` |
+| 2 | "Why creators choose our anime animation studio" | `FeatureCards` + `QuoteCard` for Usman's quote | `parseIconCards` (the founder block comes back beside the cards) |
+| 3 | "Two professional animation pipelines" | `CompareCards`: two cards, each with its feature list, a "Best for" line and its own lemon button ("Get a CSP Quote", "Get a Toon Boom Quote") | `parseComparePanels` |
+| 4 | "Motion Manga PV vs. Full Anime Trailer" | `CompareTable`: a real table from 640px up, one card per option below that | `parseCompareGrid` |
+| 5 | "What is anime animation?" | `Prose`: one measure, the site's reading type and spacing | `parseGuideSection` |
+| 6 | "Anime Production Guides" (the stray heading) | `LinkCards` + `QuickAnswer` + `Checklist`, beside the prose | the same parser: the second heading now has its own block |
+
+- **Emoji are replaced by the site's icon set** (`components/service/sections/icons.tsx`, lucide), mapping each live emoji to an icon and keeping the character only where there is no match. Copy is unchanged everywhere.
+- Every parser returns null unless it accounts for every word of its section, and they are tried in order ahead of the raw fallback, so a page that already renders through a component cannot change.
+- **Checks:** `npm run unstyled` **0 on this page** (155-page total 131 → **123 on 45 pages**); `seo:parity` 1,148 URLs, **0 failing**; `npm run headings` 0 skipped; `npm run targets` 0 under 24px; `npm run uploads` 0 not 200.
+- Shots: `docs/review/anime/{1-creator-types,2-why-choose,3-pipelines,4-compare-table,5-6-definition-guides}-{390,1440}.png`.

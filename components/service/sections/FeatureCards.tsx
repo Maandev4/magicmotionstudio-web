@@ -1,0 +1,62 @@
+import "server-only";
+import type { IconCard, PersonQuote } from "@/lib/liveSections";
+import { EmojiIcon } from "@/components/service/sections/icons";
+
+/**
+ * Icon cards: an icon, a title, a paragraph and optional chips. The generic home for every live "cards with an
+ * emoji" block (creator types, reasons to choose a studio, the /about-us/ principles), in the same card language as
+ * the process cards and the pricing cards: 2px hairline border, 24px radius, display type for the title.
+ */
+export function FeatureCards({ items, dark, cols = 3, className = "mt-10" }: { items: IconCard[]; dark?: boolean; cols?: 2 | 3; className?: string }) {
+  if (!items.length) return null;
+  return (
+    <ul className={`${className} grid gap-5 sm:grid-cols-2 ${cols === 3 ? "lg:grid-cols-3" : ""}`}>
+      {items.map((c) => (
+        <li key={c.title} className={`flex flex-col rounded-[24px] border-2 p-6 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`}>
+          {c.icon && (
+            <span className={`flex size-11 items-center justify-center rounded-full ${dark ? "bg-[var(--color-lemon)] text-ink" : "bg-[rgb(255_242_89/0.45)] text-ink"}`}>
+              <EmojiIcon glyph={c.icon} className="size-5" />
+            </span>
+          )}
+          <h3 className={`mt-5 !text-[20px] !font-bold !leading-[1.25] ${dark ? "text-white" : "text-ink"}`}>{c.title}</h3>
+          <p
+            className={`prose-live mt-3 text-[17px] leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2 [&_a]:text-pink-ink [&_strong]:text-ink"}`}
+            dangerouslySetInnerHTML={{ __html: c.bodyHtml }}
+          />
+          {c.tags.length > 0 && (
+            <ul className="mt-5 flex flex-wrap gap-2">
+              {c.tags.map((t) => (
+                <li key={t} className={`rounded-full px-3 py-1 text-[13px] font-medium ${dark ? "bg-white/10 text-white/85" : "bg-panel text-ink-2"}`}>
+                  {t}
+                </li>
+              ))}
+            </ul>
+          )}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** A person's quote: the founder block under a group of cards, and any live "name, role, quote" card. */
+export function QuoteCard({ q, dark, className = "mt-10" }: { q: PersonQuote; dark?: boolean; className?: string }) {
+  return (
+    <figure className={`${className} flex flex-col gap-5 rounded-[24px] border-2 p-7 sm:flex-row sm:items-start sm:gap-7 ${dark ? "border-white/20 bg-white/[0.04]" : "border-ink bg-white"}`}>
+      {q.initials && (
+        <span aria-hidden className={`flex size-14 shrink-0 items-center justify-center rounded-full font-[family-name:var(--font-display)] text-[18px] font-black ${dark ? "bg-[var(--color-lemon)] text-ink" : "bg-ink text-white"}`}>
+          {q.initials}
+        </span>
+      )}
+      <div className="min-w-0">
+        <blockquote
+          className={`prose-live font-[family-name:var(--font-display)] text-[clamp(19px,1.9vw,23px)] font-medium leading-[1.45] [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white [&_a]:text-[var(--color-lemon)]" : "text-ink [&_a]:text-pink-ink"}`}
+          dangerouslySetInnerHTML={{ __html: q.quoteHtml }}
+        />
+        <figcaption className={`mt-4 text-[15px] ${dark ? "text-on-stage-muted" : "text-ink-2"}`}>
+          <strong className={`font-semibold ${dark ? "text-white" : "text-ink"}`}>{q.name}</strong>
+          {q.role && <span className="block">{q.role}</span>}
+        </figcaption>
+      </div>
+    </figure>
+  );
+}
