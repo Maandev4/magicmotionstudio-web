@@ -1178,3 +1178,17 @@ Two things that had to be handled on the way, both found by `seo:parity`, not by
 - Shots: `docs/review/sections/use-cases-{390,1440}.png`, `docs/review/sections/hero-live-{390,1440}.png`.
 
 **Still raw: 49 sections on 32 pages** — `why` blocks, a few `process` blocks, the 6 configured `layout: "raw"` guides, and the live review cards above. None of them lose a word today; they are the next pass.
+
+### The audit was under-counting (owner, 2026-11-25)
+The owner found six unstyled sections on /anime-animation-studio/ where `npm run unstyled` reported two. The detector was right about what it looked for and wrong about where: it only looked for the raw fallback itself (`.svc-raw`). Families 1 to 6a moved many sections *into* a component, and a component can still render a section's copy as a column of paragraphs, which is just as unstyled and no longer had a marker.
+
+Two checks added, and the symptom checks now run wherever live markup is rendered (`.svc-raw`, `.prose-live`, a live `.cs-live` subtree) rather than only in the fallback:
+
+| Check | What it catches |
+|---|---|
+| `prose-dump` | A live section where 70% or more of the text is leftover paragraphs and there is no card, list, table or stat. "Why creators choose our anime animation studio" is 97% of 2,138 characters; /about-us/ has four of them, including "Principles that shape every frame" at 96% |
+| `stray-heading` | Two `<h2>`s in one live section: a second section's heading that never got a section, so everything under it renders with no design. "Anime Production Guides" inside "What is anime animation?", and the same on /real-estate-explainer-video/ |
+
+Chips with an icon are skipped by the run-together check, since those are styled now.
+
+**The real number across all 155: 131 findings on 46 pages** (was reported as 78 on 32). By check: raw-fallback 49, prose-dump 31, raw-stat-value 22, run-together-list 15, emoji-as-icon 11, stray-heading 3. **53 findings and 14 pages had been invisible.** /anime-animation-studio/ now reports all six the owner listed: four raw sections, the prose dump, and the stray heading.

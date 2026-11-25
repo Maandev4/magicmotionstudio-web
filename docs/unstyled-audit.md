@@ -1,16 +1,19 @@
-# Unstyled sections audit (2026-11-24)
+# Unstyled sections audit (2026-11-24, detector corrected 2026-11-25)
 
-`npm run unstyled -- http://localhost:3100` against a production build. **155 pages, 531 findings on 38 pages, all of them on the service (live) template.** Every other template is clean: 0 findings on the homepage, the 7 case studies, all 75 blog posts, the archives and the imported pages.
+`npm run unstyled -- http://localhost:3100` against a production build.
+
+**Corrected count after families 1 to 6a: 131 findings on 46 pages.** The owner found six unstyled sections on /anime-animation-studio/ where the audit reported two; the detector was only looking for the raw fallback itself (`.svc-raw`), so it missed sections that reached a component and then rendered their copy as a column of paragraphs. Two checks were added and the symptom checks now run wherever live markup is rendered, not only in the raw fallback.
 
 | Finding | Count | What it means |
 |---|---|---|
-| `raw-fallback` | 243 | A section rendered through `<Raw>` instead of a design component: live markup with its classes stripped, in template spacing |
-| `raw-stat-value` | 133 | A counter showing its raw value inside such a section ("1K", "★★", "∞", "100 ✓") |
-| `run-together-list` | 127 | Inline items with nothing between them ("Launch trailersMotion PVsPitch decks") |
-| `emoji-as-icon` | 27 | An emoji standing in for an icon (📱, 🎨, 📚) |
-| `duplicate-initials` | 1 | The same initials twice in one review card ("A.BA.B.") |
+| `raw-fallback` | 49 | A section rendered through `<Raw>` instead of a design component |
+| `prose-dump` | 31 | **New.** A section reached a component, which then rendered 70% or more of its text as leftover paragraphs, with no card, list, table or stat anywhere ("Why creators choose our anime animation studio": 97% of 2,138 characters) |
+| `raw-stat-value` | 22 | A counter showing its raw value ("30+" in "Countries Served30+") |
+| `run-together-list` | 15 | Inline items with nothing between them ("Launch trailersMotion PVsPitch decks") |
+| `emoji-as-icon` | 11 | An emoji standing in for an icon |
+| `stray-heading` | 3 | **New.** Two `<h2>`s in one live section: a second section's heading that never got a section of its own, so what follows it has no design ("Anime Production Guides" inside "What is anime animation?") |
 
-The last four are only counted inside a raw fallback. A "01" step number, a ★★★★★ rating or a row of chips is the design doing its job everywhere else, and case studies and blog posts render live prose through `.cs-live` by design.
+The original audit (2026-11-24) reported 531 findings on 38 pages with the narrower detector. Families 1 to 6a brought that to 78; the corrected detector shows the true remainder is **131 on 46 pages**, so 53 findings and 14 pages had been invisible.
 
 ## Pages, worst first
 

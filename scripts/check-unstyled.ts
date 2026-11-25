@@ -18,6 +18,7 @@ const get = async (p: string) => await (await fetch(base + p, { headers: auth })
 
 type Rule = { path: string; kind: string; section?: string; reason: string };
 const approved: Rule[] = existsSync("baseline/approved-raw.json") ? JSON.parse(readFileSync("baseline/approved-raw.json", "utf8")).rules : [];
+const norm = (t: string) => t.replace(/\s+/g, " ").trim();
 const glob = (g: string) => new RegExp("^" + g.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, ".*") + "$");
 
 /** Which template a URL renders through, for grouping. */
@@ -64,11 +65,33 @@ function scan(path: string, html: string): Finding[] {
     add("raw-fallback", section, `${$(el).find("h2,h3").first().text().trim() || text.slice(0, 60)} … ${text.length} chars of live markup`);
   });
 
-  // The symptoms below are only symptoms inside a raw fallback. A "01" step number, a ★★★★★ rating or a row of
-  // chips is the design doing its job everywhere else, and case studies and blog posts render live prose through
-  // `.cs-live` by design. Only `.svc-raw`, the service-template fallback, means a section missed its component.
-  const raw = $(".svc-raw");
-  const inRaw = (el: AnyNode) => $(el).closest(".svc-raw").length > 0;
+  // 1b. A section that reached a component but put nearly all of its text in leftover prose: the component ran, and
+  // then rendered the live copy as a column of paragraphs. 97% of "Why creators choose our anime animation studio"
+  // is `.prose-live` with no card, list, table or stat anywhere (owner, 2026-11-25: the audit was under-counting
+  // these, because only `.svc-raw` was being looked for).
+  $("section[data-live]").each((_, el) => {
+    const sec = $(el);
+    if (sec.find(".svc-raw").length) return; // already reported above
+    const chars = norm(sec.text()).length;
+    if (chars < 400) return;
+    const prose = sec.find(".prose-live").toArray().reduce((n, e) => n + norm($(e).text()).length, 0);
+    if (prose / chars < 0.7) return;
+    if (sec.find("li, article, dl, table").length) return;
+    add("prose-dump", String(sec.attr("data-live")), `${Math.round((prose / chars) * 100)}% of ${chars} characters is leftover prose: ${norm(sec.find("h2").first().text()) || norm(sec.text()).slice(0, 40)}`);
+  });
+
+  // 1c. Two <h2>s in one live section: a second section's heading that never got a section of its own, so whatever
+  // follows it renders with no design ("Anime Production Guides").
+  $("section[data-live]").each((_, el) => {
+    const h2 = $(el).find("h2");
+    if (h2.length < 2) return;
+    add("stray-heading", String($(el).attr("data-live")), `${h2.length} headings in one section: ${h2.toArray().map((h) => norm($(h).text())).join(" | ")}`);
+  });
+
+  // The symptoms below mean a section missed its component, wherever live markup is rendered: the raw fallback
+  // itself, and the leftover prose and live subtrees a component renders verbatim. A "01" step number or a ★★★★★
+  // rating outside those is the design doing its job.
+  const raw = $(".svc-raw, .prose-live, section[data-live] .cs-live");
 
   // 2. Inline lists with nothing between them: "Launch trailersMotion PVsPitch decks".
   raw.find("div, p, li").each((_, el) => {
@@ -76,6 +99,7 @@ function scan(path: string, html: string): Finding[] {
     if (kids.length < 2) return;
     const own = $(el).contents().toArray().filter((n) => n.type === "text" && $(n).text().trim());
     if (own.length) return; // there is text of its own between them
+    if (kids.some((k) => $(k).find("svg").length)) return; // styled icon chips, not a run-together list
     const texts = kids.map((k) => $(k).text().trim());
     if (!texts.every((t) => t && t.length <= 40)) return;
     const joined = $(el).text();
