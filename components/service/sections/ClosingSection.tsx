@@ -10,10 +10,12 @@ import { WRAP, EYEBROW, H2_LIVE as H2 } from "./ui";
  * Right: live card(s) (the block's stand-alone links live inside the first card: no orphan links) and the week
  * timeline (behind a disclosure on mobile). Below: the form. Decorative live images sit in a faint layer.
  */
-export function ClosingSection({ b, form, decor }: { b: Block; form: React.ReactNode; decor: string[] }) {
+export function ClosingSection({ b, form, decor, extras = true }: { b: Block; form: React.ReactNode; decor: string[]; /** The live lines above the form. Owner 2026-11-25: off where they only repeat the form. */ extras?: boolean }) {
   const h = b.head!;
+  const extraHtml = extras ? b.extraHtml : [];
+  const ticks = extras ? b.ticks : [];
   // Slim closing: only a heading and intro (other closing content removed as repetition): centred, then the form.
-  const slim = !b.ticks.length && !b.badges.length && !b.cards.length && !b.timeline && !h.links.length && !b.links.length;
+  const slim = !ticks.length && !b.badges.length && !b.cards.length && !b.timeline && !h.links.length && !b.links.length;
   if (slim)
     return (
       <section id="book" data-block="live" data-live="closing" aria-labelledby="closing-h" className="stage relative isolate overflow-hidden">
@@ -29,7 +31,7 @@ export function ClosingSection({ b, form, decor }: { b: Block; form: React.React
             {h.introHtml.map((p, i) => (
               <p key={i} className="prose-live mx-auto mt-4 max-w-[60ch] text-[18px] leading-relaxed text-white/80 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_a]:underline-offset-4 [&_strong]:text-white" dangerouslySetInnerHTML={{ __html: p }} />
             ))}
-            <Extras items={b.extraHtml} dark className="mx-auto mt-5 text-left" />
+            <Extras items={extraHtml} dark className="mx-auto mt-5 text-left" />
           </div>
           <div className="mt-12 rounded-[32px] bg-white p-5 text-ink sm:p-10">{form}</div>
         </div>
@@ -50,10 +52,10 @@ export function ClosingSection({ b, form, decor }: { b: Block; form: React.React
             {h.introHtml.map((p, i) => (
               <p key={i} className="prose-live mt-4 max-w-[56ch] text-[18px] leading-relaxed text-white/80 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_a]:underline-offset-4 [&_strong]:text-white" dangerouslySetInnerHTML={{ __html: p }} />
             ))}
-            <Extras items={b.extraHtml} dark className="mt-5" />
-            {b.ticks.length > 0 && (
+            <Extras items={extraHtml} dark className="mt-5" />
+            {ticks.length > 0 && (
               <ul className="mt-7 flex flex-col gap-3">
-                {b.ticks.map((t) => (
+                {ticks.map((t) => (
                   <li key={t} className="flex gap-3 text-[16px] leading-snug text-white/85 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_a]:underline-offset-4 [&_strong]:text-white">
                     <span aria-hidden className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] text-[11px] text-ink">✓</span>
                     <span dangerouslySetInnerHTML={{ __html: t }} />

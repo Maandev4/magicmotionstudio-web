@@ -342,7 +342,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   );
   const closing =
     cb && closingOk ? (
-      <ClosingSection key="closing" b={cb} form={form} decor={decor} />
+      <ClosingSection key="closing" b={cb} form={form} decor={decor} extras={data.closingExtras !== false} />
     ) : (
       <div key="closing" className="relative isolate">
         {closingKey && blocks[closingKey]}

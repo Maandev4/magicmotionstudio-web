@@ -105,6 +105,8 @@ const slugOf = (path: string) => path.split("/").filter(Boolean).join("/");
 export type LiveServiceData = {
   /** Trust band stats for this page, when the shared four do not fit (anime is quoted, so it has no week stat). */
   trustStats?: { value: string; label: string; count?: boolean }[];
+  /** Drop the live lines above the closing form where they only repeat it (owner 2026-11-25, anime page). */
+  closingExtras?: boolean;
   /** Render the live videos section as portfolio rows (the homepage/explainer design) instead of a tile grid. */
   videosAsRows?: boolean;
   /** Live video name -> work slug, so a row can carry that project's summary, metrics and facts. */

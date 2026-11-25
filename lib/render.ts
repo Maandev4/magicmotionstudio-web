@@ -237,7 +237,7 @@ const REWRITE: [RegExp, string][] = [
   [/\ba 5\.0 rating across verified reviews\b/g, "a 4.9 rating from 100+ Google reviews"],
   [/\ba 5-star client rating\b/g, "a 4.9 rating from 100+ Google reviews"],
 ];
-const STATUS = /^(You['’]re all set!|Got it\b|Something went wrong)/i;
+const STATUS = /^(You['’]re all set!|Got it\b|Something went wrong|Thanks!|Thank you!)/i;
 
 export function stripHeldClaims(input: string): string {
   // Claims split across inline markup ("2M<span>+</span>", "Views on client<br>platforms").

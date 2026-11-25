@@ -1314,3 +1314,9 @@ Two display fixes are approved with them, and neither changes a value or a word:
 | The trust mosaic under the hero is removed | /anime-animation-studio/ only | "Our Promise · Every style, beautifully. · Anime · Explainer · Sitcom · All animation. One studio.", the six stat tiles ("1000+ Videos Delivered", "4.9 from 100+ Google reviews", "100% Client Satisfaction", "50+ Industries Served", "10yrs+ In Animation", "Every Style & Industry") and the wall of 18 stills behind them | removed; the page goes from the hero and trust band straight to the showreel. The same block stays on the other 22 pages that carry it |
 
 Parity: the 18 stills are an approved `image-missing` difference on this page (`baseline/approved-diffs.json`). No other page changes.
+
+## /anime-animation-studio/: the live lines above the closing form removed (owner, 2026-11-25)
+| Change | Where | Before | After |
+|---|---|---|---|
+| The live block above the quote form is dropped | /anime-animation-studio/ (config `closingExtras: false`) | the old form's strapline and chips sat above the new form and repeated it: "Tell us about your project", "Anime animation studio production from Magic Motion Studio, New York", "We respond within 1 business day. No obligation.", "Quote within 1 business day", "Frame-by-frame, no AI", "100% IP ownership on delivery", "Worldwide clients welcome" | the section's own heading, intro and the quote form. "Tell us about your project" still appears once, as the form's own field label |
+| The old form's success message no longer renders anywhere | site-wide (`STATUS` in `lib/render.ts`) | "Thanks! We will be in touch within one business day with your quote and pipeline recommendation." rendered as body copy on the page, a hidden state of the WordPress form | removed, like "You're all set!" and "Something went wrong" already were |

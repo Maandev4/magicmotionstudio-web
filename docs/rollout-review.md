@@ -1229,3 +1229,12 @@ The page now follows the explainer page's rhythm and components. Everything belo
 2. **No filter chips on the portfolio.** The four videos sit in four different categories, so every chip would show one row.
 
 **Checks**: `npm run unstyled` **0 findings on this page**; `seo:parity` 1,148 URLs, **0 failing** (no new rules: the moved and restructured sections keep every word, link, image and heading); `npm run headings` 0 skipped; `npm run targets` 0 under 24px. Shots: `docs/review/anime-v2/` — every section plus the full page at 390 and 1440.
+
+### The closing form's duplicate block (owner, 2026-11-25)
+The owner's note was cut off mid-sentence ("remove this from above from"), and the paste covered both the live lines and the quote form itself. What it matched exactly is the block that sat **above** the form and repeated it, so that is what went: the old WordPress form's strapline ("Tell us about your project", "Anime animation studio production from Magic Motion Studio, New York", "We respond within 1 business day. No obligation.") and its four chips. **The quote form, its fields, its guarantees, the Calendly panel and the 4.9 / 3M+ / 1 day stat row are all untouched.**
+
+- `closingExtras: false` in the page config drops those live lines. Generic, off only where the owner says so.
+- One of them, "Thanks! We will be in touch within one business day…", was a hidden success state of the old form rendering as body copy. `STATUS` in `lib/render.ts` now covers "Thanks!" and "Thank you!" the way it already covered "You're all set!", so that string stops rendering **everywhere**, not just here.
+- **Checks**: `seo:parity` 1,148 URLs, **0 failing, no new rules needed**; `npm run unstyled` unchanged at 123 findings on 45 pages, **0 on this page**. Shot: `docs/review/anime-v2/11-closing-{390,1440}.png`.
+
+If the cut-off note meant something else, say the word and this is one commit to revert.
