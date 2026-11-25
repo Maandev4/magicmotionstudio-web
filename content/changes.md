@@ -1307,3 +1307,10 @@ Two display fixes are approved with them, and neither changes a value or a word:
 |---|---|---|
 | A stat tile shows one value | the live counter badge and the value, side by side: "1K" then "1000+ Videos Delivered" | "1000+ Videos Delivered" |
 | A review shows one name | the avatar initials repeated as the role: name "A.B", role "A.B." | name "A.B.", role "Manga Creator, United States" |
+
+## /anime-animation-studio/: trust mosaic removed (owner, 2026-11-25)
+| Change | Where | Before | After |
+|---|---|---|---|
+| The trust mosaic under the hero is removed | /anime-animation-studio/ only | "Our Promise · Every style, beautifully. · Anime · Explainer · Sitcom · All animation. One studio.", the six stat tiles ("1000+ Videos Delivered", "4.9 from 100+ Google reviews", "100% Client Satisfaction", "50+ Industries Served", "10yrs+ In Animation", "Every Style & Industry") and the wall of 18 stills behind them | removed; the page goes from the hero and trust band straight to the showreel. The same block stays on the other 22 pages that carry it |
+
+Parity: the 18 stills are an approved `image-missing` difference on this page (`baseline/approved-diffs.json`). No other page changes.

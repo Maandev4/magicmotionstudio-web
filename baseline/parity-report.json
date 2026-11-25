@@ -1,6 +1,6 @@
 {
  "base": "http://localhost:3100",
- "total": 3923,
+ "total": 3943,
  "failing": 0,
  "failingByCheck": {},
  "rules": [
@@ -110,7 +110,7 @@
    "path": "*",
    "check": "image-missing",
    "reason": "Other studios' shows: third-party IP removed",
-   "hits": 436
+   "hits": 438
   },
   {
    "path": "*",
@@ -135,6 +135,12 @@
    "check": "link-missing",
    "reason": "Old related grids and post-meta links replaced by Related blocks; per-page internal link counts at or above live (1 post 2 short). Approved by owner 2026-11-09.",
    "hits": 1000
+  },
+  {
+   "path": "/anime-animation-studio/",
+   "check": "image-missing",
+   "reason": "Owner 2026-11-25: the trust mosaic under the hero (\"Our Promise\", the six stat tiles and the wall of stills behind them) is removed from this page. Its 18 stills go with it. The same block stays on the other 22 pages that carry it.",
+   "hits": 18
   },
   {
    "path": "/anime-animation-studio/",

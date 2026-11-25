@@ -102,7 +102,6 @@
   "order": [
     "hero",
     "trust",
-    "what",
     "content2",
     "reviews",
     "content3",
@@ -114,7 +113,9 @@
     "content8",
     "faq"
   ],
-  "skip": [],
+  "skip": [
+    "what"
+  ],
   "closing": "content9",
   "edits": []
 }

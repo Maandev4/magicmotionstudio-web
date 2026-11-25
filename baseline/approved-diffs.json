@@ -140,6 +140,12 @@
   },
   {
    "path": "/anime-animation-studio/",
+   "check": "image-missing",
+   "reason": "Owner 2026-11-25: the trust mosaic under the hero (\"Our Promise\", the six stat tiles and the wall of stills behind them) is removed from this page. Its 18 stills go with it. The same block stays on the other 22 pages that carry it.",
+   "source": "owner 2026-11-25"
+  },
+  {
+   "path": "/anime-animation-studio/",
    "check": "text-overlap",
    "reason": "Families 1-5 of the unstyled-sections work (owner 2026-11-25): the trust mosaic and the review cards render as structured values and names, so the baseline's own run-together tokens from those blocks (\"1k1000\", \"starsflawless\", \"mmdr\" from the repeated avatar initials, \"kingdom47\", \"delivered5\") no longer exist. 0.936, under the general run-together rule's floor. Every live word still renders.",
    "source": "owner 2026-11-25 (families 1-5)"
