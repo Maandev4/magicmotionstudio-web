@@ -12,6 +12,8 @@ export type WorkRow = {
   story: string;
   /** A tail of the headline that must never break across lines, e.g. "episode by episode." */
   nowrap?: string;
+  /** Category chip for a row with no case study behind it: shown instead of repeating the name on the card. */
+  badge?: string;
   stats: { value: string; label: string }[]; // verified results or honest deliverable stats
   poster: string;
   youtube?: string; // full film (youtube-nocookie, loads on click only)
@@ -235,7 +237,7 @@ export function WorkRows({
                 <h3 className="text-[28px] !font-black leading-[1.1] tracking-[-0.02em] [text-wrap:balance] lg:text-[clamp(21px,2.1vw,32px)] [@media(min-width:1440px)]:text-[32px]">
                   <Headline text={r.headline} nowrap={r.nowrap} />
                 </h3>
-                <p className="mt-3 text-[18px] leading-relaxed text-white/80">{r.story}</p>
+                {r.story && <p className="mt-3 text-[18px] leading-relaxed text-white/80">{r.story}</p>}
                 {/* Two stat boxes side by side, except between 1024 and 1280 where the three-column row leaves each box
                       about 68px of text: there they stack, so a value like "Ages 3-7" is never squeezed or clipped. */}
                 <dl className="mt-6 grid grid-cols-2 gap-3 lg:mt-auto lg:grid-cols-1 lg:pt-6 xl:grid-cols-2">
@@ -247,11 +249,16 @@ export function WorkRows({
                   ))}
                 </dl>
               </div>
-              {/* Right: raised ink card with client, real quote (or 2 deliverables), lemon CTA. */}
-              <div className="flex flex-col rounded-[20px] bg-[#17172b] p-6 lg:order-3">
+              {/* Right: raised ink card with client, real quote (or 2 deliverables), lemon CTA. A row with only a
+                  category and a button centres them, rather than leaving a hole between the two (owner 2026-11-25). */}
+              <div className={`flex flex-col rounded-[20px] bg-[#17172b] p-6 lg:order-3 ${r.badge && !r.quote && !(r.bullets ?? []).length ? "justify-center gap-6" : ""}`}>
                 {r.logo ? (
                   // eslint-disable-next-line @next/next/no-img-element -- real client logo (white)
                   <img src={r.logo.src} alt={r.name} width={r.logo.w} height={r.logo.h} loading="lazy" className="h-9 w-auto self-start" />
+                ) : r.badge && !r.quote && !(r.bullets ?? []).length ? (
+                  // Owner 2026-11-25: a row with no case study behind it carried the project name twice, once in
+                  // the headline and again here, over an otherwise empty card. The category stands in its place.
+                  <p className="self-start rounded-full bg-white/10 px-4 py-2 font-[family-name:var(--font-display)] text-[14px] font-bold text-white">{r.badge}</p>
                 ) : (
                   <p className="font-[family-name:var(--font-display)] text-[21px] font-bold">{r.name}</p>
                 )}
@@ -272,7 +279,7 @@ export function WorkRows({
                 )}
                 {/* The wrapper carries the spacing: `mt-auto` alone can leave no gap at all on a tall card
                     (Larry N' Leonard), so 20px of padding keeps the button clear of the attribution line. */}
-                <div className="mt-6 lg:mt-auto lg:pt-5">
+                <div className={r.badge && !r.quote && !(r.bullets ?? []).length ? "" : "mt-6 lg:mt-auto lg:pt-5"}>
                   <Link
                     href={r.href}
                     className="inline-flex min-h-12 w-full items-center justify-center rounded-full border-2 border-white px-6 font-[family-name:var(--font-display)] font-bold text-white transition hover:border-[#fff259] hover:bg-[#fff259] hover:text-ink focus-visible:border-[#fff259] focus-visible:bg-[#fff259] focus-visible:text-ink"

@@ -3,6 +3,7 @@ import { Check, Clock } from "lucide-react";
 import type { PackageCard } from "@/lib/liveSections";
 import { EmojiIcon } from "@/components/service/sections/icons";
 import { BTN_LEMON } from "@/components/service/sections/ui";
+import { ClampText } from "@/components/service/sections/Mobile";
 
 /** A delivery line in a list of inclusions ("7 to 10 day delivery", "4 to 6 week timeline") is the card's timing. */
 const TIMING = /\b(delivery|turnaround|timeline)\b/i;
@@ -30,17 +31,21 @@ export function PackageCards({ cards, dark, className = "mt-12" }: { cards: Pack
               )}
               <span className={`font-[family-name:var(--font-display)] text-[clamp(20px,2vw,24px)] font-black leading-tight tracking-[-0.02em] ${dark ? "text-white" : "text-ink"}`}>{c.title}</span>
             </p>
-            <p
-              className={`prose-live mt-4 text-[16px] leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)]" : "text-ink-2 [&_a]:text-pink-ink"}`}
-              dangerouslySetInnerHTML={{ __html: c.bodyHtml }}
-            />
+            {/* Three lines, then "Read more": the live intros differ by several lines, which pushed each card's
+                delivery chip and checklist to a different height (owner, 2026-11-25). Every word stays in the HTML. */}
+            <ClampText lines={3} lineHeight={25} dark={dark} className="mt-4">
+              <p
+                className={`prose-live text-[16px] leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)]" : "text-ink-2 [&_a]:text-pink-ink"}`}
+                dangerouslySetInnerHTML={{ __html: c.bodyHtml }}
+              />
+            </ClampText>
             {timing && (
               <p className={`mt-5 inline-flex items-center gap-2 self-start rounded-full px-4 py-1.5 font-[family-name:var(--font-display)] text-[14px] font-bold ${dark ? "bg-white/10 text-white" : "bg-panel text-ink"}`}>
                 <Clock aria-hidden strokeWidth={2} className="size-4" />
                 {timing}
               </p>
             )}
-            <ul className={`mt-5 flex flex-col gap-2.5 border-t-2 pt-5 ${dark ? "border-white/15" : "border-line-2"}`}>
+            <ul className={`mt-5 flex flex-col gap-2.5 border-t-2 pt-5 lg:mt-auto ${dark ? "border-white/15" : "border-line-2"}`}>
               {list.map((x) => (
                 <li key={x} className={`flex gap-3 text-[15px] leading-snug ${dark ? "text-white/85" : "text-ink"}`}>
                   <Check aria-hidden strokeWidth={2.5} className={`mt-0.5 size-4 shrink-0 ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`} />

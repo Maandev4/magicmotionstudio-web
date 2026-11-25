@@ -1238,3 +1238,11 @@ The owner's note was cut off mid-sentence ("remove this from above from"), and t
 - **Checks**: `seo:parity` 1,148 URLs, **0 failing, no new rules needed**; `npm run unstyled` unchanged at 123 findings on 45 pages, **0 on this page**. Shot: `docs/review/anime-v2/11-closing-{390,1440}.png`.
 
 If the cut-off note meant something else, say the word and this is one commit to revert.
+
+### Anime page: the four review fixes (owner, 2026-11-25)
+1. **Row order** is the owner's: BitBrawl, Patchy, Sweden Rock Festival, then the Japanese-style sample. `videoOrder` in the page config sets it, matched on words alone so either spelling of a name finds its row (the house style rewrites "Patchy — Meme Coin Anime" to "Patchy, Meme Coin Anime" before the template sees it, which is why the first attempt put Patchy last).
+2. **Rows with no case study** no longer print the project name twice over an empty card. The card shows the category as a chip ("Character Animation", "Motion Animation") with the "View Full Anime Portfolio →" button, the two centred rather than pushed apart. On the left, a description that says nothing the headline and the chip do not say is dropped: three words or fewer, or four fifths of its words already in them. No stats or bullets are invented, and Sweden Rock Festival stays on hold for case-study data.
+3. **Package cards**: each intro is clamped to three lines behind "Read more", the same pattern as the pipeline cards, and the checklist is pushed to the bottom of the card. At 1440 the three buttons sit on exactly the same line and the three checklists start within 34px of each other; the remaining difference is the third card, whose live copy has no delivery line, so it has no chip to clear.
+4. **390px**: no horizontal scroll at 360 or 390, the four carousels scroll and snap, the comparison table becomes one card per option under 640px, and the package cards stack full width.
+
+**Checks**: `npm run unstyled` **0 on this page**; `seo:parity` 1,148 URLs, **0 failing**, no new rules. Shots refreshed: `docs/review/anime-v2/2-portfolio-{390,1440}.png`, `3-packages-{390,1440}.png`, `full-page-{390,1440}.png`.

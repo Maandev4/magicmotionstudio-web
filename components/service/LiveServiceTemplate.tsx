@@ -234,23 +234,47 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       // explainer page and the homepage use. Each row keeps the live name, category and video; a row whose project
       // is named in `videoWork` also carries that case study's summary, metrics and facts, which are confirmed copy.
       if (videosOk && data.videosAsRows) {
-        const liveRows: WorkRow[] = v.items.map((it) => {
-          const w = works.find((x) => x.slug === data.videoWork?.[it.name]);
-          return {
-            name: it.name,
-            href: w ? w.path : (v.links[0]?.href ?? shared.work.more.href),
-            cta: w ? undefined : `${v.links[0]?.text ?? "View in portfolio"} →`,
-            headline: w?.title ?? it.name,
-            // A row with no eligible case study keeps the live video's own description, so it still reads as a row
-            // rather than a bare category. Held work (content/work/*.json "held") never resolves here.
-            story: w?.summary ?? it.title.replace(new RegExp(`^${it.name}\\s*[—–-]\\s*`), "").replace(/\s*(?:[—–-]|by)\s*Magic Motion Studio\s*$/i, ""),
-            stats: w?.metrics ?? [],
-            bullets: (w?.facts ?? []).slice(0, 2),
-            poster: w?.video.poster ?? `https://i.ytimg.com/vi/${it.youtube}/hqdefault.jpg`,
-            youtube: it.youtube,
-            tag: w?.industry,
-          };
-        });
+        // Owner 2026-11-25: the owner's running order, strongest project first; anything unlisted keeps live order.
+        // Matched on words alone: the house style rewrites "Patchy — Meme Coin Anime" to "Patchy, Meme Coin Anime"
+        // before this runs (lib/service.ts), so either spelling in the config finds its row.
+        const sig = (x: string) => x.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+        const order = (data.videoOrder ?? []).map(sig);
+        const rank = (name: string) => {
+          const i = order.indexOf(sig(name));
+          return i < 0 ? Number.MAX_SAFE_INTEGER : i;
+        };
+        const liveRows: WorkRow[] = [...v.items]
+          .sort((a, b2) => rank(a.name) - rank(b2.name))
+          .map((it) => {
+            const w = works.find((x) => x.slug === data.videoWork?.[it.name]);
+            // The live title is often the name and the category again ("Patchy — Meme Coin Anime … Character
+            // Animation"). A description that says nothing the headline and the chip do not say is dropped rather
+            // than padded out, and no figure is invented for a row with no case study.
+            const desc = it.title
+              .replace(new RegExp(`^${it.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\s*[—–-]\\s*`), "")
+              .replace(/\s*(?:[—–-]|by)\s*Magic Motion Studio\s*$/i, "")
+              .trim();
+            // Nothing the headline and the category chip do not already say: four fifths of the description's words
+            // are in them, so it adds no information and the row reads better without it.
+            const words = (x: string) => sig(x).split(" ").filter(Boolean);
+            const known = new Set(words(`${it.name} ${it.category}`));
+            const dw = words(desc);
+            // Three words or fewer is a label, not a description ("Anime Animation" under a Sweden Rock row).
+            const thin = dw.length <= 3 || dw.filter((x) => known.has(x)).length / dw.length >= 0.8;
+            return {
+              name: it.name,
+              href: w ? w.path : (v.links[0]?.href ?? shared.work.more.href),
+              cta: w ? undefined : `${v.links[0]?.text ?? "View in portfolio"} →`,
+              headline: w?.title ?? it.name,
+              story: w?.summary ?? (thin ? "" : desc),
+              stats: w?.metrics ?? [],
+              bullets: (w?.facts ?? []).slice(0, 2),
+              badge: it.category,
+              poster: w?.video.poster ?? `https://i.ytimg.com/vi/${it.youtube}/hqdefault.jpg`,
+              youtube: it.youtube,
+              tag: w?.industry,
+            };
+          });
         blocks[key] = (
           <div key={key} data-block="live" data-live={key}>
             <PortfolioSection heading={<SectionHead h={v.head!} dark />} rows={liveRows} currentPath={doc.path} />

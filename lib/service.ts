@@ -111,6 +111,8 @@ export type LiveServiceData = {
   videosAsRows?: boolean;
   /** Live video name -> work slug, so a row can carry that project's summary, metrics and facts. */
   videoWork?: Record<string, string>;
+  /** Live video names in the order the owner wants the rows, strongest first. Unlisted videos keep live order after. */
+  videoOrder?: string[];
   variant: "live";
   pricingCategory: string;
   preselect: string;
