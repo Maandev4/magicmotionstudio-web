@@ -1209,3 +1209,23 @@ Chips with an icon are skipped by the run-together check, since those are styled
 - Every parser returns null unless it accounts for every word of its section, and they are tried in order ahead of the raw fallback, so a page that already renders through a component cannot change.
 - **Checks:** `npm run unstyled` **0 on this page** (155-page total 131 → **123 on 45 pages**); `seo:parity` 1,148 URLs, **0 failing**; `npm run headings` 0 skipped; `npm run targets` 0 under 24px; `npm run uploads` 0 not 200.
 - Shots: `docs/review/anime/{1-creator-types,2-why-choose,3-pipelines,4-compare-table,5-6-definition-guides}-{390,1440}.png`.
+
+### /anime-animation-studio/ v2: built to the explainer page's design (owner, 2026-11-25)
+The page now follows the explainer page's rhythm and components. Everything below is a reusable variant, switched on per page from the config, not anime-only code.
+
+| # | Owner's note | What was built | Reusable by |
+|---|---|---|---|
+| 8 | Stats band + logos like the explainer | `trustStats` in the page config overrides the shared four; this page shows 4.9, 1,000+ videos, 3M+ views and its own confirmed **47+ anime projects** (no week stat: anime is quoted), then the same logo strip | any live page that needs its own fourth stat |
+| 1 | Portfolio as work rows | `videosAsRows` renders the live videos section through `PortfolioSection`, the homepage/explainer rows: big video, headline, text, stat boxes, project card with bullets and a button. `videoWork` maps a live video to a case study so the row carries that project's summary, metrics and facts | any live page with a videos section |
+| 2 | Packages as pricing cards | `parsePackageCards` + `PackageCards`: icon, name, sentence, delivery-time chip, inclusions as a checklist, own "Get a Quote" button, **no prices** (R7). Moved directly after the portfolio | any quoted service (anime, 3D, motion graphics) |
+| 3 | Creator types too tall | `FeatureCards` gained a `carousel` variant, the same snap carousel as the process, with compact cards. Used automatically from five cards up | every icon-card block |
+| 4 | Why creators choose | The same compact carousel, with Usman's quote under it as the `QuoteCard`. The explainer's two-column ✗/✓ design needs paired opposites, which this copy does not have | as above |
+| 5 | Pipelines too tall | `CompareCards` tightened, and the long live paragraph is clamped to three lines behind "Read more" (`ClampText`); both quote buttons stay | any two-option block |
+| 6 | Comparison table | `CompareTable` restyled to the compare section's language: tinted chip per column (grey, then lemon), tick and cross circles wherever a value is a yes or a no, tighter rows. "Still not sure?" kept | any comparison grid |
+| 7 | Reviews at the bottom | Section order now hero → stats + logos → portfolio → packages → why us → process → creator types → pipelines → comparison → definition + guides → FAQ → **reviews** → closing form | the order lives in the page config |
+
+**Two things need the owner.**
+1. **Three of the four portfolio rows have no stats or bullets.** Only BitBrawl has an eligible case study. Sweden Rock Festival has one but it is on the hold list (`content/work/sweden-rock-festival.json`, `"held": true`), and Patchy and the Japanese-style sample have no entry at all. Those rows render with the live name, the live description and the video, and no figures, because inventing them is not an option. Either confirm the Sweden Rock hold can lift, or send two stats and two bullets for each of the three.
+2. **No filter chips on the portfolio.** The four videos sit in four different categories, so every chip would show one row.
+
+**Checks**: `npm run unstyled` **0 findings on this page**; `seo:parity` 1,148 URLs, **0 failing** (no new rules: the moved and restructured sections keep every word, link, image and heading); `npm run headings` 0 skipped; `npm run targets` 0 under 24px. Shots: `docs/review/anime-v2/` — every section plus the full page at 390 and 1440.

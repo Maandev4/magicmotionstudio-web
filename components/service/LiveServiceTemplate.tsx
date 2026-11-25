@@ -106,7 +106,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     trust: (
       <div key="trust" data-block="added">
         {/* Custom-quote and non-explainer pages (trustLabel ""): no explainer summary; custom quote: no timeline stat. */}
-        <ProofBand compact eyebrow={data.trustLabel === undefined ? shared.trust.label : data.trustLabel || undefined} heading={data.trustHeading ?? shared.trust.heading} headingAs="p" summary={custom || data.trustLabel === "" ? undefined : localiseMoney(data.pricingCategory, data.currency)(shared.trust.summary)} stats={custom || data.noTimelineStat ? shared.trust.stats.filter((x) => !/week/i.test(`${x.value} ${x.label}`)) : shared.trust.stats} />
+        <ProofBand compact eyebrow={data.trustLabel === undefined ? shared.trust.label : data.trustLabel || undefined} heading={data.trustHeading ?? shared.trust.heading} headingAs="p" summary={custom || data.trustLabel === "" ? undefined : localiseMoney(data.pricingCategory, data.currency)(shared.trust.summary)} stats={data.trustStats ?? (custom || data.noTimelineStat ? shared.trust.stats.filter((x) => !/week/i.test(`${x.value} ${x.label}`)) : shared.trust.stats)} />
       </div>
     ),
     process: !proc ? null : procOk ? (
@@ -229,7 +229,36 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     }
     if (cfg.layout === "videos") {
       const v = parseVideos(S[cfg.section]);
-      blocks[key] = v.head && v.items.length && covers(v.source, [...textOf(v.head), ...v.items.flatMap((i) => [i.category, i.name]), ...v.links.map((l) => l.text), ...v.extraHtml]) ? <VideosSection key={key} v={v} label={key} /> : <Raw key={key} html={S[cfg.section]} dark label={key} />;
+      const videosOk = v.head && v.items.length && covers(v.source, [...textOf(v.head), ...v.items.flatMap((i) => [i.category, i.name]), ...v.links.map((l) => l.text), ...v.extraHtml]);
+      // Owner 2026-11-25: on pages that set `videosAsRows`, the live tiles render as the portfolio rows the
+      // explainer page and the homepage use. Each row keeps the live name, category and video; a row whose project
+      // is named in `videoWork` also carries that case study's summary, metrics and facts, which are confirmed copy.
+      if (videosOk && data.videosAsRows) {
+        const liveRows: WorkRow[] = v.items.map((it) => {
+          const w = works.find((x) => x.slug === data.videoWork?.[it.name]);
+          return {
+            name: it.name,
+            href: w ? w.path : (v.links[0]?.href ?? shared.work.more.href),
+            cta: w ? undefined : `${v.links[0]?.text ?? "View in portfolio"} →`,
+            headline: w?.title ?? it.name,
+            // A row with no eligible case study keeps the live video's own description, so it still reads as a row
+            // rather than a bare category. Held work (content/work/*.json "held") never resolves here.
+            story: w?.summary ?? it.title.replace(new RegExp(`^${it.name}\\s*[—–-]\\s*`), "").replace(/\s*(?:[—–-]|by)\s*Magic Motion Studio\s*$/i, ""),
+            stats: w?.metrics ?? [],
+            bullets: (w?.facts ?? []).slice(0, 2),
+            poster: w?.video.poster ?? `https://i.ytimg.com/vi/${it.youtube}/hqdefault.jpg`,
+            youtube: it.youtube,
+            tag: w?.industry,
+          };
+        });
+        blocks[key] = (
+          <div key={key} data-block="live" data-live={key}>
+            <PortfolioSection heading={<SectionHead h={v.head!} dark />} rows={liveRows} currentPath={doc.path} />
+          </div>
+        );
+        continue;
+      }
+      blocks[key] = videosOk ? <VideosSection key={key} v={v} label={key} /> : <Raw key={key} html={S[cfg.section]} dark label={key} />;
       continue;
     }
     const pb = parseBlock(S[cfg.section]);

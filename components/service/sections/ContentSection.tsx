@@ -1,10 +1,11 @@
 import { fixHeadingOrder, liveHtml, responsiveLive, ytFacade } from "@/lib/render";
-import { blockPieces, covers, type Block, type Head, parseCompareGrid, parseComparePanels, parseCtaOnly, parseGuideSection, parseIconCards, parseStatsMosaic } from "@/lib/liveSections";
+import { blockPieces, covers, type Block, type Head, parseCompareGrid, parseComparePanels, parseCtaOnly, parseGuideSection, parsePackageCards, parseIconCards, parseStatsMosaic } from "@/lib/liveSections";
 import { StatsMosaic } from "@/components/service/sections/StatsMosaic";
 import { FeatureCards, QuoteCard } from "@/components/service/sections/FeatureCards";
 import { CompareCards } from "@/components/service/sections/CompareCards";
 import { CompareTable } from "@/components/service/sections/CompareTable";
 import { GuideBlock } from "@/components/service/sections/GuideSection";
+import { PackageCards } from "@/components/service/sections/PackageCards";
 import { EstimateButton } from "@/components/EstimateQuiz";
 import { ClampText, MobileMore } from "./Mobile";
 import { Scroller } from "@/components/service/Scroller";
@@ -138,6 +139,18 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
   // Live review cards (a quote paragraph, a star row, a date and a project line per reviewer) are not generic
   // content: rendering them here would drop the date and the project line, which the owner's 2026-11-23 rule keeps
   // on every confirmed review. They stay raw until the review branch handles their shape.
+  // Live service packages: inclusions and a quote button, in the pricing-card language.
+  const packs = parsePackageCards(b.source);
+  if (packs)
+    return (
+      <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
+        <div className={SECTION}>
+          <SectionHead h={packs.head} dark={dark} />
+          <PackageCards cards={packs.cards} dark={dark} />
+          <Extras items={packs.extraHtml} dark={dark} />
+        </div>
+      </section>
+    );
   // Live icon cards (an emoji, a title, a paragraph, sometimes chips) are their own shape: the generic parse finds
   // no cards in them, so they rendered as raw markup or as a column of paragraphs (owner, 2026-11-25).
   const icons = parseIconCards(b.source);
@@ -146,7 +159,8 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
           <SectionHead h={icons.head} dark={dark} />
-          <FeatureCards items={icons.cards} dark={dark} cols={icons.cards.length === 4 ? 2 : 3} />
+          {/* Five or more cards go in the carousel the process uses, so a long list does not become a wall. */}
+          <FeatureCards items={icons.cards} dark={dark} cols={icons.cards.length === 4 ? 2 : 3} carousel={icons.cards.length >= 5} />
           {icons.quote && <QuoteCard q={icons.quote} dark={dark} />}
           <Extras items={icons.extraHtml} dark={dark} />
         </div>

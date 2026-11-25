@@ -103,6 +103,12 @@ const slugOf = (path: string) => path.split("/").filter(Boolean).join("/");
 /** Per-page data for the service master template, or null when a page has not been moved to it yet. */
 /** Live-content variant: layout from the template, every word from the live page (content/pages). */
 export type LiveServiceData = {
+  /** Trust band stats for this page, when the shared four do not fit (anime is quoted, so it has no week stat). */
+  trustStats?: { value: string; label: string; count?: boolean }[];
+  /** Render the live videos section as portfolio rows (the homepage/explainer design) instead of a tile grid. */
+  videosAsRows?: boolean;
+  /** Live video name -> work slug, so a row can carry that project's summary, metrics and facts. */
+  videoWork?: Record<string, string>;
   variant: "live";
   pricingCategory: string;
   preselect: string;

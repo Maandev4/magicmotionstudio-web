@@ -1,24 +1,53 @@
 import "server-only";
+import { Check, X } from "lucide-react";
 import type { CompareGrid } from "@/lib/liveSections";
 
+/** A cell that is really a yes or a no reads as one, in the same tick and cross the compare section uses. */
+const YES = /^(yes|included|✓|✔)\b/i;
+const NO = /^(no|none|not included|✕|✗|×)\b/i;
+
+function Cell({ text, dark }: { text: string; dark?: boolean }) {
+  const yes = YES.test(text);
+  const no = NO.test(text);
+  if (!yes && !no) return <>{text}</>;
+  return (
+    <span className="flex gap-2.5">
+      <span
+        aria-hidden
+        className={`mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full ${
+          yes ? (dark ? "bg-[var(--color-lemon)] text-ink" : "bg-ink text-[var(--color-lemon)]") : dark ? "border-[1.5px] border-white/30 text-white/50" : "border-[1.5px] border-line-3 text-faint"
+        }`}
+      >
+        {yes ? <Check strokeWidth={3} className="size-3.5" /> : <X strokeWidth={3} className="size-3.5" />}
+      </span>
+      <span className={yes ? (dark ? "font-semibold text-white" : "font-semibold text-ink") : ""}>{text}</span>
+    </span>
+  );
+}
+
 /**
- * A two-option comparison. A real table from 640px up, where the header row carries the option names; below that a
- * card per option with its own rows, because an eight-row two-column table cannot be read on a phone.
+ * A two-option comparison in the same language as "What changes when you work with us" on the explainer page:
+ * a tinted chip per column, ticks and crosses where a value is a yes or a no, tight rows. A real table from 640px
+ * up; below that a card per option, because an eight-row two-column table cannot be read on a phone.
  */
 export function CompareTable({ grid, dark, className = "mt-10" }: { grid: CompareGrid; dark?: boolean; className?: string }) {
-  const line = dark ? "border-white/15" : "border-line-2";
-  const muted = dark ? "text-on-stage-muted" : "text-ink-2";
+  const line = dark ? "border-white/15" : "border-line";
+  const muted = dark ? "text-on-stage-muted" : "text-muted";
+  const chip = (i: number) =>
+    i === 1
+      ? `inline-flex items-center gap-2 rounded-full px-4 py-2 font-[family-name:var(--font-display)] text-[15px] font-bold ${dark ? "bg-[var(--color-lemon)] text-ink" : "bg-[var(--color-lemon)] text-ink"}`
+      : `inline-flex items-center gap-2 rounded-full px-4 py-2 font-[family-name:var(--font-display)] text-[15px] font-bold ${dark ? "bg-white/10 text-white" : "bg-panel text-ink"}`;
   return (
     <div className={className}>
-      <table className={`hidden w-full border-collapse text-left sm:table`}>
+      <table className="hidden w-full border-collapse text-left sm:table">
         <thead>
           <tr>
-            <th className={`border-b-2 pb-4 pr-6 align-bottom text-[15px] font-bold ${dark ? "border-white/25 text-white/70" : "border-ink text-ink-2"}`}>
+            <th className={`w-[20%] border-b-2 pb-5 pr-6 ${dark ? "border-white/25" : "border-ink"}`}>
               <span className="sr-only">Attribute</span>
             </th>
-            {grid.columns.map((c) => (
-              <th key={c} className={`border-b-2 pb-4 pr-6 align-bottom font-[family-name:var(--font-display)] text-[clamp(17px,1.7vw,21px)] font-black leading-tight tracking-[-0.02em] ${dark ? "border-white/25 text-white" : "border-ink text-ink"}`}>
-                {c}
+            {grid.columns.map((c, i) => (
+              <th key={c} className={`border-b-2 pb-5 pr-6 align-bottom ${dark ? "border-white/25" : "border-ink"}`}>
+                <span className={chip(i)}>{c}</span>
               </th>
             ))}
           </tr>
@@ -26,28 +55,29 @@ export function CompareTable({ grid, dark, className = "mt-10" }: { grid: Compar
         <tbody>
           {grid.rows.map((r) => (
             <tr key={r.label}>
-              <th scope="row" className={`border-b py-5 pr-6 align-top font-[family-name:var(--font-display)] text-[15px] font-bold ${line} ${dark ? "text-white" : "text-ink"}`}>
+              <th scope="row" className={`border-b py-4 pr-6 align-top font-[family-name:var(--font-display)] text-[15px] font-bold ${line} ${dark ? "text-white" : "text-ink"}`}>
                 {r.label}
               </th>
               {r.cells.map((c, i) => (
-                <td key={`${r.label}-${i}`} className={`border-b py-5 pr-6 align-top text-[16px] leading-relaxed ${line} ${muted}`}>
-                  {c}
+                <td key={`${r.label}-${i}`} className={`border-b py-4 pr-6 align-top text-[16px] leading-snug ${line} ${i === 1 ? (dark ? "text-white/90" : "text-ink") : muted}`}>
+                  <Cell text={c} dark={dark} />
                 </td>
               ))}
             </tr>
           ))}
         </tbody>
       </table>
-      {/* Phones: one card per option, each row as a label and its value. */}
       <div className="flex flex-col gap-5 sm:hidden">
         {grid.columns.map((col, i) => (
           <section key={col} className={`rounded-[24px] border-2 p-6 ${dark ? "border-white/20 bg-white/[0.04]" : "border-ink bg-white"}`}>
-            <h3 className={`!text-[21px] !font-black !leading-tight !tracking-[-0.02em] ${dark ? "text-white" : "text-ink"}`}>{col}</h3>
-            <dl className="mt-4 flex flex-col gap-4">
+            <p className={chip(i)}>{col}</p>
+            <dl className={`mt-5 flex flex-col divide-y ${dark ? "divide-white/15" : "divide-line"}`}>
               {grid.rows.map((r) => (
-                <div key={r.label}>
+                <div key={r.label} className="py-3 first:pt-0 last:pb-0">
                   <dt className={`font-[family-name:var(--font-display)] text-[14px] font-bold ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`}>{r.label}</dt>
-                  <dd className={`mt-1 text-[16px] leading-relaxed ${muted}`}>{r.cells[i]}</dd>
+                  <dd className={`mt-1 text-[16px] leading-snug ${i === 1 ? (dark ? "text-white" : "text-ink") : muted}`}>
+                    <Cell text={r.cells[i]} dark={dark} />
+                  </dd>
                 </div>
               ))}
             </dl>

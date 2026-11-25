@@ -103,19 +103,45 @@
     "hero",
     "trust",
     "content2",
-    "reviews",
     "content3",
-    "content4",
     "content5",
+    "process",
+    "content4",
     "content6",
     "content7",
-    "process",
     "content8",
-    "faq"
+    "faq",
+    "reviews"
   ],
   "skip": [
     "what"
   ],
   "closing": "content9",
-  "edits": []
+  "edits": [],
+  "trustStats": [
+    {
+      "value": "4.9",
+      "label": "from 100+ Google reviews"
+    },
+    {
+      "value": "1,000+",
+      "label": "videos delivered",
+      "count": true
+    },
+    {
+      "value": "3M+",
+      "label": "views across client work",
+      "count": true
+    },
+    {
+      "value": "47+",
+      "label": "anime projects",
+      "count": true
+    }
+  ],
+  "videosAsRows": true,
+  "videoWork": {
+    "BitBrawl Animation Teaser": "bitbrawl",
+    "Sweden Rock Festival 2025": "sweden-rock-festival"
+  }
 }

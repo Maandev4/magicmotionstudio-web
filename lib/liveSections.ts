@@ -1033,3 +1033,46 @@ export function parseGuideSection(html: string): GuideSection | null {
   if (missing(source, [...pieces, ...extra]).length) return null;
   return { head: h, proseHtml, guidesTitle, links, quick, checklist, extraHtml: extra };
 }
+
+export type PackageCard = { icon?: string; title: string; bodyHtml: string; items: string[]; cta?: { href: string; text: string } };
+export type PackageCards = { head: Head; cards: PackageCard[]; extraHtml: string[] };
+
+/**
+ * Live service packages: an icon, a name, a sentence, a list of what is included (its last line is usually the
+ * delivery time) and a quote button, repeated two to four times ("Three ways our anime animation studio brings your
+ * IP to life"). They read as a price table without prices, which is what an anime page needs: anime is quoted per
+ * project (owner rule R7), so the card carries the inclusions and the delivery time instead of a figure.
+ */
+export function parsePackageCards(html: string): PackageCards | null {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  const h = head($);
+  if (!h) return null;
+  const cards: PackageCard[] = [];
+  const used: string[] = [];
+  $("div").each((_, el) => {
+    const kids = $(el).children();
+    if (kids.length < 4 || kids.length > 5) return;
+    const icon = kids.eq(0);
+    const title = kids.eq(1);
+    const body = kids.eq(2);
+    const list = kids.eq(3);
+    if (!icon.is("div") || icon.children().length || !title.is("div") || title.children().length || !body.is("p")) return;
+    const items = list.is("div") ? list.children("div").filter((_, d) => !$(d).children().length).map((_, d) => norm($(d).text())).get().filter(Boolean) : [];
+    if (items.length < 3) return;
+    const a = kids.eq(4);
+    cards.push({
+      icon: norm(icon.text()) || undefined,
+      title: norm(title.text()),
+      bodyHtml: inner($, body),
+      items,
+      ...(a.length && a.is("a") ? { cta: { href: a.attr("href") ?? "#", text: norm(a.text()) } } : {}),
+    });
+    used.push($.html(el) ?? "");
+  });
+  if (cards.length < 2) return null;
+  const pieces = [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text]), ...used];
+  const extra = leftovers(source, pieces);
+  if (missing(source, [...pieces, ...extra]).length) return null;
+  return { head: h, cards, extraHtml: extra };
+}
