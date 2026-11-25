@@ -1163,3 +1163,18 @@ Two bugs, both display:
 - **`npm run unstyled`**: 314 → **310**, raw-fallback 134 → **133**, duplicate-initials **1 → 0**.
 - **`seo:parity`**: 1,148 URLs, **0 failing**, one new rule: /anime-animation-studio/ at 0.936, where the absences are baseline concatenations from the mosaic and the review block ("1k1000", "mmdr" from the repeated initials).
 - Shots: `docs/review/sections/reviews-anime-{390,1440}.png`.
+
+### Family 6 of 6, first pass: headless blocks and live heroes (owner approved 2026-11-25)
+raw-fallback 133 → **49**, total findings 310 → **78**. Two mechanisms, both one gap repeated many times:
+
+- **Live heroes (16 pages).** The hero renders the owner's locked "Get a price in 24h" button instead of the live one, but the live `<button>` label ("Get a free quote", "Get a scoping call") was never counted, so `covers()` failed and the whole hero fell back to raw markup. `parseHero` collects the labels now and the hero's coverage check counts them; nothing about the hero's design changes.
+- **Blocks with no `<h2>` (139 sections).** Numbered use cases, logo rows and stat strips carry their content under H3s and nothing else, and `ContentSection` bailed on the missing head before looking at anything else. A headless block now renders, as long as `covers()` still accounts for every word.
+
+Two things that had to be handled on the way, both found by `seo:parity`, not by eye:
+1. **Live review cards are not generic content.** Rendering them through `ContentSection` dropped each card's date and project line. They are guarded back to the raw fallback until the review branch learns their shape.
+2. **A page's own confirmed review now wins over the homepage copy of the same person.** `HomeReviews` dropped the page's version as a duplicate, which cost /explainer-video-production-chicago/ its "Samsara anime short film teaser" and "Sep 2023" lines, against the owner's 2026-11-23 rule that a confirmed live review keeps its own headline and project line. The lead card is still the homepage one.
+
+- **`seo:parity`**: 1,148 URLs, **0 failing**. Two existing rules widened (/explainer-video-production-chicago/ and -new-york/), with the reason recorded; what is absent on them is the baseline's run-together tokens, the approved R1/R2/R6 removals and the live "Read more" chrome.
+- Shots: `docs/review/sections/use-cases-{390,1440}.png`, `docs/review/sections/hero-live-{390,1440}.png`.
+
+**Still raw: 49 sections on 32 pages** — `why` blocks, a few `process` blocks, the 6 configured `layout: "raw"` guides, and the live review cards above. None of them lose a word today; they are the next pass.

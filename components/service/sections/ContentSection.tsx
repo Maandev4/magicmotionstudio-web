@@ -131,7 +131,14 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
   const dark = tone === "ink";
   // Short tick items (≤6 words) read as pills, not a list.
   const pillTicks = b.ticks.length > 0 && b.ticks.length <= 5 && b.ticks.every((t) => words(t) <= 6);
-  if (!b.head || !covers(b.source, pieces)) {
+  // Live review cards (a quote paragraph, a star row, a date and a project line per reviewer) are not generic
+  // content: rendering them here would drop the date and the project line, which the owner's 2026-11-23 rule keeps
+  // on every confirmed review. They stay raw until the review branch handles their shape.
+  const reviewCards = (b.source.match(/<p>\s*(?:[“"]|&[lr]dquo;|&quot;)/g) ?? []).length >= 2;
+  // A block with no <h2> at all is still a block: 139 live sections (numbered use cases, logo rows, stat strips)
+  // carry their content under H3s and nothing else, and bailing on the missing head sent every one of them to raw
+  // markup (owner's design review, 2026-11-24). `covers()` still has to account for every word.
+  if (reviewCards || !covers(b.source, pieces)) {
     // The trust mosaic has no heading at all, so the parse above can never cover it. It has its own parser, and it
     // is only tried here, on the way to the raw fallback, so no section that already renders through a component
     // can change (owner's design review, 2026-11-24).
@@ -157,7 +164,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
       <div className={hideHead ? `${WRAP} pb-14 lg:pb-20` : flushTop ? `${WRAP} pb-14 pt-2 lg:pb-20 lg:pt-4` : SECTION}>
         <div className={side ? "grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_420px] lg:gap-16" : ""}>
           <div>
-            {!hideHead && <SectionHead h={b.head} dark={dark} lead={side} />}
+            {!hideHead && b.head && <SectionHead h={b.head} dark={dark} lead={side} />}
             {/* A live call-to-action button (the old site's quote modal) becomes this site's quote button, with its
                 own label. Owner's design review 2026-11-24: these labels were the only word of the closing blocks
                 that nothing accounted for, so 12 sections fell back to raw markup. */}

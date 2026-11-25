@@ -42,7 +42,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   const custom = (pricingData.customQuote as string[]).includes(data.pricingCategory);
   const { plans } = custom ? { plans: [] } : servicePricing(data.pricingCategory, data.currency);
   const hero = parseHero(S[data.sections.hero]);
-  const heroOk = covers(hero.source, [hero.eyebrow, hero.leadHtml, ...hero.ctas.map((c) => c.text), ...hero.bullets, ...hero.items, hero.itemsTitle ?? "", hero.itemsSub ?? "", ...hero.links.map((l) => l.text), hero.statsTitle ?? "", ...hero.stats.flatMap((s) => [s.value, s.label]), ...hero.extraHtml]);
+  const heroOk = covers(hero.source, [hero.eyebrow, hero.leadHtml, ...hero.ctas.map((c) => c.text), ...hero.bullets, ...hero.items, hero.itemsTitle ?? "", hero.itemsSub ?? "", ...hero.links.map((l) => l.text), hero.statsTitle ?? "", ...hero.stats.flatMap((s) => [s.value, s.label]), ...hero.buttons, ...hero.extraHtml]);
   // Pages whose live copy has no process section (city pages) set process: -1 and never place "process" in the order.
   const proc = data.sections.process >= 0 ? parseProcess(S[data.sections.process]) : null;
   const procOk = proc && proc.head && covers(proc.source, [...textOf(proc.head), ...proc.steps.flatMap((s) => [s.week, s.n, s.title, s.bodyHtml, ...s.tags]), ...proc.extraHtml]);

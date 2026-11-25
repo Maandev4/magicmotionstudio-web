@@ -412,6 +412,10 @@ export function parseHero(html: string) {
   const eyebrow = norm($("span").filter((_, e) => !!norm($(e).text())).first().text());
   const lead = $("p").first();
   const ctas = lead.next("div").children("a").map((_, a) => ({ href: $(a).attr("href") ?? "#", text: norm($(a).text()) })).get();
+  // Live hero buttons ("Get a free quote", "Get a scoping call"): the hero renders the owner's own CTA instead
+  // (locked 2026-11-18), but their labels still have to be accounted for or the whole hero falls back to raw
+  // markup, which is what happened on 16 pages (owner's design review, 2026-11-24).
+  const buttons = [...new Set($("button").map((_, b) => norm($(b).text())).get().filter((t) => t && t.length <= 40))];
   const bullets = $("div")
     .filter((_, e) => $(e).children("strong").length > 0 && !$(e).closest("p").length)
     .map((_, e) => inner($, $(e)))
@@ -430,8 +434,8 @@ export function parseHero(html: string) {
     .filter((_, a) => !$(a).closest("p").length && !ctaRow.find(a).length && !$(a).closest("h1, h2, h3").length)
     .map((_, a) => ({ href: $(a).attr("href") ?? "#", text: norm($(a).text()) }))
     .get();
-  const out = { eyebrow, leadHtml: lead.length ? inner($, lead) : "", ctas, bullets, items: firstTick.length ? items : [], itemsTitle: titles[0], itemsSub: titles[1], links, stats: s.items, statsTitle: s.title, extraHtml: [] as string[], source };
-  out.extraHtml = leftovers(source, [out.eyebrow, out.leadHtml, ...out.ctas.map((c) => c.text), ...out.bullets, ...out.items, out.itemsTitle ?? "", out.itemsSub ?? "", ...out.links.map((l) => l.text), out.statsTitle ?? "", ...out.stats.flatMap((x) => [x.value, x.label])]);
+  const out = { eyebrow, leadHtml: lead.length ? inner($, lead) : "", ctas, buttons, bullets, items: firstTick.length ? items : [], itemsTitle: titles[0], itemsSub: titles[1], links, stats: s.items, statsTitle: s.title, extraHtml: [] as string[], source };
+  out.extraHtml = leftovers(source, [out.eyebrow, out.leadHtml, ...out.ctas.map((c) => c.text), ...out.buttons, ...out.bullets, ...out.items, out.itemsTitle ?? "", out.itemsSub ?? "", ...out.links.map((l) => l.text), out.statsTitle ?? "", ...out.stats.flatMap((x) => [x.value, x.label])]);
   return out;
 }
 

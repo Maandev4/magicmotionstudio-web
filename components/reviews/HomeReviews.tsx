@@ -26,7 +26,10 @@ export function HomeReviews({ heading, eyebrow, after, extra = [], labelledBy = 
         )
       }
       lead={lead && { ...lead, project: LARRY_PROJECT }}
-      reviews={[...extra.filter((x) => !all.some((r) => r.name === x.name)), ...others]}
+      // A page's own confirmed review wins over the homepage copy of the same person: it carries that page's
+      // headline, project line and date, which the owner's 2026-11-23 rule keeps (and dropping it lost "Samsara
+      // anime short film teaser" and "Sep 2023" from the Chicago page). The lead card stays the homepage one.
+      reviews={[...extra.filter((x) => x.name !== lead?.name), ...others.filter((r) => !extra.some((x) => x.name === r.name))]}
       after={after}
     />
   );

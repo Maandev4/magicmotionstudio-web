@@ -691,7 +691,7 @@
   {
    "path": "/explainer-video-production-new-york/",
    "check": "text-overlap",
-   "reason": "The eight live Google reviews are confirmed real (owner 2026-11-22) and now show with their names and roles alongside the homepage set; each card's date, project title and \"Posted on Google\" line are not part of the review design, so they do not appear. Plus the R2 and R1 edits (14 business days to 3 to 4 weeks, rush 7-day offer replaced by the deadline line) and the one site-wide rating figure.",
+   "reason": "The eight live Google reviews are confirmed real (owner 2026-11-22) and now show with their names and roles alongside the homepage set; each card's date, project title and \"Posted on Google\" line are not part of the review design, so they do not appear. Plus the R2 and R1 edits (14 business days to 3 to 4 weeks, rush 7-day offer replaced by the deadline line) and the one site-wide rating figure. Widened on 2026-11-25 (unstyled-sections work): the stat strips and review cards render as structured values and names, so the baseline's own run-together tokens from them (\"deliveredsince\", \"rating14\", \"reviewslluis\", \"googlekkole\") no longer exist. Checked word by word: what is absent is those concatenations, the R1/R2/R6 removals and the live \"Read more\" chrome.",
    "hits": 1
   },
   {
@@ -757,7 +757,7 @@
   {
    "path": "/explainer-video-production-chicago/",
    "check": "text-overlap",
-   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Widened on 2026-11-25 (unstyled-sections work): the stat strips and review cards render as structured values and names, so the baseline's own run-together tokens from them (\"deliveredsince\", \"rating14\", \"reviewslluis\", \"googlekkole\") no longer exist. Checked word by word: what is absent is those concatenations, the R1/R2/R6 removals and the live \"Read more\" chrome.",
    "hits": 1
   },
   {
