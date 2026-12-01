@@ -89,9 +89,9 @@ Log every title, meta, H1 and claim change in `content/changes.md` with before a
 
 ## Unstyled-sections rollout (owner, 2026-12-01): where it stands
 Template: /anime-animation-studio/. Plan, rules and per-batch reports: `docs/rollout-review.md` ("Rollout batch A" onwards). Gate before every report: fresh production build on :3100, then `npm run gates -- http://localhost:3100`.
-- **Done:** Batch A (2D, frame-by-frame, about-us, animation video cost) + its follow-ups, the six explainer industry pages, and **Batch B** (13 /animation-studio-{city}/ pages + /explainer-video-pricing/, awaiting review).
-- **Next: Batch C** (3D, anime music video, 6 anime city pages), then D (11 explainer city pages; AU$3,950 / AU$7,900 and "No GST applies" unchanged; several have "Serving …" area sections that `parseAreaChips` may already fit), E (7 case studies: fix findings only, keep the case-study layout; Dolan stays off homepage, service pages and share images).
-- Open owner questions: end of "Rollout batch B" in docs/rollout-review.md (city stats mosaic, pricing-page revision rounds, two unused parity rules).
+- **Done:** Batch A (2D, frame-by-frame, about-us, animation video cost) + its follow-ups, the six explainer industry pages, **Batch B** (13 /animation-studio-{city}/ pages + /explainer-video-pricing/) with its step 0b fixes, and **Batch C** (3D, anime music video, 6 anime city pages, awaiting review).
+- **Next: Batch D** (11 explainer city pages; AU$3,950 / AU$7,900 and "No GST applies" unchanged; several have "Serving …" area sections that `parseAreaChips` may already fit), E (7 case studies: fix findings only, keep the case-study layout; Dolan stays off homepage, service pages and share images).
+- Open owner questions: end of "Rollout batch B", "Step 0b" and "Rollout batch C" in docs/rollout-review.md.
 - Helpers (untracked, in scripts/): `_map.ts` (section index → config key → heading), `_where.ts` (which pages each new parser fires on), `_sk.ts` (section tag outline), `_miss.ts` (words missing vs live, run-together tokens filtered), `_slice.ts` / `_shot.ts` (screenshots).
 
 ## Phase 1: every page on the new design (batches of 3–5, stop after each batch)

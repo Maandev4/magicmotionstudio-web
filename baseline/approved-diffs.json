@@ -1147,6 +1147,12 @@
    "check": "text-overlap",
    "reason": "Step 0b (owner 2026-12-01): reviews moved to the foot of the page and the shared batch B readers. Checked token by token against /animation-studio-atlanta/ (already approved at the same level): every live heading and sentence renders; the gaps are menu, footer, hidden form states and the baseline's run-together tokens (\"starsflawless\", \"reviewjljames\"). 0.939.",
    "source": "owner 2026-12-01 (step 0b)"
+  },
+  {
+   "path": "/anime-animation-studio-texas/",
+   "check": "text-overlap",
+   "reason": "Rollout batch C: the process section now renders as steps instead of raw markup, and the market section's stat tiles render as values, labels and sources, so the baseline's run-together tokens (\"animatica\", \"zconsumer\", \"starsflawless\") no longer exist. Checked token by token: the only real words absent are earlier approved removals (R1 \"Rush delivery … launch dates\", the \"Learn more\" links already renamed to \"See our … service\"); the rest are menu, footer and hidden form states. 0.912.",
+   "source": "owner 2026-12-01 (rollout batch C)"
   }
  ]
 }

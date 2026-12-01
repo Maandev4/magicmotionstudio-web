@@ -49,14 +49,15 @@ const leafDivText = ($: cheerio.CheerioAPI, el: cheerio.Cheerio<AnyNode>) =>
 const inlineOnly = ($: cheerio.CheerioAPI, el: cheerio.Cheerio<AnyNode>) => el.is("div") && el.children().length > 0 && el.children().filter((_, c) => !$(c).is("b, strong, span, em, svg")).length === 0 && el.children().filter((_, c) => !$(c).is("svg")).length > 0;
 
 export type Head = { eyebrow?: string; h2Html: string; introHtml: string[]; links: { href: string; text: string }[]; callouts: { label: string; text: string }[] };
-export type Card = { label?: string; num?: string; /** Logo initials badge ("TB" for Toon Boom Harmony). */ mark?: string; /** Inclusions under the card (budget tiers); `missing` items are not included on the live page. */ list?: { text: string; missing?: boolean }[]; h3: string; bodyHtml: string[]; tags: string[]; notes: { label: string; text: string }[]; links: { href: string; text: string }[] };
+export type Card = { label?: string; num?: string; /** Logo initials badge ("TB" for Toon Boom Harmony). */ mark?: string; /** Inclusions under the card (budget tiers); `missing` items are not included on the live page. */ list?: { text: string; missing?: boolean }[]; h3: string; bodyHtml: string[]; tags: string[]; notes: { label: string; text: string; /** A figure from the card's figure row (not a classifying note). */ fig?: boolean }[]; links: { href: string; text: string }[] };
 export type Stat = { value: string; label: string; sourceHtml?: string };
 export type Steps = { title?: string; items: { n: string; title: string; text: string }[] };
 export type Timeline = { title?: string; items: { when: string; text: string }[] };
 export type Feature = { title: string; textHtml: string };
 export type Block = { head: Head | null; cards: Card[]; /** Label line right before the card grid ("What we bring to every project"). */ cardsTitle?: string; features: Feature[]; featuresTitle?: string; tableHtml?: string; stats: Stat[]; statsTitle?: string; links: { href: string; text: string }[]; ticks: string[]; badges: string[]; /** Live images the structured pieces do not already place. */ looseImages: string[]; /** Live <button> labels, e.g. the closing section's "Get your free quote". */ buttons: string[]; steps: Steps | null; timeline: Timeline | null; /** Label/value fact rows ("Countries Served" · "30+", about-us founder card). */ facts?: { label: string; value: string }[]; /** Glossary rows: term (optionally a link), tag, definition. */ defs?: { term: string; href?: string; tag: string; text: string }[]; extraHtml: string[]; source: string };
 
-const textKey = (h: string) => cheerio.load(h.replace(/<[^>]+>/g, " "), null, false).root().text().toLowerCase().replace(/[\s|]+/g, "");
+// Emoji are decoration, not copy: a line is covered when its words are (anime tool rows, rollout batch C).
+const textKey = (h: string) => cheerio.load(h.replace(/<[^>]+>/g, " "), null, false).root().text().toLowerCase().replace(/[\p{Extended_Pictographic}\uFE0F\u200D]/gu, "").replace(/[\s|]+/g, "");
 
 /**
  * Leftover live text (safety net): text blocks the structured pieces do not already contain, in document order.
@@ -120,7 +121,8 @@ function head($: cheerio.CheerioAPI): Head | null {
     if (k.filter((_, c) => $(c).is("div") && !$(c).children().length).length !== 2) return;
     const label = norm(k.eq(0).text());
     const text = norm(k.eq(1).text());
-    if (label.split(" ").length > 4 || text.split(" ").length < 12 || callouts.some((c) => c.text === text)) return;
+    // Up to six words: "Choose 3D explainer video when" (3D page, rollout batch C).
+    if (label.split(" ").length > 6 || text.split(" ").length < 12 || callouts.some((c) => c.text === text)) return;
     if (d.siblings().filter((_, x) => $(x).children().length === 2).length >= 2) return; // part of a feature group
     callouts.push({ label, text });
   });
@@ -247,8 +249,10 @@ function cards($: cheerio.CheerioAPI): Card[] {
       const notes = wrap
         .nextAll("div")
         .add(h3.nextAll("div"))
+        // A figure row after the paragraph (anime MV case cards): each value/label pair is a note.
+        .add(h3.nextAll("p").last().nextAll("div").children("div"))
         .filter((_, d) => $(d).children().length === 2 && $(d).children().filter((_, c) => $(c).is("div") && !$(c).children().length).length === 2)
-        .map((_, d) => ({ label: norm($(d).children().eq(0).text()), text: norm($(d).children().eq(1).text()) }))
+        .map((_, d) => ({ label: norm($(d).children().eq(0).text()), text: norm($(d).children().eq(1).text()), ...($(d).parent().prevAll("p").length && $(d).parent().siblings("h3").length === 1 ? { fig: true } : {}) }))
         .get();
       // Card call-to-action links (not inside the body text).
       const links = wrap
@@ -272,8 +276,11 @@ function stats($: cheerio.CheerioAPI): { title?: string; items: Stat[] } {
     if ((kids.length !== 2 && kids.length !== 3) || kids.filter((_, k) => !$(k).is("div, span")).length) return null;
     if (kids.eq(1).children().length) return null;
     const cite = norm(kids.eq(2).text());
-    if (kids.length === 3 && !/^source\b/i.test(cite) && !(/\b(19|20)\d{2}$/.test(cite) && cite.split(" ").length <= 8)) return null;
+    // A short attribution as the third line: "Source: …", "… 2024", "Wikipedia / Sakura-Con official" or "UT Austin Gaming Industry data" (anime city pages).
+    if (kids.length === 3 && !/^source\b/i.test(cite) && !(/\b(19|20)\d{2}$/.test(cite) && cite.split(" ").length <= 8) && !((/\s\/\s/.test(cite) || /\b(data|official|report|survey)$/i.test(cite)) && cite.split(" ").length <= 8)) return null;
     if (kids.eq(0).children().filter((_, c) => !$(c).is("span")).length) return null;
+    // A value split into spans ("3<span>,4K</span><span>+</span>") is not itself a value/label pair.
+    if (!/\p{L}/u.test(norm(kids.eq(1).text()))) return null;
     return { value: norm(kids.eq(0).text()), label: norm(kids.eq(1).text()), sourceHtml: kids.length === 3 ? inner($, kids.eq(2)) : undefined };
   };
   const numeric = (v: string) => /^[~≈<>+$¥€£]?[\d.,]+\s*\S*/.test(v);
@@ -281,6 +288,9 @@ function stats($: cheerio.CheerioAPI): { title?: string; items: Stat[] } {
     const d = $(e);
     const x = pair(d);
     if (!x) return;
+    // A figure row inside a case card, after its paragraph (anime MV page: "30M+ · streams in 10 days"): the card's
+    // own notes, not the section's stats (rollout batch C).
+    if (d.parent().siblings("h3").length === 1 && d.parent().prevAll("p").length) return;
     // A non-numeric pair counts only inside a group with 2+ numeric siblings (e.g. "Published · Pricing. No Surprises.").
     const sibs = d.parent().children().toArray().map((c) => pair($(c))).filter(Boolean) as { value: string }[];
     // Fact rows (case-study cards: "2022 · Netflix premiere", "Studio Mir · Production studio") are 3+ short pairs with a number.
@@ -372,6 +382,13 @@ function features($: cheerio.CheerioAPI): { title?: string; items: Feature[] } {
     });
     if (items.length >= 3 && items.length === kids.filter((_, k) => !!norm($(k).text())).length && items.length > best.items.length)
       best = { title: leafDivText($, $(g).prev()) || undefined, items };
+    // Tool rows (anime city pages): a label div, then rows of [emoji span, name span, short line span]. The emoji is
+    // decoration (no words); the name and line are the feature (rollout batch C).
+    const first = kids.eq(0);
+    const rows = kids.slice(1);
+    const EMO = /^[\p{Extended_Pictographic}\uFE0F\u200D]+$/u;
+    if (first.is("div") && !first.children().length && rows.length >= 3 && rows.toArray().every((r) => { const c = $(r).children(); return $(r).is("div") && c.length === 3 && c.toArray().every((x) => $(x).is("span") && !$(x).children().length) && EMO.test(norm(c.eq(0).text())); }) && rows.length > best.items.length)
+      best = { title: norm(first.text()), items: rows.toArray().map((r) => ({ title: norm($(r).children().eq(1).text()), textHtml: inner($, $(r).children().eq(2)) })) };
   });
   return best;
 }
@@ -579,8 +596,11 @@ export function parseProcess(html: string) {
         const title = norm(h3.text());
         const m = title.match(/^stage (\d{1,2})\b/i);
         const n = /^\d{1,2}$/.test(num) ? num : m ? m[1].padStart(2, "0") : "";
-        const day = labels.filter((l) => /^(day|week)s?\b/i.test(l)).pop() ?? labels[labels.length - 1] ?? "";
-        const note = body.next("span").filter((_, x) => !$(x).children().length);
+        const noteEl = body.next("span").filter((_, x) => !$(x).children().length);
+        // No label before the paragraph, a short timing note after it ("1-2 weeks", "24hr quote", Texas page): the note is the chip.
+        const noteChip = !labels.length && noteEl.length && norm(noteEl.text()).split(" ").length <= 4 ? norm(noteEl.text()) : "";
+        const day = labels.filter((l) => /^(day|week)s?\b/i.test(l)).pop() ?? labels[labels.length - 1] ?? noteChip;
+        const note = noteChip ? noteEl.slice(0, 0) : noteEl;
         const bodyHtml = inner($, body) + (note.length ? `<br><br>${inner($, note)}` : "");
         // Track header ("Track A · Motion Manga PV Pipeline · 60–120 sec | 3–8 weeks") before a group of steps: chips on its first step.
         const card = inWrap ? h3.parent().parent() : h3.parent();
@@ -591,7 +611,7 @@ export function parseProcess(html: string) {
       .get()
       .filter(Boolean) as ReturnType<typeof read>;
     // Only when every step has its day/week label (keeps numbered reason cards, which have none, out).
-    if (anime.length >= 3 && anime.every((x) => x.week) && anime.some((x) => /^(day|week)s?\b/i.test(x.week))) steps = anime;
+    if (anime.length >= 3 && anime.every((x) => x.week) && anime.some((x) => /^(day|week)s?\b/i.test(x.week) || /^\d[\d–-]*\s*(days?|weeks?)$/i.test(x.week))) steps = anime;
   }
   const h = head($);
   const st = ok(steps) || (steps.length > 0 && steps.every((x) => /^stage \d{1,2}$/i.test(x.n) || /^phase \d{1,2} of \d{1,2}$/i.test(x.week))) ? steps : [];

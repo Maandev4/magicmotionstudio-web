@@ -1368,3 +1368,10 @@ Owner-approved wording. It is not a duration and must not be reused as one; the 
 | Revision rounds | /explainer-video-pricing/ | "…music composition, 2 revision rounds at every production stage," | "…music composition, up to 3 revision rounds per stage," |
 | Hero proof chips removed | /explainer-video-pricing/ (`heroExtras: false`) | "1,000+ videos delivered", "10+ years in production", "Revisions included", "You own every file" | removed: they repeated the stats band and rendered with large empty gaps |
 | Reviews at the foot | 13 city pages + pricing page | pricing: second section; LA and others without a review block: before the FAQ | after the FAQ, directly before the closing form |
+
+## Rollout batch C: display changes, no words changed (2026-12-01)
+| Change | Where | Before | After |
+|---|---|---|---|
+| Reviews at the foot | /3d-animation/, /anime-music-video-production/, 6 /anime-animation-studio-{city}/ pages | before the FAQ | after the FAQ, before the closing form |
+| Tool rows | anime LA, NY, SF "Production software" | emoji + name + line as loose text | name and line as a feature list (emoji dropped as decoration) |
+| Case-card figures | /anime-music-video-production/ "How the world's best artists commission…" | raw markup | four case cards in two columns, each with its own figures |

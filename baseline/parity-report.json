@@ -266,7 +266,7 @@
    "path": "*",
    "check": "text-overlap",
    "reason": "Gaps are old chrome, forms, comments and words run together in the baseline (5 of the pages sampled by hand; the rest not read)",
-   "hits": 55
+   "hits": 54
   },
   {
    "path": "/contact/",
@@ -1040,6 +1040,12 @@
    "path": "/animation-studio-seattle/",
    "check": "text-overlap",
    "reason": "Step 0b (owner 2026-12-01): reviews moved to the foot of the page and the shared batch B readers. Checked token by token against /animation-studio-atlanta/ (already approved at the same level): every live heading and sentence renders; the gaps are menu, footer, hidden form states and the baseline's run-together tokens (\"starsflawless\", \"reviewjljames\"). 0.939.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-animation-studio-texas/",
+   "check": "text-overlap",
+   "reason": "Rollout batch C: the process section now renders as steps instead of raw markup, and the market section's stat tiles render as values, labels and sources, so the baseline's run-together tokens (\"animatica\", \"zconsumer\", \"starsflawless\") no longer exist. Checked token by token: the only real words absent are earlier approved removals (R1 \"Rush delivery … launch dates\", the \"Learn more\" links already renamed to \"See our … service\"); the rest are menu, footer and hidden form states. 0.912.",
    "hits": 1
   }
  ],

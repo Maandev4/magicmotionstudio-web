@@ -1374,3 +1374,31 @@ Parity: 0 failing. New text-overlap rules for /animation-studio-{boston,dallas,s
 Shots refreshed: `docs/review/rollout/b-{animation-studio-los-angeles,explainer-video-pricing}-{390,1440}.png`.
 
 Open: the pricing page's Growth card still lists the revision line under "+7 Only on Growth", and the intro says Growth "adds … extra revision rounds"; both now contradict the equal-revisions rule. Say how to word them.
+
+## Rollout batch C: 3D, anime music video, 6 anime city pages (owner, 2026-12-01)
+Template: /anime-animation-studio/. Copy unchanged; no prices or figures added (R7: these pages stay quote-only; the plan reader refuses cards without a published price).
+
+**`npm run unstyled`**: Batch C pages 10 findings on 7 pages → **0**. Site-wide 38 → **28 findings on 18 pages** (all Batch D, E and case studies).
+**`seo:parity`** 0 failing; headings, targets, uploads, tokens pass. **approved-raw.json**: no additions.
+
+### Shared reader changes (each null unless every word is accounted for)
+| Change | Fixes |
+|---|---|
+| quote-led paragraphs count as review cards only when there are more of them than H3 cards | AMV case cards (a song title in quotes opened each paragraph, so the section went raw) |
+| a case card's figure row after its paragraph becomes that card's notes (`fig`, ignored by the auto layout's "uses" test), not section stats | AMV case cards |
+| stat tiles accept a short attribution third line ("Wikipedia / Sakura-Con official", "UT Austin Gaming Industry data"); a value split into spans is no longer read as a pair | anime city market sections (Seattle loose-year-lines, Texas raw) |
+| process steps with no label before the paragraph take a short timing note after it as the chip | Texas process (raw) |
+| emoji tool rows (label, then emoji/name/line spans) → features; emoji ignored when matching leftovers | anime LA, NY, SF "Production software" |
+| leftover lines that are only spans render as chips | anime city company lists ("Sentai Filmworks (Houston)San Japan…" ran together) |
+| callout labels up to six words | 3D "Choose 3D explainer video when" / "Choose 2D instead when" (prose-dump) |
+Checked: the auto layout's section kinds are unchanged on every other service page (only Texas's process now reads as a process).
+
+### Section order (approval rules)
+Only move: reviews after the FAQ on all 8 pages (3D and AMV: then their CTA section). AMV case cards in 2 columns (`cols: 2`).
+Parity: one new rule, /anime-animation-studio-texas/ text-overlap 0.912 (process and market sections now structured; only earlier approved removals and run-together tokens absent).
+Shots: `docs/review/rollout/c-{3d-animation,anime-animation-studio-texas}-{390,1440}.png`.
+
+### Open questions
+1. **Trust mosaic on the 6 anime city pages** (stills + six tiles). The anime template dropped it; kept here pending your call, as with the 13 city pages.
+2. **Process timings on anime service pages** (Texas "1-2 weeks", "2-8 weeks"; AMV similar): live copy, unchanged. R7 makes anime service pages quote-only; label them "estimated", replace with "Timeline based on scope" (as on the anime page's Character Animation card), or keep?
+3. **/anime-animation-studio-chicago/** shows "VTuber animation cost estimates: debut animations ($1,200–$4,000)…" in a linked card. Prices on an R7 service page, already labelled estimates. Keep?

@@ -54,6 +54,15 @@ export function Extras({ items, dark, className = "mt-8" }: { items: string[]; d
             </ul>
           </div>
         ) :
+        // A line that is only short spans ("Sentai Filmworks (Houston)", "San Japan" … with no separators, anime city
+        // pages, rollout batch C) shows as a row of chips.
+        /^(\s*<span>[^<]{1,60}<\/span>\s*){2,}$/.test(x) ? (
+          <ul key={i} className="flex flex-wrap gap-2">
+            {[...x.matchAll(/<span>([^<]{1,60})<\/span>/g)].map((m, j) => (
+              <li key={j} className={`rounded-full px-4 py-1.5 text-[15px] font-semibold ${dark ? "bg-white/10 text-white" : "bg-panel text-ink"}`} dangerouslySetInnerHTML={{ __html: m[1] }} />
+            ))}
+          </ul>
+        ) :
         // A line that is only links ("Los Angeles", "New York" … with no separators) shows as a row of link chips.
         /^(\s*<a [^>]*>[^<]*<\/a>\s*){2,}$/.test(x) ? (
           <p key={i} className={`flex flex-wrap gap-2 [&_a]:inline-flex [&_a]:min-h-11 [&_a]:items-center [&_a]:rounded-full [&_a]:border [&_a]:px-4 [&_a]:text-[15px] [&_a]:font-semibold ${dark ? "[&_a]:border-white/30 [&_a]:text-white hover:[&_a]:border-white" : "[&_a]:border-line-3 [&_a]:text-ink hover:[&_a]:border-ink"}`} dangerouslySetInnerHTML={{ __html: x }} />
@@ -338,7 +347,10 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
         </div>
       </section>
     );
-  const reviewCards = (b.source.match(/<p>\s*(?:[“"]|&[lr]dquo;|&quot;)/g) ?? []).length >= 2;
+  // Paragraphs that open with a quote mark read as review cards, unless each sits in an H3 card of its own: a song
+  // title in quotes opening a case-study paragraph is not a review (anime MV page, rollout batch C).
+  const quoteParas = (b.source.match(/<p>\s*(?:[“"]|&[lr]dquo;|&quot;)/g) ?? []).length;
+  const reviewCards = quoteParas >= 2 && b.cards.length < quoteParas;
   // A block with no <h2> at all is still a block: 139 live sections (numbered use cases, logo rows, stat strips)
   // carry their content under H3s and nothing else, and bailing on the missing head sent every one of them to raw
   // markup (owner's design review, 2026-11-24). `covers()` still has to account for every word.

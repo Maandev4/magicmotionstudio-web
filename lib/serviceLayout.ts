@@ -38,7 +38,7 @@ export function classify(html: string, index: number, total: number, heroFound: 
   // The last live section (decor aside) with heading links is the closing call to action.
   if (index === lastContent && (b.head?.links.length ?? 0) > 0) return "closing";
   if (b.cards.length >= 3 && b.cards.every((c) => /^\d{1,2}$/.test(c.label ?? ""))) return "reasons";
-  if (b.cards.length >= 3 && (b.cards.every((c) => c.tags.length > 0) || b.cards.every((c) => c.notes.length > 0))) return "uses";
+  if (b.cards.length >= 3 && (b.cards.every((c) => c.tags.length > 0) || b.cards.every((c) => c.notes.filter((n) => !n.fig).length > 0))) return "uses";
   return "content";
 }
 

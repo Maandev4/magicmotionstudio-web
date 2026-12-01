@@ -98,6 +98,9 @@
   "blocks": {
     "content2": {
       "layout": "videos"
+    },
+    "content4": {
+      "cols": 2
     }
   },
   "order": [
@@ -109,8 +112,8 @@
     "content5",
     "process",
     "uses",
-    "reviews",
     "faq",
+    "reviews",
     "cta"
   ],
   "edits": [
