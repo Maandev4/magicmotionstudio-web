@@ -80,6 +80,33 @@ function scan(path: string, html: string): Finding[] {
     add("prose-dump", String(sec.attr("data-live")), `${Math.round((prose / chars) * 100)}% of ${chars} characters is leftover prose: ${norm(sec.find("h2").first().text()) || norm(sec.text()).slice(0, 40)}`);
   });
 
+  // 1d. Loose year lines (owner's browser review 2026-12-01, LA "A century of American animation"): three or more
+  // consecutive short plain lines, at least two of them carrying a year, sitting outside any list, card grid, table
+  // or stat row. Prose-dump missed it because the section also had a card, so the ratio stayed under 70%.
+  $("section[data-live]").each((_, el) => {
+    if ($(el).find(".svc-raw").length) return;
+    const YEAR = /\b(1[89]\d\d|20\d\d)\b/;
+    const seen = new Set<unknown>();
+    $(el).find("p, div, span").each((_, e) => {
+      const parent = (e as Element).parent;
+      if (!parent || seen.has(parent)) return;
+      seen.add(parent);
+      if ($(parent).closest("li, dl, table, article, ol, ul, button, nav, form").length) return;
+      const kids = $(parent).children().toArray();
+      let run: string[] = [];
+      let best: string[] = [];
+      for (const k of kids) {
+        const n = $(k);
+        const t = norm(n.text());
+        const plain = n.is("p, div, span") && !n.children().filter((_, c) => !$(c).is("a, b, strong, em, span, br")).length && t.length > 0 && t.length <= 120;
+        if (plain) run.push(t);
+        else run = [];
+        if (run.length > best.length) best = [...run];
+      }
+      if (best.length >= 3 && best.filter((t) => YEAR.test(t)).length >= 2) add("loose-year-lines", String($(el).attr("data-live")), `${best.length} plain lines: ${best.slice(0, 3).join(" | ").slice(0, 120)}`);
+    });
+  });
+
   // 1c. Two <h2>s in one live section: a second section's heading that never got a section of its own, so whatever
   // follows it renders with no design ("Anime Production Guides").
   $("section[data-live]").each((_, el) => {

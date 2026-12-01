@@ -266,7 +266,7 @@
    "path": "*",
    "check": "text-overlap",
    "reason": "Gaps are old chrome, forms, comments and words run together in the baseline (5 of the pages sampled by hand; the rest not read)",
-   "hits": 58
+   "hits": 55
   },
   {
    "path": "/contact/",
@@ -1022,6 +1022,24 @@
    "path": "/animation-studio-washington-dc/",
    "check": "text-overlap",
    "reason": "Rollout batch B: the \"Areas We Serve\" place-name rows are shown once (the live marquee printed every name twice for its loop), and the buyer's-guide slider counter (\"Question 01 of 06\") is removed as slider chrome. Checked token by token: every live heading and sentence still renders; the remaining gaps are menu, footer, hidden form states and the baseline's run-together tokens. 0.937.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-boston/",
+   "check": "text-overlap",
+   "reason": "Step 0b (owner 2026-12-01): reviews moved to the foot of the page and the shared batch B readers. Checked token by token against /animation-studio-atlanta/ (already approved at the same level): every live heading and sentence renders; the gaps are menu, footer, hidden form states and the baseline's run-together tokens (\"starsflawless\", \"reviewjljames\"). 0.939.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-dallas/",
+   "check": "text-overlap",
+   "reason": "Step 0b (owner 2026-12-01): reviews moved to the foot of the page and the shared batch B readers. Checked token by token against /animation-studio-atlanta/ (already approved at the same level): every live heading and sentence renders; the gaps are menu, footer, hidden form states and the baseline's run-together tokens (\"starsflawless\", \"reviewjljames\"). 0.939.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-seattle/",
+   "check": "text-overlap",
+   "reason": "Step 0b (owner 2026-12-01): reviews moved to the foot of the page and the shared batch B readers. Checked token by token against /animation-studio-atlanta/ (already approved at the same level): every live heading and sentence renders; the gaps are menu, footer, hidden form states and the baseline's run-together tokens (\"starsflawless\", \"reviewjljames\"). 0.939.",
    "hits": 1
   }
  ],

@@ -1362,3 +1362,15 @@ Shots: `docs/review/rollout/b-{animation-studio-los-angeles,explainer-video-pric
 1. **Stats mosaic on the 13 city pages** (stills + six tiles under the trust band): you removed it on anime, 2D and now frame-by-frame. Kept here because it wasn't in the brief. Drop it on these too?
 2. **Pricing page plan cards say "2 revision rounds" (Launch) and "5 revision rounds, was 2" (Growth)**, live copy, unchanged. The accuracy rule is "up to 3 revision rounds per stage". Change them, and to what?
 3. **Unused parity rules**: /explainer-video-company-in-miami/ and /corporate-explainer-video/ now score above their text-overlap rules (already true before this batch). Remove the rules?
+
+## Step 0b: Batch B browser-review fixes (owner, 2026-12-01)
+1. **Heritage sections**: LA's "A century of American animation" rendered its milestones as plain lines because the generic parse covered it, so the tile design never ran. A tile group with its own H3 title now always takes the tile design. Checked all 13: 7 pages have a heritage section (Austin, Chicago, LA, NY, Philadelphia, SF, DC) and all 7 now render a year timeline plus the titled milestone card; the other 6 have none. 3-item timelines use 3 columns.
+   **Detector**: new `loose-year-lines` check in `scripts/check-unstyled.ts` (3+ consecutive short plain lines, 2+ with a year, outside any list/card/table/stat). On the pre-fix build it flagged 5 city pages; after the fix it flags 1 page site-wide, `/anime-animation-studio-seattle/` content3 (Batch C). Site-wide `unstyled`: **38 findings on 25 pages** (37 + that one).
+2. **Reviews** sit after the FAQ, directly before the closing form, on all 13 city pages and the pricing page.
+3. **Revision rounds**: see content/changes.md. Every remaining instance on the built site is listed in `docs/revision-rounds-audit.md` (451 on 151 pages). Off-rule ones left, all outside this step's scope: James L.'s confirmed review project line "2 revision rounds" on Atlanta, Boston, Dallas, Portland, Seattle (review text, not a cost table) and on /2d-animation-studio/; "two revision rounds" in about 25 blog posts and other pages; /animation-video-cost/ "6 Revision Rounds" and "✓ Two revision rounds" (budget tiers); "unlimited revision rounds" on /anime-animation-studio-pricing-breakdown/.
+4. **Pricing hero**: the four proof chips were spans, so the hero reader missed them and printed them as loose lines with huge icon gaps. The reader now takes span chips too, and the pricing page drops them (`heroExtras: false`) because they repeat the stats band.
+
+Parity: 0 failing. New text-overlap rules for /animation-studio-{boston,dallas,seattle}/ at 0.939 (checked token by token against Atlanta).
+Shots refreshed: `docs/review/rollout/b-{animation-studio-los-angeles,explainer-video-pricing}-{390,1440}.png`.
+
+Open: the pricing page's Growth card still lists the revision line under "+7 Only on Growth", and the intro says Growth "adds … extra revision rounds"; both now contradict the equal-revisions rule. Say how to word them.

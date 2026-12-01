@@ -50,7 +50,7 @@ export function TileCardsBlock({ t, dark }: { t: T; dark?: boolean }) {
           );
         if (g.kind === "timeline")
           return (
-            <ol key={gi} className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <ol key={gi} className={`mt-12 grid gap-5 sm:grid-cols-2 ${g.tiles.length % 3 === 0 ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}>
               {g.tiles.map((x, i) => (
                 <li key={i} className={`${card} relative`}>
                   {html(x.lines[0], `inline-block rounded-full bg-[var(--color-lemon)] px-3 py-1 font-[family-name:var(--font-display)] text-[15px] font-black text-ink`)}

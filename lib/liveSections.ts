@@ -510,7 +510,8 @@ export function parseHero(html: string) {
     ? { title: norm(cardH3.text()), textHtml: cardH3.parent().find("p, div").filter((_, e) => !$(e).children().filter((_, c) => !$(c).is("a, b, strong, em, i, span, br")).length && !!norm($(e).text())).map((_, e) => inner($, $(e))).get() }
     : undefined;
   // Proof lines written as an icon and a few words ("1,000+ videos delivered"): chips, the closing section's style.
-  const chips = $("div").filter((_, e) => {
+  // Also as spans (pricing page hero, owner's browser review 2026-12-01: they rendered as lines with huge gaps).
+  const chips = $("div, span").filter((_, e) => {
     const k = $(e).children();
     return k.length === 1 && k.first().is("svg") && norm($(e).text()).length > 0 && norm($(e).text()).length <= 40 && !cardH3.parent().find(e).length;
   }).map((_, e) => norm($(e).text())).get();

@@ -320,13 +320,14 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
     );
   // Repeated short tiles (timeline, figures, team): only where the generic render has nothing but leftover lines.
   // Also on the way to the raw fallback, whatever the generic parse found (SF / DC heritage, rollout batch B).
-  const rawBound = !covers(b.source, pieces);
   const tileFirst = !b.features.length && !b.tableHtml ? parseTileCards(b.source) : null;
-  const tileRaw = !tileFirst && rawBound ? parseTileCards(b.source) : null;
+  const tileRaw = !tileFirst ? parseTileCards(b.source) : null;
   // Only the titled-group shape takes the raw-bound path; other pages keep their current render.
+  // A titled group (heritage milestones) always takes the tile design, covered by the generic parse or not
+  // (owner's browser review 2026-12-01: LA rendered it as plain lines).
   const tileParse = tileFirst ?? (tileRaw?.groups.some((g) => g.title) ? tileRaw : null);
   // Also when the only "cards" the generic parse found are the tile section's own H3 link cards (real-estate page).
-  const tiles = tileParse && ((!b.cards.length && !b.stats.length) || (tileParse.linkCards.length === b.cards.length && tileParse.groups.length > 0) || (rawBound && tileParse.groups.some((g) => g.title))) ? tileParse : null;
+  const tiles = tileParse && ((!b.cards.length && !b.stats.length) || (tileParse.linkCards.length === b.cards.length && tileParse.groups.length > 0) || tileParse.groups.some((g) => g.title)) ? tileParse : null;
   if (tiles)
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>

@@ -1357,3 +1357,14 @@ Owner-approved wording. It is not a duration and must not be reused as one; the 
 | Buyer's-guide counter removed | 7 city pages | "Question 01 of 06" under the tab panels | removed (slider chrome, like "01 / 06") |
 | Buyer's-guide tabs shown as cards | 7 city pages | one question visible at a time behind tab buttons | every question visible, each under its own tab label |
 | Plan switcher shown side by side | /explainer-video-pricing/ | Launch / Growth tab buttons over one card at a time | both cards side by side, each with its tab label |
+
+## Step 0b: Batch B browser-review fixes (owner, 2026-12-01)
+| Change | Where | Before | After |
+|---|---|---|---|
+| Revision rounds (accuracy rule) | city cost tables, Growth row: Austin, Chicago, LA, NY, Philadelphia, SF, DC | "plus 60 to 90 second runtime, five revision rounds," | "plus 60 to 90 second runtime, up to 3 revision rounds per stage," |
+| Revision rounds | /explainer-video-pricing/ Launch card | "2 revision rounds" | "Up to 3 revision rounds per stage" |
+| Revision rounds | /explainer-video-pricing/ Growth card | "5 revision rounds" + struck-through "was 2" | "Up to 3 revision rounds per stage" (strikethrough removed) |
+| Revision rounds | /explainer-video-pricing/ FAQ | "The Launch plan includes 2 revision rounds and the Growth plan includes 5 revision rounds" | "The Launch plan includes up to 3 revision rounds per stage and the Growth plan includes up to 3 revision rounds per stage" |
+| Revision rounds | /explainer-video-pricing/ | "…music composition, 2 revision rounds at every production stage," | "…music composition, up to 3 revision rounds per stage," |
+| Hero proof chips removed | /explainer-video-pricing/ (`heroExtras: false`) | "1,000+ videos delivered", "10+ years in production", "Revisions included", "You own every file" | removed: they repeated the stats band and rendered with large empty gaps |
+| Reviews at the foot | 13 city pages + pricing page | pricing: second section; LA and others without a review block: before the FAQ | after the FAQ, directly before the closing form |

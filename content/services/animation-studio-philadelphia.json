@@ -92,7 +92,8 @@
     "guide",
     "content10",
     "content11",
-    "faq"
+    "faq",
+    "reviews"
   ],
   "skip": [
     "what",
@@ -107,6 +108,11 @@
       "find": "Source files on the Pro plan.",
       "replace": "Source files on the Growth plan.",
       "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
+    },
+    {
+      "find": "plus 60 to 90 second runtime, five revision rounds,",
+      "replace": "plus 60 to 90 second runtime, up to 3 revision rounds per stage,",
+      "note": "Owner 2026-12-01 (Batch B browser review, step 0b item 3): accuracy rule, up to 3 revision rounds per stage (cost table, Growth row)"
     }
   ],
   "noTimelineStat": true,

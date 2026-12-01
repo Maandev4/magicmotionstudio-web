@@ -99,7 +99,6 @@
     "trust",
     "content2",
     "auLine",
-    "reviews",
     "content3",
     "process",
     "content4",
@@ -109,12 +108,35 @@
     "content8",
     "content9",
     "content10",
-    "faq"
+    "faq",
+    "reviews"
   ],
   "skip": [
     "what"
   ],
   "closing": "cta",
   "auLine": true,
-  "edits": []
+  "edits": [
+    {
+      "find": "<div>Voiceover</div><div>2 revision rounds</div>",
+      "replace": "<div>Voiceover</div><div>Up to 3 revision rounds per stage</div>",
+      "note": "Owner 2026-12-01 (Batch B browser review, step 0b item 3): accuracy rule, up to 3 revision rounds per stage (Launch card)"
+    },
+    {
+      "find": "<div>5 revision rounds <span>was 2</span></div>",
+      "replace": "<div>Up to 3 revision rounds per stage</div>",
+      "note": "Owner 2026-12-01 (Batch B browser review, step 0b item 3): accuracy rule, up to 3 revision rounds per stage (Growth card; the \"was 2\" strikethrough removed)"
+    },
+    {
+      "find": "original sound design and music composition, 2 revision rounds at every production stage,",
+      "replace": "original sound design and music composition, up to 3 revision rounds per stage,",
+      "note": "Owner 2026-12-01 (Batch B browser review, step 0b item 3): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "The <strong>Launch plan includes 2 revision rounds</strong> and the <strong>Growth plan includes 5 revision rounds</strong>",
+      "replace": "The <strong>Launch plan includes up to 3 revision rounds per stage</strong> and the <strong>Growth plan includes up to 3 revision rounds per stage</strong>",
+      "note": "Owner 2026-12-01 (Batch B browser review, step 0b item 3): accuracy rule, up to 3 revision rounds per stage (FAQ)"
+    }
+  ],
+  "heroExtras": false
 }
