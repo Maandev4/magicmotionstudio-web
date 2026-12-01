@@ -106,7 +106,6 @@
   "order": [
     "hero",
     "trust",
-    "what",
     "content2",
     "why2",
     "process",
@@ -116,7 +115,9 @@
     "faq",
     "reviews"
   ],
-  "skip": [],
+  "skip": [
+    "what"
+  ],
   "closing": "cta",
   "edits": [
     {

@@ -293,7 +293,8 @@ export function stripPopups(html: string): string {
   });
   // Carousel position counters ("01 / 06"): slider chrome from the old site, not copy (owner, 2026-12-01).
   $("div, span").each((_, el) => {
-    if (!$(el).children().length && /^\d{1,2}\s*\/\s*\d{1,2}$/.test($(el).text().trim())) $(el).remove();
+    // Also the buyer's-guide tab counter, "Question 01 of 06" (city pages, rollout batch B, owner 2026-12-01).
+    if (!$(el).children().length && /^(?:\d{1,2}\s*\/\s*\d{1,2}|Question \d{1,2} of \d{1,2})$/.test($(el).text().trim())) $(el).remove();
   });
   return $.html();
 }

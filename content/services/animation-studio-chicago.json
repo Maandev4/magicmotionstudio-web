@@ -65,14 +65,18 @@
     "decor": []
   },
   "blocks": {
-    "guide": {
-      "section": 14,
-      "tone": "white",
-      "layout": "raw"
-    },
     "content12": {
       "section": 16,
       "scrollX": true
+    },
+    "content4": {
+      "section": 4,
+      "tone": "white",
+      "carousel": true
+    },
+    "guide": {
+      "section": 14,
+      "tone": "white"
     }
   },
   "order": [
@@ -80,15 +84,10 @@
     "trust",
     "content2",
     "content3",
-    "content4",
-    "content5",
-    "content6",
-    "content7",
-    "content8",
-    "content9",
-    "why",
     "content10",
     "why2",
+    "why",
+    "content4",
     "why3",
     "guide",
     "content11",
@@ -96,7 +95,12 @@
     "faq"
   ],
   "skip": [
-    "what"
+    "what",
+    "content5",
+    "content6",
+    "content7",
+    "content8",
+    "content9"
   ],
   "closing": "content13",
   "edits": [
@@ -106,5 +110,14 @@
       "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
     }
   ],
-  "noTimelineStat": true
+  "noTimelineStat": true,
+  "mergeCards": {
+    "content4": [
+      "content5",
+      "content6",
+      "content7",
+      "content8",
+      "content9"
+    ]
+  }
 }

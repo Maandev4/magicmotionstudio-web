@@ -32,6 +32,22 @@ export function TileCardsBlock({ t, dark }: { t: T; dark?: boolean }) {
         </ul>
       )}
       {t.groups.map((g, gi) => {
+        // A titled group (SF / DC heritage milestones): its H3 and paragraph, then the tiles as a compact list.
+        if (g.title)
+          return (
+            <div key={gi} className={`${card} mt-12 lg:p-10`}>
+              <h3 className={`!text-[clamp(20px,2vw,24px)] !font-black !leading-[1.2] !tracking-[-0.015em] ${strong}`}>{g.title}</h3>
+              {g.introHtml && html(g.introHtml, `mt-3 block max-w-[68ch] text-[16px] leading-relaxed ${soft}`)}
+              <ul className="mt-8 grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
+                {g.tiles.map((x, i) => (
+                  <li key={i} className={`border-l-4 border-[var(--color-lemon)] pl-4`}>
+                    {html(x.lines[0], `block font-[family-name:var(--font-display)] text-[17px] font-bold leading-snug ${strong}`)}
+                    {x.lines.slice(1).map((l, j) => <span key={j}>{html(l, `mt-1 block text-[15px] leading-relaxed ${soft}`)}</span>)}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          );
         if (g.kind === "timeline")
           return (
             <ol key={gi} className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">

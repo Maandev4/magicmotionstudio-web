@@ -64,29 +64,44 @@
     "faq": 15,
     "decor": []
   },
-  "blocks": {},
+  "blocks": {
+    "content4": {
+      "section": 4,
+      "tone": "white",
+      "carousel": true
+    }
+  },
   "order": [
     "hero",
     "trust",
     "content2",
     "content3",
+    "content11",
+    "why2",
+    "why",
     "content4",
+    "content10",
+    "content12",
+    "faq"
+  ],
+  "skip": [
+    "what",
     "content5",
     "content6",
     "content7",
     "content8",
-    "content9",
-    "content10",
-    "why",
-    "content11",
-    "content12",
-    "why2",
-    "faq"
-  ],
-  "skip": [
-    "what"
+    "content9"
   ],
   "closing": "content13",
   "edits": [],
-  "noTimelineStat": true
+  "noTimelineStat": true,
+  "mergeCards": {
+    "content4": [
+      "content5",
+      "content6",
+      "content7",
+      "content8",
+      "content9"
+    ]
+  }
 }

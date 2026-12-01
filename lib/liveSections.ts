@@ -340,6 +340,8 @@ function ticks($: cheerio.CheerioAPI): string[] {
       const k = $(e).children();
       // Span markers count only outside cards (a card's "Fastest · Most on-brand" tag line is not a tick).
       if (k.first().is("span") && $(e).parent().children("h3").length) return false;
+      // Also an icon set straight into the line, "<svg/> No obligations" (pricing page closing, rollout batch B).
+      if (k.length === 1 && k.first().is("svg") && !!norm($(e).text()) && norm($(e).text()).length <= 60) return true;
       return k.length === 1 && k.first().is("div, span") && k.first().children().filter((_, c) => !$(c).is("svg")).length === 0 && !norm(k.first().text()) && !!norm($(e).text());
     })
     .map((_, e) => {
@@ -1163,7 +1165,7 @@ export function tableGrid(tableHtml: string): { corner: string; columns: string[
 }
 
 export type Tile = { lines: string[]; icon?: boolean };
-export type TileGroup = { kind: "stat" | "timeline" | "card" | "bars"; tiles: Tile[] };
+export type TileGroup = { kind: "stat" | "timeline" | "card" | "bars"; tiles: Tile[]; /** An H3 and a paragraph over the group (SF and DC heritage milestones). */ title?: string; introHtml?: string };
 export type TileCards = { head: Head; proseHtml: string[]; groups: TileGroup[]; chips: { label: string; items: string[] }[]; /** H3 cards with a sentence and a link ("Pricing published…" · View Pricing →). */ linkCards: { h3: string; bodyHtml: string; link?: { href: string; text: string } }[]; extraHtml: string[] };
 
 /**
@@ -1181,12 +1183,18 @@ export function parseTileCards(html: string): TileCards | null {
   // H3 cards: a box holding one H3, one paragraph and at most one link (real-estate page).
   const linkCards: TileCards["linkCards"] = [];
   const cardBoxes: string[] = [];
+  const subHeads = new Map<string, { title: string; introHtml: string }>();
   let badH3 = false;
   $("h3").each((_, e) => {
     const box = $(e).parent();
     const k = box.children();
     const p = box.children("p");
     const a = box.children("a");
+    // An H3 and a paragraph over a group of tiles: the group's own title (SF / DC heritage, rollout batch B).
+    if (box.find("h3").length === 1 && k.length === 3 && k.eq(0).is("h3") && k.eq(1).is("p") && k.eq(2).is("div") && k.eq(2).children().length >= 3) {
+      subHeads.set($.html(k.eq(2)) ?? "", { title: norm($(e).text()), introHtml: inner($, k.eq(1)) });
+      return;
+    }
     if (box.find("h3").length !== 1 || p.length !== 1 || a.length > 1 || k.length !== 2 + a.length) return void (badH3 = true);
     linkCards.push({ h3: norm($(e).text()), bodyHtml: inner($, p), ...(a.length ? { link: { href: a.attr("href") ?? "#", text: norm(a.text()) } } : {}) });
     cardBoxes.push($.html(box) ?? "");
@@ -1225,8 +1233,10 @@ export function parseTileCards(html: string): TileCards | null {
     // "<span>Animation Production</span><span>45%</span>": a share of a whole, drawn as a bar.
     const bar = (t: Tile) => /^<span>[^<]+<\/span>\s*<span>\d{1,3}%<\/span>$/.test(t.lines[0]);
     const kind = tiles.every((t) => bar(t!)) ? "bars" : tiles.every((t) => /^(19|20)\d\d$/.test(first(t!))) ? "timeline" : tiles.every((t) => /^([$€£]?[\d.,]+\s*[+%kKmMxX]?|[\d]+[–-][\d]+|✓)$/.test(first(t!))) ? "stat" : "card";
-    groups.push({ kind, tiles: tiles as Tile[] });
+    const sub = subHeads.get($.html(el) ?? "");
+    groups.push({ kind, tiles: tiles as Tile[], ...(sub ?? {}) });
     used.push($.html(el) ?? "");
+
   });
   if (!groups.length) return null;
   // A label beside a row of short spans: "Our production stack" + tool names.
@@ -1241,13 +1251,14 @@ export function parseTileCards(html: string): TileCards | null {
   });
   // Prose: paragraphs outside the head and the tiles.
   used.push(...cardBoxes);
+  const subIntros = new Set([...subHeads.values()].map((x) => x.introHtml));
   const proseHtml = $("p")
-    .filter((_, p) => !h.introHtml.includes(inner($, $(p))) && !used.some((u) => u.includes($.html(p) ?? "\u0000")))
+    .filter((_, p) => !$(p).next().is("h2") && !h.introHtml.includes(inner($, $(p))) && !subIntros.has(inner($, $(p))) && !used.some((u) => u.includes($.html(p) ?? "\u0000")))
     .map((_, p) => inner($, $(p)))
     .get();
   const pieces = [
     h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text]),
-    ...proseHtml, ...cardBoxes, ...groups.flatMap((g) => g.tiles.flatMap((t) => [...t.lines, t.lines.join("")])), ...chips.flatMap((c) => [c.label, ...c.items, c.items.join("")]),
+    ...proseHtml, ...cardBoxes, ...groups.flatMap((g) => [g.title ?? "", g.introHtml ?? "", ...g.tiles.flatMap((t) => [...t.lines, t.lines.join("")])]), ...chips.flatMap((c) => [c.label, ...c.items, c.items.join("")]),
   ];
   const extra = leftovers(source, pieces);
   if (missing(source, [...pieces, ...extra]).length) return null;
@@ -1457,4 +1468,245 @@ export function parsePackageCards(html: string): PackageCards | null {
   const extra = leftovers(source, pieces);
   if (missing(source, [...pieces, ...extra]).length) return null;
   return { head: h, cards, extraHtml: extra };
+}
+
+/** A marquee row repeats its items so the loop looks endless: keep the first pass only. */
+const unloop = (items: string[]) => {
+  const n = items.length;
+  return n % 2 === 0 && n >= 4 && items.slice(0, n / 2).every((x, i) => x === items[n / 2 + i]) ? items.slice(0, n / 2) : items;
+};
+
+/**
+ * "Areas We Serve" on the city pages: the heading and its intro, then one or more label paragraphs ("Austin
+ * neighbourhoods"), each over a scrolling row of place names that the live site repeats for the loop, and a closing
+ * paragraph of links. It rendered as leftover prose (prose-dump, rollout batch B). Returned in the tile-cards shape
+ * (chip rows, prose, no tile groups). Null unless every word is accounted for.
+ */
+export function parseAreaChips(html: string): TileCards | null {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  const h = head($);
+  if (!h || $("h2").length !== 1 || $("h3, table, ul, ol, iframe, img").length) return null;
+  const chips: TileCards["chips"] = [];
+  const used: string[] = [];
+  $("p").each((_, p) => {
+    const row = $(p).next();
+    if (!row.is("div") || $(p).children().length) return;
+    const inner1 = row.children().length === 1 && row.children().first().is("div") ? row.children().first() : row;
+    const sp = inner1.children();
+    if (sp.length < 2 || !sp.toArray().every((c) => $(c).is("span") && !$(c).children().length && !!norm($(c).text()))) return;
+    chips.push({ label: norm($(p).text()), items: unloop(sp.map((_, c) => norm($(c).text())).get()) });
+    used.push($.html(p) ?? "", $.html(row) ?? "");
+  });
+  if (!chips.length) return null;
+  const proseHtml = $("p")
+    .filter((_, p) => !$(p).next().is("h2") && !h.introHtml.includes(inner($, $(p))) && !used.some((u) => u.includes($.html(p) ?? "\u0000")))
+    .map((_, p) => inner($, $(p)))
+    .get();
+  const pieces = [
+    h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text]),
+    ...proseHtml, ...used,
+  ];
+  const extra = leftovers(source, pieces);
+  if (missing(source, [...pieces, ...extra]).length) return null;
+  return { head: h, proseHtml, groups: [], chips, linkCards: [], extraHtml: extra };
+}
+
+export type BuyerGuide = {
+  head: Head;
+  /** What sits between the intro and the questions, in live order: H3 cards, a bullet list, paragraphs (LA page). */
+  pre: ({ kind: "p"; html: string } | { kind: "list"; items: string[] } | { kind: "cards"; cards: { h3: string; bodyHtml: string }[] })[];
+  /** Each question: its tab label ("01" · "Price before a call"), the H3, the paragraphs and the labelled notes. */
+  items: { n: string; tab: string; h3: string; bodyHtml: string[]; notes: { label: string; bodyHtml: string }[] }[];
+  extraHtml: string[];
+};
+
+/**
+ * The buyer's guide on the city pages: a row of numbered tab buttons ("01 Price before a call") over one panel per
+ * question (H3, a paragraph, then "Red flag" and "Where we stand" notes). The tabs are a JS widget, so the section
+ * rendered as raw markup (raw-fallback, rollout batch B). Every panel is shown, each under its own tab label.
+ * Null unless every word is accounted for and the tabs and panels pair up one to one.
+ */
+export function parseBuyerGuide(html: string): BuyerGuide | null {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  const h = head($);
+  if (!h || $("h2").length !== 1 || $("table, iframe, img").length) return null;
+  const tabRow = $("div").filter((_, d) => {
+    const k = $(d).children();
+    return k.length >= 3 && k.toArray().every((c) => $(c).is("button") && $(c).children("i").length === 1);
+  }).first();
+  if (!tabRow.length) return null;
+  const tabs = tabRow.children().toArray().map((b) => ({ n: norm($(b).children("i").text()), tab: norm($(b).clone().children("i").remove().end().text()) }));
+  const panelBox = tabRow.next();
+  const panels = panelBox.children("div").filter((_, d) => $(d).children("h3").length === 1);
+  if (panels.length !== tabs.length) return null;
+  const items: BuyerGuide["items"] = [];
+  let bad = false;
+  panels.each((i, d) => {
+    const body: string[] = [];
+    const notes: BuyerGuide["items"][number]["notes"] = [];
+    $(d).children().each((_, c) => {
+      const n = $(c);
+      if (n.is("h3")) return;
+      if (n.is("p")) return void body.push(inner($, n));
+      // The notes: boxes of a short label paragraph over a paragraph.
+      const boxes = n.children("div");
+      if (n.is("div") && boxes.length && boxes.length === n.children().length && boxes.toArray().every((b) => $(b).children("p").length === 2 && $(b).children().length === 2)) {
+        boxes.each((_, b) => void notes.push({ label: norm($(b).children("p").eq(0).text()), bodyHtml: inner($, $(b).children("p").eq(1)) }));
+        return;
+      }
+      bad = true;
+    });
+    items.push({ ...tabs[i], h3: norm($(d).children("h3").text()), bodyHtml: body, notes });
+  });
+  if (bad) return null;
+  // Content before the tabs, below the head, in order: H3 cards, lists, paragraphs (LA page). The head's intro is
+  // only the paragraphs before the first of these; later paragraphs keep their place among them.
+  const pre: BuyerGuide["pre"] = [];
+  let lead = true;
+  const intro: string[] = [];
+  const h2 = $("h2").first();
+  h2.nextAll().toArray().forEach((e) => {
+    const n = $(e);
+    if (n.is(tabRow) || n.is(panelBox) || tabRow.prevAll().filter((_, x) => x === e).length === 0) return;
+    if (n.is("p")) return void (lead ? intro.push(inner($, n)) : pre.push({ kind: "p", html: inner($, n) }));
+    lead = false;
+    if (n.is("ul, ol")) pre.push({ kind: "list", items: n.children("li").map((_, li) => inner($, $(li))).get() });
+    else if (n.is("div") && n.children().length && n.children().toArray().every((c) => $(c).is("div") && $(c).children("h3").length === 1 && $(c).children("p").length === 1 && $(c).children().length === 2))
+      pre.push({ kind: "cards", cards: n.children().map((_, c) => ({ h3: norm($(c).children("h3").text()), bodyHtml: inner($, $(c).children("p")) })).get() });
+  });
+  const hd: Head = { ...h, introHtml: intro.length ? intro : h.introHtml.filter((x) => !pre.some((q) => q.kind === "p" && q.html === x)) };
+  const pieces = [
+    hd.eyebrow ?? "", hd.h2Html, ...hd.introHtml, ...hd.links.map((l) => l.text), ...hd.callouts.flatMap((c) => [c.label, c.text]),
+    ...pre.flatMap((q) => (q.kind === "p" ? [q.html] : q.kind === "list" ? q.items : q.cards.flatMap((c) => [c.h3, c.bodyHtml]))),
+    ...items.flatMap((x) => [x.n, x.tab, `${x.n}${x.tab}`, x.h3, ...x.bodyHtml, ...x.notes.flatMap((o) => [o.label, o.bodyHtml])]),
+  ];
+  const extra = leftovers(source, pieces);
+  if (missing(source, [...pieces, ...extra]).length) return null;
+  return { head: hd, pre, items, extraHtml: extra };
+}
+
+export type PlanPiece =
+  | { kind: "badge" | "price" | "label" | "text"; html: string }
+  | { kind: "h3"; text: string }
+  | { kind: "list"; items: string[] }
+  | { kind: "note"; html: string; button: string };
+export type LivePlans = {
+  head: Head;
+  stats: { value: string; label: string }[];
+  /** The live call-to-action buttons (they opened the old quote modal), with their sub line where there is one. */
+  ctas: { title: string; sub?: string }[];
+  custom?: { html: string; button: string };
+  plansLabel?: string;
+  tabs: string[];
+  plans: PlanPiece[][];
+  after: { buttons: string[]; links: { href: string; text: string }[] };
+  extraHtml: string[];
+};
+
+/**
+ * /explainer-video-pricing/ "How much does an animated explainer video cost?": heading and intro, three figures, the
+ * strategy-call and custom-quote buttons, then the live plan switcher (tab buttons over two plan cards: badge, H3,
+ * price, sentence, labelled inclusion lists, upsell note). The switcher is a JS widget, so the section rendered raw
+ * (rollout batch B). Both plans are shown side by side, each piece in live order. Null unless every word is
+ * accounted for.
+ */
+export function parseLivePlans(html: string): LivePlans | null {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  const h = head($);
+  if (!h || $("h2").length !== 1 || $("h3").length < 2 || $("table, iframe, img, ul, ol").length) return null;
+  const cards = $("h3").map((_, e) => $(e).parent().get(0)).get();
+  if (new Set(cards.map((c) => $(c).parent().get(0))).size !== 1) return null;
+  const switcher = $(cards[0]).parent();
+  const leaf = (x: cheerio.Cheerio<AnyNode>) => !x.children().filter((_, c) => !$(c).is("span, strong, b, em, br")).length;
+  const plans: PlanPiece[][] = [];
+  let bad = false;
+  for (const c of cards) {
+    const out: PlanPiece[] = [];
+    $(c).children().each((_, k) => {
+      const n = $(k);
+      const t = norm(n.text());
+      if (!t) return;
+      if (n.is("h3")) return void out.push({ kind: "h3", text: t });
+      if (n.is("p") && leaf(n)) return void out.push({ kind: "text", html: inner($, n) });
+      if (n.is("div") && n.children("button").length === 1 && leaf(n.clone().children("button").remove().end())) {
+        const b = norm(n.children("button").text());
+        return void out.push({ kind: "note", html: norm($.html(n.clone().children("button").remove().end().contents()) ?? ""), button: b });
+      }
+      // A row of plain spans with no text of its own is a list ("Everything in Launch": Scriptwriting, Design…).
+      const sp = n.children();
+      if (n.is("div") && sp.length >= 2 && sp.toArray().every((y) => $(y).is("span") && !$(y).children().length && !!norm($(y).text())) && !n.contents().toArray().some((y) => y.type === "text" && norm($(y).text())))
+        return void out.push({ kind: "list", items: sp.map((_, y) => norm($(y).text())).get() });
+      if (n.is("div") && leaf(n)) {
+        const kind = /^\$[\d,]+/.test(t) ? "price" : out.some((o) => o.kind === "h3") ? "label" : "badge";
+        // A leading empty span is a dot or a count marker's box; a "+7" count stays as text.
+        return void out.push({ kind, html: norm($.html(n.contents()) ?? "").replace(/^<span><\/span>/, "") });
+      }
+      if (n.is("div")) {
+        // Inclusions: leaf divs or spans, directly or one level down in columns.
+        const items: string[] = [];
+        const take = (x: cheerio.Cheerio<AnyNode>) =>
+          x.children().each((_, y) => {
+            const m = $(y);
+            if (leaf(m) && norm(m.text())) items.push(norm($.html(m.contents()) ?? ""));
+            else if (m.is("div")) take(m);
+            else bad = true;
+          });
+        take(n);
+        if (!items.length) bad = true;
+        return void out.push({ kind: "list", items });
+      }
+      bad = true;
+    });
+    plans.push(out);
+  }
+  if (bad) return null;
+  const tabs: string[] = [];
+  let plansLabel: string | undefined;
+  switcher.children().each((_, k) => {
+    const n = $(k);
+    if (cards.includes(k)) return;
+    if (n.children("button").length && n.children().length === n.children("button").length) n.children("button").each((_, b) => void tabs.push(norm($(b).text())));
+    else if (n.is("div") && leaf(n) && !plansLabel) plansLabel = norm(n.text());
+  });
+  // Only the plan switcher itself: one tab per card, and every card states a published price (never an R7 page).
+  if (tabs.length !== plans.length || !plans.every((pl) => pl.some((x) => x.kind === "price"))) return null;
+  const after = { buttons: [] as string[], links: [] as { href: string; text: string }[] };
+  // The buttons under the switcher: outside the cards, the tab row and the heading's column.
+  const leftCol = $("h2").first().parent();
+  $("button, a").each((_, k) => {
+    const n = $(k);
+    if (leftCol.find(k).length || cards.some((c) => $(c).find(k).length) || n.parent().children("button").length > 1 && !n.is("a")) return;
+    if (n.is("button")) after.buttons.push(norm(n.text()));
+    else after.links.push({ href: n.attr("href") ?? "#", text: norm(n.text()) });
+  });
+  // Left side: figures, buttons.
+  const stats: LivePlans["stats"] = [];
+  const ctas: LivePlans["ctas"] = [];
+  let custom: LivePlans["custom"];
+  $("h2").first().nextAll("div").each((_, k) => {
+    const n = $(k);
+    const kids = n.children();
+    if (kids.length >= 2 && kids.toArray().every((c) => $(c).children().length === 2 && $(c).children("div").length === 2)) {
+      kids.each((_, c) => void stats.push({ value: norm($(c).children().eq(0).text()), label: norm(($.html($(c).children().eq(1).contents()) ?? "").replace(/<br\s*\/?>/g, " ").replace(/<[^>]+>/g, "")) }));
+      return;
+    }
+    n.find("button").each((_, b) => {
+      const sp = $(b).children("span").first().children("span");
+      if (sp.length === 2) ctas.push({ title: norm(sp.eq(0).text()), sub: norm(sp.eq(1).text()) });
+      else if ($(b).parent().children("p").length === 1) custom = { html: inner($, $(b).parent().children("p")), button: norm($(b).text()) };
+      else ctas.push({ title: norm($(b).text()) });
+    });
+  });
+  const pieces = [
+    h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text]),
+    ...stats.flatMap((s) => [s.value, s.label]), ...ctas.flatMap((c) => [c.title, c.sub ?? ""]), custom?.html ?? "", custom?.button ?? "",
+    plansLabel ?? "", ...tabs, ...after.buttons, ...after.links.map((l) => l.text),
+    ...plans.flat().flatMap((p) => (p.kind === "h3" ? [p.text] : p.kind === "list" ? p.items : p.kind === "note" ? [p.html, p.button] : [p.html])),
+  ];
+  const extra = leftovers(source, pieces);
+  if (missing(source, [...pieces, ...extra]).length) return null;
+  return { head: h, stats, ctas, custom, plansLabel, tabs, plans, after, extraHtml: extra };
 }

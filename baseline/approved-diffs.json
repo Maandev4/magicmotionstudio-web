@@ -1093,6 +1093,42 @@
    "check": "text-overlap",
    "reason": "Owner 2026-12-01 (corporate page design pass): cost cards, style tags, the Not/Measure rows and the glossary render as separate words, so the baseline's run-together tokens (\"stylelargestmotion\", \"022d recognitionillustrated\", \"versionsoften\") no longer exist. The \"Our Promise\" mosaic was already off this page as decoration since batch 1, and the old hero form's hidden states are removed. Checked token by token: every live heading and sentence renders. 0.90.",
    "source": "owner 2026-12-01"
+  },
+  {
+   "path": "/about-us/",
+   "check": "description",
+   "reason": "Owner answer to batch A question 2: the founding year is 2016 (as in the founder block). \"since 2014\" becomes \"since 2016\" in the meta, OG and Twitter descriptions; logged in content/changes.md.",
+   "source": "owner 2026-12-01 (rollout batch B)"
+  },
+  {
+   "path": "/frame-by-frame-anime-animation/",
+   "check": "image-missing",
+   "reason": "Owner answer to batch A question 3: the trust mosaic under the hero (\"Our Promise\", the six stat tiles and the wall of stills behind them) is removed from this page, as on /2d-animation-studio/ and /anime-animation-studio/.",
+   "source": "owner 2026-12-01 (rollout batch B)"
+  },
+  {
+   "path": "/frame-by-frame-anime-animation/",
+   "check": "text-overlap",
+   "reason": "The trust mosaic is removed (owner, batch A question 3): its tile words (\"Every style, beautifully\", \"Verified Studio\", \"Flawless Google rating\") and the baseline's run-together tile tokens (\"1k1000\", \"starsflawless\", \"served1010yrs\") go with it. Checked token by token: the other gaps are menu, footer and hidden form-state text. 0.938.",
+   "source": "owner 2026-12-01 (rollout batch B)"
+  },
+  {
+   "path": "/animation-studio-los-angeles/",
+   "check": "text-overlap",
+   "reason": "Rollout batch B: the \"Areas We Serve\" place-name rows are shown once (the live marquee printed every name twice for its loop), and the buyer's-guide slider counter (\"Question 01 of 06\") is removed as slider chrome. Checked token by token: every live heading and sentence still renders; the remaining gaps are menu, footer, hidden form states and the baseline's run-together tokens. 0.931.",
+   "source": "owner 2026-12-01 (rollout batch B)"
+  },
+  {
+   "path": "/animation-studio-san-francisco/",
+   "check": "text-overlap",
+   "reason": "Rollout batch B: the \"Areas We Serve\" place-name rows are shown once (the live marquee printed every name twice for its loop), and the buyer's-guide slider counter (\"Question 01 of 06\") is removed as slider chrome. Checked token by token: every live heading and sentence still renders; the remaining gaps are menu, footer, hidden form states and the baseline's run-together tokens. 0.928.",
+   "source": "owner 2026-12-01 (rollout batch B)"
+  },
+  {
+   "path": "/animation-studio-washington-dc/",
+   "check": "text-overlap",
+   "reason": "Rollout batch B: the \"Areas We Serve\" place-name rows are shown once (the live marquee printed every name twice for its loop), and the buyer's-guide slider counter (\"Question 01 of 06\") is removed as slider chrome. Checked token by token: every live heading and sentence still renders; the remaining gaps are menu, footer, hidden form states and the baseline's run-together tokens. 0.937.",
+   "source": "owner 2026-12-01 (rollout batch B)"
   }
  ]
 }

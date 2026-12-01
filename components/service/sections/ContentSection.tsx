@@ -1,12 +1,14 @@
 import { fixHeadingOrder, liveHtml, responsiveLive, ytFacade } from "@/lib/render";
-import { blockPieces, covers, type Block, type Head, parseCompareGrid, parseComparePanels, parseCtaOnly, parseGuideSection, parseLongForm, parseArticleAside, parseTileCards, parseTableStack, tableGrid, parsePackageCards, parseIconCards, parseStatsMosaic } from "@/lib/liveSections";
+import { blockPieces, covers, type Block, type Head, parseCompareGrid, parseComparePanels, parseCtaOnly, parseGuideSection, parseLongForm, parseArticleAside, parseTileCards, parseTableStack, tableGrid, parsePackageCards, parseIconCards, parseStatsMosaic, parseAreaChips, parseBuyerGuide, parseLivePlans } from "@/lib/liveSections";
 import { StatsMosaic } from "@/components/service/sections/StatsMosaic";
 import { FeatureCards, QuoteCard } from "@/components/service/sections/FeatureCards";
 import { CompareCards } from "@/components/service/sections/CompareCards";
 import { CompareTable } from "@/components/service/sections/CompareTable";
-import { ArticleAsideBlock, GuideBlock, LongFormBlock, TableStackBlock } from "@/components/service/sections/GuideSection";
+import { ArticleAsideBlock, GuideBlock, LongFormBlock, Prose, TableStackBlock } from "@/components/service/sections/GuideSection";
 import { PackageCards } from "@/components/service/sections/PackageCards";
 import { TileCardsBlock } from "@/components/service/sections/TileCards";
+import { BuyerGuideBlock } from "@/components/service/sections/BuyerGuide";
+import { LivePlansBlock } from "@/components/service/sections/LivePlans";
 import { EstimateButton } from "@/components/EstimateQuiz";
 import { ClampText, MobileMore } from "./Mobile";
 import { Scroller } from "@/components/service/Scroller";
@@ -246,6 +248,43 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
         </div>
       </section>
     );
+  // The city pages' buyer's guide (tabs over question panels) and "Areas We Serve" (label + place-name rows):
+  // rollout batch B, owner 2026-12-01. Both are null unless every word is accounted for.
+  const buyer = parseBuyerGuide(b.source);
+  if (buyer)
+    return (
+      <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
+        <div className={SECTION}>
+          <SectionHead noTop={noTop} h={buyer.head} dark={dark} />
+          <BuyerGuideBlock g={buyer} dark={dark} />
+          <Extras items={buyer.extraHtml} dark={dark} />
+        </div>
+      </section>
+    );
+  const plans = parseLivePlans(b.source);
+  if (plans)
+    return (
+      <section data-block="live" data-live={label} className="bg-white">
+        <div className={SECTION}>
+          <SectionHead noTop={noTop} h={plans.head} />
+          <LivePlansBlock p={plans} label={label} />
+          <Extras items={plans.extraHtml} />
+        </div>
+      </section>
+    );
+  const area = parseAreaChips(b.source);
+  if (area)
+    return (
+      <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
+        <div className={SECTION}>
+          <SectionHead noTop={noTop} h={area.head} dark={dark} />
+          {/* The place-name rows first, then the closing paragraph of links, as on the live page. */}
+          <TileCardsBlock t={{ ...area, proseHtml: [] }} dark={dark} />
+          <Prose items={area.proseHtml} dark={dark} className="mt-10" />
+          <Extras items={area.extraHtml} dark={dark} />
+        </div>
+      </section>
+    );
   // Only where the generic parse cannot cover the section: a card grid with H3s must stay a card grid.
   const long = covers(b.source, pieces) || parseGuideSection(b.source) ? null : parseLongForm(b.source);
   if (long)
@@ -280,9 +319,14 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
       </section>
     );
   // Repeated short tiles (timeline, figures, team): only where the generic render has nothing but leftover lines.
-  const tileParse = !b.features.length && !b.tableHtml ? parseTileCards(b.source) : null;
+  // Also on the way to the raw fallback, whatever the generic parse found (SF / DC heritage, rollout batch B).
+  const rawBound = !covers(b.source, pieces);
+  const tileFirst = !b.features.length && !b.tableHtml ? parseTileCards(b.source) : null;
+  const tileRaw = !tileFirst && rawBound ? parseTileCards(b.source) : null;
+  // Only the titled-group shape takes the raw-bound path; other pages keep their current render.
+  const tileParse = tileFirst ?? (tileRaw?.groups.some((g) => g.title) ? tileRaw : null);
   // Also when the only "cards" the generic parse found are the tile section's own H3 link cards (real-estate page).
-  const tiles = tileParse && ((!b.cards.length && !b.stats.length) || (tileParse.linkCards.length === b.cards.length && tileParse.groups.length > 0)) ? tileParse : null;
+  const tiles = tileParse && ((!b.cards.length && !b.stats.length) || (tileParse.linkCards.length === b.cards.length && tileParse.groups.length > 0) || (rawBound && tileParse.groups.some((g) => g.title))) ? tileParse : null;
   if (tiles)
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>

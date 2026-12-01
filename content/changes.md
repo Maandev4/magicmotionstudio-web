@@ -1341,3 +1341,19 @@ Owner-approved wording. It is not a duration and must not be reused as one; the 
 | Hero proof chips removed | /2d-animation-studio/ only (config `heroExtras: false`) | "1,000+ videos delivered", "10+ years in production", "5-star rated studio", "Animated in house", "Voiceover in 20+ languages" | removed |
 | Old quote card removed | same | "Get a quote in 24 hours" / "Tell us about your project. You will get a real answer from the team that would animate it, not a sales sequence." / "Free quote. No obligation. Reply within one business day." | removed; the hero keeps its "Get a price in 24h" button |
 | Trust mosaic removed | /2d-animation-studio/ only (config `skip: what`) | "Our Promise · Every style, beautifully. · Anime · Explainer · Sitcom · All animation. One studio.", the six stat tiles and the wall of stills | removed; the hero and trust band lead straight into the portfolio, as on /anime-animation-studio/ |
+
+## Batch A follow-ups (owner answers, 2026-12-01)
+| Change | Where | Before | After |
+|---|---|---|---|
+| Founding year | /about-us/: meta, OG and Twitter descriptions, story, timeline, numbers card, schema description and `foundingDate` (`content/edits.json`) | "since 2014", "founded in 2014", "founded in New York in 2014", timeline "2014 · Founded in New York", "Operating continuously since 2014", `foundingDate` "2014" | the same lines with 2016. The timeline's "2016 · Adopted Toon Boom Harmony" entry is unchanged, so 2016 now appears twice there |
+| Trust mosaic removed | /frame-by-frame-anime-animation/ only (config `skip: what`) | "Our Promise · Every style, beautifully. …", the six stat tiles and the wall of stills | removed, as on /2d-animation-studio/ |
+| Pricing card title | /2d-animation-studio/ (config `pricingTitle`) | "Explainer video cost" | "2D animation cost" (prices unchanged: $2,950 / $4,450) |
+| Cost page table | /animation-video-cost/ | "Cost at a Glance" under the portfolio | kept there (no change) |
+
+## Rollout batch B: display changes, no words changed (2026-12-01)
+| Change | Where | Before | After |
+|---|---|---|---|
+| Place-name rows shown once | "Areas We Serve" on 7 /animation-studio-{city}/ pages | the live marquee printed every place name twice to loop | each name once, as chips under its label |
+| Buyer's-guide counter removed | 7 city pages | "Question 01 of 06" under the tab panels | removed (slider chrome, like "01 / 06") |
+| Buyer's-guide tabs shown as cards | 7 city pages | one question visible at a time behind tab buttons | every question visible, each under its own tab label |
+| Plan switcher shown side by side | /explainer-video-pricing/ | Launch / Growth tab buttons over one card at a time | both cards side by side, each with its tab label |

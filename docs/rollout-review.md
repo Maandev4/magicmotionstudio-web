@@ -1318,3 +1318,47 @@ No words cut. The accordion rows carry each section's real H2 in the summary and
 ### Notes
 - "What changes when you work with us" is new to these six pages: it is the explainer page's own approved copy, added as you asked.
 - The real-estate "Expertise" figures render as the page's why-us stat cards; the trust band above keeps the shared four figures.
+
+## Rollout batch B: 13 /animation-studio-{city}/ pages + /explainer-video-pricing/ (owner, 2026-12-01)
+Template: /anime-animation-studio/. Copy unchanged; no figures added; no prices on any R7 page (the new plan parser refuses any card without a published price, so it never fires on anime, 3D or motion graphics pages). There are 13 city configs, not 12: Atlanta, Austin, Boston, Chicago, Dallas, Houston, Los Angeles, New York, Philadelphia, Portland, San Francisco, Seattle, Washington DC.
+
+**`npm run unstyled`**: Batch B pages 33 findings on 14 pages → **0**. Site-wide 70 → **37 findings on 24 pages** (all in batches C, D, E and the case studies). `unstyled` still fails until those batches are done.
+**`seo:parity`**: 1,148 URLs, **0 failing**. **headings, targets, uploads, tokens**: pass. No horizontal scroll at 390 or 1440.
+**approved-raw.json**: no additions. Nothing in this batch had to stay raw.
+
+### Batch A follow-ups (done in this commit)
+About-us founding year 2016 (`content/edits.json`, head + body + schema); frame-by-frame trust mosaic removed; 2D pricing card titled "2D animation cost"; cost-page table kept high (no change needed). The 2D mosaic was already gone (401d27a).
+
+### New reusable pieces (all return null unless every word is accounted for)
+| Piece | What it reads | Used on |
+|---|---|---|
+| `parseBuyerGuide` → `BuyerGuideBlock` | numbered tab buttons over question panels (H3, paragraph, "Red flag" / "Where we stand" notes), plus anything between intro and tabs in live order (H3 cards, a list, paragraphs) | Austin, Chicago, LA, NY, Philadelphia, SF, DC |
+| `parseAreaChips` | "Areas We Serve": label paragraph over a looping row of place names (shown once), closing paragraph of links | the same 7 |
+| `parseTileCards` titled groups | an H3 and a paragraph over a tile group ("Milestones on the Bay Area animation timeline") | SF, DC heritage (raw before); the other 5 heritage sections gain their group title |
+| `parseLivePlans` → `LivePlansBlock` | the pricing page's intro, figures, call/custom buttons and the Launch/Growth switcher, both cards side by side | /explainer-video-pricing/ only |
+| `ticks()` icon lines | `<div><svg/> No obligations</div>` (icon straight in the line) | pricing page closing |
+| counter removal | "Question 01 of 06" | city guides |
+
+Also: the NY, Austin, Chicago, Philadelphia, SF and DC `guide` blocks lose their old `layout: "raw"` override.
+
+### Section order (approval rules, page by page)
+Every city page now follows the anime template's flow: hero → trust → stats mosaic → portfolio → **why us ("What we do differently" / LA "Why brands pick…")** → **process** → formats → **industries (intro + its numbered cards folded into one carousel, `mergeCards`)** → CTA ticker (where the page has one) → cost table → buyer's guide → heritage → areas → FAQ → reviews (where the page has them) → closing.
+| Page | Order (config keys) |
+|---|---|
+| Atlanta, Boston, Dallas, Seattle, Portland | content2, content3, content11, why2, why, content4 (+5–9), content10, content12, faq, reviews |
+| Houston | content2, content3, content11, why2, why, content4 (+5–9), content10, content12, faq (no reviews section) |
+| Austin, Philadelphia, SF, DC | content2, content3, content9, why2, why, content4 (+5–8), why3, guide, content10, content11, faq |
+| Chicago, New York | content2, content3, content10, why2, why, content4 (+5–9), why3, guide, content11, content12, faq |
+| Los Angeles | content2, content3, content9, why2, why, content4 (+5–8), why3, content10 (guide), content11, content12, faq |
+| /explainer-video-pricing/ | unchanged: content2 (plans), auLine, reviews, content3, process, content4–10, faq, closing |
+
+Moves vs live: why-us and process move up above formats and industries (was: industries, formats, why us, process); the reviews block, where present, moves from before the FAQ to after it on Atlanta/Boston/Dallas/Portland/Seattle; Houston's process moves above "How to choose". No words cut.
+
+Parity rules added: /about-us/ description (2016); /frame-by-frame-anime-animation/ image-missing + text-overlap 0.938 (mosaic); text-overlap on /animation-studio-{los-angeles 0.931, san-francisco 0.928, washington-dc 0.937}/ (place names shown once, guide counter removed; checked token by token, only menu, footer, hidden form states and run-together baseline tokens absent).
+
+Shots: `docs/review/rollout/b-{animation-studio-los-angeles,explainer-video-pricing}-{390,1440}.png`.
+
+### Open questions
+1. **Stats mosaic on the 13 city pages** (stills + six tiles under the trust band): you removed it on anime, 2D and now frame-by-frame. Kept here because it wasn't in the brief. Drop it on these too?
+2. **Pricing page plan cards say "2 revision rounds" (Launch) and "5 revision rounds, was 2" (Growth)**, live copy, unchanged. The accuracy rule is "up to 3 revision rounds per stage". Change them, and to what?
+3. **Unused parity rules**: /explainer-video-company-in-miami/ and /corporate-explainer-video/ now score above their text-overlap rules (already true before this batch). Remove the rules?

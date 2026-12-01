@@ -1,6 +1,6 @@
 {
  "base": "http://localhost:3100",
- "total": 3943,
+ "total": 3985,
  "failing": 0,
  "failingByCheck": {},
  "rules": [
@@ -110,7 +110,7 @@
    "path": "*",
    "check": "image-missing",
    "reason": "Other studios' shows: third-party IP removed",
-   "hits": 438
+   "hits": 442
   },
   {
    "path": "*",
@@ -266,7 +266,7 @@
    "path": "*",
    "check": "text-overlap",
    "reason": "Gaps are old chrome, forms, comments and words run together in the baseline (5 of the pages sampled by hand; the rest not read)",
-   "hits": 68
+   "hits": 58
   },
   {
    "path": "/contact/",
@@ -662,7 +662,7 @@
    "path": "/explainer-video-company-in-miami/",
    "check": "text-overlap",
    "reason": "Batch 5f, R2: the process table's Typical Duration column removed (its day counts added up to our 14-day delivery). Other gaps: the held \"96% of people\" claim (stripped site-wide) and baseline words run together across tags. Content check: every remaining live word present.",
-   "hits": 1
+   "hits": 0
   },
   {
    "path": "/2d-animation-styles/",
@@ -926,6 +926,102 @@
    "path": "/category/explainer/",
    "check": "description",
    "reason": "Live category archive had no meta description; one added (140 characters)",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "reason": "The old quote form's hidden success state (\"🎬 Got it / You will hear back within one business day…\") in the hero. It never showed on the live page until the form was sent; STATUS in lib/render.ts now removes it with a leading icon too, like \"Thanks!\" and \"You're all set!\".",
+   "hits": 1
+  },
+  {
+   "path": "/about-us/",
+   "check": "text-overlap",
+   "reason": "Rollout batch A (owner 2026-12-01): the founder facts, the numbers, the timeline, the team and the three confirmed reviews now render as separate labels and values, so the baseline's run-together tokens from those blocks (\"served2016founded\", \"animationrolefounder\", \"40%demo\", \"lklauren\", \"5average\", \"rating98%on\") no longer exist. Checked token by token: every other absent token is old menu or footer chrome. 0.936. Every live word still renders.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-video-cost/",
+   "check": "text-overlap",
+   "reason": "Rollout batch A (owner 2026-12-01): tables, tiers and the budget breakdown render as separate cells, so the baseline's run-together tokens (\"platform$5\", \"exportscorporate\", \"starsflawless\", \"served1010yrs\") no longer exist. The only real words absent are approved accuracy fixes already in content/changes.md: \"Fiverr etc.\" (R6, now \"freelance marketplaces\"), \"Unlimited revision rounds within defined stages\" (now up to 3 revision rounds per stage) and \"Starter and Pro\" (now Launch and Growth). 0.898.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-atlanta/",
+   "check": "text-overlap",
+   "reason": "Rollout batch A shared changes (owner 2026-12-01): the old quote form's hidden states (\"You're all set! … check your inbox shortly\", \"Something went wrong, please…\") are now removed when they lead with an icon, as the STATUS rule already did elsewhere, and the baseline's run-together stat and menu tokens (\"starsflawless\", \"served1010yrs\", \"05012d\") no longer exist. Checked token by token: every live heading and sentence still renders. 0.938.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-chicago/",
+   "check": "text-overlap",
+   "reason": "Rollout batch A shared changes (owner 2026-12-01): the old quote form's hidden states (\"You're all set! … check your inbox shortly\", \"Something went wrong, please…\") are now removed when they lead with an icon, as the STATUS rule already did elsewhere, and the baseline's run-together stat and menu tokens (\"starsflawless\", \"served1010yrs\", \"05012d\") no longer exist. Checked token by token: every live heading and sentence still renders. 0.937.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-new-york/",
+   "check": "text-overlap",
+   "reason": "Rollout batch A shared changes (owner 2026-12-01): the old quote form's hidden states (\"You're all set! … check your inbox shortly\", \"Something went wrong, please…\") are now removed when they lead with an icon, as the STATUS rule already did elsewhere, and the baseline's run-together stat and menu tokens (\"starsflawless\", \"served1010yrs\", \"05012d\") no longer exist. Checked token by token: every live heading and sentence still renders. 0.939.",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "reason": "Owner removed the old quote card from the 2D hero (\"Get a quote in 24 hours\", its sentence and note) along with the five proof chips; the locked hero CTA stays.",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "text-overlap",
+   "reason": "Owner removed the hero proof chips (\"1,000+ videos delivered\", \"10+ years in production\", \"5-star rated studio\", \"Animated in house\", \"Voiceover in 20+ languages\") and the old quote card from the 2D hero.",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01: the trust mosaic under the hero (\"Our Promise\", the six stat tiles and the wall of stills behind them) is removed from this page, as on /anime-animation-studio/.",
+   "hits": 18
+  },
+  {
+   "path": "/corporate-explainer-video/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-12-01 (corporate page design pass): cost cards, style tags, the Not/Measure rows and the glossary render as separate words, so the baseline's run-together tokens (\"stylelargestmotion\", \"022d recognitionillustrated\", \"versionsoften\") no longer exist. The \"Our Promise\" mosaic was already off this page as decoration since batch 1, and the old hero form's hidden states are removed. Checked token by token: every live heading and sentence renders. 0.90.",
+   "hits": 0
+  },
+  {
+   "path": "/about-us/",
+   "check": "description",
+   "reason": "Owner answer to batch A question 2: the founding year is 2016 (as in the founder block). \"since 2014\" becomes \"since 2016\" in the meta, OG and Twitter descriptions; logged in content/changes.md.",
+   "hits": 1
+  },
+  {
+   "path": "/frame-by-frame-anime-animation/",
+   "check": "image-missing",
+   "reason": "Owner answer to batch A question 3: the trust mosaic under the hero (\"Our Promise\", the six stat tiles and the wall of stills behind them) is removed from this page, as on /2d-animation-studio/ and /anime-animation-studio/.",
+   "hits": 18
+  },
+  {
+   "path": "/frame-by-frame-anime-animation/",
+   "check": "text-overlap",
+   "reason": "The trust mosaic is removed (owner, batch A question 3): its tile words (\"Every style, beautifully\", \"Verified Studio\", \"Flawless Google rating\") and the baseline's run-together tile tokens (\"1k1000\", \"starsflawless\", \"served1010yrs\") go with it. Checked token by token: the other gaps are menu, footer and hidden form-state text. 0.938.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-los-angeles/",
+   "check": "text-overlap",
+   "reason": "Rollout batch B: the \"Areas We Serve\" place-name rows are shown once (the live marquee printed every name twice for its loop), and the buyer's-guide slider counter (\"Question 01 of 06\") is removed as slider chrome. Checked token by token: every live heading and sentence still renders; the remaining gaps are menu, footer, hidden form states and the baseline's run-together tokens. 0.931.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-san-francisco/",
+   "check": "text-overlap",
+   "reason": "Rollout batch B: the \"Areas We Serve\" place-name rows are shown once (the live marquee printed every name twice for its loop), and the buyer's-guide slider counter (\"Question 01 of 06\") is removed as slider chrome. Checked token by token: every live heading and sentence still renders; the remaining gaps are menu, footer, hidden form states and the baseline's run-together tokens. 0.928.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-washington-dc/",
+   "check": "text-overlap",
+   "reason": "Rollout batch B: the \"Areas We Serve\" place-name rows are shown once (the live marquee printed every name twice for its loop), and the buyer's-guide slider counter (\"Question 01 of 06\") is removed as slider chrome. Checked token by token: every live heading and sentence still renders; the remaining gaps are menu, footer, hidden form states and the baseline's run-together tokens. 0.937.",
    "hits": 1
   }
  ],

@@ -2177,5 +2177,18 @@
       "replace": "with our Growth plan",
       "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
     }
+  ],
+  "/about-us/": [
+    {
+      "find": "since 2014.",
+      "replace": "since 2016.",
+      "in": "head",
+      "note": "Owner 2026-12-01 (batch A question 2): the founding year is 2016, as in the founder block (meta, OG, Twitter descriptions)"
+    },
+    {
+      "find": "2014",
+      "replace": "2016",
+      "note": "Owner 2026-12-01 (batch A question 2): the founding year is 2016, as in the founder block (story, timeline, numbers card, schema description and foundingDate)"
+    }
   ]
 }
