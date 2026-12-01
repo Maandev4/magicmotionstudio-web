@@ -1731,3 +1731,74 @@ export function parseLivePlans(html: string): LivePlans | null {
   if (missing(source, [...pieces, ...extra]).length) return null;
   return { head: h, stats, ctas, custom, plansLabel, tabs, plans, after, extraHtml: extra };
 }
+
+export type Chapter = {
+  n: string;
+  h3: string;
+  /** In live order: paragraphs and groups of label/text rows. */
+  parts: ({ kind: "p"; html: string } | { kind: "rows"; items: { label: string; textHtml: string }[] } | { kind: "button"; text: string })[];
+  extraHtml: string[];
+};
+
+/**
+ * A numbered chapter of a long guide (/explainer-video-pricing/ "Explainer Cost Guide" 01 to 06): a leaf number div
+ * beside a block holding one H3, paragraphs and groups of [label, text] rows, with no H2 of its own. The generic parse
+ * put the H3 in a small card and the rows as loose lines (owner's design tracker, row 3). Null unless every word is
+ * accounted for.
+ */
+export function parseChapter(html: string): Chapter | null {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  if ($("h2, table, iframe, img").length || $("h3").length !== 1) return null;
+  const h3 = $("h3").first();
+  const body = h3.parent();
+  const numEl = body.prev();
+  if (!numEl.is("div") || numEl.children().length || !/^\d{1,2}$/.test(norm(numEl.text()))) return null;
+  const parts: Chapter["parts"] = [];
+  let bad = false;
+  body.children().each((_, c) => {
+    const n = $(c);
+    if (n.is("h3")) return;
+    if (n.is("p")) return void parts.push({ kind: "p", html: inner($, n) });
+    // The old quote-modal button at the end of a chapter: this site's quote button, same label.
+    if (n.is("button") && norm(n.text()).length <= 60) return void parts.push({ kind: "button", text: norm(n.text()) });
+    const rows = n.children();
+    if (n.is("div") && rows.length >= 2 && rows.toArray().every((r) => { const k = $(r).children(); return $(r).is("div") && k.length === 2 && k.eq(0).is("div") && !k.eq(0).children().length && k.eq(1).is("div") && !k.eq(1).children().filter((_, x) => !$(x).is("a, b, strong, em, span, br")).length; }))
+      return void parts.push({ kind: "rows", items: rows.toArray().map((r) => ({ label: norm($(r).children().eq(0).text()), textHtml: inner($, $(r).children().eq(1)) })) });
+    bad = true;
+  });
+  if (bad || !parts.some((p) => p.kind === "rows")) return null;
+  const pieces = [norm(numEl.text()), norm(h3.text()), ...parts.flatMap((p) => (p.kind === "p" ? [p.html] : p.kind === "button" ? [p.text] : p.items.flatMap((i) => [i.label, i.textHtml])))];
+  const extra = leftovers(source, pieces);
+  if (missing(source, [...pieces, ...extra]).length) return null;
+  return { n: norm(numEl.text()), h3: norm(h3.text()), parts, extraHtml: extra };
+}
+
+export type BeforeAfter = { head: Head; before: { title: string; subhead: string; items: string[] }; after: { title: string; subhead: string; items: string[] }; extraHtml: string[] };
+
+/**
+ * A before/after comparison (pricing page "Turn Viewers into Customers with Explainer Videos"): two columns, each an
+ * icon + label line, a sub line and a list of icon + text items. The same shape as the locked "What changes when you
+ * work with us" block, so it renders in that design (design tracker row 3). Null unless every word is accounted for.
+ */
+export function parseBeforeAfter(html: string): BeforeAfter | null {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  const h = head($);
+  if (!h || $("h2").length !== 1 || $("h3, table, iframe, img").length) return null;
+  const cols = $("ul").map((_, u) => $(u).parent().get(0)).get();
+  if (cols.length !== 2 || $(cols[0]).parent().get(0) !== $(cols[1]).parent().get(0)) return null;
+  const read = (c: AnyNode) => {
+    const k = $(c).children();
+    if (k.length !== 3 || !k.eq(0).is("div") || !k.eq(1).is("div") || k.eq(1).children().length || !k.eq(2).is("ul")) return null;
+    const items = k.eq(2).children("li").map((_, li) => norm($(li).text())).get();
+    return { title: norm(k.eq(0).text()), subhead: norm(k.eq(1).text()), items };
+  };
+  const before = read(cols[0]);
+  const after = read(cols[1]);
+  if (!before || !after) return null;
+  const pieces = [h.eyebrow ?? "", h.h2Html, ...h.introHtml, before.title, before.subhead, ...before.items, after.title, after.subhead, ...after.items];
+  const extra = leftovers(source, pieces);
+  if (missing(source, [...pieces, ...extra]).length) return null;
+  return { head: h, before, after, extraHtml: extra };
+}

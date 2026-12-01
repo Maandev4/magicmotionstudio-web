@@ -93,14 +93,43 @@
     "faq": 13,
     "decor": []
   },
-  "blocks": {},
+  "blocks": {
+    "content3": {
+      "tone": "white"
+    },
+    "content2": {
+      "tone": "white"
+    },
+    "content4": {
+      "tone": "panel"
+    },
+    "content5": {
+      "tone": "white"
+    },
+    "content6": {
+      "tone": "panel"
+    },
+    "content7": {
+      "tone": "white"
+    },
+    "content8": {
+      "tone": "panel"
+    },
+    "content9": {
+      "tone": "white"
+    },
+    "content10": {
+      "tone": "panel"
+    }
+  },
   "order": [
     "hero",
     "trust",
-    "content2",
-    "auLine",
     "content3",
     "process",
+    "content2",
+    "auLine",
+    "reviews",
     "content4",
     "content5",
     "content6",
@@ -108,8 +137,7 @@
     "content8",
     "content9",
     "content10",
-    "faq",
-    "reviews"
+    "faq"
   ],
   "skip": [
     "what"

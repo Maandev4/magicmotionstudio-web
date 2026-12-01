@@ -1,5 +1,5 @@
 import { fixHeadingOrder, liveHtml, responsiveLive, ytFacade } from "@/lib/render";
-import { blockPieces, covers, type Block, type Head, parseCompareGrid, parseComparePanels, parseCtaOnly, parseGuideSection, parseLongForm, parseArticleAside, parseTileCards, parseTableStack, tableGrid, parsePackageCards, parseIconCards, parseStatsMosaic, parseAreaChips, parseBuyerGuide, parseLivePlans } from "@/lib/liveSections";
+import { blockPieces, covers, type Block, type Head, parseCompareGrid, parseComparePanels, parseCtaOnly, parseGuideSection, parseLongForm, parseArticleAside, parseTileCards, parseTableStack, tableGrid, parsePackageCards, parseIconCards, parseStatsMosaic, parseAreaChips, parseBuyerGuide, parseLivePlans, parseChapter, parseBeforeAfter } from "@/lib/liveSections";
 import { StatsMosaic } from "@/components/service/sections/StatsMosaic";
 import { FeatureCards, QuoteCard } from "@/components/service/sections/FeatureCards";
 import { CompareCards } from "@/components/service/sections/CompareCards";
@@ -9,6 +9,8 @@ import { PackageCards } from "@/components/service/sections/PackageCards";
 import { TileCardsBlock } from "@/components/service/sections/TileCards";
 import { BuyerGuideBlock } from "@/components/service/sections/BuyerGuide";
 import { LivePlansBlock } from "@/components/service/sections/LivePlans";
+import { ChapterBlock } from "@/components/service/sections/Chapter";
+import { LiveCompare } from "@/components/service/sections/LiveCompare";
 import { EstimateButton } from "@/components/EstimateQuiz";
 import { ClampText, MobileMore } from "./Mobile";
 import { Scroller } from "@/components/service/Scroller";
@@ -270,6 +272,12 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
         </div>
       </section>
     );
+  // Before/after comparison in the locked "What changes" design (design tracker row 3).
+  const ba = parseBeforeAfter(b.source);
+  if (ba) return <LiveCompare c={ba} label={label} />;
+  // A numbered guide chapter (pricing page cost guide 01 to 06): design tracker row 3.
+  const chapter = parseChapter(b.source);
+  if (chapter) return <ChapterBlock c={chapter} label={label} tone={tone === "panel" ? "panel" : "white"} />;
   const plans = parseLivePlans(b.source);
   if (plans)
     return (

@@ -1392,3 +1392,6 @@ Left as written (owner 2026-12-01): James L.'s review project line "2 revision r
 
 R7 check: on anime, manga, VTuber and 3D service pages every remaining dollar figure outside the quote form is a market or funding figure (market size, Kickstarter totals, economic impact), not a price. The form's budget options ("$2,500–5k" …) are the shared quote form.
 Parity: stale text-overlap rules for /explainer-video-company-in-miami/ and the duplicate one for /corporate-explainer-video/ deleted.
+
+## Design tracker row 3: /explainer-video-pricing/ to DESIGN-LOCK.md (2026-12-01)
+No words changed. Section order now follows the locked reference: hero → trust band → "Turn Viewers into Customers with Explainer Videos" (before/after, in the locked "What changes" design) → process → plans + AU line → reviews → cost guide intro (panel) → chapters 01–06 (white / panel alternating) → FAQ → related → form. Before: plans second, reviews after the FAQ.

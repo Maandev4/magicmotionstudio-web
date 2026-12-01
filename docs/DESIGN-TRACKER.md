@@ -1,0 +1,85 @@
+# Design tracker (owner workflow, 2026-12-01)
+
+One page at a time, with owner approval per page. Each page is made to match `docs/DESIGN-LOCK.md` (locked reference:
+`/explainer-video-production/`) under the standing rules: copy unchanged, R7 quote-only for anime / manga / 3D,
+Sweden Rock on hold, AU prices + "No GST applies", the Dolan rule, no invented figures, no duplicate stats block.
+Case studies keep their own layout but use the locked components, type, spacing and colours.
+
+Per page: fresh build → restart :3100 → `unstyled` + `headings` + `design-lock` on the page, no horizontal scroll at 390 →
+commit → status "Ready for review" with the hash → stop and wait for "approved" or fixes. If a shared change moves the
+reference page (design-lock fails), stop and ask; never re-baseline without the owner's written approval.
+
+Status values: Not started / Ready for review / Needs changes / Approved.
+Counts: Core 10, Service 12, Industry 6, Explainer cities 12, Animation-studio cities 13, Anime cities 6, Case studies 7,
+Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two category archives (`/category/anime/`,
+`/category/explainer/`), plain post lists.
+
+| # | URL | Group | Status | Commit | Notes |
+|---|---|---|---|---|---|
+| 1 | `/` | Core | Approved |  | Homepage design (approved earlier) |
+| 2 | `/explainer-video-production/` | Core | Approved | 0860466 (lock) | **Locked design reference** (docs/DESIGN-LOCK.md, design-lock gate) |
+| 3 | `/explainer-video-pricing/` | Core | Not started |  | AU line: AU$3,950 / AU$7,900, "No GST applies" |
+| 4 | `/about-us/` | Core | Not started |  |  |
+| 5 | `/contact/` | Core | Not started |  |  |
+| 6 | `/animation-portfolio/` | Core | Not started |  |  |
+| 7 | `/case-studies/` | Core | Not started |  |  |
+| 8 | `/blogs/` | Core | Not started |  |  |
+| 9 | `/privacy-policy/` | Core | Not started |  |  |
+| 10 | `/terms/` | Core | Not started |  |  |
+| 11 | `/2d-animation-studio/` | Service | Not started |  |  |
+| 12 | `/3d-animation/` | Service | Not started |  |  |
+| 13 | `/motion-graphics-services/` | Service | Not started |  |  |
+| 14 | `/animation-video-cost/` | Service | Not started |  |  |
+| 15 | `/anime-animation-studio/` | Service | Not started |  |  |
+| 16 | `/anime-music-video-production/` | Service | Not started |  |  |
+| 17 | `/anime-opening-animation-studio/` | Service | Not started |  |  |
+| 18 | `/anime-pilot-production-studio/` | Service | Not started |  |  |
+| 19 | `/anime-style-marketing-video/` | Service | Not started |  |  |
+| 20 | `/anime-trailer-production/` | Service | Not started |  |  |
+| 21 | `/frame-by-frame-anime-animation/` | Service | Not started |  |  |
+| 22 | `/manga-animation-studio/` | Service | Not started |  |  |
+| 23 | `/real-estate-explainer-video/` | Industry | Not started |  |  |
+| 24 | `/corporate-explainer-video/` | Industry | Not started |  |  |
+| 25 | `/saas-explainer-video/` | Industry | Not started |  |  |
+| 26 | `/startup-explainer-video/` | Industry | Not started |  |  |
+| 27 | `/fintech-explainer-video/` | Industry | Not started |  |  |
+| 28 | `/healthcare-explainer-video/` | Industry | Not started |  |  |
+| 29 | `/explainer-video-production-new-york/` | Explainer cities | Not started |  |  |
+| 30 | `/explainer-video-production-los-angeles/` | Explainer cities | Not started |  |  |
+| 31 | `/explainer-video-production-san-francisco/` | Explainer cities | Not started |  |  |
+| 32 | `/explainer-video-production-chicago/` | Explainer cities | Not started |  |  |
+| 33 | `/explainer-video-production-austin/` | Explainer cities | Not started |  |  |
+| 34 | `/explainer-video-production-miami/` | Explainer cities | Not started |  |  |
+| 35 | `/explainer-video-production-sydney/` | Explainer cities | Not started |  | AU$3,950 / AU$7,900, "No GST applies" |
+| 36 | `/explainer-video-production-melbourne/` | Explainer cities | Not started |  | AU$3,950 / AU$7,900, "No GST applies" |
+| 37 | `/explainer-video-production-brisbane/` | Explainer cities | Not started |  | AU$3,950 / AU$7,900, "No GST applies" |
+| 38 | `/explainer-video-production-perth/` | Explainer cities | Not started |  | AU$3,950 / AU$7,900, "No GST applies" |
+| 39 | `/explainer-video-production-adelaide/` | Explainer cities | Not started |  | AU$3,950 / AU$7,900, "No GST applies" |
+| 40 | `/explainer-video-production-canberra/` | Explainer cities | Not started |  | AU$3,950 / AU$7,900, "No GST applies" |
+| 41 | `/animation-studio-new-york/` | Animation-studio cities | Not started |  |  |
+| 42 | `/animation-studio-los-angeles/` | Animation-studio cities | Not started |  |  |
+| 43 | `/animation-studio-san-francisco/` | Animation-studio cities | Not started |  |  |
+| 44 | `/animation-studio-chicago/` | Animation-studio cities | Not started |  |  |
+| 45 | `/animation-studio-atlanta/` | Animation-studio cities | Not started |  |  |
+| 46 | `/animation-studio-austin/` | Animation-studio cities | Not started |  |  |
+| 47 | `/animation-studio-boston/` | Animation-studio cities | Not started |  |  |
+| 48 | `/animation-studio-dallas/` | Animation-studio cities | Not started |  |  |
+| 49 | `/animation-studio-houston/` | Animation-studio cities | Not started |  |  |
+| 50 | `/animation-studio-philadelphia/` | Animation-studio cities | Not started |  |  |
+| 51 | `/animation-studio-portland/` | Animation-studio cities | Not started |  |  |
+| 52 | `/animation-studio-seattle/` | Animation-studio cities | Not started |  |  |
+| 53 | `/animation-studio-washington-dc/` | Animation-studio cities | Not started |  |  |
+| 54 | `/anime-animation-studio-new-york/` | Anime cities | Not started |  |  |
+| 55 | `/anime-animation-studio-los-angeles/` | Anime cities | Not started |  |  |
+| 56 | `/anime-animation-studio-san-francisco/` | Anime cities | Not started |  |  |
+| 57 | `/anime-animation-studio-chicago/` | Anime cities | Not started |  |  |
+| 58 | `/anime-animation-studio-seattle/` | Anime cities | Not started |  |  |
+| 59 | `/anime-animation-studio-texas/` | Anime cities | Not started |  |  |
+| 60 | `/bitbrawl/` | Case studies | Not started |  |  |
+| 61 | `/bee-bot-educational-animation/` | Case studies | Not started |  |  |
+| 62 | `/bitzer-ag-animated-explainer-video/` | Case studies | Not started |  |  |
+| 63 | `/larry-n-leonard-adult-animated-comedy-pilot/` | Case studies | Not started |  |  |
+| 64 | `/educational-animation-series/` | Case studies | Not started |  |  |
+| 65 | `/homes-by-westbay-real-estate-explainer-video/` | Case studies | Not started |  |  |
+| 66 | `/dolan-christmas-animation/` | Case studies | Not started |  | Dolan rule: published, never on homepage hero, service pages, ads or share images |
+| 67 | Blog post template (all posts) | Blog template | Not started |  | 87 posts in the sitemap today (brief said 89); one shared template |
