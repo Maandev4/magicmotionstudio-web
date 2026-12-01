@@ -179,7 +179,23 @@
       "find": "<div>84% of people say video convinced them to buy.</div>",
       "replace": "<div>No obligations, no hourly rates, no surprises.</div>",
       "note": "Owner 2026-12-01 (tracker row 3): unsourced stat held; neutral subhead taken from this page's own closing line"
+    },
+    {
+      "find": "<div><span></span>Explainer Video Pricing</div>",
+      "replace": "",
+      "note": "Owner 2026-12-01 (tracker row 3): removed from the hero (eyebrow)"
+    },
+    {
+      "find": "<p>Every price on this page is the price you pay. Nothing is held back for a sales call. Pricing does not change by location. The same rates apply whether you are hiring an animation studio in <a href=\"/animation-studio-boston/\">Boston</a>, <a href=\"/animation-studio-seattle/\">Seattle</a>, or <a href=\"/animation-studio-dallas/\">Dallas</a>.</p>",
+      "replace": "",
+      "note": "Owner 2026-12-01 (tracker row 3): removed from the hero (paragraph; Boston, Seattle and Dallas stay linked in the related cards)"
+    },
+    {
+      "find": "<div><a href=\"/contact/\">Book a Free Strategy Call</a><a href=\"/animation-portfolio/\">View Our Portfolio</a></div>",
+      "replace": "",
+      "note": "Owner 2026-12-01 (tracker row 3): the closing's two links removed (the form sits directly below; both pages stay linked from the header and footer); the four tick lines go via closingExtras: false, so the heading and intro centre over the form"
     }
   ],
-  "heroExtras": false
+  "heroExtras": false,
+  "closingExtras": false
 }
