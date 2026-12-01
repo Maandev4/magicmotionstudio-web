@@ -1334,3 +1334,10 @@ Owner-approved wording. It is not a duration and must not be reused as one; the 
 | Not-included marker restored | /animation-video-cost/ budget tiers | four live `li.missing` items (Starter: "Custom character design", "Complex scene changes or multiple environments", "Source file handover"; Mid-Tier: "Source file handover") lost their class at import | shown crossed out with "Not included" for screen readers, as on the live page. Words unchanged |
 | Hidden form state removed | /2d-animation-studio/ hero, and city pages where the state leads with an icon | "🎬 Got it / You will hear back within one business day…" and similar old-form states rendered as copy | removed, like "Thanks!" already was |
 | Carousel counters removed | site-wide | "01 / 06" slider position labels | removed (controls, not copy) |
+
+## /2d-animation-studio/: hero chips and quote card removed (owner, 2026-12-01)
+| Change | Where | Before | After |
+|---|---|---|---|
+| Hero proof chips removed | /2d-animation-studio/ only (config `heroExtras: false`) | "1,000+ videos delivered", "10+ years in production", "5-star rated studio", "Animated in house", "Voiceover in 20+ languages" | removed |
+| Old quote card removed | same | "Get a quote in 24 hours" / "Tell us about your project. You will get a real answer from the team that would animate it, not a sales sequence." / "Free quote. No obligation. Reply within one business day." | removed; the hero keeps its "Get a price in 24h" button |
+| Trust mosaic removed | /2d-animation-studio/ only (config `skip: what`) | "Our Promise · Every style, beautifully. · Anime · Explainer · Sitcom · All animation. One studio.", the six stat tiles and the wall of stills | removed; the hero and trust band lead straight into the portfolio, as on /anime-animation-studio/ |

@@ -113,6 +113,8 @@ export type LiveServiceData = {
   videoWork?: Record<string, string>;
   /** Live video names in the order the owner wants the rows, strongest first. Unlisted videos keep live order after. */
   videoOrder?: string[];
+  /** false: drop the live proof chips and the old quote card from the hero (owner 2026-12-01, 2D page). */
+  heroExtras?: boolean;
   /** Block key -> later block keys whose cards fold into it (one live card group split across sections). List the later keys in `skip`. */
   mergeCards?: Record<string, string[]>;
   /** Package card title -> delivery chip text, for a card whose live copy has no delivery line. Owner-approved copy only. */

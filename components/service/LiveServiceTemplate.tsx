@@ -102,7 +102,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   ) : null;
   const blocks: Record<string, React.ReactNode> = {
     auLine: auBlock,
-    hero: <LiveHero key="hero" h1Html={doc.h1Html} hero={hero} ok={heroOk} wall={data.wall} />,
+    hero: <LiveHero key="hero" h1Html={doc.h1Html} hero={data.heroExtras === false ? { ...hero, chips: [], card: undefined } : hero} ok={heroOk} wall={data.wall} />,
     trust: (
       <div key="trust" data-block="added">
         {/* Custom-quote and non-explainer pages (trustLabel ""): no explainer summary; custom quote: no timeline stat. */}

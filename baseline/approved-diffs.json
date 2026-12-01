@@ -1068,6 +1068,25 @@
    "check": "text-overlap",
    "reason": "Rollout batch A shared changes (owner 2026-12-01): the old quote form's hidden states (\"You're all set! … check your inbox shortly\", \"Something went wrong, please…\") are now removed when they lead with an icon, as the STATUS rule already did elsewhere, and the baseline's run-together stat and menu tokens (\"starsflawless\", \"served1010yrs\", \"05012d\") no longer exist. Checked token by token: every live heading and sentence still renders. 0.939.",
    "source": "owner 2026-12-01 (rollout batch A)"
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "match": "^h3: Get a quote in 24 hours",
+   "reason": "Owner removed the old quote card from the 2D hero (\"Get a quote in 24 hours\", its sentence and note) along with the five proof chips; the locked hero CTA stays.",
+   "source": "owner 2026-12-01"
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "text-overlap",
+   "reason": "Owner removed the hero proof chips (\"1,000+ videos delivered\", \"10+ years in production\", \"5-star rated studio\", \"Animated in house\", \"Voiceover in 20+ languages\") and the old quote card from the 2D hero.",
+   "source": "owner 2026-12-01"
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01: the trust mosaic under the hero (\"Our Promise\", the six stat tiles and the wall of stills behind them) is removed from this page, as on /anime-animation-studio/.",
+   "source": "owner 2026-12-01"
   }
  ]
 }

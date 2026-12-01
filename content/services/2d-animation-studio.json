@@ -88,7 +88,6 @@
   "order": [
     "hero",
     "trust",
-    "what",
     "content3",
     "pricing",
     "content10",
@@ -108,7 +107,8 @@
     "content6",
     "content7",
     "content8",
-    "content9"
+    "content9",
+    "what"
   ],
   "closing": "content14",
   "edits": [
@@ -132,5 +132,6 @@
       "content8",
       "content9"
     ]
-  }
+  },
+  "heroExtras": false
 }
