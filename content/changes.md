@@ -1395,3 +1395,10 @@ Parity: stale text-overlap rules for /explainer-video-company-in-miami/ and the 
 
 ## Design tracker row 3: /explainer-video-pricing/ to DESIGN-LOCK.md (2026-12-01)
 No words changed. Section order now follows the locked reference: hero → trust band → "Turn Viewers into Customers with Explainer Videos" (before/after, in the locked "What changes" design) → process → plans + AU line → reviews → cost guide intro (panel) → chapters 01–06 (white / panel alternating) → FAQ → related → form. Before: plans second, reviews after the FAQ.
+
+## Design tracker row 3 fixes (owner, 2026-12-01)
+| Change | Where | Before | After |
+|---|---|---|---|
+| Unsourced stat held | /explainer-video-pricing/ before/after, "The Magic Motion Way" subhead | "84% of people say video convinced them to buy." | "No obligations, no hourly rates, no surprises." (this page's own closing-section line) |
+| Plan-block figure tiles removed | /explainer-video-pricing/ plans | "1,000+ Animated videos produced", "10+ Years running the studio", "3M+ Views across client videos" | removed: the trust band directly above shows the same figures |
+| Order | /explainer-video-pricing/ | compare, process, plans, reviews | plans directly after the trust band (page exception in DESIGN-LOCK.md), then compare, process, reviews |

@@ -125,10 +125,10 @@
   "order": [
     "hero",
     "trust",
-    "content3",
-    "process",
     "content2",
     "auLine",
+    "content3",
+    "process",
     "reviews",
     "content4",
     "content5",
@@ -174,6 +174,11 @@
       "find": "and adds the longer runtime, extra revision rounds and the full campaign asset suite.",
       "replace": "and adds the longer runtime and the full campaign asset suite.",
       "note": "Owner 2026-12-01 (review of d9485fd, answer 2): revision rounds are the same on both plans"
+    },
+    {
+      "find": "<div>84% of people say video convinced them to buy.</div>",
+      "replace": "<div>No obligations, no hourly rates, no surprises.</div>",
+      "note": "Owner 2026-12-01 (tracker row 3): unsourced stat held; neutral subhead taken from this page's own closing line"
     }
   ],
   "heroExtras": false

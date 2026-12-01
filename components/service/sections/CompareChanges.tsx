@@ -4,7 +4,7 @@ import { WRAP } from "@/components/service/sections/ui";
 const SECTION = `${WRAP} py-14 lg:py-16`;
 const EYEBROW = "font-[family-name:var(--font-display)] text-[15px] font-bold text-pink-ink";
 
-export type Changes = { eyebrow: string; h2: { before: string; accent: string }; before: { title: string; subhead: string; items: string[] }; after: { title: string; subhead: string; items: string[] } };
+export type Changes = { eyebrow: string; h2: { before: string; accent: string }; /** Optional live intro paragraphs under the H2 (owner 2026-12-01, pricing page). The reference page has none. */ intro?: string[]; before: { title: string; subhead: string; items: string[] }; after: { title: string; subhead: string; items: string[] } };
 
 /**
  * "What changes when you work with us": typical studio vs Magic Motion Studio. The explainer page's block, shared so
@@ -20,6 +20,9 @@ export function CompareChanges({ c }: { c: Changes }) {
             <div id="compare">
               <RevealHeading a={c.h2.before} b={c.h2.accent} className="mt-2" />
             </div>
+            {c.intro?.map((x, i) => (
+              <p key={i} className="mx-auto mt-4 max-w-[60ch] text-[18px] leading-relaxed text-ink-2" dangerouslySetInnerHTML={{ __html: x }} />
+            ))}
           </div>
           <div className="mx-auto mt-12 grid max-w-[1000px] gap-12 md:grid-cols-2 md:gap-0 md:divide-x md:divide-line">
             <div className="md:pr-12">

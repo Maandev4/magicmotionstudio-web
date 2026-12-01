@@ -12,16 +12,7 @@ export function LivePlansBlock({ p, label }: { p: LivePlans; label: string }) {
   const html = (x: string, cls: string) => <span className={cls} dangerouslySetInnerHTML={{ __html: x }} />;
   return (
     <>
-      {p.stats.length > 0 && (
-        <dl className="mt-10 grid grid-cols-3 gap-4 lg:max-w-[720px]">
-          {p.stats.map((s) => (
-            <div key={s.label} className="flex flex-col rounded-[20px] border-2 border-line-2 bg-white p-4 lg:p-5">
-              <dt className="order-2 mt-2 text-[14px] leading-snug text-ink-2">{s.label}</dt>
-              <dd className="order-1 font-[family-name:var(--font-display)] text-[clamp(28px,3.4vw,40px)] font-black leading-none tracking-[-0.03em] text-ink">{s.value}</dd>
-            </div>
-          ))}
-        </dl>
-      )}
+      {/* The figure tiles (1,000+ / 10+ / 3M+) repeat the trust band's stats and are not shown (owner 2026-12-01, tracker row 3). */}
       <div className="mt-8 flex flex-col gap-4 lg:flex-row lg:items-stretch">
         {p.ctas.map((c) => (
           <EstimateButton key={c.title} location={`service-${label}`} className="flex flex-col items-start rounded-[20px] bg-ink px-6 py-4 text-left text-white hover:bg-ink-2 lg:max-w-[420px]">

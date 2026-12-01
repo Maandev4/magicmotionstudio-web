@@ -10,7 +10,7 @@ import { TileCardsBlock } from "@/components/service/sections/TileCards";
 import { BuyerGuideBlock } from "@/components/service/sections/BuyerGuide";
 import { LivePlansBlock } from "@/components/service/sections/LivePlans";
 import { ChapterBlock } from "@/components/service/sections/Chapter";
-import { LiveCompare } from "@/components/service/sections/LiveCompare";
+import { CompareChanges } from "@/components/service/sections/CompareChanges";
 import { EstimateButton } from "@/components/EstimateQuiz";
 import { ClampText, MobileMore } from "./Mobile";
 import { Scroller } from "@/components/service/Scroller";
@@ -274,7 +274,15 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
     );
   // Before/after comparison in the locked "What changes" design (design tracker row 3).
   const ba = parseBeforeAfter(b.source);
-  if (ba) return <LiveCompare c={ba} label={label} />;
+  if (ba) {
+    const m = ba.head.h2Html.match(/^([\s\S]*?)\s*<span>([\s\S]*?)<\/span>\s*$/);
+    const txt = (h: string) => h.replace(/<[^>]+>/g, "").trim();
+    return (
+      <div data-block="live" data-live={label}>
+        <CompareChanges c={{ eyebrow: ba.head.eyebrow ?? "", h2: m ? { before: txt(m[1]), accent: txt(m[2]) } : { before: txt(ba.head.h2Html), accent: "" }, intro: ba.head.introHtml, before: ba.before, after: ba.after }} />
+      </div>
+    );
+  }
   // A numbered guide chapter (pricing page cost guide 01 to 06): design tracker row 3.
   const chapter = parseChapter(b.source);
   if (chapter) return <ChapterBlock c={chapter} label={label} tone={tone === "panel" ? "panel" : "white"} />;

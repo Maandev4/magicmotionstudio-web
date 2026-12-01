@@ -75,3 +75,11 @@ No two dark sections touch; the lemon band is the only yellow surface.
 - FAQ: single column (intro above the questions), no sticky column below `xl`.
 - Sticky bottom CTA ("Get a price") appears after the hero and hides over the hero CTAs and the form.
 - No horizontal page scroll; every tap target ≥ 24px (`npm run targets`).
+
+## Page exceptions (owner-approved)
+
+| Page | Exception | Approved |
+|---|---|---|
+| `/explainer-video-pricing/` | Plans ("How much does an animated explainer video cost?" + Launch/Growth cards + AU line) sit **directly after the trust band**, then before/after, process, reviews, cost guide 01–06, FAQ, related, form. The plan block has no figure tiles (they repeat the trust band). | owner 2026-12-01, tracker row 3 |
+
+`components/service/sections/CompareChanges.tsx` takes an optional `intro` (live intro paragraphs under the H2; owner 2026-12-01). The reference page passes none and renders identically (design-lock 0%).
