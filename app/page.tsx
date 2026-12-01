@@ -3,7 +3,7 @@ import { getHome } from "@/lib/home";
 import { toMetadata } from "@/lib/seo";
 import site from "@/content/site.json";
 import copy from "@/content/copy/home.json";
-import { WorkRows, type WorkRow } from "@/components/home/WorkRows";
+import { WorkRows } from "@/components/home/WorkRows";
 import { Hero } from "@/components/home/Hero";
 import { ProofBand } from "@/components/home/ProofBand";
 import { ReelSelector, type ReelService } from "@/components/home/ReelSelector";
