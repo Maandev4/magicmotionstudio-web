@@ -138,12 +138,19 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         added
         eyebrow={shared.pricing.eyebrow}
         heading={
+          // The pricing page keeps its live question as a real H2 (owner 2026-12-01, tracker row 3); same look.
+          data.pricingHeadingTag === "h2" ? (
+            <h2 className={`${H2} mt-5 font-[family-name:var(--font-display)] text-[clamp(32px,3.4vw,47px)] font-black leading-[1.05] tracking-[-0.04em] [&_span]:text-pink-ink`}>
+              {(data.pricingHeading ?? shared.pricing.h2).before} <span>{(data.pricingHeading ?? shared.pricing.h2).accent}</span>
+            </h2>
+          ) : (
           <p className={`${H2} mt-5 font-[family-name:var(--font-display)] text-[clamp(32px,3.4vw,47px)] font-black leading-[1.05] tracking-[-0.04em] [&_span]:text-pink-ink`}>
             {(data.pricingHeading ?? shared.pricing.h2).before} <span>{(data.pricingHeading ?? shared.pricing.h2).accent}</span>
           </p>
+          )
         }
         short={shared.pricing.short}
-        moreHref={shared.pricing.more.href}
+        moreHref={data.pricingMoreHref ?? shared.pricing.more.href}
         plans={toPanelPlans(plans, undefined, data.currency)}
         note={pricesIn(data.pricingCategory, data.currency)?.note}
         title={data.pricingTitle}

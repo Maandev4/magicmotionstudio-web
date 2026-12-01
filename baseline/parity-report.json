@@ -266,7 +266,7 @@
    "path": "*",
    "check": "text-overlap",
    "reason": "Gaps are old chrome, forms, comments and words run together in the baseline (5 of the pages sampled by hand; the rest not read)",
-   "hits": 52
+   "hits": 53
   },
   {
    "path": "/contact/",
@@ -926,7 +926,7 @@
    "path": "/about-us/",
    "check": "text-overlap",
    "reason": "Rollout batch A (owner 2026-12-01): the founder facts, the numbers, the timeline, the team and the three confirmed reviews now render as separate labels and values, so the baseline's run-together tokens from those blocks (\"served2016founded\", \"animationrolefounder\", \"40%demo\", \"lklauren\", \"5average\", \"rating98%on\") no longer exist. Checked token by token: every other absent token is old menu or footer chrome. 0.936. Every live word still renders.",
-   "hits": 1
+   "hits": 0
   },
   {
    "path": "/animation-video-cost/",

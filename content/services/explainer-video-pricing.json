@@ -101,7 +101,8 @@
       "tone": "white"
     },
     "content4": {
-      "tone": "panel"
+      "tone": "panel",
+      "id": "cost-guide"
     },
     "content5": {
       "tone": "white"
@@ -125,8 +126,7 @@
   "order": [
     "hero",
     "trust",
-    "content2",
-    "auLine",
+    "pricing",
     "content3",
     "process",
     "reviews",
@@ -140,10 +140,11 @@
     "faq"
   ],
   "skip": [
+    "content2",
     "what"
   ],
   "closing": "cta",
-  "auLine": true,
+  "auLine": false,
   "edits": [
     {
       "find": "<div>Voiceover</div><div>2 revision rounds</div>",
@@ -197,5 +198,11 @@
     }
   ],
   "heroExtras": false,
-  "closingExtras": false
+  "closingExtras": false,
+  "pricingHeading": {
+    "before": "How much does an animated explainer video",
+    "accent": "cost?"
+  },
+  "pricingHeadingTag": "h2",
+  "pricingMoreHref": "#cost-guide"
 }

@@ -146,6 +146,10 @@ export type LiveServiceData = {
   closing?: string;
   /** Pricing card heading, pattern "[Topic] explainer video pricing, published." (owner 2026-11-18). */
   pricingHeading?: { before: string; accent: string };
+  /** "h2": the pricing heading is a real H2 (the pricing page's own question). */
+  pricingHeadingTag?: "h2";
+  /** Target of the pricing card's "See the full cost breakdown" link (the pricing page points at its own guide). */
+  pricingMoreHref?: string;
   /** Related services: explicit paths (pricing, hub, related industries). */
   related?: string[];
   /** Plan card title, e.g. "SaaS explainer video cost". */

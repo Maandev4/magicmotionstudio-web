@@ -80,6 +80,6 @@ No two dark sections touch; the lemon band is the only yellow surface.
 
 | Page | Exception | Approved |
 |---|---|---|
-| `/explainer-video-pricing/` | Plans ("How much does an animated explainer video cost?" + Launch/Growth cards + AU line) sit **directly after the trust band**, then before/after, process, reviews, cost guide 01–06, FAQ, related, form. The plan block has no figure tiles (they repeat the trust band). | owner 2026-12-01, tracker row 3 |
+| `/explainer-video-pricing/` | The locked pricing section (`PricingSection`, same as the reference page) sits **directly after the trust band**, headed by the page's own question as a real H2 ("How much does an animated explainer video cost?"; `pricingHeadingTag: "h2"`), its "See the full cost breakdown" card pointing at the on-page guide (`#cost-guide`). No AU line on this page. Then before/after, process, reviews, cost guide 01–06, FAQ, related, form. | owner 2026-12-01, tracker row 3 |
 
 `components/service/sections/CompareChanges.tsx` takes an optional `intro` (live intro paragraphs under the H2; owner 2026-12-01). The reference page passes none and renders identically (design-lock 0%).
