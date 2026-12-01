@@ -30,6 +30,8 @@ export const stripH1Marker = (html: string) => html.replace(/<div data-h1=""><\/
 
 const BLOCK = new RegExp(blocked.patterns.map((p) => p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|"), "i");
 export const isBlocked = (src: string) => BLOCK.test(src);
+const ON_HOLD: Record<string, string> = (blocked as { onHold?: { youtube?: Record<string, string> } }).onHold?.youtube ?? {};
+const norm1 = (t: string) => t.replace(/\s+/g, " ").trim();
 
 /** Owner exclusions: remove media that references a blocked file, plus any wrapper left with no text. */
 export function stripBlocked(html: string): string {
@@ -290,6 +292,17 @@ export function stripPopups(html: string): string {
       while (t.parent().length && /^[✕×✖]?$/.test(t.parent().text().trim())) t = t.parent();
       t.remove();
     }
+  });
+  // Projects on hold (content/blocked-media.json "onHold", owner 2026-12-01: Sweden Rock Festival): the player and the
+  // label block beside it ("Motion Animation" / "Sweden Rock Festival 2025") go, so the tile disappears whole.
+  $("iframe").each((_, f) => {
+    const id = ($(f).attr("src") ?? "").match(/embed\/([\w-]+)/)?.[1];
+    if (!id || !(id in ON_HOLD)) return;
+    const player = $(f).parent();
+    const tile = player.parent();
+    const rest = tile.children().not(player);
+    if (tile.children().length === 2 && rest.is("div") && norm1(rest.text()).length < 120) tile.remove();
+    else player.remove();
   });
   // Carousel position counters ("01 / 06"): slider chrome from the old site, not copy (owner, 2026-12-01).
   $("div, span").each((_, el) => {

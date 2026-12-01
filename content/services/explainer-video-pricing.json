@@ -124,8 +124,8 @@
     },
     {
       "find": "<div>5 revision rounds <span>was 2</span></div>",
-      "replace": "<div>Up to 3 revision rounds per stage</div>",
-      "note": "Owner 2026-12-01 (Batch B browser review, step 0b item 3): accuracy rule, up to 3 revision rounds per stage (Growth card; the \"was 2\" strikethrough removed)"
+      "replace": "",
+      "note": "Owner 2026-12-01 (review of d9485fd, answer 2): the revision line comes off the Growth card's \"Only on Growth\" list (both plans have the same revision rounds); the \"was 2\" strikethrough with it"
     },
     {
       "find": "original sound design and music composition, 2 revision rounds at every production stage,",
@@ -136,6 +136,16 @@
       "find": "The <strong>Launch plan includes 2 revision rounds</strong> and the <strong>Growth plan includes 5 revision rounds</strong>",
       "replace": "The <strong>Launch plan includes up to 3 revision rounds per stage</strong> and the <strong>Growth plan includes up to 3 revision rounds per stage</strong>",
       "note": "Owner 2026-12-01 (Batch B browser review, step 0b item 3): accuracy rule, up to 3 revision rounds per stage (FAQ)"
+    },
+    {
+      "find": "<span>+7</span>Only on Growth",
+      "replace": "<span>+6</span>Only on Growth",
+      "note": "Owner 2026-12-01 (review of d9485fd, answer 2): count follows the list (seven items, less the revision line)"
+    },
+    {
+      "find": "and adds the longer runtime, extra revision rounds and the full campaign asset suite.",
+      "replace": "and adds the longer runtime and the full campaign asset suite.",
+      "note": "Owner 2026-12-01 (review of d9485fd, answer 2): revision rounds are the same on both plans"
     }
   ],
   "heroExtras": false

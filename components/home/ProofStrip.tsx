@@ -5,7 +5,6 @@ const CLIENTS = [
   "Bee-Bot",
   "Bitzer AG",
   "Larry N' Leonard",
-  "Sweden Rock Festival",
   "Hyper",
   "Lobee Learning",
 ];

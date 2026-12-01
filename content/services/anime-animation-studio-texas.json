@@ -107,7 +107,6 @@
   "order": [
     "hero",
     "trust",
-    "what",
     "content2",
     "content3",
     "content4",
@@ -158,9 +157,15 @@
       "find": "<a href=\"/how-to-get-your-manga-animated/\"> Learn more <svg>",
       "replace": "<a href=\"/how-to-get-your-manga-animated/\"> Read our guide to getting your manga animated <svg>",
       "note": "Lighthouse SEO 2026-11-24 (owner-approved): a generic \"Learn more\" anchor describes nothing to a crawler or a screen reader. Anchor text now names the page it points at; the href and everything else are unchanged."
+    },
+    {
+      "find": "Two revision rounds are included at this stage",
+      "replace": "Up to 3 revision rounds per stage are included at this stage",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
     }
   ],
   "skip": [
+    "what",
     "why2"
   ]
 }

@@ -74,7 +74,6 @@
   "order": [
     "hero",
     "trust",
-    "content2",
     "content3",
     "content11",
     "why2",
@@ -86,12 +85,13 @@
     "reviews"
   ],
   "skip": [
-    "what",
+    "content2",
     "content5",
     "content6",
     "content7",
     "content8",
-    "content9"
+    "content9",
+    "what"
   ],
   "closing": "content13",
   "edits": [],

@@ -122,6 +122,16 @@
       "find": "The Pro package includes source files as standard.",
       "replace": "The Growth plan includes source files as standard.",
       "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
+    },
+    {
+      "find": "for approval with two revision rounds before",
+      "replace": "for approval with up to 3 revision rounds per stage before",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "with two revision rounds for approval",
+      "replace": "with up to 3 revision rounds per stage for approval",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
     }
   ],
   "videosAsRows": true,

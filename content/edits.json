@@ -708,6 +708,16 @@
       "find": "title=\"HubSpot <a href=\">Animated Explainer</a> Video: Inbound Marketing\" allow=",
       "replace": "title=\"HubSpot Animated Explainer Video: Inbound Marketing\" allow=",
       "note": "Batch 5c defect fix (2026-11-21): the live auto-linker put a link inside the YouTube iframe's title attribute, breaking the tag (title read \"HubSpot <a href=\", the rest became hidden fallback text). Title restored; nothing visible changes."
+    },
+    {
+      "find": "Two revision rounds included",
+      "replace": "Up to 3 revision rounds per stage included",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "Two rounds of revisions are built into every production",
+      "replace": "Up to 3 rounds of revisions per stage are built into every production",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
     }
   ],
   "/how-to-commission-anime-animation/": [
@@ -744,6 +754,16 @@
       "find": "produces animated explainer videos for SaaS companies in 14 business days. We start",
       "replace": "produces animated explainer videos for SaaS companies in 3 to 4 weeks. We start",
       "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "Two revision rounds included",
+      "replace": "Up to 3 revision rounds per stage included",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "Two structured revision rounds are built into every project",
+      "replace": "Up to 3 structured revision rounds per stage are built into every project",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
     }
   ],
   "/voiceover-for-explainer-videos/": [
@@ -841,6 +861,11 @@
       "find": "<table><thead><tr><th>Stage</th><th>What Happens</th><th>Timeline</th></tr></thead><tbody><tr><td>Brief and Strategy</td><td>Audience definition, key message, call to action, tone, animation style direction</td><td>1-2 days</td></tr><tr><td>Script</td><td>First draft written to brief, client feedback, revisions, script lock</td><td>2-3 days</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client approval before animation begins</td><td>2-3 days</td></tr><tr><td>Voiceover</td><td>Talent selection from shortlist, studio recording, delivery</td><td>1-2 days</td></tr><tr><td>Character and Scene Design</td><td>Visual style, custom characters and environments designed to brand</td><td>2-3 days</td></tr><tr><td>Animation</td><td>Full motion production synced to approved voiceover track</td><td>3-5 days</td></tr><tr><td>Sound Design and Music</td><td>Soundtrack selection, sound effects, full audio mix</td><td>1 day</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, file export in all required formats</td><td>1-2 days</td></tr></tbody></table>",
       "replace": "<table><thead><tr><th>Stage</th><th>What Happens</th></tr></thead><tbody><tr><td>Brief and Strategy</td><td>Audience definition, key message, call to action, tone, animation style direction</td></tr><tr><td>Script</td><td>First draft written to brief, client feedback, revisions, script lock</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client approval before animation begins</td></tr><tr><td>Voiceover</td><td>Talent selection from shortlist, studio recording, delivery</td></tr><tr><td>Character and Scene Design</td><td>Visual style, custom characters and environments designed to brand</td></tr><tr><td>Animation</td><td>Full motion production synced to approved voiceover track</td></tr><tr><td>Sound Design and Music</td><td>Soundtrack selection, sound effects, full audio mix</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, file export in all required formats</td></tr></tbody></table>",
       "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: our schedule was stated in day counts; the Timeline column is removed (stages and what happens kept)"
+    },
+    {
+      "find": "including two revision rounds at script and animation stages",
+      "replace": "including up to 3 revision rounds per stage",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
     }
   ],
   "/explainer-video-company-in-sydney/": [
@@ -878,6 +903,11 @@
       "find": "For full pricing details and rush delivery options, <a",
       "replace": "For full pricing details, <a",
       "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R1: no rush offer"
+    },
+    {
+      "find": "including two revision rounds at script and animation stages",
+      "replace": "including up to 3 revision rounds per stage",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
     }
   ],
   "/explainer-video-company-in-perth/": [
@@ -890,6 +920,11 @@
       "find": "A standard 60 to 90 second explainer video takes four to six weeks from confirmed brief to final delivery. Rush production timelines of two to three weeks are available for time-sensitive requirements such as investor roadshows, conference presentations, or AUKUS tender submissions.",
       "replace": "A standard 60 to 90 second explainer video from Magic Motion Studio takes 3 to 4 weeks from confirmed brief to final delivery. For time-sensitive requirements such as investor roadshows, conference presentations, or AUKUS tender submissions, tell us your deadline on the form and we'll confirm what's possible.",
       "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R1, R2: our timeline 3–4 weeks; deadline line instead of the rush offer (body + FAQ schema)"
+    },
+    {
+      "find": "Two revision rounds are included.",
+      "replace": "Up to 3 revision rounds per stage are included.",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
     }
   ],
   "/what-are-motion-graphics/": [
@@ -1138,6 +1173,11 @@
       "find": "<div>14-day delivery · ",
       "replace": "<div>3 to 4 week delivery · ",
       "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "including two revision rounds at script and animation stages",
+      "replace": "including up to 3 revision rounds per stage",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
     }
   ],
   "/explainer-video-company-in-austin/": [
@@ -1170,6 +1210,11 @@
       "find": "<div>14-day delivery · ",
       "replace": "<div>3 to 4 week delivery · ",
       "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "including two revision rounds at script and animation stages",
+      "replace": "including up to 3 revision rounds per stage",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
     }
   ],
   "/explainer-video-company-in-chicago/": [
@@ -1330,6 +1375,11 @@
       "find": "Rush production timelines of two to three weeks are available for Senate committee deadlines, budget announcement communications, or defence tender submissions with a fixed close date.",
       "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
       "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R1 (FAQ body + schema)"
+    },
+    {
+      "find": "Two revision rounds are included.",
+      "replace": "Up to 3 revision rounds per stage are included.",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
     }
   ],
   "/explainer-video-company-in-los-angeles/": [
@@ -1478,6 +1528,16 @@
       "find": "a guaranteed timeline commitment,",
       "replace": "a confirmed timeline commitment,",
       "note": "Owner 2026-11-22 (step 5 open questions, Q4): buyer advice: \"guaranteed\" becomes \"confirmed\""
+    },
+    {
+      "find": "with two revision rounds included",
+      "replace": "with up to 3 revision rounds per stage included",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "and two revision rounds per stage",
+      "replace": "and up to 3 revision rounds per stage",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
     }
   ],
   "/explainer-video-company-in-san-francisco/": [
@@ -1631,6 +1691,11 @@
       "find": "Here is the honest comparison.",
       "replace": "Here is the honest comparison. The costs and timelines below are typical market ranges.",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the 2D versus 3D table is framed as the market"
+    },
+    {
+      "find": "Two revision rounds are included at animation stage",
+      "replace": "Up to 3 revision rounds per stage are included",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
     }
   ],
   "/2d-animation-services-in-perth/": [
@@ -1933,6 +1998,11 @@
       "find": "<div>14-day delivery · Custom animation · Full commercial rights · Australian-owned studio</div>",
       "replace": "<div>3 to 4 week delivery · Custom animation · Full commercial rights · Australian-owned studio</div>",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "includes two revision rounds at script stage and two at animation stage",
+      "replace": "includes up to 3 revision rounds per stage",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
     }
   ],
   "/2d-animation-services-in-miami/": [
@@ -1955,6 +2025,21 @@
       "find": "<div>14-day delivery · Bilingual production · Full commercial rights included</div>",
       "replace": "<div>3 to 4 week delivery · Bilingual production · Full commercial rights included</div>",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Two revision rounds at this stage cost nothing extra",
+      "replace": "Up to 3 revision rounds per stage cost nothing extra",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "with two revision rounds included",
+      "replace": "with up to 3 revision rounds per stage included",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "with two revision rounds.",
+      "replace": "with up to 3 revision rounds per stage.",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
     }
   ],
   "/2d-animation-services-in-san-francisco/": [
@@ -2189,6 +2274,13 @@
       "find": "2014",
       "replace": "2016",
       "note": "Owner 2026-12-01 (batch A question 2): the founding year is 2016, as in the founder block (story, timeline, numbers card, schema description and foundingDate)"
+    }
+  ],
+  "/bitzer-ag-animated-explainer-video/": [
+    {
+      "find": "Two revision rounds are included as standard",
+      "replace": "Up to 3 revision rounds per stage are included as standard",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
     }
   ]
 }

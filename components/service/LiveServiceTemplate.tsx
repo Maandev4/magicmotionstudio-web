@@ -47,6 +47,10 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   const heroOk = covers(hero.source, [hero.eyebrow, hero.leadHtml, ...hero.ctas.map((c) => c.text), ...hero.bullets, ...hero.items, hero.itemsTitle ?? "", hero.itemsSub ?? "", ...hero.links.map((l) => l.text), hero.statsTitle ?? "", ...hero.stats.flatMap((s) => [s.value, s.label]), ...hero.buttons, ...hero.chips, ...(hero.card ? [hero.card.title, ...hero.card.textHtml] : []), ...hero.extraHtml]);
   // Pages whose live copy has no process section (city pages) set process: -1 and never place "process" in the order.
   const proc = data.sections.process >= 0 ? parseProcess(S[data.sections.process]) : null;
+  // Anime is quote-only (owner rule R7): a step's duration chip ("1-2 weeks", "Day 3") reads "Timeline based on scope"
+  // (owner 2026-12-01, answer 3). Quote-turnaround chips ("24hr quote") and non-timing chips stay.
+  const TIMING = /\b(\d+\s*(?:[-–]|to)\s*)?\d*\s*(days?|weeks?|months?)\b/i;
+  const scoped = (w: string) => (data.pricingCategory === "anime" && TIMING.test(w) ? "Timeline based on scope" : w);
   const procOk = proc && proc.head && covers(proc.source, [...textOf(proc.head), ...proc.steps.flatMap((s) => [s.week, s.n, s.title, s.bodyHtml, ...s.tags]), ...proc.buttons, ...proc.extraHtml]);
   // One FAQ list (live accordion + schema-only questions, duplicates merged); the FAQPage schema is built from the same list.
   const faq = liveFaq(doc, data);
@@ -115,7 +119,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       <div key="process" data-block="live" data-live="process">
         <ProcessSteps
           heading={<><SectionHead h={proc.head!} /><Extras items={proc.extraHtml} className="mt-4" /></>}
-          steps={proc.steps.map((s, i) => ({ ...(/^stage \d{1,2}$/i.test(s.n) ? { n: s.n.replace(/\D/g, ""), week: s.n } : { n: s.n, week: s.week }), title: s.title, line: "", bodyHtml: s.bodyHtml, tags: s.tags, ...data.processImages[i % data.processImages.length] }))}
+          steps={proc.steps.map((s, i) => ({ ...(/^stage \d{1,2}$/i.test(s.n) ? { n: s.n.replace(/\D/g, ""), week: s.n } : { n: s.n, week: scoped(s.week) }), title: s.title, line: "", bodyHtml: s.bodyHtml, tags: s.tags.map(scoped), ...data.processImages[i % data.processImages.length] }))}
           cta={
             <span data-block="added">
               <EstimateButton location="service-process" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-[family-name:var(--font-display)] font-bold text-ink">
@@ -331,7 +335,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
           <div key={key} data-block="live" data-live={key}>
             <ProcessSteps
               heading={<SectionHead h={pr.head} />}
-              steps={pr.steps.map((x, i) => ({ ...x, line: "", ...data.processImages[i % data.processImages.length] }))}
+              steps={pr.steps.map((x, i) => ({ ...x, week: scoped(x.week), tags: x.tags.map(scoped), line: "", ...data.processImages[i % data.processImages.length] }))}
               cta={
                 <span data-block="added">
                   <EstimateButton location="service-process" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-[family-name:var(--font-display)] font-bold text-ink">
@@ -414,7 +418,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   return (
     <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
       {order.filter((k) => k !== closingKey).map((k) => blocks[k])}
-      <RelatedServices docs={related} />
+      <RelatedServices docs={related} quoteOnly={custom} />
       {closing}
       {custom ? <QuoteRedirect /> : <EstimateQuiz pricing={quizPricingFor(data.pricingCategory, data.currency)} />}
       <StickyCta href="#book" hideOn={["book"]} quiz={!custom} />

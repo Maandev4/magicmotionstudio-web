@@ -172,5 +172,14 @@
       "replace": "",
       "note": "Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form)"
     }
+  ],
+  "videosAsRows": true,
+  "videoWork": {
+    "BitBrawl Animation Teaser": "bitbrawl"
+  },
+  "videoOrder": [
+    "BitBrawl Animation Teaser",
+    "Patchy, Meme Coin Anime",
+    "Japanese Style 2D Animation"
   ]
 }

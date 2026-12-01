@@ -504,13 +504,6 @@
   },
   {
    "check": "text-overlap",
-   "path": "/corporate-explainer-video/",
-   "match": "^0\\.98 0\\.(8[5-9]|9[0-7])",
-   "reason": "Clean hero (form card removed), style marquee stat tiles held (decor; TV-show stills blocked), duplicate live section shown once, slim closing, homepage review set.",
-   "source": "owner brief 2026-11-19"
-  },
-  {
-   "check": "text-overlap",
    "path": "/vtuber-animation-cost/",
    "match": "^0\\.98 0\\.9[0-3]",
    "reason": "Owner 2026-11-19: no Fiverr/Upwork mentions (4 phrases).",
@@ -554,8 +547,8 @@
   {
    "check": "text-overlap",
    "path": "/anime-pilot-production-studio/",
-   "match": "^0\\.98 0\\.(8[5-9]|9[0-7])",
-   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "match": "^0\\.98 0\\.(8[5-9]|9[0-7]?)$|^0\\.98 0\\.9$",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present. Updated 2026-12-01: Sweden Rock Festival tile removed (on hold) and step durations shown as \"Timeline based on scope\" (owner answer 3); 0.9.",
    "source": "owner brief 2026-11-20"
   },
   {
@@ -718,12 +711,6 @@
    "path": "/what-is-2d-animation/",
    "match": "^h3: 14 Business Days",
    "reason": "Batch 5f, R2 (owner 2026-11-21): H3 \"14 Business Days\" now reads \"3 to 4 Weeks\".",
-   "source": "owner 2026-11-21 (R2)"
-  },
-  {
-   "check": "text-overlap",
-   "path": "/explainer-video-company-in-miami/",
-   "reason": "Batch 5f, R2: the process table's Typical Duration column removed (its day counts added up to our 14-day delivery). Other gaps: the held \"96% of people\" claim (stripped site-wide) and baseline words run together across tags. Content check: every remaining live word present.",
    "source": "owner 2026-11-21 (R2)"
   },
   {
@@ -1089,12 +1076,6 @@
    "source": "owner 2026-12-01"
   },
   {
-   "path": "/corporate-explainer-video/",
-   "check": "text-overlap",
-   "reason": "Owner 2026-12-01 (corporate page design pass): cost cards, style tags, the Not/Measure rows and the glossary render as separate words, so the baseline's run-together tokens (\"stylelargestmotion\", \"022d recognitionillustrated\", \"versionsoften\") no longer exist. The \"Our Promise\" mosaic was already off this page as decoration since batch 1, and the old hero form's hidden states are removed. Checked token by token: every live heading and sentence renders. 0.90.",
-   "source": "owner 2026-12-01"
-  },
-  {
    "path": "/about-us/",
    "check": "description",
    "reason": "Owner answer to batch A question 2: the founding year is 2016 (as in the founder block). \"since 2014\" becomes \"since 2016\" in the meta, OG and Twitter descriptions; logged in content/changes.md.",
@@ -1153,6 +1134,152 @@
    "check": "text-overlap",
    "reason": "Rollout batch C: the process section now renders as steps instead of raw markup, and the market section's stat tiles render as values, labels and sources, so the baseline's run-together tokens (\"animatica\", \"zconsumer\", \"starsflawless\") no longer exist. Checked token by token: the only real words absent are earlier approved removals (R1 \"Rush delivery … launch dates\", the \"Learn more\" links already renamed to \"See our … service\"); the rest are menu, footer and hidden form states. 0.912.",
    "source": "owner 2026-12-01 (rollout batch C)"
+  },
+  {
+   "path": "/animation-studio-atlanta/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/animation-studio-austin/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/animation-studio-boston/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/animation-studio-chicago/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/animation-studio-dallas/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/animation-studio-houston/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/animation-studio-los-angeles/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/animation-studio-new-york/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/animation-studio-philadelphia/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/animation-studio-portland/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/animation-studio-san-francisco/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/animation-studio-seattle/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/animation-studio-washington-dc/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/anime-animation-studio-chicago/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the anime city pages, as on /anime-animation-studio/.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/anime-animation-studio-los-angeles/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the anime city pages, as on /anime-animation-studio/.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/anime-animation-studio-new-york/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the anime city pages, as on /anime-animation-studio/.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/anime-animation-studio-san-francisco/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the anime city pages, as on /anime-animation-studio/.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/anime-animation-studio-seattle/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the anime city pages, as on /anime-animation-studio/.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/anime-animation-studio-texas/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the anime city pages, as on /anime-animation-studio/.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/animation-studio-houston/",
+   "check": "text-overlap",
+   "reason": "Duplicate stats block removed (owner answer 1): its tile words (\"Every style, beautifully\", \"Verified\", \"Flawless Google rating\") and run-together tile tokens go with it. Checked token by token: the rest are menu, footer and hidden form states. 0.938.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/animation-studio-portland/",
+   "check": "text-overlap",
+   "reason": "Duplicate stats block removed (owner answer 1): its tile words (\"Every style, beautifully\", \"Verified\", \"Flawless Google rating\") and run-together tile tokens go with it. Checked token by token: the rest are menu, footer and hidden form states. 0.934.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/explainer-video-examples-that-convert/",
+   "check": "heading-missing",
+   "match": "^h3: Two revision rounds included\\b",
+   "reason": "Owner 2026-12-01 (answer 5, accuracy rule): the H3 now reads \"Up to 3 revision rounds per stage included\"; logged in content/changes.md.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/how-to-explain-a-complex-saas-product/",
+   "check": "heading-missing",
+   "match": "^h3: Two revision rounds included\\b",
+   "reason": "Owner 2026-12-01 (answer 5, accuracy rule): the H3 now reads \"Up to 3 revision rounds per stage included\"; logged in content/changes.md.",
+   "source": "owner 2026-12-01 (review of d9485fd/259f0d4)"
+  },
+  {
+   "path": "/corporate-explainer-video/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-12-01 (corporate page design pass): cost cards, style tags, the Not/Measure rows and the glossary render as separate words, so the baseline's run-together tokens (\"stylelargestmotion\", \"022d recognitionillustrated\", \"versionsoften\") no longer exist. The \"Our Promise\" mosaic was already off this page as decoration since batch 1, and the old hero form's hidden states are removed. Checked token by token: every live heading and sentence renders. 0.90.",
+   "source": "owner 2026-12-01"
   }
  ]
 }

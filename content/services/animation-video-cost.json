@@ -123,6 +123,11 @@
       "find": "The Pro package adds",
       "replace": "The Growth plan adds",
       "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
+    },
+    {
+      "find": "<li>Two revision rounds</li>",
+      "replace": "<li>Up to 3 revision rounds per stage</li>",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
     }
   ],
   "videosAsRows": true

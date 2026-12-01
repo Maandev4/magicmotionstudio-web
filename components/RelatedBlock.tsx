@@ -3,6 +3,10 @@ import type { Doc } from "@/lib/content";
 import { BlogCard } from "@/components/home/BlogCard";
 import { relatedDocs } from "@/lib/related";
 import { getDoc } from "@/lib/content";
+import { QUOTE_ONLY_LINE } from "@/components/service/sections/RelatedSection";
+
+/** Anime, manga, VTuber and 3D service pages are quote-only (owner rule R7): no dollar figures in their related cards. */
+const QUOTE_ONLY = /anime|manga|vtuber|3d-animation|frame-by-frame/;
 
 export function RelatedBlock({ doc, paths, className = "mx-auto max-w-[1360px] px-4 pt-20 sm:px-8" }: { doc: Doc; paths?: string[]; className?: string }) {
   const isPost = doc.type === "post";
@@ -23,7 +27,7 @@ export function RelatedBlock({ doc, paths, className = "mx-auto max-w-[1360px] p
             ) : (
               <Link href={d.path} className="group flex h-full flex-col rounded-[20px] border-2 border-line bg-white p-5 transition hover:border-[var(--color-lemon)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink">
                 <h3 className="font-[family-name:var(--font-display)] !text-[20px] !font-bold !leading-[1.2] !tracking-[-0.015em] text-ink">{d.h1 || d.title}</h3>
-                <span className="mt-2 line-clamp-3 text-[15px] leading-snug text-muted">{d.seo.description}</span>
+                <span className="mt-2 line-clamp-3 text-[15px] leading-snug text-muted">{QUOTE_ONLY.test(doc.path) && /\$\s?\d/.test(d.seo.description) ? QUOTE_ONLY_LINE : d.seo.description}</span>
                 <span className="mt-auto pt-4 font-[family-name:var(--font-display)] font-bold text-ink underline-offset-4 group-hover:underline">
                   See service <span aria-hidden>→</span>
                 </span>
