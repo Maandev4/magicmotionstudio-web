@@ -67,7 +67,26 @@
     "faq": -1,
     "decor": []
   },
-  "blocks": {},
+  "blocks": {
+    "what": {
+      "tone": "white"
+    },
+    "content2": {
+      "tone": "panel"
+    },
+    "content3": {
+      "tone": "white"
+    },
+    "content4": {
+      "tone": "white"
+    },
+    "content5": {
+      "tone": "panel"
+    },
+    "content6": {
+      "tone": "white"
+    }
+  },
   "order": [
     "hero",
     "trust",

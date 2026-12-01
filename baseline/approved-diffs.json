@@ -1027,12 +1027,6 @@
    "source": "owner 2026-12-01 (rollout batch A)"
   },
   {
-   "path": "/about-us/",
-   "check": "text-overlap",
-   "reason": "Rollout batch A (owner 2026-12-01): the founder facts, the numbers, the timeline, the team and the three confirmed reviews now render as separate labels and values, so the baseline's run-together tokens from those blocks (\"served2016founded\", \"animationrolefounder\", \"40%demo\", \"lklauren\", \"5average\", \"rating98%on\") no longer exist. Checked token by token: every other absent token is old menu or footer chrome. 0.936. Every live word still renders.",
-   "source": "owner 2026-12-01 (rollout batch A)"
-  },
-  {
    "path": "/animation-video-cost/",
    "check": "text-overlap",
    "reason": "Rollout batch A (owner 2026-12-01): tables, tiers and the budget breakdown render as separate cells, so the baseline's run-together tokens (\"platform$5\", \"exportscorporate\", \"starsflawless\", \"served1010yrs\") no longer exist. The only real words absent are approved accuracy fixes already in content/changes.md: \"Fiverr etc.\" (R6, now \"freelance marketplaces\"), \"Unlimited revision rounds within defined stages\" (now up to 3 revision rounds per stage) and \"Starter and Pro\" (now Launch and Growth). 0.898.",

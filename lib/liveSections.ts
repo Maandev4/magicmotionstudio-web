@@ -1802,3 +1802,58 @@ export function parseBeforeAfter(html: string): BeforeAfter | null {
   if (missing(source, [...pieces, ...extra]).length) return null;
   return { head: h, before, after, extraHtml: extra };
 }
+
+export type Founder = {
+  image: { src: string; alt: string; title?: string };
+  badge?: string;
+  facts: { label: string; value: string }[];
+  link?: { href: string; text: string };
+  eyebrow?: string;
+  h2Html: string;
+  role?: string;
+  proseHtml: string[];
+  stats: { value: string; label: string }[];
+  chips: { label: string; items: string[] };
+  quote?: { textHtml: string; initials: string; name: string; role: string };
+  extraHtml: string[];
+};
+
+/**
+ * The about-us founder block: photo with a badge, label/value fact rows and a LinkedIn link on one side; eyebrow,
+ * name (H2), role line, story paragraphs, four figure tiles, a labelled chip row ("Production Tools") and a client
+ * quote card on the other. The generic parse ran the chips together and showed the figures twice (design tracker
+ * row 4). Null unless every word is accounted for.
+ */
+export function parseFounder(html: string): Founder | null {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  if ($("h2").length !== 1 || $("img").length !== 1 || $("h3, table, ul, ol, iframe").length) return null;
+  const img = $("img").first();
+  const badgeEl = img.next("div");
+  const badge = badgeEl.length && !badgeEl.children().length ? norm(badgeEl.text()) : undefined;
+  const facts = $("div").filter((_, d) => { const k = $(d).children(); return k.length === 2 && k.toArray().every((c) => $(c).is("span") && !$(c).children().length); }).map((_, d) => ({ label: norm($(d).children().eq(0).text()), value: norm($(d).children().eq(1).text()) })).get();
+  if (facts.length < 3) return null;
+  const a = $("a").filter((_, x) => !$(x).closest("p").length).first();
+  const link = a.length ? { href: a.attr("href") ?? "#", text: norm(a.text()) } : undefined;
+  const h2 = $("h2").first();
+  const ebEl = h2.prev("p");
+  const roleEl = h2.next("p");
+  const proseHtml = roleEl.nextAll("div").first().children("p").map((_, p) => inner($, $(p))).get();
+  const stats = $("div").filter((_, d) => { const k = $(d).children(); return k.length === 2 && k.eq(0).is("div") && k.eq(1).is("div") && !k.eq(1).children().length && /^[\d,.]+/.test(norm(k.eq(0).text())) && k.eq(0).children().filter((_, c) => !$(c).is("span")).length === 0; }).map((_, d) => ({ value: norm($(d).children().eq(0).text()), label: norm($(d).children().eq(1).text()) })).get();
+  const chipLabel = $("p").filter((_, p) => $(p).next("div").children().length >= 2 && $(p).next("div").children().toArray().every((c) => $(c).is("span") && !$(c).children().length)).first();
+  if (!chipLabel.length) return null;
+  const chips = { label: norm(chipLabel.text()), items: chipLabel.next("div").children().map((_, c) => norm($(c).text())).get() };
+  const qBox = chipLabel.next("div").next("div");
+  let quote: Founder["quote"];
+  if (qBox.length && qBox.children("p").length === 1) {
+    const who = qBox.children("div").first();
+    const ini = who.children("div").first();
+    const nr = who.children("div").eq(1).children("div");
+    quote = { textHtml: inner($, qBox.children("p")), initials: norm(ini.text()), name: norm(nr.eq(0).text()), role: norm(nr.eq(1).text()) };
+  }
+  const out: Founder = { image: { src: img.attr("src") ?? "", alt: img.attr("alt") ?? "", title: img.attr("title") }, badge, facts, link, eyebrow: ebEl.length ? norm(ebEl.text()) : undefined, h2Html: inner($, h2), role: roleEl.length ? inner($, roleEl) : undefined, proseHtml, stats, chips, quote, extraHtml: [] };
+  const pieces = [out.badge ?? "", ...facts.flatMap((f) => [f.label, f.value]), link?.text ?? "", out.eyebrow ?? "", out.h2Html, out.role ?? "", ...proseHtml, ...stats.flatMap((s) => [s.value, s.label]), chips.label, ...chips.items, ...(quote ? [quote.textHtml, quote.initials, quote.name, quote.role] : [])];
+  out.extraHtml = leftovers(source, pieces);
+  if (missing(source, [...pieces, ...out.extraHtml]).length) return null;
+  return out;
+}

@@ -1,5 +1,5 @@
 import { fixHeadingOrder, liveHtml, responsiveLive, ytFacade } from "@/lib/render";
-import { blockPieces, covers, type Block, type Head, parseCompareGrid, parseComparePanels, parseCtaOnly, parseGuideSection, parseLongForm, parseArticleAside, parseTileCards, parseTableStack, tableGrid, parsePackageCards, parseIconCards, parseStatsMosaic, parseAreaChips, parseBuyerGuide, parseLivePlans, parseChapter, parseBeforeAfter } from "@/lib/liveSections";
+import { blockPieces, covers, type Block, type Head, parseCompareGrid, parseComparePanels, parseCtaOnly, parseGuideSection, parseLongForm, parseArticleAside, parseTileCards, parseTableStack, tableGrid, parsePackageCards, parseIconCards, parseStatsMosaic, parseAreaChips, parseBuyerGuide, parseLivePlans, parseChapter, parseBeforeAfter, parseFounder } from "@/lib/liveSections";
 import { StatsMosaic } from "@/components/service/sections/StatsMosaic";
 import { FeatureCards, QuoteCard } from "@/components/service/sections/FeatureCards";
 import { CompareCards } from "@/components/service/sections/CompareCards";
@@ -10,6 +10,7 @@ import { TileCardsBlock } from "@/components/service/sections/TileCards";
 import { BuyerGuideBlock } from "@/components/service/sections/BuyerGuide";
 import { LivePlansBlock } from "@/components/service/sections/LivePlans";
 import { ChapterBlock } from "@/components/service/sections/Chapter";
+import { FounderBlock } from "@/components/service/sections/Founder";
 import { CompareChanges } from "@/components/service/sections/CompareChanges";
 import { EstimateButton } from "@/components/EstimateQuiz";
 import { ClampText, MobileMore } from "./Mobile";
@@ -272,6 +273,9 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
         </div>
       </section>
     );
+  // About-us founder block (design tracker row 4).
+  const founder = parseFounder(b.source);
+  if (founder) return <FounderBlock f={founder} label={label} tone={tone === "panel" ? "panel" : "white"} />;
   // Before/after comparison in the locked "What changes" design (design tracker row 3).
   const ba = parseBeforeAfter(b.source);
   if (ba) {

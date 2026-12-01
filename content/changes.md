@@ -1411,3 +1411,8 @@ No words changed. Section order now follows the locked reference: hero → trust
 - `components/service/PricingPanel.tsx`: the "Best for ads" badge no longer wraps. Below 480px it shows on its own line above the switcher (right-aligned); in the tab it stays for screen readers. Tabs nowrap, one row, equal height at 360/390/430.
 - "USD · fixed price" kept on one line (drops under the price as a group when needed).
 - Desktop unchanged (1440 diff 0.0075%). Design lock re-baselined with owner written approval; recorded in docs/DESIGN-LOCK.md.
+
+## 2026-12-01: Tracker row 4 /about-us/ to the design lock
+- Founder block rebuilt on locked tokens (`components/service/sections/Founder.tsx`, `parseFounder` in lib/liveSections.ts): photo + facts + LinkedIn left (sticky on lg), story, figures, tool chips and quote card right. Fixes run-together tool names, duplicated figures and the loose quote attribution. No copy changed.
+- Section backgrounds follow the lock rhythm (content/services/about-us.json).
+- Removed the now-unused /about-us/ text-overlap approval from baseline/approved-diffs.json (page passes without it).
