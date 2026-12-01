@@ -17,7 +17,12 @@ export function PricingPanel({ title, plans, calendly }: { title: string; plans:
   return (
     <div className="rounded-[28px] bg-white p-6 shadow-[0_20px_60px_rgb(13_13_30/0.08)] lg:p-9">
       <p className="font-[family-name:var(--font-display)] text-[26px] font-black tracking-[-0.02em]">{title}</p>
-      <div role="tablist" aria-label="Plans" className="mt-5 inline-flex rounded-full border-2 border-line p-1">
+      {/* Below 480px the badge sits on its own line above the switcher so the tabs stay one row (owner 2026-12-01). */}
+      <div className="mt-5 inline-flex flex-col">
+      {plans.filter((p) => p.badge).map((p) => (
+        <span key={p.name} aria-hidden className="mb-1.5 self-end whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-2 py-0.5 font-[family-name:var(--font-display)] text-[11px] font-bold text-ink min-[480px]:hidden">{p.badge}</span>
+      ))}
+      <div role="tablist" aria-label="Plans" className="inline-flex rounded-full border-2 border-line p-1">
         {plans.map((p, i) => (
           <button
             key={p.name}
@@ -27,19 +32,20 @@ export function PricingPanel({ title, plans, calendly }: { title: string; plans:
             aria-selected={active === i}
             aria-controls={`plan-panel-${i}`}
             onClick={() => setActive(i)}
-            className={`min-h-11 rounded-full px-5 font-[family-name:var(--font-display)] text-[15px] font-bold transition-colors ${active === i ? "bg-ink text-white" : "text-ink hover:bg-panel"}`}
+            className={`min-h-11 whitespace-nowrap rounded-full px-5 font-[family-name:var(--font-display)] text-[15px] font-bold transition-colors ${active === i ? "bg-ink text-white" : "text-ink hover:bg-panel"}`}
           >
             {p.tab ?? p.name}
-            {p.badge && <span className={`ml-2 rounded-full px-2 py-0.5 text-[11px] ${active === i ? "bg-[var(--color-lemon)] text-ink" : "bg-[var(--color-lemon)] text-ink"}`}>{p.badge}</span>}
+            {p.badge && <span className="ml-2 whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-2 py-0.5 text-[11px] text-ink max-[479px]:sr-only">{p.badge}</span>}
           </button>
         ))}
+      </div>
       </div>
       {plans.map((p, i) => (
         <div key={p.name} role="tabpanel" id={`plan-panel-${i}`} aria-labelledby={`plan-tab-${i}`} hidden={active !== i}>
           {p.srTitle && <h3 className="sr-only">{p.srTitle}</h3>}
           {p.label && <p className="-mb-3 mt-6 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink-2">{p.label}</p>}
           <p className="mt-6 font-[family-name:var(--font-display)] text-[clamp(44px,4.4vw,56px)] font-black leading-none tracking-[-0.03em]">
-            {p.price} <span className="text-[15px] font-semibold tracking-normal text-muted">USD · fixed price</span>
+            {p.price} <span className="inline-block whitespace-nowrap text-[15px] font-semibold tracking-normal text-muted">USD · fixed price</span>
           </p>
           <p className="mt-3 text-[17px] text-muted">{p.who}</p>
           <hr className="my-6 border-line" />

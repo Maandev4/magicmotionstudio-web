@@ -9,6 +9,8 @@ document. The reference page and the components listed below must not be changed
 - Re-baseline (`npm run design-lock -- <base> --update`) **only** after the owner approves a change in writing.
 - Reference shots: `docs/review/design-lock/explainer-video-production-{1440,390}.png` (copies of the baseline).
 - Locked at commit "Lock /explainer-video-production/ as design reference" (parent `259f0d4`).
+- Re-baselines:
+  - 2026-12-01 owner-approved: pricing switcher badge + price suffix wrapping at mobile (`components/service/PricingPanel.tsx`: below 480px the "Best for ads" badge sits on its own line above the switcher, right-aligned; tabs and badge nowrap; "USD · fixed price" kept together). 390 shot +26px, 1440 unchanged.
 
 Page entry: `app/[...slug]/page.tsx` → `components/service/ServiceTemplate.tsx` (the curated template), data in
 `content/services/explainer-video-production.json`. The same file is passed as `shared` to
