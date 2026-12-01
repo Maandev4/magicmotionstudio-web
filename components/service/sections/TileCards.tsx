@@ -15,6 +15,21 @@ export function TileCardsBlock({ t, dark }: { t: T; dark?: boolean }) {
   return (
     <>
       <Prose items={t.proseHtml} dark={dark} />
+      {t.linkCards.length > 0 && (
+        <ul className="mt-12 grid gap-5 md:grid-cols-2">
+          {t.linkCards.map((c) => (
+            <li key={c.h3} className={`${card} flex flex-col lg:p-8`}>
+              <h3 className={`!text-[clamp(20px,2vw,24px)] !font-black !leading-[1.2] !tracking-[-0.015em] ${strong}`}>{c.h3}</h3>
+              {html(c.bodyHtml, `mt-3 block text-[16px] leading-relaxed ${soft}`)}
+              {c.link && (
+                <a href={c.link.href} className={`mt-5 inline-flex min-h-11 items-center self-start font-[family-name:var(--font-display)] font-bold underline underline-offset-4 ${dark ? "text-[var(--color-lemon)]" : "text-ink hover:text-pink-ink"}`}>
+                  {c.link.text}
+                </a>
+              )}
+            </li>
+          ))}
+        </ul>
+      )}
       {t.groups.map((g, gi) => {
         if (g.kind === "timeline")
           return (
@@ -52,7 +67,7 @@ export function TileCardsBlock({ t, dark }: { t: T; dark?: boolean }) {
           );
         if (g.kind === "stat")
           return (
-            <dl key={gi} className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <dl key={gi} className={`mt-12 grid gap-5 sm:grid-cols-2 ${g.tiles.length % 3 === 0 ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}>
               {g.tiles.map((x, i) => (
                 <div key={i} className={`${card} flex flex-col`}>
                   <dt className="order-2 mt-3">
@@ -69,7 +84,10 @@ export function TileCardsBlock({ t, dark }: { t: T; dark?: boolean }) {
             {g.tiles.map((x, i) => (
               <li key={i} className={card}>
                 {html(x.lines[0], `block font-[family-name:var(--font-display)] text-[20px] font-black leading-tight ${strong}`)}
-                {x.lines[1] && html(x.lines[1], `mt-1 block text-[14px] font-bold uppercase tracking-[0.06em] ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`)}
+                {x.lines[1] &&
+                  (x.lines[1].includes("data-pair-label")
+                    ? html(x.lines[1], `mt-3 block rounded-[14px] p-3 text-[14px] leading-relaxed ${dark ? "bg-white/5 text-white/85" : "bg-panel text-ink"} [&_[data-pair-label]]:mr-1 [&_[data-pair-label]]:rounded-full [&_[data-pair-label]]:px-2 [&_[data-pair-label]]:py-0.5 [&_[data-pair-label]]:text-[11px] [&_[data-pair-label]]:font-bold [&_[data-pair-label]]:uppercase [&_[data-pair-label]]:tracking-[0.06em] [&_[data-pair-label]]:bg-[var(--color-lemon)] [&_[data-pair-label]]:text-ink`)
+                    : html(x.lines[1], `mt-1 block text-[14px] font-bold uppercase tracking-[0.06em] ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`))}
                 {x.lines.slice(2).map((l, j) => <span key={j}>{html(l, `mt-3 block text-[15px] leading-relaxed ${soft}`)}</span>)}
               </li>
             ))}

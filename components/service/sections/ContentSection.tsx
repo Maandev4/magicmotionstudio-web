@@ -1,10 +1,10 @@
 import { fixHeadingOrder, liveHtml, responsiveLive, ytFacade } from "@/lib/render";
-import { blockPieces, covers, type Block, type Head, parseCompareGrid, parseComparePanels, parseCtaOnly, parseGuideSection, parseArticleAside, parseTileCards, parseTableStack, tableGrid, parsePackageCards, parseIconCards, parseStatsMosaic } from "@/lib/liveSections";
+import { blockPieces, covers, type Block, type Head, parseCompareGrid, parseComparePanels, parseCtaOnly, parseGuideSection, parseLongForm, parseArticleAside, parseTileCards, parseTableStack, tableGrid, parsePackageCards, parseIconCards, parseStatsMosaic } from "@/lib/liveSections";
 import { StatsMosaic } from "@/components/service/sections/StatsMosaic";
 import { FeatureCards, QuoteCard } from "@/components/service/sections/FeatureCards";
 import { CompareCards } from "@/components/service/sections/CompareCards";
 import { CompareTable } from "@/components/service/sections/CompareTable";
-import { ArticleAsideBlock, GuideBlock, TableStackBlock } from "@/components/service/sections/GuideSection";
+import { ArticleAsideBlock, GuideBlock, LongFormBlock, TableStackBlock } from "@/components/service/sections/GuideSection";
 import { PackageCards } from "@/components/service/sections/PackageCards";
 import { TileCardsBlock } from "@/components/service/sections/TileCards";
 import { EstimateButton } from "@/components/EstimateQuiz";
@@ -159,7 +159,9 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
   const pieces = blockPieces(b);
   const words = (h: string) => h.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
   // Short feature lists (≤5 items, ≤40 words each) sit in a sticky ink aside beside the prose, like the SaaS formula card.
-  const featureAside = b.features.length > 0 && b.features.length <= 5 && b.features.every((f) => words(f.textHtml) <= 40) && !b.steps;
+  const featureAside = b.features.length > 0 && b.features.length <= 5 && b.features.every((f) => words(f.textHtml) <= 40) && !b.steps
+    // The same figures read twice (corporate page: the stat tiles also parsed as features) show once, as the stats.
+    && !b.features.every((f) => b.stats.some((st) => st.value === f.title.trim()));
   const side = b.stats.length > 0 || !!b.steps || !!b.timeline || featureAside;
   const dark = tone === "ink";
   // Short tick items (≤6 words) read as pills, not a list.
@@ -243,6 +245,17 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
         </div>
       </section>
     );
+  // Only where the generic parse cannot cover the section: a card grid with H3s must stay a card grid.
+  const long = covers(b.source, pieces) || parseGuideSection(b.source) ? null : parseLongForm(b.source);
+  if (long)
+    return (
+      <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
+        <div className={SECTION}>
+          <SectionHead h={long.head} dark={dark} />
+          <LongFormBlock f={long} dark={dark} />
+        </div>
+      </section>
+    );
   const stack = parseTableStack(b.source);
   if (stack)
     return (
@@ -266,7 +279,9 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
       </section>
     );
   // Repeated short tiles (timeline, figures, team): only where the generic render has nothing but leftover lines.
-  const tiles = !b.cards.length && !b.stats.length && !b.features.length && !b.tableHtml ? parseTileCards(b.source) : null;
+  const tileParse = !b.features.length && !b.tableHtml ? parseTileCards(b.source) : null;
+  // Also when the only "cards" the generic parse found are the tile section's own H3 link cards (real-estate page).
+  const tiles = tileParse && ((!b.cards.length && !b.stats.length) || (tileParse.linkCards.length === b.cards.length && tileParse.groups.length > 0)) ? tileParse : null;
   if (tiles)
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
@@ -319,6 +334,23 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
                   <li key={img} className="overflow-hidden rounded-[14px] [&_img]:aspect-video [&_img]:w-full [&_img]:object-cover" dangerouslySetInnerHTML={{ __html: responsiveLive(img, "(min-width: 1024px) 260px, 45vw") }} />
                 ))}
               </ul>
+            )}
+            {b.defs && (
+              <dl className="mt-6 grid gap-4 md:grid-cols-3">
+                {b.defs.map((d) => (
+                  <div key={d.term} className={`rounded-[20px] border-2 p-5 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`}>
+                    <dt className="flex flex-wrap items-center gap-2">
+                      {d.href ? (
+                        <a href={d.href} className={`font-[family-name:var(--font-display)] text-[17px] font-bold underline underline-offset-4 ${dark ? "text-white" : "text-ink hover:text-pink-ink"}`}>{d.term}</a>
+                      ) : (
+                        <span className={`font-[family-name:var(--font-display)] text-[17px] font-bold ${dark ? "text-white" : "text-ink"}`}>{d.term}</span>
+                      )}
+                      <span className="rounded-full bg-[var(--color-lemon)] px-2.5 py-0.5 text-[12px] font-bold text-ink">{d.tag}</span>
+                    </dt>
+                    <dd className={`mt-2 text-[15px] leading-relaxed ${dark ? "text-white/75" : "text-ink-2"}`}>{d.text}</dd>
+                  </div>
+                ))}
+              </dl>
             )}
             {b.facts && (
               <dl className={`mt-8 grid max-w-[560px] grid-cols-1 divide-y rounded-[20px] border-2 px-5 sm:grid-cols-1 ${dark ? "divide-white/10 border-white/20" : "divide-line border-line-2"}`}>

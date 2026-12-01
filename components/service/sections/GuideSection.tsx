@@ -157,3 +157,68 @@ export function TableStackBlock({ t, dark }: { t: import("@/lib/liveSections").T
     </div>
   );
 }
+
+/**
+ * A long read in columns, every piece in the site's own design: H3s and paragraphs in the reading type, cited
+ * figures as stat cards, formats as small cards, a second H2 with its guide links as link cards, and the CTA box.
+ * The first column takes the wider share. Generic: any live section `parseLongForm` can type piece by piece.
+ */
+export function LongFormBlock({ f, dark }: { f: import("@/lib/liveSections").LongForm; dark?: boolean }) {
+  const strong = dark ? "text-white" : "text-ink";
+  const soft = dark ? "text-white/80" : "text-ink-2";
+  const card = `rounded-[20px] border-2 p-5 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`;
+  const unit = (u: import("@/lib/liveSections").LongUnit, i: number) => {
+    switch (u.t) {
+      case "h2":
+        return <h2 key={i} className={`mt-12 !text-[clamp(24px,2.6vw,32px)] !font-black !tracking-[-0.02em] ${strong}`}>{u.text}</h2>;
+      case "h3":
+        return <h3 key={i} className={`${i ? "mt-10" : ""} !text-[clamp(20px,2vw,24px)] !font-black !leading-[1.25] !tracking-[-0.015em] ${strong}`}>{u.text}</h3>;
+      case "p":
+        return <p key={i} className={`prose-live mt-4 text-[17px] leading-[1.65] [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2 [&_a]:text-pink-ink [&_strong]:text-ink"}`} dangerouslySetInnerHTML={{ __html: u.html }} />;
+      case "stats":
+        return (
+          <dl key={i} className="mt-8 grid grid-cols-2 gap-4">
+            {u.items.map((x) => (
+              <div key={x.value + x.label} className={`${card} flex flex-col`}>
+                <dt className="order-2 mt-2">
+                  <span className={`block text-[15px] font-semibold leading-snug ${strong}`}>{x.label}</span>
+                  {x.source && <span className={`mt-1 block text-[13px] ${dark ? "text-white/55" : "text-faint"}`}>{x.source}</span>}
+                </dt>
+                <dd className={`order-1 font-[family-name:var(--font-display)] text-[clamp(32px,3vw,40px)] font-black leading-none tracking-[-0.03em] ${strong}`}>{x.value}</dd>
+              </div>
+            ))}
+          </dl>
+        );
+      case "features":
+        return (
+          <ul key={i} className="mt-5 grid gap-4">
+            {u.items.map((x) => (
+              <li key={x.title} className={card}>
+                <strong className={`block font-[family-name:var(--font-display)] text-[17px] font-bold ${strong}`}>{x.title}</strong>
+                <span className={`mt-1.5 block text-[15px] leading-relaxed ${soft}`} dangerouslySetInnerHTML={{ __html: x.html }} />
+              </li>
+            ))}
+          </ul>
+        );
+      case "links":
+        return <LinkCards key={i} links={u.items} dark={dark} className="mt-5" />;
+      case "cta":
+        return (
+          <div key={i} className={`mt-8 flex flex-col gap-4 rounded-[24px] p-6 sm:flex-row sm:items-center sm:justify-between ${dark ? "bg-white/10" : "bg-[rgb(255_242_89/0.35)]"}`}>
+            <p>
+              <strong className={`block font-[family-name:var(--font-display)] text-[18px] font-bold ${strong}`}>{u.title}</strong>
+              {u.sub && <span className={`mt-1 block text-[15px] ${soft}`}>{u.sub}</span>}
+            </p>
+            <a href={u.link.href} className="inline-flex min-h-12 shrink-0 items-center justify-center rounded-full bg-ink px-6 font-[family-name:var(--font-display)] font-bold text-white hover:bg-ink-2">{u.link.text}</a>
+          </div>
+        );
+    }
+  };
+  return (
+    <div className={`mt-10 grid items-start gap-12 ${f.columns.length > 1 ? "lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16" : ""}`}>
+      {f.columns.map((c, ci) => (
+        <div key={ci}>{c.map(unit)}</div>
+      ))}
+    </div>
+  );
+}

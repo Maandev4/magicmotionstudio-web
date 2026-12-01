@@ -1087,6 +1087,12 @@
    "check": "image-missing",
    "reason": "Owner 2026-12-01: the trust mosaic under the hero (\"Our Promise\", the six stat tiles and the wall of stills behind them) is removed from this page, as on /anime-animation-studio/.",
    "source": "owner 2026-12-01"
+  },
+  {
+   "path": "/corporate-explainer-video/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-12-01 (corporate page design pass): cost cards, style tags, the Not/Measure rows and the glossary render as separate words, so the baseline's run-together tokens (\"stylelargestmotion\", \"022d recognitionillustrated\", \"versionsoften\") no longer exist. The \"Our Promise\" mosaic was already off this page as decoration since batch 1, and the old hero form's hidden states are removed. Checked token by token: every live heading and sentence renders. 0.90.",
+   "source": "owner 2026-12-01"
   }
  ]
 }

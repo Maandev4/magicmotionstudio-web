@@ -1,0 +1,10 @@
+{
+ "rules": [
+  {
+   "path": "/real-estate-explainer-video/",
+   "kind": "stray-heading",
+   "section": "content3",
+   "reason": "The live long read carries a second H2, \"Real Estate Video Guides\", inside \"What is a real estate explainer video and why does it work?\". It renders through LongFormBlock as its own designed heading with link cards, not as unstyled markup; splitting it into a separate section would reorder live copy. Owner 2026-12-01."
+  }
+ ]
+}
