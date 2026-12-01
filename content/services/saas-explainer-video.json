@@ -379,5 +379,18 @@
     "before": "Explainers for",
     "accent": "SaaS teams",
     "after": ", from seed to Series B."
-  }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "changes",
+    "why",
+    "work",
+    "process",
+    "pricing",
+    "reviews",
+    "uses",
+    "what",
+    "faq"
+  ]
 }

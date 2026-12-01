@@ -1,6 +1,7 @@
 import "server-only";
 import type { TileCards as T } from "@/lib/liveSections";
 import { Prose } from "@/components/service/sections/GuideSection";
+import { ClampText } from "@/components/service/sections/Mobile";
 
 /**
  * Groups of short tiles in the site's card language: figures as stat cards (the proof band's type), years as a
@@ -72,7 +73,12 @@ export function TileCardsBlock({ t, dark }: { t: T; dark?: boolean }) {
                 <div key={i} className={`${card} flex flex-col`}>
                   <dt className="order-2 mt-3">
                     {x.lines[1] && html(x.lines[1], `block font-[family-name:var(--font-display)] text-[17px] font-bold ${strong}`)}
-                    {x.lines.slice(2).map((l, j) => <span key={j}>{html(l, `mt-1.5 block text-[15px] leading-relaxed ${soft}`)}</span>)}
+                    {x.lines.length > 2 && (
+                      // About three lines, then "Read more" (owner 2026-12-01): the why-us cards stay short.
+                      <ClampText lines={3} lineHeight={24} dark={dark} className="mt-1.5">
+                        {x.lines.slice(2).map((l, j) => <span key={j}>{html(l, `block text-[15px] leading-relaxed ${soft}`)}</span>)}
+                      </ClampText>
+                    )}
                   </dt>
                   <dd className={`order-1 font-[family-name:var(--font-display)] text-[clamp(40px,4vw,52px)] font-black leading-none tracking-[-0.03em] ${strong}`} dangerouslySetInnerHTML={{ __html: x.lines[0] }} />
                 </div>

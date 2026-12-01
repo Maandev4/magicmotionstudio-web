@@ -104,6 +104,16 @@
   "blocks": {
     "content4": {
       "tone": "ink"
+    },
+    "uses": {
+      "section": 2,
+      "tone": "white",
+      "carousel": true
+    },
+    "content3": {
+      "section": 5,
+      "tone": "white",
+      "compact": true
     }
   },
   "edits": [
@@ -241,13 +251,15 @@
   "order": [
     "hero",
     "trust",
-    "work",
-    "pricing",
-    "what",
+    "changes",
     "content2",
-    "content3",
+    "work",
     "process",
+    "pricing",
+    "reviews",
     "uses",
+    "what",
+    "content3",
     "faq"
   ]
 }

@@ -14,6 +14,8 @@ import { ProofBand } from "@/components/home/ProofBand";
 import { ProcessSteps } from "@/components/service/ProcessSteps";
 import { CompareSection } from "@/components/service/sections/CompareSection";
 import { LiveHero } from "@/components/service/sections/LiveHero";
+import { CompareChanges, type Changes } from "@/components/service/sections/CompareChanges";
+import explainerData from "@/content/services/explainer-video-production.json";
 import { ClosingSection } from "@/components/service/sections/ClosingSection";
 import { RelatedServices } from "@/components/service/sections/RelatedSection";
 import { HomeReviews } from "@/components/reviews/HomeReviews";
@@ -24,7 +26,7 @@ import { FaqSection } from "@/components/service/sections/FaqSection";
 import { PortfolioSection } from "@/components/service/sections/PortfolioSection";
 import { H2_LIVE as H2 } from "@/components/service/sections/ui";
 import { type WorkRow } from "@/components/home/WorkRows";
-import { ContentSection as LiveBlock, Extras, Raw, SectionHead, textOf } from "@/components/service/sections/ContentSection";
+import { Collapse, ContentSection as LiveBlock, Extras, Raw, SectionHead, textOf } from "@/components/service/sections/ContentSection";
 import { allWork } from "@/lib/work";
 import { isBlocked } from "@/lib/render";
 import { relatedDocs } from "@/lib/related";
@@ -171,6 +173,13 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       ) : null,
   };
 
+  // The explainer page's "What changes when you work with us", same copy, on any page that places `changes` (owner 2026-12-01).
+  if (data.order.includes("changes"))
+    blocks.changes = (
+      <div key="changes" data-block="added">
+        <CompareChanges c={explainerData.compare as Changes} />
+      </div>
+    );
   // Pages whose live copy has no review section get the homepage set before the FAQ (owner 2026-11-19).
   const order = data.order.some((k) => k.startsWith("reviews")) ? data.order : data.order.flatMap((k) => (k === "faq" ? ["reviews", k] : [k]));
   if (!Object.keys(data.blocks).some((k) => k.startsWith("reviews")))
@@ -337,10 +346,12 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     }
     blocks[key] =
       cfg.layout === "compare" && pb.head && covers(pb.source, blockPieces(pb)) ? (
-        <CompareSection key={key} b={pb} accent={cfg.accent} label={key} button={key === lastCompare} />
+        <CompareSection key={key} b={pb} accent={cfg.accent} label={key} button={key === lastCompare} noTop={cfg.collapse} />
       ) : (
-        <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} flushTop={cfg.flushTop} packageTiming={data.packageTiming} />
+        <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} flushTop={cfg.flushTop} packageTiming={data.packageTiming} compact={cfg.compact} noTop={cfg.collapse} />
       );
+    // Long sections as accordion rows (owner 2026-12-01): `collapse` in the block config.
+    if (cfg.collapse) blocks[key] = <Collapse key={key} h={pb.head} label={key}>{blocks[key]}</Collapse>;
     // Live rows wider than a phone (the neighbourhood marquees on city pages) scroll inside the block, never the page.
     if (cfg.scrollX) blocks[key] = <div key={key} className="overflow-x-auto">{blocks[key]}</div>;
     // Live in-page anchors (hero "See the 3D Work" → #our-3d-work): only pages that set one get the wrapper.

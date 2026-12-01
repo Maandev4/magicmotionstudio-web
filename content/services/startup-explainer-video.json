@@ -255,5 +255,20 @@
       "replace": "",
       "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no rush wording"
     }
+  ],
+  "order": [
+    "hero",
+    "trust",
+    "changes",
+    "why",
+    "work",
+    "process",
+    "pricing",
+    "reviews",
+    "uses",
+    "uses2",
+    "what",
+    "why2",
+    "faq"
   ]
 }

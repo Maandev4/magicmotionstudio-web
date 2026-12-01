@@ -245,5 +245,19 @@
       "replace": "</div>",
       "note": "Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form); repeated links, ticks and cards removed"
     }
+  ],
+  "order": [
+    "hero",
+    "trust",
+    "changes",
+    "content2",
+    "work",
+    "process",
+    "pricing",
+    "reviews",
+    "uses",
+    "what",
+    "content3",
+    "faq"
   ]
 }

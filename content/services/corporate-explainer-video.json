@@ -121,29 +121,66 @@
     "styles": {
       "section": 6,
       "tone": "white",
-      "layout": "compare"
+      "layout": "compare",
+      "collapse": true
+    },
+    "content4": {
+      "section": 4,
+      "tone": "white",
+      "carousel": true
+    },
+    "content7": {
+      "section": 11,
+      "tone": "white",
+      "compact": true
+    },
+    "content8": {
+      "section": 13,
+      "tone": "white",
+      "collapse": true
+    },
+    "content9": {
+      "section": 14,
+      "tone": "white",
+      "collapse": true
+    },
+    "why": {
+      "section": 5,
+      "tone": "white",
+      "collapse": true
+    },
+    "why2": {
+      "section": 7,
+      "tone": "white",
+      "collapse": true
+    },
+    "uses2": {
+      "section": 15,
+      "tone": "white",
+      "collapse": true,
+      "carousel": false
     }
   },
   "order": [
     "hero",
     "trust",
+    "changes",
+    "content5",
     "work",
-    "content3",
-    "content7",
-    "content4",
-    "styles",
     "process",
     "pricing",
     "uses",
+    "reviews",
+    "content4",
+    "content7",
+    "content3",
+    "styles",
     "content8",
     "content9",
     "why",
     "why2",
-    "content5",
     "uses2",
-    "reviews",
-    "faq",
-    "cta"
+    "faq"
   ],
   "edits": [
     {

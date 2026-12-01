@@ -1,6 +1,7 @@
 import "server-only";
 import { ArrowRight, Check, Lightbulb } from "lucide-react";
 import type { GuideSection as Guide } from "@/lib/liveSections";
+import { ClampText } from "@/components/service/sections/Mobile";
 
 /** Long-form live copy in the site's reading type: one measure, real spacing, links and bold as the design sets them. */
 export function Prose({ items, dark, className = "mt-6" }: { items: string[]; dark?: boolean; className?: string }) {
@@ -163,7 +164,7 @@ export function TableStackBlock({ t, dark }: { t: import("@/lib/liveSections").T
  * figures as stat cards, formats as small cards, a second H2 with its guide links as link cards, and the CTA box.
  * The first column takes the wider share. Generic: any live section `parseLongForm` can type piece by piece.
  */
-export function LongFormBlock({ f, dark }: { f: import("@/lib/liveSections").LongForm; dark?: boolean }) {
+export function LongFormBlock({ f, dark, compact }: { f: import("@/lib/liveSections").LongForm; dark?: boolean; /** Reading column clamped to about ten lines + "Read more" (owner 2026-12-01). */ compact?: boolean }) {
   const strong = dark ? "text-white" : "text-ink";
   const soft = dark ? "text-white/80" : "text-ink-2";
   const card = `rounded-[20px] border-2 p-5 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`;
@@ -216,9 +217,13 @@ export function LongFormBlock({ f, dark }: { f: import("@/lib/liveSections").Lon
   };
   return (
     <div className={`mt-10 grid items-start gap-12 ${f.columns.length > 1 ? "lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16" : ""}`}>
-      {f.columns.map((c, ci) => (
-        <div key={ci}>{c.map(unit)}</div>
-      ))}
+      {f.columns.map((c, ci) =>
+        compact && ci === 0 ? (
+          <ClampText key={ci} lines={10} lineHeight={28} dark={dark}>{c.map(unit)}</ClampText>
+        ) : (
+          <div key={ci}>{c.map(unit)}</div>
+        ),
+      )}
     </div>
   );
 }

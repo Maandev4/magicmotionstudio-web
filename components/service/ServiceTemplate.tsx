@@ -21,6 +21,7 @@ import { type WorkRow } from "@/components/home/WorkRows";
 import { PortfolioSection } from "@/components/service/sections/PortfolioSection";
 import { PricingSection, toPanelPlans } from "@/components/service/sections/PricingSection";
 import { FaqSection } from "@/components/service/sections/FaqSection";
+import { CompareChanges } from "@/components/service/sections/CompareChanges";
 import { BlogCard } from "@/components/home/BlogCard";
 import { POSTS } from "@/components/home/BlogFeature";
 
@@ -170,46 +171,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
       <ProofBand compact eyebrow={d.trust.label} heading={d.trust.heading} headingAs="h2" summary={d.trust.summary} stats={d.trust.stats} />
 
       {/* Typical studio vs Magic Motion Studio */}
-      <section aria-labelledby="compare" className="bg-white">
-        <div className={SECTION}>
-          <div className="text-center">
-            <p className={EYEBROW}>{d.compare.eyebrow}</p>
-            <div id="compare">
-              <H2 h={d.compare.h2} className="mt-2" />
-            </div>
-          </div>
-          <div className="mx-auto mt-12 grid max-w-[1000px] gap-12 md:grid-cols-2 md:gap-0 md:divide-x md:divide-line">
-            <div className="md:pr-12">
-              <p className="inline-flex items-center gap-2 rounded-full bg-panel px-4 py-2 font-[family-name:var(--font-display)] text-[15px] font-bold">
-                {d.compare.before.title} <span aria-hidden className="text-[#b0124f]">✕</span>
-              </p>
-              <h3 className="mt-6 !text-[clamp(24px,2.4vw,32px)] !font-bold !leading-tight text-muted">{d.compare.before.subhead}</h3>
-              <ul className="mt-6 flex flex-col gap-4">
-                {d.compare.before.items.map((x) => (
-                  <li key={x} className="flex gap-3 text-[17px] text-muted">
-                    <span aria-hidden className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full border-[1.5px] border-line-3 text-[12px] text-faint">✕</span>
-                    {x}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className="md:pl-12">
-              <p className="inline-flex items-center gap-2 rounded-full bg-[var(--color-lemon)] px-4 py-2 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink">
-                {d.compare.after.title} <span aria-hidden>✓</span>
-              </p>
-              <h3 className="mt-6 !text-[clamp(24px,2.4vw,32px)] !font-black !leading-tight text-ink">{d.compare.after.subhead}</h3>
-              <ul className="mt-6 flex flex-col gap-4">
-                {d.compare.after.items.map((x) => (
-                  <li key={x} className="flex gap-3 text-[17px] font-semibold text-ink">
-                    <span aria-hidden className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-ink text-[12px] text-[var(--color-lemon)]">✓</span>
-                    {x}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
+      <CompareChanges c={d.compare} />
 
       {/* 4. Work: portfolio rows (library), industry tabs + "Explainers for:" line */}
       <PortfolioSection

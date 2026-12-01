@@ -1296,3 +1296,25 @@ Shots: `docs/review/rollout/a-{2d-animation-studio,frame-by-frame-anime-animatio
 2. **About-us says "founded in New York in 2014"** (story and timeline), but the confirmed fact is 2016 (the founder block on the same page says 2016). Copy unchanged; which should stand?
 3. **Trust band + stats mosaic** repeat the same figures on 2D and frame-by-frame (the anime page dropped the mosaic on your call). Drop it on these too?
 4. **The 2D pricing card is headed "Explainer video cost"** above the approved 2D prices ($2,950 / $4,450). That's existing behaviour; retitle it "2D animation cost"?
+
+## Explainer industry pages on the explainer page's structure (owner, 2026-12-01)
+Order on every explainer industry page now follows /explainer-video-production/: hero → stats + logos → **"What changes when you work with us"** (the explainer page's block, same copy, now the shared `CompareChanges` component) → why us → portfolio rows → process → published pricing (Launch $2,500 / Growth $5,000) → reviews → types → definition / why it works → numbers → FAQ → related → closing form.
+
+### Section moves (approval rules, page by page)
+| Page | Order (config keys) |
+|---|---|
+| /real-estate-explainer-video/ | changes, "Expertise built over 10 years" (stat cards, text clamped to 3 lines), portfolio, process, pricing, reviews, "Six types" (carousel, 4-line clamp), CTA ticker, definition + guides (long read, reading column clamped to ~10 lines + Read more), FAQ |
+| /corporate-explainer-video/ | changes, "Why companies choose", portfolio, process, pricing, **cost drivers** (next to pricing), reviews, types (carousel), definition (compact), "Ten years" numbers, then as accordion rows: style guide, measuring results, after the brief, vs live action, use cases by industry, **objections** (last, beside the FAQ), FAQ |
+| /saas-explainer-video/ | changes, why SaaS companies choose, portfolio, process, pricing, reviews, "One video. Four channels.", definition, FAQ |
+| /startup-explainer-video/ | changes, six reasons, portfolio, process, pricing, reviews, "60 seconds" types, 7 places, definition, 2D vs alternatives, FAQ |
+| /fintech-explainer-video/ | changes, "Complex products. Made simple.", portfolio, process, pricing, reviews, brands that use explainer video, ticker, definition, FAQ |
+| /healthcare-explainer-video/ | changes, "Clinical clarity", portfolio, process, pricing, reviews, brands that use explainer video, definition, FAQ |
+
+No words cut. The accordion rows carry each section's real H2 in the summary and its full content inside (`collapse` in the block config; the inner heading is left out, not hidden, so each H2 appears once). `seo:parity` needed no new rules for the moves: headings, links and text are unchanged.
+
+### Checks
+`npm run gates`: seo:parity **0 failing**, headings pass, targets pass, uploads pass; `unstyled` 0 findings on all six explainer pages (site-wide 70, the rest are later batches). Shots: `docs/review/rollout/x-{real-estate,corporate}-explainer-video-{390,1440}.png`, no horizontal scroll.
+
+### Notes
+- "What changes when you work with us" is new to these six pages: it is the explainer page's own approved copy, added as you asked.
+- The real-estate "Expertise" figures render as the page's why-us stat cards; the trust band above keeps the shared four figures.

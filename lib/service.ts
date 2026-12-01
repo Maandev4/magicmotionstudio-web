@@ -123,7 +123,7 @@ export type LiveServiceData = {
   pricingCategory: string;
   preselect: string;
   sections: { hero: number; process: number; faq: number; decor: number[] };
-  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; /** "content" opts a block out of the auto layout's compare design into the generic one (a yes/no table whose cells carry text, which CompareSection drops). */ layout?: "compare" | "videos" | "raw" | "content" | "process"; /** Live rows wider than a phone (neighbourhood marquees): the block scrolls sideways instead of the page. */ scrollX?: boolean; accent?: string; mobileInitial?: number; carousel?: boolean; flushTop?: boolean; /** In-page anchor kept from the live page (e.g. "our-3d-work"). */ id?: string }>;
+  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; /** "content" opts a block out of the auto layout's compare design into the generic one (a yes/no table whose cells carry text, which CompareSection drops). */ layout?: "compare" | "videos" | "raw" | "content" | "process"; /** Live rows wider than a phone (neighbourhood marquees): the block scrolls sideways instead of the page. */ scrollX?: boolean; accent?: string; mobileInitial?: number; carousel?: boolean; /** Render as an accordion row (H2 in the summary). */ collapse?: boolean; /** Long reads clamped to ~10 lines + Read more. */ compact?: boolean; flushTop?: boolean; /** In-page anchor kept from the live page (e.g. "our-3d-work"). */ id?: string }>;
   order: string[];
   processImages: { image: string; alt: string }[];
   /** Hero wall stills (homepage frame rules: our work only, no close-ups, no cut-off text). */
@@ -260,7 +260,7 @@ export function getLiveService(path: string, sections?: { html: string }[]): Liv
     if (lost.length) throw new Error(`${path}: live sections missing from the config order: ${lost.join(", ")}`);
     // A live process section must be placed too: it is not a block, so the check above cannot see it (step 6 pilot).
     if (out.sections.process >= 0 && !out.order.includes("process")) throw new Error(`${path}: live process section (s${out.sections.process}) missing from the config order`);
-    const known = new Set(["hero", "trust", "work", "pricing", "process", "faq", "reviews", "auLine", ...Object.keys(out.blocks)]);
+    const known = new Set(["hero", "trust", "work", "pricing", "process", "faq", "reviews", "auLine", "changes", ...Object.keys(out.blocks)]);
     const stale = out.order.filter((k) => !known.has(k));
     if (stale.length) throw new Error(`${path}: config order names sections that no longer exist: ${stale.join(", ")}`);
   }

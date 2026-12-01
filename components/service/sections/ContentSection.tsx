@@ -78,7 +78,7 @@ export function Callouts({ items, dark }: { items: Head["callouts"]; dark?: bool
   );
 }
 
-export function SectionHead({ h, dark, center, noLinks, lead, split }: { h: Head; dark?: boolean; center?: boolean; noLinks?: boolean; /** First intro paragraph as a 20px lead. */ lead?: boolean; /** lg+: eyebrow + H2 left, intro right (card-grid sections). */ split?: boolean }) {
+export function SectionHead({ h, dark, center, noLinks, lead, split, noTop }: { h: Head; dark?: boolean; center?: boolean; noLinks?: boolean; /** First intro paragraph as a 20px lead. */ lead?: boolean; /** lg+: eyebrow + H2 left, intro right (card-grid sections). */ split?: boolean; /** Eyebrow and H2 shown elsewhere (accordion summary): left out here. */ noTop?: boolean }) {
   const intro = h.introHtml.map((p, i) => (
     <p
       key={i}
@@ -88,10 +88,11 @@ export function SectionHead({ h, dark, center, noLinks, lead, split }: { h: Head
       dangerouslySetInnerHTML={{ __html: p }}
     />
   ));
-  const top = (
+  const top = noTop ? null : (
     <>
-      {h.eyebrow && <p className={`${EYEBROW} ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`}>{h.eyebrow}</p>}
+      {h.eyebrow && <p data-head-eyebrow className={`${EYEBROW} ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`}>{h.eyebrow}</p>}
       <h2
+        data-head-h2
         className={`${H2} mt-2 ${center ? "mx-auto" : ""} ${dark ? "text-white [&_span]:text-[var(--color-lemon)]" : "[&_span]:text-pink"}`}
         dangerouslySetInnerHTML={{ __html: h.h2Html }}
       />
@@ -155,7 +156,7 @@ export function Raw({ html, dark, label }: { html: string; dark?: boolean; label
 }
 
 /** Generic live block: heading, optional stats/table, cards, stand-alone links. */
-export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop, packageTiming }: { b: Block; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean; /** Package card title -> delivery chip text where live has none (page config). */ packageTiming?: Record<string, string> }) {
+export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop, packageTiming, compact, noTop }: { b: Block; /** Heading shown in an accordion summary. */ noTop?: boolean; /** Long reads clamped (page config). */ compact?: boolean; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean; /** Package card title -> delivery chip text where live has none (page config). */ packageTiming?: Record<string, string> }) {
   const pieces = blockPieces(b);
   const words = (h: string) => h.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
   // Short feature lists (≤5 items, ≤40 words each) sit in a sticky ink aside beside the prose, like the SaaS formula card.
@@ -188,7 +189,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead h={packs.head} dark={dark} />
+          <SectionHead noTop={noTop} h={packs.head} dark={dark} />
           <PackageCards cards={packs.cards} dark={dark} timingFor={packageTiming} />
           <Extras items={packs.extraHtml} dark={dark} />
         </div>
@@ -201,7 +202,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead h={icons.head} dark={dark} />
+          <SectionHead noTop={noTop} h={icons.head} dark={dark} />
           {/* Five or more cards go in the carousel the process uses, so a long list does not become a wall. */}
           <FeatureCards items={icons.cards} dark={dark} cols={icons.cards.length === 4 ? 2 : 3} carousel={icons.cards.length >= 5} />
           {icons.quote && <QuoteCard q={icons.quote} dark={dark} />}
@@ -215,7 +216,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead h={panels.head} dark={dark} />
+          <SectionHead noTop={noTop} h={panels.head} dark={dark} />
           <CompareCards panels={panels.panels} dark={dark} />
           <Extras items={panels.extraHtml} dark={dark} />
         </div>
@@ -227,7 +228,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead h={grid.head} dark={dark} />
+          <SectionHead noTop={noTop} h={grid.head} dark={dark} />
           <CompareTable grid={grid} dark={dark} />
           <Extras items={grid.extraHtml} dark={dark} />
         </div>
@@ -239,7 +240,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead h={guide.head} dark={dark} />
+          <SectionHead noTop={noTop} h={guide.head} dark={dark} />
           <GuideBlock g={guide} dark={dark} />
           <Extras items={guide.extraHtml} dark={dark} />
         </div>
@@ -251,8 +252,8 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead h={long.head} dark={dark} />
-          <LongFormBlock f={long} dark={dark} />
+          <SectionHead noTop={noTop} h={long.head} dark={dark} />
+          <LongFormBlock f={long} dark={dark} compact={compact} />
         </div>
       </section>
     );
@@ -261,7 +262,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead h={stack.head} dark={dark} />
+          <SectionHead noTop={noTop} h={stack.head} dark={dark} />
           <TableStackBlock t={stack} dark={dark} />
           <Extras items={stack.extraHtml} dark={dark} />
         </div>
@@ -272,7 +273,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead h={article.head} dark={dark} />
+          <SectionHead noTop={noTop} h={article.head} dark={dark} />
           <ArticleAsideBlock a={article} dark={dark} />
           <Extras items={article.extraHtml} dark={dark} />
         </div>
@@ -286,7 +287,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead h={tiles.head} dark={dark} />
+          <SectionHead noTop={noTop} h={tiles.head} dark={dark} />
           <TileCardsBlock t={tiles} dark={dark} />
           <Extras items={tiles.extraHtml} dark={dark} />
         </div>
@@ -322,7 +323,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
       <div className={hideHead ? `${WRAP} pb-14 lg:pb-20` : flushTop ? `${WRAP} pb-14 pt-2 lg:pb-20 lg:pt-4` : SECTION}>
         <div className={side ? "grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_420px] lg:gap-16" : ""}>
           <div>
-            {!hideHead && b.head && <SectionHead h={b.head} dark={dark} lead={side} />}
+            {!hideHead && b.head && <SectionHead noTop={noTop} h={b.head} dark={dark} lead={side} />}
             {/* A live call-to-action button (the old site's quote modal) becomes this site's quote button, with its
                 own label. Owner's design review 2026-11-24: these labels were the only word of the closing blocks
                 that nothing accounted for, so 12 sections fell back to raw markup. */}
@@ -513,9 +514,13 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
                   </div>
                 )}
                 <h3 className={`mt-4 font-[family-name:var(--font-display)] !text-[22px] !font-black !leading-[1.2] !tracking-[-0.015em] lg:!text-[24px] ${dark ? "text-white" : "text-ink"}`}>{c.h3}</h3>
-                {c.bodyHtml.map((p, i) => (
-                  <p key={i} className={`prose-live mt-3 text-[16px] leading-relaxed lg:text-[17px] [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/75 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2"}`} dangerouslySetInnerHTML={{ __html: p }} />
-                ))}
+                {(() => {
+                  const paras = c.bodyHtml.map((p, i) => (
+                    <p key={i} className={`prose-live mt-3 text-[16px] leading-relaxed lg:text-[17px] [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/75 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2"}`} dangerouslySetInnerHTML={{ __html: p }} />
+                  ));
+                  // Carousel cards: about four lines, then "Read more", so the row scans (owner 2026-12-01). Every word stays in the HTML.
+                  return carousel ? <ClampText lines={4} lineHeight={28} dark={dark}>{paras}</ClampText> : paras;
+                })()}
                 {c.list && (
                   <ul className="mt-4 flex flex-col gap-2">
                     {c.list.map((x) => (
@@ -586,3 +591,28 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
   );
 }
 
+
+/**
+ * A long section as one accordion row (owner 2026-12-01, corporate page): eyebrow and the real H2 in the summary,
+ * the section's own design inside. The inner copy of the heading is hidden so it shows once; every word stays in
+ * the page. Rows stack like the FAQ, so a page with many long sections scans like the explainer page.
+ */
+export function Collapse({ h, label, children }: { h: Head | null; label: string; children: React.ReactNode }) {
+  if (!h) return <>{children}</>;
+  return (
+    <section data-block="live" data-live={`${label}-collapse`} className="bg-white">
+      <div className={`${WRAP}`}>
+        <details className="group border-t-2 border-line py-2 [&[open]]:pb-6">
+          <summary className="flex min-h-16 cursor-pointer list-none items-center justify-between gap-6 py-5 [&::-webkit-details-marker]:hidden">
+            <span>
+              {h.eyebrow && <span className={`${EYEBROW} block text-pink-ink`}>{h.eyebrow}</span>}
+              <h2 className="mt-1 font-[family-name:var(--font-display)] !text-[clamp(22px,2.4vw,30px)] !font-black !leading-[1.2] !tracking-[-0.02em] text-ink [&_span]:text-pink" dangerouslySetInnerHTML={{ __html: h.h2Html }} />
+            </span>
+            <span aria-hidden className="flex size-10 shrink-0 items-center justify-center rounded-full border-2 border-ink text-[22px] leading-none transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <div className="[&_section]:!bg-transparent [&_section>div]:!px-0 [&_section>div]:!py-2">{children}</div>
+        </details>
+      </div>
+    </section>
+  );
+}
