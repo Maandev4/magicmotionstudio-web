@@ -314,7 +314,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       cfg.layout === "compare" && pb.head && covers(pb.source, blockPieces(pb)) ? (
         <CompareSection key={key} b={pb} accent={cfg.accent} label={key} button={key === lastCompare} />
       ) : (
-        <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} flushTop={cfg.flushTop} />
+        <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} flushTop={cfg.flushTop} packageTiming={data.packageTiming} />
       );
     // Live rows wider than a phone (the neighbourhood marquees on city pages) scroll inside the block, never the page.
     if (cfg.scrollX) blocks[key] = <div key={key} className="overflow-x-auto">{blocks[key]}</div>;

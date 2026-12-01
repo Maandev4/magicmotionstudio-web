@@ -1320,3 +1320,10 @@ Parity: the 18 stills are an approved `image-missing` difference on this page (`
 |---|---|---|---|
 | The live block above the quote form is dropped | /anime-animation-studio/ (config `closingExtras: false`) | the old form's strapline and chips sat above the new form and repeated it: "Tell us about your project", "Anime animation studio production from Magic Motion Studio, New York", "We respond within 1 business day. No obligation.", "Quote within 1 business day", "Frame-by-frame, no AI", "100% IP ownership on delivery", "Worldwide clients welcome" | the section's own heading, intro and the quote form. "Tell us about your project" still appears once, as the form's own field label |
 | The old form's success message no longer renders anywhere | site-wide (`STATUS` in `lib/render.ts`) | "Thanks! We will be in touch within one business day with your quote and pipeline recommendation." rendered as body copy on the page, a hidden state of the WordPress form | removed, like "You're all set!" and "Something went wrong" already were |
+
+## /anime-animation-studio/: delivery chip on the Character Animation card (owner-approved copy addition, 2026-11-26)
+| Change | Where | Before | After |
+|---|---|---|---|
+| New chip text on the third package card | /anime-animation-studio/ only (config `packageTiming`); no other page carries this card | "Anime Character Animation" had no delivery line, so its card had no chip and sat out of line with the other two | chip reads "Timeline based on scope" (owner: no fixed turnaround, it depends on requirements) |
+
+Owner-approved wording. It is not a duration and must not be reused as one; the other two cards keep their live lines ("7 to 10 day delivery", "4 to 6 week delivery"). Display fix alongside it: package card titles reserve two lines from 1024px up, so a one-line name no longer lifts that card's chip and checklist. At 1440 all three chips and buttons now sit on the same line.

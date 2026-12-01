@@ -1246,3 +1246,7 @@ If the cut-off note meant something else, say the word and this is one commit to
 4. **390px**: no horizontal scroll at 360 or 390, the four carousels scroll and snap, the comparison table becomes one card per option under 640px, and the package cards stack full width.
 
 **Checks**: `npm run unstyled` **0 on this page**; `seo:parity` 1,148 URLs, **0 failing**, no new rules. Shots refreshed: `docs/review/anime-v2/2-portfolio-{390,1440}.png`, `3-packages-{390,1440}.png`, `full-page-{390,1440}.png`.
+
+### Anime page: Character Animation delivery chip (owner, 2026-11-26)
+`packageTiming` (page config, card title to chip text) fills a chip only where a card's live copy has no delivery line. Set on /anime-animation-studio/ only: "Anime Character Animation" shows "Timeline based on scope". Titles in `PackageCards` reserve two lines from `lg` up, so all three chips sit at the same height (253px into each card at 1440, buttons at 510px). Logged in `content/changes.md`.
+- **Checks**: `tsc` clean; production build passes; `seo:parity` 1,148 URLs, **0 failing**, no new rules; no horizontal scroll at 390.

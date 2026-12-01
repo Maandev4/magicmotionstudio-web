@@ -113,6 +113,8 @@ export type LiveServiceData = {
   videoWork?: Record<string, string>;
   /** Live video names in the order the owner wants the rows, strongest first. Unlisted videos keep live order after. */
   videoOrder?: string[];
+  /** Package card title -> delivery chip text, for a card whose live copy has no delivery line. Owner-approved copy only. */
+  packageTiming?: Record<string, string>;
   variant: "live";
   pricingCategory: string;
   preselect: string;

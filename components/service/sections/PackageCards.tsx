@@ -14,13 +14,14 @@ const TIMING = /\b(delivery|turnaround|timeline)\b/i;
  * checklist, its delivery time as a chip, and its own quote button. Generic: any live page whose services are
  * written as icon, name, sentence, inclusions and a button.
  */
-export function PackageCards({ cards, dark, className = "mt-12" }: { cards: PackageCard[]; dark?: boolean; className?: string }) {
+export function PackageCards({ cards, dark, className = "mt-12", timingFor }: { cards: PackageCard[]; dark?: boolean; className?: string; /** Chip text for a card whose live copy has no delivery line (owner-approved, page config). */ timingFor?: Record<string, string> }) {
   if (!cards.length) return null;
   return (
     <div className={`${className} grid gap-6 lg:grid-cols-3`}>
       {cards.map((c) => {
-        const timing = c.items.find((x) => TIMING.test(x));
-        const list = c.items.filter((x) => x !== timing);
+        const live = c.items.find((x) => TIMING.test(x));
+        const list = c.items.filter((x) => x !== live);
+        const timing = live ?? timingFor?.[c.title];
         return (
           <section key={c.title} className={`flex flex-col rounded-[28px] border-2 p-7 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`}>
             <p className="flex items-center gap-3">
@@ -29,7 +30,9 @@ export function PackageCards({ cards, dark, className = "mt-12" }: { cards: Pack
                   <EmojiIcon glyph={c.icon} className="size-5" />
                 </span>
               )}
-              <span className={`font-[family-name:var(--font-display)] text-[clamp(20px,2vw,24px)] font-black leading-tight tracking-[-0.02em] ${dark ? "text-white" : "text-ink"}`}>{c.title}</span>
+              {/* Two title lines reserved from lg up, so a one-line name ("Motion Manga PV") does not lift that card's
+                  intro, chip and checklist above its neighbours (owner, 2026-11-26). */}
+              <span className={`font-[family-name:var(--font-display)] text-[clamp(20px,2vw,24px)] font-black leading-tight lg:min-h-[2.5em] tracking-[-0.02em] ${dark ? "text-white" : "text-ink"}`}>{c.title}</span>
             </p>
             {/* Three lines, then "Read more": the live intros differ by several lines, which pushed each card's
                 delivery chip and checklist to a different height (owner, 2026-11-25). Every word stays in the HTML. */}
