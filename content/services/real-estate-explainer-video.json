@@ -237,5 +237,17 @@
       "replace": "",
       "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no rush wording (structured data)"
     }
+  ],
+  "order": [
+    "hero",
+    "trust",
+    "work",
+    "pricing",
+    "what",
+    "content2",
+    "content3",
+    "process",
+    "uses",
+    "faq"
   ]
 }
