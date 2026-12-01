@@ -26,6 +26,7 @@ import { FaqSection } from "@/components/service/sections/FaqSection";
 import { PortfolioSection } from "@/components/service/sections/PortfolioSection";
 import { H2_LIVE as H2 } from "@/components/service/sections/ui";
 import { type WorkRow } from "@/components/home/WorkRows";
+import { homeWorkRows } from "@/lib/homeWork";
 import { Collapse, ContentSection as LiveBlock, Extras, Raw, SectionHead, textOf } from "@/components/service/sections/ContentSection";
 import { allWork } from "@/lib/work";
 import { isBlocked } from "@/lib/render";
@@ -189,8 +190,20 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     blocks.changes = (
       <div key="changes" data-block="added">
         {/* Tokens ({{standard}} …) filled from this page's own pricing, as the explainer page fills them (owner 2026-12-01). */}
-        <CompareChanges c={JSON.parse(servicePricing(data.pricingCategory, data.currency).fill(JSON.stringify(explainerData.compare))) as Changes} />
+        <CompareChanges c={data.changes ?? (JSON.parse(servicePricing(data.pricingCategory, data.currency).fill(JSON.stringify(explainerData.compare))) as Changes)} />
       </div>
+    );
+  // The lemon CTA band of the reference page (docs/DESIGN-LOCK.md 7b), on pages that place `band` (owner 2026-12-01).
+  if (data.order.includes("band") && !custom)
+    blocks.band = (
+      <section key="band" data-block="added" aria-label="Get a price" className="bg-[var(--color-lemon)] text-ink">
+        <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-5 px-4 py-9 text-center sm:flex-row sm:px-8 sm:text-left lg:py-10">
+          <p className="font-[family-name:var(--font-display)] text-[28px] font-black tracking-[-0.025em] lg:text-[36px]">{shared.band.text.replace(servicePricing("explainer").fill("{{standard}}"), servicePricing(data.pricingCategory, data.currency).fill("{{standard}}"))}</p>
+          <EstimateButton location="service-band" className="inline-flex min-h-[52px] w-full items-center justify-center rounded-full bg-ink px-8 font-[family-name:var(--font-display)] text-[18px] font-bold text-white transition hover:bg-ink-2 sm:w-auto">
+            {shared.band.cta} <span aria-hidden className="ml-2">→</span>
+          </EstimateButton>
+        </div>
+      </section>
     );
   // Pages whose live copy has no review section get the homepage set before the FAQ (owner 2026-11-19).
   const order = data.order.some((k) => k.startsWith("reviews")) ? data.order : data.order.flatMap((k) => (k === "faq" ? ["reviews", k] : [k]));
@@ -205,11 +218,15 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     if (key.startsWith("reviews")) {
       // Owner 2026-11-19/20: the homepage review set on every page, alongside the page's own confirmed reviews. The live
       // heading and eyebrow stay; unconfirmed live reviews, the rating line and review stats are held (content/changes.md).
+      if (data.reviewsMerge?.includes(key)) continue;
       const live = parseTestimonials(S[cfg.section]);
       const head = live.head;
+      // Folded review sections (owner 2026-12-01, 2D page): their confirmed reviews join this one, after the homepage set.
+      const merged = key === "reviews" ? (data.reviewsMerge ?? []).flatMap((k) => (data.blocks[k] ? parseTestimonials(S[data.blocks[k].section]).items : [])) : [];
       // The page's own reviews that the owner confirmed real (owner plan 2026-11-20) lead the carousel, verbatim.
       // Confirmed live reviews keep their own headline and project line (owner 2026-11-23); the review stats row follows the carousel.
-      const own = live.items
+      const own = [...live.items, ...merged]
+        .filter((r, i, all) => all.findIndex((x) => x.name.replace(/[.\s]/g, "").toLowerCase() === r.name.replace(/[.\s]/g, "").toLowerCase()) === i)
         // Live markup prints the same person as "A.B" and "A.B.", so the match ignores dots, spaces and case.
         .filter((r) => confirmed.names.some((n) => n.replace(/[.\s]/g, "").toLowerCase() === r.name.replace(/[.\s]/g, "").toLowerCase()))
         .map((r) => ({
@@ -224,6 +241,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
           <HomeReviews
             labelledBy={`${key}-h`}
             extra={own}
+            extraLast={merged.length > 0}
             // A second live review section on the same page (2D page) shows only its own confirmed reviews: the
             // homepage set already ran in the first, and showing it twice read as a repeat (owner, 2026-12-01).
             homeSet={!(own.length > 0 && order.filter((k) => k.startsWith("reviews") && data.blocks[k]).indexOf(key) > 0)}
@@ -313,6 +331,8 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
           return [{ name: t.name, href: w.path, headline: w.title, story: w.summary, stats: w.metrics ?? [], bullets: (w.facts ?? []).slice(0, 2), poster: t.image || w.video.poster, posterAlt: t.alt, youtube: w.video.youtube || undefined, preview: w.video.preview || undefined, tag: w.industry }];
         });
         liveRows.push(...tileRows);
+        // Owner 2026-12-01 (2D page): the homepage "Work that did a job" rows, same content and order, replace the live tiles.
+        if (cfg.homeWork) liveRows.splice(0, liveRows.length, ...homeWorkRows().map((r) => ({ ...r, posterAlt: r.posterAlt ?? `${r.name} animation still: ${r.story}` })));
         blocks[key] = (
           <div key={key} data-block="live" data-live={key}>
             <PortfolioSection heading={<><SectionHead h={v.head!} dark /><Extras items={v.extraHtml} dark className="mt-4" /></>} rows={liveRows} currentPath={doc.path} />
@@ -360,7 +380,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       cfg.layout === "compare" && pb.head && covers(pb.source, blockPieces(pb)) ? (
         <CompareSection key={key} b={pb} accent={cfg.accent} label={key} button={key === lastCompare} noTop={cfg.collapse} />
       ) : (
-        <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} flushTop={cfg.flushTop} packageTiming={data.packageTiming} compact={cfg.compact} noTop={cfg.collapse} />
+        <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} flushTop={cfg.flushTop} packageTiming={data.packageTiming} compact={cfg.compact} noTop={cfg.collapse} teaser={cfg.teaser} />
       );
     // Long sections as accordion rows (owner 2026-12-01): `collapse` in the block config.
     if (cfg.collapse) blocks[key] = <Collapse key={key} h={pb.head} label={key}>{blocks[key]}</Collapse>;

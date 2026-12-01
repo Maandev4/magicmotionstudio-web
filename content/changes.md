@@ -1416,3 +1416,23 @@ No words changed. Section order now follows the locked reference: hero → trust
 - Founder block rebuilt on locked tokens (`components/service/sections/Founder.tsx`, `parseFounder` in lib/liveSections.ts): photo + facts + LinkedIn left (sticky on lg), story, figures, tool chips and quote card right. Fixes run-together tool names, duplicated figures and the loose quote attribution. No copy changed.
 - Section backgrounds follow the lock rhythm (content/services/about-us.json).
 - Removed the now-unused /about-us/ text-overlap approval from baseline/approved-diffs.json (page passes without it).
+
+## 2026-12-01: /2d-animation-studio/ owner SEO/design update (Service group sample)
+Design (docs/DESIGN-LOCK.md order): hero, trust band, "What makes us different" as the locked CompareChanges (live card titles as the MMS list with their full live text under each, the "Most studios" lines on the left), portfolio = the homepage "Work that did a job" rows (BitBrawl, Bee-Bot, Hyper, Larry N' Leonard; shared via lib/homeWork.ts; the "2D Animation Reel" row is gone), process, pricing (2D animation cost card), ONE reviews section (homepage set, then the confirmed 2D reviews, duplicates removed), lemon band (now "Fixed price from $2,950.", the 2D Launch price), six styles (panel scroller, 2-line teasers), ROI use cases, industries, software stack (scroller, 2-line teaser + Read more), "What is 2D animation" as the dark band (clamped + Read more), FAQ, related, form. The empty "Get in touch" strip is skipped.
+SEO:
+- Title "2D Animation Studio & Services | Magic Motion Studio" (was "2D Animation Studio | Character Animation & Video Production | Magic Motion Studio"); OG/Twitter title match.
+- Meta "2D animation studio for brands: character animation, explainers and series made in Toon Boom Harmony. Fixed-price quote within 24 hours." (was "Professional 2D animation studio delivering character animation, explainer videos, and brand stories. Toon Boom Harmony studio. Free quote in 24 hours."); OG/Twitter match.
+- H1 "The 2D animation studio built for your brand." (was "2D animation company built for your brand."), accent script on "2D animation studio".
+- Hero eyebrow "Professional 2D Animation" (was "... Studio") so "2D animation studio" appears once in the first 100 words.
+- H2 "Six styles of 2D animation services. One company."; H3 "2D character animation services" (was "2D Character Animation").
+- FAQ cost answer: added "For typical budgets by project type, see our 2D animation cost guide." linking /2d-animation-cost/.
+- Schema: Article and its Person author removed; VideoObject now describes the visible BitBrawl film (mxRJSxHpsD4, PT26S, uploaded 2024-04-17 per YouTube) instead of the old teaser with a wrong 2026 date.
+- Alt text: hero wall stills and portfolio posters get descriptive alts.
+Inbound links (content/edits.json, frame-by-frame config, content/copy/home.json):
+- Homepage "What we do": item title "2D animation studio" (link "Explore 2D animation studio").
+- /2d-animation-cost/: "Magic Motion Studio is a 2D animation studio producing work for clients in Australia, the US, and internationally."
+- /what-is-2d-animation/, /how-long-does-2d-animation-take/, /2d-animation-styles/: anchor "2D animation services" by light rewording.
+- /animation-portfolio/ hero: "...across every animation style, from 2D animation to anime."
+- /frame-by-frame-anime-animation/: "2D character animation" linked.
+- Three "motion graphics" anchors that pointed at the 2D page (/2d-animation-cost/, /how-long-does-2d-animation-take/, /2d-animation-vs-3d-animation/) now point at /motion-graphics-services/.
+Shared code (reference page unchanged, design lock 0%): CompareChanges optional subheads + item details; PricingPanel untouched; WorkWall optional alt; HomeReviews `extraLast`; live template `band`, `reviewsMerge`, `homeWork`, `teaser`, `changes`, `schemaDrop`, `videoSchema`; content edits `in: "h1"`.

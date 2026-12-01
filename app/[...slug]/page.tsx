@@ -57,7 +57,9 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
   if (live) {
     const edited = applyEdits(doc, live.edits);
     // FAQPage only where the live page has one (no new structured data before launch); it then lists the visible questions.
-    const liveBase = pageSchema(edited);
+    const liveBase = pageSchema(edited, live.schemaDrop ?? []);
+    // The VideoObject names the video the page shows (owner SEO pass 2026-12-01): fields from the page config.
+    if (liveBase && live.videoSchema) for (const n of liveBase["@graph"] as Record<string, unknown>[]) if (n["@type"] === "VideoObject") Object.assign(n, live.videoSchema);
     const liveSchema = /"FAQPage"/.test(JSON.stringify(liveBase)) ? withOneFaq(liveBase, edited.seo.canonical, liveFaq(edited, live).items) : liveBase;
     return (
       <>

@@ -24,6 +24,16 @@
       "find": "<td>Freelancer (platforms like Fiverr, Upwork)</td>",
       "replace": "<td>Freelancer (freelance marketplaces)</td>",
       "note": "Owner 2026-11-19: no Fiverr/Upwork mentions · 2026-11-21 R6 wording: \"freelance marketplaces\""
+    },
+    {
+      "find": "Magic Motion Studio produces 2D animation for clients in Australia, the US, and internationally.",
+      "replace": "Magic Motion Studio is a <a href=\"/2d-animation-studio/\">2D animation studio</a> producing work for clients in Australia, the US, and internationally.",
+      "note": "owner SEO/design update 2026-12-01: internal link to /2d-animation-studio/ (anchor \"2D animation studio\")"
+    },
+    {
+      "find": "Simple <a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a> start",
+      "replace": "Simple <a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a> start",
+      "note": "owner SEO/design update 2026-12-01: \"motion graphics\" link pointed at the 2D page; now the motion graphics page"
     }
   ],
   "/explainer-video-cost-usa/": [
@@ -387,6 +397,11 @@
       "find": "<div><div><div>1,000+</div><div>Videos produced</div></div><div><div>10+</div><div>Years in production</div></div><div><div>50+</div><div>Industries served</div></div><div><div>5 ★</div><div>Average client rating</div></div></div>",
       "replace": "",
       "note": "Owner 2026-11-18 clean hero: hero stat row removed (the trust band carries the verified stats; 50+ industries unverified)"
+    },
+    {
+      "find": "Over 1,000 completed projects across every animation style.",
+      "replace": "Over 1,000 completed projects across every animation style, from <a href=\"/2d-animation-studio/\">2D animation</a> to anime.",
+      "note": "owner SEO/design update 2026-12-01: internal link to /2d-animation-studio/ (anchor \"2D animation\")"
     }
   ],
   "/motion-graphics-services/": [
@@ -407,6 +422,11 @@
       "find": "<h3>14 Business Days Standard</h3><p>Standard delivery for a finished 60 to 90 second explainer. Faster than the industry average of 4 to 8 weeks. No rush surcharge at the standard timeline.</p>",
       "replace": "<h3>3 to 4 Weeks Standard</h3><p>Standard delivery for a finished 60 to 90 second explainer. Faster than the industry average of 4 to 8 weeks.</p>",
       "note": "Rule check sweep 2026-11-22 (found while running 5g): R2, R1: H3 \"14 Business Days Standard\" → 3–4 weeks; \"No rush surcharge\" sentence removed (missed in its batch)"
+    },
+    {
+      "find": "At Magic Motion Studio, character rigging is produced in",
+      "replace": "At Magic Motion Studio, character rigging for our <a href=\"/2d-animation-studio/\">2D animation services</a> is produced in",
+      "note": "owner SEO/design update 2026-12-01: internal link to /2d-animation-studio/ (anchor \"2D animation services\")"
     }
   ],
   "/how-long-does-2d-animation-take/": [
@@ -489,6 +509,16 @@
       "find": "<div><div>14</div><div>Business day delivery at Magic Motion Studio</div></div>",
       "replace": "<div><div>3–4</div><div>Week delivery at Magic Motion Studio</div></div>",
       "note": "Rule check sweep 2026-11-22 (found while running 5g): R2: 3–4 weeks (stat, missed in 5a)"
+    },
+    {
+      "find": "At Magic Motion Studio, 60-second 2D animations are delivered in 3 to 4 weeks. Here is how",
+      "replace": "Through Magic Motion Studio's <a href=\"/2d-animation-studio/\">2D animation services</a>, 60-second 2D animations are delivered in 3 to 4 weeks. Here is how",
+      "note": "owner SEO/design update 2026-12-01: internal link to /2d-animation-studio/ (anchor \"2D animation services\")"
+    },
+    {
+      "find": "<a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a> can produce",
+      "replace": "<a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a> can produce",
+      "note": "owner SEO/design update 2026-12-01: \"motion graphics\" link pointed at the 2D page; now the motion graphics page"
     }
   ],
   "/best-explainer-video-examples-2026/": [
@@ -1279,6 +1309,11 @@
       "find": "At Magic Motion Studio, standard delivery is 14 business days for a finished explainer video",
       "replace": "At Magic Motion Studio, standard delivery is 3 to 4 weeks for a finished explainer video",
       "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "At Magic Motion Studio, standard delivery is 3 to 4 weeks",
+      "replace": "For <a href=\"/2d-animation-studio/\">2D animation services</a> at Magic Motion Studio, standard delivery is 3 to 4 weeks",
+      "note": "owner SEO/design update 2026-12-01: internal link to /2d-animation-studio/ (anchor \"2D animation services\")"
     }
   ],
   "/startup-explainer-video-examples/": [
@@ -2281,6 +2316,45 @@
       "find": "Two revision rounds are included as standard",
       "replace": "Up to 3 revision rounds per stage are included as standard",
       "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    }
+  ],
+  "/2d-animation-studio/": [
+    {
+      "find": "2D Animation Studio | Character Animation & Video Production | Magic Motion Studio",
+      "replace": "2D Animation Studio & Services | Magic Motion Studio",
+      "in": "head",
+      "note": "owner SEO/design update 2026-12-01: title (also twitter:title)"
+    },
+    {
+      "find": "Professional 2D animation studio delivering character animation, explainer videos, and brand stories. Toon Boom Harmony studio. Free quote in 24 hours.",
+      "replace": "2D animation studio for brands: character animation, explainers and series made in Toon Boom Harmony. Fixed-price quote within 24 hours.",
+      "in": "head",
+      "note": "owner SEO/design update 2026-12-01: meta description (also twitter:description)"
+    },
+    {
+      "find": "2d Animation",
+      "replace": "2D Animation Studio & Services | Magic Motion Studio",
+      "in": "head",
+      "note": "owner SEO/design update 2026-12-01: og:title matched to the title"
+    },
+    {
+      "find": " Professional 2D Animation Studio 2D animation company built for your brand. Magic Motion Studio is a 2D animation company producing custom animated video with original characters, hand-crafted environments",
+      "replace": "2D animation studio for brands: character animation, explainers and series made in Toon Boom Harmony. Fixed-price quote within 24 hours.",
+      "in": "head",
+      "note": "owner SEO/design update 2026-12-01: og:description matched to the meta description"
+    },
+    {
+      "find": "<span class=\"acc\">2D animation company</span> built for your brand.",
+      "replace": "The <span class=\"acc\">2D animation studio</span> built for your brand.",
+      "in": "h1",
+      "note": "owner SEO/design update 2026-12-01: H1"
+    }
+  ],
+  "/2d-animation-vs-3d-animation/": [
+    {
+      "find": "and <a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a> for clients",
+      "replace": "and <a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a> for clients",
+      "note": "owner SEO/design update 2026-12-01: \"motion graphics\" link pointed at the 2D page; now the motion graphics page"
     }
   ]
 }

@@ -170,7 +170,7 @@ export function Raw({ html, dark, label }: { html: string; dark?: boolean; label
 }
 
 /** Generic live block: heading, optional stats/table, cards, stand-alone links. */
-export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop, packageTiming, compact, noTop }: { b: Block; /** Heading shown in an accordion summary. */ noTop?: boolean; /** Long reads clamped (page config). */ compact?: boolean; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean; /** Package card title -> delivery chip text where live has none (page config). */ packageTiming?: Record<string, string> }) {
+export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop, packageTiming, compact, noTop, teaser = 4 }: { b: Block; /** Carousel card lines before "Read more". */ teaser?: number; /** Heading shown in an accordion summary. */ noTop?: boolean; /** Long reads clamped (page config). */ compact?: boolean; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean; /** Package card title -> delivery chip text where live has none (page config). */ packageTiming?: Record<string, string> }) {
   const pieces = blockPieces(b);
   const words = (h: string) => h.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
   // Short feature lists (≤5 items, ≤40 words each) sit in a sticky ink aside beside the prose, like the SaaS formula card.
@@ -596,7 +596,22 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
                     <p key={i} className={`prose-live mt-3 text-[16px] leading-relaxed lg:text-[17px] [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/75 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2"}`} dangerouslySetInnerHTML={{ __html: p }} />
                   ));
                   // Carousel cards: about four lines, then "Read more", so the row scans (owner 2026-12-01). Every word stays in the HTML.
-                  return carousel ? <ClampText lines={4} lineHeight={28} dark={dark}>{paras}</ClampText> : paras;
+                  // A short teaser (page config `teaser`) uses the reference page's CSS-only pattern (docs/DESIGN-LOCK.md, types):
+                  // no measuring script, so a page with many cards does not pay a layout pass per card on load.
+                  if (carousel && teaser <= 2)
+                    return (
+                      <details className={`group/rm mt-3 text-[16px] leading-relaxed lg:text-[17px] ${dark ? "text-white/75" : "text-ink-2"}`}>
+                        <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                          <span className="line-clamp-2 group-open/rm:line-clamp-none">
+                            {c.bodyHtml.map((p, i) => (
+                              <span key={i} className={`prose-live block [&_a]:underline [&_a]:underline-offset-4 ${i ? "mt-3" : ""} ${dark ? "[&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : ""}`} dangerouslySetInnerHTML={{ __html: p }} />
+                            ))}
+                          </span>
+                          <span className={`mt-1 inline-flex min-h-11 items-center text-[14px] font-semibold underline underline-offset-4 group-open/rm:hidden ${dark ? "text-white" : "text-ink"}`}>Read more</span>
+                        </summary>
+                      </details>
+                    );
+                  return carousel ? <ClampText lines={teaser} lineHeight={28} dark={dark}>{paras}</ClampText> : paras;
                 })()}
                 {c.list && (
                   <ul className="mt-4 flex flex-col gap-2">

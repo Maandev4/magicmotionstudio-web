@@ -1274,6 +1274,66 @@
    "check": "text-overlap",
    "reason": "Owner 2026-12-01 (corporate page design pass): cost cards, style tags, the Not/Measure rows and the glossary render as separate words, so the baseline's run-together tokens (\"stylelargestmotion\", \"022d recognitionillustrated\", \"versionsoften\") no longer exist. The \"Our Promise\" mosaic was already off this page as decoration since batch 1, and the old hero form's hidden states are removed. Checked token by token: every live heading and sentence renders. 0.90.",
    "source": "owner 2026-12-01"
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "title",
+   "reason": "New title \"2D Animation Studio & Services | Magic Motion Studio\" (owner SEO pass).",
+   "source": "owner SEO/design update 2026-12-01"
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "description",
+   "reason": "New meta description (owner SEO pass); OG/Twitter match.",
+   "source": "owner SEO/design update 2026-12-01"
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "h1",
+   "reason": "H1 \"The 2D animation studio built for your brand.\" (owner SEO pass); accent script kept.",
+   "source": "owner SEO/design update 2026-12-01"
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "match": "^h2: Six styles of 2D animation\\. One company\\.",
+   "reason": "Six-styles H2 now \"Six styles of 2D animation services. One company.\" (owner SEO pass).",
+   "source": "owner SEO/design update 2026-12-01"
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "match": "^h3: 2D Character Animation",
+   "reason": "Character card heading now \"2D character animation services\" (owner SEO pass).",
+   "source": "owner SEO/design update 2026-12-01"
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "match": "^h3: (Toon Boom Harmony, the professional standard|3 to 4 week delivery, not 6 to 12 weeks|100% original assets, no templates|Published pricing, no quote wall|A specialist team, not one freelancer|Voiceover in 20\\+ languages, one production)",
+   "reason": "\"What makes us different\" renders as the locked CompareChanges block (owner design pass): the six card titles are now Magic Motion Studio list items with their full live text under each, the \"Most studios\" lines in the left column. Every word stays.",
+   "source": "owner SEO/design update 2026-12-01"
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "match": "^h2: What clients say about our 2D animation studio",
+   "reason": "The two back-to-back review sections are merged into one in the locked position (owner design pass): its confirmed 2D reviews follow the homepage set under \"What clients say after we deliver.\"",
+   "source": "owner SEO/design update 2026-12-01"
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "jsonld-type-missing",
+   "match": "^Article",
+   "reason": "Article schema removed on this service page (owner SEO pass); Service, FAQPage, VideoObject and BreadcrumbList stay.",
+   "source": "owner SEO/design update 2026-12-01"
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "jsonld-type-missing",
+   "match": "^Person",
+   "reason": "Person node was only the removed Article's author (owner SEO pass).",
+   "source": "owner SEO/design update 2026-12-01"
   }
  ]
 }

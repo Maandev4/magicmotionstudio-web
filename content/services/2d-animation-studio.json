@@ -7,52 +7,62 @@
     {
       "name": "Bitzer AG",
       "poster": "/wall/bitzer-720.webp",
-      "youtube": "tHPLhVwOXhg"
+      "youtube": "tHPLhVwOXhg",
+      "alt": "Bitzer AG animation still by Magic Motion Studio"
     },
     {
       "name": "INCO Academy",
       "poster": "/wall/stills/inco-presenter.webp",
-      "youtube": "qxxNJQgj1L8"
+      "youtube": "qxxNJQgj1L8",
+      "alt": "INCO Academy animation still by Magic Motion Studio"
     },
     {
       "name": "Bee-Bot",
       "poster": "/wall/stills/beebot-backpack.webp",
-      "youtube": "xNGYuMAsJ7k"
+      "youtube": "xNGYuMAsJ7k",
+      "alt": "Bee-Bot animation still by Magic Motion Studio"
     },
     {
       "name": "LLC Booster",
       "poster": "/wall/stills/llc-dashboard.webp",
-      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4",
+      "alt": "LLC Booster animation still by Magic Motion Studio"
     },
     {
       "name": "Larry N' Leonard",
       "poster": "/wall/stills/larry-pair.webp",
-      "youtube": "tF6wMh8M2Bw"
+      "youtube": "tF6wMh8M2Bw",
+      "alt": "Larry N' Leonard animation still by Magic Motion Studio"
     },
     {
       "name": "BitBrawl",
       "poster": "/wall/stills/bitbrawl-mech.webp",
-      "youtube": "mxRJSxHpsD4"
+      "youtube": "mxRJSxHpsD4",
+      "alt": "BitBrawl animation still by Magic Motion Studio"
     },
     {
       "name": "Bitzer AG",
       "poster": "/wall/stills/bitzer-house.webp",
-      "youtube": "tHPLhVwOXhg"
+      "youtube": "tHPLhVwOXhg",
+      "alt": "Bitzer AG animation still by Magic Motion Studio"
     },
     {
       "name": "Bee-Bot",
       "poster": "/wall/stills/beebot-island.webp",
-      "youtube": "xNGYuMAsJ7k"
+      "youtube": "xNGYuMAsJ7k",
+      "alt": "Bee-Bot animation still by Magic Motion Studio"
     },
     {
       "name": "LLC Booster",
       "poster": "/wall/stills/llc-dashboard-2.webp",
-      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4",
+      "alt": "LLC Booster animation still by Magic Motion Studio"
     },
     {
       "name": "Larry N' Leonard",
       "poster": "/wall/stills/larry-closeup.webp",
-      "youtube": "tF6wMh8M2Bw"
+      "youtube": "tF6wMh8M2Bw",
+      "alt": "Larry N' Leonard animation still by Magic Motion Studio"
     }
   ],
   "workRows": [],
@@ -73,7 +83,8 @@
     "content3": {
       "section": 4,
       "tone": "ink",
-      "layout": "videos"
+      "layout": "videos",
+      "homeWork": true
     },
     "content4": {
       "section": 6,
@@ -84,26 +95,49 @@
       "section": 13,
       "tone": "white",
       "layout": "process"
+    },
+    "why": {
+      "section": 2,
+      "tone": "panel",
+      "carousel": true,
+      "layout": "content",
+      "teaser": 2
+    },
+    "content11": {
+      "section": 15,
+      "tone": "panel"
+    },
+    "content12": {
+      "section": 16,
+      "tone": "white",
+      "carousel": true,
+      "teaser": 2
+    },
+    "content13": {
+      "section": 17,
+      "tone": "ink",
+      "compact": true
     }
   },
   "order": [
     "hero",
     "trust",
+    "changes",
     "content3",
-    "pricing",
-    "content10",
     "why2",
-    "content2",
+    "pricing",
+    "reviews",
+    "band",
     "why",
     "content4",
     "content11",
     "content12",
     "content13",
-    "faq",
-    "reviews",
-    "reviews2"
+    "faq"
   ],
   "skip": [
+    "content10",
+    "content2",
     "content5",
     "content6",
     "content7",
@@ -132,6 +166,26 @@
       "find": "with two revision rounds for approval",
       "replace": "with up to 3 revision rounds per stage for approval",
       "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "<h2>Six styles of 2D animation. One company.</h2>",
+      "replace": "<h2>Six styles of 2D animation services. One company.</h2>",
+      "note": "owner SEO/design update 2026-12-01: six-styles H2 carries \"2D animation services\""
+    },
+    {
+      "find": "<h3>2D Character Animation</h3>",
+      "replace": "<h3>2D character animation services</h3>",
+      "note": "owner SEO/design update 2026-12-01: character card heading"
+    },
+    {
+      "find": "<span></span> Professional 2D Animation Studio </div>",
+      "replace": "<span></span> Professional 2D Animation </div>",
+      "note": "owner SEO/design update 2026-12-01: hero eyebrow trimmed so \"2D animation studio\" appears once in the first 100 words (the H1 now carries it)"
+    },
+    {
+      "find": "contact us for a custom proposal.</p>",
+      "replace": "contact us for a custom proposal. For typical budgets by project type, see our <a href=\"/2d-animation-cost/\">2D animation cost guide</a>.</p>",
+      "note": "owner SEO/design update 2026-12-01: FAQ \"How much does 2D animation cost?\" links to /2d-animation-cost/"
     }
   ],
   "videosAsRows": true,
@@ -144,5 +198,62 @@
       "content9"
     ]
   },
-  "heroExtras": false
+  "heroExtras": false,
+  "changes": {
+    "eyebrow": "Why Magic Motion Studio",
+    "h2": {
+      "before": "What makes us different from every other",
+      "accent": "2D animation company"
+    },
+    "intro": [
+      "There are hundreds of 2D animation studios online. Most offer the same thing: stock templates, generic characters, and a 6 to 12-week turnaround. Here is what we do differently, and why it matters for your results."
+    ],
+    "before": {
+      "title": "Most studios",
+      "subhead": "",
+      "items": [
+        "Adobe Animate, After Effects templates, or Vyond",
+        "6 to 12 weeks for comparable quality",
+        "Stock character libraries and reused asset packs",
+        "\"Contact us for a quote\" with no timeline or transparency",
+        "One generalist handling script, design, animation and audio",
+        "English only, or limited languages requiring full re-production"
+      ]
+    },
+    "after": {
+      "title": "Magic Motion Studio",
+      "subhead": "",
+      "items": [
+        "Toon Boom Harmony, the professional standard",
+        "3 to 4 week delivery, not 6 to 12 weeks",
+        "100% original assets, no templates",
+        "Published pricing, no quote wall",
+        "A specialist team, not one freelancer",
+        "Voiceover in 20+ languages, one production"
+      ],
+      "details": [
+        "Every project is produced in Toon Boom Harmony, the same software used by Netflix, Disney, Cartoon Network and Nickelodeon. The software sets the ceiling on animation quality, and it is what our animators use daily.",
+        "We deliver in 3 to 4 weeks from approved brief, through a parallel workflow where scripting, character design and storyboarding run at the same time rather than in sequence. A structural advantage, not a marketing claim.",
+        "Every character, environment and prop is built from scratch for your brand. Audiences recognise stock characters across different brands, which undermines recall. Nothing in your video has appeared in anyone else's.",
+        "Most studios hide pricing behind a form, a 48-hour wait, a discovery call and a quote a week later that was never in your range. We publish everything on the <a href=\"/explainer-video-pricing/\">pricing page</a>. You see it, decide, and start.",
+        "A strategist for script, an art director for visual style, professional animators for the motion, a voice artist, and a sound designer. At most budget studios one or two people cover every one of those roles.",
+        "Multilingual versions come from the same source file. We swap the voiceover, update on-screen text and re-export. No redesign, no re-animation, so one order can serve US, UK, EU, MENA and APAC markets."
+      ]
+    }
+  },
+  "reviewsMerge": [
+    "reviews2"
+  ],
+  "schemaDrop": [
+    "Article",
+    "Person"
+  ],
+  "videoSchema": {
+    "name": "BitBrawl",
+    "description": "BitBrawl: a cinematic 2D fight scene and trailer for a game launch, animated by Magic Motion Studio.",
+    "thumbnailUrl": "https://img.youtube.com/vi/mxRJSxHpsD4/maxresdefault.jpg",
+    "embedUrl": "https://www.youtube.com/embed/mxRJSxHpsD4",
+    "duration": "PT26S",
+    "uploadDate": "2024-04-17T14:05:44-07:00"
+  }
 }

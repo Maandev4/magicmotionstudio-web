@@ -129,6 +129,11 @@
       "find": " Rush delivery is available for fixed launch dates and convention deadlines.",
       "replace": "",
       "note": "Owner rules R1-R11 (step 7): R1, no rush offer; the sentence is removed as on the six anime style pages in batch 4 (body + FAQ schema)"
+    },
+    {
+      "find": "motion manga PVs, and character animation produced at Magic Motion Studio.",
+      "replace": "motion manga PVs, and <a href=\"/2d-animation-studio/\">2D character animation</a> produced at Magic Motion Studio.",
+      "note": "owner SEO/design update 2026-12-01: internal link to /2d-animation-studio/ (anchor \"2D character animation\")"
     }
   ],
   "videosAsRows": true,

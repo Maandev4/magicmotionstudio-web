@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { track } from "@/lib/track";
 
-export type WallTile = { name: string; poster: string; loop?: string; full?: string; youtube?: string };
+export type WallTile = { name: string; poster: string; /** Descriptive alt for the still (page config); decorative "" by default. */ alt?: string; loop?: string; full?: string; youtube?: string };
 
 // Hero work wall: posters first; muted loops attach only after window load (never for reduced motion / Save-Data).
 // Desktop: two drifting columns, rotated as a group. Mobile: one auto-scrolling strip. Click a tile: full video with sound.
@@ -50,7 +50,7 @@ export function WorkWall({ tiles, caption }: { tiles: WallTile[]; caption?: stri
       className="group/tile relative block aspect-video w-full shrink-0 overflow-hidden rounded-[16px] bg-stage-2 shadow-[0_20px_50px_rgb(0_0_0/0.45)] ring-1 ring-white/10 transition-transform duration-300 ease-[var(--ease-out)] hover:scale-[1.03] focus-visible:scale-[1.03] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-lemon)] motion-reduce:transition-none"
     >
       {/* eslint-disable-next-line @next/next/no-img-element -- 640px poster, already sized */}
-      <img src={t.poster} alt="" width={640} height={360} loading="lazy" decoding="async" fetchPriority="low" className="absolute inset-0 size-full object-cover" />
+      <img src={t.poster} alt={t.alt ?? ""} width={640} height={360} loading="lazy" decoding="async" fetchPriority="low" className="absolute inset-0 size-full object-cover" />
       {live && t.loop && <video src={t.loop} muted playsInline loop autoPlay preload="none" className="absolute inset-0 size-full object-cover" />}
       <span className="absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-black/75 via-black/10 to-transparent p-3 text-left opacity-0 transition-opacity duration-300 group-hover/tile:opacity-100 group-focus-visible/tile:opacity-100">
         <span className="font-[family-name:var(--font-display)] text-[15px] font-bold text-white">{t.name}</span>

@@ -42,7 +42,7 @@ export function allDocs(): Map<string, Doc> {
   }
   // Owner-approved page-scoped edits (content/edits.json): exact match, applied to copy and structured data, or with
   // "in": "head" to the head tags only (title, description, OG/Twitter). The build fails if an edit stops matching.
-  type Edit = { find: string; replace: string; in?: "head" };
+  type Edit = { find: string; replace: string; in?: "head" | "h1" };
   const edits = JSON.parse(readFileSync(join(process.cwd(), "content/edits.json"), "utf8")) as Record<string, Edit[] | string>;
   for (const [path, list] of Object.entries(edits)) {
     if (typeof list === "string") continue;
@@ -58,8 +58,10 @@ export function allDocs(): Map<string, Doc> {
     const walk = (f: (s: string) => string) => (n: unknown): unknown =>
       typeof n === "string" ? f(n) : Array.isArray(n) ? n.map(walk(f)) : n && typeof n === "object" ? Object.fromEntries(Object.entries(n).map(([k, v]) => [k, walk(f)(v)])) : n;
     const head = run(list.filter((e) => e.in === "head"));
-    const body = run(list.filter((e) => e.in !== "head"));
-    cache.set(path, { ...d, seo: walk(head)(d.seo) as Doc["seo"], sections: d.sections.map((x) => ({ ...x, html: body(x.html) })), schemaLive: walk(body)(d.schemaLive) as unknown[] });
+    const body = run(list.filter((e) => !e.in));
+    // "in": "h1" rewrites the page H1 (owner SEO pass 2026-12-01).
+    const h1 = run(list.filter((e) => e.in === "h1"));
+    cache.set(path, { ...d, h1: list.some((e) => e.in === "h1") ? h1(d.h1Html).replace(/<[^>]+>/g, "") : d.h1, h1Html: h1(d.h1Html), seo: walk(head)(d.seo) as Doc["seo"], sections: d.sections.map((x) => ({ ...x, html: body(x.html) })), schemaLive: walk(body)(d.schemaLive) as unknown[] });
     const stale = list.filter((e) => !hits.has(e.find));
     if (stale.length) throw new Error(`content/edits.json ${path}: edits no longer match: ${stale.map((e) => e.find.slice(0, 60)).join(" | ")}`);
   }

@@ -4,7 +4,7 @@ import { WRAP } from "@/components/service/sections/ui";
 const SECTION = `${WRAP} py-14 lg:py-16`;
 const EYEBROW = "font-[family-name:var(--font-display)] text-[15px] font-bold text-pink-ink";
 
-export type Changes = { eyebrow: string; h2: { before: string; accent: string }; /** Optional live intro paragraphs under the H2 (owner 2026-12-01, pricing page). The reference page has none. */ intro?: string[]; before: { title: string; subhead: string; items: string[] }; after: { title: string; subhead: string; items: string[] } };
+export type Changes = { eyebrow: string; h2: { before: string; accent: string }; /** Optional live intro paragraphs under the H2 (owner 2026-12-01, pricing page). The reference page has none. */ intro?: string[]; before: { title: string; subhead: string; items: string[] }; after: { title: string; subhead: string; items: string[]; /** Optional live detail line under each item (2D page). */ details?: string[] } };
 
 /**
  * "What changes when you work with us": typical studio vs Magic Motion Studio. The explainer page's block, shared so
@@ -29,7 +29,7 @@ export function CompareChanges({ c }: { c: Changes }) {
               <p className="inline-flex items-center gap-2 rounded-full bg-panel px-4 py-2 font-[family-name:var(--font-display)] text-[15px] font-bold">
                 {c.before.title} <span aria-hidden className="text-[#b0124f]">✕</span>
               </p>
-              <h3 className="mt-6 !text-[clamp(24px,2.4vw,32px)] !font-bold !leading-tight text-muted">{c.before.subhead}</h3>
+              {c.before.subhead && <h3 className="mt-6 !text-[clamp(24px,2.4vw,32px)] !font-bold !leading-tight text-muted">{c.before.subhead}</h3>}
               <ul className="mt-6 flex flex-col gap-4">
                 {c.before.items.map((x) => (
                   <li key={x} className="flex gap-3 text-[17px] text-muted">
@@ -43,12 +43,19 @@ export function CompareChanges({ c }: { c: Changes }) {
               <p className="inline-flex items-center gap-2 rounded-full bg-[var(--color-lemon)] px-4 py-2 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink">
                 {c.after.title} <span aria-hidden>✓</span>
               </p>
-              <h3 className="mt-6 !text-[clamp(24px,2.4vw,32px)] !font-black !leading-tight text-ink">{c.after.subhead}</h3>
+              {c.after.subhead && <h3 className="mt-6 !text-[clamp(24px,2.4vw,32px)] !font-black !leading-tight text-ink">{c.after.subhead}</h3>}
               <ul className="mt-6 flex flex-col gap-4">
-                {c.after.items.map((x) => (
+                {c.after.items.map((x, i) => (
                   <li key={x} className="flex gap-3 text-[17px] font-semibold text-ink">
                     <span aria-hidden className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-ink text-[12px] text-[var(--color-lemon)]">✓</span>
-                    {x}
+                    {c.after.details?.[i] ? (
+                      <span>
+                        {x}
+                        <span className="mt-1 block text-[16px] font-normal leading-relaxed text-ink-2" dangerouslySetInnerHTML={{ __html: c.after.details[i] }} />
+                      </span>
+                    ) : (
+                      x
+                    )}
                   </li>
                 ))}
               </ul>
