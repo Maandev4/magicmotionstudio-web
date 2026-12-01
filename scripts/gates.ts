@@ -1,5 +1,5 @@
 /**
- * One gate for every report (owner, 2026-12-01): seo:parity, unstyled, headings, targets, uploads and tokens against a base
+ * One gate for every report (owner, 2026-12-01): seo:parity, unstyled, headings, targets, uploads, tokens and design-lock against a base
  * URL, run in sequence. Exits 1 if any of them fails. Usage: npm run gates -- http://localhost:3100
  */
 import { spawnSync } from "node:child_process";
@@ -16,6 +16,8 @@ const steps: [string, string[]][] = [
   ["targets", ["run", "targets", "--", base]],
   ["uploads", ["run", "uploads", "--", base]],
   ["tokens", ["run", "tokens", "--", base]],
+  // Locked design reference (owner 2026-12-01): /explainer-video-production/ must match baseline/design-lock/ at 1440 and 390.
+  ["design-lock", ["run", "design-lock", "--", base]],
 ];
 const results: [string, boolean][] = [];
 for (const [name, args] of steps) {

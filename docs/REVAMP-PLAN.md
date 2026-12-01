@@ -1,5 +1,10 @@
 # Revamp plan (owner, 2026-11-20)
 
+## DESIGN LOCK (owner, 2026-12-01)
+- **`/explainer-video-production/` is the locked design reference** for the whole site.
+- **Every page must match `docs/DESIGN-LOCK.md`** (section order, backgrounds, components, widths, spacing, headings, buttons, 390px behaviour).
+- **The reference page and its components must not be changed without explicit owner approval.** `npm run gates` includes `design-lock`, a pixel diff of the reference page at 1440 and 390 against `baseline/design-lock/`; it fails on any change. Re-baseline (`npm run design-lock -- <base> --update`) only after written owner approval.
+
 Do not push or merge without the owner's approval.
 
 ## How performance is measured (owner, 2026-11-24)

@@ -33,7 +33,8 @@
     "lh": "node scripts/lh.mjs",
     "unstyled": "tsx scripts/check-unstyled.ts",
     "tokens": "tsx scripts/check-tokens.ts",
-    "gates": "tsx scripts/gates.ts"
+    "gates": "tsx scripts/gates.ts",
+    "design-lock": "node scripts/check-design-lock.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
