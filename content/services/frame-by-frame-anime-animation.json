@@ -94,12 +94,13 @@
   },
   "blocks": {
     "content2": {
-      "layout": "videos"
+      "layout": "videos",
+      "tone": "ink"
     },
     "why": {
       "section": 4,
       "tone": "white",
-      "layout": "raw"
+      "layout": "content"
     }
   },
   "order": [
@@ -107,12 +108,13 @@
     "trust",
     "what",
     "content2",
-    "content3",
-    "why",
-    "uses",
-    "process",
     "why2",
-    "faq"
+    "process",
+    "uses",
+    "why",
+    "content3",
+    "faq",
+    "reviews"
   ],
   "skip": [],
   "closing": "cta",
@@ -127,5 +129,16 @@
       "replace": "",
       "note": "Owner rules R1-R11 (step 7): R1, no rush offer; the sentence is removed as on the six anime style pages in batch 4 (body + FAQ schema)"
     }
+  ],
+  "videosAsRows": true,
+  "videoWork": {
+    "BitBrawl Animation Teaser": "bitbrawl",
+    "Sweden Rock Festival 2025": "sweden-rock-festival"
+  },
+  "videoOrder": [
+    "BitBrawl Animation Teaser",
+    "Patchy, Meme Coin Anime",
+    "Sweden Rock Festival 2025",
+    "Japanese Style 2D Animation"
   ]
 }

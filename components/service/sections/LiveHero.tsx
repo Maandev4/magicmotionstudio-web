@@ -9,7 +9,7 @@ import { WRAP, EYEBROW } from "./ui";
  * "Get a price in 24h" + live links (no /contact/ link in the hero), proof bullets, work wall, optional stat row.
  * `ok = false` (parsers could not reproduce every word) renders the live hero raw under the H1.
  */
-export function LiveHero({ h1Html, hero, ok, wall }: { h1Html: string; hero: ReturnType<typeof parseHero>; ok: boolean; wall: WallTile[] }) {
+export function LiveHero({ h1Html, hero, ok, wall }: { h1Html: string; hero: Omit<ReturnType<typeof parseHero>, "chips" | "card"> & Partial<Pick<ReturnType<typeof parseHero>, "chips" | "card">>; ok: boolean; wall: WallTile[] }) {
   return (
     <section data-block="live" data-live="hero" className="relative isolate -mt-[84px] overflow-hidden bg-ink pb-14 pt-[120px] text-white lg:pb-16">
       <div className={`${WRAP} grid w-full items-center gap-10 lg:grid-cols-[minmax(0,52fr)_minmax(0,48fr)]`}>
@@ -57,6 +57,24 @@ export function LiveHero({ h1Html, hero, ok, wall }: { h1Html: string; hero: Ret
                   </li>
                 ))}
               </ul>
+              {(hero.chips?.length ?? 0) > 0 && (
+                <ul className="mt-6 flex flex-wrap gap-2">
+                  {hero.chips?.map((c) => (
+                    <li key={c} className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1.5 text-[14px] font-semibold text-white">
+                      <span aria-hidden className="flex size-4 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] text-[10px] text-ink">✓</span>
+                      {c}
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {hero.card && (
+                <div className="mt-6 max-w-[520px] rounded-[20px] bg-stage-2 p-5 ring-1 ring-white/10">
+                  <h2 className="font-[family-name:var(--font-display)] text-[18px] font-black leading-tight text-white">{hero.card.title}</h2>
+                  {hero.card.textHtml.map((x, i) => (
+                    <p key={i} className={`${i ? "mt-2 text-[14px] text-white/60" : "mt-2 text-[15px] text-white/80"} leading-snug`} dangerouslySetInnerHTML={{ __html: x }} />
+                  ))}
+                </div>
+              )}
               {hero.extraHtml.length > 0 && (
                 <div className="mt-5 flex flex-col gap-2">
                   {hero.extraHtml.map((x, i) => (

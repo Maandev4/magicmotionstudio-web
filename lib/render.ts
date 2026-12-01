@@ -237,7 +237,9 @@ const REWRITE: [RegExp, string][] = [
   [/\ba 5\.0 rating across verified reviews\b/g, "a 4.9 rating from 100+ Google reviews"],
   [/\ba 5-star client rating\b/g, "a 4.9 rating from 100+ Google reviews"],
 ];
-const STATUS = /^(You['’]re all set!|Got it\b|Something went wrong|Thanks!|Thank you!)/i;
+// A leading emoji or symbol ("🎬 Got it") is the old form's icon, not copy (owner, 2026-12-01, /2d-animation-studio/).
+// "Got it" may run straight into the next line ("Got itYou will hear…"), so it ends at anything but a lowercase letter.
+const STATUS = /^(?:[^\p{L}\p{N}\s]+\s*)?(?:[Yy]ou['’]re all set!|[Gg]ot it(?![a-z])|[Ss]omething went wrong|[Tt]hanks!|[Tt]hank you!|THANK YOU!)/u;
 
 export function stripHeldClaims(input: string): string {
   // Claims split across inline markup ("2M<span>+</span>", "Views on client<br>platforms").
@@ -288,6 +290,10 @@ export function stripPopups(html: string): string {
       while (t.parent().length && /^[✕×✖]?$/.test(t.parent().text().trim())) t = t.parent();
       t.remove();
     }
+  });
+  // Carousel position counters ("01 / 06"): slider chrome from the old site, not copy (owner, 2026-12-01).
+  $("div, span").each((_, el) => {
+    if (!$(el).children().length && /^\d{1,2}\s*\/\s*\d{1,2}$/.test($(el).text().trim())) $(el).remove();
   });
   return $.html();
 }

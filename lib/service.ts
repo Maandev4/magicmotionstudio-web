@@ -113,13 +113,15 @@ export type LiveServiceData = {
   videoWork?: Record<string, string>;
   /** Live video names in the order the owner wants the rows, strongest first. Unlisted videos keep live order after. */
   videoOrder?: string[];
+  /** Block key -> later block keys whose cards fold into it (one live card group split across sections). List the later keys in `skip`. */
+  mergeCards?: Record<string, string[]>;
   /** Package card title -> delivery chip text, for a card whose live copy has no delivery line. Owner-approved copy only. */
   packageTiming?: Record<string, string>;
   variant: "live";
   pricingCategory: string;
   preselect: string;
   sections: { hero: number; process: number; faq: number; decor: number[] };
-  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; layout?: "compare" | "videos" | "raw"; /** Live rows wider than a phone (neighbourhood marquees): the block scrolls sideways instead of the page. */ scrollX?: boolean; accent?: string; mobileInitial?: number; carousel?: boolean; flushTop?: boolean; /** In-page anchor kept from the live page (e.g. "our-3d-work"). */ id?: string }>;
+  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; /** "content" opts a block out of the auto layout's compare design into the generic one (a yes/no table whose cells carry text, which CompareSection drops). */ layout?: "compare" | "videos" | "raw" | "content" | "process"; /** Live rows wider than a phone (neighbourhood marquees): the block scrolls sideways instead of the page. */ scrollX?: boolean; accent?: string; mobileInitial?: number; carousel?: boolean; flushTop?: boolean; /** In-page anchor kept from the live page (e.g. "our-3d-work"). */ id?: string }>;
   order: string[];
   processImages: { image: string; alt: string }[];
   /** Hero wall stills (homepage frame rules: our work only, no close-ups, no cut-off text). */

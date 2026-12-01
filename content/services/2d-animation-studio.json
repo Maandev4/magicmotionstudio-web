@@ -71,34 +71,45 @@
   "blocks": {
     "content3": {
       "section": 4,
+      "tone": "ink",
+      "layout": "videos"
+    },
+    "content4": {
+      "section": 6,
       "tone": "white",
-      "layout": "raw"
+      "carousel": true
+    },
+    "why2": {
+      "section": 13,
+      "tone": "white",
+      "layout": "process"
     }
   },
   "order": [
     "hero",
     "trust",
     "what",
-    "why",
-    "content2",
     "content3",
-    "reviews",
+    "pricing",
+    "content10",
+    "why2",
+    "content2",
+    "why",
     "content4",
+    "content11",
+    "content12",
+    "content13",
+    "faq",
+    "reviews",
+    "reviews2"
+  ],
+  "skip": [
     "content5",
     "content6",
     "content7",
     "content8",
-    "content9",
-    "content10",
-    "why2",
-    "reviews2",
-    "content11",
-    "content12",
-    "content13",
-    "pricing",
-    "faq"
+    "content9"
   ],
-  "skip": [],
   "closing": "content14",
   "edits": [
     {
@@ -111,5 +122,15 @@
       "replace": "The Growth plan includes source files as standard.",
       "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
     }
-  ]
+  ],
+  "videosAsRows": true,
+  "mergeCards": {
+    "content4": [
+      "content5",
+      "content6",
+      "content7",
+      "content8",
+      "content9"
+    ]
+  }
 }

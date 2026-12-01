@@ -16,6 +16,8 @@ export type WorkRow = {
   badge?: string;
   stats: { value: string; label: string }[]; // verified results or honest deliverable stats
   poster: string;
+  /** Live alt text when the poster is the live page's own still (kept for parity). */
+  posterAlt?: string;
   youtube?: string; // full film (youtube-nocookie, loads on click only)
   preview?: string; // local clip, used when no full upload exists
   quote?: { text: string; who: string };
@@ -69,7 +71,7 @@ function Player({ row, active, onPlay }: { row: WorkRow; active: boolean; onPlay
       ) : (
         <button type="button" onClick={onPlay} aria-label={`Play ${row.name} video`} className="group absolute inset-0 block size-full">
           {/* eslint-disable-next-line @next/next/no-img-element -- lazy poster frame */}
-          <img src={row.poster} alt="" loading="lazy" decoding="async" width={1280} height={720} className="size-full object-cover" />
+          <img src={row.poster} alt={row.posterAlt ?? ""} loading="lazy" decoding="async" width={1280} height={720} className="size-full object-cover" />
           <span
             aria-hidden
             className="absolute left-1/2 top-1/2 flex size-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white text-ink transition duration-300 group-hover:scale-105 group-focus-visible:scale-105 motion-reduce:transition-none"

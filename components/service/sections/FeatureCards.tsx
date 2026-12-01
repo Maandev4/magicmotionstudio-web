@@ -35,8 +35,9 @@ function Card({ c, dark, compact }: { c: IconCard; dark?: boolean; compact?: boo
         className={`prose-live mt-3 ${compact ? "text-[16px]" : "text-[17px]"} leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2 [&_a]:text-pink-ink [&_strong]:text-ink"}`}
         dangerouslySetInnerHTML={{ __html: c.bodyHtml }}
       />
+      {c.tagsLabel && <p className={`mt-5 text-[13px] font-bold uppercase tracking-[0.08em] ${dark ? "text-white/60" : "text-ink-2"}`}>{c.tagsLabel}</p>}
       {c.tags.length > 0 && (
-        <ul className="mt-5 flex flex-wrap gap-2">
+        <ul className={`${c.tagsLabel ? "mt-2" : "mt-5"} flex flex-wrap gap-2`}>
           {c.tags.map((t) => (
             <li key={t} className={`rounded-full px-3 py-1 text-[13px] font-medium ${dark ? "bg-white/10 text-white/85" : "bg-panel text-ink-2"}`}>
               {t}

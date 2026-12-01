@@ -71,18 +71,16 @@
   "blocks": {
     "content2": {
       "section": 2,
-      "tone": "white",
-      "layout": "raw"
+      "tone": "ink",
+      "layout": "videos"
     },
     "why4": {
       "section": 8,
-      "tone": "white",
-      "layout": "raw"
+      "tone": "white"
     },
     "uses2": {
       "section": 12,
-      "tone": "white",
-      "layout": "raw"
+      "tone": "white"
     }
   },
   "order": [
@@ -91,16 +89,17 @@
     "what",
     "content2",
     "why",
-    "content3",
+    "uses",
+    "uses2",
     "content4",
+    "content5",
+    "content3",
     "why2",
     "why3",
     "why4",
-    "content5",
     "why5",
-    "uses",
-    "uses2",
-    "faq"
+    "faq",
+    "reviews"
   ],
   "skip": [],
   "closing": "content6",
@@ -125,5 +124,6 @@
       "replace": "The Growth plan adds",
       "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
     }
-  ]
+  ],
+  "videosAsRows": true
 }

@@ -1327,3 +1327,10 @@ Parity: the 18 stills are an approved `image-missing` difference on this page (`
 | New chip text on the third package card | /anime-animation-studio/ only (config `packageTiming`); no other page carries this card | "Anime Character Animation" had no delivery line, so its card had no chip and sat out of line with the other two | chip reads "Timeline based on scope" (owner: no fixed turnaround, it depends on requirements) |
 
 Owner-approved wording. It is not a duration and must not be reused as one; the other two cards keep their live lines ("7 to 10 day delivery", "4 to 6 week delivery"). Display fix alongside it: package card titles reserve two lines from 1024px up, so a one-line name no longer lifts that card's chip and checklist. At 1440 all three chips and buttons now sit on the same line.
+
+## Rollout batch A (owner, 2026-12-01): no copy changes
+| Change | Where | Before | After |
+|---|---|---|---|
+| Not-included marker restored | /animation-video-cost/ budget tiers | four live `li.missing` items (Starter: "Custom character design", "Complex scene changes or multiple environments", "Source file handover"; Mid-Tier: "Source file handover") lost their class at import | shown crossed out with "Not included" for screen readers, as on the live page. Words unchanged |
+| Hidden form state removed | /2d-animation-studio/ hero, and city pages where the state leads with an icon | "🎬 Got it / You will hear back within one business day…" and similar old-form states rendered as copy | removed, like "Thanks!" already was |
+| Carousel counters removed | site-wide | "01 / 06" slider position labels | removed (controls, not copy) |

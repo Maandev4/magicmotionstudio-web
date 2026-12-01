@@ -49,12 +49,12 @@ const leafDivText = ($: cheerio.CheerioAPI, el: cheerio.Cheerio<AnyNode>) =>
 const inlineOnly = ($: cheerio.CheerioAPI, el: cheerio.Cheerio<AnyNode>) => el.is("div") && el.children().length > 0 && el.children().filter((_, c) => !$(c).is("b, strong, span, em, svg")).length === 0 && el.children().filter((_, c) => !$(c).is("svg")).length > 0;
 
 export type Head = { eyebrow?: string; h2Html: string; introHtml: string[]; links: { href: string; text: string }[]; callouts: { label: string; text: string }[] };
-export type Card = { label?: string; num?: string; h3: string; bodyHtml: string[]; tags: string[]; notes: { label: string; text: string }[]; links: { href: string; text: string }[] };
+export type Card = { label?: string; num?: string; /** Logo initials badge ("TB" for Toon Boom Harmony). */ mark?: string; /** Inclusions under the card (budget tiers); `missing` items are not included on the live page. */ list?: { text: string; missing?: boolean }[]; h3: string; bodyHtml: string[]; tags: string[]; notes: { label: string; text: string }[]; links: { href: string; text: string }[] };
 export type Stat = { value: string; label: string; sourceHtml?: string };
 export type Steps = { title?: string; items: { n: string; title: string; text: string }[] };
 export type Timeline = { title?: string; items: { when: string; text: string }[] };
 export type Feature = { title: string; textHtml: string };
-export type Block = { head: Head | null; cards: Card[]; /** Label line right before the card grid ("What we bring to every project"). */ cardsTitle?: string; features: Feature[]; featuresTitle?: string; tableHtml?: string; stats: Stat[]; statsTitle?: string; links: { href: string; text: string }[]; ticks: string[]; badges: string[]; /** Live images the structured pieces do not already place. */ looseImages: string[]; /** Live <button> labels, e.g. the closing section's "Get your free quote". */ buttons: string[]; steps: Steps | null; timeline: Timeline | null; extraHtml: string[]; source: string };
+export type Block = { head: Head | null; cards: Card[]; /** Label line right before the card grid ("What we bring to every project"). */ cardsTitle?: string; features: Feature[]; featuresTitle?: string; tableHtml?: string; stats: Stat[]; statsTitle?: string; links: { href: string; text: string }[]; ticks: string[]; badges: string[]; /** Live images the structured pieces do not already place. */ looseImages: string[]; /** Live <button> labels, e.g. the closing section's "Get your free quote". */ buttons: string[]; steps: Steps | null; timeline: Timeline | null; /** Label/value fact rows ("Countries Served" · "30+", about-us founder card). */ facts?: { label: string; value: string }[]; extraHtml: string[]; source: string };
 
 const textKey = (h: string) => cheerio.load(h.replace(/<[^>]+>/g, " "), null, false).root().text().toLowerCase().replace(/[\s|]+/g, "");
 
@@ -103,6 +103,11 @@ function head($: cheerio.CheerioAPI): Head | null {
     else if (n.is("div") && n.children("a").length && n.children().length === n.children("a").length)
       n.children("a").each((_, a) => void links.push({ href: $(a).attr("href") ?? "#", text: norm($(a).text()) }));
   });
+  // Split header (2D page): [eyebrow + H2] on one side, the intro as a text-only div on the other.
+  if (!introHtml.length && !h2.nextAll().length) {
+    const side = h2.parent().next();
+    if (side.is("div") && !side.children().filter((_, c) => !$(c).is("a, b, strong, span, em")).length && norm(side.text()).split(" ").length >= 12) introHtml.push(inner($, side));
+  }
   $("div").each((_, e) => {
     const d = $(e);
     const k = d.children();
@@ -193,11 +198,28 @@ function cards($: cheerio.CheerioAPI): Card[] {
   return $("h3")
     .map((_, e) => {
       const h3 = $(e);
+      // Article cards (2D software stack): header [number, initials badge, [H3, role]], then body [p…, note].
+      const art = h3.closest("article");
+      const hd = h3.parent().parent();
+      if (art.length && hd.parent().is(art) && hd.is(art.children().first())) {
+        const hk = hd.children();
+        const numT = norm(hk.filter((_, c) => $(c).is("div") && !$(c).children().length && /^\d{1,2}$/.test(norm($(c).text()))).first().text());
+        const markT = norm(hk.filter((_, c) => $(c).children().length === 1 && $(c).children().first().is("span") && norm($(c).text()).length <= 3).first().text());
+        const bodyBox = art.children().slice(1);
+        const notes: Card["notes"] = [];
+        bodyBox.find("div").each((_, d) => {
+          const st = $(d).children("strong");
+          if ($(d).children().length === 1 && st.length) notes.push({ label: norm(st.text()), text: norm($(d).clone().children().remove().end().text()) });
+        });
+        const bodyHtml = [...h3.nextAll("p").map((_, p) => inner($, $(p))).get(), ...bodyBox.find("p").map((_, p) => inner($, $(p))).get()];
+        return { num: numT || undefined, mark: markT || undefined, h3: norm(h3.text()), bodyHtml, tags: [], notes, links: art.find("a").filter((_, a) => !$(a).closest("p, h3").length).map((_, a) => ({ href: $(a).attr("href") ?? "#", text: norm($(a).text()) })).get() } as Card;
+      }
       const label = leafDivText($, h3.prev()) || undefined;
       // Credit line between the title and the paragraph (anime case cards: "Folium / Daisuke Chiba · 2025 · …") leads the body.
       const meta = h3.nextUntil("p").filter((_, x) => $(x).is("div") && !$(x).children().length && !!norm($(x).text())).map((_, x) => inner($, $(x))).get();
       const bodyHtml = [...meta, ...h3.nextAll("p").map((_, p) => inner($, $(p))).get()];
-      const spanTags = h3.parent().find("span").filter((_, s) => $(s).children().length === 0 && !$(s).closest("h3, p").length && !!norm($(s).text())).map((_, s) => norm($(s).text())).get();
+      // A badge may lead with an empty dot span ("<span><span></span>Most popular style</span>", 2D page).
+      const spanTags = h3.parent().find("span").filter((_, s) => $(s).children().filter((_, c) => !$(c).is("span") || !!norm($(c).text())).length === 0 && !$(s).closest("h3, p").length && !!norm($(s).text())).map((_, s) => norm($(s).text())).get();
       // A short capability list inside the card (3D page: <ul><li>Character and creature animation</li>…) shows as its chips.
       const listTags = h3.nextAll("ul").find("li").filter((_, li) => $(li).children().length === 0 && norm($(li).text()).split(" ").length <= 7).map((_, li) => norm($(li).text())).get();
       // Card footer lines after the paragraph: "<span></span>Track A: Motion Manga PV" → chip; "↗ $878,000+ raised…" → text.
@@ -206,6 +228,8 @@ function cards($: cheerio.CheerioAPI): Card[] {
       const results = after.filter((_, x) => { const k = $(x).children(); return k.length === 2 && k.eq(0).is("span") && /^[↗→✓]$/.test(norm(k.eq(0).text())) && k.eq(1).is("span"); }).map((_, x) => `${norm($(x).children().eq(0).text())} ${inner($, $(x).children().eq(1))}`).get();
       bodyHtml.push(...results);
       const tags = [...(spanTags.length ? spanTags : listTags), ...footTags];
+      // A list that did not become the card's chips is its inclusions.
+      const list = spanTags.length ? h3.nextAll("ul").find("li").filter((_, li) => $(li).children().length === 0 && !!norm($(li).text())).map((_, li) => ({ text: norm($(li).text()), ...($(li).is("[data-missing]") ? { missing: true } : {}) })).get() : [];
       // Card number in a leaf div before the H3's wrapper ("01"), and label/text note pairs after it ("What it replaces").
       const wrap = h3.parent();
       const numEl = wrap.prev();
@@ -223,7 +247,7 @@ function cards($: cheerio.CheerioAPI): Card[] {
         .filter((_, a) => !$(a).closest("p, h3").length)
         .map((_, a) => ({ href: $(a).attr("href") ?? "#", text: norm($(a).text()) }))
         .get();
-      return { label, num, h3: norm(h3.text()), bodyHtml, tags, notes, links };
+      return { label, num, h3: norm(h3.text()), bodyHtml, tags, notes, links, ...(list.length ? { list } : {}) };
     })
     .get();
 }
@@ -400,6 +424,15 @@ export function parseBlock(html: string): Block {
     ),
   ];
   const b: Block = { head: h, buttons, looseImages: [], cards: cardList, cardsTitle: cardsTitle($), features: f.items, featuresTitle: f.title, tableHtml: table.length ? $.html(table) : undefined, stats: s.items, statsTitle: s.title, links, ticks: ticks($).filter((t) => !chipText.has(norm(t.replace(/<[^>]+>/g, " ")))), badges: badges($), steps: steps($), timeline: timeline($), extraHtml: [], source };
+  // Fact rows: a div holding exactly a label span and a value span, three or more siblings in a row.
+  const facts = $("div")
+    .filter((_, d) => {
+      const k = $(d).children();
+      return k.length === 2 && k.toArray().every((c) => $(c).is("span") && !$(c).children().length && !!norm($(c).text())) && $(d).siblings().length >= 2 && norm(k.eq(0).text()).length <= 30;
+    })
+    .map((_, d) => ({ label: norm($(d).children().eq(0).text()), value: norm($(d).children().eq(1).text()) }))
+    .get();
+  if (facts.length >= 3) b.facts = facts;
   b.extraHtml = leftovers(source, blockPieces(b));
   b.looseImages = looseImagesOf($, b);
   return b;
@@ -409,8 +442,10 @@ export function parseBlock(html: string): Block {
 export function parseHero(html: string) {
   const source = liveHtml(html);
   const $ = cheerio.load(source, null, false);
-  const eyebrow = norm($("span").filter((_, e) => !!norm($(e).text())).first().text());
   const lead = $("p").first();
+  // Eyebrow: a span with text, or (2D page) a short div before the lead whose span is only a coloured dot.
+  const dotted = lead.prevAll("div").filter((_, e) => norm($(e).text()).length > 0 && norm($(e).text()).length <= 60 && !$(e).children().filter((_, c) => !!norm($(c).text())).length).first();
+  const eyebrow = norm($("span").filter((_, e) => !!norm($(e).text())).first().text()) || norm(dotted.text());
   const ctas = lead.next("div").children("a").map((_, a) => ({ href: $(a).attr("href") ?? "#", text: norm($(a).text()) })).get();
   // Live hero buttons ("Get a free quote", "Get a scoping call"): the hero renders the owner's own CTA instead
   // (locked 2026-11-18), but their labels still have to be accounted for or the whole hero falls back to raw
@@ -434,8 +469,22 @@ export function parseHero(html: string) {
     .filter((_, a) => !$(a).closest("p").length && !ctaRow.find(a).length && !$(a).closest("h1, h2, h3").length)
     .map((_, a) => ({ href: $(a).attr("href") ?? "#", text: norm($(a).text()) }))
     .get();
-  const out = { eyebrow, leadHtml: lead.length ? inner($, lead) : "", ctas, buttons, bullets, items: firstTick.length ? items : [], itemsTitle: titles[0], itemsSub: titles[1], links, stats: s.items, statsTitle: s.title, extraHtml: [] as string[], source };
-  out.extraHtml = leftovers(source, [out.eyebrow, out.leadHtml, ...out.ctas.map((c) => c.text), ...out.buttons, ...out.bullets, ...out.items, out.itemsTitle ?? "", out.itemsSub ?? "", ...out.links.map((l) => l.text), out.statsTitle ?? "", ...out.stats.flatMap((x) => [x.value, x.label])]);
+  // The old WordPress quote card beside the hero ("Get a quote in 24 hours", a sentence, a note under the form):
+  // one H3 whose box holds only short text leaves. Kept as a small panel under the hero CTA (owner, 2026-12-01).
+  const cardH3 = $("h3").filter((_, e) => {
+    const box = $(e).parent();
+    return !box.find("h2, ul, ol, table, img").length && box.find("h3").length === 1 && norm(box.text()).length < 400;
+  }).first();
+  const card = cardH3.length
+    ? { title: norm(cardH3.text()), textHtml: cardH3.parent().find("p, div").filter((_, e) => !$(e).children().filter((_, c) => !$(c).is("a, b, strong, em, i, span, br")).length && !!norm($(e).text())).map((_, e) => inner($, $(e))).get() }
+    : undefined;
+  // Proof lines written as an icon and a few words ("1,000+ videos delivered"): chips, the closing section's style.
+  const chips = $("div").filter((_, e) => {
+    const k = $(e).children();
+    return k.length === 1 && k.first().is("svg") && norm($(e).text()).length > 0 && norm($(e).text()).length <= 40 && !cardH3.parent().find(e).length;
+  }).map((_, e) => norm($(e).text())).get();
+  const out = { eyebrow, leadHtml: lead.length ? inner($, lead) : "", ctas, buttons, bullets, items: firstTick.length ? items : [], itemsTitle: titles[0], itemsSub: titles[1], links, stats: s.items, statsTitle: s.title, chips, card, extraHtml: [] as string[], source };
+  out.extraHtml = leftovers(source, [out.eyebrow, out.leadHtml, ...out.ctas.map((c) => c.text), ...out.buttons, ...out.bullets, ...out.items, out.itemsTitle ?? "", out.itemsSub ?? "", ...out.links.map((l) => l.text), out.statsTitle ?? "", ...out.stats.flatMap((x) => [x.value, x.label]), ...chips, ...(card ? [card.title, ...card.textHtml] : [])]);
   return out;
 }
 
@@ -515,7 +564,11 @@ export function parseProcess(html: string) {
   const h = head($);
   const st = ok(steps) || (steps.length > 0 && steps.every((x) => /^stage \d{1,2}$/i.test(x.n) || /^phase \d{1,2} of \d{1,2}$/i.test(x.week))) ? steps : [];
   const pieces = [...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []), ...st.flatMap((x) => [x.week, x.n, x.title, x.bodyHtml, ...x.tags])];
-  return { head: h, steps: st, extraHtml: leftovers(source, pieces), source };
+  // Live <button> labels ("Get a free quote"): the locked process CTA renders instead, as on the hero (Family 6).
+  // The same goes for a closing quote link after the steps ("Get a Free Quote" to /contact/, frame-by-frame page).
+  const quoteLinks = $("a[href='/contact/']").filter((_, a) => !$(a).closest("p, h2, h3").length).map((_, a) => norm($(a).text())).get();
+  const buttons = [...new Set([...$("button").map((_, b) => norm($(b).text())).get(), ...quoteLinks].filter((t) => t && t.length <= 40))];
+  return { head: h, steps: st, buttons, extraHtml: leftovers(source, [...pieces, ...buttons]), source };
 }
 
 /** FAQ: live accordion buttons (question span) followed by the answer div. */
@@ -595,10 +648,13 @@ export type Review = { name: string; initials?: string; role?: string; headline?
 export function parseTestimonials(html: string) {
   const source = liveHtml(html);
   const $ = cheerio.load(source, null, false);
-  const items: Review[] = $("p")
-    .filter((_, p) => /^[“"]/.test(norm($(p).text())))
+  // A quote is a <p> opening with a quotation mark, or (about-us) a text-only div right after a row of star icons.
+  const starRow = (x: cheerio.Cheerio<AnyNode>) => x.is("div") && !norm(x.text()) && x.children("svg").length >= 3 && x.children().length === x.children("svg").length;
+  const items: Review[] = $("p, div")
+    .filter((_, p) => ($(p).is("p") ? /^[“"]/.test(norm($(p).text())) : !$(p).children().filter((_, c) => !$(c).is("span, b, strong, em, br")).length && norm($(p).text()).length > 40 && starRow($(p).prev())))
     .map((_, p) => {
       const card = $(p).parent();
+      const quoteEl = p;
       const lines: string[] = [];
       let name = "";
       let role: string | undefined;
@@ -606,6 +662,7 @@ export function parseTestimonials(html: string) {
       let headline: string | undefined;
       card.children().each((_, c) => {
         const el = $(c);
+        if (c === quoteEl || starRow(el)) return;
         // The card's own headline is a <p> before the quote ("Completion rates up from 61% to 94%").
         if (el.is("p")) {
           const t = norm(el.text());
@@ -659,7 +716,8 @@ export function blockPieces(b: Block): string[] {
   const h = b.head;
   return [
     ...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []),
-    ...b.cards.flatMap((c) => [c.label ?? "", c.num ?? "", c.h3, ...c.bodyHtml, ...c.tags, ...c.notes.flatMap((n) => [n.label, n.text]), ...c.links.map((l) => l.text)]),
+    ...(b.facts ?? []).flatMap((f) => [f.label, f.value, f.label + f.value]),
+    ...b.cards.flatMap((c) => [c.label ?? "", c.num ?? "", c.mark ?? "", ...(c.list ?? []).map((x) => x.text), c.h3, ...c.bodyHtml, ...c.tags, ...c.notes.flatMap((n) => [n.label, n.text, n.label + n.text]), ...c.links.map((l) => l.text)]),
     b.featuresTitle ?? "",
     b.cardsTitle ?? "",
     ...b.features.flatMap((x) => [x.title, x.textHtml]),
@@ -685,19 +743,26 @@ export function parseVideos(html: string) {
   const items = $("iframe")
     .map((_, f) => {
       const id = ($(f).attr("src") ?? "").match(/embed\/([\w-]+)/)?.[1];
-      const labels = $(f).parent().next("div").children().map((_, x) => norm($(x).text())).get();
+      // Category and name: the leaf divs right after the player (a grid of project tiles there is not a label).
+      const lab = $(f).parent().next("div");
+      const labels = lab.children().length && lab.children().toArray().every((x) => $(x).is("div") && !$(x).children().length) ? lab.children().map((_, x) => norm($(x).text())).get() : [];
       return id ? { youtube: id, title: $(f).attr("title") ?? "", category: labels[0] ?? "", name: labels[1] ?? "" } : null;
     })
     .get()
     .filter(Boolean) as { youtube: string; title: string; category: string; name: string }[];
+  // Project tiles (2D page): an <a> to a case study holding a still, its name in the div after the link.
+  const tiles = $("a")
+    .filter((_, a) => $(a).find("img").length === 1 && !norm($(a).text()) && $(a).next("div").length === 1 && !$(a).next("div").children().length && !!norm($(a).next("div").text()))
+    .map((_, a) => ({ href: $(a).attr("href") ?? "#", name: norm($(a).next("div").text()), image: $(a).find("img").attr("src") ?? "", alt: $(a).find("img").attr("alt") ?? "" }))
+    .get();
   const h = head($);
   const links = $("a")
-    .filter((_, a) => !$(a).closest("p, h2").length)
+    .filter((_, a) => !$(a).closest("p, h2").length && !tiles.some((t) => t.href === $(a).attr("href") && !norm($(a).text())))
     .map((_, a) => ({ href: $(a).attr("href") ?? "#", text: norm($(a).text()) }))
     .get()
     .filter((l) => l.text && !(h?.links ?? []).some((x) => x.href === l.href && x.text === l.text));
-  const pieces = [...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []), ...items.flatMap((i) => [i.category, i.name]), ...links.map((l) => l.text)];
-  return { head: h, items, links, extraHtml: leftovers(source, pieces), source };
+  const pieces = [...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []), ...items.flatMap((i) => [i.category, i.name]), ...tiles.map((t) => t.name), ...links.map((l) => l.text)];
+  return { head: h, items, tiles, links, extraHtml: leftovers(source, pieces), source };
 }
 
 export type StatTile = { eyebrow?: string; value: string; label: string; stars?: number };
@@ -797,7 +862,9 @@ export function parseStepCarousel(html: string): StepCarousel | null {
     .filter(Boolean) as StepCarousel["steps"];
   const h = head($);
   if (!h || steps.length < 3) return null;
-  const pieces = [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text]), ...steps.flatMap((x) => [x.n, x.title, x.bodyHtml])];
+  // A closing quote link ("Start Your Project" to /contact/): the locked process CTA renders in its place.
+  const quote = $("a[href='/contact/']").filter((_, a) => !$(a).closest("article, p, h2").length).map((_, a) => norm($(a).text())).get();
+  const pieces = [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text).filter((t) => !quote.includes(t)), ...h.callouts.flatMap((c) => [c.label, c.text]), ...steps.flatMap((x) => [x.n, x.title, x.bodyHtml]), ...quote];
   const chrome = /^\s*\d{1,2}\s*\/\s*\d{1,2}\s*$/;
   if (!leftovers(source, pieces).every((x) => chrome.test(x.replace(/<[^>]+>/g, "")))) return null;
   return { head: h, steps };
@@ -822,7 +889,7 @@ export function parseCtaOnly(html: string): { href: string; text: string } | nul
   return first;
 }
 
-export type IconCard = { icon?: string; title: string; bodyHtml: string; tags: string[] };
+export type IconCard = { icon?: string; title: string; bodyHtml: string; tags: string[]; /** Label in front of the chips ("Common formats"). */ tagsLabel?: string };
 export type IconCards = { head: Head; cards: IconCard[]; quote: PersonQuote | null; extraHtml: string[] };
 export type PersonQuote = { initials?: string; name: string; role: string; quoteHtml: string };
 
@@ -847,14 +914,20 @@ export function parseIconCards(html: string): IconCards | null {
     const first = kids.eq(0);
     const second = kids.eq(1);
     const body = kids.eq(2);
-    if (!first.is("div") || first.children().length || !second.is("div") || second.children().length) return;
+    // The icon is an emoji in a leaf div, or (2D page) a div holding only an <svg>, which carries no glyph to map.
+    const svgIcon = first.children().length === 1 && first.children().first().is("svg") && !norm(first.text());
+    if (!first.is("div") || (first.children().length && !svgIcon) || !second.is("div") || second.children().length) return;
     if (!body.is("p")) return;
     const icon = norm(first.text());
     const title = norm(second.text());
-    if (!icon || !title || icon.length > 6 || title.length > 90) return;
-    const chips = kids.length === 4 ? kids.eq(3).children("span").map((_, s) => norm($(s).text())).get().filter(Boolean) : [];
+    if ((!icon && !svgIcon) || !title || icon.length > 6 || title.length > 90) return;
+    // Chips: spans directly in the fourth child, or a label then a span holding the chip spans ("Common formats").
+    const row = kids.eq(3);
+    const group = row.children("span").filter((_, s) => $(s).children("span").length > 0);
+    const chips = kids.length === 4 ? (group.length ? group.children("span") : row.children("span")).map((_, s) => norm($(s).text())).get().filter(Boolean) : [];
+    const tagsLabel = group.length ? norm(row.clone().children().remove().end().text()) || undefined : undefined;
     if (kids.length === 4 && !chips.length) return;
-    cards.push({ icon, title, bodyHtml: inner($, body), tags: chips });
+    cards.push({ icon: icon || undefined, title, bodyHtml: inner($, body), tags: chips, ...(tagsLabel ? { tagsLabel } : {}) });
     used.push($.html(el) ?? "");
   });
   if (cards.length < 3) return null;
@@ -1032,6 +1105,194 @@ export function parseGuideSection(html: string): GuideSection | null {
   const extra = leftovers(source, pieces);
   if (missing(source, [...pieces, ...extra]).length) return null;
   return { head: h, proseHtml, guidesTitle, links, quick, checklist, extraHtml: extra };
+}
+
+/**
+ * A live <table> that is really a yes/no comparison (frame-by-frame vs rigged): header cells, then one label cell and
+ * one value per option on every row, and at least half the values a tick or a cross. Returned as the compare-table
+ * shape so it renders in the approved design; any other table stays a table. `highlight` is the option with the most
+ * ticks, which is the one we offer.
+ */
+export function tableGrid(tableHtml: string): { corner: string; columns: string[]; rows: { label: string; cells: string[] }[]; highlight: number } | null {
+  const $ = cheerio.load(tableHtml, null, false);
+  const th = $("thead th").map((_, e) => norm($(e).text())).get();
+  if (th.length < 3) return null;
+  const rows: { label: string; cells: string[] }[] = [];
+  let ok = true;
+  $("tbody tr").each((_, tr) => {
+    const td = $(tr).children("td, th");
+    if (td.length !== th.length || td.find("table, ul, ol, p, a, img").length) ok = false;
+    else rows.push({ label: norm(td.eq(0).text()), cells: td.slice(1).map((_, c) => norm($(c).text())).get() });
+  });
+  if (!ok || rows.length < 2) return null;
+  const mark = (x: string) => (/^(✓|✔|yes\b)/i.test(x) ? 1 : /^(✗|✕|×|no\b)/i.test(x) ? -1 : 0);
+  const cells = rows.flatMap((r) => r.cells);
+  if (cells.filter((c) => mark(c) !== 0).length * 2 < cells.length) return null;
+  const score = th.slice(1).map((_, i) => rows.filter((r) => mark(r.cells[i]) === 1).length);
+  return { corner: th[0], columns: th.slice(1), rows, highlight: score.indexOf(Math.max(...score)) };
+}
+
+export type Tile = { lines: string[]; icon?: boolean };
+export type TileGroup = { kind: "stat" | "timeline" | "card" | "bars"; tiles: Tile[] };
+export type TileCards = { head: Head; proseHtml: string[]; groups: TileGroup[]; chips: { label: string; items: string[] }[]; extraHtml: string[] };
+
+/**
+ * Groups of small tiles, each two to four short text lines and sometimes an icon (about-us: the timeline "2014 ·
+ * Founded in New York · …", the numbers "10+ · Years in Business · …", the team "Sara R. · Lead 2D Animator · …"),
+ * with optional prose above them and a labelled chip row ("Our production stack"). They rendered as a column of
+ * leftover lines (prose-dump, owner 2026-12-01). A group whose tiles lead with a figure is a stat row, with a year
+ * a timeline, otherwise cards. Null unless every word is accounted for.
+ */
+export function parseTileCards(html: string): TileCards | null {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  const h = head($);
+  if (!h || $("h2").length !== 1 || $("h3, table, ul, ol, iframe").length) return null;
+  const leafy = (x: cheerio.Cheerio<AnyNode>) => x.is("div") && !!norm(x.text()) && !x.children().filter((_, c) => !$(c).is("span, b, strong, em, a, br")).length;
+  const svgOnly = (x: cheerio.Cheerio<AnyNode>) => x.is("div") && !norm(x.text()) && x.find("svg").length > 0;
+  const tileOf = (el: cheerio.Cheerio<AnyNode>): Tile | null => {
+    // Empty decoration (a progress bar's track) carries no copy.
+    let k = el.children().filter((_, c) => !!norm($(c).text()) || $(c).find("svg").length > 0);
+    let icon = false;
+    if (k.length === 2 && svgOnly(k.eq(0)) && k.eq(1).is("div")) {
+      icon = true;
+      k = k.eq(1).children();
+    }
+    if (k.length < 2 || k.length > 4 || !k.toArray().every((c) => leafy($(c)))) return null;
+    return { lines: k.map((_, c) => inner($, $(c))).get(), ...(icon ? { icon } : {}) };
+  };
+  const groups: TileGroup[] = [];
+  const used: string[] = [];
+  $("div").each((_, el) => {
+    const kids = $(el).children();
+    if (kids.length < 3 || used.some((u) => u.includes($.html(el) ?? "\u0000"))) return;
+    const tiles = kids.toArray().map((c) => tileOf($(c)));
+    if (tiles.some((t) => !t)) return;
+    const first = (t: Tile) => norm(cheerio.load(t.lines[0], null, false).root().text());
+    // "<span>Animation Production</span><span>45%</span>": a share of a whole, drawn as a bar.
+    const bar = (t: Tile) => /^<span>[^<]+<\/span>\s*<span>\d{1,3}%<\/span>$/.test(t.lines[0]);
+    const kind = tiles.every((t) => bar(t!)) ? "bars" : tiles.every((t) => /^(19|20)\d\d$/.test(first(t!))) ? "timeline" : tiles.every((t) => /^[$€£]?[\d.,]+\s*[+%kKmMxX]?$/.test(first(t!))) ? "stat" : "card";
+    groups.push({ kind, tiles: tiles as Tile[] });
+    used.push($.html(el) ?? "");
+  });
+  if (!groups.length) return null;
+  // A label beside a row of short spans: "Our production stack" + tool names.
+  const chips: TileCards["chips"] = [];
+  $("div").each((_, el) => {
+    const k = $(el).children();
+    if (k.length !== 2 || !leafy(k.eq(0)) || k.eq(0).children().length || !k.eq(1).is("div")) return;
+    const sp = k.eq(1).children();
+    if (sp.length < 2 || !sp.toArray().every((c) => $(c).is("span") && !$(c).children().length && !!norm($(c).text()))) return;
+    chips.push({ label: norm(k.eq(0).text()), items: sp.map((_, c) => norm($(c).text())).get() });
+    used.push($.html(el) ?? "");
+  });
+  // Prose: paragraphs outside the head and the tiles.
+  const proseHtml = $("p")
+    .filter((_, p) => !h.introHtml.includes(inner($, $(p))) && !used.some((u) => u.includes($.html(p) ?? "\u0000")))
+    .map((_, p) => inner($, $(p)))
+    .get();
+  const pieces = [
+    h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text]),
+    ...proseHtml, ...groups.flatMap((g) => g.tiles.flatMap((t) => [...t.lines, t.lines.join("")])), ...chips.flatMap((c) => [c.label, ...c.items, c.items.join("")]),
+  ];
+  const extra = leftovers(source, pieces);
+  if (missing(source, [...pieces, ...extra]).length) return null;
+  return { head: h, proseHtml, groups, chips, extraHtml: extra };
+}
+
+export type TableStack = { head: Head; items: { h3: string; bodyHtml: string[]; tableHtml?: string; note?: { label: string; bodyHtml: string } }[]; extraHtml: string[] };
+
+/**
+ * One heading over several sub-sections, each an H3, a paragraph or two and its own table (or a labelled note in
+ * place of one): "Animation Video Cost by Style". The generic parse keeps only the first table, so the section
+ * rendered raw (owner, 2026-12-01). Null unless every word is accounted for.
+ */
+export function parseTableStack(html: string): TableStack | null {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  const h = head($);
+  if (!h || $("h2").length !== 1 || $("table").length < 2) return null;
+  const items: TableStack["items"] = [];
+  const used: string[] = [];
+  let ok = true;
+  $("h3").each((_, e) => {
+    const box = $(e).parent();
+    if (box.find("h3").length !== 1) return void (ok = false);
+    const table = box.find("table");
+    if (table.length > 1) return void (ok = false);
+    let note: TableStack["items"][number]["note"];
+    box.children("div").each((_, d) => {
+      const k = $(d).children();
+      if (k.length === 2 && k.eq(0).is("div") && !k.eq(0).children().length && k.eq(1).is("p")) note = { label: norm(k.eq(0).text()), bodyHtml: inner($, k.eq(1)) };
+    });
+    items.push({ h3: norm($(e).text()), bodyHtml: box.children("p").map((_, p) => inner($, $(p))).get(), ...(table.length ? { tableHtml: $.html(table) } : {}), ...(note ? { note } : {}) });
+    used.push($.html(box) ?? "");
+  });
+  if (!ok || items.length < 2) return null;
+  const pieces = [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text]), ...used];
+  const extra = leftovers(source, pieces);
+  if (missing(source, [...pieces, ...extra]).length) return null;
+  return { head: h, items, extraHtml: extra };
+}
+
+export type AsideItem = { n?: string; title: string; tag?: string; sub?: string; text: string };
+export type ArticleAside = { head: Head; prose: { h3?: string; html: string }[]; panels: { title: string; items: AsideItem[] }[]; extraHtml: string[] };
+
+/**
+ * Long-form explainer with side panels (frame-by-frame page, "Every frame redrawn by hand"): a column of H3s and
+ * paragraphs, and beside it one or more titled panels, each a short list ("On Ones: 24fps · Action cuts · …", or a
+ * numbered pipeline "1 · Rough Key Animation · 原画 Genga (rough) · …"). It rendered as raw markup (owner, 2026-12-01).
+ * Null unless every word is accounted for.
+ */
+export function parseArticleAside(html: string): ArticleAside | null {
+  const source = liveHtml(html);
+  const $ = cheerio.load(source, null, false);
+  const h = head($);
+  if (!h || $("h2").length !== 1) return null;
+  const col = $("h3").first().parent();
+  if (!col.length || col.children("p").length < 2) return null;
+  const prose: ArticleAside["prose"] = [];
+  let pending: string | undefined;
+  col.children("h3, p").each((_, e) => {
+    if ($(e).is("h3")) pending = norm($(e).text());
+    else {
+      prose.push({ ...(pending ? { h3: pending } : {}), html: inner($, $(e)) });
+      pending = undefined;
+    }
+  });
+  if (pending) return null;
+  const leaf = (x: cheerio.Cheerio<AnyNode>) => x.is("div, span") && !x.children().length && !!norm(x.text());
+  const readItem = (it: cheerio.Cheerio<AnyNode>): AsideItem | null => {
+    const k = it.children();
+    // [div[span title, span tag], div text]
+    if (k.length === 2 && k.eq(0).is("div") && k.eq(0).children().length === 2 && k.eq(0).children().toArray().every((c) => leaf($(c))) && leaf(k.eq(1)))
+      return { title: norm(k.eq(0).children().eq(0).text()), tag: norm(k.eq(0).children().eq(1).text()), text: norm(k.eq(1).text()) };
+    // [span n, div[div title, div sub?, div text]]
+    if (k.length === 2 && leaf(k.eq(0)) && /^\d{1,2}$/.test(norm(k.eq(0).text())) && k.eq(1).is("div")) {
+      const d = k.eq(1).children();
+      if ((d.length === 2 || d.length === 3) && d.toArray().every((c) => leaf($(c))))
+        return { n: norm(k.eq(0).text()), title: norm(d.eq(0).text()), ...(d.length === 3 ? { sub: norm(d.eq(1).text()) } : {}), text: norm(d.last().text()) };
+    }
+    return null;
+  };
+  const panels: ArticleAside["panels"] = [];
+  const used: string[] = [];
+  $("div").each((_, el) => {
+    const k = $(el).children();
+    if (k.length !== 2 || !leaf(k.eq(0)) || norm(k.eq(0).text()).length > 60 || !k.eq(1).is("div")) return;
+    const items = k.eq(1).children().toArray().map((c) => readItem($(c)));
+    if (items.length < 2 || items.some((x) => !x)) return;
+    panels.push({ title: norm(k.eq(0).text()), items: items as AsideItem[] });
+    used.push($.html(el) ?? "");
+  });
+  if (!panels.length) return null;
+  const pieces = [
+    h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text]),
+    ...prose.flatMap((p) => [p.h3 ?? "", p.html]), ...used,
+  ];
+  const extra = leftovers(source, pieces);
+  if (missing(source, [...pieces, ...extra]).length) return null;
+  return { head: h, prose, panels, extraHtml: extra };
 }
 
 export type PackageCard = { icon?: string; title: string; bodyHtml: string; items: string[]; cta?: { href: string; text: string } };

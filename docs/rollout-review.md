@@ -1250,3 +1250,49 @@ If the cut-off note meant something else, say the word and this is one commit to
 ### Anime page: Character Animation delivery chip (owner, 2026-11-26)
 `packageTiming` (page config, card title to chip text) fills a chip only where a card's live copy has no delivery line. Set on /anime-animation-studio/ only: "Anime Character Animation" shows "Timeline based on scope". Titles in `PackageCards` reserve two lines from `lg` up, so all three chips sit at the same height (253px into each card at 1440, buttons at 510px). Logged in `content/changes.md`.
 - **Checks**: `tsc` clean; production build passes; `seo:parity` 1,148 URLs, **0 failing**, no new rules; no horizontal scroll at 390.
+
+## Rollout batch A: 2D, frame-by-frame, about-us, animation video cost (owner, 2026-12-01)
+Template: /anime-animation-studio/. Copy unchanged; no stats, bullets or timings added. Gate: `npm run gates -- http://localhost:3100` on a fresh production build.
+
+**`npm run unstyled`**: Batch A pages 31 → **0**. Site-wide 123 → **73 findings on 39 pages**: the new readers also fixed matching sections on later-batch pages. `unstyled` still fails until the other batches are done.
+**`seo:parity`**: 1,148 URLs, **0 failing**. **headings, targets, uploads**: pass. No horizontal scroll at 390.
+**approved-raw.json**: no additions. Nothing in this batch had to stay raw.
+
+### New reusable pieces (all return null unless every word is accounted for)
+| Piece | What it reads | First used on |
+|---|---|---|
+| `parseHero` chips + quote card | icon proof lines as chips; the old quote card (H3, sentence, note) as a small panel under the hero CTA | 2D |
+| `parseVideos` tiles + reel row | project tiles linking to case studies become portfolio rows with that case study's confirmed summary, metrics and facts (live still and alt kept); an unlabelled player is the reel row | 2D, cost |
+| `parseIconCards` SVG icons + labelled chips | "Common formats" chip rows | 2D industries |
+| article cards (`mark`, notes) | number, initials badge, role, body, "What we build in it" note | 2D software stack |
+| `parseArticleAside` → `ArticleAsideBlock` | prose with H3s beside titled side panels (lists, numbered pipelines) | frame-by-frame |
+| `tableGrid` → `CompareTable` | a real `<table>` of ✓/✗ comparisons, our column highlighted, its corner label kept | frame-by-frame |
+| `parseTileCards` → `TileCardsBlock` | short-tile groups: timeline, stat cards, team cards, % bars, labelled chip rows | about-us, cost |
+| `parseTableStack` → `TableStackBlock` | several H3 + own-table blocks under one heading | cost |
+| `parseTestimonials` star-row quotes | quotes in a div after a star row (no quote marks) | about-us |
+| card inclusions list | `<ul>` inclusions as a checklist; `data-missing` items shown crossed out as not included | cost |
+| block `facts` | label/value rows | about-us founder |
+| `mergeCards` (config) | one card group split across sections, folded into one carousel; build fails if a merged section is not fully covered | 2D use cases |
+| `layout: "process"` / `"content"` (config) | send a block to the locked process carousel, or out of the auto compare design (which drops table cell text) | 2D, frame-by-frame |
+| second review section | shows only that section's own confirmed reviews, no second homepage set | 2D |
+| closing icon chips; `Extras` labelled groups | icon trust lines as chips; 3+ lines under one bold label ("Most studios") as one list | 2D |
+
+Also: the hidden form state "🎬 Got it" is now caught by `STATUS` (leading icon, run-on text); carousel counters ("01 / 06") are removed as slider chrome; a process block's closing /contact/ link counts like its button, and the locked CTA renders.
+
+### Section order (approval rules, page by page)
+- **/2d-animation-studio/**: hero, trust, stats mosaic, portfolio, packages, why us ("What makes us different"), process, CTA ticker, six styles, use cases (one carousel), industries, software, definition, FAQ, reviews ×2, closing.
+- **/frame-by-frame-anime-animation/**: hero, trust, stats mosaic, portfolio, why us ("No substitutes"), process, use cases, comparison, definition, FAQ, reviews, closing.
+- **/animation-video-cost/**: hero, trust, stats mosaic, portfolio, **"Cost at a Glance" kept here** (see question 1), budget goal, budget tiers, what affects cost, budget breakdown, ticker, cost by style, by length, studio vs freelancer, Australia, FAQ, reviews, closing.
+- **/about-us/**: story order kept (it is not a service page).
+- Parity rules added (`baseline/approved-diffs.json`): 2D `heading-missing` "Got it" (hidden form state); text-overlap on /about-us/ (0.936), /animation-video-cost/ (0.898), and /animation-studio-{atlanta,chicago,new-york}/ (≈0.94) from the shared changes. Each was checked token by token: only run-together baseline tokens, hidden form states and already-approved fixes (R6 Fiverr, revision rounds, plan names) are absent.
+
+### Data fix
+/animation-video-cost/ budget tiers: the live page marks four inclusions as not included (`li.missing`: Starter "Custom character design", "Complex scene changes…", "Source file handover"; Mid-Tier "Source file handover"). The import had dropped the class, so they would have shown as included. They now carry `data-missing` and render crossed out; `scripts/import-wp.ts` keeps the marker on re-import.
+
+Shots: `docs/review/rollout/a-{2d-animation-studio,frame-by-frame-anime-animation}-{390,1440}.png`.
+
+### Open questions
+1. **Cost page order**: your order would move "Animation Video Cost at a Glance" (the direct-answer table) below the other sections. I kept it under the portfolio because it answers the page's main query. Say the word and it moves.
+2. **About-us says "founded in New York in 2014"** (story and timeline), but the confirmed fact is 2016 (the founder block on the same page says 2016). Copy unchanged; which should stand?
+3. **Trust band + stats mosaic** repeat the same figures on 2D and frame-by-frame (the anime page dropped the mosaic on your call). Drop it on these too?
+4. **The 2D pricing card is headed "Explainer video cost"** above the approved 2D prices ($2,950 / $4,450). That's existing behaviour; retitle it "2D animation cost"?

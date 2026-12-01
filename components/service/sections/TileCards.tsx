@@ -1,0 +1,91 @@
+import "server-only";
+import type { TileCards as T } from "@/lib/liveSections";
+import { Prose } from "@/components/service/sections/GuideSection";
+
+/**
+ * Groups of short tiles in the site's card language: figures as stat cards (the proof band's type), years as a
+ * timeline, anything else as cards with a title, a sub line and a sentence. Generic: any live section built from
+ * repeated two-to-four-line tiles.
+ */
+export function TileCardsBlock({ t, dark }: { t: T; dark?: boolean }) {
+  const card = `rounded-[24px] border-2 p-6 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`;
+  const strong = dark ? "text-white" : "text-ink";
+  const soft = dark ? "text-white/75" : "text-ink-2";
+  const html = (x: string, cls: string) => <span className={cls} dangerouslySetInnerHTML={{ __html: x }} />;
+  return (
+    <>
+      <Prose items={t.proseHtml} dark={dark} />
+      {t.groups.map((g, gi) => {
+        if (g.kind === "timeline")
+          return (
+            <ol key={gi} className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {g.tiles.map((x, i) => (
+                <li key={i} className={`${card} relative`}>
+                  {html(x.lines[0], `inline-block rounded-full bg-[var(--color-lemon)] px-3 py-1 font-[family-name:var(--font-display)] text-[15px] font-black text-ink`)}
+                  {x.lines[1] && html(x.lines[1], `mt-4 block font-[family-name:var(--font-display)] text-[19px] font-bold leading-tight ${strong}`)}
+                  {x.lines.slice(2).map((l, j) => <span key={j}>{html(l, `mt-2 block text-[15px] leading-relaxed ${soft}`)}</span>)}
+                </li>
+              ))}
+            </ol>
+          );
+        if (g.kind === "bars")
+          return (
+            <ul key={gi} className={`${card} mt-12 flex flex-col gap-6 lg:p-8`}>
+              {g.tiles.map((x, i) => {
+                const m = x.lines[0].match(/^<span>([^<]+)<\/span>\s*<span>(\d{1,3})%<\/span>$/);
+                const name = m?.[1] ?? "";
+                const pct = Number(m?.[2] ?? 0);
+                return (
+                  <li key={i}>
+                    <p className="flex items-baseline justify-between gap-4">
+                      <span className={`font-[family-name:var(--font-display)] text-[17px] font-bold ${strong}`} dangerouslySetInnerHTML={{ __html: name }} />
+                      <span className={`font-[family-name:var(--font-display)] text-[22px] font-black tracking-[-0.02em] ${strong}`}>{pct}%</span>
+                    </p>
+                    <span aria-hidden className={`mt-2 block h-2.5 overflow-hidden rounded-full ${dark ? "bg-white/10" : "bg-panel"}`}>
+                      <span className="block h-full rounded-full bg-[var(--color-lemon)]" style={{ width: `${pct}%` }} />
+                    </span>
+                    {x.lines.slice(1).map((l, j) => <span key={j}>{html(l, `mt-2 block text-[15px] leading-relaxed ${soft}`)}</span>)}
+                  </li>
+                );
+              })}
+            </ul>
+          );
+        if (g.kind === "stat")
+          return (
+            <dl key={gi} className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {g.tiles.map((x, i) => (
+                <div key={i} className={`${card} flex flex-col`}>
+                  <dt className="order-2 mt-3">
+                    {x.lines[1] && html(x.lines[1], `block font-[family-name:var(--font-display)] text-[17px] font-bold ${strong}`)}
+                    {x.lines.slice(2).map((l, j) => <span key={j}>{html(l, `mt-1.5 block text-[15px] leading-relaxed ${soft}`)}</span>)}
+                  </dt>
+                  <dd className={`order-1 font-[family-name:var(--font-display)] text-[clamp(40px,4vw,52px)] font-black leading-none tracking-[-0.03em] ${strong}`} dangerouslySetInnerHTML={{ __html: x.lines[0] }} />
+                </div>
+              ))}
+            </dl>
+          );
+        return (
+          <ul key={gi} className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {g.tiles.map((x, i) => (
+              <li key={i} className={card}>
+                {html(x.lines[0], `block font-[family-name:var(--font-display)] text-[20px] font-black leading-tight ${strong}`)}
+                {x.lines[1] && html(x.lines[1], `mt-1 block text-[14px] font-bold uppercase tracking-[0.06em] ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`)}
+                {x.lines.slice(2).map((l, j) => <span key={j}>{html(l, `mt-3 block text-[15px] leading-relaxed ${soft}`)}</span>)}
+              </li>
+            ))}
+          </ul>
+        );
+      })}
+      {t.chips.map((c) => (
+        <div key={c.label} className="mt-10">
+          <p className={`font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.1em] ${dark ? "text-white/60" : "text-ink-2"}`}>{c.label}</p>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {c.items.map((x) => (
+              <li key={x} className={`rounded-full px-4 py-1.5 text-[15px] font-semibold ${dark ? "bg-white/10 text-white" : "bg-panel text-ink"}`}>{x}</li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </>
+  );
+}

@@ -42,10 +42,10 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   const custom = (pricingData.customQuote as string[]).includes(data.pricingCategory);
   const { plans } = custom ? { plans: [] } : servicePricing(data.pricingCategory, data.currency);
   const hero = parseHero(S[data.sections.hero]);
-  const heroOk = covers(hero.source, [hero.eyebrow, hero.leadHtml, ...hero.ctas.map((c) => c.text), ...hero.bullets, ...hero.items, hero.itemsTitle ?? "", hero.itemsSub ?? "", ...hero.links.map((l) => l.text), hero.statsTitle ?? "", ...hero.stats.flatMap((s) => [s.value, s.label]), ...hero.buttons, ...hero.extraHtml]);
+  const heroOk = covers(hero.source, [hero.eyebrow, hero.leadHtml, ...hero.ctas.map((c) => c.text), ...hero.bullets, ...hero.items, hero.itemsTitle ?? "", hero.itemsSub ?? "", ...hero.links.map((l) => l.text), hero.statsTitle ?? "", ...hero.stats.flatMap((s) => [s.value, s.label]), ...hero.buttons, ...hero.chips, ...(hero.card ? [hero.card.title, ...hero.card.textHtml] : []), ...hero.extraHtml]);
   // Pages whose live copy has no process section (city pages) set process: -1 and never place "process" in the order.
   const proc = data.sections.process >= 0 ? parseProcess(S[data.sections.process]) : null;
-  const procOk = proc && proc.head && covers(proc.source, [...textOf(proc.head), ...proc.steps.flatMap((s) => [s.week, s.n, s.title, s.bodyHtml, ...s.tags]), ...proc.extraHtml]);
+  const procOk = proc && proc.head && covers(proc.source, [...textOf(proc.head), ...proc.steps.flatMap((s) => [s.week, s.n, s.title, s.bodyHtml, ...s.tags]), ...proc.buttons, ...proc.extraHtml]);
   // One FAQ list (live accordion + schema-only questions, duplicates merged); the FAQPage schema is built from the same list.
   const faq = liveFaq(doc, data);
   const faqItems = faq.items;
@@ -203,6 +203,9 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
           <HomeReviews
             labelledBy={`${key}-h`}
             extra={own}
+            // A second live review section on the same page (2D page) shows only its own confirmed reviews: the
+            // homepage set already ran in the first, and showing it twice read as a repeat (owner, 2026-12-01).
+            homeSet={!(own.length > 0 && order.filter((k) => k.startsWith("reviews") && data.blocks[k]).indexOf(key) > 0)}
             eyebrow={head?.eyebrow}
             heading={head ? <span className="[&_span]:font-serif [&_span]:text-[var(--color-lemon)]" dangerouslySetInnerHTML={{ __html: head.h2Html }} /> : undefined}
             after={
@@ -229,7 +232,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     }
     if (cfg.layout === "videos") {
       const v = parseVideos(S[cfg.section]);
-      const videosOk = v.head && v.items.length && covers(v.source, [...textOf(v.head), ...v.items.flatMap((i) => [i.category, i.name]), ...v.links.map((l) => l.text), ...v.extraHtml]);
+      const videosOk = v.head && (v.items.length || v.tiles.length) && covers(v.source, [...textOf(v.head), ...v.items.flatMap((i) => [i.category, i.name]), ...v.tiles.map((t) => t.name), ...v.links.map((l) => l.text), ...v.extraHtml]);
       // Owner 2026-11-25: on pages that set `videosAsRows`, the live tiles render as the portfolio rows the
       // explainer page and the homepage use. Each row keeps the live name, category and video; a row whose project
       // is named in `videoWork` also carries that case study's summary, metrics and facts, which are confirmed copy.
@@ -261,6 +264,11 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
             const dw = words(desc);
             // Three words or fewer is a label, not a description ("Anime Animation" under a Sweden Rock row).
             const thin = dw.length <= 3 || dw.filter((x) => known.has(x)).length / dw.length >= 0.8;
+            // A player with no label under it is the page's reel: its name is the player's own title.
+            if (!it.name) {
+              const reel = it.title.replace(/^Magic Motion Studio\s*[—–-]\s*/i, "").trim();
+              return { name: reel, href: v.links[0]?.href ?? shared.work.more.href, cta: v.links[0]?.text, headline: reel, story: "", stats: [], bullets: [], poster: `https://i.ytimg.com/vi/${it.youtube}/hqdefault.jpg`, youtube: it.youtube };
+            }
             return {
               name: it.name,
               href: w ? w.path : (v.links[0]?.href ?? shared.work.more.href),
@@ -275,9 +283,18 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
               tag: w?.industry,
             };
           });
+        // Project tiles that link to a case study (2D page) become that project's row: its confirmed summary,
+        // metrics and facts, the live still as the poster (with its live alt) and the case study's film.
+        const tileRows: WorkRow[] = v.tiles.flatMap((t): WorkRow[] => {
+          const w = works.find((x) => x.path === t.href);
+          // No case study behind the link: the live name and still only, nothing invented.
+          if (!w) return [{ name: t.name, href: t.href, headline: t.name, story: "", stats: [], bullets: [], poster: t.image, posterAlt: t.alt }];
+          return [{ name: t.name, href: w.path, headline: w.title, story: w.summary, stats: w.metrics ?? [], bullets: (w.facts ?? []).slice(0, 2), poster: t.image || w.video.poster, posterAlt: t.alt, youtube: w.video.youtube || undefined, preview: w.video.preview || undefined, tag: w.industry }];
+        });
+        liveRows.push(...tileRows);
         blocks[key] = (
           <div key={key} data-block="live" data-live={key}>
-            <PortfolioSection heading={<SectionHead h={v.head!} dark />} rows={liveRows} currentPath={doc.path} />
+            <PortfolioSection heading={<><SectionHead h={v.head!} dark /><Extras items={v.extraHtml} dark className="mt-4" /></>} rows={liveRows} currentPath={doc.path} />
           </div>
         );
         continue;
@@ -285,11 +302,19 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       blocks[key] = videosOk ? <VideosSection key={key} v={v} label={key} /> : <Raw key={key} html={S[cfg.section]} dark label={key} />;
       continue;
     }
-    const pb = parseBlock(S[cfg.section]);
+    let pb = parseBlock(S[cfg.section]);
+    // Live pages that split one card group across sections (2D page: a "Where it works" header, then one use case
+    // per section) fold the following sections' cards into this one, so they read as one carousel, not five lone
+    // cards (owner, 2026-12-01). Only when every merged section is fully accounted for on its own.
+    const merge = (data.mergeCards?.[key] ?? []).map((k) => parseBlock(S[data.blocks[k].section]));
+    // The merged keys sit in `skip`, so a merge that cannot account for every word would drop them: fail the build.
+    if (merge.length && !merge.every((m) => covers(m.source, blockPieces(m)))) throw new Error(`${doc.path}: mergeCards into ${key} cannot account for every word of the merged sections`);
+    if (merge.length)
+      pb = { ...pb, cards: [...pb.cards, ...merge.flatMap((m) => m.cards)], extraHtml: [...pb.extraHtml, ...merge.flatMap((m) => m.extraHtml)], links: [...pb.links, ...merge.flatMap((m) => m.links)], source: [pb.source, ...merge.map((m) => m.source)].join("") };
     // A second process block, which the auto-layout files as plain content: 12 city pages and the real-estate page
     // carry the five-step carousel here and no content shape matched it, so the section rendered as raw markup
     // (owner's design review, 2026-11-24). Only taken when the content parse would have fallen back anyway.
-    if (!pb.head || !covers(pb.source, blockPieces(pb))) {
+    if (cfg.layout === "process" || !pb.head || !covers(pb.source, blockPieces(pb))) {
       const pr = parseStepCarousel(S[cfg.section]);
       if (pr) {
         blocks[key] = (

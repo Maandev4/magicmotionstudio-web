@@ -92,3 +92,68 @@ export function GuideBlock({ g, dark }: { g: Guide; dark?: boolean }) {
     </div>
   );
 }
+
+/**
+ * Long-form explainer with side panels: H3s and paragraphs in the reading measure on the left, each live panel as a
+ * card beside them (a short list, or a numbered pipeline). Generic: any live section of prose plus titled lists.
+ */
+export function ArticleAsideBlock({ a, dark }: { a: import("@/lib/liveSections").ArticleAside; dark?: boolean }) {
+  return (
+    <div className="mt-10 grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)] lg:gap-14">
+      <div className="flex max-w-[68ch] flex-col gap-5">
+        {a.prose.map((p, i) => (
+          <div key={i} className={p.h3 && i ? "mt-5" : ""}>
+            {p.h3 && <h3 className={`mb-3 !text-[clamp(20px,2vw,24px)] !font-black !leading-[1.25] !tracking-[-0.015em] ${dark ? "text-white" : "text-ink"}`}>{p.h3}</h3>}
+            <p
+              className={`prose-live text-[18px] leading-[1.65] [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2 [&_a]:text-pink-ink [&_strong]:text-ink"}`}
+              dangerouslySetInnerHTML={{ __html: p.html }}
+            />
+          </div>
+        ))}
+      </div>
+      <div className="flex flex-col gap-6 lg:sticky lg:top-24">
+        {a.panels.map((panel) => (
+          <aside key={panel.title} className={`rounded-[24px] border-2 p-6 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`}>
+            <p className={`font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.1em] ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`}>{panel.title}</p>
+            <ol className="mt-4 flex flex-col gap-4">
+              {panel.items.map((it) => (
+                <li key={it.title} className={`flex gap-3 border-t-2 pt-4 first:border-t-0 first:pt-0 ${dark ? "border-white/10" : "border-line-2"}`}>
+                  {it.n && <span className={`flex size-8 shrink-0 items-center justify-center rounded-full font-[family-name:var(--font-display)] text-[14px] font-black ${dark ? "bg-[var(--color-lemon)] text-ink" : "bg-ink text-white"}`}>{it.n}</span>}
+                  <span className="min-w-0">
+                    <span className="flex flex-wrap items-center gap-2">
+                      <strong className={`font-[family-name:var(--font-display)] text-[17px] font-bold ${dark ? "text-white" : "text-ink"}`}>{it.title}</strong>
+                      {it.tag && <span className="rounded-full bg-[var(--color-lemon)] px-2.5 py-0.5 text-[12px] font-bold text-ink">{it.tag}</span>}
+                    </span>
+                    {it.sub && <span className={`mt-0.5 block text-[14px] font-semibold ${dark ? "text-white/60" : "text-ink-2"}`}>{it.sub}</span>}
+                    <span className={`mt-1 block text-[15px] leading-relaxed ${dark ? "text-on-stage-muted" : "text-ink-2"}`}>{it.text}</span>
+                  </span>
+                </li>
+              ))}
+            </ol>
+          </aside>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+/**
+ * Several sub-sections under one heading, each an H3, its text and its own table (or a labelled note): two columns
+ * from 1024px, in the site's table and card styles. Generic: any live section of repeated H3 + table blocks.
+ */
+export function TableStackBlock({ t, dark }: { t: import("@/lib/liveSections").TableStack; dark?: boolean }) {
+  return (
+    <div className="mt-10 grid gap-6 lg:grid-cols-2">
+      {t.items.map((it) => (
+        <section key={it.h3} className={`flex flex-col rounded-[28px] border-2 p-6 lg:p-7 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`}>
+          <h3 className={`!text-[clamp(20px,2vw,24px)] !font-black !leading-[1.2] !tracking-[-0.015em] ${dark ? "text-white" : "text-ink"}`}>{it.h3}</h3>
+          {it.bodyHtml.map((p, i) => (
+            <p key={i} className={`prose-live mt-3 text-[16px] leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)]" : "text-ink-2 [&_a]:text-pink-ink"}`} dangerouslySetInnerHTML={{ __html: p }} />
+          ))}
+          {it.tableHtml && <div className="svc-table mt-5 overflow-x-auto rounded-[16px] border-2 border-line" dangerouslySetInnerHTML={{ __html: it.tableHtml }} />}
+          {it.note && <QuickAnswer label={it.note.label} bodyHtml={it.note.bodyHtml} dark={dark} className="mt-5" />}
+        </section>
+      ))}
+    </div>
+  );
+}

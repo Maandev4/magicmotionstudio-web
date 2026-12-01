@@ -8,7 +8,7 @@ import { ReviewsSection, LARRY_PROJECT, type ReviewItem } from "@/components/rev
  * Ulmeken and the rest. Reviews are verbatim from the homepage. A page may keep its own live heading and eyebrow, and its own
  * confirmed reviews (`extra`, content/reviews-confirmed.json) lead the carousel.
  */
-export function HomeReviews({ heading, eyebrow, after, extra = [], labelledBy = "reviews" }: { heading?: React.ReactNode; eyebrow?: string; after?: React.ReactNode; extra?: ReviewItem[]; labelledBy?: string }) {
+export function HomeReviews({ heading, eyebrow, after, extra = [], labelledBy = "reviews", homeSet = true }: { heading?: React.ReactNode; eyebrow?: string; after?: React.ReactNode; extra?: ReviewItem[]; labelledBy?: string; /** false: only the page's own reviews, for a second review section on the same page (owner, 2026-12-01). */ homeSet?: boolean }) {
   const all = getHome().reviews.items;
   const pick = (n: string) => all.find((r) => r.name.startsWith(n));
   const lead = pick("Angelo");
@@ -25,11 +25,11 @@ export function HomeReviews({ heading, eyebrow, after, extra = [], labelledBy = 
           </>
         )
       }
-      lead={lead && { ...lead, project: LARRY_PROJECT }}
+      lead={homeSet && lead ? { ...lead, project: LARRY_PROJECT } : undefined}
       // A page's own confirmed review wins over the homepage copy of the same person: it carries that page's
       // headline, project line and date, which the owner's 2026-11-23 rule keeps (and dropping it lost "Samsara
       // anime short film teaser" and "Sep 2023" from the Chicago page). The lead card stays the homepage one.
-      reviews={[...extra.filter((x) => x.name !== lead?.name), ...others.filter((r) => !extra.some((x) => x.name === r.name))]}
+      reviews={homeSet ? [...extra.filter((x) => x.name !== lead?.name), ...others.filter((r) => !extra.some((x) => x.name === r.name))] : extra}
       after={after}
     />
   );

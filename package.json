@@ -31,7 +31,8 @@
     "shot:home": "tsx scripts/shot-homepage.ts",
     "pixel-diff": "node scripts/pixel-diff.mjs",
     "lh": "node scripts/lh.mjs",
-    "unstyled": "tsx scripts/check-unstyled.ts"
+    "unstyled": "tsx scripts/check-unstyled.ts",
+    "gates": "tsx scripts/gates.ts"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

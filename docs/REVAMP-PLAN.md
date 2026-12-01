@@ -34,6 +34,7 @@ LCP is under 2.5 s on most pages but 2.65 to 3.63 s on the 7 case studies. The L
 **Commands worth knowing**
 ```
 SITE_ENV=production npm run build && SITE_ENV=production PORT=3100 npm start   # what Lighthouse and parity run against
+npm run gates -- http://localhost:3100            # every report: parity + unstyled + headings + targets + uploads, fails if any fails (owner, 2026-12-01)
 npm run seo:parity -- --base=http://localhost:3100
 npm run headings -- http://localhost:3100       # heading order, all 155 URLs
 npm run targets  -- http://localhost:3100       # tap targets at 390px, all 155 URLs

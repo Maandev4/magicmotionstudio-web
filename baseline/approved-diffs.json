@@ -1031,6 +1031,43 @@
    "path": "/category/explainer/",
    "reason": "Live category archive had no meta description; one added (140 characters)",
    "source": "owner 2026-11-24 (Lighthouse SEO fixes); content/changes.md"
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "match": "^h3: Got it",
+   "reason": "The old quote form's hidden success state (\"🎬 Got it / You will hear back within one business day…\") in the hero. It never showed on the live page until the form was sent; STATUS in lib/render.ts now removes it with a leading icon too, like \"Thanks!\" and \"You're all set!\".",
+   "source": "owner 2026-12-01 (rollout batch A)"
+  },
+  {
+   "path": "/about-us/",
+   "check": "text-overlap",
+   "reason": "Rollout batch A (owner 2026-12-01): the founder facts, the numbers, the timeline, the team and the three confirmed reviews now render as separate labels and values, so the baseline's run-together tokens from those blocks (\"served2016founded\", \"animationrolefounder\", \"40%demo\", \"lklauren\", \"5average\", \"rating98%on\") no longer exist. Checked token by token: every other absent token is old menu or footer chrome. 0.936. Every live word still renders.",
+   "source": "owner 2026-12-01 (rollout batch A)"
+  },
+  {
+   "path": "/animation-video-cost/",
+   "check": "text-overlap",
+   "reason": "Rollout batch A (owner 2026-12-01): tables, tiers and the budget breakdown render as separate cells, so the baseline's run-together tokens (\"platform$5\", \"exportscorporate\", \"starsflawless\", \"served1010yrs\") no longer exist. The only real words absent are approved accuracy fixes already in content/changes.md: \"Fiverr etc.\" (R6, now \"freelance marketplaces\"), \"Unlimited revision rounds within defined stages\" (now up to 3 revision rounds per stage) and \"Starter and Pro\" (now Launch and Growth). 0.898.",
+   "source": "owner 2026-12-01 (rollout batch A)"
+  },
+  {
+   "path": "/animation-studio-atlanta/",
+   "check": "text-overlap",
+   "reason": "Rollout batch A shared changes (owner 2026-12-01): the old quote form's hidden states (\"You're all set! … check your inbox shortly\", \"Something went wrong, please…\") are now removed when they lead with an icon, as the STATUS rule already did elsewhere, and the baseline's run-together stat and menu tokens (\"starsflawless\", \"served1010yrs\", \"05012d\") no longer exist. Checked token by token: every live heading and sentence still renders. 0.938.",
+   "source": "owner 2026-12-01 (rollout batch A)"
+  },
+  {
+   "path": "/animation-studio-chicago/",
+   "check": "text-overlap",
+   "reason": "Rollout batch A shared changes (owner 2026-12-01): the old quote form's hidden states (\"You're all set! … check your inbox shortly\", \"Something went wrong, please…\") are now removed when they lead with an icon, as the STATUS rule already did elsewhere, and the baseline's run-together stat and menu tokens (\"starsflawless\", \"served1010yrs\", \"05012d\") no longer exist. Checked token by token: every live heading and sentence still renders. 0.937.",
+   "source": "owner 2026-12-01 (rollout batch A)"
+  },
+  {
+   "path": "/animation-studio-new-york/",
+   "check": "text-overlap",
+   "reason": "Rollout batch A shared changes (owner 2026-12-01): the old quote form's hidden states (\"You're all set! … check your inbox shortly\", \"Something went wrong, please…\") are now removed when they lead with an icon, as the STATUS rule already did elsewhere, and the baseline's run-together stat and menu tokens (\"starsflawless\", \"served1010yrs\", \"05012d\") no longer exist. Checked token by token: every live heading and sentence still renders. 0.939.",
+   "source": "owner 2026-12-01 (rollout batch A)"
   }
  ]
 }

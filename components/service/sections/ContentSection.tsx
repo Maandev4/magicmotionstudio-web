@@ -1,11 +1,12 @@
 import { fixHeadingOrder, liveHtml, responsiveLive, ytFacade } from "@/lib/render";
-import { blockPieces, covers, type Block, type Head, parseCompareGrid, parseComparePanels, parseCtaOnly, parseGuideSection, parsePackageCards, parseIconCards, parseStatsMosaic } from "@/lib/liveSections";
+import { blockPieces, covers, type Block, type Head, parseCompareGrid, parseComparePanels, parseCtaOnly, parseGuideSection, parseArticleAside, parseTileCards, parseTableStack, tableGrid, parsePackageCards, parseIconCards, parseStatsMosaic } from "@/lib/liveSections";
 import { StatsMosaic } from "@/components/service/sections/StatsMosaic";
 import { FeatureCards, QuoteCard } from "@/components/service/sections/FeatureCards";
 import { CompareCards } from "@/components/service/sections/CompareCards";
 import { CompareTable } from "@/components/service/sections/CompareTable";
-import { GuideBlock } from "@/components/service/sections/GuideSection";
+import { ArticleAsideBlock, GuideBlock, TableStackBlock } from "@/components/service/sections/GuideSection";
 import { PackageCards } from "@/components/service/sections/PackageCards";
+import { TileCardsBlock } from "@/components/service/sections/TileCards";
 import { EstimateButton } from "@/components/EstimateQuiz";
 import { ClampText, MobileMore } from "./Mobile";
 import { Scroller } from "@/components/service/Scroller";
@@ -19,11 +20,38 @@ import { WRAP, SECTION_LG as SECTION, EYEBROW, H2_LIVE as H2 } from "./ui";
 export const textOf = (h: Head | null) => (h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []);
 
 /** Leftover live text in template styling (safety net: every word stays, never raw markup). */
+/** "<strong>Most studios</strong>Adobe Animate…": a bold label and its line. */
+const LABELLED = /^\s*<strong>([^<]{1,40})<\/strong>\s*([\s\S]+)$/;
+
 export function Extras({ items, dark, className = "mt-8" }: { items: string[]; dark?: boolean; className?: string }) {
   if (!items.length) return null;
+  // Three or more lines in a row under the same bold label ("Most studios", 2D page) read as one labelled list,
+  // not a column of run-together lines (owner, 2026-12-01). Every word stays.
+  const groups: (string | { label: string; lines: string[] })[] = [];
+  for (const x of items) {
+    const m = x.match(LABELLED);
+    const last = groups[groups.length - 1];
+    if (m && typeof last === "object" && last.label === m[1].trim()) last.lines.push(m[2]);
+    else if (m) groups.push({ label: m[1].trim(), lines: [m[2]] });
+    else groups.push(x);
+  }
+  const flat = groups.flatMap((g) => (typeof g === "object" && g.lines.length < 3 ? g.lines.map((l) => `<strong>${g.label}</strong> ${l}`) : [g]));
   return (
     <div className={`${className} flex max-w-[72ch] flex-col gap-3`}>
-      {items.map((x, i) =>
+      {flat.map((x, i) =>
+        typeof x === "object" ? (
+          <div key={i} className={`rounded-[20px] border-2 p-5 ${dark ? "border-white/20" : "border-line-2 bg-panel"}`}>
+            <p className={`font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.1em] ${dark ? "text-white/60" : "text-ink-2"}`}>{x.label}</p>
+            <ul className="mt-3 flex flex-col gap-2">
+              {x.lines.map((l, j) => (
+                <li key={j} className={`flex gap-2.5 text-[16px] leading-snug ${dark ? "text-white/80" : "text-ink-2"}`}>
+                  <span aria-hidden className={dark ? "text-white/40" : "text-faint"}>–</span>
+                  <span dangerouslySetInnerHTML={{ __html: l }} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) :
         // A line that is only links ("Los Angeles", "New York" … with no separators) shows as a row of link chips.
         /^(\s*<a [^>]*>[^<]*<\/a>\s*){2,}$/.test(x) ? (
           <p key={i} className={`flex flex-wrap gap-2 [&_a]:inline-flex [&_a]:min-h-11 [&_a]:items-center [&_a]:rounded-full [&_a]:border [&_a]:px-4 [&_a]:text-[15px] [&_a]:font-semibold ${dark ? "[&_a]:border-white/30 [&_a]:text-white hover:[&_a]:border-white" : "[&_a]:border-line-3 [&_a]:text-ink hover:[&_a]:border-ink"}`} dangerouslySetInnerHTML={{ __html: x }} />
@@ -139,6 +167,19 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
   // Live review cards (a quote paragraph, a star row, a date and a project line per reviewer) are not generic
   // content: rendering them here would drop the date and the project line, which the owner's 2026-11-23 rule keeps
   // on every confirmed review. They stay raw until the review branch handles their shape.
+  // A section that is only the live CTA ticker renders as one button, even where the generic parse now covers it
+  // (it printed the link twice, as a chip and as a link: 2D page, owner 2026-12-01).
+  const ctaOnly = !b.head ? parseCtaOnly(b.source) : null;
+  if (ctaOnly)
+    return (
+      <section data-block="live" data-live={label} className={dark ? "stage" : "bg-white"}>
+        <div className={`${WRAP} flex justify-center py-10 lg:py-12`}>
+          <a href={ctaOnly.href} className={`inline-flex min-h-14 items-center justify-center rounded-full px-9 font-[family-name:var(--font-display)] text-[17px] font-bold transition ${dark ? "bg-[var(--color-lemon)] text-ink hover:brightness-95" : "bg-ink text-white hover:bg-ink-2"}`}>
+            {ctaOnly.text}
+          </a>
+        </div>
+      </section>
+    );
   // Live service packages: inclusions and a quote button, in the pricing-card language.
   const packs = parsePackageCards(b.source);
   if (packs)
@@ -202,6 +243,40 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
         </div>
       </section>
     );
+  const stack = parseTableStack(b.source);
+  if (stack)
+    return (
+      <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
+        <div className={SECTION}>
+          <SectionHead h={stack.head} dark={dark} />
+          <TableStackBlock t={stack} dark={dark} />
+          <Extras items={stack.extraHtml} dark={dark} />
+        </div>
+      </section>
+    );
+  const article = parseArticleAside(b.source);
+  if (article)
+    return (
+      <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
+        <div className={SECTION}>
+          <SectionHead h={article.head} dark={dark} />
+          <ArticleAsideBlock a={article} dark={dark} />
+          <Extras items={article.extraHtml} dark={dark} />
+        </div>
+      </section>
+    );
+  // Repeated short tiles (timeline, figures, team): only where the generic render has nothing but leftover lines.
+  const tiles = !b.cards.length && !b.stats.length && !b.features.length && !b.tableHtml ? parseTileCards(b.source) : null;
+  if (tiles)
+    return (
+      <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
+        <div className={SECTION}>
+          <SectionHead h={tiles.head} dark={dark} />
+          <TileCardsBlock t={tiles} dark={dark} />
+          <Extras items={tiles.extraHtml} dark={dark} />
+        </div>
+      </section>
+    );
   const reviewCards = (b.source.match(/<p>\s*(?:[“"]|&[lr]dquo;|&quot;)/g) ?? []).length >= 2;
   // A block with no <h2> at all is still a block: 139 live sections (numbered use cases, logo rows, stat strips)
   // carry their content under H3s and nothing else, and bailing on the missing head sent every one of them to raw
@@ -244,6 +319,16 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
                   <li key={img} className="overflow-hidden rounded-[14px] [&_img]:aspect-video [&_img]:w-full [&_img]:object-cover" dangerouslySetInnerHTML={{ __html: responsiveLive(img, "(min-width: 1024px) 260px, 45vw") }} />
                 ))}
               </ul>
+            )}
+            {b.facts && (
+              <dl className={`mt-8 grid max-w-[560px] grid-cols-1 divide-y rounded-[20px] border-2 px-5 sm:grid-cols-1 ${dark ? "divide-white/10 border-white/20" : "divide-line border-line-2"}`}>
+                {b.facts.map((f) => (
+                  <div key={f.label} className="flex items-baseline justify-between gap-4 py-3">
+                    <dt className={`text-[14px] font-semibold uppercase tracking-[0.06em] ${dark ? "text-white/60" : "text-ink-2"}`}>{f.label}</dt>
+                    <dd className={`text-right font-[family-name:var(--font-display)] text-[17px] font-bold ${dark ? "text-white" : "text-ink"}`}>{f.value}</dd>
+                  </div>
+                ))}
+              </dl>
             )}
             {b.buttons.length > 0 && (
               <p className="mt-7 flex flex-wrap gap-4" data-block="added">
@@ -360,9 +445,12 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
             </MobileMore>
           </div>
         )}
-        {b.tableHtml && (
-          <div className="svc-table mt-10 overflow-x-auto rounded-[20px] border-2 border-line" dangerouslySetInnerHTML={{ __html: b.tableHtml }} />
-        )}
+        {b.tableHtml && (() => {
+          // A yes/no comparison table renders in the approved compare-table design; any other table stays a table.
+          const tg = tableGrid(b.tableHtml);
+          if (tg && b.head) return <CompareTable grid={{ head: b.head, columns: tg.columns, rows: tg.rows, extraHtml: [] }} corner={tg.corner} highlight={tg.highlight} dark={dark} />;
+          return <div className="svc-table mt-10 overflow-x-auto rounded-[20px] border-2 border-line" dangerouslySetInnerHTML={{ __html: b.tableHtml }} />;
+        })()}
         {/* Card-grid subheading from the live label line (owner 2026-11-20: template subheading, not a stray line). */}
         {b.cards.length > 0 && b.cardsTitle && <p className={`${EYEBROW} -mb-6 mt-12 ${dark ? "text-[var(--color-lemon)]" : "text-ink-2"}`}>{b.cardsTitle}</p>}
         {b.cards.length > 0 && (() => {
@@ -385,9 +473,10 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
           };
           const body = (c: (typeof b.cards)[number]) => (
             <>
-                {(c.num || c.label) && (
+                {(c.num || c.label || c.mark) && (
                   <div className="flex items-center gap-3">
                     {c.num && <span className="font-serif text-[24px] leading-none text-pink">{c.num}</span>}
+                    {c.mark && <span className={`flex size-10 items-center justify-center rounded-[12px] font-[family-name:var(--font-display)] text-[14px] font-black ${dark ? "bg-[var(--color-lemon)] text-ink" : "bg-ink text-white"}`}>{c.mark}</span>}
                     {c.label && label(c.label)}
                   </div>
                 )}
@@ -395,6 +484,17 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
                 {c.bodyHtml.map((p, i) => (
                   <p key={i} className={`prose-live mt-3 text-[16px] leading-relaxed lg:text-[17px] [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/75 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2"}`} dangerouslySetInnerHTML={{ __html: p }} />
                 ))}
+                {c.list && (
+                  <ul className="mt-4 flex flex-col gap-2">
+                    {c.list.map((x) => (
+                      <li key={x.text} className={`flex gap-2.5 text-[15px] leading-snug ${x.missing ? (dark ? "text-white/45" : "text-faint") : dark ? "text-white/85" : "text-ink"}`}>
+                        <span aria-hidden className={`mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold ${x.missing ? (dark ? "border border-white/30" : "border border-line-3") : dark ? "bg-[var(--color-lemon)] text-ink" : "bg-ink text-[var(--color-lemon)]"}`}>{x.missing ? "✕" : "✓"}</span>
+                        {x.missing && <span className="sr-only">Not included: </span>}
+                        <span className={x.missing ? "line-through decoration-1" : ""}>{x.text}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 {c.notes.map((n) => (
                   <p key={n.label + n.text} className={`mt-4 rounded-[14px] p-4 text-[15px] leading-snug ${dark ? "bg-white/5 text-white/80" : "bg-panel text-ink-2"}`}>
                     <span className={`block font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.08em] ${dark ? "text-[var(--color-lemon)]" : "text-ink"}`}>{n.label}</span>
