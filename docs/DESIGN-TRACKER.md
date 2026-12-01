@@ -19,7 +19,7 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 1 | `/` | Core | Approved |  | Homepage design (approved earlier) |
 | 2 | `/explainer-video-production/` | Core | Approved | 0860466 (lock) | **Locked design reference** (docs/DESIGN-LOCK.md, design-lock gate) |
 | 3 | `/explainer-video-pricing/` | Core | Ready for review | d685f21 | AU line removed on this page (owner 2026-12-01) |
-| 4 | `/about-us/` | Core | Not started |  |  |
+| 4 | `/about-us/` | Core | Ready for review | c66076d | Founder block rebuilt; section rhythm |
 | 5 | `/contact/` | Core | Not started |  |  |
 | 6 | `/animation-portfolio/` | Core | Not started |  |  |
 | 7 | `/case-studies/` | Core | Not started |  |  |
