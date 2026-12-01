@@ -34,7 +34,7 @@ LCP is under 2.5 s on most pages but 2.65 to 3.63 s on the 7 case studies. The L
 **Commands worth knowing**
 ```
 SITE_ENV=production npm run build && SITE_ENV=production PORT=3100 npm start   # what Lighthouse and parity run against
-npm run gates -- http://localhost:3100            # every report: parity + unstyled + headings + targets + uploads, fails if any fails (owner, 2026-12-01)
+npm run gates -- http://localhost:3100            # every report: parity + unstyled + headings + targets + uploads + tokens (no "{{", "}}", "undefined", "NaN"), fails if any fails (owner, 2026-12-01)
 npm run seo:parity -- --base=http://localhost:3100
 npm run headings -- http://localhost:3100       # heading order, all 155 URLs
 npm run targets  -- http://localhost:3100       # tap targets at 390px, all 155 URLs
@@ -82,6 +82,17 @@ Log every title, meta, H1 and claim change in `content/changes.md` with before a
 - Page titles (2026-11-23): the six explainer city titles that stated a 14-day delivery are reverted to the live wording. Retitling them is a Phase 4 suggestion, not a launch change.
 - GST (2026-11-22): Magic Motion Studio is not registered for GST and charges none. AU$3,950 and AU$7,900 are the full prices, with the line "No GST applies" under the Australian price cards. Never write "inc. GST" or "+GST".
 - Geo currency switching: **decided against for now** (2026-11-22). No IP detection, no currency toggle; each page keeps its own published currency. To revisit after Step 7 and before staging, with the geo-defaulted toggle as the preferred shape if it goes ahead (the four options and their trade-offs are in docs/rollout-review.md). Google crawls from US IP addresses, so this is a conversion feature, not an SEO one.
+
+- Stats band (2026-12-01): the shared four figures stay site-wide on every page. No per-page `trustStats` override for new pages (the anime page's existing override stays).
+- Corporate accordion rows (2026-12-01) start closed.
+- Explainer industry pages (2026-12-01) follow /explainer-video-production/'s structure, including the shared "What changes when you work with us" block (`CompareChanges`, tokens filled from the page's pricing).
+
+## Unstyled-sections rollout (owner, 2026-12-01): where it stands
+Template: /anime-animation-studio/. Plan, rules and per-batch reports: `docs/rollout-review.md` ("Rollout batch A" onwards). Gate before every report: fresh production build on :3100, then `npm run gates -- http://localhost:3100`.
+- **Done:** Batch A (2D, frame-by-frame, about-us, animation video cost) and the six explainer industry pages (real estate, corporate, SaaS, startup, fintech, healthcare).
+- **Next: Batch B**: the 12 /animation-studio-{city}/ pages and /explainer-video-pricing/. Then C (3D, anime music video, 6 anime city pages), D (11 explainer city pages; AU$3,950 / AU$7,900 and "No GST applies" unchanged), E (7 case studies: fix findings only, keep the case-study layout; Dolan stays off homepage, service pages and share images).
+- Open owner questions: end of "Rollout batch A" in docs/rollout-review.md (cost-page order, about-us 2014 vs 2016, 2D pricing card title).
+- Helpers (untracked, in scripts/): `_sk.ts` (section tag outline), `_miss.ts` (words missing vs live, run-together tokens filtered), `_slice.ts` / `_shot.ts` (screenshots).
 
 ## Phase 1: every page on the new design (batches of 3–5, stop after each batch)
 1. Finish batch 1 fixes (fintech, corporate, real estate) if not done.

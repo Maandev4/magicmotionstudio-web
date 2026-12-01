@@ -1,5 +1,5 @@
 /**
- * One gate for every report (owner, 2026-12-01): seo:parity, unstyled, headings, targets and uploads against a base
+ * One gate for every report (owner, 2026-12-01): seo:parity, unstyled, headings, targets, uploads and tokens against a base
  * URL, run in sequence. Exits 1 if any of them fails. Usage: npm run gates -- http://localhost:3100
  */
 import { spawnSync } from "node:child_process";
@@ -15,6 +15,7 @@ const steps: [string, string[]][] = [
   ["headings", ["run", "headings", "--", base]],
   ["targets", ["run", "targets", "--", base]],
   ["uploads", ["run", "uploads", "--", base]],
+  ["tokens", ["run", "tokens", "--", base]],
 ];
 const results: [string, boolean][] = [];
 for (const [name, args] of steps) {

@@ -32,6 +32,7 @@
     "pixel-diff": "node scripts/pixel-diff.mjs",
     "lh": "node scripts/lh.mjs",
     "unstyled": "tsx scripts/check-unstyled.ts",
+    "tokens": "tsx scripts/check-tokens.ts",
     "gates": "tsx scripts/gates.ts"
   },
   "dependencies": {

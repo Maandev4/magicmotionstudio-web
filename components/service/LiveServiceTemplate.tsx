@@ -177,7 +177,8 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   if (data.order.includes("changes"))
     blocks.changes = (
       <div key="changes" data-block="added">
-        <CompareChanges c={explainerData.compare as Changes} />
+        {/* Tokens ({{standard}} …) filled from this page's own pricing, as the explainer page fills them (owner 2026-12-01). */}
+        <CompareChanges c={JSON.parse(servicePricing(data.pricingCategory, data.currency).fill(JSON.stringify(explainerData.compare))) as Changes} />
       </div>
     );
   // Pages whose live copy has no review section get the homepage set before the FAQ (owner 2026-11-19).
