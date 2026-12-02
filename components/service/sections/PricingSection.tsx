@@ -56,7 +56,7 @@ export function PricingSection({
 }) {
   const links = [
     { href: site.calendly, title: "Book a 30-min intro call", body: "Talk it through with the team before you decide." },
-    { href: "#book", title: `Custom projects from ${usd(pricingData.custom.from)}`, body: "Series, 3D or longer runtimes, quoted to scope." },
+    // "Custom projects from $8,000" card removed everywhere (owner 2026-12-02).
     { href: moreHref, title: "See the full cost breakdown", body: "Every factor that moves an explainer video's price." },
   ];
   return (

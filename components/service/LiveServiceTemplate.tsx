@@ -250,7 +250,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
             eyebrow={head?.eyebrow}
             heading={head ? <span className="[&_span]:font-serif [&_span]:text-[var(--color-lemon)]" dangerouslySetInnerHTML={{ __html: head.h2Html }} /> : undefined}
             after={
-              live.stats.length ? (
+              data.reviewStats !== false && live.stats.length ? (
                 <dl data-block="live" data-live={`${key}-stats`} className="mt-10 grid grid-cols-2 gap-6 border-t hair pt-8 lg:grid-cols-4">
                   {live.stats.map((x) => (
                     <div key={x.label}>
@@ -472,7 +472,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
           industryLinks={data.workTabs ? shared.work.industryLinks : undefined}
           currentPath={doc.path}
           heading={wb?.head ? <div data-block="live" data-live="work-head"><SectionHead h={wb.head} dark center /></div> : sharedHead}
-          after={wb && (wb.cards.length || wb.links.length) ? <LiveBlock b={wb} tone="ink" label="work" hideHead scroller /> : undefined}
+          after={data.workCards !== false && wb && (wb.cards.length || wb.links.length) ? <LiveBlock b={wb} tone="ink" label="work" hideHead scroller /> : undefined}
         />
       </div>
     );

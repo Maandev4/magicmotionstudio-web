@@ -1474,3 +1474,7 @@ Shared code (reference page unchanged, design lock 0%): CompareChanges optional 
 
 ## 2026-12-02: /motion-graphics-services/ order (owner)
 - Pricing moved above "Why Magic Motion Studio / Full-service production", process ("From brief to final file, every step covered.") directly below pricing. Order now: hero, trust, work, pricing, process, why, styles, reviews, FAQ, closing (matches the locked order: pricing then process). Copy unchanged.
+
+## 2026-12-02: Pricing card, motion graphics clean-up (owner)
+- "Custom projects from $8,000" link card removed from the pricing section on every page (PricingSection). Design lock re-baselined (owner: "remove this from pricing from everywhere"). The copy sentences that mention custom projects from $8,000 (explainer "In short", FAQ) are unchanged.
+- /motion-graphics-services/: hero wall now 8 different projects (was 5 projects repeated: Bee-Bot ×3, LLC Booster ×3, Bitzer ×2); the project tiles under the portfolio rows removed; review stats row under the reviews removed (4.9 / 98% / 500+ / 85%); Related is the locked Related articles block (/what-are-motion-graphics/, /how-much-do-motion-graphics-cost/, /motion-graphics-vs-animation/).

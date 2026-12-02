@@ -10,6 +10,7 @@ document. The reference page and the components listed below must not be changed
 - Reference shots: `docs/review/design-lock/explainer-video-production-{1440,390}.png` (copies of the baseline).
 - Locked at commit "Lock /explainer-video-production/ as design reference" (parent `259f0d4`).
 - Re-baselines:
+  - 2026-12-02 owner-approved: "Custom projects from $8,000" link card removed from the pricing section everywhere (PricingSection now has two link cards). 1440 −6px, 390 −49px.
   - 2026-12-02 owner-approved: process moved below pricing (order: hero, trust band, what changes, portfolio, pricing, process, reviews, lemon band, types, why band, FAQ, related, form). Applies to every page on the lock except `/explainer-video-pricing/` (page exception); quote-only (R7) pages put process right after the quote CTA in the pricing slot; all future rollouts use this order.
   - 2026-12-01 owner-approved: pricing switcher badge + price suffix wrapping at mobile (`components/service/PricingPanel.tsx`: below 480px the "Best for ads" badge sits on its own line above the switcher, right-aligned; tabs and badge nowrap; "USD · fixed price" kept together). 390 shot +26px, 1440 unchanged.
 

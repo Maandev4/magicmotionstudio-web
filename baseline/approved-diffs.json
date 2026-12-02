@@ -1334,6 +1334,13 @@
    "match": "^Person",
    "reason": "Person node was only the removed Article's author (owner SEO pass).",
    "source": "owner SEO/design update 2026-12-01"
+  },
+  {
+   "path": "/motion-graphics-services/",
+   "check": "heading-missing",
+   "match": "^h3: (Coding platform|SaaS product|Explainer) motion graphics",
+   "reason": "Owner 2026-12-02: the live project tiles under the portfolio rows (Coding platform / Tech / SaaS product / Product / Explainer / Brand motion graphics, See the full portfolio) are removed; the portfolio rows stay.",
+   "source": "owner 2026-12-02"
   }
  ]
 }

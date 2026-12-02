@@ -156,6 +156,10 @@ export type LiveServiceData = {
   reviewsMerge?: string[];
   /** FAQ questions shown before "Show more" (default 5). */
   faqVisible?: number;
+  /** false hides the live project tiles under the portfolio rows (owner 2026-12-02, motion graphics). */
+  workCards?: boolean;
+  /** false hides the live review stats row under the reviews (owner 2026-12-02). */
+  reviewStats?: boolean;
   /** Related block heading when it lists guides (cards then say "Read article"). */
   relatedHeading?: string;
   /** false drops the form's "3–4 weeks" tick (repeated-facts limit, owner 2026-12-02). */

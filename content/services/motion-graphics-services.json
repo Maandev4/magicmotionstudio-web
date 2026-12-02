@@ -39,29 +39,19 @@
       "youtube": "xNGYuMAsJ7k"
     },
     {
-      "name": "LLC Booster",
-      "poster": "/wall/stills/llc-founder.webp",
-      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+      "name": "BitBrawl",
+      "poster": "/wall/bitbrawl-city-720.webp",
+      "youtube": "mxRJSxHpsD4"
     },
     {
-      "name": "Bitzer AG",
-      "poster": "/wall/stills/bitzer-house.webp",
-      "youtube": "tHPLhVwOXhg"
+      "name": "Larry N' Leonard",
+      "poster": "/wall/larry-720.webp",
+      "youtube": "tF6wMh8M2Bw"
     },
     {
-      "name": "Bee-Bot",
-      "poster": "/wall/stills/beebot-island.webp",
-      "youtube": "xNGYuMAsJ7k"
-    },
-    {
-      "name": "LLC Booster",
-      "poster": "/wall/stills/llc-dashboard-2.webp",
-      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
-    },
-    {
-      "name": "Bee-Bot",
-      "poster": "/wall/stills/beebot-hello.webp",
-      "youtube": "xNGYuMAsJ7k"
+      "name": "Hyper",
+      "poster": "/wall/hyper-720.webp",
+      "full": "/video/hyper-ep02-preview.mp4"
     }
   ],
   "workRows": [
@@ -75,10 +65,9 @@
     "bitzer-ag": "/wall/bitzer-720.webp"
   },
   "related": [
-    "/explainer-video-production/",
-    "/explainer-video-pricing/",
-    "/saas-explainer-video/",
-    "/3d-animation/"
+    "/what-are-motion-graphics/",
+    "/how-much-do-motion-graphics-cost/",
+    "/motion-graphics-vs-animation/"
   ],
   "processImages": [
     {
@@ -146,5 +135,8 @@
     "content2",
     "reviews",
     "faq"
-  ]
+  ],
+  "workCards": false,
+  "relatedHeading": "Related articles",
+  "reviewStats": false
 }
