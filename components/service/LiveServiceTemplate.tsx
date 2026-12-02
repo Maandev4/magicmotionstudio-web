@@ -349,6 +349,18 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       blocks[key] = videosOk ? <VideosSection key={key} v={v} label={key} /> : <Raw key={key} html={S[cfg.section]} dark label={key} />;
       continue;
     }
+    // Portfolio rows from the page config (3D page, owner 2026-12-02): the live section's heading, then one row per
+    // project with its live name, description and category, and the still from public/. No film where none is uploaded.
+    if (cfg.rows) {
+      const hb = parseBlock(S[cfg.section]);
+      blocks[key] = (
+        <div key={key} data-block="live" data-live={key}>
+          <PortfolioSection heading={<div className="text-center">{hb.head && <SectionHead h={hb.head} dark center />}</div>} rows={cfg.rows} currentPath={doc.path} />
+        </div>
+      );
+      if (cfg.id) blocks[key] = <div key={key} id={cfg.id} className="scroll-mt-24">{blocks[key]}</div>;
+      continue;
+    }
     let pb = parseBlock(S[cfg.section]);
     // Live pages that split one card group across sections (2D page: a "Where it works" header, then one use case
     // per section) fold the following sections' cards into this one, so they read as one carousel, not five lone

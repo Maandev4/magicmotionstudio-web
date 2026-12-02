@@ -68,6 +68,10 @@ function Player({ row, active, onPlay }: { row: WorkRow; active: boolean; onPlay
         ) : (
           <video src={row.preview} controls autoPlay playsInline className="absolute inset-0 size-full object-cover" aria-label={`${row.name}: video`} />
         )
+      ) : !row.youtube && !row.preview ? (
+        // No film uploaded yet (3D page stills): the still alone, no play button that would open nothing.
+        // eslint-disable-next-line @next/next/no-img-element -- lazy poster frame
+        <img src={row.poster} alt={row.posterAlt ?? ""} loading="lazy" decoding="async" width={1280} height={720} className="size-full object-cover" />
       ) : (
         <button type="button" onClick={onPlay} aria-label={`Play ${row.name} video`} className="group absolute inset-0 block size-full">
           {/* eslint-disable-next-line @next/next/no-img-element -- lazy poster frame */}

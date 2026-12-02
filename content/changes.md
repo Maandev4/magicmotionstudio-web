@@ -1491,3 +1491,7 @@ Shared code (reference page unchanged, design lock 0%): CompareChanges optional 
   - Patchy, Meme Coin Anime: "Anime character animation for Patchy, a meme coin: an original cast of characters in a full anime scene." · 0:59 anime film (YouTube SRclhWbuwIM) · Anime character animation · Original character cast and backgrounds.
   - Japanese Style 2D Animation: "An anime-style 2D animation sample: character design, backgrounds and effects." (the approved YouTube description, content/youtube-uploads.md) · 1:13 anime film (YouTube 8AusteXObgw) · 1080p 16:9 (content/video-manifest.md) · Japanese-style character design · Backgrounds and effects animation.
   - Not used: the held /work/anime-style-ad/ case study and the pending "21.2K views on X".
+
+## 2026-12-02: /3d-animation/ portfolio rows (owner)
+- "3D animation we produced in-house." (right after the trust band) now uses the locked portfolio rows (block config `rows`): SYYX, Kids Cartoon, Forest Sequence, Kids Series Sequence, each with its live description and category chip, linking to /animation-portfolio/.
+- Media: SYYX = 3D-Animation still + clip (/video/3D-Animation-preview.mp4, slate-cropped), Kids Series Sequence = 3D reel still + clip (/video/3d-reel-final-preview.mp4), Kids Cartoon = ice-cave still, Forest Sequence = forest still. The four live films (/wp-content/uploads/2024/03/videoplayback*.mp4) are not in the project and not on YouTube yet (content/youtube-uploads.md rows 7–9), so the two still-only rows show no play button (WorkRows: no play button when a row has no film).

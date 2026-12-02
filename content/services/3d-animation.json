@@ -98,7 +98,59 @@
   "faqFromSchema": true,
   "blocks": {
     "uses": {
-      "id": "our-3d-work"
+      "id": "our-3d-work",
+      "rows": [
+        {
+          "name": "SYYX",
+          "href": "/animation-portfolio/",
+          "cta": "See the full portfolio →",
+          "headline": "SYYX",
+          "story": "Rigged human characters moving through a sci-fi interior. Blocking, camera work and performance animation for a narrative sequence.",
+          "badge": "3D character animation",
+          "stats": [],
+          "bullets": [],
+          "poster": "/video/3D-Animation-poster.webp",
+          "posterAlt": "SYYX: 3D character animation by Magic Motion Studio",
+          "preview": "/video/3D-Animation-preview.mp4"
+        },
+        {
+          "name": "Kids Cartoon",
+          "href": "/animation-portfolio/",
+          "cta": "See the full portfolio →",
+          "headline": "Kids Cartoon",
+          "story": "Stylised animal character in a sculpted ice cave environment. Readable silhouette and exaggerated performance built for a young audience.",
+          "badge": "Kids and family 3D",
+          "stats": [],
+          "bullets": [],
+          "poster": "/wall/stills/3d-ice-cave.webp",
+          "posterAlt": "Kids Cartoon: Kids and family 3D by Magic Motion Studio"
+        },
+        {
+          "name": "Forest Sequence",
+          "href": "/animation-portfolio/",
+          "cta": "See the full portfolio →",
+          "headline": "Forest Sequence",
+          "story": "Character animation through a dense natural environment. Foliage scattering, depth of field and atmospheric lighting carry the shot.",
+          "badge": "Environment and character",
+          "stats": [],
+          "bullets": [],
+          "poster": "/wall/stills/3d-forest-bear.webp",
+          "posterAlt": "Forest Sequence: Environment and character by Magic Motion Studio"
+        },
+        {
+          "name": "Kids Series Sequence",
+          "href": "/animation-portfolio/",
+          "cta": "See the full portfolio →",
+          "headline": "Kids Series Sequence",
+          "story": "Episodic children's 3D animation. Rigs and environments built for reuse so later episodes cost a fraction of the first.",
+          "badge": "Series production",
+          "stats": [],
+          "bullets": [],
+          "poster": "/video/3d-reel-final-poster.webp",
+          "posterAlt": "Kids Series Sequence: Series production by Magic Motion Studio",
+          "preview": "/video/3d-reel-final-preview.mp4"
+        }
+      ]
     }
   },
   "order": [
