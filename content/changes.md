@@ -1445,3 +1445,8 @@ Shared code (reference page unchanged, design lock 0%): CompareChanges optional 
 - "Published pricing, no quote wall" detail now accurate for 2D: "Our 2D animation prices are on this page: Launch $2,950, Growth $4,450. Other formats get a fixed-price quote within 24 hours." (prices from content/pricing.json "2d"; was "We publish everything on the pricing page", which linked the explainer prices).
 - Pricing heading: "Every 2D animation price, published" (was the explainer heading).
 - FAQ added: "What's the difference between a 2D animation studio and a freelancer?", answer built only from the "A specialist team, not one freelancer" card.
+
+## 2026-12-02: /2d-animation-studio/ repeated facts (owner)
+- "1,000+ videos": visible twice (trust band stat, portfolio H2 "Over 1,000 videos."). Removed: the two Related cards that repeated it (portfolio, explainer production); Related is now "Related articles" with four 2D guides (/what-is-2d-animation/, /2d-animation-cost/, /2d-animation-styles/, /how-long-does-2d-animation-take/).
+- "3 to 4 weeks": visible twice (trust band stat, "3 to 4 week delivery, not 6 to 12 weeks" in What makes us different). Removed: the trust band's explainer summary ("Custom animated explainer videos from $2,500, delivered in 3–4 weeks…", also the explainer price on a 2D page) with its explainer label, the form's "3–4 weeks, brief to final" tick, the motion graphics Related card. FAQ answers keep it (collapsed). Left: the confirmed review's project line "…delivered in 3 to 4 weeks" (owner rule 2026-11-23 keeps project lines verbatim).
+- The process heading here is "From brief to broadcast-ready in 5 steps" (no timeline).

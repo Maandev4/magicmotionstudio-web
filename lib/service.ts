@@ -156,6 +156,10 @@ export type LiveServiceData = {
   reviewsMerge?: string[];
   /** FAQ questions shown before "Show more" (default 5). */
   faqVisible?: number;
+  /** Related block heading when it lists guides (cards then say "Read article"). */
+  relatedHeading?: string;
+  /** false drops the form's "3–4 weeks" tick (repeated-facts limit, owner 2026-12-02). */
+  formTimeline?: boolean;
   /** false drops the closing intro paragraph (old proof block, DESIGN-LOCK site-wide rule). */
   closingIntro?: boolean;
   /** JSON-LD node types dropped from this page's structured data (e.g. Article). */

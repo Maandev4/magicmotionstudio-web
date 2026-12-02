@@ -432,7 +432,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       marks="ink"
       heard={false}
       // Same rule as the trust band stat (owner 2026-11-23): pages that sell custom-quote formats do not promise a timeline.
-      guarantees={["Full rights to your video", "3 revision rounds", ...(custom || data.noTimelineStat ? [] : ["3–4 weeks, brief to final"]), "One team, no handoffs"]}
+      guarantees={["Full rights to your video", "3 revision rounds", ...(custom || data.noTimelineStat || data.formTimeline === false ? [] : ["3–4 weeks, brief to final"]), "One team, no handoffs"]}
     />
   );
   const closing =
@@ -448,7 +448,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   return (
     <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
       {order.filter((k) => k !== closingKey).map((k) => blocks[k])}
-      <RelatedServices docs={related} quoteOnly={custom} />
+      <RelatedServices docs={related} quoteOnly={custom} {...(data.relatedHeading ? { heading: data.relatedHeading, cta: "Read article" } : {})} />
       {closing}
       {custom ? <QuoteRedirect /> : <EstimateQuiz pricing={quizPricingFor(data.pricingCategory, data.currency)} />}
       <StickyCta href="#book" hideOn={["book"]} quiz={!custom} />

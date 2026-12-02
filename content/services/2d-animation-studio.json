@@ -67,10 +67,10 @@
   ],
   "workRows": [],
   "related": [
-    "/explainer-video-pricing/",
-    "/animation-portfolio/",
-    "/explainer-video-production/",
-    "/motion-graphics-services/"
+    "/what-is-2d-animation/",
+    "/2d-animation-cost/",
+    "/2d-animation-styles/",
+    "/how-long-does-2d-animation-take/"
   ],
   "processImages": [],
   "sections": {
@@ -276,5 +276,8 @@
   },
   "closingExtras": false,
   "closingIntro": false,
-  "faqVisible": 8
+  "faqVisible": 8,
+  "relatedHeading": "Related articles",
+  "trustLabel": "",
+  "formTimeline": false
 }
