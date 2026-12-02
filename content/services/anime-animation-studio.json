@@ -141,6 +141,26 @@
       "find": "<div><strong>Still not sure?</strong> Most creators at the early stage of a manga launch get better ROI from a motion manga PV. It is faster, uses your existing art, and creates real impact before your full anime production budget is available. <a href=\"/contact/\">Tell us your situation</a> and we will recommend the right format. </div>",
       "replace": "",
       "note": "Owner 2026-12-02: \"not sure\" recommendation line removed from the page"
+    },
+    {
+      "find": ">4 to 6 week delivery<",
+      "replace": ">Timeline based on scope<",
+      "note": "Owner 2026-12-02: no delivery dates on quote-only pages"
+    },
+    {
+      "find": ">4 to 5 week timeline<",
+      "replace": ">Timeline based on scope<",
+      "note": "Owner 2026-12-02: no delivery dates on quote-only pages"
+    },
+    {
+      "find": ">7 to 10 day delivery<",
+      "replace": ">Timeline based on scope<",
+      "note": "Owner 2026-12-02: no delivery dates on quote-only pages"
+    },
+    {
+      "find": ">5 to 6 week timeline<",
+      "replace": ">Timeline based on scope<",
+      "note": "Owner 2026-12-02: no delivery dates on quote-only pages"
     }
   ],
   "trustStats": [

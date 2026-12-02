@@ -410,7 +410,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       const merged = t.merge && data.blocks[t.merge] ? parseBlock(S[data.blocks[t.merge].section]) : null;
       blocks[key] =
         t.kind === "dimension" ? <DimensionSection key={key} b={pb} cmp={merged} media={t.media!} label={key} tail={t.tail !== false} />
-        : t.kind === "perform" ? <PerformSection key={key} b={pb} media={t.media!} label={key} />
+        : t.kind === "perform" ? <PerformSection key={key} b={pb} media={t.media!} label={key} timeline={t.timeline !== false} />
         : t.kind === "stack" ? <StackSection key={key} b={pb} label={key} />
         : <CostSection key={key} b={pb} label={key} lowers={t.lowers} tone={cfg.tone === "white" ? "white" : "panel"} />;
       if (cfg.id) blocks[key] = <div key={key} id={cfg.id} className="scroll-mt-24">{blocks[key]}</div>;

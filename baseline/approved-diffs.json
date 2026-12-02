@@ -1354,6 +1354,13 @@
    "check": "text-overlap",
    "reason": "Owner 2026-12-02: removed the Studio expertise feature cards, the \"Your happiness, our guarantee\" strip with Start a Project, and the \"Because those variables swing so widely…\" quote line with Get a 3D Quote. Every other live word renders. 0.928.",
    "source": "owner 2026-12-02"
+  },
+  {
+   "path": "/3d-animation/",
+   "check": "heading-missing",
+   "match": "^h2: 3D character animation that performs",
+   "reason": "owner 3D redesign 2026-12-02: the \"3D character animation that performs, not just moves\" section removed completely (its steps repeat the 3D pipeline section, which stays).",
+   "source": "owner 2026-12-02"
   }
  ]
 }

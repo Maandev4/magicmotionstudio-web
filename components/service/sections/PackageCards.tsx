@@ -21,7 +21,9 @@ export function PackageCards({ cards, dark, className = "mt-12", timingFor }: { 
       {cards.map((c) => {
         const live = c.items.find((x) => TIMING.test(x));
         const list = c.items.filter((x) => x !== live);
-        const timing = live ?? timingFor?.[c.title];
+        // No delivery dates on quote-only services (owner 2026-12-02): a timing with a number reads "Timeline based on scope".
+        const raw = live ?? timingFor?.[c.title];
+        const timing = raw && /\d/.test(raw) ? "Timeline based on scope" : raw;
         return (
           <section key={c.title} className={`flex flex-col rounded-[28px] border-2 p-7 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`}>
             <p className="flex items-center gap-3">

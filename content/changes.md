@@ -1518,3 +1518,8 @@ Copy unchanged; only re-arranged, split into bullets or behind Read more (all in
 4. "What drives the cost of 3D animation": 3×2 grid (2 at 768, 1 at 390), icon + title + first sentence, rest behind Read more; "Lowers cost" tag on Existing assets and Reuse across a series; "Get a 3D quote in 24h" lemon pill (EstimateButton). Panel background (neighbours white). No prices.
 Page height 1440: 14,190 → 14,900px (the comparison table is now always visible); 390: 19,077 → 21,573px.
 - /3d-animation/ follow-ups (owner): the "software or a service" line and the Read more under the 2D/3D table removed ("We produce both…", "The short version…" no longer shown); stack cards show their full text (no Read more); Related is the locked Related articles block (/2d-animation-vs-3d-animation/, /what-is-an-explainer-video/, /motion-graphics-vs-animation/).
+
+## 2026-12-02: Delivery dates, 3D table and character section (owner)
+- No delivery dates on quote-only pages: package-card timing chips with a number now read "Timeline based on scope" (PackageCards, all anime/manga/3D pages); /anime-animation-studio/ checklist lines "7 to 10 day delivery", "4 to 6 week delivery", "4 to 5 week timeline", "5 to 6 week timeline" → "Timeline based on scope" (config edits).
+- /3d-animation/: "3D character animation that performs, not just moves." section removed completely (the 3D pipeline section stays, owner's choice). Parity rule added.
+- /3d-animation/ 2D vs 3D table: glass panel (frosted, soft lemon/pink glow, 3D column tinted lemon) and every cell shows its full text (no More).

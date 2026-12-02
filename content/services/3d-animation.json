@@ -253,7 +253,8 @@
           "h": 720,
           "video": "/video/3D-Animation-preview.mp4",
           "caption": "SYYX: rigged human characters moving through an interior."
-        }
+        },
+        "timeline": false
       }
     },
     "content7": {
@@ -274,7 +275,6 @@
     "uses",
     "what",
     "content2",
-    "content3",
     "content4",
     "content6",
     "process",
@@ -332,6 +332,7 @@
   ],
   "trustLabel": "",
   "skip": [
+    "content3",
     "content5"
   ],
   "relatedHeading": "Related articles"

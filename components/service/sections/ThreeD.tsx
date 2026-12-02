@@ -66,20 +66,8 @@ export function DimensionSection({ b, cmp, media, label, tail = true }: { b: Blo
   }
   const lead = tail ? b.extraHtml.at(-1) : undefined;
   const hidden = !tail ? [] : [...b.extraHtml.slice(0, -1), ...(cmp?.head?.introHtml ?? []), ...rest];
-  const cell = (t: string) => {
-    const [a, more] = first(t);
-    return (
-      <>
-        <span dangerouslySetInnerHTML={{ __html: a }} />
-        {more && (
-          <details className="group/c">
-            <summary className="inline-flex min-h-11 cursor-pointer list-none items-center text-[14px] font-semibold text-[var(--color-lemon)] underline underline-offset-4 group-open/c:hidden [&::-webkit-details-marker]:hidden">More</summary>
-            <span className="block text-white/75" dangerouslySetInnerHTML={{ __html: more }} />
-          </details>
-        )}
-      </>
-    );
-  };
+  // Full cell text, no "More" (owner 2026-12-02).
+  const cell = (t: string) => <span dangerouslySetInnerHTML={{ __html: t }} />;
   return (
     <section data-block="live" data-live={label} aria-labelledby={`${label}-h`} className="relative isolate overflow-hidden bg-ink text-white">
       <div aria-hidden className="pointer-events-none absolute -left-40 -top-40 -z-10 size-[560px] rounded-full bg-[var(--color-lemon)] opacity-[0.08] blur-[130px]" />
@@ -116,27 +104,33 @@ export function DimensionSection({ b, cmp, media, label, tail = true }: { b: Blo
         {rows.length > 0 && cmp?.head && (
           <div className="mt-14">
             <h3 className="font-[family-name:var(--font-display)] !text-[clamp(26px,2.6vw,36px)] !font-black !leading-tight text-white [&_span]:font-serif [&_span]:!font-normal [&_span]:text-[var(--color-lemon)]" dangerouslySetInnerHTML={{ __html: cmp.head.h2Html }} />
-            <table className="mt-6 hidden w-full border-collapse text-left md:table">
+            <div className="relative mt-6 hidden md:block">
+              <div aria-hidden className="pointer-events-none absolute -right-10 -top-10 size-[360px] rounded-full bg-[var(--color-lemon)] opacity-[0.10] blur-[100px]" />
+              <div aria-hidden className="pointer-events-none absolute -bottom-10 left-10 size-[320px] rounded-full bg-pink opacity-[0.10] blur-[100px]" />
+            <div className="relative overflow-hidden rounded-[24px] border border-white/15 bg-white/[0.06] shadow-[0_20px_60px_rgb(0_0_0/0.35)] backdrop-blur-xl">
+            <table className="w-full border-collapse text-left">
               <thead>
                 <tr className="font-[family-name:var(--font-display)] text-[15px] font-bold">
-                  <th scope="col" className="w-[22%] border-b border-white/20 py-4 pr-4 text-white/70">Factor</th>
-                  <th scope="col" className="w-[39%] border-b border-white/20 px-4 py-4 text-white/85">2D animation</th>
-                  <th scope="col" className="w-[39%] border-b border-white/20 border-t-4 border-t-[var(--color-lemon)] bg-white/[0.04] px-4 py-4 text-white">3D animation</th>
+                  <th scope="col" className="w-[22%] border-b border-white/15 py-5 pl-6 pr-4 text-white/70">Factor</th>
+                  <th scope="col" className="w-[39%] border-b border-white/15 px-4 py-5 text-white/85">2D animation</th>
+                  <th scope="col" className="w-[39%] border-b border-white/15 border-t-4 border-t-[var(--color-lemon)] bg-[rgb(255_242_89/0.08)] px-4 py-5 text-[var(--color-lemon)]">3D animation</th>
                 </tr>
               </thead>
               <tbody>
                 {rows.map((r) => (
                   <tr key={r.factor} className="align-top text-[16px] leading-snug">
-                    <th scope="row" className="border-b border-white/10 py-4 pr-4 font-[family-name:var(--font-display)] font-bold text-white">{r.factor}</th>
+                    <th scope="row" className="border-b border-white/10 py-4 pl-6 pr-4 font-[family-name:var(--font-display)] font-bold text-white">{r.factor}</th>
                     <td className="border-b border-white/10 px-4 py-4 text-white/75">{cell(r.d2)}</td>
-                    <td className="border-b border-white/10 bg-white/[0.04] px-4 py-4 text-white/90">{cell(r.d3)}</td>
+                    <td className="border-b border-white/10 bg-[rgb(255_242_89/0.05)] px-4 py-4 pr-6 text-white">{cell(r.d3)}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
+            </div>
+            </div>
             <ul className="mt-6 flex flex-col gap-4 md:hidden">
               {rows.map((r) => (
-                <li key={r.factor} className="rounded-[20px] border border-white/15 p-5">
+                <li key={r.factor} className="rounded-[20px] border border-white/15 bg-white/[0.06] p-5 backdrop-blur-xl">
                   <p className="font-[family-name:var(--font-display)] text-[18px] font-bold text-white">{r.factor}</p>
                   {[["2D", r.d2], ["3D", r.d3]].map(([k, v]) => (
                     <p key={k} className="mt-3 flex gap-3 text-[15px] leading-snug text-white/85">
@@ -165,7 +159,7 @@ export function DimensionSection({ b, cmp, media, label, tail = true }: { b: Blo
 }
 
 /** 2) "3D character animation that performs": paragraph + media left, dark timeline + callout right. */
-export function PerformSection({ b, media, label }: { b: Block; media: MediaCfg; label: string }) {
+export function PerformSection({ b, media, label, timeline = true }: { b: Block; media: MediaCfg; label: string; /** false: the 01–05 timeline is left out (the pipeline section covers it; owner 2026-12-02). */ timeline?: boolean }) {
   const h = b.head!;
   const callIdx = b.extraHtml.findIndex((x) => /^<strong>[^<]+\?<\/strong>/.test(x));
   const call = callIdx >= 0 ? b.extraHtml[callIdx] : null;
@@ -198,7 +192,7 @@ export function PerformSection({ b, media, label }: { b: Block; media: MediaCfg;
             </figure>
           </div>
           <div className="xl:sticky xl:top-28 xl:self-start">
-            {b.steps && (
+            {timeline && b.steps && (
               <ol className="rounded-[24px] bg-ink p-6 text-white lg:p-8">
                 {b.steps.items.map((s, i) => (
                   <li key={s.n} className={`flex gap-5 py-4 ${i ? "border-t border-white/10" : ""}`}>
