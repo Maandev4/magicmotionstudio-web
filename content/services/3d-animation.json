@@ -107,8 +107,20 @@
           "headline": "SYYX",
           "story": "Rigged human characters moving through a sci-fi interior. Blocking, camera work and performance animation for a narrative sequence.",
           "badge": "3D character animation",
-          "stats": [],
-          "bullets": [],
+          "stats": [
+            {
+              "value": "In-house",
+              "label": "modelled, rigged, lit and rendered"
+            },
+            {
+              "value": "Narrative",
+              "label": "sequence"
+            }
+          ],
+          "bullets": [
+            "Rigged human characters",
+            "Blocking, camera work and performance animation"
+          ],
           "poster": "/video/3D-Animation-poster.webp",
           "posterAlt": "SYYX: 3D character animation by Magic Motion Studio",
           "preview": "/video/3D-Animation-preview.mp4"
@@ -120,8 +132,20 @@
           "headline": "Kids Cartoon",
           "story": "Stylised animal character in a sculpted ice cave environment. Readable silhouette and exaggerated performance built for a young audience.",
           "badge": "Kids and family 3D",
-          "stats": [],
-          "bullets": [],
+          "stats": [
+            {
+              "value": "In-house",
+              "label": "modelled, rigged, lit and rendered"
+            },
+            {
+              "value": "Kids",
+              "label": "built for a young audience"
+            }
+          ],
+          "bullets": [
+            "Stylised animal character, sculpted ice cave",
+            "Readable silhouette, exaggerated performance"
+          ],
           "poster": "/wall/stills/3d-ice-cave.webp",
           "posterAlt": "Kids Cartoon: Kids and family 3D by Magic Motion Studio"
         },
@@ -132,8 +156,20 @@
           "headline": "Forest Sequence",
           "story": "Character animation through a dense natural environment. Foliage scattering, depth of field and atmospheric lighting carry the shot.",
           "badge": "Environment and character",
-          "stats": [],
-          "bullets": [],
+          "stats": [
+            {
+              "value": "In-house",
+              "label": "modelled, rigged, lit and rendered"
+            },
+            {
+              "value": "Environment",
+              "label": "and character"
+            }
+          ],
+          "bullets": [
+            "Foliage scattering and depth of field",
+            "Atmospheric lighting"
+          ],
           "poster": "/wall/stills/3d-forest-bear.webp",
           "posterAlt": "Forest Sequence: Environment and character by Magic Motion Studio"
         },
@@ -144,8 +180,20 @@
           "headline": "Kids Series Sequence",
           "story": "Episodic children's 3D animation. Rigs and environments built for reuse so later episodes cost a fraction of the first.",
           "badge": "Series production",
-          "stats": [],
-          "bullets": [],
+          "stats": [
+            {
+              "value": "In-house",
+              "label": "modelled, rigged, lit and rendered"
+            },
+            {
+              "value": "Episodic",
+              "label": "children's 3D animation"
+            }
+          ],
+          "bullets": [
+            "Rigs and environments built for reuse",
+            "Later episodes cost a fraction of the first"
+          ],
           "poster": "/video/3d-reel-final-poster.webp",
           "posterAlt": "Kids Series Sequence: Series production by Magic Motion Studio",
           "preview": "/video/3d-reel-final-preview.mp4"
