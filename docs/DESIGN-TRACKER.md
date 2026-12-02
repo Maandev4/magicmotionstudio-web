@@ -26,7 +26,7 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 8 | `/blogs/` | Core | Not started |  |  |
 | 9 | `/privacy-policy/` | Core | Not started |  |  |
 | 10 | `/terms/` | Core | Not started |  |  |
-| 11 | `/2d-animation-studio/` | Service | Ready for review | cc754c9 | Service sample: design + SEO pass; LH 79-88 under load (was 79) |
+| 11 | `/2d-animation-studio/` | Service | In progress | 74927c4 | Hide-text pass done; waiting for Lighthouse on idle machine |
 | 12 | `/3d-animation/` | Service | Not started |  |  |
 | 13 | `/motion-graphics-services/` | Service | Not started |  |  |
 | 14 | `/animation-video-cost/` | Service | Not started |  |  |
