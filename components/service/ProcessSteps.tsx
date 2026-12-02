@@ -37,7 +37,7 @@ export function ProcessSteps({ heading, steps, cta }: { heading: React.ReactNode
             <li key={s.n} aria-label={`Step ${s.n}`} className="relative flex w-[82vw] max-w-[380px] shrink-0 snap-start flex-col overflow-hidden rounded-[24px] border-2 border-line bg-white sm:w-[360px]">
               {s.image && (
                 // eslint-disable-next-line @next/next/no-img-element -- 1280×720 WebP illustration, sized by the card
-                <img src={s.image} alt={s.alt ?? ""} width={1280} height={720} loading="lazy" decoding="async" className="aspect-video w-full object-cover" />
+                <img src={s.image} alt={s.alt ?? ""} width={1280} height={720} decoding="async" className="aspect-video w-full object-cover" />
               )}
               <p className={`flex items-center justify-between px-6 font-[family-name:var(--font-display)] text-[14px] font-bold ${s.image ? "pt-5" : "pt-6"}`}>
                 <span className="font-serif text-[26px] font-normal text-pink">{s.n}</span>

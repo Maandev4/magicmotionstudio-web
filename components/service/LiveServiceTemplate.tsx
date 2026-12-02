@@ -123,7 +123,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     process: !proc ? null : procOk ? (
       <div key="process" data-block="live" data-live="process">
         <ProcessSteps
-          heading={<><SectionHead h={proc.head!} /><Extras items={proc.extraHtml} className="mt-4" /></>}
+          heading={<><SectionHead h={proc.head!} /><Extras items={proc.extraHtml} className="mx-auto mt-4 max-w-[66ch] text-center" /></>}
           steps={proc.steps.map((s, i) => ({ ...(/^stage \d{1,2}$/i.test(s.n) ? { n: s.n.replace(/\D/g, ""), week: s.n } : { n: s.n, week: scoped(s.week) }), title: s.title, line: "", bodyHtml: s.bodyHtml, tags: s.tags.map(scoped), ...data.processImages[i % data.processImages.length] }))}
           cta={
             <span data-block="added">

@@ -76,10 +76,9 @@
     "bitzer-ag": "/wall/bitzer-720.webp"
   },
   "related": [
-    "/explainer-video-production/",
-    "/explainer-video-pricing/",
-    "/saas-explainer-video/",
-    "/motion-graphics-services/"
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
   ],
   "processImages": [
     {
@@ -122,56 +121,75 @@
       "section": 6,
       "tone": "white",
       "layout": "compare",
-      "collapse": true
+      "collapse": true,
+      "stack": "panel"
     },
     "content4": {
       "section": 4,
       "tone": "white",
-      "carousel": true
+      "carousel": true,
+      "stack": "blue",
+      "teaser": 2
     },
     "content7": {
       "section": 11,
-      "tone": "white",
+      "tone": "ink",
       "compact": true
     },
     "content8": {
       "section": 13,
       "tone": "white",
-      "collapse": true
+      "collapse": true,
+      "stack": "panel"
     },
     "content9": {
       "section": 14,
       "tone": "white",
-      "collapse": true
+      "collapse": true,
+      "stack": "panel"
     },
     "why": {
       "section": 5,
       "tone": "white",
-      "collapse": true
+      "collapse": true,
+      "stack": "panel"
     },
     "why2": {
       "section": 7,
       "tone": "white",
-      "collapse": true
+      "collapse": true,
+      "stack": "panel"
     },
     "uses2": {
       "section": 15,
       "tone": "white",
       "collapse": true,
-      "carousel": false
+      "carousel": false,
+      "stack": "panel"
+    },
+    "content5": {
+      "stack": "panel",
+      "carousel": true,
+      "teaser": 2
+    },
+    "uses": {
+      "stack": "panel",
+      "carousel": true,
+      "teaser": 2
     }
   },
   "order": [
     "hero",
     "trust",
     "changes",
-    "content5",
     "work",
-    "process",
     "pricing",
-    "uses",
+    "process",
     "reviews",
+    "band",
+    "content5",
     "content4",
+    "uses",
     "content7",
     "content3",
     "styles",
@@ -206,5 +224,9 @@
   ],
   "skip": [
     "content6"
-  ]
+  ],
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles"
 }

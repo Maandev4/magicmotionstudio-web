@@ -92,7 +92,9 @@ export function Callouts({ items, dark }: { items: Head["callouts"]; dark?: bool
   );
 }
 
-export function SectionHead({ h, dark, center, noLinks, lead, split, noTop }: { h: Head; dark?: boolean; center?: boolean; noLinks?: boolean; /** First intro paragraph as a 20px lead. */ lead?: boolean; /** lg+: eyebrow + H2 left, intro right (card-grid sections). */ split?: boolean; /** Eyebrow and H2 shown elsewhere (accordion summary): left out here. */ noTop?: boolean }) {
+export function SectionHead({ h, dark, center: centerProp, noLinks, lead, split, noTop }: { h: Head; dark?: boolean; center?: boolean; noLinks?: boolean; /** First intro paragraph as a 20px lead. */ lead?: boolean; /** lg+: eyebrow + H2 left, intro right (card-grid sections). */ split?: boolean; /** Eyebrow and H2 shown elsewhere (accordion summary): left out here. */ noTop?: boolean }) {
+  // Live section heads are centred unless split (owner 2026-12-02: eyebrow, H2 and intro centred, aligned).
+  const center = centerProp ?? !split;
   const intro = h.introHtml.map((p, i) => (
     <p
       key={i}
