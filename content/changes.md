@@ -1436,3 +1436,12 @@ Inbound links (content/edits.json, frame-by-frame config, content/copy/home.json
 - /frame-by-frame-anime-animation/: "2D character animation" linked.
 - Three "motion graphics" anchors that pointed at the 2D page (/2d-animation-cost/, /how-long-does-2d-animation-take/, /2d-animation-vs-3d-animation/) now point at /motion-graphics-services/.
 Shared code (reference page unchanged, design lock 0%): CompareChanges optional subheads + item details; PricingPanel untouched; WorkWall optional alt; HomeReviews `extraLast`; live template `band`, `reviewsMerge`, `homeWork`, `teaser`, `changes`, `schemaDrop`, `videoSchema`; content edits `in: "h1"`.
+
+## 2026-12-01: /2d-animation-studio/ hide-text pass (owner review of cc754c9)
+- "What is 2D animation and why does it work?": the first paragraph and a link ("Read the full guide: what 2D animation is and why it works") stay; the live-action paragraph, the versatility paragraph and the six advantages moved to /what-is-2d-animation/ as "Where 2D animation beats live action" (before "How Magic Motion Studio Approaches 2D Animation"). The strategy paragraph, the "widely used" paragraph and the 72% Wyzowl tile are not carried over (the guide already covers strategy, the format's reach and Wyzowl).
+- Use cases: 2-line teasers, notes and chips behind "Read more". Industries and the software stack are accordion rows (H2 visible, content in the HTML). FAQ: 8 visible, rest behind "Show more".
+- Closing: old proof block removed (intro paragraph, links, ✓ list, button); site-wide rule in docs/DESIGN-LOCK.md.
+- CompareChanges: right column shows headlines; each description opens on tap (reference page unchanged).
+- "Published pricing, no quote wall" detail now accurate for 2D: "Our 2D animation prices are on this page: Launch $2,950, Growth $4,450. Other formats get a fixed-price quote within 24 hours." (prices from content/pricing.json "2d"; was "We publish everything on the pricing page", which linked the explainer prices).
+- Pricing heading: "Every 2D animation price, published" (was the explainer heading).
+- FAQ added: "What's the difference between a 2D animation studio and a freelancer?", answer built only from the "A specialist team, not one freelancer" card.

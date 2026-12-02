@@ -154,6 +154,10 @@ export type LiveServiceData = {
   changes?: import("@/components/service/sections/CompareChanges").Changes;
   /** Review sections folded into the first one (their confirmed reviews follow the homepage set); owner 2026-12-01. */
   reviewsMerge?: string[];
+  /** FAQ questions shown before "Show more" (default 5). */
+  faqVisible?: number;
+  /** false drops the closing intro paragraph (old proof block, DESIGN-LOCK site-wide rule). */
+  closingIntro?: boolean;
   /** JSON-LD node types dropped from this page's structured data (e.g. Article). */
   schemaDrop?: string[];
   /** Fields set on this page's VideoObject (the video it shows: name, duration, uploadDate, thumbnail). */

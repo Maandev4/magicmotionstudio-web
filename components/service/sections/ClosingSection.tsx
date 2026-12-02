@@ -10,15 +10,15 @@ import { WRAP, EYEBROW, H2_LIVE as H2 } from "./ui";
  * Right: live card(s) (the block's stand-alone links live inside the first card: no orphan links) and the week
  * timeline (behind a disclosure on mobile). Below: the form. Decorative live images sit in a faint layer.
  */
-export function ClosingSection({ b, form, decor, extras = true }: { b: Block; form: React.ReactNode; decor: string[]; /** The live lines above the form. Owner 2026-11-25: off where they only repeat the form. */ extras?: boolean }) {
-  const h = b.head!;
+export function ClosingSection({ b, form, decor, extras = true, intro = true }: { b: Block; form: React.ReactNode; decor: string[]; /** The live intro paragraph under the H2; off with the old proof block (DESIGN-LOCK site-wide rule, 2026-12-01). */ intro?: boolean; /** The live lines above the form. Owner 2026-11-25: off where they only repeat the form. */ extras?: boolean }) {
+  const h = intro ? b.head! : { ...b.head!, introHtml: [] };
   // Live trust lines written as an icon and a few words ("<svg/>3 to 4 week delivery") read as chips, not paragraphs.
   const isChip = (x: string) => /^\s*<svg[\s\S]*?<\/svg>\s*[^<]{1,60}$/.test(x);
   const chips = extras ? b.extraHtml.filter(isChip).map((x) => x.replace(/<svg[\s\S]*?<\/svg>/, "").trim()) : [];
   const extraHtml = extras ? b.extraHtml.filter((x) => !isChip(x)) : [];
   const ticks = extras ? b.ticks : [];
   // Slim closing: only a heading and intro (other closing content removed as repetition): centred, then the form.
-  const slim = !chips.length && !ticks.length && !b.badges.length && !b.cards.length && !b.timeline && !h.links.length && !b.links.length;
+  const slim = !extras || (!chips.length && !ticks.length && !b.badges.length && !b.cards.length && !b.timeline && !h.links.length && !b.links.length);
   if (slim)
     return (
       <section id="book" data-block="live" data-live="closing" aria-labelledby="closing-h" className="stage relative isolate overflow-hidden">

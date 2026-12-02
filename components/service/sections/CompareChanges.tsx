@@ -49,10 +49,14 @@ export function CompareChanges({ c }: { c: Changes }) {
                   <li key={x} className="flex gap-3 text-[17px] font-semibold text-ink">
                     <span aria-hidden className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-ink text-[12px] text-[var(--color-lemon)]">✓</span>
                     {c.after.details?.[i] ? (
-                      <span>
-                        {x}
-                        <span className="mt-1 block text-[16px] font-normal leading-relaxed text-ink-2" dangerouslySetInnerHTML={{ __html: c.after.details[i] }} />
-                      </span>
+                      // Headline only; the description opens on tap, so the two columns stay balanced (owner 2026-12-01).
+                      <details className="group/cd flex-1">
+                        <summary className="flex min-h-6 cursor-pointer list-none items-start justify-between gap-3 [&::-webkit-details-marker]:hidden">
+                          {x}
+                          <span aria-hidden className="mt-0.5 shrink-0 text-[18px] leading-none text-muted transition-transform group-open/cd:rotate-45">+</span>
+                        </summary>
+                        <span className="mt-2 block text-[16px] font-normal leading-relaxed text-ink-2 [&_a]:underline [&_a]:underline-offset-4" dangerouslySetInnerHTML={{ __html: c.after.details[i] }} />
+                      </details>
                     ) : (
                       x
                     )}

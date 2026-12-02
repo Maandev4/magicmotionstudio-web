@@ -85,3 +85,7 @@ No two dark sections touch; the lemon band is the only yellow surface.
 | `/explainer-video-pricing/` | The locked pricing section (`PricingSection`, same as the reference page) sits **directly after the trust band**, headed by the page's own question as a real H2 ("How much does an animated explainer video cost?"; `pricingHeadingTag: "h2"`), its "See the full cost breakdown" card pointing at the on-page guide (`#cost-guide`). No AU line on this page. Then before/after, process, reviews, cost guide 01–06, FAQ, related, form. | owner 2026-12-01, tracker row 3 |
 
 `components/service/sections/CompareChanges.tsx` takes an optional `intro` (live intro paragraphs under the H2; owner 2026-12-01). The reference page passes none and renders identically (design-lock 0%).
+
+## Site-wide rules (owner-approved)
+
+- **Closing section (2026-12-01):** eyebrow, centred H2, then the form, as on the reference page. The old live proof block is removed on every page: the intro paragraph under the H2, the "Get a Free Quote" / "View pricing first" links, the ✓ list and the "Get a price in 24h" button (`closingExtras: false`, `closingIntro: false` in the page config; `ClosingSection` renders the slim layout). Applied page by page as each tracker row is done.

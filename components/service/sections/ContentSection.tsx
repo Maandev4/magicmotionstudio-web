@@ -609,6 +609,20 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
                           </span>
                           <span className={`mt-1 inline-flex min-h-11 items-center text-[14px] font-semibold underline underline-offset-4 group-open/rm:hidden ${dark ? "text-white" : "text-ink"}`}>Read more</span>
                         </summary>
+                        {/* Notes and chips open with the text, so a teaser card stays short (hide-text spec, owner 2026-12-01). */}
+                        {c.notes.map((n) => (
+                          <span key={n.label + n.text} className={`mt-4 block rounded-[14px] p-4 text-[15px] leading-snug ${dark ? "bg-white/5 text-white/80" : "bg-panel text-ink-2"}`}>
+                            <span className={`block font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.08em] ${dark ? "text-[var(--color-lemon)]" : "text-ink"}`}>{n.label}</span>
+                            {n.text}
+                          </span>
+                        ))}
+                        {c.tags.length > 0 && (
+                          <ul className="mt-4 flex flex-wrap gap-2">
+                            {c.tags.map((t) => (
+                              <li key={t} className={`rounded-full px-3 py-1 text-[13px] font-medium ${dark ? "bg-white/10 text-white" : "border border-line-3 text-ink-2"}`}>{t}</li>
+                            ))}
+                          </ul>
+                        )}
                       </details>
                     );
                   return carousel ? <ClampText lines={teaser} lineHeight={28} dark={dark}>{paras}</ClampText> : paras;
@@ -624,7 +638,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
                     ))}
                   </ul>
                 )}
-                {c.notes.map((n) => (
+                {!(carousel && teaser <= 2) && c.notes.map((n) => (
                   <p key={n.label + n.text} className={`mt-4 rounded-[14px] p-4 text-[15px] leading-snug ${dark ? "bg-white/5 text-white/80" : "bg-panel text-ink-2"}`}>
                     <span className={`block font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.08em] ${dark ? "text-[var(--color-lemon)]" : "text-ink"}`}>{n.label}</span>
                     {n.text}
@@ -635,7 +649,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
                     {l.text}
                   </a>
                 ))}
-                {c.tags.length > 0 && (
+                {c.tags.length > 0 && !(carousel && teaser <= 2) && (
                   <div className="mt-auto pt-6">
                     <ul className={`flex flex-wrap gap-2 ${dark ? "" : "border-t border-line pt-5"}`}>
                       {c.tags.map((t) => (

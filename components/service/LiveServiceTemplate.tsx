@@ -164,8 +164,8 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
             eyebrow={faq.head.eyebrow}
             heading={<h2 id="faq" className={`${H2} mt-3 !text-[40px] xl:!text-[56px] [&_span]:text-pink`} dangerouslySetInnerHTML={{ __html: faq.head.h2Html }} />}
             introHtml={faq.head.introHtml}
-            top={faqItems.slice(0, 5)}
-            rest={faqItems.slice(5)}
+            top={faqItems.slice(0, data.faqVisible ?? 5)}
+            rest={faqItems.slice(data.faqVisible ?? 5)}
             card={(cls) => (
               <div className={`rounded-[20px] bg-ink p-7 text-white ${cls}`}>
                 {faq.head!.links.map((l) => (
@@ -190,7 +190,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     blocks.changes = (
       <div key="changes" data-block="added">
         {/* Tokens ({{standard}} …) filled from this page's own pricing, as the explainer page fills them (owner 2026-12-01). */}
-        <CompareChanges c={data.changes ?? (JSON.parse(servicePricing(data.pricingCategory, data.currency).fill(JSON.stringify(explainerData.compare))) as Changes)} />
+        <CompareChanges c={data.changes ? (JSON.parse(servicePricing(data.pricingCategory, data.currency).fill(JSON.stringify(data.changes))) as Changes) : (JSON.parse(servicePricing(data.pricingCategory, data.currency).fill(JSON.stringify(explainerData.compare))) as Changes)} />
       </div>
     );
   // The lemon CTA band of the reference page (docs/DESIGN-LOCK.md 7b), on pages that place `band` (owner 2026-12-01).
@@ -350,8 +350,11 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     const merge = (data.mergeCards?.[key] ?? []).map((k) => parseBlock(S[data.blocks[k].section]));
     // The merged keys sit in `skip`, so a merge that cannot account for every word would drop them: fail the build.
     if (merge.length && !merge.every((m) => covers(m.source, blockPieces(m)))) throw new Error(`${doc.path}: mergeCards into ${key} cannot account for every word of the merged sections`);
+    // The merged block keeps the first section's markup as its source: shape detectors (guides, chapters) read the
+    // source, and the joined markup of several sections can look like one of them. Every merged section was checked
+    // word for word above.
     if (merge.length)
-      pb = { ...pb, cards: [...pb.cards, ...merge.flatMap((m) => m.cards)], extraHtml: [...pb.extraHtml, ...merge.flatMap((m) => m.extraHtml)], links: [...pb.links, ...merge.flatMap((m) => m.links)], source: [pb.source, ...merge.map((m) => m.source)].join("") };
+      pb = { ...pb, cards: [...pb.cards, ...merge.flatMap((m) => m.cards)], extraHtml: [...pb.extraHtml, ...merge.flatMap((m) => m.extraHtml)], links: [...pb.links, ...merge.flatMap((m) => m.links)] };
     // A second process block, which the auto-layout files as plain content: 12 city pages and the real-estate page
     // carry the five-step carousel here and no content shape matched it, so the section rendered as raw markup
     // (owner's design review, 2026-11-24). Only taken when the content parse would have fallen back anyway.
@@ -434,7 +437,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   );
   const closing =
     cb && closingOk ? (
-      <ClosingSection key="closing" b={cb} form={form} decor={decor} extras={data.closingExtras !== false} />
+      <ClosingSection key="closing" b={cb} form={form} decor={decor} extras={data.closingExtras !== false} intro={data.closingIntro !== false} />
     ) : (
       <div key="closing" className="relative isolate">
         {closingKey && blocks[closingKey]}
