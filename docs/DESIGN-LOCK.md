@@ -10,6 +10,7 @@ document. The reference page and the components listed below must not be changed
 - Reference shots: `docs/review/design-lock/explainer-video-production-{1440,390}.png` (copies of the baseline).
 - Locked at commit "Lock /explainer-video-production/ as design reference" (parent `259f0d4`).
 - Re-baselines:
+  - 2026-12-02 owner-approved: process moved below pricing (order: hero, trust band, what changes, portfolio, pricing, process, reviews, lemon band, types, why band, FAQ, related, form). Applies to every page on the lock except `/explainer-video-pricing/` (page exception); quote-only (R7) pages put process right after the quote CTA in the pricing slot; all future rollouts use this order.
   - 2026-12-01 owner-approved: pricing switcher badge + price suffix wrapping at mobile (`components/service/PricingPanel.tsx`: below 480px the "Best for ads" badge sits on its own line above the switcher, right-aligned; tabs and badge nowrap; "USD · fixed price" kept together). 390 shot +26px, 1440 unchanged.
 
 Page entry: `app/[...slug]/page.tsx` → `components/service/ServiceTemplate.tsx` (the curated template), data in
@@ -24,8 +25,8 @@ Page entry: `app/[...slug]/page.tsx` → `components/service/ServiceTemplate.tsx
 | 2 | **Trust band**: label, display line "Every frame made to earn attention.", summary, four stats (4.9 · 1,000+ · 3M+ · 3–4 weeks), client logo marquee | white | `components/home/ProofBand.tsx` (`compact`, `headingAs="h2"`) |
 | 3 | **"What changes when you work with us."** typical studio vs Magic Motion Studio | white | `components/service/sections/CompareChanges.tsx` |
 | 4 | **Portfolio** "Explainer videos we have produced.": industry filter chips, video rows with a side card (client, result, facts), "See more work" | dark (`stage`) | `components/service/sections/PortfolioSection.tsx` → rows `components/home/WorkRows.tsx` |
-| 5 | **Process** "From brief to final file in 3 to 4 weeks.": step cards with images in a horizontal scroller, lemon CTA | white | `components/service/ProcessSteps.tsx` (+ `components/service/Scroller.tsx`) |
-| 6 | **Pricing** "Every explainer video production price, published": short copy and three link cards on the left, switchable Launch/Growth plan card on the right, inside one panel | white section, `bg-panel` rounded-[32px] card | `components/service/sections/PricingSection.tsx` |
+| 5 | **Pricing** "Every explainer video production price, published": short copy and three link cards on the left, switchable Launch/Growth plan card on the right, inside one panel | white section, `bg-panel` rounded-[32px] card | `components/service/sections/PricingSection.tsx` |
+| 6 | **Process** "From brief to final file in 3 to 4 weeks.": step cards with images in a horizontal scroller, lemon CTA | white | `components/service/ProcessSteps.tsx` (+ `components/service/Scroller.tsx`) |
 | 7 | **Reviews** "What clients say after we deliver.": rating line, one review pulled out large, 3-up carousel of the rest (homepage set and order) | dark (`stage`) | `components/reviews/HomeReviews.tsx` → `components/reviews/ReviewsSection.tsx` |
 | 7b | **Lemon CTA band** "Get a price" (ink pill button) | lemon `#fff259` | inline in `ServiceTemplate.tsx` |
 | 8 | **Types / formats** "Every type of explainer video we produce.": cards in a horizontal scroller, 2-line teasers + "Read more" | panel (`bg-panel`, #f5f5f7) | inline in `ServiceTemplate.tsx` + `Scroller.tsx` |
@@ -35,7 +36,7 @@ Page entry: `app/[...slug]/page.tsx` → `components/service/ServiceTemplate.tsx
 | 12 | **Form** "Ready to start your explainer video?" (id `book`): centred H2, sub line, tick row, quote form | dark (`stage stage-glow`) | inline section + `components/QuotePanel.tsx` |
 | – | Sticky mobile CTA and the price quiz dialog | – | `components/StickyCta.tsx`, `components/EstimateQuiz.tsx` |
 
-Rhythm: dark → white → white → **dark** → white → white → **dark** → lemon → panel → **dark** → white → panel → **dark**.
+Rhythm: dark → white → white → **dark** → white (pricing) → white (process) → **dark** → lemon → panel → **dark** → white → panel → **dark**.
 No two dark sections touch; the lemon band is the only yellow surface.
 
 ## Layout

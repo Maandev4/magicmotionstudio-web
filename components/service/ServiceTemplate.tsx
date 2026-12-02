@@ -190,18 +190,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         }
       />
 
-      {/* 8. Process (homepage component, white) */}
-      <ProcessSteps
-        steps={d.process.steps}
-        heading={
-          <>
-            <H2 h={d.process.h2} />
-            <p className="mt-4 max-w-[56ch] text-lg leading-relaxed text-muted">{d.process.sub}</p>
-          </>
-        }
-        cta={<EstimateButton location="service-process" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-semibold text-ink">Get my estimate <span aria-hidden className="ml-1.5">→</span></EstimateButton>}
-      />
-
       {/* 5. Pricing (library): short copy + link cards left, switchable plan card right */}
       <PricingSection
         labelledBy="pricing"
@@ -215,6 +203,18 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         moreHref={d.pricing.more.href}
         textClass="text-muted"
         plans={toPanelPlans(plans, d.pricing.planTitles)}
+      />
+
+      {/* 8. Process (homepage component, white) */}
+      <ProcessSteps
+        steps={d.process.steps}
+        heading={
+          <>
+            <H2 h={d.process.h2} />
+            <p className="mt-4 max-w-[56ch] text-lg leading-relaxed text-muted">{d.process.sub}</p>
+          </>
+        }
+        cta={<EstimateButton location="service-process" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-semibold text-ink">Get my estimate <span aria-hidden className="ml-1.5">→</span></EstimateButton>}
       />
 
       {/* 9. Reviews: the locked testimonial design (components/reviews/ReviewsSection), same reviews and order as the homepage */}
