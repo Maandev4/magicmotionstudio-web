@@ -1361,6 +1361,13 @@
    "match": "^h2: 3D character animation that performs",
    "reason": "owner 3D redesign 2026-12-02: the \"3D character animation that performs, not just moves\" section removed completely (its steps repeat the 3D pipeline section, which stays).",
    "source": "owner 2026-12-02"
+  },
+  {
+   "path": "/corporate-explainer-video/",
+   "check": "heading-missing",
+   "match": "^h3: The disciplines on your project",
+   "reason": "Owner 2026-12-03: the first Why-us card \"The disciplines on your project\" removed (it repeated the section's second paragraph, which stays as the lead-in line).",
+   "source": "owner 2026-12-03"
   }
  ]
 }

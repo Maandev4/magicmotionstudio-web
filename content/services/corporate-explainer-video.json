@@ -127,14 +127,16 @@
     "content4": {
       "section": 4,
       "tone": "white",
-      "carousel": true,
-      "stack": "blue",
-      "teaser": 2
+      "corp": {
+        "kind": "types"
+      }
     },
     "content7": {
       "section": 11,
       "tone": "ink",
-      "compact": true
+      "corp": {
+        "kind": "explained"
+      }
     },
     "content8": {
       "section": 13,
@@ -168,14 +170,42 @@
       "stack": "panel"
     },
     "content5": {
-      "stack": "panel",
-      "carousel": true,
-      "teaser": 2
+      "tone": "panel",
+      "corp": {
+        "kind": "why",
+        "icons": [
+          "compass",
+          "pen",
+          "layers",
+          "calendar"
+        ],
+        "drop": [
+          "The disciplines on your project"
+        ],
+        "cols": 4,
+        "keep": [
+          {
+            "p": 1,
+            "s": 2
+          }
+        ]
+      }
     },
     "uses": {
-      "stack": "panel",
-      "carousel": true,
-      "teaser": 2
+      "tone": "panel",
+      "corp": {
+        "kind": "cost",
+        "icons": [
+          "sparkles",
+          "users",
+          "languages",
+          "message"
+        ],
+        "cols": 4,
+        "keepFull": [
+          1
+        ]
+      }
     }
   },
   "order": [
@@ -230,6 +260,31 @@
       "find": "<a href=\"/animation-portfolio/\">See the Work <svg><path></path></svg></a>",
       "replace": "",
       "note": "Owner 2026-12-03: hero paragraph \"Most corporate video never gets watched…\" and the See the Work link removed"
+    },
+    {
+      "find": "The bars below show relative impact, not price.",
+      "replace": "The cards below show what moves the number.",
+      "note": "Owner 2026-12-03: accuracy fix, the cards have no bars"
+    },
+    {
+      "find": "<div><span>Dolan</span><span>Brand animation</span></div>",
+      "replace": "",
+      "note": "Owner 2026-12-03: Dolan rule (not on service pages)"
+    },
+    {
+      "find": "<div><div>1,000+</div><div>Videos delivered across corporate, B2B, and consumer brands</div></div><div><div>10+</div><div>Years producing animation for business audiences</div></div>",
+      "replace": "",
+      "note": "Owner 2026-12-03: stat tiles that repeat the trust band (1,000+ / 10+) removed"
+    },
+    {
+      "find": "<div>Corporate and brand work</div>",
+      "replace": "",
+      "note": "Owner 2026-12-03: loose list label removed"
+    },
+    {
+      "find": "<div><div><div>One team across the whole programme</div><p>Corporate video rarely arrives as a single piece. It arrives as a programme: an explainer this quarter, three training modules next, a compliance refresh after that. Spread across vendors, the brand drifts and each new piece needs the context explained again. One studio keeps the visual system intact and removes the re-briefing tax.</p></div><div><div>Built on a professional pipeline</div><p>Production runs on Toon Boom Harmony, Adobe After Effects, Blender, and Clip Studio Paint, the same tools used in broadcast and series animation. The pipeline matters most on revisions, because a properly built project file can be changed without rebuilding the scene from scratch.</p></div></div>",
+      "replace": "",
+      "note": "Owner 2026-12-03: \"One team across the whole programme\" and \"Built on a professional pipeline\" removed from the Why us section"
     }
   ],
   "skip": [

@@ -24,10 +24,11 @@ import { getDoc } from "@/lib/content";
 import { PricingSection, toPanelPlans } from "@/components/service/sections/PricingSection";
 import { FaqSection } from "@/components/service/sections/FaqSection";
 import { PortfolioSection } from "@/components/service/sections/PortfolioSection";
-import { H2_LIVE as H2, SECTION_LG, INK_EYEBROW } from "@/components/service/sections/ui";
+import { H2_LIVE as H2, SECTION_LG, INK_EYEBROW, WRAP } from "@/components/service/sections/ui";
 import { VideoLightboxButton } from "@/components/service/VideoLightboxButton";
 import { CostSection, DimensionSection, PerformSection, StackSection } from "@/components/service/sections/ThreeD";
 import { ProcessHead } from "@/components/service/sections/ProcessHead";
+import { CorpCards, ExplainedSection, IntroHead, More } from "@/components/service/sections/Corporate";
 import { type WorkRow } from "@/components/home/WorkRows";
 import { homeWorkRows } from "@/lib/homeWork";
 import { StackCard } from "@/components/service/StackCard";
@@ -405,6 +406,21 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     // "Show, not describe" split (3D page, owner 2026-12-02): heading + intro left, the render as a sharp image card
     // right (play overlay when a clip exists), then the two "Choose…" callouts as a 2-up comparison with their
     // sentences as bullets, the last closing paragraph as one line and the others behind "Read more". Live words only.
+    // Corporate page sections (owner 2026-12-03, components/service/sections/Corporate.tsx).
+    if (cfg.corp && pb.head) {
+      const c = cfg.corp;
+      const tone = cfg.tone === "panel" ? "panel" : "white";
+      blocks[key] =
+        c.kind === "explained" ? <ExplainedSection key={key} b={pb} html={S[cfg.section]} label={key} />
+        : c.kind === "types" ? (
+          <section key={key} data-block="live" data-live={key} className={tone === "panel" ? "bg-panel" : "bg-white"}>
+            <div className={`${WRAP} pt-14 lg:pt-20`}><IntroHead h={pb.head} keep={c.keep} /></div>
+            <LiveBlock b={pb} tone={tone} label={`${key}-cards`} hideHead carousel flushTop teaser={2} />
+          </section>
+        )
+        : <CorpCards key={key} b={pb} tone={tone} label={key} icons={c.icons} drop={c.drop} cols={c.cols} keep={c.keep} keepFull={c.keepFull} after={pb.extraHtml.length ? <More className="mt-8"><Extras items={pb.extraHtml} className="mt-2" /></More> : undefined} />;
+      continue;
+    }
     // 3D page sections (owner 3D redesign 2026-12-02, components/service/sections/ThreeD.tsx).
     if (cfg.three && pb.head) {
       const t = cfg.three;
