@@ -167,5 +167,50 @@
     "Patchy, Meme Coin Anime",
     "Japanese Style 2D Animation"
   ],
-  "relatedHeading": "Related articles"
+  "relatedHeading": "Related articles",
+  "videoDetails": {
+    "Patchy — Meme Coin Anime": {
+      "story": "Anime character animation for Patchy, a meme coin: an original cast of characters in a full anime scene.",
+      "stats": [
+        {
+          "value": "0:59",
+          "label": "anime film"
+        }
+      ],
+      "bullets": [
+        "Anime character animation",
+        "Original character cast and backgrounds"
+      ]
+    },
+    "Patchy, Meme Coin Anime": {
+      "story": "Anime character animation for Patchy, a meme coin: an original cast of characters in a full anime scene.",
+      "stats": [
+        {
+          "value": "0:59",
+          "label": "anime film"
+        }
+      ],
+      "bullets": [
+        "Anime character animation",
+        "Original character cast and backgrounds"
+      ]
+    },
+    "Japanese Style 2D Animation": {
+      "story": "An anime-style 2D animation sample: character design, backgrounds and effects.",
+      "stats": [
+        {
+          "value": "1:13",
+          "label": "anime film"
+        },
+        {
+          "value": "1080p",
+          "label": "16:9"
+        }
+      ],
+      "bullets": [
+        "Japanese-style character design",
+        "Backgrounds and effects animation"
+      ]
+    }
+  }
 }

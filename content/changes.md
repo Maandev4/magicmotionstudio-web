@@ -1484,3 +1484,10 @@ Shared code (reference page unchanged, design lock 0%): CompareChanges optional 
 ## 2026-12-02: Anime page and quote card (owner)
 - /anime-animation-studio/: removed "Not sure which service fits your project? …", "Not sure which pipeline is right for your project? …" and "Still not sure? …" (config edits). Related is the locked Related articles block: /what-is-anime-animation/, /how-to-commission-anime-animation/, /how-to-get-your-manga-animated/ (the timeline post was left out: its blurb lists durations, and anime pages say "Timeline based on scope").
 - Light quote cards (founder quote on the anime page and any live "name, role, quote" card): frosted glass with soft lemon/pink glows (`QuoteCard`).
+
+## 2026-12-02: $8,000 copy and anime rows (owner)
+- Removed "Series, 3D or longer runtimes are custom projects from $8,000." from the explainer "In short" and FAQ answer (content/services/explainer-video-production.json). Other "$8,000" mentions on the site are market price ranges in guides, not our offer, and stay.
+- /anime-animation-studio/ portfolio rows (owner: "fill it in"), config `videoDetails`:
+  - Patchy, Meme Coin Anime: "Anime character animation for Patchy, a meme coin: an original cast of characters in a full anime scene." · 0:59 anime film (YouTube SRclhWbuwIM) · Anime character animation · Original character cast and backgrounds.
+  - Japanese Style 2D Animation: "An anime-style 2D animation sample: character design, backgrounds and effects." (the approved YouTube description, content/youtube-uploads.md) · 1:13 anime film (YouTube 8AusteXObgw) · 1080p 16:9 (content/video-manifest.md) · Japanese-style character design · Backgrounds and effects animation.
+  - Not used: the held /work/anime-style-ad/ case study and the pending "21.2K views on X".

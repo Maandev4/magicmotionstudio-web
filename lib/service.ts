@@ -158,6 +158,8 @@ export type LiveServiceData = {
   faqVisible?: number;
   /** false hides the live project tiles under the portfolio rows (owner 2026-12-02, motion graphics). */
   workCards?: boolean;
+  /** Row copy for portfolio films with no case study, keyed by the live row name (owner 2026-12-02). */
+  videoDetails?: Record<string, { headline?: string; story: string; stats?: { value: string; label: string }[]; bullets?: string[] }>;
   /** false hides the live review stats row under the reviews (owner 2026-12-02). */
   reviewStats?: boolean;
   /** Related block heading when it lists guides (cards then say "Read article"). */

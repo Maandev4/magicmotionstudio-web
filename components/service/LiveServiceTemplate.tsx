@@ -310,6 +310,9 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
               const reel = it.title.replace(/^Magic Motion Studio\s*[—–-]\s*/i, "").trim();
               return { name: reel, href: v.links[0]?.href ?? shared.work.more.href, cta: v.links[0]?.text, headline: reel, story: "", stats: [], bullets: [], poster: `https://i.ytimg.com/vi/${it.youtube}/hqdefault.jpg`, youtube: it.youtube };
             }
+            // Owner-supplied row copy for films with no case study (anime page, 2026-12-02): text and facts from
+            // existing copy and the film itself; a case study, when there is one, still wins.
+            const extra = data.videoDetails?.[it.name];
             return {
               name: it.name,
               href: w ? w.path : (v.links[0]?.href ?? shared.work.more.href),
@@ -322,6 +325,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
               poster: w?.video.poster ?? `https://i.ytimg.com/vi/${it.youtube}/hqdefault.jpg`,
               youtube: it.youtube,
               tag: w?.industry,
+              ...(extra && !w ? { headline: extra.headline ?? it.name, story: extra.story, stats: extra.stats ?? [], bullets: extra.bullets ?? [] } : {}),
             };
           });
         // Project tiles that link to a case study (2D page) become that project's row: its confirmed summary,
