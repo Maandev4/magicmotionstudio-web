@@ -389,8 +389,11 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       const links = [...h.introHtml.filter(linkOnly).map((p) => ({ href: p.match(/href="([^"]+)"/)![1], text: p.replace(/<[^>]+>/g, "").trim() })), ...h.links, ...pb.links];
       blocks[key] = (
         <section key={key} data-block="live" data-live={key} aria-labelledby={`${key}-h`} className="relative isolate overflow-hidden bg-ink text-white">
-          <div aria-hidden className="absolute inset-0 -z-10 bg-cover bg-center opacity-30 lg:bg-fixed" style={{ backgroundImage: `url(${cfg.backdrop})` }} />
-          <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-ink via-ink/85 to-ink/20" />
+          <div aria-hidden className="absolute inset-0 -z-10 bg-cover bg-[position:70%_center] opacity-70 lg:bg-fixed" style={{ backgroundImage: `url(${cfg.backdrop})` }} />
+          <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-ink from-25% via-ink/80 via-50% to-ink/10" />
+          <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-ink/70 via-transparent to-ink/40" />
+          <div aria-hidden className="absolute inset-0 -z-10 bg-ink/55 lg:hidden" />
+          <div aria-hidden className="absolute -left-40 -top-40 -z-10 size-[520px] rounded-full bg-[var(--color-lemon)] opacity-[0.07] blur-[120px]" />
           <div className="mx-auto max-w-[1200px] px-4 py-20 sm:px-8 lg:py-28">
             {h.eyebrow && <p className="font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]">{h.eyebrow}</p>}
             <h2 id={`${key}-h`} className="mt-2 max-w-[18ch] text-white [&_span]:font-serif [&_span]:!font-normal [&_span]:text-[var(--color-lemon)]" dangerouslySetInnerHTML={{ __html: h.h2Html }} />
