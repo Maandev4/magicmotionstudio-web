@@ -1471,3 +1471,6 @@ Shared code (reference page unchanged, design lock 0%): CompareChanges optional 
 - content/pricing.json "2d": Launch $2,950 → $2,999, Growth $4,450 → $4,499. Flows to the 2D pricing card, the "Published pricing" comparison line, the lemon band ("Fixed price from $2,999."), the price quiz and the Service Offer schema.
 - /2d-animation-cost/ FAQ "Does Magic Motion Studio publish its 2D animation cost upfront?": added "Our 2D character animation is $2,999 (Launch) or $4,499 (Growth), published on our 2D animation page." (link to /2d-animation-studio/).
 - docs/TEMPLATE.md example updated.
+
+## 2026-12-02: /motion-graphics-services/ order (owner)
+- Pricing moved above "Why Magic Motion Studio / Full-service production", process ("From brief to final file, every step covered.") directly below pricing. Order now: hero, trust, work, pricing, process, why, styles, reviews, FAQ, closing (matches the locked order: pricing then process). Copy unchanged.

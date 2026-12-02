@@ -135,5 +135,16 @@
       "note": "Owner 2026-11-20: social formats come with the Growth plan (accuracy fix) (structured data description)"
     }
   ],
-  "trustLabel": ""
+  "trustLabel": "",
+  "order": [
+    "hero",
+    "trust",
+    "work",
+    "pricing",
+    "process",
+    "what",
+    "content2",
+    "reviews",
+    "faq"
+  ]
 }
