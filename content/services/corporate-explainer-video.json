@@ -238,5 +238,15 @@
   "closingExtras": false,
   "closingIntro": false,
   "reviewStats": false,
-  "relatedHeading": "Related articles"
+  "relatedHeading": "Related articles",
+  "processCallout": {
+    "title": "What slows corporate projects down",
+    "sub": "Not animation time. The delays come from:",
+    "bullets": [
+      "Feedback arriving from several stakeholders at once with no single approver",
+      "Brand guidelines appearing after the style frames are built",
+      "Script changes requested once animation is already underway"
+    ],
+    "last": "Naming one decision-maker at the start removes most of this."
+  }
 }

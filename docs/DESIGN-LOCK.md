@@ -91,3 +91,4 @@ No two dark sections touch; the lemon band is the only yellow surface.
 ## Site-wide rules (owner-approved)
 
 - **Closing section (2026-12-01):** eyebrow, centred H2, then the form, as on the reference page. The old live proof block is removed on every page: the intro paragraph under the H2, the "Get a Free Quote" / "View pricing first" links, the ✓ list and the "Get a price in 24h" button (`closingExtras: false`, `closingIntro: false` in the page config; `ClosingSection` renders the slim layout). Applied page by page as each tracker row is done.
+- **Section intros (2026-12-03):** left-aligned, at most 2 lines visible. Anything longer goes behind "Read more" or into a callout / bullets. Long centred paragraphs are not allowed. Applies in every group rollout (`SectionHead` defaults to left; `ProcessHead` for a process intro with a note).

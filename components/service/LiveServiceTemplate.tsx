@@ -27,6 +27,7 @@ import { PortfolioSection } from "@/components/service/sections/PortfolioSection
 import { H2_LIVE as H2, SECTION_LG, INK_EYEBROW } from "@/components/service/sections/ui";
 import { VideoLightboxButton } from "@/components/service/VideoLightboxButton";
 import { CostSection, DimensionSection, PerformSection, StackSection } from "@/components/service/sections/ThreeD";
+import { ProcessHead } from "@/components/service/sections/ProcessHead";
 import { type WorkRow } from "@/components/home/WorkRows";
 import { homeWorkRows } from "@/lib/homeWork";
 import { StackCard } from "@/components/service/StackCard";
@@ -123,7 +124,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     process: !proc ? null : procOk ? (
       <div key="process" data-block="live" data-live="process">
         <ProcessSteps
-          heading={<><SectionHead h={proc.head!} /><Extras items={proc.extraHtml} className="mx-auto mt-4 max-w-[66ch] text-center" /></>}
+          heading={data.processCallout ? <ProcessHead h={proc.head!} c={data.processCallout} /> : <><SectionHead h={proc.head!} /><Extras items={proc.extraHtml} className="mt-4" /></>}
           steps={proc.steps.map((s, i) => ({ ...(/^stage \d{1,2}$/i.test(s.n) ? { n: s.n.replace(/\D/g, ""), week: s.n } : { n: s.n, week: scoped(s.week) }), title: s.title, line: "", bodyHtml: s.bodyHtml, tags: s.tags.map(scoped), ...data.processImages[i % data.processImages.length] }))}
           cta={
             <span data-block="added">

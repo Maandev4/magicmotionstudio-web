@@ -156,6 +156,8 @@ export type LiveServiceData = {
   reviewsMerge?: string[];
   /** FAQ questions shown before "Show more" (default 5). */
   faqVisible?: number;
+  /** Process header: first intro sentence + Read more, the live note as a callout (words from the live note; owner 2026-12-03). */
+  processCallout?: { title: string; sub?: string; bullets: string[]; last: string };
   /** false hides the live project tiles under the portfolio rows (owner 2026-12-02, motion graphics). */
   workCards?: boolean;
   /** Row copy for portfolio films with no case study, keyed by the live row name (owner 2026-12-02). */
