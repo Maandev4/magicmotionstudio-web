@@ -1502,3 +1502,9 @@ Shared code (reference page unchanged, design lock 0%): CompareChanges optional 
 - Removed from /3d-animation/: the Studio expertise feature cards (technical director, on time, end-to-end in-house, full file ownership) and the "Your happiness, our guarantee" strip with Start a Project; "Because those variables swing so widely… explainer video pricing." and Get a 3D Quote. Two earlier text edits that only touched the removed cards were dropped with them.
 - /anime-animation-studio/: "Why creators choose…" (grey) and "Anime animation for every creator type." (blue) as stacked cards with carousels and 2-line teasers.
 - Stacked cards: each run of neighbouring stacked sections now gets its own wrapper (was one per page).
+
+## 2026-12-02: /3d-animation/ "When dimension is the argument" redesign (owner)
+- Solid ink background with a faint lemon glow (no image behind text). Two columns at 1440: eyebrow, H2 (accent script on "3D explainer video") and intro left (max 52ch); the 3D reel still right as a sharp image card (rounded 24px, lemon border glow, 1280×720, alt text, lazy) with a play overlay opening the existing clip (/video/3d-reel-final-preview.mp4, VideoLightboxButton).
+- Below: 2-up comparison. "Choose 3D explainer video when" (lemon 2px border, lemon check bullets) and "Choose 2D instead when" (white/20 border, neutral bullets); each card's existing sentences split into 4 bullets. No label added (no existing copy for one).
+- Closing paragraphs: "If your product is software or a service…" as one line with its link; "A 3D explainer video lets a camera move…" and "Done well…" behind Read more (in the HTML). Copy unchanged.
+- 390: H2 → intro → image → 3D card → 2D card → link line; no horizontal scroll; Read more 48px, link 44px.

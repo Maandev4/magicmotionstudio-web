@@ -24,7 +24,8 @@ import { getDoc } from "@/lib/content";
 import { PricingSection, toPanelPlans } from "@/components/service/sections/PricingSection";
 import { FaqSection } from "@/components/service/sections/FaqSection";
 import { PortfolioSection } from "@/components/service/sections/PortfolioSection";
-import { H2_LIVE as H2 } from "@/components/service/sections/ui";
+import { H2_LIVE as H2, SECTION_LG, INK_EYEBROW } from "@/components/service/sections/ui";
+import { VideoLightboxButton } from "@/components/service/VideoLightboxButton";
 import { type WorkRow } from "@/components/home/WorkRows";
 import { homeWorkRows } from "@/lib/homeWork";
 import { StackCard } from "@/components/service/StackCard";
@@ -399,6 +400,85 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     }
     // Backdrop band (2D page "What is 2D animation", owner 2026-12-02): eyebrow, H2, intro and the guide link as a
     // pill over a faint still that stays put on desktop while the page scrolls. Every live word renders.
+    // "Show, not describe" split (3D page, owner 2026-12-02): heading + intro left, the render as a sharp image card
+    // right (play overlay when a clip exists), then the two "Choose…" callouts as a 2-up comparison with their
+    // sentences as bullets, the last closing paragraph as one line and the others behind "Read more". Live words only.
+    if (cfg.split && pb.head) {
+      const h = pb.head;
+      const sp = cfg.split;
+      const sentences = (t: string) => t.split(/(?<=\.)\s+(?=[A-Z])/).map((x) => x.trim()).filter(Boolean);
+      const [first, second] = h.callouts;
+      const extra = pb.extraHtml;
+      const img = (
+        // eslint-disable-next-line @next/next/no-img-element -- lazy still below the fold
+        <img src={sp.image} alt={sp.alt} width={sp.w} height={sp.h} loading="lazy" decoding="async" className="aspect-video w-full object-cover" />
+      );
+      blocks[key] = (
+        <section key={key} data-block="live" data-live={key} aria-labelledby={`${key}-h`} className="relative isolate overflow-hidden bg-ink text-white">
+          <div aria-hidden className="pointer-events-none absolute -left-40 -top-40 -z-10 size-[560px] rounded-full bg-[var(--color-lemon)] opacity-[0.08] blur-[130px]" />
+          <div className={SECTION_LG}>
+            <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-12">
+              <div>
+                {h.eyebrow && <p className={INK_EYEBROW}>{h.eyebrow}</p>}
+                <h2 id={`${key}-h`} className="mt-2 max-w-[20ch] text-white [&_span]:font-serif [&_span]:!font-normal [&_span]:text-[var(--color-lemon)]" dangerouslySetInnerHTML={{ __html: h.h2Html }} />
+                {h.introHtml.map((x, i) => (
+                  <p key={i} className="prose-live mt-5 max-w-[52ch] text-[18px] leading-relaxed text-white/85" dangerouslySetInnerHTML={{ __html: x }} />
+                ))}
+              </div>
+              <div className="overflow-hidden rounded-[24px] border-2 border-[var(--color-lemon)]/40 shadow-[0_0_60px_rgb(255_242_89/0.12)]">
+                {sp.video ? (
+                  <VideoLightboxButton src={sp.video} title={sp.alt} className="group relative block w-full">
+                    {img}
+                    <span aria-hidden className="absolute left-1/2 top-1/2 flex size-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white text-ink transition group-hover:scale-105">
+                      <svg viewBox="0 0 24 24" className="ml-1 size-7" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z" /></svg>
+                    </span>
+                  </VideoLightboxButton>
+                ) : (
+                  img
+                )}
+              </div>
+            </div>
+            {first && second && (
+              <div className="mt-12 grid gap-6 md:grid-cols-2">
+                {[first, second].map((c, ci) => (
+                  <div key={c.label} className={`flex h-full flex-col rounded-[24px] p-6 lg:p-8 ${ci === 0 ? "border-2 border-[var(--color-lemon)] bg-white/[0.04]" : "border-2 border-white/20"}`}>
+                    <h3 className={`font-[family-name:var(--font-display)] !text-[22px] !font-black !leading-[1.2] lg:!text-[24px] ${ci === 0 ? "text-white" : "text-white/85"}`}>{c.label}</h3>
+                    <ul className="mt-5 flex flex-col gap-3">
+                      {sentences(c.text).map((x) => (
+                        <li key={x} className={`flex gap-3 text-[17px] leading-snug ${ci === 0 ? "text-white/90" : "text-white/75"}`}>
+                          <span aria-hidden className={`mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full text-[12px] font-bold ${ci === 0 ? "bg-[var(--color-lemon)] text-ink" : "border border-white/40 text-white/70"}`}>{ci === 0 ? "✓" : "–"}</span>
+                          {x}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            )}
+            {extra.length > 0 && (
+              <div className="mt-10">
+                <p className="prose-live max-w-[78ch] text-[17px] leading-relaxed text-white/85 [&_a]:font-semibold [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_a]:underline-offset-4" dangerouslySetInnerHTML={{ __html: extra[extra.length - 1] }} />
+                {extra.length > 1 && (
+                  <details className="group/rm mt-4">
+                    <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 font-[family-name:var(--font-display)] font-bold text-[var(--color-lemon)] underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden">
+                      <span className="group-open/rm:hidden">Read more</span>
+                      <span className="hidden group-open/rm:inline">Show less</span>
+                    </summary>
+                    <div className="mt-3 max-w-[78ch] space-y-4">
+                      {extra.slice(0, -1).map((x, i) => (
+                        <p key={i} className="prose-live text-[17px] leading-relaxed text-white/80 [&_a]:text-[var(--color-lemon)] [&_a]:underline" dangerouslySetInnerHTML={{ __html: x }} />
+                      ))}
+                    </div>
+                  </details>
+                )}
+              </div>
+            )}
+          </div>
+        </section>
+      );
+      if (cfg.id) blocks[key] = <div key={key} id={cfg.id} className="scroll-mt-24">{blocks[key]}</div>;
+      continue;
+    }
     if (cfg.backdrop && pb.head && !pb.cards.length) {
       const h = pb.head;
       const linkOnly = (p: string) => /^\s*<a\b[^>]*>[^<]*<\/a>\s*$/.test(p);

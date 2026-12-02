@@ -224,8 +224,13 @@
     "content4": {
       "section": 5,
       "tone": "ink",
-      "backdrop": "/video/3d-reel-final-poster.webp",
-      "center": true
+      "split": {
+        "image": "/video/3d-reel-final-poster.webp",
+        "alt": "3D animation by Magic Motion Studio: a character in a ship's cabin, rendered and lit",
+        "w": 1280,
+        "h": 720,
+        "video": "/video/3d-reel-final-preview.mp4"
+      }
     },
     "content5": {
       "section": 6,
