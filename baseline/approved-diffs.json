@@ -1341,6 +1341,19 @@
    "match": "^h3: (Coding platform|SaaS product|Explainer) motion graphics",
    "reason": "Owner 2026-12-02: the live project tiles under the portfolio rows (Coding platform / Tech / SaaS product / Product / Explainer / Brand motion graphics, See the full portfolio) are removed; the portfolio rows stay.",
    "source": "owner 2026-12-02"
+  },
+  {
+   "path": "/3d-animation/",
+   "check": "heading-missing",
+   "match": "^h3: (Dedicated technical director|On time, every time|End-to-end in-house|Full file ownership)",
+   "reason": "Owner 2026-12-02: the Studio expertise feature cards (technical director, on time, end-to-end in-house, full file ownership) and the \"Your happiness, our guarantee\" Start a Project strip removed from the 3D page.",
+   "source": "owner 2026-12-02"
+  },
+  {
+   "path": "/3d-animation/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-12-02: removed the Studio expertise feature cards, the \"Your happiness, our guarantee\" strip with Start a Project, and the \"Because those variables swing so widely…\" quote line with Get a 3D Quote. Every other live word renders. 0.928.",
+   "source": "owner 2026-12-02"
   }
  ]
 }

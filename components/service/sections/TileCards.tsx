@@ -2,13 +2,19 @@ import "server-only";
 import type { TileCards as T } from "@/lib/liveSections";
 import { Prose } from "@/components/service/sections/GuideSection";
 import { ClampText } from "@/components/service/sections/Mobile";
+import { Scroller } from "@/components/service/Scroller";
 
 /**
  * Groups of short tiles in the site's card language: figures as stat cards (the proof band's type), years as a
  * timeline, anything else as cards with a title, a sub line and a sentence. Generic: any live section built from
  * repeated two-to-four-line tiles.
  */
-export function TileCardsBlock({ t, dark }: { t: T; dark?: boolean }) {
+function grid({ children }: { children: React.ReactNode }) {
+  return <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{children}</ul>;
+}
+
+export function TileCardsBlock({ t, dark, carousel }: { t: T; dark?: boolean; /** Tiles in the carousel the process uses (owner 2026-12-02, 3D page). */ carousel?: boolean }) {
+  const Wrap = carousel ? ({ children }: { children: React.ReactNode }) => <div className="mt-12"><Scroller label="Cards">{children}</Scroller></div> : grid;
   const card = `rounded-[24px] border-2 p-6 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`;
   const strong = dark ? "text-white" : "text-ink";
   const soft = dark ? "text-white/75" : "text-ink-2";
@@ -102,18 +108,24 @@ export function TileCardsBlock({ t, dark }: { t: T; dark?: boolean }) {
             </dl>
           );
         return (
-          <ul key={gi} className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <Wrap key={gi}>
             {g.tiles.map((x, i) => (
-              <li key={i} className={card}>
+              <li key={i} className={`${card} ${carousel ? "w-[82vw] max-w-[360px] shrink-0 snap-start sm:w-[340px]" : ""}`}>
                 {html(x.lines[0], `block font-[family-name:var(--font-display)] text-[20px] font-black leading-tight ${strong}`)}
-                {x.lines[1] &&
+                {/* "<span>2D</span>Limited…" lines (3D page, 2D vs 3D): a short label chip, then the text, never run together
+                    as an uppercase subtitle (owner 2026-12-02). */}
+                {/^\s*<span>[^<]{1,6}<\/span>/.test(x.lines[1] ?? "")
+                  ? x.lines.slice(1).map((l, j) => (
+                      <span key={`p${j}`}>{html(l, `mt-3 block rounded-[14px] p-3 text-[15px] leading-relaxed ${dark ? "bg-white/5 text-white/85" : "bg-panel text-ink"} [&>span:first-child]:mr-2 [&>span:first-child]:inline-block [&>span:first-child]:rounded-full [&>span:first-child]:px-2 [&>span:first-child]:py-0.5 [&>span:first-child]:text-[11px] [&>span:first-child]:font-bold [&>span:first-child]:uppercase [&>span:first-child]:tracking-[0.06em] ${j === 0 ? "[&>span:first-child]:bg-panel-2 [&>span:first-child]:text-ink" : "[&>span:first-child]:bg-[var(--color-lemon)] [&>span:first-child]:text-ink"}`)}</span>
+                    ))
+                  : x.lines[1] &&
                   (x.lines[1].includes("data-pair-label")
                     ? html(x.lines[1], `mt-3 block rounded-[14px] p-3 text-[14px] leading-relaxed ${dark ? "bg-white/5 text-white/85" : "bg-panel text-ink"} [&_[data-pair-label]]:mr-1 [&_[data-pair-label]]:rounded-full [&_[data-pair-label]]:px-2 [&_[data-pair-label]]:py-0.5 [&_[data-pair-label]]:text-[11px] [&_[data-pair-label]]:font-bold [&_[data-pair-label]]:uppercase [&_[data-pair-label]]:tracking-[0.06em] [&_[data-pair-label]]:bg-[var(--color-lemon)] [&_[data-pair-label]]:text-ink`)
                     : html(x.lines[1], `mt-1 block text-[14px] font-bold uppercase tracking-[0.06em] ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`))}
-                {x.lines.slice(2).map((l, j) => <span key={j}>{html(l, `mt-3 block text-[15px] leading-relaxed ${soft}`)}</span>)}
+                {!/^\s*<span>[^<]{1,6}<\/span>/.test(x.lines[1] ?? "") && x.lines.slice(2).map((l, j) => <span key={j}>{html(l, `mt-3 block text-[15px] leading-relaxed ${soft}`)}</span>)}
               </li>
             ))}
-          </ul>
+          </Wrap>
         );
       })}
       {t.chips.map((c) => (

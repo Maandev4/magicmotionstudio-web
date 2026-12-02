@@ -96,6 +96,16 @@
   "blocks": {
     "content2": {
       "layout": "videos"
+    },
+    "content5": {
+      "stack": "panel",
+      "carousel": true,
+      "teaser": 2
+    },
+    "content4": {
+      "stack": "blue",
+      "carousel": true,
+      "teaser": 2
     }
   },
   "order": [

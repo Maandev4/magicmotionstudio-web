@@ -362,7 +362,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
           <SectionHead noTop={noTop} h={tiles.head} dark={dark} />
-          <TileCardsBlock t={tiles} dark={dark} />
+          <TileCardsBlock t={tiles} dark={dark} carousel={carousel} />
           <Extras items={tiles.extraHtml} dark={dark} />
         </div>
       </section>

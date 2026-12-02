@@ -199,6 +199,38 @@
           "preview": "/video/3d-reel-final-preview.mp4"
         }
       ]
+    },
+    "what": {
+      "section": 2,
+      "tone": "white",
+      "stack": "panel",
+      "carousel": true,
+      "teaser": 2
+    },
+    "content2": {
+      "section": 3,
+      "tone": "white",
+      "stack": "blue",
+      "carousel": true,
+      "teaser": 2
+    },
+    "content6": {
+      "section": 8,
+      "tone": "white",
+      "stack": "panel",
+      "carousel": true,
+      "teaser": 2
+    },
+    "content4": {
+      "section": 5,
+      "tone": "ink",
+      "backdrop": "/video/3d-reel-final-poster.webp",
+      "center": true
+    },
+    "content5": {
+      "section": 6,
+      "tone": "white",
+      "carousel": true
     }
   },
   "order": [
@@ -219,19 +251,24 @@
   ],
   "edits": [
     {
-      "find": "Rendered files plus models, rigs and scene files transfer to you on final payment. No licensing fees, ever.",
-      "replace": "Rendered files transfer to you on final payment; models, rigs and scene files are available on request for an additional fee. No ongoing fees for your final video. Third-party licences (music, stock and fonts) are included in your quote or invoiced separately.",
-      "note": "Owner plan 2026-11-20: source files on request for an additional fee; licence wording as approved on the pricing page"
+      "find": "<div><div><div><svg><path></path><circle></circle><path></path></svg></div><h3>Dedicated technical director</h3><p>Every project gets a Technical Director and Project Manager overseeing the team from script through final render.</p></div><div><div><svg><circle></circle><path></path></svg></div><h3>On time, every time</h3><p>Timelines are written into the contract and treated as commitments, not estimates.</p></div><div><div><svg><path></path></svg></div><h3>End-to-end in-house</h3><p>Modelling, rigging, animation, lighting, rendering and compositing all happen internally. Nothing is handed to a subcontractor.</p></div><div><div><svg><rect width=\"18\" height=\"11\"></rect><path></path></svg></div><h3>Full file ownership</h3><p>Rendered files plus models, rigs and scene files transfer to you on final payment. No licensing fees, ever.</p></div></div>",
+      "replace": "",
+      "note": "Owner 2026-12-02: removed from the 3D page (Studio expertise feature cards: technical director, on time, in-house, file ownership)"
+    },
+    {
+      "find": "<div><div><div>Your happiness, our guarantee.</div><p>We review at every stage of production and will not finalise the video until every detail meets your approval.</p></div><a href=\"/contact/\">Start a Project <svg><path></path></svg></a></div>",
+      "replace": "",
+      "note": "Owner 2026-12-02: removed from the 3D page (\"Your happiness, our guarantee.\" + Start a Project)"
+    },
+    {
+      "find": "<div><p>Because those variables swing so widely, we quote every 3D project individually and send it <strong>within 24 hours</strong> of your brief. For a sense of published pricing, compare our <a href=\"/explainer-video-pricing/\">explainer video pricing</a>.</p><a href=\"/contact/\">Get a 3D Quote <svg><path></path></svg></a></div>",
+      "replace": "",
+      "note": "Owner 2026-12-02: removed from the 3D page (\"Because those variables swing…\" + Get a 3D Quote)"
     },
     {
       "find": "with full commercial rights and source files included.",
       "replace": "with full commercial rights; source files on request for an additional fee.",
       "note": "Owner plan 2026-11-20 (approved patterns): source files on request for an additional fee (hero + og:description stays live: head untouched)"
-    },
-    {
-      "find": "<div><div><div>Your happiness, our guarantee.</div><p>We review at every stage of production and will not finalise the video until every detail meets your approval.</p></div>",
-      "replace": "",
-      "note": "Owner plan 2026-11-20 (approved patterns): no guarantee wording (card removed)"
     },
     {
       "find": "Project source files, including models, rigs and scene files, are available so your animation",

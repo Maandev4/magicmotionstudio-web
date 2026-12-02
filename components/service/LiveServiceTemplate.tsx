@@ -411,14 +411,31 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
           <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-ink/70 via-transparent to-ink/40" />
           <div aria-hidden className="absolute inset-0 -z-10 bg-ink/55 lg:hidden" />
           <div aria-hidden className="absolute -left-40 -top-40 -z-10 size-[520px] rounded-full bg-[var(--color-lemon)] opacity-[0.07] blur-[120px]" />
-          <div className="mx-auto max-w-[1200px] px-4 py-20 sm:px-8 lg:py-28">
+          <div className={`mx-auto max-w-[1200px] px-4 py-20 sm:px-8 lg:py-28 ${cfg.center ? "text-center" : ""}`}>
             {h.eyebrow && <p className="font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]">{h.eyebrow}</p>}
-            <h2 id={`${key}-h`} className="mt-2 max-w-[18ch] text-white [&_span]:font-serif [&_span]:!font-normal [&_span]:text-[var(--color-lemon)]" dangerouslySetInnerHTML={{ __html: h.h2Html }} />
+            <h2 id={`${key}-h`} className={`mt-2 text-white [&_span]:font-serif [&_span]:!font-normal [&_span]:text-[var(--color-lemon)] ${cfg.center ? "mx-auto max-w-[24ch]" : "max-w-[18ch]"}`} dangerouslySetInnerHTML={{ __html: h.h2Html }} />
             {paras.map((p, i) => (
-              <p key={i} className="prose-live mt-5 max-w-[58ch] text-[19px] leading-relaxed text-white/85 [&_strong]:text-white" dangerouslySetInnerHTML={{ __html: p }} />
+              <p key={i} className={`prose-live mt-5 text-[19px] leading-relaxed text-white/85 [&_strong]:text-white ${cfg.center ? "mx-auto max-w-[70ch]" : "max-w-[58ch]"}`} dangerouslySetInnerHTML={{ __html: p }} />
             ))}
+            {h.callouts.length > 0 && (
+              <div className={`mt-10 grid gap-5 md:grid-cols-2 ${cfg.center ? "text-left" : ""}`}>
+                {h.callouts.map((c) => (
+                  <div key={c.label} className="rounded-[24px] border border-white/15 bg-white/[0.07] p-6 backdrop-blur-xl lg:p-8">
+                    <p className="font-[family-name:var(--font-display)] text-[19px] font-bold text-[var(--color-lemon)]">{c.label}</p>
+                    <p className="mt-3 text-[17px] leading-relaxed text-white/85">{c.text}</p>
+                  </div>
+                ))}
+              </div>
+            )}
+            {pb.extraHtml.length > 0 && (
+              <div className={`mt-10 space-y-4 ${cfg.center ? "mx-auto max-w-[78ch]" : "max-w-[68ch]"}`}>
+                {pb.extraHtml.map((x, i) => (
+                  <p key={i} className="prose-live text-[17px] leading-relaxed text-white/80 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_a]:underline-offset-4 [&_strong]:text-white" dangerouslySetInnerHTML={{ __html: x }} />
+                ))}
+              </div>
+            )}
             {links.length > 0 && (
-              <div className="mt-9 flex flex-wrap gap-3">
+              <div className={`mt-9 flex flex-wrap gap-3 ${cfg.center ? "justify-center" : ""}`}>
                 {links.map((l) => (
                   <a key={l.href} href={l.href} className="inline-flex min-h-12 items-center rounded-full border-2 border-white/60 px-7 font-[family-name:var(--font-display)] text-[17px] font-bold text-white transition hover:border-white">
                     {l.text} <span aria-hidden className="ml-2">→</span>
@@ -448,8 +465,15 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   // wrapper holds the run, so the sticky cards release when it ends; neighbours with the same colour share a card.
   // Blue (#59B2FD, owner 2026-12-02): pink accents fail contrast on it, so its eyebrow and script accent turn ink.
   const STACK_BG = { ink: "bg-ink", blue: "bg-[#59b2fd] [&_[data-head-eyebrow]]:!text-ink [&_h2_span]:!text-ink", panel: "bg-panel" } as const;
-  const run = data.order.filter((k) => data.blocks[k]?.stack && blocks[k]);
-  if (run.length) {
+  // Runs of neighbouring stacked blocks (in page order) each get their own wrapper.
+  const runs: string[][] = [];
+  data.order.forEach((k, i) => {
+    if (!data.blocks[k]?.stack || !blocks[k]) return;
+    const prev = data.order[i - 1];
+    if (runs.length && runs[runs.length - 1].at(-1) === prev) runs[runs.length - 1].push(k);
+    else runs.push([k]);
+  });
+  for (const run of runs) {
     const groups: { bg: (typeof STACK_BG)[keyof typeof STACK_BG]; keys: string[] }[] = [];
     for (const k of run) {
       const bg = STACK_BG[data.blocks[k].stack!];
