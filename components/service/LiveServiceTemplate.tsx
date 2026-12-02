@@ -335,7 +335,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         if (cfg.homeWork) liveRows.splice(0, liveRows.length, ...homeWorkRows().map((r) => ({ ...r, posterAlt: r.posterAlt ?? `${r.name} animation still: ${r.story}` })));
         blocks[key] = (
           <div key={key} data-block="live" data-live={key}>
-            <PortfolioSection heading={<><SectionHead h={v.head!} dark /><Extras items={v.extraHtml} dark className="mt-4" /></>} rows={liveRows} currentPath={doc.path} />
+            <PortfolioSection heading={<div className="text-center"><SectionHead h={v.head!} dark center /><Extras items={v.extraHtml} dark className="mx-auto mt-4 max-w-[66ch]" /></div>} rows={liveRows} currentPath={doc.path} />
           </div>
         );
         continue;
