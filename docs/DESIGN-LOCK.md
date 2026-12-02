@@ -32,7 +32,7 @@ Page entry: `app/[...slug]/page.tsx` → `components/service/ServiceTemplate.tsx
 | 8 | **Types / formats** "Every type of explainer video we produce.": cards in a horizontal scroller, 2-line teasers + "Read more" | panel (`bg-panel`, #f5f5f7) | inline in `ServiceTemplate.tsx` + `Scroller.tsx` |
 | 9 | **Why band** "The fastest way to explain anything.": bullets (4 visible, rest behind "Read more") and two number cards | dark (`bg-ink`) | inline in `ServiceTemplate.tsx` |
 | 10 | **FAQ** "Questions about explainer videos.": sticky intro + contact card left, question rows right (xl+) | white | `components/service/sections/FaqSection.tsx` |
-| 11 | **Related articles** | panel (`bg-panel`) | inline in `ServiceTemplate.tsx`, cards `components/home/BlogCard.tsx` |
+| 11 | **Related articles** | panel (`bg-panel`) | `components/service/sections/RelatedArticles.tsx` (shared with live pages, owner 2026-12-02), cards `components/home/BlogCard.tsx` |
 | 12 | **Form** "Ready to start your explainer video?" (id `book`): centred H2, sub line, tick row, quote form | dark (`stage stage-glow`) | inline section + `components/QuotePanel.tsx` |
 | – | Sticky mobile CTA and the price quiz dialog | – | `components/StickyCta.tsx`, `components/EstimateQuiz.tsx` |
 

@@ -27,6 +27,7 @@ import { PortfolioSection } from "@/components/service/sections/PortfolioSection
 import { H2_LIVE as H2 } from "@/components/service/sections/ui";
 import { type WorkRow } from "@/components/home/WorkRows";
 import { homeWorkRows } from "@/lib/homeWork";
+import { RelatedArticles } from "@/components/service/sections/RelatedArticles";
 import { Collapse, ContentSection as LiveBlock, Extras, Raw, SectionHead, textOf } from "@/components/service/sections/ContentSection";
 import { allWork } from "@/lib/work";
 import { isBlocked } from "@/lib/render";
@@ -379,6 +380,37 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         continue;
       }
     }
+    // Backdrop band (2D page "What is 2D animation", owner 2026-12-02): eyebrow, H2, intro and the guide link as a
+    // pill over a faint still that stays put on desktop while the page scrolls. Every live word renders.
+    if (cfg.backdrop && pb.head && !pb.cards.length) {
+      const h = pb.head;
+      const linkOnly = (p: string) => /^\s*<a\b[^>]*>[^<]*<\/a>\s*$/.test(p);
+      const paras = h.introHtml.filter((p) => !linkOnly(p));
+      const links = [...h.introHtml.filter(linkOnly).map((p) => ({ href: p.match(/href="([^"]+)"/)![1], text: p.replace(/<[^>]+>/g, "").trim() })), ...h.links, ...pb.links];
+      blocks[key] = (
+        <section key={key} data-block="live" data-live={key} aria-labelledby={`${key}-h`} className="relative isolate overflow-hidden bg-ink text-white">
+          <div aria-hidden className="absolute inset-0 -z-10 bg-cover bg-center opacity-30 lg:bg-fixed" style={{ backgroundImage: `url(${cfg.backdrop})` }} />
+          <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-ink via-ink/85 to-ink/20" />
+          <div className="mx-auto max-w-[1200px] px-4 py-20 sm:px-8 lg:py-28">
+            {h.eyebrow && <p className="font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]">{h.eyebrow}</p>}
+            <h2 id={`${key}-h`} className="mt-2 max-w-[18ch] text-white [&_span]:font-serif [&_span]:!font-normal [&_span]:text-[var(--color-lemon)]" dangerouslySetInnerHTML={{ __html: h.h2Html }} />
+            {paras.map((p, i) => (
+              <p key={i} className="prose-live mt-5 max-w-[58ch] text-[19px] leading-relaxed text-white/85 [&_strong]:text-white" dangerouslySetInnerHTML={{ __html: p }} />
+            ))}
+            {links.length > 0 && (
+              <div className="mt-9 flex flex-wrap gap-3">
+                {links.map((l) => (
+                  <a key={l.href} href={l.href} className="inline-flex min-h-12 items-center rounded-full border-2 border-white/60 px-7 font-[family-name:var(--font-display)] text-[17px] font-bold text-white transition hover:border-white">
+                    {l.text} <span aria-hidden className="ml-2">→</span>
+                  </a>
+                ))}
+              </div>
+            )}
+          </div>
+        </section>
+      );
+      continue;
+    }
     blocks[key] =
       cfg.layout === "compare" && pb.head && covers(pb.source, blockPieces(pb)) ? (
         <CompareSection key={key} b={pb} accent={cfg.accent} label={key} button={key === lastCompare} noTop={cfg.collapse} />
@@ -448,7 +480,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   return (
     <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
       {order.filter((k) => k !== closingKey).map((k) => blocks[k])}
-      <RelatedServices docs={related} quoteOnly={custom} {...(data.relatedHeading ? { heading: data.relatedHeading, cta: "Read article" } : {})} />
+      {data.relatedHeading ? <RelatedArticles docs={related.slice(0, 3)} /> : <RelatedServices docs={related} quoteOnly={custom} />}
       {closing}
       {custom ? <QuoteRedirect /> : <EstimateQuiz pricing={quizPricingFor(data.pricingCategory, data.currency)} />}
       <StickyCta href="#book" hideOn={["book"]} quiz={!custom} />

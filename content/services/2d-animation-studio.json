@@ -69,10 +69,30 @@
   "related": [
     "/what-is-2d-animation/",
     "/2d-animation-cost/",
-    "/2d-animation-styles/",
-    "/how-long-does-2d-animation-take/"
+    "/2d-animation-styles/"
   ],
-  "processImages": [],
+  "processImages": [
+    {
+      "image": "/process/01-strategy-call.webp",
+      "alt": "Video call window, two speech bubbles and a bullseye target"
+    },
+    {
+      "image": "/process/03-storyboard-design.webp",
+      "alt": "Storyboard grid of six sketched frames, one coloured in"
+    },
+    {
+      "image": "/process/04-animation-sound.webp",
+      "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+    },
+    {
+      "image": "/process/04-animation-sound.webp",
+      "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+    },
+    {
+      "image": "/process/05-final-delivery.webp",
+      "alt": "Video file flying out of a folder, format tags and a check badge"
+    }
+  ],
   "sections": {
     "hero": 0,
     "process": -1,
@@ -120,7 +140,8 @@
     },
     "content13": {
       "section": 17,
-      "tone": "ink"
+      "tone": "ink",
+      "backdrop": "/video/hyper-ep02-poster.webp"
     }
   },
   "order": [

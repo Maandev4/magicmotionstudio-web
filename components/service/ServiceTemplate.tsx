@@ -22,8 +22,7 @@ import { PortfolioSection } from "@/components/service/sections/PortfolioSection
 import { PricingSection, toPanelPlans } from "@/components/service/sections/PricingSection";
 import { FaqSection } from "@/components/service/sections/FaqSection";
 import { CompareChanges } from "@/components/service/sections/CompareChanges";
-import { BlogCard } from "@/components/home/BlogCard";
-import { POSTS } from "@/components/home/BlogFeature";
+import { RelatedArticles } from "@/components/service/sections/RelatedArticles";
 
 const WRAP = "mx-auto max-w-[1200px] px-4 sm:px-8";
 const SECTION = `${WRAP} py-14 lg:py-16`;
@@ -132,7 +131,6 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
   const ON_INK_H2 = "[&_h2]:text-white [&_.text-pink]:!text-[var(--color-lemon)]";
   const INK_EYEBROW = "font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]";
   const visible = d.why.visible ?? [];
-  const teaser = (path: string) => POSTS.find((p) => p.path === path);
 
   return (
     <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
@@ -366,23 +364,8 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         card={faqCard}
       />
 
-      {/* 12. Related articles (light grey) */}
-      <section className="bg-panel">
-        <div className={SECTION}>
-          {articles.length > 0 && (
-            <div aria-labelledby="articles">
-              <h2 id="articles" className="!text-[clamp(26px,2.6vw,36px)]">Related articles</h2>
-              <ul className="mt-6 grid gap-6 md:grid-cols-3">
-                {articles.map((a, i) => (
-                  <li key={a.path} className="min-w-0">
-                    <BlogCard doc={a} index={i} chip={teaser(a.path)?.chip} teaser={teaser(a.path)?.teaser} />
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-        </div>
-      </section>
+      {/* 12. Related articles (light grey), shared locked block */}
+      <RelatedArticles docs={articles} />
 
       {/* 13. Form (ink) */}
       <section id="book" className="stage stage-glow stage-in [--gx:50%] [--gy:100%]">
