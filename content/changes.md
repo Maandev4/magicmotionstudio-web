@@ -1542,3 +1542,8 @@ Page height 1440: 14,190 → 14,900px (the comparison table is now always visibl
 - Page height 1440: 16,948 → 15,674px; 390: 23,538 → 22,392px.
 - Off-palette section backgrounds left on the site: the blue #59B2FD stacked card on /2d-animation-studio/ (use cases), /3d-animation/ (Studio expertise) and /anime-animation-studio/ (creator types), added on the owner's request 2026-12-02; footer bottom strip #07070f (near-ink).
 - /corporate-explainer-video/: "Ten years of animation for business audiences" section removed completely (owner); its three text edits (Dolan, repeated tiles, label) dropped with it. Rhythm now: … dark (explained) → grey accordion card → FAQ.
+
+## 2026-12-03: /saas-explainer-video/ layout (owner)
+- Horizontal scroll at 390 fixed: the "One video. Four channels." card carousel widened the page to 1,084px. Carousels in content and tile sections now contain their paint (`[contain:paint]`), which fixes it on every page (2D/3D/anime hid it inside clipped stack cards).
+- Rhythm: "Why SaaS companies choose…" on panel (CompareSection now takes the page tone), use cases on panel as a carousel with 2-line teasers; no more three white sections in a row.
+- Slim closing (old proof block removed), review stats hidden, Related is the locked Related articles block (/how-to-explain-a-complex-saas-product/, /saas-onboarding-vs-explainer-video/, /explainer-videos-for-saas-companies/). Copy unchanged.

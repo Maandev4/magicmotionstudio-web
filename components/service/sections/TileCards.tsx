@@ -14,7 +14,7 @@ function grid({ children }: { children: React.ReactNode }) {
 }
 
 export function TileCardsBlock({ t, dark, carousel }: { t: T; dark?: boolean; /** Tiles in the carousel the process uses (owner 2026-12-02, 3D page). */ carousel?: boolean }) {
-  const Wrap = carousel ? ({ children }: { children: React.ReactNode }) => <div className="mt-12"><Scroller label="Cards">{children}</Scroller></div> : grid;
+  const Wrap = carousel ? ({ children }: { children: React.ReactNode }) => <div className="mt-12 [&_ul]:[contain:paint]"><Scroller label="Cards">{children}</Scroller></div> : grid;
   const card = `rounded-[24px] border-2 p-6 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`;
   const strong = dark ? "text-white" : "text-ink";
   const soft = dark ? "text-white/75" : "text-ink-2";

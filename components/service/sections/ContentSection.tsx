@@ -672,7 +672,8 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
           );
           if (carousel)
             return (
-              <div className={hideHead ? "" : "mt-10"}>
+              // contain:paint keeps the card row from widening the page at 390 (a scroller outside a clipped stack card did).
+              <div className={`${hideHead ? "" : "mt-10"} [&_ul]:[contain:paint]`}>
                 <Scroller label={b.head?.h2Html.replace(/<[^>]+>/g, "").trim() || "Cards"}>
                   {b.cards.map((c) => (
                     <li key={c.h3} className={`${cardCls} !h-auto w-[84vw] max-w-[460px] shrink-0 snap-start self-stretch sm:w-[440px] lg:w-[calc((100%-40px)/3)] lg:max-w-none`}>

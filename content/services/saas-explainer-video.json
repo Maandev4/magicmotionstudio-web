@@ -4,7 +4,13 @@
   "preselect": "SaaS demo",
   "blocks": {
     "why": {
-      "accent": "choose"
+      "accent": "choose",
+      "tone": "panel"
+    },
+    "uses": {
+      "tone": "panel",
+      "carousel": true,
+      "teaser": 2
     }
   },
   "processImages": [
@@ -392,5 +398,14 @@
     "uses",
     "what",
     "faq"
-  ]
+  ],
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "related": [
+    "/how-to-explain-a-complex-saas-product/",
+    "/saas-onboarding-vs-explainer-video/",
+    "/explainer-videos-for-saas-companies/"
+  ],
+  "relatedHeading": "Related articles"
 }

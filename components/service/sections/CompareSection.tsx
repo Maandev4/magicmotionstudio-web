@@ -43,10 +43,10 @@ const Check = () => (
 );
 const Dot = () => <span aria-hidden className="mr-2.5 inline-block h-[2px] w-3 shrink-0 rounded-full bg-[#9a98a3]" />;
 
-export function CompareSection({ b, accent, label, button = true, noTop }: { b: Block; accent?: string; label: string; /** Only the last comparison/reasons block on a page carries the button. */ button?: boolean; /** Heading shown in an accordion summary. */ noTop?: boolean }) {
+export function CompareSection({ b, accent, label, button = true, noTop, tone = "white" }: { b: Block; accent?: string; label: string; /** Section background (page config). */ tone?: "white" | "panel" | "ink"; /** Only the last comparison/reasons block on a page carries the button. */ button?: boolean; /** Heading shown in an accordion summary. */ noTop?: boolean }) {
   const t = b.tableHtml ? parseTable(b.tableHtml) : null;
   return (
-    <section data-block="live" data-live={label} className="bg-white">
+    <section data-block="live" data-live={label} className={tone === "panel" ? "bg-panel" : "bg-white"}>
       <div className="mx-auto max-w-[1200px] px-4 py-14 sm:px-8 lg:py-20">
         {!noTop && b.head?.eyebrow && <p className={EYEBROW}>{b.head.eyebrow}</p>}
         {!noTop && <div className="mt-2">{b.head && accentH2(b.head.h2Html, accent)}</div>}
