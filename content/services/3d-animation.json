@@ -216,26 +216,56 @@
     },
     "content6": {
       "section": 8,
-      "tone": "white",
-      "stack": "panel",
-      "carousel": true,
-      "teaser": 2
+      "tone": "panel",
+      "three": {
+        "kind": "stack"
+      }
     },
     "content4": {
       "section": 5,
       "tone": "ink",
-      "split": {
-        "image": "/video/3d-reel-final-poster.webp",
-        "alt": "3D animation by Magic Motion Studio: a character in a ship's cabin, rendered and lit",
-        "w": 1280,
-        "h": 720,
-        "video": "/video/3d-reel-final-preview.mp4"
+      "three": {
+        "kind": "dimension",
+        "merge": "content5",
+        "media": {
+          "image": "/video/3d-reel-final-poster.webp",
+          "alt": "3D animation by Magic Motion Studio: a character in a ship's cabin, rendered and lit",
+          "w": 1280,
+          "h": 720,
+          "video": "/video/3d-reel-final-preview.mp4"
+        }
       }
     },
     "content5": {
       "section": 6,
       "tone": "white",
       "carousel": true
+    },
+    "content3": {
+      "section": 4,
+      "tone": "white",
+      "three": {
+        "kind": "perform",
+        "media": {
+          "image": "/video/3D-Animation-poster.webp",
+          "alt": "SYYX: rigged human characters moving through an interior, 3D animation by Magic Motion Studio",
+          "w": 1280,
+          "h": 720,
+          "video": "/video/3D-Animation-preview.mp4",
+          "caption": "SYYX: rigged human characters moving through an interior."
+        }
+      }
+    },
+    "content7": {
+      "section": 9,
+      "tone": "panel",
+      "three": {
+        "kind": "cost",
+        "lowers": [
+          "Existing assets",
+          "Reuse across a series"
+        ]
+      }
     }
   },
   "order": [
@@ -246,7 +276,6 @@
     "content2",
     "content3",
     "content4",
-    "content5",
     "content6",
     "process",
     "content7",
@@ -301,5 +330,8 @@
       "note": "Owner 2026-12-02: \"A 3D explainer video lets a camera move…\" and \"Done well…\" removed (were behind Read more); the software/service line stays"
     }
   ],
-  "trustLabel": ""
+  "trustLabel": "",
+  "skip": [
+    "content5"
+  ]
 }

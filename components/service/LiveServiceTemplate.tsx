@@ -26,6 +26,7 @@ import { FaqSection } from "@/components/service/sections/FaqSection";
 import { PortfolioSection } from "@/components/service/sections/PortfolioSection";
 import { H2_LIVE as H2, SECTION_LG, INK_EYEBROW } from "@/components/service/sections/ui";
 import { VideoLightboxButton } from "@/components/service/VideoLightboxButton";
+import { CostSection, DimensionSection, PerformSection, StackSection } from "@/components/service/sections/ThreeD";
 import { type WorkRow } from "@/components/home/WorkRows";
 import { homeWorkRows } from "@/lib/homeWork";
 import { StackCard } from "@/components/service/StackCard";
@@ -403,6 +404,18 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     // "Show, not describe" split (3D page, owner 2026-12-02): heading + intro left, the render as a sharp image card
     // right (play overlay when a clip exists), then the two "Choose…" callouts as a 2-up comparison with their
     // sentences as bullets, the last closing paragraph as one line and the others behind "Read more". Live words only.
+    // 3D page sections (owner 3D redesign 2026-12-02, components/service/sections/ThreeD.tsx).
+    if (cfg.three && pb.head) {
+      const t = cfg.three;
+      const merged = t.merge && data.blocks[t.merge] ? parseBlock(S[data.blocks[t.merge].section]) : null;
+      blocks[key] =
+        t.kind === "dimension" ? <DimensionSection key={key} b={pb} cmp={merged} media={t.media!} label={key} />
+        : t.kind === "perform" ? <PerformSection key={key} b={pb} media={t.media!} label={key} />
+        : t.kind === "stack" ? <StackSection key={key} b={pb} label={key} />
+        : <CostSection key={key} b={pb} label={key} lowers={t.lowers} tone={cfg.tone === "white" ? "white" : "panel"} />;
+      if (cfg.id) blocks[key] = <div key={key} id={cfg.id} className="scroll-mt-24">{blocks[key]}</div>;
+      continue;
+    }
     if (cfg.split && pb.head) {
       const h = pb.head;
       const sp = cfg.split;
