@@ -1541,3 +1541,4 @@ Page height 1440: 14,190 → 14,900px (the comparison table is now always visibl
 - Rhythm after the lemon band: panel (why) → white (types) → panel (cost) → dark (explained) → white (ten years) → grey accordion card → FAQ.
 - Page height 1440: 16,948 → 15,674px; 390: 23,538 → 22,392px.
 - Off-palette section backgrounds left on the site: the blue #59B2FD stacked card on /2d-animation-studio/ (use cases), /3d-animation/ (Studio expertise) and /anime-animation-studio/ (creator types), added on the owner's request 2026-12-02; footer bottom strip #07070f (near-ink).
+- /corporate-explainer-video/: "Ten years of animation for business audiences" section removed completely (owner); its three text edits (Dolan, repeated tiles, label) dropped with it. Rhythm now: … dark (explained) → grey accordion card → FAQ.

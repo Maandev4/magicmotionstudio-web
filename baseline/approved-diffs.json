@@ -1368,6 +1368,13 @@
    "match": "^h3: The disciplines on your project",
    "reason": "Owner 2026-12-03: the first Why-us card \"The disciplines on your project\" removed (it repeated the section's second paragraph, which stays as the lead-in line).",
    "source": "owner 2026-12-03"
+  },
+  {
+   "path": "/corporate-explainer-video/",
+   "check": "heading-missing",
+   "match": "^h2: Ten years of animation for business audiences",
+   "reason": "Owner 2026-12-03: the \"Ten years of animation for business audiences\" production-record section removed from the corporate page.",
+   "source": "owner 2026-12-03"
   }
  ]
 }
