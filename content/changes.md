@@ -1466,3 +1466,8 @@ Shared code (reference page unchanged, design lock 0%): CompareChanges optional 
 ## 2026-12-02: 2D page stacked cards and backdrop (owner)
 - Six styles (ash grey panel), use cases (blue #59B2FD; eyebrow and accent in ink for contrast) and the industries + software rows (panel) are stacked rounded cards: from lg each sticks and the next slides over it (cards taller than the screen stick so their whole content still scrolls into view); below lg they overlap by the rounded edge. One wrapper holds the run so nothing stays stuck past it. `components/service/StackCard.tsx`, block config `stack`. Copy unchanged.
 - "What is 2D animation" band: BitBrawl skyline still at higher opacity, layered gradients, lemon glow, darker overlay on mobile.
+
+## 2026-12-02: 2D prices (owner)
+- content/pricing.json "2d": Launch $2,950 → $2,999, Growth $4,450 → $4,499. Flows to the 2D pricing card, the "Published pricing" comparison line, the lemon band ("Fixed price from $2,999."), the price quiz and the Service Offer schema.
+- /2d-animation-cost/ FAQ "Does Magic Motion Studio publish its 2D animation cost upfront?": added "Our 2D character animation is $2,999 (Launch) or $4,499 (Growth), published on our 2D animation page." (link to /2d-animation-studio/).
+- docs/TEMPLATE.md example updated.

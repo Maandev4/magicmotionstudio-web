@@ -34,6 +34,11 @@
       "find": "Simple <a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a> start",
       "replace": "Simple <a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a> start",
       "note": "owner SEO/design update 2026-12-01: \"motion graphics\" link pointed at the 2D page; now the motion graphics page"
+    },
+    {
+      "find": "flat 2D character animation, and explainer video production for marketing, SaaS, healthcare, and enterprise clients.",
+      "replace": "flat 2D character animation, and explainer video production for marketing, SaaS, healthcare, and enterprise clients. Our 2D character animation is $2,999 (Launch) or $4,499 (Growth), published on our <a href=\"/2d-animation-studio/\">2D animation page</a>.",
+      "note": "Owner 2026-12-02: 2D prices $2,999 / $4,499 (content/pricing.json \"2d\"), shown where the cost guide discusses our pricing, with a link to the 2D page"
     }
   ],
   "/explainer-video-cost-usa/": [
