@@ -1508,3 +1508,4 @@ Shared code (reference page unchanged, design lock 0%): CompareChanges optional 
 - Below: 2-up comparison. "Choose 3D explainer video when" (lemon 2px border, lemon check bullets) and "Choose 2D instead when" (white/20 border, neutral bullets); each card's existing sentences split into 4 bullets. No label added (no existing copy for one).
 - Closing paragraphs: "If your product is software or a service…" as one line with its link; "A 3D explainer video lets a camera move…" and "Done well…" behind Read more (in the HTML). Copy unchanged.
 - 390: H2 → intro → image → 3D card → 2D card → link line; no horizontal scroll; Read more 48px, link 44px.
+- Follow-up (owner): "A 3D explainer video lets a camera move…" and "Done well…" removed, so Read more is gone; only the "If your product is software or a service…" line stays under the cards.

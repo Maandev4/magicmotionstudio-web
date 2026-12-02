@@ -289,6 +289,16 @@
       "find": "<div><a href=\"/contact/\">Start Your 3D Project <svg><path></path></svg></a><a href=\"https://calendly.com/masoodusman04/30min\" target=\"_blank\" rel=\"noopener\">Book a Free Call</a></div><div><span>1,000+ videos delivered</span><span>In-house 3D team</span><span>Full commercial rights</span><span>Source files included</span></div>",
       "replace": "",
       "note": "Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form); repeated links, ticks and cards removed"
+    },
+    {
+      "find": "<p>A 3D explainer video lets a camera move around an object, cut inside it, and show a mechanism working. For hardware, packaging, devices and anything with moving parts, that is the difference between a viewer understanding the product and merely being told about it.</p>",
+      "replace": "",
+      "note": "Owner 2026-12-02: \"A 3D explainer video lets a camera move…\" and \"Done well…\" removed (were behind Read more); the software/service line stays"
+    },
+    {
+      "find": "<p>Done well, the product is the hero, a brand character gives it personality, and the camera does work that a 2D version would have to explain in words.</p>",
+      "replace": "",
+      "note": "Owner 2026-12-02: \"A 3D explainer video lets a camera move…\" and \"Done well…\" removed (were behind Read more); the software/service line stays"
     }
   ],
   "trustLabel": ""
