@@ -111,7 +111,7 @@
       "tone": "white",
       "carousel": true,
       "teaser": 2,
-      "stack": "teal"
+      "stack": "blue"
     },
     "why2": {
       "section": 13,
@@ -120,11 +120,11 @@
     },
     "why": {
       "section": 2,
-      "tone": "ink",
+      "tone": "white",
       "carousel": true,
       "layout": "content",
       "teaser": 2,
-      "stack": "ink"
+      "stack": "panel"
     },
     "content11": {
       "section": 15,

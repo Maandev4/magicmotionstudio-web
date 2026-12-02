@@ -430,7 +430,8 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   }
   // Stacked cards (owner 2026-12-02): consecutive blocks with `stack` slide over each other as rounded panels. One
   // wrapper holds the run, so the sticky cards release when it ends; neighbours with the same colour share a card.
-  const STACK_BG = { ink: "bg-ink", teal: "bg-[#78d8d8]", panel: "bg-panel" } as const;
+  // Blue (#59B2FD, owner 2026-12-02): pink accents fail contrast on it, so its eyebrow and script accent turn ink.
+  const STACK_BG = { ink: "bg-ink", blue: "bg-[#59b2fd] [&_[data-head-eyebrow]]:!text-ink [&_h2_span]:!text-ink", panel: "bg-panel" } as const;
   const run = data.order.filter((k) => data.blocks[k]?.stack && blocks[k]);
   if (run.length) {
     const groups: { bg: (typeof STACK_BG)[keyof typeof STACK_BG]; keys: string[] }[] = [];
