@@ -1480,3 +1480,7 @@ Shared code (reference page unchanged, design lock 0%): CompareChanges optional 
 - /motion-graphics-services/: hero wall now 8 different projects (was 5 projects repeated: Bee-Bot ×3, LLC Booster ×3, Bitzer ×2); the project tiles under the portfolio rows removed; review stats row under the reviews removed (4.9 / 98% / 500+ / 85%); Related is the locked Related articles block (/what-are-motion-graphics/, /how-much-do-motion-graphics-cost/, /motion-graphics-vs-animation/).
 - /motion-graphics-services/ "What we bring to every project": frosted glass cards over soft lemon/pink glows (block config `glass`, panel tone). Copy unchanged.
 - Pricing plan button: "Start with {plan}" uses the short plan name ("Start with Launch" / "Start with Growth"), so it no longer wraps as "Start with Motion graphics, Launch". Explainer pages unchanged.
+
+## 2026-12-02: Anime page and quote card (owner)
+- /anime-animation-studio/: removed "Not sure which service fits your project? …", "Not sure which pipeline is right for your project? …" and "Still not sure? …" (config edits). Related is the locked Related articles block: /what-is-anime-animation/, /how-to-commission-anime-animation/, /how-to-get-your-manga-animated/ (the timeline post was left out: its blurb lists durations, and anime pages say "Timeline based on scope").
+- Light quote cards (founder quote on the anime page and any live "name, role, quote" card): frosted glass with soft lemon/pink glows (`QuoteCard`).

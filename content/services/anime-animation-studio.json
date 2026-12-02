@@ -55,10 +55,9 @@
   ],
   "workRows": [],
   "related": [
-    "/animation-portfolio/",
-    "/explainer-video-pricing/",
-    "/2d-animation-studio/",
-    "/vtuber-animation-studio-usa/"
+    "/what-is-anime-animation/",
+    "/how-to-commission-anime-animation/",
+    "/how-to-get-your-manga-animated/"
   ],
   "processImages": [
     {
@@ -117,7 +116,23 @@
     "what"
   ],
   "closing": "content9",
-  "edits": [],
+  "edits": [
+    {
+      "find": "<div><p>Not sure which service fits your project? <a href=\"/contact/\">Tell us what you are building</a> and we will recommend the right format and pipeline.</p></div>",
+      "replace": "",
+      "note": "Owner 2026-12-02: \"not sure\" recommendation line removed from the page"
+    },
+    {
+      "find": "<div> Not sure which pipeline is right for your project? Most indie manga creators get better ROI from the CSP pipeline. The raw, hand-crafted style resonates more authentically with manga readers than polished studio animation. <a href=\"/contact/\">Ask us directly</a> and we will give you a straight recommendation. </div>",
+      "replace": "",
+      "note": "Owner 2026-12-02: \"not sure\" recommendation line removed from the page"
+    },
+    {
+      "find": "<div><strong>Still not sure?</strong> Most creators at the early stage of a manga launch get better ROI from a motion manga PV. It is faster, uses your existing art, and creates real impact before your full anime production budget is available. <a href=\"/contact/\">Tell us your situation</a> and we will recommend the right format. </div>",
+      "replace": "",
+      "note": "Owner 2026-12-02: \"not sure\" recommendation line removed from the page"
+    }
+  ],
   "trustStats": [
     {
       "value": "4.9",
@@ -151,5 +166,6 @@
     "BitBrawl Animation Teaser",
     "Patchy, Meme Coin Anime",
     "Japanese Style 2D Animation"
-  ]
+  ],
+  "relatedHeading": "Related articles"
 }
