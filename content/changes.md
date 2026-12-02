@@ -1456,7 +1456,7 @@ Shared code (reference page unchanged, design lock 0%): CompareChanges optional 
 
 ## 2026-12-02: Portfolio heading centred; anime Japanese Style row details (owner)
 - Live video-row portfolios (anime, 2D and other `videosAsRows` pages): eyebrow, H2, intro and the note under it are centred, as on the reference page.
-- /anime-animation-studio/: "Japanese Style 2D Animation" row linked to the /work/anime-style-ad/ case study (same film, 8AusteXObgw, 0:43): its confirmed summary, figures and facts now fill the row. Patchy left as is: no confirmed project facts (only the pending "21.2K views on X" in content/claims-sources.md).
+- /anime-animation-studio/: "Japanese Style 2D Animation" row NOT linked: its case study /work/anime-style-ad/ is held (not owner-approved), so its facts cannot be shown (mapping reverted 2026-12-02). Patchy left as is: no confirmed project facts (only the pending "21.2K views on X" in content/claims-sources.md).
 
 ## 2026-12-02: 2D page design follow-ups (owner)
 - Process cards use the reference step illustrations (strategy, storyboard, voiceover/animation, delivery); copy unchanged.
