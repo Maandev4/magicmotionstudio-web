@@ -409,7 +409,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       const t = cfg.three;
       const merged = t.merge && data.blocks[t.merge] ? parseBlock(S[data.blocks[t.merge].section]) : null;
       blocks[key] =
-        t.kind === "dimension" ? <DimensionSection key={key} b={pb} cmp={merged} media={t.media!} label={key} />
+        t.kind === "dimension" ? <DimensionSection key={key} b={pb} cmp={merged} media={t.media!} label={key} tail={t.tail !== false} />
         : t.kind === "perform" ? <PerformSection key={key} b={pb} media={t.media!} label={key} />
         : t.kind === "stack" ? <StackSection key={key} b={pb} label={key} />
         : <CostSection key={key} b={pb} label={key} lowers={t.lowers} tone={cfg.tone === "white" ? "white" : "panel"} />;

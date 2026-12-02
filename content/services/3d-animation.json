@@ -56,10 +56,9 @@
   ],
   "workRows": [],
   "related": [
-    "/explainer-video-production/",
-    "/motion-graphics-services/",
-    "/2d-animation-studio/",
-    "/animation-portfolio/"
+    "/2d-animation-vs-3d-animation/",
+    "/what-is-an-explainer-video/",
+    "/motion-graphics-vs-animation/"
   ],
   "processImages": [
     {
@@ -233,7 +232,8 @@
           "w": 1280,
           "h": 720,
           "video": "/video/3d-reel-final-preview.mp4"
-        }
+        },
+        "tail": false
       }
     },
     "content5": {
@@ -333,5 +333,6 @@
   "trustLabel": "",
   "skip": [
     "content5"
-  ]
+  ],
+  "relatedHeading": "Related articles"
 }

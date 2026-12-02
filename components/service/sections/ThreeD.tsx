@@ -51,7 +51,7 @@ function Media({ image, alt, video, w, h }: { image: string; alt: string; video?
 export type MediaCfg = { image: string; alt: string; w: number; h: number; video?: string; caption?: string };
 
 /** 1) "When dimension is the argument" merged with "Should your project be 2D or 3D?": head + image, 2-up, table. */
-export function DimensionSection({ b, cmp, media, label }: { b: Block; cmp: Block | null; media: MediaCfg; label: string }) {
+export function DimensionSection({ b, cmp, media, label, tail = true }: { b: Block; cmp: Block | null; media: MediaCfg; label: string; /** false: no closing line and no Read more under the table (owner 2026-12-02). */ tail?: boolean }) {
   const h = b.head!;
   const [c3, c2] = h.callouts;
   // Factor rows from the comparison section: title, "<span>2D</span>…", "<span>3D</span>…".
@@ -64,8 +64,8 @@ export function DimensionSection({ b, cmp, media, label }: { b: Block; cmp: Bloc
       i += 2;
     } else if (!/^<span>[23]D<\/span>/.test(ex[i]) && !/^Factor$/i.test(strip(ex[i])) && !/^[23]D animation$/i.test(strip(ex[i]))) rest.push(ex[i]);
   }
-  const lead = b.extraHtml.at(-1);
-  const hidden = [...b.extraHtml.slice(0, -1), ...(cmp?.head?.introHtml ?? []), ...rest];
+  const lead = tail ? b.extraHtml.at(-1) : undefined;
+  const hidden = !tail ? [] : [...b.extraHtml.slice(0, -1), ...(cmp?.head?.introHtml ?? []), ...rest];
   const cell = (t: string) => {
     const [a, more] = first(t);
     return (
@@ -259,12 +259,7 @@ export function StackSection({ b, label }: { b: Block; label: string }) {
                     <li key={t} className="rounded-full border border-line-3 px-3 py-1 text-[14px] font-medium text-ink">{t}</li>
                   ))}
                 </ul>
-                <details className="group/rm mt-4">
-                  <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-                    <span className="prose-live line-clamp-2 text-[16px] leading-relaxed text-ink-2 group-open/rm:line-clamp-none" dangerouslySetInnerHTML={{ __html: g.text }} />
-                    <span className="mt-1 inline-flex min-h-11 items-center text-[14px] font-semibold text-ink underline underline-offset-4 group-open/rm:hidden">Read more</span>
-                  </summary>
-                </details>
+                <p className="prose-live mt-4 text-[16px] leading-relaxed text-ink-2" dangerouslySetInnerHTML={{ __html: g.text }} />
               </li>
             );
           })}
