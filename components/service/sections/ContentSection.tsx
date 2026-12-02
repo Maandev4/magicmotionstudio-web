@@ -170,7 +170,7 @@ export function Raw({ html, dark, label }: { html: string; dark?: boolean; label
 }
 
 /** Generic live block: heading, optional stats/table, cards, stand-alone links. */
-export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop, packageTiming, compact, noTop, teaser = 4 }: { b: Block; /** Carousel card lines before "Read more". */ teaser?: number; /** Heading shown in an accordion summary. */ noTop?: boolean; /** Long reads clamped (page config). */ compact?: boolean; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean; /** Package card title -> delivery chip text where live has none (page config). */ packageTiming?: Record<string, string> }) {
+export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop, packageTiming, compact, noTop, teaser = 4, glass }: { b: Block; /** Carousel card lines before "Read more". */ teaser?: number; /** Frosted cards over soft lemon/pink glows (owner 2026-12-02). */ glass?: boolean; /** Heading shown in an accordion summary. */ noTop?: boolean; /** Long reads clamped (page config). */ compact?: boolean; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean; /** Package card title -> delivery chip text where live has none (page config). */ packageTiming?: Record<string, string> }) {
   const pieces = blockPieces(b);
   const words = (h: string) => h.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
   // Short feature lists (≤5 items, ≤40 words each) sit in a sticky ink aside beside the prose, like the SaaS formula card.
@@ -563,12 +563,20 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
         })()}
         {/* Card-grid subheading from the live label line (owner 2026-11-20: template subheading, not a stray line). */}
         {b.cards.length > 0 && b.cardsTitle && <p className={`${EYEBROW} -mb-6 mt-12 ${dark ? "text-[var(--color-lemon)]" : "text-ink-2"}`}>{b.cardsTitle}</p>}
+        {b.cards.length > 0 && glass && (
+          <div aria-hidden className="pointer-events-none relative h-0">
+            <div className="absolute -left-24 top-10 size-[460px] rounded-full bg-[var(--color-lemon)] opacity-50 blur-[120px]" />
+            <div className="absolute right-0 top-48 size-[420px] rounded-full bg-pink opacity-[0.22] blur-[120px]" />
+          </div>
+        )}
         {b.cards.length > 0 && (() => {
           // Light cards: hairline border, hover lift (as the reason cards). Ink cards keep the raised stage surface.
           const cardCls = dark
             ? "flex h-full flex-col rounded-[24px] bg-stage-2 p-6 lg:p-8"
-            : `group flex h-full flex-col rounded-[24px] border border-line p-6 transition duration-200 hover:-translate-y-1 hover:border-ink motion-reduce:transition-none motion-reduce:hover:translate-y-0 lg:p-8 ${tone === "panel" ? "bg-white" : "bg-white"}`;
-          const grid = `${hideHead ? "" : "mt-12"} grid gap-6 sm:grid-cols-2 ${cardsCols === 3 ? "lg:grid-cols-3" : ""}`;
+            : glass
+              ? "group flex h-full flex-col rounded-[24px] border border-white/80 bg-white/50 p-6 shadow-[0_8px_32px_rgb(13_13_30/0.08)] backdrop-blur-xl transition duration-200 hover:-translate-y-1 hover:bg-white/75 motion-reduce:transition-none motion-reduce:hover:translate-y-0 lg:p-8"
+              : `group flex h-full flex-col rounded-[24px] border border-line p-6 transition duration-200 hover:-translate-y-1 hover:border-ink motion-reduce:transition-none motion-reduce:hover:translate-y-0 lg:p-8 ${tone === "panel" ? "bg-white" : "bg-white"}`;
+          const grid = `${glass ? "relative" : ""} ${hideHead ? "" : "mt-12"} grid gap-6 sm:grid-cols-2 ${cardsCols === 3 ? "lg:grid-cols-3" : ""}`;
           // "Use Case 01: Highest ROI" → number + lemon tag (same words; the colon stays for screen readers).
           const label = (l: string) => {
             const m = l.match(/^(.*?\d+)\s*:\s*(.+)$/);

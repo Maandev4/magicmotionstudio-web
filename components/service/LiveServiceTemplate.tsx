@@ -419,7 +419,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       cfg.layout === "compare" && pb.head && covers(pb.source, blockPieces(pb)) ? (
         <CompareSection key={key} b={pb} accent={cfg.accent} label={key} button={key === lastCompare} noTop={cfg.collapse} />
       ) : (
-        <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} flushTop={cfg.flushTop} packageTiming={data.packageTiming} compact={cfg.compact} noTop={cfg.collapse} teaser={cfg.teaser} />
+        <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} flushTop={cfg.flushTop} packageTiming={data.packageTiming} compact={cfg.compact} noTop={cfg.collapse} teaser={cfg.teaser} glass={cfg.glass} />
       );
     // Long sections as accordion rows (owner 2026-12-01): `collapse` in the block config.
     if (cfg.collapse) blocks[key] = <Collapse key={key} h={pb.head} label={key}>{blocks[key]}</Collapse>;

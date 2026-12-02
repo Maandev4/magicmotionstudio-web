@@ -65,7 +65,7 @@ export function PricingPanel({ title, plans, calendly }: { title: string; plans:
               preset={{ need: "Explainer", length: p.tier === "pro" ? "90s" : "60s" }}
               className="inline-flex min-h-14 flex-1 items-center justify-center rounded-full bg-[var(--color-lemon)] px-8 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95"
             >
-              Start with {p.name} <span aria-hidden className="ml-1.5">→</span>
+              Start with {p.tab ?? p.name} <span aria-hidden className="ml-1.5">→</span>
             </EstimateButton>
             <a href={calendly} className="inline-flex min-h-11 items-center justify-center font-semibold underline underline-offset-4">
               or book a call

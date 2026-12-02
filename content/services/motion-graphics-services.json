@@ -138,5 +138,12 @@
   ],
   "workCards": false,
   "relatedHeading": "Related articles",
-  "reviewStats": false
+  "reviewStats": false,
+  "blocks": {
+    "what": {
+      "section": 2,
+      "tone": "panel",
+      "glass": true
+    }
+  }
 }
