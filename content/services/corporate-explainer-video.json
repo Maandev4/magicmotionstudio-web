@@ -220,6 +220,16 @@
       "find": "<div><a href=\"/contact/\">Brief Our Team <svg><path></path></svg></a><a href=\"/animation-portfolio/\">See the Work</a></div><div><div><svg><path></path></svg>1,000+ videos delivered</div><div><svg><path></path></svg>Animated in house</div><div><svg><path></path></svg>You own the master files</div></div><div></div><div>Related: <a href=\"/explainer-video-production/\">Explainer Video Production</a> · <a href=\"/2d-animation-studio/\">2D Animation Studio</a> · <a href=\"/motion-graphics-services/\">Motion Graphics Services</a> · <a href=\"/saas-explainer-video/\">SaaS Explainer Video</a> · <a href=\"/3d-animation/\">3D Animation</a></div>",
       "replace": "",
       "note": "Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form); repeated links, ticks and the related line removed"
+    },
+    {
+      "find": "<p>Most corporate video never gets watched to the end because it was built to fill a slot rather than to answer a question. The work here starts from what your audience currently misunderstands, and ends when that gap is closed. If an animated corporate video is the wrong tool for your brief, we will tell you that before you spend anything.</p>",
+      "replace": "",
+      "note": "Owner 2026-12-03: hero paragraph \"Most corporate video never gets watched…\" and the See the Work link removed"
+    },
+    {
+      "find": "<a href=\"/animation-portfolio/\">See the Work <svg><path></path></svg></a>",
+      "replace": "",
+      "note": "Owner 2026-12-03: hero paragraph \"Most corporate video never gets watched…\" and the See the Work link removed"
     }
   ],
   "skip": [
