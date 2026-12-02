@@ -1462,3 +1462,7 @@ Shared code (reference page unchanged, design lock 0%): CompareChanges optional 
 - Process cards use the reference step illustrations (strategy, storyboard, voiceover/animation, delivery); copy unchanged.
 - "What is 2D animation" band: faint Hyper still behind the text (fixed on desktop), guide link as an outline pill.
 - Related articles: the reference page's locked block (now `components/service/sections/RelatedArticles.tsx`, shared; reference renders identically, design lock passes): /what-is-2d-animation/, /2d-animation-cost/, /2d-animation-styles/.
+
+## 2026-12-02: 2D page stacked cards and backdrop (owner)
+- Six styles (ink), use cases (teal #78d8d8) and the industries + software rows (panel) are stacked rounded cards: from lg each sticks and the next slides over it (cards taller than the screen stick so their whole content still scrolls into view); below lg they overlap by the rounded edge. One wrapper holds the run so nothing stays stuck past it. `components/service/StackCard.tsx`, block config `stack`. Copy unchanged.
+- "What is 2D animation" band: BitBrawl skyline still at higher opacity, layered gradients, lemon glow, darker overlay on mobile.

@@ -27,6 +27,7 @@ import { PortfolioSection } from "@/components/service/sections/PortfolioSection
 import { H2_LIVE as H2 } from "@/components/service/sections/ui";
 import { type WorkRow } from "@/components/home/WorkRows";
 import { homeWorkRows } from "@/lib/homeWork";
+import { StackCard } from "@/components/service/StackCard";
 import { RelatedArticles } from "@/components/service/sections/RelatedArticles";
 import { Collapse, ContentSection as LiveBlock, Extras, Raw, SectionHead, textOf } from "@/components/service/sections/ContentSection";
 import { allWork } from "@/lib/work";
@@ -426,6 +427,29 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     if (cfg.scrollX) blocks[key] = <div key={key} className="overflow-x-auto">{blocks[key]}</div>;
     // Live in-page anchors (hero "See the 3D Work" → #our-3d-work): only pages that set one get the wrapper.
     if (cfg.id) blocks[key] = <div key={key} id={cfg.id} className="scroll-mt-24">{blocks[key]}</div>;
+  }
+  // Stacked cards (owner 2026-12-02): consecutive blocks with `stack` slide over each other as rounded panels. One
+  // wrapper holds the run, so the sticky cards release when it ends; neighbours with the same colour share a card.
+  const STACK_BG = { ink: "bg-ink", teal: "bg-[#78d8d8]", panel: "bg-panel" } as const;
+  const run = data.order.filter((k) => data.blocks[k]?.stack && blocks[k]);
+  if (run.length) {
+    const groups: { bg: (typeof STACK_BG)[keyof typeof STACK_BG]; keys: string[] }[] = [];
+    for (const k of run) {
+      const bg = STACK_BG[data.blocks[k].stack!];
+      if (groups.length && groups[groups.length - 1].bg === bg) groups[groups.length - 1].keys.push(k);
+      else groups.push({ bg, keys: [k] });
+    }
+    const head = run[0];
+    blocks[head] = (
+      <div key={head} className="relative">
+        {groups.map((g, i) => (
+          <StackCard key={g.keys[0]} bg={g.bg} first={i === 0}>
+            {g.keys.map((k) => blocks[k])}
+          </StackCard>
+        ))}
+      </div>
+    );
+    for (const k of run.slice(1)) blocks[k] = null;
   }
   // Work: live heading, then the shared work rows (added), then the live project cards and portfolio link.
   const wb = data.blocks.work && parseBlock(S[data.blocks.work.section]);

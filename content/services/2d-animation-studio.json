@@ -110,7 +110,8 @@
       "section": 6,
       "tone": "white",
       "carousel": true,
-      "teaser": 2
+      "teaser": 2,
+      "stack": "teal"
     },
     "why2": {
       "section": 13,
@@ -119,24 +120,27 @@
     },
     "why": {
       "section": 2,
-      "tone": "panel",
+      "tone": "ink",
       "carousel": true,
       "layout": "content",
-      "teaser": 2
+      "teaser": 2,
+      "stack": "ink"
     },
     "content11": {
       "section": 15,
       "tone": "white",
       "carousel": true,
       "teaser": 2,
-      "collapse": true
+      "collapse": true,
+      "stack": "panel"
     },
     "content12": {
       "section": 16,
       "tone": "white",
       "carousel": true,
       "teaser": 2,
-      "collapse": true
+      "collapse": true,
+      "stack": "panel"
     },
     "content13": {
       "section": 17,
