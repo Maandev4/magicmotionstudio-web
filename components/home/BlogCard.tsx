@@ -30,7 +30,7 @@ function defaultTeaser(description: string) {
 const defaultChip = (path: string) =>
   /cost|pric/.test(path) ? "Pricing" : /script/.test(path) ? "Scripting" : /how-long|length/.test(path) ? "Timing" : /anime|manga|vtuber/.test(path) ? "Anime" : "Guide";
 
-export function BlogCard({ doc: d, index: i, chip, teaser }: { doc: Doc; index: number; chip?: string; teaser?: string }) {
+export function BlogCard({ doc: d, index: i, chip, teaser, as: Tag = "h3", title }: { doc: Doc; index: number; chip?: string; teaser?: string; /** Heading level (archive lists use h2). */ as?: "h2" | "h3"; /** Title override (archive labels). */ title?: string }) {
   const img = d.featuredImage && d.featuredImage.src !== SITE_LOGO ? d.featuredImage : null;
   return (
     <Link
@@ -46,7 +46,7 @@ export function BlogCard({ doc: d, index: i, chip, teaser }: { doc: Doc; index: 
       </span>
       <span className="flex flex-1 flex-col px-2 pb-2 pt-4">
         <span className={`self-start rounded-full px-3 py-1 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink ${CHIP_COLOUR[i % 3]}`}>{chip ?? defaultChip(d.path)}</span>
-        <h3 className="mt-3 line-clamp-3 font-[family-name:var(--font-display)] !text-[22px] !font-bold !leading-[1.2] !tracking-[-0.015em] text-ink">{d.title}</h3>
+        <Tag className="mt-3 line-clamp-3 font-[family-name:var(--font-display)] !text-[22px] !font-bold !leading-[1.2] !tracking-[-0.015em] text-ink">{title ?? d.title}</Tag>
         <span className="mt-3 block text-[15px] leading-snug text-muted">
           <strong className="font-semibold text-ink">{readMinutes(d)} min read</strong>
           <span aria-hidden> · </span>
