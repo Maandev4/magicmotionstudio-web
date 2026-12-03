@@ -164,7 +164,7 @@ export function PostTemplate({ doc }: { doc: Doc }) {
     return (
       // Below the first two sections, the browser skips layout until a section nears the viewport (long posts).
       <section key={label} data-block="live" data-live={label} className={`bg-white ${i > 1 ? "[content-visibility:auto] [contain-intrinsic-size:auto_900px]" : ""}`}>
-        <div className={`${WRAP} py-8 lg:py-10`}>
+        <div className={`${WRAP} ${/<h2\b/.test(h) ? "py-8 lg:py-10" : "py-2 lg:py-3"}`}>
           <div className="post-prose max-w-[780px]" dangerouslySetInnerHTML={{ __html: fixHeadingOrder(lazy(i === firstImgAt ? eagerFirst(enhanceProse(liveHtml(h))) : enhanceProse(liveHtml(h)))) }} />
         </div>
       </section>
@@ -174,14 +174,16 @@ export function PostTemplate({ doc }: { doc: Doc }) {
   const plain = (h: string) => h.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#0?39;|&rsquo;/g, "'").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
   const toc = chunks
     .map((h, i) => ({ i, text: plain(h.match(/<h2\b[^>]*>([\s\S]*?)<\/h2>/)?.[1] ?? "") }))
-    .filter((t) => t.text && (faqAt < 0 || t.i < faqAt));
+    .filter((t) => t.text && t.i !== faqAt);
   const anchored = body.map((el, i) => (
     <div key={`a${i}`} id={`s-${i}`} className="scroll-mt-28">
       {el}
     </div>
   ));
-  const main = faqAt < 0 ? anchored : anchored.slice(0, faqAt);
-  const after = faqAt < 0 ? [] : anchored.slice(faqAt);
+  // Every section but the FAQ reads in the article column (some live posts put a guide after their FAQ, e.g. the
+  // New York company post's market guide); the FAQ closes the article, full width (owner 2026-12-04).
+  const main = anchored.filter((_, i) => i !== faqAt);
+  const after = faqAt < 0 ? [] : [anchored[faqAt]];
   const tocList = (
     <ol className="flex flex-col gap-1">
       {toc.map((t, n) => (
