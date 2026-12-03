@@ -178,6 +178,30 @@ export function PostTemplate({ doc }: { doc: Doc }) {
       </section>
     );
   });
+  // Topics list (owner 2026-12-03): one entry per section H2, left of the article (sticky on lg+), a dropdown on mobile.
+  const plain = (h: string) => h.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#0?39;|&rsquo;/g, "'").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
+  const toc = chunks
+    .map((h, i) => ({ i, text: plain(h.match(/<h2\b[^>]*>([\s\S]*?)<\/h2>/)?.[1] ?? "") }))
+    .filter((t) => t.text && (faqAt < 0 || t.i < faqAt));
+  const anchored = body.map((el, i) => (
+    <div key={`a${i}`} id={`s-${i}`} className="scroll-mt-28">
+      {el}
+    </div>
+  ));
+  const main = faqAt < 0 ? anchored : anchored.slice(0, faqAt);
+  const after = faqAt < 0 ? [] : anchored.slice(faqAt);
+  const tocList = (
+    <ol className="flex flex-col gap-1">
+      {toc.map((t, n) => (
+        <li key={t.i}>
+          <a href={`#s-${t.i}`} className="group flex min-h-10 gap-3 rounded-[12px] px-3 py-2 text-[15px] leading-snug text-ink-2 transition hover:bg-panel hover:text-ink">
+            <span className="w-5 shrink-0 font-[family-name:var(--font-display)] text-[13px] font-bold tabular-nums text-pink-ink">{String(n + 1).padStart(2, "0")}</span>
+            <span>{t.text}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  );
   // Related reading: blog posts only (the city landing pages are WordPress posts too, but not reading).
   const related = relatedDocs(doc, 12).filter((d) => d.template === "post").slice(0, 4);
   return (
@@ -215,7 +239,25 @@ export function PostTemplate({ doc }: { doc: Doc }) {
           )}
         </div>
       </section>
-      {body}
+      <div className="mx-auto max-w-[1200px] px-4 sm:px-8 lg:grid lg:grid-cols-[260px_minmax(0,1fr)] lg:gap-12">
+        {toc.length > 1 && (
+          <aside aria-label="On this page" className="pt-8 lg:pt-12">
+            <details className="rounded-[20px] border-2 border-line bg-white p-2 lg:hidden">
+              <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between px-3 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink [&::-webkit-details-marker]:hidden">
+                On this page <span aria-hidden>▾</span>
+              </summary>
+              <div className="pb-2 pt-1">{tocList}</div>
+            </details>
+            <div className="sticky top-28 hidden max-h-[calc(100vh-8rem)] overflow-y-auto rounded-[20px] border-2 border-line bg-white p-3 lg:block">
+              <p className="px-3 pb-2 pt-1 font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.08em] text-ink-2">On this page</p>
+              {tocList}
+            </div>
+          </aside>
+        )}
+        {/* Article column: the section library's own wrap padding is dropped inside it. */}
+        <div className={`min-w-0 [&_section>div]:!px-0 ${toc.length > 1 ? "" : "lg:col-span-2"}`}>{main}</div>
+      </div>
+      {after}
       <RelatedServices docs={related} heading="Related reading" cta="Read the guide" />
       <div className="mt-16">
         <SlimClosing
