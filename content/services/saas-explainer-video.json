@@ -5,12 +5,15 @@
   "blocks": {
     "why": {
       "accent": "choose",
-      "tone": "panel"
+      "tone": "white"
     },
     "uses": {
       "tone": "panel",
       "carousel": true,
       "teaser": 2
+    },
+    "what": {
+      "tone": "ink"
     }
   },
   "processImages": [
@@ -390,12 +393,13 @@
     "hero",
     "trust",
     "changes",
-    "why",
     "work",
-    "process",
     "pricing",
+    "process",
     "reviews",
+    "band",
     "uses",
+    "why",
     "what",
     "faq"
   ],
