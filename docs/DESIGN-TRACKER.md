@@ -23,7 +23,7 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 5 | `/contact/` | Core | Not started |  |  |
 | 6 | `/animation-portfolio/` | Core | Not started |  |  |
 | 7 | `/case-studies/` | Core | Not started |  |  |
-| 8 | `/blogs/` | Core | Not started |  |  |
+| 8 | `/blogs/` | Core | Ready for review | 88ee8e6 | All posts as Related-articles cards 2026-12-03 |
 | 9 | `/privacy-policy/` | Core | Not started |  |  |
 | 10 | `/terms/` | Core | Not started |  |  |
 | 11 | `/2d-animation-studio/` | Service | Approved | 74927c4 | Approved 2026-12-03; Lighthouse deferred to the end of the rollout (owner) |
