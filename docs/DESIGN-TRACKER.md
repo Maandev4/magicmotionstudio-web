@@ -44,7 +44,7 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 26 | `/startup-explainer-video/` | Industry | Approved | 0883a87 | SaaS pattern + dark band fix 2026-12-03 |
 | 27 | `/fintech-explainer-video/` | Industry | Approved | 4158d8f | Healthcare/SaaS pattern 2026-12-03 |
 | 28 | `/healthcare-explainer-video/` | Industry | Approved | 9344124 | Startup/SaaS pattern 2026-12-03 |
-| 29 | `/explainer-video-production-new-york/` | Explainer cities | Not started |  |  |
+| 29 | `/explainer-video-production-new-york/` | Explainer cities | Ready for review | dfad77b | Pattern + clean hero + AreaBand 2026-12-03 |
 | 30 | `/explainer-video-production-los-angeles/` | Explainer cities | Not started |  |  |
 | 31 | `/explainer-video-production-san-francisco/` | Explainer cities | Not started |  |  |
 | 32 | `/explainer-video-production-chicago/` | Explainer cities | Not started |  |  |
