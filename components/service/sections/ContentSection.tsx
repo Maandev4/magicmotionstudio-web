@@ -382,7 +382,7 @@ export function ContentSection({ featuresRow, intro, calloutSide, b, tone, label
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
           <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={long.head} dark={dark} />
-          <LongFormBlock f={long} dark={dark} compact={compact} />
+          <LongFormBlock f={long} dark={dark} compact={compact} rows={!!intro} />
         </div>
       </section>
     );

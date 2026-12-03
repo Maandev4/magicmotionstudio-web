@@ -186,7 +186,7 @@ export function TableStackBlock({ t, dark }: { t: import("@/lib/liveSections").T
  * figures as stat cards, formats as small cards, a second H2 with its guide links as link cards, and the CTA box.
  * The first column takes the wider share. Generic: any live section `parseLongForm` can type piece by piece.
  */
-export function LongFormBlock({ f, dark, compact }: { f: import("@/lib/liveSections").LongForm; dark?: boolean; /** Reading column clamped to about ten lines + "Read more" (owner 2026-12-01). */ compact?: boolean }) {
+export function LongFormBlock({ f, dark, compact, rows }: { f: import("@/lib/liveSections").LongForm; dark?: boolean; /** Rows instead of two uneven columns (owner 2026-12-03): reading text clamped on top, format cards as one row, then the rest in two columns. */ rows?: boolean; /** Reading column clamped to about ten lines + "Read more" (owner 2026-12-01). */ compact?: boolean }) {
   const strong = dark ? "text-white" : "text-ink";
   const soft = dark ? "text-white/80" : "text-ink-2";
   const card = `rounded-[20px] border-2 p-5 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`;
@@ -237,6 +237,42 @@ export function LongFormBlock({ f, dark, compact }: { f: import("@/lib/liveSecti
         );
     }
   };
+  if (rows) {
+    const all = f.columns.flat();
+    const fi = all.findIndex((u) => u.t === "features");
+    if (fi > 0) {
+      const featHead = all[fi - 1].t === "h3" ? all[fi - 1] : null;
+      const lead = all.slice(0, featHead ? fi - 1 : fi);
+      const feat = all[fi] as Extract<import("@/lib/liveSections").LongUnit, { t: "features" }>;
+      const rest = all.slice(fi + 1);
+      const h2i = rest.findIndex((u) => u.t === "h2");
+      const a = h2i >= 0 ? rest.slice(0, h2i) : rest;
+      const b = h2i >= 0 ? rest.slice(h2i) : [];
+      const fix = (u: import("@/lib/liveSections").LongUnit, i: number) => (u.t === "h2" && i === 0 ? <h2 key={i} className={`!text-[clamp(24px,2.6vw,32px)] !font-black !tracking-[-0.02em] ${strong}`}>{u.text}</h2> : unit(u, i));
+      return (
+        <>
+          <div className="mt-10 max-w-[72ch]">
+            <ClampText lines={5} lineHeight={28} dark={dark}>{lead.map(unit)}</ClampText>
+          </div>
+          <div className="mt-14">
+            {featHead && unit(featHead, 0)}
+            <ul className={`mt-6 grid auto-rows-fr gap-5 sm:grid-cols-2 ${feat.items.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
+              {feat.items.map((x) => (
+                <li key={x.title} className={`flex flex-col rounded-[24px] border p-6 backdrop-blur-xl ${dark ? "border-white/15 bg-white/[0.06]" : "border-white/80 bg-white/55 shadow-[0_8px_32px_rgb(13_13_30/0.08)]"}`}>
+                  <strong className={`block font-[family-name:var(--font-display)] text-[18px] font-bold leading-snug ${strong}`}>{x.title}</strong>
+                  <span className={`mt-2 block text-[15px] leading-relaxed ${soft}`} dangerouslySetInnerHTML={{ __html: x.html }} />
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="mt-14 grid items-start gap-12 lg:grid-cols-2 lg:gap-16">
+            <div>{a.map(unit)}</div>
+            {b.length > 0 && <div>{b.map(fix)}</div>}
+          </div>
+        </>
+      );
+    }
+  }
   return (
     <div className={`mt-10 grid items-start gap-12 ${f.columns.length > 1 ? "lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16" : ""}`}>
       {f.columns.map((c, ci) =>

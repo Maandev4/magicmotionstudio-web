@@ -76,10 +76,9 @@
     "bitzer-ag": "/wall/bitzer-720.webp"
   },
   "related": [
-    "/explainer-video-pricing/",
-    "/explainer-video-production/",
-    "/corporate-explainer-video/",
-    "/startup-explainer-video/"
+    "/animated-real-estate-video/",
+    "/explainer-videos-for-property-developers/",
+    "/residential-vs-commercial-real-estate-video/"
   ],
   "processImages": [
     {
@@ -107,13 +106,20 @@
     },
     "uses": {
       "section": 2,
-      "tone": "white",
-      "carousel": true
+      "tone": "panel",
+      "carousel": true,
+      "teaser": 2,
+      "intro": "sentence"
     },
     "content3": {
       "section": 5,
+      "tone": "ink",
+      "compact": true,
+      "intro": "sentence"
+    },
+    "content2": {
       "tone": "white",
-      "compact": true
+      "intro": "sentence"
     }
   },
   "edits": [
@@ -252,14 +258,21 @@
     "hero",
     "trust",
     "changes",
-    "content2",
     "work",
-    "process",
     "pricing",
+    "process",
     "reviews",
+    "band",
     "uses",
-    "what",
+    "content2",
     "content3",
     "faq"
-  ]
+  ],
+  "skip": [
+    "what"
+  ],
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles"
 }
