@@ -1600,3 +1600,6 @@ Page height 1440: 14,190 → 14,900px (the comparison table is now always visibl
 
 ## 2026-12-03: /blogs/ as cards (owner)
 - The blog index (and /blogs/page/N/ and the category archives, which share `ArchiveList`) now shows every post as the Related-articles card (image, chip, title, read time + teaser, "Read article →") in a 3-column grid on panel, 2 at sm, 1 at 390. Titles stay H2 with the archive labels (parity and heading order unchanged; `BlogCard` takes `as` and `title`). All 87 posts on /blogs/ as before. gates: parity 0, headings pass, design-lock pass.
+
+## 2026-12-03: /contact/ design (owner: "fix contact design")
+- Left column rebuilt in the locked style: eyebrow "Get in Touch" (pink), H1, intro, then the four live contact details as icon rows (lucide mail, calendar, clock, map pin): label, value (email / Calendly links kept), sub line. Quote form on the right unchanged. The live form's own status lines ("Message sent!" and its line, the hint lines, the error line) were printing on the page; they stay in the HTML as hidden form states (QuotePanel shows its own). Copy unchanged; Woodhaven address unchanged (R8). gates: parity 0, headings, targets, design-lock pass.
