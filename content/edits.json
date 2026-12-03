@@ -185,6 +185,10 @@
       "find": "14-day delivery. No rush fees.</div>",
       "replace": "3 to 4 week delivery. Tell us your deadline on the form and we'll confirm what's possible.</div>",
       "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R1, R2"
+    },
+    {
+      "find": "All pricing published online. Source files available on request for an additional fee. Revisions",
+      "replace": "All pricing published online. Revisions"
     }
   ],
   "/how-much-does-anime-animation-cost/": [
