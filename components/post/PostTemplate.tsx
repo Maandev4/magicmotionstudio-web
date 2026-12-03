@@ -5,11 +5,10 @@ import { getDoc } from "@/lib/content";
 import site from "@/content/site.json";
 import { deferVideo, fixHeadingOrder, imgSet, liveHtml, optimisable, readMinutes, responsiveLive, ytFacade } from "@/lib/render";
 import { imageSize } from "@/lib/imageSize";
-import { blockPieces, covers, parseBlock, parseFaq } from "@/lib/liveSections";
+import { parseFaq } from "@/lib/liveSections";
 import { faqChunkIndex, faqRemainder, postChunks } from "@/lib/postChunks";
 import { enhanceProse } from "@/lib/postProse";
 import { relatedDocs } from "@/lib/related";
-import { ContentSection } from "@/components/service/sections/ContentSection";
 import { FaqSection } from "@/components/service/sections/FaqSection";
 import { RelatedServices } from "@/components/service/sections/RelatedSection";
 import { SlimClosing } from "@/components/portfolio/SlimClosing";
@@ -21,7 +20,6 @@ import { WRAP, H2_LIVE as H2 } from "@/components/service/sections/ui";
 // Owner decision 2026-11-02: these posts keep their prices as labeled industry education, with an anime quote CTA.
 const ANIME_PRICE_POSTS = ["/how-much-does-anime-animation-cost/", "/anime-animation-studio-pricing-breakdown/", "/vtuber-animation-cost/"];
 const fmt = (iso: string) => new Date(iso).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
-const wordCount = (h: string) => h.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
 /** Below-the-fold media in live copy load lazily (same elements, same src/alt). */
 const lazy = (h: string) =>
   // Also: live YouTube embeds become the no-JS facade, and the original uploads get a srcset for the 780px column.
@@ -162,13 +160,7 @@ export function PostTemplate({ doc }: { doc: Doc }) {
         </div>
       );
     }
-    const b = parseBlock(h);
-    // Structured: cards (short ones, not narrative H3 subsections), stats, tiles, steps, timelines or chip lists.
-    const narrativeCards = b.cards.length > 0 && b.cards.reduce((n, c) => n + wordCount(c.bodyHtml.join(" ")), 0) / b.cards.length > 70;
-    const structured = (b.cards.length >= 3 && !narrativeCards) || b.stats.length >= 3 || b.features.length >= 3 || !!b.steps || !!b.timeline || b.badges.length >= 3;
-    // Images and embedded video stay where the live post puts them, so sections that carry them render as prose.
-    const media = /<(img|iframe|video)\b/.test(h);
-    if (structured && !media && b.head && covers(b.source, blockPieces(b))) return <ContentSection key={label} b={b} tone="white" label={label} noSide />;
+    // Posts read top to bottom (owner 2026-12-04: no side-by-side boxes in any blog): every section renders as article prose.
     return (
       // Below the first two sections, the browser skips layout until a section nears the viewport (long posts).
       <section key={label} data-block="live" data-live={label} className={`bg-white ${i > 1 ? "[content-visibility:auto] [contain-intrinsic-size:auto_900px]" : ""}`}>

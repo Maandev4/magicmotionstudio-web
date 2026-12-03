@@ -366,3 +366,4 @@ header a, header summary, a.rounded-full, button.rounded-full, .btn { font-famil
 .post-col h3 { font-size: clamp(20px, 1.9vw, 24px) !important; }
 .post-col [data-head-h2] { margin-top: 0.25rem; }
 .post-col section .prose-live, .post-col section p[class*="max-w-"] { max-width: none; }
+.post-col .post-prose .pp-stats { grid-template-columns: minmax(0, 1fr); }
