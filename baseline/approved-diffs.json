@@ -891,8 +891,8 @@
   {
    "check": "text-overlap",
    "path": "/explainer-video-production-miami/",
-   "match": "^0\\.98 0\\.(?:87|88|89|90|91|92|93|94)",
-   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Floor widened to 0.89 on 2026-12-03 (owner: city pages in the NY style): the review stats row is hidden (as on the industry pages) and the \"Get in touch →\" link-only section is skipped; nothing else changed. Widened 2026-12-03: owner asked to remove the old closing block from the city pages (\"What happens next\", the ✓ list, the link pair and the \"What to include in your brief\" card), the site-wide slim closing.",
+   "match": "^0\\.98 0\\.(?:86|87|88|89|90|91|92|93|94)",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Floor widened to 0.89 on 2026-12-03 (owner: city pages in the NY style): the review stats row is hidden (as on the industry pages) and the \"Get in touch →\" link-only section is skipped; nothing else changed. Widened 2026-12-03: owner asked to remove the old closing block from the city pages (\"What happens next\", the ✓ list, the link pair and the \"What to include in your brief\" card), the site-wide slim closing. 0.86 after the owner removed the \"Don't see your industry?\" box (2026-12-03).",
    "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
   },
   {

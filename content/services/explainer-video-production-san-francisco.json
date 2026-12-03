@@ -257,6 +257,11 @@
       "find": "guarantees 3 to 4 week delivery",
       "replace": "confirms 3 to 4 week delivery",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
+    },
+    {
+      "find": "same 14-business-day delivery, no matter where",
+      "replace": "same 3 to 4 week delivery, no matter where",
+      "note": "R2 (owner standing rule): our delivery as a day count → 3 to 4 weeks (2026-12-03)"
     }
   ],
   "reviewStats": false,

@@ -14,6 +14,7 @@ import { FounderBlock } from "@/components/service/sections/Founder";
 import { CompareChanges } from "@/components/service/sections/CompareChanges";
 import { EstimateButton } from "@/components/EstimateQuiz";
 import { ClampText, MobileMore } from "./Mobile";
+import { EmojiIcon, hasIcon } from "./icons";
 import { ICONS, type IconName } from "./Corporate";
 import { Scroller } from "@/components/service/Scroller";
 import { WRAP, SECTION_LG as SECTION, EYEBROW, H2_LIVE as H2 } from "./ui";
@@ -656,6 +657,13 @@ export function ContentSection({ featuresRow, intro, calloutSide, b, tone, label
           const grid = `${glass ? "relative" : ""} ${hideHead ? "" : "mt-12"} grid gap-6 sm:grid-cols-2 ${cardsCols === 3 ? "lg:grid-cols-3" : ""}`;
           // "Use Case 01: Highest ROI" → number + lemon tag (same words; the colon stays for screen readers).
           const label = (l: string) => {
+            // An emoji label is decoration: drawn as the site's line icon in a tile (owner 2026-11-25, no emoji icons).
+            if (hasIcon(l))
+              return (
+                <span aria-hidden className={`flex size-11 items-center justify-center rounded-[14px] ${dark ? "bg-[var(--color-lemon)] text-ink" : "bg-ink text-[var(--color-lemon)]"}`}>
+                  <EmojiIcon glyph={l} className="size-5" />
+                </span>
+              );
             const m = l.match(/^(.*?\d+)\s*:\s*(.+)$/);
             if (!m || dark) return <p className={`${EYEBROW} text-[13px] ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`}>{l}</p>;
             return (

@@ -79,7 +79,7 @@
       "intro": "sentence"
     },
     "content3": {
-      "tone": "white",
+      "tone": "ink",
       "intro": "sentence"
     },
     "why": {
@@ -275,6 +275,11 @@
       "find": "MMS delivery guarantee vs.",
       "replace": "MMS delivery vs.",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
+    },
+    {
+      "find": "<div><div>Don't see your industry? <span>Our explainer video production Miami service covers 50+ sectors in English and Spanish. Get in touch and we will show you relevant examples.</span></div><a href=\"/contact/\"> Ask About Your Industry <svg><path></path></svg></a></div>",
+      "replace": "",
+      "note": "Owner 2026-12-03: \"Do not see your industry?\" box and its Ask About Your Industry link removed"
     }
   ],
   "reviewStats": false,

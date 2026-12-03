@@ -80,7 +80,7 @@
   },
   "blocks": {
     "content3": {
-      "tone": "panel",
+      "tone": "ink",
       "carousel": true,
       "teaser": 2,
       "intro": "sentence"
@@ -212,6 +212,11 @@
       "find": "<div><div><div>What you get</div><div>A New York explainer video that works on every channel.</div></div><div><div><div><svg><polyline></polyline></svg></div> Custom 2D animation, no templates </div><div><div><svg><polyline></polyline></svg></div> Professional scriptwriting included </div><div><div><svg><polyline></polyline></svg></div> Voiceover in 20+ languages </div><div><div><svg><polyline></polyline></svg></div> Social cuts: 1:1 and 9:16 included </div><div><div><svg><polyline></polyline></svg></div> Full commercial rights transferred </div><div><div><svg><polyline></polyline></svg></div> Available across all five NYC boroughs </div></div><a href=\"/explainer-video-pricing/\"> View Pricing <svg><path></path></svg></a></div>",
       "replace": "",
       "note": "Owner 2026-12-03: clean hero; 'What you get' list and View Pricing link removed"
+    },
+    {
+      "find": "<div><div>Do not see your industry? We have produced videos across 50+ sectors. Get in touch and we will show you relevant examples.</div><a href=\"/contact/\"> Ask About Your Industry <svg><path></path></svg></a></div>",
+      "replace": "",
+      "note": "Owner 2026-12-03: \"Do not see your industry?\" box and its Ask About Your Industry link removed"
     }
   ],
   "skip": [

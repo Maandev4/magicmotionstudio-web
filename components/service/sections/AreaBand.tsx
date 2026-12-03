@@ -15,15 +15,24 @@ export function parseArea(html: string) {
   const headBox = h2.parent();
   const eyebrow = h2.prevAll("div").first().text().trim();
   const intro = headBox.children("p").map((_, p) => $(p).html() ?? "").get();
+  // SF shape: name, tag, paragraph, then a note box [label, value] ("Anchor companies").
+  const sfCard = (el: import("domhandler").Element) => {
+    const k = $(el).children();
+    return k.length === 4 && k.eq(0).is("div") && k.eq(1).is("div") && k.eq(2).is("p") && k.eq(3).children("div").length === 2;
+  };
   const cards = $("div")
     .filter((_, el) => {
       const k = $(el).children();
-      return (k.length === 3 || k.length === 4) && k.toArray().every((c) => c.tagName === "div" && !$(c).children("div").length);
+      return sfCard(el) || ((k.length === 3 || k.length === 4) && k.toArray().every((c) => c.tagName === "div" && !$(c).children("div").length));
     })
     .map((_, el) => {
+      if (sfCard(el)) {
+        const k = $(el).children();
+        return { name: k.eq(0).text().trim(), tag: k.eq(1).text().trim(), sub: "", text: k.eq(2).text().trim(), note: { label: k.eq(3).children().eq(0).text().trim(), text: k.eq(3).children().eq(1).text().trim() } };
+      }
       const t = $(el).children().toArray().map((x) => $(x).text().trim());
       // 3 parts: name, tag, line (NY). 4 parts: tag, name, streets, line (Chicago, LA).
-      return t.length === 4 ? { tag: t[0], name: t[1], sub: t[2], text: t[3] } : { name: t[0], tag: t[1], sub: "", text: t[2] };
+      return t.length === 4 ? { tag: t[0], name: t[1], sub: t[2], text: t[3], note: null } : { name: t[0], tag: t[1], sub: "", text: t[2], note: null };
     })
     .get();
   const call = $("div")
@@ -80,6 +89,14 @@ export function AreaBand({ a, label }: { a: NonNullable<ReturnType<typeof parseA
               </span>
               {c.sub && <span className="mt-3 block text-[14px] font-semibold text-white/60">{c.sub}</span>}
               <span className={`${c.sub ? "mt-2" : "mt-4"} block text-[16px] leading-relaxed text-white/75`}>{c.text}</span>
+              {c.note && (
+                <span className="mt-auto block pt-4">
+                  <span className="block rounded-[14px] bg-white/[0.06] p-3.5">
+                    <span className="block font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.08em] text-[var(--color-lemon)]">{c.note.label}</span>
+                    <span className="mt-1 block text-[14px] leading-snug text-white/85">{c.note.text}</span>
+                  </span>
+                </span>
+              )}
             </li>
           ))}
           {a.callout && (

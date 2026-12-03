@@ -805,7 +805,7 @@
   {
    "path": "/explainer-video-production-miami/",
    "check": "text-overlap",
-   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Floor widened to 0.89 on 2026-12-03 (owner: city pages in the NY style): the review stats row is hidden (as on the industry pages) and the \"Get in touch →\" link-only section is skipped; nothing else changed. Widened 2026-12-03: owner asked to remove the old closing block from the city pages (\"What happens next\", the ✓ list, the link pair and the \"What to include in your brief\" card), the site-wide slim closing.",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Floor widened to 0.89 on 2026-12-03 (owner: city pages in the NY style): the review stats row is hidden (as on the industry pages) and the \"Get in touch →\" link-only section is skipped; nothing else changed. Widened 2026-12-03: owner asked to remove the old closing block from the city pages (\"What happens next\", the ✓ list, the link pair and the \"What to include in your brief\" card), the site-wide slim closing. 0.86 after the owner removed the \"Don't see your industry?\" box (2026-12-03).",
    "hits": 1
   },
   {

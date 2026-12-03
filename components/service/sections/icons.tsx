@@ -2,6 +2,7 @@ import "server-only";
 import {
   BookOpen, Clapperboard, ClipboardList, Clock, Drama, FileText, Film, Gamepad2, Globe, Image, Mic, Music, Palette,
   PenTool, Rocket, ShieldCheck, Smartphone, Sparkles, Star, Trophy, Tv, Users, Video, Wand2, Zap,
+  Laptop, Landmark, Hospital, Building2, House, GraduationCap, Link2, HardHat, ShoppingBag, Bot, Waves, Pickaxe, Satellite, Building, Scale, CreditCard, Dna, TrainFront, UtensilsCrossed,
 } from "lucide-react";
 
 /**
@@ -13,6 +14,10 @@ const MAP: Record<string, typeof BookOpen> = {
   "🎶": Music, "🎨": Palette, "📋": ClipboardList, "🏆": Trophy, "📄": FileText, "🌎": Globe, "🌍": Globe, "🌏": Globe,
   "🎬": Clapperboard, "🎞️": Film, "🎞": Film, "📹": Video, "🖼️": Image, "🖼": Image, "✏️": PenTool, "✍️": PenTool,
   "⏱️": Clock, "⏰": Clock, "🛡️": ShieldCheck, "✨": Sparkles, "⭐": Star, "🚀": Rocket, "👥": Users, "⚡": Zap, "🪄": Wand2,
+  "💻": Laptop, "🏦": Landmark, "🏥": Hospital, "🏢": Building2, "🏠": House, "🎓": GraduationCap, "⛓️": Link2, "⛓": Link2,
+  "🏗️": HardHat, "🏗": HardHat, "🛍️": ShoppingBag, "🛍": ShoppingBag, "🤖": Bot, "🏛️": Landmark, "🏛": Landmark, "🌊": Waves,
+  "⛏️": Pickaxe, "⛏": Pickaxe, "🛸": Satellite, "🏙️": Building, "🏙": Building, "⚖️": Scale, "⚖": Scale, "💳": CreditCard,
+  "🔗": Link2, "🧬": Dna, "🚂": TrainFront, "🍔": UtensilsCrossed,
 };
 
 /** The icon for a live emoji, or null when the emoji has no match and the character itself is kept. */
