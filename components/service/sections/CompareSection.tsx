@@ -58,11 +58,16 @@ export function CompareSection({ b, accent, label, button = true, noTop, tone = 
         <Extras items={b.extraHtml} />
         {t && (
           <CompareToggle>
-          <table className="svc-compare relative mt-12 w-full border-separate border-spacing-0 text-left text-[16px]">
+          {/* Glass panel (owner 2026-12-03): frosted table over soft lemon/pink glows. */}
+          <div className="relative mt-12">
+          <div aria-hidden className="pointer-events-none absolute -left-16 -top-10 size-[380px] rounded-full bg-[var(--color-lemon)] opacity-40 blur-[110px]" />
+          <div aria-hidden className="pointer-events-none absolute -bottom-12 right-0 size-[360px] rounded-full bg-pink opacity-[0.18] blur-[110px]" />
+          <div className="relative rounded-[24px] border border-white/80 bg-white/45 shadow-[0_20px_60px_rgb(13_13_30/0.10)] backdrop-blur-xl">
+          <table className="svc-compare relative w-full border-separate border-spacing-0 text-left text-[16px]">
             <thead>
               <tr>
                 {t.head.map((h, i) => (
-                  <th key={h} scope="col" className={`sticky top-[84px] z-10 border-b border-line px-5 py-4 font-[family-name:var(--font-display)] text-[15px] font-bold ${i === 0 ? "rounded-tl-[24px] border-l bg-white text-ink" : ""} ${i === 1 ? "bg-[var(--color-lemon)] text-ink" : ""} ${i > 1 ? "bg-white text-ink-2" : ""} ${i === t.head.length - 1 ? "rounded-tr-[24px] border-r" : ""} border-t`}>
+                  <th key={h} scope="col" className={`sticky top-[84px] z-10 border-b border-white/70 px-5 py-4 font-[family-name:var(--font-display)] text-[15px] font-bold ${i === 0 ? "rounded-tl-[24px] border-l bg-white/70 text-ink backdrop-blur-xl" : ""} ${i === 1 ? "bg-[var(--color-lemon)] text-ink" : ""} ${i > 1 ? "bg-white/70 text-ink-2 backdrop-blur-xl" : ""} ${i === t.head.length - 1 ? "rounded-tr-[24px] border-r" : ""} border-t`}>
                     {h}
                   </th>
                 ))}
@@ -76,12 +81,12 @@ export function CompareSection({ b, accent, label, button = true, noTop, tone = 
                     const edge = `${ci === 0 ? "border-l" : ""} ${ci === r.length - 1 ? "border-r" : ""} ${last && ci === 0 ? "rounded-bl-[24px]" : ""} ${last && ci === r.length - 1 ? "rounded-br-[24px]" : ""}`;
                     if (ci === 0)
                       return (
-                        <th key={ci} scope="row" className={`h-16 border-b border-line px-5 font-[family-name:var(--font-display)] font-bold text-ink ${edge}`}>
+                        <th key={ci} scope="row" className={`h-16 border-b border-white/70 px-5 font-[family-name:var(--font-display)] font-bold text-ink ${edge}`}>
                           {/<[a-z]/i.test(c.html) ? <span className="[&_div]:mt-1 [&_div]:text-[13px] [&_div]:font-medium [&_div]:text-muted" dangerouslySetInnerHTML={{ __html: c.html }} /> : c.text}
                         </th>
                       );
                     return (
-                      <td key={ci} data-label={t.head[ci]} className={`h-16 border-b border-line px-5 ${ci === 1 ? "bg-[rgb(255_242_89/0.18)] font-semibold text-ink" : "text-ink-2"} ${edge}`}>
+                      <td key={ci} data-label={t.head[ci]} className={`h-16 border-b border-white/70 px-5 ${ci === 1 ? "bg-[rgb(255_242_89/0.18)] font-semibold text-ink" : "text-ink-2"} ${edge}`}>
                         <span className="flex items-center">
                           {ci === 1 ? <Check /> : <Dot />}
                           <span className="[&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4" dangerouslySetInnerHTML={{ __html: c.html }} />
@@ -93,6 +98,8 @@ export function CompareSection({ b, accent, label, button = true, noTop, tone = 
               ))}
             </tbody>
           </table>
+          </div>
+          </div>
           </CompareToggle>
         )}
 
