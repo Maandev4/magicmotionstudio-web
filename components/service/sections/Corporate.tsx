@@ -1,4 +1,4 @@
-import { Briefcase, Calendar, Clock, Compass, Gauge, Languages, Layers, Mail, MessageSquare, PenTool, Sparkles, Tag, Users, Wallet } from "lucide-react";
+import { Briefcase, Calendar, HeartPulse, MonitorSmartphone, Pill, ShieldCheck, Clock, Compass, Gauge, Languages, Layers, Mail, MessageSquare, PenTool, Sparkles, Tag, Users, Wallet } from "lucide-react";
 import type { Block, Head } from "@/lib/liveSections";
 import { ClampText } from "./Mobile";
 import { EYEBROW_PINK, H2_LIVE, INK_EYEBROW, SECTION_LG } from "@/components/service/sections/ui";
@@ -8,7 +8,7 @@ import { EYEBROW_PINK, H2_LIVE, INK_EYEBROW, SECTION_LG } from "@/components/ser
  * HTML). Intros follow the site-wide rule: left-aligned, at most two lines visible.
  */
 
-const ICONS = { compass: Compass, pen: PenTool, layers: Layers, calendar: Calendar, sparkles: Sparkles, users: Users, languages: Languages, message: MessageSquare, gauge: Gauge, tag: Tag, clock: Clock, briefcase: Briefcase, mail: Mail, wallet: Wallet } as const;
+export const ICONS = { compass: Compass, pen: PenTool, layers: Layers, calendar: Calendar, sparkles: Sparkles, users: Users, languages: Languages, message: MessageSquare, gauge: Gauge, tag: Tag, clock: Clock, briefcase: Briefcase, mail: Mail, wallet: Wallet, heart: HeartPulse, pill: Pill, monitor: MonitorSmartphone, shield: ShieldCheck } as const;
 export type IconName = keyof typeof ICONS;
 
 const split1 = (t: string) => {

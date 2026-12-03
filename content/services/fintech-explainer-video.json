@@ -76,10 +76,9 @@
     "bitzer-ag": "/wall/bitzer-720.webp"
   },
   "related": [
-    "/explainer-video-pricing/",
-    "/explainer-video-production/",
-    "/saas-explainer-video/",
-    "/healthcare-explainer-video/"
+    "/explainer-videos-for-fintech-and-financial-services/",
+    "/how-to-explain-a-complex-saas-product/",
+    "/how-much-does-an-explainer-video-really-cost-in-2026/"
   ],
   "processImages": [
     {
@@ -250,14 +249,43 @@
     "hero",
     "trust",
     "changes",
-    "content2",
     "work",
-    "process",
     "pricing",
+    "process",
     "reviews",
+    "band",
     "uses",
-    "what",
+    "content2",
     "content3",
     "faq"
+  ],
+  "blocks": {
+    "uses": {
+      "tone": "panel",
+      "carousel": true,
+      "teaser": 2,
+      "intro": "sentence"
+    },
+    "content2": {
+      "tone": "white",
+      "intro": "sentence"
+    },
+    "content3": {
+      "tone": "ink",
+      "intro": "sentence",
+      "featuresRow": [
+        "monitor",
+        "users",
+        "sparkles",
+        "briefcase"
+      ]
+    }
+  },
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles",
+  "skip": [
+    "what"
   ]
 }

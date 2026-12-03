@@ -14,6 +14,7 @@ import { FounderBlock } from "@/components/service/sections/Founder";
 import { CompareChanges } from "@/components/service/sections/CompareChanges";
 import { EstimateButton } from "@/components/EstimateQuiz";
 import { ClampText, MobileMore } from "./Mobile";
+import { ICONS, type IconName } from "./Corporate";
 import { Scroller } from "@/components/service/Scroller";
 import { WRAP, SECTION_LG as SECTION, EYEBROW, H2_LIVE as H2 } from "./ui";
 
@@ -230,11 +231,11 @@ export function Raw({ html, dark, label }: { html: string; dark?: boolean; label
 }
 
 /** Generic live block: heading, optional stats/table, cards, stand-alone links. */
-export function ContentSection({ intro, calloutSide, b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop, packageTiming, compact, noTop, teaser = 4, glass }: { /** Quick answer beside the head (SectionHead). */ calloutSide?: boolean; /** Intro display mode (SectionHead). */ intro?: "sentence" | "clamp"; b: Block; /** Carousel card lines before "Read more". */ teaser?: number; /** Frosted cards over soft lemon/pink glows (owner 2026-12-02). */ glass?: boolean; /** Heading shown in an accordion summary. */ noTop?: boolean; /** Long reads clamped (page config). */ compact?: boolean; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean; /** Package card title -> delivery chip text where live has none (page config). */ packageTiming?: Record<string, string> }) {
+export function ContentSection({ featuresRow, intro, calloutSide, b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop, packageTiming, compact, noTop, teaser = 4, glass }: { /** Short feature list as a full-width row of glass cards with icons (owner 2026-12-03). */ featuresRow?: IconName[]; /** Quick answer beside the head (SectionHead). */ calloutSide?: boolean; /** Intro display mode (SectionHead). */ intro?: "sentence" | "clamp"; b: Block; /** Carousel card lines before "Read more". */ teaser?: number; /** Frosted cards over soft lemon/pink glows (owner 2026-12-02). */ glass?: boolean; /** Heading shown in an accordion summary. */ noTop?: boolean; /** Long reads clamped (page config). */ compact?: boolean; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean; /** Package card title -> delivery chip text where live has none (page config). */ packageTiming?: Record<string, string> }) {
   const pieces = blockPieces(b);
   const words = (h: string) => h.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
   // Short feature lists (≤5 items, ≤40 words each) sit in a sticky ink aside beside the prose, like the SaaS formula card.
-  const featureAside = b.features.length > 0 && b.features.length <= 5 && b.features.every((f) => words(f.textHtml) <= 40) && !b.steps
+  const featureAside = !featuresRow && b.features.length > 0 && b.features.length <= 5 && b.features.every((f) => words(f.textHtml) <= 40) && !b.steps
     // The same figures read twice (corporate page: the stat tiles also parsed as features) show once, as the stats.
     && !b.features.every((f) => b.stats.some((st) => st.value === f.title.trim()));
   const side = b.stats.length > 0 || !!b.steps || !!b.timeline || featureAside;
@@ -599,7 +600,29 @@ export function ContentSection({ intro, calloutSide, b, tone, label, cardsCols =
             </div>
           )}
         </div>
-        {b.features.length > 0 && !featureAside && (
+        {b.features.length > 0 && featuresRow && <Extras items={b.extraHtml} dark={dark} className="mt-4" more={!!intro} />}
+        {b.features.length > 0 && featuresRow && (
+          <div className="mt-12">
+            {b.featuresTitle && <p className={`${EYEBROW} mb-5 ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`}>{b.featuresTitle}</p>}
+            <ul className={`grid auto-rows-fr gap-5 sm:grid-cols-2 ${b.features.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
+              {b.features.map((x, i) => {
+                const Icon = featuresRow[i] ? ICONS[featuresRow[i]] : null;
+                return (
+                  <li key={x.title} className={`flex flex-col rounded-[24px] border p-6 backdrop-blur-xl lg:p-7 ${dark ? "border-white/15 bg-white/[0.06]" : "border-white/80 bg-white/55 shadow-[0_8px_32px_rgb(13_13_30/0.08)]"}`}>
+                    {Icon && (
+                      <span aria-hidden className={`flex size-11 items-center justify-center rounded-[14px] ${dark ? "bg-[var(--color-lemon)] text-ink" : "bg-ink text-[var(--color-lemon)]"}`}>
+                        <Icon className="size-5" strokeWidth={2} />
+                      </span>
+                    )}
+                    <h3 className={`mt-5 font-[family-name:var(--font-display)] !text-[20px] !font-black !leading-tight ${dark ? "text-white" : "text-ink"}`}>{x.title}</h3>
+                    <p className={`prose-live mt-2 text-[16px] leading-relaxed ${dark ? "text-white/75" : "text-ink-2"}`} dangerouslySetInnerHTML={{ __html: x.textHtml }} />
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        )}
+        {b.features.length > 0 && !featureAside && !featuresRow && (
           // Longer feature lists: the reason-card style (as the SaaS "Why choose" cards).
           <div className="mt-12">
             {b.featuresTitle && <p className={`${EYEBROW} mb-4 ${dark ? "text-[var(--color-lemon)]" : "text-ink"}`}>{b.featuresTitle}</p>}
@@ -753,7 +776,7 @@ export function ContentSection({ intro, calloutSide, b, tone, label, cardsCols =
             </ul>
           );
         })()}
-        {!featureAside && <Extras items={b.extraHtml} dark={dark} more={!!intro} />}
+        {!featureAside && !(featuresRow && b.features.length > 0) && <Extras items={b.extraHtml} dark={dark} more={!!intro} />}
         <Links links={b.links} dark={dark} />
       </div>
     </section>

@@ -258,7 +258,13 @@
     "content2": {
       "tone": "ink",
       "intro": "sentence",
-      "calloutSide": true
+      "calloutSide": true,
+      "featuresRow": [
+        "heart",
+        "pill",
+        "monitor",
+        "shield"
+      ]
     }
   },
   "closingExtras": false,
