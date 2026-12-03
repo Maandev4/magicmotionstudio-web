@@ -6,6 +6,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import pricing from "@/content/pricing.json";
 import { parseFaq } from "@/lib/liveSections";
+import { headingSpace } from "@/lib/content";
 import { autoLayout } from "@/lib/serviceLayout";
 import site from "@/content/site.json";
 
@@ -123,7 +124,7 @@ export type LiveServiceData = {
   pricingCategory: string;
   preselect: string;
   sections: { hero: number; process: number; faq: number; decor: number[] };
-  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; /** "content" opts a block out of the auto layout's compare design into the generic one (a yes/no table whose cells carry text, which CompareSection drops). */ layout?: "compare" | "videos" | "raw" | "content" | "process"; /** Live rows wider than a phone (neighbourhood marquees): the block scrolls sideways instead of the page. */ scrollX?: boolean; accent?: string; mobileInitial?: number; carousel?: boolean; /** Render as an accordion row (H2 in the summary). */ collapse?: boolean; /** Long reads clamped to ~10 lines + Read more. */ compact?: boolean; flushTop?: boolean; /** Carousel card text clamped to this many lines before "Read more" (default 4). */ teaser?: number; /** Dark band with a faint background still (fixed on desktop, like the homepage hero); owner 2026-12-02. */ backdrop?: string; /** Backdrop band text centred (owner 2026-12-02). */ center?: boolean; /** Corporate page section layouts (owner 2026-12-03). */ corp?: { kind: "why" | "types" | "cost" | "explained"; icons?: import("@/components/service/sections/Corporate").IconName[]; drop?: string[]; cols?: 2 | 3 | 4; keep?: { p: number; s: number }[]; keepFull?: number[] }; /** 3D page section layouts (owner 2026-12-02). */ three?: { kind: "dimension" | "perform" | "stack" | "cost"; merge?: string; media?: import("@/components/service/sections/ThreeD").MediaCfg; lowers?: string[]; tail?: boolean; timeline?: boolean }; /** Split section: heading left, image card right, callouts as a comparison (3D page). */ split?: { image: string; alt: string; w: number; h: number; video?: string }; /** Portfolio rows defined in the config (live copy + stills), rendered with the locked portfolio rows. */ rows?: import("@/components/home/WorkRows").WorkRow[]; /** Frosted glass cards over soft glows (owner 2026-12-02). */ glass?: boolean; /** Stacked card colour (sticky rounded panels sliding over each other; owner 2026-12-02). */ stack?: "ink" | "blue" | "panel"; /** Videos block: the homepage "Work that did a job" rows instead of the live tiles (owner 2026-12-01). */ homeWork?: boolean; /** In-page anchor kept from the live page (e.g. "our-3d-work"). */ id?: string }>;
+  blocks: Record<string, { section: number; tone: "white" | "panel" | "ink"; cols?: 2 | 3; /** "content" opts a block out of the auto layout's compare design into the generic one (a yes/no table whose cells carry text, which CompareSection drops). */ layout?: "compare" | "videos" | "raw" | "content" | "process"; /** Live rows wider than a phone (neighbourhood marquees): the block scrolls sideways instead of the page. */ scrollX?: boolean; accent?: string; mobileInitial?: number; carousel?: boolean; /** Render as an accordion row (H2 in the summary). */ collapse?: boolean; /** Long reads clamped to ~10 lines + Read more. */ compact?: boolean; flushTop?: boolean; /** Carousel card text clamped to this many lines before "Read more" (default 4). */ teaser?: number; /** Dark band with a faint background still (fixed on desktop, like the homepage hero); owner 2026-12-02. */ backdrop?: string; /** Backdrop band text centred (owner 2026-12-02). */ center?: boolean; /** Corporate page section layouts (owner 2026-12-03). */ corp?: { kind: "why" | "types" | "cost" | "explained"; icons?: import("@/components/service/sections/Corporate").IconName[]; drop?: string[]; cols?: 2 | 3 | 4; keep?: { p: number; s: number }[]; keepFull?: number[] }; /** 3D page section layouts (owner 2026-12-02). */ three?: { kind: "dimension" | "perform" | "stack" | "cost"; merge?: string; media?: import("@/components/service/sections/ThreeD").MediaCfg; lowers?: string[]; tail?: boolean; timeline?: boolean }; /** Split section: heading left, image card right, callouts as a comparison (3D page). */ split?: { image: string; alt: string; w: number; h: number; video?: string }; /** Portfolio rows defined in the config (live copy + stills), rendered with the locked portfolio rows. */ rows?: import("@/components/home/WorkRows").WorkRow[]; /** Frosted glass cards over soft glows (owner 2026-12-02). */ glass?: boolean; /** Stacked card colour (sticky rounded panels sliding over each other; owner 2026-12-02). */ stack?: "ink" | "blue" | "panel"; /** Videos block: the homepage "Work that did a job" rows instead of the live tiles (owner 2026-12-01). */ homeWork?: boolean; /** In-page anchor kept from the live page (e.g. "our-3d-work"). */ id?: string; /** Intro display (owner 2026-12-03): "sentence" = first sentence + Read more, "clamp" = 3 lines + Read more. */ intro?: "sentence" | "clamp"; /** CompareSection: table rows visible before "Show full comparison". */ compareRows?: number; /** CompareSection: reason cards as a compact icon grid (one icon per card, in order). */ reasonIcons?: import("@/components/service/sections/Corporate").IconName[] }>;
   order: string[];
   processImages: { image: string; alt: string }[];
   /** Hero wall stills (homepage frame rules: our work only, no close-ups, no cut-off text). */
@@ -253,9 +254,12 @@ export function applyEdits<T extends { sections: { html: string }[]; schemaLive:
   const run = (s: string) =>
     noEmDash(
       edits.reduce((acc, e) => {
-        if (!acc.includes(e.find)) return acc;
+        // Headings carry a space before <br> / between adjacent spans (lib/content.ts headingSpace); edits written
+        // against the raw live markup match through the same normalisation.
+        const [find, replace] = acc.includes(e.find) ? [e.find, e.replace] : [headingSpace(e.find), headingSpace(e.replace)];
+        if (!acc.includes(find)) return acc;
         hits.set(e.find, (hits.get(e.find) ?? 0) + 1);
-        return acc.split(e.find).join(e.replace);
+        return acc.split(find).join(replace);
       }, s),
     );
   const walk = (n: unknown): unknown =>

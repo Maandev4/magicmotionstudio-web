@@ -92,10 +92,44 @@ export function Callouts({ items, dark }: { items: Head["callouts"]; dark?: bool
   );
 }
 
-export function SectionHead({ h, dark, center: centerProp, noLinks, lead, split, noTop }: { h: Head; dark?: boolean; center?: boolean; noLinks?: boolean; /** First intro paragraph as a 20px lead. */ lead?: boolean; /** lg+: eyebrow + H2 left, intro right (card-grid sections). */ split?: boolean; /** Eyebrow and H2 shown elsewhere (accordion summary): left out here. */ noTop?: boolean }) {
+export function SectionHead({ h, dark, center: centerProp, noLinks, lead, split, noTop, intro: introMode }: { /** Intro display (page config, owner 2026-12-03): "sentence" = first sentence visible, the rest behind Read more; "clamp" = 3 lines + Read more. All words stay in the HTML. */ intro?: "sentence" | "clamp"; h: Head; dark?: boolean; center?: boolean; noLinks?: boolean; /** First intro paragraph as a 20px lead. */ lead?: boolean; /** lg+: eyebrow + H2 left, intro right (card-grid sections). */ split?: boolean; /** Eyebrow and H2 shown elsewhere (accordion summary): left out here. */ noTop?: boolean }) {
   // Section intros are left-aligned (DESIGN-LOCK site-wide rule, owner 2026-12-03); centred only when asked for.
   const center = centerProp ?? false;
-  const intro = h.introHtml.map((p, i) => (
+  const pCls = (i: number) => `prose-live ${split ? "lg:mt-0" : ""} mt-4 max-w-[66ch] leading-relaxed ${center ? "mx-auto" : ""} [&_a]:underline [&_a]:underline-offset-4 ${
+    lead && i === 0 ? `text-[19px] lg:text-[21px] ${dark ? "text-white" : "text-ink"}` : `text-[18px] ${dark ? "text-white/80" : "text-ink-2"}`
+  } ${dark ? "[&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "[&_strong]:text-ink"}`;
+  if (introMode && h.introHtml.length) {
+    lead = false;
+  }
+  const sentenceSplit = (() => {
+    if (introMode !== "sentence" || !h.introHtml.length) return null;
+    const m = h.introHtml[0].match(/^([\s\S]*?[.!?])\s+(?=[A-Z<])([\s\S]*)$/);
+    return m ? { first: m[1], rest: [m[2], ...h.introHtml.slice(1)] } : { first: h.introHtml[0], rest: h.introHtml.slice(1) };
+  })();
+  const introAlt =
+    introMode === "clamp" ? (
+      <ClampText lines={3} lineHeight={29.25} dark={dark} className="mt-4">
+        {h.introHtml.map((p, i) => (
+          <p key={i} className={`${pCls(1)} ${i === 0 ? "!mt-0" : ""}`} dangerouslySetInnerHTML={{ __html: p }} />
+        ))}
+      </ClampText>
+    ) : sentenceSplit ? (
+      <>
+        <p className={pCls(1)} dangerouslySetInnerHTML={{ __html: sentenceSplit.first }} />
+        {sentenceSplit.rest.length > 0 && (
+          <details className="group/rm mt-1">
+            <summary className={`inline-flex min-h-11 cursor-pointer list-none items-center font-[family-name:var(--font-display)] text-[15px] font-bold underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden ${dark ? "text-[var(--color-lemon)]" : "text-ink"}`}>
+              <span className="group-open/rm:hidden">Read more</span>
+              <span className="hidden group-open/rm:inline">Show less</span>
+            </summary>
+            {sentenceSplit.rest.map((p, i) => (
+              <p key={i} className={`${pCls(1)} ${i === 0 ? "!mt-1" : ""}`} dangerouslySetInnerHTML={{ __html: p }} />
+            ))}
+          </details>
+        )}
+      </>
+    ) : null;
+  const intro = introAlt ?? h.introHtml.map((p, i) => (
     <p
       key={i}
       className={`prose-live ${split ? "lg:mt-0" : ""} mt-4 max-w-[66ch] leading-relaxed ${center ? "mx-auto" : ""} [&_a]:underline [&_a]:underline-offset-4 ${
@@ -172,7 +206,7 @@ export function Raw({ html, dark, label }: { html: string; dark?: boolean; label
 }
 
 /** Generic live block: heading, optional stats/table, cards, stand-alone links. */
-export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop, packageTiming, compact, noTop, teaser = 4, glass }: { b: Block; /** Carousel card lines before "Read more". */ teaser?: number; /** Frosted cards over soft lemon/pink glows (owner 2026-12-02). */ glass?: boolean; /** Heading shown in an accordion summary. */ noTop?: boolean; /** Long reads clamped (page config). */ compact?: boolean; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean; /** Package card title -> delivery chip text where live has none (page config). */ packageTiming?: Record<string, string> }) {
+export function ContentSection({ intro, b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop, packageTiming, compact, noTop, teaser = 4, glass }: { /** Intro display mode (SectionHead). */ intro?: "sentence" | "clamp"; b: Block; /** Carousel card lines before "Read more". */ teaser?: number; /** Frosted cards over soft lemon/pink glows (owner 2026-12-02). */ glass?: boolean; /** Heading shown in an accordion summary. */ noTop?: boolean; /** Long reads clamped (page config). */ compact?: boolean; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean; /** Package card title -> delivery chip text where live has none (page config). */ packageTiming?: Record<string, string> }) {
   const pieces = blockPieces(b);
   const words = (h: string) => h.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
   // Short feature lists (≤5 items, ≤40 words each) sit in a sticky ink aside beside the prose, like the SaaS formula card.
@@ -402,7 +436,7 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
       <div className={hideHead ? `${WRAP} pb-14 lg:pb-20` : flushTop ? `${WRAP} pb-14 pt-2 lg:pb-20 lg:pt-4` : SECTION}>
         <div className={side ? "grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_420px] lg:gap-16" : ""}>
           <div>
-            {!hideHead && b.head && <SectionHead noTop={noTop} h={b.head} dark={dark} lead={side} />}
+            {!hideHead && b.head && <SectionHead noTop={noTop} h={b.head} dark={dark} lead={side} intro={intro} />}
             {/* A live call-to-action button (the old site's quote modal) becomes this site's quote button, with its
                 own label. Owner's design review 2026-11-24: these labels were the only word of the closing blocks
                 that nothing accounted for, so 12 sections fell back to raw markup. */}

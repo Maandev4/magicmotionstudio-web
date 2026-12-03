@@ -139,3 +139,22 @@ export function ClampText({ children, lines = 6, lineHeight = 27.2, className = 
     </div>
   );
 }
+
+/** Table rows past `rows` hidden behind "Show full comparison" (owner 2026-12-03). Rows stay in the HTML. */
+export function RowsToggle({ rows, total, children }: { rows?: number; total: number; children: React.ReactNode }) {
+  const [open, setOpen] = useState(false);
+  if (!rows || total <= rows) return <>{children}</>;
+  return (
+    <div data-rows={open ? undefined : rows}>
+      {children}
+      <button
+        type="button"
+        aria-expanded={open}
+        onClick={() => setOpen((o) => !o)}
+        className="mt-6 inline-flex min-h-12 items-center rounded-full border-2 border-ink px-7 font-[family-name:var(--font-display)] text-[16px] font-bold text-ink transition hover:bg-[var(--color-lemon)]"
+      >
+        {open ? "Show fewer rows" : "Show full comparison"}
+      </button>
+    </div>
+  );
+}

@@ -29,6 +29,10 @@ export type Doc = {
 
 let cache: Map<string, Doc> | null = null;
 
+/** Space before a <br> and between adjacent inline tags, so heading words never run together in textContent. */
+export const headingSpace = (h: string) =>
+  h.replace(/(?<!\s)(<br\s*\/?>)/g, " $1").replace(/(<\/(?:span|em|strong|b|i)>)(<(?:span|em|strong|b|i)\b)/g, "$1 $2");
+
 /** All imported pages and posts, keyed by path (read once at build time). */
 export function allDocs(): Map<string, Doc> {
   if (cache) return cache;
@@ -64,6 +68,13 @@ export function allDocs(): Map<string, Doc> {
     cache.set(path, { ...d, h1: list.some((e) => e.in === "h1") ? h1(d.h1Html).replace(/<[^>]+>/g, "") : d.h1, h1Html: h1(d.h1Html), seo: walk(head)(d.seo) as Doc["seo"], sections: d.sections.map((x) => ({ ...x, html: body(x.html) })), schemaLive: walk(body)(d.schemaLive) as unknown[] });
     const stale = list.filter((e) => !hits.has(e.find));
     if (stale.length) throw new Error(`content/edits.json ${path}: edits no longer match: ${stale.map((e) => e.find.slice(0, 60)).join(" | ")}`);
+  }
+  // Headings keep a space where a <br> or two adjacent spans split words: "explainer<br>videos" reads as
+  // "explainervideos" in textContent (what crawlers index). Visual output is unchanged (owner 2026-12-03).
+  const spaced = (html: string) => html.replace(/<(h[1-3])\b[^>]*>[\s\S]*?<\/\1>/g, headingSpace);
+  for (const [path, d] of cache) {
+    const h1Html = spaced(`<h1>${d.h1Html}</h1>`).slice(4, -5);
+    cache.set(path, { ...d, h1Html, sections: d.sections.map((x) => ({ ...x, html: spaced(x.html) })) });
   }
   return cache;
 }

@@ -1375,6 +1375,12 @@
    "match": "^h2: Ten years of animation for business audiences",
    "reason": "Owner 2026-12-03: the \"Ten years of animation for business audiences\" production-record section removed from the corporate page.",
    "source": "owner 2026-12-03"
+  },
+  {
+   "path": "/explainer-video-production-adelaide/",
+   "check": "text-overlap",
+   "reason": "Heading word spacing (owner 2026-12-03, /saas-explainer-video/ design pass): headings now keep a space where a <br> or two adjacent spans split words, so the baseline's own run-together heading tokens (\"adelaidebacked\", \"adelaidedo\", \"foradelaide's\") no longer exist; they read as \"Adelaide backed\", \"Adelaide do\", \"for Adelaide's\". 0.939. Every live word still renders; the remaining absent tokens are the existing R1/R2/R6 removals and the baseline's header/footer chrome.",
+   "source": "owner 2026-12-03 (SaaS design pass, item 1)"
   }
  ]
 }

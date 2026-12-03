@@ -1,6 +1,6 @@
 {
  "base": "http://localhost:3100",
- "total": 4367,
+ "total": 4399,
  "failing": 0,
  "failingByCheck": {},
  "rules": [
@@ -134,7 +134,7 @@
    "path": "*",
    "check": "link-missing",
    "reason": "Old related grids and post-meta links replaced by Related blocks; per-page internal link counts at or above live (1 post 2 short). Approved by owner 2026-11-09.",
-   "hits": 1000
+   "hits": 1003
   },
   {
    "path": "/anime-animation-studio/",
@@ -266,7 +266,7 @@
    "path": "*",
    "check": "text-overlap",
    "reason": "Gaps are old chrome, forms, comments and words run together in the baseline (5 of the pages sampled by hand; the rest not read)",
-   "hits": 53
+   "hits": 52
   },
   {
    "path": "/contact/",
@@ -923,12 +923,6 @@
    "hits": 1
   },
   {
-   "path": "/about-us/",
-   "check": "text-overlap",
-   "reason": "Rollout batch A (owner 2026-12-01): the founder facts, the numbers, the timeline, the team and the three confirmed reviews now render as separate labels and values, so the baseline's run-together tokens from those blocks (\"served2016founded\", \"animationrolefounder\", \"40%demo\", \"lklauren\", \"5average\", \"rating98%on\") no longer exist. Checked token by token: every other absent token is old menu or footer chrome. 0.936. Every live word still renders.",
-   "hits": 0
-  },
-  {
    "path": "/animation-video-cost/",
    "check": "text-overlap",
    "reason": "Rollout batch A (owner 2026-12-01): tables, tiers and the budget breakdown render as separate cells, so the baseline's run-together tokens (\"platform$5\", \"exportscorporate\", \"starsflawless\", \"served1010yrs\") no longer exist. The only real words absent are approved accuracy fixes already in content/changes.md: \"Fiverr etc.\" (R6, now \"freelance marketplaces\"), \"Unlimited revision rounds within defined stages\" (now up to 3 revision rounds per stage) and \"Starter and Pro\" (now Launch and Growth). 0.898.",
@@ -968,7 +962,7 @@
    "path": "/2d-animation-studio/",
    "check": "image-missing",
    "reason": "Owner 2026-12-01: the trust mosaic under the hero (\"Our Promise\", the six stat tiles and the wall of stills behind them) is removed from this page, as on /anime-animation-studio/.",
-   "hits": 18
+   "hits": 21
   },
   {
    "path": "/about-us/",
@@ -1172,6 +1166,102 @@
    "path": "/corporate-explainer-video/",
    "check": "text-overlap",
    "reason": "Owner 2026-12-01 (corporate page design pass): cost cards, style tags, the Not/Measure rows and the glossary render as separate words, so the baseline's run-together tokens (\"stylelargestmotion\", \"022d recognitionillustrated\", \"versionsoften\") no longer exist. The \"Our Promise\" mosaic was already off this page as decoration since batch 1, and the old hero form's hidden states are removed. Checked token by token: every live heading and sentence renders. 0.90.",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "title",
+   "reason": "New title \"2D Animation Studio & Services | Magic Motion Studio\" (owner SEO pass).",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "description",
+   "reason": "New meta description (owner SEO pass); OG/Twitter match.",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "h1",
+   "reason": "H1 \"The 2D animation studio built for your brand.\" (owner SEO pass); accent script kept.",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "reason": "Six-styles H2 now \"Six styles of 2D animation services. One company.\" (owner SEO pass).",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "reason": "Character card heading now \"2D character animation services\" (owner SEO pass).",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "reason": "\"What makes us different\" renders as the locked CompareChanges block (owner design pass): the six card titles are now Magic Motion Studio list items with their full live text under each, the \"Most studios\" lines in the left column. Every word stays.",
+   "hits": 6
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "reason": "The two back-to-back review sections are merged into one in the locked position (owner design pass): its confirmed 2D reviews follow the homepage set under \"What clients say after we deliver.\"",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "jsonld-type-missing",
+   "reason": "Article schema removed on this service page (owner SEO pass); Service, FAQPage, VideoObject and BreadcrumbList stay.",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "jsonld-type-missing",
+   "reason": "Person node was only the removed Article's author (owner SEO pass).",
+   "hits": 1
+  },
+  {
+   "path": "/motion-graphics-services/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-12-02: the live project tiles under the portfolio rows (Coding platform / Tech / SaaS product / Product / Explainer / Brand motion graphics, See the full portfolio) are removed; the portfolio rows stay.",
+   "hits": 3
+  },
+  {
+   "path": "/3d-animation/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-12-02: the Studio expertise feature cards (technical director, on time, end-to-end in-house, full file ownership) and the \"Your happiness, our guarantee\" Start a Project strip removed from the 3D page.",
+   "hits": 4
+  },
+  {
+   "path": "/3d-animation/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-12-02: removed the Studio expertise feature cards, the \"Your happiness, our guarantee\" strip with Start a Project, and the \"Because those variables swing so widely…\" quote line with Get a 3D Quote. Every other live word renders. 0.928.",
+   "hits": 1
+  },
+  {
+   "path": "/3d-animation/",
+   "check": "heading-missing",
+   "reason": "owner 3D redesign 2026-12-02: the \"3D character animation that performs, not just moves\" section removed completely (its steps repeat the 3D pipeline section, which stays).",
+   "hits": 1
+  },
+  {
+   "path": "/corporate-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-12-03: the first Why-us card \"The disciplines on your project\" removed (it repeated the section's second paragraph, which stays as the lead-in line).",
+   "hits": 2
+  },
+  {
+   "path": "/corporate-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-12-03: the \"Ten years of animation for business audiences\" production-record section removed from the corporate page.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-adelaide/",
+   "check": "text-overlap",
+   "reason": "Heading word spacing (owner 2026-12-03, /saas-explainer-video/ design pass): headings now keep a space where a <br> or two adjacent spans split words, so the baseline's own run-together heading tokens (\"adelaidebacked\", \"adelaidedo\", \"foradelaide's\") no longer exist; they read as \"Adelaide backed\", \"Adelaide do\", \"for Adelaide's\". 0.939. Every live word still renders; the remaining absent tokens are the existing R1/R2/R6 removals and the baseline's header/footer chrome.",
    "hits": 1
   }
  ],

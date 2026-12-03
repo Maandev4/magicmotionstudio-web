@@ -145,16 +145,11 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         added
         eyebrow={shared.pricing.eyebrow}
         heading={
-          // The pricing page keeps its live question as a real H2 (owner 2026-12-01, tracker row 3); same look.
-          data.pricingHeadingTag === "h2" ? (
-            <h2 className={`${H2} mt-5 font-[family-name:var(--font-display)] text-[clamp(32px,3.4vw,47px)] font-black leading-[1.05] tracking-[-0.04em] [&_span]:text-pink-ink`}>
-              {(data.pricingHeading ?? shared.pricing.h2).before} <span>{(data.pricingHeading ?? shared.pricing.h2).accent}</span>
-            </h2>
-          ) : (
-          <p className={`${H2} mt-5 font-[family-name:var(--font-display)] text-[clamp(32px,3.4vw,47px)] font-black leading-[1.05] tracking-[-0.04em] [&_span]:text-pink-ink`}>
+          // Real H2 on every live page (owner 2026-12-03). !leading keeps the old <p> line height against the unlayered `main h2`
+          // rule; the pricing page (pricingHeadingTag, h2 since 2026-12-01) keeps its approved look.
+          <h2 className={`${H2} mt-5 font-[family-name:var(--font-display)] text-[clamp(32px,3.4vw,47px)] font-black leading-[1.05] tracking-[-0.04em] [&_span]:text-pink-ink ${data.pricingHeadingTag === "h2" ? "" : "!leading-[1.05]"}`}>
             {(data.pricingHeading ?? shared.pricing.h2).before} <span>{(data.pricingHeading ?? shared.pricing.h2).accent}</span>
-          </p>
-          )
+          </h2>
         }
         short={shared.pricing.short}
         moreHref={data.pricingMoreHref ?? shared.pricing.more.href}
@@ -560,9 +555,9 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     }
     blocks[key] =
       cfg.layout === "compare" && pb.head && covers(pb.source, blockPieces(pb)) ? (
-        <CompareSection key={key} b={pb} accent={cfg.accent} label={key} button={key === lastCompare} noTop={cfg.collapse} tone={cfg.tone} />
+        <CompareSection key={key} b={pb} accent={cfg.accent} label={key} button={key === lastCompare} noTop={cfg.collapse} tone={cfg.tone} intro={cfg.intro} rows={cfg.compareRows} reasonIcons={cfg.reasonIcons} />
       ) : (
-        <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} flushTop={cfg.flushTop} packageTiming={data.packageTiming} compact={cfg.compact} noTop={cfg.collapse} teaser={cfg.teaser} glass={cfg.glass} />
+        <LiveBlock key={key} b={pb} tone={cfg.tone} label={key} cardsCols={cfg.cols} mobileInitial={cfg.mobileInitial} carousel={cfg.carousel} flushTop={cfg.flushTop} packageTiming={data.packageTiming} compact={cfg.compact} noTop={cfg.collapse} teaser={cfg.teaser} glass={cfg.glass} intro={cfg.intro} />
       );
     // Long sections as accordion rows (owner 2026-12-01): `collapse` in the block config.
     if (cfg.collapse) blocks[key] = <Collapse key={key} h={pb.head} label={key}>{blocks[key]}</Collapse>;

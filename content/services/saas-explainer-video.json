@@ -5,15 +5,27 @@
   "blocks": {
     "why": {
       "accent": "choose",
-      "tone": "white"
+      "tone": "white",
+      "intro": "sentence",
+      "compareRows": 6,
+      "reasonIcons": [
+        "tag",
+        "clock",
+        "briefcase",
+        "layers",
+        "mail",
+        "wallet"
+      ]
     },
     "uses": {
       "tone": "panel",
       "carousel": true,
-      "teaser": 2
+      "teaser": 2,
+      "intro": "sentence"
     },
     "what": {
-      "tone": "ink"
+      "tone": "ink",
+      "intro": "clamp"
     }
   },
   "processImages": [
@@ -335,8 +347,8 @@
     },
     {
       "find": "<span>12 years, 1,000+ SaaS videos</span>",
-      "replace": "<span>10+ years, 1,000+ SaaS videos</span>",
-      "note": "Founding claim: '10+ years' (owner 2026-11-18)"
+      "replace": "<span>10+ years, 1,000+ videos delivered</span>",
+      "note": "Founding claim: '10+ years' (owner 2026-11-18); 1,000+ is the studio total, not SaaS-only (owner 2026-12-03)"
     },
     {
       "find": "<h3>B2B SaaS specialists since 2014</h3>",

@@ -250,6 +250,9 @@ header a, header summary, a.rounded-full, button.rounded-full, .btn { font-famil
 .svc-table td:nth-child(2) { font-weight: 700; color: var(--color-ink); background: rgb(255 242 89 / 0.35); }
 .svc-table tr:last-child td { border-bottom: 0; }
 
+/* Comparison rows past the first six behind "Show full comparison" (RowsToggle, owner 2026-12-03). */
+[data-rows="6"] .svc-compare tbody tr:nth-child(n + 7) { display: none !important; }
+
 /* Live-content "why" comparison table: under md each row becomes a stacked card (same <table>, CSS only). */
 @media (max-width: 767px) {
   .svc-compare, .svc-compare tbody, .svc-compare tr, .svc-compare th, .svc-compare td { display: block; }

@@ -1,8 +1,9 @@
 import * as cheerio from "cheerio";
 import type { Block } from "@/lib/liveSections";
 import { EstimateButton } from "@/components/EstimateQuiz";
-import { ClampText, CompareToggle, MobileMore } from "./Mobile";
-import { Callouts, Extras } from "./ContentSection";
+import { ClampText, CompareToggle, MobileMore, RowsToggle } from "./Mobile";
+import { Callouts, Extras, SectionHead } from "./ContentSection";
+import { CardGrid, type IconName } from "./Corporate";
 
 /**
  * "Why choose us" layout for the live-content variant (owner brief 2026-11-18, /saas-explainer-video/).
@@ -43,21 +44,27 @@ const Check = () => (
 );
 const Dot = () => <span aria-hidden className="mr-2.5 inline-block h-[2px] w-3 shrink-0 rounded-full bg-[#9a98a3]" />;
 
-export function CompareSection({ b, accent, label, button = true, noTop, tone = "white" }: { b: Block; accent?: string; label: string; /** Section background (page config). */ tone?: "white" | "panel" | "ink"; /** Only the last comparison/reasons block on a page carries the button. */ button?: boolean; /** Heading shown in an accordion summary. */ noTop?: boolean }) {
+export function CompareSection({ b, accent, label, button = true, noTop, tone = "white", intro, rows, reasonIcons }: { /** Intro display (SectionHead modes). */ intro?: "sentence" | "clamp"; /** Table rows visible before "Show full comparison" (all rows stay in the HTML). */ rows?: number; /** Reason cards as a compact 3-column icon grid. */ reasonIcons?: IconName[]; b: Block; accent?: string; label: string; /** Section background (page config). */ tone?: "white" | "panel" | "ink"; /** Only the last comparison/reasons block on a page carries the button. */ button?: boolean; /** Heading shown in an accordion summary. */ noTop?: boolean }) {
   const t = b.tableHtml ? parseTable(b.tableHtml) : null;
   return (
     <section data-block="live" data-live={label} className={tone === "panel" ? "bg-panel" : "bg-white"}>
       <div className="mx-auto max-w-[1200px] px-4 py-14 sm:px-8 lg:py-20">
         {!noTop && b.head?.eyebrow && <p className={EYEBROW}>{b.head.eyebrow}</p>}
         {!noTop && <div className="mt-2">{b.head && accentH2(b.head.h2Html, accent)}</div>}
-        {b.head?.introHtml.map((p, i) => (
-          <p key={i} className="prose-live mt-5 max-w-[760px] text-[20px] leading-relaxed text-ink-2 [&_a]:font-medium [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4" dangerouslySetInnerHTML={{ __html: p }} />
-        ))}
-
-        {b.head && <Callouts items={b.head.callouts} />}
+        {intro && b.head ? (
+          <SectionHead h={b.head} noTop noLinks intro={intro} />
+        ) : (
+          <>
+            {b.head?.introHtml.map((p, i) => (
+              <p key={i} className="prose-live mt-5 max-w-[760px] text-[20px] leading-relaxed text-ink-2 [&_a]:font-medium [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4" dangerouslySetInnerHTML={{ __html: p }} />
+            ))}
+            {b.head && <Callouts items={b.head.callouts} />}
+          </>
+        )}
         <Extras items={b.extraHtml} />
         {t && (
           <CompareToggle>
+          <RowsToggle rows={rows} total={t.rows.length}>
           {/* Glass panel (owner 2026-12-03): frosted table over soft lemon/pink glows. */}
           <div className="relative mt-12">
           <div className="relative rounded-[24px] border border-white/80 bg-white/45 shadow-[0_20px_60px_rgb(13_13_30/0.10)] backdrop-blur-xl">
@@ -65,7 +72,7 @@ export function CompareSection({ b, accent, label, button = true, noTop, tone = 
             <thead>
               <tr>
                 {t.head.map((h, i) => (
-                  <th key={h} scope="col" className={`sticky top-[84px] z-10 border-b border-white/70 px-5 py-4 font-[family-name:var(--font-display)] text-[15px] font-bold ${i === 0 ? "rounded-tl-[24px] border-l bg-white/70 text-ink backdrop-blur-xl" : ""} ${i === 1 ? "bg-[var(--color-lemon)] text-ink" : ""} ${i > 1 ? "bg-white/70 text-ink-2 backdrop-blur-xl" : ""} ${i === t.head.length - 1 ? "rounded-tr-[24px] border-r" : ""} border-t`}>
+                  <th key={h} scope="col" className={`border-b border-white/70 px-5 py-4 font-[family-name:var(--font-display)] text-[15px] font-bold ${i === 0 ? "rounded-tl-[24px] border-l bg-white/70 text-ink backdrop-blur-xl" : ""} ${i === 1 ? "bg-[var(--color-lemon)] text-ink" : ""} ${i > 1 ? "bg-white/70 text-ink-2 backdrop-blur-xl" : ""} ${i === t.head.length - 1 ? "rounded-tr-[24px] border-r" : ""} border-t`}>
                     {h}
                   </th>
                 ))}
@@ -98,10 +105,12 @@ export function CompareSection({ b, accent, label, button = true, noTop, tone = 
           </table>
           </div>
           </div>
+          </RowsToggle>
           </CompareToggle>
         )}
 
-        {b.cards.length > 0 && (
+        {b.cards.length > 0 && reasonIcons && <CardGrid b={b} icons={reasonIcons} cols={3} label={`${label}-reasons`} oneLine />}
+        {b.cards.length > 0 && !reasonIcons && (
           <div className="mt-14">
             <MobileMore initial={3} more="Show 3 more" less="Show fewer" className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3" itemClassName="group flex flex-col rounded-[24px] border border-line bg-white p-8 transition duration-200 hover:-translate-y-1 hover:border-ink motion-reduce:transition-none motion-reduce:hover:translate-y-0">
               {b.cards.map((c) => (

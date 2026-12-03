@@ -1,5 +1,6 @@
-import { Calendar, Compass, Gauge, Languages, Layers, MessageSquare, PenTool, Sparkles, Users } from "lucide-react";
+import { Briefcase, Calendar, Clock, Compass, Gauge, Languages, Layers, Mail, MessageSquare, PenTool, Sparkles, Tag, Users, Wallet } from "lucide-react";
 import type { Block, Head } from "@/lib/liveSections";
+import { ClampText } from "./Mobile";
 import { EYEBROW_PINK, H2_LIVE, INK_EYEBROW, SECTION_LG } from "@/components/service/sections/ui";
 
 /**
@@ -7,7 +8,7 @@ import { EYEBROW_PINK, H2_LIVE, INK_EYEBROW, SECTION_LG } from "@/components/ser
  * HTML). Intros follow the site-wide rule: left-aligned, at most two lines visible.
  */
 
-const ICONS = { compass: Compass, pen: PenTool, layers: Layers, calendar: Calendar, sparkles: Sparkles, users: Users, languages: Languages, message: MessageSquare, gauge: Gauge } as const;
+const ICONS = { compass: Compass, pen: PenTool, layers: Layers, calendar: Calendar, sparkles: Sparkles, users: Users, languages: Languages, message: MessageSquare, gauge: Gauge, tag: Tag, clock: Clock, briefcase: Briefcase, mail: Mail, wallet: Wallet } as const;
 export type IconName = keyof typeof ICONS;
 
 const split1 = (t: string) => {
@@ -79,10 +80,10 @@ export function IntroHead({ h, dark, keep = [], keepFull = [] }: { h: Head; dark
 }
 
 /** Card grid: optional icon, label chip or tags, title, first sentence, rest behind Read more. */
-export function CardGrid({ b, icons = [], drop = [], cols = 4, label }: { b: Block; icons?: IconName[]; drop?: string[]; cols?: 2 | 3 | 4; label: string }) {
+export function CardGrid({ b, icons = [], drop = [], cols = 4, label, oneLine }: { b: Block; icons?: IconName[]; drop?: string[]; cols?: 2 | 3 | 4; label: string; /** Body clamped to one line, the full text behind Read more (SaaS reasons, owner 2026-12-03). */ oneLine?: boolean }) {
   const cards = b.cards.filter((c) => !drop.includes(c.h3));
   return (
-    <ul data-cards={label} className={`mt-10 grid gap-6 sm:grid-cols-2 ${cols === 4 ? "lg:grid-cols-4" : cols === 3 ? "lg:grid-cols-3" : ""}`}>
+    <ul data-cards={label} className={`mt-10 grid gap-6 ${oneLine ? "auto-rows-fr" : ""} sm:grid-cols-2 ${cols === 4 ? "lg:grid-cols-4" : cols === 3 ? "lg:grid-cols-3" : ""}`}>
       {cards.map((c, i) => {
         const Icon = icons[i] ? ICONS[icons[i]] : null;
         const body = c.bodyHtml.join(" ");
@@ -100,8 +101,16 @@ export function CardGrid({ b, icons = [], drop = [], cols = 4, label }: { b: Blo
               )}
             </div>
             <h3 className="mt-4 font-[family-name:var(--font-display)] !text-[20px] !font-black !leading-tight">{c.h3}</h3>
-            <P html={a} className="mt-2 !text-[16px]" />
-            {rest && (
+            {oneLine ? (
+              <ClampText lines={1} lineHeight={25.6} className="mt-2">
+                {c.bodyHtml.map((x, j) => (
+                  <P key={j} html={x} className={`!text-[16px] !leading-[1.6] ${j ? "mt-3" : ""}`} />
+                ))}
+              </ClampText>
+            ) : (
+              <P html={a} className="mt-2 !text-[16px]" />
+            )}
+            {!oneLine && rest && (
               <More>
                 <P html={rest} className="!text-[16px]" />
               </More>
