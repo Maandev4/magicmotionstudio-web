@@ -1,5 +1,4 @@
 import { join } from "node:path";
-import Link from "next/link";
 import { preload } from "react-dom";
 import type { Doc } from "@/lib/content";
 import { getDoc } from "@/lib/content";
@@ -16,7 +15,8 @@ import { RelatedServices } from "@/components/service/sections/RelatedSection";
 import { SlimClosing } from "@/components/portfolio/SlimClosing";
 import { QuoteRedirect } from "@/components/service/QuoteRedirect";
 import { StickyCta } from "@/components/StickyCta";
-import { WRAP, EYEBROW, H2_LIVE as H2 } from "@/components/service/sections/ui";
+import { TocSpy } from "@/components/post/TocSpy";
+import { WRAP, H2_LIVE as H2 } from "@/components/service/sections/ui";
 
 // Owner decision 2026-11-02: these posts keep their prices as labeled industry education, with an anime quote CTA.
 const ANIME_PRICE_POSTS = ["/how-much-does-anime-animation-cost/", "/anime-animation-studio-pricing-breakdown/", "/vtuber-animation-cost/"];
@@ -194,7 +194,7 @@ export function PostTemplate({ doc }: { doc: Doc }) {
     <ol className="flex flex-col gap-1">
       {toc.map((t, n) => (
         <li key={t.i}>
-          <a href={`#s-${t.i}`} className="group flex min-h-10 gap-3 rounded-[12px] px-3 py-2 text-[15px] leading-snug text-ink-2 transition hover:bg-panel hover:text-ink">
+          <a href={`#s-${t.i}`} className="group flex min-h-10 gap-3 rounded-[12px] px-3 py-2 text-[15px] leading-snug text-ink-2 transition hover:bg-panel hover:text-ink aria-[current=location]:bg-[rgb(255_242_89/0.35)] aria-[current=location]:font-semibold aria-[current=location]:text-ink">
             <span className="w-5 shrink-0 font-[family-name:var(--font-display)] text-[13px] font-bold tabular-nums text-pink-ink">{String(n + 1).padStart(2, "0")}</span>
             <span>{t.text}</span>
           </a>
@@ -206,24 +206,13 @@ export function PostTemplate({ doc }: { doc: Doc }) {
   const related = relatedDocs(doc, 12).filter((d) => d.template === "post").slice(0, 4);
   return (
     <article className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
-      <section data-block="added" className="relative isolate -mt-[84px] overflow-hidden bg-ink pb-12 pt-[120px] text-white lg:pb-14">
+      <section data-block="added" className="relative isolate -mt-[84px] overflow-hidden bg-ink pb-12 pt-[130px] text-center text-white lg:pb-16">
         <div className={WRAP}>
-          <nav aria-label="Breadcrumb" className="text-sm text-white/60">
-            <Link href="/" className="hover:text-white">
-              Home
-            </Link>{" "}
-            <span aria-hidden>›</span>{" "}
-            <Link href="/blogs/" className="hover:text-white">
-              Blog
-            </Link>{" "}
-            <span aria-hidden>›</span> <span className="text-white/85">{doc.h1}</span>
-          </nav>
-          <p className={`${EYEBROW} mt-6 text-[var(--color-lemon)]`}>{doc.categories.filter((c) => c !== "uncategorized").join(" · ") || "Guide"}</p>
           <h1
-            className="mt-3 max-w-[22ch] !text-[clamp(38px,4.4vw,62px)] !leading-[1.05] text-white [&_span]:font-serif [&_span]:!font-normal [&_span]:text-[var(--color-lemon)]"
+            className="mx-auto max-w-[22ch] !text-[clamp(36px,4vw,56px)] !leading-[1.06] text-white [&_span]:font-serif [&_span]:!font-normal [&_span]:text-[var(--color-lemon)]"
             dangerouslySetInnerHTML={{ __html: doc.h1Html }}
           />
-          <p className="mt-6 flex flex-wrap gap-x-3 gap-y-1 text-[15px] text-white/70">
+          <p className="mt-6 flex flex-wrap justify-center gap-x-3 gap-y-1 text-[15px] text-white/70">
             <span>By Magic Motion Studio</span>
             <span aria-hidden>·</span>
             <time dateTime={doc.date}>Published {fmt(doc.date)}</time>
@@ -233,7 +222,7 @@ export function PostTemplate({ doc }: { doc: Doc }) {
             <span>{readMinutes(doc)} min read</span>
           </p>
           {priceEducation && (
-            <p className="mt-6 max-w-[70ch] rounded-2xl bg-white/10 px-5 py-4 text-[15px] text-white/85">
+            <p className="mx-auto mt-6 max-w-[70ch] rounded-2xl bg-white/10 px-5 py-4 text-[15px] text-white/85">
               <strong className="text-white">Typical industry ranges.</strong> Figures on this page describe the wider animation market, not a Magic Motion Studio quote. For your project, get a custom anime quote.
             </p>
           )}
@@ -258,6 +247,7 @@ export function PostTemplate({ doc }: { doc: Doc }) {
         <div className={`min-w-0 [&_section>div]:!px-0 ${toc.length > 1 ? "" : "lg:col-span-2"}`}>{main}</div>
       </div>
       {after}
+      {toc.length > 1 && <TocSpy ids={toc.map((t) => `s-${t.i}`)} />}
       <RelatedServices docs={related} heading="Related reading" cta="Read the guide" />
       <div className="mt-16">
         <SlimClosing

@@ -303,6 +303,9 @@ header a, header summary, a.rounded-full, button.rounded-full, .btn { font-famil
 .post-prose .pp-defs { display: grid; grid-template-columns: minmax(0, 1fr); margin-top: 1.2em; border-top: 1px solid var(--color-line); }
 .post-prose .pp-def-title { padding-top: 14px; color: var(--color-ink); font-family: var(--font-display); font-weight: 700; }
 .post-prose .pp-def-text { padding: 4px 0 14px; border-bottom: 1px solid var(--color-line); font-size: 17px; }
+.post-prose .pp-qa { margin: 0 0 1.6em; padding: 22px 26px; border-radius: 20px; border-left: 4px solid var(--color-lemon); background: rgb(255 242 89 / 0.18); }
+.post-prose .pp-qa-label { display: block; margin: 0 !important; color: var(--color-ink); font-family: var(--font-display); font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+.post-prose .pp-qa-body { margin: 8px 0 0 !important; color: var(--color-ink); font-size: 18px; line-height: 1.6; }
 .post-prose .pp-label { margin-top: 1.4em; color: var(--color-pink-ink); font-family: var(--font-display); font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
 .post-prose .pp-label + p, .post-prose .pp-label + .pp-text { margin-top: 0.3em; }
 .post-prose .pp-text { margin-top: 0.9em; }

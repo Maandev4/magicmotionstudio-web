@@ -50,9 +50,18 @@ export function enhanceProse(html: string): string {
     const spans = c.filter((n) => $(n).is("span") && !!norm($(n).text()));
     if (spans.length >= 2 && c.every((n) => $(n).is("span") || (n.type === "text" && !norm((n as unknown as { data: string }).data)))) $(e).addClass("pp-chips");
   });
+  // "Quick Answer" label + the paragraph after it as one callout card (owner 2026-12-03). Wraps, never rewrites.
+  $("div, p, span").filter((_, e) => /^quick answer:?$/i.test(norm($(e).text())) && !$(e).children().not("svg").length).each((_, e) => {
+    const label = $(e);
+    const body = label.next("p, div");
+    if (!body.length || label.closest(".pp-qa").length) return;
+    label.addClass("pp-qa-label");
+    body.addClass("pp-qa-body");
+    label.add(body).wrapAll('<div class="pp-qa"></div>');
+  });
   // Remaining leaf divs: short ones are labels ("Quick Answer", "Phase 01"), longer ones read as paragraphs.
   $("div").each((_, e) => {
-    if (!leaf($, e) || $(e).is("[class]") || $(e).closest(".pp-stats, .pp-defs").length) return;
+    if (!leaf($, e) || $(e).is("[class]") || $(e).closest(".pp-stats, .pp-defs, .pp-qa").length) return;
     $(e).addClass(norm($(e).text()).split(" ").length <= 6 ? "pp-label" : "pp-text");
   });
   return $.html();
