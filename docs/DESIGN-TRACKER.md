@@ -27,10 +27,10 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 9 | `/privacy-policy/` | Core | Not started |  |  |
 | 10 | `/terms/` | Core | Not started |  |  |
 | 11 | `/2d-animation-studio/` | Service | In progress | 74927c4 | Hide-text pass done; waiting for Lighthouse on idle machine |
-| 12 | `/3d-animation/` | Service | Not started |  |  |
-| 13 | `/motion-graphics-services/` | Service | Not started |  |  |
+| 12 | `/3d-animation/` | Service | Approved | 79f97be | Done per owner 2026-12-03 ("Do not touch"); 3D redesign 2026-12-02 |
+| 13 | `/motion-graphics-services/` | Service | Ready for review | b617d46 | Order + clean-up 2026-12-02 (glass cards); no full design pass yet |
 | 14 | `/animation-video-cost/` | Service | Not started |  |  |
-| 15 | `/anime-animation-studio/` | Service | Not started |  |  |
+| 15 | `/anime-animation-studio/` | Service | Ready for review | 79f97be | Card sections, quote card, rows 2026-12-02; no full design pass yet |
 | 16 | `/anime-music-video-production/` | Service | Not started |  |  |
 | 17 | `/anime-opening-animation-studio/` | Service | Not started |  |  |
 | 18 | `/anime-pilot-production-studio/` | Service | Not started |  |  |
@@ -39,9 +39,9 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 21 | `/frame-by-frame-anime-animation/` | Service | Not started |  |  |
 | 22 | `/manga-animation-studio/` | Service | Not started |  |  |
 | 23 | `/real-estate-explainer-video/` | Industry | Ready for review | 6690474 | Healthcare/SaaS pattern 2026-12-03 |
-| 24 | `/corporate-explainer-video/` | Industry | Not started |  |  |
+| 24 | `/corporate-explainer-video/` | Industry | Ready for review | 6b7cb42 | Design pass 2026-12-03 (why us, types, cost, explained, accordion) |
 | 25 | `/saas-explainer-video/` | Industry | Ready for review | 172ee02 | Design pass 2026-12-03: pricing H2, heading spacing site-wide, intros + Read more, compact why section |
-| 26 | `/startup-explainer-video/` | Industry | Done 2026-12-03 (SaaS pattern) |  |  |
+| 26 | `/startup-explainer-video/` | Industry | Ready for review | 0883a87 | SaaS pattern + dark band fix 2026-12-03 |
 | 27 | `/fintech-explainer-video/` | Industry | Ready for review | 4158d8f | Healthcare/SaaS pattern 2026-12-03 |
 | 28 | `/healthcare-explainer-video/` | Industry | Ready for review | 9344124 | Startup/SaaS pattern 2026-12-03 |
 | 29 | `/explainer-video-production-new-york/` | Explainer cities | Not started |  |  |
