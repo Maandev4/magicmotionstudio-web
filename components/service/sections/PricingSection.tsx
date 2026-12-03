@@ -1,3 +1,4 @@
+import { Clock, RefreshCw, ShieldCheck, Users } from "lucide-react";
 import site from "@/content/site.json";
 import pricingData from "@/content/pricing.json";
 import { PricingPanel, type PanelPlan } from "@/components/service/PricingPanel";
@@ -37,7 +38,10 @@ export function PricingSection({
   added,
   textClass = "text-ink-2",
   title = "Explainer video cost",
+  glass,
 }: {
+  /** Glass fill (owner 2026-12-03, SaaS first): plan facts as frosted tiles + frosted link cards. Off on the reference page. */
+  glass?: boolean;
   eyebrow: string;
   heading: React.ReactNode;
   short: string;
@@ -67,12 +71,25 @@ export function PricingSection({
             <p className="self-start rounded-full border-2 border-line-3 bg-white px-4 py-1.5 font-[family-name:var(--font-display)] text-[15px] font-bold">{eyebrow}</p>
             {heading}
             <p className={`mt-4 max-w-[46ch] text-[17px] leading-relaxed ${textClass}`}>{short}</p>
-            <ul className="mt-6 flex flex-col lg:mt-auto lg:gap-4 lg:pt-10">
+            {glass && (
+              // Facts every plan carries (the quote form's guarantees; approved wording).
+              <ul className="mt-8 grid grid-cols-2 gap-3">
+                {([[ShieldCheck, "Full rights to your video"], [RefreshCw, "Up to 3 revision rounds per stage"], [Clock, "3–4 weeks, brief to final"], [Users, "One team, no handoffs"]] as const).map(([Icon, x]) => (
+                  <li key={x} className="flex flex-col gap-3 rounded-[20px] border border-white/80 bg-white/55 p-4 shadow-[0_8px_32px_rgb(13_13_30/0.08)] backdrop-blur-xl lg:p-5">
+                    <span aria-hidden className="flex size-9 items-center justify-center rounded-[12px] bg-ink text-[var(--color-lemon)]">
+                      <Icon className="size-[18px]" strokeWidth={2} />
+                    </span>
+                    <span className="font-[family-name:var(--font-display)] text-[15px] font-bold leading-snug text-ink lg:text-[16px]">{x}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+            <ul className={`mt-6 flex flex-col lg:mt-auto lg:gap-4 ${glass ? "lg:pt-8" : "lg:pt-10"}`}>
               {links.map((c) => (
                 <li key={c.title} className="max-lg:border-b max-lg:border-line-3 max-lg:last:border-b-0">
                   <a
                     href={c.href}
-                    className="group relative flex min-h-12 items-center justify-between gap-4 py-2 lg:block lg:rounded-[20px] lg:border-2 lg:border-line lg:bg-white/60 lg:p-5 lg:pr-14 lg:transition lg:hover:border-ink lg:hover:bg-white"
+                    className={`group relative flex min-h-12 items-center justify-between gap-4 py-2 lg:block lg:rounded-[20px] lg:p-5 lg:pr-14 lg:transition ${glass ? "lg:border lg:border-white/80 lg:bg-white/55 lg:shadow-[0_8px_32px_rgb(13_13_30/0.08)] lg:backdrop-blur-xl lg:hover:border-ink lg:hover:bg-white/80" : "lg:border-2 lg:border-line lg:bg-white/60 lg:hover:border-ink lg:hover:bg-white"}`}
                   >
                     <span className="block font-[family-name:var(--font-display)] text-[17px] font-bold text-pink-ink lg:text-[19px]">{c.title}</span>
                     <span className={`mt-1 hidden text-[15px] lg:block ${textClass}`}>{c.body}</span>

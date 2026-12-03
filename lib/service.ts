@@ -149,6 +149,8 @@ export type LiveServiceData = {
   pricingHeading?: { before: string; accent: string };
   /** "h2": the pricing heading is a real H2 (the pricing page's own question). */
   pricingHeadingTag?: "h2";
+  /** Pricing panel glass fill (owner 2026-12-03). */
+  pricingGlass?: boolean;
   /** Target of the pricing card's "See the full cost breakdown" link (the pricing page points at its own guide). */
   pricingMoreHref?: string;
   /** "What changes" block data for this page (built from its own live copy); defaults to the explainer page's. */

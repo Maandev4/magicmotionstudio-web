@@ -156,6 +156,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         plans={toPanelPlans(plans, undefined, data.currency)}
         note={pricesIn(data.pricingCategory, data.currency)?.note}
         title={data.pricingTitle}
+        glass={data.pricingGlass}
       />
     ),
     faq:

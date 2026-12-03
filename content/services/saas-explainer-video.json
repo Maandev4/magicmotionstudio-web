@@ -24,8 +24,7 @@
       "intro": "sentence"
     },
     "what": {
-      "tone": "ink",
-      "intro": "clamp"
+      "tone": "ink"
     }
   },
   "processImages": [
@@ -423,5 +422,6 @@
     "/saas-onboarding-vs-explainer-video/",
     "/explainer-videos-for-saas-companies/"
   ],
-  "relatedHeading": "Related articles"
+  "relatedHeading": "Related articles",
+  "pricingGlass": true
 }
