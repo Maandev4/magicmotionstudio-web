@@ -28,6 +28,7 @@ export function portfolioItems(): GridItem[] {
     for (const g of w.clips ?? [])
       for (const c of g.items) {
         if (c.youtube && c.youtube === w.video.youtube) continue; // the case study's own film is already its card
+        if (c.portfolio === false) continue; // owner 2026-12-03: kept on the case study page only
         footage.push({ title: `${w.title}: ${c.title}`, sub: `${g.title} ${g.accent}`, tags, poster: c.poster, posterSm: c.posterSm, preview: c.preview, youtube: c.youtube || undefined, alt: `${w.title}, ${c.title}`, duration: c.duration });
       }
   }

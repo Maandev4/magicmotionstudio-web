@@ -64,6 +64,7 @@
         },
         {
           "title": "Artificial Intelligence Specialist",
+          "portfolio": false,
           "poster": "/video/enter-tech-artificial-intelligence-poster.webp",
           "posterSm": "/video/enter-tech-artificial-intelligence-poster-sm.webp",
           "preview": "/video/enter-tech-artificial-intelligence-preview.mp4",
@@ -72,6 +73,7 @@
         },
         {
           "title": "Coding",
+          "portfolio": false,
           "poster": "/video/enter-tech-coding-poster.webp",
           "posterSm": "/video/enter-tech-coding-poster-sm.webp",
           "preview": "/video/enter-tech-coding-preview.mp4",
@@ -80,6 +82,7 @@
         },
         {
           "title": "Cybersecurity Specialist",
+          "portfolio": false,
           "poster": "/video/enter-tech-cybersecurity-poster.webp",
           "posterSm": "/video/enter-tech-cybersecurity-poster-sm.webp",
           "preview": "/video/enter-tech-cybersecurity-preview.mp4",
@@ -88,6 +91,7 @@
         },
         {
           "title": "Data Analysts",
+          "portfolio": false,
           "poster": "/video/enter-tech-data-analytics-poster.webp",
           "posterSm": "/video/enter-tech-data-analytics-poster-sm.webp",
           "preview": "/video/enter-tech-data-analytics-preview.mp4",
@@ -96,6 +100,7 @@
         },
         {
           "title": "Game Designers",
+          "portfolio": false,
           "poster": "/video/enter-tech-game-design-poster.webp",
           "posterSm": "/video/enter-tech-game-design-poster-sm.webp",
           "preview": "/video/enter-tech-game-design-preview.mp4",
@@ -104,6 +109,7 @@
         },
         {
           "title": "Software Developers",
+          "portfolio": false,
           "poster": "/video/enter-tech-software-development-poster.webp",
           "posterSm": "/video/enter-tech-software-development-poster-sm.webp",
           "preview": "/video/enter-tech-software-development-preview.mp4",
@@ -112,6 +118,7 @@
         },
         {
           "title": "UX Designers",
+          "portfolio": false,
           "poster": "/video/enter-tech-ux-design-poster.webp",
           "posterSm": "/video/enter-tech-ux-design-poster-sm.webp",
           "preview": "/video/enter-tech-ux-design-preview.mp4",

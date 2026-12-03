@@ -35,7 +35,7 @@ export type Work = {
   /** Extra footage groups on the case study (series episodes, animatic vs final). youtube is filled in after the owner's upload. */
   clips?: { id: string; title: string; accent: string; items: Clip[] }[];
 };
-export type Clip = { title: string; poster: string; posterSm: string; preview: string; youtube: string; duration: string; alt?: string; tags?: string[] };
+export type Clip = { title: string; poster: string; posterSm: string; preview: string; youtube: string; duration: string; alt?: string; tags?: string[]; /** false: case study page only, not the /animation-portfolio/ grid. */ portfolio?: boolean };
 
 let cache: Work[] | null = null;
 
