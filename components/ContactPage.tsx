@@ -61,7 +61,10 @@ export function ContactPage({ doc }: { doc: Doc }) {
           {/* The live form's status lines, kept as hidden states (QuotePanel renders its own success and error). */}
           <div hidden dangerouslySetInnerHTML={{ __html: status }} />
         </div>
-        <div id="book" className="lg:-mt-11">
+        <div id="book" className="relative isolate overflow-hidden rounded-[32px] bg-panel px-4 pb-6 sm:px-6 [&>div:last-child]:mt-6">
+          {/* Colour behind the frosted form (contact page only, owner 2026-12-03 "glassy look"). */}
+          <div aria-hidden className="pointer-events-none absolute -right-16 -top-20 -z-10 size-[340px] rounded-full bg-[var(--color-lemon)] opacity-70 blur-[90px]" />
+          <div aria-hidden className="pointer-events-none absolute -bottom-24 -left-16 -z-10 size-[320px] rounded-full bg-pink opacity-40 blur-[100px]" />
           <QuotePanel
             calendly={site.calendly}
             proof
@@ -71,6 +74,7 @@ export function ContactPage({ doc }: { doc: Doc }) {
             marks="ink"
             heard={false}
             noCalendar
+            glass
             guarantees={["Full rights to your video", "3 revision rounds", "3–4 weeks, brief to final", "One team, no handoffs"]}
           />
         </div>

@@ -34,7 +34,10 @@ export function QuotePanel({
   title = "Get a price in 24h",
   heard = true,
   noCalendar = false,
+  glass = false,
 }: {
+  /** Frosted card + top-aligned stat values (contact page, owner 2026-12-03). Off on the reference page. */
+  glass?: boolean;
   /** Form only, no booking panel (contact page, owner 2026-12-03). */
   noCalendar?: boolean;
   calendly: string;
@@ -121,7 +124,7 @@ export function QuotePanel({
       {state === "sent" ? (
         <div
           role="status"
-          className="flex flex-col justify-center gap-4 rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] in-[.stage]:shadow-none in-[.stage]:text-ink sm:p-8"
+          className={`flex flex-col justify-center gap-4 ${glass ? "rounded-[24px] border border-white/80 bg-white/55 p-6 text-ink shadow-[0_20px_60px_rgb(13_13_30/0.12)] backdrop-blur-2xl sm:p-8" : "rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] in-[.stage]:shadow-none in-[.stage]:text-ink sm:p-8"}`}
         >
           <span
             aria-hidden
@@ -148,7 +151,7 @@ export function QuotePanel({
           action="/api/contact"
           method="post"
           onSubmit={submit}
-          className="flex flex-col gap-4 rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] in-[.stage]:shadow-none in-[.stage]:text-ink sm:p-8"
+          className={`flex flex-col gap-4 ${glass ? "rounded-[24px] border border-white/80 bg-white/55 p-6 text-ink shadow-[0_20px_60px_rgb(13_13_30/0.12)] backdrop-blur-2xl sm:p-8" : "rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] in-[.stage]:shadow-none in-[.stage]:text-ink sm:p-8"}`}
         >
           <h3 className="text-xl font-semibold">{title}</h3>
           <input type="hidden" name="need" value={need} />
@@ -288,7 +291,7 @@ export function QuotePanel({
                 { v: "3M+", l: "views on client videos" },
                 { v: "1 day", l: "reply time" },
               ].map(({ v, l }) => (
-                <div key={l} className="flex flex-col-reverse px-1.5">
+                <div key={l} className={`flex flex-col-reverse px-1.5 ${glass ? "justify-end" : ""}`}>
                   <dt className="mt-0.5 text-[13px] leading-snug text-muted">{l}</dt>
                   <dd className="font-[family-name:var(--font-display)] text-[22px] font-black leading-tight tracking-[-0.02em] text-ink">
                     {v}
