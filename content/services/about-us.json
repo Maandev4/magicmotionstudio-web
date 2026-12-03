@@ -57,8 +57,9 @@
   ],
   "workRows": [],
   "related": [
-    "/explainer-video-pricing/",
-    "/animation-portfolio/"
+    "/2d-animation-for-marketing/",
+    "/toon-boom-harmony-vs-clip-studio-paint/",
+    "/how-much-does-an-explainer-video-really-cost-in-2026/"
   ],
   "processImages": [],
   "sections": {
@@ -104,7 +105,19 @@
     "content4"
   ],
   "closing": "cta",
-  "edits": [],
+  "edits": [
+    {
+      "find": "<div><div><div>10<span>+</span></div><div>Years in business</div></div><div><div>1,000<span>+</span></div><div>Videos produced</div></div><div><div>50<span>+</span></div><div>Industries served</div></div></div>",
+      "replace": "",
+      "note": "Owner 2026-12-03: clean hero; hero stats removed (repeat the trust band)"
+    },
+    {
+      "find": "<div><span>2016</span><div>Founded in New York</div><div></div><div><div><div><svg><polyline></polyline></svg></div><span>Toon Boom Harmony workflow</span></div><div><div><svg><polyline></polyline></svg></div><span>Delivery in 3 to 4 weeks</span></div><div><div><svg><polyline></polyline></svg></div><span>100% file ownership transferred</span></div><div><div><svg><polyline></polyline></svg></div><span>Starting at <a href=\"/explainer-video-pricing/\">view our pricing</a> per video</span></div></div></div>",
+      "replace": "",
+      "note": "Owner 2026-12-03: clean hero; founded card, ticks and pricing line removed"
+    }
+  ],
   "closingExtras": false,
-  "closingIntro": false
+  "closingIntro": false,
+  "relatedHeading": "Related articles"
 }
