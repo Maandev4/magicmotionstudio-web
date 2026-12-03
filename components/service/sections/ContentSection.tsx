@@ -92,7 +92,7 @@ export function Callouts({ items, dark }: { items: Head["callouts"]; dark?: bool
   );
 }
 
-export function SectionHead({ h, dark, center: centerProp, noLinks, lead, split, noTop, intro: introMode }: { /** Intro display (page config, owner 2026-12-03): "sentence" = first sentence visible, the rest behind Read more; "clamp" = 3 lines + Read more. All words stay in the HTML. */ intro?: "sentence" | "clamp"; h: Head; dark?: boolean; center?: boolean; noLinks?: boolean; /** First intro paragraph as a 20px lead. */ lead?: boolean; /** lg+: eyebrow + H2 left, intro right (card-grid sections). */ split?: boolean; /** Eyebrow and H2 shown elsewhere (accordion summary): left out here. */ noTop?: boolean }) {
+export function SectionHead({ h, dark, center: centerProp, noLinks, lead, split, noTop, intro: introMode, calloutSide }: { /** lg+: callouts (Quick answer) in a column beside the heading and intro (owner 2026-12-03). */ calloutSide?: boolean; /** Intro display (page config, owner 2026-12-03): "sentence" = first sentence visible, the rest behind Read more; "clamp" = 3 lines + Read more. All words stay in the HTML. */ intro?: "sentence" | "clamp"; h: Head; dark?: boolean; center?: boolean; noLinks?: boolean; /** First intro paragraph as a 20px lead. */ lead?: boolean; /** lg+: eyebrow + H2 left, intro right (card-grid sections). */ split?: boolean; /** Eyebrow and H2 shown elsewhere (accordion summary): left out here. */ noTop?: boolean }) {
   // Section intros are left-aligned (DESIGN-LOCK site-wide rule, owner 2026-12-03); centred only when asked for.
   const center = centerProp ?? false;
   const pCls = (i: number) => `prose-live ${split ? "lg:mt-0" : ""} mt-4 max-w-[66ch] leading-relaxed ${center ? "mx-auto" : ""} [&_a]:underline [&_a]:underline-offset-4 ${
@@ -150,7 +150,17 @@ export function SectionHead({ h, dark, center: centerProp, noLinks, lead, split,
   );
   return (
     <div className={center ? "mx-auto text-center" : ""}>
-      {split ? (
+      {calloutSide && h.callouts.length ? (
+        <div className="grid gap-x-16 gap-y-2 lg:grid-cols-[minmax(0,1fr)_440px] lg:items-end">
+          <div>
+            {top}
+            {intro}
+          </div>
+          <div className="[&>div]:mt-6 lg:[&>div]:mt-0 [&>div>div]:border [&>div>div]:border-l-4 [&>div>div]:border-white/15 [&>div>div]:!border-l-[var(--color-lemon)] [&>div>div]:backdrop-blur-xl">
+            <Callouts items={h.callouts} dark={dark} />
+          </div>
+        </div>
+      ) : split ? (
         <div className="grid gap-x-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-end">
           <div>{top}</div>
           <div>{intro}</div>
@@ -161,7 +171,7 @@ export function SectionHead({ h, dark, center: centerProp, noLinks, lead, split,
           {intro}
         </>
       )}
-      <Callouts items={h.callouts} dark={dark} />
+      {!(calloutSide && h.callouts.length) && <Callouts items={h.callouts} dark={dark} />}
       {!noLinks && h.links.length > 0 && (
         <p className={`mt-7 flex flex-col gap-3 min-[480px]:flex-row min-[480px]:flex-wrap min-[480px]:items-center ${center ? "justify-center" : ""}`}>
           {h.links.map((l, i) => (
@@ -206,7 +216,7 @@ export function Raw({ html, dark, label }: { html: string; dark?: boolean; label
 }
 
 /** Generic live block: heading, optional stats/table, cards, stand-alone links. */
-export function ContentSection({ intro, b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop, packageTiming, compact, noTop, teaser = 4, glass }: { /** Intro display mode (SectionHead). */ intro?: "sentence" | "clamp"; b: Block; /** Carousel card lines before "Read more". */ teaser?: number; /** Frosted cards over soft lemon/pink glows (owner 2026-12-02). */ glass?: boolean; /** Heading shown in an accordion summary. */ noTop?: boolean; /** Long reads clamped (page config). */ compact?: boolean; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean; /** Package card title -> delivery chip text where live has none (page config). */ packageTiming?: Record<string, string> }) {
+export function ContentSection({ intro, calloutSide, b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop, packageTiming, compact, noTop, teaser = 4, glass }: { /** Quick answer beside the head (SectionHead). */ calloutSide?: boolean; /** Intro display mode (SectionHead). */ intro?: "sentence" | "clamp"; b: Block; /** Carousel card lines before "Read more". */ teaser?: number; /** Frosted cards over soft lemon/pink glows (owner 2026-12-02). */ glass?: boolean; /** Heading shown in an accordion summary. */ noTop?: boolean; /** Long reads clamped (page config). */ compact?: boolean; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean; /** Package card title -> delivery chip text where live has none (page config). */ packageTiming?: Record<string, string> }) {
   const pieces = blockPieces(b);
   const words = (h: string) => h.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
   // Short feature lists (≤5 items, ≤40 words each) sit in a sticky ink aside beside the prose, like the SaaS formula card.
@@ -239,7 +249,7 @@ export function ContentSection({ intro, b, tone, label, cardsCols = 3, hideHead,
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead noTop={noTop} h={packs.head} dark={dark} />
+          <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={packs.head} dark={dark} />
           <PackageCards cards={packs.cards} dark={dark} timingFor={packageTiming} />
           <Extras items={packs.extraHtml} dark={dark} />
         </div>
@@ -252,7 +262,7 @@ export function ContentSection({ intro, b, tone, label, cardsCols = 3, hideHead,
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead noTop={noTop} h={icons.head} dark={dark} />
+          <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={icons.head} dark={dark} />
           {/* Five or more cards go in the carousel the process uses, so a long list does not become a wall. */}
           <FeatureCards items={icons.cards} dark={dark} cols={icons.cards.length === 4 ? 2 : 3} carousel={icons.cards.length >= 5} />
           {icons.quote && <QuoteCard q={icons.quote} dark={dark} />}
@@ -266,7 +276,7 @@ export function ContentSection({ intro, b, tone, label, cardsCols = 3, hideHead,
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead noTop={noTop} h={panels.head} dark={dark} />
+          <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={panels.head} dark={dark} />
           <CompareCards panels={panels.panels} dark={dark} />
           <Extras items={panels.extraHtml} dark={dark} />
         </div>
@@ -278,7 +288,7 @@ export function ContentSection({ intro, b, tone, label, cardsCols = 3, hideHead,
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead noTop={noTop} h={grid.head} dark={dark} />
+          <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={grid.head} dark={dark} />
           <CompareTable grid={grid} dark={dark} />
           <Extras items={grid.extraHtml} dark={dark} />
         </div>
@@ -290,7 +300,7 @@ export function ContentSection({ intro, b, tone, label, cardsCols = 3, hideHead,
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead noTop={noTop} h={guide.head} dark={dark} />
+          <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={guide.head} dark={dark} />
           <GuideBlock g={guide} dark={dark} />
           <Extras items={guide.extraHtml} dark={dark} />
         </div>
@@ -303,7 +313,7 @@ export function ContentSection({ intro, b, tone, label, cardsCols = 3, hideHead,
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead noTop={noTop} h={buyer.head} dark={dark} />
+          <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={buyer.head} dark={dark} />
           <BuyerGuideBlock g={buyer} dark={dark} />
           <Extras items={buyer.extraHtml} dark={dark} />
         </div>
@@ -331,7 +341,7 @@ export function ContentSection({ intro, b, tone, label, cardsCols = 3, hideHead,
     return (
       <section data-block="live" data-live={label} className="bg-white">
         <div className={SECTION}>
-          <SectionHead noTop={noTop} h={plans.head} />
+          <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={plans.head} />
           <LivePlansBlock p={plans} label={label} />
           <Extras items={plans.extraHtml} />
         </div>
@@ -342,7 +352,7 @@ export function ContentSection({ intro, b, tone, label, cardsCols = 3, hideHead,
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead noTop={noTop} h={area.head} dark={dark} />
+          <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={area.head} dark={dark} />
           {/* The place-name rows first, then the closing paragraph of links, as on the live page. */}
           <TileCardsBlock t={{ ...area, proseHtml: [] }} dark={dark} />
           <Prose items={area.proseHtml} dark={dark} className="mt-10" />
@@ -356,7 +366,7 @@ export function ContentSection({ intro, b, tone, label, cardsCols = 3, hideHead,
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead noTop={noTop} h={long.head} dark={dark} />
+          <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={long.head} dark={dark} />
           <LongFormBlock f={long} dark={dark} compact={compact} />
         </div>
       </section>
@@ -366,7 +376,7 @@ export function ContentSection({ intro, b, tone, label, cardsCols = 3, hideHead,
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead noTop={noTop} h={stack.head} dark={dark} />
+          <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={stack.head} dark={dark} />
           <TableStackBlock t={stack} dark={dark} />
           <Extras items={stack.extraHtml} dark={dark} />
         </div>
@@ -377,7 +387,7 @@ export function ContentSection({ intro, b, tone, label, cardsCols = 3, hideHead,
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead noTop={noTop} h={article.head} dark={dark} />
+          <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={article.head} dark={dark} />
           <ArticleAsideBlock a={article} dark={dark} />
           <Extras items={article.extraHtml} dark={dark} />
         </div>
@@ -397,7 +407,7 @@ export function ContentSection({ intro, b, tone, label, cardsCols = 3, hideHead,
     return (
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
-          <SectionHead noTop={noTop} h={tiles.head} dark={dark} />
+          <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={tiles.head} dark={dark} />
           <TileCardsBlock t={tiles} dark={dark} carousel={carousel} />
           <Extras items={tiles.extraHtml} dark={dark} />
         </div>
@@ -436,7 +446,7 @@ export function ContentSection({ intro, b, tone, label, cardsCols = 3, hideHead,
       <div className={hideHead ? `${WRAP} pb-14 lg:pb-20` : flushTop ? `${WRAP} pb-14 pt-2 lg:pb-20 lg:pt-4` : SECTION}>
         <div className={side ? "grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_420px] lg:gap-16" : ""}>
           <div>
-            {!hideHead && b.head && <SectionHead noTop={noTop} h={b.head} dark={dark} lead={side} intro={intro} />}
+            {!hideHead && b.head && <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={b.head} dark={dark} lead={side} />}
             {/* A live call-to-action button (the old site's quote modal) becomes this site's quote button, with its
                 own label. Owner's design review 2026-11-24: these labels were the only word of the closing blocks
                 that nothing accounted for, so 12 sections fell back to raw markup. */}

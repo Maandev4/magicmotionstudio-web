@@ -287,7 +287,9 @@
       "tone": "white"
     },
     "what": {
-      "tone": "ink"
+      "tone": "ink",
+      "intro": "sentence",
+      "calloutSide": true
     }
   },
   "closingExtras": false,
