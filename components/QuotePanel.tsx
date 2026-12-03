@@ -33,7 +33,10 @@ export function QuotePanel({
   guarantees,
   title = "Get a price in 24h",
   heard = true,
+  noCalendar = false,
 }: {
+  /** Form only, no booking panel (contact page, owner 2026-12-03). */
+  noCalendar?: boolean;
   calendly: string;
   preselect?: string;
   proof?: boolean;
@@ -114,7 +117,7 @@ export function QuotePanel({
     return () => clearTimeout(t);
   }, [cal, calReady]);
   return (
-    <div className="mt-11 grid gap-5 md:grid-cols-2">
+    <div className={`mt-11 grid gap-5 ${noCalendar ? "" : "md:grid-cols-2"}`}>
       {state === "sent" ? (
         <div
           role="status"
@@ -292,6 +295,7 @@ export function QuotePanel({
           )}
         </form>
       )}
+      {!noCalendar && (
       <div className="flex flex-col gap-3 rounded-[20px] border border-line-2 bg-paper p-6 shadow-[0_20px_50px_rgb(18_18_20/0.07)] in-[.stage]:shadow-none in-[.stage]:text-ink sm:p-8">
         <h3 className="text-xl font-semibold">Or book a 30-min call</h3>
         <p className="text-sm text-muted">
@@ -320,6 +324,7 @@ export function QuotePanel({
           Open Calendly in a new tab ↗
         </a>
       </div>
+      )}
     </div>
   );
 }

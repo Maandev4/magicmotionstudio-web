@@ -33,7 +33,7 @@ export function ContactPage({ doc }: { doc: Doc }) {
   const status = fixHeadingOrder($.html(intro.parent().next("div")), 2);
   return (
     <div className="bg-white">
-      <section className="mx-auto grid max-w-[1200px] items-start gap-12 px-4 pb-16 pt-12 sm:px-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-14 lg:pb-20 lg:pt-20">
+      <section className="mx-auto grid max-w-[1200px] items-start gap-12 px-4 pb-16 pt-12 sm:px-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,480px)] lg:gap-14 lg:pb-20 lg:pt-20">
         <div>
           {eyebrow && <p className="font-[family-name:var(--font-display)] text-[15px] font-bold text-pink-ink">{eyebrow}</p>}
           <h1 className="mt-2 max-w-[18ch] font-[family-name:var(--font-display)] !text-[clamp(36px,4vw,56px)] !leading-[1.04] font-black leading-[1.03] tracking-[-0.035em] text-ink">{doc.h1}</h1>
@@ -61,7 +61,7 @@ export function ContactPage({ doc }: { doc: Doc }) {
           {/* The live form's status lines, kept as hidden states (QuotePanel renders its own success and error). */}
           <div hidden dangerouslySetInnerHTML={{ __html: status }} />
         </div>
-        <div id="book">
+        <div id="book" className="lg:-mt-11">
           <QuotePanel
             calendly={site.calendly}
             proof
@@ -70,6 +70,7 @@ export function ContactPage({ doc }: { doc: Doc }) {
             submitLabel="Get my price"
             marks="ink"
             heard={false}
+            noCalendar
             guarantees={["Full rights to your video", "3 revision rounds", "3–4 weeks, brief to final", "One team, no handoffs"]}
           />
         </div>
