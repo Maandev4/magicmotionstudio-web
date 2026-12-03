@@ -772,8 +772,8 @@
   {
    "check": "text-overlap",
    "path": "/explainer-video-production-austin/",
-   "match": "^0\\.98 0\\.9(?:0|1|2)",
-   "reason": "Owner 2026-11-22: Lauren K. and Daniel P. are confirmed, so the live reviews now show; what remains out is the review block's own stats (98% on-time delivery, 85% client return rate), still held as unsourced since batch 1, plus this page's R2 and R1 removals (day counts, the day-by-day timeline, the rush offer). Every other live word is present (scripts/content-check.ts).",
+   "match": "^0\\.98 0\\.(?:87|88|89|90|91|92)",
+   "reason": "Owner 2026-11-22: Lauren K. and Daniel P. are confirmed, so the live reviews now show; what remains out is the review block's own stats (98% on-time delivery, 85% client return rate), still held as unsourced since batch 1, plus this page's R2 and R1 removals (day counts, the day-by-day timeline, the rush offer). Every other live word is present (scripts/content-check.ts). Widened 2026-12-03: owner asked to remove the old closing block from the city pages (\"What happens next\", the ✓ list, the link pair and the \"What to include in your brief\" card), the site-wide slim closing.",
    "source": "owner 2026-11-22"
   },
   {
@@ -891,8 +891,8 @@
   {
    "check": "text-overlap",
    "path": "/explainer-video-production-miami/",
-   "match": "^0\\.98 0\\.(?:89|90|91|92|93|94)",
-   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Floor widened to 0.89 on 2026-12-03 (owner: city pages in the NY style): the review stats row is hidden (as on the industry pages) and the \"Get in touch →\" link-only section is skipped; nothing else changed.",
+   "match": "^0\\.98 0\\.(?:87|88|89|90|91|92|93|94)",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Floor widened to 0.89 on 2026-12-03 (owner: city pages in the NY style): the review stats row is hidden (as on the industry pages) and the \"Get in touch →\" link-only section is skipped; nothing else changed. Widened 2026-12-03: owner asked to remove the old closing block from the city pages (\"What happens next\", the ✓ list, the link pair and the \"What to include in your brief\" card), the site-wide slim closing.",
    "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
   },
   {
@@ -933,8 +933,8 @@
   {
    "check": "text-overlap",
    "path": "/explainer-video-production-san-francisco/",
-   "match": "^0\\.98 0\\.(?:91|92|93|94)",
-   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "match": "^0\\.98 0\\.(?:87|88|89|90|91|92|93|94)",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Widened 2026-12-03: owner asked to remove the old closing block from the city pages (\"What happens next\", the ✓ list, the link pair and the \"What to include in your brief\" card), the site-wide slim closing.",
    "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
   },
   {
@@ -954,8 +954,8 @@
   {
    "check": "text-overlap",
    "path": "/explainer-video-production-sydney/",
-   "match": "^0\\.98 0\\.(?:89|90|91|92|93|94|95)",
-   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Floor widened to 0.91 on 2026-11-25: the trust mosaic's stat tiles now render as separate values, so the baseline's own run-together tokens from that block are gone too. Checked section by section: the only live words absent are the R1/R2/R6 removals. Floor widened to 0.89 on 2026-12-03 (owner: city pages in the NY style): the review stats row is hidden (as on the industry pages) and the \"Get in touch →\" link-only section is skipped; nothing else changed.",
+   "match": "^0\\.98 0\\.(?:87|88|89|90|91|92|93|94|95)",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Floor widened to 0.91 on 2026-11-25: the trust mosaic's stat tiles now render as separate values, so the baseline's own run-together tokens from that block are gone too. Checked section by section: the only live words absent are the R1/R2/R6 removals. Floor widened to 0.89 on 2026-12-03 (owner: city pages in the NY style): the review stats row is hidden (as on the industry pages) and the \"Get in touch →\" link-only section is skipped; nothing else changed. Widened 2026-12-03: owner asked to remove the old closing block from the city pages (\"What happens next\", the ✓ list, the link pair and the \"What to include in your brief\" card), the site-wide slim closing.",
    "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
   },
   {
@@ -1387,6 +1387,20 @@
    "check": "text-overlap",
    "reason": "Site-wide closing rule (DESIGN-LOCK, owner 2026-12-01) applied to /about-us/ (owner 2026-12-03 \"fix about us\"): the old proof block under the closing H2 is removed (intro \"We will respond within one business day with a proposal, a timeline, and a price. No obligation.\", the pricing line and the link pair), and the section holding only a \"Get in touch →\" link is skipped. 0.928. Every other absent token is the baseline's own run-together header/footer/menu text (\"usblogscontact…\", \"locationscalifornia\") or a stat/name concatenation from the founder and review blocks.",
    "source": "owner 2026-12-03 (about-us fix)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-austin/",
+   "match": "^(?:h3:\\ The\\ more\\ detail\\ you\\ share,\\ the\\ better\\ our\\ response\\.)",
+   "reason": "Owner 2026-12-03 (\"remove this text from all the service areas\"): the old closing block is removed on the city pages, including this H3 in it (site-wide slim closing rule, DESIGN-LOCK).",
+   "source": "owner 2026-12-03"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-san-francisco/",
+   "match": "^(?:h3:\\ Entering\\ the\\ US\\ market\\ or\\ preparing\\ for\\ Demo\\ Day\\?)",
+   "reason": "Owner 2026-12-03 (\"remove this text from all the service areas\"): the old closing block is removed on the city pages, including this H3 in it (site-wide slim closing rule, DESIGN-LOCK).",
+   "source": "owner 2026-12-03"
   }
  ]
 }

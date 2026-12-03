@@ -282,5 +282,7 @@
   "skip": [
     "content2"
   ],
-  "cleanHero": true
+  "cleanHero": true,
+  "closingExtras": false,
+  "closingIntro": false
 }

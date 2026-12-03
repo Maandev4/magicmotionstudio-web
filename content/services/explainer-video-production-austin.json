@@ -274,5 +274,7 @@
   "reviewStats": false,
   "relatedHeading": "Related articles",
   "skip": [],
-  "cleanHero": true
+  "cleanHero": true,
+  "closingExtras": false,
+  "closingIntro": false
 }

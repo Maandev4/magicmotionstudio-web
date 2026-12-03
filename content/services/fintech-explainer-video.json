@@ -287,5 +287,6 @@
   "relatedHeading": "Related articles",
   "skip": [
     "what"
-  ]
+  ],
+  "cleanHero": true
 }

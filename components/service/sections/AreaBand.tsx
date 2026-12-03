@@ -102,7 +102,9 @@ export function cleanHeroHtml(html: string) {
   const $ = cheerio.load(html, null, false);
   const isStat = (el: cheerio.Cheerio<import("domhandler").Element>) => {
     const k = el.children();
-    return k.length === 2 && k.eq(0).is("div") && k.eq(1).is("div") && k.eq(0).text().trim().length <= 14 && !k.eq(0).find("div").length && !el.find("a, h1, h2, p").length;
+    // value + label as two divs (NY) or two spans (Austin, healthcare, fintech)
+    const pair = (k.eq(0).is("div") && k.eq(1).is("div")) || (k.eq(0).is("span") && k.eq(1).is("span"));
+    return k.length === 2 && pair && k.eq(0).text().trim().length <= 14 && !k.eq(0).find("div").length && !el.find("a, h1, h2, p").length;
   };
   $("div").each((_, el) => {
     const kids = $(el).children("div");
