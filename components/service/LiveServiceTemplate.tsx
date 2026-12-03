@@ -33,7 +33,7 @@ import { type WorkRow } from "@/components/home/WorkRows";
 import { homeWorkRows } from "@/lib/homeWork";
 import { StackCard } from "@/components/service/StackCard";
 import { RelatedArticles } from "@/components/service/sections/RelatedArticles";
-import { AreaBand, parseArea } from "@/components/service/sections/AreaBand";
+import { AreaBand, cleanHeroHtml, parseArea } from "@/components/service/sections/AreaBand";
 import { Collapse, ContentSection as LiveBlock, Extras, Raw, SectionHead, textOf } from "@/components/service/sections/ContentSection";
 import { allWork } from "@/lib/work";
 import { isBlocked } from "@/lib/render";
@@ -48,6 +48,8 @@ import { relatedDocs } from "@/lib/related";
 
 export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: LiveServiceData; shared: ServiceData }) {
   const S = doc.sections.map((s) => s.html);
+  // Clean hero (owner 2026-12-03): the hero stat row and the "What you get" card come out (they repeat the trust band).
+  if (data.cleanHero) S[data.sections.hero] = cleanHeroHtml(S[data.sections.hero]);
   // Custom-quote formats (pricing.json customQuote: anime, 3D): no price card, no price quiz; buttons open the quote form.
   const custom = (pricingData.customQuote as string[]).includes(data.pricingCategory);
   const { plans } = custom ? { plans: [] } : servicePricing(data.pricingCategory, data.currency);

@@ -62,9 +62,9 @@
     "bee-bot"
   ],
   "related": [
-    "/animation-portfolio/",
-    "/explainer-video-pricing/",
-    "/explainer-video-production/"
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
   ],
   "processImages": [],
   "sections": {
@@ -73,16 +73,33 @@
     "faq": 5,
     "decor": []
   },
-  "blocks": {},
+  "blocks": {
+    "uses": {
+      "tone": "panel",
+      "intro": "sentence",
+      "carousel": true,
+      "teaser": 2
+    },
+    "content2": {
+      "tone": "white",
+      "intro": "sentence"
+    },
+    "uses2": {
+      "tone": "ink",
+      "intro": "sentence",
+      "area": true
+    }
+  },
   "order": [
     "hero",
     "trust",
+    "changes",
     "work",
+    "pricing",
+    "band",
     "uses",
-    "what",
     "content2",
     "uses2",
-    "pricing",
     "faq"
   ],
   "closing": "cta",
@@ -198,5 +215,13 @@
       "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R5: priceRange replaced with the approved Launch and Growth prices; Owner 2026-11-22 (AUD on the AU city pages): the published Australian prices are AU$3,950 (Launch) and AU$7,900 (Growth): schema priceRange"
     }
   ],
-  "currency": "AUD"
+  "currency": "AUD",
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles",
+  "skip": [
+    "what"
+  ],
+  "cleanHero": true
 }

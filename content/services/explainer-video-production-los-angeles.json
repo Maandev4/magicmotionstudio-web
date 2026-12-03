@@ -62,10 +62,9 @@
     "bee-bot"
   ],
   "related": [
-    "/fintech-explainer-video/",
-    "/explainer-video-pricing/",
-    "/animation-portfolio/",
-    "/startup-explainer-video/"
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
   ],
   "processImages": [],
   "sections": {
@@ -74,15 +73,43 @@
     "faq": 6,
     "decor": []
   },
-  "blocks": {},
+  "blocks": {
+    "what": {
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "content3": {
+      "tone": "white",
+      "intro": "sentence"
+    },
+    "why": {
+      "tone": "panel",
+      "intro": "sentence",
+      "compareRows": 6,
+      "reasonIcons": [
+        "briefcase",
+        "clock",
+        "sparkles",
+        "users",
+        "compass",
+        "pen"
+      ]
+    },
+    "content4": {
+      "tone": "ink",
+      "intro": "sentence",
+      "area": true
+    }
+  },
   "order": [
     "hero",
     "trust",
+    "changes",
     "work",
-    "what",
-    "content2",
-    "content3",
     "pricing",
+    "band",
+    "what",
+    "content3",
     "why",
     "content4",
     "faq"
@@ -219,5 +246,13 @@
       "replace": "MMS delivery vs.",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
     }
-  ]
+  ],
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles",
+  "skip": [
+    "content2"
+  ],
+  "cleanHero": true
 }

@@ -62,7 +62,9 @@
     "bee-bot"
   ],
   "related": [
-    "/explainer-video-pricing/"
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
   ],
   "processImages": [
     {
@@ -96,17 +98,34 @@
     "faq": 6,
     "decor": []
   },
-  "blocks": {},
+  "blocks": {
+    "uses": {
+      "tone": "panel",
+      "intro": "sentence",
+      "carousel": true,
+      "teaser": 2
+    },
+    "what": {
+      "tone": "white",
+      "intro": "sentence"
+    },
+    "content2": {
+      "tone": "ink",
+      "intro": "sentence"
+    }
+  },
   "order": [
     "hero",
     "trust",
+    "changes",
     "work",
+    "pricing",
+    "process",
     "reviews",
+    "band",
     "uses",
     "what",
     "content2",
-    "process",
-    "pricing",
     "faq"
   ],
   "closing": "cta",
@@ -251,5 +270,9 @@
       "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R1: no rush offer"
     }
-  ]
+  ],
+  "reviewStats": false,
+  "relatedHeading": "Related articles",
+  "skip": [],
+  "cleanHero": true
 }

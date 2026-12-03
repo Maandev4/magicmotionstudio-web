@@ -151,6 +151,8 @@ export type LiveServiceData = {
   pricingHeadingTag?: "h2";
   /** Pricing panel glass fill (owner 2026-12-03). */
   pricingGlass?: boolean;
+  /** Hero stat row and "What you get" card removed (owner 2026-12-03). */
+  cleanHero?: boolean;
   /** Target of the pricing card's "See the full cost breakdown" link (the pricing page points at its own guide). */
   pricingMoreHref?: string;
   /** "What changes" block data for this page (built from its own live copy); defaults to the explainer page's. */

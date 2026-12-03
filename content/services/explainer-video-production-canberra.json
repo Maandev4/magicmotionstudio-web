@@ -62,10 +62,9 @@
     "bee-bot"
   ],
   "related": [
-    "/explainer-video-pricing/",
-    "/animation-portfolio/",
-    "/explainer-video-production/",
-    "/corporate-explainer-video/"
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
   ],
   "processImages": [
     {
@@ -99,17 +98,31 @@
     "faq": 6,
     "decor": []
   },
-  "blocks": {},
+  "blocks": {
+    "what": {
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "content3": {
+      "tone": "white",
+      "intro": "sentence"
+    },
+    "content4": {
+      "tone": "ink",
+      "intro": "sentence"
+    }
+  },
   "order": [
     "hero",
     "trust",
+    "changes",
     "work",
+    "pricing",
+    "process",
+    "band",
     "what",
-    "content2",
     "content3",
     "content4",
-    "process",
-    "pricing",
     "faq"
   ],
   "closing": "cta",
@@ -230,5 +243,13 @@
       "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R1: no rush offer"
     }
   ],
-  "currency": "AUD"
+  "currency": "AUD",
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles",
+  "skip": [
+    "content2"
+  ],
+  "cleanHero": true
 }

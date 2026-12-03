@@ -18,11 +18,12 @@ export function parseArea(html: string) {
   const cards = $("div")
     .filter((_, el) => {
       const k = $(el).children();
-      return k.length === 3 && k.toArray().every((c) => c.tagName === "div" && !$(c).children("div").length);
+      return (k.length === 3 || k.length === 4) && k.toArray().every((c) => c.tagName === "div" && !$(c).children("div").length);
     })
     .map((_, el) => {
-      const [a, b, c] = $(el).children().toArray().map((x) => $(x).text().trim());
-      return { name: a, tag: b, text: c };
+      const t = $(el).children().toArray().map((x) => $(x).text().trim());
+      // 3 parts: name, tag, line (NY). 4 parts: tag, name, streets, line (Chicago, LA).
+      return t.length === 4 ? { tag: t[0], name: t[1], sub: t[2], text: t[3] } : { name: t[0], tag: t[1], sub: "", text: t[2] };
     })
     .get();
   const call = $("div")
@@ -77,7 +78,8 @@ export function AreaBand({ a, label }: { a: NonNullable<ReturnType<typeof parseA
                 </span>
                 <span className="rounded-full border border-white/25 px-3 py-1 text-[13px] font-semibold text-white/80">{c.tag}</span>
               </span>
-              <span className="mt-4 block text-[16px] leading-relaxed text-white/75">{c.text}</span>
+              {c.sub && <span className="mt-3 block text-[14px] font-semibold text-white/60">{c.sub}</span>}
+              <span className={`${c.sub ? "mt-2" : "mt-4"} block text-[16px] leading-relaxed text-white/75`}>{c.text}</span>
             </li>
           ))}
           {a.callout && (
@@ -93,4 +95,21 @@ export function AreaBand({ a, label }: { a: NonNullable<ReturnType<typeof parseA
       </div>
     </section>
   );
+}
+
+/** Hero markup without its stat row (3+ value/label tiles) and its "What you get" card (owner 2026-12-03, city pages). */
+export function cleanHeroHtml(html: string) {
+  const $ = cheerio.load(html, null, false);
+  const isStat = (el: cheerio.Cheerio<import("domhandler").Element>) => {
+    const k = el.children();
+    return k.length === 2 && k.eq(0).is("div") && k.eq(1).is("div") && k.eq(0).text().trim().length <= 14 && !k.eq(0).find("div").length && !el.find("a, h1, h2, p").length;
+  };
+  $("div").each((_, el) => {
+    const kids = $(el).children("div");
+    if (kids.length >= 3 && kids.length === $(el).children().length && kids.toArray().every((c) => isStat($(c)))) $(el).remove();
+  });
+  $("div").filter((_, el) => $(el).children().length === 0 && $(el).text().trim() === "What you get").each((_, el) => {
+    $(el).parent().parent().remove();
+  });
+  return $.html();
 }
