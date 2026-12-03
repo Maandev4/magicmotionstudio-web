@@ -38,7 +38,7 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 20 | `/anime-trailer-production/` | Service | Not started |  |  |
 | 21 | `/frame-by-frame-anime-animation/` | Service | Not started |  |  |
 | 22 | `/manga-animation-studio/` | Service | Not started |  |  |
-| 23 | `/real-estate-explainer-video/` | Industry | Not started |  |  |
+| 23 | `/real-estate-explainer-video/` | Industry | Ready for review | 6690474 | Healthcare/SaaS pattern 2026-12-03 |
 | 24 | `/corporate-explainer-video/` | Industry | Not started |  |  |
 | 25 | `/saas-explainer-video/` | Industry | Ready for review | 172ee02 | Design pass 2026-12-03: pricing H2, heading spacing site-wide, intros + Read more, compact why section |
 | 26 | `/startup-explainer-video/` | Industry | Done 2026-12-03 (SaaS pattern) |  |  |
