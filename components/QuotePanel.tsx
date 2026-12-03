@@ -196,13 +196,15 @@ export function QuotePanel({
             </span>
           </label>
           <label className="text-sm font-medium text-ink-2">
-            Budget <span className="font-normal text-muted">(optional)</span>
+            Budget
             <select
               name="budget"
+              required
               defaultValue=""
               className="mt-1 block min-h-11 w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-2 text-base text-ink focus:border-pink focus:bg-pink-tint/40 focus:outline-none"
             >
-              <option value="">Not sure yet</option>
+              <option value="" disabled>Choose a budget</option>
+              <option>Not sure yet</option>
               {BUDGETS.map((b) => (
                 <option key={b}>{b}</option>
               ))}
@@ -220,9 +222,11 @@ export function QuotePanel({
           </label>
           )}
           <label className="text-sm font-medium text-ink-2">
-            Tell us about your project <span className="font-normal text-muted">(optional)</span>
+            Tell us about your project
             <textarea
               name="message"
+              required
+              minLength={10}
               rows={4}
               maxLength={2000}
               placeholder="What's the product, who's it for, and when do you need it?"

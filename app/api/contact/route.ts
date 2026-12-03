@@ -27,7 +27,8 @@ export async function POST(req: Request) {
     source: get("source") || "site",
     heard: get("heard") || "(not given)",
   };
-  if (!lead.name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lead.email))
+  // Budget and project details are required (owner 2026-12-03).
+  if (!lead.name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lead.email) || !get("budget") || lead.message.length < 10)
     return reply(false, 400);
 
   const key = process.env.RESEND_API_KEY;
