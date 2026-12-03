@@ -41,7 +41,7 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 23 | `/real-estate-explainer-video/` | Industry | Not started |  |  |
 | 24 | `/corporate-explainer-video/` | Industry | Not started |  |  |
 | 25 | `/saas-explainer-video/` | Industry | Not started |  |  |
-| 26 | `/startup-explainer-video/` | Industry | Not started |  |  |
+| 26 | `/startup-explainer-video/` | Industry | Done 2026-12-03 (SaaS pattern) |  |  |
 | 27 | `/fintech-explainer-video/` | Industry | Not started |  |  |
 | 28 | `/healthcare-explainer-video/` | Industry | Not started |  |  |
 | 29 | `/explainer-video-production-new-york/` | Explainer cities | Not started |  |  |

@@ -76,10 +76,9 @@
     "bitzer-ag": "/wall/bitzer-720.webp"
   },
   "related": [
-    "/explainer-video-pricing/",
-    "/explainer-video-production/",
-    "/saas-explainer-video/",
-    "/fintech-explainer-video/"
+    "/explainer-videos-for-startups-and-investors/",
+    "/startup-explainer-video-examples/",
+    "/how-long-should-an-explainer-video-be/"
   ],
   "processImages": [
     {
@@ -260,15 +259,39 @@
     "hero",
     "trust",
     "changes",
-    "why",
     "work",
-    "process",
     "pricing",
+    "process",
     "reviews",
+    "band",
     "uses",
     "uses2",
-    "what",
     "why2",
+    "why",
+    "what",
     "faq"
-  ]
+  ],
+  "blocks": {
+    "why": {
+      "tone": "panel"
+    },
+    "uses": {
+      "tone": "white"
+    },
+    "uses2": {
+      "tone": "panel",
+      "carousel": true,
+      "teaser": 2
+    },
+    "why2": {
+      "tone": "white"
+    },
+    "what": {
+      "tone": "ink"
+    }
+  },
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles"
 }
