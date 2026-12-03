@@ -82,4 +82,4 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 64 | `/educational-animation-series/` | Case studies | Not started |  |  |
 | 65 | `/homes-by-westbay-real-estate-explainer-video/` | Case studies | Not started |  |  |
 | 66 | `/dolan-christmas-animation/` | Case studies | Not started |  | Dolan rule: published, never on homepage hero, service pages, ads or share images |
-| 67 | Blog post template (all posts) | Blog template | Not started |  | 87 posts in the sitemap today (brief said 89); one shared template |
+| 67 | Blog post template (all posts) | Blog template | Ready for review | c2be1fe | Topics list left (sticky), article right; also the 12 2D city posts |
