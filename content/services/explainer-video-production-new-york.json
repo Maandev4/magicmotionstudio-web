@@ -67,10 +67,9 @@
     "bee-bot"
   ],
   "related": [
-    "/explainer-video-pricing/",
-    "/fintech-explainer-video/",
-    "/startup-explainer-video/",
-    "/saas-explainer-video/"
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
   ],
   "processImages": [],
   "sections": {
@@ -81,18 +80,43 @@
   },
   "blocks": {
     "content3": {
-      "cols": 2
+      "tone": "panel",
+      "carousel": true,
+      "teaser": 2,
+      "intro": "sentence"
+    },
+    "what": {
+      "tone": "white",
+      "intro": "sentence"
+    },
+    "why": {
+      "tone": "white",
+      "intro": "sentence",
+      "compareRows": 6,
+      "reasonIcons": [
+        "briefcase",
+        "clock",
+        "sparkles",
+        "users",
+        "compass",
+        "pen"
+      ]
+    },
+    "content4": {
+      "tone": "ink",
+      "area": true
     }
   },
   "order": [
     "hero",
     "trust",
+    "changes",
     "work",
-    "reviews",
-    "what",
-    "content2",
-    "content3",
     "pricing",
+    "reviews",
+    "band",
+    "content3",
+    "what",
     "why",
     "content4",
     "faq"
@@ -178,6 +202,23 @@
       "find": "Magic Motion Studio delivers in 14 days from approved brief to final delivery.",
       "replace": "Magic Motion Studio delivers in 3 to 4 weeks from approved brief to final delivery.",
       "note": "R2: FAQ answer in the structured data"
+    },
+    {
+      "find": "<div><div><div>1,000<span>+</span></div><div>Videos delivered</div></div><div><div>Since <span>'14</span></div><div>Based in NYC</div></div><div><div>5.0<span>★</span></div><div>Client rating</div></div></div>",
+      "replace": "",
+      "note": "Owner 2026-12-03: clean hero; hero stats removed (repeat the trust band)"
+    },
+    {
+      "find": "<div><div><div>What you get</div><div>A New York explainer video that works on every channel.</div></div><div><div><div><svg><polyline></polyline></svg></div> Custom 2D animation, no templates </div><div><div><svg><polyline></polyline></svg></div> Professional scriptwriting included </div><div><div><svg><polyline></polyline></svg></div> Voiceover in 20+ languages </div><div><div><svg><polyline></polyline></svg></div> Social cuts: 1:1 and 9:16 included </div><div><div><svg><polyline></polyline></svg></div> Full commercial rights transferred </div><div><div><svg><polyline></polyline></svg></div> Available across all five NYC boroughs </div></div><a href=\"/explainer-video-pricing/\"> View Pricing <svg><path></path></svg></a></div>",
+      "replace": "",
+      "note": "Owner 2026-12-03: clean hero; 'What you get' list and View Pricing link removed"
     }
-  ]
+  ],
+  "skip": [
+    "content2"
+  ],
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles"
 }

@@ -33,6 +33,7 @@ import { type WorkRow } from "@/components/home/WorkRows";
 import { homeWorkRows } from "@/lib/homeWork";
 import { StackCard } from "@/components/service/StackCard";
 import { RelatedArticles } from "@/components/service/sections/RelatedArticles";
+import { AreaBand, parseArea } from "@/components/service/sections/AreaBand";
 import { Collapse, ContentSection as LiveBlock, Extras, Raw, SectionHead, textOf } from "@/components/service/sections/ContentSection";
 import { allWork } from "@/lib/work";
 import { isBlocked } from "@/lib/render";
@@ -504,6 +505,14 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       );
       if (cfg.id) blocks[key] = <div key={key} id={cfg.id} className="scroll-mt-24">{blocks[key]}</div>;
       continue;
+    }
+    // City "Serving …" service-area band (owner 2026-12-03): own layout when the live markup has that shape.
+    if (cfg.area) {
+      const a = parseArea(S[cfg.section]);
+      if (a) {
+        blocks[key] = <AreaBand key={key} a={a} label={key} />;
+        continue;
+      }
     }
     if (cfg.backdrop && pb.head && !pb.cards.length) {
       const h = pb.head;
