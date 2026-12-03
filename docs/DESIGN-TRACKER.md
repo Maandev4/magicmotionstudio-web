@@ -42,7 +42,7 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 24 | `/corporate-explainer-video/` | Industry | Not started |  |  |
 | 25 | `/saas-explainer-video/` | Industry | Ready for review | 172ee02 | Design pass 2026-12-03: pricing H2, heading spacing site-wide, intros + Read more, compact why section |
 | 26 | `/startup-explainer-video/` | Industry | Done 2026-12-03 (SaaS pattern) |  |  |
-| 27 | `/fintech-explainer-video/` | Industry | Not started |  |  |
+| 27 | `/fintech-explainer-video/` | Industry | Ready for review | 4158d8f | Healthcare/SaaS pattern 2026-12-03 |
 | 28 | `/healthcare-explainer-video/` | Industry | Ready for review | 9344124 | Startup/SaaS pattern 2026-12-03 |
 | 29 | `/explainer-video-production-new-york/` | Explainer cities | Not started |  |  |
 | 30 | `/explainer-video-production-los-angeles/` | Explainer cities | Not started |  |  |
