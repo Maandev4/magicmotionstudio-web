@@ -26,7 +26,7 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 8 | `/blogs/` | Core | Not started |  |  |
 | 9 | `/privacy-policy/` | Core | Not started |  |  |
 | 10 | `/terms/` | Core | Not started |  |  |
-| 11 | `/2d-animation-studio/` | Service | In progress | 74927c4 | Hide-text pass done; waiting for Lighthouse on idle machine |
+| 11 | `/2d-animation-studio/` | Service | Approved | 74927c4 | Approved 2026-12-03; Lighthouse deferred to the end of the rollout (owner) |
 | 12 | `/3d-animation/` | Service | Approved | 79f97be | Done per owner 2026-12-03 ("Do not touch"); 3D redesign 2026-12-02 |
 | 13 | `/motion-graphics-services/` | Service | Ready for review | b617d46 | Order + clean-up 2026-12-02 (glass cards); no full design pass yet |
 | 14 | `/animation-video-cost/` | Service | Not started |  |  |
@@ -38,12 +38,12 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 20 | `/anime-trailer-production/` | Service | Not started |  |  |
 | 21 | `/frame-by-frame-anime-animation/` | Service | Not started |  |  |
 | 22 | `/manga-animation-studio/` | Service | Not started |  |  |
-| 23 | `/real-estate-explainer-video/` | Industry | Ready for review | 6690474 | Healthcare/SaaS pattern 2026-12-03 |
-| 24 | `/corporate-explainer-video/` | Industry | Ready for review | 6b7cb42 | Design pass 2026-12-03 (why us, types, cost, explained, accordion) |
-| 25 | `/saas-explainer-video/` | Industry | Ready for review | 172ee02 | Design pass 2026-12-03: pricing H2, heading spacing site-wide, intros + Read more, compact why section |
-| 26 | `/startup-explainer-video/` | Industry | Ready for review | 0883a87 | SaaS pattern + dark band fix 2026-12-03 |
-| 27 | `/fintech-explainer-video/` | Industry | Ready for review | 4158d8f | Healthcare/SaaS pattern 2026-12-03 |
-| 28 | `/healthcare-explainer-video/` | Industry | Ready for review | 9344124 | Startup/SaaS pattern 2026-12-03 |
+| 23 | `/real-estate-explainer-video/` | Industry | Approved | 6690474 | Healthcare/SaaS pattern 2026-12-03 |
+| 24 | `/corporate-explainer-video/` | Industry | Approved | 6b7cb42 | Design pass 2026-12-03 (why us, types, cost, explained, accordion) |
+| 25 | `/saas-explainer-video/` | Industry | Approved | 172ee02 | Design pass 2026-12-03: pricing H2, heading spacing site-wide, intros + Read more, compact why section |
+| 26 | `/startup-explainer-video/` | Industry | Approved | 0883a87 | SaaS pattern + dark band fix 2026-12-03 |
+| 27 | `/fintech-explainer-video/` | Industry | Approved | 4158d8f | Healthcare/SaaS pattern 2026-12-03 |
+| 28 | `/healthcare-explainer-video/` | Industry | Approved | 9344124 | Startup/SaaS pattern 2026-12-03 |
 | 29 | `/explainer-video-production-new-york/` | Explainer cities | Not started |  |  |
 | 30 | `/explainer-video-production-los-angeles/` | Explainer cities | Not started |  |  |
 | 31 | `/explainer-video-production-san-francisco/` | Explainer cities | Not started |  |  |
