@@ -168,7 +168,7 @@ export function PostTemplate({ doc }: { doc: Doc }) {
     const structured = (b.cards.length >= 3 && !narrativeCards) || b.stats.length >= 3 || b.features.length >= 3 || !!b.steps || !!b.timeline || b.badges.length >= 3;
     // Images and embedded video stay where the live post puts them, so sections that carry them render as prose.
     const media = /<(img|iframe|video)\b/.test(h);
-    if (structured && !media && b.head && covers(b.source, blockPieces(b))) return <ContentSection key={label} b={b} tone="white" label={label} />;
+    if (structured && !media && b.head && covers(b.source, blockPieces(b))) return <ContentSection key={label} b={b} tone="white" label={label} noSide />;
     return (
       // Below the first two sections, the browser skips layout until a section nears the viewport (long posts).
       <section key={label} data-block="live" data-live={label} className={`bg-white ${i > 1 ? "[content-visibility:auto] [contain-intrinsic-size:auto_900px]" : ""}`}>
@@ -244,7 +244,7 @@ export function PostTemplate({ doc }: { doc: Doc }) {
           </aside>
         )}
         {/* Article column: the section library's own wrap padding is dropped inside it. */}
-        <div className={`min-w-0 [&_section>div]:!px-0 ${toc.length > 1 ? "" : "lg:col-span-2"}`}>{main}</div>
+        <div className={`post-col min-w-0 [&_section>div]:!px-0 ${toc.length > 1 ? "" : "lg:col-span-2"}`}>{main}</div>
       </div>
       {after}
       {toc.length > 1 && <TocSpy ids={toc.map((t) => `s-${t.i}`)} />}
