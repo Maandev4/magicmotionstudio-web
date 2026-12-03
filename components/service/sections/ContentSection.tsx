@@ -316,7 +316,7 @@ export function ContentSection({ featuresRow, intro, calloutSide, b, tone, label
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
           <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={guide.head} dark={dark} />
-          <GuideBlock g={guide} dark={dark} />
+          <GuideBlock g={guide} dark={dark} more={!!intro} />
           <Extras items={guide.extraHtml} dark={dark} />
         </div>
       </section>
@@ -423,7 +423,7 @@ export function ContentSection({ featuresRow, intro, calloutSide, b, tone, label
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
           <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={tiles.head} dark={dark} />
-          <TileCardsBlock t={tiles} dark={dark} carousel={carousel} />
+          <TileCardsBlock t={tiles} dark={dark} carousel={carousel} more={!!intro} />
           <Extras items={tiles.extraHtml} dark={dark} />
         </div>
       </section>

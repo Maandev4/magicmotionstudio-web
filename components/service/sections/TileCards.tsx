@@ -13,7 +13,7 @@ function grid({ children }: { children: React.ReactNode }) {
   return <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{children}</ul>;
 }
 
-export function TileCardsBlock({ t, dark, carousel }: { t: T; dark?: boolean; /** Tiles in the carousel the process uses (owner 2026-12-02, 3D page). */ carousel?: boolean }) {
+export function TileCardsBlock({ t, dark, carousel, more }: { t: T; dark?: boolean; more?: boolean; /** Tiles in the carousel the process uses (owner 2026-12-02, 3D page). */ carousel?: boolean }) {
   const Wrap = carousel ? ({ children }: { children: React.ReactNode }) => <div className="mt-12 [&_ul]:[contain:paint]"><Scroller label="Cards">{children}</Scroller></div> : grid;
   const card = `rounded-[24px] border-2 p-6 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`;
   const strong = dark ? "text-white" : "text-ink";
@@ -21,7 +21,7 @@ export function TileCardsBlock({ t, dark, carousel }: { t: T; dark?: boolean; /*
   const html = (x: string, cls: string) => <span className={cls} dangerouslySetInnerHTML={{ __html: x }} />;
   return (
     <>
-      <Prose items={t.proseHtml} dark={dark} />
+      <Prose items={t.proseHtml} dark={dark} more={more} />
       {t.linkCards.length > 0 && (
         <ul className="mt-12 grid gap-5 md:grid-cols-2">
           {t.linkCards.map((c) => (

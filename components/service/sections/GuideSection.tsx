@@ -4,8 +4,23 @@ import type { GuideSection as Guide } from "@/lib/liveSections";
 import { ClampText } from "@/components/service/sections/Mobile";
 
 /** Long-form live copy in the site's reading type: one measure, real spacing, links and bold as the design sets them. */
-export function Prose({ items, dark, className = "mt-6" }: { items: string[]; dark?: boolean; className?: string }) {
+export function Prose({ items, dark, className = "mt-6", more }: { items: string[]; dark?: boolean; className?: string; /** First sentence visible, the rest behind Read more (owner 2026-12-03). */ more?: boolean }) {
   if (!items.length) return null;
+  const m = more ? items[0].match(/^([\s\S]*?[.!?])\s+(?=[A-Z<])([\s\S]*)$/) : null;
+  const rest = m ? [m[2], ...items.slice(1)] : more ? items.slice(1) : [];
+  if (more && rest.length)
+    return (
+      <div className={`${className} max-w-[68ch]`}>
+        <Prose items={[m ? m[1] : items[0]]} dark={dark} className="" />
+        <details className="group/rm mt-1">
+          <summary className={`inline-flex min-h-11 cursor-pointer list-none items-center font-[family-name:var(--font-display)] text-[15px] font-bold underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden ${dark ? "text-[var(--color-lemon)]" : "text-ink"}`}>
+            <span className="group-open/rm:hidden">Read more</span>
+            <span className="hidden group-open/rm:inline">Show less</span>
+          </summary>
+          <Prose items={rest} dark={dark} className="mt-2" />
+        </details>
+      </div>
+    );
   return (
     <div className={`${className} flex max-w-[68ch] flex-col gap-5`}>
       {items.map((x, i) => (
@@ -79,11 +94,11 @@ export function Checklist({ items, dark, className = "mt-6" }: { items: { title:
 }
 
 /** The whole definition block: prose and guide links on the left, the quick answer and checklist beside them. */
-export function GuideBlock({ g, dark }: { g: Guide; dark?: boolean }) {
+export function GuideBlock({ g, dark, more }: { g: Guide; dark?: boolean; more?: boolean }) {
   return (
     <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,400px)] lg:gap-14">
       <div>
-        <Prose items={g.proseHtml} dark={dark} />
+        <Prose items={g.proseHtml} dark={dark} more={more} />
         <LinkCards title={g.guidesTitle} links={g.links} dark={dark} />
       </div>
       <div className="lg:pt-2">

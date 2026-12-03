@@ -69,7 +69,8 @@
   },
   "blocks": {
     "what": {
-      "tone": "white"
+      "tone": "white",
+      "intro": "sentence"
     },
     "content2": {
       "tone": "panel"
@@ -81,10 +82,12 @@
       "tone": "white"
     },
     "content5": {
-      "tone": "panel"
+      "tone": "panel",
+      "intro": "sentence"
     },
     "content6": {
-      "tone": "white"
+      "tone": "white",
+      "intro": "sentence"
     }
   },
   "order": [
@@ -93,12 +96,15 @@
     "what",
     "content2",
     "content3",
-    "content4",
     "content5",
     "content6",
     "reviews"
   ],
-  "skip": [],
+  "skip": [
+    "content4"
+  ],
   "closing": "cta",
-  "edits": []
+  "edits": [],
+  "closingExtras": false,
+  "closingIntro": false
 }

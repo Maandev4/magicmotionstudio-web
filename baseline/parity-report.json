@@ -266,7 +266,7 @@
    "path": "*",
    "check": "text-overlap",
    "reason": "Gaps are old chrome, forms, comments and words run together in the baseline (5 of the pages sampled by hand; the rest not read)",
-   "hits": 52
+   "hits": 51
   },
   {
    "path": "/contact/",
@@ -1262,6 +1262,12 @@
    "path": "/explainer-video-production-adelaide/",
    "check": "text-overlap",
    "reason": "Heading word spacing (owner 2026-12-03, /saas-explainer-video/ design pass): headings now keep a space where a <br> or two adjacent spans split words, so the baseline's own run-together heading tokens (\"adelaidebacked\", \"adelaidedo\", \"foradelaide's\") no longer exist; they read as \"Adelaide backed\", \"Adelaide do\", \"for Adelaide's\". 0.939. Every live word still renders; the remaining absent tokens are the existing R1/R2/R6 removals and the baseline's header/footer chrome.",
+   "hits": 1
+  },
+  {
+   "path": "/about-us/",
+   "check": "text-overlap",
+   "reason": "Site-wide closing rule (DESIGN-LOCK, owner 2026-12-01) applied to /about-us/ (owner 2026-12-03 \"fix about us\"): the old proof block under the closing H2 is removed (intro \"We will respond within one business day with a proposal, a timeline, and a price. No obligation.\", the pricing line and the link pair), and the section holding only a \"Get in touch →\" link is skipped. 0.928. Every other absent token is the baseline's own run-together header/footer/menu text (\"usblogscontact…\", \"locationscalifornia\") or a stat/name concatenation from the founder and review blocks.",
    "hits": 1
   }
  ],
