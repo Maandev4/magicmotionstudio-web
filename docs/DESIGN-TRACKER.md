@@ -45,17 +45,17 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 27 | `/fintech-explainer-video/` | Industry | Approved | 4158d8f | Healthcare/SaaS pattern 2026-12-03 |
 | 28 | `/healthcare-explainer-video/` | Industry | Approved | 9344124 | Startup/SaaS pattern 2026-12-03 |
 | 29 | `/explainer-video-production-new-york/` | Explainer cities | Ready for review | dfad77b | Pattern + clean hero + AreaBand 2026-12-03 |
-| 30 | `/explainer-video-production-los-angeles/` | Explainer cities | Not started |  |  |
-| 31 | `/explainer-video-production-san-francisco/` | Explainer cities | Not started |  |  |
-| 32 | `/explainer-video-production-chicago/` | Explainer cities | Not started |  |  |
-| 33 | `/explainer-video-production-austin/` | Explainer cities | Not started |  |  |
-| 34 | `/explainer-video-production-miami/` | Explainer cities | Not started |  |  |
-| 35 | `/explainer-video-production-sydney/` | Explainer cities | Not started |  | AU$3,950 / AU$7,900, "No GST applies" |
-| 36 | `/explainer-video-production-melbourne/` | Explainer cities | Not started |  | AU$3,950 / AU$7,900, "No GST applies" |
-| 37 | `/explainer-video-production-brisbane/` | Explainer cities | Not started |  | AU$3,950 / AU$7,900, "No GST applies" |
-| 38 | `/explainer-video-production-perth/` | Explainer cities | Not started |  | AU$3,950 / AU$7,900, "No GST applies" |
-| 39 | `/explainer-video-production-adelaide/` | Explainer cities | Not started |  | AU$3,950 / AU$7,900, "No GST applies" |
-| 40 | `/explainer-video-production-canberra/` | Explainer cities | Not started |  | AU$3,950 / AU$7,900, "No GST applies" |
+| 30 | `/explainer-video-production-los-angeles/` | Explainer cities | Ready for review | 59c981f | NY style 2026-12-03 |
+| 31 | `/explainer-video-production-san-francisco/` | Explainer cities | Ready for review | 59c981f | NY style 2026-12-03 |
+| 32 | `/explainer-video-production-chicago/` | Explainer cities | Ready for review | 59c981f | NY style 2026-12-03 |
+| 33 | `/explainer-video-production-austin/` | Explainer cities | Ready for review | 59c981f | NY style 2026-12-03 |
+| 34 | `/explainer-video-production-miami/` | Explainer cities | Ready for review | 59c981f | NY style 2026-12-03 |
+| 35 | `/explainer-video-production-sydney/` | Explainer cities | Ready for review | 59c981f | NY style 2026-12-03; AU$3,950 / AU$7,900, "No GST applies" |
+| 36 | `/explainer-video-production-melbourne/` | Explainer cities | Ready for review | 59c981f | NY style 2026-12-03; AU$3,950 / AU$7,900, "No GST applies" |
+| 37 | `/explainer-video-production-brisbane/` | Explainer cities | Ready for review | 59c981f | NY style 2026-12-03; AU$3,950 / AU$7,900, "No GST applies" |
+| 38 | `/explainer-video-production-perth/` | Explainer cities | Ready for review | 59c981f | NY style 2026-12-03; AU$3,950 / AU$7,900, "No GST applies" |
+| 39 | `/explainer-video-production-adelaide/` | Explainer cities | Ready for review | 59c981f | NY style 2026-12-03; AU$3,950 / AU$7,900, "No GST applies" |
+| 40 | `/explainer-video-production-canberra/` | Explainer cities | Ready for review | 59c981f | NY style 2026-12-03; AU$3,950 / AU$7,900, "No GST applies" |
 | 41 | `/animation-studio-new-york/` | Animation-studio cities | Not started |  |  |
 | 42 | `/animation-studio-los-angeles/` | Animation-studio cities | Not started |  |  |
 | 43 | `/animation-studio-san-francisco/` | Animation-studio cities | Not started |  |  |
