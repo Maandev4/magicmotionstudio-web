@@ -28,9 +28,9 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 10 | `/terms/` | Core | Not started |  |  |
 | 11 | `/2d-animation-studio/` | Service | Approved | 74927c4 | Approved 2026-12-03; Lighthouse deferred to the end of the rollout (owner) |
 | 12 | `/3d-animation/` | Service | Approved | 79f97be | Done per owner 2026-12-03 ("Do not touch"); 3D redesign 2026-12-02 |
-| 13 | `/motion-graphics-services/` | Service | Ready for review | b617d46 | Order + clean-up 2026-12-02 (glass cards); no full design pass yet |
+| 13 | `/motion-graphics-services/` | Service | Approved | b617d46 | Approved by owner 2026-12-03 |
 | 14 | `/animation-video-cost/` | Service | Not started |  |  |
-| 15 | `/anime-animation-studio/` | Service | Ready for review | 79f97be | Card sections, quote card, rows 2026-12-02; no full design pass yet |
+| 15 | `/anime-animation-studio/` | Service | Approved | 79f97be | Approved by owner 2026-12-03 |
 | 16 | `/anime-music-video-production/` | Service | Not started |  |  |
 | 17 | `/anime-opening-animation-studio/` | Service | Not started |  |  |
 | 18 | `/anime-pilot-production-studio/` | Service | Not started |  |  |
