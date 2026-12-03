@@ -53,13 +53,6 @@ function Card({ c, dark, compact }: { c: IconCard; dark?: boolean; compact?: boo
 export function QuoteCard({ q, dark, className = "mt-10" }: { q: PersonQuote; dark?: boolean; className?: string }) {
   return (
     <figure className={`${className} relative isolate flex flex-col gap-5 overflow-hidden rounded-[24px] p-7 sm:flex-row sm:items-start sm:gap-7 sm:p-9 ${dark ? "border-2 border-white/20 bg-white/[0.04]" : "border border-white/80 bg-white/50 shadow-[0_12px_40px_rgb(13_13_30/0.10)] backdrop-blur-xl"}`}>
-      {/* Light quote card: frosted glass over soft lemon/pink glows (owner 2026-12-02). */}
-      {!dark && (
-        <>
-          <span aria-hidden className="pointer-events-none absolute -left-16 -top-20 -z-10 size-[300px] rounded-full bg-[var(--color-lemon)] opacity-50 blur-[90px]" />
-          <span aria-hidden className="pointer-events-none absolute -bottom-24 right-0 -z-10 size-[300px] rounded-full bg-pink opacity-[0.22] blur-[90px]" />
-        </>
-      )}
       {q.initials && (
         <span aria-hidden className={`flex size-14 shrink-0 items-center justify-center rounded-full font-[family-name:var(--font-display)] text-[18px] font-black ${dark ? "bg-[var(--color-lemon)] text-ink" : "bg-ink text-white"}`}>
           {q.initials}

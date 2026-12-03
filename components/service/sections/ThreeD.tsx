@@ -105,8 +105,6 @@ export function DimensionSection({ b, cmp, media, label, tail = true }: { b: Blo
           <div className="mt-14">
             <h3 className="font-[family-name:var(--font-display)] !text-[clamp(26px,2.6vw,36px)] !font-black !leading-tight text-white [&_span]:font-serif [&_span]:!font-normal [&_span]:text-[var(--color-lemon)]" dangerouslySetInnerHTML={{ __html: cmp.head.h2Html }} />
             <div className="relative mt-6 hidden md:block">
-              <div aria-hidden className="pointer-events-none absolute -right-10 -top-10 size-[360px] rounded-full bg-[var(--color-lemon)] opacity-[0.10] blur-[100px]" />
-              <div aria-hidden className="pointer-events-none absolute -bottom-10 left-10 size-[320px] rounded-full bg-pink opacity-[0.10] blur-[100px]" />
             <div className="relative overflow-hidden rounded-[24px] border border-white/15 bg-white/[0.06] shadow-[0_20px_60px_rgb(0_0_0/0.35)] backdrop-blur-xl">
             <table className="w-full border-collapse text-left">
               <thead>

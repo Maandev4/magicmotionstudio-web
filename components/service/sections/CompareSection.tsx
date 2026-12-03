@@ -60,8 +60,6 @@ export function CompareSection({ b, accent, label, button = true, noTop, tone = 
           <CompareToggle>
           {/* Glass panel (owner 2026-12-03): frosted table over soft lemon/pink glows. */}
           <div className="relative mt-12">
-          <div aria-hidden className="pointer-events-none absolute -left-16 -top-10 size-[380px] rounded-full bg-[var(--color-lemon)] opacity-40 blur-[110px]" />
-          <div aria-hidden className="pointer-events-none absolute -bottom-12 right-0 size-[360px] rounded-full bg-pink opacity-[0.18] blur-[110px]" />
           <div className="relative rounded-[24px] border border-white/80 bg-white/45 shadow-[0_20px_60px_rgb(13_13_30/0.10)] backdrop-blur-xl">
           <table className="svc-compare relative w-full border-separate border-spacing-0 text-left text-[16px]">
             <thead>

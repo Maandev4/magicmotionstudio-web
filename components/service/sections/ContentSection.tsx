@@ -565,12 +565,6 @@ export function ContentSection({ b, tone, label, cardsCols = 3, hideHead, mobile
         })()}
         {/* Card-grid subheading from the live label line (owner 2026-11-20: template subheading, not a stray line). */}
         {b.cards.length > 0 && b.cardsTitle && <p className={`${EYEBROW} -mb-6 mt-12 ${dark ? "text-[var(--color-lemon)]" : "text-ink-2"}`}>{b.cardsTitle}</p>}
-        {b.cards.length > 0 && glass && (
-          <div aria-hidden className="pointer-events-none relative h-0">
-            <div className="absolute -left-24 top-10 size-[460px] rounded-full bg-[var(--color-lemon)] opacity-50 blur-[120px]" />
-            <div className="absolute right-0 top-48 size-[420px] rounded-full bg-pink opacity-[0.22] blur-[120px]" />
-          </div>
-        )}
         {b.cards.length > 0 && (() => {
           // Light cards: hairline border, hover lift (as the reason cards). Ink cards keep the raised stage surface.
           const cardCls = dark
