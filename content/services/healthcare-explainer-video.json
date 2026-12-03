@@ -76,10 +76,9 @@
     "bitzer-ag": "/wall/bitzer-720.webp"
   },
   "related": [
-    "/explainer-video-pricing/",
-    "/explainer-video-production/",
-    "/fintech-explainer-video/",
-    "/saas-explainer-video/"
+    "/explainer-videos-for-healthcare/",
+    "/healthcare-explainer-video-examples/",
+    "/medical-device-explainer-videos/"
   ],
   "processImages": [
     {
@@ -235,13 +234,35 @@
     "hero",
     "trust",
     "changes",
-    "what",
     "work",
-    "process",
     "pricing",
+    "process",
     "reviews",
+    "band",
     "uses",
+    "what",
     "content2",
     "faq"
-  ]
+  ],
+  "blocks": {
+    "uses": {
+      "tone": "panel",
+      "carousel": true,
+      "teaser": 2,
+      "intro": "sentence"
+    },
+    "what": {
+      "tone": "white",
+      "intro": "sentence"
+    },
+    "content2": {
+      "tone": "ink",
+      "intro": "sentence",
+      "calloutSide": true
+    }
+  },
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles"
 }

@@ -28,8 +28,22 @@ export const textOf = (h: Head | null) => (h ? [h.eyebrow ?? "", h.h2Html, ...h.
 /** "<strong>Most studios</strong>Adobe Animate…": a bold label and its line. */
 const LABELLED = /^\s*<strong>([^<]{1,40})<\/strong>\s*([\s\S]+)$/;
 
-export function Extras({ items, dark, className = "mt-8" }: { items: string[]; dark?: boolean; className?: string }) {
+export function Extras({ items, dark, className = "mt-8", more }: { items: string[]; dark?: boolean; className?: string; /** First sentence visible, the rest behind Read more (owner 2026-12-03). */ more?: boolean }) {
   if (!items.length) return null;
+  const m = more && !LABELLED.test(items[0]) && !/^\s*<(span|a)\b/.test(items[0]) ? items[0].match(/^([\s\S]*?[.!?])\s+(?=[A-Z<])([\s\S]*)$/) : null;
+  if (m)
+    return (
+      <div className={`${className} max-w-[72ch]`}>
+        <p className={`prose-live text-[17px] leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2 [&_strong]:text-ink"}`} dangerouslySetInnerHTML={{ __html: m[1] }} />
+        <details className="group/rm mt-1">
+          <summary className={`inline-flex min-h-11 cursor-pointer list-none items-center font-[family-name:var(--font-display)] text-[15px] font-bold underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden ${dark ? "text-[var(--color-lemon)]" : "text-ink"}`}>
+            <span className="group-open/rm:hidden">Read more</span>
+            <span className="hidden group-open/rm:inline">Show less</span>
+          </summary>
+          <Extras items={[m[2], ...items.slice(1)]} dark={dark} className="mt-2" />
+        </details>
+      </div>
+    );
   // Three or more lines in a row under the same bold label ("Most studios", 2D page) read as one labelled list,
   // not a column of run-together lines (owner, 2026-12-01). Every word stays.
   const groups: (string | { label: string; lines: string[] })[] = [];
@@ -388,7 +402,7 @@ export function ContentSection({ intro, calloutSide, b, tone, label, cardsCols =
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
           <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={article.head} dark={dark} />
-          <ArticleAsideBlock a={article} dark={dark} />
+          <ArticleAsideBlock a={article} dark={dark} more={!!intro} />
           <Extras items={article.extraHtml} dark={dark} />
         </div>
       </section>
@@ -495,7 +509,7 @@ export function ContentSection({ intro, calloutSide, b, tone, label, cardsCols =
                 ))}
               </p>
             )}
-            {featureAside && <Extras items={b.extraHtml} dark={dark} className="mt-4" />}
+            {featureAside && <Extras items={b.extraHtml} dark={dark} className="mt-4" more={!!intro} />}
             {pillTicks && (
               <ul className="mt-7 flex flex-wrap gap-2">
                 {b.ticks.map((t) => (
@@ -739,7 +753,7 @@ export function ContentSection({ intro, calloutSide, b, tone, label, cardsCols =
             </ul>
           );
         })()}
-        {!featureAside && <Extras items={b.extraHtml} dark={dark} />}
+        {!featureAside && <Extras items={b.extraHtml} dark={dark} more={!!intro} />}
         <Links links={b.links} dark={dark} />
       </div>
     </section>

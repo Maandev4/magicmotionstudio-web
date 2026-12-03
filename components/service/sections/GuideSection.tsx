@@ -98,9 +98,30 @@ export function GuideBlock({ g, dark }: { g: Guide; dark?: boolean }) {
  * Long-form explainer with side panels: H3s and paragraphs in the reading measure on the left, each live panel as a
  * card beside them (a short list, or a numbered pipeline). Generic: any live section of prose plus titled lists.
  */
-export function ArticleAsideBlock({ a, dark }: { a: import("@/lib/liveSections").ArticleAside; dark?: boolean }) {
+export function ArticleAsideBlock({ a, dark, more }: { a: import("@/lib/liveSections").ArticleAside; dark?: boolean; /** First sentence visible, the rest behind Read more (owner 2026-12-03). */ more?: boolean }) {
+  const m = more && a.prose[0] && !a.prose[0].h3 ? a.prose[0].html.match(/^([\s\S]*?[.!?])\s+(?=[A-Z<])([\s\S]*)$/) : null;
+  const prose = m ? [{ ...a.prose[0], html: m[2] }, ...a.prose.slice(1)] : a.prose;
+  const pCls = `prose-live text-[18px] leading-[1.65] [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2 [&_a]:text-pink-ink [&_strong]:text-ink"}`;
+  const body = prose.map((p, i) => (
+    <div key={i} className={p.h3 && i ? "mt-5" : ""}>
+      {p.h3 && <h3 className={`mb-3 !text-[clamp(20px,2vw,24px)] !font-black !leading-[1.25] !tracking-[-0.015em] ${dark ? "text-white" : "text-ink"}`}>{p.h3}</h3>}
+      <p className={pCls} dangerouslySetInnerHTML={{ __html: p.html }} />
+    </div>
+  ));
   return (
     <div className="mt-10 grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)] lg:gap-14">
+      {m ? (
+        <div className="max-w-[68ch]">
+          <p className={pCls} dangerouslySetInnerHTML={{ __html: m[1] }} />
+          <details className="group/rm mt-1">
+            <summary className={`inline-flex min-h-11 cursor-pointer list-none items-center font-[family-name:var(--font-display)] text-[15px] font-bold underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden ${dark ? "text-[var(--color-lemon)]" : "text-ink"}`}>
+              <span className="group-open/rm:hidden">Read more</span>
+              <span className="hidden group-open/rm:inline">Show less</span>
+            </summary>
+            <div className="mt-2 flex flex-col gap-5">{body}</div>
+          </details>
+        </div>
+      ) : (
       <div className="flex max-w-[68ch] flex-col gap-5">
         {a.prose.map((p, i) => (
           <div key={i} className={p.h3 && i ? "mt-5" : ""}>
@@ -112,6 +133,7 @@ export function ArticleAsideBlock({ a, dark }: { a: import("@/lib/liveSections")
           </div>
         ))}
       </div>
+      )}
       <div className="flex flex-col gap-6 lg:sticky lg:top-24">
         {a.panels.map((panel) => (
           <aside key={panel.title} className={`rounded-[24px] border-2 p-6 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`}>
