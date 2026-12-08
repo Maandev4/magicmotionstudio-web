@@ -128,7 +128,6 @@ export function HeroVideoStage({
           {posterSm ? (
             <picture>
               <source media="(max-width: 639px)" srcSet={posterSm} />
-              {/* eslint-disable-next-line @next/next/no-img-element -- above-the-fold cinema LCP poster */}
               <img
                 src={poster}
                 alt=""

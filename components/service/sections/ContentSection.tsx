@@ -140,12 +140,10 @@ export function Callouts({ items, dark }: { items: Head["callouts"]; dark?: bool
 export function SectionHead({ h, dark, center: centerProp, noLinks, lead, split, noTop, intro: introMode, calloutSide }: { /** lg+: callouts (Quick answer) in a column beside the heading and intro (owner 2026-12-03). */ calloutSide?: boolean; /** Intro display (page config, owner 2026-12-03): "sentence" = first sentence visible, the rest behind Read more; "clamp" = 3 lines + Read more. All words stay in the HTML. */ intro?: "sentence" | "clamp"; h: Head; dark?: boolean; center?: boolean; noLinks?: boolean; /** First intro paragraph as a 20px lead. */ lead?: boolean; /** lg+: eyebrow + H2 left, intro right (card-grid sections). */ split?: boolean; /** Eyebrow and H2 shown elsewhere (accordion summary): left out here. */ noTop?: boolean }) {
   // Section intros are left-aligned (DESIGN-LOCK site-wide rule, owner 2026-12-03); centred only when asked for.
   const center = centerProp ?? false;
+  const isLead = Boolean(lead && !(introMode && h.introHtml.length));
   const pCls = (i: number) => `prose-live ${split ? "lg:mt-0" : ""} mt-4 max-w-[66ch] leading-relaxed ${center ? "mx-auto" : ""} [&_a]:underline [&_a]:underline-offset-4 ${
-    lead && i === 0 ? `text-[19px] lg:text-[21px] ${dark ? "text-white" : "text-ink"}` : `text-[18px] ${dark ? "text-white/80" : "text-ink-2"}`
+    isLead && i === 0 ? `text-[19px] lg:text-[21px] ${dark ? "text-white" : "text-ink"}` : `text-[18px] ${dark ? "text-white/80" : "text-ink-2"}`
   } ${dark ? "[&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "[&_strong]:text-ink"}`;
-  if (introMode && h.introHtml.length) {
-    lead = false;
-  }
   const sentenceSplit = (() => {
     if (introMode !== "sentence" || !h.introHtml.length) return null;
     const m = h.introHtml[0].match(/^([\s\S]*?[.!?])\s+(?=[A-Z<])([\s\S]*)$/);
