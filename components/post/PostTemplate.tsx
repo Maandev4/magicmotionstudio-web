@@ -8,6 +8,7 @@ import { imageSize } from "@/lib/imageSize";
 import { parseFaq } from "@/lib/liveSections";
 import { faqChunkIndex, faqRemainder, postChunks } from "@/lib/postChunks";
 import { enhanceProse } from "@/lib/postProse";
+import { restoreSectionAnchors } from "@/lib/tocAnchors";
 import { relatedDocs } from "@/lib/related";
 import { FaqSection } from "@/components/service/sections/FaqSection";
 import { RelatedServices } from "@/components/service/sections/RelatedSection";
@@ -108,7 +109,7 @@ function serviceFor(path: string) {
  * as prose (never dropped). FAQ accordions use the service FAQ design. Related posts, then one closing call to action.
  */
 export function PostTemplate({ doc }: { doc: Doc }) {
-  const chunks = postChunks(doc.sections.map((s) => s.html));
+  const chunks = restoreSectionAnchors(postChunks(doc.sections.map((s) => s.html)));
   // Preload the LCP image (the first image in the opening sections) with the same srcset the tag uses.
   const firstTag = chunks.slice(0, 2).join("").match(/<img\b[^>]*>/)?.[0];
   if (firstTag) {

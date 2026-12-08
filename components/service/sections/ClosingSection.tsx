@@ -22,6 +22,7 @@ export function ClosingSection({ b, form, decor, extras = true, intro = true }: 
   if (slim)
     return (
       <section id="book" data-block="live" data-live="closing" aria-labelledby="closing-h" className="stage relative isolate overflow-hidden">
+        <span id="contact" className="sr-only" />
         <div
           aria-hidden
           className="pointer-events-none absolute inset-0 -z-10 opacity-[0.07] [&_img]:absolute [&_img]:h-auto [&_img]:w-[420px] [&_img:first-child]:-left-28 [&_img:first-child]:-top-10 [&_img:last-child]:-bottom-24 [&_img:last-child]:-right-28"

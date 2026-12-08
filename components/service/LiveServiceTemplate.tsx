@@ -116,9 +116,17 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       </div>
     </section>
   ) : null;
+  const heroPriceLabel =
+    data.pricingCategory === "2d"
+      ? "2D animation"
+      : data.pricingCategory === "motion"
+        ? "Motion graphics"
+        : "Explainers";
+  const heroSym = data.currency === "AUD" ? "AU$" : "$";
+  const heroPriceLine = !custom && plans[0] ? `${heroPriceLabel} from ${heroSym}${plans[0].price.toLocaleString("en-US")}` : undefined;
   const blocks: Record<string, React.ReactNode> = {
     auLine: auBlock,
-    hero: <LiveHero key="hero" h1Html={doc.h1Html} hero={data.heroExtras === false ? { ...hero, chips: [], card: undefined } : hero} ok={heroOk} wall={data.wall} heroStyle={data.heroStyle} custom={custom} />,
+    hero: <LiveHero key="hero" h1Html={doc.h1Html} hero={data.heroExtras === false ? { ...hero, chips: [], card: undefined } : hero} ok={heroOk} wall={data.wall} heroStyle={data.heroStyle} custom={custom} priceLine={heroPriceLine} />,
     trust: (
       <div key="trust" data-block="added">
         {/* Custom-quote and non-explainer pages (trustLabel ""): no explainer summary; custom quote: no timeline stat. */}

@@ -15,7 +15,11 @@ export function QuoteRedirect() {
       window.setTimeout(() => book.querySelector<HTMLElement>("button, input, textarea, select")?.focus({ preventScroll: true }), 500);
     };
     window.addEventListener("mms:estimate", open);
-    return () => window.removeEventListener("mms:estimate", open);
+    document.documentElement.setAttribute("data-quote-redirect", "");
+    return () => {
+      window.removeEventListener("mms:estimate", open);
+      document.documentElement.removeAttribute("data-quote-redirect");
+    };
   }, []);
   return null;
 }

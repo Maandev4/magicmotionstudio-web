@@ -156,7 +156,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema(doc, d))} />
 
       {/* 1. Hero: Living Wall homepage style (owner-approved 2026-12-09). LCP is the H1 text; wall images load after window load. */}
-      <section className="relative isolate -mt-[84px] flex min-h-[min(100svh,880px)] items-center justify-center overflow-hidden bg-black pb-14 pt-[124px] text-white">
+      <section className="relative isolate -mt-[84px] flex h-[100svh] min-h-[820px] items-center justify-center overflow-hidden bg-black pb-12 pt-[124px] text-white">
         <LivingWall columns={HOME_COLUMNS} />
         <div
           aria-hidden
@@ -166,27 +166,30 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
           aria-hidden
           className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_62%_46%_at_50%_52%,rgb(0_0_0/0.64)_0%,rgb(0_0_0/0.56)_45%,rgb(0_0_0/0.3)_72%,rgb(0_0_0/0)_100%)] lg:bg-[radial-gradient(ellipse_50%_56%_at_50%_47%,rgb(0_0_0/0.77)_0%,rgb(0_0_0/0.7)_48%,rgb(0_0_0/0.38)_74%,rgb(0_0_0/0)_100%)]"
         />
-        <div className="relative z-10 mx-auto flex max-w-[1140px] flex-col items-center px-4 text-center sm:px-8">
-          <p className="mb-4 font-[family-name:var(--font-display)] text-[17px] font-bold leading-snug text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.5)] lg:text-[18px]">
+        <div className="relative z-10 mx-auto flex max-w-[1180px] flex-col items-center px-4 text-center sm:px-8">
+          <p className="mb-5 font-[family-name:var(--font-display)] text-[17px] font-bold leading-snug text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.5)] lg:text-[18px]">
             Explainer Video Production Studio
           </p>
           <h1
-            className="max-w-[1000px] text-white [text-wrap:balance] lg:[text-shadow:0_2px_22px_rgb(13_13_30/0.45)]"
+            className="max-w-[1060px] text-white [text-wrap:balance] lg:[text-shadow:0_2px_22px_rgb(13_13_30/0.45)]"
             style={{
-              fontSize: "clamp(42px, min(calc(24px + 4.4vw), calc(12.5vh - 20px)), 84px)",
+              fontSize: "clamp(46px, min(calc(26px + 5.8vw), calc(14.5vh - 32px)), 96px)",
               lineHeight: 1.08,
               WebkitTextStroke: "1px rgb(13 13 30 / 0.55)",
               paintOrder: "stroke fill",
             }}
           >
-            {d.hero.h1.before}{" "}
-            <span className="relative inline-block whitespace-nowrap font-serif text-pink" style={{ lineHeight: "inherit" }}>
+            <span className="font-serif text-pink" style={{ lineHeight: "inherit" }}>
+              {d.hero.h1.before.split(" ")[0]}
+            </span>{" "}
+            {d.hero.h1.before.split(" ").slice(1).join(" ")}{" "}
+            <span className="relative inline-block whitespace-nowrap font-serif text-[#60a5f5]" style={{ lineHeight: "inherit" }}>
               {d.hero.h1.accent}
               <svg
                 aria-hidden
                 viewBox="0 0 400 24"
                 preserveAspectRatio="none"
-                className="absolute -bottom-[0.06em] left-[2%] h-[0.18em] w-[96%] overflow-visible text-[#60a5f5]"
+                className="absolute -bottom-[0.06em] left-[2%] h-[0.2em] w-[94%] overflow-visible"
               >
                 <path
                   d="M3 15 C 60 7, 120 19, 190 12 S 320 6, 397 13"
@@ -200,26 +203,33 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
               </svg>
             </span>
           </h1>
-          <p className="mt-5 max-w-[740px] text-[19px] leading-relaxed text-white/95 [text-shadow:0_1px_14px_rgb(13_13_30/0.55)] lg:text-[22px]">
+          <p className="mt-6 max-w-[760px] text-[20px] leading-relaxed text-white [text-shadow:0_1px_14px_rgb(13_13_30/0.55)] lg:text-[24px]">
             {d.hero.sub.replace("3–4 weeks", "3\u20134\u00A0weeks")}
           </p>
-          <div id="hero-ctas" className="mt-8 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row sm:gap-5">
-            <EstimateButton location="service-hero" className="inline-flex min-h-[54px] w-full items-center justify-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-9 font-[family-name:var(--font-display)] text-[18px] font-bold text-ink transition hover:brightness-95 sm:w-auto lg:min-h-16 lg:text-[19px]">
-              Get my estimate <span aria-hidden className="ml-2">→</span>
+          <div id="hero-ctas" className="mt-9 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row sm:gap-5">
+            <EstimateButton location="service-hero" className="inline-flex min-h-[52px] w-full items-center justify-center whitespace-nowrap rounded-full bg-[#fff259] px-9 font-[family-name:var(--font-display)] text-[18px] font-bold text-ink transition hover:brightness-95 sm:w-auto lg:min-h-16 lg:text-[19px]">
+              Get a price in 24h
             </EstimateButton>
-            <VideoLightboxButton src={d.featured.video.base + ".mp4"} title={d.featured.video.name} className="group inline-flex min-h-[54px] w-full items-center justify-center gap-3 whitespace-nowrap rounded-full border-2 border-white bg-transparent pl-2.5 pr-8 text-[18px] font-semibold text-white transition hover:bg-white/10 sm:w-auto lg:min-h-16 lg:pl-3 lg:text-[19px]">
+            <VideoLightboxButton src={d.featured.video.base + ".mp4"} title={d.featured.video.name} className="group inline-flex min-h-[52px] w-full items-center justify-center gap-3 whitespace-nowrap rounded-full border-2 border-white bg-transparent pl-2.5 pr-8 text-[18px] font-semibold text-white transition hover:bg-white/10 sm:w-auto lg:min-h-16 lg:pl-3 lg:text-[19px]">
               <span aria-hidden className="flex size-9 items-center justify-center rounded-full bg-white text-ink lg:size-11">
                 <svg viewBox="0 0 24 24" className="ml-0.5 size-3.5" fill="currentColor">
                   <path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z" />
                 </svg>
               </span>
-              Watch an example
+              Watch the reel
             </VideoLightboxButton>
           </div>
-          <p className="mt-4 text-[14px] text-white/75 [text-shadow:0_1px_12px_rgb(13_13_30/0.55)]">{d.hero.microcopy}</p>
-          <p className="mt-2 flex items-center justify-center gap-2 text-[17px] text-white/90 [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">
-            <span aria-hidden className="text-[var(--color-lemon)]">★</span>
-            <strong className="font-semibold text-white">{site.rating.value}</strong> {site.rating.label}
+          <p className="mt-4 font-[family-name:var(--font-display)] text-[17px] font-bold text-white [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">
+            Explainers from ${plans[0]?.price.toLocaleString("en-US") ?? "2,500"}
+          </p>
+          <p className="mt-2 flex flex-col items-center text-[17px] text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] sm:block lg:text-[18px]">
+            <span className="whitespace-nowrap">
+              <span aria-hidden className="text-[#fff259]">★</span> <strong className="text-white">{site.rating.value}</strong> {site.rating.label}
+            </span>
+            <span aria-hidden className="hidden sm:inline"> · </span>
+            <span className="whitespace-nowrap">
+              Delivered in <strong className="text-white">3–4 weeks</strong>
+            </span>
           </p>
         </div>
       </section>
@@ -428,6 +438,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
 
       {/* 13. Form (ink) */}
       <section id="book" className="stage stage-glow stage-in [--gx:50%] [--gy:100%]">
+        <span id="contact" className="sr-only" />
         <div className={`${WRAP} py-14 lg:py-16`}>
           <p className="text-center font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]">{d.book.eyebrow}</p>
           <h2 className="mt-2 text-center text-[clamp(38px,4.4vw,64px)] tracking-[-0.04em]">

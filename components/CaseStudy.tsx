@@ -3,7 +3,9 @@ import type { Doc } from "@/lib/content";
 import { allDocs } from "@/lib/content";
 import { dedupeClones, deferVideo, localUploads, responsiveLive, stripBlocked, stripH1Marker, uploadEmbeds, ytFacade } from "@/lib/render";
 import { allWork, type Work } from "@/lib/work";
-import { EstimateButton } from "@/components/EstimateQuiz";
+import { EstimateButton, EstimateQuiz } from "@/components/EstimateQuiz";
+import { QuoteRedirect } from "@/components/service/QuoteRedirect";
+import { quizPricingFor } from "@/lib/service";
 import { WorkGrid } from "@/components/portfolio/WorkGrid";
 import { SlimClosing } from "@/components/portfolio/SlimClosing";
 import { ClientLogos } from "@/components/ClientLogos";
@@ -1558,7 +1560,15 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
         />
       </div>
 
-      <StickyCta />
+      <StickyCta href="#book" quiz={work.format !== "anime" && work.format !== "3d"} />
+      {work.format === "anime" || work.format === "3d" ? (
+        <QuoteRedirect />
+      ) : (
+        <EstimateQuiz
+          pricing={quizPricingFor(work.format === "2d" ? "2d" : work.format === "motion" ? "motion" : "explainer")}
+          source={`case-study-${work.slug}`}
+        />
+      )}
     </article>
   );
 }

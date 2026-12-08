@@ -39,6 +39,7 @@ export function LiveHero({
   wall,
   heroStyle,
   custom = false,
+  priceLine,
 }: {
   h1Html: string;
   hero: Omit<ReturnType<typeof parseHero>, "chips" | "card"> & Partial<Pick<ReturnType<typeof parseHero>, "chips" | "card">>;
@@ -46,7 +47,12 @@ export function LiveHero({
   wall: WallTile[];
   heroStyle?: "home";
   custom?: boolean;
+  priceLine?: string;
 }) {
+  // Ensure every Living Wall hero H1 carries a Pacifico accent word even if the imported WordPress H1 had no <span>.
+  const styledH1 = /<span\b/i.test(h1Html)
+    ? h1Html
+    : h1Html.replace(/(\S+)\s*$/, "<span>$1</span>");
   if (heroStyle === "home" && ok) {
     return (
       <section data-block="live" data-live="hero" className="relative isolate -mt-[84px] flex min-h-[min(100svh,880px)] items-center justify-center overflow-hidden bg-black pb-14 pt-[124px] text-white">
@@ -68,14 +74,14 @@ export function LiveHero({
             </p>
           )}
           <h1
-            className="max-w-[1000px] text-white [text-wrap:balance] [&_span]:font-serif [&_span]:!font-normal [&_span]:px-[0.06em] [&_span:first-of-type]:text-pink [&_span:last-of-type]:text-[#60A5F5] lg:[text-shadow:0_2px_22px_rgb(13_13_30/0.45)]"
+            className="max-w-[1040px] text-white [text-wrap:balance] [&_span]:font-serif [&_span]:!font-normal [&_span]:px-[0.06em] [&_span:first-of-type]:text-pink [&_span:last-of-type]:text-[#60A5F5] lg:[text-shadow:0_2px_22px_rgb(13_13_30/0.45)]"
             style={{
-              fontSize: "clamp(36px, min(calc(22px + 3.4vw), calc(10.5vh - 16px)), 74px)",
+              fontSize: "clamp(38px, min(calc(24px + 3.8vw), calc(11.5vh - 18px)), 82px)",
               lineHeight: 1.08,
               WebkitTextStroke: "1px rgb(13 13 30 / 0.55)",
               paintOrder: "stroke fill",
             }}
-            dangerouslySetInnerHTML={{ __html: h1Html }}
+            dangerouslySetInnerHTML={{ __html: styledH1 }}
           />
           <p
             className="mt-5 max-w-[740px] text-[18px] leading-relaxed text-white/95 [text-shadow:0_1px_14px_rgb(13_13_30/0.55)] [&_a]:ml-1 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_a]:underline-offset-4 [&_strong]:font-semibold [&_strong]:text-white lg:text-[21px]"
@@ -104,7 +110,7 @@ export function LiveHero({
           </div>
           {!custom && (
             <p data-block="added" className="mt-4 font-[family-name:var(--font-display)] text-[17px] font-bold text-white [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">
-              Explainers from $2,500
+              {priceLine ?? "Explainers from $2,500"}
             </p>
           )}
           <p data-block="added" className="mt-2 flex flex-col items-center text-[17px] text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] sm:block lg:text-[18px]">

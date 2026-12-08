@@ -53,9 +53,19 @@ export function StickyCta({ href = "/#book", hideOn = ["book"], quiz = false }: 
       <Link
         href={href}
         tabIndex={show ? undefined : -1}
-        onClick={() =>
-          track("cta_click", { label: "get_price", location: "sticky_bar" })
-        }
+        onClick={(e) => {
+          track("cta_click", { label: "get_price", location: "sticky_bar" });
+          if (href === "/#book" || href === "#book") {
+            const book = document.getElementById("book");
+            if (book) {
+              e.preventDefault();
+              book.scrollIntoView({
+                behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+                block: "start",
+              });
+            }
+          }
+        }}
         className="flex min-h-12 flex-1 items-center justify-center rounded-full bg-yellow font-semibold text-ink shadow-[0_10px_30px_rgb(18_18_20/0.18)]"
       >
         Get a price

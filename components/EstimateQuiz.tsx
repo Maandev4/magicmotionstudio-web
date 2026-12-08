@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
 import { track } from "@/lib/track";
 import { HEARD } from "@/components/QuotePanel";
 
@@ -29,13 +30,30 @@ const money = (n: number, symbol = "$") => `${symbol}${n.toLocaleString("en-US")
 
 /** Any element can open the quiz: <EstimateButton> or window.dispatchEvent(new Event("mms:estimate")). */
 export function EstimateButton({ children, className, location, preset }: { children: React.ReactNode; className?: string; location: string; preset?: { need: string; length: string } }) {
+  const router = useRouter();
   return (
     <button
       type="button"
       className={className}
       onClick={() => {
         track("cta_click", { label: "estimate", location });
-        window.dispatchEvent(new CustomEvent(OPEN_EVENT, { detail: preset }));
+        const hasListener =
+          document.documentElement.hasAttribute("data-estimate-quiz") ||
+          document.documentElement.hasAttribute("data-quote-redirect");
+        if (hasListener) {
+          window.dispatchEvent(new CustomEvent(OPEN_EVENT, { detail: preset }));
+          return;
+        }
+        const book = document.getElementById("book");
+        if (book) {
+          book.scrollIntoView({
+            behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+            block: "start",
+          });
+          window.setTimeout(() => book.querySelector<HTMLElement>("input, button, textarea, select")?.focus({ preventScroll: true }), 450);
+          return;
+        }
+        router.push("/contact/");
       }}
     >
       {children}
@@ -83,7 +101,7 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
   const unsure = need === "Not sure" || length === "Not sure";
   const sym = pricing.symbol ?? "$";
   const price = unsure ? `${money(cat.starter, sym)}–${money(cat.pro, sym)}` : pro ? `${money(cat.pro, sym)} · Growth` : `From ${money(cat.starter, sym)} · Launch`;
-  const timeline = when === "ASAP" ? "3–4 weeks as standard; ask us about rush timing" : "ready in 3–4 weeks";
+  const timeline = when === "ASAP" ? "3–4 weeks from kickoff (strategy call available this week)" : "ready in 3–4 weeks";
   const bullets = pro ? pricing.proIncludes : pricing.standardIncludes;
   const note = pro ? pricing.proNote : pricing.standardNote;
   const estimate = `${price} · ${timeline}`;

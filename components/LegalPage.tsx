@@ -1,5 +1,6 @@
 import type { Doc } from "@/lib/content";
 import { liveHtml } from "@/lib/render";
+import { restoreSectionAnchors } from "@/lib/tocAnchors";
 
 /**
  * Legal pages (privacy policy, terms) on the new design, step 7: the site header and footer, the display face for the
@@ -7,7 +8,9 @@ import { liveHtml } from "@/lib/render";
  */
 export function LegalPage({ doc }: { doc: Doc }) {
   const updated = doc.modified || doc.date;
-  const sections = doc.sections.map((s) => liveHtml(s.html)).filter((h) => h.replace(/<[^>]+>/g, " ").trim().length > 2);
+  const sections = restoreSectionAnchors(
+    doc.sections.map((s) => liveHtml(s.html)).filter((h) => h.replace(/<[^>]+>/g, " ").trim().length > 2),
+  );
   return (
     <article className="bg-white">
       <header className="relative isolate -mt-[84px] bg-ink pb-14 pt-[128px] text-white">
