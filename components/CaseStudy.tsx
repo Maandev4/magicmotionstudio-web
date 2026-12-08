@@ -1,44 +1,198 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { Doc } from "@/lib/content";
 import { allDocs } from "@/lib/content";
-import { dedupeClones, deferVideo, imgSet, localUploads, responsiveLive, stripBlocked, stripH1Marker, uploadEmbeds, ytFacade } from "@/lib/render";
+import { dedupeClones, deferVideo, localUploads, responsiveLive, stripBlocked, stripH1Marker, uploadEmbeds, ytFacade } from "@/lib/render";
 import { allWork, type Work } from "@/lib/work";
-import { YouTubeFacade } from "@/components/YouTubeFacade";
-import { PreviewVideo } from "@/components/PreviewVideo";
 import { EstimateButton } from "@/components/EstimateQuiz";
 import { WorkGrid } from "@/components/portfolio/WorkGrid";
 import { SlimClosing } from "@/components/portfolio/SlimClosing";
-import { ProofBand } from "@/components/home/ProofBand";
-import { getService } from "@/lib/service";
-import { formatCaseStudyHtml } from "@/lib/caseStudyHtml";
+import { ClientLogos } from "@/components/ClientLogos";
+import { StickyCta } from "@/components/StickyCta";
+import { parseCaseStudySections, type CaseStudySection } from "@/lib/caseStudyHtml";
 import { WRAP, EYEBROW, H2_LIVE as H2 } from "@/components/service/sections/ui";
+import { HeroVideoStage, WatchFilmButton } from "@/components/case-study/HeroVideoStage";
+import { Reveal } from "@/components/case-study/Reveal";
+import { ParallaxArt } from "@/components/case-study/ParallaxArt";
+import { LightboxGallery, type GalleryItem } from "@/components/case-study/LightboxGallery";
+import { HoverWorkCards, type RelatedCardItem } from "@/components/case-study/HoverWorkCards";
+import { SeoDeepDive } from "@/components/case-study/SeoDeepDive";
+import { BeeBotStory } from "@/components/case-study/BeeBotStory";
+import { CraftGrid, type CraftCard } from "@/components/case-study/CraftGrid";
+import site from "@/content/site.json";
 
 const SITE = "https://magicmotionstudio.com";
 
-// Case study template (CONTENT-STRATEGY §4): video → meta row → challenge/approach/result → frames → facts + quote → credits →
-// live copy (existing URLs, verbatim) → CTA → related. Only verified data renders; missing fields are omitted, never invented.
+/**
+ * Splits a case study H1 into [lead, accent] so the final word/brand segment renders in signature Pacifico script
+ * while keeping the exact text content (squashed) identical to live H1 for SEO parity.
+ */
+function splitH1Accent(text: string): { lead: string; accent: string; glue: string } {
+  const clean = text.replace(/\s+/g, " ").trim();
+  const special: Record<string, [string, string, string]> = {
+    "Bee-Bot Animation": ["Bee-Bot", "Animation", " "],
+    BitBrawl: ["Bit", "Brawl", ""],
+    "Bitzer AG": ["Bitzer", "AG", " "],
+    DolanChristmas: ["Dolan", "Christmas", ""],
+    EnterTech: ["Enter", "Tech", ""],
+    "Homes by WestBay": ["Homes by", "WestBay", " "],
+    "Larry N Leonard": ["Larry N", "Leonard", " "],
+    "Hyper: Episode 2": ["Hyper:", "Episode 2", " "],
+  };
+  if (special[clean]) {
+    const [lead, accent, glue] = special[clean];
+    return { lead, accent, glue };
+  }
+  const parts = clean.split(" ");
+  if (parts.length <= 1) return { lead: "", accent: clean, glue: "" };
+  const accent = parts.pop()!;
+  return { lead: parts.join(" "), accent, glue: " " };
+}
+
+/** Identifies long-form WordPress SEO deep-dive sections at the bottom of live case studies. */
+function isDeepDiveSection(sec: CaseStudySection, idx: number, total: number): boolean {
+  if (sec.kind === "snapshot") return false;
+  const h = (sec.h2Text ?? "").trim();
+  const eb = (sec.eyebrow ?? "").trim();
+  if (/^(Why |How We |What (a|Goes)|Magic Motion Studio:|Adult Animated Comedy Is|Need (an? |Educational|a )|Have an )/i.test(h)) return true;
+  if (/^(Education Market|Production|Studio|Work With Us)$/i.test(eb)) return true;
+  // Project summary SEO essay (long colon title like "Bee-Bot Animation: A 6-Session...")
+  if (idx >= Math.max(2, total - 5) && /:\s+A\s+/i.test(h)) return true;
+  return false;
+}
+
+const BEEBOT_CRAFT: CraftCard[] = [
+  {
+    icon: "palette",
+    title: "Visual Style",
+    body: "Bright, friendly 2D animation designed for early childhood engagement. Warm color palette, expressive character design, and simple clear backgrounds keep young viewers focused and entertained.",
+  },
+  {
+    icon: "book",
+    title: "Educational Design",
+    body: "Each session introduces one new vocabulary word and one hands-on coding activity. Animation bridges screen-time with physical play, keeping children active and learning simultaneously.",
+  },
+  {
+    icon: "compass",
+    title: "Narrative Arc",
+    body: "The Treasure Island adventure unfolds across 6 sessions, giving children a connected story to follow. Each episode ends with an open activity that encourages teamwork and creative problem solving.",
+  },
+];
+
+const BEEBOT_GALLERY: GalleryItem[] = [
+  {
+    src: "/wp-content/uploads/2026/06/beebot-storyboard-session1.jpg",
+    alt: "Bee-Bot Session 1 Storyboard",
+    caption: "Session 1 Production Storyboard (SC_001 – SC_007)",
+    tag: "Storyboard · Camera & Dialogue Notes",
+    w: 1000,
+    h: 1378,
+  },
+  {
+    src: "/work-assets/bee-bot/beebot-revision.jpg",
+    alt: "Bee-Bot character design, revision",
+    caption: "Explorer Hat & Binoculars Character Pass",
+    tag: "Character Design",
+    w: 1920,
+    h: 1080,
+    darkBg: true,
+  },
+  {
+    src: "/video/beebot-session1-animation-poster.webp",
+    alt: "Bee-Bot final rendered frame from Session 1",
+    caption: "Final 2D Colour, Lighting & Props Frame",
+    tag: "Final Animation",
+    w: 1280,
+    h: 720,
+  },
+];
+
+/**
+ * 8-Act Cinematic Case Study Template (DESIGN_SYSTEM.md):
+ * 1. Dark Hero (eyebrow -> Pacifico-accent H1 -> subhead -> CTAs -> full-width cinema player)
+ * 2. Giant Proof Row (3–4 stats split by 2px ink dividers)
+ * 3. The Brief & Our Approach (asymmetric editorial spread + parallax character art)
+ * 4. The Story (project-specific visual device: e.g. Bee-Bot 6-session Treasure Island map + beat scrubber)
+ * 5. Behind the Scenes (full-bleed production art & storyboard lightbox gallery)
+ * 6. Craft (3–4 icon cards with staggered scroll reveals)
+ * 7. Result & Trust (pull statement, credits, client logo marquee)
+ * 8. In-DOM SEO Deep-Dive Accordion (100% SSR SEO preservation)
+ * 9. Final Dark Stage (hover-play related case studies + quote/booking form)
+ */
 export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
   const docs = allDocs();
   const works = allWork();
   const yt = work.video.youtube;
   const sameVideo = yt ? new RegExp(`<iframe[^>]*${yt}[^>]*>\\s*</iframe>`, "g") : null;
-  // Live copy below the fold: embedded players and images load lazily (same elements, same src/alt; loading hints only).
-  // Also: frames and stills are the original WordPress uploads (up to 3271px wide), served at the width the 1100px
-  // column asks for, and a live YouTube embed becomes the no-JS facade instead of loading the player on page load.
-  const lazy = (h: string) => formatCaseStudyHtml(deferVideo(ytFacade(uploadEmbeds(localUploads(responsiveLive(h.replace(/<iframe(?![^>]*\bloading=)/g, '<iframe loading="lazy"').replace(/<img(?![^>]*\bloading=)/g, '<img loading="lazy" decoding="async"'), "(min-width: 1140px) 1100px, calc(100vw - 32px)"))))));
-  const live = doc ? doc.sections.map((s) => lazy(dedupeClones(stripBlocked(stripH1Marker(s.html))).html.replace(sameVideo ?? /$^/, ""))) : [];
-  const shared = getService("/explainer-video-production/");
-  const related = work.related
-    .map((p) => works.find((w) => w.path === p) ?? (docs.get(p) ? { path: p, title: docs.get(p)!.h1, video: { poster: docs.get(p)!.featuredImage?.src ?? "" } } : null))
-    .filter(Boolean) as { path: string; title: string; video: { poster: string } }[];
-  const meta: [string, string][] = [
-    ...(work.client ? ([["Client", work.client]] as [string, string][]) : []),
-    ["Format", work.tags.join(" · ")],
-    ["Length", work.duration],
-    ["Year", String(work.year)],
-    ...(work.location ? ([["Location", work.location]] as [string, string][]) : []),
-  ];
+
+  // Live copy below the fold: lazy loading hints only; strip duplicate hero video embed.
+  const lazy = (h: string) =>
+    deferVideo(
+      ytFacade(
+        uploadEmbeds(
+          localUploads(
+            responsiveLive(
+              h
+                .replace(/loading="eager"/g, 'loading="lazy"')
+                .replace(/<iframe(?![^>]*\bloading=)/g, '<iframe loading="lazy"')
+                .replace(/<img(?![^>]*\bloading=)/g, '<img loading="lazy" decoding="async"'),
+              "(min-width: 1140px) 1100px, calc(100vw - 32px)",
+            ),
+          ),
+        ),
+      ),
+    );
+  const liveRaw = doc
+    ? doc.sections
+        .map((s) => lazy(dedupeClones(stripBlocked(stripH1Marker(s.html))).html.replace(sameVideo ?? /$^/, "")))
+        .join("")
+    : "";
+  const liveSections: CaseStudySection[] = liveRaw ? parseCaseStudySections(liveRaw) : [];
+
+  const isBeeBot = work.slug === "bee-bot";
+
+  // Build 3 published hover-play related case studies (exclude current & notFeatured like Dolan).
+  const publishedPool = works.filter((w) => w.path !== work.path && !w.notFeatured);
+  const relatedWorks: Work[] = [];
+  for (const p of work.related) {
+    const found = publishedPool.find((w) => w.path === p);
+    if (found && !relatedWorks.some((x) => x.path === found.path)) relatedWorks.push(found);
+  }
+  for (const fallback of publishedPool) {
+    if (relatedWorks.length >= 3) break;
+    if (!relatedWorks.some((x) => x.path === fallback.path)) relatedWorks.push(fallback);
+  }
+  const relatedCards: RelatedCardItem[] = relatedWorks.slice(0, 3).map((r) => ({
+    path: r.path,
+    title: r.title,
+    tags: r.tags,
+    summary: r.summary,
+    poster: r.video.heroPoster ?? r.video.poster,
+    preview: r.video.preview || undefined,
+    duration: r.duration,
+  }));
+
+  // Giant proof stats (3–4 items matching ProofBand rhythm).
+  const proofStats: { value: string; label: string }[] = [
+    ...work.metrics,
+    ...(work.metrics.length < 3 ? [{ value: work.duration.split(" ")[0], label: work.duration.includes("(") ? work.duration.replace(/^[^\s]+\s*/, "").replace(/[()]/g, "") : "runtime" }] : []),
+    { value: `${site.rating.value} ★`, label: site.rating.label },
+  ].slice(0, 4);
+
+  const meta: [string, string][] = isBeeBot
+    ? [
+        ["Project Type", "Educational Animation"],
+        ["Audience", "Early Childhood"],
+        ["Episodes", "6 Sessions"],
+        ["Studio", "Magic Motion Studio"],
+      ]
+    : [
+        ...(work.client ? ([["Client", work.client]] as [string, string][]) : []),
+        ["Format", work.tags.join(" · ")],
+        ["Length", work.duration],
+        ["Year", String(work.year)],
+        ...(work.location ? ([["Location", work.location]] as [string, string][]) : []),
+      ];
+
   const frames = Object.values(work.frames ?? {}).flat();
   const schema = {
     "@context": "https://schema.org",
@@ -71,202 +225,653 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
       },
     ],
   };
+
   const vertical = work.video.aspect === "9/16";
-  const hero = work.video.heroPoster ?? work.video.poster;
+  const heroPoster = work.video.heroPoster ?? work.video.poster;
+  const heroPosterSm = heroPoster.endsWith(".webp") ? heroPoster.replace(/\.webp$/, "-sm.webp") : undefined;
+  const h1Raw = doc?.h1 ?? work.title;
+  const { lead: h1Lead, accent: h1Accent, glue: h1Glue } = splitH1Accent(h1Raw);
+
+  // Separate story/visual sections from long-form SEO deep-dive essays.
+  const beeBotDeepDive = isBeeBot ? liveSections.filter((s, i) => isDeepDiveSection(s, i, liveSections.length)) : [];
+  const genericVisibleSections = isBeeBot ? [] : liveSections.filter((s, i) => !isDeepDiveSection(s, i, liveSections.length));
+  const genericDeepDive = isBeeBot ? [] : liveSections.filter((s, i) => isDeepDiveSection(s, i, liveSections.length));
+
+  const frameGalleryItems: GalleryItem[] = frames.map((f) => ({
+    src: f.src,
+    alt: f.alt,
+    caption: f.alt,
+    tag: "Production Art",
+    w: f.w,
+    h: f.h,
+  }));
+
   return (
-    <article>
+    <article
+      style={
+        {
+          "--color-yellow": "var(--color-lemon)",
+          "--color-star": "var(--color-lemon)",
+        } as React.CSSProperties
+      }
+    >
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      {/* Locked design (2026-11-20): ink hero like the service pages, the film on the right instead of the work wall. */}
-      <section data-block="added" className="relative isolate -mt-[84px] overflow-hidden bg-ink pb-14 pt-[120px] text-white lg:pb-16">
-        <div className={`${WRAP} grid w-full items-center gap-10 lg:grid-cols-[minmax(0,44fr)_minmax(0,56fr)]`}>
-          <div className="min-w-0">
-            <nav aria-label="Breadcrumb" className="text-sm text-white/60">
-              <Link href="/" className="hover:text-white">Home</Link> <span aria-hidden>›</span>{" "}
-              <Link href="/case-studies/" className="hover:text-white">Case studies</Link> <span aria-hidden>›</span> <span className="text-white/85">{work.title}</span>
-            </nav>
-            <p className={`${EYEBROW} mt-6 text-[var(--color-lemon)]`}>Case study · {work.tags.join(" · ")}</p>
-            <h1 className="mt-3 !text-[clamp(40px,4.6vw,66px)] !leading-[1.04] text-white">{doc?.h1 ?? work.title}</h1>
-            <p className="mt-5 max-w-[52ch] text-[19px] leading-relaxed text-white/80">{work.summary}</p>
-            <div className="mt-7">
-              <EstimateButton
-                location="case-study-hero"
-                className="inline-flex min-h-14 w-full items-center justify-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-7 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95 min-[480px]:w-auto"
-              >
-                Get a price in 24h
-              </EstimateButton>
-            </div>
-          </div>
-          <div className="min-w-0">
-            {yt ? (
-              <YouTubeFacade embed={`https://www.youtube.com/embed/${yt}`} title={`${work.title} by Magic Motion Studio`} poster={hero} posterSet={hero.startsWith("/") ? imgSet(hero, [640, 828, 1080]) : undefined} priority />
-            ) : (
-              <div className={`relative overflow-hidden rounded-[20px] bg-stage-2 ${vertical ? "mx-auto aspect-[9/16] max-w-[420px]" : "aspect-video"}`}>
-                {/* eslint-disable-next-line @next/next/no-img-element -- above-the-fold poster under the preview loop (LCP) */}
-                <img src={work.video.poster} alt="" width={1280} height={720} fetchPriority="high" srcSet={imgSet(work.video.poster, [640, 828, 1080])} sizes="(min-width: 1024px) 700px, 100vw" className="absolute inset-0 size-full object-cover" />
-                <PreviewVideo src={work.video.preview} poster={work.video.poster} label={`${work.title} preview`} className="absolute inset-0 size-full object-cover" />
-                <p className="absolute bottom-3 left-3 rounded-full bg-paper px-3 py-1.5 text-xs font-semibold text-ink">Preview</p>
-              </div>
+
+      {/* =====================================================================
+          ACT 1: DARK CINEMATIC HERO
+         ===================================================================== */}
+      <section
+        data-block="added"
+        className="stage stage-glow relative isolate -mt-[84px] overflow-hidden pb-16 pt-[124px] text-white [--gx:50%] [--gy:0%] lg:pb-24 lg:pt-[144px]"
+      >
+        <div className={`${WRAP} flex flex-col items-center text-center`}>
+          <nav aria-label="Breadcrumb" className="text-sm text-white/60">
+            <Link href="/" className="uline hover:text-white">
+              Home
+            </Link>{" "}
+            <span aria-hidden className="mx-1.5 text-white/35">
+              ›
+            </span>
+            <Link href="/case-studies/" className="uline hover:text-white">
+              Case studies
+            </Link>{" "}
+            <span aria-hidden className="mx-1.5 text-white/35">
+              ›
+            </span>
+            <span className="text-white/90">{work.title}</span>
+          </nav>
+
+          <p className="mt-6 inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 rounded-full border border-white/15 bg-white/[0.06] px-4 py-1.5 font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.09em] text-[var(--color-lemon)] sm:text-[13px]">
+            <span className="whitespace-nowrap">Case study</span>
+            <span aria-hidden className="text-white/35">
+              ·
+            </span>
+            <span className="whitespace-nowrap">{work.tags.join(" · ")}</span>
+            {isBeeBot && (
+              <>
+                <span aria-hidden className="hidden text-white/35 sm:inline">
+                  ·
+                </span>
+                <span className="hidden whitespace-nowrap sm:inline">Session 1 of 6</span>
+              </>
             )}
-          </div>
-        </div>
-      </section>
-
-      <div className={`${WRAP} mt-10`}>
-        <dl className="mt-6 grid grid-cols-[repeat(auto-fit,minmax(140px,1fr))] gap-px overflow-hidden rounded-[20px] border border-line bg-line">
-          {meta.map(([k, v]) => (
-            <div key={k} className="bg-paper p-4">
-              <dt className="text-xs font-semibold uppercase tracking-[0.08em] text-faint">{k}</dt>
-              <dd className="mt-1 font-[family-name:var(--font-display)] font-bold text-ink">{v}</dd>
-            </div>
-          ))}
-        </dl>
-      </div>
-
-      <section className={`${WRAP} grid gap-8 pt-16 md:grid-cols-3 lg:pt-20`}>
-        {(
-          [
-            ["Challenge", work.challenge],
-            ["Approach", work.approach],
-            ["Result", work.result],
-          ] as [string, string | undefined][]
-        )
-          .filter(([, v]) => v)
-          .map(([k, v]) => (
-            <div key={k} className="border-t-2 border-ink pt-5">
-              <h2 className="font-[family-name:var(--font-display)] text-sm font-bold uppercase tracking-[0.08em] text-pink-ink">{k}</h2>
-              <p className="mt-3 text-[17px] leading-relaxed text-muted">{v}</p>
-            </div>
-          ))}
-      </section>
-
-      {(work.clips ?? []).map((g) => (
-        <section key={g.id} id={g.id} aria-labelledby={`${g.id}-h`} className="stage mt-16 lg:mt-20" data-block="added">
-          <div className={`${WRAP} py-16 lg:py-20`}>
-            <h2 id={`${g.id}-h`} className={`${H2} text-white [&_span]:font-serif [&_span]:!font-normal [&_span]:text-[var(--color-lemon)]`}>
-              {g.title} <span>{g.accent}</span>
-            </h2>
-            <div className="mt-10">
-              <WorkGrid
-                filter={false}
-                label={g.title}
-                items={g.items.map((c) => ({ title: c.title, sub: `${work.title} · ${c.duration}`, tags: [], poster: c.poster, posterSm: c.posterSm, preview: c.preview, youtube: c.youtube || undefined, alt: `${work.title}: ${c.title}`, duration: c.duration }))}
-              />
-            </div>
-          </div>
-        </section>
-      ))}
-
-      {Object.entries(work.frames ?? {}).map(([group, imgs]) => (
-        <section key={group} className={`${WRAP} pt-16 lg:pt-20`}>
-          <h2 className="text-[clamp(28px,3vw,42px)] font-semibold tracking-[-0.03em]">
-            {group} <span className="font-serif font-normal italic text-pink">from the production</span>
-          </h2>
-          <ul className="mt-8 columns-1 gap-4 sm:columns-2 lg:columns-4">
-            {imgs.map((f) => (
-              <li key={f.src} className="mb-4 break-inside-avoid overflow-hidden rounded-[20px] border border-line bg-panel">
-                <Image src={f.src} alt={f.alt} width={f.w} height={f.h} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" className="h-auto w-full" />
-                <p className="px-4 py-3 text-sm text-muted">{f.alt}</p>
-              </li>
-            ))}
-          </ul>
-        </section>
-      ))}
-
-      <section className={`${WRAP} grid gap-4 pt-16 lg:grid-cols-[1fr_1fr_2fr] lg:pt-20`}>
-        {work.metrics.map((m) => (
-          <div key={m.label} className="flex flex-col justify-center rounded-[24px] border border-line-2 bg-panel p-6 text-center">
-            <p className="font-[family-name:var(--font-display)] text-3xl font-black leading-tight text-ink">{m.value}</p>
-            <p className="mt-1 text-sm text-faint">{m.label}</p>
-          </div>
-        ))}
-        {work.quote ? (
-          <figure className="flex flex-col justify-between gap-4 rounded-[24px] bg-ink p-7 text-white">
-            <blockquote className="text-[19px] leading-snug text-white/95">&ldquo;{work.quote.text}&rdquo;</blockquote>
-            <figcaption className="text-sm font-semibold text-[var(--color-lemon)]">
-              {work.quote.who} · {work.quote.source}
-            </figcaption>
-          </figure>
-        ) : (
-          <div className="rounded-[24px] bg-ink p-7 text-white">
-            <p className="font-[family-name:var(--font-display)] text-sm font-bold uppercase tracking-[0.08em] text-[var(--color-lemon)]">Production highlights</p>
-            <ul className="mt-3 flex flex-col gap-2 text-[15px] text-white/85">
-              {work.facts?.map((f) => (
-                <li key={f} className="flex items-start gap-2.5">
-                  <span aria-hidden className="mt-1.5 size-1.5 shrink-0 rounded-full bg-[var(--color-lemon)]" />
-                  <span>{f}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
-      </section>
-
-      {live.length > 0 && (
-        <section className="mt-16 border-t border-line bg-panel py-16 lg:mt-20 lg:py-20">
-          <div className={`${WRAP} cs-editorial`}>
-            {live.map((h, i) => (
-              <div key={i} dangerouslySetInnerHTML={{ __html: h }} />
-            ))}
-          </div>
-        </section>
-      )}
-
-      <section className={`${WRAP} pt-16 lg:pt-20`}>
-        <div className="rounded-[24px] border border-line bg-panel p-6 sm:p-8">
-          <h2 className="font-[family-name:var(--font-display)] text-sm font-bold uppercase tracking-[0.08em] text-pink-ink">Credits &amp; Services</h2>
-          <ul className="mt-3 flex flex-wrap gap-x-8 gap-y-2 text-[15px] text-muted">
-            {work.credits.map((c) => (
-              <li key={c}>{c}</li>
-            ))}
-          </ul>
-          <p className="mt-4 text-sm text-ink-2">
-            Services:{" "}
-            {work.services.map((s, i) => (
-              <span key={s}>
-                {i > 0 && " · "}
-                <Link href={s} className="font-semibold underline underline-offset-4 hover:text-pink-ink">
-                  {docs.get(s)?.h1.replace(/\s+/g, " ") ?? s}
-                </Link>
-              </span>
-            ))}
           </p>
+
+          <h1
+            className="mt-5 max-w-[1000px] text-white [text-wrap:balance]"
+            style={{
+              fontSize: "clamp(48px, 6.8vw, 102px)",
+              lineHeight: 1.06,
+              letterSpacing: "-0.03em",
+            }}
+          >
+            {h1Lead}
+            {h1Glue}
+            <span className="relative inline-block whitespace-nowrap font-serif text-pink" style={{ lineHeight: "inherit" }}>
+              {h1Accent}
+              <svg
+                aria-hidden
+                viewBox="0 0 400 24"
+                preserveAspectRatio="none"
+                className="absolute -bottom-[0.06em] left-[2%] h-[0.18em] w-[96%] overflow-visible text-[#60a5f5]"
+              >
+                <path
+                  d="M3 15 C 60 7, 120 19, 190 12 S 320 6, 397 13"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="5"
+                  strokeLinecap="round"
+                  pathLength={1}
+                  className="draw-on"
+                />
+              </svg>
+            </span>
+          </h1>
+
+          <p className="mt-6 max-w-[60ch] text-[19px] leading-relaxed text-white/80 lg:text-[22px]">{work.summary}</p>
+
+          <div className="mt-8 flex w-full flex-col items-center justify-center gap-3 min-[480px]:w-auto min-[480px]:flex-row min-[480px]:gap-4">
+            <EstimateButton
+              location="case-study-hero"
+              className="inline-flex min-h-14 w-full items-center justify-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-8 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white min-[480px]:w-auto"
+            >
+              Get a price in 24h
+            </EstimateButton>
+            <WatchFilmButton label="Watch the film" duration={work.duration.split(" ")[0]} />
+          </div>
+
+          <p className="mt-4 text-sm text-white/65">
+            <Link href="/explainer-video-pricing/" className="uline inline-flex min-h-11 items-center gap-1.5 font-semibold text-white/85 hover:text-[var(--color-lemon)]">
+              Transparent pricing published online <span aria-hidden>→</span>
+            </Link>
+          </p>
+
+          {/* Full-width cinema showcase */}
+          <div className="mt-10 w-full max-w-[1120px] lg:mt-12">
+            <HeroVideoStage
+              title={work.title}
+              youtube={yt}
+              preview={work.video.preview || undefined}
+              poster={heroPoster}
+              posterSm={heroPosterSm}
+              duration={work.duration}
+              vertical={vertical}
+            />
+          </div>
         </div>
       </section>
 
-      {shared && (
-        <div data-block="added" className="mt-12">
-          <ProofBand compact eyebrow={shared.trust.label} heading={shared.trust.heading} headingAs="p" summary={shared.trust.summary} stats={shared.trust.stats} />
+      {/* =====================================================================
+          ACT 2: GIANT PROOF ROW (WHITE, 2px INK DIVIDERS MATCHING HOMEPAGE)
+         ===================================================================== */}
+      <section aria-label="Project metrics" className="bg-white text-ink">
+        <div className={`${WRAP} py-14 lg:py-20`}>
+          <dl
+            className={`grid grid-cols-2 ${
+              proofStats.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4"
+            }`}
+          >
+            {proofStats.map((s, i) => (
+              <div
+                key={s.label}
+                className={`flex min-w-0 flex-col-reverse px-4 py-5 sm:px-6 lg:px-8 lg:py-2 ${
+                  i % 2 === 1 ? "border-l-2 border-ink" : ""
+                } ${i >= 2 ? "border-t-2 border-ink lg:border-t-0" : ""} ${
+                  i >= 2 ? "lg:border-l-2" : ""
+                }`}
+              >
+                <dt className="mt-2 text-[15px] text-muted lg:text-[17px]">{s.label}</dt>
+                <dd className="whitespace-nowrap font-[family-name:var(--font-display)] text-[clamp(28px,3.6vw,52px)] font-black leading-none tracking-[-0.04em] text-ink tabular-nums">
+                  {s.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+
+          {/* Refined hairline project spec bar */}
+          <dl className="mt-12 grid grid-cols-2 gap-x-8 gap-y-4 border-t border-line pt-8 sm:grid-cols-4">
+            {meta.map(([k, v]) => (
+              <div key={k}>
+                <dt className="font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.09em] text-faint">
+                  {k}
+                </dt>
+                <dd className="mt-1 font-[family-name:var(--font-display)] text-[16px] font-bold text-ink">{v}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
+      </section>
+
+      {/* =====================================================================
+          BEE-BOT FLAGSHIP ACTS 3–7
+         ===================================================================== */}
+      {isBeeBot ? (
+        <>
+          {/* ACT 3: THE BRIEF & OUR APPROACH + PARALLAX CHARACTER ART */}
+          <section className="overflow-x-clip border-t border-line bg-panel py-20 lg:py-28">
+            <div className={`${WRAP} grid items-center gap-12 lg:grid-cols-12 lg:gap-14`}>
+              <div className="lg:col-span-7">
+                <Reveal>
+                  <p className={`${EYEBROW} uppercase tracking-[0.09em] text-pink-ink`}>About the Project</p>
+                  <h2 className="mt-3 !text-[clamp(36px,4.4vw,60px)] !leading-[1.04] tracking-[-0.035em] text-ink">
+                    Learning to code{" "}
+                    <span className="font-serif text-pink">through adventure.</span>
+                  </h2>
+                </Reveal>
+
+                <div className="mt-9 grid gap-8 sm:grid-cols-2">
+                  <Reveal delay={80}>
+                    <div className="border-t-2 border-ink pt-5">
+                      <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-pink-ink">
+                        The Brief
+                      </p>
+                      <p className="mt-3 text-[17px] leading-[1.65] text-ink-2">
+                        Bee-Bot Animation is a 6-session educational animation series produced by Magic Motion Studio for
+                        early childhood learners. Each episode follows Bee-Bot, a friendly yellow explorer robot, on a
+                        Treasure Island adventure that teaches children the fundamentals of coding, sequencing, and
+                        programming through hands-on activities guided by the animation.
+                      </p>
+                    </div>
+                  </Reveal>
+
+                  <Reveal delay={160}>
+                    <div className="border-t-2 border-ink pt-5">
+                      <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-pink-ink">
+                        Our Approach
+                      </p>
+                      <p className="mt-3 text-[17px] leading-[1.65] text-ink-2">
+                        In Session 1, Bee-Bot introduces young learners to the concept of a vessel and sets the scene
+                        for the adventure ahead. Children are invited to transform their own Bee-Bot into a vessel and
+                        set sail to Treasure Island, learning through play, movement, and imaginative storytelling.
+                      </p>
+                    </div>
+                  </Reveal>
+                </div>
+
+                {/* Metadata chips from live page */}
+                <Reveal delay={220}>
+                  <ul className="mt-8 flex flex-wrap gap-2">
+                    {["Session 1", "Children's Animation", "Educational", "Coding for Kids"].map((chip) => (
+                      <li
+                        key={chip}
+                        className="rounded-full border border-line-2 bg-white px-4 py-1.5 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink"
+                      >
+                        {chip}
+                      </li>
+                    ))}
+                  </ul>
+                </Reveal>
+              </div>
+
+              {/* Right: Subtle parallax Bee-Bot explorer character stage */}
+              <div className="lg:col-span-5">
+                <ParallaxArt range={22}>
+                  <div className="relative overflow-hidden rounded-[32px] border border-line-2 bg-[radial-gradient(circle_at_50%_45%,#dff3ff_0%,#b7e3ff_62%,#8fd1fc_100%)] p-8 sm:p-10">
+                    {/* Decorative subtle compass rings */}
+                    <div
+                      aria-hidden
+                      className="pointer-events-none absolute -right-12 -top-12 size-48 rounded-full border border-white/50"
+                    />
+                    <div
+                      aria-hidden
+                      className="pointer-events-none absolute -bottom-16 -left-16 size-56 rounded-full border border-white/40"
+                    />
+                    <p className="relative z-10 inline-flex items-center gap-2 rounded-full bg-ink/85 px-3.5 py-1.5 font-[family-name:var(--font-display)] text-xs font-bold text-[var(--color-lemon)]">
+                      Session 1 of 6 · Treasure Island Adventure
+                    </p>
+                    <div className="relative z-10 flex items-center justify-center overflow-hidden py-4">
+                      {/* eslint-disable-next-line @next/next/no-img-element -- exact src/alt preserved for SEO parity, lazy for fast LCP */}
+                      <img
+                        src="/wp-content/uploads/2026/06/beebot-character.png"
+                        alt="Bee-Bot Explorer Character"
+                        width={800}
+                        height={900}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-auto max-h-[320px] w-auto scale-[1.38] object-contain drop-shadow-[0_24px_32px_rgb(13_13_30/0.22)] sm:scale-[1.45]"
+                      />
+                    </div>
+                    <p className="relative z-10 mt-4 text-center font-[family-name:var(--font-display)] text-sm font-bold text-ink/80">
+                      Original explorer character rig · Ages 3–7
+                    </p>
+                  </div>
+                </ParallaxArt>
+              </div>
+            </div>
+          </section>
+
+          {/* ACT 4: THE STORY — INTERACTIVE TREASURE ISLAND MAP & BEAT SCRUBBER */}
+          <section className="stage stage-glow py-20 [--gx:15%] [--gy:10%] [contain-intrinsic-size:auto_1100px] [content-visibility:auto] lg:py-28">
+            <div className={WRAP}>
+              <Reveal>
+                <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+                  <div>
+                    <p className={`${EYEBROW} uppercase tracking-[0.09em] text-[var(--color-lemon)]`}>Session 1</p>
+                    <h2 className="mt-2 !text-[clamp(36px,4.4vw,60px)] !leading-[1.04] tracking-[-0.035em] text-white">
+                      Set Sail to <span className="font-serif text-[var(--color-lemon)]">Treasure Island</span>
+                    </h2>
+                  </div>
+                  <p className="max-w-[44ch] text-[18px] leading-relaxed text-on-stage-muted">
+                    Explore the 6-session learning voyage and scrub through every narrative beat of Session 1.
+                  </p>
+                </div>
+              </Reveal>
+
+              <div className="mt-12">
+                <BeeBotStory />
+              </div>
+            </div>
+          </section>
+
+          {/* ACT 5: BEHIND THE SCENES — PRODUCTION ART LIGHTBOX GALLERY */}
+          <section className="bg-white py-20 [contain-intrinsic-size:auto_900px] [content-visibility:auto] lg:py-28">
+            <div className={WRAP}>
+              <Reveal>
+                <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+                  <div>
+                    <p className={`${EYEBROW} uppercase tracking-[0.09em] text-pink-ink`}>Production Art</p>
+                    <h2 className="mt-2 !text-[clamp(36px,4.4vw,60px)] !leading-[1.04] tracking-[-0.035em] text-ink">
+                      Session 1 <span className="font-serif text-pink">Storyboard</span>
+                    </h2>
+                  </div>
+                  <p className="max-w-[44ch] text-[17px] leading-relaxed text-muted">
+                    Hand-drawn shot boards with camera moves, character revisions, and final rendered frames. Click any
+                    sheet to inspect full resolution.
+                  </p>
+                </div>
+              </Reveal>
+
+              <div className="mt-10">
+                <LightboxGallery items={BEEBOT_GALLERY} featuredFirst />
+              </div>
+            </div>
+          </section>
+
+          {/* ACT 6: CRAFT — 3 STUDIO PILLARS WITH ICONS & STAGGERED REVEAL */}
+          <section className="border-t border-line bg-panel py-20 [contain-intrinsic-size:auto_600px] [content-visibility:auto] lg:py-28">
+            <div className={WRAP}>
+              <Reveal>
+                <p className={`${EYEBROW} uppercase tracking-[0.09em] text-pink-ink`}>Production Notes</p>
+                <h2 className="mt-2 !text-[clamp(36px,4.4vw,60px)] !leading-[1.04] tracking-[-0.035em] text-ink">
+                  Style and <span className="font-serif text-pink">Approach</span>
+                </h2>
+              </Reveal>
+
+              <div className="mt-10">
+                <CraftGrid items={BEEBOT_CRAFT} />
+              </div>
+            </div>
+          </section>
+
+          {/* ACT 7: RESULT & STUDIO PROOF */}
+          <section className="bg-white py-20 [contain-intrinsic-size:auto_550px] [content-visibility:auto] lg:py-24">
+            <div className={WRAP}>
+              <Reveal>
+                <div className="grid items-center gap-10 rounded-[32px] border-2 border-ink bg-white p-8 sm:p-12 lg:grid-cols-12">
+                  <div className="lg:col-span-8">
+                    <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.12em] text-pink-ink">
+                      Pedagogical Payoff
+                    </p>
+                    <p className="mt-4 font-[family-name:var(--font-display)] text-[clamp(26px,3.2vw,42px)] font-black leading-[1.12] tracking-[-0.03em] text-ink">
+                      Every episode pauses at peak engagement and hands the learning to the child.
+                    </p>
+                    <p className="mt-4 max-w-[58ch] text-[17px] leading-relaxed text-muted">
+                      Built for EYFS, KS1 Computing, and CSTA K–2 classrooms to turn screen-time straight into hands-on
+                      floor robot programming.
+                    </p>
+                  </div>
+                  <div className="flex flex-col gap-5 border-t border-line pt-6 lg:col-span-4 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
+                    <div>
+                      <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-faint">
+                        Credits
+                      </p>
+                      <ul className="mt-2 space-y-1 text-[15px] font-medium text-ink-2">
+                        {work.credits.map((c) => (
+                          <li key={c}>{c}</li>
+                        ))}
+                      </ul>
+                    </div>
+                    <div>
+                      <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-faint">
+                        Services
+                      </p>
+                      <p className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[15px] font-bold text-ink">
+                        {work.services.map((s) => (
+                          <Link key={s} href={s} className="uline hover:text-pink-ink">
+                            {docs.get(s)?.h1.replace(/\s+/g, " ") ?? s}
+                          </Link>
+                        ))}
+                      </p>
+                    </div>
+                    <div className="pt-1">
+                      <EstimateButton
+                        location="case-study-result"
+                        className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 font-[family-name:var(--font-display)] text-[15px] font-bold text-white transition hover:bg-ink-2"
+                      >
+                        Price an educational series →
+                      </EstimateButton>
+                    </div>
+                  </div>
+                </div>
+              </Reveal>
+            </div>
+
+            <div className="mt-16">
+              <ClientLogos />
+            </div>
+          </section>
+
+          {/* ACT 8: IN-DOM SEO DEEP-DIVE ACCORDION (100% SSR HTML PRESERVED) */}
+          <SeoDeepDive
+            eyebrow="Curriculum & Studio Guide"
+            title="Full production notes for schools & edtech teams"
+            intro="Expand any topic below to read the complete EYFS/KS1 curriculum alignment, research citations, and studio pipeline notes."
+            sections={beeBotDeepDive}
+          />
+        </>
+      ) : (
+        /* =====================================================================
+           DEFAULT CASE STUDY ACTS (FOR OTHER PROJECTS UNTIL INDIVIDUALLY CRAFTED)
+           ===================================================================== */
+        <>
+          {(work.challenge || work.approach || work.result || work.quote || (work.facts?.length ?? 0) > 0) && (
+            <section className="border-t border-line bg-panel py-16 lg:py-24">
+              <div className={`${WRAP} grid items-start gap-8 lg:grid-cols-12`}>
+                <div className="grid gap-6 sm:grid-cols-2 lg:col-span-7">
+                  {work.challenge && (
+                    <div className="border-t-2 border-ink pt-5">
+                      <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-pink-ink">
+                        Challenge
+                      </p>
+                      <p className="mt-3 text-[18px] leading-relaxed text-ink-2">{work.challenge}</p>
+                    </div>
+                  )}
+                  {work.approach && (
+                    <div className="border-t-2 border-ink pt-5">
+                      <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-pink-ink">
+                        Approach
+                      </p>
+                      <p className="mt-3 text-[18px] leading-relaxed text-ink-2">{work.approach}</p>
+                    </div>
+                  )}
+                  {work.result && (
+                    <div className="border-t-2 border-ink pt-5 sm:col-span-2">
+                      <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-pink-ink">
+                        Result
+                      </p>
+                      <p className="mt-3 text-[18px] leading-relaxed text-ink-2">{work.result}</p>
+                    </div>
+                  )}
+                </div>
+
+                <div className="lg:col-span-5">
+                  {work.quote ? (
+                    <figure className="rounded-[28px] bg-ink p-8 text-white">
+                      <blockquote className="font-[family-name:var(--font-display)] text-[22px] font-bold leading-snug text-white">
+                        {work.quote.text}
+                      </blockquote>
+                      <figcaption className="mt-5 text-sm font-semibold text-[var(--color-lemon)]">
+                        {work.quote.who} · {work.quote.source}
+                      </figcaption>
+                    </figure>
+                  ) : (
+                    work.facts &&
+                    work.facts.length > 0 && (
+                      <div className="rounded-[28px] bg-ink p-8 text-white">
+                        <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-[var(--color-lemon)]">
+                          Production Highlights
+                        </p>
+                        <ul className="mt-4 space-y-3 text-[16px] text-white/85">
+                          {work.facts.map((f) => (
+                            <li key={f} className="flex items-start gap-3">
+                              <span aria-hidden className="mt-2 size-1.5 shrink-0 rounded-full bg-[var(--color-lemon)]" />
+                              <span>{f}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )
+                  )}
+                </div>
+              </div>
+            </section>
+          )}
+
+          {(work.clips ?? []).map((g) => (
+            <section key={g.id} id={g.id} aria-labelledby={`${g.id}-h`} className="stage" data-block="added">
+              <div className={`${WRAP} py-16 lg:py-24`}>
+                <h2 id={`${g.id}-h`} className={`${H2} text-white [&_span]:font-serif [&_span]:!font-normal [&_span]:text-[var(--color-lemon)]`}>
+                  {g.title} <span>{g.accent}</span>
+                </h2>
+                <div className="mt-10">
+                  <WorkGrid
+                    filter={false}
+                    label={g.title}
+                    items={g.items.map((c) => ({
+                      title: c.title,
+                      sub: `${work.title} · ${c.duration}`,
+                      tags: [],
+                      poster: c.poster,
+                      posterSm: c.posterSm,
+                      preview: c.preview,
+                      youtube: c.youtube || undefined,
+                      alt: `${work.title}: ${c.title}`,
+                      duration: c.duration,
+                    }))}
+                  />
+                </div>
+              </div>
+            </section>
+          ))}
+
+          {frameGalleryItems.length > 0 && (
+            <section className="bg-white py-16 lg:py-24">
+              <div className={WRAP}>
+                <p className={`${EYEBROW} uppercase tracking-[0.09em] text-pink-ink`}>Behind the Scenes</p>
+                <h2 className="mt-2 !text-[clamp(32px,3.8vw,52px)] tracking-[-0.03em] text-ink">
+                  Production <span className="font-serif text-pink">art &amp; frames</span>
+                </h2>
+                <div className="mt-10">
+                  <LightboxGallery items={frameGalleryItems} featuredFirst={frameGalleryItems.length <= 4} />
+                </div>
+              </div>
+            </section>
+          )}
+
+          {genericVisibleSections.map((sec, idx) => {
+            if (sec.kind === "snapshot") {
+              return (
+                <section key={idx} className="border-t border-line bg-panel py-12 lg:py-16">
+                  <div className={`${WRAP} cs-snapshot`} dangerouslySetInnerHTML={{ __html: sec.bodyHtml }} />
+                </section>
+              );
+            }
+            if (sec.kind === "showcase") {
+              const prevWasShowcase = idx > 0 && genericVisibleSections[idx - 1].kind === "showcase";
+              const dark = !prevWasShowcase;
+              return (
+                <section key={idx} className={`${dark ? "stage" : "border-t border-line bg-white"} py-16 lg:py-24`}>
+                  <div className={WRAP}>
+                    {sec.eyebrow && <p className={`${EYEBROW} ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`}>{sec.eyebrow}</p>}
+                    {sec.h2Html && (
+                      <h2
+                        className={`${H2} mt-2 max-w-[24ch] ${dark ? "text-white [&_span]:text-[var(--color-lemon)]" : "text-ink [&_span]:text-pink"}`}
+                        dangerouslySetInnerHTML={{ __html: sec.h2Html }}
+                      />
+                    )}
+                    <div className={`${dark ? "cs-showcase" : "cs-showcase-light"} mt-8`} dangerouslySetInnerHTML={{ __html: sec.bodyHtml }} />
+                  </div>
+                </section>
+              );
+            }
+            if (sec.kind === "cards") {
+              const panelTone = idx % 2 === 1;
+              return (
+                <section key={idx} className={`${panelTone ? "bg-panel" : "bg-white"} border-t border-line py-16 lg:py-24`}>
+                  <div className={WRAP}>
+                    {sec.eyebrow && <p className={`${EYEBROW} text-pink-ink`}>{sec.eyebrow}</p>}
+                    {sec.h2Html && (
+                      <h2
+                        className={`${H2} mt-2 max-w-[24ch] text-ink [&_span]:text-pink`}
+                        dangerouslySetInnerHTML={{ __html: sec.h2Html }}
+                      />
+                    )}
+                    <div className={`cs-editorial mt-8 ${panelTone ? "cs-on-panel" : "cs-on-white"}`} dangerouslySetInnerHTML={{ __html: sec.bodyHtml }} />
+                  </div>
+                </section>
+              );
+            }
+            const panelTone = idx % 2 === 1;
+            return (
+              <section key={idx} className={`${panelTone ? "bg-panel" : "bg-white"} border-t border-line py-16 lg:py-24`}>
+                <div className={`${WRAP} grid items-start gap-8 lg:grid-cols-12 lg:gap-12`}>
+                  <div className="lg:sticky lg:top-28 lg:col-span-5">
+                    {sec.eyebrow && <p className={`${EYEBROW} text-pink-ink`}>{sec.eyebrow}</p>}
+                    {sec.h2Html && (
+                      <h2
+                        className="mt-2 !text-[clamp(26px,2.8vw,38px)] !leading-[1.1] tracking-[-0.03em] text-ink [&_span]:font-serif [&_span]:font-normal [&_span]:text-pink"
+                        dangerouslySetInnerHTML={{ __html: sec.h2Html }}
+                      />
+                    )}
+                  </div>
+                  <div className="cs-editorial lg:col-span-7" dangerouslySetInnerHTML={{ __html: sec.bodyHtml }} />
+                </div>
+              </section>
+            );
+          })}
+
+          <section className="bg-white py-14 lg:py-16">
+            <div className={WRAP}>
+              <div className="rounded-[24px] border border-line bg-panel p-6 sm:p-8">
+                <p className="font-[family-name:var(--font-display)] text-sm font-bold uppercase tracking-[0.08em] text-pink-ink">
+                  Credits &amp; Services
+                </p>
+                <ul className="mt-3 flex flex-wrap gap-x-8 gap-y-2 text-[15px] text-muted">
+                  {work.credits.map((c) => (
+                    <li key={c}>{c}</li>
+                  ))}
+                </ul>
+                <p className="mt-4 text-sm text-ink-2">
+                  Services:{" "}
+                  {work.services.map((s, i) => (
+                    <span key={s}>
+                      {i > 0 && " · "}
+                      <Link href={s} className="font-semibold underline underline-offset-4 hover:text-pink-ink">
+                        {docs.get(s)?.h1.replace(/\s+/g, " ") ?? s}
+                      </Link>
+                    </span>
+                  ))}
+                </p>
+              </div>
+            </div>
+            <div className="mt-14">
+              <ClientLogos />
+            </div>
+          </section>
+
+          <SeoDeepDive sections={genericDeepDive} />
+        </>
       )}
 
-      <section className={`${WRAP} pt-12 lg:pt-16`}>
-        <h2 className="text-[clamp(28px,3vw,42px)] font-semibold tracking-[-0.03em]">
-          More <span className="font-serif font-normal text-pink">work.</span>
-        </h2>
-        <ul className="mt-8 grid gap-5 sm:grid-cols-3">
-          {related.map((r) => (
-            <li key={r.path}>
-              <Link href={r.path} className="group block">
-                <div className="relative aspect-[4/3] overflow-hidden rounded-[20px] border border-line bg-panel">
-                  {r.video.poster && <Image src={r.video.poster} alt={r.title} fill sizes="(min-width: 640px) 30vw, 100vw" className="object-cover transition duration-500 group-hover:scale-[1.03]" />}
-                </div>
-                <p className="mt-3 flex justify-between font-[family-name:var(--font-display)] font-bold text-ink group-hover:text-pink-ink">
-                  {r.title}
-                  <span aria-hidden>→</span>
-                </p>
-              </Link>
-            </li>
-          ))}
-        </ul>
+      {/* =====================================================================
+          ACT 9: DARK STAGE — RELATED HOVER-PLAY CASE STUDIES + CLOSING QUOTE
+         ===================================================================== */}
+      <section className="stage border-t border-white/10 py-20 [contain-intrinsic-size:auto_650px] [content-visibility:auto] lg:py-24">
+        <div className={WRAP}>
+          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <p className={`${EYEBROW} uppercase tracking-[0.09em] text-[var(--color-lemon)]`}>Next up</p>
+              <h2 className="mt-2 !text-[clamp(34px,4vw,54px)] tracking-[-0.035em] text-white">
+                More <span className="font-serif text-[var(--color-lemon)]">work.</span>
+              </h2>
+            </div>
+            <Link
+              href="/animation-portfolio/"
+              className="uline inline-flex min-h-11 items-center gap-2 font-[family-name:var(--font-display)] text-base font-bold text-white hover:text-[var(--color-lemon)]"
+            >
+              View full portfolio <span aria-hidden>→</span>
+            </Link>
+          </div>
+          <div className="mt-10">
+            <HoverWorkCards items={relatedCards} />
+          </div>
+        </div>
       </section>
-      <div className="mt-20">
+
+      <div className="border-t border-white/10">
         <SlimClosing
-          heading={<>Start a <span>similar project.</span></>}
+          heading={
+            <>
+              Start a <span>similar project.</span>
+            </>
+          }
           intro="Tell us about your idea. Reply within 1 business day (US hours)."
           needs={["Explainer", "Anime", "2D animation", "Not sure"]}
           preselect={work.format === "anime" ? "Anime" : work.format === "explainer" ? "Explainer" : "Not sure"}
         />
       </div>
+
+      <StickyCta />
     </article>
   );
 }
