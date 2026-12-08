@@ -56,19 +56,19 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 38 | `/explainer-video-production-perth/` | Explainer cities | Ready for review | 59c981f | NY style 2026-12-03; AU$3,950 / AU$7,900, "No GST applies" |
 | 39 | `/explainer-video-production-adelaide/` | Explainer cities | Ready for review | 59c981f | NY style 2026-12-03; AU$3,950 / AU$7,900, "No GST applies" |
 | 40 | `/explainer-video-production-canberra/` | Explainer cities | Ready for review | 59c981f | NY style 2026-12-03; AU$3,950 / AU$7,900, "No GST applies" |
-| 41 | `/animation-studio-new-york/` | Animation-studio cities | Not started |  |  |
-| 42 | `/animation-studio-los-angeles/` | Animation-studio cities | Not started |  |  |
-| 43 | `/animation-studio-san-francisco/` | Animation-studio cities | Not started |  |  |
-| 44 | `/animation-studio-chicago/` | Animation-studio cities | Not started |  |  |
-| 45 | `/animation-studio-atlanta/` | Animation-studio cities | Not started |  |  |
-| 46 | `/animation-studio-austin/` | Animation-studio cities | Not started |  |  |
-| 47 | `/animation-studio-boston/` | Animation-studio cities | Not started |  |  |
-| 48 | `/animation-studio-dallas/` | Animation-studio cities | Not started |  |  |
-| 49 | `/animation-studio-houston/` | Animation-studio cities | Not started |  |  |
-| 50 | `/animation-studio-philadelphia/` | Animation-studio cities | Not started |  |  |
-| 51 | `/animation-studio-portland/` | Animation-studio cities | Not started |  |  |
-| 52 | `/animation-studio-seattle/` | Animation-studio cities | Not started |  |  |
-| 53 | `/animation-studio-washington-dc/` | Animation-studio cities | Not started |  |  |
+| 41 | `/animation-studio-new-york/` | Animation-studio cities | Ready for review | 0c9f3e9 | Locked explainer pattern, dark video rows, 5-step process, slim closing 2026-12-08 |
+| 42 | `/animation-studio-los-angeles/` | Animation-studio cities | Ready for review | 0c9f3e9 | Locked explainer pattern, dark video rows, 5-step process, slim closing 2026-12-08 |
+| 43 | `/animation-studio-san-francisco/` | Animation-studio cities | Ready for review | 0c9f3e9 | Locked explainer pattern, dark video rows, 5-step process, slim closing 2026-12-08 |
+| 44 | `/animation-studio-chicago/` | Animation-studio cities | Ready for review | 0c9f3e9 | Locked explainer pattern, dark video rows, 5-step process, slim closing 2026-12-08 |
+| 45 | `/animation-studio-atlanta/` | Animation-studio cities | Ready for review | 0c9f3e9 | Locked explainer pattern, dark video rows, 5-step process, slim closing 2026-12-08 |
+| 46 | `/animation-studio-austin/` | Animation-studio cities | Ready for review | 0c9f3e9 | Locked explainer pattern, dark video rows, 5-step process, slim closing 2026-12-08 |
+| 47 | `/animation-studio-boston/` | Animation-studio cities | Ready for review | 0c9f3e9 | Locked explainer pattern, dark video rows, 5-step process, slim closing 2026-12-08 |
+| 48 | `/animation-studio-dallas/` | Animation-studio cities | Ready for review | 0c9f3e9 | Locked explainer pattern, dark video rows, 5-step process, slim closing 2026-12-08 |
+| 49 | `/animation-studio-houston/` | Animation-studio cities | Ready for review | 0c9f3e9 | Locked explainer pattern, dark video rows, 5-step process, slim closing 2026-12-08 |
+| 50 | `/animation-studio-philadelphia/` | Animation-studio cities | Ready for review | 0c9f3e9 | Locked explainer pattern, dark video rows, 5-step process, slim closing 2026-12-08 |
+| 51 | `/animation-studio-portland/` | Animation-studio cities | Ready for review | 0c9f3e9 | Locked explainer pattern, dark video rows, 5-step process, slim closing 2026-12-08 |
+| 52 | `/animation-studio-seattle/` | Animation-studio cities | Ready for review | 0c9f3e9 | Locked explainer pattern, dark video rows, 5-step process, slim closing 2026-12-08 |
+| 53 | `/animation-studio-washington-dc/` | Animation-studio cities | Ready for review | 0c9f3e9 | Locked explainer pattern, dark video rows, 5-step process, slim closing 2026-12-08 |
 | 54 | `/anime-animation-studio-new-york/` | Anime cities | Not started |  |  |
 | 55 | `/anime-animation-studio-los-angeles/` | Anime cities | Not started |  |  |
 | 56 | `/anime-animation-studio-san-francisco/` | Anime cities | Not started |  |  |
