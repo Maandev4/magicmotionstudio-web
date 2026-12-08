@@ -278,7 +278,7 @@ export function Header() {
       mq.removeEventListener("change", size);
       cancelAnimationFrame(frame);
     };
-  }, []);
+  }, [setActiveSync]);
 
   useEffect(() => {
     if (settled) return;
@@ -301,7 +301,7 @@ export function Header() {
       window.removeEventListener("keydown", onKey);
       window.removeEventListener("pointerdown", onDown);
     };
-  }, [active]);
+  }, [active, setActiveSync]);
 
   // Smart conversion CTA: keeps the visitor on the current page when #book exists (or opens EstimateQuiz), else /contact/.
   const handleQuoteCta = (e: React.MouseEvent, location: string) => {

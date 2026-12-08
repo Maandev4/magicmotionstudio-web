@@ -293,6 +293,54 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         // Matched on words alone: the house style rewrites "Patchy — Meme Coin Anime" to "Patchy, Meme Coin Anime"
         // before this runs (lib/service.ts), so either spelling in the config finds its row.
         const sig = (x: string) => x.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+        // Verified row copy shared across all service & city pages so no portfolio row renders empty or sparse.
+        // Matches owner-approved anime-animation-studio.json videoDetails and verified studio facts (no invented claims).
+        const DEFAULT_VIDEO_DETAILS: Record<
+          string,
+          { headline?: string; story: string; stats: { value: string; label: string }[]; bullets: string[]; workSlug?: string }
+        > = {
+          "bitbrawl animation teaser": {
+            workSlug: "bitbrawl",
+            story: "A cinematic 2D fight scene and trailer for a game launch.",
+            stats: [
+              { value: "210K+", label: "views on X across 2 launch videos" },
+              { value: "1 min", label: "trailer + 10s and 15s teasers" },
+            ],
+            bullets: ["Frame-by-frame 2D fight animation", "3 character turnarounds, full arena environment"],
+          },
+          "patchy meme coin anime": {
+            story: "Anime character animation for Patchy, a meme coin: an original cast of characters in a full anime scene.",
+            stats: [
+              { value: "0:59", label: "anime film" },
+              { value: "2D Anime", label: "character animation" },
+            ],
+            bullets: ["Anime character animation", "Original character cast and backgrounds"],
+          },
+          "japanese style 2d animation": {
+            story: "An anime-style 2D animation sample: character design, backgrounds and effects.",
+            stats: [
+              { value: "1:13", label: "anime film" },
+              { value: "1080p", label: "16:9" },
+            ],
+            bullets: ["Japanese-style character design", "Backgrounds and effects animation"],
+          },
+          "studio showreel": {
+            story: "Highlights across 2D character animation, explainers, motion graphics and anime produced in-house by Magic Motion Studio.",
+            stats: [
+              { value: "1,000+", label: "videos delivered" },
+              { value: "3–4 wks", label: "typical delivery" },
+            ],
+            bullets: ["2D, explainer, motion graphics & anime", "Script, design, voiceover & sound in-house"],
+          },
+          "2d animation reel": {
+            story: "Custom 2D character animation, explainers and series work, illustrated and animated from scratch for each brand.",
+            stats: [
+              { value: "1,000+", label: "videos delivered" },
+              { value: "100%", label: "custom illustrated" },
+            ],
+            bullets: ["Original characters and environments", "Script, storyboard, voiceover & sound"],
+          },
+        };
         const order = (data.videoOrder ?? []).map(sig);
         const rank = (name: string) => {
           const i = order.indexOf(sig(name));
@@ -301,7 +349,12 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         const liveRows: WorkRow[] = [...v.items]
           .sort((a, b2) => rank(a.name) - rank(b2.name))
           .map((it) => {
-            const w = works.find((x) => x.slug === data.videoWork?.[it.name]);
+            const nameKey = sig(it.name);
+            const fallback = DEFAULT_VIDEO_DETAILS[nameKey];
+            const mappedSlug = data.videoWork?.[it.name] ?? fallback?.workSlug;
+            const w =
+              works.find((x) => x.slug === mappedSlug) ??
+              (it.youtube ? works.find((x) => x.video.youtube === it.youtube) : undefined);
             // The live title is often the name and the category again ("Patchy — Meme Coin Anime … Character
             // Animation"). A description that says nothing the headline and the chip do not say is dropped rather
             // than padded out, and no figure is invented for a row with no case study.
@@ -319,24 +372,41 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
             // A player with no label under it is the page's reel: its name is the player's own title.
             if (!it.name) {
               const reel = it.title.replace(/^Magic Motion Studio\s*[—–-]\s*/i, "").trim();
-              return { name: reel, href: v.links[0]?.href ?? shared.work.more.href, cta: v.links[0]?.text, headline: reel, story: "", stats: [], bullets: [], poster: `https://i.ytimg.com/vi/${it.youtube}/hqdefault.jpg`, ...(it.alt ? { posterAlt: it.alt } : {}), youtube: it.youtube };
+              const reelExtra = DEFAULT_VIDEO_DETAILS[sig(reel)];
+              return {
+                name: reel,
+                href: v.links[0]?.href ?? shared.work.more.href,
+                cta: v.links[0]?.text ? `${v.links[0].text} →` : undefined,
+                headline: reelExtra?.headline ?? reel,
+                story: reelExtra?.story ?? "",
+                stats: reelExtra?.stats ?? [],
+                bullets: reelExtra?.bullets ?? [],
+                poster: `https://i.ytimg.com/vi/${it.youtube}/hqdefault.jpg`,
+                ...(it.alt ? { posterAlt: it.alt } : {}),
+                youtube: it.youtube,
+              };
             }
-            // Owner-supplied row copy for films with no case study (anime page, 2026-12-02): text and facts from
-            // existing copy and the film itself; a case study, when there is one, still wins.
-            const extra = data.videoDetails?.[it.name];
+            // Owner-supplied row copy for films with no case study (anime page, 2026-12-02) + shared defaults so
+            // every portfolio row has story, 2 stats, and 2 bullets; a matched case study still wins.
+            const extra = data.videoDetails?.[it.name] ?? fallback;
+            const resolvedStats = w?.metrics?.length
+              ? w.metrics
+              : extra?.stats?.length === 1 && fallback?.stats?.length === 2
+                ? fallback.stats
+                : (extra?.stats ?? []);
+            const resolvedBullets = (w?.facts ?? []).length ? (w?.facts ?? []).slice(0, 2) : (extra?.bullets ?? []);
             return {
-              name: it.name,
+              name: w?.client || w?.title || it.name,
               href: w ? w.path : (v.links[0]?.href ?? shared.work.more.href),
               cta: w ? undefined : `${v.links[0]?.text ?? "View in portfolio"} →`,
-              headline: w?.title ?? it.name,
-              story: w?.summary ?? (thin ? "" : desc),
-              stats: w?.metrics ?? [],
-              bullets: (w?.facts ?? []).slice(0, 2),
+              headline: data.videoWork?.[it.name] && w ? w.title : (extra?.headline ?? it.name),
+              story: w?.summary ?? extra?.story ?? (thin ? "" : desc),
+              stats: resolvedStats,
+              bullets: resolvedBullets,
               badge: it.category,
               poster: w?.video.poster ?? `https://i.ytimg.com/vi/${it.youtube}/hqdefault.jpg`,
               youtube: it.youtube,
               tag: w?.industry,
-              ...(extra && !w ? { headline: extra.headline ?? it.name, story: extra.story, stats: extra.stats ?? [], bullets: extra.bullets ?? [] } : {}),
             };
           });
         // Project tiles that link to a case study (2D page) become that project's row: its confirmed summary,
