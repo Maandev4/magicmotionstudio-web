@@ -120,6 +120,22 @@ export function LiveHero({
               </>
             )}
           </p>
+          {(hero.chips?.length ?? 0) > 0 && (
+            <ul className="mt-6 flex flex-wrap items-center justify-center gap-2">
+              {hero.chips?.map((c) => (
+                <li
+                  key={c}
+                  className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3.5 py-1.5 text-[13px] font-semibold text-white backdrop-blur-sm"
+                >
+                  <span aria-hidden className="flex size-4 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] text-[10px] text-ink">
+                    ✓
+                  </span>
+                  {c}
+                </li>
+              ))}
+            </ul>
+          )}
+          {hero.card?.title && <h2 className="sr-only">{hero.card.title}</h2>}
         </div>
       </section>
     );

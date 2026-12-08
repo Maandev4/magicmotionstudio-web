@@ -20,13 +20,36 @@ export function ArchiveList({ title, posts }: { title: string; posts: Doc[] }) {
   }));
   return (
     <>
-      <header className="relative isolate -mt-[84px] bg-ink pb-14 pt-[128px] text-white lg:pb-16">
+      <header className="stage stage-glow relative isolate -mt-[84px] overflow-hidden pb-16 pt-[134px] text-white [--gx:50%] [--gy:0%] lg:pb-20 lg:pt-[148px]">
         <div className="mx-auto max-w-[1200px] px-4 text-center sm:px-8">
-          <p className="font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]">Studio Journal</p>
-          <h1 className="mx-auto mt-3 max-w-[18ch] font-[family-name:var(--font-display)] text-[clamp(36px,4.5vw,64px)] font-black leading-[1.04] tracking-[-0.035em] text-white">
-            {title}
+          <p className="inline-flex items-center rounded-full border border-white/15 bg-white/[0.06] px-4 py-1.5 font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.09em] text-[var(--color-lemon)]">
+            Studio Journal · {posts.length} Articles
+          </p>
+          <h1
+            className="mx-auto mt-5 max-w-[18ch] font-[family-name:var(--font-display)] font-black leading-[1.04] tracking-[-0.035em] text-white"
+            style={{ fontSize: "clamp(44px, 5.6vw, 76px)" }}
+          >
+            <span className="relative inline-block font-serif text-pink" style={{ lineHeight: "inherit" }}>
+              {title}
+              <svg
+                aria-hidden
+                viewBox="0 0 400 24"
+                preserveAspectRatio="none"
+                className="absolute -bottom-[0.06em] left-[2%] h-[0.18em] w-[96%] overflow-visible text-[#60a5f5]"
+              >
+                <path
+                  d="M3 15 C 60 7, 120 19, 190 12 S 320 6, 397 13"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="5"
+                  strokeLinecap="round"
+                  pathLength={1}
+                  className="draw-on"
+                />
+              </svg>
+            </span>
           </h1>
-          <p className="mx-auto mt-4 max-w-[58ch] text-[18px] leading-relaxed text-white/75">
+          <p className="mx-auto mt-5 max-w-[58ch] text-[19px] leading-relaxed text-white/80">
             Practical studio guides on explainer videos, anime production, pricing benchmarks, and scriptwriting.
           </p>
         </div>

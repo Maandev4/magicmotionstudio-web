@@ -290,5 +290,6 @@
   ],
   "cleanHero": true,
   "closingExtras": false,
-  "closingIntro": false
+  "closingIntro": false,
+  "heroStyle": "home"
 }

@@ -304,5 +304,6 @@
   "faqVisible": 8,
   "relatedHeading": "Related articles",
   "trustLabel": "",
-  "formTimeline": false
+  "formTimeline": false,
+  "heroStyle": "home"
 }

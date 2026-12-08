@@ -864,3 +864,186 @@ export function DolanActs({ work, docs, allSections, deepDiveSections }: ActProp
     </>
   );
 }
+
+
+/* ============================================================================
+   HYPER: EPISODE 2 (/work/hyper-episode-2/)
+   ============================================================================ */
+const HYPER_SCENES: StoryScene[] = [
+  {
+    badge: "Shot 01",
+    title: "Neon City Street",
+    body: "Atmospheric night-city establishing shot lit with layered rain reflections, signage glow, and deep indigo shadows.",
+    img: "/work-assets/hyper-episode-2/still-1.jpg",
+    alt: "Neon city street at night",
+  },
+  {
+    badge: "Shot 02",
+    title: "Hypertalks Interface",
+    body: "Close-up screen storytelling grounding the episode's narrative beats in crisp graphic typography and dark ambient lighting.",
+    img: "/work-assets/hyper-episode-2/still-2.jpg",
+    alt: "\"hypertalks\" article on a laptop screen",
+  },
+  {
+    badge: "Shot 03",
+    title: "Apartment Solitude",
+    body: "High-contrast interior framing using cool desk bounce light to anchor character mood before the scene escalates.",
+    img: "/work-assets/hyper-episode-2/still-3.jpg",
+    alt: "Lone figure at a desk in a dark apartment",
+  },
+  {
+    badge: "Shot 04",
+    title: "Blue Glass Tower",
+    body: "Architectural silhouette bathed in electric blue night light, extending the 23-background visual world across Episode 2.",
+    img: "/work-assets/hyper-episode-2/still-4.jpg",
+    alt: "Glass tower lit in blue",
+  },
+];
+
+const HYPER_CRAFT: CraftCard[] = [
+  {
+    icon: "film",
+    title: "Animatic First",
+    body: "Every camera move, cut, and timing beat across the 88-second episode was locked in the animatic before final ink and paint.",
+  },
+  {
+    icon: "palette",
+    title: "23 Painted Backgrounds",
+    body: "Hand-painted moody neon environments built for atmospheric parallax, rain lighting, and consistent series art direction.",
+  },
+  {
+    icon: "layers",
+    title: "Episode-by-Episode Pipeline",
+    body: "Reusable lighting keys, character model sheets, and compositing presets engineered for multi-episode animated series scale.",
+  },
+];
+
+export function HyperActs({ work, docs }: Pick<ActProps, "work" | "docs">) {
+  const frames: GalleryItem[] = (work.frames?.Frames ?? []).map((f, idx) => ({
+    src: f.src,
+    alt: f.alt,
+    caption: f.alt,
+    tag: `Key Frame · 0${idx + 1}`,
+    w: f.w,
+    h: f.h,
+    darkBg: true,
+  }));
+
+  return (
+    <>
+      {/* ACT 3: BRIEF & APPROACH + PARALLAX NEON KEY ART */}
+      <section className="overflow-x-clip border-t border-line bg-panel py-20 lg:py-28">
+        <div className={`${WRAP} grid items-center gap-12 lg:grid-cols-12 lg:gap-14`}>
+          <div className="lg:col-span-6">
+            <Reveal>
+              <p className={`${EYEBROW} uppercase tracking-[0.09em] text-pink-ink`}>Series Episode</p>
+              <h2 className="mt-3 !text-[clamp(36px,4.4vw,58px)] !leading-[1.04] tracking-[-0.035em] text-ink">
+                A neon city, <span className="font-serif text-pink">episode by episode.</span>
+              </h2>
+            </Reveal>
+            <div className="mt-8 border-t-2 border-ink pt-5">
+              <p className="text-[18px] leading-[1.68] text-ink-2">{work.approach}</p>
+            </div>
+            <Reveal delay={160}>
+              <ul className="mt-8 flex flex-wrap gap-2">
+                {["2D Series", "Animatic to Final", "23 Painted Backgrounds", "Neon Art Direction"].map((chip) => (
+                  <li
+                    key={chip}
+                    className="rounded-full border border-line-2 bg-white px-4 py-1.5 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink"
+                  >
+                    {chip}
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
+          </div>
+
+          <div className="lg:col-span-6">
+            <ParallaxArt range={20}>
+              <div className="overflow-hidden rounded-[28px] border-2 border-ink bg-ink shadow-[0_28px_60px_rgb(13_13_30/0.2)]">
+                {/* eslint-disable-next-line @next/next/no-img-element -- neon city still */}
+                <img
+                  src="/work-assets/hyper-episode-2/still-1.jpg"
+                  alt="Neon city street at night"
+                  width={1920}
+                  height={1080}
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-video w-full object-cover"
+                />
+                <div className="bg-ink px-6 py-4">
+                  <p className="font-[family-name:var(--font-display)] text-sm font-bold text-[var(--color-lemon)]">
+                    Hyper: Episode 2 · 88 Seconds · 23 Painted Backgrounds
+                  </p>
+                </div>
+              </div>
+            </ParallaxArt>
+          </div>
+        </div>
+      </section>
+
+      {/* ACT 4: INTERACTIVE NEON NIGHT-CITY FRAME EXPLORER */}
+      <section className="stage stage-glow py-20 [--gx:80%] [--gy:10%] lg:py-28">
+        <div className={WRAP}>
+          <Reveal>
+            <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+              <div>
+                <p className={`${EYEBROW} uppercase tracking-[0.09em] text-[var(--color-lemon)]`}>Art Direction</p>
+                <h2 className="mt-2 !text-[clamp(36px,4.4vw,58px)] !leading-[1.04] tracking-[-0.035em] text-white">
+                  Mood &amp; lighting <span className="font-serif text-[var(--color-lemon)]">key frames.</span>
+                </h2>
+              </div>
+              <p className="max-w-[44ch] text-[18px] leading-relaxed text-on-stage-muted">
+                Step through four painted lighting studies anchoring Episode 2&apos;s night-city atmosphere.
+              </p>
+            </div>
+          </Reveal>
+          <div className="mt-10">
+            <SceneStoryboardScrubber scenes={HYPER_SCENES} label="Lighting Studies" accentNote="Neon Night City" />
+          </div>
+        </div>
+      </section>
+
+      {/* ACT 5: LIGHTBOX GALLERY */}
+      <section className="bg-white py-20 lg:py-28">
+        <div className={WRAP}>
+          <Reveal>
+            <p className={`${EYEBROW} uppercase tracking-[0.09em] text-pink-ink`}>Behind the Scenes</p>
+            <h2 className="mt-2 !text-[clamp(36px,4.4vw,58px)] !leading-[1.04] tracking-[-0.035em] text-ink">
+              Production <span className="font-serif text-pink">frames.</span>
+            </h2>
+          </Reveal>
+          <div className="mt-10">
+            <LightboxGallery items={frames} featuredFirst={false} />
+          </div>
+        </div>
+      </section>
+
+      {/* ACT 6: CRAFT */}
+      <section className="border-t border-line bg-panel py-20 lg:py-28">
+        <div className={WRAP}>
+          <Reveal>
+            <p className={`${EYEBROW} uppercase tracking-[0.09em] text-pink-ink`}>Series Pipeline</p>
+            <h2 className="mt-2 !text-[clamp(36px,4.4vw,58px)] !leading-[1.04] tracking-[-0.035em] text-ink">
+              Built for <span className="font-serif text-pink">series scale.</span>
+            </h2>
+          </Reveal>
+          <div className="mt-10">
+            <CraftGrid items={HYPER_CRAFT} />
+          </div>
+        </div>
+      </section>
+
+      {/* ACT 7: RESULT + CLIENT LOGOS */}
+      <ResultCard
+        work={work}
+        docs={docs}
+        eyebrow="Finished Episode"
+        headline="88 seconds of moody 2D series animation across 23 custom backgrounds."
+        sub="Delivered from animatic to final composite on a repeatable episode-by-episode production pipeline."
+        ctaLabel="Price an animated series →"
+        dark
+      />
+    </>
+  );
+}

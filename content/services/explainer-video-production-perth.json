@@ -307,5 +307,6 @@
   "skip": [
     "content2"
   ],
-  "cleanHero": true
+  "cleanHero": true,
+  "heroStyle": "home"
 }

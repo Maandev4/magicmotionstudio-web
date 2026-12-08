@@ -288,5 +288,6 @@
   "skip": [
     "what"
   ],
-  "cleanHero": true
+  "cleanHero": true,
+  "heroStyle": "home"
 }

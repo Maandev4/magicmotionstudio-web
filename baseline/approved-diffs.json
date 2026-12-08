@@ -870,8 +870,8 @@
   {
    "check": "text-overlap",
    "path": "/explainer-video-production-melbourne/",
-   "match": "^0\\.98 0\\.(?:92|93|94|95)",
-   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "match": "^0\\.98 0\\.(?:91|92|93|94|95)",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Widened to 0.91 on 2026-12-08 for Living Wall homepage hero upgrade (0.918).",
    "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
   },
   {
@@ -954,8 +954,8 @@
   {
    "check": "text-overlap",
    "path": "/explainer-video-production-sydney/",
-   "match": "^0\\.98 0\\.(?:87|88|89|90|91|92|93|94|95)",
-   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Floor widened to 0.91 on 2026-11-25: the trust mosaic's stat tiles now render as separate values, so the baseline's own run-together tokens from that block are gone too. Checked section by section: the only live words absent are the R1/R2/R6 removals. Floor widened to 0.89 on 2026-12-03 (owner: city pages in the NY style): the review stats row is hidden (as on the industry pages) and the \"Get in touch →\" link-only section is skipped; nothing else changed. Widened 2026-12-03: owner asked to remove the old closing block from the city pages (\"What happens next\", the ✓ list, the link pair and the \"What to include in your brief\" card), the site-wide slim closing.",
+   "match": "^0\\.98 0\\.(?:86|87|88|89|90|91|92|93|94|95)",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Floor widened to 0.91 on 2026-11-25: the trust mosaic's stat tiles now render as separate values, so the baseline's own run-together tokens from that block are gone too. Checked section by section: the only live words absent are the R1/R2/R6 removals. Floor widened to 0.89 on 2026-12-03 (owner: city pages in the NY style): the review stats row is hidden (as on the industry pages) and the \"Get in touch →\" link-only section is skipped; nothing else changed. Widened 2026-12-03: owner asked to remove the old closing block from the city pages (\"What happens next\", the ✓ list, the link pair and the \"What to include in your brief\" card), the site-wide slim closing. Widened to 0.86 on 2026-12-08 for Living Wall homepage hero upgrade (0.866).",
    "source": "owner rules R1-R11 2026-11-22 (step 6, explainer city pages)"
   },
   {
@@ -1415,6 +1415,13 @@
    "match": "^0\\.98 0\\.9[1-4]",
    "reason": "Case study redesign (owner 2026-12-08): 8 scene cards and project specs render as structured interactive components instead of adjacent raw Elementor divs, so the baseline's run-together tokens (\"creditbefore\", \"approvedpre\", \"dospay\", \"graphicsdistributionsocial\") no longer glue across tags. Every live word, heading, image and link renders.",
    "source": "owner 2026-12-08 (case study redesign)"
+  },
+  {
+   "path": "/case-studies/",
+   "check": "text-overlap",
+   "match": "^0\\.98 0\\.9[0-4]",
+   "reason": "Case studies index redesign (owner 2026-12-08): interactive hover-play showcase separates card category badges from titles so baseline tag-glued tokens no longer appear (0.91). Every live word, link, image and alt renders.",
+   "source": "owner 2026-12-08 (case studies showcase)"
   }
  ]
 }

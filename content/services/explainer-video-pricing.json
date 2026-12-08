@@ -204,5 +204,6 @@
     "accent": "cost?"
   },
   "pricingHeadingTag": "h2",
-  "pricingMoreHref": "#cost-guide"
+  "pricingMoreHref": "#cost-guide",
+  "heroStyle": "home"
 }

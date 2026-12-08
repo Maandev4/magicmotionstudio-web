@@ -200,10 +200,13 @@ export function PostTemplate({ doc }: { doc: Doc }) {
   const related = relatedDocs(doc, 12).filter((d) => d.template === "post").slice(0, 4);
   return (
     <article className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
-      <section data-block="added" className="relative isolate -mt-[84px] overflow-hidden bg-ink pb-12 pt-[130px] text-center text-white lg:pb-16">
+      <section data-block="added" className="stage stage-glow relative isolate -mt-[84px] overflow-hidden pb-14 pt-[134px] text-center text-white [--gx:50%] [--gy:0%] lg:pb-20 lg:pt-[148px]">
         <div className={WRAP}>
+          <p className="inline-flex items-center rounded-full border border-white/15 bg-white/[0.06] px-4 py-1.5 font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.09em] text-[var(--color-lemon)]">
+            {doc.template === "location" ? "Animation Studio Guide" : "Magic Motion Studio · Editorial"}
+          </p>
           <h1
-            className="mx-auto max-w-[22ch] !text-[clamp(36px,4vw,56px)] !leading-[1.06] text-white [&_span]:font-serif [&_span]:!font-normal [&_span]:text-[var(--color-lemon)]"
+            className="mx-auto mt-5 max-w-[22ch] !text-[clamp(36px,4.4vw,60px)] !leading-[1.06] text-white [&_span]:font-serif [&_span]:!font-normal [&_span]:text-[var(--color-lemon)]"
             dangerouslySetInnerHTML={{ __html: doc.h1Html }}
           />
           <p className="mt-6 flex flex-wrap justify-center gap-x-3 gap-y-1 text-[15px] text-white/70">

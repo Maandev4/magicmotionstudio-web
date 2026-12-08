@@ -4,9 +4,11 @@ import { getService } from "@/lib/service";
 import { parseHero } from "@/lib/liveSections";
 import { liveHtml } from "@/lib/render";
 import { portfolioItems, portfolioTags } from "@/lib/portfolio";
+import { allWork } from "@/lib/work";
 import { LiveHero } from "@/components/service/sections/LiveHero";
 import { ProofBand } from "@/components/home/ProofBand";
 import { WorkGrid } from "@/components/portfolio/WorkGrid";
+import { CaseStudiesShowcase, type CaseStudyCard } from "@/components/portfolio/CaseStudiesShowcase";
 import { SlimClosing } from "@/components/portfolio/SlimClosing";
 import { StickyCta } from "@/components/StickyCta";
 import { EstimateQuiz } from "@/components/EstimateQuiz";
@@ -39,11 +41,10 @@ function Trust() {
   );
 }
 
-/** /animation-portfolio/: clean hero (live copy), trust band, every video in one filterable grid, slim closing with the form. */
+/** /animation-portfolio/: Living Wall hero, trust band, hover-play filterable grid, slim closing with quote form. */
 export function PortfolioPage({ doc }: { doc: Doc }) {
   const s0 = liveHtml(doc.sections[0].html);
   const hero = parseHero(s0);
-  // The live eyebrow sits in a div ("Our Work"); the live link "Our Case Studies →" is the hero's text link.
   const $ = cheerio.load(s0, null, false);
   const eyebrow = hero.eyebrow || $("div").filter((_, d) => $(d).children().length === 0 && !!$(d).text().trim()).first().text().trim();
   const items = portfolioItems();
@@ -51,9 +52,9 @@ export function PortfolioPage({ doc }: { doc: Doc }) {
     <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
       <LiveHero h1Html={doc.h1Html} hero={{ ...hero, eyebrow, extraHtml: hero.extraHtml.filter((x) => x.trim() !== eyebrow) }} ok wall={WALL} heroStyle="home" />
       <Trust />
-      <section aria-labelledby="work-h" className="stage" data-block="added">
-        <div className={`${WRAP} py-16 lg:py-20`}>
-          <p className={`${EYEBROW} text-[var(--color-lemon)]`}>{items.length} films and clips</p>
+      <section aria-labelledby="work-h" className="stage stage-glow [--gx:80%] [--gy:0%]" data-block="added">
+        <div className={`${WRAP} py-20 lg:py-24`}>
+          <p className={`${EYEBROW} uppercase tracking-[0.09em] text-[var(--color-lemon)]`}>{items.length} films and clips</p>
           <h2 id="work-h" className={`${H2} mt-2 text-white [&_span]:font-serif [&_span]:!font-normal [&_span]:text-[var(--color-lemon)]`}>
             Every project, <span>in one place.</span>
           </h2>
@@ -62,64 +63,67 @@ export function PortfolioPage({ doc }: { doc: Doc }) {
           </div>
         </div>
       </section>
-      <SlimClosing heading={<>Let&apos;s make <span>yours.</span></>} needs={form.needs} preselect="Not sure" />
+      <div className="border-t border-white/10">
+        <SlimClosing heading={<>Let&apos;s make <span>yours.</span></>} needs={form.needs} preselect="Not sure" />
+      </div>
       <EstimateQuiz pricing={quizPricingFor("explainer")} />
       <StickyCta href="#book" hideOn={["book"]} quiz />
     </div>
   );
 }
 
-/** /case-studies/: clean hero, trust band, the live case-study cards (same words, links and images) on the ink stage, closing. */
+/** /case-studies/: Living Wall hero, trust band, interactive hover-play case study showcase on dark stage, closing. */
 export function CaseStudiesIndex({ doc }: { doc: Doc }) {
+  const works = allWork();
   const $ = cheerio.load(liveHtml(doc.sections[0].html), null, false);
   const leafs = $("div, p").filter((_, d) => $(d).children().length === 0 && !!$(d).text().trim() && !$(d).closest("a").length);
   const eyebrow = leafs.eq(0).text().trim();
   const lead = leafs.eq(1).text().trim();
-  const cards = $("a")
+
+  const catOf = (label: string, format?: string) => {
+    if (format === "anime" || /anime|action|fight/i.test(label)) return "Anime & Action";
+    if (format === "explainer" || format === "motion" || /explainer|motion/i.test(label)) return "Explainers";
+    if (/education|kids|school/i.test(label)) return "Education";
+    return "2D & Series";
+  };
+
+  const cards: CaseStudyCard[] = $("a")
     .filter((_, a) => $(a).find("img").length > 0)
     .map((_, a) => {
       const el = $(a);
       const img = el.find("img").first();
       const texts = el.find("div").filter((_, d) => $(d).children().length === 0 && !!$(d).text().trim());
+      const href = el.attr("href") ?? "";
+      const normPath = href.replace(/^https?:\/\/[^/]+/, "");
+      const matched = works.find((w) => w.path === normPath || normPath.includes(w.slug));
+      const label = texts.eq(0).text().trim();
       return {
-        href: el.attr("href") ?? "",
+        href,
         src: img.attr("src") ?? "",
         alt: img.attr("alt") ?? "",
-        label: texts.eq(0).text().trim(),
+        label,
         title: texts.eq(1).text().trim(),
         body: el.find("p").first().text().trim(),
         cta: el.find("span").last().text().trim(),
+        preview: matched?.video.preview || undefined,
+        category: catOf(label, matched?.format),
       };
     })
     .get();
+
   const hero = { eyebrow, leadHtml: lead, ctas: [], bullets: [], items: [], links: [], stats: [], extraHtml: [], source: "" } as unknown as ReturnType<typeof parseHero>;
   return (
     <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
       <LiveHero h1Html={doc.h1Html} hero={hero} ok wall={WALL} heroStyle="home" />
       <Trust />
-      <section aria-label="Case studies" className="stage" data-block="live" data-live="cards">
-        <div className={`${WRAP} py-16 lg:py-20`}>
-          <ul className="grid gap-x-5 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-            {cards.map((c) => (
-              <li key={c.href}>
-                <a href={c.href} className="group block rounded-[18px] focus-visible:outline-offset-4">
-                  <span className="relative block aspect-video overflow-hidden rounded-[18px] bg-stage-2">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={c.src} alt={c.alt} loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
-                  </span>
-                  <span className={`${EYEBROW} mt-5 block text-[var(--color-lemon)]`}>{c.label}</span>
-                  <span className="mt-1 block font-[family-name:var(--font-display)] text-[24px] font-black leading-tight text-white">{c.title}</span>
-                  <span className="mt-2 block text-[16px] leading-relaxed text-white/75">{c.body}</span>
-                  <span className="mt-4 inline-flex min-h-11 items-center gap-2 text-[16px] font-semibold text-white underline underline-offset-4 group-hover:text-[var(--color-lemon)]">
-                    {c.cta} <span aria-hidden>→</span>
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ul>
+      <section aria-label="Case studies" className="stage stage-glow [--gx:20%] [--gy:5%]" data-block="live" data-live="cards">
+        <div className={`${WRAP} py-20 lg:py-24`}>
+          <CaseStudiesShowcase cards={cards} />
         </div>
       </section>
-      <SlimClosing heading={<>Start a <span>similar project.</span></>} needs={form.needs} preselect="Not sure" />
+      <div className="border-t border-white/10">
+        <SlimClosing heading={<>Start a <span>similar project.</span></>} needs={form.needs} preselect="Not sure" />
+      </div>
       <EstimateQuiz pricing={quizPricingFor("explainer")} />
       <StickyCta href="#book" hideOn={["book"]} quiz />
     </div>

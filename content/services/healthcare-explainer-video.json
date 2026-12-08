@@ -271,5 +271,6 @@
   "closingIntro": false,
   "reviewStats": false,
   "relatedHeading": "Related articles",
-  "cleanHero": true
+  "cleanHero": true,
+  "heroStyle": "home"
 }

@@ -19,7 +19,7 @@ import { SeoDeepDive } from "@/components/case-study/SeoDeepDive";
 import { BeeBotStory } from "@/components/case-study/BeeBotStory";
 import { BitBrawlAnimaticCompare, BitBrawlFighters } from "@/components/case-study/BitBrawlStory";
 import { LarryCastExplorer } from "@/components/case-study/LarryStory";
-import { BitzerActs, DolanActs, EnterTechActs, WestBayActs } from "@/components/case-study/ProjectActs";
+import { BitzerActs, DolanActs, EnterTechActs, HyperActs, WestBayActs } from "@/components/case-study/ProjectActs";
 import { CraftGrid, type CraftCard } from "@/components/case-study/CraftGrid";
 import site from "@/content/site.json";
 
@@ -236,7 +236,8 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
   const isBitzer = work.slug === "bitzer-ag";
   const isWestBay = work.slug === "homes-by-westbay";
   const isDolan = work.slug === "dolan-christmas-animation";
-  const isCustomTemplate = isBeeBot || isBitBrawl || isLarry || isEnterTech || isBitzer || isWestBay || isDolan;
+  const isHyper = work.slug === "hyper-episode-2";
+  const isCustomTemplate = isBeeBot || isBitBrawl || isLarry || isEnterTech || isBitzer || isWestBay || isDolan || isHyper;
   const watchH2 = (isEnterTech || isBitzer || isWestBay) ? liveSections.find((s) => /^Watch the /i.test(s.h2Text ?? ""))?.h2Text : undefined;
 
   // Build 3 published hover-play related case studies (exclude current & notFeatured like Dolan).
@@ -1307,6 +1308,8 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
         <WestBayActs work={work} docs={docs} allSections={liveSections} deepDiveSections={deepDiveSections} />
       ) : isDolan ? (
         <DolanActs work={work} docs={docs} allSections={liveSections} deepDiveSections={deepDiveSections} />
+      ) : isHyper ? (
+        <HyperActs work={work} docs={docs} />
       ) : (
         /* =====================================================================
            DEFAULT CASE STUDY ACTS (FOR OTHER PROJECTS UNTIL INDIVIDUALLY CRAFTED)

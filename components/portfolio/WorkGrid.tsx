@@ -67,11 +67,11 @@ export function WorkGrid({ items, tags, filter = true, label = "Work" }: { items
           ))}
         </div>
       )}
-      <ul className={`${filter ? "mt-8" : ""} grid gap-x-5 gap-y-9 sm:grid-cols-2 lg:grid-cols-3`}>
+      <ul className={`${filter ? "mt-8" : ""} grid gap-6 sm:grid-cols-2 lg:grid-cols-3`}>
         {items.map((i) => {
           const media = (
-            <>
-              <span className="relative block aspect-video overflow-hidden rounded-[18px] bg-stage-2">
+            <span className="flex h-full flex-col overflow-hidden rounded-[22px] border border-white/15 bg-stage-2 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-1.5 group-hover:border-[var(--color-lemon)]/60 motion-reduce:transition-none motion-reduce:group-hover:translate-y-0">
+              <span className="relative block aspect-video overflow-hidden bg-ink">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={i.posterSm}
@@ -82,40 +82,41 @@ export function WorkGrid({ items, tags, filter = true, label = "Work" }: { items
                   height={720}
                   loading="lazy"
                   decoding="async"
-                  className="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  className="absolute inset-0 size-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.05] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                 />
-                {i.preview && <video aria-hidden data-src={i.preview} muted loop playsInline preload="none" className="absolute inset-0 size-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100" />}
-                {i.duration && <span className="absolute bottom-3 right-3 rounded-full bg-ink/80 px-2.5 py-1 text-xs font-semibold text-white">{i.duration}</span>}
+                {i.preview && <video aria-hidden data-src={i.preview} muted loop playsInline preload="none" className="absolute inset-0 size-full object-cover opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:hidden" />}
+                <span aria-hidden className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgb(13_13_30/0)_50%,rgb(13_13_30/0.65)_100%)]" />
+                {i.duration && <span className="absolute bottom-3 right-3 rounded-full border border-white/15 bg-ink/85 px-2.5 py-1 font-mono text-xs font-semibold text-white backdrop-blur-md">{i.duration}</span>}
                 {!i.href && (
-                  <span aria-hidden className="absolute left-3 top-3 flex size-10 items-center justify-center rounded-full bg-[var(--color-lemon)] text-ink">
+                  <span aria-hidden className="absolute left-3.5 top-3.5 flex size-10 items-center justify-center rounded-full bg-[var(--color-lemon)] text-ink shadow-lg transition-transform duration-300 group-hover:scale-110">
                     ▶
                   </span>
                 )}
               </span>
-              <span className="mt-4 flex items-start justify-between gap-3">
+              <span className="flex flex-1 items-start justify-between gap-3 p-5">
                 <span>
-                  <span className="block font-[family-name:var(--font-display)] text-[19px] font-bold leading-snug text-white">{i.title}</span>
-                  <span className="mt-1 block text-[15px] text-white/65">{i.sub}</span>
+                  <span className="block font-[family-name:var(--font-display)] text-[19px] font-black leading-snug text-white transition-colors group-hover:text-[var(--color-lemon)]">{i.title}</span>
+                  <span className="mt-1 block text-[14px] text-on-stage-muted">{i.sub}</span>
                 </span>
                 {i.href && (
-                  <span aria-hidden className="mt-1 text-[var(--color-lemon)]">
+                  <span aria-hidden className="mt-1 text-lg font-bold text-[var(--color-lemon)] transition-transform duration-300 group-hover:translate-x-1">
                     →
                   </span>
                 )}
               </span>
-            </>
+            </span>
           );
           return (
             <li key={i.title + i.poster} hidden={!shown(i)}>
               {i.href ? (
-                <a href={i.href} className="group block rounded-[18px] focus-visible:outline-offset-4" onMouseEnter={(e) => play(e, true)} onMouseLeave={(e) => play(e, false)} onFocus={(e) => play(e, true)} onBlur={(e) => play(e, false)}>
+                <a href={i.href} className="group block h-full rounded-[22px] focus-visible:outline-offset-4" onMouseEnter={(e) => play(e, true)} onMouseLeave={(e) => play(e, false)} onFocus={(e) => play(e, true)} onBlur={(e) => play(e, false)}>
                   {media}
                 </a>
               ) : (
                 <button
                   type="button"
                   aria-label={`Play ${i.title}`}
-                  className="group block w-full rounded-[18px] text-left focus-visible:outline-offset-4"
+                  className="group block h-full w-full rounded-[22px] text-left focus-visible:outline-offset-4"
                   onMouseEnter={(e) => play(e, true)}
                   onMouseLeave={(e) => play(e, false)}
                   onFocus={(e) => play(e, true)}
