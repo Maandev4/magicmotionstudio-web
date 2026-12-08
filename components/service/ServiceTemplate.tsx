@@ -13,7 +13,7 @@ import { StickyCta } from "@/components/StickyCta";
 import { EstimateButton, EstimateQuiz } from "@/components/EstimateQuiz";
 import { VideoLightboxButton } from "@/components/service/VideoLightboxButton";
 import { Scroller } from "@/components/service/Scroller";
-import { WorkWall } from "@/components/service/WorkWall";
+import { LivingWall, type WallTile as LivingTile } from "@/components/home/LivingWall";
 import { ProcessSteps } from "@/components/service/ProcessSteps";
 import { HomeReviews } from "@/components/reviews/HomeReviews";
 import { ProofBand } from "@/components/home/ProofBand";
@@ -29,6 +29,25 @@ const SECTION = `${WRAP} py-14 lg:py-16`;
 const EYEBROW = "font-[family-name:var(--font-display)] text-[15px] font-bold text-pink-ink";
 const CHIP = ["bg-[var(--color-lemon)]", "bg-pink", "bg-[#78d8d8]"];
 const plain = (html: string) => cheerio.load(html, null, false).root().text().replace(/\s+/g, " ").trim();
+
+const W = "/wall";
+const tile = (img: string, shape: LivingTile["shape"], tone: string): LivingTile => ({ img: `${W}/${img}`, shape, tone });
+const HOME_TILES: LivingTile[] = [
+  tile("bitzer", "wide", "#cfe3ee"),
+  tile("bitbrawl", "portrait", "#c87850"),
+  tile("entertech", "wide", "#182848"),
+  tile("hyper", "portrait", "#0e2a33"),
+  tile("larry", "wide", "#d8d8d8"),
+  tile("entertech-basics", "portrait", "#2a1e5a"),
+  tile("beebot", "wide", "#58b8e8"),
+  tile("bitzer-tablet", "portrait", "#5aa8a0"),
+  tile("noir", "wide", "#2a0a0a"),
+  tile("hyper-alley", "portrait", "#14141c"),
+  tile("bitbrawl-island", "wide", "#c8805a"),
+  tile("bitbrawl-city", "portrait", "#3a2a5a"),
+  tile("noir-sunset", "wide", "#3a0e0e"),
+];
+const HOME_COLUMNS = Array.from({ length: 5 }, (_, c) => Array.from({ length: 6 }, (_, k) => HOME_TILES[(c * 6 + k) % HOME_TILES.length]));
 
 function H2({ h, className = "" }: { h: { before: string; accent: string }; className?: string }) {
   return <RevealHeading a={h.before} b={h.accent} className={className} />;
@@ -136,32 +155,72 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
     <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema(doc, d))} />
 
-      {/* 1. Hero: quote-first. LCP is the H1 text; the wall shows posters first and loops only after load. */}
-      <section className="relative isolate -mt-[84px] flex min-h-[min(100svh,900px)] items-center overflow-hidden bg-ink pb-10 pt-[100px] text-white lg:h-[100svh] lg:max-h-[900px] lg:pb-6">
-        <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_55%_60%_at_78%_45%,rgb(255_242_89/0.07)_0%,rgb(0_0_0/0)_70%)]" />
-        <div className={`${WRAP} grid w-full items-center gap-8 lg:grid-cols-[minmax(0,45fr)_minmax(0,55fr)] lg:gap-10`}>
-          <div className="min-w-0">
-            <h1 className="!text-[clamp(40px,4.3vw,62px)] !leading-[1.04] text-white">
-              {d.hero.h1.before} <span className="font-serif !font-normal text-[var(--color-lemon)]">{d.hero.h1.accent}</span>
-            </h1>
-            <p className="mt-5 max-w-[46ch] text-[19px] leading-relaxed text-white/75 lg:text-[20px]">{d.hero.sub}</p>
-            <div id="hero-ctas" className="mt-7 flex flex-col gap-3 min-[480px]:flex-row min-[480px]:items-center">
-              <EstimateButton location="service-hero" className="inline-flex min-h-14 w-full items-center justify-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-6 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95 min-[480px]:w-auto lg:px-5 lg:text-[16px] xl:px-7 xl:text-[17px]">
-                Get my estimate <span aria-hidden className="ml-2">→</span>
-              </EstimateButton>
-              <VideoLightboxButton src={d.featured.video.base + ".mp4"} title={d.featured.video.name} className="inline-flex min-h-14 w-full items-center justify-center gap-2 whitespace-nowrap rounded-full border-2 border-white/60 px-6 text-[17px] font-semibold text-white transition hover:border-white min-[480px]:w-auto lg:px-5 lg:text-[16px] xl:px-7 xl:text-[17px]">
-                <span aria-hidden className="text-[var(--color-lemon)]">▶</span> Watch an example
-              </VideoLightboxButton>
-            </div>
-            <p className="mt-3 text-[13px] text-white/60">{d.hero.microcopy}</p>
-            <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
-              <p className="flex items-center gap-2 text-[15px]">
-                <span aria-hidden className="tracking-[2px] text-[var(--color-lemon)]">★★★★★</span>
-                <strong className="font-semibold text-white">{site.rating.value} {site.rating.label}</strong>
-              </p>
-            </div>
+      {/* 1. Hero: Living Wall homepage style (owner-approved 2026-12-09). LCP is the H1 text; wall images load after window load. */}
+      <section className="relative isolate -mt-[84px] flex min-h-[min(100svh,880px)] items-center justify-center overflow-hidden bg-black pb-14 pt-[124px] text-white">
+        <LivingWall columns={HOME_COLUMNS} />
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0 bg-[linear-gradient(135deg,rgb(0_0_0/0.73)_0%,rgb(10_10_12/0.69)_50%,rgb(0_0_0/0.71)_100%)]"
+        />
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_62%_46%_at_50%_52%,rgb(0_0_0/0.64)_0%,rgb(0_0_0/0.56)_45%,rgb(0_0_0/0.3)_72%,rgb(0_0_0/0)_100%)] lg:bg-[radial-gradient(ellipse_50%_56%_at_50%_47%,rgb(0_0_0/0.77)_0%,rgb(0_0_0/0.7)_48%,rgb(0_0_0/0.38)_74%,rgb(0_0_0/0)_100%)]"
+        />
+        <div className="relative z-10 mx-auto flex max-w-[1140px] flex-col items-center px-4 text-center sm:px-8">
+          <p className="mb-4 font-[family-name:var(--font-display)] text-[17px] font-bold leading-snug text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.5)] lg:text-[18px]">
+            Explainer Video Production Studio
+          </p>
+          <h1
+            className="max-w-[1000px] text-white [text-wrap:balance] lg:[text-shadow:0_2px_22px_rgb(13_13_30/0.45)]"
+            style={{
+              fontSize: "clamp(42px, min(calc(24px + 4.4vw), calc(12.5vh - 20px)), 84px)",
+              lineHeight: 1.08,
+              WebkitTextStroke: "1px rgb(13 13 30 / 0.55)",
+              paintOrder: "stroke fill",
+            }}
+          >
+            {d.hero.h1.before}{" "}
+            <span className="relative inline-block whitespace-nowrap font-serif text-pink" style={{ lineHeight: "inherit" }}>
+              {d.hero.h1.accent}
+              <svg
+                aria-hidden
+                viewBox="0 0 400 24"
+                preserveAspectRatio="none"
+                className="absolute -bottom-[0.06em] left-[2%] h-[0.18em] w-[96%] overflow-visible text-[#60a5f5]"
+              >
+                <path
+                  d="M3 15 C 60 7, 120 19, 190 12 S 320 6, 397 13"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="5"
+                  strokeLinecap="round"
+                  pathLength={1}
+                  className="draw-on"
+                />
+              </svg>
+            </span>
+          </h1>
+          <p className="mt-5 max-w-[740px] text-[19px] leading-relaxed text-white/95 [text-shadow:0_1px_14px_rgb(13_13_30/0.55)] lg:text-[22px]">
+            {d.hero.sub.replace("3–4 weeks", "3\u20134\u00A0weeks")}
+          </p>
+          <div id="hero-ctas" className="mt-8 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row sm:gap-5">
+            <EstimateButton location="service-hero" className="inline-flex min-h-[54px] w-full items-center justify-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-9 font-[family-name:var(--font-display)] text-[18px] font-bold text-ink transition hover:brightness-95 sm:w-auto lg:min-h-16 lg:text-[19px]">
+              Get my estimate <span aria-hidden className="ml-2">→</span>
+            </EstimateButton>
+            <VideoLightboxButton src={d.featured.video.base + ".mp4"} title={d.featured.video.name} className="group inline-flex min-h-[54px] w-full items-center justify-center gap-3 whitespace-nowrap rounded-full border-2 border-white bg-transparent pl-2.5 pr-8 text-[18px] font-semibold text-white transition hover:bg-white/10 sm:w-auto lg:min-h-16 lg:pl-3 lg:text-[19px]">
+              <span aria-hidden className="flex size-9 items-center justify-center rounded-full bg-white text-ink lg:size-11">
+                <svg viewBox="0 0 24 24" className="ml-0.5 size-3.5" fill="currentColor">
+                  <path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z" />
+                </svg>
+              </span>
+              Watch an example
+            </VideoLightboxButton>
           </div>
-          <WorkWall tiles={d.hero.wall} />
+          <p className="mt-4 text-[14px] text-white/75 [text-shadow:0_1px_12px_rgb(13_13_30/0.55)]">{d.hero.microcopy}</p>
+          <p className="mt-2 flex items-center justify-center gap-2 text-[17px] text-white/90 [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">
+            <span aria-hidden className="text-[var(--color-lemon)]">★</span>
+            <strong className="font-semibold text-white">{site.rating.value}</strong> {site.rating.label}
+          </p>
         </div>
       </section>
 
@@ -193,8 +252,8 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         labelledBy="pricing"
         eyebrow={d.pricing.eyebrow}
         heading={
-          <div id="pricing">
-            <H2 h={d.pricing.h2} className="[&_.text-pink]:!text-pink-ink mt-5" />
+          <div id="pricing" className="[&_.text-pink]:!text-pink-ink">
+            <H2 h={d.pricing.h2} className="mt-5" />
           </div>
         }
         short={d.pricing.short}
@@ -249,8 +308,8 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
       <section aria-labelledby="types" className="bg-panel">
         <div className={SECTION}>
           <p className={EYEBROW}>{d.types.eyebrow}</p>
-          <div id="types">
-            <H2 h={d.types.h2} className="[&_.text-pink]:!text-pink-ink mt-2" />
+          <div id="types" className="[&_.text-pink]:!text-pink-ink">
+            <H2 h={d.types.h2} className="mt-2" />
           </div>
           <p className="mt-4 max-w-[64ch] text-lg text-muted">{d.types.intro}</p>
           <Scroller label="Explainer video styles">

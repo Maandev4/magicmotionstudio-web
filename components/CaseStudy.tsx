@@ -569,7 +569,13 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
                 }`}
               >
                 <dt className="mt-2 text-[15px] text-muted lg:text-[17px]">{s.label}</dt>
-                <dd className="whitespace-nowrap font-[family-name:var(--font-display)] text-[clamp(26px,3.2vw,46px)] font-black leading-none tracking-[-0.04em] text-ink tabular-nums">
+                <dd
+                  className={`font-[family-name:var(--font-display)] font-black tracking-[-0.04em] text-ink tabular-nums ${
+                    s.value.length > 10
+                      ? "text-[clamp(20px,2.2vw,34px)] leading-[1.1]"
+                      : "whitespace-nowrap text-[clamp(26px,3.2vw,46px)] leading-none"
+                  }`}
+                >
                   {s.value}
                 </dd>
               </div>

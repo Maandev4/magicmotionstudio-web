@@ -10,6 +10,7 @@ document. The reference page and the components listed below must not be changed
 - Reference shots: `docs/review/design-lock/explainer-video-production-{1440,390}.png` (copies of the baseline).
 - Locked at commit "Lock /explainer-video-production/ as design reference" (parent `259f0d4`).
 - Re-baselines:
+  - 2026-12-09 owner-approved: `/explainer-video-production/` hero upgraded to the homepage Living Wall hero (`LivingWall` + `HOME_COLUMNS`, centered `"Explainer Video Production Studio"` eyebrow, pink Pacifico `convert.` + sky-blue `.draw-on` underline, non-breaking `3–4\u00A0weeks` in subhead, `"Get my estimate →"` + circular play `"Watch an example"`, microcopy, and Google rating).
   - 2026-12-02 owner-approved: "Custom projects from $8,000" link card removed from the pricing section everywhere (PricingSection now has two link cards). 1440 −6px, 390 −49px.
   - 2026-12-02 owner-approved: process moved below pricing (order: hero, trust band, what changes, portfolio, pricing, process, reviews, lemon band, types, why band, FAQ, related, form). Applies to every page on the lock except `/explainer-video-pricing/` (page exception); quote-only (R7) pages put process right after the quote CTA in the pricing slot; all future rollouts use this order.
   - 2026-12-01 owner-approved: pricing switcher badge + price suffix wrapping at mobile (`components/service/PricingPanel.tsx`: below 480px the "Best for ads" badge sits on its own line above the switcher, right-aligned; tabs and badge nowrap; "USD · fixed price" kept together). 390 shot +26px, 1440 unchanged.
@@ -22,7 +23,7 @@ Page entry: `app/[...slug]/page.tsx` → `components/service/ServiceTemplate.tsx
 
 | # | Section | Background | Component (file) |
 |---|---|---|---|
-| 1 | **Hero**: H1 with lemon script accent, sub line, "Get a price in 24h" + "Watch" buttons, video wall on the right | dark (`bg-ink`, faint lemon radial glow), full viewport height up to 900px, sits under the header (`-mt-[84px]`) | inline in `ServiceTemplate.tsx`; wall `components/service/WorkWall.tsx`; buttons `components/EstimateQuiz.tsx` (`EstimateButton`), `components/service/VideoLightboxButton.tsx` |
+| 1 | **Hero**: Living Wall homepage hero, centered eyebrow, fluid H1 with pink Pacifico accent + sky-blue underline, sub line, "Get my estimate" + "Watch an example" buttons, microcopy, rating | dark (`bg-black` + Living Wall masonry & radial vignette), `min-h-[min(100svh,880px)]`, sits under the header (`-mt-[84px]`) | inline in `ServiceTemplate.tsx`; wall `components/home/LivingWall.tsx`; buttons `components/EstimateQuiz.tsx` (`EstimateButton`), `components/service/VideoLightboxButton.tsx` |
 | 2 | **Trust band**: label, display line "Every frame made to earn attention.", summary, four stats (4.9 · 1,000+ · 3M+ · 3–4 weeks), client logo marquee | white | `components/home/ProofBand.tsx` (`compact`, `headingAs="h2"`) |
 | 3 | **"What changes when you work with us."** typical studio vs Magic Motion Studio | white | `components/service/sections/CompareChanges.tsx` |
 | 4 | **Portfolio** "Explainer videos we have produced.": industry filter chips, video rows with a side card (client, result, facts), "See more work" | dark (`stage`) | `components/service/sections/PortfolioSection.tsx` → rows `components/home/WorkRows.tsx` |
