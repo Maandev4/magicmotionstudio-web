@@ -20,12 +20,15 @@ export type GalleryItem = {
 export function LightboxGallery({
   items,
   featuredFirst = true,
+  initialVisible,
 }: {
   items: GalleryItem[];
   featuredFirst?: boolean;
+  initialVisible?: number;
 }) {
   const [openIdx, setOpenIdx] = useState<number | null>(null);
   const [zoomed, setZoomed] = useState(false);
+  const [expanded, setExpanded] = useState(false);
   const lastTrigger = useRef<HTMLButtonElement | null>(null);
   const closeBtn = useRef<HTMLButtonElement | null>(null);
 
@@ -119,6 +122,7 @@ export function LightboxGallery({
   );
 
   const useSplit = featuredFirst && items.length >= 2 && items.length <= 4;
+  const hasMore = !!initialVisible && items.length > initialVisible;
 
   return (
     <>
@@ -130,13 +134,27 @@ export function LightboxGallery({
           </div>
         </div>
       ) : (
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {items.map((item, i) => (
-            <div key={`${item.src}-${i}`} className="min-w-0">
-              {renderTile(item, i, false)}
+        <>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {items.map((item, i) => (
+              <div key={`${item.src}-${i}`} className={hasMore && !expanded && i >= initialVisible! ? "hidden" : "min-w-0"}>
+                {renderTile(item, i, false)}
+              </div>
+            ))}
+          </div>
+          {hasMore && (
+            <div className="mt-8 flex justify-center">
+              <button
+                type="button"
+                aria-expanded={expanded}
+                onClick={() => setExpanded((e) => !e)}
+                className="inline-flex min-h-12 items-center justify-center rounded-full border-2 border-ink bg-transparent px-7 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink transition hover:bg-ink hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pink-ink"
+              >
+                {expanded ? `Show fewer (${initialVisible} of ${items.length})` : `Show all ${items.length} frames`}
+              </button>
             </div>
-          ))}
-        </div>
+          )}
+        </>
       )}
 
       {active && openIdx !== null && (

@@ -19,7 +19,7 @@ export function SeoDeepDive({
   if (!sections.length) return null;
 
   return (
-    <section aria-label="Production guide and project notes" className="border-t border-line bg-panel py-16 [contain-intrinsic-size:auto_650px] [content-visibility:auto] lg:py-20">
+    <section aria-label="Production guide and project notes" className="border-t border-line bg-panel py-16 lg:py-20">
       <div className="mx-auto max-w-[1040px] px-4 sm:px-8">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>

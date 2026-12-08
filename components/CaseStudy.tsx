@@ -17,6 +17,7 @@ import { LightboxGallery, type GalleryItem } from "@/components/case-study/Light
 import { HoverWorkCards, type RelatedCardItem } from "@/components/case-study/HoverWorkCards";
 import { SeoDeepDive } from "@/components/case-study/SeoDeepDive";
 import { BeeBotStory } from "@/components/case-study/BeeBotStory";
+import { BitBrawlAnimaticCompare, BitBrawlFighters } from "@/components/case-study/BitBrawlStory";
 import { CraftGrid, type CraftCard } from "@/components/case-study/CraftGrid";
 import site from "@/content/site.json";
 
@@ -46,6 +47,16 @@ function splitH1Accent(text: string): { lead: string; accent: string; glue: stri
   if (parts.length <= 1) return { lead: "", accent: clean, glue: "" };
   const accent = parts.pop()!;
   return { lead: parts.join(" "), accent, glue: " " };
+}
+
+function shortDuration(d: string): string | undefined {
+  const clock = d.match(/^\d+:\d+/);
+  if (clock) return clock[0];
+  const mins = d.match(/^\d+\s*(?:min|mins|s|sec)\b/i);
+  if (mins) return mins[0];
+  const eps = d.match(/^\d+\s+(?:episodes?|sessions?)\b/i);
+  if (eps) return eps[0];
+  return undefined;
 }
 
 /** Identifies long-form WordPress SEO deep-dive sections at the bottom of live case studies. */
@@ -106,6 +117,42 @@ const BEEBOT_GALLERY: GalleryItem[] = [
   },
 ];
 
+const BITBRAWL_CRAFT: CraftCard[] = [
+  {
+    icon: "sparkles",
+    title: "Fight Choreography",
+    body: "Frame-by-frame action blocking between a female warrior and an alien adversary, engineered so every dodge, axe swing, and impact reads cleanly at full speed.",
+  },
+  {
+    icon: "film",
+    title: "First-Person Direction",
+    body: "Opens in total darkness with a roaring crowd before pulling back out of the warrior's perspective into a full packed arena.",
+  },
+  {
+    icon: "layers",
+    title: "Turnarounds & Arena Art",
+    body: "Three complete front, side, and back fighter turnarounds paired with 16 painted arena environments for full visual continuity.",
+  },
+  {
+    icon: "sound",
+    title: "Cinematic Sound Design",
+    body: "Layered crowd ambience, metallic axe weight, and rhythmic percussive hits carrying a complete story arc inside 30 seconds.",
+  },
+];
+
+const BITBRAWL_BACKGROUNDS: GalleryItem[] = Array.from({ length: 16 }, (_, i) => {
+  const n = i + 1;
+  const pad = String(n).padStart(2, "0");
+  return {
+    src: `/wp-content/uploads/2026/06/bitbrawl-bg-${pad}.jpg`,
+    alt: `BitBrawl Background ${n}`,
+    caption: `Arena Environment Plate ${pad}`,
+    tag: "Background Art",
+    w: 1920,
+    h: 1080,
+  };
+});
+
 /**
  * 8-Act Cinematic Case Study Template (DESIGN_SYSTEM.md):
  * 1. Dark Hero (eyebrow -> Pacifico-accent H1 -> subhead -> CTAs -> full-width cinema player)
@@ -149,6 +196,8 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
   const liveSections: CaseStudySection[] = liveRaw ? parseCaseStudySections(liveRaw) : [];
 
   const isBeeBot = work.slug === "bee-bot";
+  const isBitBrawl = work.slug === "bitbrawl";
+  const isCustomTemplate = isBeeBot || isBitBrawl;
 
   // Build 3 published hover-play related case studies (exclude current & notFeatured like Dolan).
   const publishedPool = works.filter((w) => w.path !== work.path && !w.notFeatured);
@@ -172,11 +221,26 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
   }));
 
   // Giant proof stats (3–4 items matching ProofBand rhythm).
-  const proofStats: { value: string; label: string }[] = [
-    ...work.metrics,
-    ...(work.metrics.length < 3 ? [{ value: work.duration.split(" ")[0], label: work.duration.includes("(") ? work.duration.replace(/^[^\s]+\s*/, "").replace(/[()]/g, "") : "runtime" }] : []),
-    { value: `${site.rating.value} ★`, label: site.rating.label },
-  ].slice(0, 4);
+  const proofStats: { value: string; label: string }[] = isBitBrawl
+    ? [
+        ...work.metrics,
+        { value: "16", label: "painted arena backgrounds" },
+        { value: `${site.rating.value} ★`, label: site.rating.label },
+      ]
+    : [
+        ...work.metrics,
+        ...(work.metrics.length < 3 && !work.metrics.some((m) => m.value.includes(":"))
+          ? [
+              {
+                value: work.duration.split(" ")[0],
+                label: work.duration.includes("(")
+                  ? work.duration.replace(/^[^\s]+\s*/, "").replace(/[()]/g, "")
+                  : "runtime",
+              },
+            ]
+          : []),
+        { value: `${site.rating.value} ★`, label: site.rating.label },
+      ].slice(0, 4);
 
   const meta: [string, string][] = isBeeBot
     ? [
@@ -185,13 +249,20 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
         ["Episodes", "6 Sessions"],
         ["Studio", "Magic Motion Studio"],
       ]
-    : [
-        ...(work.client ? ([["Client", work.client]] as [string, string][]) : []),
-        ["Format", work.tags.join(" · ")],
-        ["Length", work.duration],
-        ["Year", String(work.year)],
-        ...(work.location ? ([["Location", work.location]] as [string, string][]) : []),
-      ];
+    : isBitBrawl
+      ? [
+          ["Project Type", "Animated Short"],
+          ["Genre", "Action Animation"],
+          ["Duration", "20 to 30 Seconds"],
+          ["Studio", "Magic Motion Studio"],
+        ]
+      : [
+          ...(work.client ? ([["Client", work.client]] as [string, string][]) : []),
+          ["Format", work.tags.join(" · ")],
+          ["Length", work.duration],
+          ["Year", String(work.year)],
+          ...(work.location ? ([["Location", work.location]] as [string, string][]) : []),
+        ];
 
   const frames = Object.values(work.frames ?? {}).flat();
   const schema = {
@@ -233,9 +304,8 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
   const { lead: h1Lead, accent: h1Accent, glue: h1Glue } = splitH1Accent(h1Raw);
 
   // Separate story/visual sections from long-form SEO deep-dive essays.
-  const beeBotDeepDive = isBeeBot ? liveSections.filter((s, i) => isDeepDiveSection(s, i, liveSections.length)) : [];
-  const genericVisibleSections = isBeeBot ? [] : liveSections.filter((s, i) => !isDeepDiveSection(s, i, liveSections.length));
-  const genericDeepDive = isBeeBot ? [] : liveSections.filter((s, i) => isDeepDiveSection(s, i, liveSections.length));
+  const deepDiveSections = liveSections.filter((s, i) => isDeepDiveSection(s, i, liveSections.length));
+  const genericVisibleSections = isCustomTemplate ? [] : liveSections.filter((s, i) => !isDeepDiveSection(s, i, liveSections.length));
 
   const frameGalleryItems: GalleryItem[] = frames.map((f) => ({
     src: f.src,
@@ -337,13 +407,19 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
             >
               Get a price in 24h
             </EstimateButton>
-            <WatchFilmButton label="Watch the film" duration={work.duration.split(" ")[0]} />
+            <WatchFilmButton label="Watch the film" duration={shortDuration(work.duration)} />
           </div>
 
           <p className="mt-4 text-sm text-white/65">
-            <Link href="/explainer-video-pricing/" className="uline inline-flex min-h-11 items-center gap-1.5 font-semibold text-white/85 hover:text-[var(--color-lemon)]">
-              Transparent pricing published online <span aria-hidden>→</span>
-            </Link>
+            {work.format === "anime" || work.format === "3d" ? (
+              <a href="#book" className="uline inline-flex min-h-11 items-center gap-1.5 font-semibold text-white/85 hover:text-[var(--color-lemon)]">
+                Custom quote in 24h <span aria-hidden>→</span>
+              </a>
+            ) : (
+              <Link href="/explainer-video-pricing/" className="uline inline-flex min-h-11 items-center gap-1.5 font-semibold text-white/85 hover:text-[var(--color-lemon)]">
+                Transparent pricing published online <span aria-hidden>→</span>
+              </Link>
+            )}
           </p>
 
           {/* Full-width cinema showcase */}
@@ -354,7 +430,7 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
               preview={work.video.preview || undefined}
               poster={heroPoster}
               posterSm={heroPosterSm}
-              duration={work.duration}
+              duration={shortDuration(work.duration) ?? work.duration}
               vertical={vertical}
             />
           </div>
@@ -501,7 +577,7 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
           </section>
 
           {/* ACT 4: THE STORY — INTERACTIVE TREASURE ISLAND MAP & BEAT SCRUBBER */}
-          <section className="stage stage-glow py-20 [--gx:15%] [--gy:10%] [contain-intrinsic-size:auto_1100px] [content-visibility:auto] lg:py-28">
+          <section className="stage stage-glow py-20 [--gx:15%] [--gy:10%] lg:py-28">
             <div className={WRAP}>
               <Reveal>
                 <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
@@ -524,7 +600,7 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
           </section>
 
           {/* ACT 5: BEHIND THE SCENES — PRODUCTION ART LIGHTBOX GALLERY */}
-          <section className="bg-white py-20 [contain-intrinsic-size:auto_900px] [content-visibility:auto] lg:py-28">
+          <section className="bg-white py-20 lg:py-28">
             <div className={WRAP}>
               <Reveal>
                 <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
@@ -548,7 +624,7 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
           </section>
 
           {/* ACT 6: CRAFT — 3 STUDIO PILLARS WITH ICONS & STAGGERED REVEAL */}
-          <section className="border-t border-line bg-panel py-20 [contain-intrinsic-size:auto_600px] [content-visibility:auto] lg:py-28">
+          <section className="border-t border-line bg-panel py-20 lg:py-28">
             <div className={WRAP}>
               <Reveal>
                 <p className={`${EYEBROW} uppercase tracking-[0.09em] text-pink-ink`}>Production Notes</p>
@@ -564,7 +640,7 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
           </section>
 
           {/* ACT 7: RESULT & STUDIO PROOF */}
-          <section className="bg-white py-20 [contain-intrinsic-size:auto_550px] [content-visibility:auto] lg:py-24">
+          <section className="bg-white py-20 lg:py-24">
             <div className={WRAP}>
               <Reveal>
                 <div className="grid items-center gap-10 rounded-[32px] border-2 border-ink bg-white p-8 sm:p-12 lg:grid-cols-12">
@@ -626,7 +702,243 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
             eyebrow="Curriculum & Studio Guide"
             title="Full production notes for schools & edtech teams"
             intro="Expand any topic below to read the complete EYFS/KS1 curriculum alignment, research citations, and studio pipeline notes."
-            sections={beeBotDeepDive}
+            sections={deepDiveSections}
+          />
+        </>
+      ) : isBitBrawl ? (
+        /* =====================================================================
+           BITBRAWL FLAGSHIP ACTS 3–8
+           ===================================================================== */
+        <>
+          {/* ACT 3: SYNOPSIS & APPROACH + PARALLAX WARRIOR KEY ART */}
+          <section className="overflow-x-clip border-t border-line bg-panel py-20 lg:py-28">
+            <div className={`${WRAP} grid items-center gap-12 lg:grid-cols-12 lg:gap-14`}>
+              <div className="lg:col-span-6">
+                <Reveal>
+                  <p className={`${EYEBROW} uppercase tracking-[0.09em] text-pink-ink`}>Synopsis</p>
+                  <h2 className="mt-3 !text-[clamp(36px,4.4vw,60px)] !leading-[1.04] tracking-[-0.035em] text-ink">
+                    Enter the arena.{" "}
+                    <span className="font-serif text-pink">Only one walks out.</span>
+                  </h2>
+                </Reveal>
+
+                <div className="mt-9 grid gap-8 sm:grid-cols-2">
+                  <Reveal delay={80}>
+                    <div className="border-t-2 border-ink pt-5">
+                      <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-pink-ink">
+                        The Brief
+                      </p>
+                      <p className="mt-3 text-[17px] leading-[1.65] text-ink-2">
+                        BitBrawl is a 20 to 30 second adult animated action short produced by Magic Motion Studio. The
+                        sequence drops the viewer directly into a packed fight arena, first-person, disoriented, with
+                        nothing but the roar of the crowd.
+                      </p>
+                    </div>
+                  </Reveal>
+
+                  <Reveal delay={160}>
+                    <div className="border-t-2 border-ink pt-5">
+                      <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-pink-ink">
+                        Our Approach
+                      </p>
+                      <p className="mt-3 text-[17px] leading-[1.65] text-ink-2">
+                        Then the camera pulls back and reveals you are the warrior. The alien opponent raises his axe.
+                        You dodge. The fight begins. Fast, fluid, and cinematic from the first frame to the last.
+                      </p>
+                    </div>
+                  </Reveal>
+                </div>
+
+                <Reveal delay={220}>
+                  <ul className="mt-8 flex flex-wrap gap-2">
+                    {["Animated Short", "Action", "Fight Scene", "2D Animation"].map((chip) => (
+                      <li
+                        key={chip}
+                        className="rounded-full border border-line-2 bg-white px-4 py-1.5 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink"
+                      >
+                        {chip}
+                      </li>
+                    ))}
+                  </ul>
+                </Reveal>
+              </div>
+
+              {/* Right: Parallax Key Art */}
+              <div className="lg:col-span-6">
+                <ParallaxArt range={20}>
+                  <div className="relative overflow-hidden rounded-[28px] border-2 border-ink bg-ink shadow-[0_28px_60px_rgb(13_13_30/0.2)]">
+                    {/* eslint-disable-next-line @next/next/no-img-element -- exact src/alt preserved for SEO parity */}
+                    <img
+                      src="/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg"
+                      alt="BitBrawl Adult Animated Fight Scene"
+                      width={1280}
+                      height={720}
+                      loading="lazy"
+                      decoding="async"
+                      className="aspect-[16/10] w-full object-cover"
+                    />
+                    <div className="flex items-center justify-between gap-4 bg-ink px-6 py-4 text-white">
+                      <p className="font-[family-name:var(--font-display)] text-sm font-bold text-[var(--color-lemon)]">
+                        Adult Animated Action Short · 20 to 30 Seconds
+                      </p>
+                      <span className="font-mono text-xs text-white/60">2D Frame-by-Frame</span>
+                    </div>
+                  </div>
+                </ParallaxArt>
+              </div>
+            </div>
+          </section>
+
+          {/* ACT 4: THE STORY — INTERACTIVE ANIMATIC TO FINAL SCRUBBER + FIGHTER ROSTER */}
+          <section className="stage stage-glow py-20 [--gx:85%] [--gy:10%] lg:py-28">
+            <div className={`${WRAP} space-y-20`}>
+              {/* 4A: Interactive Animatic -> Final Compare Scrubber */}
+              <div>
+                <Reveal>
+                  <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+                    <div>
+                      <p className={`${EYEBROW} uppercase tracking-[0.09em] text-[var(--color-lemon)]`}>
+                        Behind the Scenes
+                      </p>
+                      <h2 className="mt-2 !text-[clamp(36px,4.4vw,60px)] !leading-[1.04] tracking-[-0.035em] text-white">
+                        The <span className="font-serif text-[var(--color-lemon)]">Animatic</span>
+                      </h2>
+                    </div>
+                    <p className="max-w-[46ch] text-[18px] leading-relaxed text-on-stage-muted">
+                      Before a single frame was animated, every scene was timed, blocked, and story-driven through the
+                      animatic. The blueprint of the fight.
+                    </p>
+                  </div>
+                </Reveal>
+                <div className="mt-10">
+                  <BitBrawlAnimaticCompare />
+                </div>
+              </div>
+
+              {/* 4B: Interactive Fighter Turnaround Selector */}
+              <div className="border-t border-white/10 pt-20">
+                <Reveal>
+                  <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+                    <div>
+                      <p className={`${EYEBROW} uppercase tracking-[0.09em] text-[var(--color-lemon)]`}>Characters</p>
+                      <h2 className="mt-2 !text-[clamp(36px,4.4vw,60px)] !leading-[1.04] tracking-[-0.035em] text-white">
+                        The <span className="font-serif text-[var(--color-lemon)]">Fighters</span>
+                      </h2>
+                    </div>
+                    <p className="max-w-[46ch] text-[18px] leading-relaxed text-on-stage-muted">
+                      Three full front, side, and back model sheets locking silhouette, weight, and action readability.
+                    </p>
+                  </div>
+                </Reveal>
+                <div className="mt-10">
+                  <BitBrawlFighters />
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* ACT 5: BEHIND THE SCENES — 16 PAINTED ARENA BACKGROUNDS LIGHTBOX */}
+          <section className="bg-white py-20 lg:py-28">
+            <div className={WRAP}>
+              <Reveal>
+                <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+                  <div>
+                    <p className={`${EYEBROW} uppercase tracking-[0.09em] text-pink-ink`}>Production Art</p>
+                    <h2 className="mt-2 !text-[clamp(36px,4.4vw,60px)] !leading-[1.04] tracking-[-0.035em] text-ink">
+                      Background <span className="font-serif text-pink">Art</span>
+                    </h2>
+                  </div>
+                  <p className="max-w-[46ch] text-[17px] leading-relaxed text-muted">
+                    16 painted arena environments built for dramatic depth, camera pans, and dynamic impact lighting.
+                    Click any plate to inspect in full screen.
+                  </p>
+                </div>
+              </Reveal>
+
+              <div className="mt-10">
+                <LightboxGallery items={BITBRAWL_BACKGROUNDS} featuredFirst={false} initialVisible={6} />
+              </div>
+            </div>
+          </section>
+
+          {/* ACT 6: CRAFT — 4 ACTION PIPELINE CARDS */}
+          <section className="border-t border-line bg-panel py-20 lg:py-28">
+            <div className={WRAP}>
+              <Reveal>
+                <p className={`${EYEBROW} uppercase tracking-[0.09em] text-pink-ink`}>Action Craft</p>
+                <h2 className="mt-2 !text-[clamp(36px,4.4vw,60px)] !leading-[1.04] tracking-[-0.035em] text-ink">
+                  Built for <span className="font-serif text-pink">impact.</span>
+                </h2>
+              </Reveal>
+              <div className="mt-10">
+                <CraftGrid items={BITBRAWL_CRAFT} />
+              </div>
+            </div>
+          </section>
+
+          {/* ACT 7: RESULT & STUDIO PROOF */}
+          <section className="bg-white py-20 lg:py-24">
+            <div className={WRAP}>
+              <Reveal>
+                <div className="grid items-center gap-10 rounded-[32px] border-2 border-ink bg-white p-8 sm:p-12 lg:grid-cols-12">
+                  <div className="lg:col-span-8">
+                    <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.12em] text-pink-ink">
+                      Launch Result
+                    </p>
+                    <p className="mt-4 font-[family-name:var(--font-display)] text-[clamp(28px,3.6vw,46px)] font-black leading-[1.1] tracking-[-0.03em] text-ink">
+                      210K+ organic views on X across 2 launch videos.
+                    </p>
+                    <p className="mt-4 max-w-[58ch] text-[17px] leading-relaxed text-muted">
+                      Delivered as a 1-minute game trailer plus cut-down 10s and 15s social teasers built to stop the
+                      scroll.
+                    </p>
+                  </div>
+                  <div className="flex flex-col gap-5 border-t border-line pt-6 lg:col-span-4 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
+                    <div>
+                      <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-faint">
+                        Credits
+                      </p>
+                      <ul className="mt-2 space-y-1 text-[15px] font-medium text-ink-2">
+                        {work.credits.map((c) => (
+                          <li key={c}>{c}</li>
+                        ))}
+                      </ul>
+                    </div>
+                    <div>
+                      <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-faint">
+                        Services
+                      </p>
+                      <p className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[15px] font-bold text-ink">
+                        {work.services.map((s) => (
+                          <Link key={s} href={s} className="uline hover:text-pink-ink">
+                            {docs.get(s)?.h1.replace(/\s+/g, " ") ?? s}
+                          </Link>
+                        ))}
+                      </p>
+                    </div>
+                    <div className="pt-1">
+                      <a
+                        href="#book"
+                        className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 font-[family-name:var(--font-display)] text-[15px] font-bold text-white transition hover:bg-ink-2"
+                      >
+                        Request a custom quote →
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </Reveal>
+            </div>
+            <div className="mt-16">
+              <ClientLogos />
+            </div>
+          </section>
+
+          {/* ACT 8: IN-DOM SEO DEEP-DIVE ACCORDION */}
+          <SeoDeepDive
+            eyebrow="Action Pipeline & Production Guide"
+            title="Full fight-scene production notes"
+            intro="Expand any topic below for the full choreography, direction, and action animation pipeline breakdown."
+            sections={deepDiveSections}
           />
         </>
       ) : (
@@ -829,14 +1141,14 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
             </div>
           </section>
 
-          <SeoDeepDive sections={genericDeepDive} />
+          <SeoDeepDive sections={deepDiveSections} />
         </>
       )}
 
       {/* =====================================================================
           ACT 9: DARK STAGE — RELATED HOVER-PLAY CASE STUDIES + CLOSING QUOTE
          ===================================================================== */}
-      <section className="stage border-t border-white/10 py-20 [contain-intrinsic-size:auto_650px] [content-visibility:auto] lg:py-24">
+      <section className="stage border-t border-white/10 py-20 lg:py-24">
         <div className={WRAP}>
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>

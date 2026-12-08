@@ -181,13 +181,13 @@ export function HeroVideoStage({
             </svg>
           </span>
           {/* Bottom cinema bar */}
-          <span className="pointer-events-none absolute inset-x-4 bottom-4 flex items-center justify-between gap-3 sm:inset-x-6 sm:bottom-5">
-            <span className="inline-flex items-center gap-2 rounded-full bg-ink/80 px-4 py-2 font-[family-name:var(--font-display)] text-sm font-bold text-white backdrop-blur-md">
+          <span className="pointer-events-none absolute inset-x-4 bottom-3 flex items-center justify-end gap-3 sm:inset-x-6 sm:bottom-5 sm:justify-between">
+            <span className="hidden items-center gap-2 rounded-full bg-ink/80 px-4 py-2 font-[family-name:var(--font-display)] text-sm font-bold text-white backdrop-blur-md sm:inline-flex">
               <span aria-hidden className="size-2 rounded-full bg-[var(--color-lemon)]" />
               Play full film
             </span>
             {duration && (
-              <span className="rounded-full border border-white/20 bg-ink/75 px-3.5 py-1.5 font-mono text-xs font-semibold text-white/90 backdrop-blur-md">
+              <span className="whitespace-nowrap rounded-full border border-white/20 bg-ink/80 px-3 py-1 font-mono text-xs font-semibold text-white/90 backdrop-blur-md sm:px-3.5 sm:py-1.5">
                 {duration}
               </span>
             )}
