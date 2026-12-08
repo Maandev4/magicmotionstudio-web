@@ -18,6 +18,7 @@ import { HoverWorkCards, type RelatedCardItem } from "@/components/case-study/Ho
 import { SeoDeepDive } from "@/components/case-study/SeoDeepDive";
 import { BeeBotStory } from "@/components/case-study/BeeBotStory";
 import { BitBrawlAnimaticCompare, BitBrawlFighters } from "@/components/case-study/BitBrawlStory";
+import { LarryCastExplorer } from "@/components/case-study/LarryStory";
 import { CraftGrid, type CraftCard } from "@/components/case-study/CraftGrid";
 import site from "@/content/site.json";
 
@@ -153,6 +154,38 @@ const BITBRAWL_BACKGROUNDS: GalleryItem[] = Array.from({ length: 16 }, (_, i) =>
   };
 });
 
+const LARRY_CRAFT: CraftCard[] = [
+  {
+    icon: "palette",
+    title: "Full Cast Turnarounds",
+    body: "Seven original character model sheets with front, side, back views, expressions, and lighting notes locked for series consistency.",
+  },
+  {
+    icon: "layers",
+    title: "Size & Proportions Chart",
+    body: "Unified character lineup chart ensuring every cast member from Larry and Ms. Gilfy down to Tommy the Hamster scales cleanly shot to shot.",
+  },
+  {
+    icon: "film",
+    title: "7 Painted Locations",
+    body: "Custom California backgrounds spanning the city dump, junkyard interior, Gavin's Grapes winery, and multi-stage forest fire sequences.",
+  },
+  {
+    icon: "sparkles",
+    title: "Network Pitch Package",
+    body: "Finished 1:06 broadcast-ready animated pilot paired with a complete series pitch deck built for streaming and investor submissions.",
+  },
+];
+
+const LARRY_PITCH_DECK: GalleryItem[] = [
+  { src: "/wp-content/uploads/2026/05/deck-page-01.jpg", alt: "Pitch Deck Page 1", caption: "Pitch Deck · Cover & Series Concept", tag: "Pitch Deck · 01" },
+  { src: "/wp-content/uploads/2026/05/deck-page-03.jpg", alt: "Pitch Deck Page 3", caption: "Pitch Deck · World & Tone", tag: "Pitch Deck · 03" },
+  { src: "/wp-content/uploads/2026/05/deck-page-04.jpg", alt: "Pitch Deck Page 4", caption: "Pitch Deck · Lead Character Profiles", tag: "Pitch Deck · 04" },
+  { src: "/wp-content/uploads/2026/05/deck-page-05.jpg", alt: "Pitch Deck Page 5", caption: "Pitch Deck · Supporting Cast", tag: "Pitch Deck · 05" },
+  { src: "/wp-content/uploads/2026/05/deck-page-06.jpg", alt: "Pitch Deck Page 6", caption: "Pitch Deck · Episode Arcs", tag: "Pitch Deck · 06" },
+  { src: "/wp-content/uploads/2026/05/deck-page-07.jpg", alt: "Pitch Deck Page 7", caption: "Pitch Deck · Visual Direction & Series Map", tag: "Pitch Deck · 07" },
+];
+
 /**
  * 8-Act Cinematic Case Study Template (DESIGN_SYSTEM.md):
  * 1. Dark Hero (eyebrow -> Pacifico-accent H1 -> subhead -> CTAs -> full-width cinema player)
@@ -197,7 +230,8 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
 
   const isBeeBot = work.slug === "bee-bot";
   const isBitBrawl = work.slug === "bitbrawl";
-  const isCustomTemplate = isBeeBot || isBitBrawl;
+  const isLarry = work.slug === "larry-n-leonard";
+  const isCustomTemplate = isBeeBot || isBitBrawl || isLarry;
 
   // Build 3 published hover-play related case studies (exclude current & notFeatured like Dolan).
   const publishedPool = works.filter((w) => w.path !== work.path && !w.notFeatured);
@@ -227,20 +261,27 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
         { value: "16", label: "painted arena backgrounds" },
         { value: `${site.rating.value} ★`, label: site.rating.label },
       ]
-    : [
-        ...work.metrics,
-        ...(work.metrics.length < 3 && !work.metrics.some((m) => m.value.includes(":"))
-          ? [
-              {
-                value: work.duration.split(" ")[0],
-                label: work.duration.includes("(")
-                  ? work.duration.replace(/^[^\s]+\s*/, "").replace(/[()]/g, "")
-                  : "runtime",
-              },
-            ]
-          : []),
-        { value: `${site.rating.value} ★`, label: site.rating.label },
-      ].slice(0, 4);
+    : isLarry
+      ? [
+          { value: "1:06", label: "finished pilot episode" },
+          { value: "7", label: "original cast turnarounds" },
+          { value: "7", label: "California backgrounds" },
+          { value: `${site.rating.value} ★`, label: site.rating.label },
+        ]
+      : [
+          ...work.metrics,
+          ...(work.metrics.length < 3 && !work.metrics.some((m) => m.value.includes(":"))
+            ? [
+                {
+                  value: work.duration.split(" ")[0],
+                  label: work.duration.includes("(")
+                    ? work.duration.replace(/^[^\s]+\s*/, "").replace(/[()]/g, "")
+                    : "runtime",
+                },
+              ]
+            : []),
+          { value: `${site.rating.value} ★`, label: site.rating.label },
+        ].slice(0, 4);
 
   const meta: [string, string][] = isBeeBot
     ? [
@@ -256,13 +297,20 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
           ["Duration", "20 to 30 Seconds"],
           ["Studio", "Magic Motion Studio"],
         ]
-      : [
-          ...(work.client ? ([["Client", work.client]] as [string, string][]) : []),
-          ["Format", work.tags.join(" · ")],
-          ["Length", work.duration],
-          ["Year", String(work.year)],
-          ...(work.location ? ([["Location", work.location]] as [string, string][]) : []),
-        ];
+      : isLarry
+        ? [
+            ["Written By", "Michael Lovasco"],
+            ["Project Type", "Animated Pilot"],
+            ["Genre", "Adult Animated Comedy"],
+            ["Studio", "Magic Motion Studio"],
+          ]
+        : [
+            ...(work.client ? ([["Client", work.client]] as [string, string][]) : []),
+            ["Format", work.tags.join(" · ")],
+            ["Length", work.duration],
+            ["Year", String(work.year)],
+            ...(work.location ? ([["Location", work.location]] as [string, string][]) : []),
+          ];
 
   const frames = Object.values(work.frames ?? {}).flat();
   const schema = {
@@ -938,6 +986,253 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
             eyebrow="Action Pipeline & Production Guide"
             title="Full fight-scene production notes"
             intro="Expand any topic below for the full choreography, direction, and action animation pipeline breakdown."
+            sections={deepDiveSections}
+          />
+        </>
+      ) : isLarry ? (
+        /* =====================================================================
+           LARRY N' LEONARD FLAGSHIP ACTS 3–8
+           ===================================================================== */
+        <>
+          {/* ACT 3: SYNOPSIS & CHALLENGE + PARALLAX SHOW POSTER */}
+          <section className="overflow-x-clip border-t border-line bg-panel py-20 lg:py-28">
+            <div className={`${WRAP} grid items-center gap-12 lg:grid-cols-12 lg:gap-14`}>
+              <div className="lg:col-span-7">
+                <Reveal>
+                  <p className={`${EYEBROW} uppercase tracking-[0.09em] text-pink-ink`}>Synopsis</p>
+                  <h2 className="mt-3 !text-[clamp(36px,4.4vw,60px)] !leading-[1.04] tracking-[-0.035em] text-ink">
+                    Two best friends.{" "}
+                    <span className="font-serif text-pink">One chaotic California.</span>
+                  </h2>
+                </Reveal>
+
+                <div className="mt-9 grid gap-8 sm:grid-cols-2">
+                  <Reveal delay={80}>
+                    <div className="border-t-2 border-ink pt-5">
+                      <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-pink-ink">
+                        The Concept
+                      </p>
+                      <p className="mt-3 text-[17px] leading-[1.65] text-ink-2">
+                        Larry &amp; Leonard is an irreverent adult animated comedy set in modern California, following
+                        two best friends, Larry, a down-on-his-luck working man, and Leonard, a laid-back southern
+                        charmer, through low-rent life, absurd characters, and misadventures. Think nachos, bus stops,
+                        and chaos.
+                      </p>
+                    </div>
+                  </Reveal>
+
+                  <Reveal delay={160}>
+                    <div className="border-t-2 border-ink pt-5">
+                      <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-pink-ink">
+                        Our Approach
+                      </p>
+                      <p className="mt-3 text-[17px] leading-[1.65] text-ink-2">
+                        {work.approach}
+                      </p>
+                    </div>
+                  </Reveal>
+                </div>
+
+                <Reveal delay={220}>
+                  <ul className="mt-8 flex flex-wrap gap-2">
+                    {["Animated Pilot", "Adult Comedy", "Sitcom", "Episode 1"].map((chip) => (
+                      <li
+                        key={chip}
+                        className="rounded-full border border-line-2 bg-white px-4 py-1.5 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink"
+                      >
+                        {chip}
+                      </li>
+                    ))}
+                  </ul>
+                </Reveal>
+              </div>
+
+              {/* Right: Parallax Key Poster */}
+              <div className="lg:col-span-5">
+                <ParallaxArt range={20}>
+                  <div className="overflow-hidden rounded-[28px] border-2 border-ink bg-ink shadow-[0_28px_60px_rgb(13_13_30/0.2)]">
+                    {/* eslint-disable-next-line @next/next/no-img-element -- exact src/alt preserved for SEO parity */}
+                    <img
+                      src="/wp-content/uploads/2026/05/larry-n-leonard-poster-1-scaled.png"
+                      alt="Larry N Leonard Animated Comedy Series"
+                      width={1200}
+                      height={1500}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-auto w-full object-cover"
+                    />
+                    <div className="bg-ink px-6 py-4 text-center">
+                      <p className="font-[family-name:var(--font-display)] text-sm font-bold text-[var(--color-lemon)]">
+                        Episode 1 Pilot · Adult Animated Comedy Series
+                      </p>
+                    </div>
+                  </div>
+                </ParallaxArt>
+              </div>
+            </div>
+          </section>
+
+          {/* ACT 4: THE STORY — INTERACTIVE 7-CHARACTER CAST EXPLORER + SIZE LINEUP */}
+          <section className="stage stage-glow py-20 [--gx:20%] [--gy:10%] lg:py-28">
+            <div className={`${WRAP} space-y-20`}>
+              <div>
+                <Reveal>
+                  <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+                    <div>
+                      <p className={`${EYEBROW} uppercase tracking-[0.09em] text-[var(--color-lemon)]`}>Characters</p>
+                      <h2 className="mt-2 !text-[clamp(36px,4.4vw,60px)] !leading-[1.04] tracking-[-0.035em] text-white">
+                        Meet the <span className="font-serif text-[var(--color-lemon)]">Cast</span>
+                      </h2>
+                    </div>
+                    <p className="max-w-[46ch] text-[18px] leading-relaxed text-on-stage-muted">
+                      Explore all 7 original character turnarounds crafted from the writer&apos;s script for full
+                      episode production.
+                    </p>
+                  </div>
+                </Reveal>
+                <div className="mt-10">
+                  <LarryCastExplorer />
+                </div>
+              </div>
+
+              {/* Character Size Lineup wide showcase */}
+              <div className="border-t border-white/10 pt-20">
+                <Reveal>
+                  <p className={`${EYEBROW} uppercase tracking-[0.09em] text-[var(--color-lemon)]`}>Production Art</p>
+                  <h2 className="mt-2 !text-[clamp(32px,4vw,52px)] !leading-[1.05] tracking-[-0.035em] text-white">
+                    Character Size <span className="font-serif text-[var(--color-lemon)]">Lineup</span>
+                  </h2>
+                </Reveal>
+                <div className="mt-8 overflow-hidden rounded-[24px] border border-white/15 bg-white p-4 sm:p-6">
+                  {/* eslint-disable-next-line @next/next/no-img-element -- exact src/alt preserved for SEO parity */}
+                  <img
+                    src="/wp-content/uploads/2026/05/size-lineup-chart.jpg"
+                    alt="Character Size Lineup Chart"
+                    width={1600}
+                    height={553}
+                    loading="lazy"
+                    decoding="async"
+                    className="h-auto w-full rounded-xl object-contain"
+                  />
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* ACT 5: BEHIND THE SCENES — THE PITCH DECK & BACKGROUNDS LIGHTBOX */}
+          <section className="bg-white py-20 lg:py-28">
+            <div className={WRAP}>
+              <Reveal>
+                <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+                  <div>
+                    <p className={`${EYEBROW} uppercase tracking-[0.09em] text-pink-ink`}>Production Deck</p>
+                    <h2 className="mt-2 !text-[clamp(36px,4.4vw,60px)] !leading-[1.04] tracking-[-0.035em] text-ink">
+                      The Pitch <span className="font-serif text-pink">Deck</span>
+                    </h2>
+                  </div>
+                  <p className="max-w-[46ch] text-[17px] leading-relaxed text-muted">
+                    Network-ready pitch deck pages and California environment paintings built to sell the series. Click
+                    any slide to inspect full screen.
+                  </p>
+                </div>
+              </Reveal>
+
+              <div className="mt-10">
+                <LightboxGallery
+                  items={[
+                    ...LARRY_PITCH_DECK,
+                    ...(work.frames?.Backgrounds ?? []).map((f, idx) => ({
+                      src: f.src,
+                      alt: f.alt,
+                      caption: f.alt,
+                      tag: `Location Background · 0${idx + 1}`,
+                      w: f.w,
+                      h: f.h,
+                    })),
+                  ]}
+                  featuredFirst={false}
+                  initialVisible={6}
+                />
+              </div>
+            </div>
+          </section>
+
+          {/* ACT 6: CRAFT — 4 PILOT PRODUCTION CARDS */}
+          <section className="border-t border-line bg-panel py-20 lg:py-28">
+            <div className={WRAP}>
+              <Reveal>
+                <p className={`${EYEBROW} uppercase tracking-[0.09em] text-pink-ink`}>Pilot Craft</p>
+                <h2 className="mt-2 !text-[clamp(36px,4.4vw,60px)] !leading-[1.04] tracking-[-0.035em] text-ink">
+                  Built for <span className="font-serif text-pink">broadcast.</span>
+                </h2>
+              </Reveal>
+              <div className="mt-10">
+                <CraftGrid items={LARRY_CRAFT} />
+              </div>
+            </div>
+          </section>
+
+          {/* ACT 7: RESULT — REAL 5-STAR CREATOR TESTIMONIAL + CLIENT LOGOS */}
+          <section className="bg-white py-20 lg:py-24">
+            <div className={WRAP}>
+              <Reveal>
+                <div className="grid items-center gap-10 rounded-[32px] bg-ink p-8 text-white sm:p-12 lg:grid-cols-12">
+                  <figure className="lg:col-span-8">
+                    <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.12em] text-[var(--color-lemon)]">
+                      Creator Review · ★★★★★ Google
+                    </p>
+                    <blockquote className="mt-4 font-[family-name:var(--font-display)] text-[clamp(24px,3.1vw,40px)] font-black leading-[1.15] tracking-[-0.025em] text-white">
+                      {work.quote?.text}
+                    </blockquote>
+                    <figcaption className="mt-5 text-[16px] font-semibold text-[var(--color-lemon)]">
+                      {work.quote?.who}
+                    </figcaption>
+                  </figure>
+                  <div className="flex flex-col gap-5 border-t border-white/15 pt-6 lg:col-span-4 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
+                    <div>
+                      <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-white/55">
+                        Credits
+                      </p>
+                      <ul className="mt-2 space-y-1 text-[15px] text-white/85">
+                        {work.credits.map((c) => (
+                          <li key={c}>{c}</li>
+                        ))}
+                      </ul>
+                    </div>
+                    <div>
+                      <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-white/55">
+                        Services
+                      </p>
+                      <p className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[15px] font-bold text-white">
+                        {work.services.map((s) => (
+                          <Link key={s} href={s} className="uline hover:text-[var(--color-lemon)]">
+                            {docs.get(s)?.h1.replace(/\s+/g, " ") ?? s}
+                          </Link>
+                        ))}
+                      </p>
+                    </div>
+                    <div className="pt-1">
+                      <a
+                        href="#book"
+                        className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-[var(--color-lemon)] px-6 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink transition hover:brightness-95"
+                      >
+                        Pitch your animated pilot →
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </Reveal>
+            </div>
+            <div className="mt-16">
+              <ClientLogos />
+            </div>
+          </section>
+
+          {/* ACT 8: IN-DOM SEO DEEP-DIVE ACCORDION */}
+          <SeoDeepDive
+            eyebrow="Adult Animation & Pilot Guide"
+            title="Full pilot production & streaming notes"
+            intro="Expand any section below to read the complete concept-to-pilot pipeline, turnaround process, and streaming context."
             sections={deepDiveSections}
           />
         </>

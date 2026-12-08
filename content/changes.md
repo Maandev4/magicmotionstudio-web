@@ -1669,3 +1669,9 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - Enforced R7 quote-only compliance on anime case studies (`Custom quote in 24h →`, no fixed explainer pricing links).
 - Self-critique pass fixed 4 issues across all case studies: removed `content-visibility: auto` that left offscreen sections blank in full-page renders, added `shortDuration()` (`Watch the film 1 min`), cleaned mobile cinema bar pill layout, and tightened mobile quote sublink to a single line.
 - Verification on `/bitbrawl/`: 4-viewport screenshots (`1440/1024/768/390`, `0` overflow, `0` broken images, `0` console errors), `seo:parity` `0` failing across `1,148` URLs, `headings` `0` skipped, `unstyled` `0` findings, Lighthouse mobile median **Perf 90, A11y 100, BP 100, SEO 100, CLS 0.000, TBT 190ms**.
+
+
+## 2026-12-08: Awwwards Case Study Redesign — /larry-n-leonard-adult-animated-comedy-pilot/
+- Built `components/case-study/LarryStory.tsx`: interactive **7-character Cast Turnaround Explorer** (`Larry`, `Leonard`, `Ms. Gilfy`, `Erica`, `Rodrigo`, `Tommy the Hamster`, `Leroy the Spider`, all 7 model sheets kept in SSR DOM) paired with a full-width **Character Size Lineup** showcase.
+- Built **The Pitch Deck + 7 California Location Backgrounds Lightbox Gallery** (`initialVisible={6}` expanding to all 13 sheets), 4 `Built for broadcast.` Craft cards, oversized dark-navy 5-star Google Creator Review quote card (Angelo C.), and collapsed in-DOM adult animation & streaming SEO accordion.
+- Verification on `/larry-n-leonard-adult-animated-comedy-pilot/`: desktop height reduced `14,404px -> 10,811px`, mobile `26,481px -> 16,147px`, `0` overflow across all 4 viewports (`1440/1024/768/390`), `0` broken images, `0` console errors, `seo:parity` `0` failing across `1,148` URLs, `headings` `0` skipped, `unstyled` `0` findings.
