@@ -1711,3 +1711,9 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 ## 2026-12-09 (3): Enrich all sparse portfolio WorkRows across 27 service and city pages
 - **`components/service/LiveServiceTemplate.tsx`**: Added verified case-study auto-matching (by slug/YouTube ID) and shared owner-approved `DEFAULT_VIDEO_DETAILS` for `BitBrawl Animation Teaser`, `Patchy, Meme Coin Anime`, `Japanese Style 2D Animation`, `Studio Showreel`, and `2D Animation Reel` so all 102 portfolio rows across all 27 `videosAsRows` pages render full story copy, 2 bordered stat boxes, and 2 yellow-dot production bullets (0 sparse rows site-wide).
 - **`components/Header.tsx`**: Cleared the 2 remaining `react-hooks/exhaustive-deps` warnings (`eslint`: 0 errors, 0 warnings).
+
+
+## 2026-12-09 (4): Frictionless 1-screen quote modal & streamlined inline QuotePanel
+- **`components/EstimateQuiz.tsx`**: Replaced the 5-step multi-screen quiz modal with a fast **1-screen instant quote modal**: live dark-navy price card updating on 1-tap Style & Length chips (pre-selected from pricing card presets via `PricingPanel.tsx`), side-by-side Name & Work email (auto-focused on open), optional 1-line note, yellow `"Get my fixed quote in 24h →"` CTA, Google rating trust line, and direct `"Or book a 30-min call ↗"` Calendly link. Removed `"How did you hear about us?"` from the popup.
+- **`components/QuotePanel.tsx` & `app/api/contact/route.ts`**: Placed Name & Work email side by side on desktop, made Budget (defaulted to `"Not sure yet"`) and project description (2 compact rows) optional so warm leads only need Name + Email to submit without getting blocked by 10-character or required-dropdown validation.
+- **Re-baseline**: Updated `baseline/design-lock/explainer-video-production-{1440,390}.png` and `docs/review/design-lock/` copies; documented in `docs/DESIGN-LOCK.md`.

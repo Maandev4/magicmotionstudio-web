@@ -62,7 +62,10 @@ export function PricingPanel({ title, plans, calendly }: { title: string; plans:
           <div className="mt-8 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-6">
             <EstimateButton
               location="service-pricing"
-              preset={{ need: "Explainer", length: p.tier === "pro" ? "90s" : "60s" }}
+              preset={{
+                need: /^Motion/i.test(p.label ?? title) ? "Motion graphics" : /^2D/i.test(p.label ?? title) ? "2D animation" : "Explainer",
+                length: p.tier === "pro" ? "90s" : "60s",
+              }}
               className="inline-flex min-h-14 flex-1 items-center justify-center rounded-full bg-[var(--color-lemon)] px-8 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95"
             >
               Start with {p.tab ?? p.name} <span aria-hidden className="ml-1.5">→</span>

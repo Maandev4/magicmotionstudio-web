@@ -54,6 +54,7 @@ export function QuotePanel({
   const mark = marks === "ink" ? "bg-ink text-white" : "bg-yellow text-ink";
   // Any value not offered as a chip maps to a safe one, so submissions always carry a valid "need".
   const [need, setNeed] = useState(() => normNeed(needs, preselect));
+  const [budget, setBudget] = useState("Not sure yet");
   const needsKey = needs.join("|");
   // Other components (e.g. the work lightbox) can preselect the need: window.dispatchEvent(new CustomEvent("mms:need", { detail: "Anime" })).
   useEffect(() => {
@@ -69,9 +70,13 @@ export function QuotePanel({
     e.preventDefault();
     setState("sending");
     try {
+      const data = new FormData(e.currentTarget);
+      if (!String(data.get("message") ?? "").trim()) {
+        data.set("message", `Quote request: ${need} (${budget})`);
+      }
       const res = await fetch("/api/contact", {
         method: "POST",
-        body: new FormData(e.currentTarget),
+        body: data,
         headers: { Accept: "application/json" },
       });
       if (!res.ok) throw new Error(String(res.status));
@@ -172,48 +177,51 @@ export function QuotePanel({
               </button>
             ))}
           </div>
-          <label className="mt-1 text-sm font-medium text-ink-2">
-            Name
-            <input
-              name="name"
-              type="text"
-              autoComplete="name"
-              required
-              className="peer mt-1 block w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-3 text-base text-ink transition-colors focus:border-pink focus:bg-pink-tint/40 focus:outline-none user-invalid:border-[#b0124f]"
-            />
-            <span className="mt-1.5 hidden text-[13px] text-[#b0124f] peer-user-invalid:block">
-              Please add your name.
-            </span>
-          </label>
+          <div className="mt-1 grid gap-4 sm:grid-cols-2">
+            <label className="text-sm font-medium text-ink-2">
+              Name
+              <input
+                name="name"
+                type="text"
+                autoComplete="name"
+                placeholder="Alex Chen"
+                required
+                className="peer mt-1 block w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-3 text-base text-ink placeholder:text-muted/60 transition-colors focus:border-pink focus:bg-pink-tint/40 focus:outline-none user-invalid:border-[#b0124f]"
+              />
+              <span className="mt-1.5 hidden text-[13px] text-[#b0124f] peer-user-invalid:block">
+                Please add your name.
+              </span>
+            </label>
+            <label className="text-sm font-medium text-ink-2">
+              Work email
+              <input
+                name="email"
+                type="email"
+                autoComplete="email"
+                placeholder="alex@company.com"
+                required
+                className="peer mt-1 block w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-3 text-base text-ink placeholder:text-muted/60 transition-colors focus:border-pink focus:bg-pink-tint/40 focus:outline-none user-invalid:border-[#b0124f]"
+              />
+              <span className="mt-1.5 hidden text-[13px] text-[#b0124f] peer-user-invalid:block">
+                Please enter a valid email so we can send your price.
+              </span>
+            </label>
+          </div>
           <label className="text-sm font-medium text-ink-2">
-            Work email
-            <input
-              name="email"
-              type="email"
-              autoComplete="email"
-              required
-              className="peer mt-1 block w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-3 text-base text-ink transition-colors focus:border-pink focus:bg-pink-tint/40 focus:outline-none user-invalid:border-[#b0124f]"
-            />
-            <span className="mt-1.5 hidden text-[13px] text-[#b0124f] peer-user-invalid:block">
-              Please enter a valid email so we can send your price.
-            </span>
-          </label>
-          <label className="text-sm font-medium text-ink-2">
-            Budget
+            Budget <span className="font-normal text-muted">(optional)</span>
             <select
               name="budget"
-              required
-              defaultValue=""
+              value={budget}
+              onChange={(e) => setBudget(e.target.value)}
               className="mt-1 block min-h-11 w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-2 text-base text-ink focus:border-pink focus:bg-pink-tint/40 focus:outline-none"
             >
-              <option value="" disabled>Choose a budget</option>
-              <option>Not sure yet</option>
+              <option value="Not sure yet">Not sure yet</option>
               {BUDGETS.map((b) => (
-                <option key={b}>{b}</option>
+                <option key={b} value={b}>{b}</option>
               ))}
             </select>
           </label>
-{heard && (
+          {heard && (
           <label className="text-sm font-medium text-ink-2">
             How did you hear about us? <span className="font-normal text-muted">(optional)</span>
             <select name="heard" defaultValue="" className="mt-1 block min-h-11 w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-2 text-base text-ink focus:border-pink focus:bg-pink-tint/40 focus:outline-none">
@@ -225,15 +233,13 @@ export function QuotePanel({
           </label>
           )}
           <label className="text-sm font-medium text-ink-2">
-            Tell us about your project
+            Tell us about your project <span className="font-normal text-muted">(optional)</span>
             <textarea
               name="message"
-              required
-              minLength={10}
-              rows={4}
+              rows={2}
               maxLength={2000}
-              placeholder="What's the product, who's it for, and when do you need it?"
-              className="mt-1 block w-full resize-y rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-2 text-base text-ink placeholder:text-muted focus:border-pink focus:bg-panel focus:outline-none"
+              placeholder="Your website or a quick 1-line idea"
+              className="mt-1 block w-full resize-y rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-2 text-base text-ink placeholder:text-muted/70 focus:border-pink focus:bg-panel focus:outline-none"
             />
           </label>
           <input

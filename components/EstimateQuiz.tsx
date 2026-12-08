@@ -2,8 +2,9 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
+import { ArrowRight, Calendar, Check, Lock, X } from "lucide-react";
+import site from "@/content/site.json";
 import { track } from "@/lib/track";
-import { HEARD } from "@/components/QuotePanel";
 
 export type QuizPricing = {
   /** Currency symbol for the published prices ("$" unless the page sets another currency). */
@@ -22,14 +23,30 @@ const NEEDS = [
   { label: "2D animation", category: "2d" },
   { label: "Motion graphics", category: "motion" },
   { label: "Not sure", category: "explainer" },
-];
-const LENGTHS = ["30s", "60s", "90s", "Not sure"];
-const WHEN = ["ASAP", "Within a month", "2+ months"];
+] as const;
+
+const LENGTHS = [
+  { value: "60s", label: "60s · Launch" },
+  { value: "90s", label: "90s · Growth" },
+  { value: "30s", label: "30s" },
+  { value: "Not sure", label: "Not sure" },
+] as const;
+
 const OPEN_EVENT = "mms:estimate";
 const money = (n: number, symbol = "$") => `${symbol}${n.toLocaleString("en-US")}`;
 
-/** Any element can open the quiz: <EstimateButton> or window.dispatchEvent(new Event("mms:estimate")). */
-export function EstimateButton({ children, className, location, preset }: { children: React.ReactNode; className?: string; location: string; preset?: { need: string; length: string } }) {
+/** Any element can open the quote modal: <EstimateButton> or window.dispatchEvent(new Event("mms:estimate")). */
+export function EstimateButton({
+  children,
+  className,
+  location,
+  preset,
+}: {
+  children: React.ReactNode;
+  className?: string;
+  location: string;
+  preset?: { need: string; length: string };
+}) {
   const router = useRouter();
   return (
     <button
@@ -61,32 +78,26 @@ export function EstimateButton({ children, className, location, preset }: { chil
   );
 }
 
-// 3 questions, an instant estimate from pricing.json, then name + email to the existing /api/contact endpoint.
+/**
+ * Frictionless 1-screen instant quote modal:
+ * Live price preview updates on tap (pre-selected by default or by pricing button preset),
+ * with just Name + Work email required (optional 1-line note). Zero multi-step drop-off.
+ */
 export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: QuizPricing; source?: string }) {
   const dialog = useRef<HTMLDialogElement>(null);
-  const [step, setStep] = useState(0);
-  const [need, setNeed] = useState("");
-  const [length, setLength] = useState("");
-  const [when, setWhen] = useState("");
+  const nameRef = useRef<HTMLInputElement>(null);
+  const [need, setNeed] = useState<string>("Explainer");
+  const [length, setLength] = useState<string>("60s");
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
-  // The answered button unmounts with its step, so move focus to the new step's heading instead of losing it.
-  const stepFocus = useRef(false);
-  useEffect(() => {
-    if (!stepFocus.current) return;
-    dialog.current?.querySelector<HTMLElement>("[data-step-focus]")?.focus();
-  }, [step, state]);
 
   useEffect(() => {
     const open = (e: Event) => {
       const preset = (e as CustomEvent<{ need: string; length: string } | undefined>).detail;
-      stepFocus.current = false;
-      if (preset) {
-        setNeed(preset.need);
-        setLength(preset.length);
-      }
-      setStep(preset ? 2 : 0);
+      setNeed(preset?.need || "Explainer");
+      setLength(preset?.length || "60s");
       setState("idle");
       dialog.current?.showModal();
+      window.setTimeout(() => nameRef.current?.focus(), 60);
     };
     window.addEventListener(OPEN_EVENT, open);
     document.documentElement.setAttribute("data-estimate-quiz", "");
@@ -96,23 +107,31 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
     };
   }, []);
 
-  const cat = pricing.categories.find((c) => c.id === (NEEDS.find((n) => n.label === need)?.category ?? "explainer"))!;
+  const cat =
+    pricing.categories.find((c) => c.id === (NEEDS.find((n) => n.label === need)?.category ?? "explainer")) ??
+    pricing.categories[0];
   const pro = length === "90s";
   const unsure = need === "Not sure" || length === "Not sure";
   const sym = pricing.symbol ?? "$";
-  const price = unsure ? `${money(cat.starter, sym)}–${money(cat.pro, sym)}` : pro ? `${money(cat.pro, sym)} · Growth` : `From ${money(cat.starter, sym)} · Launch`;
-  const timeline = when === "ASAP" ? "3–4 weeks from kickoff (strategy call available this week)" : "ready in 3–4 weeks";
+  const priceLabel = unsure
+    ? `${money(cat.starter, sym)}–${money(cat.pro, sym)}`
+    : pro
+      ? money(cat.pro, sym)
+      : money(cat.starter, sym);
+  const tierLabel = unsure ? "Estimated range" : pro ? "Growth plan · fixed price" : "Launch plan · fixed price";
   const bullets = pro ? pricing.proIncludes : pricing.standardIncludes;
   const note = pro ? pricing.proNote : pricing.standardNote;
-  const estimate = `${price} · ${timeline}`;
 
   const send = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const f = new FormData(e.currentTarget);
-    f.set("need", need === "Not sure" ? "Not sure" : need);
-    f.set("budget", price);
-    f.set("message", `Estimate quiz: ${need}, ${length}, ${when}. Shown: ${estimate}.`);
+    const userNote = String(f.get("note") ?? "").trim();
+    const summary = `Quick quote modal: ${need} (${length}). Instant price shown: ${priceLabel} (${tierLabel}).`;
+    f.set("need", need);
+    f.set("budget", priceLabel);
+    f.set("message", userNote ? `${userNote}\n\n${summary}` : summary);
     f.set("source", source);
+    f.delete("note");
     setState("sending");
     try {
       const res = await fetch("/api/contact", { method: "POST", body: f, headers: { Accept: "application/json" } });
@@ -124,15 +143,12 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
     }
   };
 
-  const questions = [
-    { title: "What do you need?", options: NEEDS.map((n) => n.label), value: need, set: setNeed },
-    { title: "How long?", options: LENGTHS, value: length, set: setLength },
-    { title: "When do you need it?", options: WHEN, value: when, set: setWhen },
-  ];
-  const q = questions[step];
-  const total = 5;
-  const opt = (on: boolean) =>
-    `min-h-14 w-full rounded-2xl border-2 px-5 text-left text-[17px] font-semibold transition-colors ${on ? "border-ink bg-ink text-white" : "border-line-3 bg-white text-ink hover:border-ink"}`;
+  const chip = (active: boolean) =>
+    `min-h-10 cursor-pointer rounded-full border px-3.5 font-[family-name:var(--font-display)] text-[13px] font-bold transition ${
+      active
+        ? "border-ink bg-ink text-white"
+        : "border-line-3 bg-white text-ink hover:border-ink"
+    }`;
 
   return (
     <dialog
@@ -140,12 +156,13 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
       aria-labelledby="quiz-title"
       onClick={(e) => e.target === dialog.current && dialog.current.close()}
       onKeyDown={(e) => {
-        // Keep Tab inside the quiz (the native modal lets focus escape to the browser UI).
         if (e.key !== "Tab" || !dialog.current) return;
-        const f = [...dialog.current.querySelectorAll<HTMLElement>("button, input, a[href]")].filter((x) => !x.hidden && x.offsetParent !== null);
-        if (!f.length) return;
-        const first = f[0];
-        const last = f[f.length - 1];
+        const focusable = [
+          ...dialog.current.querySelectorAll<HTMLElement>("button, input, a[href]"),
+        ].filter((x) => !x.hidden && x.offsetParent !== null);
+        if (!focusable.length) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
         if (e.shiftKey && document.activeElement === first) {
           e.preventDefault();
           last.focus();
@@ -154,120 +171,214 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
           first.focus();
         }
       }}
-      className="m-0 h-full max-h-none w-full max-w-none bg-white text-ink backdrop:bg-ink/80 sm:m-auto sm:h-auto sm:max-h-[90dvh] sm:w-[calc(100%-32px)] sm:max-w-[520px] sm:rounded-[24px]"
+      className="m-auto w-[calc(100%-24px)] max-w-[540px] max-h-[92dvh] overflow-y-auto rounded-[28px] border border-line-2 bg-white p-0 text-ink shadow-[0_32px_90px_rgb(13_13_30/0.45)] backdrop:bg-ink/80 backdrop:backdrop-blur-sm"
     >
-      <div className="flex min-h-full flex-col p-6 sm:p-8">
-        <div className="flex items-center justify-between gap-4">
-          <p className="sr-only" aria-live="polite">{`Step ${Math.min(step + 1, total)} of ${total}`}</p>
-          <div aria-hidden className="flex gap-1.5">
-            {Array.from({ length: total }, (_, i) => (
-              <span key={i} className={`h-2 rounded-full transition-all motion-reduce:transition-none ${i === step ? "w-6 bg-ink" : i < step ? "w-2 bg-ink" : "w-2 bg-line-3"}`} />
-            ))}
+      <div className="p-5 sm:p-7">
+        {/* Top bar */}
+        <div className="flex items-start justify-between gap-4">
+          <div>
+            <p className="font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.1em] text-pink-ink">
+              Instant estimate · Fixed quote in 24h
+            </p>
+            <h2
+              id="quiz-title"
+              className="mt-1 font-[family-name:var(--font-display)] !text-[26px] !font-black !leading-[1.1] tracking-[-0.03em] text-ink sm:!text-[30px]"
+            >
+              Get your quote in <span className="font-serif font-normal text-pink">15 seconds.</span>
+            </h2>
           </div>
-          <button type="button" aria-label="Close" onClick={() => dialog.current?.close()} className="flex size-11 items-center justify-center rounded-full border border-line-3 text-xl">
-            <span aria-hidden>×</span>
+          <button
+            type="button"
+            aria-label="Close"
+            onClick={() => dialog.current?.close()}
+            className="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full border border-line-3 text-ink transition hover:border-ink hover:bg-panel"
+          >
+            <X className="size-5" aria-hidden />
           </button>
         </div>
 
-        {step < 3 && (
-          <fieldset className="mt-6">
-            <legend id="quiz-title" data-step-focus tabIndex={-1} className="font-[family-name:var(--font-display)] text-[28px] font-black leading-tight">
-              {q.title}
-            </legend>
-            <div className="mt-5 flex flex-col gap-2.5">
-              {q.options.map((o) => (
-                <button
-                  key={o}
-                  type="button"
-                  aria-pressed={q.value === o}
-                  onClick={() => {
-                    q.set(o);
-                    stepFocus.current = true;
-                    setStep(step + 1);
-                  }}
-                  className={opt(q.value === o)}
-                >
-                  {o}
-                </button>
-              ))}
-            </div>
-          </fieldset>
-        )}
-
-        {step === 3 && (
-          <div className="mt-6" aria-live="polite">
-            <p id="quiz-title" data-step-focus tabIndex={-1} className="text-[15px] font-semibold text-muted">
-              Your estimate · {need}, {length}
+        {state === "sent" ? (
+          <div role="status" className="mt-6 rounded-[22px] bg-[#0d0d1e] p-6 text-white">
+            <span className="inline-flex size-11 items-center justify-center rounded-full bg-[var(--color-lemon)] text-ink">
+              <Check className="size-6" strokeWidth={2.5} aria-hidden />
+            </span>
+            <p className="mt-4 font-[family-name:var(--font-display)] text-[24px] font-black leading-tight">
+              Got it, we have your brief.
             </p>
-            <p className="mt-2 font-[family-name:var(--font-display)] text-[40px] font-black leading-none tracking-[-0.03em]">{price}</p>
-            <p className="mt-2 text-[17px] text-ink-2">{timeline[0].toUpperCase() + timeline.slice(1)}</p>
-            <ul className="mt-5 flex flex-col gap-2">
-              {bullets.map((b) => (
-                <li key={b} className="flex gap-2.5 text-[15px]">
-                  <span aria-hidden className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-ink text-[11px] text-[var(--color-lemon)]">✓</span>
-                  {b}
-                </li>
-              ))}
-            </ul>
-            {note && <p className="mt-3 text-[15px] text-ink-2">{note}</p>}
-            <button type="button" onClick={() => {
-                stepFocus.current = true;
-                setStep(4);
-              }} className="mt-7 min-h-14 w-full rounded-full bg-[var(--color-lemon)] font-[family-name:var(--font-display)] text-[17px] font-bold">
-              Get your fixed quote in 24h <span aria-hidden>→</span>
-            </button>
+            <p className="mt-2 text-[15px] leading-relaxed text-white/80">
+              We&apos;ll send your fixed quote and recommended script direction within 1 business day (US hours). Want to talk sooner?
+            </p>
+            <div className="mt-5 flex flex-wrap gap-3">
+              <a
+                href={pricing.calendly}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-12 items-center gap-2 rounded-full bg-[var(--color-lemon)] px-6 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink transition hover:brightness-95"
+              >
+                <Calendar className="size-4" aria-hidden /> Book a 30-min call
+              </a>
+              <button
+                type="button"
+                onClick={() => dialog.current?.close()}
+                className="inline-flex min-h-12 cursor-pointer items-center rounded-full border border-white/25 px-5 font-[family-name:var(--font-display)] text-[14px] font-bold text-white hover:border-white"
+              >
+                Done
+              </button>
+            </div>
           </div>
-        )}
+        ) : (
+          <form onSubmit={send} className="mt-4">
+            {/* Live Price Preview Card */}
+            <div
+              aria-live="polite"
+              className="rounded-[20px] bg-[#0d0d1e] px-5 py-4 text-white"
+              style={{
+                backgroundImage:
+                  "radial-gradient(ellipse 70% 80% at 95% 0%, rgb(245 79 133 / 0.16), transparent 65%)",
+              }}
+            >
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <div>
+                  <span className="font-[family-name:var(--font-display)] text-[32px] font-black leading-none tracking-[-0.03em] text-[var(--color-lemon)] sm:text-[36px]">
+                    {priceLabel}
+                  </span>
+                  <span className="ml-2 text-[13px] font-semibold text-white/75">{tierLabel}</span>
+                </div>
+                <span className="rounded-full bg-white/10 px-2.5 py-1 font-[family-name:var(--font-display)] text-[11px] font-bold text-white/90">
+                  3–4 week delivery
+                </span>
+              </div>
+              <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1.5 text-[12.5px] text-white/80">
+                {bullets.slice(0, 4).map((b) => (
+                  <li key={b} className="flex items-center gap-1.5">
+                    <Check className="size-3.5 shrink-0 text-[var(--color-lemon)]" aria-hidden />
+                    <span>{b}</span>
+                  </li>
+                ))}
+              </ul>
+              {note && <p className="mt-2 text-[12px] text-white/60">{note}</p>}
+            </div>
 
-        {step === 4 &&
-          (state === "sent" ? (
-            <div role="status" className="mt-6">
-              <h2 id="quiz-title" data-step-focus tabIndex={-1} className="!text-[28px] !font-black">Thanks, we have your brief.</h2>
-              <p className="mt-2 text-muted">You will get a fixed quote within 1 business day (US hours).</p>
-              <a href={pricing.calendly} className="mt-5 inline-flex min-h-12 items-center rounded-full bg-ink px-6 font-semibold text-white">
-                Book a 30-min call
+            {/* Compact 1-tap selectors */}
+            <div className="mt-4 grid gap-3">
+              <div>
+                <p className="font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.08em] text-muted">
+                  Style
+                </p>
+                <div role="group" aria-label="Video style" className="mt-1.5 flex flex-wrap gap-1.5">
+                  {NEEDS.map((n) => (
+                    <button
+                      key={n.label}
+                      type="button"
+                      aria-pressed={need === n.label}
+                      onClick={() => setNeed(n.label)}
+                      className={chip(need === n.label)}
+                    >
+                      {n.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <p className="font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.08em] text-muted">
+                  Length
+                </p>
+                <div role="group" aria-label="Video length" className="mt-1.5 flex flex-wrap gap-1.5">
+                  {LENGTHS.map((l) => (
+                    <button
+                      key={l.value}
+                      type="button"
+                      aria-pressed={length === l.value}
+                      onClick={() => setLength(l.value)}
+                      className={chip(length === l.value)}
+                    >
+                      {l.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            {/* Only 2 required fields (+ optional 1-line note) */}
+            <div className="mt-4 grid gap-3 sm:grid-cols-2">
+              <label className="block text-[13px] font-semibold text-ink-2">
+                Your name
+                <input
+                  ref={nameRef}
+                  name="name"
+                  type="text"
+                  required
+                  autoComplete="name"
+                  placeholder="Alex Chen"
+                  className="mt-1 block min-h-11 w-full rounded-xl border border-line-2 bg-panel/60 px-3.5 text-[15px] text-ink placeholder:text-muted/70 focus:border-ink focus:bg-white focus:outline-none"
+                />
+              </label>
+              <label className="block text-[13px] font-semibold text-ink-2">
+                Work email
+                <input
+                  name="email"
+                  type="email"
+                  required
+                  autoComplete="email"
+                  placeholder="alex@company.com"
+                  className="mt-1 block min-h-11 w-full rounded-xl border border-line-2 bg-panel/60 px-3.5 text-[15px] text-ink placeholder:text-muted/70 focus:border-ink focus:bg-white focus:outline-none"
+                />
+              </label>
+            </div>
+
+            <label className="mt-3 block text-[13px] font-semibold text-ink-2">
+              Project link or quick idea <span className="font-normal text-muted">(optional)</span>
+              <input
+                name="note"
+                type="text"
+                maxLength={500}
+                placeholder="e.g. yourwebsite.com, 60s homepage explainer"
+                className="mt-1 block min-h-11 w-full rounded-xl border border-line-2 bg-panel/60 px-3.5 text-[15px] text-ink placeholder:text-muted/70 focus:border-ink focus:bg-white focus:outline-none"
+              />
+            </label>
+
+            <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />
+
+            <button
+              type="submit"
+              disabled={state === "sending"}
+              className="mt-5 inline-flex min-h-14 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-[var(--color-lemon)] px-6 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95 disabled:opacity-60"
+            >
+              {state === "sending" ? (
+                "Sending…"
+              ) : (
+                <>
+                  Get my fixed quote in 24h <ArrowRight className="size-4" aria-hidden />
+                </>
+              )}
+            </button>
+
+            {state === "error" && (
+              <p role="alert" className="mt-3 rounded-xl border border-[#b0124f]/30 bg-pink-tint px-4 py-3 text-[13.5px] font-medium text-[#b0124f]">
+                That didn&apos;t go through. Please try again or email{" "}
+                <a href={`mailto:${site.email}`} className="underline">
+                  {site.email}
+                </a>
+                .
+              </p>
+            )}
+
+            <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 text-[12.5px] text-muted">
+              <span className="inline-flex items-center gap-1.5">
+                <Lock className="size-3.5 shrink-0" aria-hidden />
+                <span>★ {site.rating.value} Google · No obligation</span>
+              </span>
+              <a
+                href={pricing.calendly}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-ink underline underline-offset-4 hover:text-pink-ink"
+              >
+                Or book a 30-min call ↗
               </a>
             </div>
-          ) : (
-            <form onSubmit={send} className="mt-6">
-              <h2 id="quiz-title" data-step-focus tabIndex={-1} className="!text-[28px] !font-black !leading-tight">Get your fixed quote in 24h</h2>
-              <p className="mt-1 text-[15px] text-muted">Estimate: {estimate}</p>
-              <label className="mt-5 block text-sm font-medium text-ink-2">
-                Name
-                <input name="name" required autoComplete="name" className="mt-1 block w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-3 text-base focus:border-pink focus:outline-none" />
-              </label>
-              <label className="mt-4 block text-sm font-medium text-ink-2">
-                Work email
-                <input name="email" type="email" required autoComplete="email" className="mt-1 block w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-3 text-base focus:border-pink focus:outline-none" />
-              </label>
-              <label className="mt-4 block text-sm font-medium text-ink-2">
-                How did you hear about us? <span className="font-normal text-muted">(optional)</span>
-                <select name="heard" defaultValue="" className="mt-1 block min-h-11 w-full rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-2 text-base focus:border-pink focus:outline-none">
-                  <option value="">Choose one</option>
-                  {HEARD.map((h) => (
-                    <option key={h}>{h}</option>
-                  ))}
-                </select>
-              </label>
-              <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />
-              <button type="submit" disabled={state === "sending"} className="mt-6 min-h-14 w-full rounded-full bg-[var(--color-lemon)] font-[family-name:var(--font-display)] text-[17px] font-bold disabled:opacity-60">
-                {state === "sending" ? "Sending…" : "Send my quote request →"}
-              </button>
-              {state === "error" && (
-                <p role="alert" className="mt-4 rounded-xl border border-[#b0124f]/30 bg-pink-tint px-4 py-3 text-sm font-medium text-[#b0124f]">
-                  That didn&apos;t go through. Please try again, or email info@magicmotionstudio.com.
-                </p>
-              )}
-            </form>
-          ))}
-
-        {step > 0 && state !== "sent" && (
-          <button type="button" onClick={() => {
-              stepFocus.current = true;
-              setStep(step - 1);
-            }} className="mt-6 inline-flex min-h-11 items-center self-start text-[15px] font-semibold underline underline-offset-4">
-            <span aria-hidden className="mr-1">←</span> Back
-          </button>
+          </form>
         )}
       </div>
     </dialog>

@@ -21,14 +21,14 @@ export async function POST(req: Request) {
   const lead = {
     name: get("name"),
     email: get("email"),
-    need: get("need"),
-    budget: get("budget") || "Not sure",
+    need: get("need") || "Explainer",
+    budget: get("budget") || "Not sure yet",
     message: String(form.get("message") ?? "").trim().slice(0, 2000),
     source: get("source") || "site",
     heard: get("heard") || "(not given)",
   };
-  // Budget and project details are required (owner 2026-12-03).
-  if (!lead.name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lead.email) || !get("budget") || lead.message.length < 10)
+  // Keep lead capture low-friction: only name and valid email are required so warm leads never bounce.
+  if (!lead.name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lead.email))
     return reply(false, 400);
 
   const key = process.env.RESEND_API_KEY;
