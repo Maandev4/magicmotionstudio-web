@@ -799,14 +799,22 @@ export function parseVideos(html: string) {
       // Category and name: the leaf divs right after the player (a grid of project tiles there is not a label).
       const lab = $(f).parent().next("div");
       const labels = lab.children().length && lab.children().toArray().every((x) => $(x).is("div") && !$(x).children().length) ? lab.children().map((_, x) => norm($(x).text())).get() : [];
-      return id ? { youtube: id, title: $(f).attr("title") ?? "", category: labels[0] ?? "", name: labels[1] ?? "" } : null;
+      return id ? { youtube: id, title: $(f).attr("title") ?? "", category: labels[0] ?? "", name: labels[1] ?? "", alt: "" } : null;
     })
     .get()
-    .filter(Boolean) as { youtube: string; title: string; category: string; name: string }[];
-  // Project tiles (2D page): an <a> to a case study holding a still, its name in the div after the link.
+    .filter(Boolean) as { youtube: string; title: string; category: string; name: string; alt?: string }[];
+  // Facade showreel image (animation-studio city pages): standalone YouTube thumbnail outside an <a>.
+  if (!items.length) {
+    $("img").each((_, img) => {
+      if ($(img).closest("a").length) return;
+      const id = ($(img).attr("src") ?? "").match(/i\.ytimg\.com\/vi\/([\w-]+)/)?.[1];
+      if (id) items.push({ youtube: id, title: "Studio Showreel", category: "", name: "", alt: $(img).attr("alt") ?? "" });
+    });
+  }
+  // Project tiles (2D & animation-studio city pages): an <a> to a case study holding a still, its name in the div/p after the link.
   const tiles = $("a")
-    .filter((_, a) => $(a).find("img").length === 1 && !norm($(a).text()) && $(a).next("div").length === 1 && !$(a).next("div").children().length && !!norm($(a).next("div").text()))
-    .map((_, a) => ({ href: $(a).attr("href") ?? "#", name: norm($(a).next("div").text()), image: $(a).find("img").attr("src") ?? "", alt: $(a).find("img").attr("alt") ?? "" }))
+    .filter((_, a) => $(a).find("img").length === 1 && !norm($(a).text()) && $(a).next("div, p").length === 1 && !$(a).next("div, p").children().length && !!norm($(a).next("div, p").text()))
+    .map((_, a) => ({ href: $(a).attr("href") ?? "#", name: norm($(a).next("div, p").text()), image: $(a).find("img").attr("src") ?? "", alt: $(a).find("img").attr("alt") ?? "" }))
     .get();
   const h = head($);
   const links = $("a")
@@ -814,8 +822,9 @@ export function parseVideos(html: string) {
     .map((_, a) => ({ href: $(a).attr("href") ?? "#", text: norm($(a).text()) }))
     .get()
     .filter((l) => l.text && !(h?.links ?? []).some((x) => x.href === l.href && x.text === l.text));
-  const pieces = [...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []), ...items.flatMap((i) => [i.category, i.name]), ...tiles.map((t) => t.name), ...links.map((l) => l.text)];
-  return { head: h, items, tiles, links, extraHtml: leftovers(source, pieces), source };
+  const buttons = $("button").map((_, b) => norm($(b).text())).get().filter(Boolean);
+  const pieces = [...(h ? [h.eyebrow ?? "", h.h2Html, ...h.introHtml, ...h.links.map((l) => l.text), ...h.callouts.flatMap((c) => [c.label, c.text])] : []), ...items.flatMap((i) => [i.category, i.name]), ...tiles.map((t) => t.name), ...links.map((l) => l.text), ...buttons];
+  return { head: h, items, tiles, links, buttons, extraHtml: leftovers(source, pieces), source };
 }
 
 export type StatTile = { eyebrow?: string; value: string; label: string; stars?: number };

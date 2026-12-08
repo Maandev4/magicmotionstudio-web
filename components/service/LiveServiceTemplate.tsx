@@ -276,7 +276,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
     }
     if (cfg.layout === "videos") {
       const v = parseVideos(S[cfg.section]);
-      const videosOk = v.head && (v.items.length || v.tiles.length) && covers(v.source, [...textOf(v.head), ...v.items.flatMap((i) => [i.category, i.name]), ...v.tiles.map((t) => t.name), ...v.links.map((l) => l.text), ...v.extraHtml]);
+      const videosOk = v.head && (v.items.length || v.tiles.length) && covers(v.source, [...textOf(v.head), ...v.items.flatMap((i) => [i.category, i.name]), ...v.tiles.map((t) => t.name), ...v.links.map((l) => l.text), ...v.buttons, ...v.extraHtml]);
       // Owner 2026-11-25: on pages that set `videosAsRows`, the live tiles render as the portfolio rows the
       // explainer page and the homepage use. Each row keeps the live name, category and video; a row whose project
       // is named in `videoWork` also carries that case study's summary, metrics and facts, which are confirmed copy.
@@ -311,7 +311,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
             // A player with no label under it is the page's reel: its name is the player's own title.
             if (!it.name) {
               const reel = it.title.replace(/^Magic Motion Studio\s*[—–-]\s*/i, "").trim();
-              return { name: reel, href: v.links[0]?.href ?? shared.work.more.href, cta: v.links[0]?.text, headline: reel, story: "", stats: [], bullets: [], poster: `https://i.ytimg.com/vi/${it.youtube}/hqdefault.jpg`, youtube: it.youtube };
+              return { name: reel, href: v.links[0]?.href ?? shared.work.more.href, cta: v.links[0]?.text, headline: reel, story: "", stats: [], bullets: [], poster: `https://i.ytimg.com/vi/${it.youtube}/hqdefault.jpg`, ...(it.alt ? { posterAlt: it.alt } : {}), youtube: it.youtube };
             }
             // Owner-supplied row copy for films with no case study (anime page, 2026-12-02): text and facts from
             // existing copy and the film itself; a case study, when there is one, still wins.

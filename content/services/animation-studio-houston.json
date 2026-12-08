@@ -56,8 +56,33 @@
     }
   ],
   "workRows": [],
-  "related": [],
-  "processImages": [],
+  "related": [
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
+  ],
+  "processImages": [
+    {
+      "image": "/process/01-strategy-call.webp",
+      "alt": "Video call window, two speech bubbles and a bullseye target"
+    },
+    {
+      "image": "/process/03-storyboard-design.webp",
+      "alt": "Storyboard grid of six sketched frames, one coloured in"
+    },
+    {
+      "image": "/process/04-animation-sound.webp",
+      "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+    },
+    {
+      "image": "/process/04-animation-sound.webp",
+      "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+    },
+    {
+      "image": "/process/05-final-delivery.webp",
+      "alt": "Video file flying out of a folder, format tags and a check badge"
+    }
+  ],
   "sections": {
     "hero": 0,
     "process": -1,
@@ -65,24 +90,55 @@
     "decor": []
   },
   "blocks": {
+    "content3": {
+      "section": 3,
+      "tone": "ink",
+      "layout": "videos"
+    },
+    "why2": {
+      "section": 14,
+      "tone": "white",
+      "layout": "process"
+    },
     "content4": {
       "section": 4,
+      "tone": "panel",
+      "carousel": true,
+      "intro": "sentence",
+      "teaser": 2
+    },
+    "why": {
+      "section": 11,
       "tone": "white",
-      "carousel": true
+      "intro": "sentence",
+      "carousel": true,
+      "teaser": 2
+    },
+    "content11": {
+      "section": 12,
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "content12": {
+      "section": 13,
+      "tone": "ink",
+      "intro": "sentence"
     }
   },
   "order": [
     "hero",
     "trust",
+    "changes",
     "content3",
-    "content11",
+    "pricing",
     "why2",
-    "why",
+    "reviews",
+    "band",
     "content4",
-    "content10",
+    "why",
+    "content11",
     "content12",
-    "faq",
-    "reviews"
+    "faq"
   ],
   "skip": [
     "content2",
@@ -91,7 +147,8 @@
     "content7",
     "content8",
     "content9",
-    "what"
+    "what",
+    "content10"
   ],
   "closing": "content13",
   "edits": [],
@@ -104,5 +161,16 @@
       "content8",
       "content9"
     ]
-  }
+  },
+  "videosAsRows": true,
+  "heroExtras": false,
+  "pricingTitle": "Houston animation cost",
+  "pricingHeading": {
+    "before": "Houston animation pricing,",
+    "accent": "published."
+  },
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles"
 }
