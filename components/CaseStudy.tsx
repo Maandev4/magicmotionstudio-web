@@ -19,6 +19,7 @@ import { SeoDeepDive } from "@/components/case-study/SeoDeepDive";
 import { BeeBotStory } from "@/components/case-study/BeeBotStory";
 import { BitBrawlAnimaticCompare, BitBrawlFighters } from "@/components/case-study/BitBrawlStory";
 import { LarryCastExplorer } from "@/components/case-study/LarryStory";
+import { BitzerActs, DolanActs, EnterTechActs, WestBayActs } from "@/components/case-study/ProjectActs";
 import { CraftGrid, type CraftCard } from "@/components/case-study/CraftGrid";
 import site from "@/content/site.json";
 
@@ -65,10 +66,10 @@ function isDeepDiveSection(sec: CaseStudySection, idx: number, total: number): b
   if (sec.kind === "snapshot") return false;
   const h = (sec.h2Text ?? "").trim();
   const eb = (sec.eyebrow ?? "").trim();
-  if (/^(Why |How We |What (a|Goes)|Magic Motion Studio:|Adult Animated Comedy Is|Need (an? |Educational|a )|Have an )/i.test(h)) return true;
-  if (/^(Education Market|Production|Studio|Work With Us)$/i.test(eb)) return true;
+  if (/^(Why |How We Produce|How We Create|What (a|Goes)|Magic Motion Studio:|Adult Animated Comedy Is|Need (an? |Educational|a )|Have an |The Animated Explainer Video That|Questions About )/i.test(h)) return true;
+  if (/^(Education Market|Production|Studio|Work With Us|FAQ)$/i.test(eb)) return true;
   // Project summary SEO essay (long colon title like "Bee-Bot Animation: A 6-Session...")
-  if (idx >= Math.max(2, total - 5) && /:\s+A\s+/i.test(h)) return true;
+  if (idx >= Math.max(2, total - 6) && /:\s+A\s+/i.test(h)) return true;
   return false;
 }
 
@@ -231,7 +232,12 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
   const isBeeBot = work.slug === "bee-bot";
   const isBitBrawl = work.slug === "bitbrawl";
   const isLarry = work.slug === "larry-n-leonard";
-  const isCustomTemplate = isBeeBot || isBitBrawl || isLarry;
+  const isEnterTech = work.slug === "enter-tech";
+  const isBitzer = work.slug === "bitzer-ag";
+  const isWestBay = work.slug === "homes-by-westbay";
+  const isDolan = work.slug === "dolan-christmas-animation";
+  const isCustomTemplate = isBeeBot || isBitBrawl || isLarry || isEnterTech || isBitzer || isWestBay || isDolan;
+  const watchH2 = (isEnterTech || isBitzer || isWestBay) ? liveSections.find((s) => /^Watch the /i.test(s.h2Text ?? ""))?.h2Text : undefined;
 
   // Build 3 published hover-play related case studies (exclude current & notFeatured like Dolan).
   const publishedPool = works.filter((w) => w.path !== work.path && !w.notFeatured);
@@ -268,20 +274,48 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
           { value: "7", label: "California backgrounds" },
           { value: `${site.rating.value} ★`, label: site.rating.label },
         ]
-      : [
-          ...work.metrics,
-          ...(work.metrics.length < 3 && !work.metrics.some((m) => m.value.includes(":"))
+      : isEnterTech
+        ? [
+            { value: "7", label: "IT career episodes" },
+            { value: "10", label: "original characters" },
+            { value: "INCO", label: "global edtech partner" },
+            { value: `${site.rating.value} ★`, label: site.rating.label },
+          ]
+        : isBitzer
+          ? [
+              { value: "8", label: "story scenes" },
+              { value: "1:06", label: "German VO + subtitles" },
+              { value: "2D", label: "character animation" },
+              { value: `${site.rating.value} ★`, label: site.rating.label },
+            ]
+          : isWestBay
             ? [
-                {
-                  value: work.duration.split(" ")[0],
-                  label: work.duration.includes("(")
-                    ? work.duration.replace(/^[^\s]+\s*/, "").replace(/[()]/g, "")
-                    : "runtime",
-                },
+                { value: "8", label: "buyer journey scenes" },
+                { value: "Motion", label: "graphics explainer" },
+                { value: "Cole Media", label: "agency partner" },
+                { value: `${site.rating.value} ★`, label: site.rating.label },
               ]
-            : []),
-          { value: `${site.rating.value} ★`, label: site.rating.label },
-        ].slice(0, 4);
+            : isDolan
+              ? [
+                  { value: "8", label: "painted scenes" },
+                  { value: "0:19", label: "social-native short" },
+                  { value: "2D", label: "animatic to final" },
+                  { value: `${site.rating.value} ★`, label: site.rating.label },
+                ]
+              : [
+                  ...work.metrics,
+                  ...(work.metrics.length < 3 && !work.metrics.some((m) => m.value.includes(":"))
+                    ? [
+                        {
+                          value: work.duration.split(" ")[0],
+                          label: work.duration.includes("(")
+                            ? work.duration.replace(/^[^\s]+\s*/, "").replace(/[()]/g, "")
+                            : "runtime",
+                        },
+                      ]
+                    : []),
+                  { value: `${site.rating.value} ★`, label: site.rating.label },
+                ].slice(0, 4);
 
   const meta: [string, string][] = isBeeBot
     ? [
@@ -304,13 +338,41 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
             ["Genre", "Adult Animated Comedy"],
             ["Studio", "Magic Motion Studio"],
           ]
-        : [
-            ...(work.client ? ([["Client", work.client]] as [string, string][]) : []),
-            ["Format", work.tags.join(" · ")],
-            ["Length", work.duration],
-            ["Year", String(work.year)],
-            ...(work.location ? ([["Location", work.location]] as [string, string][]) : []),
-          ];
+        : isEnterTech
+          ? [
+              ["Client", "INCO Academy"],
+              ["Project Type", "Animation Series"],
+              ["Episodes", "7 Episodes"],
+              ["Studio", "Magic Motion Studio"],
+            ]
+          : isBitzer
+            ? [
+                ["Client", "Bitzer AG"],
+                ["Project Type", "Animated Explainer Video"],
+                ["Language", "German"],
+                ["Studio", "Magic Motion Studio"],
+              ]
+            : isWestBay
+              ? [
+                  ["Client", "Homes by WestBay"],
+                  ["Agency Partner", "Cole Media"],
+                  ["Project Type", "Motion Graphics Animation"],
+                  ["Studio", "Magic Motion Studio"],
+                ]
+              : isDolan
+                ? [
+                    ["Project Type", "Meme Coin Animation"],
+                    ["Token", "DOLAN / Solana"],
+                    ["Theme", "Christmas 2024"],
+                    ["Studio", "Magic Motion Studio"],
+                  ]
+                : [
+                    ...(work.client ? ([["Client", work.client]] as [string, string][]) : []),
+                    ["Format", work.tags.join(" · ")],
+                    ["Length", work.duration],
+                    ["Year", String(work.year)],
+                    ...(work.location ? ([["Location", work.location]] as [string, string][]) : []),
+                  ];
 
   const frames = Object.values(work.frames ?? {}).flat();
   const schema = {
@@ -472,6 +534,7 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
 
           {/* Full-width cinema showcase */}
           <div className="mt-10 w-full max-w-[1120px] lg:mt-12">
+            {watchH2 && <h2 className="sr-only">{watchH2}</h2>}
             <HeroVideoStage
               title={work.title}
               youtube={yt}
@@ -505,7 +568,7 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
                 }`}
               >
                 <dt className="mt-2 text-[15px] text-muted lg:text-[17px]">{s.label}</dt>
-                <dd className="whitespace-nowrap font-[family-name:var(--font-display)] text-[clamp(28px,3.6vw,52px)] font-black leading-none tracking-[-0.04em] text-ink tabular-nums">
+                <dd className="whitespace-nowrap font-[family-name:var(--font-display)] text-[clamp(26px,3.2vw,46px)] font-black leading-none tracking-[-0.04em] text-ink tabular-nums">
                   {s.value}
                 </dd>
               </div>
@@ -1236,6 +1299,14 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
             sections={deepDiveSections}
           />
         </>
+      ) : isEnterTech ? (
+        <EnterTechActs work={work} docs={docs} allSections={liveSections} deepDiveSections={deepDiveSections} />
+      ) : isBitzer ? (
+        <BitzerActs work={work} docs={docs} allSections={liveSections} deepDiveSections={deepDiveSections} />
+      ) : isWestBay ? (
+        <WestBayActs work={work} docs={docs} allSections={liveSections} deepDiveSections={deepDiveSections} />
+      ) : isDolan ? (
+        <DolanActs work={work} docs={docs} allSections={liveSections} deepDiveSections={deepDiveSections} />
       ) : (
         /* =====================================================================
            DEFAULT CASE STUDY ACTS (FOR OTHER PROJECTS UNTIL INDIVIDUALLY CRAFTED)

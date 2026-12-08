@@ -1401,6 +1401,20 @@
    "match": "^(?:h3:\\ Entering\\ the\\ US\\ market\\ or\\ preparing\\ for\\ Demo\\ Day\\?)",
    "reason": "Owner 2026-12-03 (\"remove this text from all the service areas\"): the old closing block is removed on the city pages, including this H3 in it (site-wide slim closing rule, DESIGN-LOCK).",
    "source": "owner 2026-12-03"
+  },
+  {
+   "path": "/educational-animation-series/",
+   "check": "text-overlap",
+   "match": "^0\\.98 0\\.9[2-4]",
+   "reason": "Case study redesign (owner 2026-12-08): 10 character poses and 7 episode cards render as structured interactive components instead of adjacent raw Elementor divs, so the baseline's run-together tokens (\"01pose\"..\"10pose\", \"delivered7\", \"introductiontopics\") no longer glue across tags (0.935). Every live word, heading, image and link renders.",
+   "source": "owner 2026-12-08 (case study redesign)"
+  },
+  {
+   "path": "/homes-by-westbay-real-estate-explainer-video/",
+   "check": "text-overlap",
+   "match": "^0\\.98 0\\.9[1-4]",
+   "reason": "Case study redesign (owner 2026-12-08): 8 scene cards and project specs render as structured interactive components instead of adjacent raw Elementor divs, so the baseline's run-together tokens (\"creditbefore\", \"approvedpre\", \"dospay\", \"graphicsdistributionsocial\") no longer glue across tags. Every live word, heading, image and link renders.",
+   "source": "owner 2026-12-08 (case study redesign)"
   }
  ]
 }

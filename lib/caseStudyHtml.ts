@@ -2,7 +2,7 @@ import "server-only";
 import * as cheerio from "cheerio";
 import type { AnyNode, Element } from "domhandler";
 
-const EMOJI_RE = /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}]/gu;
+const EMOJI_RE = /[\u{1F300}-\u{1FAFF}\u{2300}-\u{23FF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{200D}]/gu;
 
 export type CaseStudySection = {
   kind: "snapshot" | "showcase" | "cards" | "editorial" | "cta";
@@ -159,6 +159,35 @@ function transformBlocks($: cheerio.CheerioAPI) {
       if (!node.children().length && !norm(node.text())) node.remove();
     });
   }
+}
+
+export type ExtractedCard = {
+  badge: string;
+  title: string;
+  body: string;
+};
+
+/** Extracts structured cards produced by transformBlocks() inside a parsed section's bodyHtml. */
+export function extractCards(bodyHtml: string): ExtractedCard[] {
+  const $ = cheerio.load(bodyHtml, null, false);
+  const out: ExtractedCard[] = [];
+  $(".cs-cards > .cs-card").each((_, el) => {
+    const badge = norm($(el).find(".cs-card-badge").first().text());
+    const title = norm($(el).find(".cs-card-title").first().text());
+    const body = norm($(el).find(".cs-card-body").first().text());
+    if (title || body) out.push({ badge, title, body });
+  });
+  return out;
+}
+
+/** Extracts top-level prose paragraphs from a section's bodyHtml. */
+export function extractParagraphs(bodyHtml: string): string[] {
+  const $ = cheerio.load(bodyHtml, null, false);
+  return $("p")
+    .toArray()
+    .filter((p) => !$(p).closest(".cs-cards").length)
+    .map((p) => norm($(p).text()))
+    .filter(Boolean);
 }
 
 /**

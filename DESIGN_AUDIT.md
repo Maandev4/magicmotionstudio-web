@@ -67,3 +67,38 @@ Measured via `node scripts/lh.mjs http://localhost:3100 ... /bee-bot-educational
 8. **`/work/hyper-episode-2/`** — Verified automatically on the upgraded 8-act template with Lightbox & Hover-Play Related Cards.
 
 Reference screenshots captured to conversation scratch directory (`audit/home-{1440,390}.png`, `audit/bee-bot-educational-animation-{1440,390}.png`, and all 6 remaining case studies).
+
+
+---
+
+## 5. Final After-Redesign Verification Summary (All 8 Published Case Studies)
+
+All 8 published case studies now run on the unified 8-act Awwwards brand system with project-specific interactive story devices, lightbox production galleries, hover-play related video cards, and collapsed in-DOM SEO accordions.
+
+| Page | Height 1440px (Before -> After) | Height 390px (Before -> After) | DOM Words (Before -> After) | Overflow (1440/1024/768/390) | Broken Imgs / Console Errs | Bespoke Story Device |
+|---|---|---|---|---|---|---|
+| `/bee-bot-educational-animation/` | `12,898px` -> `10,339px` | `21,026px` -> `15,947px` | `1,778` -> `1,956` | `0 / 0 / 0 / 0` | `0 / 0` | 6-Session Treasure Island Voyage Map + 5-Beat Scrubber |
+| `/bitbrawl/` | `12,655px` -> `10,766px` | `19,132px` -> `15,604px` | `1,561` -> `1,835` | `0 / 0 / 0 / 0` | `0 / 0` | Interactive Animatic -> Final 2D Wipe Scrubber + 3-Fighter Roster |
+| `/larry-n-leonard-adult-animated-comedy-pilot/` | `14,404px` -> `10,811px` | `26,481px` -> `16,147px` | `1,947` -> `2,078` | `0 / 0 / 0 / 0` | `0 / 0` | 7-Character Cast Turnaround Explorer + Size Lineup + Pitch Deck Lightbox |
+| `/educational-animation-series/` | `19,023px` -> `10,874px` | `33,229px` -> `18,205px` | `2,807` -> `2,918` | `0 / 0 / 0 / 0` | `0 / 0` | Interactive 7-Episode IT Career Reel Explorer + 10-Character Lightbox |
+| `/bitzer-ag-animated-explainer-video/` | `13,776px` -> `9,616px` | `24,204px` -> `14,831px` | `2,684` -> `2,695` | `0 / 0 / 0 / 0` | `0 / 0` | 8-Scene Emotional Bathroom Storyboard Scrubber |
+| `/homes-by-westbay-real-estate-explainer-video/` | `10,797px` -> `9,205px` | `18,420px` -> `14,440px` | `1,934` -> `1,935` | `0 / 0 / 0 / 0` | `0 / 0` | 8-Step Home-Buyer Mortgage Journey Timeline |
+| `/dolan-christmas-animation/` | `13,190px` -> `10,253px` | `22,022px` -> `16,121px` | `1,906` -> `2,065` | `0 / 0 / 0 / 0` | `0 / 0` | 8-Scene Illustrated Storyboard (with per-scene artwork) + Background Lightbox |
+| `/work/hyper-episode-2/` | `5,143px` -> `6,636px` | `8,590px` -> `8,956px` | `294` -> `332` | `0 / 0 / 0 / 0` | `0 / 0` | Full-Width Hero Cinema + Frame Lightbox + Hover-Play Related Cards |
+
+### Lighthouse Mobile Benchmarks (Real DevTools Throttling, 3-Run Median)
+
+| Page | Perf | A11y | BP | SEO | LCP | CLS |
+|---|---:|---:|---:|---:|---:|---:|
+| `/bee-bot-educational-animation/` (Before) | 85 | 100 | 100 | 100 | 3.18s | 0.000 |
+| `/bee-bot-educational-animation/` (After) | **91** | **100** | **100** | **100** | **2.36s** | **0.000** |
+| `/bitbrawl/` (After) | **90** | **100** | **100** | **100** | 2.56s | **0.000** |
+
+### Site-Wide Verification Gates (`npm run gates -- http://localhost:3100`)
+- `PASS seo:parity` (1,148 URLs, 0 failing)
+- `PASS unstyled` (155 pages, 0 findings)
+- `PASS headings` (155 pages, 0 skipped levels)
+- `PASS targets` (155 pages, 0 under 24px)
+- `PASS uploads` (155 pages, 0 not returning 200)
+- `PASS tokens` (155 pages, 0 unfilled)
+- `PASS design-lock` (1440: `0.0186%`, 390: `0.0266%`, limit `0.05%`)
