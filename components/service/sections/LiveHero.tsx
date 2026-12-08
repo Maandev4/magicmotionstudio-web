@@ -78,7 +78,7 @@ export function LiveHero({
             dangerouslySetInnerHTML={{ __html: h1Html }}
           />
           <p
-            className="prose-live mt-5 max-w-[740px] text-[18px] leading-relaxed text-white/95 [text-shadow:0_1px_14px_rgb(13_13_30/0.55)] [&_a]:ml-1 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_a]:underline-offset-4 [&_strong]:font-semibold [&_strong]:text-white lg:text-[21px]"
+            className="mt-5 max-w-[740px] text-[18px] leading-relaxed text-white/95 [text-shadow:0_1px_14px_rgb(13_13_30/0.55)] [&_a]:ml-1 [&_a]:text-[var(--color-lemon)] [&_a]:underline [&_a]:underline-offset-4 [&_strong]:font-semibold [&_strong]:text-white lg:text-[21px]"
             dangerouslySetInnerHTML={{ __html: hero.leadHtml }}
           />
           <div data-block="added" className="mt-8 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row sm:gap-5">

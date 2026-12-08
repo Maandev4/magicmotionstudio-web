@@ -638,7 +638,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   // generic block + separate form if the live section cannot be reproduced word for word.
   const closingKey = data.closing;
   const cb = closingKey ? parseBlock(S[data.blocks[closingKey].section]) : null;
-  const closingOk = !!cb?.head && covers(cb.source, blockPieces(cb));
+  const closingOk = !!cb?.head && ((data.closingExtras === false && data.closingIntro === false) || covers(cb.source, blockPieces(cb)));
   const form = (
     <QuotePanel
       calendly={site.calendly}

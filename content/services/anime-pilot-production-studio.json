@@ -55,10 +55,9 @@
   ],
   "workRows": [],
   "related": [
-    "/anime-animation-studio/",
-    "/anime-trailer-production/",
-    "/anime-opening-animation-studio/",
-    "/manga-animation-studio/"
+    "/what-is-anime-animation/",
+    "/how-to-commission-anime-animation/",
+    "/how-to-get-your-manga-animated/"
   ],
   "processImages": [
     {
@@ -101,21 +100,46 @@
   },
   "blocks": {
     "content2": {
-      "layout": "videos"
+      "layout": "videos",
+      "tone": "ink"
+    },
+    "content3": {
+      "section": 7,
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "uses": {
+      "section": 4,
+      "tone": "white",
+      "intro": "sentence",
+      "carousel": true,
+      "teaser": 2
+    },
+    "uses2": {
+      "section": 5,
+      "tone": "panel",
+      "intro": "sentence",
+      "carousel": true,
+      "teaser": 2
+    },
+    "why": {
+      "section": 3,
+      "tone": "ink",
+      "intro": "sentence",
+      "compareRows": 6
     }
   },
   "order": [
     "hero",
     "trust",
     "content2",
-    "content3",
     "process",
+    "reviews",
+    "content3",
     "uses",
     "uses2",
     "why",
-    "reviews",
-    "faq",
-    "cta"
+    "faq"
   ],
   "edits": [
     {
@@ -168,5 +192,13 @@
       "replace": "",
       "note": "Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form)"
     }
-  ]
+  ],
+  "closing": "cta",
+  "videosAsRows": true,
+  "heroStyle": "home",
+  "heroExtras": false,
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles"
 }

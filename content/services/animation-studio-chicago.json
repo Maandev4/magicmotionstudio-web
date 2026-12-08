@@ -136,7 +136,8 @@
     "guide": {
       "section": 14,
       "tone": "panel",
-      "intro": "sentence"
+      "intro": "sentence",
+      "collapse": true
     },
     "content11": {
       "section": 15,

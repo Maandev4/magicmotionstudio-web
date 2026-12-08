@@ -569,6 +569,17 @@ export function parseProcess(html: string) {
     const staged = read("div, span, h3");
     if (staged.length && staged.every((x) => /^stage \d{1,2}$/i.test(x.n))) steps = staged;
   }
+  // Fallback (AU city pages after R2 strips day-count spans): 3+ sequential steps with direct children [div "01"|"1", h3, p] inside a process heading.
+  if (!ok(steps) && !(steps.length && steps.every((x) => /^stage \d{1,2}$/i.test(x.n))) && !$("table").length && /process|how we work/i.test($("h2").first().text())) {
+    const numH3 = $("h3")
+      .filter((_, h) => {
+        const prev = $(h).prev();
+        return prev.is("div") && !prev.children().length && /^\d{1,2}$/.test(norm(prev.text())) && $(h).next("p").length > 0 && $(h).parent().children().length === 3;
+      })
+      .map((_, h) => ({ week: "", n: norm($(h).prev().text()), title: norm($(h).text()), bodyHtml: inner($, $(h).next("p")), tags: [] as string[] }))
+      .get();
+    if (numH3.length >= 3 && numH3.every((s, i) => Number(s.n) === i + 1)) steps = numH3;
+  }
   // Fallback (motion graphics page): "Phase 1 of 5" label beside a block holding the H3 title and the step paragraph.
   if (!ok(steps) && !(steps.length && steps.every((x) => /^stage \d{1,2}$/i.test(x.n)))) {
     const phased = $("h3")
@@ -620,7 +631,9 @@ export function parseProcess(html: string) {
   // The same goes for a closing quote link after the steps ("Get a Free Quote" to /contact/, frame-by-frame page).
   const quoteLinks = $("a[href='/contact/']").filter((_, a) => !$(a).closest("p, h2, h3").length).map((_, a) => norm($(a).text())).get();
   const buttons = [...new Set([...$("button").map((_, b) => norm($(b).text())).get(), ...quoteLinks].filter((t) => t && t.length <= 40))];
-  return { head: h, steps: st, buttons, extraHtml: leftovers(source, [...pieces, ...buttons]), source };
+  const stepTitles = new Set(st.map((x) => x.title));
+  const extraH3 = st.length ? $("h3").map((_, e) => norm($(e).text())).get().filter((t) => t && !stepTitles.has(t)).map((t) => `<h3>${t}</h3>`) : [];
+  return { head: h, steps: st, buttons, extraHtml: [...extraH3, ...leftovers(source, [...pieces, ...buttons, ...extraH3])], source };
 }
 
 /** FAQ: live accordion buttons (question span) followed by the answer div. */

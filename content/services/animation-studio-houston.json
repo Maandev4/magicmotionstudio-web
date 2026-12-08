@@ -122,7 +122,8 @@
     "content12": {
       "section": 13,
       "tone": "ink",
-      "intro": "sentence"
+      "intro": "sentence",
+      "collapse": true
     }
   },
   "order": [

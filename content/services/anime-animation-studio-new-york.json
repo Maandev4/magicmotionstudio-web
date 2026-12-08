@@ -55,10 +55,9 @@
   ],
   "workRows": [],
   "related": [
-    "/anime-animation-studio/",
-    "/anime-animation-studio-pricing-breakdown/",
-    "/how-to-get-your-manga-animated/",
-    "/vtuber-animation-cost/"
+    "/what-is-anime-animation/",
+    "/how-to-commission-anime-animation/",
+    "/how-to-get-your-manga-animated/"
   ],
   "processImages": [],
   "sections": {
@@ -71,7 +70,37 @@
   },
   "blocks": {
     "content2": {
-      "layout": "videos"
+      "layout": "videos",
+      "tone": "ink"
+    },
+    "content3": {
+      "section": 4,
+      "tone": "white",
+      "intro": "sentence",
+      "carousel": true,
+      "teaser": 2
+    },
+    "content4": {
+      "section": 5,
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "uses": {
+      "section": 6,
+      "tone": "white",
+      "intro": "sentence",
+      "carousel": true,
+      "teaser": 2
+    },
+    "why": {
+      "section": 7,
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "uses2": {
+      "section": 8,
+      "tone": "ink",
+      "intro": "sentence"
     }
   },
   "order": [
@@ -79,12 +108,12 @@
     "trust",
     "content2",
     "content3",
+    "reviews",
     "content4",
     "uses",
     "why",
     "uses2",
-    "faq",
-    "reviews"
+    "faq"
   ],
   "closing": "cta",
   "edits": [
@@ -101,5 +130,12 @@
   ],
   "skip": [
     "what"
-  ]
+  ],
+  "videosAsRows": true,
+  "heroStyle": "home",
+  "heroExtras": false,
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles"
 }

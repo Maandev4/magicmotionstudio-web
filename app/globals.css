@@ -367,3 +367,37 @@ header a, header summary, a.rounded-full, button.rounded-full, .btn { font-famil
 .post-col [data-head-h2] { margin-top: 0.25rem; }
 .post-col section .prose-live, .post-col section p[class*="max-w-"] { max-width: none; }
 .post-col .post-prose .pp-stats { grid-template-columns: minmax(0, 1fr); }
+
+
+/* Case study editorial story (2026-12-08): structured studio breakdown replacing raw .cs-live dumps. */
+.cs-editorial { color: var(--color-ink-2); font-size: 17px; line-height: 1.7; }
+.cs-editorial h2 { margin: 56px 0 16px; color: var(--color-ink); font-family: var(--font-display); font-size: clamp(28px, 3vw, 42px); font-weight: 800; line-height: 1.08; letter-spacing: -0.03em; max-width: 28ch; }
+.cs-editorial h2:first-child { margin-top: 0; }
+.cs-editorial h3 { margin: 28px 0 8px; color: var(--color-ink); font-family: var(--font-display); font-size: 20px; font-weight: 700; }
+.cs-editorial p { max-width: 72ch; margin-top: 0.75em; }
+.cs-editorial a { color: var(--color-pink-ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.cs-editorial strong { color: var(--color-ink); font-weight: 700; }
+.cs-editorial img { max-width: 100%; height: auto; border-radius: 20px; border: 1px solid var(--color-line); background: var(--color-paper); margin-top: 16px; }
+.cs-editorial iframe { width: 100%; aspect-ratio: 16 / 9; height: auto; border-radius: 20px; border: 0; margin-top: 20px; }
+.cs-editorial div:has(> :nth-child(3) img):not(:has(h2)) { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 18px; margin-top: 20px; }
+.cs-editorial button { display: none; }
+.cs-editorial .cs-dot { display: inline-block; width: 8px; height: 8px; border-radius: 999px; background: var(--color-pink); margin-right: 6px; vertical-align: middle; }
+.cs-editorial .cs-pills { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 16px 0; }
+.cs-editorial .cs-pill { border-radius: 999px; border: 1px solid var(--color-line-2); background: var(--color-paper); padding: 6px 14px; font-family: var(--font-display); font-size: 13px; font-weight: 700; color: var(--color-ink); }
+.cs-editorial .cs-specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 24px 0; }
+.cs-editorial .cs-spec { border-radius: 18px; border: 1px solid var(--color-line-2); background: var(--color-paper); padding: 16px 18px; }
+.cs-editorial .cs-spec dt { font-family: var(--font-display); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-faint); }
+.cs-editorial .cs-spec dd { margin-top: 4px; font-family: var(--font-display); font-size: 16px; font-weight: 700; color: var(--color-ink); }
+.cs-editorial .cs-steps { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 16px; list-style: none; padding: 0; margin: 24px 0; }
+.cs-editorial .cs-step { display: flex; flex-direction: column; gap: 10px; border-radius: 22px; border: 1px solid var(--color-line-2); background: var(--color-paper); padding: 22px; }
+.cs-editorial .cs-step-num { display: inline-flex; width: fit-content; border-radius: 999px; background: var(--color-ink); color: var(--color-lemon); padding: 4px 12px; font-family: var(--font-display); font-size: 13px; font-weight: 800; }
+.cs-editorial .cs-step-title { display: block; font-family: var(--font-display); font-size: 18px; font-weight: 700; color: var(--color-ink); }
+.cs-editorial .cs-step-body p { margin-top: 6px; font-size: 15px; line-height: 1.6; color: var(--color-muted); }
+.cs-editorial details.faq { margin-top: 12px; border: 1px solid var(--color-line-2); border-radius: 18px; background: var(--color-paper); padding: 18px 22px; }
+.cs-editorial details.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; font-family: var(--font-display); font-weight: 700; color: var(--color-ink); }
+.cs-editorial details.faq summary::-webkit-details-marker { display: none; }
+.cs-editorial details.faq summary::after { content: "+"; color: var(--color-pink-ink); font-size: 20px; line-height: 1; }
+.cs-editorial details.faq[open] summary::after { content: "–"; }
+.cs-editorial details.faq > div { margin-top: 10px; }
+.cs-editorial div:has(> article) { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 16px; margin-top: 24px; }
+.cs-editorial article { border: 1px solid var(--color-line-2); border-radius: 22px; background: var(--color-paper); padding: 22px; font-size: 15px; }

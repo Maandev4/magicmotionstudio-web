@@ -136,7 +136,8 @@
     "content10": {
       "section": 13,
       "tone": "panel",
-      "intro": "sentence"
+      "intro": "sentence",
+      "collapse": true
     },
     "content11": {
       "section": 14,

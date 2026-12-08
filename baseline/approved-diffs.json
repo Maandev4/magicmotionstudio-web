@@ -547,9 +547,9 @@
   {
    "check": "text-overlap",
    "path": "/anime-pilot-production-studio/",
-   "match": "^0\\.98 0\\.(8[5-9]|9[0-7]?)$|^0\\.98 0\\.9$",
-   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present. Updated 2026-12-01: Sweden Rock Festival tile removed (on hold) and step durations shown as \"Timeline based on scope\" (owner answer 3); 0.9.",
-   "source": "owner brief 2026-11-20"
+   "match": "^0\\.98 0\\.(8[5-9]|9[0-7])\\d*$|^0\\.98 0\\.9$",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present. Updated 2026-12-01: Sweden Rock Festival tile removed (on hold) and step durations shown as \"Timeline based on scope\" (owner answer 3); Updated 2026-12-08: slim closing + Living Wall hero (0.899).",
+   "source": "owner brief 2026-11-20; 2026-12-08"
   },
   {
    "check": "text-overlap",

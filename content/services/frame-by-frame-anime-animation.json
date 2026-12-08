@@ -55,10 +55,9 @@
   ],
   "workRows": [],
   "related": [
-    "/anime-animation-studio/",
-    "/animation-portfolio/",
-    "/anime-opening-animation-studio/",
-    "/anime-trailer-production/"
+    "/what-is-anime-animation/",
+    "/how-to-commission-anime-animation/",
+    "/how-to-get-your-manga-animated/"
   ],
   "processImages": [
     {
@@ -97,23 +96,42 @@
       "layout": "videos",
       "tone": "ink"
     },
+    "why2": {
+      "section": 7,
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "uses": {
+      "section": 5,
+      "tone": "white",
+      "intro": "sentence",
+      "carousel": true,
+      "teaser": 2
+    },
     "why": {
       "section": 4,
-      "tone": "white",
-      "layout": "content"
+      "tone": "panel",
+      "layout": "content",
+      "intro": "sentence",
+      "compareRows": 6
+    },
+    "content3": {
+      "section": 3,
+      "tone": "ink",
+      "intro": "sentence"
     }
   },
   "order": [
     "hero",
     "trust",
     "content2",
-    "why2",
     "process",
+    "reviews",
+    "why2",
     "uses",
     "why",
     "content3",
-    "faq",
-    "reviews"
+    "faq"
   ],
   "skip": [
     "what"
@@ -144,5 +162,11 @@
     "BitBrawl Animation Teaser",
     "Patchy, Meme Coin Anime",
     "Japanese Style 2D Animation"
-  ]
+  ],
+  "heroStyle": "home",
+  "heroExtras": false,
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles"
 }

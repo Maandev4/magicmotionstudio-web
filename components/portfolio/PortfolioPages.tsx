@@ -49,7 +49,7 @@ export function PortfolioPage({ doc }: { doc: Doc }) {
   const items = portfolioItems();
   return (
     <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
-      <LiveHero h1Html={doc.h1Html} hero={{ ...hero, eyebrow, extraHtml: hero.extraHtml.filter((x) => x.trim() !== eyebrow) }} ok wall={WALL} />
+      <LiveHero h1Html={doc.h1Html} hero={{ ...hero, eyebrow, extraHtml: hero.extraHtml.filter((x) => x.trim() !== eyebrow) }} ok wall={WALL} heroStyle="home" />
       <Trust />
       <section aria-labelledby="work-h" className="stage" data-block="added">
         <div className={`${WRAP} py-16 lg:py-20`}>
@@ -95,7 +95,7 @@ export function CaseStudiesIndex({ doc }: { doc: Doc }) {
   const hero = { eyebrow, leadHtml: lead, ctas: [], bullets: [], items: [], links: [], stats: [], extraHtml: [], source: "" } as unknown as ReturnType<typeof parseHero>;
   return (
     <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
-      <LiveHero h1Html={doc.h1Html} hero={hero} ok wall={WALL} />
+      <LiveHero h1Html={doc.h1Html} hero={hero} ok wall={WALL} heroStyle="home" />
       <Trust />
       <section aria-label="Case studies" className="stage" data-block="live" data-live="cards">
         <div className={`${WRAP} py-16 lg:py-20`}>

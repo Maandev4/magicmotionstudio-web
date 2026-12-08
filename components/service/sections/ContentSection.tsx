@@ -57,6 +57,33 @@ export function Extras({ items, dark, className = "mt-8", more }: { items: strin
     else groups.push(x);
   }
   const flat = groups.flatMap((g) => (typeof g === "object" && g.lines.length < 3 ? g.lines.map((l) => `<strong>${g.label}</strong> ${l}`) : [g]));
+  const hasBox = flat.some((x) => typeof x === "object");
+  const boxItems = hasBox ? flat.filter((x) => typeof x === "object") as { label: string; lines: string[] }[] : [];
+  const restItems = hasBox ? flat.filter((x) => typeof x !== "object") as string[] : [];
+  if (hasBox && boxItems.length === 1 && restItems.length > 0 && restItems.every((s) => LABELLED.test(s))) {
+    return (
+      <div className={`${className} grid gap-5 lg:grid-cols-2`}>
+        {boxItems.map((x, i) => (
+          <div key={i} className={`rounded-[24px] border-2 p-6 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`}>
+            <p className={`font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.1em] ${dark ? "text-white/60" : "text-ink-2"}`}>{x.label}</p>
+            <ul className="mt-3 flex flex-col gap-2.5">
+              {x.lines.map((l, j) => (
+                <li key={j} className={`flex gap-2.5 text-[16px] leading-snug ${dark ? "text-white/80" : "text-ink-2"}`}>
+                  <span aria-hidden className={dark ? "text-white/40" : "text-faint"}>–</span>
+                  <span dangerouslySetInnerHTML={{ __html: l }} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+        <div className={`flex flex-col justify-center gap-4 rounded-[24px] border-2 p-6 ${dark ? "border-white/20 bg-white/[0.06]" : "border-ink bg-ink text-white"}`}>
+          {restItems.map((x, i) => (
+            <p key={i} className={`prose-live text-[16px] leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/85 [&_a]:text-[var(--color-lemon)] [&_strong]:text-[var(--color-lemon)]" : "text-white/85 [&_a]:text-[var(--color-lemon)] [&_strong]:block [&_strong]:font-[family-name:var(--font-display)] [&_strong]:text-[13px] [&_strong]:uppercase [&_strong]:tracking-[0.08em] [&_strong]:text-[var(--color-lemon)]"}`} dangerouslySetInnerHTML={{ __html: x }} />
+          ))}
+        </div>
+      </div>
+    );
+  }
   return (
     <div className={`${className} flex max-w-[72ch] flex-col gap-3`}>
       {flat.map((x, i) =>
@@ -85,8 +112,10 @@ export function Extras({ items, dark, className = "mt-8", more }: { items: strin
         // A line that is only links ("Los Angeles", "New York" … with no separators) shows as a row of link chips.
         /^(\s*<a [^>]*>[^<]*<\/a>\s*){2,}$/.test(x) ? (
           <p key={i} className={`flex flex-wrap gap-2 [&_a]:inline-flex [&_a]:min-h-11 [&_a]:items-center [&_a]:rounded-full [&_a]:border [&_a]:px-4 [&_a]:text-[15px] [&_a]:font-semibold ${dark ? "[&_a]:border-white/30 [&_a]:text-white hover:[&_a]:border-white" : "[&_a]:border-line-3 [&_a]:text-ink hover:[&_a]:border-ink"}`} dangerouslySetInnerHTML={{ __html: x }} />
+        ) : /^<h3>[\s\S]*<\/h3>$/.test(x) ? (
+          <h3 key={i} className={`mt-2 font-[family-name:var(--font-display)] text-[19px] font-bold ${dark ? "text-white" : "text-ink"}`} dangerouslySetInnerHTML={{ __html: x.slice(4, -5) }} />
         ) : (
-        <p key={i} className={`prose-live text-[17px] leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2 [&_strong]:text-ink"}`} dangerouslySetInnerHTML={{ __html: x }} />
+          <p key={i} className={`prose-live text-[17px] leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)] [&_strong]:text-white" : "text-ink-2 [&_strong]:text-ink"}`} dangerouslySetInnerHTML={{ __html: x }} />
         ),
       )}
     </div>
