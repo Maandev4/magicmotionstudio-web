@@ -153,6 +153,8 @@ export type LiveServiceData = {
   pricingGlass?: boolean;
   /** Hero stat row and "What you get" card removed (owner 2026-12-03). */
   cleanHero?: boolean;
+  /** "home": full-screen Living Wall centered hero matching the homepage (owner 2026-12-08). */
+  heroStyle?: "home";
   /** Target of the pricing card's "See the full cost breakdown" link (the pricing page points at its own guide). */
   pricingMoreHref?: string;
   /** "What changes" block data for this page (built from its own live copy); defaults to the explainer page's. */
