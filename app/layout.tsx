@@ -25,7 +25,17 @@ const ORGANIZATION = {
   name: site.name,
   url: "https://magicmotionstudio.com",
   logo: `https://magicmotionstudio.com${site.logo}`,
+  description:
+    "Animated explainer video company and 2D, anime, motion graphics, and 3D animation studio serving brands across the United States and Australia.",
   email: site.email,
+  priceRange: "$2,500 - $5,000",
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: site.rating.value,
+    reviewCount: String(site.rating.count),
+    bestRating: String(site.rating.best),
+    worstRating: "1",
+  },
   areaServed: [
     { "@type": "Country", name: "United States" },
     { "@type": "Country", name: "Australia" },

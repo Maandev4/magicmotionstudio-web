@@ -704,7 +704,17 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         <PortfolioSection
           rows={rows}
           filters={data.workTabs ? shared.work.filters : undefined}
-          industryLinks={data.workTabs ? shared.work.industryLinks : undefined}
+          industryLinks={
+            data.workTabs
+              ? {
+                  label: shared.work.industryLinks.label,
+                  links: [
+                    { label: "Explainer video production", href: "/explainer-video-production/" },
+                    ...shared.work.industryLinks.links,
+                  ],
+                }
+              : undefined
+          }
           currentPath={doc.path}
           heading={wb?.head ? <div data-block="live" data-live="work-head"><SectionHead h={wb.head} dark center /></div> : sharedHead}
           after={data.workCards !== false && wb && (wb.cards.length || wb.links.length) ? <LiveBlock b={wb} tone="ink" label="work" hideHead scroller /> : undefined}

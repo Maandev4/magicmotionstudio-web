@@ -151,3 +151,76 @@ function stripPrices(value: unknown): unknown {
 }
 
 export const jsonLd = (data: unknown) => ({ __html: JSON.stringify(data).replace(/</g, "\\u003c") });
+
+export type ServiceEnrich = {
+  name: string;
+  serviceType: string;
+  currency?: "USD" | "AUD";
+  plans?: { name: string; headline: string; who: string; price: number }[];
+  city?: string;
+};
+
+/**
+ * Ensures every money page and archive carries complete BreadcrumbList + US/AU Service + verified Offer schema
+ * without stripping any existing live nodes.
+ */
+export function enrichSchema(
+  schema: { "@context": string; "@graph": unknown[] } | null,
+  doc: Doc,
+  opts?: { service?: ServiceEnrich },
+) {
+  const url = doc.seo.canonical;
+  const graph: Node[] = schema?.["@graph"] ? [...(schema["@graph"] as Node[])] : [];
+  const hasType = (t: string) => graph.some((n) => typesOf(n).includes(t));
+
+  if (doc.path !== "/" && !hasType("BreadcrumbList")) {
+    graph.push({
+      "@type": "BreadcrumbList",
+      "@id": `${url}#breadcrumb`,
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://magicmotionstudio.com/" },
+        { "@type": "ListItem", position: 2, name: doc.h1 || doc.title, item: url },
+      ],
+    });
+  }
+
+  if (opts?.service) {
+    const s = opts.service;
+    const areaServed: Node[] = s.currency === "AUD"
+      ? [{ "@type": "Country", name: "Australia" }, { "@type": "Country", name: "United States" }]
+      : [{ "@type": "Country", name: "United States" }, { "@type": "Country", name: "Australia" }];
+    if (s.city) areaServed.unshift({ "@type": "City", name: s.city });
+
+    const offers = s.plans?.length
+      ? s.plans.map((p) => ({
+          "@type": "Offer",
+          name: `${p.name} plan`,
+          description: `${p.headline}. ${p.who}`,
+          price: p.price,
+          priceCurrency: s.currency ?? "USD",
+          url,
+        }))
+      : undefined;
+
+    const existing = graph.find((n) => typesOf(n).includes("Service"));
+    if (existing) {
+      existing.provider ??= { "@id": "https://magicmotionstudio.com/#organization" };
+      existing.areaServed ??= areaServed;
+      if (offers && !existing.offers) existing.offers = offers;
+    } else {
+      graph.push({
+        "@type": "Service",
+        "@id": `${url}#service`,
+        name: s.name,
+        serviceType: s.serviceType,
+        url,
+        description: doc.seo.description,
+        provider: { "@id": "https://magicmotionstudio.com/#organization" },
+        areaServed,
+        ...(offers ? { offers } : {}),
+      });
+    }
+  }
+
+  return graph.length ? { "@context": "https://schema.org", "@graph": graph } : null;
+}

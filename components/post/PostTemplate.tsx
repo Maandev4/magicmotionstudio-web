@@ -235,9 +235,38 @@ export function PostTemplate({ doc }: { doc: Doc }) {
               </summary>
               <div className="pb-2 pt-1">{tocList}</div>
             </details>
-            <div className="sticky top-28 hidden max-h-[calc(100vh-8rem)] overflow-y-auto rounded-[20px] border-2 border-line bg-white p-3 lg:block">
-              <p className="px-3 pb-2 pt-1 font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.08em] text-ink-2">On this page</p>
-              {tocList}
+            <div className="sticky top-28 hidden flex-col gap-4 lg:flex">
+              <div className="max-h-[calc(100vh-19rem)] overflow-y-auto rounded-[20px] border-2 border-line bg-white p-3">
+                <p className="px-3 pb-2 pt-1 font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.08em] text-ink-2">On this page</p>
+                {tocList}
+              </div>
+              <div data-block="added" className="rounded-[20px] bg-[#0d0d1e] p-5 text-white">
+                <p className="font-[family-name:var(--font-display)] text-[11px] font-bold uppercase tracking-[0.1em] text-[var(--color-lemon)]">
+                  Magic Motion Studio
+                </p>
+                <p className="mt-1.5 font-[family-name:var(--font-display)] text-[18px] font-black leading-snug text-white">
+                  {svc.anime ? "Need a custom anime film?" : svc.href === "/3d-animation/" ? "Need a 3D animation?" : "Need an animated video?"}
+                </p>
+                <p className="mt-1.5 text-[13px] leading-relaxed text-white/75">
+                  {svc.anime
+                    ? "Frame-by-frame anime trailers, PVs & pilots. Fixed quote in 24h."
+                    : svc.href === "/3d-animation/"
+                      ? "3D product demos, character reels & visualization. Custom quote in 24h."
+                      : "Explainers from $2,500. Delivered in 3–4 weeks. ★ 4.9 Google."}
+                </p>
+                <a
+                  href="#book"
+                  className="mt-4 inline-flex min-h-11 w-full items-center justify-center rounded-full bg-[var(--color-lemon)] px-4 font-[family-name:var(--font-display)] text-[14px] font-bold text-ink transition hover:brightness-95"
+                >
+                  Get a price in 24h →
+                </a>
+                <a
+                  href={svc.href}
+                  className="mt-2 inline-flex min-h-10 w-full items-center justify-center rounded-full border border-white/20 px-4 font-[family-name:var(--font-display)] text-[13px] font-bold text-white/90 transition hover:border-white hover:text-white"
+                >
+                  {svc.label} →
+                </a>
+              </div>
             </div>
           </aside>
         )}

@@ -315,10 +315,10 @@
       "note": "Owner 2026-11-19: '14 Days' in the title → '3–4 Weeks' (accuracy fix; same approved 3–4 weeks pattern as the body) (title, og:title, twitter:title)"
     },
     {
-      "find": "Pricing upfront. 14 days.",
-      "replace": "Pricing upfront. 3 to 4 weeks.",
+      "find": "Custom 2D animated explainer videos that convert investors and early users. Built for pitch decks, product launches, and Demo Day. Pricing upfront. 14 days.",
+      "replace": "Custom 2D startup explainer videos for seed and Series A launches. Pitch decks, product demos & landing pages from $2,500, in 3 to 4 weeks.",
       "in": "head",
-      "note": "Meta description: same wording as the already-approved body/schema edit"
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 161ch description to 139ch keeping R2 3 to 4 weeks + $2,500"
     },
     {
       "find": "Startup Explainer Video Production in 14 Days",
@@ -415,10 +415,10 @@
   ],
   "/motion-graphics-services/": [
     {
-      "find": "Script, voiceover, animation and every social format, delivered in 3 to 4 weeks.",
-      "replace": "Script, voiceover and animation delivered in 3 to 4 weeks, with social formats on the Growth plan.",
+      "find": "Custom motion graphics video for brands, SaaS and broadcast. Script, voiceover, animation and every social format, delivered in 3 to 4 weeks. Free quote in 24 hours.",
+      "replace": "Custom motion graphics video production for US SaaS, finance & tech brands. Script, voiceover & animation from $2,500, delivered in 3 to 4 weeks.",
       "in": "head",
-      "note": "Owner 2026-11-20: social formats come with the Growth plan (accuracy fix) (meta, og/twitter description)"
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 183ch truncated description to 145ch keeping R2 + Growth-only social cuts accuracy"
     }
   ],
   "/2d-animation-styles/": [
@@ -2369,6 +2369,48 @@
       "find": "and <a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a> for clients",
       "replace": "and <a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a> for clients",
       "note": "owner SEO/design update 2026-12-01: \"motion graphics\" link pointed at the 2D page; now the motion graphics page"
+    }
+  ],
+  "/saas-explainer-video/": [
+    {
+      "find": "SaaS Explainer Video Production | Animated Product Demo Videos | Magic Motion Studio",
+      "replace": "SaaS Explainer Video Production | Fixed Price From $2,500",
+      "in": "head",
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 84ch truncated title to 57ch with $2,500 CTR hook"
+    },
+    {
+      "find": "Animated SaaS explainer videos that convert free trials into paying customers. Custom UI animation, product demos, and onboarding videos. Free quote in 24 hours.",
+      "replace": "Custom SaaS explainer videos built to drive demos and trial sign-ups. Script, voiceover & animation from $2,500, delivered in 3 to 4 weeks.",
+      "in": "head",
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 161ch description to 139ch"
+    }
+  ],
+  "/3d-animation/": [
+    {
+      "find": "3D Animation Studio | 3D Animation Services | Magic Motion Studio",
+      "replace": "3D Animation Studio & Services | Magic Motion Studio",
+      "in": "head",
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 65ch title to 52ch"
+    },
+    {
+      "find": "3D animation studio producing character animation, kids and family content, commercials and 3D explainer video. Modelled, rigged and rendered in-house. Free quote in 24 hours.",
+      "replace": "3D animation studio producing character reels, product visualizations & commercials for US brands. Modelled, rigged & rendered in-house. Quote in 24h.",
+      "in": "head",
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 175ch description to 150ch (R7 compliant)"
+    }
+  ],
+  "/what-is-anime-animation/": [
+    {
+      "find": "What Is Anime Animation? A Complete Guide from a Working Anime Studio",
+      "replace": "What Is Anime Animation? A Studio Guide (2026)",
+      "in": "head",
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 69ch title to 46ch for higher CTR from US pos #11"
+    },
+    {
+      "find": "What Is Anime Animation? its definition, history from 1917 to today, how it is made, visual techniques, genres, major studios and why it has become a $25 billion industry.",
+      "replace": "What is anime animation, how is it made frame by frame, and how does it differ from Western cartoons? A practical guide from a working anime studio.",
+      "in": "head",
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 171ch description to 148ch"
     }
   ]
 }

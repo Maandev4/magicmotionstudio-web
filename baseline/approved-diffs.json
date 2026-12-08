@@ -1422,6 +1422,42 @@
    "match": "^0\\.98 0\\.9[0-4]",
    "reason": "Case studies index redesign (owner 2026-12-08): interactive hover-play showcase separates card category badges from titles so baseline tag-glued tokens no longer appear (0.91). Every live word, link, image and alt renders.",
    "source": "owner 2026-12-08 (case studies showcase)"
+  },
+  {
+   "path": "/saas-explainer-video/",
+   "check": "title",
+   "reason": "US SEMrush SEO pass (owner 2026-12-09): shortened 84-char truncated title to 57 chars keeping primary keyword + $2,500 CTR hook.",
+   "source": "owner 2026-12-09 (US SEMrush money-page SEO pass)"
+  },
+  {
+   "path": "/saas-explainer-video/",
+   "check": "description",
+   "reason": "US SEMrush SEO pass (owner 2026-12-09): shortened 161-char description to 139 chars with $2,500 and 3 to 4 week delivery.",
+   "source": "owner 2026-12-09 (US SEMrush money-page SEO pass)"
+  },
+  {
+   "path": "/3d-animation/",
+   "check": "title",
+   "reason": "US SEMrush SEO pass (owner 2026-12-09): shortened 65-char title to 52 chars keeping primary keyword.",
+   "source": "owner 2026-12-09 (US SEMrush money-page SEO pass)"
+  },
+  {
+   "path": "/3d-animation/",
+   "check": "description",
+   "reason": "US SEMrush SEO pass (owner 2026-12-09): shortened 175-char truncated description to 150 chars (R7 quote-only compliant).",
+   "source": "owner 2026-12-09 (US SEMrush money-page SEO pass)"
+  },
+  {
+   "path": "/what-is-anime-animation/",
+   "check": "title",
+   "reason": "US SEMrush SEO pass (owner 2026-12-09): shortened 69-char truncated title to 46 chars to lift CTR from US pos #11.",
+   "source": "owner 2026-12-09 (US SEMrush money-page SEO pass)"
+  },
+  {
+   "path": "/what-is-anime-animation/",
+   "check": "description",
+   "reason": "US SEMrush SEO pass (owner 2026-12-09): shortened 171-char truncated description to 148 chars.",
+   "source": "owner 2026-12-09 (US SEMrush money-page SEO pass)"
   }
  ]
 }

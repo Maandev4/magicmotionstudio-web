@@ -12,8 +12,9 @@ import { ArchiveList } from "@/components/ArchiveList";
 import { archivePosts } from "@/lib/archives";
 import { LegalPage } from "@/components/LegalPage";
 import { ContactPage } from "@/components/ContactPage";
-import { jsonLd, pageSchema } from "@/lib/schema";
-import { applyEdits, getLiveService, getService, liveFaq, withOneFaq } from "@/lib/service";
+import { enrichSchema, jsonLd, pageSchema } from "@/lib/schema";
+import { applyEdits, getLiveService, getService, liveFaq, servicePricing, withOneFaq } from "@/lib/service";
+import pricingData from "@/content/pricing.json";
 import { ServiceTemplate } from "@/components/service/ServiceTemplate";
 import { CaseStudiesIndex, PortfolioPage } from "@/components/portfolio/PortfolioPages";
 import { LiveServiceTemplate } from "@/components/service/LiveServiceTemplate";
@@ -56,11 +57,23 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
   // Live-content variant: same structured data pipeline as the generic page (pageSchema), with the page's approved edits.
   if (live) {
     const edited = applyEdits(doc, live.edits);
-    // FAQPage only where the live page has one (no new structured data before launch); it then lists the visible questions.
     const liveBase = pageSchema(edited, live.schemaDrop ?? []);
-    // The VideoObject names the video the page shows (owner SEO pass 2026-12-01): fields from the page config.
     if (liveBase && live.videoSchema) for (const n of liveBase["@graph"] as Record<string, unknown>[]) if (n["@type"] === "VideoObject") Object.assign(n, live.videoSchema);
-    const liveSchema = /"FAQPage"/.test(JSON.stringify(liveBase)) ? withOneFaq(liveBase, edited.seo.canonical, liveFaq(edited, live).items) : liveBase;
+    const faqItems = liveFaq(edited, live).items;
+    const isCustom = (pricingData.customQuote as string[]).includes(live.pricingCategory);
+    const plans = isCustom ? [] : servicePricing(live.pricingCategory, live.currency).plans;
+    const cityMatch = path.match(/-(new-york|los-angeles|san-francisco|chicago|miami|austin|washington-dc|atlanta|boston|portland|philadelphia|dallas|houston|seattle|texas|sydney|melbourne|brisbane|perth|adelaide|canberra)\/$/);
+    const city = cityMatch?.[1].replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()).replace(/\bDc\b/, "DC");
+    const enriched = enrichSchema(liveBase, edited, {
+      service: {
+        name: edited.h1 || edited.title,
+        serviceType: live.pricingCategory === "anime" ? "Anime animation studio" : live.pricingCategory === "3d" ? "3D animation studio" : live.pricingCategory === "2d" ? "2D animation studio" : live.pricingCategory === "motion" ? "Motion graphics video production" : "Animated explainer video production",
+        currency: live.currency === "AUD" ? "AUD" : "USD",
+        plans: plans.length ? plans : undefined,
+        city,
+      },
+    });
+    const liveSchema = faqItems.length > 0 ? withOneFaq(enriched, edited.seo.canonical, faqItems) : enriched;
     return (
       <>
         {liveSchema && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(liveSchema)} />}
@@ -73,8 +86,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
   // City pages that are WordPress posts (template "location", step 6) use the same post template.
   if ((doc.template === "post" || doc.template === "location") && rolledOutPosts.has(path)) {
     const edited = applyEdits(doc, []);
-    // FAQPage only where the live post has one (no new structured data before launch); it then lists the visible questions.
-    const base = pageSchema(edited);
+    const base = enrichSchema(pageSchema(edited), edited);
     const postSchema = /"FAQPage"/.test(JSON.stringify(base)) ? withOneFaq(base, edited.seo.canonical, postFaqItems(edited.sections.map((s) => s.html))) : base;
     return (
       <>
@@ -83,7 +95,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
       </>
     );
   }
-  const schema = pageSchema(doc);
+  const schema = enrichSchema(pageSchema(doc), doc);
   return (
     <>
       {schema && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema)} />}

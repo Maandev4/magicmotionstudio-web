@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { BlogCard } from "@/components/home/BlogCard";
 import { ArchiveFilter, type ArchiveItem } from "@/components/ArchiveFilter";
 import type { Doc } from "@/lib/content";
@@ -52,6 +53,22 @@ export function ArchiveList({ title, posts }: { title: string; posts: Doc[] }) {
           <p className="mx-auto mt-5 max-w-[58ch] text-[19px] leading-relaxed text-white/80">
             Practical studio guides on explainer videos, anime production, pricing benchmarks, and scriptwriting.
           </p>
+          <nav aria-label="Animation services" className="mt-7 flex flex-wrap items-center justify-center gap-2">
+            {[
+              { label: "Explainer video services", href: "/explainer-video-production/" },
+              { label: "Explainer video pricing", href: "/explainer-video-pricing/" },
+              { label: "2D animation studio", href: "/2d-animation-studio/" },
+              { label: "Anime animation studio", href: "/anime-animation-studio/" },
+            ].map((l) => (
+              <Link
+                key={l.href}
+                href={l.href}
+                className="inline-flex min-h-10 items-center rounded-full border border-white/15 bg-white/[0.06] px-4 font-[family-name:var(--font-display)] text-[13px] font-bold text-white transition hover:border-[var(--color-lemon)] hover:text-[var(--color-lemon)]"
+              >
+                {l.label} <span aria-hidden className="ml-1.5">→</span>
+              </Link>
+            ))}
+          </nav>
         </div>
       </header>
       <div className="bg-panel">
