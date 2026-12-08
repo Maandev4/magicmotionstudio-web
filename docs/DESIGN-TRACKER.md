@@ -21,23 +21,23 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 3 | `/explainer-video-pricing/` | Core | Approved | d685f21, e7e90a1 | AU line removed on this page (owner 2026-12-01) |
 | 4 | `/about-us/` | Core | Approved | c66076d | Founder block rebuilt; section rhythm |
 | 5 | `/contact/` | Core | Ready for review | 4ddb647 | Icon contact rows, hidden form states 2026-12-03 |
-| 6 | `/animation-portfolio/` | Core | Not started |  |  |
-| 7 | `/case-studies/` | Core | Not started |  |  |
-| 8 | `/blogs/` | Core | Ready for review | 88ee8e6 | All posts as Related-articles cards 2026-12-03 |
-| 9 | `/privacy-policy/` | Core | Not started |  |  |
-| 10 | `/terms/` | Core | Not started |  |  |
+| 6 | `/animation-portfolio/` | Core | Ready for review | 55b84f1 | Homepage Living Wall hero + trust band + dark grid 2026-12-08 |
+| 7 | `/case-studies/` | Core | Ready for review | 55b84f1 | Homepage Living Wall hero + trust band + dark cards 2026-12-08 |
+| 8 | `/blogs/` | Core | Ready for review | 55b84f1 | Dark studio header + topic filter tabs + Show more (SSR crawlable) 2026-12-08 |
+| 9 | `/privacy-policy/` | Core | Ready for review | 55b84f1 | Dark ink studio header + readable 760px column 2026-12-08 |
+| 10 | `/terms/` | Core | Ready for review | 55b84f1 | Dark ink studio header + readable 760px column 2026-12-08 |
 | 11 | `/2d-animation-studio/` | Service | Approved | 74927c4 | Approved 2026-12-03; Lighthouse deferred to the end of the rollout (owner) |
 | 12 | `/3d-animation/` | Service | Approved | 79f97be | Done per owner 2026-12-03 ("Do not touch"); 3D redesign 2026-12-02 |
 | 13 | `/motion-graphics-services/` | Service | Approved | b617d46 | Approved by owner 2026-12-03 |
-| 14 | `/animation-video-cost/` | Service | Not started |  |  |
+| 14 | `/animation-video-cost/` | Service | Ready for review | 55b84f1 | Living Wall hero, locked explainer rhythm, scrollX compare, slim closing 2026-12-08 |
 | 15 | `/anime-animation-studio/` | Service | Approved | 79f97be | Approved by owner 2026-12-03 |
-| 16 | `/anime-music-video-production/` | Service | Not started |  |  |
-| 17 | `/anime-opening-animation-studio/` | Service | Not started |  |  |
-| 18 | `/anime-pilot-production-studio/` | Service | Not started |  |  |
-| 19 | `/anime-style-marketing-video/` | Service | Not started |  |  |
-| 20 | `/anime-trailer-production/` | Service | Not started |  |  |
-| 21 | `/frame-by-frame-anime-animation/` | Service | Not started |  |  |
-| 22 | `/manga-animation-studio/` | Service | Not started |  |  |
+| 16 | `/anime-music-video-production/` | Service | Ready for review | 55b84f1 | Living Wall hero, R7 quote-only, dark video rows, alternating rhythm 2026-12-08 |
+| 17 | `/anime-opening-animation-studio/` | Service | Ready for review | 55b84f1 | Living Wall hero, R7 quote-only, dark video rows, alternating rhythm 2026-12-08 |
+| 18 | `/anime-pilot-production-studio/` | Service | Ready for review | 55b84f1 | Living Wall hero, R7 quote-only, dark video rows, alternating rhythm 2026-12-08 |
+| 19 | `/anime-style-marketing-video/` | Service | Ready for review | 55b84f1 | Living Wall hero, R7 quote-only, dark video rows, alternating rhythm 2026-12-08 |
+| 20 | `/anime-trailer-production/` | Service | Ready for review | 55b84f1 | Living Wall hero, R7 quote-only, dark video rows, alternating rhythm 2026-12-08 |
+| 21 | `/frame-by-frame-anime-animation/` | Service | Ready for review | 55b84f1 | Living Wall hero, R7 quote-only, dark video rows, alternating rhythm 2026-12-08 |
+| 22 | `/manga-animation-studio/` | Service | Ready for review | 55b84f1 | Living Wall hero, R7 quote-only, dark video rows, alternating rhythm 2026-12-08 |
 | 23 | `/real-estate-explainer-video/` | Industry | Approved | 6690474 | Healthcare/SaaS pattern 2026-12-03 |
 | 24 | `/corporate-explainer-video/` | Industry | Approved | 6b7cb42 | Design pass 2026-12-03 (why us, types, cost, explained, accordion) |
 | 25 | `/saas-explainer-video/` | Industry | Approved | 172ee02 | Design pass 2026-12-03: pricing H2, heading spacing site-wide, intros + Read more, compact why section |
@@ -69,17 +69,17 @@ Blog template 1 = 67 rows (66 pages + the post template). Not tracked: the two c
 | 51 | `/animation-studio-portland/` | Animation-studio cities | Ready for review | b1f7169 | Homepage Living Wall hero + locked explainer pattern 2026-12-08 |
 | 52 | `/animation-studio-seattle/` | Animation-studio cities | Ready for review | b1f7169 | Homepage Living Wall hero + locked explainer pattern 2026-12-08 |
 | 53 | `/animation-studio-washington-dc/` | Animation-studio cities | Ready for review | b1f7169 | Homepage Living Wall hero + locked explainer pattern 2026-12-08 |
-| 54 | `/anime-animation-studio-new-york/` | Anime cities | Not started |  |  |
-| 55 | `/anime-animation-studio-los-angeles/` | Anime cities | Not started |  |  |
-| 56 | `/anime-animation-studio-san-francisco/` | Anime cities | Not started |  |  |
-| 57 | `/anime-animation-studio-chicago/` | Anime cities | Not started |  |  |
-| 58 | `/anime-animation-studio-seattle/` | Anime cities | Not started |  |  |
-| 59 | `/anime-animation-studio-texas/` | Anime cities | Not started |  |  |
-| 60 | `/bitbrawl/` | Case studies | Not started |  |  |
-| 61 | `/bee-bot-educational-animation/` | Case studies | Not started |  |  |
-| 62 | `/bitzer-ag-animated-explainer-video/` | Case studies | Not started |  |  |
-| 63 | `/larry-n-leonard-adult-animated-comedy-pilot/` | Case studies | Not started |  |  |
-| 64 | `/educational-animation-series/` | Case studies | Not started |  |  |
-| 65 | `/homes-by-westbay-real-estate-explainer-video/` | Case studies | Not started |  |  |
-| 66 | `/dolan-christmas-animation/` | Case studies | Not started |  | Dolan rule: published, never on homepage hero, service pages, ads or share images |
+| 54 | `/anime-animation-studio-new-york/` | Anime cities | Ready for review | 55b84f1 | Living Wall hero, R7 quote-only, dark video rows, alternating rhythm 2026-12-08 |
+| 55 | `/anime-animation-studio-los-angeles/` | Anime cities | Ready for review | 55b84f1 | Living Wall hero, R7 quote-only, dark video rows, alternating rhythm 2026-12-08 |
+| 56 | `/anime-animation-studio-san-francisco/` | Anime cities | Ready for review | 55b84f1 | Living Wall hero, R7 quote-only, dark video rows, alternating rhythm 2026-12-08 |
+| 57 | `/anime-animation-studio-chicago/` | Anime cities | Ready for review | 55b84f1 | Living Wall hero, R7 quote-only, dark video rows, alternating rhythm 2026-12-08 |
+| 58 | `/anime-animation-studio-seattle/` | Anime cities | Ready for review | 55b84f1 | Living Wall hero, R7 quote-only, dark video rows, alternating rhythm 2026-12-08 |
+| 59 | `/anime-animation-studio-texas/` | Anime cities | Ready for review | 55b84f1 | Living Wall hero, R7 quote-only, dark video rows, alternating rhythm 2026-12-08 |
+| 60 | `/bitbrawl/` | Case studies | Ready for review | 55b84f1 | 1200px grid, Trust Band, structured .cs-editorial cards (0 unstyled) 2026-12-08 |
+| 61 | `/bee-bot-educational-animation/` | Case studies | Ready for review | 55b84f1 | 1200px grid, Trust Band, structured .cs-editorial + scene cards (0 unstyled) 2026-12-08 |
+| 62 | `/bitzer-ag-animated-explainer-video/` | Case studies | Ready for review | 55b84f1 | 1200px grid, Trust Band, structured .cs-editorial cards (0 unstyled) 2026-12-08 |
+| 63 | `/larry-n-leonard-adult-animated-comedy-pilot/` | Case studies | Ready for review | 55b84f1 | 1200px grid, Trust Band, structured .cs-editorial cards (0 unstyled) 2026-12-08 |
+| 64 | `/educational-animation-series/` | Case studies | Ready for review | 55b84f1 | 1200px grid, Trust Band, structured .cs-editorial cards (0 unstyled) 2026-12-08 |
+| 65 | `/homes-by-westbay-real-estate-explainer-video/` | Case studies | Ready for review | 55b84f1 | 1200px grid, Trust Band, structured .cs-editorial cards (0 unstyled) 2026-12-08 |
+| 66 | `/dolan-christmas-animation/` | Case studies | Ready for review | 55b84f1 | 1200px grid, Trust Band, structured .cs-editorial + scene cards (Dolan rule kept) 2026-12-08 |
 | 67 | Blog post template (all posts) | Blog template | Ready for review | c2be1fe | Topics list left (sticky), article right; also the 12 2D city posts |
