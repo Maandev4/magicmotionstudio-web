@@ -10,6 +10,12 @@
       "find": "Freelancers on Fiverr or Upwork are the next tier",
       "replace": "Freelancers are the next tier",
       "note": "Owner 2026-11-19: no Fiverr/Upwork mentions (structured data)"
+    },
+    {
+      "find": "Animation Video Cost in 2026: Complete Pricing Guide",
+      "replace": "Animation Video Cost (2026): Real Prices From $2,500",
+      "in": "head",
+      "note": "US GSC SEO pass 2026-12-09: added $2,500 CTR price anchor to 13,864-impression Page 1 title (52ch)"
     }
   ],
   "/anime-pilot-production-studio/": [
@@ -310,9 +316,9 @@
   "/startup-explainer-video/": [
     {
       "find": "Startup Explainer Video Production in 14 Days",
-      "replace": "Startup Explainer Video Production in 3–4 Weeks",
+      "replace": "Startup Explainer Videos From $2,500 | 3–4 Week Delivery",
       "in": "head",
-      "note": "Owner 2026-11-19: '14 Days' in the title → '3–4 Weeks' (accuracy fix; same approved 3–4 weeks pattern as the body) (title, og:title, twitter:title)"
+      "note": "US GSC SEO pass 2026-12-09: upgraded 47ch title (1,981 impr, 0.05% CTR @ Pos 7.7) with $2,500 anchor + plural Videos (56ch, keeping R2 3–4 weeks)"
     },
     {
       "find": "Custom 2D animated explainer videos that convert investors and early users. Built for pitch decks, product launches, and Demo Day. Pricing upfront. 14 days.",
@@ -399,6 +405,12 @@
       "find": "Produced in Toon Boom Harmony, the same package used by Netflix, Disney, Cartoon Network and Nickelodeon.",
       "replace": "Produced in Toon Boom Harmony.",
       "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no Warner Bros or Disney claim (whole studio list removed with it)"
+    },
+    {
+      "find": "Explainer video pricing from $2,500. Script, voiceover, animation and revisions included. No hidden fees, every price published upfront.",
+      "replace": "Flat-rate explainer video pricing: $2,500 Launch or $5,000 Growth. No hourly billing, script to 4K delivery in 3 to 4 weeks. See full cost breakdown.",
+      "in": "head",
+      "note": "US GSC SEO pass 2026-12-09: upgraded description (8,370 impr, 0.13% CTR) with flat-rate, Launch/Growth prices, no hourly billing & 3 to 4 weeks (149ch)"
     }
   ],
   "/animation-portfolio/": [
@@ -436,6 +448,12 @@
       "find": "At Magic Motion Studio, character rigging is produced in",
       "replace": "At Magic Motion Studio, character rigging for our <a href=\"/2d-animation-studio/\">2D animation services</a> is produced in",
       "note": "owner SEO/design update 2026-12-01: internal link to /2d-animation-studio/ (anchor \"2D animation services\")"
+    },
+    {
+      "find": "Every major 2D animation styles explained: flat design, frame-by-frame, cutout, motion graphics, whiteboard and more. Includes cost tiers and timelines.",
+      "replace": "Every major 2D animation style explained: flat design, frame-by-frame, cutout, motion graphics, whiteboard and more. Includes cost tiers and timelines.",
+      "in": "head",
+      "note": "US GSC SEO pass 2026-12-09: fixed live grammar typo 'Every major 2D animation styles explained' -> 'style' on 12,814-impression Page 1 post (151ch)"
     }
   ],
   "/how-long-does-2d-animation-take/": [
@@ -2411,6 +2429,28 @@
       "replace": "What is anime animation, how is it made frame by frame, and how does it differ from Western cartoons? A practical guide from a working anime studio.",
       "in": "head",
       "note": "US SEMrush SEO pass 2026-12-09: shortened 171ch description to 148ch"
+    }
+  ],
+  "/explainer-video-production-new-york/": [
+    {
+      "find": "Explainer Video Production Company in New York | From $2,500",
+      "replace": "Explainer Video Production New York (NYC) | From $2,500",
+      "in": "head",
+      "note": "US GSC SEO pass 2026-12-09: added NYC alongside New York (319 impr @ Pos 2.8 + 279 NYC impr @ Pos 4.3, 0.33% CTR, 55ch)"
+    },
+    {
+      "find": "Explainer video production for New York startups and fintech brands. Custom 2D animation with every price published upfront. No quote wall.",
+      "replace": "NYC explainer video production for New York startups, SaaS & fintech brands. Fixed pricing from $2,500, delivered in 3 to 4 weeks. No quote wall.",
+      "in": "head",
+      "note": "US GSC SEO pass 2026-12-09: added NYC, SaaS, $2,500 & 3 to 4 week delivery to NY description (145ch)"
+    }
+  ],
+  "/explainer-video-production/": [
+    {
+      "find": "Custom animated explainer videos built to convert. 1,000+ videos delivered worldwide. SaaS, startups, enterprise brands. Get a free quote in 24 hours.",
+      "replace": "Custom animated explainer video production for US startups, SaaS & enterprise brands. Fixed pricing from $2,500, 1,000+ delivered in 3 to 4 weeks.",
+      "in": "head",
+      "note": "US GSC SEO pass 2026-12-09: upgraded core pillar description (3,229 impr, 0.12% CTR) with US focus, $2,500 fixed pricing & 3 to 4 weeks (146ch)"
     }
   ]
 }

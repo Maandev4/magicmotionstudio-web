@@ -27,7 +27,8 @@ export function proxy(req: NextRequest) {
 
   const { pathname, search } = req.nextUrl;
   const isFile = /\.[a-z0-9]{2,5}$/i.test(pathname);
-  if (!pathname.startsWith("/_next/") && !pathname.startsWith("/api/") && !isFile) {
+  const isDomainTypo = /^\/magicmotionstudio\.com(\/|$)/i.test(pathname);
+  if (!pathname.startsWith("/_next/") && !pathname.startsWith("/api/") && (!isFile || isDomainTypo)) {
     const key = canonicalKey(pathname);
     const target = resolve(key) ?? (key !== pathname ? key : null);
     if (target === 410) return goneResponse();
