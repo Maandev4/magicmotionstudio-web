@@ -34,49 +34,77 @@ const Col = ({ title, links }: { title: string; links: L[] }) => (
   </div>
 );
 
-const LOCATION_LINK = `inline-flex min-h-11 items-center text-white/60 transition-colors hover:text-white lg:min-h-8 ${FOCUS}`;
+const LOCATION_LINK = `inline-flex min-h-11 items-center text-white/65 transition-colors hover:text-[var(--color-lemon)] lg:min-h-8 ${FOCUS}`;
 
-// Keeps each location link in the HTML (closed <details>) so it stays crawlable.
+// Keeps every location link in the HTML (closed <details>) so all 41 city pages stay crawlable
+// while presenting a clean, balanced United States + Australia directory when expanded.
 function Locations() {
-  const columns = site.locations.map((c) => ({ title: c.title, links: c.links.slice(0, 6) }));
-  const overflow = site.locations.flatMap((c) => c.links.slice(6).map((l) => ({ ...l, label: `Studio ${l.label}` })));
+  const auExplainer = site.moreLocations
+    .filter((l) => l.href.startsWith("/explainer-video-production-"))
+    .map((l) => ({ ...l, label: l.label.replace(/^Explainer\s+/i, "") }));
+  const au2d = site.moreLocations
+    .filter((l) => l.href.startsWith("/2d-animation-services-in-"))
+    .map((l) => ({ ...l, label: l.label.replace(/^2D\s+/i, "") }));
+  const auCols = [
+    { title: "Explainer Video Production", links: auExplainer },
+    { title: "2D Animation", links: au2d },
+  ];
   return (
     <details className="group border-t border-white/10">
       <summary className={`flex min-h-14 cursor-pointer list-none items-center gap-3 text-sm text-white/60 transition-colors hover:text-white [&::-webkit-details-marker]:hidden ${FOCUS}`}>
         Locations
         <span aria-hidden className="text-base leading-none transition group-open:rotate-45 motion-reduce:transition-none">+</span>
       </summary>
-      <div className="grid grid-cols-2 gap-x-6 gap-y-8 pb-8 pt-2 text-sm lg:grid-cols-4">
-        {columns.map((c) => (
-          <div key={c.title} className="min-w-0">
-            <h2 className="!text-sm !font-medium !leading-snug !tracking-normal text-white/80">{c.title}</h2>
-            <ul className="mt-2">
-              {c.links.map((l) => (
-                <li key={l.href}>
-                  <Link href={l.href} className={LOCATION_LINK}>
-                    {l.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+      <div className="space-y-8 pb-10 pt-2 text-sm">
+        <div>
+          <p className="mb-4 font-[family-name:var(--font-display)] text-[11px] font-bold uppercase tracking-[0.14em] text-[var(--color-lemon)]">
+            United States
+          </p>
+          <div className="grid grid-cols-2 gap-x-6 gap-y-8 lg:grid-cols-[1fr_1fr_1fr_1.55fr]">
+            {site.locations.map((c) => {
+              const wide = c.links.length > 6;
+              return (
+                <div key={c.title} className={`min-w-0 ${wide ? "col-span-2 lg:col-span-1" : ""}`}>
+                  <h2 className="!text-sm !font-semibold !leading-snug !tracking-normal text-white">
+                    {c.title.replace(/\s+Locations$/i, "")}
+                  </h2>
+                  <ul className={`mt-2 ${wide ? "grid grid-cols-2 gap-x-4" : ""}`}>
+                    {c.links.map((l) => (
+                      <li key={l.href}>
+                        <Link href={l.href} className={LOCATION_LINK}>
+                          {l.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
           </div>
-        ))}
+        </div>
+
+        <div className="border-t border-white/10 pt-7">
+          <p className="mb-4 font-[family-name:var(--font-display)] text-[11px] font-bold uppercase tracking-[0.14em] text-[var(--color-lemon)]">
+            Australia
+          </p>
+          <div className="grid grid-cols-1 gap-x-8 gap-y-6 md:grid-cols-2">
+            {auCols.map((c) => (
+              <div key={c.title} className="min-w-0">
+                <h2 className="!text-sm !font-semibold !leading-snug !tracking-normal text-white">{c.title}</h2>
+                <ul className="mt-2 grid grid-cols-2 gap-x-6 sm:grid-cols-3">
+                  {c.links.map((l) => (
+                    <li key={l.href}>
+                      <Link href={l.href} className={LOCATION_LINK}>
+                        {l.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
-      <details className="group/more pb-8 text-sm">
-        <summary className={`inline-flex min-h-11 cursor-pointer list-none items-center gap-2 text-white/60 transition-colors hover:text-white [&::-webkit-details-marker]:hidden ${FOCUS}`}>
-          More locations
-          <span aria-hidden className="leading-none transition group-open/more:rotate-45 motion-reduce:transition-none">+</span>
-        </summary>
-        <ul className="mt-2 grid grid-cols-2 gap-x-6 lg:grid-cols-4">
-          {[...overflow, ...site.moreLocations].map((l) => (
-            <li key={l.href}>
-              <Link href={l.href} className={LOCATION_LINK}>
-                {l.label}
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </details>
     </details>
   );
 }

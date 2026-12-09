@@ -1494,6 +1494,13 @@
    "check": "description",
    "reason": "US GSC SEO pass (owner 2026-12-09): added US positioning, $2,500 fixed pricing & 3 to 4 week delivery to core pillar description (3,229 impr, 0.12% CTR, 146ch).",
    "source": "owner 2026-12-09 (US GSC SEO pass)"
+  },
+  {
+   "path": "/how-to-write-an-explainer-video-script/",
+   "check": "text-overlap",
+   "match": "^0\\.98 0\\.9[3-9]",
+   "reason": "Footer Locations directory cleanup (owner 2026-12-09): removing repeated 'Locations' suffixes from footer column headings took overlap from 0.940 to 0.939 (0.001 below the general 0.94 floor); every body word on the post renders unchanged.",
+   "source": "owner 2026-12-09 (footer locations cleanup)"
   }
  ]
 }
