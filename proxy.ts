@@ -4,6 +4,17 @@ import { canonicalKey, resolve } from "@/lib/redirects";
 
 const noindex = "noindex, nofollow";
 
+// ISO 3166-1 alpha-2 country codes blocked at the Vercel Edge (overridable via GEO_BLOCK_COUNTRIES env var).
+// Default: India (IN), Bangladesh (BD), Sri Lanka (LK).
+const BLOCKED_COUNTRIES = new Set(
+  (process.env.GEO_BLOCK_COUNTRIES ?? "IN,BD,LK")
+    .split(",")
+    .map((c) => c.trim().toUpperCase())
+    .filter(Boolean),
+);
+
+const CRAWLER_META = /^\/(robots\.txt|sitemap\.xml|sitemap_index\.xml|(?:page|post|local)-sitemap\.xml|locations\.kml)$/;
+
 /** Constant-time string comparison to avoid timing leaks on staging basic auth. */
 function safeEqual(a: string, b: string): boolean {
   const len = Math.max(a.length, b.length);
@@ -12,6 +23,25 @@ function safeEqual(a: string, b: string): boolean {
     diff |= (a.charCodeAt(i) || 0) ^ (b.charCodeAt(i) || 0);
   }
   return diff === 0;
+}
+
+function geoBlockedResponse(pathname: string) {
+  const baseHeaders = {
+    "Cache-Control": "private, no-store",
+    "Vary": "x-vercel-ip-country",
+    "X-Robots-Tag": noindex,
+    "X-Content-Type-Options": "nosniff",
+  };
+  if (pathname.startsWith("/api/")) {
+    return NextResponse.json({ ok: false, error: "Region unavailable" }, { status: 403, headers: baseHeaders });
+  }
+  return new NextResponse(
+    `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Access Restricted</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0d0d1e;color:#f5f5f7;font-family:system-ui,-apple-system,sans-serif;padding:24px;text-align:center}main{max-width:440px}h1{font-size:24px;margin:0 0 12px}p{margin:0;color:#a9a9bc;line-height:1.6;font-size:15px}</style></head><body><main><h1>Website Unavailable in Your Region</h1><p>This website is not available in your country or region.</p></main></body></html>`,
+    {
+      status: 403,
+      headers: { "content-type": "text/html; charset=utf-8", ...baseHeaders },
+    },
+  );
 }
 
 function goneResponse() {
@@ -39,6 +69,13 @@ export function proxy(req: NextRequest) {
   const { pathname, search } = req.nextUrl;
   // Block protocol-relative open redirects (e.g. //evil.com/path or /\evil.com) before canonicalization.
   const normalizedPath = "/" + pathname.replace(/^[/\\]+/, "");
+
+  // Edge geo-blocking using Vercel's verified x-vercel-ip-country header (never cached across regions).
+  const country = req.headers.get("x-vercel-ip-country")?.trim().toUpperCase();
+  if (country && BLOCKED_COUNTRIES.has(country) && !CRAWLER_META.test(normalizedPath)) {
+    return geoBlockedResponse(normalizedPath);
+  }
+
   const isFile = /\.[a-z0-9]{2,5}$/i.test(normalizedPath);
   const isDomainTypo = /^\/magicmotionstudio\.com(\/|$)/i.test(normalizedPath);
   if (!normalizedPath.startsWith("/_next/") && !normalizedPath.startsWith("/api/") && (!isFile || isDomainTypo)) {
