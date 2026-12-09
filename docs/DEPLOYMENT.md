@@ -55,3 +55,12 @@ git push -u origin add-government-page   →  preview URL + all checks run
 # review the preview, merge the PR          →  live on magicmotionstudio.com in ~1–2 minutes
 ```
 Small text fixes can be made directly with Claude Code: "Update the pricing FAQ, open a PR." Then review and merge.
+
+## 6. Free-plan safeguards (owner decision 2026-11-02, replaces branch protection)
+
+- Flow: feature branch → PR into `staging` → PR `staging` → `main`. Never push to `main` directly.
+- Merge into `main` only when every CI check is green **and** the owner has said "approve".
+- `.husky/pre-push` blocks pushes to `main` and runs lint, types, content validator and build before any push.
+- `.github/workflows/ci.yml` runs all checks on every PR; fix any failure before asking to merge.
+- Vercel: production deploys only from `main`; `staging` and PRs get preview URLs; no auto-promote.
+- Every PR into `main` carries the checklist in `.github/pull_request_template.md`.

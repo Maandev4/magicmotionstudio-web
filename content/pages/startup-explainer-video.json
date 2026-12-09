@@ -1,0 +1,500 @@
+{
+  "path": "/startup-explainer-video/",
+  "wpId": 28246,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Startup Explainer Video Production in 14 Days",
+    "description": "Custom 2D animated explainer videos that convert investors and early users. Built for pitch decks, product launches, and Demo Day. Pricing upfront. 14 days.",
+    "canonical": "https://magicmotionstudio.com/startup-explainer-video/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Startup Explainer Video",
+      "og:description": " Startup Explainer Video Studio · New York Get funded.Get understood.Get customers. Magic Motion Studio produces custom 2D animated explainer videos for startups from pre-seed to Series A. Landing page conversions, investor pitches, Product Hunt launches, and",
+      "og:url": "https://magicmotionstudio.com/startup-explainer-video/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-25T11:00:39+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "startup explainer video",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-05-02T09:28:50+00:00",
+      "article:modified_time": "2026-10-25T11:00:39+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Startup Explainer Video Production in 14 Days",
+      "twitter:description": "Custom 2D animated explainer videos that convert investors and early users. Built for pitch decks, product launches, and Demo Day. Pricing upfront. 14 days.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "14 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2023/07/radial-pattern09.svg",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2023/07/radial-pattern09.svg",
+          "width": "200",
+          "height": "200",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/startup-explainer-video/#webpage",
+          "url": "https://magicmotionstudio.com/startup-explainer-video/",
+          "name": "Startup Explainer Video Production in 14 Days",
+          "datePublished": "2026-05-02T09:28:50+00:00",
+          "dateModified": "2026-10-25T11:00:39+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2023/07/radial-pattern09.svg"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/usman/",
+          "name": "Usman",
+          "url": "https://magicmotionstudio.com/author/usman/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/eee65cf6f061dd98371f45027a734a3c446d86ce6ca99d0f661f5ac3fda31723?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/eee65cf6f061dd98371f45027a734a3c446d86ce6ca99d0f661f5ac3fda31723?s=96&amp;d=mm&amp;r=g",
+            "caption": "Usman",
+            "inLanguage": "en-US"
+          },
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Startup Explainer Video Production in 14 Days",
+          "description": "Custom 2D animated explainer videos that convert investors and early users. Built for pitch decks, product launches, and Demo Day. Pricing upfront. 14 days.",
+          "datePublished": "2026-05-02T09:28:50+00:00",
+          "dateModified": "2026-10-25T11:00:39+00:00",
+          "keywords": "startup explainer video",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2023/07/radial-pattern09.svg"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/usman/",
+            "name": "Usman"
+          },
+          "@type": "Article",
+          "name": "Startup Explainer Video Production in 14 Days",
+          "@id": "https://magicmotionstudio.com/startup-explainer-video/#schema-288890",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/startup-explainer-video/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/startup-explainer-video/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/startup-explainer-video/#service",
+          "name": "Startup Explainer Video Production",
+          "alternateName": [
+            "startup pitch video",
+            "investor explainer video",
+            "animated startup video"
+          ],
+          "description": "Magic Motion Studio produces custom 2D animated explainer videos for startups at all stages, from pre-seed to Series A. Each video is built to explain your product, convert landing page visitors, support investor pitches, and reduce onboarding churn.",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": {
+            "@type": "GeoShape",
+            "name": "Worldwide"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Startup Explainer Video Packages",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Starter Package",
+                "description": "60-second 2D animated explainer video for pre-seed and bootstrap startups",
+                "price": 2500,
+                "priceCurrency": "USD",
+                "eligibleCustomerType": "Business"
+              },
+              {
+                "@type": "Offer",
+                "name": "Pro Package",
+                "description": "90-second premium explainer with custom characters for investor pitches and Product Hunt",
+                "price": 5000,
+                "priceCurrency": "USD",
+                "eligibleCustomerType": "Business"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://magicmotionstudio.com/startup-explainer-video/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is a startup explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A startup explainer video is a short animated video, typically 60 to 90 seconds, that explains what a startup does, who it serves, and why it matters. It is used on landing pages, investor pitch decks, Product Hunt launches, and onboarding flows to communicate a product's value proposition quickly and clearly."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does a startup explainer video cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Startup explainer videos from Magic Motion Studio start at $2,500 for a complete 60-second 2D animated video. The Pro package at $5,000 includes up to 90 seconds with custom character design, social media cuts, and source files. View our full pricing at magicmotionstudio.com/explainer-video-pricing/."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does it take to produce a startup explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Our standard production timeline is 14 business days from brief to final delivery. This covers the discovery call, script, style frames, storyboard, voiceover, animation, and final delivery in all required formats."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need a finished product to make an explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. 2D animation shows what you are building, not what you have already built. This makes it the ideal format for pre-launch, beta, and MVP stage startups whose product is still evolving. We work from your brief, wireframes, or concept, not a finished product."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use the explainer video in my investor pitch deck?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Every package includes an investor-ready MP4 that can be embedded directly into your pitch deck. A 90-second animated video inside your deck replaces 10 to 15 slides of product explanation and lets you spend investor time on traction, market size, and team instead."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the ideal length for a startup explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For landing pages: 60 to 90 seconds. For investor pitches: 90 seconds to 2 minutes. For onboarding flows: 60 seconds or less. For Product Hunt: 60 to 90 seconds. The goal in every case is to communicate one clear message before the viewer's attention drops."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between a startup explainer video and a pitch video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A startup explainer video focuses on explaining the product to potential customers. A pitch video is designed specifically for investors and includes the problem, solution, market opportunity, traction, and team. Magic Motion Studio produces both, and both use the same 2D animation production pipeline."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should I choose 2D animation or live action for my startup?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For most early-stage startups, 2D animation is the stronger choice. It does not require a finished product, it is significantly cheaper to update as your product evolves, it requires no studio, actors, or locations, and it consistently outperforms live action on B2B platforms like LinkedIn and YouTube for SaaS and tech products."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What file formats will I receive?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Every package includes MP4 (web-optimised), MOV (broadcast quality), 1:1 square cut for Instagram and Facebook, and 9:16 vertical cut for TikTok, Reels, and YouTube Shorts. Pro packages include full source files."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What do I need to provide to get started?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You need a completed startup brief covering your product, target audience, core problem you solve, desired conversion action, and brand guidelines. We provide the brief form after your first consultation. You do not need a finished product, a script, or visual assets."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Explainer Videos",
+              "item": "https://magicmotionstudio.com/explainer-video-production/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Startup Explainer Videos",
+              "item": "https://magicmotionstudio.com/startup-explainer-video/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Get funded. Get understood. Get customers.",
+  "h1Html": "Get funded.<br>Get <span class=\"acc\">understood.</span><br>Get customers.",
+  "title": "Startup Explainer Video",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><div><img width=\"979\" height=\"1027\" src=\"/wp-content/uploads/2023/07/radial-pattern09.svg\" alt=\"Radial Pattern09 - Magic Motion Studio\" title=\"Startup Explainer Video 1\"></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2023/07/radial-pattern09.svg",
+          "title": "Radial Pattern09 - Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><span></span><span>Startup Explainer Video Studio · New York</span></div><div></div><p>Magic Motion Studio produces custom 2D animated explainer videos for startups from pre-seed to Series A. Landing page conversions, investor pitches, Product Hunt launches, and onboarding flows — all in 14 business days.</p><div><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a><a href=\"/animation-portfolio/\">See Our Work</a></div><div><div><div>1,000<span>+</span></div><div>Videos delivered</div></div><div><div>14<span>-day</span></div><div>Turnaround</div></div><div><div>5.0<span>★</span></div><div>Client rating</div></div><div><div>50<span>+</span></div><div>Industries served</div></div></div></div><div><div><div>What you get</div><div>A startup explainer video that works on every channel.</div></div><div><div><div><svg><polyline></polyline></svg></div> Professional scriptwriting included </div><div><div><svg><polyline></polyline></svg></div> Custom 2D animation, no templates </div><div><div><svg><polyline></polyline></svg></div> Professional voiceover in 20+ languages </div><div><div><svg><polyline></polyline></svg></div> Social cuts: 1:1 square and 9:16 vertical </div><div><div><svg><polyline></polyline></svg></div> Full commercial rights transferred </div><div><div><svg><polyline></polyline></svg></div> Investor-ready MP4 for pitch decks </div></div><a href=\"/explainer-video-pricing/\"> View Pricing <svg><path></path></svg></a></div></div></section></div>"
+    },
+    {
+      "kind": "testimonials",
+      "heading": "What clients say after we deliver.",
+      "html": "<div><section><div><p>Client reviews</p><h2>What clients say after we deliver.</h2><div><b>5.0</b><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>from 8 verified client reviews on Upwork</span></div><div><div><div><div></div><div><div>Luis S.</div><div>Founder &amp; Creative Director, Coat Studio · Bronx, NY</div></div></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Sep 2023</span></div><div>\"Samsara\" anime short film teaser</div><p>“I had the privilege of working with [Magic Motion Studio] on a 2D animation project, and I must say, they surpassed all expectations. From the outset, their commitment to understanding the vision and nuances of the anime style I was looking for was evident. Communication is key in any project, and with this team, it was nothing short of stellar. They kept me in the loop at every stage, welcomed feedback with grace, and ensured that every detail was in alignment with my vision. It's rare to find a team that not only listens but also anticipates potential challenges and proactively addresses them. What truly stands out about [Magic Motion Studio] is the confidence they exude in their craft. And it's not just talk, they delivered in every sense of the word. The final product was a testament to their skill, dedication, and passion for animation. For anyone looking to bring their vision to life through animation, I wholeheartedly recommend [Magic Motion Studio]. Their expertise in the anime style is unparalleled, and their professionalism is unmatched. Thank you for an outstanding job. I look forward to our next collaboration!”</p><button type=\"button\">Read more</button><div><span>Upwork</span> Verified client review</div></div><div><div><div></div><div><div>Kole S.</div><div>Client</div></div></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Aug 2025</span></div><div>Anime-style cinematic fantasy short (60 sec)</div><p>“[Magic Motion Studio] was a pleasure to work with. [They] communicated clearly, responded quickly to feedback, and brought real creativity to the animation process. From storyboards to backgrounds to final animation, [they] kept everything organized and delivered on time. The final result captured the vision perfectly, and I appreciated [their] dedication to making adjustments along the way. I'd highly recommend [them] to anyone looking for high-quality animation and would be happy to work with [them] again in the future.”</p><button type=\"button\">Read more</button><div><span>Upwork</span> Verified client review</div></div><div><div><div></div><div><div>Angelo C.</div><div>Creator, Larry N’ Leonard · Tampa, FL</div></div></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Aug 2024</span></div><div>Animated series, 1-minute episodes</div><p>“This was by far my best experience on Upwork. Communicative, professional, and more importantly efficient with A grade skill.”</p><div><span>Upwork</span> Verified client review</div></div><div><div><div></div><div><div>J M.</div><div>Client · London, UK</div></div></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Apr 2024</span></div><div>1–2 minute story animation</div><p>“Amazing work and amazing experience working with [Magic Motion Studio]. The work and efforts are unmatched and truly admirable. Loyal, hardworking team who will get the job done to a professional level and ensure you as a client are happy. Wouldn't hire any one else. Amazing freelancer who I cannot credit enough!”</p><button type=\"button\">Read more</button><div><span>Upwork</span> Verified client review</div></div><div><div><div></div><div><div>Tiny Pixel Creative</div><div>Animation studio</div></div></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Nov 2023</span></div><div>2D animation, recurring work</div><p>“Incredibly talented animator with access to an equally talented team. Highly recommend [Magic Motion Studio]'s services to anyone in need of quality animation work. I will definitely be hiring again in the future!”</p><div><span>Upwork</span> Verified client review</div></div><div><div><div></div><div><div>Azhar M.</div><div>Learning Roots</div></div></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Nov 2025</span></div><div>Promotional video (Character Animator + After Effects)</div><p>“Professional and courteous; we were very happy with [Magic Motion Studio's] work and [their] ability to make required adjustments.”</p><div><span>Upwork</span> Verified client review</div></div><div><div><div></div><div><div>Par J.</div><div>Client</div></div></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Oct 2024</span></div><div>Animations in Frank Miller style</div><p>“Fast communication and really good animators.”</p><div><span>Upwork</span> Verified client review</div></div><div><div><div></div><div><div>Ulmeken N.</div><div>Horizon Holdings · Dubai, UAE</div></div></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Jul 2023</span></div><div>YouTube video editing</div><p>“Great freelancer for your video editing needs! Good communication skills and great attention to detail. Recommended!”</p><div><span>Upwork</span> Verified client review</div></div></div><p>Reviews copied from our Upwork contracts. Words in [brackets] replace our co-founder’s name with the studio name.</p></div></section></div>",
+      "eyebrow": "Client reviews"
+    },
+    {
+      "kind": "prose",
+      "heading": "The 60-second video that does the work of 20 slides.",
+      "html": "<div><section><div><div><div>What Is a Startup Explainer Video</div><h2>The 60-second video that does the work of <span>20 slides.</span></h2><div><div>Quick Answer</div><div>A startup explainer video is a short animated video, typically 60 to 90 seconds, that explains what a startup does, who it serves, and why it matters. It is used on landing pages, investor pitch decks, Product Hunt launches, and onboarding flows to communicate a product's value proposition quickly and clearly.</div></div><p>Most startups lose investors, users, and partners not because their product is weak, but because they cannot explain it clearly in the time they have. A <strong>startup explainer video</strong> solves this directly. It translates your product into a visual story that anyone can follow in under two minutes, without requiring them to read a word of copy or click through a demo.</p><p>A well-produced <a href=\"/explainer-video/\">explainer video</a> is not a marketing luxury. For early-stage startups, it is infrastructure. Research by Wyzowl shows that 97% of people say a video helped them understand a product or service better. Viewers retain 95% of a message delivered by video compared with just 10% from reading text, according to Insivia research. These are not marginal gains, they are structural advantages for any startup competing for attention in a crowded market.</p><p>The startup explainer video has evolved beyond the homepage hero. The same 90-second video now works across your investor pitch deck, your Product Hunt listing, your onboarding email sequence, your LinkedIn page, your YC application, and your paid social campaigns. One production run, every channel covered. See our <a href=\"/animation-portfolio/\">portfolio of startup and brand animation work</a> to understand what this looks like in practice.</p></div><div><div><div>97<span>%</span></div><div>of people say an explainer video helped them understand a product better</div><div>Source: Wyzowl Video Marketing Statistics 2026</div></div><div><div>95<span>%</span></div><div>of a video message is retained by viewers, vs 10% from reading text</div><div>Source: Insivia</div></div><div><div>105<span>%</span></div><div>more funds raised on average when crowdfunding campaigns include a video</div><div><a href=\"https://go.indiegogo.com/blog\" target=\"_blank\" rel=\"noopener\">Source: Indiegogo Research</a></div></div><div><div>87<span>%</span></div><div>of marketers say video directly boosted their traffic, leads, and sales</div><div>Source: Wyzowl 2026</div></div></div></div></section></div>",
+      "eyebrow": "What Is a Startup Explainer Video"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Every startup gets 60 seconds to make the right first impression.",
+      "html": "<div><section><div><div><div>The Startup Communication Problem</div><h2>Every startup gets <span>60 seconds</span> to make the right first impression.</h2><p>Investors see hundreds of pitch decks each week. Users will not read your feature list. Partners need to understand your product before they commit. The startups that win use a startup explainer video to close that gap before they lose the room.</p></div><div><div><div>📉</div><h3>Your landing page is getting traffic but not converting</h3><p>Visitors arrive, spend 8 seconds scanning your headline, do not immediately understand what the product does, and leave. A 90-second <a href=\"/explainer-video/\">animated explainer video</a> above the fold gives visitors the clarity they need to take the next action. EverString saw a 27% increase in signups after adding a homepage explainer to their site.</p><div><div>The fix</div><div>60 to 90-second homepage explainer video above the fold</div></div></div><div><div>💼</div><h3>Investors are not getting it from your pitch deck alone</h3><p>Your pitch deck is 30 slides of text and charts. The startups getting the most investor meetings are embedding a 90-second investor explainer video that makes the opportunity tangible and clear before slide one. Crowdfunding campaigns that include a video raise 105% more funds on average, according to <a href=\"https://go.indiegogo.com/blog\" target=\"_blank\" rel=\"noopener\">Indiegogo research</a>.</p><div><div>The fix</div><div>90-second animated pitch video embedded in your investor deck</div></div></div><div><div>🔄</div><h3>New users are churning during onboarding</h3><p>Users sign up, open the product, do not immediately understand what to do next, and never return. The onboarding moment is the highest-churn point in most SaaS products. An <a href=\"/saas-explainer-video/\">onboarding explainer video</a> cuts this loop by giving new users an instant, visual walkthrough of the core value inside your product.</p><div><div>The fix</div><div>60-second onboarding explainer video for the first app screen</div></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Your landing page is getting traffic but not converting",
+          "html": "<p>Visitors arrive, spend 8 seconds scanning your headline, do not immediately understand what the product does, and leave. A 90-second <a href=\"/explainer-video/\">animated explainer video</a> above the fold gives visitors the clarity they need to take the next action. EverString saw a 27% increase in signups after adding a homepage explainer to their site.</p><div><div>The fix</div><div>60 to 90-second homepage explainer video above the fold</div></div>"
+        },
+        {
+          "title": "Investors are not getting it from your pitch deck alone",
+          "html": "<p>Your pitch deck is 30 slides of text and charts. The startups getting the most investor meetings are embedding a 90-second investor explainer video that makes the opportunity tangible and clear before slide one. Crowdfunding campaigns that include a video raise 105% more funds on average, according to <a href=\"https://go.indiegogo.com/blog\" target=\"_blank\" rel=\"noopener\">Indiegogo research</a>.</p><div><div>The fix</div><div>90-second animated pitch video embedded in your investor deck</div></div>"
+        },
+        {
+          "title": "New users are churning during onboarding",
+          "html": "<p>Users sign up, open the product, do not immediately understand what to do next, and never return. The onboarding moment is the highest-churn point in most SaaS products. An <a href=\"/saas-explainer-video/\">onboarding explainer video</a> cuts this loop by giving new users an instant, visual walkthrough of the core value inside your product.</p><div><div>The fix</div><div>60-second onboarding explainer video for the first app screen</div></div>"
+        }
+      ],
+      "eyebrow": "The Startup Communication Problem"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Six reasons why 2D animation wins for startups.",
+      "html": "<div><section><div><div><div>Why 2D Animation</div><h2>Six reasons why <span>2D animation</span> wins for startups.</h2><p>Live action costs more, dates faster, and requires a finished product you may not have. AI tools produce generic output that looks like every other startup video. Custom <a href=\"/2d-animation/\">2D animation</a> is the format purpose-built for what early-stage companies actually need.</p></div><div><div><div>01</div><h3>No finished product required</h3><p>2D animation shows what you are building, not what you have already shipped. Pre-launch, beta, and MVP stage startups can have a polished investor explainer video running on their landing page before a single line of product code is deployed.</p></div><div><div>02</div><h3>Update as your product evolves</h3><p>A live action video requires a full re-shoot when the product changes. A 2D animated startup video can be updated scene by scene in days, not weeks. This makes it the only scalable video format for products in rapid development cycles.</p></div><div><div>03</div><h3>Works across every channel</h3><p>One production run delivers your landing page hero, investor pitch MP4, Product Hunt video, LinkedIn ad, YouTube pre-roll, and onboarding flow video as format variants. No separate shoots, no separate budgets, no inconsistent brand identity across channels.</p></div><div><div>04</div><h3>Consistently outperforms on B2B platforms</h3><p>For SaaS, fintech, and B2B software products, custom <a href=\"/explainer-video/\">2D animated explainer videos</a> outperform live action for click-through and view-through rates on LinkedIn, YouTube, and Google Display. Animation removes the distraction of casting and production context, leaving only the message.</p></div><div><div>05</div><h3>Explains abstract products clearly</h3><p>Software, APIs, AI products, fintech tools, and productivity platforms do not have physical objects to film. 2D animation visualises data flows, product interactions, integrations, and user journeys in a way that live action and screen recordings cannot replicate for a non-technical audience.</p></div><div><div>06</div><h3>Faster turnaround than live action</h3><p>Our 14-business-day production timeline from brief to delivery is faster than any comparable live action project. No booking studios, no casting talent, no travel, no weather delays. For startups with a Product Hunt launch or Demo Day deadline, that speed is not optional.</p></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "No finished product required",
+          "html": "<p>2D animation shows what you are building, not what you have already shipped. Pre-launch, beta, and MVP stage startups can have a polished investor explainer video running on their landing page before a single line of product code is deployed.</p>"
+        },
+        {
+          "title": "Update as your product evolves",
+          "html": "<p>A live action video requires a full re-shoot when the product changes. A 2D animated startup video can be updated scene by scene in days, not weeks. This makes it the only scalable video format for products in rapid development cycles.</p>"
+        },
+        {
+          "title": "Works across every channel",
+          "html": "<p>One production run delivers your landing page hero, investor pitch MP4, Product Hunt video, LinkedIn ad, YouTube pre-roll, and onboarding flow video as format variants. No separate shoots, no separate budgets, no inconsistent brand identity across channels.</p>"
+        },
+        {
+          "title": "Consistently outperforms on B2B platforms",
+          "html": "<p>For SaaS, fintech, and B2B software products, custom <a href=\"/explainer-video/\">2D animated explainer videos</a> outperform live action for click-through and view-through rates on LinkedIn, YouTube, and Google Display. Animation removes the distraction of casting and production context, leaving only the message.</p>"
+        },
+        {
+          "title": "Explains abstract products clearly",
+          "html": "<p>Software, APIs, AI products, fintech tools, and productivity platforms do not have physical objects to film. 2D animation visualises data flows, product interactions, integrations, and user journeys in a way that live action and screen recordings cannot replicate for a non-technical audience.</p>"
+        },
+        {
+          "title": "Faster turnaround than live action",
+          "html": "<p>Our 14-business-day production timeline from brief to delivery is faster than any comparable live action project. No booking studios, no casting talent, no travel, no weather delays. For startups with a Product Hunt launch or Demo Day deadline, that speed is not optional.</p>"
+        }
+      ],
+      "eyebrow": "Why 2D Animation"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "7 places your startup explainer video works hardest.",
+      "html": "<div><section><div><div><div>Where Startups Use It</div><h2>7 places your <span>startup explainer video</span> works hardest.</h2><p>The most effective startup teams do not produce one video for one channel. They build one high-quality <a href=\"/explainer-video/\">explainer video</a> and deploy it across every touchpoint where attention is available and a conversion is possible.</p></div><div><div><div>01</div><div><div>Landing Page</div><h3>Homepage conversion hero</h3><p>Visitors arriving at your homepage have one question: what does this actually do? A 60 to 90-second startup explainer video above the fold answers it before they have time to decide whether to scroll. EverString saw a 27% lift in signups from adding an explainer video to their homepage, replacing a static headline and product screenshot.</p></div><div><div>What it replaces</div><div>Static hero image and long feature list that visitors do not read</div></div></div><div><div>02</div><div><div>Investor Pitch</div><h3>Embedded pitch deck video</h3><p>Embed a 90-second animated pitch video inside your investor deck and you can skip 10 to 15 slides of product explanation. Investors see hundreds of decks; the ones with an embedded <a href=\"/startup-explainer-video/\">investor explainer video</a> communicate the product faster and spend the meeting on traction, market, and team. Crowdfunding campaigns that include video raise 105% more funds on average.</p></div><div><div>What it replaces</div><div>15 slides of screenshots, diagrams, and bullet-point feature lists</div></div></div><div><div>03</div><div><div>YC Application</div><h3>Y Combinator and accelerator video</h3><p>YC application videos are short, focused, and evaluated by partners who review thousands of submissions. A clean, professionally animated Y Combinator video that explains your problem, solution, and traction in 90 seconds makes a stronger impression than a shaky webcam recording in a coworking space. Every detail signals how seriously you take the opportunity.</p></div><div><div>What it replaces</div><div>Informal founder video recorded on a laptop camera</div></div></div><div><div>04</div><div><div>Product Hunt Launch</div><h3>Product Hunt demo video</h3><p>Products that launch on Product Hunt with a strong video consistently rank higher in the daily leaderboard and generate more upvotes from hunters who do not have time to read through a full product description. A 60-second animated demo video is the fastest way to communicate product value to the Product Hunt audience, who are technically literate but attention-limited.</p></div><div><div>What it replaces</div><div>Screenshot carousel and a three-paragraph product description</div></div></div><div><div>05</div><div><div>Paid Social</div><h3>LinkedIn and YouTube ad creative</h3><p>LinkedIn video ads for B2B SaaS products outperform static image ads significantly for awareness and click-through. Your startup explainer video, cut to 30 and 60-second versions, serves directly as paid social creative. No separate ad production budget needed; the same animation asset handles both organic channels and paid campaigns.</p></div><div><div>What it replaces</div><div>Generic stock-photo social ads with low brand recognition</div></div></div><div><div>06</div><div><div>User Onboarding</div><h3>New user onboarding flow</h3><p>The first screen a new user sees after sign-up is the highest-churn moment in any <a href=\"/saas-explainer-video/\">SaaS product</a>. A 60-second onboarding explainer video that shows users exactly what to do and why they should do it reduces the drop-off rate before users have experienced the product's core value. This is especially critical for products with a non-obvious first-run experience.</p></div><div><div>What it replaces</div><div>8-step product tour tooltips that users skip without reading</div></div></div><div><div>07</div><div><div>Series A</div><h3>Series A fundraising and partner outreach</h3><p>At Series A, you are not just explaining a product, you are presenting a fundable business. A premium animated startup video that shows market size, traction, product depth, and team credibility in under two minutes is a strategic asset for lead investor meetings, warm intros from accelerators, and partnership conversations. Source files are delivered with every enterprise package for future updates.</p></div><div><div>What it replaces</div><div>Mismatched video assets built at different stages with no brand consistency</div></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Homepage conversion hero",
+          "html": "<p>Visitors arriving at your homepage have one question: what does this actually do? A 60 to 90-second startup explainer video above the fold answers it before they have time to decide whether to scroll. EverString saw a 27% lift in signups from adding an explainer video to their homepage, replacing a static headline and product screenshot.</p>"
+        },
+        {
+          "title": "Embedded pitch deck video",
+          "html": "<p>Embed a 90-second animated pitch video inside your investor deck and you can skip 10 to 15 slides of product explanation. Investors see hundreds of decks; the ones with an embedded <a href=\"/startup-explainer-video/\">investor explainer video</a> communicate the product faster and spend the meeting on traction, market, and team. Crowdfunding campaigns that include video raise 105% more funds on average.</p>"
+        },
+        {
+          "title": "Y Combinator and accelerator video",
+          "html": "<p>YC application videos are short, focused, and evaluated by partners who review thousands of submissions. A clean, professionally animated Y Combinator video that explains your problem, solution, and traction in 90 seconds makes a stronger impression than a shaky webcam recording in a coworking space. Every detail signals how seriously you take the opportunity.</p>"
+        },
+        {
+          "title": "Product Hunt demo video",
+          "html": "<p>Products that launch on Product Hunt with a strong video consistently rank higher in the daily leaderboard and generate more upvotes from hunters who do not have time to read through a full product description. A 60-second animated demo video is the fastest way to communicate product value to the Product Hunt audience, who are technically literate but attention-limited.</p>"
+        },
+        {
+          "title": "LinkedIn and YouTube ad creative",
+          "html": "<p>LinkedIn video ads for B2B SaaS products outperform static image ads significantly for awareness and click-through. Your startup explainer video, cut to 30 and 60-second versions, serves directly as paid social creative. No separate ad production budget needed; the same animation asset handles both organic channels and paid campaigns.</p>"
+        },
+        {
+          "title": "New user onboarding flow",
+          "html": "<p>The first screen a new user sees after sign-up is the highest-churn moment in any <a href=\"/saas-explainer-video/\">SaaS product</a>. A 60-second onboarding explainer video that shows users exactly what to do and why they should do it reduces the drop-off rate before users have experienced the product's core value. This is especially critical for products with a non-obvious first-run experience.</p>"
+        },
+        {
+          "title": "Series A fundraising and partner outreach",
+          "html": "<p>At Series A, you are not just explaining a product, you are presenting a fundable business. A premium animated startup video that shows market size, traction, product depth, and team credibility in under two minutes is a strategic asset for lead investor meetings, warm intros from accelerators, and partnership conversations. Source files are delivered with every enterprise package for future updates.</p>"
+        }
+      ],
+      "eyebrow": "Where Startups Use It"
+    },
+    {
+      "kind": "prose",
+      "heading": "Our work process",
+      "html": "<div><section><div><div><div>Process</div><h2>Our <span>work</span> process</h2><p>Straightforward and transparent. Much easier than you might think.</p></div><div><div><div><div><div>01</div><div>Script &amp; Storyboard</div><p>We craft a conversion-focused script built around your audience and call to action. Then we map every scene in a full storyboard you approve before animation begins.</p></div><div><div></div><div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div><div>✦</div></div></div><div><div><div>02</div><div>Voiceover</div><p>Professional voiceover artists bring your script to life. You choose from multiple voice options across tone, gender, and accent until the delivery feels exactly right.</p></div><div><div><div><div></div><div></div><div></div><div></div></div><div><div></div></div></div></div></div><div><div><div>03</div><div>Illustrations &amp; Design</div><p>We create every character, background, and scene asset from scratch, custom-designed to your brand guidelines. Nothing generic, nothing templated.</p></div><div><div><svg width=\"36\" height=\"36\"><polygon></polygon></svg></div><div><svg width=\"32\" height=\"32\"><circle></circle><circle></circle><circle></circle></svg></div><div><svg width=\"36\" height=\"36\"><rect width=\"16\" height=\"16\"></rect><rect width=\"10\" height=\"10\"></rect></svg></div><div><svg width=\"28\" height=\"28\"><polygon></polygon></svg></div></div></div><div><div><div>04</div><div>Animation</div><p>Our animators produce the final video in Toon Boom Harmony and After Effects — the same pipeline used by Warner Bros and Disney. Full broadcast quality output.</p></div><div><div><div><div></div><div></div><div></div><div></div><div></div></div><div><div></div><div></div><div></div></div><div><div></div><div></div><div></div></div></div></div></div><div><div><div>05</div><div>Sound Design &amp; Delivery</div><p>We compose original music and add professional sound effects and final audio mix. Your completed video is delivered in all formats within 3 to 4 weeks from kickoff.</p></div><div><div><div></div><div></div><div></div><div><svg width=\"14\" height=\"14\"><polyline></polyline></svg></div></div><div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div></div></div></div></div><div><button><svg><polyline></polyline></svg></button><div><div></div><div></div><div></div><div></div><div></div></div><button><svg><polyline></polyline></svg></button></div></div></section></div>",
+      "eyebrow": "Process"
+    },
+    {
+      "kind": "prose",
+      "heading": "2D animation vs every alternative for startups.",
+      "html": "<div><section><div><div><div>Side-by-Side Comparison</div><h2>2D animation vs <span>every alternative</span> for startups.</h2><p>Most startup founders consider four video production options: custom 2D animation, live action production, AI-generated video tools, and DIY screen recording. Here is an honest comparison across the factors that matter most at the early stage.</p></div><div><div>Quick Answer</div><div>For early-stage startups, custom 2D animation is the strongest choice because it does not require a finished product, updates cheaply as the product evolves, and consistently outperforms live action on B2B platforms like LinkedIn and YouTube for software and SaaS products.</div></div><div><table><thead><tr><th>Factor</th><th>Custom 2D Animation</th><th>Live Action Production</th><th>AI Video Tools</th><th>DIY Screen Recording</th></tr></thead><tbody><tr><td>Requires finished product</td><td><span>No — works from brief</span></td><td><span>Yes — must film real product</span></td><td><span>Often yes</span></td><td><span>Yes — requires working software</span></td></tr><tr><td>Typical cost</td><td><span><a href=\"/explainer-video-pricing/\">View pricing →</a></span></td><td><span>$5,000 to $30,000+</span></td><td><span>$50 to $500/month subscription</span></td><td><span>Near zero</span></td></tr><tr><td>Update cost when product changes</td><td><span>Low — edit individual scenes</span></td><td><span>High — requires full re-shoot</span></td><td><span>Medium — regenerate scenes</span></td><td><span>Low — re-record anytime</span></td></tr><tr><td>Production timeline</td><td><span>14 business days</span></td><td><span>6 to 14 weeks</span></td><td><span>Hours to days</span></td><td><span>Same day</span></td></tr><tr><td>Works for abstract or pre-launch products</td><td><span>Yes — illustrates concepts clearly</span></td><td><span>No — cannot film what does not exist</span></td><td><span>Limited</span></td><td><span>No</span></td></tr><tr><td>Professional quality signal</td><td><span>High — brand credibility</span></td><td><span>High if budget is sufficient</span></td><td><span>Medium — generic look</span></td><td><span>Low — signals early-stage only</span></td></tr><tr><td>Works for investor pitch decks</td><td><span>Yes — investor-ready MP4 included</span></td><td><span>Yes but large file size</span></td><td><span>Possible</span></td><td><span>Not recommended</span></td></tr><tr><td>Works as paid social ad creative</td><td><span>Yes — square and vertical cuts included</span></td><td><span>Yes but needs re-edit for each format</span></td><td><span>Yes with platform limitations</span></td><td><span>No</span></td></tr><tr><td>Brand uniqueness</td><td><span>High — custom characters and scenes</span></td><td><span>High</span></td><td><span>Low — generic AI aesthetic</span></td><td><span>Low</span></td></tr><tr><td>Best platform performance</td><td><span>LinkedIn, YouTube, homepage, pitch decks</span></td><td><span>Broadcast, Instagram with high production</span></td><td><span>TikTok and short-form social</span></td><td><span>Loom, sales outreach, internal teams</span></td></tr></tbody></table></div></div></section></div>",
+      "eyebrow": "Side-by-Side Comparison"
+    },
+    {
+      "kind": "prose",
+      "heading": "Everything you need to know before you start.",
+      "html": "<div><section><div><div><div>Frequently Asked Questions</div><h2>Everything you need to <span>know</span> before you start.</h2><p>The most common questions founders ask us before commissioning their startup explainer video, answered directly. If something is not covered here, contact us and we will respond within one business day.</p><a href=\"/contact/\"> Ask a Question <svg><path></path></svg></a></div><div><div><button><span>What is a startup explainer video?</span><span><svg><path></path></svg></span></button><div>A startup explainer video is a short animated video, typically 60 to 90 seconds, that explains what a startup does, who it serves, and why it matters. It is used on landing pages, investor pitch decks, Product Hunt launches, and onboarding flows to communicate a product's value proposition quickly and clearly without requiring visitors to read long copy or navigate a product demo.</div></div><div><button><span>How much does a startup explainer video cost?</span><span><svg><path></path></svg></span></button><div>Our startup explainer videos start at <a href=\"/explainer-video-pricing/\">published pricing</a> for a 60-second 2D animated video. Seed-stage packages with custom character design start at $3,500 for up to 120 seconds. Enterprise packages for Series A companies with source files start at $7,000. Full pricing details are available on our <a href=\"/explainer-video-pricing/\">pricing page</a>. We do not charge per revision round within the included revision limit.</div></div><div><button><span>How long does it take to produce a startup explainer video?</span><span><svg><path></path></svg></span></button><div>Our standard production timeline is 14 business days from brief submission to final delivery. This covers the discovery call (Days 1 to 2), script and voiceover (Days 3 to 5), style frames and storyboard (Days 5 to 7), full animation (Days 7 to 10), revision rounds (Days 10 to 12), and final delivery in all formats (Days 13 to 14). Rush 7-day delivery is available on request.</div></div><div><button><span>Do I need a finished product to make an explainer video?</span><span><svg><path></path></svg></span></button><div>No. 2D animation shows what you are building, not what you have already built. This makes it the ideal format for pre-launch, beta, and MVP-stage startups whose product is still evolving. We work from your brief, wireframes, or product concept, not a finished product. Many of our clients commission their explainer video before they have launched in order to build a pre-launch waitlist.</div></div><div><button><span>Can I use the explainer video in my investor pitch deck?</span><span><svg><path></path></svg></span></button><div>Yes. Every package includes an investor-ready MP4 that can be embedded directly into your pitch deck or shared via a link before meetings. A 90-second animated investor explainer video inside your deck replaces 10 to 15 slides of product explanation and allows you to spend investor time on traction, market size, and team instead of product walkthrough slides.</div></div><div><button><span>What is the ideal length for a startup explainer video?</span><span><svg><path></path></svg></span></button><div>For landing pages: 60 to 90 seconds. For investor pitches: 90 seconds to 2 minutes. For onboarding flows: 60 seconds or less. For Product Hunt launches: 60 to 90 seconds. The goal in every case is to communicate one clear message before viewer attention drops. We always recommend starting with the shortest effective length and cutting from there, rather than starting long.</div></div><div><button><span>What is the difference between a startup explainer video and a pitch video?</span><span><svg><path></path></svg></span></button><div>A startup explainer video focuses on explaining the product to potential customers: what it does, who it helps, and why it works. A pitch video is designed specifically for investors and includes the problem, solution, market opportunity, traction data, and team. Magic Motion Studio produces both. Many clients build one animation that handles both audiences with minor edits, reducing their overall production cost.</div></div><div><button><span>Should I choose 2D animation or live action for my startup?</span><span><svg><path></path></svg></span></button><div>For most early-stage startups, <a href=\"/2d-animation/\">2D animation</a> is the stronger choice. It does not require a finished product, it is significantly cheaper to update as your product evolves, it requires no studio, actors, or locations, and it consistently outperforms live action on B2B platforms like LinkedIn and YouTube for SaaS and tech products. Live action is more appropriate for consumer brands with physical products, service businesses, or campaigns that require real-world environments.</div></div><div><button><span>What file formats will I receive?</span><span><svg><path></path></svg></span></button><div>Every package includes: MP4 (web-optimised, suitable for all platforms), MOV (broadcast quality), 1:1 square cut for Instagram and Facebook, 9:16 vertical cut for TikTok, Reels, and YouTube Shorts, and a subtitle SRT file. Enterprise packages also include full source files transferred to your team. There are no ongoing licensing fees and all commercial rights are transferred on delivery.</div></div><div><button><span>What do I need to provide to get started?</span><span><svg><path></path></svg></span></button><div>You need to complete a startup brief covering your product name, the problem you solve, your target audience, your core value proposition, your desired conversion action, and any brand guidelines you have. We provide the brief form after your first consultation. You do not need a finished product, a pre-written script, or existing visual assets to begin. Most founders complete the brief in under 20 minutes.</div></div></div></div></section></div>",
+      "eyebrow": "Frequently Asked Questions"
+    },
+    {
+      "kind": "prose",
+      "heading": "Your startup explainervideo in 14 days.",
+      "html": "<div><section><div><div>Get Started Today</div><h2>Your startup explainer<br>video in <span>14 days.</span></h2><p>Brief us today and your startup explainer video is in production by Monday. We handle the script, voiceover, animation, and delivery — you focus on your launch.</p><div><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a><a href=\"/explainer-video-pricing/\">View Pricing</a></div><div><div>14-day turnaround</div><div>1,000+ videos delivered</div><div>5.0 client rating</div><div>50+ industries served</div><div>Full commercial rights</div></div></div></section></div>",
+      "eyebrow": "Get Started Today"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><div></div><section><div><div><div><div><img loading=\"eager\" width=\"561\" height=\"785\" src=\"/wp-content/uploads/2023/07/radial-pattern13.svg\" alt=\"Radial Pattern13 - Magic Motion Studio\" title=\"Startup Explainer Video 2\"></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2023/07/radial-pattern13.svg",
+          "title": "Radial Pattern13 - Magic Motion Studio"
+        }
+      ]
+    }
+  ],
+  "date": "2026-05-02T09:28:50Z",
+  "modified": "2026-10-25T11:00:39Z",
+  "author": "2",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "startup explainer video"
+  }
+}

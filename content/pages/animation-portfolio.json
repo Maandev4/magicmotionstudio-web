@@ -1,0 +1,843 @@
+{
+  "path": "/animation-portfolio/",
+  "wpId": 29133,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+    "description": "Animation portfolio with 1,000+ explainer videos, anime shorts, educational series, and corporate animation. 10+ years. 50+ industries. See the work.",
+    "canonical": "https://magicmotionstudio.com/animation-portfolio/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Portfolio",
+      "og:description": " Our Work Work we're proud of. Over 1,000 completed projects across every animation style. Startups, enterprise brands, streaming platforms, and everything in between. Our Case Studies → ",
+      "og:url": "https://magicmotionstudio.com/animation-portfolio/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-24T08:43:58+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "animation portfolio",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-07-02T09:37:12+00:00",
+      "article:modified_time": "2026-10-24T08:43:58+00:00",
+      "og:video": "https://www.youtube.com/embed/4zMf7rEgwQw",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+      "twitter:description": "Animation portfolio with 1,000+ explainer videos, anime shorts, educational series, and corporate animation. 10+ years. 50+ industries. See the work.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "Less than a minute"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://img.youtube.com/vi/qD6y6GNG0Dk/maxresdefault.jpg",
+          "url": "https://img.youtube.com/vi/qD6y6GNG0Dk/maxresdefault.jpg",
+          "width": "200",
+          "height": "200",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage",
+          "url": "https://magicmotionstudio.com/animation-portfolio/",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "datePublished": "2026-07-02T09:37:12+00:00",
+          "dateModified": "2026-10-24T08:43:58+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://img.youtube.com/vi/qD6y6GNG0Dk/maxresdefault.jpg"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Animation portfolio with 1,000+ explainer videos, anime shorts, educational series, and corporate animation. 10+ years. 50+ industries. See the work.",
+          "datePublished": "2026-07-02T09:37:12+00:00",
+          "dateModified": "2026-10-24T08:43:58+00:00",
+          "keywords": "animation portfolio",
+          "image": {
+            "@id": "https://img.youtube.com/vi/qD6y6GNG0Dk/maxresdefault.jpg"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-299266",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Animation portfolio with 1,000+ explainer videos, anime shorts, educational series, and corporate animation. 10+ years. 50+ industries. See the work.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2026/06/Video-05_Software-Development_V3.mp4",
+          "width": "1920",
+          "height": "1080",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-300383",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Animation portfolio with 1,000+ explainer videos, anime shorts, educational series, and corporate animation. 10+ years. 50+ industries. See the work.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2026/06/Meme4_Animation-1223.mp4",
+          "width": "1920",
+          "height": "1080",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-300384",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Animation portfolio with 1,000+ explainer videos, anime shorts, educational series, and corporate animation. 10+ years. 50+ industries. See the work.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2026/06/bitbrawl-retake-10s-1.mp4",
+          "width": "1920",
+          "height": "1080",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-300385",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Animation portfolio with 1,000+ explainer videos, anime shorts, educational series, and corporate animation. 10+ years. 50+ industries. See the work.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2026/04/SAAS4.mp4",
+          "width": "1000",
+          "height": "562",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-300386",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Animation portfolio with 1,000+ explainer videos, anime shorts, educational series, and corporate animation. 10+ years. 50+ industries. See the work.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2025/12/swordsman.mp4",
+          "width": "1920",
+          "height": "1080",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-300387",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Animation portfolio with 1,000+ explainer videos, anime shorts, educational series, and corporate animation. 10+ years. 50+ industries. See the work.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2025/12/Meme4_Animation-1223.mp4",
+          "width": "1920",
+          "height": "1080",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-300388",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Animation portfolio with 1,000+ explainer videos, anime shorts, educational series, and corporate animation. 10+ years. 50+ industries. See the work.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Japanese-Style-Animation_2.mp4",
+          "width": "1920",
+          "height": "1080",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-300389",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Animation portfolio with 1,000+ explainer videos, anime shorts, educational series, and corporate animation. 10+ years. 50+ industries. See the work.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/videoplayback_2_2.mp4",
+          "width": "1920",
+          "height": "1080",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-300390",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355509",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/ryG9mj3Wn9g",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355510",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/p7Cm0RlP62o",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355511",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/tHPLhVwOXhg",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355512",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/qxxNJQgj1L8",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355513",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/xNGYuMAsJ7k",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355514",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/Awsj01n5sNY",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355515",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/mxRJSxHpsD4",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355516",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/2JVED5Wm600",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355517",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/S6VMDkNB4bI",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355518",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/8AusteXObgw",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355519",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/8RGTEoqo2js",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355520",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/Z9Lw-bDE1Os",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355521",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/AF16pTf8iWU",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355522",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355523",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/NAr6JLkMdpo",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355524",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/L91qP_Gz8L4",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355525",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Best Animation Portfolio: 1,000+ Videos | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-07-02T09:37:12+00:00",
+          "embedUrl": "https://www.youtube.com/embed/4zMf7rEgwQw",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-portfolio/#schema-355526",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-portfolio/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Animation Portfolio — 1,000+ Videos | Magic Motion Studio",
+      "description": "Browse our animation portfolio: explainer videos, anime shorts, educational series, corporate animation, and more. 10+ years. 50+ industries.",
+      "url": "https://magicmotionstudio.com/portfolio/",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+        }
+      },
+      "hasPart": [
+        {
+          "@type": "CreativeWork",
+          "name": "Amoeboids — Embedder Explainer Video",
+          "url": "https://magicmotionstudio.com/portfolio/amoeboids-embedder/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "BitBrawl Anime Action Short",
+          "url": "https://magicmotionstudio.com/bitbrawl/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Bitzer AG Animated Explainer Video",
+          "url": "https://magicmotionstudio.com/bitzer-ag-animated-explainer-video/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Homes by WestBay Real Estate Explainer Video",
+          "url": "https://magicmotionstudio.com/homes-by-westbay-real-estate-explainer-video/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Enter Tech — Educational Animation Series",
+          "url": "https://magicmotionstudio.com/educational-animation-series/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Larry N Leonard Adult Animated Comedy Pilot",
+          "url": "https://magicmotionstudio.com/larry-n-leonard-adult-animated-comedy-pilot/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Dolan Christmas Animation",
+          "url": "https://magicmotionstudio.com/dolan-christmas-animation/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Bee-Bot Educational Animation",
+          "url": "https://magicmotionstudio.com/bee-bot-educational-animation/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Work we're proud of.",
+  "h1Html": "Work we're <span class=\"acc\">proud of.</span>",
+  "title": "Portfolio",
+  "sections": [
+    {
+      "kind": "cta",
+      "html": "<div><section><div><div>Our Work</div><div></div><p> Over 1,000 completed projects across every animation style. Startups, enterprise brands, streaming platforms, and everything in between. </p><a href=\"/case-studies/\">Our Case Studies →</a><div><div><div>1,000+</div><div>Videos produced</div></div><div><div>10+</div><div>Years in production</div></div><div><div>50+</div><div>Industries served</div></div><div><div>5 ★</div><div>Average client rating</div></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><div><div><button>✕</button><div><video></video></div><div><iframe src=\"\" title=\"Video\" allow=\"autoplay; encrypted-media; fullscreen\" allowfullscreen=\"\"></iframe></div></div></div></div>",
+      "media": [
+        {
+          "type": "video",
+          "src": ""
+        },
+        {
+          "type": "iframe",
+          "src": "",
+          "title": "Video"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><img src=\"https://img.youtube.com/vi/qD6y6GNG0Dk/maxresdefault.jpg\" alt=\"BitBrawl Animation Teaser, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 1\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/ryG9mj3Wn9g/maxresdefault.jpg\" alt=\"Sweden Rock Festival 2025, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 2\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/p7Cm0RlP62o/maxresdefault.jpg\" alt=\"Homes by westbay, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 3\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/tHPLhVwOXhg/maxresdefault.jpg\" alt=\"Bitzer Final Cut, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 4\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/qxxNJQgj1L8/maxresdefault.jpg\" alt=\"Enter Tech Educational Animation, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 5\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/xNGYuMAsJ7k/maxresdefault.jpg\" alt=\"Bee Bot, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 6\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/Awsj01n5sNY/maxresdefault.jpg\" alt=\"Toon Boom Harmony, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 7\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/mxRJSxHpsD4/maxresdefault.jpg\" alt=\"BitBrawl, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 8\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/2JVED5Wm600/maxresdefault.jpg\" alt=\"Magic Motion Studio Animation, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 9\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/S6VMDkNB4bI/maxresdefault.jpg\" alt=\"3D Animation, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 10\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/8AusteXObgw/maxresdefault.jpg\" alt=\"Japanese Style 2d Animation, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 11\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/8RGTEoqo2js/maxresdefault.jpg\" alt=\"DongMan, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 12\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/Z9Lw-bDE1Os/maxresdefault.jpg\" alt=\"Elaine Bromily 1080p, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 13\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/AF16pTf8iWU/maxresdefault.jpg\" alt=\"Zombie Race 1080p, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 14\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/SRclhWbuwIM/maxresdefault.jpg\" alt=\"Patchy, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 15\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/NAr6JLkMdpo/maxresdefault.jpg\" alt=\"Video 01 Final Version, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 16\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/L91qP_Gz8L4/maxresdefault.jpg\" alt=\"1min Animation, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 17\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><img src=\"https://img.youtube.com/vi/4zMf7rEgwQw/maxresdefault.jpg\" alt=\"Story animation Final, animation by Magic Motion Studio (video thumbnail)\" loading=\"lazy\" title=\"Portfolio 18\"><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><video><source src=\"https://magicmotionstudio.com/wp-content/uploads/2026/06/Video-05_Software-Development_V3.mp4\" type=\"video/mp4\"></video><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><video><source src=\"https://magicmotionstudio.com/wp-content/uploads/2026/06/Meme4_Animation-1223.mp4\" type=\"video/mp4\"></video><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><video><source src=\"https://magicmotionstudio.com/wp-content/uploads/2026/06/bitbrawl-retake-10s-1.mp4\" type=\"video/mp4\"></video><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><video><source src=\"https://magicmotionstudio.com/wp-content/uploads/2026/04/SAAS4.mp4\" type=\"video/mp4\"></video><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><video><source src=\"https://magicmotionstudio.com/wp-content/uploads/2025/12/swordsman.mp4\" type=\"video/mp4\"></video><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><video><source src=\"https://magicmotionstudio.com/wp-content/uploads/2025/12/Meme4_Animation-1223.mp4\" type=\"video/mp4\"></video><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div><div><video><source src=\"https://magicmotionstudio.com/wp-content/uploads/2024/03/videoplayback_2_2.mp4\" type=\"video/mp4\"></video><div><svg width=\"52\" height=\"52\"><circle></circle><polygon></polygon></svg></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/qD6y6GNG0Dk/maxresdefault.jpg",
+          "title": "BitBrawl Animation Teaser, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/ryG9mj3Wn9g/maxresdefault.jpg",
+          "title": "Sweden Rock Festival 2025, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/p7Cm0RlP62o/maxresdefault.jpg",
+          "title": "Homes by westbay, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/tHPLhVwOXhg/maxresdefault.jpg",
+          "title": "Bitzer Final Cut, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/qxxNJQgj1L8/maxresdefault.jpg",
+          "title": "Enter Tech Educational Animation, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/xNGYuMAsJ7k/maxresdefault.jpg",
+          "title": "Bee Bot, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/Awsj01n5sNY/maxresdefault.jpg",
+          "title": "Toon Boom Harmony, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/mxRJSxHpsD4/maxresdefault.jpg",
+          "title": "BitBrawl, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/2JVED5Wm600/maxresdefault.jpg",
+          "title": "Magic Motion Studio Animation, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/S6VMDkNB4bI/maxresdefault.jpg",
+          "title": "3D Animation, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/8AusteXObgw/maxresdefault.jpg",
+          "title": "Japanese Style 2d Animation, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/8RGTEoqo2js/maxresdefault.jpg",
+          "title": "DongMan, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/Z9Lw-bDE1Os/maxresdefault.jpg",
+          "title": "Elaine Bromily 1080p, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/AF16pTf8iWU/maxresdefault.jpg",
+          "title": "Zombie Race 1080p, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/SRclhWbuwIM/maxresdefault.jpg",
+          "title": "Patchy, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/NAr6JLkMdpo/maxresdefault.jpg",
+          "title": "Video 01 Final Version, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/L91qP_Gz8L4/maxresdefault.jpg",
+          "title": "1min Animation, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/4zMf7rEgwQw/maxresdefault.jpg",
+          "title": "Story animation Final, animation by Magic Motion Studio (video thumbnail)"
+        },
+        {
+          "type": "video",
+          "src": "https://magicmotionstudio.com/wp-content/uploads/2026/06/Video-05_Software-Development_V3.mp4"
+        },
+        {
+          "type": "video",
+          "src": "https://magicmotionstudio.com/wp-content/uploads/2026/06/Meme4_Animation-1223.mp4"
+        },
+        {
+          "type": "video",
+          "src": "https://magicmotionstudio.com/wp-content/uploads/2026/06/bitbrawl-retake-10s-1.mp4"
+        },
+        {
+          "type": "video",
+          "src": "https://magicmotionstudio.com/wp-content/uploads/2026/04/SAAS4.mp4"
+        },
+        {
+          "type": "video",
+          "src": "https://magicmotionstudio.com/wp-content/uploads/2025/12/swordsman.mp4"
+        },
+        {
+          "type": "video",
+          "src": "https://magicmotionstudio.com/wp-content/uploads/2025/12/Meme4_Animation-1223.mp4"
+        },
+        {
+          "type": "video",
+          "src": "https://magicmotionstudio.com/wp-content/uploads/2024/03/videoplayback_2_2.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "html": "<div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div><div></div></div>"
+    }
+  ],
+  "date": "2026-07-02T09:37:12Z",
+  "modified": "2026-10-24T08:43:58Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "animation portfolio"
+  }
+}

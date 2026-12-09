@@ -1,0 +1,406 @@
+{
+  "path": "/how-long-should-an-explainer-video-be/",
+  "wpId": 28218,
+  "type": "post",
+  "template": "post",
+  "seo": {
+    "title": "How Long Should an Explainer Video Be? 60-90 Seconds",
+    "description": "How long should an explainer video be? 60-90 seconds for a homepage, 15-30 for ads. Full breakdown by platform and funnel stage.",
+    "canonical": "https://magicmotionstudio.com/how-long-should-an-explainer-video-be/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "How Long Should an Explainer Video Be? [2026 Guide]",
+      "og:description": " How Long Should an Explainer Video Be? (2026 Data and Platform Guide) Quick Answer The ideal explainer video length is 60 to 90 seconds for homepage and landing page use. This is long enough to explain your value proposition, show your product, and include a call",
+      "og:url": "https://magicmotionstudio.com/how-long-should-an-explainer-video-be/",
+      "og:site_name": "Magic Motion Studio",
+      "article:section": "Explainer",
+      "og:updated_time": "2026-10-25T11:03:22+00:00",
+      "og:image": "https://magicmotionstudio.com/blog/explainer-video-length.webp",
+      "og:image:secure_url": "https://magicmotionstudio.com/blog/explainer-video-length.webp",
+      "og:image:width": "1600",
+      "og:image:height": "900",
+      "og:image:alt": "Stopwatch above a video timeline with the 60 to 90 second segment highlighted and frame thumbnails along it",
+      "og:image:type": "image/webp",
+      "article:published_time": "2026-05-01T16:00:51+00:00",
+      "article:modified_time": "2026-10-25T11:03:22+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "How Long Should an Explainer Video Be? 60-90 Seconds",
+      "twitter:description": "How long should an explainer video be? 60-90 seconds for a homepage, 15-30 for ads. Full breakdown by platform and funnel stage.",
+      "twitter:image": "https://magicmotionstudio.com/blog/explainer-video-length.webp",
+      "twitter:label1": "Written by",
+      "twitter:data1": "Usman",
+      "twitter:label2": "Time to read",
+      "twitter:data2": "12 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/blog/explainer-video-length.webp",
+          "url": "https://magicmotionstudio.com/blog/explainer-video-length.webp",
+          "width": "1600",
+          "height": "900",
+          "inLanguage": "en-US",
+          "caption": "Stopwatch above a video timeline with the 60 to 90 second segment highlighted and frame thumbnails along it"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/how-long-should-an-explainer-video-be/#webpage",
+          "url": "https://magicmotionstudio.com/how-long-should-an-explainer-video-be/",
+          "name": "How Long Should an Explainer Video Be? 60-90 Seconds",
+          "datePublished": "2026-05-01T16:00:51+00:00",
+          "dateModified": "2026-10-25T11:03:22+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/blog/explainer-video-length.webp"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/usman/",
+          "name": "Usman",
+          "url": "https://magicmotionstudio.com/author/usman/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/eee65cf6f061dd98371f45027a734a3c446d86ce6ca99d0f661f5ac3fda31723?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/eee65cf6f061dd98371f45027a734a3c446d86ce6ca99d0f661f5ac3fda31723?s=96&amp;d=mm&amp;r=g",
+            "caption": "Usman",
+            "inLanguage": "en-US"
+          },
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "How Long Should an Explainer Video Be? 60-90 Seconds",
+          "keywords": "how long should an explainer video be",
+          "datePublished": "2026-05-01T16:00:51+00:00",
+          "dateModified": "2026-10-25T11:03:22+00:00",
+          "articleSection": "Explainer",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/usman/",
+            "name": "Usman"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "How long should an explainer video be? 60-90 seconds for a homepage, 15-30 for ads. Full breakdown by platform and funnel stage.",
+          "name": "How Long Should an Explainer Video Be? 60-90 Seconds",
+          "@id": "https://magicmotionstudio.com/how-long-should-an-explainer-video-be/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/how-long-should-an-explainer-video-be/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/blog/explainer-video-length.webp"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/how-long-should-an-explainer-video-be/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "How Long Should an Explainer Video Be? [2026 Guide]",
+      "description": "The ideal explainer video length depends on platform and use case. Homepage: 60-90 seconds. Ads: 15-30 seconds. YouTube: 90-120 seconds. Full 2026 breakdown with data.",
+      "url": "https://magicmotionstudio.com/how-long-should-an-explainer-video-be/",
+      "image": "https://magicmotionstudio.com/wp-content/uploads/how-long-explainer-video.jpg",
+      "datePublished": "2026-05-05T00:00:00+00:00",
+      "dateModified": "2026-05-05T00:00:00+00:00",
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://magicmotionstudio.com/how-long-should-an-explainer-video-be/"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long should an explainer video be for a website homepage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "60 to 90 seconds is the ideal length for a homepage explainer video. This is long enough to cover the problem, solution, and call to action without losing viewer attention."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the best length for a SaaS explainer video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For SaaS products, 60 to 90 seconds works best. Keep it under 2 minutes. Viewers drop off sharply after the 90-second mark, especially on landing pages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should an explainer video be for social media ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "15 to 30 seconds for paid social ads (Facebook, Instagram, TikTok). For organic posts on YouTube or LinkedIn, 60 to 90 seconds performs better."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a longer explainer video perform better?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Shorter videos consistently outperform longer ones for conversion. The sweet spot is 60 to 90 seconds. Every extra second increases drop-off risk."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many words is a 60-second explainer video script?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 60-second explainer video script is approximately 90 to 100 words, based on a natural speaking pace of 150 words per minute."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "How Long Should an Explainer Video Be? [2026 Guide]",
+      "url": "https://magicmotionstudio.com/how-long-should-an-explainer-video-be/",
+      "datePublished": "2026-05-01T16:00:51+00:00",
+      "dateModified": "2026-10-25T11:03:22+00:00",
+      "description": "How Long Should an Explainer Video Be? (2026 Data and Platform Guide) Quick Answer The ideal explainer video length is 60 to 90 seconds for homepage and landing page use.&hellip;",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://magicmotionstudio.com/how-long-should-an-explainer-video-be/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "How Long Should an Explainer Video Be? (2026 Data and Platform Guide)",
+  "h1Html": "How Long Should an Explainer Video Be? (2026 Data and Platform Guide)",
+  "title": "How Long Should an Explainer Video Be? [2026 Guide]",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><div></div><div><span>Quick Answer</span><p>The ideal explainer video length is <strong>60 to 90 seconds</strong> for homepage and landing page use. This is long enough to explain your value proposition, show your product, and include a call to action while short enough to hold viewer attention through to the end. For paid ads, 15 to 30 seconds. For YouTube, 90 to 120 seconds. For investor pitches, 60 to 90 seconds maximum.</p><p>Need a video made? Magic Motion Studio is an <a href=\"/explainer-video-production/\"><strong>explainer video production company</strong></a> with published pricing and 3 to 4 week delivery.</p></div><p>Video length is one of the most debated topics in animation production and also one of the most misunderstood. Most guides give you a generic \"60 to 90 seconds\" answer and move on. That is not good enough.</p><p>The right length depends on <strong>where the video lives, who is watching, and what action you want them to take</strong>. A homepage explainer video, a LinkedIn ad, a SaaS onboarding walkthrough, and an investor pitch all have different ideal lengths and getting it wrong costs you viewers, conversions, and money.</p><p>This guide breaks it down by platform, use case, and audience with real data. By the end you will know exactly how long your <a href=\"/explainer-video-production/\">explainer video</a> should be before you brief a single animator.</p><div><div><span>68%</span><span>of viewers watch a video under 60 seconds to completion</span></div><div><span>44%</span><span>drop-off after 2 minutes on homepage videos</span></div><div><span>90 sec</span><span>average length of highest-converting SaaS explainers</span></div><div><span>33%</span><span>of viewers abandon a video in the first 30 seconds</span></div></div><img src=\"/wp-content/uploads/2025/11/4-MJ-Be-You-Animation-scaled.jpg\" alt=\"Explainer video length guide showing ideal duration for homepage YouTube LinkedIn and paid ads by Magic Motion Studio\" width=\"1200\" height=\"675\" loading=\"eager\"></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2025/11/4-MJ-Be-You-Animation-scaled.jpg",
+          "title": "Explainer video length guide showing ideal duration for homepage YouTube LinkedIn and paid ads by Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Why Explainer Video Length Matters More Than Most Studios Tell You",
+      "html": "<div><h2>Why Explainer Video Length Matters More Than Most Studios Tell You</h2><p>The average human attention span online is 8 seconds which means your video has 8 seconds to earn the next 60. After that every additional second is borrowed time. Studies by Wistia analyzing over 500,000 videos found that <strong>engagement drops sharply after the 2-minute mark</strong>, with videos under 90 seconds retaining significantly more viewers than longer formats.</p><p>But length is not just about attention span. It is about <strong>match between viewer intent and content depth</strong>. Someone landing on your homepage for the first time has a different tolerance than a qualified prospect you have nurtured for three weeks. Platform matters too. A viewer on YouTube expects more depth than a viewer seeing a LinkedIn ad between posts.</p><div><p><strong>The most common mistake:</strong> Companies produce a 3-minute explainer video because they want to explain everything, then embed it above the fold on their homepage and wonder why their bounce rate is 80%. Length should be determined by viewer context, not by how much you want to say.</p></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Ideal Explainer Video Length by Use Case",
+      "html": "<div><h2>Ideal Explainer Video Length by Use Case</h2><p>Here is the complete breakdown by where your video will be used. These ranges are based on completion rate data, industry benchmarks, and production best practices across <a href=\"/explainer-video-production/\">hundreds of explainer video productions</a>.</p><div><table><thead><tr><th>Use Case</th><th>Ideal Length</th><th>Why</th><th>Max Length</th></tr></thead><tbody><tr><td>Homepage hero video</td><td>60 to 90 seconds</td><td>First impression. Needs to be fast and sharp</td><td>90 seconds</td></tr><tr><td>Product / features page</td><td>90 to 120 seconds</td><td>Viewer already interested. More depth acceptable</td><td>2 minutes</td></tr><tr><td>Pricing page</td><td>45 to 60 seconds</td><td>Decision stage. Short, direct, conversion focused</td><td>60 seconds</td></tr><tr><td>SaaS onboarding / in-app</td><td>60 to 120 seconds</td><td>Captive audience, high tolerance, task-focused</td><td>3 minutes</td></tr><tr><td>Investor pitch deck</td><td>60 to 90 seconds</td><td>Investors are busy. Make the point then let humans talk</td><td>90 seconds</td></tr><tr><td>Email outreach</td><td>30 to 60 seconds</td><td>Unexpected context. Short wins every time</td><td>60 seconds</td></tr><tr><td>Trade show / event loop</td><td>30 to 60 seconds</td><td>Silent looping environment. Needs to communicate visually</td><td>60 seconds</td></tr><tr><td>YouTube organic</td><td>90 to 150 seconds</td><td>Platform rewards watch time. Viewers expect depth</td><td>3 minutes</td></tr></tbody></table></div><img loading=\"lazy\" src=\"/wp-content/uploads/2026/04/Screenshot-2026-04-06-at-1.21.23-AM-scaled.png\" alt=\"Explainer video ideal length by use case showing homepage vs product page vs pricing page vs investor pitch by Magic Motion Studio\" width=\"1200\" height=\"675\"></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/04/Screenshot-2026-04-06-at-1.21.23-AM-scaled.png",
+          "title": "Explainer video ideal length by use case showing homepage vs product page vs pricing page vs investor pitch by Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Ideal Explainer Video Length by Platform",
+      "html": "<div><h2>Ideal Explainer Video Length by Platform</h2><p>Each platform has its own algorithm, viewer behaviour, and attention window. A video that performs on YouTube will likely underperform as a LinkedIn ad not because the content is bad but because the length does not match the platform context.</p><div><table><thead><tr><th>Platform</th><th>Ideal Length</th><th>Format Note</th><th>Completion Rate Target</th></tr></thead><tbody><tr><td>YouTube paid pre-roll</td><td>15 to 30 seconds</td><td>Skippable after 5 sec. Front-load the hook</td><td>30%+</td></tr><tr><td>YouTube organic</td><td>90 to 180 seconds</td><td>Algorithm rewards watch time percentage</td><td>50%+</td></tr><tr><td>LinkedIn organic</td><td>30 to 90 seconds</td><td>Silent autoplay. Captions essential</td><td>40%+</td></tr><tr><td>LinkedIn paid</td><td>15 to 30 seconds</td><td>B2B feed. Short, direct, CTA in first 10 sec</td><td>25%+</td></tr><tr><td>Meta / Instagram feed</td><td>15 to 30 seconds</td><td>Compete with personal content. Energy must match</td><td>35%+</td></tr><tr><td>Instagram / TikTok Reels</td><td>15 to 30 seconds</td><td>Vertical 9:16. Hook in first 3 seconds</td><td>45%+</td></tr><tr><td>Website landing page</td><td>60 to 90 seconds</td><td>Captive context. Longer tolerance</td><td>60%+</td></tr><tr><td>Email thumbnail link</td><td>30 to 60 seconds</td><td>Unexpected. Earn their click then be brief</td><td>50%+</td></tr></tbody></table></div><div><p><strong>Key takeaway:</strong> This is why every <a href=\"/explainer-video-production/\">explainer video production</a> package at Magic Motion Studio includes multiple aspect ratio cutdowns. One master video at the ideal landing page length plus 15-second and 30-second cuts for paid ads and social. You produce once and deploy everywhere.</p></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "What Happens When Your Explainer Video Is Too Long",
+      "html": "<div><h2>What Happens When Your Explainer Video Is Too Long</h2><p>A video that is too long does not just get watched less. It <strong>actively damages conversion</strong>. Here is what the data shows:</p><ul><li><strong>Bounce rate increases:</strong> Visitors who start a 3-minute video and leave within 30 seconds are counted as a bounce. More bounces means worse SEO signals.</li><li><strong>Conversion rate drops:</strong> Wistia data shows conversion rates on landing pages peak when video length is under 90 seconds. Every 30 seconds over that correlates with a measurable drop.</li><li><strong>Ad spend is wasted:</strong> On YouTube and Meta you pay per view or per second watched. A 3-minute video with 20% completion means 80% of your ad budget bought nothing.</li><li><strong>The key message gets buried:</strong> If your call to action appears at 2:45 in a video where 60% of viewers dropped off at 1:30, most prospects never heard your ask.</li></ul></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "What Happens When Your Explainer Video Is Too Short",
+      "html": "<div><h2>What Happens When Your Explainer Video Is Too Short</h2><p>Going too short is less common but equally damaging in different ways:</p><ul><li><strong>The value proposition is unclear:</strong> A 20-second video cannot explain what your product does, who it is for, and why it is better than alternatives. Viewers leave confused.</li><li><strong>Trust is not established:</strong> B2B buyers in particular need enough context to feel confident. A rushed, thin video signals that you do not take your own product seriously.</li><li><strong>You skip the objections:</strong> The most important work a <a href=\"/saas-explainer-video/\">SaaS explainer video</a> does is answer the key objections in the buyer's mind. A 30-second video for a $500/month product leaves those objections unaddressed.</li></ul></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "The 5 Factors That Determine the Right Length for Your Video",
+      "html": "<div><h2>The 5 Factors That Determine the Right Length for Your Video</h2><p>Beyond platform and use case, these five factors should inform your final length decision:</p><h3>1. Product Complexity</h3><p>A simple B2C product such as a booking tool, mobile app, or single-feature SaaS can be explained in 60 seconds. A complex enterprise platform with multiple user types, integrations, and a multi-step workflow needs 90 to 120 seconds minimum to communicate value without confusing the viewer.</p><h3>2. Audience Awareness Level</h3><p>A cold prospect who has never heard of your product needs more context than a warm lead who found you through a search. Cold traffic videos should be shorter and more emotionally driven. Warm traffic videos can go deeper on features and proof.</p><h3>3. Price Point</h3><p>Higher-priced products can justify longer videos because the purchase decision requires more information. A $49/month tool can convert with a 60-second video. A $50,000 enterprise contract needs 2 to 3 minutes of context, social proof, and objection handling.</p><h3>4. Number of Key Messages</h3><p>Rule of thumb: each key message needs roughly 15 to 20 seconds of screen time to land properly. If you have 4 key messages you need 60 to 80 seconds minimum. If you have 8 you need to cut 4, not extend the video.</p><h3>5. Where It Sits in Your Funnel</h3><p>Top-of-funnel awareness: 15 to 45 seconds. Middle-of-funnel consideration: 60 to 90 seconds. Bottom-of-funnel decision page: 45 to 60 seconds. <a href=\"/startup-explainer-video/\">Startup explainer videos</a> used in investor pitches should always stay under 90 seconds regardless of complexity.</p><img loading=\"lazy\" src=\"/wp-content/uploads/2025/11/5-MAC-V-Attack.jpg\" alt=\"Explainer video length by funnel stage showing top of funnel 15 to 45 seconds mid funnel 60 to 90 seconds bottom funnel 45 to 60 seconds\" width=\"1200\" height=\"675\"></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2025/11/5-MAC-V-Attack.jpg",
+          "title": "Explainer video length by funnel stage showing top of funnel 15 to 45 seconds mid funnel 60 to 90 seconds bottom funnel 45 to 60 seconds"
+        }
+      ],
+      "items": [
+        {
+          "title": "1. Product Complexity",
+          "html": "<p>A simple B2C product such as a booking tool, mobile app, or single-feature SaaS can be explained in 60 seconds. A complex enterprise platform with multiple user types, integrations, and a multi-step workflow needs 90 to 120 seconds minimum to communicate value without confusing the viewer.</p>"
+        },
+        {
+          "title": "2. Audience Awareness Level",
+          "html": "<p>A cold prospect who has never heard of your product needs more context than a warm lead who found you through a search. Cold traffic videos should be shorter and more emotionally driven. Warm traffic videos can go deeper on features and proof.</p>"
+        },
+        {
+          "title": "3. Price Point",
+          "html": "<p>Higher-priced products can justify longer videos because the purchase decision requires more information. A $49/month tool can convert with a 60-second video. A $50,000 enterprise contract needs 2 to 3 minutes of context, social proof, and objection handling.</p>"
+        },
+        {
+          "title": "4. Number of Key Messages",
+          "html": "<p>Rule of thumb: each key message needs roughly 15 to 20 seconds of screen time to land properly. If you have 4 key messages you need 60 to 80 seconds minimum. If you have 8 you need to cut 4, not extend the video.</p>"
+        },
+        {
+          "title": "5. Where It Sits in Your Funnel",
+          "html": "<p>Top-of-funnel awareness: 15 to 45 seconds. Middle-of-funnel consideration: 60 to 90 seconds. Bottom-of-funnel decision page: 45 to 60 seconds. <a href=\"/startup-explainer-video/\">Startup explainer videos</a> used in investor pitches should always stay under 90 seconds regardless of complexity.</p><img loading=\"lazy\" src=\"https://magicmotionstudio.com/wp-content/uploads/2025/11/5-MAC-V-Attack.jpg\" alt=\"Explainer video length by funnel stage showing top of funnel 15 to 45 seconds mid funnel 60 to 90 seconds bottom funnel 45 to 60 seconds\" width=\"1200\" height=\"675\">"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "The One-Video-Does-Everything Mistake",
+      "html": "<div><h2>The One-Video-Does-Everything Mistake</h2><p>The biggest length mistake companies make is producing one video and using it everywhere. Your homepage hero video, your LinkedIn ad, and your onboarding flow all require different lengths, pacing, and even messaging.</p><p>The professional approach is to produce one <strong>master video</strong> at the ideal landing page length of 60 to 90 seconds, then cut it down into:</p><ul><li>A <strong>15-second cut</strong> for YouTube pre-roll and Instagram Reels</li><li>A <strong>30-second cut</strong> for LinkedIn paid and Meta feed ads</li><li>A <strong>silent captioned version</strong> for social autoplay environments</li><li>A <strong>square 1:1 version</strong> for Instagram and Facebook feed</li></ul><p>This is why all <a href=\"/motion-graphics-services/\">motion graphics</a> and explainer video packages at Magic Motion Studio include all aspect ratios and a 15-second social cut as standard. You should not have to pay extra to repurpose a video you already own.</p><div><p><strong>Production tip:</strong> Script your video with the 60-second cut in mind then extend it to 90 seconds for the full version. This makes cutting down for ads much easier than trying to compress a 2-minute video into 15 seconds after the fact.</p></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Real Examples: Ideal Length in Practice",
+      "html": "<div><h2>Real Examples: Ideal Length in Practice</h2><div><table><thead><tr><th>Company Type</th><th>Video Location</th><th>Ideal Length</th><th>Primary Goal</th></tr></thead><tbody><tr><td>B2B SaaS (project management)</td><td>Homepage hero</td><td>75 seconds</td><td>Free trial sign-up</td></tr><tr><td>Fintech app</td><td>App Store listing</td><td>30 seconds</td><td>App download</td></tr><tr><td>E-learning platform</td><td>Product page</td><td>90 seconds</td><td>Course purchase</td></tr><tr><td>Startup pre-seed</td><td>Investor deck</td><td>60 seconds</td><td>Meeting request</td></tr><tr><td>Enterprise HR software</td><td>LinkedIn paid ad</td><td>20 seconds</td><td>Demo booking</td></tr><tr><td>Healthcare SaaS</td><td>Onboarding flow</td><td>2 minutes</td><td>Feature adoption</td></tr></tbody></table></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "How Long Does It Take to Produce an Explainer Video?",
+      "html": "<div><h2>How Long Does It Take to Produce an Explainer Video?</h2><p>Length affects production time directly. Here is what to expect from a professional <a href=\"/explainer-video-production/\">animated explainer video production</a> timeline:</p><div><table><thead><tr><th>Video Length</th><th>Production Time</th><th>Approx. Cost</th><th>Recommended For</th></tr></thead><tbody><tr><td>30 seconds</td><td>7 to 10 days</td><td>From $800</td><td>Social ads, email campaigns</td></tr><tr><td>60 seconds</td><td>10 to 14 days</td><td>From $1,500</td><td>Homepage, landing pages</td></tr><tr><td>90 seconds</td><td>14 to 18 days</td><td>From $2,500</td><td>Product pages, pitch decks</td></tr><tr><td>2 minutes</td><td>18 to 24 days</td><td>From $3,500</td><td>Onboarding, enterprise</td></tr><tr><td>3 minutes+</td><td>25 to 35 days</td><td>From $5,000</td><td>Complex products, training</td></tr></tbody></table></div><p>See our full <a href=\"/animation-video-cost/\">animation video cost guide</a> for a complete breakdown of what affects pricing.</p><div><h3>Not Sure What Length Is Right for Your Video?</h3><p>Tell us your product, audience, and where the video will live and we will recommend the exact length, style, and structure in 24 hours. Free, no commitment.</p><a href=\"/contact/\">Get a Free Recommendation</a></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Summary: The Right Explainer Video Length at a Glance",
+      "html": "<div><h2>Summary: The Right Explainer Video Length at a Glance</h2><ul><li><strong>Homepage / landing page:</strong> 60 to 90 seconds</li><li><strong>Product or features page:</strong> 90 to 120 seconds</li><li><strong>Paid social ads:</strong> 15 to 30 seconds</li><li><strong>YouTube organic:</strong> 90 to 150 seconds</li><li><strong>Investor pitch:</strong> 60 to 90 seconds</li><li><strong>Email outreach:</strong> 30 to 60 seconds</li><li><strong>SaaS onboarding:</strong> 60 to 120 seconds</li><li><strong>Trade show loop:</strong> 30 to 60 seconds</li></ul><p>The most important rule: <strong>match length to context, not to how much you want to say.</strong> Cut your script before you extend your video. Every second you add is a second a viewer can drop off before your call to action.</p></div>"
+    },
+    {
+      "kind": "faq",
+      "heading": "Frequently Asked Questions",
+      "html": "<div><h2>Frequently Asked Questions</h2><div><div><button>What is the ideal length for an explainer video?</button><div>The ideal length for an explainer video is 60 to 90 seconds for homepage and landing page use. This length is long enough to clearly explain your value proposition, demonstrate your product, and include a call to action while short enough to maintain viewer attention through to the end. For paid social ads, 15 to 30 seconds is the recommended range. For YouTube organic content, 90 to 150 seconds performs best.</div></div><div><button>Is a 2-minute explainer video too long?</button><div>A 2-minute explainer video is too long for homepage and top-of-funnel use where 60 to 90 seconds is the proven sweet spot. However, 2 minutes is appropriate for product pages, SaaS onboarding flows, and middle-of-funnel content where the viewer is already engaged and seeking more information. Context matters more than the absolute length. A 2-minute video in the right placement can outperform a 60-second video in the wrong one.</div></div><div><button>How long should a SaaS explainer video be?</button><div>A SaaS explainer video for a homepage or product page should be 60 to 90 seconds. This is enough time to introduce the problem, show the product solving it, highlight 2 to 3 key features, and include a clear call to action. For in-app onboarding walkthroughs, 90 to 120 seconds is acceptable since the user is actively engaged. For B2B LinkedIn ads promoting a SaaS product, 15 to 20 seconds is recommended. See our full guide to <a href=\"/saas-explainer-video/\">SaaS explainer video production</a>.</div></div><div><button>How long should a startup explainer video be?</button><div>A startup explainer video should be 60 to 90 seconds for homepage and investor pitch use. For pre-seed and seed stage startups, 60 seconds is often better since investors and early adopters have low tolerance for long pitches. The video needs to communicate the problem, solution, and why you uniquely solve it. Everything else belongs in the pitch deck. See our guide to <a href=\"/startup-explainer-video/\">startup explainer video production</a>.</div></div><div><button>Does video length affect SEO?</button><div>Video length indirectly affects SEO through engagement metrics. A video that is too long increases bounce rate and reduces average session duration, both of which are negative signals for Google. A well-paced 90-second video that viewers watch to completion signals quality and relevance. For YouTube specifically, watch time percentage is a direct ranking factor. A shorter video with a high completion rate will outrank a longer video with poor completion in YouTube search.</div></div><div><button>What is the ideal explainer video length for YouTube ads?</button><div>For YouTube pre-roll ads that are skippable, the ideal length is 15 to 30 seconds. Your key message and brand must appear in the first 5 seconds before the viewer can skip. For non-skippable YouTube bumper ads the format is fixed at 6 seconds. For YouTube organic videos where you are publishing explainer content to your channel, 90 to 150 seconds performs best because YouTube's algorithm rewards watch time and viewer retention.</div></div><div><button>How long should a product demo video be?</button><div>A product demo video should be 90 to 180 seconds depending on product complexity. Unlike an explainer video that communicates the concept, a demo shows the product in use which requires slightly more time. For SaaS products, 90 to 120 seconds covers a high-level walkthrough of key workflows. For complex enterprise software with multiple user roles, 2 to 3 minutes is acceptable on a dedicated demo or features page.</div></div><div><button>What happens if my explainer video is too short?</button><div>If your explainer video is too short, viewers leave without enough information to make a decision. For B2B products especially, a rushed 20 to 30 second homepage video fails to establish trust, address objections, or communicate the value proposition clearly. The result is higher drop-off at the next step such as demo booking, trial sign-up, or contact form.</div></div><div><button>Should I produce one video or multiple lengths?</button><div>You should produce one master video at the ideal landing page length of 60 to 90 seconds, then create cutdowns for other placements. At minimum produce a 15-second and 30-second version for paid social and email. At Magic Motion Studio all Growth and Premium packages include multiple aspect ratios and a 15-second social cut as standard because deploying one video across all channels with no length optimisation is one of the most common video marketing mistakes.</div></div><div><button>How long does it take to produce a 60-second explainer video?</button><div>A professional 60-second <a href=\"/explainer-video-production/\" title=\"animated explainer\">animated explainer</a> video takes 10 to 14 business days to produce from approved script to final delivery. This covers scriptwriting, storyboard, voiceover recording, animation production, sound design, and revision rounds. Rush 7-day delivery is available on some packages. See our <a href=\"/animation-video-cost/\">animation video cost guide</a> for full production timeline and pricing details.</div></div></div><div><h3>Ready to Produce Your Explainer Video?</h3><p>We will recommend the right length, style, and structure for your specific product, audience, and channel then deliver it in 14 days. Packages from $1,500.</p><a href=\"/explainer-video-production/\">See Explainer Video Packages</a></div></div>"
+    }
+  ],
+  "date": "2026-05-01T16:00:51Z",
+  "modified": "2026-10-25T11:03:22Z",
+  "author": "2",
+  "categories": [
+    "explainer"
+  ],
+  "featuredImage": {
+    "src": "/blog/explainer-video-length.webp",
+    "alt": "Stopwatch above a video timeline with the 60 to 90 second segment highlighted and frame thumbnails along it"
+  }
+}

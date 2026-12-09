@@ -1,0 +1,471 @@
+{
+  "path": "/explainer-video-production-san-francisco/",
+  "wpId": 29459,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Explainer Video Production San Francisco|Magic Motion Studio",
+    "description": "Explainer Video Production San Francisco. Custom animation for startups, SaaS, and tech brands. 14-day delivery. Published pricing. No discovery call.",
+    "canonical": "https://magicmotionstudio.com/explainer-video-production-san-francisco/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Explainer Video Production San Francisco",
+      "og:description": " Explainer Video Production San Francisco · SoMa · Mission District San Francisco explainer video studio. ",
+      "og:url": "https://magicmotionstudio.com/explainer-video-production-san-francisco/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-25T08:09:20+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Explainer Video Production San Francisco",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-07-16T08:12:56+00:00",
+      "article:modified_time": "2026-10-25T08:09:20+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Explainer Video Production San Francisco|Magic Motion Studio",
+      "twitter:description": "Explainer Video Production San Francisco. Custom animation for startups, SaaS, and tech brands. 14-day delivery. Published pricing. No discovery call.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "14 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/explainer-video-production-san-francisco/#webpage",
+          "url": "https://magicmotionstudio.com/explainer-video-production-san-francisco/",
+          "name": "Explainer Video Production San Francisco|Magic Motion Studio",
+          "datePublished": "2026-07-16T08:12:56+00:00",
+          "dateModified": "2026-10-25T08:09:20+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Explainer Video Production San Francisco|Magic Motion Studio",
+          "keywords": "Explainer Video Production San Francisco",
+          "datePublished": "2026-07-16T08:12:56+00:00",
+          "dateModified": "2026-10-25T08:09:20+00:00",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Explainer Video Production San Francisco. Custom animation for startups, SaaS, and tech brands. 14-day delivery. Published pricing. No discovery call.",
+          "name": "Explainer Video Production San Francisco|Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/explainer-video-production-san-francisco/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production-san-francisco/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production-san-francisco/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "name": "Explainer Video Production San Francisco",
+          "serviceType": "Animated Explainer Video Production",
+          "provider": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com",
+            "logo": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "4.9",
+              "bestRating": "5",
+              "reviewCount": "87"
+            }
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "San Francisco",
+              "addressRegion": "CA",
+              "addressCountry": "US"
+            },
+            {
+              "@type": "Place",
+              "name": "SoMa"
+            },
+            {
+              "@type": "Place",
+              "name": "Mission District"
+            },
+            {
+              "@type": "Place",
+              "name": "Financial District"
+            },
+            {
+              "@type": "Place",
+              "name": "Mission Bay"
+            },
+            {
+              "@type": "Place",
+              "name": "Bay Area"
+            },
+            {
+              "@type": "Place",
+              "name": "Silicon Valley"
+            }
+          ],
+          "description": "Custom animated explainer video production for San Francisco startups, AI companies, SaaS brands, and Bay Area tech clients. Script, voiceover, animation, and all social formats. 14-day delivery. Published pricing. No discovery call required.",
+          "url": "https://magicmotionstudio.com/explainer-video-production-san-francisco/",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Explainer Video Packages",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Starter Explainer Video",
+                "description": "60-second custom 2D animated explainer video"
+              },
+              {
+                "@type": "Offer",
+                "name": "Pro Explainer Video",
+                "description": "90-second custom character animation with premium voiceover"
+              },
+              {
+                "@type": "Offer",
+                "name": "Enterprise Explainer Video",
+                "description": "Up to 3-minute premium production with 3 revision rounds per stage (script, storyboard, animation)"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does an explainer video cost in San Francisco?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magic Motion Studio publishes all explainer video pricing online at magicmotionstudio.com/explainer-video-pricing/ so you can see the cost before speaking to anyone. Pricing varies by video length and production scope. No discovery call or quote request is required to access pricing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does it take to produce an explainer video in San Francisco?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magic Motion Studio delivers in 14 days from approved brief to final delivery. This covers script writing, voiceover recording, animation, revisions, and all format exports. For YC founders approaching Demo Day or SF startups on a product launch deadline, the 14-day timeline fits the window that most studios cannot."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need a San Francisco-based studio to make an explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Explainer video production is fully remote and async. San Francisco clients submit a brief online, review deliverables via share link, and leave feedback by text comment at any time. No in-person meetings or discovery calls are required at any stage of production."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I get an explainer video ready for Y Combinator Demo Day?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Our 14-day production timeline is built for tight product launch windows including YC Demo Day. We have produced explainer videos for pre-launch startups where the product was still in development. Animation does not require a finished product, making it the right format for founders who need to communicate what they are building before the product is ready to demo live."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What San Francisco industries use explainer video most?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "San Francisco's AI and machine learning companies, SaaS and B2B software brands, fintech and payments platforms, crypto and Web3 projects, health tech companies in Mission Bay, and YC and seed-stage startups across SoMa are the largest users of animated explainer video in the Bay Area. The format performs best for products that cannot be easily filmed or demonstrated live."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is included in an explainer video production?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Every Magic Motion Studio explainer video package includes script writing, professional voiceover recording, 2D or 3D animation, background music, sound design, and final delivery in all required formats: 16:9 web master, 1:1 and 9:16 social cuts, and MP4 for web. Two rounds of revisions are included at every stage."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long should a San Francisco startup explainer video be?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "60 to 90 seconds is the standard for most San Francisco startup and SaaS explainer videos. For YC Demo Day or investor pitches, 60 seconds is the target. For SaaS product demos or enterprise onboarding, 90 to 120 seconds is appropriate. We advise on optimal length as part of the scoping process."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I see San Francisco explainer video pricing before I book?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. All packages and pricing are published at magicmotionstudio.com/explainer-video-pricing/. You can review all options and costs before submitting a brief or speaking to anyone. No quote wall, no discovery call required."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Explainer Video Production",
+              "item": "https://magicmotionstudio.com/explainer-video-production/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Explainer Video San Francisco",
+              "item": "https://magicmotionstudio.com/explainer-video-production-san-francisco/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "San Francisco explainer video studio.",
+  "h1Html": " San Francisco <span class=\"pac_blue\">explainer</span><br><span class=\"pac_gold\">video</span> studio. ",
+  "title": "Explainer Video Production San Francisco",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><div></div><span>Explainer Video Production San Francisco · SoMa · Mission District</span></div><div></div><p>Magic Motion Studio is an explainer video production San Francisco businesses use for custom 2D animation, delivered in <strong>14 business days</strong> fully remote. <a href=\"/explainer-video-pricing/\">Check our pricing →</a></p><div><a href=\"/contact/\"> Start a Project <svg><path></path></svg></a><a href=\"/explainer-video-pricing/\">See Pricing</a></div><div><div><div><svg><path></path></svg></div><div><strong>Custom 2D animation</strong> with script, voiceover, and social cuts included — <a href=\"/explainer-video-pricing/\">view pricing</a></div></div><div><div><svg><path></path></svg></div><div><strong>14-day delivery,</strong> built for YC Demo Day and SF product launch windows</div></div><div><div><svg><path></path></svg></div><div><strong>Fully remote</strong> for SoMa, Mission District, Hayes Valley, and all of Bay Area</div></div><div><div><svg><path></path></svg></div><div><strong>Voiceover in 20+ languages,</strong> English, Mandarin, Spanish, and more</div></div><div><div><svg><path></path></svg></div><div><strong>1,000+ videos</strong> produced for US tech companies since 2014</div></div></div></div><div><div>SF and Bay Area Tech Ecosystem</div><div><div><div>5,000<span>+</span></div><div>Companies funded by Y Combinator since 2005</div></div><div><div>#1<span> US</span></div><div>Bay Area leads all US metros in VC funding year after year</div></div><div><div>96<span>%</span></div><div>Have watched an explainer video to learn about a product</div></div><div><div>14<span> days</span></div><div>MMS delivery vs. 6 to 10 weeks at a typical SF studio</div></div></div><div></div><div>Serving <strong>SoMa · Mission District · Hayes Valley · Financial District</strong> and all of Bay Area remotely</div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "What is explainer video production San Francisco companies actually need?",
+      "html": "<div><section><div><div><div>Quick Answer</div><h2>What is explainer video production San Francisco companies actually need?</h2><div><div>Direct answer</div><p>An explainer video production company in San Francisco creates short animated videos that explain a product, service, or idea clearly to investors, customers, or users. Magic Motion Studio produces custom 2D animated explainer videos for SF startups and Bay Area businesses, delivering the complete package (script, voiceover, animation, and all-format cuts) in 14 business days. <a href=\"/explainer-video-pricing/\">Check our pricing →</a></p></div><div><p>San Francisco is the most competitive startup environment on earth. The city is home to OpenAI and Anthropic in the Mission District, Salesforce and Airbnb in SoMa, Stripe in the Financial District, and the <a href=\"https://www.ycombinator.com/\" target=\"_blank\" rel=\"noopener\">Y Combinator</a> portfolio of 5,000+ funded companies, with 200 new ones entering Demo Day twice a year. The Bay Area leads all US metros in venture capital funding and produces more billion-dollar startups per capita than anywhere else in the world. When your company is pitching Series A investors in SoMa, launching an AI product from the Mission District, or preparing a Demo Day presentation for YC, a clear animated explainer video is not optional. It is the entry point into every conversation that matters.</p><p>Every SF startup is competing for the same investor attention, the same enterprise contracts, and the same Product Hunt slots. <a href=\"/startup-explainer-video/\">Startup explainer videos</a> and <a href=\"/saas-explainer-video/\">SaaS product demos</a> give San Francisco companies the clearest possible entry point into any of those conversations. According to Wyzowl's 2026 State of Video Marketing report, 96% of people have watched an explainer video to learn more about a product or service, and 82% of marketers say video has given them a positive return on investment.</p><p>Magic Motion Studio has been producing explainer videos for technology companies since 2014. We work remotely with San Francisco clients across SoMa, Mission District, Hayes Valley, Financial District, and Mission Bay. No in-person meetings, no commute, and delivery in 14 business days, faster than Sandwich Video, Thinkmojo, or any other SF studio quotes publicly, and at a fraction of their price. For 2D, 3D, anime and motion graphics beyond explainers, see our <a href=\"/animation-studio-san-francisco/\">animation studio San Francisco</a> page.</p></div></div><div><div><div>5,000<span>+</span></div><div>Companies funded by Y Combinator, 200+ new ones every Demo Day</div><div>Y Combinator 2025</div></div><div><div>#1<span> US</span></div><div>Bay Area leads all US metros in venture capital funding</div><div>PitchBook / NVCA MoneyTree</div></div><div><div>96<span>%</span></div><div>Of people have watched an explainer video to learn about a product</div><div>Wyzowl 2026</div></div><div><div>14<span> days</span></div><div>MMS delivery vs. 6 to 10 weeks at a typical SF studio</div><div>Magic Motion Studio</div></div></div></div></section></div>",
+      "eyebrow": "Quick Answer"
+    },
+    {
+      "kind": "cta",
+      "html": "<div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Explainer videos built for SF's top sectors.",
+      "html": "<div><section><div><div><div><div>Industries We Serve</div><h2>Explainer videos built for <span>SF's top sectors.</span></h2></div><a href=\"/animation-portfolio/\">View Portfolio</a></div><div><div><div>🤖</div><h3>AI and Machine Learning</h3><p>OpenAI, Anthropic, and Scale AI all operate out of the Mission District. Explainer videos translate complex model capabilities into clear, investor-ready language for demos, fundraising decks, and enterprise onboarding.</p><div><span>Mission District</span><span>Hayes Valley</span></div></div><div><div>💻</div><h3>SaaS and B2B Software</h3><p>SoMa is the SaaS capital of the US. Salesforce, Dropbox, and hundreds of growth-stage B2B companies compete for the same enterprise buyers. A sharp 60-second product demo is the most efficient asset in any SaaS sales motion.</p><div><span>SoMa</span><span>Hayes Valley</span></div></div><div><div>💳</div><h3>Fintech and Payments</h3><p>The Stripe ecosystem has spawned hundreds of fintech startups across SoMa and the Financial District. Compliance-heavy products, payment infrastructure, and banking-as-a-service platforms all benefit from animated explainers that simplify the technical complexity without losing the detail investors need.</p><div><span>SoMa</span><span>Financial District</span></div></div><div><div>📱</div><h3>Consumer Tech</h3><p>Airbnb, Uber, Lyft, and Pinterest all grew from SF into billion-dollar consumer brands. Product explainers, onboarding flows, and app demo videos are core assets for consumer tech companies scaling from launch to mainstream adoption.</p><div><span>SoMa</span><span>Mission District</span></div></div><div><div>🔗</div><h3>Crypto and Web3</h3><p>Coinbase, Ripple, and a dense cluster of DeFi and NFT projects operate from SF. Explainer videos are essential for communicating tokenomics, protocol mechanics, and governance models to retail users, institutional buyers, and regulators.</p><div><span>SoMa</span><span>Financial District</span></div></div><div><div>🧬</div><h3>HealthTech and Biotech</h3><p>Mission Bay is home to UCSF and a critical mass of biotech, medtech, and digital health companies. Explainer videos bridge the gap between clinical terminology and the clear language that patients, payers, hospital procurement teams, and FDA reviewers need to understand your product.</p><div><span>Mission Bay</span><span>UCSF</span></div></div><div><div>🏢</div><h3>Enterprise and Fortune 500</h3><p>The Financial District houses the SF offices of every major US bank, consulting firm, and enterprise software company. Internal training videos, client onboarding content, and executive-level product demos require the same production quality as any external-facing campaign, with a faster turnaround than any in-house creative team can match.</p><div><span>Financial District</span><span>Embarcadero</span></div></div><div><div>🚀</div><h3>Y Combinator Startups</h3><p>200 new YC companies enter Demo Day twice a year. Every one of them is racing the same clock. Magic Motion Studio's 14-business-day timeline is the only production window that fits Demo Day, Series A decks, and Product Hunt launches without having to choose between speed and quality.</p><div><span>Y Combinator</span><span>SoMa</span><span>Haight</span></div></div></div><div><div><div>Working in a different sector? We cover all of them.</div><div>Every explainer video production San Francisco project starts with an industry brief. If your sector is not listed, we have likely covered it. See the portfolio.</div></div><a href=\"/animation-portfolio/\">Browse Portfolio</a></div></div></section></div>",
+      "items": [
+        {
+          "title": "AI and Machine Learning",
+          "html": "<p>OpenAI, Anthropic, and Scale AI all operate out of the Mission District. Explainer videos translate complex model capabilities into clear, investor-ready language for demos, fundraising decks, and enterprise onboarding.</p><div><span>Mission District</span><span>Hayes Valley</span></div>"
+        },
+        {
+          "title": "SaaS and B2B Software",
+          "html": "<p>SoMa is the SaaS capital of the US. Salesforce, Dropbox, and hundreds of growth-stage B2B companies compete for the same enterprise buyers. A sharp 60-second product demo is the most efficient asset in any SaaS sales motion.</p><div><span>SoMa</span><span>Hayes Valley</span></div>"
+        },
+        {
+          "title": "Fintech and Payments",
+          "html": "<p>The Stripe ecosystem has spawned hundreds of fintech startups across SoMa and the Financial District. Compliance-heavy products, payment infrastructure, and banking-as-a-service platforms all benefit from animated explainers that simplify the technical complexity without losing the detail investors need.</p><div><span>SoMa</span><span>Financial District</span></div>"
+        },
+        {
+          "title": "Consumer Tech",
+          "html": "<p>Airbnb, Uber, Lyft, and Pinterest all grew from SF into billion-dollar consumer brands. Product explainers, onboarding flows, and app demo videos are core assets for consumer tech companies scaling from launch to mainstream adoption.</p><div><span>SoMa</span><span>Mission District</span></div>"
+        },
+        {
+          "title": "Crypto and Web3",
+          "html": "<p>Coinbase, Ripple, and a dense cluster of DeFi and NFT projects operate from SF. Explainer videos are essential for communicating tokenomics, protocol mechanics, and governance models to retail users, institutional buyers, and regulators.</p><div><span>SoMa</span><span>Financial District</span></div>"
+        },
+        {
+          "title": "HealthTech and Biotech",
+          "html": "<p>Mission Bay is home to UCSF and a critical mass of biotech, medtech, and digital health companies. Explainer videos bridge the gap between clinical terminology and the clear language that patients, payers, hospital procurement teams, and FDA reviewers need to understand your product.</p><div><span>Mission Bay</span><span>UCSF</span></div>"
+        },
+        {
+          "title": "Enterprise and Fortune 500",
+          "html": "<p>The Financial District houses the SF offices of every major US bank, consulting firm, and enterprise software company. Internal training videos, client onboarding content, and executive-level product demos require the same production quality as any external-facing campaign, with a faster turnaround than any in-house creative team can match.</p><div><span>Financial District</span><span>Embarcadero</span></div>"
+        },
+        {
+          "title": "Y Combinator Startups",
+          "html": "<p>200 new YC companies enter Demo Day twice a year. Every one of them is racing the same clock. Magic Motion Studio's 14-business-day timeline is the only production window that fits Demo Day, Series A decks, and Product Hunt launches without having to choose between speed and quality.</p><div><span>Y Combinator</span><span>SoMa</span><span>Haight</span></div>"
+        }
+      ],
+      "eyebrow": "Industries We Serve"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Why SF startups choose Magic Motion Studio.",
+      "html": "<div><section><div><div><div>Magic Motion Studio vs Typical SF Studio</div><h2>Why SF startups choose <span>Magic Motion Studio.</span></h2><p>Every studio offering explainer video production San Francisco charges $15,000 to $50,000 and quotes 8 to 12 weeks. Sandwich Video and Thinkmojo are the market leaders at that price point. Magic Motion Studio <a href=\"/explainer-video-pricing/\">publishes full pricing upfront</a>, delivers in 14 business days, and shows you a full portfolio before you commit to anything.</p></div><div><table><thead><tr><th>What matters to you</th><th>Magic Motion Studio</th><th>Sandwich Video / Thinkmojo</th><th>SF Freelancer</th></tr></thead><tbody><tr><td>Delivery timeline</td><td><span>14 business days</span></td><td>8 to 12 weeks standard</td><td>4 to 10 weeks, often slips</td></tr><tr><td>Starting price</td><td><span><a href=\"/explainer-video-pricing/\">View pricing →</a></span></td><td>$15,000 to $50,000+</td><td>$1,000 to $5,000 (re-costs)</td></tr><tr><td>Pricing visible</td><td><span>Published upfront</span></td><td>Hidden, contact required</td><td>Varies, rarely published</td></tr><tr><td>Custom animation</td><td><span>100% custom, no templates</span></td><td>Yes (at premium price)</td><td>Often template-based</td></tr><tr><td>Script included</td><td><span>Always included</span></td><td>Usually included</td><td>Usually extra fee</td></tr><tr><td>Social cuts 1:1 + 9:16</td><td><span>Included in every package</span></td><td>Usually charged extra</td><td>Usually charged extra</td></tr><tr><td>Works with YC timeline</td><td><span>14 days fits Demo Day</span></td><td>Too slow for Demo Day sprint</td><td>Unreliable for hard deadlines</td></tr><tr><td>Portfolio visible upfront</td><td><span>Full portfolio published</span></td><td>Selective, gated samples</td><td>Inconsistent quality</td></tr></tbody></table></div><div><div><div>01</div><h3>Published pricing, no quote wall</h3><p>Sandwich Video, Thinkmojo, and Lemonlight all operate behind a contact form. Magic Motion Studio publishes pricing at <a href=\"/explainer-video-pricing/\">magicmotionstudio.com/explainer-video-pricing/</a>. See the <a href=\"/explainer-video-pricing/\">full pricing breakdown</a> before your first conversation. Script, voiceover, and social cuts all included.</p></div><div><div>02</div><h3>14 days, no SoMa or Mission District overhead</h3><p>Sandwich Video operates a full production house in San Francisco. Thinkmojo runs an SF studio. All of that overhead (expensive real estate, large teams, long approval chains) lands directly on client invoices. Magic Motion Studio carries less overhead, so your budget goes into the animation, not into a SoMa office lease.</p></div><div><div>03</div><h3>Built for YC Demo Day timelines</h3><p>Y Combinator Demo Day happens twice a year. Founders in the batch have a defined window. No SF studio quotes a timeline that fits it. Magic Motion Studio's 14-business-day production runs inside the Demo Day sprint, for Series A fundraising campaigns, for Product Hunt launches, and for any SF startup working a hard deadline.</p></div><div><div>04</div><h3>SF tech ecosystem knowledge</h3><p>We understand the SF tech landscape: the YC network, the Mission District AI corridor, the Stripe fintech ecosystem, Mission Bay biotech, and what Bay Area investors and enterprise buyers respond to in a pitch. This is not generic animation. It is built for the specific audiences SF companies pitch to.</p></div><div><div>05</div><h3>12 years producing for tech companies</h3><p>Magic Motion Studio has been producing explainer videos for technology companies since 2014. We have worked across every sector San Francisco produces (AI, SaaS, fintech, consumer tech, crypto, HealthTech, enterprise) and understand what makes a video convert at every stage. See our <a href=\"/animation-portfolio/\">full portfolio</a>.</p></div><div><div>06</div><h3>Fully remote, async production</h3><p>Every production stage (brief, script, storyboard, voiceover, animation, revisions) happens online. SF clients in SoMa, Mission District, Hayes Valley, Financial District, or anywhere in the Bay Area work with us entirely remotely. No commute, no in-person sessions, no timezone friction. The process fits around the schedule of a founder or product manager who is already juggling everything.</p></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Published pricing, no quote wall",
+          "html": "<p>Sandwich Video, Thinkmojo, and Lemonlight all operate behind a contact form. Magic Motion Studio publishes pricing at <a href=\"/explainer-video-pricing/\">magicmotionstudio.com/explainer-video-pricing/</a>. See the <a href=\"/explainer-video-pricing/\">full pricing breakdown</a> before your first conversation. Script, voiceover, and social cuts all included.</p>"
+        },
+        {
+          "title": "14 days, no SoMa or Mission District overhead",
+          "html": "<p>Sandwich Video operates a full production house in San Francisco. Thinkmojo runs an SF studio. All of that overhead (expensive real estate, large teams, long approval chains) lands directly on client invoices. Magic Motion Studio carries less overhead, so your budget goes into the animation, not into a SoMa office lease.</p>"
+        },
+        {
+          "title": "Built for YC Demo Day timelines",
+          "html": "<p>Y Combinator Demo Day happens twice a year. Founders in the batch have a defined window. No SF studio quotes a timeline that fits it. Magic Motion Studio's 14-business-day production runs inside the Demo Day sprint, for Series A fundraising campaigns, for Product Hunt launches, and for any SF startup working a hard deadline.</p>"
+        },
+        {
+          "title": "SF tech ecosystem knowledge",
+          "html": "<p>We understand the SF tech landscape: the YC network, the Mission District AI corridor, the Stripe fintech ecosystem, Mission Bay biotech, and what Bay Area investors and enterprise buyers respond to in a pitch. This is not generic animation. It is built for the specific audiences SF companies pitch to.</p>"
+        },
+        {
+          "title": "12 years producing for tech companies",
+          "html": "<p>Magic Motion Studio has been producing explainer videos for technology companies since 2014. We have worked across every sector San Francisco produces (AI, SaaS, fintech, consumer tech, crypto, HealthTech, enterprise) and understand what makes a video convert at every stage. See our <a href=\"/animation-portfolio/\">full portfolio</a>.</p>"
+        },
+        {
+          "title": "Fully remote, async production",
+          "html": "<p>Every production stage (brief, script, storyboard, voiceover, animation, revisions) happens online. SF clients in SoMa, Mission District, Hayes Valley, Financial District, or anywhere in the Bay Area work with us entirely remotely. No commute, no in-person sessions, no timezone friction. The process fits around the schedule of a founder or product manager who is already juggling everything.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "We serve the entire Bay Area remotely.",
+      "html": "<div><section><div><div>Neighborhoods and Districts</div><h2>We serve the entire Bay Area remotely.</h2><p>Magic Motion Studio works with clients in every SF neighborhood and across the full Bay Area, entirely online. No in-person meetings at any stage. Same process, same pricing, same 14-day delivery wherever your team is based.</p><div><div><div>SoMa</div><div>SF's Startup Core</div><p>South of Market is the densest concentration of tech startups, VC offices, and enterprise SF teams in the city. Salesforce Park anchors the north end. Y Combinator's San Francisco office is on Howard Street. SoMa companies use explainer videos for product launches, investor pitches, and enterprise sales cycles.</p><div><div>Anchor companies</div><div>Salesforce, Dropbox, Airbnb, Y Combinator, Zendesk</div></div></div><div><div>Mission District</div><div>The AI Corridor</div><p>The Mission District has become San Francisco's AI corridor. OpenAI's primary offices are on Mission Street. Anthropic is headquartered at 180 Townsend, a block from the Mission border. Scale AI operates nearby. AI companies in the Mission use explainer videos to translate complex model capabilities into clear product narratives for investors and enterprise buyers.</p><div><div>Anchor companies</div><div>OpenAI, Anthropic, Scale AI, Cloudflare</div></div></div><div><div>Hayes Valley</div><div>Mid-Market Tech</div><p>Hayes Valley and Mid-Market bridge SoMa and the Civic Center, and house Twitter (now X), Uber's original campus, and a cluster of growth-stage SaaS companies. The neighborhood's tech scene skews toward consumer platforms and developer tools that need clean, fast product demos for a technical audience.</p><div><div>Anchor companies</div><div>X (Twitter), Uber (original HQ), Square (Cash App)</div></div></div><div><div>Financial District</div><div>Enterprise and Finance</div><p>The Financial District is where enterprise SF teams and banking headquarters converge. Wells Fargo, Charles Schwab, and the SF offices of every major consulting firm operate here alongside fintech scaleups that have grown from SoMa into more formal real estate. Explainer videos here target procurement committees, compliance reviewers, and C-suite buyers.</p><div><div>Anchor companies</div><div>Wells Fargo, Charles Schwab, Visa, First Republic</div></div></div><div><div>Mission Bay</div><div>HealthTech and Biotech</div><p>Mission Bay is anchored by UCSF Medical Center and the Chase Center, and has grown into one of the most important biotech and digital health clusters in the US. Companies in Mission Bay produce explainer videos for clinical audiences, hospital procurement, FDA submissions, and patient-facing onboarding, where clear communication of complex science is the core challenge.</p><div><div>Anchor companies</div><div>UCSF, Genentech, Rigel Pharmaceuticals</div></div></div><div><div>Greater Bay Area</div><div>Full Remote Coverage</div><p>Magic Motion Studio covers the full Bay Area: Palo Alto and Menlo Park on Sand Hill Road, San Jose's downtown enterprise corridor, Oakland's tech scene across the Bay, Berkeley's deep tech and university spinouts, and remote-first startups with no fixed office. Same process, same pricing, same 14-business-day delivery, no matter where your team is based.</p><div><div>Coverage</div><div>Palo Alto, San Jose, Oakland, Berkeley, East Bay, Peninsula</div></div></div></div><div><div><div>Based outside San Francisco? Same process, same price.</div><div>Magic Motion Studio works with clients from Palo Alto to Oakland, Menlo Park to Berkeley, and fully remote-first teams with no SF office at all. Explainer video production San Francisco companies use and the same service Bay Area companies across all 9 counties rely on.</div></div><a href=\"/contact/\">Start a Project</a></div></div></section></div>",
+      "eyebrow": "Neighborhoods and Districts"
+    },
+    {
+      "kind": "prose",
+      "heading": "Questions from SF founders.",
+      "html": "<div><section><div><div><div>FAQ</div><h2>Questions from <span>SF founders.</span></h2><p>The most common questions from SoMa startups, Mission District AI companies, YC founders, and Bay Area businesses before starting a project.</p><a href=\"/contact/\">Ask Us Anything</a></div><div><div><button><span>How much does an explainer video cost in San Francisco?</span><span><svg><path></path></svg></span></button><div>Most explainer video production San Francisco studios charge between $10,000 and $50,000 for a 60-second animated video. Sandwich Video and Thinkmojo, both SF-based, operate at the premium end and require 8 to 12 weeks. Magic Motion Studio produces custom 2D animated explainer videos with <a href=\"/explainer-video-pricing/\">transparent, published pricing</a> and full delivery in 14 business days. See our full <a href=\"/explainer-video-pricing/\">pricing breakdown</a> before your first conversation. No quote wall.</div></div><div><button><span>How long does it take to produce an explainer video in San Francisco?</span><span><svg><path></path></svg></span></button><div>A typical San Francisco explainer video studio takes 8 to 12 weeks. Sandwich Video and Thinkmojo have publicly quoted this range. Magic Motion Studio delivers in 14 business days from brief to final file, including script, voiceover, animation, and all-format cuts. For YC founders approaching Demo Day or SF startups on a product launch deadline, the 14-day turnaround is the only timeline that actually fits.</div></div><div><button><span>Do I need a San Francisco-based studio to make an explainer video?</span><span><svg><path></path></svg></span></button><div>No. Explainer video production is fully remote. Magic Motion Studio works with San Francisco clients across SoMa, Mission District, Hayes Valley, Financial District, and Mission Bay entirely online, with no in-person meetings required at any stage. The final files are delivered digitally in every format you need.</div></div><div><button><span>Can I get an explainer video ready for Y Combinator Demo Day?</span><span><svg><path></path></svg></span></button><div>Yes. Magic Motion Studio's 14-business-day production timeline is built precisely for the YC Demo Day window. Most SF studios (Sandwich Video, Thinkmojo) take 8 to 12 weeks and charge $15,000 to $50,000, making them unusable for founders in a Demo Day sprint. Magic Motion Studio delivers from brief to final file in 14 business days, <a href=\"/explainer-video-pricing/\">check our pricing page</a>, including script, voiceover, animation, and all-format cuts. We have worked with YC-backed companies across multiple batches and understand what the Demo Day format requires: a clear 60-second video that explains the product, the problem, and the traction without wasting a single second.</div></div><div><button><span>What is the difference between 2D and 3D animation for explainer videos?</span><span><svg><path></path></svg></span></button><div>2D animation uses flat illustrated characters and environments, making it faster to produce, more cost-effective, and easier to revise. 3D animation uses rendered three-dimensional models, which is more cinematic but takes significantly longer and costs more. For most SF startups and tech companies (AI products, SaaS platforms, fintech tools), <a href=\"/2d-animation/\">2D animation</a> delivers better value and a cleaner, more focused result that works well on every platform.</div></div><div><button><span>How long should a San Francisco explainer video be?</span><span><svg><path></path></svg></span></button><div>60 to 90 seconds is the standard. At 150 words per minute, a 60-second video covers one clear concept effectively. For Y Combinator Demo Day or investor pitch decks, keep it to 60 seconds. For SaaS product demos or enterprise onboarding flows where more detail is required, 90 to 120 seconds is acceptable without losing viewer attention.</div></div><div><button><span>Can a studio outside San Francisco produce my explainer video?</span><span><svg><path></path></svg></span></button><div>Yes. Animation quality has nothing to do with studio location. Magic Motion Studio has produced 1,000+ explainer videos for US tech companies since 2014. Lower overhead compared to a SoMa or Mission District studio means more of your budget goes into the video, not into someone else's SF office lease. The process is entirely remote and produces the same result regardless of where you or we are based.</div></div><div><button><span>What industries in San Francisco use explainer videos most?</span><span><svg><path></path></svg></span></button><div>The top industries for explainer video production San Francisco serves are AI and machine learning (Mission District), SaaS and B2B software (SoMa, Hayes Valley), fintech and payments (SoMa, Stripe ecosystem), consumer tech, crypto and Web3, HealthTech and biotech (Mission Bay, UCSF), enterprise and Fortune 500 (Financial District), and Y Combinator startups across all sectors. Magic Motion Studio produces <a href=\"/explainer-video/\">explainer videos</a> across all of these industries.</div></div><div><button><span>Are explainer videos effective for San Francisco startups?</span><span><svg><path></path></svg></span></button><div>Yes. According to Wyzowl's 2026 State of Video Marketing report, 96% of people have watched an explainer video to learn more about a product or service, and 82% of marketers report positive ROI from video. In a city where thousands of startups are competing for the same investor attention, enterprise contracts, and YC Demo Day spots, a clear 60-second explainer is one of the highest-ROI assets a founder can commission.</div></div><div><button><span>How do I choose the right explainer video company in San Francisco?</span><span><svg><path></path></svg></span></button><div>When evaluating explainer video production San Francisco options, look for four things: published pricing (not just \"get a quote\"), a stated delivery timeline, a portfolio with work relevant to your industry, and clear revision policies. Most SF studios (Sandwich Video, Thinkmojo, Lemonlight) hide pricing and give no timeline upfront. Magic Motion Studio <a href=\"/explainer-video-pricing/\">publishes full pricing upfront</a>, guarantees 14-day delivery, and shows a full <a href=\"/animation-portfolio/\">portfolio</a> before you commit to anything.</div></div></div></div></section></div>",
+      "eyebrow": "FAQ"
+    },
+    {
+      "kind": "prose",
+      "heading": "Your San Francisco explainer video in 14 days.",
+      "html": "<div><section><div><div><div>Ready to start?</div><h2>Your San Francisco explainer video in 14 days.</h2><p>Brief us today and your explainer video production San Francisco project is in production by Monday. Custom 2D animation, script, voiceover, and all-format social cuts included. <a href=\"/explainer-video-pricing/\">Check our pricing →</a></p><div><a href=\"/contact/\"> Start a Project <svg><path></path></svg></a><a href=\"/explainer-video-pricing/\">See Pricing</a></div><div><div><div></div><span><a href=\"/explainer-video-pricing/\">Pricing published upfront</a>, no quote wall, no hidden fees.</span></div><div><div></div><span>14-business-day delivery. Built for YC Demo Day and product launch deadlines.</span></div><div><div></div><span>1,000+ videos produced for US tech companies since 2014.</span></div><div><div></div><span>100% remote. SoMa, Mission District, Hayes Valley, Financial District, Bay Area.</span></div></div></div><div><div><div>YC Founders and Bay Area Startups</div><h3>Entering the US market or preparing for Demo Day?</h3><p>Y Combinator Demo Day happens twice a year. Founders in the batch have a hard deadline and a defined window. No SF studio fits it. Magic Motion Studio's 14-day timeline was built for exactly this sprint. Brief us the week you get your Demo Day date.</p><a href=\"/contact/\">Start Your Demo Day Video</a></div><div><div>What happens after you brief us</div><div><div><div>Day 1</div><div>Brief confirmed. Script written and sent for approval.</div></div><div></div><div><div>Day 3</div><div>Storyboard and style frames presented. Your feedback applied.</div></div><div></div><div><div>Day 6</div><div>Voiceover recorded and approved.</div></div><div></div><div><div>Day 10</div><div>Animation draft delivered. Revisions applied.</div></div><div></div><div><div>Day 14</div><div>Final files delivered. MP4, 1:1, 9:16. Ready for Demo Day.</div></div></div></div></div></div></section></div>",
+      "eyebrow": "Ready to start?"
+    }
+  ],
+  "date": "2026-07-16T08:12:56Z",
+  "modified": "2026-10-25T08:09:20Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Explainer Video Production San Francisco"
+  }
+}

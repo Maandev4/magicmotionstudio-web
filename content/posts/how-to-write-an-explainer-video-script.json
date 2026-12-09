@@ -1,0 +1,359 @@
+{
+  "path": "/how-to-write-an-explainer-video-script/",
+  "wpId": 28232,
+  "type": "post",
+  "template": "post",
+  "seo": {
+    "title": "How to Write an Explainer Video Script (With Template)",
+    "description": "Step-by-step guide to How to Write an Explainer Video Script. Includes a free copy-paste template, word count table, and 7 mistakes to avoid",
+    "canonical": "https://magicmotionstudio.com/how-to-write-an-explainer-video-script/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "How to Write an Explainer Video Script (With Template)",
+      "og:description": " Explainer Video Guide How to Write an Explainer Video Script (With Template) Most explainer videos fail before a single frame is animated. The script is wrong. Too long, too vague, or written like a brochure instead of a conversation. This guide gives you a proven structure,",
+      "og:url": "https://magicmotionstudio.com/how-to-write-an-explainer-video-script/",
+      "og:site_name": "Magic Motion Studio",
+      "article:section": "Explainer",
+      "og:updated_time": "2026-10-25T11:03:18+00:00",
+      "og:image": "https://magicmotionstudio.com/blog/explainer-video-script.webp",
+      "og:image:secure_url": "https://magicmotionstudio.com/blog/explainer-video-script.webp",
+      "og:image:width": "1600",
+      "og:image:height": "900",
+      "og:image:alt": "Explainer video script page with highlighted lines and a pen, next to a storyboard sketch of the scenes",
+      "og:image:type": "image/webp",
+      "article:published_time": "2026-05-01T16:39:54+00:00",
+      "article:modified_time": "2026-10-25T11:03:18+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "How to Write an Explainer Video Script (With Template)",
+      "twitter:description": "Step-by-step guide to How to Write an Explainer Video Script. Includes a free copy-paste template, word count table, and 7 mistakes to avoid",
+      "twitter:image": "https://magicmotionstudio.com/blog/explainer-video-script.webp",
+      "twitter:label1": "Written by",
+      "twitter:data1": "Usman",
+      "twitter:label2": "Time to read",
+      "twitter:data2": "12 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/blog/explainer-video-script.webp",
+          "url": "https://magicmotionstudio.com/blog/explainer-video-script.webp",
+          "width": "1600",
+          "height": "900",
+          "inLanguage": "en-US",
+          "caption": "Explainer video script page with highlighted lines and a pen, next to a storyboard sketch of the scenes"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/how-to-write-an-explainer-video-script/#webpage",
+          "url": "https://magicmotionstudio.com/how-to-write-an-explainer-video-script/",
+          "name": "How to Write an Explainer Video Script (With Template)",
+          "datePublished": "2026-05-01T16:39:54+00:00",
+          "dateModified": "2026-10-25T11:03:18+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/blog/explainer-video-script.webp"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/usman/",
+          "name": "Usman",
+          "url": "https://magicmotionstudio.com/author/usman/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/eee65cf6f061dd98371f45027a734a3c446d86ce6ca99d0f661f5ac3fda31723?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/eee65cf6f061dd98371f45027a734a3c446d86ce6ca99d0f661f5ac3fda31723?s=96&amp;d=mm&amp;r=g",
+            "caption": "Usman",
+            "inLanguage": "en-US"
+          },
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "How to Write an Explainer Video Script (With Template)",
+          "keywords": "explainer video script",
+          "datePublished": "2026-05-01T16:39:54+00:00",
+          "dateModified": "2026-10-25T11:03:18+00:00",
+          "articleSection": "Explainer",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/usman/",
+            "name": "Usman"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Step-by-step guide to How to Write an Explainer Video Script. Includes a free copy-paste template, word count table, and 7 mistakes to avoid",
+          "name": "How to Write an Explainer Video Script (With Template)",
+          "@id": "https://magicmotionstudio.com/how-to-write-an-explainer-video-script/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/how-to-write-an-explainer-video-script/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/blog/explainer-video-script.webp"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/how-to-write-an-explainer-video-script/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "How to Write an Explainer Video Script (With Template)",
+      "url": "https://magicmotionstudio.com/how-to-write-an-explainer-video-script/",
+      "datePublished": "2026-05-01T16:39:54+00:00",
+      "dateModified": "2026-10-25T11:03:18+00:00",
+      "description": "Explainer Video Guide How to Write an Explainer Video Script (With Template) Most explainer videos fail before a single frame is animated. The script is wrong. Too long, too vague,&hellip;",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://magicmotionstudio.com/how-to-write-an-explainer-video-script/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "How to Write an Explainer Video Script (With Template)",
+  "h1Html": "How to Write an Explainer Video Script (With Template)",
+  "title": "How to Write an Explainer Video Script (With Template)",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><span>Explainer Video Guide</span><div></div><div> Most <a href=\"/explainer-video-production/\" title=\"explainer videos\">explainer videos</a> fail before a single frame is animated. The script is wrong. Too long, too vague, or written like a brochure instead of a conversation. This guide gives you a proven structure, a copy-paste template, and the exact word counts that convert. </div><div><div>Quick Answer</div><p>An explainer video script follows five sections: Hook (0-5 sec), Problem (5-15 sec), Solution (15-35 sec), How It Works (35-65 sec), and Call to Action (65-90 sec). For a 90-second video, aim for 225-250 words total. Write in conversational language at a 7th-grade reading level. Always write the script before briefing an animator.</p><p>Need a video made? Magic Motion Studio is an <a href=\"/explainer-video-production/\"><strong>explainer video production company</strong></a> with published pricing and 3 to 4 week delivery.</p></div><div><div><div>225</div><div>ideal words for a 90-second explainer script</div></div><div><div>5 sec</div><div>to hook the viewer or lose them forever</div></div><div><div>1</div><div>core message per video — one problem, one solution</div></div><div><div>7th</div><div>grade reading level converts best (Hemingway App)</div></div></div><img loading=\"lazy\" src=\"/wp-content/uploads/2025/11/4-MJ-Be-You-Animation-scaled.jpg\" alt=\"Explainer video script writing process at Magic Motion Studio\" width=\"900\" height=\"506\"></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2025/11/4-MJ-Be-You-Animation-scaled.jpg",
+          "title": "Explainer video script writing process at Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Why the Script Comes First",
+      "html": "<div><h2>Why the Script Comes First</h2><p>Animation is expensive. Revisions after production cost 3-5x more than getting the script right upfront. Every word in your script becomes a scene the animator has to draw. Every extra second adds hours of work and hundreds of dollars to your invoice.</p><p>The script is also your SEO asset. The voiceover transcript can be embedded on the page as indexable text, turning your video into a keyword-rich content block that Google can crawl.</p><p>At <a href=\"/explainer-video-production/\">Magic Motion Studio</a>, every project starts with a script review call before a single storyboard frame is sketched. The studios that skip this step consistently produce videos that sit on a homepage and do nothing.</p></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "The 5-Part Explainer Video Script Structure",
+      "html": "<div><h2>The 5-Part Explainer Video Script Structure</h2><p>This structure is based on what works across hundreds of B2B SaaS, startup, and product videos. It mirrors how a human brain processes a sales pitch.</p><div><div><div>1</div><div><h3>Hook (0 to 5 seconds)</h3><p>Lead with the pain, not your product name. Nobody cares who you are yet. Open with a question, a statistic, or a relatable frustration. \"Still losing customers at checkout?\" beats \"Welcome to Acme Corp.\"</p></div></div><div><div>2</div><div><h3>Problem (5 to 15 seconds)</h3><p>Describe the problem in language your audience uses. Be specific. \"Manual reporting takes 4 hours every Friday\" is stronger than \"productivity challenges.\" The viewer should nod and think \"that's exactly my situation.\"</p></div></div><div><div>3</div><div><h3>Solution (15 to 35 seconds)</h3><p>Introduce your product as the solution to the problem you just described. One sentence of what it is. Two sentences of what it does for the viewer. Avoid feature lists here. Lead with the outcome.</p></div></div><div><div>4</div><div><h3>How It Works (35 to 65 seconds)</h3><p>Walk through 2-3 key features or steps. Each one should connect directly to the problem you raised. This is where the animation earns its keep: show the product in action, not a talking head explaining it.</p></div></div><div><div>5</div><div><h3>Call to Action (65 to 90 seconds)</h3><p>One clear instruction. \"Start your free trial.\" \"Book a demo.\" \"Get a free quote.\" Not three options. One. End with your brand name and the action on screen simultaneously so the viewer has both visual and audio reinforcement.</p></div></div></div></div>",
+      "items": [
+        {
+          "title": "Hook (0 to 5 seconds)",
+          "html": "<p>Lead with the pain, not your product name. Nobody cares who you are yet. Open with a question, a statistic, or a relatable frustration. \"Still losing customers at checkout?\" beats \"Welcome to Acme Corp.\"</p>"
+        },
+        {
+          "title": "Problem (5 to 15 seconds)",
+          "html": "<p>Describe the problem in language your audience uses. Be specific. \"Manual reporting takes 4 hours every Friday\" is stronger than \"productivity challenges.\" The viewer should nod and think \"that's exactly my situation.\"</p>"
+        },
+        {
+          "title": "Solution (15 to 35 seconds)",
+          "html": "<p>Introduce your product as the solution to the problem you just described. One sentence of what it is. Two sentences of what it does for the viewer. Avoid feature lists here. Lead with the outcome.</p>"
+        },
+        {
+          "title": "How It Works (35 to 65 seconds)",
+          "html": "<p>Walk through 2-3 key features or steps. Each one should connect directly to the problem you raised. This is where the animation earns its keep: show the product in action, not a talking head explaining it.</p>"
+        },
+        {
+          "title": "Call to Action (65 to 90 seconds)",
+          "html": "<p>One clear instruction. \"Start your free trial.\" \"Book a demo.\" \"Get a free quote.\" Not three options. One. End with your brand name and the action on screen simultaneously so the viewer has both visual and audio reinforcement.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Word Count by Video Length",
+      "html": "<div><h2>Word Count by Video Length</h2><p>Voiceover narration in English lands at roughly 130-150 words per minute for a clear, professional delivery. Use this table to set your script length before you write a single word.</p><div><table><thead><tr><th>Video Length</th><th>Target Word Count</th><th>Best Use Case</th></tr></thead><tbody><tr><td>30 seconds</td><td>65 to 80 words</td><td>Social media ads, retargeting</td></tr><tr><td>60 seconds</td><td>130 to 150 words</td><td>Hero video, product hunt launch</td></tr><tr><td>90 seconds</td><td>195 to 225 words</td><td>Homepage, SaaS onboarding</td></tr><tr><td>2 minutes</td><td>260 to 300 words</td><td>Investor pitch, explainer with demo</td></tr><tr><td>3 minutes</td><td>390 to 450 words</td><td>Training video, detailed product walkthrough</td></tr></tbody></table></div><div><p><strong>Pro tip:</strong> Paste your finished script into a text-to-speech tool and listen back at 1x speed. If you lose focus at any point, your viewer will too. Cut that sentence.</p></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Copy-Paste Explainer Video Script Template",
+      "html": "<div><h2>Copy-Paste Explainer Video Script Template</h2><p>Replace the bracketed text with your own details. This template is calibrated for a 90-second video at 225 words.</p><div><div>Free Script Template — 90-Second Explainer Video</div><div><h4>Hook (0 to 5 seconds / 15 words)</h4><p>[Start with a pain-point question or bold statement.]</p><p><em>Example: \"What if you could cut your onboarding time in half — without hiring a single person?\"</em></p><div>Goal: make the viewer feel seen in under 5 seconds.</div></div><div><h4>Problem (5 to 15 seconds / 30 words)</h4><p>[Describe the specific pain in the viewer's own language. Be concrete — name the time wasted, money lost, or frustration felt.]</p><p><em>Example: \"Right now, [Your Audience] spend hours every week on [manual/broken/slow process]. It costs them [specific loss] and leaves [result of the problem].\"</em></p><div>Avoid generic language. \"Businesses struggle with inefficiency\" tells them nothing.</div></div><div><h4>Solution (15 to 35 seconds / 40 words)</h4><p>[One sentence on what your product is. Two sentences on what it does for the viewer.]</p><p><em>Example: \"Introducing [Product Name] — [one-line description]. With [Product Name], you can [outcome 1] and [outcome 2], so you spend less time on [pain] and more time on [goal].\"</em></p><div>Name the product once here. Do not repeat your brand name more than twice in the whole script.</div></div><div><h4>How It Works (35 to 65 seconds / 90 words)</h4><p>[Walk through 2-3 features or steps. Each should connect to the problem above.]</p><p><em>Example:</em></p><p><em>Step one: [Feature 1 — connect to problem.] Step two: [Feature 2 — show the outcome.] Step three: [Feature 3 — clinch the sale.]</em></p><p><em>[Product Name] integrates with [tool they already use], so there is no [common friction point].</em></p><div>This section is where animation earns its keep. Each step should have a clear visual moment — not a talking head.</div></div><div><h4>Call to Action (65 to 90 seconds / 30 words)</h4><p>[One action. One URL or button. End with brand name spoken aloud.]</p><p><em>Example: \"Ready to [achieve the outcome]? Start your free trial today at [YourDomain].com. [Product Name] — [short brand tagline or benefit statement].\"</em></p><div>Never give two CTAs. \"Sign up or book a demo\" splits attention and reduces conversion on both.</div></div></div><img loading=\"lazy\" src=\"/wp-content/uploads/2026/04/Screenshot-2026-04-06-at-1.21.23-AM-scaled.png\" alt=\"Magic Motion Studio explainer video script review and storyboard process\" width=\"900\" height=\"506\"><div><h2>Skip the Script and Get a Video in 14 Days</h2><p>Our team writes the script, builds the storyboard, and delivers a finished animated video. You review and approve at each stage.</p><a href=\"/contact/\">Get a Free Quote</a></div></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/04/Screenshot-2026-04-06-at-1.21.23-AM-scaled.png",
+          "title": "Magic Motion Studio explainer video script review and storyboard process"
+        }
+      ]
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Writing Tone and Voice",
+      "html": "<div><h2>Writing Tone and Voice</h2><p>Tone is where most scripts go wrong. Companies write in corporate language because they are afraid of sounding too casual. The result is a script that sounds like a terms-of-service document read aloud by a robot.</p><h3>Conversational, not corporate</h3><p>Write the way a trusted colleague explains something, not the way a press release is written. Use contractions: \"you'll\" not \"you will,\" \"it's\" not \"it is.\" Use second person throughout: \"you,\" not \"users\" or \"clients.\"</p><h3>Simple, not dumbed-down</h3><p>Target a 7th-grade reading level on the Hemingway App. This does not mean treating your audience as unintelligent. It means removing friction so the message lands on first listen. Viewers cannot rewind a video in their head.</p><h3>Confident, not salesy</h3><p>State benefits as facts, not promises. \"Teams cut reporting time by 60%\" is stronger than \"we think you'll save a lot of time.\" Back claims with numbers wherever possible. Specificity builds trust.</p><div><p><strong>Voice match test:</strong> Read your script aloud to a colleague without telling them it is for a video. If they would not say it in a normal conversation, rewrite it.</p></div></div>",
+      "items": [
+        {
+          "title": "Conversational, not corporate",
+          "html": "<p>Write the way a trusted colleague explains something, not the way a press release is written. Use contractions: \"you'll\" not \"you will,\" \"it's\" not \"it is.\" Use second person throughout: \"you,\" not \"users\" or \"clients.\"</p>"
+        },
+        {
+          "title": "Simple, not dumbed-down",
+          "html": "<p>Target a 7th-grade reading level on the Hemingway App. This does not mean treating your audience as unintelligent. It means removing friction so the message lands on first listen. Viewers cannot rewind a video in their head.</p>"
+        },
+        {
+          "title": "Confident, not salesy",
+          "html": "<p>State benefits as facts, not promises. \"Teams cut reporting time by 60%\" is stronger than \"we think you'll save a lot of time.\" Back claims with numbers wherever possible. Specificity builds trust.</p><div><p><strong>Voice match test:</strong> Read your script aloud to a colleague without telling them it is for a video. If they would not say it in a normal conversation, rewrite it.</p></div>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Script Timing Reference by Section",
+      "html": "<div><h2>Script Timing Reference by Section</h2><p>This breakdown is based on professional voiceover delivery at 140 words per minute, which is the standard pace for explainer video narration.</p><div><table><thead><tr><th>Section</th><th>Timecode</th><th>Words (90-sec video)</th><th>Primary Goal</th></tr></thead><tbody><tr><td>Hook</td><td>0:00 to 0:05</td><td>10 to 15</td><td>Stop the scroll, earn the next 10 seconds</td></tr><tr><td>Problem</td><td>0:05 to 0:15</td><td>25 to 35</td><td>Create empathy and urgency</td></tr><tr><td>Solution</td><td>0:15 to 0:35</td><td>40 to 55</td><td>Introduce product, lead with outcome</td></tr><tr><td>How It Works</td><td>0:35 to 1:05</td><td>70 to 90</td><td>Demonstrate value, reduce objections</td></tr><tr><td>Call to Action</td><td>1:05 to 1:30</td><td>25 to 35</td><td>Drive one specific next step</td></tr></tbody></table></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "7 Common Script Mistakes That Kill Conversions",
+      "html": "<div><h2>7 Common Script Mistakes That Kill Conversions</h2><div><div><h4>1. Leading with company history</h4><p>No one watching a 90-second video cares that you were founded in 2019. Lead with the viewer's problem, not your origin story.</p></div><div><h4>2. Feature-dumping instead of benefit-selling</h4><p>\"We have 47 integrations\" means nothing. \"Connect to the tools you already use in one click\" means everything. Translate every feature into a viewer outcome.</p></div><div><h4>3. Writing for reading, not listening</h4><p>Complex sentence structures that work on paper fall apart when spoken aloud. Short sentences. Subject first. Verb second. Object third.</p></div><div><h4>4. Two calls to action</h4><p>\"Sign up free or book a demo\" forces a choice. Choice reduces action. Pick one CTA and commit to it based on where the viewer is in the funnel.</p></div><div><h4>5. Burying the CTA</h4><p>If you put the CTA only in the last 5 seconds, viewers who drop off at 60 seconds never see it. Plant a soft CTA mid-video in longer formats.</p></div><div><h4>6. No specific numbers</h4><p>\"Saves time\" does not convert. \"Saves 4 hours per week\" does. Use real data from your customer success stories or benchmark studies in your industry.</p></div><div><h4>7. Skipping the script review</h4><p>At minimum, read the script aloud and time it. Better: record yourself reading it and listen back. Awkward pauses, tongue-twisters, and pacing issues surface immediately.</p></div></div><img src=\"/wp-content/uploads/2025/11/5-MAC-V-Attack.jpg\" alt=\"<a href=\" title=\"2D animation\">2D animation production from approved script at Magic Motion Studio\" width=\"900\" height=\"506\" loading=\"lazy\" /&gt;</div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2025/11/5-MAC-V-Attack.jpg",
+          "title": "<a href="
+        }
+      ]
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Adapting the Script for Different Video Types",
+      "html": "<div><h2>Adapting the Script for Different Video Types</h2><h3>SaaS product explainer</h3><p>Focus on the before-and-after. The hook should describe the broken workflow. The \"How It Works\" section should mirror the actual product UI flow so the animation and the product match. For <a href=\"/saas-explainer-video/\">SaaS explainer videos</a>, specificity about the software category (project management, CRM, analytics) helps viewers self-identify as your target customer.</p><h3>Startup pitch explainer</h3><p>Lead with the market problem, not your solution. Investors and first-time visitors both need to understand why the problem is worth solving before they care about how you solve it. <a href=\"/startup-explainer-video/\">Startup explainer videos</a> often run 90-120 seconds to allow space for the problem context that a more established category does not need to build.</p><h3>Motion graphics explainer</h3><p><a href=\"/motion-graphics-services/\">Motion graphics explainer videos</a> pair well with scripts that use visual metaphors. Instead of \"our platform connects all your data,\" the script might say \"imagine every department speaking the same language.\" The metaphor gives the animator a clear visual brief, and the viewer a memorable frame of reference.</p><h3>Anime-style or character-driven animation</h3><p>Character-driven scripts need a protagonist the viewer roots for. The character experiences the problem, discovers the solution, and celebrates the outcome. The brand is the guide, not the hero. For <a href=\"/anime-animation-studio/\">anime-style animation</a>, the script should include emotional beats and natural dialogue rather than purely informational narration.</p></div>",
+      "items": [
+        {
+          "title": "SaaS product explainer",
+          "html": "<p>Focus on the before-and-after. The hook should describe the broken workflow. The \"How It Works\" section should mirror the actual product UI flow so the animation and the product match. For <a href=\"/saas-explainer-video/\">SaaS explainer videos</a>, specificity about the software category (project management, CRM, analytics) helps viewers self-identify as your target customer.</p>"
+        },
+        {
+          "title": "Startup pitch explainer",
+          "html": "<p>Lead with the market problem, not your solution. Investors and first-time visitors both need to understand why the problem is worth solving before they care about how you solve it. <a href=\"/startup-explainer-video/\">Startup explainer videos</a> often run 90-120 seconds to allow space for the problem context that a more established category does not need to build.</p>"
+        },
+        {
+          "title": "Motion graphics explainer",
+          "html": "<p><a href=\"/motion-graphics-services/\">Motion graphics explainer videos</a> pair well with scripts that use visual metaphors. Instead of \"our platform connects all your data,\" the script might say \"imagine every department speaking the same language.\" The metaphor gives the animator a clear visual brief, and the viewer a memorable frame of reference.</p>"
+        },
+        {
+          "title": "Anime-style or character-driven animation",
+          "html": "<p>Character-driven scripts need a protagonist the viewer roots for. The character experiences the problem, discovers the solution, and celebrates the outcome. The brand is the guide, not the hero. For <a href=\"/anime-animation-studio/\">anime-style animation</a>, the script should include emotional beats and natural dialogue rather than purely informational narration.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "From Script to Animation Brief",
+      "html": "<div><h2>From Script to Animation Brief</h2><p>Once your script is approved, turn it into an animation brief before handing it to a studio. A brief converts your words into visual instructions. Without it, animators fill in gaps with generic choices that may not match your brand.</p><p>A basic animation brief includes:</p><ul><li><strong>Script with timestamps</strong> — break the approved script into 5-second intervals</li><li><strong>Visual references</strong> — 5-10 videos that match your desired style and tone</li><li><strong>Brand guidelines</strong> — primary color, secondary color, font name, logo file</li><li><strong>Character description</strong> — age, appearance, world they live in (if character-driven)</li><li><strong>Platform destination</strong> — homepage, YouTube, LinkedIn, Instagram (affects aspect ratio and text size)</li><li><strong>Voiceover direction</strong> — pace, accent, gender, energy level (excited, calm, authoritative)</li></ul><p>Handing a studio both the script and a brief cuts revision rounds by 50% and often reduces total production time by 3-5 days.</p><div><p><strong>At Magic Motion Studio:</strong> we run a 45-minute script and brief session at the start of every <a href=\"/explainer-video-production/\">animated explainer video production</a> engagement. This alone has eliminated the back-and-forth that inflates timelines at most studios.</p></div></div>"
+    },
+    {
+      "kind": "faq",
+      "heading": "Frequently Asked Questions",
+      "html": "<div><h2>Frequently Asked Questions</h2><div><div><button> How long should an explainer video script be? <span>+</span></button><div><p>For a 60-second video, target 130-150 words. For a 90-second video, target 195-225 words. These word counts assume a professional voiceover delivered at 140 words per minute with natural pauses. Going over word count is the single most common script mistake.</p></div></div><div><button> Should I write the script myself or hire a copywriter? <span>+</span></button><div><p>Writing a first draft yourself is almost always worth doing, even if a copywriter rewrites it. You know your customer's pain points better than any writer who just read your brief. Provide the draft, then have a script specialist punch it up. Most animation studios include script writing in their packages.</p></div></div><div><button> What reading level should an explainer video script be written at? <span>+</span></button><div><p>Target a 7th-grade reading level using the Hemingway App or Readable.io. This applies even for technical B2B products. Simple language does not mean dumbed-down — it means the message lands on first listen without requiring the viewer to mentally parse complex sentences.</p></div></div><div><button> How many revisions should a script get before production? <span>+</span></button><div><p>Two rounds of revisions is the professional standard. Round one addresses structure and message. Round two addresses word choice and pacing. If you need a third round, it usually means the original brief was unclear and needs to be revisited before continuing.</p></div></div><div><button> Can I use AI to write an explainer video script? <span>+</span></button><div><p>Yes, but use it as a starting point, not a final draft. AI-generated scripts tend to produce correct structure with generic language. The hook especially needs human editing to feel authentic and specific to your actual customer pain. Feed AI your real customer research and revise the output heavily before approving.</p></div></div><div><button> What is the difference between a script and a storyboard? <span>+</span></button><div><p>A script is the written words and narration. A storyboard is the visual sequence of scenes that illustrates the script. The script is always written and approved first. The storyboard is the first animation deliverable and shows how each section of the script will look on screen.</p></div></div><div><button> How much does explainer video script writing cost? <span>+</span></button><div><p>Standalone script writing for a 90-second explainer video runs $300-$800 from a specialist. Most full-service animation studios include script writing within their production packages. At Magic Motion Studio, script development is included in all packages starting at $1,500 for a complete 60-second animated video.</p></div></div><div><button> Should the script match what appears on screen as text? <span>+</span></button><div><p>Not word for word. On-screen text should reinforce, not repeat, the narration. If the voiceover says \"reduce reporting time by 60%,\" the animation might show the number 60% animating on screen. Verbatim duplication makes the video feel like a slideshow. Use text callouts to emphasize key numbers and terms.</p></div></div><div><button> How do I write an explainer video script without a voiceover? <span>+</span></button><div><p>For silent or music-only videos, write a visual script that describes each scene and the on-screen text that replaces narration. You still need a word-for-word content plan — it just lives in title cards and callouts instead of voiceover. Keep individual text cards under 8 words for readability.</p></div></div><div><button> What comes after the script is approved? <span>+</span></button><div><p>Script approval triggers storyboarding, which typically takes 3-5 business days for a 60-90 second video. After the storyboard is approved, voiceover recording begins, then animation in sync with the approved audio. Total production time from approved script to final delivery is typically 10-18 business days depending on complexity and package tier.</p></div></div></div><div><h2>Ready to Start Your Explainer Video?</h2><p>Get a professional script, storyboard, and finished 2D animated video in as little as 14 days. Packages from $1,500.</p><a href=\"/contact/\">Get a Free Quote</a></div></div>"
+    }
+  ],
+  "date": "2026-05-01T16:39:54Z",
+  "modified": "2026-10-25T11:03:18Z",
+  "author": "2",
+  "categories": [
+    "explainer"
+  ],
+  "featuredImage": {
+    "src": "/blog/explainer-video-script.webp",
+    "alt": "Explainer video script page with highlighted lines and a pen, next to a storyboard sketch of the scenes"
+  }
+}

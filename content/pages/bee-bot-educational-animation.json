@@ -1,0 +1,311 @@
+{
+  "path": "/bee-bot-educational-animation/",
+  "wpId": 28834,
+  "type": "page",
+  "template": "case-study",
+  "seo": {
+    "title": "Bee-Bot Educational Animation Series | Magic Motion Studio",
+    "description": "Bee-Bot Educational Animation is a 6-session educational animation series for early childhood coding by Magic Motion Studio. For EYFS, KS1, and CSTA K–2 classrooms.",
+    "canonical": "https://magicmotionstudio.com/bee-bot-educational-animation/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Bee-Bot Educational Animation",
+      "og:description": " Session 1 Children's Animation Educational Coding for Kids Bee-BotAnimation Session 1 of 6 · Treasure Island Adventure Project Type ",
+      "og:url": "https://magicmotionstudio.com/bee-bot-educational-animation/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-07-17T11:16:55+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/06/beebot-character.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/06/beebot-character.png",
+      "og:image:width": "800",
+      "og:image:height": "450",
+      "og:image:alt": "Bee-Bot",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-06-04T12:52:27+00:00",
+      "article:modified_time": "2026-07-17T11:16:55+00:00",
+      "og:video": "https://magicmotionstudio.com/wp-content/uploads/2026/06/beebot-session1-animation.mp4",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Bee-Bot Educational Animation Series | Magic Motion Studio",
+      "twitter:description": "Bee-Bot Educational Animation is a 6-session educational animation series for early childhood coding by Magic Motion Studio. For EYFS, KS1, and CSTA K–2 classrooms.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/06/beebot-character.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "7 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/06/beebot-character.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2026/06/beebot-character.png",
+          "width": "200",
+          "height": "200",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/bee-bot-educational-animation/#webpage",
+          "url": "https://magicmotionstudio.com/bee-bot-educational-animation/",
+          "name": "Bee-Bot Educational Animation Series | Magic Motion Studio",
+          "datePublished": "2026-06-04T12:52:27+00:00",
+          "dateModified": "2026-07-17T11:16:55+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/06/beebot-character.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Bee-Bot Educational Animation Series | Magic Motion Studio",
+          "description": "Bee-Bot Educational Animation is a 6-session educational animation series for early childhood coding by Magic Motion Studio. For EYFS, KS1, and CSTA K–2 classrooms.",
+          "datePublished": "2026-06-04T12:52:27+00:00",
+          "dateModified": "2026-07-17T11:16:55+00:00",
+          "keywords": "Bee-Bot",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2026/06/beebot-character.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Bee-Bot Educational Animation Series | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/bee-bot-educational-animation/#schema-296057",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/bee-bot-educational-animation/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/bee-bot-educational-animation/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Bee-Bot Educational Animation Series | Magic Motion Studio",
+          "description": "Bee-Bot Educational Animation is a 6-session educational animation series for early childhood coding by Magic Motion Studio. For EYFS, KS1, and CSTA K–2 classrooms.",
+          "uploadDate": "2026-06-04T12:52:27+00:00",
+          "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2026/06/beebot-session1-animation.mp4",
+          "width": "1920",
+          "height": "1080",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/bee-bot-educational-animation/#schema-296136",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/bee-bot-educational-animation/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Bee-Bot Animation Session 1 — Treasure Island",
+      "description": "An educational children's animation featuring Bee-Bot the explorer robot on a Treasure Island adventure. Session 1 of a 6-part series teaching early coding and programming concepts to young learners.",
+      "thumbnailUrl": "https://magicmotionstudio.com/wp-content/uploads/2026/06/beebot-character.png",
+      "uploadDate": "2026-06-01",
+      "genre": [
+        "Educational Animation",
+        "Children's Animation",
+        "Coding for Kids"
+      ],
+      "educationalLevel": "Early Childhood",
+      "productionCompany": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "url": "https://magicmotionstudio.com/portfolio/bee-bot-animation-session-1-treasure-island/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://magicmotionstudio.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://magicmotionstudio.com/portfolio/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bee-Bot Animation — Session 1",
+          "item": "https://magicmotionstudio.com/portfolio/bee-bot-animation-session-1-treasure-island/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Bee-Bot Animation",
+  "h1Html": "<span class=\"bb_acc\">Bee-Bot</span><br>Animation",
+  "title": "Bee-Bot Educational Animation",
+  "sections": [
+    {
+      "kind": "card-grid",
+      "heading": "Learning to codethrough adventure.",
+      "html": "<div><div><div><div><div><div><span>Session 1</span><span>Children's Animation</span><span>Educational</span><span>Coding for Kids</span></div><div></div><p>Session 1 of 6 · Treasure Island Adventure</p><div><div><div>Project Type</div><div>Educational Animation</div></div><div><div>Audience</div><div>Early Childhood</div></div><div><div>Episodes</div><div>6 Sessions</div></div><div><div>Studio</div><div>Magic Motion Studio</div></div></div></div><div><img src=\"/wp-content/uploads/2026/06/beebot-character.png\" loading=\"eager\" width=\"800\" height=\"900\" alt=\"Bee-Bot Explorer Character\" title=\"Bee-Bot Educational Animation 1\"></div></div></div><div><div><div><iframe src=\"https://magicmotionstudio.com/wp-content/uploads/2026/06/beebot-session1-animation.mp4\" title=\"Bee-Bot Animation Session 1 — Treasure Island\" width=\"560\" height=\"315\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\"></iframe></div></div></div><div><div><div><div>About the Project</div><h2>Learning to code<br>through adventure.</h2><p>Bee-Bot Animation is a 6-session educational animation series produced by Magic Motion Studio for early childhood learners. Each episode follows Bee-Bot, a friendly yellow explorer robot, on a Treasure Island adventure that teaches children the fundamentals of coding, sequencing, and programming through hands-on activities guided by the animation.</p><p>In Session 1, Bee-Bot introduces young learners to the concept of a vessel and sets the scene for the adventure ahead. Children are invited to transform their own Bee-Bot into a vessel and set sail to Treasure Island, learning through play, movement, and imaginative storytelling.</p><div><span>Session 1: Set Sail</span><span>Session 2: The Gem</span><span>Session 3: Animal Friends</span><span>Session 4: Build a Bridge</span><span>Session 5: Emotions</span><span>Session 6: Design a Flag</span></div></div></div></div></div><div><div><div><div><div>Session 1</div><h2>Set Sail to Treasure Island</h2><div><div><div>01</div><div><div>Opening</div><div>Bee-Bot wearing an explorer hat and binoculars welcomes young learners and introduces the Treasure Island adventure.</div></div></div><div><div>02</div><div><div>The Journey Begins</div><div>Background changes to the ocean with a tiny island in the distance. Bee-Bot asks children if they can spot Treasure Island.</div></div></div><div><div>03</div><div><div>Vocabulary Moment</div><div>Bee-Bot introduces the word VESSEL and teaches children that a vessel is a boat. Bee-Bot drops a clue about the perfect vessel.</div></div></div><div><div>04</div><div><div>Riddle and Reveal</div><div>Bee-Bot describes itself: yellow, black, and fast. Children are invited to guess who the mystery vessel could be before the reveal.</div></div></div><div><div>05</div><div><div>Activity Introduction</div><div>Bee-Bot invites children to work together using their supplies to turn their own Bee-Bot into a vessel and set sail to Treasure Island.</div></div></div></div></div></div></div><div><div><div><div>Production Art</div><h2>Session 1 Storyboard</h2><img src=\"/wp-content/uploads/2026/06/beebot-storyboard-session1.jpg\" alt=\"Bee-Bot Session 1 Storyboard\" title=\"Bee-Bot Educational Animation 2\"></div></div></div><div><div><div><div>Production Notes</div><h2>Style and Approach</h2><div><div><div>🎨</div><div>Visual Style</div><p>Bright, friendly 2D animation designed for early childhood engagement. Warm color palette, expressive character design, and simple clear backgrounds keep young viewers focused and entertained.</p></div><div><div>📚</div><div>Educational Design</div><p>Each session introduces one new vocabulary word and one hands-on coding activity. Animation bridges screen-time with physical play, keeping children active and learning simultaneously.</p></div><div><div>🗺️</div><div>Narrative Arc</div><p>The Treasure Island adventure unfolds across 6 sessions, giving children a connected story to follow. Each episode ends with an open activity that encourages teamwork and creative problem solving.</p></div></div></div></div></div></div><div><div><div><div><div><div>About the Project</div><h2>Bee-Bot Animation: A 6-Session Curriculum-Aligned Series for Early Childhood Coding</h2><p>Bee-Bot Animation is a 6-session educational animated series produced by Magic Motion Studio for early years and Key Stage 1 classrooms. Each episode follows Bee-Bot, a friendly yellow explorer robot, on a Treasure Island adventure that introduces children aged 3 to 7 to the building blocks of coding: directional language, sequencing, computational thinking, and floor robot programming. The series is engineered to work alongside physical Bee-Bot robots in the classroom, creating a direct bridge between animated storytelling and hands-on STEM learning.</p><p>Session 1, \"Set Sail,\" introduces the word VESSEL, establishes the adventure, and invites children to transform their own Bee-Bot into a boat. Across six sessions the series builds a structured learning arc, progressing from foundational vocabulary and sequencing through problem-solving, emotions, design thinking, and collaborative activity. Every episode ends at peak engagement and hands the learning to the child, making the screen-to-floor transition the central pedagogical event of each lesson.</p></div></div><div><div><div>Education Market</div><h2>Why Schools Are Turning to Animation to Teach Coding in Early Years Classrooms</h2><p>Computer science has been part of the statutory curriculum in England since 2014, and early years digital technology is embedded in the EYFS framework, the Australian Digital Technologies curriculum, and the CSTA K–2 standards in the United States. Schools across every market are actively seeking high-quality animated resources that make abstract concepts like sequencing, directional language, and algorithmic thinking genuinely accessible to children aged 3 to 7, an age group for which printed worksheets and text-based instruction simply do not work.</p><p>Research from the <a href=\"https://joanganzcooneycenter.org\" target=\"_blank\" rel=\"noopener noreferrer\">Joan Ganz Cooney Center</a> and <a href=\"https://www.commonsensemedia.org\" target=\"_blank\" rel=\"noopener noreferrer\">Common Sense Media</a> consistently demonstrates that children aged 2 to 8 retain information up to three times more effectively through animated storytelling than through static instruction alone. Character-driven animation reduces cognitive load for pre-literate learners, sustains attention across a complete lesson, and creates the emotional hook that makes vocabulary stick. <a href=\"https://www.bee-bot.us\" target=\"_blank\" rel=\"noopener noreferrer\">Bee-Bot</a>, produced by TTS Group and deployed in over 50,000 primary schools across the UK, USA, and Australia, sits at the centre of this demand, and curriculum-ready animated content to accompany it remains one of the most under-served resources in early years education.</p><p>The global edtech market exceeded $4 billion in 2023 and is projected to grow at 15% annually through 2028 (<a href=\"https://www.grandviewresearch.com/industry-analysis/e-learning-market\" target=\"_blank\" rel=\"noopener noreferrer\">Grand View Research</a>). For studios and content creators, early childhood educational animation is one of the highest-demand, lowest-competition content niches in educational media today.</p></div></div><div><div><div>Production</div><h2>How We Create Educational Animation That Actually Supports Coding Curricula</h2><p>Producing effective educational animation for early childhood requires far more than strong visuals. Every creative decision, character design, scene pacing, vocabulary sequencing, narrative structure, and the timing of activity handovers, must directly serve the learning objectives of the target age group. Magic Motion Studio works with educators and curriculum specialists to ensure every educational animation session is pedagogically sound, classroom-ready, and aligned to national standards before a single frame is animated.</p><div><div><h3>Age-Appropriate Character Design</h3><p>Bee-Bot's animated character balances recognisable likeness to the physical toy with expressive character traits, oversized eyes, clear emotional displays, and deliberate movement that children aged 3 to 7 can read instantly. Familiarity with the physical robot deepens the connection between on-screen character and classroom activity.</p></div><div><h3>Curriculum Mapping and Learning Objectives</h3><p>Each educational animation session is built around a specific coding or computational thinking concept drawn from EYFS, KS1 Computing, and CSTA K–2 standards. Session 1 targets directional vocabulary and the concept of a vessel. Sessions 2 through 6 progress through sequencing, debugging, problem-solving, collaboration, and design thinking in a deliberate pedagogical sequence.</p></div><div><h3>Vocabulary Integration Across Every Beat</h3><p>Each episode introduces one key vocabulary word through repetition, context, and child-participation moments. Language acquisition is embedded in the narrative, not appended to it. The word VESSEL is introduced, defined, and reinforced across three separate beats within a single episode, the exact pattern recommended by early childhood language acquisition research for pre-literate learners.</p></div><div><h3>Activity-Led Narrative Structure</h3><p>Every episode is structured to pause at the moment of peak engagement and hand the learning to the child. The animation does not complete the task, it sets up the problem and invites the child to solve it with their physical Bee-Bot. The screen-to-floor transition is designed to be the most memorable moment of every lesson.</p></div><div><h3>Pacing and Attention Design for Ages 3–7</h3><p>Scene durations, cut frequency, musical tempo, and voice pacing are all calibrated to the attention window of children in early years and KS1 settings. No scene exceeds 45 seconds. Transitions are clear, predictable, and reinforced by both visual and audio cues, key design requirements for neurodiverse and pre-literate learners.</p></div><div><h3>Six-Session Connected Story Arc</h3><p>The Treasure Island adventure unfolds across 6 sessions, giving children a connected narrative to follow over multiple weeks. Story continuity increases engagement, encourages recall of prior learning, and provides teachers with a structured, curriculum-spanning resource that builds progressively rather than resetting at every lesson.</p></div></div></div></div><div><div><div>Studio</div><h2>Magic Motion Studio: Children's Educational Animation and STEM Content Production</h2><p>Magic Motion Studio is a full-service <a href=\"/educational-animation/\">educational animation studio</a> specialising in children's animated series, STEM explainer videos, and curriculum-based animated content for schools, edtech companies, educational publishers, and toy brands worldwide. With over 1,000 animated projects delivered across 50 industries and more than a decade of production experience, the studio brings broadcast-quality production values to educational content at every budget and scale.</p><p>Bee-Bot Animation is a live demonstration of the studio's end-to-end capability in the educational animation sector: six curriculum-aligned episodes, a consistent original character, age-appropriate vocabulary integration, EYFS and KS1 learning objective alignment, and a hands-on activity structure woven into every session. The studio's wider portfolio includes <a href=\"/portfolio/larry-n-leonard/\">Larry N Leonard</a>, a full adult animated comedy pilot, and <a href=\"/portfolio/bitbrawl/\">BitBrawl</a>, a cinematic 2D fight scene animation, demonstrating the studio's range across every animation genre and audience.</p><div><span>Educational Animation Studio</span><span>Children's Animation Production</span><span>STEM Animation for Schools</span><span>Coding for Kids Animation</span><span>Bee-Bot Curriculum Resources</span><span>Early Childhood Coding Animation</span><span>KS1 Educational Animation</span><span>EYFS Digital Resources</span><span>Animated Educational Series</span><span>2D Animation for Schools</span><span>Classroom Animation Production</span><span>Edtech Animation Studio</span><span>Kids Coding Video Production</span><span>Early Years STEM Content</span><span>Floor Robot Animation</span><span>Computational Thinking Animation</span></div></div></div><div><div><div>Work With Us</div><h2>Need Educational Animation for Your STEM Curriculum, EdTech Product, or Coding Toy?</h2><p>If you are a school, multi-academy trust, edtech company, educational publisher, or toy brand that needs high-quality educational animation to support coding and STEM learning in early childhood, <a href=\"/contact/\">Magic Motion Studio</a> can produce it. The studio has developed original animated characters, built complete multi-session educational series, and delivered curriculum-aligned animated content for early years and primary education settings across the UK, USA, and Australia.</p><p>From initial curriculum mapping and character design through full 2D animation, voice recording, sound design, and classroom-ready delivery, the entire production process is handled in-house, so your educational content is both pedagogically sound and visually compelling from day one.</p><div><span>Educational Animation for Schools</span><span>Bee-Bot Animated Lesson Resources</span><span>STEM Explainer Video Production</span><span>Early Childhood Coding Animation Studio</span><span>Edtech Video Production</span><span>KS1 Coding Animation</span><span>Children's STEM Animated Series</span></div></div></div></div></div><div><div><div></div></div></div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div></div><div><div><div></div></div></div></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/beebot-character.png",
+          "title": "Bee-Bot Explorer Character"
+        },
+        {
+          "type": "iframe",
+          "src": "https://magicmotionstudio.com/wp-content/uploads/2026/06/beebot-session1-animation.mp4",
+          "title": "Bee-Bot Animation Session 1 — Treasure Island"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/beebot-storyboard-session1.jpg",
+          "title": "Bee-Bot Session 1 Storyboard"
+        }
+      ],
+      "items": [
+        {
+          "title": "Age-Appropriate Character Design",
+          "html": "<p>Bee-Bot's animated character balances recognisable likeness to the physical toy with expressive character traits, oversized eyes, clear emotional displays, and deliberate movement that children aged 3 to 7 can read instantly. Familiarity with the physical robot deepens the connection between on-screen character and classroom activity.</p>"
+        },
+        {
+          "title": "Curriculum Mapping and Learning Objectives",
+          "html": "<p>Each educational animation session is built around a specific coding or computational thinking concept drawn from EYFS, KS1 Computing, and CSTA K–2 standards. Session 1 targets directional vocabulary and the concept of a vessel. Sessions 2 through 6 progress through sequencing, debugging, problem-solving, collaboration, and design thinking in a deliberate pedagogical sequence.</p>"
+        },
+        {
+          "title": "Vocabulary Integration Across Every Beat",
+          "html": "<p>Each episode introduces one key vocabulary word through repetition, context, and child-participation moments. Language acquisition is embedded in the narrative, not appended to it. The word VESSEL is introduced, defined, and reinforced across three separate beats within a single episode, the exact pattern recommended by early childhood language acquisition research for pre-literate learners.</p>"
+        },
+        {
+          "title": "Activity-Led Narrative Structure",
+          "html": "<p>Every episode is structured to pause at the moment of peak engagement and hand the learning to the child. The animation does not complete the task, it sets up the problem and invites the child to solve it with their physical Bee-Bot. The screen-to-floor transition is designed to be the most memorable moment of every lesson.</p>"
+        },
+        {
+          "title": "Pacing and Attention Design for Ages 3–7",
+          "html": "<p>Scene durations, cut frequency, musical tempo, and voice pacing are all calibrated to the attention window of children in early years and KS1 settings. No scene exceeds 45 seconds. Transitions are clear, predictable, and reinforced by both visual and audio cues, key design requirements for neurodiverse and pre-literate learners.</p>"
+        },
+        {
+          "title": "Six-Session Connected Story Arc",
+          "html": "<p>The Treasure Island adventure unfolds across 6 sessions, giving children a connected narrative to follow over multiple weeks. Story continuity increases engagement, encourages recall of prior learning, and provides teachers with a structured, curriculum-spanning resource that builds progressively rather than resetting at every lesson.</p>"
+        }
+      ],
+      "eyebrow": "About the Project"
+    }
+  ],
+  "date": "2026-06-04T12:52:27Z",
+  "modified": "2026-07-17T11:16:55Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/06/beebot-character.png",
+    "alt": "Bee-Bot"
+  }
+}

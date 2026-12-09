@@ -1,0 +1,295 @@
+{
+  "variant": "live",
+  "pricingCategory": "explainer",
+  "preselect": "Explainer",
+  "wall": [
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/bitzer-720.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "INCO Academy",
+      "poster": "/wall/stills/inco-presenter.webp",
+      "youtube": "qxxNJQgj1L8"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-backpack.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-pair.webp",
+      "youtube": "tF6wMh8M2Bw"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/stills/bitzer-house.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-island.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard-2.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-closeup.webp",
+      "youtube": "tF6wMh8M2Bw"
+    }
+  ],
+  "workRows": [
+    "bitzer-ag",
+    "enter-tech",
+    "llc-booster",
+    "homes-by-westbay",
+    "bee-bot"
+  ],
+  "related": [
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
+  ],
+  "processImages": [],
+  "sections": {
+    "hero": 0,
+    "process": -1,
+    "faq": 6,
+    "decor": []
+  },
+  "blocks": {
+    "what": {
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "content3": {
+      "tone": "ink",
+      "intro": "sentence"
+    },
+    "why": {
+      "tone": "panel",
+      "intro": "sentence",
+      "compareRows": 6,
+      "reasonIcons": [
+        "briefcase",
+        "clock",
+        "sparkles",
+        "users",
+        "compass",
+        "pen"
+      ]
+    },
+    "content4": {
+      "tone": "ink",
+      "intro": "sentence",
+      "area": true
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "changes",
+    "work",
+    "pricing",
+    "reviews",
+    "band",
+    "what",
+    "content3",
+    "why",
+    "content4",
+    "faq"
+  ],
+  "closing": "cta",
+  "edits": [
+    {
+      "find": "Magic Motion Studio produces custom 2D animated explainer videos for Miami startups and brands, delivering the complete package (script, voiceover, animation, and all-format cuts) in 14 business days.",
+      "replace": "Magic Motion Studio produces custom 2D animated explainer videos for Miami startups and brands, delivering the complete package (script, voiceover, animation, and all-format cuts) in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "For Brickell startups on fundraising timelines or Wynwood founders approaching a product launch, the 14-day guarantee is the practical difference between hitting your window and missing it.",
+      "replace": "For Brickell startups on fundraising timelines or Wynwood founders approaching a product launch, the 3 to 4 week guarantee is the practical difference between hitting your window and missing it.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Magic Motion Studio publishes pricing upfront, guarantees 14-day delivery, produces in English and Spanish, and shows a full portfolio before you commit.",
+      "replace": "Magic Motion Studio publishes pricing upfront, guarantees 3 to 4 week delivery, produces in English and Spanish, and shows a full portfolio before you commit.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 business days from brief to final file, including script, voiceover, animation, and all-format cuts.",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from brief to final file, including script, voiceover, animation, and all-format cuts.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "No commute, no in-person meetings required, and delivery in 14 business days, faster than any local Miami studio quotes.",
+      "replace": "No commute, no in-person meetings required, and delivery in 3 to 4 weeks, faster than any local Miami studio quotes.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Magic Motion Studio produces custom 2D animated explainer videos with full delivery in 14 business days.",
+      "replace": "Magic Motion Studio produces custom 2D animated explainer videos with full delivery in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "14-day delivery with pricing published at magicmotionstudio.com/explainer-video-pricing/.",
+      "replace": "3 to 4 week delivery with pricing published at magicmotionstudio.com/explainer-video-pricing/.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": ", delivers in 14 business days, and produces in English and Spanish from a single brief.",
+      "replace": ", delivers in 3 to 4 weeks, and produces in English and Spanish from a single brief.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Explainer Video Production Miami | 14 Days, Pricing Upfront",
+      "replace": "Explainer Video Production Miami | 3 to 4 Weeks, Pricing Upfront",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "<div>14<span>-day</span></div><div>Turnaround</div>",
+      "replace": "<div>3 to 4<span> weeks</span></div><div>Turnaround</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: stat tile"
+    },
+    {
+      "find": "guaranteed delivery from brief to final file",
+      "replace": "confirmed delivery from brief to final file",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
+    },
+    {
+      "find": "14-day delivery, no Brickell office rent",
+      "replace": "3 to 4 week delivery, no Brickell office rent",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "and full delivery in 14 business days.",
+      "replace": "and full delivery in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "<strong>14 business days</strong>",
+      "replace": "<strong>3 to 4 weeks</strong>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2"
+    },
+    {
+      "find": "<div>14<span> days</span></div>",
+      "replace": "<div>3 to 4<span> weeks</span></div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: stat tile (and the 500+ to 1,000+ fix)"
+    },
+    {
+      "find": "Delivered in 14 business days",
+      "replace": "Delivered in 3 to 4 weeks",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "<span>14 business days</span>",
+      "replace": "<span>3 to 4 weeks</span>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our column in the market comparison table"
+    },
+    {
+      "find": "14-Day Production Timeline",
+      "replace": "3 to 4 Week Production Timeline",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "guarantees 14-day delivery",
+      "replace": "confirms 3 to 4 week delivery",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2 and the no-guarantee rule"
+    },
+    {
+      "find": "14 business days.",
+      "replace": "3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "14-day delivery.",
+      "replace": "3 to 4 week delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14 days.",
+      "replace": "3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": ">Day 12<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": ">Day 14<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": ">Day 1<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": ">Day 3<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": ">Day 5<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": ">Day 7<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": "the 3 to 4 week guarantee is the practical difference",
+      "replace": "the 3 to 4 week timeline is the practical difference",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
+    },
+    {
+      "find": ", faster than any local Miami studio quotes",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R6 and the no-competitor-claim rule: unverifiable speed claim about other studios removed"
+    },
+    {
+      "find": "guarantees 3 to 4 week delivery",
+      "replace": "confirms 3 to 4 week delivery",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
+    },
+    {
+      "find": "MMS delivery guarantee vs.",
+      "replace": "MMS delivery vs.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
+    },
+    {
+      "find": "<div><div>Don't see your industry? <span>Our explainer video production Miami service covers 50+ sectors in English and Spanish. Get in touch and we will show you relevant examples.</span></div><a href=\"/contact/\"> Ask About Your Industry <svg><path></path></svg></a></div>",
+      "replace": "",
+      "note": "Owner 2026-12-03: \"Do not see your industry?\" box and its Ask About Your Industry link removed"
+    }
+  ],
+  "reviewStats": false,
+  "relatedHeading": "Related articles",
+  "skip": [
+    "content2"
+  ],
+  "cleanHero": true,
+  "closingExtras": false,
+  "closingIntro": false,
+  "heroStyle": "home"
+}

@@ -1,0 +1,229 @@
+{
+  "variant": "live",
+  "pricingCategory": "explainer",
+  "preselect": "Explainer",
+  "wall": [
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/bitzer-720.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "INCO Academy",
+      "poster": "/wall/stills/inco-presenter.webp",
+      "youtube": "qxxNJQgj1L8"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-backpack.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-pair.webp",
+      "youtube": "tF6wMh8M2Bw"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/stills/bitzer-house.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-island.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard-2.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-closeup.webp",
+      "youtube": "tF6wMh8M2Bw"
+    }
+  ],
+  "workRows": [
+    "bitzer-ag",
+    "enter-tech",
+    "llc-booster",
+    "homes-by-westbay",
+    "bee-bot"
+  ],
+  "related": [
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
+  ],
+  "processImages": [],
+  "sections": {
+    "hero": 0,
+    "process": -1,
+    "faq": 5,
+    "decor": []
+  },
+  "blocks": {
+    "uses": {
+      "tone": "panel",
+      "intro": "sentence",
+      "carousel": true,
+      "teaser": 2
+    },
+    "content2": {
+      "tone": "white",
+      "intro": "sentence"
+    },
+    "uses2": {
+      "tone": "ink",
+      "intro": "sentence",
+      "area": true
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "changes",
+    "work",
+    "pricing",
+    "reviews",
+    "band",
+    "uses",
+    "content2",
+    "uses2",
+    "faq"
+  ],
+  "closing": "cta",
+  "edits": [
+    {
+      "find": "Our 14-day production process is fixed and consistent: script on Day 3, storyboard on Day 6, animation complete by Day 12, final delivery on Day 14.",
+      "replace": "Our 3 to 4 week production process is fixed and consistent: script, storyboard, animation complete, final delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Our standard production timeline is 14 business days from approved brief to final video delivery, regardless of your location.",
+      "replace": "Our standard production timeline is 3 to 4 weeks from approved brief to final video delivery, regardless of your location.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Our 14-day production timeline and fixed pricing fits the pace of early-stage and growth-stage technology companies.",
+      "replace": "Our 3 to 4 week production timeline and fixed pricing fits the pace of early-stage and growth-stage technology companies.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Our standard production timeline is 14 business days from approved brief to final video delivery.",
+      "replace": "Our standard production timeline is 3 to 4 weeks from approved brief to final video delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Adelaide clients receive the same 14-day turnaround as our Sydney, Melbourne, and US clients.",
+      "replace": "Adelaide clients receive the same 3 to 4 week turnaround as our Sydney, Melbourne, and US clients.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "All three formats are delivered simultaneously at the end of the 14-day production run.",
+      "replace": "All three formats are delivered simultaneously at the end of the 3 to 4 week production run.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "<div>14</div><div>Business days from brief to final delivery</div>",
+      "replace": "<div>3 to 4</div><div>Weeks from brief to final delivery</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: stat tile (and the 500+ to 1,000+ fix)"
+    },
+    {
+      "find": "Your subject matter experts sign off on the script at Day 3.",
+      "replace": "Your subject matter experts sign off on the script.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Explainer Video Production Adelaide | Proven 14-Day Delivery",
+      "replace": "Explainer Video Production Adelaide | Proven 3 to 4 Week Delivery",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "14-day delivery from approved brief.",
+      "replace": "3 to 4 week delivery from approved brief.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "<div>14<span> days</span></div>",
+      "replace": "<div>3 to 4<span> weeks</span></div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: stat tile (and the 500+ to 1,000+ fix)"
+    },
+    {
+      "find": "Day 6-12: animation production.",
+      "replace": "animation production.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14-day delivery from $1,500.",
+      "replace": "3 to 4 week delivery from $1,500.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Day 1-2: brief and scope.",
+      "replace": "brief and scope.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Day 5: storyboard review.",
+      "replace": "storyboard review.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Day 3: script delivered.",
+      "replace": "script delivered.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Day 14: final delivery.",
+      "replace": "final delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14 business days.",
+      "replace": "3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "14-day delivery.",
+      "replace": "3 to 4 week delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "starts at AU$1,500 for a 60-second custom 2D animated video",
+      "replace": "starts at AU$3,950 for a 60-second custom 2D animated video",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R5: only the approved price (Launch $2,500); Owner 2026-11-22 (AUD on the AU city pages): the published Australian prices are AU$3,950 (Launch) and AU$7,900 (Growth) (body + FAQ schema)"
+    },
+    {
+      "find": "3 to 4 week delivery from $1,500.",
+      "replace": "3 to 4 week delivery from AU$3,950.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R5: only the approved price (Launch $2,500); Owner 2026-11-22 (AUD on the AU city pages): the published Australian prices are AU$3,950 (Launch) and AU$7,900 (Growth), structured data"
+    },
+    {
+      "find": "AU$1,500 to AU$15,000",
+      "replace": "AU$3,950 to AU$7,900",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R5: priceRange replaced with the approved Launch and Growth prices; Owner 2026-11-22 (AUD on the AU city pages): the published Australian prices are AU$3,950 (Launch) and AU$7,900 (Growth): schema priceRange"
+    }
+  ],
+  "currency": "AUD",
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles",
+  "skip": [
+    "what"
+  ],
+  "cleanHero": true,
+  "heroStyle": "home"
+}

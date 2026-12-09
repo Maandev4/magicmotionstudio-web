@@ -1,0 +1,265 @@
+{
+  "variant": "live",
+  "pricingCategory": "explainer",
+  "preselect": "Explainer",
+  "wall": [
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/bitzer-720.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "INCO Academy",
+      "poster": "/wall/stills/inco-presenter.webp",
+      "youtube": "qxxNJQgj1L8"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-backpack.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-pair.webp",
+      "youtube": "tF6wMh8M2Bw"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/stills/bitzer-house.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-island.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard-2.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-closeup.webp",
+      "youtube": "tF6wMh8M2Bw"
+    }
+  ],
+  "workRows": [
+    "bitzer-ag",
+    "enter-tech",
+    "llc-booster",
+    "homes-by-westbay",
+    "bee-bot"
+  ],
+  "related": [
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
+  ],
+  "processImages": [],
+  "sections": {
+    "hero": 0,
+    "process": -1,
+    "faq": 6,
+    "decor": []
+  },
+  "blocks": {
+    "what": {
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "content3": {
+      "tone": "ink",
+      "intro": "sentence"
+    },
+    "why": {
+      "tone": "panel",
+      "intro": "sentence",
+      "compareRows": 6,
+      "reasonIcons": [
+        "briefcase",
+        "clock",
+        "sparkles",
+        "users",
+        "compass",
+        "pen"
+      ]
+    },
+    "content4": {
+      "tone": "ink",
+      "intro": "sentence",
+      "area": true
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "changes",
+    "work",
+    "pricing",
+    "reviews",
+    "band",
+    "what",
+    "content3",
+    "why",
+    "content4",
+    "faq"
+  ],
+  "closing": "cta",
+  "edits": [
+    {
+      "find": "Magic Motion Studio produces custom 2D animated explainer videos for LA startups and brands, delivering the complete package (script, voiceover, animation, and all-format cuts) in 14 business days.",
+      "replace": "Magic Motion Studio produces custom 2D animated explainer videos for LA startups and brands, delivering the complete package (script, voiceover, animation, and all-format cuts) in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Magic Motion Studio publishes starting prices with published pricing, guarantees 14-day delivery, and shows a full portfolio at magicmotionstudio.com/animation-portfolio/.",
+      "replace": "Magic Motion Studio publishes starting prices with published pricing, guarantees 3 to 4 week delivery, and shows a full portfolio at magicmotionstudio.com/animation-portfolio/.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 business days from brief to final file delivery, including script, voiceover, animation, and all-format cuts.",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from brief to final file delivery, including script, voiceover, animation, and all-format cuts.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 business days from brief to final file delivery : script, voiceover, animation, and all-format cuts included.",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from brief to final file delivery : script, voiceover, animation, and all-format cuts included.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Script, voiceover, animation, and all-format delivery from brief to final file in 14 business days, at a fraction of what any LA studio quotes.",
+      "replace": "Script, voiceover, animation, and all-format delivery from brief to final file in 3 to 4 weeks, at a fraction of what any LA studio quotes.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14-day delivery, fully remote production, serving Silicon Beach, Culver City, El Segundo, Burbank, and all of Greater LA.",
+      "replace": "3 to 4 week delivery, fully remote production, serving Silicon Beach, Culver City, El Segundo, Burbank, and all of Greater LA.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "No commute, no in-person meetings required, and delivery in 14 business days, faster than any local LA studio quotes.",
+      "replace": "No commute, no in-person meetings required, and delivery in 3 to 4 weeks, faster than any local LA studio quotes.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Our structured 14-day pipeline delivers from brief to final file without cutting corners on quality or revisions.",
+      "replace": "Our structured 3 to 4 week pipeline delivers from brief to final file without cutting corners on quality or revisions.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Magic Motion Studio produces custom 2D animated explainer videos starting with full delivery in 14 business days.",
+      "replace": "Magic Motion Studio produces custom 2D animated explainer videos starting with full delivery in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "For Silicon Beach startups on sprint cycles or approaching a Demo Day deadline, the 14-day guarantee matters.",
+      "replace": "For Silicon Beach startups on sprint cycles or approaching a Demo Day deadline, the 3 to 4 week guarantee matters.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14-day delivery with pricing published at magicmotionstudio.com/explainer-video-pricing/.",
+      "replace": "3 to 4 week delivery with pricing published at magicmotionstudio.com/explainer-video-pricing/.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "<div>14<span>-day</span></div><div>Turnaround</div>",
+      "replace": "<div>3 to 4<span> weeks</span></div><div>Turnaround</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: stat tile"
+    },
+    {
+      "find": "14-day delivery fits your sprint cycle",
+      "replace": "3 to 4 week delivery fits your sprint cycle",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "and full delivery in 14 business days.",
+      "replace": "and full delivery in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "and delivers in 14 business days.",
+      "replace": "and delivers in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "<div>14<span> days</span></div>",
+      "replace": "<div>3 to 4<span> weeks</span></div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: stat tile (and the 500+ to 1,000+ fix)"
+    },
+    {
+      "find": "Delivered in 14 business days",
+      "replace": "Delivered in 3 to 4 weeks",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "<span>14 business days</span>",
+      "replace": "<span>3 to 4 weeks</span>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our column in the market comparison table"
+    },
+    {
+      "find": "guarantees 14-day delivery",
+      "replace": "confirms 3 to 4 week delivery",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2 and the no-guarantee rule"
+    },
+    {
+      "find": "14-day turnaround",
+      "replace": "3 to 4 week turnaround",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14-day delivery.",
+      "replace": "3 to 4 week delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14 days.",
+      "replace": "3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": ", faster than any local LA studio quotes",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R6 and the no-competitor-claim rule: unverifiable speed claim about other studios removed"
+    },
+    {
+      "find": "the 3 to 4 week guarantee matters",
+      "replace": "the 3 to 4 week timeline matters",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
+    },
+    {
+      "find": "guarantees 3 to 4 week delivery",
+      "replace": "confirms 3 to 4 week delivery",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
+    },
+    {
+      "find": "MMS delivery guarantee vs.",
+      "replace": "MMS delivery vs.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
+    },
+    {
+      "find": "<div><div>Don't see your industry? <span>Our explainer video production Los Angeles service covers 50+ sectors. Get in touch and we will show you relevant examples.</span></div><a href=\"/contact/\"> Ask About Your Industry <svg><path></path></svg></a></div>",
+      "replace": "",
+      "note": "Owner 2026-12-03: \"Do not see your industry?\" box and its Ask About Your Industry link removed"
+    }
+  ],
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles",
+  "skip": [
+    "content2"
+  ],
+  "cleanHero": true,
+  "heroStyle": "home"
+}

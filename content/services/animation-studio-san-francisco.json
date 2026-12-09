@@ -1,0 +1,214 @@
+{
+  "variant": "live",
+  "pricingCategory": "explainer",
+  "preselect": "Not sure",
+  "trustLabel": "",
+  "wall": [
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/bitzer-720.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "INCO Academy",
+      "poster": "/wall/stills/inco-presenter.webp",
+      "youtube": "qxxNJQgj1L8"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-backpack.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-pair.webp",
+      "youtube": "tF6wMh8M2Bw"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/stills/bitzer-house.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-island.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard-2.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-closeup.webp",
+      "youtube": "tF6wMh8M2Bw"
+    }
+  ],
+  "workRows": [],
+  "related": [
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
+  ],
+  "processImages": [
+    {
+      "image": "/process/01-strategy-call.webp",
+      "alt": "Video call window, two speech bubbles and a bullseye target"
+    },
+    {
+      "image": "/process/03-storyboard-design.webp",
+      "alt": "Storyboard grid of six sketched frames, one coloured in"
+    },
+    {
+      "image": "/process/04-animation-sound.webp",
+      "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+    },
+    {
+      "image": "/process/04-animation-sound.webp",
+      "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+    },
+    {
+      "image": "/process/05-final-delivery.webp",
+      "alt": "Video file flying out of a folder, format tags and a check badge"
+    }
+  ],
+  "sections": {
+    "hero": 0,
+    "process": -1,
+    "faq": 16,
+    "decor": []
+  },
+  "blocks": {
+    "content3": {
+      "section": 3,
+      "tone": "ink",
+      "layout": "videos"
+    },
+    "why2": {
+      "section": 11,
+      "tone": "white",
+      "layout": "process"
+    },
+    "content4": {
+      "section": 4,
+      "tone": "panel",
+      "carousel": true,
+      "intro": "sentence",
+      "teaser": 2
+    },
+    "why": {
+      "section": 9,
+      "tone": "white",
+      "intro": "sentence",
+      "carousel": true,
+      "teaser": 2
+    },
+    "content9": {
+      "section": 10,
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "why3": {
+      "section": 12,
+      "tone": "white",
+      "intro": "sentence",
+      "compareRows": 6,
+      "reasonIcons": [
+        "briefcase",
+        "clock",
+        "sparkles",
+        "users",
+        "compass",
+        "pen"
+      ]
+    },
+    "guide": {
+      "section": 13,
+      "tone": "panel",
+      "intro": "sentence",
+      "collapse": true
+    },
+    "content10": {
+      "section": 14,
+      "tone": "white",
+      "intro": "sentence"
+    },
+    "content11": {
+      "section": 15,
+      "scrollX": true,
+      "tone": "ink",
+      "intro": "sentence"
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "changes",
+    "content3",
+    "pricing",
+    "why2",
+    "reviews",
+    "band",
+    "content4",
+    "why",
+    "content9",
+    "why3",
+    "guide",
+    "content10",
+    "content11",
+    "faq"
+  ],
+  "skip": [
+    "content2",
+    "content5",
+    "content6",
+    "content7",
+    "content8",
+    "what"
+  ],
+  "closing": "content12",
+  "edits": [
+    {
+      "find": "Source files on the Pro plan.",
+      "replace": "Source files on the Growth plan.",
+      "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
+    },
+    {
+      "find": "plus 60 to 90 second runtime, five revision rounds,",
+      "replace": "plus 60 to 90 second runtime, up to 3 revision rounds per stage,",
+      "note": "Owner 2026-12-01 (Batch B browser review, step 0b item 3): accuracy rule, up to 3 revision rounds per stage (cost table, Growth row)"
+    }
+  ],
+  "noTimelineStat": true,
+  "mergeCards": {
+    "content4": [
+      "content5",
+      "content6",
+      "content7",
+      "content8"
+    ]
+  },
+  "videosAsRows": true,
+  "heroExtras": false,
+  "pricingTitle": "San Francisco animation cost",
+  "pricingHeading": {
+    "before": "San Francisco animation pricing,",
+    "accent": "published."
+  },
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles",
+  "heroStyle": "home"
+}

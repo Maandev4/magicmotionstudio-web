@@ -1,0 +1,20 @@
+/** Rollout check: every word of the (edited) live copy is in the built HTML, and the FAQ schema matches the visible questions. */
+import { readFileSync } from "node:fs";
+import { liveHtml } from "@/lib/render";
+import { words, missing } from "@/lib/liveSections";
+import { applyEdits } from "@/lib/service";
+const [slug, file] = process.argv.slice(2);
+const d = JSON.parse(readFileSync(`content/pages/${slug}.json`, "utf8"));
+const cfg = JSON.parse(readFileSync(`content/services/${slug}.json`, "utf8"));
+const e = applyEdits(d, cfg.edits ?? []);
+const html = readFileSync(file, "utf8");
+const body = html.slice(html.indexOf("<body")).replace(/<(script|style|noscript|template|svg)[\s\S]*?<\/\1>/g, " ");
+const live = e.sections.map((x: { html: string }) => liveHtml(x.html)).join(" ") + " " + d.h1Html;
+const miss = missing(live, [body]);
+console.log(`${slug}: live words ${words(live).length}, missing in HTML: ${miss.length ? miss.slice(0, 40).join(" ") : "none"}`);
+const ld = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+const faqs: { mainEntity: { name: string }[] }[] = [];
+const walk = (n: unknown) => { if (Array.isArray(n)) n.forEach(walk); else if (n && typeof n === "object") { if ((n as { "@type"?: string })["@type"] === "FAQPage") faqs.push(n as never); Object.values(n).forEach(walk); } };
+walk(ld);
+const vis = body.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, " ");
+console.log(`FAQPage nodes: ${faqs.length}; questions: ${faqs.map((f) => f.mainEntity.length).join(",")}; all visible: ${faqs.every((f) => f.mainEntity.every((q) => vis.includes(q.name)))}`);

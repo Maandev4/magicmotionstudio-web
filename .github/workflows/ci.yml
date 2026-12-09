@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [staging, main]
+  push:
+    branches: [staging]
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    env:
+      SITE_ENV: staging
+      SITE_URL: https://magicmotionstudio.com
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: Types
+        run: npm run typecheck
+      - name: Content validator
+        run: npm run validate
+      - name: Build
+        run: npm run build
+      # Placeholder/DEMO gate: report on PRs into staging, hard fail on PRs into main (production).
+      - name: Placeholder gate
+        run: npm run placeholders -- ${{ github.base_ref == 'main' && '--strict' || '' }}
+      # The checks below are added as their scripts land (Phases 3, 5, 6). Each fails the PR once present.
+      - name: Schema validator
+        run: if npm run | grep -q " schema:check"; then npm run schema:check; else echo "::warning::schema:check not built yet"; fi
+      - name: Redirect check
+        run: if npm run | grep -q " redirects:check"; then npm run redirects:check; else echo "::warning::redirects:check not built yet"; fi
+      - name: URL safety (no baseline URL disappears)
+        run: if npm run | grep -q " urls:check"; then npm run urls:check; else echo "::warning::urls:check not built yet"; fi
+  # SEO parity + Lighthouse run against the Vercel preview URL once Vercel is connected (deployment_status event).

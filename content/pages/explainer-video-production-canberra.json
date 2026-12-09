@@ -1,0 +1,497 @@
+{
+  "path": "/explainer-video-production-canberra/",
+  "wpId": 29874,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Explainer Video Production Canberra | Magic Motion Studio",
+    "description": "Animated explainer video production Canberra for government agencies, defence contractors and research institutions. 14 business days. Fixed pricing.",
+    "canonical": "https://magicmotionstudio.com/explainer-video-production-canberra/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Explainer Video Production Canberra",
+      "og:description": " Canberra Explainer Video Studio Animated Explainer Videos for Canberra Organisations Canberra explainer video production for government agencies, defence contractors, research institutions, healthcare providers, and professional services firms. Custom 2D animation, delivered in 14 business days. ",
+      "og:url": "https://magicmotionstudio.com/explainer-video-production-canberra/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-07-23T11:13:36+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Explainer Video Production Canberra",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-07-23T05:55:48+00:00",
+      "article:modified_time": "2026-07-23T11:13:36+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Explainer Video Production Canberra | Magic Motion Studio",
+      "twitter:description": "Animated explainer video production Canberra for government agencies, defence contractors and research institutions. 14 business days. Fixed pricing.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "9 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/explainer-video-production-canberra/#webpage",
+          "url": "https://magicmotionstudio.com/explainer-video-production-canberra/",
+          "name": "Explainer Video Production Canberra | Magic Motion Studio",
+          "datePublished": "2026-07-23T05:55:48+00:00",
+          "dateModified": "2026-07-23T11:13:36+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Explainer Video Production Canberra | Magic Motion Studio",
+          "keywords": "Explainer Video Production Canberra",
+          "datePublished": "2026-07-23T05:55:48+00:00",
+          "dateModified": "2026-07-23T11:13:36+00:00",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Animated explainer video production Canberra for government agencies, defence contractors and research institutions. 14 business days. Fixed pricing.",
+          "name": "Explainer Video Production Canberra | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/explainer-video-production-canberra/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production-canberra/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production-canberra/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "name": "Explainer Video Production New York",
+          "serviceType": "Animated Explainer Video Production",
+          "provider": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com",
+            "logo": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "4.9",
+              "bestRating": "5",
+              "reviewCount": "87"
+            }
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "New York City",
+              "addressRegion": "NY",
+              "addressCountry": "US"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Manhattan"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Brooklyn"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Queens"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Bronx"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Staten Island"
+            }
+          ],
+          "description": "Custom animated explainer video production for New York startups, fintech companies, SaaS brands, and enterprise clients. 14-day delivery from approved brief to final video. Published pricing. No discovery call required.",
+          "url": "https://magicmotionstudio.com/explainer-video-production-new-york/",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Explainer Video Packages",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Starter Explainer Video",
+                "description": "60-second custom 2D animated explainer video"
+              },
+              {
+                "@type": "Offer",
+                "name": "Pro Explainer Video",
+                "description": "90-second custom character animation with premium voiceover"
+              },
+              {
+                "@type": "Offer",
+                "name": "Enterprise Explainer Video",
+                "description": "Up to 3-minute premium production with 3 revision rounds per stage (script, storyboard, animation)"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does an explainer video cost in New York?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magic Motion Studio publishes all explainer video pricing online at magicmotionstudio.com/explainer-video-pricing/ so you can see the cost before speaking to anyone. Pricing varies by video length and production scope. No discovery call is required to access pricing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does it take to produce an explainer video in New York?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magic Motion Studio delivers in 14 days from approved brief to final delivery. This covers script writing, voiceover recording, animation, revisions, and all format exports. Rush timelines are available on request."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What New York industries use explainer video most?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "New York City's fintech sector, covering Wall Street firms, payments startups, and banking technology companies, is the largest single market for explainer video in the city. Other major industries include SaaS and tech companies in Silicon Alley, healthcare technology, real estate tech platforms, media and entertainment companies, and legal and professional services firms."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to be based in New York to work with you?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Our entire production process runs remotely and async. New York clients submit a brief online, review deliverables via share link, and leave feedback by text comment. No in-person meetings or discovery calls are required."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is included in an explainer video production?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Every Magic Motion Studio explainer video package includes script writing, professional voiceover recording, 2D or 3D animation, background music, sound design, and final delivery in all required formats including MP4, 1:1 and 9:16 social cuts, and web-optimised versions. Two rounds of revisions are included at every stage."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you produce explainer videos for New York fintech and SaaS companies?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Fintech and SaaS are the two largest categories we produce for. We understand how to explain financial products without making regulatory claims and how to demonstrate software without screencasting. All scripts are approved by your team before animation begins."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I see explainer video pricing before I book?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. All packages and pricing are published at magicmotionstudio.com/explainer-video-pricing/. You can review options and select a package before submitting a brief or speaking to anyone."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Explainer Video Production",
+              "item": "https://magicmotionstudio.com/explainer-video-production/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Explainer Video New York",
+              "item": "https://magicmotionstudio.com/explainer-video-production-new-york/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Animated Explainer Videos for Canberra Organisations",
+  "h1Html": " Animated Explainer Videos for <span class=\"pac\">Canberra Organisations</span>",
+  "title": "Explainer Video Production Canberra",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><span></span>Canberra Explainer Video Studio</div><div></div><p><strong>Canberra explainer video production</strong> for government agencies, defence contractors, research institutions, healthcare providers, and professional services firms. Custom 2D animation, delivered in 14 business days.</p><div><div><div><svg><path></path></svg></div><span><strong>Transparent pricing.</strong> Published at <a href=\"/explainer-video-pricing/\">our pricing page</a>.</span></div><div><div><svg><path></path></svg></div><span><strong>14-day turnaround.</strong> Script to final delivery, AEST hours.</span></div><div><div><svg><path></path></svg></div><span><strong>Government-ready.</strong> Accessible, compliant, fully owned.</span></div></div><div><a href=\"/contact/\">Get a Free Quote</a><a href=\"/animation-portfolio/\">View Portfolio</a></div><div><div><div>1,000<span>+</span></div><div>Videos Delivered</div></div><div><div>10<span>+</span></div><div>Years Operating</div></div><div><div>30<span>+</span></div><div>Countries Served</div></div><div><div>4.9<span>/5</span></div><div>Client Rating</div></div></div></section></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Explainer Video Production for Canberra's Key Sectors",
+      "html": "<div><section><div><p>Canberra industries we serve</p><h2>Explainer Video Production for Canberra's Key Sectors</h2><p>Canberra's economy is anchored by Federal Government, defence, research, and higher education. Our <a href=\"/explainer-video-production/\">Canberra explainer video production</a> service is built for organisations that need clear, compliant communication for complex subjects and diverse audiences.</p><div><div><div><svg><path></path></svg></div><h3>Federal Government Agencies</h3><p>All major Federal Government departments are headquartered in Canberra. Our <strong>Canberra explainer video production</strong> for government communicates policy changes, citizen services, and regulatory requirements in plain language with WCAG 2.1 accessibility standards. See our <a href=\"/corporate-explainer-video/\">corporate explainer video</a> service for public-sector examples.</p></div><div><div><svg><path></path><path></path></svg></div><h3>Defence and National Security</h3><p>Canberra's defence sector includes the Australian Defence Force, ADFA, and major contractors such as Lockheed Martin Australia, BAE Systems, and Northrop Grumman. Defence organisations use Canberra explainer video production to communicate capability briefs, recruit talent, and explain procurement processes to stakeholders.</p></div><div><div><svg><circle></circle><path></path></svg></div><h3>Research Institutions</h3><p>The CSIRO, Australian National University, University of Canberra, and ANSTO collectively represent Australia's strongest research concentration. Research institutions use explainer video production in Canberra to communicate findings to the public, attract funding partners, and explain programs to prospective students and collaborators.</p></div><div><div><svg><path></path></svg></div><h3>Healthcare and ACT Health</h3><p>ACT Health, Canberra Hospital, and the broader ACT healthcare network use explainer videos for patient communication, staff education, and public health campaigns. Animation is especially effective for sensitive health topics where photographic content is inappropriate or distressing. View our <a href=\"/healthcare-explainer-video/\">healthcare explainer video</a> service for sector examples.</p></div><div><div><svg><rect width=\"14\" height=\"11\"></rect><path></path></svg></div><h3>Higher Education</h3><p>The Australian National University and the University of Canberra serve a combined domestic and international student base. Education explainer videos communicate program outcomes, campus life, research opportunities, and scholarship details to prospective students across Australia and internationally.</p></div><div><div><svg><rect width=\"14\" height=\"12\"></rect><path></path></svg></div><h3>Technology and Cybersecurity</h3><p>Canberra's proximity to government creates strong demand for cybersecurity, data management, and GovTech solutions. Technology companies operating in Canberra use <a href=\"/explainer-video-production/\">explainer video production</a> to communicate technical capabilities to government procurement teams and demonstrate compliance credentials.</p></div></div><div><div><h3>Working with a Canberra government or defence organisation?</h3><p>View complete pricing, inclusions, and turnaround times at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. No discovery call required to see a number.</p></div><a href=\"/contact/\"> Start Your Project <svg><path></path></svg></a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Federal Government Agencies",
+          "html": "<p>All major Federal Government departments are headquartered in Canberra. Our <strong>Canberra explainer video production</strong> for government communicates policy changes, citizen services, and regulatory requirements in plain language with WCAG 2.1 accessibility standards. See our <a href=\"/corporate-explainer-video/\">corporate explainer video</a> service for public-sector examples.</p>"
+        },
+        {
+          "title": "Defence and National Security",
+          "html": "<p>Canberra's defence sector includes the Australian Defence Force, ADFA, and major contractors such as Lockheed Martin Australia, BAE Systems, and Northrop Grumman. Defence organisations use Canberra explainer video production to communicate capability briefs, recruit talent, and explain procurement processes to stakeholders.</p>"
+        },
+        {
+          "title": "Research Institutions",
+          "html": "<p>The CSIRO, Australian National University, University of Canberra, and ANSTO collectively represent Australia's strongest research concentration. Research institutions use explainer video production in Canberra to communicate findings to the public, attract funding partners, and explain programs to prospective students and collaborators.</p>"
+        },
+        {
+          "title": "Healthcare and ACT Health",
+          "html": "<p>ACT Health, Canberra Hospital, and the broader ACT healthcare network use explainer videos for patient communication, staff education, and public health campaigns. Animation is especially effective for sensitive health topics where photographic content is inappropriate or distressing. View our <a href=\"/healthcare-explainer-video/\">healthcare explainer video</a> service for sector examples.</p>"
+        },
+        {
+          "title": "Higher Education",
+          "html": "<p>The Australian National University and the University of Canberra serve a combined domestic and international student base. Education explainer videos communicate program outcomes, campus life, research opportunities, and scholarship details to prospective students across Australia and internationally.</p>"
+        },
+        {
+          "title": "Technology and Cybersecurity",
+          "html": "<p>Canberra's proximity to government creates strong demand for cybersecurity, data management, and GovTech solutions. Technology companies operating in Canberra use <a href=\"/explainer-video-production/\">explainer video production</a> to communicate technical capabilities to government procurement teams and demonstrate compliance credentials.</p>"
+        },
+        {
+          "title": "Working with a Canberra government or defence organisation?",
+          "html": "<p>View complete pricing, inclusions, and turnaround times at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. No discovery call required to see a number.</p>"
+        }
+      ],
+      "eyebrow": "Canberra industries we serve"
+    },
+    {
+      "kind": "cta",
+      "html": "<div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "The Canberra Explainer Video Studio Built for Government and Research",
+      "html": "<div><section><div><p>Why Canberra organisations choose Magic Motion Studio</p><h2>The Canberra Explainer Video Studio Built for Government and Research</h2><p>Canberra's government, defence, and research sectors require an <a href=\"/explainer-video-production/\">explainer video production</a> partner who understands accessibility standards, structured approval processes, and non-disclosure requirements. Here is what sets Magic Motion Studio apart.</p><div><div><div><svg><path></path></svg></div><h3>Government-Ready Production Standards</h3><p>All Canberra explainer video productions include WCAG 2.1 accessible outputs, closed caption files in SRT and VTT formats, and full IP transfer on delivery. Government procurement-compatible with no licensing restrictions or ongoing fees.</p></div><div><div><svg><rect width=\"16\" height=\"16\"></rect><path></path></svg></div><h3>Fixed 14-Day Production Timeline</h3><p>Our Canberra explainer video production runs to a fixed 14-day timeline: script by Day 3, storyboard by Day 6, animation by Day 12, final delivery on Day 14. Government procurement calendars, ministerial briefing schedules, and budget cycles are all accommodated.</p></div><div><div><svg><circle></circle><path></path></svg></div><h3>Transparent Pricing Published Upfront</h3><p>All Canberra explainer video pricing is available at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a> before contact. Government procurement teams can confirm budget fit without a formal RFQ process or discovery call.</p></div><div><div><svg><path></path><path></path></svg></div><h3>Script Written for Policy and Research Audiences</h3><p>Our script team researches your Canberra organisation's audience and communication objective before writing. Government, defence, and research explainer scripts require a different register to commercial product marketing. We understand both.</p></div><div><div><svg><rect width=\"7\" height=\"7\"></rect><rect width=\"7\" height=\"7\"></rect><rect width=\"7\" height=\"7\"></rect><rect width=\"7\" height=\"7\"></rect></svg></div><h3>Three Formats, One Production Run</h3><p>16:9 for website and YouTube, 1:1 for LinkedIn, 9:16 for social. All three delivered simultaneously on Day 14 with closed captions. One Canberra explainer video project covers every digital channel without a separate resizing run.</p></div><div><div><svg><circle></circle><path></path></svg></div><h3>Fully Remote, AEST Business Hours</h3><p>No in-person meetings. No travel costs. Entire production runs through structured online approval stages with AEST business hours communication. Canberra government and research clients receive the same service standard as our New York and London clients.</p></div></div><div><div><span>Pricing</span><h3>Canberra Explainer Video Pricing</h3><p>All pricing tiers, inclusions, and add-ons for Canberra explainer video production are published upfront. Government procurement teams can review all options without a formal engagement process.</p><a href=\"/explainer-video-pricing/\"> View Pricing <svg><path></path></svg></a></div><div><div><svg><path></path></svg></div><h3>10+ Years. 1,000+ Videos. 30+ Countries.</h3><p>Founded in New York in 2014, Magic Motion Studio has delivered Canberra explainer video production and international projects for government agencies, research institutions, and enterprise clients across Australia, the US, the UK, and Europe. Canberra clients receive the same senior-team depth as our New York and London projects. Also serving <a href=\"/explainer-video-production-melbourne/\">Melbourne</a>, <a href=\"/explainer-video-production-brisbane/\">Brisbane</a>, and <a href=\"/explainer-video-production-adelaide/\">Adelaide</a>.</p></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Government-Ready Production Standards",
+          "html": "<p>All Canberra explainer video productions include WCAG 2.1 accessible outputs, closed caption files in SRT and VTT formats, and full IP transfer on delivery. Government procurement-compatible with no licensing restrictions or ongoing fees.</p>"
+        },
+        {
+          "title": "Fixed 14-Day Production Timeline",
+          "html": "<p>Our Canberra explainer video production runs to a fixed 14-day timeline: script by Day 3, storyboard by Day 6, animation by Day 12, final delivery on Day 14. Government procurement calendars, ministerial briefing schedules, and budget cycles are all accommodated.</p>"
+        },
+        {
+          "title": "Transparent Pricing Published Upfront",
+          "html": "<p>All Canberra explainer video pricing is available at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a> before contact. Government procurement teams can confirm budget fit without a formal RFQ process or discovery call.</p>"
+        },
+        {
+          "title": "Script Written for Policy and Research Audiences",
+          "html": "<p>Our script team researches your Canberra organisation's audience and communication objective before writing. Government, defence, and research explainer scripts require a different register to commercial product marketing. We understand both.</p>"
+        },
+        {
+          "title": "Three Formats, One Production Run",
+          "html": "<p>16:9 for website and YouTube, 1:1 for LinkedIn, 9:16 for social. All three delivered simultaneously on Day 14 with closed captions. One Canberra explainer video project covers every digital channel without a separate resizing run.</p>"
+        },
+        {
+          "title": "Fully Remote, AEST Business Hours",
+          "html": "<p>No in-person meetings. No travel costs. Entire production runs through structured online approval stages with AEST business hours communication. Canberra government and research clients receive the same service standard as our New York and London clients.</p>"
+        },
+        {
+          "title": "Canberra Explainer Video Pricing",
+          "html": "<p>All pricing tiers, inclusions, and add-ons for Canberra explainer video production are published upfront. Government procurement teams can review all options without a formal engagement process.</p><a href=\"/explainer-video-pricing/\"> View Pricing <svg><path></path></svg></a>"
+        },
+        {
+          "title": "10+ Years. 1,000+ Videos. 30+ Countries.",
+          "html": "<p>Founded in New York in 2014, Magic Motion Studio has delivered Canberra explainer video production and international projects for government agencies, research institutions, and enterprise clients across Australia, the US, the UK, and Europe. Canberra clients receive the same senior-team depth as our New York and London projects. Also serving <a href=\"/explainer-video-production-melbourne/\">Melbourne</a>, <a href=\"/explainer-video-production-brisbane/\">Brisbane</a>, and <a href=\"/explainer-video-production-adelaide/\">Adelaide</a>.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "steps",
+      "heading": "Canberra Explainer Video Production: The Four-Phase Process",
+      "html": "<div><section><div><p>How we produce Canberra explainer videos</p><h2>Canberra Explainer Video Production: The Four-Phase Process</h2><p>Every Canberra explainer video production project follows the same structured four-phase workflow. From approved brief to final delivery in 14 business days, with clear sign-off at every stage.</p><div><div><div>01</div><span>Days 1–3</span><h3>Brief and Script</h3><p>To begin your Canberra explainer video production, submit a project brief covering your audience, objective, and key message. Our script team researches your organisation and its sector context, then writes a script for a specific communication outcome. Script approved by Day 3.</p></div><div><div>02</div><span>Days 4–6</span><h3>Storyboard and Style</h3><p>Our art director produces a panel-by-panel storyboard before animation begins. Colour palette, typography, and visual style are confirmed at this stage. Government and institutional clients can align visuals with existing brand guidelines. Approved by Day 6.</p></div><div><div>03</div><span>Days 7–12</span><h3>Animation and Audio</h3><p>Our animation team builds every scene using your approved storyboard. Voiceover, licensed music, and sound design run in parallel. Draft for review on Day 10. All revision feedback collected in writing and completed by Day 12.</p></div><div><div>04</div><span>Days 13–14</span><h3>Final Delivery</h3><p>Final delivery includes 16:9, 1:1, and 9:16 exports, closed captions in SRT and VTT, and all source files. Full IP ownership transfers to you on payment. WCAG 2.1 accessible exports included for government clients. Your Canberra explainer video production is complete on Day 14 with no in-person meetings required throughout.</p></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Brief and Script",
+          "html": "<p>To begin your Canberra explainer video production, submit a project brief covering your audience, objective, and key message. Our script team researches your organisation and its sector context, then writes a script for a specific communication outcome. Script approved by Day 3.</p>"
+        },
+        {
+          "title": "Storyboard and Style",
+          "html": "<p>Our art director produces a panel-by-panel storyboard before animation begins. Colour palette, typography, and visual style are confirmed at this stage. Government and institutional clients can align visuals with existing brand guidelines. Approved by Day 6.</p>"
+        },
+        {
+          "title": "Animation and Audio",
+          "html": "<p>Our animation team builds every scene using your approved storyboard. Voiceover, licensed music, and sound design run in parallel. Draft for review on Day 10. All revision feedback collected in writing and completed by Day 12.</p>"
+        },
+        {
+          "title": "Final Delivery",
+          "html": "<p>Final delivery includes 16:9, 1:1, and 9:16 exports, closed captions in SRT and VTT, and all source files. Full IP ownership transfers to you on payment. WCAG 2.1 accessible exports included for government clients. Your Canberra explainer video production is complete on Day 14 with no in-person meetings required throughout.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Why Canberra Organisations Invest in Explainer Video Production",
+      "html": "<div><section><div><p>Explainer video production in Canberra</p><h2>Why Canberra Organisations Invest in Explainer Video Production</h2><p>Canberra is unlike any other economy in Australia. As the national capital it houses every Federal Government department, the ADF headquarters, CSIRO, and the ANU. <strong>Explainer video production in Canberra</strong> serves a different need from commercial markets: public communication, institutional credibility, and clear policy explanation to non-specialist audiences.</p><div><div><div>100<span>%</span></div><div>of Federal Government departments headquartered in Canberra</div></div><div><div>WCAG 2.1</div><div>Accessible outputs included on all government and defence projects</div></div><div><div>14 <span>days</span></div><div>Script to final delivery. AEST business hours throughout.</div></div></div><div><div><div><svg><path></path></svg></div><h3>Government and Policy Communication</h3><p>Federal Government departments use <strong>Canberra explainer video production</strong> for public awareness campaigns, citizen service education, and policy change communication. Animation delivers consistent quality across campaigns without actors, location costs, or the stock-photo aesthetic common in government publishing. All projects include <a href=\"https://www.w3.org/WAI/standards-guidelines/wcag/\" target=\"_blank\" rel=\"noopener\">WCAG 2.1</a> accessible outputs, closed caption files, and full IP transfer with no licensing restrictions.</p><a href=\"/explainer-video-production/\">View production inclusions</a></div><div><div><svg><path></path></svg></div><h3>Defence and Security Sector Communication</h3><p>Canberra's defence sector, including the ADF, ADFA, and prime contractors such as Lockheed Martin Australia and BAE Systems, uses <strong>explainer video production</strong> to communicate capability briefs, recruitment propositions, and procurement processes to specific stakeholder audiences. We work within security-conscious briefing processes and classification requirements as standard.</p><a href=\"/corporate-explainer-video/\">Corporate explainer video service</a></div><div><div><svg><circle></circle><path></path><path></path></svg></div><h3>Research and University Communication</h3><p>CSIRO, ANU, and the University of Canberra each produce substantial research volumes requiring public communication. Research institutions use <strong>Canberra explainer video production</strong> to translate scientific findings into accessible content for grant applications, media releases, and public education. Animation allows complex molecular, geological, and data-driven concepts to be visualised in ways live footage cannot achieve.</p><a href=\"/2d-animation-studio/\">2D animation studio examples</a></div><div><div><svg><rect width=\"16\" height=\"12\"></rect><path></path></svg></div><h3>Remote and Structured Production Process</h3><p>Our <strong>Canberra explainer video production</strong> process is fully remote. Every stage, brief, script, storyboard, draft animation, and final delivery, runs through a structured approval workflow with AEST business hours communication. No in-person meetings, no travel, no delays. Canberra government and defence clients receive the same production standards as our New York, London, and Sydney clients.</p><a href=\"/contact/\">Start your Canberra project</a></div></div><div><a href=\"/explainer-video-production/\">Explainer Video Production</a><a href=\"/corporate-explainer-video/\">Corporate Explainer Videos</a><a href=\"/healthcare-explainer-video/\">Healthcare Explainer Videos</a><a href=\"/motion-graphics-services/\">Motion Graphics Services</a><a href=\"/case-studies/\">Case Studies</a><a href=\"/about-us/\">About Us</a><a href=\"/2d-animation-studio/\">2D Animation Studio</a><a href=\"/explainer-video-production-melbourne/\">Melbourne</a><a href=\"/explainer-video-production-brisbane/\">Brisbane</a><a href=\"/explainer-video-production-adelaide/\">Adelaide</a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Government and Policy Communication",
+          "html": "<p>Federal Government departments use <strong>Canberra explainer video production</strong> for public awareness campaigns, citizen service education, and policy change communication. Animation delivers consistent quality across campaigns without actors, location costs, or the stock-photo aesthetic common in government publishing. All projects include <a href=\"https://www.w3.org/WAI/standards-guidelines/wcag/\" target=\"_blank\" rel=\"noopener\">WCAG 2.1</a> accessible outputs, closed caption files, and full IP transfer with no licensing restrictions.</p><a href=\"/explainer-video-production/\">View production inclusions</a>"
+        },
+        {
+          "title": "Defence and Security Sector Communication",
+          "html": "<p>Canberra's defence sector, including the ADF, ADFA, and prime contractors such as Lockheed Martin Australia and BAE Systems, uses <strong>explainer video production</strong> to communicate capability briefs, recruitment propositions, and procurement processes to specific stakeholder audiences. We work within security-conscious briefing processes and classification requirements as standard.</p><a href=\"/corporate-explainer-video/\">Corporate explainer video service</a>"
+        },
+        {
+          "title": "Research and University Communication",
+          "html": "<p>CSIRO, ANU, and the University of Canberra each produce substantial research volumes requiring public communication. Research institutions use <strong>Canberra explainer video production</strong> to translate scientific findings into accessible content for grant applications, media releases, and public education. Animation allows complex molecular, geological, and data-driven concepts to be visualised in ways live footage cannot achieve.</p><a href=\"/2d-animation-studio/\">2D animation studio examples</a>"
+        },
+        {
+          "title": "Remote and Structured Production Process",
+          "html": "<p>Our <strong>Canberra explainer video production</strong> process is fully remote. Every stage, brief, script, storyboard, draft animation, and final delivery, runs through a structured approval workflow with AEST business hours communication. No in-person meetings, no travel, no delays. Canberra government and defence clients receive the same production standards as our New York, London, and Sydney clients.</p><a href=\"/contact/\">Start your Canberra project</a>"
+        }
+      ],
+      "eyebrow": "Explainer video production in Canberra"
+    },
+    {
+      "kind": "faq",
+      "heading": "Canberra Explainer Video Production FAQs",
+      "html": "<div><section><div><p>Frequently asked questions</p><h2>Canberra Explainer Video Production FAQs</h2><div><div><button><span>Are you based in Canberra?</span><span><svg><path></path></svg></span></button><div>Magic Motion Studio is a remote-first production studio founded in New York in 2014. <a href=\"/about-us/\">Learn more about who we are.</a> We serve Canberra clients with AEST business hours communication and a fully online production process. No in-person meetings are required. Canberra government, defence, and research clients receive the same senior-team production quality as our New York and London clients.</div></div><div><button><span>Do you produce explainer videos for Federal Government clients?</span><span><svg><path></path></svg></span></button><div>Yes. We produce explainer videos for Federal Government departments, statutory authorities, and government-owned corporations. Government explainer video production follows our standard 14-day structured workflow. All projects include closed caption files, accessible export formats, and full intellectual property transfer on delivery. There are no ongoing licensing fees or usage restrictions. <a href=\"/contact/\">Contact us</a> to discuss your department's requirements.</div></div><div><button><span>Can your videos meet government accessibility standards?</span><span><svg><path></path></svg></span></button><div>Yes. All Canberra explainer video productions include closed captions in SRT and VTT formats, audio description scripts on request, and colour-contrast compliant visual design. We can produce content consistent with WCAG 2.1 AA accessibility guidelines for Australian Government digital content. Compliance documentation is available on request for government procurement purposes.</div></div><div><button><span>How much does a Canberra explainer video cost?</span><span><svg><path></path></svg></span></button><div>All Canberra explainer video production pricing is published upfront at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. All tiers, inclusions, and add-ons are visible before you contact us. Government procurement teams can use this page to confirm budget requirements without a discovery call or formal RFQ process.</div></div><div><button><span>How do you work with Canberra clients remotely?</span><span><svg><path></path></svg></span></button><div>Every Canberra explainer video project runs through a structured online approval workflow. You submit a project brief. Our team reviews and responds within 24 hours. Script, storyboard, and draft animation are shared via a project portal. Revision feedback is collected in writing. Final delivery is digital. The entire production can be completed without an in-person meeting, phone call, or video conference. AEST business hours apply throughout.</div></div><div><button><span>Do you have experience with defence and security sector content?</span><span><svg><path></path></svg></span></button><div>Yes. We have produced corporate explainer videos for defence-adjacent organisations including defence contractors, cybersecurity firms, and national security-focused technology companies. We understand the requirement for careful briefing, non-disclosure agreements, restricted content handling, and the avoidance of sensitive imagery in defence sector <a href=\"/corporate-explainer-video/\">corporate explainer video</a> production. See our <a href=\"/case-studies/\">case studies</a> for examples, or <a href=\"/contact/\">contact us</a> to discuss your specific requirements.</div></div><div><button><span>How long does Canberra explainer video production take?</span><span><svg><path></path></svg></span></button><div>Our Canberra explainer video production timeline is 14 business days from script approval to final delivery. Script approved by Day 3, storyboard by Day 6, animation complete by Day 12, final delivery Day 14. This structured timeline accommodates government procurement calendars, budget cycles, and ministerial briefing schedules. Rush timelines are available on request via <a href=\"/contact/\">/contact/</a>.</div></div></div></div></section></div>",
+      "eyebrow": "Frequently asked questions"
+    },
+    {
+      "kind": "cta",
+      "heading": "Tell us about yourCanberra project.",
+      "html": "<div><section><div><h2>Tell us about your<br>Canberra <span>project.</span></h2><p>Submit a brief and we will reply within 24 hours with a creative approach and fixed-price quote. No calls required.</p><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a></div></section></div>"
+    }
+  ],
+  "date": "2026-07-23T05:55:48Z",
+  "modified": "2026-07-23T11:13:36Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Explainer Video Production Canberra"
+  }
+}

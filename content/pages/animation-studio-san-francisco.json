@@ -1,0 +1,621 @@
+{
+  "path": "/animation-studio-san-francisco/",
+  "wpId": 32072,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Animation Studio San Francisco | Magic Motion Studio",
+    "description": "Animation studio San Francisco teams hire for 2D, motion graphics, 3D, anime and explainer video. Explainer pricing is published.",
+    "canonical": "https://magicmotionstudio.com/animation-studio-san-francisco/",
+    "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Animation Studio San Francisco",
+      "og:description": " Serving San Francisco and the Bay Area\nThe animation studio San Francisco companies hire to show what cannot be filmed.\nSan Francisco sells software, molecules and money movement. None of it can be filmed, and most of it has not shipped yet when the launch video is due. That is the brief we are built for.",
+      "og:url": "https://magicmotionstudio.com/animation-studio-san-francisco/",
+      "og:site_name": "Magic Motion Studio",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "og:video": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Animation Studio San Francisco | Magic Motion Studio",
+      "twitter:description": "Animation studio San Francisco teams hire for 2D, motion graphics, 3D, anime and explainer video. Explainer pricing is published.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "21 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/animation-studio-san-francisco/#webpage",
+          "url": "https://magicmotionstudio.com/animation-studio-san-francisco/",
+          "name": "Animation Studio San Francisco | Magic Motion Studio",
+          "datePublished": "2026-10-24T19:44:16+00:00",
+          "dateModified": "2026-10-24T19:44:16+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Animation Studio San Francisco | Magic Motion Studio",
+          "description": "Animation studio San Francisco teams hire for 2D, motion graphics, 3D, anime and explainer video. Explainer pricing is published.",
+          "uploadDate": "2026-10-24T19:44:16+00:00",
+          "thumbnailUrl": "https://img.youtube.com/vi/qD6y6GNG0Dk/maxresdefault.jpg",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/animation-studio-san-francisco/#schema-356668",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/animation-studio-san-francisco/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://magicmotionstudio.com/animation-studio-san-francisco/#service",
+      "name": "Animation Studio Services for San Francisco Businesses",
+      "serviceType": "Animation production",
+      "description": "2D animation, motion graphics, explainer video, anime and 3D animation produced remotely for San Francisco and Bay Area companies in AI and software, biotech and life sciences, payments and fintech, and consumer brands.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "San Francisco"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "San Francisco Bay Area"
+        },
+        {
+          "@type": "State",
+          "name": "California"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Animation services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "2D animation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Anime animation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Explainer video production"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Motion graphics"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "3D animation"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "The animation studio San Francisco companies hire to show what cannot be filmed.",
+  "h1Html": "The animation studio San Francisco companies hire to show what <span class=\"acc\">cannot be filmed</span>.",
+  "title": "Animation Studio San Francisco",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><span></span>Serving San Francisco and the Bay Area</div><div></div><p>San Francisco sells software, molecules and money movement. None of it can be filmed, and most of it has not shipped yet when the launch video is due. That is the brief we are built for. As an animation studio San Francisco teams brief remotely, we handle script, design, animation, voiceover and sound design in one fixed scope, <strong>with explainer video pricing published upfront</strong>.</p><p>Explainer pricing published in full. Everything else quoted within 24 hours. No discovery call required to find out whether we are in range. 1,000+ videos delivered, 10+ years in production.</p><div><button type=\"button\">\nGet a free quote\n<svg><path></path></svg></button><a href=\"/explainer-video-pricing/\">\nSee pricing\n<svg><path></path></svg></a></div><div><span><svg><path></path></svg>1,000+ videos delivered</span><span><svg><path></path></svg>10+ years in production</span><span><svg><path></path></svg>Fixed price, agreed upfront</span><span><svg><path></path></svg>You own every file</span></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Get your free quote",
+      "html": "<div><div><div><button type=\"button\"><svg><line></line><line></line></svg></button><div><div><svg><polyline></polyline></svg></div><div>You're all set!</div><p>We've received your details and will send your Calendly booking link within a few minutes. Check your inbox, we'll be in touch shortly.</p></div><div data-form=\"sfModalForm\"><h2>Get your free quote</h2><p>Fill in your details and we'll send your Calendly booking link straight to your inbox.</p><p>Something went wrong. Please email us at <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a></p></div></div></div></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style, Magic Motion Studio\" loading=\"lazy\" title=\"Animation Studio San Francisco 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu, Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style, Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Work from an animation studio San Francisco teams can judge on the frame.",
+      "html": "<div><section><div><div><p>Our Work</p><h2>Work from an animation studio San Francisco teams can <span>judge on the frame.</span></h2><p>Every frame from this animation studio San Francisco teams brief is original. No stock assets, no recycled characters, no template packs that turn up in another company's launch video. The selection below spans industrial, educational and character work. For work built around the city itself, see our <a href=\"/2d-animation-services-in-san-francisco/\">2D animation services in San Francisco</a> guide and our page on <a href=\"/explainer-video-production-san-francisco/\">explainer video production in San Francisco</a>. Software teams can also see how we approach a <a href=\"/saas-explainer-video/\">SaaS explainer video</a>, where the product is usually still changing while the script is being written.</p></div><div><div><img src=\"https://i.ytimg.com/vi/qD6y6GNG0Dk/hqdefault.jpg\" loading=\"lazy\" alt=\"Play video\"><div><svg height=\"100%\" width=\"100%\"><path></path><path></path></svg></div></div></div><div><div><a href=\"/bitzer-ag-animated-explainer-video/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video produced for Bitzer AG, an industrial refrigeration manufacturer\" title=\"Animation Studio San Francisco 35\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Bitzer AG, industrial corporate explainer</p></div><div><a href=\"/educational-animation-series/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png\" alt=\"Educational animation series produced for Enter Tech\" title=\"Animation Studio San Francisco 36\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Enter Tech, educational series</p></div><div><a href=\"/bee-bot-educational-animation/\"><img loading=\"lazy\" width=\"1200\" height=\"750\" src=\"/wp-content/uploads/2026/06/beebot-character.png\" alt=\"Bee-Bot character design from an educational animation series\" title=\"Animation Studio San Francisco 37\"><span><span><svg><polygon></polygon></svg></span></span></a><p>Bee-Bot, character animation series</p></div></div><div><button type=\"button\">\nGet a free quote\n<svg><path></path></svg></button><a href=\"/animation-portfolio/\">\nSee all projects\n<svg><path></path></svg></a></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://i.ytimg.com/vi/qD6y6GNG0Dk/hqdefault.jpg",
+          "title": "Play video"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video produced for Bitzer AG, an industrial refrigeration manufacturer"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png",
+          "title": "Educational animation series produced for Enter Tech"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/beebot-character.png",
+          "title": "Bee-Bot character design from an educational animation series"
+        }
+      ],
+      "eyebrow": "Our Work"
+    },
+    {
+      "kind": "prose",
+      "heading": "San Francisco sells what a camera cannot see",
+      "html": "<div><div><div><div><p>Industries We Serve</p><h2>San Francisco sells what a camera <span>cannot see</span></h2></div><div>Most cities hand an animation studio a product it could point a camera at. San Francisco hands it four it cannot. The city is a global centre for technology and finance, and from the 1990s its economy diversified further into high tech, biotechnology and medical research. An animation studio San Francisco companies rely on has to work across AI and enterprise software, biotech and life sciences, payments and fintech, and consumer brands with roots in the 1850s. Each of the four below briefs an animation studio San Francisco side in a different language, and the briefs are not interchangeable.</div></div></div></div>",
+      "eyebrow": "Industries We Serve"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>01</div><div><h3>AI, developer tools and enterprise software</h3><p><strong>Salesforce</strong> was founded in San Francisco in March 1999 and is headquartered in <a href=\"https://en.wikipedia.org/wiki/Salesforce_Tower\" target=\"_blank\" rel=\"noopener\">Salesforce Tower</a>, the 61 storey building on Mission Street in SoMa, completed in 2018. <strong>OpenAI</strong> is headquartered in the city as well, and a dense layer of AI, developer tool and enterprise software companies has grown up around them.</p><p>Software is the purest version of the problem. The product has no physical form, and at launch the interface is often not finished, so there is nothing to film and sometimes nothing final to screen record. An animation studio San Francisco software teams brief has to show the workflow and the outcome rather than the buttons, using stylised interface, workflow metaphors and diagrams that survive the next design sprint. <strong>Best for:</strong> launch films, product walkthroughs before the UI is final, sales enablement and developer onboarding.</p><div><span>Launch video</span><span>Product walkthrough</span><span>Sales enablement</span><span>Onboarding</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>02</div><div><h3>Biotech and life sciences</h3><p><strong>Genentech</strong>, founded in 1976 and headquartered in <a href=\"https://en.wikipedia.org/wiki/South_San_Francisco,_California\" target=\"_blank\" rel=\"noopener\">South San Francisco</a>, is regarded as the world's first biotechnology company, and a sign on East Grand Avenue still calls the city the birthplace of biotechnology. Inside San Francisco, the <strong>UCSF Mission Bay</strong> campus has transformed the district since the late 1990s into a centre for biotechnology and research.</p><p>The brief here is a mechanism of action happening at molecular scale, and every claim in it passes through medical, legal and regulatory review before anyone outside the company sees it. An animation studio San Francisco biotech teams commission has to make a molecule binding to a receptor legible to an investor, a partner or a patient without saying more than the data supports. We put the science sign-off at storyboard stage, so reviewers approve the picture before a single frame is animated. <strong>Best for:</strong> mechanism of action films, investor and partnering decks, patient education and conference loops.</p><div><span>Mechanism of action</span><span>Investor and partnering decks</span><span>Patient education</span><span>Conference loops</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>03</div><div><h3>Payments, fintech and banking</h3><p>Money has moved through San Francisco since the gold rush. <strong>Wells Fargo &amp; Company</strong> was formed here in 1852 to provide express and banking services to California. <strong>Visa</strong> opened its new headquarters at Mission Rock in Mission Bay on June 6, 2024, and <strong>Stripe</strong> is dual headquartered in South San Francisco, at Oyster Point, and in Dublin.</p><p>A payment is an invisible event between several parties, and explaining it means showing authorisation, settlement and risk without a single line the compliance team will strip out. An animation studio San Francisco fintech teams hire should draw the flow of money as a clear diagram and flag guarantees, projections and implied returns while the script is still words. <strong>Best for:</strong> product explanation, merchant and partner onboarding, compliance-ready scripting and investor material.</p><div><span>Product explanation</span><span>Compliance-ready scripting</span><span>Merchant onboarding</span><span>Investor material</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div>04</div><div><h3>Consumer, retail and heritage brands</h3><p>Some of the oldest consumer brands in the country are run from San Francisco. <a href=\"https://en.wikipedia.org/wiki/Levi_Strauss_%26_Co.\" target=\"_blank\" rel=\"noopener\">Levi Strauss &amp; Co.</a> was founded here in May 1853, is headquartered at Levi's Plaza, and was granted its rivet patent on May 20, 1873. <strong>Gap Inc.</strong>, founded in 1969 by Donald and Doris Fisher, runs Gap, Banana Republic, Old Navy and Athleta from the city, and <strong>Williams-Sonoma, Inc.</strong>, the company behind Pottery Barn and West Elm, is headquartered here too.</p><p>This is the one San Francisco sector where warmth matters more than clarity. Consumer briefs ask for a character people remember, a heritage story told in ninety seconds, and seasonal social cutdowns produced at volume. An animation studio San Francisco retail and apparel brands brief has to hold one character consistent across dozens of formats without it drifting off model. <strong>Best for:</strong> brand characters, heritage stories, social cutdowns and in-store screens.</p><div><span>Brand character</span><span>Heritage story</span><span>Social cutdowns</span><span>Retail and in-store screens</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Every format from one animation studio San Francisco teams brief once",
+      "html": "<div><section><div><div><div><p>What We Produce</p><h2>Every format from one animation studio San Francisco teams <span>brief once</span></h2></div><div>\nMost studios specialise in one format and quietly push every brief toward it. We produce all five in house, so the format is chosen on what your message needs rather than on what we happen to be good at. That matters in a city where one company can need a product walkthrough, a mechanism film and a character campaign in the same quarter, and would rather brief one animation studio San Francisco wide than three.\n</div></div><div><div>01 / 05</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><article><div>01</div><h3>2D animation</h3><p>Custom characters, environments and fluid motion, built from scratch with nothing pulled from stock libraries. The most versatile format, because it carries a story and a product at the same time, and the one an animation studio San Francisco consumer brands hire is asked for first. <strong>Best for</strong> brand characters, onboarding series and any brief that needs warmth as well as clarity. See our <a href=\"/2d-animation-studio/\">2D animation studio</a>.</p><span><span></span>Most requested</span></article><article><div>02</div><h3>Motion graphics</h3><p>Animated icons, kinetic typography, data visualisation and interface walkthroughs. <strong>Best for</strong> AI and software products, payment flows and any subject where clarity beats character, which in this city covers most launches. It is also the most cost efficient format to produce. More on <a href=\"/motion-graphics-services/\">motion graphics</a>.</p><span><span></span>Best for data</span></article><article><div>03</div><h3>Explainer video</h3><p>A complete 60 to 90 second piece built to make a product understood in one viewing. Script, voiceover, animation and sound design included, with the price published rather than quoted on the <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>. An explainer takes 3 to 4 weeks from approved brief to final file. <strong>Best for</strong> launches, homepages and sales decks. See <a href=\"/explainer-video-production/\">explainer video production</a>, or read our <a href=\"/explainer-video-company-in-san-francisco/\">buyer's guide to San Francisco explainer studios</a>.</p><span><span></span>Published pricing</span></article><article><div>04</div><h3>Anime animation</h3><p>Genuine Japanese anime visual language, frame by frame: dramatic composition, expressive characters and cinematic camera work. We are one of very few studios producing authentic anime style work for commercial clients rather than fan projects. <strong>Best for</strong> gaming, entertainment and youth brands that need to stand out. Quoted per finished minute. See our <a href=\"/anime-animation-studio/\">anime animation studio</a>.</p><span><span></span>Specialist work</span></article><article><div>05</div><h3>3D animation</h3><p>Product visualisation, technical assemblies and photorealistic rendering. <strong>Best for</strong> Bay Area hardware and device companies, and anything that has to be shown from the inside. A separate production pipeline, so it is always quoted individually and scheduled with the quote. See <a href=\"/3d-animation/\">3D animation</a>.</p><span><span></span>Custom quote</span></article></div><div></div></div></section></div>",
+      "items": [
+        {
+          "title": "2D animation",
+          "html": "<p>Custom characters, environments and fluid motion, built from scratch with nothing pulled from stock libraries. The most versatile format, because it carries a story and a product at the same time, and the one an animation studio San Francisco consumer brands hire is asked for first. <strong>Best for</strong> brand characters, onboarding series and any brief that needs warmth as well as clarity. See our <a href=\"/2d-animation-studio/\">2D animation studio</a>.</p><span><span></span>Most requested</span>"
+        },
+        {
+          "title": "Motion graphics",
+          "html": "<p>Animated icons, kinetic typography, data visualisation and interface walkthroughs. <strong>Best for</strong> AI and software products, payment flows and any subject where clarity beats character, which in this city covers most launches. It is also the most cost efficient format to produce. More on <a href=\"/motion-graphics-services/\">motion graphics</a>.</p><span><span></span>Best for data</span>"
+        },
+        {
+          "title": "Explainer video",
+          "html": "<p>A complete 60 to 90 second piece built to make a product understood in one viewing. Script, voiceover, animation and sound design included, with the price published rather than quoted on the <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>. An explainer takes 3 to 4 weeks from approved brief to final file. <strong>Best for</strong> launches, homepages and sales decks. See <a href=\"/explainer-video-production/\">explainer video production</a>, or read our <a href=\"/explainer-video-company-in-san-francisco/\">buyer's guide to San Francisco explainer studios</a>.</p><span><span></span>Published pricing</span>"
+        },
+        {
+          "title": "Anime animation",
+          "html": "<p>Genuine Japanese anime visual language, frame by frame: dramatic composition, expressive characters and cinematic camera work. We are one of very few studios producing authentic anime style work for commercial clients rather than fan projects. <strong>Best for</strong> gaming, entertainment and youth brands that need to stand out. Quoted per finished minute. See our <a href=\"/anime-animation-studio/\">anime animation studio</a>.</p><span><span></span>Specialist work</span>"
+        },
+        {
+          "title": "3D animation",
+          "html": "<p>Product visualisation, technical assemblies and photorealistic rendering. <strong>Best for</strong> Bay Area hardware and device companies, and anything that has to be shown from the inside. A separate production pipeline, so it is always quoted individually and scheduled with the quote. See <a href=\"/3d-animation/\">3D animation</a>.</p><span><span></span>Custom quote</span>"
+        }
+      ],
+      "eyebrow": "What We Produce"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "What we do differently from other animation studios",
+      "html": "<div><section><div><div><div><p>Why Magic Motion Studio</p><h2>What we do differently from other <span>animation studios</span></h2></div><div>\nWe are not based in San Francisco and we do not pretend to be. What separates this animation studio San Francisco companies can hire remotely from the usual shortlist is simpler than geography, and none of it depends on a SoMa or Financial District lease. Here is each difference, and why it shows up in the finished video.\n</div></div><div></div></div><div><div><article><div><svg width=\"24\" height=\"24\"><rect width=\"18\" height=\"14\"></rect><path></path></svg></div><h3>Explainer pricing published, no quote wall</h3><p>Every explainer plan and every inclusion is listed on the <a href=\"/explainer-video-pricing/\">pricing page</a>. You find out whether we are in range before you spend half an hour on a call discovering we are not.</p><div><strong>Most studios</strong>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range</div></article><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>100% original assets, no templates</h3><p>Every character, environment and prop is built from scratch for your brand. Spotting a reused stock character is the fastest way to tell a cheap animation studio San Francisco buyers get offered from a serious one.</p><div><strong>Most studios</strong>Stock character libraries and template packs reused across dozens of clients</div></article><article><div><svg width=\"24\" height=\"24\"><circle></circle><path></path></svg></div><h3>A specialist team, not one generalist</h3><p>A strategist writes the script, an art director sets the visual language, animators handle the motion and a sound designer mixes original audio. Four disciplines, four people who do only that.</p><div><strong>Most studios</strong>One or two people covering script, design, animation and audio between them</div></article></div></div><div><div><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>Anime from the same team as your explainer</h3><p>Genuine hand drawn anime production with a dedicated pipeline behind it, not a filter applied to vector artwork. The team that writes your product explainer can also produce the anime spot for your gaming or youth campaign.</p><div><strong>Most studios</strong>Decline anime briefs, or pass them to a subcontractor you never meet</div></article><article><div><svg width=\"24\" height=\"24\"><path></path></svg></div><h3>You own everything on delivery</h3><p>Full ownership transfers on final payment. No licensing fees, no annual renewal, no restriction on running it as a paid ad or in any territory. Ask for this in writing from anyone you hire, not just us.</p><div><strong>Some studios</strong>License the video to you rather than sell it, with a recurring fee or usage limits</div></article><article><div><svg width=\"24\" height=\"24\"><circle></circle><path></path></svg></div><h3>Remote, which is the point</h3><p>Animation is produced on screens, reviewed on screens and delivered as files. A downtown address adds rent to the quote and nothing to the frame, so working with an animation studio San Francisco teams never visit costs the video nothing.</p><div><strong>What this means for you</strong>Every review happens on a shared screen with the work in front of you, so feedback lands on the frame rather than in a meeting room</div></article></div></div></section></div>",
+      "items": [
+        {
+          "title": "Explainer pricing published, no quote wall",
+          "html": "<p>Every explainer plan and every inclusion is listed on the <a href=\"/explainer-video-pricing/\">pricing page</a>. You find out whether we are in range before you spend half an hour on a call discovering we are not.</p><div><strong>Most studios</strong>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range</div>"
+        },
+        {
+          "title": "100% original assets, no templates",
+          "html": "<p>Every character, environment and prop is built from scratch for your brand. Spotting a reused stock character is the fastest way to tell a cheap animation studio San Francisco buyers get offered from a serious one.</p><div><strong>Most studios</strong>Stock character libraries and template packs reused across dozens of clients</div>"
+        },
+        {
+          "title": "A specialist team, not one generalist",
+          "html": "<p>A strategist writes the script, an art director sets the visual language, animators handle the motion and a sound designer mixes original audio. Four disciplines, four people who do only that.</p><div><strong>Most studios</strong>One or two people covering script, design, animation and audio between them</div>"
+        },
+        {
+          "title": "Anime from the same team as your explainer",
+          "html": "<p>Genuine hand drawn anime production with a dedicated pipeline behind it, not a filter applied to vector artwork. The team that writes your product explainer can also produce the anime spot for your gaming or youth campaign.</p><div><strong>Most studios</strong>Decline anime briefs, or pass them to a subcontractor you never meet</div>"
+        },
+        {
+          "title": "You own everything on delivery",
+          "html": "<p>Full ownership transfers on final payment. No licensing fees, no annual renewal, no restriction on running it as a paid ad or in any territory. Ask for this in writing from anyone you hire, not just us.</p><div><strong>Some studios</strong>License the video to you rather than sell it, with a recurring fee or usage limits</div>"
+        },
+        {
+          "title": "Remote, which is the point",
+          "html": "<p>Animation is produced on screens, reviewed on screens and delivered as files. A downtown address adds rent to the quote and nothing to the frame, so working with an animation studio San Francisco teams never visit costs the video nothing.</p><div><strong>What this means for you</strong>Every review happens on a shared screen with the work in front of you, so feedback lands on the frame rather than in a meeting room</div>"
+        }
+      ],
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "steps",
+      "heading": "From brief to broadcast-ready in 5 steps.",
+      "html": "<div><section><div><div><span>Our Process</span><h2>From brief to <span>broadcast-ready</span> in 5 steps.</h2><p>Every project follows a structured five-phase workflow developed over 10+ years of production. Each phase has defined deliverables and a client approval gate, so you are never left waiting or guessing. It is also why working with an animation studio San Francisco teams have never visited feels no different from working with one in SoMa.</p></div><div><div>01 / 05</div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><article><div><div>01</div><h3>Strategy and Script</h3><p>We define the messaging first: your audience, the one message that drives action, the tone, and the call to action. Then we write the full production script. A weak script produces a weak video regardless of animation quality.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"62\" height=\"80\"></rect><rect width=\"40\" height=\"5\"></rect><rect width=\"30\" height=\"4\"></rect><rect width=\"38\" height=\"4\"></rect><rect width=\"24\" height=\"4\"></rect><rect width=\"36\" height=\"48\"></rect><rect width=\"22\" height=\"3.5\"></rect><rect width=\"16\" height=\"3.5\"></rect><circle></circle></svg></div></article><article><div><div>02</div><h3>Art Direction and Storyboard</h3><p>Our art director sets the visual style guide, then produces a full storyboard showing every scene, camera angle and transition. You approve the visual story before any animation begins, which removes expensive revisions later. On biotech and fintech projects, this is the stage your medical, legal, regulatory or compliance reviewers sign off.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><rect width=\"42\" height=\"30\"></rect><circle></circle><rect width=\"28\" height=\"3\"></rect><rect width=\"28\" height=\"3\"></rect><rect width=\"20\" height=\"3\"></rect><rect width=\"28\" height=\"3\"></rect><rect width=\"18\" height=\"3\"></rect><path></path></svg></div></article><article><div><div>03</div><h3>Voiceover Recording</h3><p>Runs in parallel with art direction, not after it. You choose from three to five professional voice samples matched to your brief. Recorded in a treated studio and delivered as a broadcast-quality WAV that becomes the timing track.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"20\" height=\"38\"></rect><path></path><path></path><rect width=\"4\" height=\"12\"></rect><rect width=\"4\" height=\"28\"></rect><rect width=\"4\" height=\"16\"></rect><rect width=\"4\" height=\"22\"></rect><rect width=\"4\" height=\"16\"></rect><rect width=\"4\" height=\"28\"></rect><rect width=\"4\" height=\"12\"></rect><rect width=\"4\" height=\"20\"></rect></svg></div></article><article><div><div>04</div><h3>Animation Production</h3><p>Every scene built from scratch, frame by frame or rigged depending on the style. Lip sync on every speaking character and motion curves adjusted by hand. A senior animator checks each scene against the storyboard.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"88\" height=\"54\"></rect><path></path><rect width=\"88\" height=\"6\"></rect><rect width=\"46\" height=\"6\"></rect><circle></circle><rect width=\"10\" height=\"5\"></rect><rect width=\"10\" height=\"5\"></rect><rect width=\"10\" height=\"5\"></rect></svg></div></article><article><div><div>05</div><h3>Sound Design and Final Delivery</h3><p>Licensed music, sound effects timed to motion, and mastering to broadcast loudness. You receive four cuts on the same day: 16:9 MP4, 16:9 MOV, 1:1 square and 9:16 vertical. Full commercial rights transfer on payment.</p><button type=\"button\">Read more</button></div><div><svg><rect width=\"52\" height=\"66\"></rect><rect width=\"28\" height=\"4\"></rect><rect width=\"20\" height=\"4\"></rect><rect width=\"24\" height=\"4\"></rect><rect width=\"7\" height=\"14\"></rect><rect width=\"7\" height=\"20\"></rect><rect width=\"7\" height=\"10\"></rect><circle></circle><path></path></svg></div></article></div><div><button type=\"button\">\nStart your project\n<svg><path></path></svg></button></div></div></section></div>",
+      "items": [
+        {
+          "title": "Strategy and Script",
+          "html": "<p>We define the messaging first: your audience, the one message that drives action, the tone, and the call to action. Then we write the full production script. A weak script produces a weak video regardless of animation quality.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Art Direction and Storyboard",
+          "html": "<p>Our art director sets the visual style guide, then produces a full storyboard showing every scene, camera angle and transition. You approve the visual story before any animation begins, which removes expensive revisions later. On biotech and fintech projects, this is the stage your medical, legal, regulatory or compliance reviewers sign off.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Voiceover Recording",
+          "html": "<p>Runs in parallel with art direction, not after it. You choose from three to five professional voice samples matched to your brief. Recorded in a treated studio and delivered as a broadcast-quality WAV that becomes the timing track.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Animation Production",
+          "html": "<p>Every scene built from scratch, frame by frame or rigged depending on the style. Lip sync on every speaking character and motion curves adjusted by hand. A senior animator checks each scene against the storyboard.</p><button type=\"button\">Read more</button>"
+        },
+        {
+          "title": "Sound Design and Final Delivery",
+          "html": "<p>Licensed music, sound effects timed to motion, and mastering to broadcast loudness. You receive four cuts on the same day: 16:9 MP4, 16:9 MOV, 1:1 square and 9:16 vertical. Full commercial rights transfer on payment.</p><button type=\"button\">Read more</button>"
+        }
+      ],
+      "eyebrow": "Our Process"
+    },
+    {
+      "kind": "prose",
+      "heading": "What animation actually costs in San Francisco",
+      "html": "<div><div><div><p>Pricing</p><h2>What animation actually costs in <span>San Francisco</span></h2><p>Asking an animation studio San Francisco side what a video costs should not require a meeting. Both explainer video plans are listed in full, inclusion by inclusion, on our pricing page, so you can budget before you speak to anyone. Every other format is quoted on the brief and we come back within 24 hours. Because no SoMa or Financial District rent sits inside our number, the same fixed rates apply from Mission Bay to the Peninsula and the East Bay.</p><div><table><thead><tr><th>Plan</th><th>What is included</th></tr></thead><tbody><tr><td>Standard</td><td>One complete 60 second animated video. Script, storyboard, custom animation, professional voiceover, sound design and revisions, all included.</td></tr><tr><td>Pro</td><td>Everything in Standard, plus 60 to 90 second runtime, five revision rounds, social resizes, cutdowns, animated GIFs, still images and source files.</td></tr><tr><td>3D animation</td><td>Quoted per project because 3D runs on a separate rendering pipeline with different cost drivers.</td></tr><tr><td>Series and longer runtimes</td><td>Per minute cost falls once characters and environments are built, because those assets carry across every episode.</td></tr></tbody></table></div><p><strong>Nothing is added later.</strong> No licensing fees, no renewal fees, no charge for the files you already paid to have made. Anime work for the city is quoted per finished minute and covered on our <a href=\"/anime-animation-studio-san-francisco/\">anime animation studio San Francisco</a> page. The full breakdown is on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>, and any animation studio San Francisco buyers shortlist should be able to show you the same level of detail.</p><a href=\"/explainer-video-pricing/\">See the full pricing breakdown</a></div><div><div><p>Know your number? Get it scoped.</p><p>Send us the brief and we come back with a fixed price and a schedule, usually within 24 hours.</p></div><button type=\"button\">Get a free quote<svg><path></path></svg></button></div></div></div>",
+      "eyebrow": "Pricing"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Six questions for any animation studio in San Francisco, including us",
+      "html": "<div><section><div><p>Buyer's Guide</p><h2>Six questions for any animation studio in San Francisco, <span>including us</span></h2><p>Ask every animation studio San Francisco has on your shortlist the same six. <strong>Compare the script and the storyboard, not just the showreel.</strong> A showreel is selected highlights. A sample script and storyboard from a project like yours tell you what working with that animation studio San Francisco side will actually be like.</p><div><button type=\"button\"><i>01</i>Price before a call</button><button type=\"button\"><i>02</i>File ownership</button><button type=\"button\"><i>03</i>Audio included</button><button type=\"button\"><i>04</i>Revisions</button><button type=\"button\"><i>05</i>Sector experience</button><button type=\"button\"><i>06</i>Storyboard approval</button></div><div><div><h3>Will you show me the price before a call?</h3><p>An animation studio San Francisco buyers approach that will not state a range until it has qualified your budget is pricing you, not the project. In a city where a seed stage startup and a public company can brief the same studio in the same week, the same sixty second video should not cost two different amounts because one of them looked better funded on a call.</p><div><div><p>Red flag</p><p>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range.</p></div><div><p>Where we stand</p><p><strong>Both explainer plans published in full.</strong> You can budget tonight without speaking to anyone.</p></div></div></div><div><h3>Who owns the files when it is finished?</h3><p>Ask directly, and ask specifically whether editable source files are included. Plenty of studios retain the project files and charge an export fee later if you want the video changed.</p><div><div><p>Red flag</p><p>Ownership is not mentioned in the proposal, or source files appear as an upsell.</p></div><div><p>Where we stand</p><p><strong>Full ownership on delivery.</strong> No licensing or renewal fees. Source files on the Pro plan.</p></div></div></div><div><h3>Is voiceover and sound design inside the price?</h3><p>This is where cheap quotes hide. Professional voiceover casting, direction and recording, plus sound design and an original music mix, are often quoted as a separate line item that only appears once you have said yes to the animation. A quote without them is not a cheaper video, it is an incomplete one.</p><div><div><p>Red flag</p><p>Audio listed as \"optional\" or \"client supplied\" anywhere in the scope.</p></div><div><p>Where we stand</p><p><strong>Included at both plan levels.</strong> Script, voiceover, sound design and music.</p></div></div></div><div><h3>How many revision rounds, and what happens after?</h3><p>Unlimited revisions is either untrue or priced in somewhere you cannot see. A fixed number of rounds at each stage, with a stated rate beyond them, is the honest structure.</p><div><div><p>Red flag</p><p>\"Unlimited revisions\" with no definition anywhere of what counts as one.</p></div><div><p>Where we stand</p><p><strong>Fixed rounds at every stage.</strong> Scope changes are flagged before they are billed, never after.</p></div></div></div><div><h3>Have you worked in my sector before?</h3><p>This matters more in San Francisco than in most cities. AI and software, biotech, payments and consumer brands each carry their own vocabulary, audience and review process. An animation studio San Francisco teams hire that is learning your sector on your budget will take longer and get it wrong more often. <strong>Ask to see two projects from your own industry</strong>, not the general reel. The reel is the best work. You want the typical work.</p><div><div><p>Red flag</p><p>Every example shown is from a different industry to yours.</p></div><div><p>Where we stand</p><p><strong>1,000+ videos</strong> across finance, healthcare, logistics, software and manufacturing.</p></div></div></div><div><h3>Can I see the script and storyboard before animation?</h3><p>Any animation studio San Francisco companies hire that animates before you approve a storyboard is setting up an expensive argument. On a biotech or fintech brief, the storyboard is also the point where your reviewers can sign off on the picture. Approval gates protect you far more than they protect the studio, because they are the only point where changes are still cheap. Changing words costs nothing. Changing finished frames costs weeks.</p><div><div><p>Red flag</p><p>The first thing you are shown is a near-finished animation.</p></div><div><p>Where we stand</p><p><strong>Script, then storyboard and style frames</strong>, both approved before a single frame is animated.</p></div></div></div><div><span>Question 01 of 06</span><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Will you show me the price before a call?",
+          "html": "<p>An animation studio San Francisco buyers approach that will not state a range until it has qualified your budget is pricing you, not the project. In a city where a seed stage startup and a public company can brief the same studio in the same week, the same sixty second video should not cost two different amounts because one of them looked better funded on a call.</p><div><div><p>Red flag</p><p>\"Contact us for a quote\", a wait, a discovery call, then a number that was never in your range.</p></div><div><p>Where we stand</p><p><strong>Both explainer plans published in full.</strong> You can budget tonight without speaking to anyone.</p></div></div>"
+        },
+        {
+          "title": "Who owns the files when it is finished?",
+          "html": "<p>Ask directly, and ask specifically whether editable source files are included. Plenty of studios retain the project files and charge an export fee later if you want the video changed.</p><div><div><p>Red flag</p><p>Ownership is not mentioned in the proposal, or source files appear as an upsell.</p></div><div><p>Where we stand</p><p><strong>Full ownership on delivery.</strong> No licensing or renewal fees. Source files on the Pro plan.</p></div></div>"
+        },
+        {
+          "title": "Is voiceover and sound design inside the price?",
+          "html": "<p>This is where cheap quotes hide. Professional voiceover casting, direction and recording, plus sound design and an original music mix, are often quoted as a separate line item that only appears once you have said yes to the animation. A quote without them is not a cheaper video, it is an incomplete one.</p><div><div><p>Red flag</p><p>Audio listed as \"optional\" or \"client supplied\" anywhere in the scope.</p></div><div><p>Where we stand</p><p><strong>Included at both plan levels.</strong> Script, voiceover, sound design and music.</p></div></div>"
+        },
+        {
+          "title": "How many revision rounds, and what happens after?",
+          "html": "<p>Unlimited revisions is either untrue or priced in somewhere you cannot see. A fixed number of rounds at each stage, with a stated rate beyond them, is the honest structure.</p><div><div><p>Red flag</p><p>\"Unlimited revisions\" with no definition anywhere of what counts as one.</p></div><div><p>Where we stand</p><p><strong>Fixed rounds at every stage.</strong> Scope changes are flagged before they are billed, never after.</p></div></div>"
+        },
+        {
+          "title": "Have you worked in my sector before?",
+          "html": "<p>This matters more in San Francisco than in most cities. AI and software, biotech, payments and consumer brands each carry their own vocabulary, audience and review process. An animation studio San Francisco teams hire that is learning your sector on your budget will take longer and get it wrong more often. <strong>Ask to see two projects from your own industry</strong>, not the general reel. The reel is the best work. You want the typical work.</p><div><div><p>Red flag</p><p>Every example shown is from a different industry to yours.</p></div><div><p>Where we stand</p><p><strong>1,000+ videos</strong> across finance, healthcare, logistics, software and manufacturing.</p></div></div>"
+        },
+        {
+          "title": "Can I see the script and storyboard before animation?",
+          "html": "<p>Any animation studio San Francisco companies hire that animates before you approve a storyboard is setting up an expensive argument. On a biotech or fintech brief, the storyboard is also the point where your reviewers can sign off on the picture. Approval gates protect you far more than they protect the studio, because they are the only point where changes are still cheap. Changing words costs nothing. Changing finished frames costs weeks.</p><div><div><p>Red flag</p><p>The first thing you are shown is a near-finished animation.</p></div><div><p>Where we stand</p><p><strong>Script, then storyboard and style frames</strong>, both approved before a single frame is animated.</p></div></div>"
+        }
+      ],
+      "eyebrow": "Buyer's Guide"
+    },
+    {
+      "kind": "prose",
+      "heading": "The Bay Area has been animating motion since 1878",
+      "html": "<div><section><div><div><div><p>Bay Area Animation Heritage</p><h2>The Bay Area has been animating motion <span>since 1878</span></h2></div><div>Any animation studio San Francisco buyers talk to is working inside a remarkable local history. <strong>The line runs from a horse in Palo Alto to the first computer-animated feature film.</strong> In June 1878, Eadweard Muybridge photographed a galloping horse with a row of cameras on Leland Stanford's farm in Palo Alto, and the region has been turning motion nobody could see into pictures ever since.</div></div><div><div><p>1878</p><p>The Horse in Motion sequences shot on Stanford's Palo Alto farm</p></div><div><p>1995</p><p>Toy Story, from Pixar, the first fully computer-animated feature film</p></div><div><p>2002</p><p>Shrek, brought to its final look by PDI, wins the first Best Animated Feature Oscar</p></div></div><div><h3>Milestones on the Bay Area animation timeline</h3><p>Every date below is on the public record. Together they explain why any animation studio San Francisco buyers hire is held to a high bar.</p><div><div><p>1880, the zoopraxiscope</p><p>Muybridge projects his sequences in motion</p></div><div><p>1978, ILM moves to San Rafael</p><p>Founded by George Lucas in 1975</p></div><div><p>1980, PDI founded</p><p>Sunnyvale, by Carl Rosendahl</p></div><div><p>1986, Pixar incorporated</p><p>Spun out with funding from Steve Jobs</p></div><div><p>2005, Letterman Digital Arts Center</p><p>ILM and Lucasfilm Animation move to the Presidio</p></div><div><p>2009, Walt Disney Family Museum</p><p>Opens in the Presidio</p></div></div></div><p>The record starts with <a href=\"https://en.wikipedia.org/wiki/The_Horse_in_Motion\" target=\"_blank\" rel=\"noopener\">The Horse in Motion</a>, which broke a single movement into a sequence of frames, the same job every animator still does. <a href=\"https://en.wikipedia.org/wiki/Industrial_Light_%26_Magic\" target=\"_blank\" rel=\"noopener\">Industrial Light &amp; Magic</a>, founded on May 26, 1975, moved to San Rafael in 1978 and has been based at the <a href=\"https://en.wikipedia.org/wiki/Letterman_Digital_Arts_Center\" target=\"_blank\" rel=\"noopener\">Letterman Digital Arts Center</a> in the Presidio of San Francisco since 2005. <a href=\"https://en.wikipedia.org/wiki/Pacific_Data_Images\" target=\"_blank\" rel=\"noopener\">Pacific Data Images</a>, founded in Sunnyvale in 1980, produced Antz in 1998 and took Shrek to its final computer-animated look. <a href=\"https://en.wikipedia.org/wiki/Pixar\" target=\"_blank\" rel=\"noopener\">Pixar</a> became a corporation in February 1986, released Toy Story while still in Point Richmond, and opened its Emeryville campus in November 2000.</p><div><p>Bay Area buyers have grown up around world-class animation, so they tend to brief for craft and story rather than a logo that moves. That is the standard an animation studio San Francisco companies hire is measured against, with or without a Presidio address.</p></div></div></section></div>",
+      "eyebrow": "Bay Area Animation Heritage"
+    },
+    {
+      "kind": "prose",
+      "heading": "An animation studio San Francisco wide, across the Bay Area",
+      "html": "<div><section><div><div><div><p>Areas We Serve</p><h2>An animation studio San Francisco wide, across the <span>Bay Area</span></h2></div><div>Animation is produced digitally and reviewed on a shared screen, so an animation studio San Francisco businesses engage remotely can serve a Mission Bay biotech and a Palo Alto software company on identical terms, in the same week. <strong>Pricing never changes by neighbourhood, Peninsula, South Bay or East Bay.</strong> Our <a href=\"/3d-animation/\">3D animation</a> and <a href=\"/anime-animation-studio-san-francisco/\">San Francisco anime production</a> cover the same area.</div></div><div></div></div><p>San Francisco neighbourhoods</p><div><div><span>Financial District</span><span>SoMa</span><span>Mission Bay</span><span>Dogpatch</span><span>Mission District</span><span>Presidio</span><span>Embarcadero</span><span>Jackson Square</span><span>Hayes Valley</span><span>Potrero Hill</span><span>Union Square</span><span>Nob Hill</span><span>Financial District</span><span>SoMa</span><span>Mission Bay</span><span>Dogpatch</span><span>Mission District</span><span>Presidio</span><span>Embarcadero</span><span>Jackson Square</span><span>Hayes Valley</span><span>Potrero Hill</span><span>Union Square</span><span>Nob Hill</span></div></div><p>Peninsula, South Bay, East Bay and Marin</p><div><div><span>Oakland</span><span>Berkeley</span><span>Emeryville</span><span>South San Francisco</span><span>San Mateo</span><span>Redwood City</span><span>Palo Alto</span><span>Menlo Park</span><span>Mountain View</span><span>Sunnyvale</span><span>Santa Clara</span><span>San Jose</span><span>San Rafael</span><span>Sausalito</span><span>Walnut Creek</span><span>Oakland</span><span>Berkeley</span><span>Emeryville</span><span>South San Francisco</span><span>San Mateo</span><span>Redwood City</span><span>Palo Alto</span><span>Menlo Park</span><span>Mountain View</span><span>Sunnyvale</span><span>Santa Clara</span><span>San Jose</span><span>San Rafael</span><span>Sausalito</span><span>Walnut Creek</span></div></div></section></div>",
+      "eyebrow": "Areas We Serve"
+    },
+    {
+      "kind": "prose",
+      "heading": "Hiring animation studios in San Francisco, answered",
+      "html": "<div><section><div><p>Common Questions</p><h2>Hiring animation studios in <span>San Francisco</span>, answered</h2><p>Still have a question about hiring an animation studio San Francisco side? Email <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a> and we reply within 24 hours.</p><div><button type=\"button\">\nHow much does an animation studio in San Francisco cost?\n<svg><path></path></svg></button><div><p>Explainer video pricing is published in full on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>, both plans, inclusion by inclusion, so you can budget tonight without a call. Every other format, 2D character work, motion graphics, 3D and anime, is quoted on the brief and we come back within 24 hours. A local agency carrying a SoMa or Financial District lease typically has that rent inside its quote, because the office is part of the number. Ours is not.</p></div></div><div><button type=\"button\">\nDo you have an office in San Francisco?\n<svg><path></path></svg></button><div><p>No, and we will not pretend otherwise. Animation is produced on screens, reviewed on screens and delivered as files, so for animated work a San Francisco address adds rent to your quote without adding anything to the video. We work as an animation studio San Francisco teams brief remotely, with every review held on a shared screen and every file delivered straight to you.</p></div></div><div><button type=\"button\">\nCan you animate an AI or software product that has no finished interface yet?\n<svg><path></path></svg></button><div><p>Yes. We design a stylised version of the interface and use workflow metaphors to show what the product does, so the video does not depend on screens that will change in the next sprint. When the final UI ships, the stylised screens can be swapped for real ones in a later edit. An animation studio San Francisco software companies hire should plan for the interface changing, because it nearly always does.</p></div></div><div><button type=\"button\">\nWill a biotech mechanism of action video survive medical, legal and regulatory review?\n<svg><path></path></svg></button><div><p>We write it to go through that review from the first draft. The script is set up for your medical, legal and regulatory reviewers, and the science sign-off sits at storyboard stage, before animation begins. We do not act as your reviewers and make no claim to regulatory expertise. We make their job faster by handing them a script and a storyboard built to be checked.</p></div></div><div><button type=\"button\">\nCan you write a fintech or payments video that compliance will not gut?\n<svg><path></path></svg></button><div><p>We write expecting compliance to read it. The common failure is a strong claim that the compliance team then strips out, which collapses the whole script. We flag anything that reads as a guarantee, a projection or an implied return while it is still words on a page, when changing it costs nothing, and the script is set up for your compliance reviewers before a frame is drawn. The judgement on what is allowed stays with them.</p></div></div><div><button type=\"button\">\nDo you do character animation for San Francisco consumer and retail brands?\n<svg><path></path></svg></button><div><p>Yes. 2D character work is one of our core formats: brand characters built from scratch, heritage stories and seasonal social cutdowns in every aspect ratio. A character is built once and reused across every format, so the twentieth cutdown still looks like the first. For a city whose retail brands go back to the 1850s, an animation studio San Francisco brand teams hire should be as comfortable with a heritage story as with a product launch.</p></div></div><div><button type=\"button\">\nDo rates change between the city, the Peninsula and the East Bay?\n<svg><path></path></svg></button><div><p>No. Whether you are in SoMa, Mission Bay, Palo Alto, Oakland or Sausalito, the work costs the same. Location does not change what it takes for an animation studio San Francisco teams hire to produce the work, so it does not change what we charge.</p></div></div><div><button type=\"button\">\nHow long does an explainer video take?\n<svg><path></path></svg></button><div><p>An explainer video takes 3 to 4 weeks from approved brief to final file. That covers discovery, scripting, storyboard and style frames, animation with voiceover and sound design, then revisions and delivery. Character animation, 3D and anime are scheduled per project, because the timeline depends on length and complexity, and you get that schedule with your quote.</p></div></div><div><button type=\"button\">\nDo I own the finished video?\n<svg><path></path></svg></button><div><p>Yes, in full, on delivery. No licensing fees, no annual renewal, no restriction on running it as a paid ad or in any territory. Editable source files are included on the Pro explainer plan.</p></div></div></div></section></div>",
+      "eyebrow": "Common Questions"
+    },
+    {
+      "kind": "prose",
+      "heading": "Book an animation studio San Francisco teams can brief this week",
+      "html": "<div><section><div><div><p>Free quote, no obligation</p><h2>Book an animation studio San Francisco teams can <span>brief this week</span></h2><p>If you are comparing a local studio with a remote team, tell us what you are making and we come back within 24 hours with a scope, a schedule and a fixed price. Explainer pricing is already <a href=\"/explainer-video-pricing/\">published</a>, so you can check the number first. If this animation studio San Francisco companies are weighing up is not the right fit for your project, we will tell you that instead.</p><div><button type=\"button\">\nGet your free quote\n<svg><path></path></svg></button><a href=\"/explainer-video-pricing/\">See pricing first</a></div><div><span><svg><path></path></svg>Fixed price, always</span><span><svg><path></path></svg>You own all files</span><span><svg><path></path></svg>1,000+ videos delivered</span><span><svg><path></path></svg>Reply within 24 hours</span></div></div></div></section></div>",
+      "eyebrow": "Free quote, no obligation"
+    }
+  ],
+  "date": "2026-10-24T19:44:16Z",
+  "modified": "2026-10-24T19:44:16Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}

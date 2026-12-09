@@ -1,0 +1,84 @@
+{
+  "slug": "anime-style-ad",
+  "path": "/work/anime-style-ad/",
+  "title": "Anime Style Ad",
+  "industry": "entertainment",
+  "format": "anime",
+  "tags": [
+    "Anime"
+  ],
+  "year": 2024,
+  "duration": "1:08 + 0:43",
+  "source": "uploads/2024/03/Japan-Style-Anime.mp4 + PORT2 Japanese-Style-Animation_2.mp4",
+  "seo": {
+    "title": "Anime Style Ad Case Study | Magic Motion Studio",
+    "description": "Two Japanese-style 2D anime pieces: a sword-fighting drama and an original character with magic portal effects, both in 1080p."
+  },
+  "summary": "Two Japanese-style 2D anime pieces: a sword-fighting drama and an original character with magic portal effects.",
+  "approach": "Original character design, layered lighting and effects animation in a Japanese anime style.",
+  "metrics": [
+    {
+      "value": "1:08 + 0:43",
+      "label": "two anime pieces"
+    },
+    {
+      "value": "1080p",
+      "label": "16:9"
+    }
+  ],
+  "facts": [
+    "Sword-fighting drama and an original character piece",
+    "Effects animation: portals and light",
+    "Anime-style lighting and compositing"
+  ],
+  "video": {
+    "preview": "/video/Japanese-Style-Animation_2-preview.mp4",
+    "poster": "/work-assets/japanese-style-anime/still-2.jpg",
+    "durationISO": "PT43S",
+    "aspect": "16/9"
+  },
+  "frames": {
+    "Frames": [
+      {
+        "src": "/work-assets/japanese-style-anime/still-3.jpg",
+        "alt": "Swordsman in white robes facing a rival",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "/work-assets/japanese-style-anime/still-4.jpg",
+        "alt": "Close-up: fighter behind a raised blade",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "/work-assets/japanese-style-anime/still-5.jpg",
+        "alt": "Two swordsmen meet in a courtyard",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "/work-assets/japanese-style-anime/still-1.jpg",
+        "alt": "Character silhouette on a glowing stage",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "/work-assets/japanese-style-anime/still-2.jpg",
+        "alt": "Character reveal with a magic portal",
+        "w": 1920,
+        "h": 1080
+      }
+    ]
+  },
+  "credits": [
+    "Character design, animation, effects: Magic Motion Studio"
+  ],
+  "services": [
+    "/anime-animation-studio/"
+  ],
+  "related": [
+    "/bitbrawl/",
+    "/larry-n-leonard-adult-animated-comedy-pilot/"
+  ]
+}

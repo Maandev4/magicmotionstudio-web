@@ -1,6 +1,61 @@
 # Design system: Magic Motion Studio
 
-> **CURRENT DIRECTION v4: "Results-led studio" (homepage artboard on the canvas). Overrides v3 and everything below.**
+> **CURRENT DIRECTION v6: brand update (owner, 2026-11-04). Overrides v5's palette and type; v5 layout rules still apply.**
+>
+> **Colour** (`app/globals.css` `@theme`):
+> | Token | Value | Use / contrast |
+> |---|---|---|
+> | `paper` | `#FFFFFF` | all page backgrounds. No ivory/cream anywhere, no tinted hero/form panels |
+> | `panel` | `#F5F5F7` | quiet surfaces only (cards, form fields area) |
+> | `ink` = `stage` | `#0D0D1E` (live-site navy) | text; dark "stage" sections; footer. `stage-2` `#17172B` raised cards on stage |
+> | `on-stage` / `on-stage-muted` | `#F5F5F7` / `#A9A9BC` | 17.6:1 / 8.3:1 on stage |
+> | `pink` | `#FF3FAC` | Pacifico accent words. **Large display only on white (3.2:1)**; 6.0:1 on stage |
+> | `pink-ink` | `#C2127E` | any small pink text on white (5.7:1) |
+> | `yellow` | `#FFC42F` (live CTA gold) | primary CTA fill only (ink on yellow 12:1). **Never text on white (1.6:1)**; fine as text on stage (12:1) |
+> | glow | yellow→pink at ≤10% / 5% | stage sections only, very subtle. White panels are flat |
+>
+> **Type** (self-hosted via `next/font`, latin subset, `display: optional` + metric-adjusted fallbacks = no CLS):
+> - Headings: **DM Sans 900** (one variable file). h1 `clamp(40px, 5.4vw, 78px)`, tracking −0.025em; h2 `clamp(32px, 3.4vw, 47px)`, −0.04em; h3/h4 DM Sans 700.
+>   Set globally (unlayered CSS) so every template follows it.
+> - Accent: **Pacifico**, solid colour, never italic, no gradient; **one accent per heading**; own line-height (1.25) so descenders don't clip.
+>   The `font-serif` utility now maps to Pacifico. Long text is never set in Pacifico (quotes use DM Sans 700).
+> - Body + subheads: **Roboto** 400/500 (subhead 20–22px). Nav + buttons: DM Sans 700, sentence case.
+> - Removed: Hanken Grotesk, Newsreader.
+>
+> **Hero:** "Living Filmstrip": centred copy on white, then a full-bleed draggable work ribbon (400px tiles desktop, 18px gaps,
+> soft edge fade, develop zone at centre). Real storyboard stages only (BitBrawl SC017). No third-party IP.
+
+---
+
+> **SUPERSEDED v5 (layout rules still apply):: "The Screening Room" (owner-approved 2026-11-04). Overrides v4's light-only rule, the
+> 2026-11-02 "black only in the footer" decision, and everything below where they conflict.**
+> Paper-light sections for reading; dark cinematic "stage" sections for proof and work. Must not resemble Zelios
+> (no black + violet look, no purple gradients). Type unchanged: Hanken Grotesk 600 headings/body, Newsreader italic for accent words.
+>
+> **Tokens** (`app/globals.css` `@theme`):
+> | Token | Value | Use |
+> |---|---|---|
+> | `stage` | `#120D18` warm plum-black | dark sections |
+> | `stage-2` | `#1C1524` | raised surfaces on stage |
+> | `paper` | `#F6F1E8` warm ivory | page / reading sections (`panel` `#FBF8F3` cards, `line` `#E6DFD3`) |
+> | `on-stage` | `#F5EFE6` | text on stage (16.8:1) |
+> | `on-stage-muted` | `#A99FB0` | secondary text on stage (7.5:1 on stage, 7.0:1 on stage-2) |
+> | hairline on stage | `rgba(245,239,230,.12)` (`.hair`) | dividers, card borders |
+> | glow | amber `#FFB547` → pink `#E8246F`, soft + large (`.stage-glow`, `.glow`) | at most once per section |
+> | `yellow` `#FFC531` | primary CTA **only** ("Get a price in 24h") |
+> | `pink` | Newsreader italic accent words **only**, 24px+: `#E8246F` on paper (3.8:1), brand `#FF3D8B` on stage (5.7:1); `pink-ink` `#C8155F` for small pink text (5.0:1) |
+>
+> **Rules:** no purple gradients; no drop shadows on stage (hairlines + light only); fewer rounded pills; more negative space;
+> motion 600–900ms ease-out, no bounce; every paper→stage edge uses the soft `.stage-in` transition; never more than two
+> stage sections in a row without paper between them. CTAs: `components/Button.tsx` (yellow = price, ink/on-stage = book a call, text link + arrow).
+>
+> **Homepage rhythm:** paper hero → stage Proof Band → paper Work (featured + grid) → stage Reel Selector + "Built for" industries →
+> paper Why teams → paper Process → stage testimonial feature → paper FAQ → stage booking, continuous with the stage footer.
+> Service marquee removed. Client row shows small-caps names until logo rights exist (`content/clients.json` `logo` field).
+
+---
+
+> **SUPERSEDED v4 (kept for reference):: "Results-led studio" (homepage artboard on the canvas). Overrides v3 and everything below.**
 > Inspired by the *patterns* (not the visuals or copy) of zelios.agency (results-led B2B video agency) and explanimate.com (friendly
 > animation studio with strong social proof). Structure, in order:
 > 1. Floating pill nav (logo · Work · Explainers · Anime · Industries · Pricing · yellow "Book a call").
@@ -160,3 +215,32 @@ live site**, including all city links; they pass internal link equity. Socials, 
 - Visible focus rings (2px accent offset 3px). Skip link. Landmarks. All icons have labels.
 - No layout shift: every media has an aspect-ratio box.
 - Dark only at launch (the brand is dark). Light-section inversions are intentional, not a theme toggle.
+
+---
+
+## 9. Service template standards (owner, 2026-11-10)
+
+The service master template (`components/service/ServiceTemplate.tsx` + one data file per page in `content/services/`) is the
+template for every **service, industry, location and anime page**. Defaults:
+
+- **Process section:** always `components/service/ProcessSteps.tsx`, data-driven (`steps`: number, week label, short title of
+  max 2 lines, one ~70-character line, illustration + alt; the original live title and copy go in `fullTitle` / `caption`, kept
+  in the HTML only). Cards share grid rows (subgrid) so image, number/week, title and description line up. Never use
+  screenshots or project stills here; use the process illustration set in `public/process/` (or new ones in the same style).
+- **No "Related services" or "Industries" sections** on service pages. Sibling services are linked from the Styles cards; industry
+  pages are linked from one compact line inside the Work section, under the filter chips ("Explainers for: SaaS · …").
+- Related **articles** (blog cards) stay.
+
+### Illustrations (blog cards, process steps, any new set)
+
+One style so every set reads as one family (generator: `scripts/illustrations.cjs`):
+
+- Flat 2D, simple geometric shapes, **ink background** `#0d0d1e`; raised panels `#17172b`.
+- Accents only from the palette: lemon `#fff259`, pink `#ff3fac`, blue `#78d8d8`, off-white `#f5f5f7`; muted `#3a3a55` / `#6a6a88`.
+- Same stroke width (8 at 1600×900) and corner radius (18) across a set.
+- **No text baked in** (abstract bars and pills stand in for words). Price tags are the only exception and need owner sign-off.
+- **16:9**, authored at 1600×900 as **SVG**, exported as a **1280×720 WebP** for the page. Every image gets descriptive alt text.
+- **Trust band after the hero:** service pages use the homepage trust band (`components/home/ProofBand.tsx`, data-driven) right
+  after the hero: page-specific label + one plain summary sentence (price and timeline from `pricing.json`), 4 equal stat
+  columns (rating shown as its final value, never counted up), then the client logo marquee. No separate "In short" block;
+  the full summary paragraph sits in the Pricing intro. The hero carries no logo row (the marquee follows it).

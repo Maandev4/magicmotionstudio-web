@@ -1,0 +1,73 @@
+{
+  "slug": "bee-bot",
+  "path": "/bee-bot-educational-animation/",
+  "title": "Bee-Bot",
+  "industry": "education",
+  "format": "2d",
+  "tags": [
+    "2D",
+    "Education"
+  ],
+  "year": 2024,
+  "duration": "0:51 (session 1)",
+  "source": "PORT/2024-08_Bee-Bot_Animation-Series.zip",
+  "summary": "A 6-session educational animation series that teaches young children coding through a Treasure Island adventure.",
+  "approach": "A friendly yellow explorer robot, simple clear backgrounds, and scene length, cut frequency and voice pacing tuned for ages 3–7.",
+  "metrics": [
+    {
+      "value": "6",
+      "label": "sessions"
+    },
+    {
+      "value": "Ages 3–7",
+      "label": "early childhood"
+    }
+  ],
+  "facts": [
+    "Educational coding series",
+    "Treasure Island adventure format",
+    "Pacing tuned for young viewers"
+  ],
+  "video": {
+    "youtube": "xNGYuMAsJ7k",
+    "preview": "/video/beebot-session1-animation-preview.mp4",
+    "poster": "/video/beebot-session1-animation-poster.webp",
+    "durationISO": "PT51S",
+    "uploadDate": "2026-06-04T12:52:27+00:00",
+    "aspect": "16/9"
+  },
+  "frames": {
+    "Character design + storyboards": [
+      {
+        "src": "/work-assets/bee-bot/beebot-revision.jpg",
+        "alt": "Bee-Bot character design, revision",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "/work-assets/bee-bot/beebot-sb-revision.jpg",
+        "alt": "Bee-Bot storyboard, revision",
+        "w": 1452,
+        "h": 2000
+      },
+      {
+        "src": "/work-assets/bee-bot/bee-bot-sb-2.jpg",
+        "alt": "Bee-Bot storyboard, session 1",
+        "w": 1452,
+        "h": 2000
+      }
+    ]
+  },
+  "credits": [
+    "Script, character design, storyboard, animation: Magic Motion Studio"
+  ],
+  "services": [
+    "/2d-animation-studio/",
+    "/explainer-video-production/"
+  ],
+  "related": [
+    "/educational-animation-series/",
+    "/work/young-lyre-animated-series/",
+    "/work/character-animator-promo/"
+  ]
+}

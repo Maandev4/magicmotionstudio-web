@@ -54,7 +54,7 @@ async function get(path: string, attempt = 0): Promise<Response> {
   }
 }
 
-function parseHtml(html: string, path: string): Page {
+function parseHtml(html: string): Page {
   const $ = cheerio.load(html);
   const meta = (sel: string) => $(sel).attr("content") ?? null;
   const og: Record<string, string> = {};
@@ -148,7 +148,7 @@ async function crawl(path: string): Promise<Page> {
       contentType: ct,
       xRobotsTag: res.headers.get("x-robots-tag"),
     };
-    if (ct.includes("html") && path === cur) Object.assign(page, parseHtml(body, cur));
+    if (ct.includes("html") && path === cur) Object.assign(page, parseHtml(body));
     else if (!ct.includes("html")) Object.assign(page, { bytes: body.length, body: body.length < 400_000 ? body : undefined });
     return page;
   }
@@ -168,7 +168,14 @@ async function sitemapUrls(): Promise<{ urls: string[]; sitemaps: Record<string,
 }
 
 const readList = (f: string) =>
-  existsSync(f) ? readFileSync(f, "utf8").split("\n").map((l) => l.trim()).filter(Boolean).map((l) => norm(l)).filter(Boolean) as string[] : [];
+  existsSync(f)
+    ? (readFileSync(f, "utf8")
+        .split("\n")
+        .map((l) => l.trim().split(",")[0].replace(/^"|"$/g, ""))
+        .filter((l) => l.startsWith("/") || l.startsWith("http"))
+        .map((l) => norm(l))
+        .filter(Boolean) as string[])
+    : [];
 
 async function main() {
   mkdirSync("baseline", { recursive: true });
@@ -182,6 +189,8 @@ async function main() {
   smUrls.forEach((u) => add(u, "sitemap"));
   cities.forEach((c) => add(`/2d-animation-services-in-${c}/`, "2d-city"));
   readList("baseline/gsc-urls-union.txt").forEach((u) => add(u, "gsc"));
+  for (const [dir, tag] of [["gsc-performance-US-16m", "gsc-us-16m"], ["gsc-performance-worldwide-16m", "gsc-ww-16m"]])
+    readList(`baseline/${dir}/Pages.csv`).forEach((u) => add(u.split("#")[0], tag));
   readList("baseline/redirect-sources.txt").forEach((u) => add(u, "redirection"));
   ["/blogs/", "/category/anime/", "/category/explainer/", "/category/uncategorized/", "/feed/", "/locations.kml", "/robots.txt", "/sitemap_index.xml", ...Object.keys(sitemaps)].forEach((u) =>
     add(u, "fixed"),
@@ -189,6 +198,9 @@ async function main() {
   for (let n = 2; n <= 12; n++) add(`/blogs/page/${n}/`, "pagination");
 
   const results = new Map<string, Page>();
+  // --merge: keep existing results, crawl only URLs not in the current baseline, refresh their source tags.
+  if (process.argv.includes("--merge") && existsSync(OUT))
+    for (const p of JSON.parse(readFileSync(OUT, "utf8")).pages as Page[]) results.set(String(p.path), p);
   let done = 0;
   const run = async (paths: string[]) =>
     Promise.all(
@@ -216,6 +228,7 @@ async function main() {
   discovered.forEach((p) => add(p, "discovered"));
   await run([...discovered]);
 
+  for (const [p, r] of results) if (seeds.has(p)) r.sources = [...seeds.get(p)!];
   const pages = [...results.values()].sort((a, b) => String(a.path).localeCompare(String(b.path)));
   writeFileSync(OUT, JSON.stringify({ base: BASE, crawledAt: new Date().toISOString(), sitemaps, count: pages.length, pages }, null, 1));
   console.log(`saved ${pages.length} URLs to ${OUT}`);

@@ -1,0 +1,765 @@
+{
+  "path": "/anime-animation-studio-texas/",
+  "wpId": 31016,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Anime Animation Studio Texas | Magic Motion Studio",
+    "description": "Anime animation studio Texas for gaming studios, IP creators and VTubers across Austin, Houston, Dallas and San Antonio. Full IP transfer on delivery.",
+    "canonical": "https://magicmotionstudio.com/anime-animation-studio-texas/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Anime Animation Studio Texas",
+      "og:description": " Anime Animation Studio Los Angeles Anime animation studio Texas. ",
+      "og:url": "https://magicmotionstudio.com/anime-animation-studio-texas/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-25T07:46:53+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "article:published_time": "2026-09-07T18:28:36+00:00",
+      "article:modified_time": "2026-10-25T07:46:53+00:00",
+      "og:video": "https://www.youtube.com/embed/SRclhWbuwIM",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Anime Animation Studio Texas | Magic Motion Studio",
+      "twitter:description": "Anime animation studio Texas for gaming studios, IP creators and VTubers across Austin, Houston, Dallas and San Antonio. Full IP transfer on delivery.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "12 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio-texas/#webpage",
+          "url": "https://magicmotionstudio.com/anime-animation-studio-texas/",
+          "name": "Anime Animation Studio Texas | Magic Motion Studio",
+          "datePublished": "2026-09-07T18:28:36+00:00",
+          "dateModified": "2026-10-25T07:46:53+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Anime Animation Studio Texas | Magic Motion Studio",
+          "description": "Anime animation studio Texas for gaming studios, IP creators and VTubers across Austin, Houston, Dallas and San Antonio. Full IP transfer on delivery.",
+          "datePublished": "2026-09-07T18:28:36+00:00",
+          "dateModified": "2026-10-25T07:46:53+00:00",
+          "keywords": "Anime Animation Studio Texas",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Anime Animation Studio Texas | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio-texas/#schema-327209",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio-texas/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio-texas/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Animation Studio Texas | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-09-07T18:28:36+00:00",
+          "embedUrl": "https://www.youtube.com/embed/8AusteXObgw",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio-texas/#schema-327211",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio-texas/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Animation Studio Texas | Magic Motion Studio",
+          "description": "Anime animation studio Texas for gaming studios, IP creators and VTubers across Austin, Houston, Dallas and San Antonio. Full IP transfer on delivery.",
+          "uploadDate": "2026-09-07T18:28:36+00:00",
+          "embedUrl": "https://www.youtube.com/embed/ryG9mj3Wn9g",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio-texas/#schema-327226",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio-texas/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Animation Studio Texas | Magic Motion Studio",
+          "description": "Anime animation studio Texas for gaming studios, IP creators and VTubers across Austin, Houston, Dallas and San Antonio. Full IP transfer on delivery.",
+          "uploadDate": "2026-09-07T18:28:36+00:00",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio-texas/#schema-327227",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio-texas/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime Animation Studio Texas | Magic Motion Studio",
+          "description": "Anime animation studio Texas for gaming studios, IP creators and VTubers across Austin, Houston, Dallas and San Antonio. Full IP transfer on delivery.",
+          "uploadDate": "2026-09-07T18:28:36+00:00",
+          "embedUrl": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio-texas/#schema-327228",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio-texas/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png"
+          },
+          "description": "Magic Motion Studio is a dedicated anime animation studio serving New York and clients across the United States. Frame-by-frame anime production using Toon Boom Harmony, Clip Studio Paint, and Moho."
+        },
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio-new-york/#service",
+          "name": "Anime Animation Studio New York",
+          "description": "Frame-by-frame anime animation production for New York gaming studios, streaming platforms, VTubers, IP owners, and brands. Services include anime opening sequences, trailers, pilots, music videos, and VTuber animation produced in Toon Boom Harmony, Clip Studio Paint, and Moho.",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "New York",
+              "sameAs": "https://www.wikidata.org/wiki/Q60"
+            },
+            {
+              "@type": "Country",
+              "name": "United States"
+            }
+          ],
+          "serviceType": "Anime Animation Production",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Anime Animation Services for New York",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Anime Opening Animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Anime Trailer Production"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Frame-by-Frame Animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "VTuber Animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Anime Music Video"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Anime Pilot Production"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio-new-york/",
+          "url": "https://magicmotionstudio.com/anime-animation-studio-new-york/",
+          "name": "Anime Animation Studio New York | Magic Motion Studio",
+          "description": "Dedicated anime animation studio serving New York clients. Frame-by-frame opening sequences, trailers, VTuber animation, and pilot production using Toon Boom Harmony, Clip Studio Paint, and Moho.",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@type": "WebSite",
+            "@id": "https://magicmotionstudio.com/#website",
+            "url": "https://magicmotionstudio.com"
+          },
+          "about": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio-new-york/#service"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What makes your anime animation studio right for New York clients?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magic Motion Studio is a dedicated anime animation studio. New York has concentrated demand from gaming companies, streaming content producers, VTuber talent, Webtoon creators, and brands targeting Gen Z audiences. We work exclusively in anime and anime-adjacent styles using Toon Boom Harmony, Clip Studio Paint, and Moho."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to be based in New York to work with you?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Magic Motion Studio operates fully remotely and serves clients in New York, across the United States, and internationally. No in-person meetings or scheduled calls are required."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does anime animation cost for a New York project?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Costs depend on project type, runtime, character count, and style complexity. Published pricing guides are available at magicmotionstudio.com/how-much-does-anime-animation-cost/ and magicmotionstudio.com/anime-animation-studio-pricing-breakdown/."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does an anime animation project take from brief to delivery?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Timelines range from 2 weeks for a short VTuber debut animation to 8 to 16 weeks for a full anime opening or pilot episode. Rush delivery is available for time-sensitive campaigns."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you animate an original manga or webtoon into a pitch-ready pilot?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We handle the full production pipeline from source material: character adaptation, scene selection, storyboarding, full animation, sound design, and subtitle-ready delivery for international submission."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Anime animation studio Texas.",
+  "h1Html": "<span class=\"pink\">Anime</span><br> animation studio<br><span class=\"yellow\">Texas.</span>",
+  "title": "Anime Animation Studio Texas",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><div><video></video></div></div>",
+      "media": [
+        {
+          "type": "video",
+          "src": ""
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><span></span><span> Anime Animation Studio Los Angeles </span></div><div></div><span> Professional Anime Animation Studio for Games, Streaming &amp; Original IP </span><p> Magic Motion Studio is the dedicated anime animation studio Texas gaming companies, streaming creators, VTubers, and IP owners use for authentic frame-by-frame production. Serving Austin, Houston, Dallas, San Antonio, and Fort Worth. Toon Boom Harmony. Clip Studio Paint. Moho. <a href=\"/anime-animation-studio-pricing-breakdown/\">See our pricing →</a></p><div><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a><a href=\"/animation-portfolio/\"> View Anime Portfolio </a></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime Animation Studio Texas 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Watch our anime animation studio work.",
+      "html": "<div><section><div><div><div>Anime Animation Portfolio</div><h2>Watch our <span>anime animation</span> studio work.</h2><p>Frame-by-frame anime animation, motion manga PVs, and character animation produced at Magic Motion Studio. Every project hand-drawn. No AI. No shortcuts.</p></div><div><div><div><iframe src=\"https://www.youtube.com/embed/ryG9mj3Wn9g?start=6\" title=\"Sweden Rock Festival 2025 — Anime Animation by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Motion Animation</div><div>Sweden Rock Festival 2025</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/qD6y6GNG0Dk\" title=\"BitBrawl Animation Teaser — Frame-by-Frame Anime by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Anime Trailer</div><div>BitBrawl Animation Teaser</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/SRclhWbuwIM\" title=\"Patchy Meme Coin — Anime Character Animation by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Character Animation</div><div>Patchy — Meme Coin Anime</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/8AusteXObgw\" title=\"Japanese Style 2D Anime Animation — Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Japanese Style Anime</div><div>Japanese Style 2D Animation</div></div></div></div><div><div>These are four examples from our anime animation studio. The full portfolio has more.</div><a href=\"/animation-portfolio/\"> View Full Anime Portfolio <svg><path></path></svg></a></div></div></section></div>",
+      "media": [
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/ryG9mj3Wn9g?start=6",
+          "title": "Sweden Rock Festival 2025 — Anime Animation by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "title": "BitBrawl Animation Teaser — Frame-by-Frame Anime by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "title": "Patchy Meme Coin — Anime Character Animation by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/8AusteXObgw",
+          "title": "Japanese Style 2D Anime Animation — Magic Motion Studio"
+        }
+      ],
+      "eyebrow": "Anime Animation Portfolio"
+    },
+    {
+      "kind": "prose",
+      "heading": "Why Texas is the anime animation studio capital of the American South.",
+      "html": "<div><section><div><div><div>Texas Anime Market</div><h2>Why Texas is the anime animation studio <span>capital of the American South.</span></h2><div><div>Quick Answer</div><p>Magic Motion Studio is the dedicated anime animation studio Texas gaming studios, streaming platforms, VTubers, and IP owners use for frame-by-frame production. We serve Austin, Houston, Dallas, San Antonio, and Fort Worth with written quotes in 24 hours and no calls required. <a href=\"/anime-animation-studio-pricing-breakdown/\">Check our anime pricing →</a></p></div><div><p>Texas has the second largest concentration of game studios in the United States, trailing only California. Austin alone is home to over 100 game studios, representing approximately 74% of all Texas gaming companies and contributing close to $1 billion annually to the local economy. The Dallas-Fort Worth area holds another 18%, and Houston accounts for 7%. For any anime animation studio, Texas represents a market dense with gaming companies, streaming producers, and creative IP owners who need authentic anime production and currently have no dedicated specialist to serve them. Austin teams that need 2D, motion graphics or 3D alongside anime can see our <a href=\"/animation-studio-austin/\">animation studio Austin</a> page.</p><p><a href=\"https://en.wikipedia.org/wiki/Sentai_Filmworks\" target=\"_blank\" rel=\"noopener\">Sentai Filmworks</a>, one of the largest anime licensing and dubbing companies in North America, is headquartered in Houston. Sentai Studios, their post-production arm, operates from the same city. This means Houston sits at the centre of US anime licensing infrastructure in a way that most people outside the industry do not realise. For gaming studios, streaming producers, and IP creators across Texas, the anime industry is not distant. It is local.</p><p><a href=\"https://www.san-japan.org/\" target=\"_blank\" rel=\"noopener\">San Japan</a>, the largest anime and gaming convention in the South Texas region, drew 32,073 attendees in 2025 at the Henry B. Gonzalez Convention Center in San Antonio, with 2026 expected to break that record significantly. Anime Frontier at the Fort Worth Convention Center has grown steadily to over 16,000 attendees since its launch. FAN EXPO Dallas, held at the Kay Bailey Hutchison Convention Center, is the largest sci-fi, horror, anime, and gaming event in the state. Three major conventions across three Texas cities in a single year demonstrates the depth of the market our anime animation studio Texas clients operate in.</p><p>None of the animation studios currently ranking for Texas searches are dedicated anime specialists. Janimation, Reel FX, Wienot Films, and Hatch Studios all operate as generalist motion design or VFX companies. Anime is offered as one style in a menu alongside whiteboard, 3D, and motion graphics. Magic Motion Studio fills the specialist gap entirely, producing only frame-by-frame anime using Toon Boom Harmony and Clip Studio Paint, with no AI generation, no rigged puppet shortcuts, and full IP ownership transferred on delivery to every Texas client.</p></div><div><div><div>Austin</div><div>100+ game studios · 74% of TX gaming companies · ~$1B annual economic impact</div></div><div><div>Houston</div><div>Sentai Filmworks HQ · Sentai Studios · anime licensing infrastructure</div></div><div><div>Dallas / Fort Worth</div><div>Anime Frontier · FAN EXPO Dallas · 18% of TX game studios</div></div><div><div>San Antonio</div><div>San Japan convention · 32,073 attendees · South Texas anime hub</div></div></div><div><div>Texas anime industry companies and events:</div><div><span>Sentai Filmworks (Houston)</span><span>San Japan</span><span>Anime Frontier</span><span>FAN EXPO Dallas</span><span>Austin Gaming Studios</span><span>VTuber Creators</span><span>Webtoon Creators</span><span>Texas Tech Brands</span></div></div></div><div><div><div>32<span>K</span><span>+</span></div><div>San Japan 2025 attendees, Henry B. Gonzalez Convention Center, San Antonio</div><div>San Japan official / Wikipedia 2025</div></div><div><div>100<span>+</span></div><div>Game studios in Austin alone — Texas has the 2nd largest concentration in the US</div><div>UT Austin Gaming Industry data</div></div><div><div>$34<span>.9B</span></div><div>Global anime market in 2026, growing to $66.7B by 2032</div><div>Statista Global Anime Market 2026</div></div><div><div>54<span>%</span></div><div>Of Gen Z globally identify as anime fans</div><div>Morning Consult Gen Z Omnibus 2025</div></div></div></div></section></div>",
+      "eyebrow": "Texas Anime Market"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Every anime client type across Texas, one studio.",
+      "html": "<div><section><div><div><div>Who We Serve in Texas</div><h2>Every anime client type across Texas, <span>one studio.</span></h2><p>From gaming studios in Austin to anime licensors in Houston, VTuber creators in Dallas, and manga artists in San Antonio. We produce anime animation for every client type driving the Texas anime economy.</p></div><div><div><div>🎮</div><h3>Austin Gaming Studios</h3><div>Austin · Round Rock · Cedar Park</div><p>With over 100 game studios in Austin alone, Texas gaming companies commission anime-style character animations, in-game cutscenes, and promotional trailers at scale. Frame-by-frame animation gives characters the expressive, fluid movement gaming audiences raised on anime expect. Our anime animation studio Texas clients use for game content delivers authentic results that generalist studios cannot match.</p></div><div><div>📺</div><h3>Streaming and IP Producers</h3><div>Houston · Dallas · Remote</div><p>Streaming content producers and IP owners creating original anime commission opening sequences, episodic animation, and pilot episodes. With Sentai Filmworks headquartered in Houston, the Texas anime industry infrastructure is real. Our studio produces full opening sequences, trailers, and pilot episodes for streaming-ready delivery.</p></div><div><div>📖</div><h3>Manga and Webtoon Creators</h3><div>Independent Creators · IP Holders</div><p>Texas manga artists and Webtoon creators use our anime animation studio to bring their projects from page to screen. We handle the complete pipeline from source material to a pitch-ready pilot or PV. See how to <a href=\"/how-to-get-your-manga-animated/\">get your manga animated</a> for a full breakdown of what the process involves.</p></div><div><div>🎙️</div><h3>VTuber Talent</h3><div>Dallas · Austin · San Antonio</div><p>VTuber talent and agencies across Texas commission debut animations, emote packs, and animated overlays. The Texas VTuber community has grown significantly, with dedicated creator meetup groups in Austin and Dallas. Our <a href=\"/vtuber-animation-cost/\">VTuber animation cost guide</a> covers full scope, production stages, and pricing benchmarks with verified data.</p></div><div><div>🏢</div><h3>Texas Brands Targeting Gen Z</h3><div>Consumer Brands · DTC · Social</div><p>With 54% of Gen Z globally identifying as anime fans, anime-style video consistently outperforms traditional formats in engagement and conversion for the 18 to 34 demographic. Texas brands across Austin, Dallas, and Houston use anime animation for product launches, social campaigns, and mascot development targeting younger audiences.</p></div><div><div>🚀</div><h3>Crowdfunding Campaigns</h3><div>Kickstarter · Indiegogo · Independent</div><p>Texas creators launching anime projects on Kickstarter and Indiegogo commission high-quality trailer and pilot animation to demonstrate production value to backers. A professionally produced anime trailer is often the single most important asset for a campaign. See our <a href=\"/motion-manga-pv-vs-full-anime-trailer-cost/\">trailer vs motion manga PV guide</a> to understand the options.</p></div></div><div><div>Not on the list? <span>We serve any client that needs authentic anime animation across Texas. Get in touch and we will show you relevant examples from our portfolio.</span></div><a href=\"/contact/\"> Ask About Your Project <svg><path></path></svg></a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Austin Gaming Studios",
+          "html": "<div>Austin · Round Rock · Cedar Park</div><p>With over 100 game studios in Austin alone, Texas gaming companies commission anime-style character animations, in-game cutscenes, and promotional trailers at scale. Frame-by-frame animation gives characters the expressive, fluid movement gaming audiences raised on anime expect. Our anime animation studio Texas clients use for game content delivers authentic results that generalist studios cannot match.</p>"
+        },
+        {
+          "title": "Streaming and IP Producers",
+          "html": "<div>Houston · Dallas · Remote</div><p>Streaming content producers and IP owners creating original anime commission opening sequences, episodic animation, and pilot episodes. With Sentai Filmworks headquartered in Houston, the Texas anime industry infrastructure is real. Our studio produces full opening sequences, trailers, and pilot episodes for streaming-ready delivery.</p>"
+        },
+        {
+          "title": "Manga and Webtoon Creators",
+          "html": "<div>Independent Creators · IP Holders</div><p>Texas manga artists and Webtoon creators use our anime animation studio to bring their projects from page to screen. We handle the complete pipeline from source material to a pitch-ready pilot or PV. See how to <a href=\"/how-to-get-your-manga-animated/\">get your manga animated</a> for a full breakdown of what the process involves.</p>"
+        },
+        {
+          "title": "VTuber Talent",
+          "html": "<div>Dallas · Austin · San Antonio</div><p>VTuber talent and agencies across Texas commission debut animations, emote packs, and animated overlays. The Texas VTuber community has grown significantly, with dedicated creator meetup groups in Austin and Dallas. Our <a href=\"/vtuber-animation-cost/\">VTuber animation cost guide</a> covers full scope, production stages, and pricing benchmarks with verified data.</p>"
+        },
+        {
+          "title": "Texas Brands Targeting Gen Z",
+          "html": "<div>Consumer Brands · DTC · Social</div><p>With 54% of Gen Z globally identifying as anime fans, anime-style video consistently outperforms traditional formats in engagement and conversion for the 18 to 34 demographic. Texas brands across Austin, Dallas, and Houston use anime animation for product launches, social campaigns, and mascot development targeting younger audiences.</p>"
+        },
+        {
+          "title": "Crowdfunding Campaigns",
+          "html": "<div>Kickstarter · Indiegogo · Independent</div><p>Texas creators launching anime projects on Kickstarter and Indiegogo commission high-quality trailer and pilot animation to demonstrate production value to backers. A professionally produced anime trailer is often the single most important asset for a campaign. See our <a href=\"/motion-manga-pv-vs-full-anime-trailer-cost/\">trailer vs motion manga PV guide</a> to understand the options.</p>"
+        }
+      ],
+      "eyebrow": "Who We Serve in Texas"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Every anime format Texas clients need to ship.",
+      "html": "<div><section><div><div><div>Anime Animation Services</div><h2>Every anime format Texas clients <span>need to ship.</span></h2><p>From game studio trailers to VTuber debuts and streaming pilots. All produced in Toon Boom Harmony with hand-drawn keyframes and full IP transfer on delivery.</p></div><div><div><div>01</div><span>🎬</span><h3>Anime Opening Animation</h3><p>Full OP sequences for streaming platforms, games, and original IP. Scene cut planning, character animation, and kinetic typography for broadcast-quality results. The format Texas gaming studios and streaming producers use to launch a series.</p><a href=\"/anime-opening-animation-studio/\"> Learn more <svg><path></path></svg></a></div><div><div>02</div><span>🎥</span><h3>Anime Trailer Production</h3><p>High-impact trailers for crowdfunding campaigns, game launches, and streaming announcements. We build from visual briefs with no calls required and deliver at 1080p or 4K. Ideal for Texas creators with Kickstarter, Indiegogo, or convention deadlines.</p><a href=\"/anime-trailer-production/\"> Learn more <svg><path></path></svg></a></div><div><div>03</div><span>✏️</span><h3>Frame-by-Frame Animation</h3><p>Drawn on 2s and 3s in Clip Studio Paint and composited in Toon Boom Harmony. No AI shortcuts, no puppet rigs. Every keyframe is hand-drawn. The standard Austin gaming studios use for characters that need genuine expressive range and fluid movement.</p><a href=\"/frame-by-frame-anime-animation/\"> Learn more <svg><path></path></svg></a></div><div><div>04</div><span>🎙️</span><h3>VTuber Animation</h3><p>Debut animations, emote packs, stream overlays, and intro/outro sequences. Texas VTubers from Dallas, Austin, and San Antonio commission debut packages that match the quality standard audiences now expect. See our <a href=\"/vtuber-animation-cost/\">VTuber cost guide</a> for scope and pricing.</p><a href=\"/vtuber-animation-studio/\"> Learn more <svg><path></path></svg></a></div><div><div>05</div><span>🎵</span><h3>Anime Music Video (AMV)</h3><p>Fully original AMVs for musicians, bands, and content creators targeting the anime audience. We storyboard and animate from your track and visual brief. No stock clips, no rotoscoped footage — entirely original drawn animation synced to your music.</p><a href=\"/anime-music-video-production/\"> Learn more <svg><path></path></svg></a></div><div><div>06</div><span>📺</span><h3>Anime Pilot Production</h3><p>Full pilot episodes from original manga, webtoon, or concept brief. We manage the entire pipeline: character adaptation, storyboarding, background art, frame-by-frame animation, and delivery for streaming platform submission. Built to pitch to licensors in the style of Texas companies like Sentai Filmworks.</p><a href=\"/how-to-get-your-manga-animated/\"> Learn more <svg><path></path></svg></a></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Anime Opening Animation",
+          "html": "<p>Full OP sequences for streaming platforms, games, and original IP. Scene cut planning, character animation, and kinetic typography for broadcast-quality results. The format Texas gaming studios and streaming producers use to launch a series.</p><a href=\"/anime-opening-animation-studio/\"> Learn more <svg><path></path></svg></a>"
+        },
+        {
+          "title": "Anime Trailer Production",
+          "html": "<p>High-impact trailers for crowdfunding campaigns, game launches, and streaming announcements. We build from visual briefs with no calls required and deliver at 1080p or 4K. Ideal for Texas creators with Kickstarter, Indiegogo, or convention deadlines.</p><a href=\"/anime-trailer-production/\"> Learn more <svg><path></path></svg></a>"
+        },
+        {
+          "title": "Frame-by-Frame Animation",
+          "html": "<p>Drawn on 2s and 3s in Clip Studio Paint and composited in Toon Boom Harmony. No AI shortcuts, no puppet rigs. Every keyframe is hand-drawn. The standard Austin gaming studios use for characters that need genuine expressive range and fluid movement.</p><a href=\"/frame-by-frame-anime-animation/\"> Learn more <svg><path></path></svg></a>"
+        },
+        {
+          "title": "VTuber Animation",
+          "html": "<p>Debut animations, emote packs, stream overlays, and intro/outro sequences. Texas VTubers from Dallas, Austin, and San Antonio commission debut packages that match the quality standard audiences now expect. See our <a href=\"/vtuber-animation-cost/\">VTuber cost guide</a> for scope and pricing.</p><a href=\"/vtuber-animation-studio/\"> Learn more <svg><path></path></svg></a>"
+        },
+        {
+          "title": "Anime Music Video (AMV)",
+          "html": "<p>Fully original AMVs for musicians, bands, and content creators targeting the anime audience. We storyboard and animate from your track and visual brief. No stock clips, no rotoscoped footage — entirely original drawn animation synced to your music.</p><a href=\"/anime-music-video-production/\"> Learn more <svg><path></path></svg></a>"
+        },
+        {
+          "title": "Anime Pilot Production",
+          "html": "<p>Full pilot episodes from original manga, webtoon, or concept brief. We manage the entire pipeline: character adaptation, storyboarding, background art, frame-by-frame animation, and delivery for streaming platform submission. Built to pitch to licensors in the style of Texas companies like Sentai Filmworks.</p><a href=\"/how-to-get-your-manga-animated/\"> Learn more <svg><path></path></svg></a>"
+        }
+      ],
+      "eyebrow": "Anime Animation Services"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Professional-grade anime tools. No shortcuts.",
+      "html": "<div><section><div><div>Tools and Studio Approach</div><h2>Professional-grade anime tools. <span>No shortcuts.</span></h2><div><div>Production software used on every project:</div><div><div><span></span> Toon Boom Harmony</div><div><span></span> Clip Studio Paint</div><div><span></span> Moho Pro</div><div><span></span> Procreate</div><div><span></span> Adobe After Effects</div><div><span></span> Adobe Premiere Pro</div></div></div><div><div><div>01</div><h3>Dedicated Anime Studio, Not a Generalist</h3><p>Every competitor ranking for Texas anime searches is a generalist studio that offers anime as one of ten styles. Janimation, Reel FX, Wienot Films: all generalist motion design and VFX firms. Magic Motion Studio produces only anime and anime-adjacent work. That focus is the difference between a studio that understands the style and one that replicates its surface appearance.</p><div></div></div><div><div>02</div><h3>No AI Generation. No Puppet Shortcuts.</h3><p>No AI shortcuts, no motion design templates, no rigged puppet systems marketed as anime. Frame-by-frame means every keyframe is hand-drawn in Clip Studio Paint and composited in Toon Boom Harmony. Texas gaming studios committing to an anime-style game or trailer cannot afford animation that reads as a cheap imitation to the audience they are targeting.</p><div></div></div><div><div>03</div><h3>Full IP Transfer on Delivery</h3><p>Every Texas client receives full intellectual property ownership on final payment. No licensing clauses, no royalty agreements, no usage restrictions. The animation is yours to use commercially, sublicense, or pitch to licensors. For IP owners building a franchise, this is not an optional clause. It is the standard delivery agreement.</p><div></div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Dedicated Anime Studio, Not a Generalist",
+          "html": "<p>Every competitor ranking for Texas anime searches is a generalist studio that offers anime as one of ten styles. Janimation, Reel FX, Wienot Films: all generalist motion design and VFX firms. Magic Motion Studio produces only anime and anime-adjacent work. That focus is the difference between a studio that understands the style and one that replicates its surface appearance.</p><div></div>"
+        },
+        {
+          "title": "No AI Generation. No Puppet Shortcuts.",
+          "html": "<p>No AI shortcuts, no motion design templates, no rigged puppet systems marketed as anime. Frame-by-frame means every keyframe is hand-drawn in Clip Studio Paint and composited in Toon Boom Harmony. Texas gaming studios committing to an anime-style game or trailer cannot afford animation that reads as a cheap imitation to the audience they are targeting.</p><div></div>"
+        },
+        {
+          "title": "Full IP Transfer on Delivery",
+          "html": "<p>Every Texas client receives full intellectual property ownership on final payment. No licensing clauses, no royalty agreements, no usage restrictions. The animation is yours to use commercially, sublicense, or pitch to licensors. For IP owners building a franchise, this is not an optional clause. It is the standard delivery agreement.</p><div></div>"
+        }
+      ],
+      "eyebrow": "Tools and Studio Approach"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Six stages from brief to delivery.",
+      "html": "<div><section><div><div><div><div>Production Process</div><h2>Six stages from brief to <span>delivery.</span></h2></div><div><p>A clear, asynchronous workflow built for Texas clients across all time zones. No calls required to brief us, approve stages, or receive final files. Everything is done in writing.</p></div></div><div><div><div><span>01</span></div><h3>Written Brief</h3><p>You send us your project brief by email or through our contact form. No calls required. We review the brief and reply with clarifying questions where needed before quoting. Written quotes arrive within 24 hours for all Texas clients.</p><span>24hr quote</span></div><div><div><span>02</span></div><h3>Character Design</h3><p>We develop character sheets, expression guides, and costume references in the anime style suited to your project. Style references from your brief are the starting point. Two revision rounds are included at this stage before sign-off.</p><span>1-2 weeks</span></div><div><div><span>03</span></div><h3>Storyboard and Animatic</h3><p>A full scene-by-scene storyboard is produced and shared for approval before any frames are drawn. An animatic with timing and sound is provided for complex projects. You approve the cut before animation begins, protecting both timeline and budget.</p><span>1-2 weeks</span></div><div><div><span>04</span></div><h3>Frame-by-Frame Animation</h3><p>Every keyframe is hand-drawn in Clip Studio Paint and refined in Toon Boom Harmony. Animation is produced on 2s and 3s at 24fps. No AI generation, no motion capture, no puppet rigging. The same production standard that separates professional anime from content-farm output.</p><span>2-8 weeks</span></div><div><div><span>05</span></div><h3>Compositing and Sound</h3><p>Animated scenes are colour graded, composited in After Effects, and synced with music, sound design, and voice if included in scope. Background art is layered with foreground animation at this stage. We manage the full post-production pipeline internally.</p><span>1-2 weeks</span></div><div><div><span>06</span></div><h3>Delivery and IP Transfer</h3><p>Final files are delivered at your specified resolution and format: 1080p or 4K, H.264, ProRes, or platform-specific exports. Full intellectual property ownership transfers to you on final payment. No usage restrictions, no licensing fees, no credit requirements.</p><span>Full IP transfer</span></div></div><div><div> Ready to start? <span>Send us your brief. Written quote within 24 hours, all Texas time zones.</span></div><a href=\"/contact/\"> Send Your Brief <svg><path></path></svg></a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Written Brief",
+          "html": "<p>You send us your project brief by email or through our contact form. No calls required. We review the brief and reply with clarifying questions where needed before quoting. Written quotes arrive within 24 hours for all Texas clients.</p><span>24hr quote</span>"
+        },
+        {
+          "title": "Character Design",
+          "html": "<p>We develop character sheets, expression guides, and costume references in the anime style suited to your project. Style references from your brief are the starting point. Two revision rounds are included at this stage before sign-off.</p><span>1-2 weeks</span>"
+        },
+        {
+          "title": "Storyboard and Animatic",
+          "html": "<p>A full scene-by-scene storyboard is produced and shared for approval before any frames are drawn. An animatic with timing and sound is provided for complex projects. You approve the cut before animation begins, protecting both timeline and budget.</p><span>1-2 weeks</span>"
+        },
+        {
+          "title": "Frame-by-Frame Animation",
+          "html": "<p>Every keyframe is hand-drawn in Clip Studio Paint and refined in Toon Boom Harmony. Animation is produced on 2s and 3s at 24fps. No AI generation, no motion capture, no puppet rigging. The same production standard that separates professional anime from content-farm output.</p><span>2-8 weeks</span>"
+        },
+        {
+          "title": "Compositing and Sound",
+          "html": "<p>Animated scenes are colour graded, composited in After Effects, and synced with music, sound design, and voice if included in scope. Background art is layered with foreground animation at this stage. We manage the full post-production pipeline internally.</p><span>1-2 weeks</span>"
+        },
+        {
+          "title": "Delivery and IP Transfer",
+          "html": "<p>Final files are delivered at your specified resolution and format: 1080p or 4K, H.264, ProRes, or platform-specific exports. Full intellectual property ownership transfers to you on final payment. No usage restrictions, no licensing fees, no credit requirements.</p><span>Full IP transfer</span>"
+        }
+      ],
+      "eyebrow": "Production Process"
+    },
+    {
+      "kind": "prose",
+      "heading": "Common questions from Texas clients.",
+      "html": "<div><section><div><div><div>FAQ</div><h2>Common questions from Texas <span>clients.</span></h2><p>Questions about commissioning anime animation from Austin, Houston, Dallas, San Antonio, or Fort Worth. For project-specific questions, send us a brief.</p><a href=\"/contact/\"> Ask a Question <svg><path></path></svg></a></div><div><div><button><span>What makes your anime animation studio right for Texas clients?</span><span><svg><path></path></svg></span></button><div><p>Magic Motion Studio is a dedicated anime animation studio. Texas has the second largest concentration of game studios in the United States, Sentai Filmworks based in Houston, and multiple major anime conventions including San Japan in San Antonio and Anime Frontier in Fort Worth. We work exclusively in anime and anime-adjacent styles using Toon Boom Harmony, Clip Studio Paint, and Moho. No AI-generated animation, no rigged puppet shortcuts, no motion graphics dressed as anime. Every competitor ranking for Texas searches is a generalist studio. We are not.</p></div></div><div><button><span>Do I need to be based in Texas to work with you?</span><span><svg><path></path></svg></span></button><div><p>No. Magic Motion Studio operates fully remotely and serves clients across Texas, across the United States, and internationally. No in-person meetings or calls are required. All communication, briefs, approvals, and deliveries happen in writing. We have served clients across all Texas time zones and cover the full state, from Austin and Houston to Dallas, Fort Worth, and San Antonio.</p></div></div><div><button><span>How much does anime animation cost for a Texas project?</span><span><svg><path></path></svg></span></button><div><p>Costs depend on project type, runtime, character count, and style complexity. Detailed cost breakdowns for every format are available at our <a href=\"/how-much-does-anime-animation-cost/\">anime animation cost guide</a> and <a href=\"/anime-animation-studio-pricing-breakdown/\">anime pricing breakdown</a> pages. Written quotes are provided within 24 hours once you send us a brief.</p></div></div><div><button><span>How long does an anime animation project take from brief to delivery?</span><span><svg><path></path></svg></span></button><div><p>Timelines range from 2 weeks for a short VTuber debut animation to 8 to 16 weeks for a full anime opening or pilot episode. Rush delivery is available for campaigns with fixed launch dates or convention deadlines, including San Japan, Anime Frontier, and FAN EXPO Dallas. Timelines are confirmed in your quote before production begins.</p></div></div><div><button><span>Can you animate an original manga or webtoon into a pitch-ready pilot?</span><span><svg><path></path></svg></span></button><div><p>Yes. We handle the full production pipeline from source material: character adaptation, scene selection, storyboarding, full frame-by-frame animation, background art, sound design, and subtitle-ready delivery for international platform submission. Our <a href=\"/how-to-get-your-manga-animated/\">guide to getting your manga animated</a> covers the complete process. Texas IP owners looking to pitch to licensors like Sentai Filmworks receive the same pipeline as any production-ready brief.</p></div></div><div><button><span>Who owns the copyright to the anime animation you produce?</span><span><svg><path></path></svg></span></button><div><p>You do. Full intellectual property ownership transfers to the client on final payment. No licensing agreements, usage fees, royalty clauses, or credit requirements are attached to any project. Texas gaming studios, streaming producers, and IP owners receive complete commercial rights to use, distribute, sublicense, or sell the animation without restriction.</p></div></div></div></div></section></div>",
+      "eyebrow": "FAQ"
+    },
+    {
+      "kind": "prose",
+      "heading": "Start your Texas animeproject today.",
+      "html": "<div><section><div><div>Magic Motion Studio</div><h2>Start your Texas anime<br><span>project today.</span></h2><p>Magic Motion Studio is the dedicated anime animation studio Texas gaming companies, streaming creators, VTubers, IP owners, and brands use for authentic frame-by-frame production. Serving Austin, Houston, Dallas, San Antonio, and Fort Worth. Send your brief today. A written quote arrives in 24 hours.</p><div><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a><a href=\"/anime-animation-studio/\">View Anime Portfolio</a></div></div></section></div>",
+      "eyebrow": "Magic Motion Studio"
+    }
+  ],
+  "date": "2026-09-07T18:28:36Z",
+  "modified": "2026-10-25T07:46:53Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "path": "/blogs/",
+  "wpId": 25049,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Explainer Video Blog | Animation Tips | Magic Motion Studio",
+    "description": "Explainer video blog with production guides, pricing breakdowns, and video marketing tips from Magic Motion Studio. Practical advice for startup founders.",
+    "canonical": "https://magicmotionstudio.com/blogs/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Blogs",
+      "og:description": "How Long Should an Explainer Video Be? [2026 Guide]How to Write an Explainer Video Script (With Template)Best Explainer Video Examples 2026 (And Why They WorkHow much does an explainer video really cost in 2026How Much Does Anime Animation Cost?Anime Animation Studio Pricing BreakdownMotion Manga PV vs Full Anime Trailer CostHow to Get Your Manga",
+      "og:url": "https://magicmotionstudio.com/blogs/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-07-20T09:21:54+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "explainer video blog",
+      "og:image:type": "image/png",
+      "article:published_time": "2024-04-17T23:05:33+00:00",
+      "article:modified_time": "2026-07-20T09:21:54+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Explainer Video Blog | Animation Tips | Magic Motion Studio",
+      "twitter:description": "Explainer video blog with production guides, pricing breakdowns, and video marketing tips from Magic Motion Studio. Practical advice for startup founders.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "Less than a minute"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/blogs/#webpage",
+          "url": "https://magicmotionstudio.com/blogs/",
+          "name": "Explainer Video Blog | Animation Tips | Magic Motion Studio",
+          "datePublished": "2024-04-17T23:05:33+00:00",
+          "dateModified": "2026-07-20T09:21:54+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/usman/",
+          "name": "Usman",
+          "url": "https://magicmotionstudio.com/author/usman/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/eee65cf6f061dd98371f45027a734a3c446d86ce6ca99d0f661f5ac3fda31723?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/eee65cf6f061dd98371f45027a734a3c446d86ce6ca99d0f661f5ac3fda31723?s=96&amp;d=mm&amp;r=g",
+            "caption": "Usman",
+            "inLanguage": "en-US"
+          },
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Explainer Video Blog | Animation Tips | Magic Motion Studio",
+          "keywords": "explainer video blog",
+          "datePublished": "2024-04-17T23:05:33+00:00",
+          "dateModified": "2026-07-20T09:21:54+00:00",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/usman/",
+            "name": "Usman"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Explainer video blog with production guides, pricing breakdowns, and video marketing tips from Magic Motion Studio. Practical advice for startup founders.",
+          "name": "Explainer Video Blog | Animation Tips | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/blogs/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/blogs/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/blogs/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Blogs",
+  "h1Html": "Blogs",
+  "title": "Blogs",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><div><div><div><div><h5><a href=\"/how-long-should-an-explainer-video-be/\" rel=\"bookmark\">How Long Should an Explainer Video Be? [2026 Guide]</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/how-to-write-an-explainer-video-script/\" rel=\"bookmark\">How to Write an Explainer Video Script (With Template)</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/best-explainer-video-examples-2026/\" rel=\"bookmark\">Best Explainer Video Examples 2026 (And Why They Work</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/how-much-does-an-explainer-video-really-cost-in-2026/\" rel=\"bookmark\">How much does an explainer video really cost in 2026</a></h5></div></div></div></div><div><div><div><div><img width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/How-to-Commission-Anime-Animation-890x664.png\" alt=\"How to Commission Anime Animation\" title=\"How Much Does Anime Animation Cost? 1\"><div></div><a href=\"/how-much-does-anime-animation-cost/\"></a></div><div><h5><a href=\"/how-much-does-anime-animation-cost/\" rel=\"bookmark\">How Much Does Anime Animation Cost?</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/How-Much-Does-an-Anime-Opening-Cost-890x664.png\" alt=\"How Much Does an Anime Opening Cost\" title=\"Anime Animation Studio Pricing Breakdown 2\"><div></div><a href=\"/anime-animation-studio-pricing-breakdown/\"></a></div><div><h5><a href=\"/anime-animation-studio-pricing-breakdown/\" rel=\"bookmark\">Anime Animation Studio Pricing Breakdown</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"628\" src=\"/wp-content/uploads/2026/09/best-anime-animation-studios-usa-890x628.jpg\" alt=\"best anime animation studios usa\" title=\"Motion Manga PV vs Full Anime Trailer Cost 3\"><div></div><a href=\"/motion-manga-pv-vs-full-anime-trailer-cost/\"></a></div><div><h5><a href=\"/motion-manga-pv-vs-full-anime-trailer-cost/\" rel=\"bookmark\">Motion Manga PV vs Full Anime Trailer Cost</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/anime-style-video-for-brands-890x664.jpg\" alt=\"anime style video for brands\" title=\"How to Get Your Manga Animated 4\"><div></div><a href=\"/how-to-get-your-manga-animated/\"></a></div><div><h5><a href=\"/how-to-get-your-manga-animated/\" rel=\"bookmark\">How to Get Your Manga Animated</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/what-software-do-anime-studios-use-890x664.jpg\" alt=\"what software do anime studios use\" title=\"How Long Does Anime Animation Take? Production Timelines Explained 5\"><div></div><a href=\"/how-long-does-anime-animation-take/\"></a></div><div><h5><a href=\"/how-long-does-anime-animation-take/\" rel=\"bookmark\">How Long Does Anime Animation Take? Production Timelines Explained</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/how-to-get-a-vtuber-model-made-890x664.jpg\" alt=\"how to get a vtuber model made\" title=\"VTuber Animation Cost in 2026: Every Project Type Explained 6\"><div></div><a href=\"/vtuber-animation-cost/\"></a></div><div><h5><a href=\"/vtuber-animation-cost/\" rel=\"bookmark\">VTuber Animation Cost in 2026: Every Project Type Explained</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-video-cost-australia/\" rel=\"bookmark\">How much does an explainer video cost in Australia?</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-video-cost-usa/\" rel=\"bookmark\">How much does an explainer video cost in the USA?</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-vs-motion-graphics/\" rel=\"bookmark\">2D animation vs motion graphics</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-video-company-in-new-york/\" rel=\"bookmark\">How to Choose an Explainer Video Company in New York (2026 Guide)</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-services-in-new-york/\" rel=\"bookmark\">2D Animation Services in New York</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-video-company-in-los-angeles/\" rel=\"bookmark\">How to Choose an Explainer Video Company in Los Angeles (2026 Guide)</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-services-in-los-angeles/\" rel=\"bookmark\">2D animation services in Los Angeles</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-video-company-in-chicago/\" rel=\"bookmark\">How to Choose an Explainer Video Company in Chicago (2026 Guide)</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-services-in-chicago/\" rel=\"bookmark\">2D animation services in Chicago</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-video-company-in-miami/\" rel=\"bookmark\">How to Choose an Explainer Video Company in Miami (2026 Guide)</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-services-in-miami/\" rel=\"bookmark\">2D animation services in Miami</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-services-in-san-francisco/\" rel=\"bookmark\">2D animation services in San Francisco</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-services-in-austin/\" rel=\"bookmark\">2D animation services in Austin</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-video-company-in-austin/\" rel=\"bookmark\">How to Choose an Explainer Video Company in Austin (2026 Guide)</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-video-company-in-melbourne/\" rel=\"bookmark\">How to Choose an Explainer Video Company in Melbourne (2026 Guide)</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-services-in-melbourne/\" rel=\"bookmark\">2D animation services in Melbourne</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/08/Explainer-Video-Sydney-890x664.png\" alt=\"Explainer Video Sydney\" title=\"How to Choose an Explainer Video Company in Sydney (2026 Guide) 7\"><div></div><a href=\"/explainer-video-company-in-sydney/\"></a></div><div><h5><a href=\"/explainer-video-company-in-sydney/\" rel=\"bookmark\">How to Choose an Explainer Video Company in Sydney (2026 Guide)</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-services-in-sydney/\" rel=\"bookmark\">2D animation services in Sydney</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/08/Brisbane-Explainer-Video-890x664.png\" alt=\"Brisbane Explainer Video\" title=\"How to Choose an Explainer Video Company in Brisbane (2026 Guide) 8\"><div></div><a href=\"/explainer-video-company-in-brisbane/\"></a></div><div><h5><a href=\"/explainer-video-company-in-brisbane/\" rel=\"bookmark\">How to Choose an Explainer Video Company in Brisbane (2026 Guide)</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-services-in-brisbane/\" rel=\"bookmark\">2D animation services in Brisbane</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-video-company-in-san-francisco/\" rel=\"bookmark\">How to Choose an Explainer Video Company in San Francisco (2026 Guide)</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-video-company-in-perth/\" rel=\"bookmark\">How to Choose an Explainer Video Company in Perth (2026 Guide)</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-services-in-perth/\" rel=\"bookmark\">2D animation services in Perth</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-services-in-adelaide/\" rel=\"bookmark\">2d Animation Services in Adelaide</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-video-company-in-adelaide/\" rel=\"bookmark\">How to Choose an Explainer Video Company in Adelaide (2026 Guide)</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-video-company-in-canberra/\" rel=\"bookmark\">How to Choose an Explainer Video Company in Canberra (2026 Guide)</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-services-in-canberra/\" rel=\"bookmark\">2D animation services in Canberra</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/best-explainer-video-companies-in-australia/\" rel=\"bookmark\">Best explainer video companies in Australia</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/what-is-an-explainer-video/\" rel=\"bookmark\">What is an explainer video</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/08/how-to-measure-explainer-video-roi-890x664.png\" alt=\"how to measure explainer video roi\" title=\"How to Measure Explainer Video ROI 9\"><div></div><a href=\"/how-to-measure-explainer-video-roi/\"></a></div><div><h5><a href=\"/how-to-measure-explainer-video-roi/\" rel=\"bookmark\">How to Measure Explainer Video ROI</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-video-storyboard/\" rel=\"bookmark\">Explainer Video Storyboard</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/08/explainer-video-sequence-connected-campaign-890x664.png\" alt=\"explainer video sequence connected campaign\" title=\"How to Use Explainer Videos in a Sales Funnel 10\"><div></div><a href=\"/how-to-use-explainer-videos-in-a-sales-funnel/\"></a></div><div><h5><a href=\"/how-to-use-explainer-videos-in-a-sales-funnel/\" rel=\"bookmark\">How to Use Explainer Videos in a Sales Funnel</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/08/explainer-videos-healthcare-medical-devices-guide-890x664.jpg\" alt=\"explainer videos healthcare medical devices guide\" title=\"Explainer Videos for Healthcare 11\"><div></div><a href=\"/explainer-videos-for-healthcare/\"></a></div><div><h5><a href=\"/explainer-videos-for-healthcare/\" rel=\"bookmark\">Explainer Videos for Healthcare</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-videos-for-saas-companies/\" rel=\"bookmark\">Explainer Videos for SaaS Companies</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-videos-for-startups-and-investors/\" rel=\"bookmark\">Explainer Videos for Startups and Investors</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-videos-for-government-and-education/\" rel=\"bookmark\">Explainer Videos for Government and Education</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-videos-for-fintech-and-financial-services/\" rel=\"bookmark\">Explainer Videos for Fintech and Financial Services</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/how-to-explain-a-complex-saas-product/\" rel=\"bookmark\">How to Explain a Complex SaaS Product</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/saas-onboarding-vs-explainer-video/\" rel=\"bookmark\">SaaS Onboarding vs Explainer Video</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/explainer-video-examples-that-convert/\" rel=\"bookmark\">Explainer Video Examples That Convert</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-styles/\" rel=\"bookmark\">2D Animation Styles</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/08/How-Long-Does-2D-Animation-Take-1-890x664.png\" alt=\"How Long Does 2D Animation Take 1\" title=\"How Long Does 2D Animation Take? (Guide) 12\"><div></div><a href=\"/how-long-does-2d-animation-take/\"></a></div><div><h5><a href=\"/how-long-does-2d-animation-take/\" rel=\"bookmark\">How Long Does 2D Animation Take? (Guide)</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/08/What-Are-Motion-Graphics-Complete-Guide-for-Businesses-What-are-motion-graphics-890x664.png\" alt=\"What Are Motion Graphics Complete Guide for Businesses What are motion graphics\" title=\"What Are Motion Graphics? Guide for Businesses 13\"><div></div><a href=\"/what-are-motion-graphics/\"></a></div><div><h5><a href=\"/what-are-motion-graphics/\" rel=\"bookmark\">What Are Motion Graphics? Guide for Businesses</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/what-is-2d-animation/\" rel=\"bookmark\">What Is 2D Animation? A Complete Guide for Businesses</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-vs-3d-animation/\" rel=\"bookmark\">2D Animation vs 3D Animation: Which Is Right for You?</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-for-marketing/\" rel=\"bookmark\">2D Animation for Marketing: Does It Still Work in 2026?</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/motion-graphics-vs-animation/\" rel=\"bookmark\">Motion Graphics vs Animation: What’s the Difference?</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/2d-animation-cost/\" rel=\"bookmark\">2D Animation Cost: How Much Does It Really Cost in 2026?</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/anime-vs-2d-animation/\" rel=\"bookmark\">Anime vs 2D Animation</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/what-is-frame-by-frame-animation/\" rel=\"bookmark\">What Is Frame-by-Frame Animation</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/best-anime-animation-studios-usa/\" rel=\"bookmark\">Best Anime Animation Studios USA</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/how-to-make-an-anime-pilot-890x664.jpg\" alt=\"how to make an anime pilot\" title=\"Anime vs Cartoon Animation 14\"><div></div><a href=\"/anime-vs-cartoon-animation/\"></a></div><div><h5><a href=\"/anime-vs-cartoon-animation/\" rel=\"bookmark\">Anime vs Cartoon Animation</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/How-Much-Does-an-Anime-Opening-Cost-890x664.png\" alt=\"How Much Does an Anime Opening Cost\" title=\"How Much Does an Anime Opening Cost? 15\"><div></div><a href=\"/how-much-does-an-anime-opening-cost/\"></a></div><div><h5><a href=\"/how-much-does-an-anime-opening-cost/\" rel=\"bookmark\">How Much Does an Anime Opening Cost?</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/How-to-Commission-Anime-Animation-890x664.png\" alt=\"How to Commission Anime Animation\" title=\"How to Commission Anime Animation 16\"><div></div><a href=\"/how-to-commission-anime-animation/\"></a></div><div><h5><a href=\"/how-to-commission-anime-animation/\" rel=\"bookmark\">How to Commission Anime Animation</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/how-to-brief-an-anime-studio-890x664.jpg\" alt=\"how to brief an anime studio\" title=\"What Is Anime Animation? 17\"><div></div><a href=\"/what-is-anime-animation/\"></a></div><div><h5><a href=\"/what-is-anime-animation/\" rel=\"bookmark\">What Is Anime Animation?</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/what-software-do-anime-studios-use/\" rel=\"bookmark\">What Software Do Anime Studios Use</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/vtuber-animation-studio-usa/\" rel=\"bookmark\">VTuber Animation Studio USA</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/how-to-get-a-vtuber-model-made/\" rel=\"bookmark\">How to Get a VTuber Model Made</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/anime-style-video-for-brands/\" rel=\"bookmark\">Anime Style Video for Brands</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/toon-boom-harmony-vs-clip-studio-paint/\" rel=\"bookmark\">Toon Boom Harmony vs Clip Studio Paint</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/how-to-brief-an-anime-studio/\" rel=\"bookmark\">How to Brief an Anime Studio</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/how-to-make-an-anime-pilot/\" rel=\"bookmark\">How to Make an Anime Pilot</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/08/explainer-video-sequence-connected-campaign-890x664.png\" alt=\"explainer video sequence connected campaign\" title=\"How to Use an Explainer Video on a Landing Page 18\"><div></div><a href=\"/how-to-use-an-explainer-video-on-a-landing-page/\"></a></div><div><h5><a href=\"/how-to-use-an-explainer-video-on-a-landing-page/\" rel=\"bookmark\">How to Use an Explainer Video on a Landing Page</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/08/5-Elements-Every-Converting-Explainer-Video-Must-Have-890x664.png\" alt=\"5 Elements Every Converting Explainer Video Must Have\" title=\"Voiceover for Explainer Videos 19\"><div></div><a href=\"/voiceover-for-explainer-videos/\"></a></div><div><h5><a href=\"/voiceover-for-explainer-videos/\" rel=\"bookmark\">Voiceover for Explainer Videos</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/saas-explainer-video-script-anatomy-890x664.jpg\" alt=\"saas explainer video script anatomy\" title=\"Startup Explainer Video Examples 20\"><div></div><a href=\"/startup-explainer-video-examples/\"></a></div><div><h5><a href=\"/startup-explainer-video-examples/\" rel=\"bookmark\">Startup Explainer Video Examples</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/motion-graphics-vs-animation-difference-guide-890x664.jpg\" alt=\"motion graphics vs animation difference guide\" title=\"Motion Graphics for Corporate Communication 21\"><div></div><a href=\"/motion-graphics-for-corporate-communication/\"></a></div><div><h5><a href=\"/motion-graphics-for-corporate-communication/\" rel=\"bookmark\">Motion Graphics for Corporate Communication</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/motion-graphics-for-social-media/\" rel=\"bookmark\">Motion Graphics for Social Media</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/motion-graphics-for-social-media-890x664.jpg\" alt=\"motion graphics for social media\" title=\"How Much Do Motion Graphics Cost 22\"><div></div><a href=\"/how-much-do-motion-graphics-cost/\"></a></div><div><h5><a href=\"/how-much-do-motion-graphics-cost/\" rel=\"bookmark\">How Much Do Motion Graphics Cost</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/08/explainer-videos-healthcare-medical-devices-guide-890x664.jpg\" alt=\"explainer videos healthcare medical devices guide\" title=\"Patient Education Videos: 6 Proven Animated vs Live Uses 23\"><div></div><a href=\"/patient-education-videos-animated-vs-live-action/\"></a></div><div><h5><a href=\"/patient-education-videos-animated-vs-live-action/\" rel=\"bookmark\">Patient Education Videos: 6 Proven Animated vs Live Uses</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/medical-device-explainer-video-compliance-workflow-890x664.jpg\" alt=\"medical device explainer video compliance workflow\" title=\"Medical Device Explainer Videos 24\"><div></div><a href=\"/medical-device-explainer-videos/\"></a></div><div><h5><a href=\"/medical-device-explainer-videos/\" rel=\"bookmark\">Medical Device Explainer Videos</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/healthcare-explainer-video-categories-890x664.jpg\" alt=\"healthcare explainer video categories\" title=\"12 Best Healthcare Explainer Video Examples (Verified) 25\"><div></div><a href=\"/healthcare-explainer-video-examples/\"></a></div><div><h5><a href=\"/healthcare-explainer-video-examples/\" rel=\"bookmark\">12 Best Healthcare Explainer Video Examples (Verified)</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/animated-real-estate-video-decision-framework-890x664.webp\" alt=\"animated real estate video decision framework\" title=\"Animated Real Estate Video 26\"><div></div><a href=\"/animated-real-estate-video/\"></a></div><div><h5><a href=\"/animated-real-estate-video/\" rel=\"bookmark\">Animated Real Estate Video</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/property-developer-presale-funnel-890x664.jpg\" alt=\"property developer presale funnel\" title=\"Explainer Videos for Property Developers 27\"><div></div><a href=\"/explainer-videos-for-property-developers/\"></a></div><div><h5><a href=\"/explainer-videos-for-property-developers/\" rel=\"bookmark\">Explainer Videos for Property Developers</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/09/residential-vs-commercial-real-estate-video-890x664.webp\" alt=\"residential vs commercial real estate video\" title=\"Residential vs Commercial Real Estate Video 28\"><div></div><a href=\"/residential-vs-commercial-real-estate-video/\"></a></div><div><h5><a href=\"/residential-vs-commercial-real-estate-video/\" rel=\"bookmark\">Residential vs Commercial Real Estate Video</a></h5></div></div></div></div><div><div><div><div><h5><a href=\"/internal-comms-video-animated-vs-talking-head/\" rel=\"bookmark\">Internal Comms Video: Animated vs Talking Head, 6 Best Rules</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio-890x664.jpg\" alt=\"2D animation corporate explainer video – Magic Motion Studio\" title=\"Investor Relations Video: 6 Essential Compliance Rules 29\"><div></div><a href=\"/investor-relations-video/\"></a></div><div><h5><a href=\"/investor-relations-video/\" rel=\"bookmark\">Investor Relations Video: 6 Essential Compliance Rules</a></h5></div></div></div></div><div><div><div><div><img loading=\"lazy\" width=\"890\" height=\"664\" src=\"/wp-content/uploads/2026/08/saas-onboarding-vs-explainer-video-comparison-guide-890x664.jpg\" alt=\"saas onboarding vs explainer video comparison guide\" title=\"Explainer Videos for Employee Onboarding: 6 Proven Steps 30\"><div></div><a href=\"/explainer-videos-for-employee-onboarding/\"></a></div><div><h5><a href=\"/explainer-videos-for-employee-onboarding/\" rel=\"bookmark\">Explainer Videos for Employee Onboarding: 6 Proven Steps</a></h5></div></div></div></div></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/How-to-Commission-Anime-Animation-890x664.png",
+          "title": "How to Commission Anime Animation"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/How-Much-Does-an-Anime-Opening-Cost-890x664.png",
+          "title": "How Much Does an Anime Opening Cost"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/best-anime-animation-studios-usa-890x628.jpg",
+          "title": "best anime animation studios usa"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/anime-style-video-for-brands-890x664.jpg",
+          "title": "anime style video for brands"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/what-software-do-anime-studios-use-890x664.jpg",
+          "title": "what software do anime studios use"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/how-to-get-a-vtuber-model-made-890x664.jpg",
+          "title": "how to get a vtuber model made"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/08/Explainer-Video-Sydney-890x664.png",
+          "title": "Explainer Video Sydney"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/08/Brisbane-Explainer-Video-890x664.png",
+          "title": "Brisbane Explainer Video"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/08/how-to-measure-explainer-video-roi-890x664.png",
+          "title": "how to measure explainer video roi"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/08/explainer-video-sequence-connected-campaign-890x664.png",
+          "title": "explainer video sequence connected campaign"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/08/explainer-videos-healthcare-medical-devices-guide-890x664.jpg",
+          "title": "explainer videos healthcare medical devices guide"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/08/How-Long-Does-2D-Animation-Take-1-890x664.png",
+          "title": "How Long Does 2D Animation Take 1"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/08/What-Are-Motion-Graphics-Complete-Guide-for-Businesses-What-are-motion-graphics-890x664.png",
+          "title": "What Are Motion Graphics Complete Guide for Businesses What are motion graphics"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/how-to-make-an-anime-pilot-890x664.jpg",
+          "title": "how to make an anime pilot"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/How-Much-Does-an-Anime-Opening-Cost-890x664.png",
+          "title": "How Much Does an Anime Opening Cost"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/How-to-Commission-Anime-Animation-890x664.png",
+          "title": "How to Commission Anime Animation"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/how-to-brief-an-anime-studio-890x664.jpg",
+          "title": "how to brief an anime studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/08/explainer-video-sequence-connected-campaign-890x664.png",
+          "title": "explainer video sequence connected campaign"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/08/5-Elements-Every-Converting-Explainer-Video-Must-Have-890x664.png",
+          "title": "5 Elements Every Converting Explainer Video Must Have"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/saas-explainer-video-script-anatomy-890x664.jpg",
+          "title": "saas explainer video script anatomy"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/motion-graphics-vs-animation-difference-guide-890x664.jpg",
+          "title": "motion graphics vs animation difference guide"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/motion-graphics-for-social-media-890x664.jpg",
+          "title": "motion graphics for social media"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/08/explainer-videos-healthcare-medical-devices-guide-890x664.jpg",
+          "title": "explainer videos healthcare medical devices guide"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/medical-device-explainer-video-compliance-workflow-890x664.jpg",
+          "title": "medical device explainer video compliance workflow"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/healthcare-explainer-video-categories-890x664.jpg",
+          "title": "healthcare explainer video categories"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/animated-real-estate-video-decision-framework-890x664.webp",
+          "title": "animated real estate video decision framework"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/property-developer-presale-funnel-890x664.jpg",
+          "title": "property developer presale funnel"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/residential-vs-commercial-real-estate-video-890x664.webp",
+          "title": "residential vs commercial real estate video"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio-890x664.jpg",
+          "title": "2D animation corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/08/saas-onboarding-vs-explainer-video-comparison-guide-890x664.jpg",
+          "title": "saas onboarding vs explainer video comparison guide"
+        }
+      ]
+    }
+  ],
+  "date": "2024-04-17T23:05:33Z",
+  "modified": "2026-07-20T09:21:54Z",
+  "author": "2",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "explainer video blog"
+  }
+}

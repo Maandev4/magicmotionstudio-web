@@ -1,0 +1,410 @@
+{
+  "path": "/motion-graphics-services/",
+  "wpId": 29441,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Motion Graphics Video Production | Magic Motion Studio",
+    "description": "Custom motion graphics video for brands, SaaS and broadcast. Script, voiceover, animation and every social format, delivered in 3 to 4 weeks. Free quote in 24 hours.",
+    "canonical": "https://magicmotionstudio.com/motion-graphics-services/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Motion Graphics",
+      "og:description": " Custom Motion Graphics Production Motion graphics that explain what words can't. Custom motion graphics for brands, SaaS, and agencies. From product demos and brand films to social",
+      "og:url": "https://magicmotionstudio.com/motion-graphics-services/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-25T08:57:32+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Motion Graphics",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-07-14T09:02:51+00:00",
+      "article:modified_time": "2026-10-25T08:57:32+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Motion Graphics Video Production | Magic Motion Studio",
+      "twitter:description": "Custom motion graphics video for brands, SaaS and broadcast. Script, voiceover, animation and every social format, delivered in 3 to 4 weeks. Free quote in 24 hours.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "8 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/motion-graphics-services/#webpage",
+          "url": "https://magicmotionstudio.com/motion-graphics-services/",
+          "name": "Motion Graphics Video Production | Magic Motion Studio",
+          "datePublished": "2026-07-14T09:02:51+00:00",
+          "dateModified": "2026-10-25T08:57:32+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Motion Graphics Video Production | Magic Motion Studio",
+          "keywords": "Motion Graphics",
+          "datePublished": "2026-07-14T09:02:51+00:00",
+          "dateModified": "2026-10-25T08:57:32+00:00",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Custom motion graphics video for brands, SaaS and broadcast. Script, voiceover, animation and every social format, delivered in 3 to 4 weeks. Free quote in 24 hours.",
+          "name": "Motion Graphics Video Production | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/motion-graphics-services/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/motion-graphics-services/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/motion-graphics-services/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "name": "Motion Graphics Video Production",
+          "provider": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com",
+            "logo": "https://magicmotionstudio.com/wp-content/uploads/2023/07/magic-motion-studio-logo.svg"
+          },
+          "description": "Custom motion graphics video for brands, SaaS, and broadcast. Script to final delivery in 3 to 4 weeks. Published pricing, no quote wall.",
+          "serviceType": "Motion Graphics Video Production",
+          "areaServed": "Worldwide",
+          "url": "https://magicmotionstudio.com/motion-graphics-services/",
+          "offers": {
+            "@type": "Offer",
+            "url": "https://magicmotionstudio.com/explainer-video-pricing/",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is a motion graphics video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A motion graphics video uses animated graphic elements, text, shapes, and visual effects to communicate a message. Unlike character animation or live video, motion graphics focuses on the movement of design elements: logos, data visualisations, UI walkthroughs, and brand visuals. It is the most versatile format in video marketing, used across brand videos, social ads, broadcast graphics, and product demos."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does a motion graphics video cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The cost of a custom motion graphics video depends on style complexity, length and what is included. Freelancers usually bill by the hour, while most studios and premium agencies quote per project and rarely publish pricing upfront. Magic Motion Studio quotes every motion graphics project within 24 hours, and publishes its full explainer video pricing at magicmotionstudio.com/explainer-video-pricing/ for comparison."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does it take to produce a motion graphics video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most studios take 6 to 10 weeks for a fully produced motion graphics video. Large agencies quote 8 to 12 weeks. Magic Motion Studio delivers from brief to final file in 3 to 4 weeks: script, storyboard, animation, voiceover, sound design, and all format cuts. The 3 to 4 week schedule is our standard production timeline, not a rush option."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between motion graphics and animation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Motion graphics animates graphic elements: shapes, text, logos, icons, and data. There are no characters with emotions or storylines. Animation tells a story through characters, scenes, and narrative. Both use movement, but they serve different goals. Motion graphics is ideal for brand explainers, data visualisations, UI demos, and ads. Character animation is better for storytelling-led campaigns and mascot-driven brand content. Many videos combine both."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are motion graphics used for?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Motion graphics are used for brand videos, product explainers, UI and software demos, social media ads, broadcast lower thirds and title sequences, investor pitch decks, onboarding videos, event openers, and digital advertising. They are the format of choice for SaaS companies, tech brands, financial services, and any business that needs to communicate complex information clearly and quickly."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long should a motion graphics video be?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For top-of-funnel brand and product videos, 30 to 60 seconds. For explainer videos on a homepage or landing page, 60 to 90 seconds. For onboarding or feature walkthrough videos where the audience is already engaged, 90 to 120 seconds. Viewer retention drops sharply after 90 seconds for cold audiences. For paid social ads, 15 to 30 seconds performs best on Instagram Reels and TikTok."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When should I use motion graphics instead of live video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Use motion graphics when you need to visualise something that cannot be filmed: software interfaces, abstract concepts, data, future products, or internal processes. Motion graphics also outperforms live video for international audiences because it avoids actors and locations tied to one culture, translates easily by swapping voiceover and text, and ages better because there are no people on screen whose style will date the video."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Motion Graphics Video",
+              "item": "https://magicmotionstudio.com/motion-graphics-services/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Motion graphics that explain what words can't.",
+  "h1Html": "<span class=\"pac_pink\">Motion graphics</span><br> that explain what words can't. ",
+  "title": "Motion Graphics",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><span></span><span>Custom Motion Graphics Production</span></div><div></div><p>Custom motion graphics for brands, SaaS, and agencies. From product demos and brand films to social ads and broadcast graphics. Tell us your brief, we handle the rest. We work with brands nationwide, including teams hiring an animation studio in <a href=\"/animation-studio-portland/\">Portland</a>, <a href=\"/animation-studio-washington-dc/\">Washington DC</a> and <a href=\"/animation-studio-los-angeles/\">Los Angeles</a>. Midwest teams can start with our <a href=\"/animation-studio-chicago/\">animation studio Chicago</a> page.</p><div><a href=\"/contact/\"> Tell Us What You Need <svg><path></path></svg></a><a href=\"/animation-portfolio/\">See Our Work</a></div><div><div><span>500<span>+</span></span><span>Videos Produced</span></div><div><span>10<span>+</span></span><span>Years in Production</span></div><div><span>50<span>+</span></span><span>Brands Served</span></div><div><span>4<span> styles</span></span><span>2D, 3D, Kinetic, Mixed</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Motion graphics we have produced.",
+      "html": "<div><section><div><div><div><div>Our motion graphics work</div><h2>Motion graphics we have <span>produced.</span></h2><p>Product, tech and brand motion graphics, designed and animated in-house. Press play on any of them.</p></div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><div><div><div></div></div><div><h3>Coding platform motion graphics</h3><span>Tech motion graphics</span></div></div><div><div><div></div></div><div><h3>SaaS product motion graphics</h3><span>Product motion graphics</span></div></div><div><div><div></div></div><div><h3>Explainer motion graphics</h3><span>Brand motion graphics</span></div></div></div><div></div><div><a href=\"/animation-portfolio/\">See the full portfolio</a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Coding platform motion graphics",
+          "html": "<span>Tech motion graphics</span>"
+        },
+        {
+          "title": "SaaS product motion graphics",
+          "html": "<span>Product motion graphics</span>"
+        },
+        {
+          "title": "Explainer motion graphics",
+          "html": "<span>Brand motion graphics</span>"
+        }
+      ],
+      "eyebrow": "Our motion graphics work"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Full-service production.Every style. Every format.",
+      "html": "<div><section><div><div>Why Magic Motion Studio</div><h2>Full-service production.<br><span>Every style. Every format.</span></h2><p>We handle every stage of production in-house: creative direction, script, storyboard, animation, voiceover, sound design, and format delivery. You brief us once. We handle the rest.</p><div>What we bring to every project</div><div><div><div><svg><path></path></svg></div><h3>Creative Direction</h3><p>Every project begins with a dedicated creative director who defines the visual style, tone, and messaging before a single frame is animated.</p></div><div><div><svg><rect width=\"15\" height=\"11\"></rect><path></path></svg></div><h3>Script and Voiceover</h3><p>Professional scriptwriting and voiceover recording are handled in-house. You do not need to come with a script. We develop the messaging with you.</p></div><div><div><svg><rect width=\"5.5\" height=\"5.5\"></rect><rect width=\"5.5\" height=\"5.5\"></rect><rect width=\"5.5\" height=\"5.5\"></rect><rect width=\"5.5\" height=\"5.5\"></rect></svg></div><h3>All-Format Delivery</h3><p>Every project is delivered in 16:9, 1:1, 9:16, and subtitled versions as standard. One production, every format your team needs to publish.</p></div><div><div><svg><circle></circle><path></path></svg></div><h3>Scoped to Your Project</h3><p>No fixed packages that do not fit. We scope each project individually based on your brief, timeline, and goals, then confirm everything before production starts.</p></div><div><div><svg><path></path><circle></circle></svg></div><h3>10+ Years Experience</h3><p>Over a decade producing motion graphics for SaaS, broadcast, corporate, gaming, and events clients. We have seen most briefs before.</p></div><div><div><svg><path></path></svg></div><h3>Revisions Included</h3><p>Revision rounds are built into every project at the script, storyboard, and animation stages. You review and approve before we move forward.</p></div></div><div><div>Animation styles we produce</div><div><div>2D Animation</div><div>Brand videos, product explainers, character animation</div></div><div><div>3D Animation</div><div>Product renders, architectural, 3D logo reveals</div></div><div><div>Kinetic Type</div><div>Text-driven social ads, quote videos, lyric videos</div></div><div><div>Mixed Media</div><div>Live action compositing, data visualisation, UI overlays</div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Creative Direction",
+          "html": "<p>Every project begins with a dedicated creative director who defines the visual style, tone, and messaging before a single frame is animated.</p>"
+        },
+        {
+          "title": "Script and Voiceover",
+          "html": "<p>Professional scriptwriting and voiceover recording are handled in-house. You do not need to come with a script. We develop the messaging with you.</p>"
+        },
+        {
+          "title": "All-Format Delivery",
+          "html": "<p>Every project is delivered in 16:9, 1:1, 9:16, and subtitled versions as standard. One production, every format your team needs to publish.</p>"
+        },
+        {
+          "title": "Scoped to Your Project",
+          "html": "<p>No fixed packages that do not fit. We scope each project individually based on your brief, timeline, and goals, then confirm everything before production starts.</p>"
+        },
+        {
+          "title": "10+ Years Experience",
+          "html": "<p>Over a decade producing motion graphics for SaaS, broadcast, corporate, gaming, and events clients. We have seen most briefs before.</p>"
+        },
+        {
+          "title": "Revisions Included",
+          "html": "<p>Revision rounds are built into every project at the script, storyboard, and animation stages. You review and approve before we move forward.</p>"
+        }
+      ],
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "prose",
+      "heading": "What is amotion graphics video?",
+      "html": "<div><section><div><div><div>The Format Explained</div><h2>What is a<br><span>motion graphics video?</span></h2><div><div><p>A motion graphics video uses <strong>animated graphic elements</strong>, including shapes, text, icons, data visualisations, and UI components, to communicate a message. Unlike character animation, there are no characters with storylines or emotions. Unlike live video, nothing is filmed. Motion graphics is pure design in motion.</p><p>The format became the dominant choice for <strong>B2B and tech brands</strong> because it excels at making abstract concepts concrete. Explaining how software works, visualising data, showing a product roadmap, or demonstrating a workflow all require showing something that does not yet physically exist. Motion graphics solves this.</p></div><div><p>It is also the most <strong>cost-effective video format</strong> to produce, update, and localise. No actors, no locations, no re-shoots. When your product changes, one scene in the animation file is updated, not the entire video. When you need a French version, only the voiceover and subtitle track change.</p><p>Motion graphics ages better than live video too. There are no people on screen whose style, clothing, or setting will date the video over time. A well-produced motion graphics video remains current for <strong>3 to 5 years</strong> with minimal updates.</p></div></div><div>Four formats, one production</div><div><div><div>Brand Video</div><div>Company overview, mission, and values. 60 to 90 seconds. Homepage hero and pitch deck.</div></div><div><div>Product Demo</div><div>UI walkthrough and feature explanation. 60 to 120 seconds. Landing pages and onboarding.</div></div><div><div>Social Ad</div><div>Attention-grabbing 15 to 30 second cut. 1:1 and 9:16. Paid ads on LinkedIn, Meta, and TikTok.</div></div><div><div>Broadcast Graphic</div><div>Lower thirds, title sequences, event openers. Delivered in broadcast-ready formats for production teams.</div></div></div></div></div></section></div>",
+      "eyebrow": "The Format Explained"
+    },
+    {
+      "kind": "testimonials",
+      "heading": "What clients say aboutworking with us.",
+      "html": "<div><section><div><div><div><div>Client Reviews</div><h2>What clients say about<br><span>working with us.</span></h2></div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><span>4.9 / 5 Google Rating</span></div></div><div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><span>\"</span><p>\"The quality is at a broadcast level. I have worked with studios in LA that charged four times more and took twice as long.\"</p><div><div>LK</div><div><div>Lauren K.</div><div>VP Marketing, Healthcare Tech</div></div></div></div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><span>\"</span><p>\"Magic Motion Studio delivered something our entire sales team now uses on every demo call. Conversions went up 34% in the first month.\"</p><div><div>JM</div><div><div>James M.</div><div>Founder, Series A SaaS</div></div></div></div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><span>\"</span><p>\"The script they wrote captured our brand voice better than our own marketing team had managed in two years.\"</p><div><div>DP</div><div><div>Daniel P.</div><div>CMO, Consumer Goods Brand</div></div></div></div></div><div><div><span>4.9<span>/5</span></span><span>Average Rating</span></div><div><span>98<span>%</span></span><span>On-Time Delivery</span></div><div><span>500<span>+</span></span><span>Videos Produced</span></div><div><span>85<span>%</span></span><span>Client Return Rate</span></div></div></div></section></div>",
+      "eyebrow": "Client Reviews"
+    },
+    {
+      "kind": "steps",
+      "heading": "From brief to final file,every step covered.",
+      "html": "<div><section><div><div><div>How We Work</div><h2>From brief to final file,<br><span>every step covered.</span></h2><p>Every project follows the same five-phase production process. You brief us, we handle the rest. Timeline is confirmed before we begin.</p></div><div><div><div><span>Phase 1 of 5</span><div><h3>Discovery and Brief</h3><p>We review your brief in detail: goals, audience, brand, existing assets, and any style references. We ask the questions that matter before creative work begins. Timeline and scope confirmed at this stage.</p></div></div><div><span>Phase 2 of 5</span><div><h3>Creative Direction and Script</h3><p>We present the visual style, tone, and messaging direction for your approval. Script is written and refined with your feedback before a single frame is animated.</p></div></div><div><span>Phase 3 of 5</span><div><h3>Storyboard and Style Frames</h3><p>Scene-by-scene storyboard with key style frames showing colour, typography, and layout. You review and approve before any full animation begins. This is where creative direction gets locked.</p></div></div><div><span>Phase 4 of 5</span><div><h3>Animation, Voiceover, and Sound</h3><p>Full animation produced with voiceover recording and sound design. A motion draft is delivered for your review round before the final render. Revisions are applied at this stage.</p></div></div><div><span>Phase 5 of 5</span><div><h3>Final Delivery</h3><p>Final files delivered in every format your team needs: MP4 in 16:9, 1:1, and 9:16. Subtitled version included. Broadcast formats available on request. Delivered via shared folder, ready to publish.</p></div></div></div></div><div><button><svg><path></path></svg></button><div></div><button><svg><path></path></svg></button></div></div></section></div>",
+      "items": [
+        {
+          "title": "Discovery and Brief",
+          "html": "<p>We review your brief in detail: goals, audience, brand, existing assets, and any style references. We ask the questions that matter before creative work begins. Timeline and scope confirmed at this stage.</p>"
+        },
+        {
+          "title": "Creative Direction and Script",
+          "html": "<p>We present the visual style, tone, and messaging direction for your approval. Script is written and refined with your feedback before a single frame is animated.</p>"
+        },
+        {
+          "title": "Storyboard and Style Frames",
+          "html": "<p>Scene-by-scene storyboard with key style frames showing colour, typography, and layout. You review and approve before any full animation begins. This is where creative direction gets locked.</p>"
+        },
+        {
+          "title": "Animation, Voiceover, and Sound",
+          "html": "<p>Full animation produced with voiceover recording and sound design. A motion draft is delivered for your review round before the final render. Revisions are applied at this stage.</p>"
+        },
+        {
+          "title": "Final Delivery",
+          "html": "<p>Final files delivered in every format your team needs: MP4 in 16:9, 1:1, and 9:16. Subtitled version included. Broadcast formats available on request. Delivered via shared folder, ready to publish.</p>"
+        }
+      ],
+      "eyebrow": "How We Work"
+    },
+    {
+      "kind": "prose",
+      "heading": "Questions about motion graphics.",
+      "html": "<div><section><div><div><div>FAQ</div><h2>Questions about <span>motion graphics.</span></h2><p>Common questions from brand teams, agencies, and founders before starting a motion graphics project.</p><a href=\"/contact/\">Ask Us Anything</a></div><div><div><button><span>What is a motion graphics video?</span><span><svg><path></path></svg></span></button><div>A motion graphics video uses animated graphic elements, including shapes, text, icons, and data visuals, to communicate a message. Unlike character animation, there are no characters or storylines. Unlike live video, nothing is filmed. It is the format of choice for brands, SaaS companies, and tech businesses because it makes abstract concepts visual, translates easily into multiple languages, and can be updated without a full reshoot.</div></div><div><button><span>How much does a motion graphics video cost?</span><span><svg><path></path></svg></span></button><div>Motion graphics costs vary based on length, style complexity, number of scenes, voiceover, and what is included. A 15-second social ad and a 90-second brand video with broadcast deliverables require very different production scopes. We scope each project individually. <a href=\"/contact/\">Fill out our brief form</a>, describe what you need, and we will come back with a creative approach, confirmed timeline, and quote within 24 hours.</div></div><div><button><span>How long does it take to produce a motion graphics video?</span><span><svg><path></path></svg></span></button><div>Timeline depends on scope and complexity. A short social motion graphics ad can be produced in 5 to 7 days. A brand video typically takes 2 to 4 weeks. A full broadcast package or multi-video campaign takes 4 to 8 weeks. We confirm the exact timeline when we scope your project. If you have a hard deadline, include it in your brief and we will work backwards from there.</div></div><div><button><span>What is the difference between motion graphics and animation?</span><span><svg><path></path></svg></span></button><div>Motion graphics animates graphic elements: shapes, text, logos, icons, and data. There are no characters, emotions, or storylines. Animation tells a story through characters, scenes, and narrative. Motion graphics is ideal for brand explainers, data visualisations, UI demos, and ads. Character animation is better for storytelling-led campaigns and mascot-driven brand content. Many projects blend both. <a href=\"/animation-portfolio/\">See examples in our portfolio.</a></div></div><div><button><span>What are motion graphics used for?</span><span><svg><path></path></svg></span></button><div>Motion graphics are used for brand videos, product explainers, UI and software demos, social media ads, broadcast lower thirds and title sequences, investor pitch decks, onboarding videos, event openers, and digital advertising. The format works across industries: SaaS, fintech, healthcare, gaming, corporate, broadcast, and events. If you can describe it, we can animate it.</div></div><div><button><span>How long should a motion graphics video be?</span><span><svg><path></path></svg></span></button><div>For brand and product videos, 30 to 90 seconds. For paid social ads, 15 to 30 seconds performs best. For onboarding or tutorial videos where the audience is already engaged, 90 to 180 seconds is appropriate. Optimal length depends on where the video will be used and how warm the audience is. We advise on length as part of the scoping process.</div></div><div><button><span>When should I use motion graphics instead of live video?</span><span><svg><path></path></svg></span></button><div>Use motion graphics when you need to show something that cannot be filmed: software interfaces, abstract concepts, data, future products, or internal processes. Motion graphics also outperforms live video for international use because it translates easily by swapping voiceover and subtitle tracks, avoids actors and locations tied to one culture, and ages better since there are no people on screen whose style will date the video over time.</div></div></div></div></section></div>",
+      "eyebrow": "FAQ"
+    },
+    {
+      "kind": "prose",
+      "heading": "Tell us what you're working on.",
+      "html": "<div><section><div><div><div>Let's talk about your project</div><h2>Tell us what you're working on.</h2><p>Every motion graphics project is different. Fill out our brief form, describe what you need, and we will come back with a creative approach, timeline, and quote within 24 hours.</p><div><a href=\"/contact/\"> Fill Out the Brief <svg><path></path></svg></a><a href=\"/animation-portfolio/\">See Our Work</a></div><div><div><div></div><span>We respond to every brief within 24 hours, no obligation.</span></div><div><div></div><span>Every project scoped individually. No one-size-fits-all packages.</span></div><div><div></div><span>1,000+ motion graphics videos produced for brands, agencies, and studios since 2014.</span></div><div><div></div><span>Full-service production. Script, animation, voiceover, and all formats included.</span></div></div></div><div><div><div>What to include in your brief</div><h3>The more detail you share, the better our response.</h3><div><div><div></div><span>What the video is for and where it will be used</span></div><div><div></div><span>Approximate length and any format requirements</span></div><div><div></div><span>Your target audience and the message you want to land</span></div><div><div></div><span>Any style references or existing brand assets</span></div><div><div></div><span>Your deadline, if you have one</span></div></div><a href=\"/contact/\">Start the Brief</a></div><div><div>What happens next</div><div><div><div><svg><path></path></svg></div><span>We review your brief and respond within 24 hours</span></div><div><div><svg><path></path></svg></div><span>We share a creative approach, timeline, and quote</span></div><div><div><svg><path></path></svg></div><span>You approve the scope. Production begins.</span></div></div></div></div></div></section></div>",
+      "eyebrow": "Let's talk about your project"
+    }
+  ],
+  "date": "2026-07-14T09:02:51Z",
+  "modified": "2026-10-25T08:57:32Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Motion Graphics"
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "path": "/explainer-video-production/",
+  "wpId": 29114,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Explainer Video Production Company | 1,000+ Delivered",
+    "description": "Custom animated explainer videos built to convert. 1,000+ videos delivered worldwide. SaaS, startups, enterprise brands. Get a free quote in 24 hours.",
+    "canonical": "https://magicmotionstudio.com/explainer-video-production/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Explainer Video",
+      "og:description": " Animated Explainer Video Company An explainer video production company built to convert. Magic Motion Studio produces animated explainer videos for startups, SaaS companies and enterprise brands. Script, voiceover, animation and sound design all included, with pricing",
+      "og:url": "https://magicmotionstudio.com/explainer-video-production/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-25T12:01:07+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Explainer Video",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-07-02T00:00:04+00:00",
+      "article:modified_time": "2026-10-25T12:01:07+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Explainer Video Production Company | 1,000+ Delivered",
+      "twitter:description": "Custom animated explainer videos built to convert. 1,000+ videos delivered worldwide. SaaS, startups, enterprise brands. Get a free quote in 24 hours.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "19 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/explainer-video-production/#webpage",
+          "url": "https://magicmotionstudio.com/explainer-video-production/",
+          "name": "Explainer Video Production Company | 1,000+ Delivered",
+          "datePublished": "2026-07-02T00:00:04+00:00",
+          "dateModified": "2026-10-25T12:01:07+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Explainer Video Production Company | 1,000+ Delivered",
+          "keywords": "Explainer Video",
+          "datePublished": "2026-07-02T00:00:04+00:00",
+          "dateModified": "2026-10-25T12:01:07+00:00",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Custom animated explainer videos built to convert. 1,000+ videos delivered worldwide. SaaS, startups, enterprise brands. Get a free quote in 24 hours.",
+          "name": "Explainer Video Production Company | 1,000+ Delivered",
+          "@id": "https://magicmotionstudio.com/explainer-video-production/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does an animated explainer video cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our animated explainer video packages start at $2,500 for a 60-second Starter video and $5,000 for a 90-second Pro video with custom characters and voiceover. Final pricing depends on length, style complexity, and voiceover requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to produce an explainer video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our standard turnaround is 3 to 4 weeks from approved script to final delivery. The production timeline covers script, storyboard, voiceover, animation, and sound design with two revision rounds included."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What animation styles do you offer for explainer videos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Magic Motion Studio produces 2D character animation, motion graphics, whiteboard animation, mixed-media, SaaS/tech UI animation, and educational animation. Each style is matched to your brand and audience for maximum engagement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you write the script for the explainer video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All packages include professional scriptwriting. Our strategists write conversion-focused scripts based on your brief, target audience, and key message. You receive the script for approval before animation begins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the explainer video on my website, YouTube, and ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You receive full ownership and unlimited commercial usage rights. The delivered files include MP4 (web), MOV (broadcast), and square/vertical cuts for social media and paid ads at no extra charge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I am not happy with the result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every project includes up to 3 revision rounds per stage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide voiceover in languages other than English?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We work with professional voiceover artists in 20+ languages. Multilingual versions are available as an add-on for clients targeting international markets."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Explainer Video Production",
+      "description": "Professional animated explainer video production services. 2D animation, motion graphics, SaaS demos, and character animation starting at $2,500 with 3 to 4 week turnaround.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "areaServed": "Worldwide",
+      "serviceType": "Animated Explainer Video Production",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Starter Explainer Video",
+          "price": "2500",
+          "priceCurrency": "USD",
+          "description": "60-second animated explainer video with script, voiceover, and 2 revisions"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro Explainer Video",
+          "price": "4950",
+          "priceCurrency": "USD",
+          "description": "90-second custom character animation with premium voiceover and sound design"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "47",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://magicmotionstudio.com/explainer-video-production/#service",
+      "name": "Animated Explainer Video Production",
+      "serviceType": "Explainer video production",
+      "url": "https://magicmotionstudio.com/explainer-video-production/",
+      "description": "Full-service animated explainer video production for startups, SaaS companies and enterprise brands. Custom scriptwriting, professional voiceover, 2D animation, motion graphics, original sound design and full file ownership on final payment.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "areaServed": {
+        "@type": "GeoShape",
+        "name": "Worldwide"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Explainer video plans",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "url": "https://magicmotionstudio.com/explainer-video-pricing/",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Standard explainer video",
+              "description": "One complete 60-second animated explainer video. Script, voiceover, 2D animation, sound design and HD delivery."
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://magicmotionstudio.com/explainer-video-pricing/",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Pro explainer video",
+              "description": "A 60 to 90 second animated explainer video plus animated GIFs, social resizes, cutdowns and source project files."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "An explainer video production company built to convert.",
+  "h1Html": "An <span class=\"acc_pink\">explainer video</span> production company built to <span class=\"acc_gold\">convert.</span>",
+  "title": "Explainer Video",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><span></span> Animated Explainer Video Company </div><div></div><p> Magic Motion Studio produces <strong>animated explainer videos</strong> for startups, SaaS companies and enterprise brands. Script, voiceover, animation and sound design all included, with <a href=\"/explainer-video-pricing/\">pricing published upfront</a>. </p><div><a href=\"/animation-portfolio/\"> See our work <svg><path></path></svg></a><button type=\"button\"> Get a free quote <svg><path></path></svg></button></div><div><div><div>1,000+</div><div>Videos produced</div></div><div><div>10+</div><div>Years in production</div></div><div><div>20+</div><div>Voiceover languages</div></div></div></div></section></div>"
+    },
+    {
+      "kind": "testimonials",
+      "heading": "What clients say after we deliver.",
+      "html": "<div><section><div><p>Client reviews</p><h2>What clients say after we deliver.</h2><div><div><b>5.0</b><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span><span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span> reviews</span></div><div><button type=\"button\"><svg width=\"20\" height=\"20\"><path></path></svg></button><button type=\"button\"><svg width=\"20\" height=\"20\"><path></path></svg></button></div></div><div><article><div><div></div><div><div>Luis S.</div><div>Founder &amp; Creative Director, Coat Studio · Bronx, NY</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Sep 2023</span></div><div>“Samsara” anime short film teaser</div><p>“I had the privilege of working with Magic Motion Studio on a 2D animation project, and I must say, they surpassed all expectations. From the outset, their commitment to understanding the vision and nuances of the anime style I was looking for was evident. Communication is key in any project, and with this team, it was nothing short of stellar. They kept me in the loop at every stage, welcomed feedback with grace, and ensured that every detail was in alignment with my vision. It's rare to find a team that not only listens but also anticipates potential challenges and proactively addresses them. What truly stands out about Magic Motion Studio is the confidence they exude in their craft. And it's not just talk, they delivered in every sense of the word. The final product was a testament to their skill, dedication, and passion for animation. For anyone looking to bring their vision to life through animation, I wholeheartedly recommend Magic Motion Studio. Their expertise in the anime style is unparalleled, and their professionalism is unmatched. Thank you for an outstanding job. I look forward to our next collaboration!”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Kole S.</div><div>Client</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Aug 2025</span></div><div>Anime-style cinematic fantasy short (60 sec)</div><p>“Magic Motion Studio was a pleasure to work with. They communicated clearly, responded quickly to feedback, and brought real creativity to the animation process. From storyboards to backgrounds to final animation, they kept everything organized and delivered on time. The final result captured the vision perfectly, and I appreciated their dedication to making adjustments along the way. I'd highly recommend them to anyone looking for high-quality animation and would be happy to work with them again in the future.”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Angelo C.</div><div>Creator, Larry N’ Leonard · Tampa, FL</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Aug 2024</span></div><div>Animated series, 1-minute episodes</div><p>“This was by far my best experience. Communicative, professional, and more importantly efficient with A grade skill.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>J M.</div><div>Client · London, UK</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Apr 2024</span></div><div>1 to 2 minute story animation</div><p>“Amazing work and amazing experience working with Magic Motion Studio. The work and efforts are unmatched and truly admirable. Loyal, hardworking team who will get the job done to a professional level and ensure you as a client are happy. Wouldn't hire any one else. Amazing team who I cannot credit enough!”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Tiny Pixel Creative</div><div>Animation studio</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Nov 2023</span></div><div>2D animation, recurring work</div><p>“Incredibly talented animator with access to an equally talented team. Highly recommend Magic Motion Studio's services to anyone in need of quality animation work. I will definitely be hiring again in the future!”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Azhar M.</div><div>Learning Roots</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Nov 2025</span></div><div>Promotional video (Character Animator + After Effects)</div><p>“Professional and courteous; we were very happy with Magic Motion Studio's work and their ability to make required adjustments.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Par J.</div><div>Client</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Oct 2024</span></div><div>Animations in Frank Miller style</div><p>“Fast communication and really good animators.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Ulmeken N.</div><div>Horizon Holdings · Dubai, UAE</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Jul 2023</span></div><div>YouTube video editing</div><p>“Great team for your video editing needs! Good communication skills and great attention to detail. Recommended!”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article></div><div></div></div></section></div>",
+      "eyebrow": "Client reviews"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Explainer videos we have produced.",
+      "html": "<div><section><div><div><div><div>Our explainer work</div><h2>Explainer videos we have <span>produced.</span></h2><p>A few recent animated explainer videos, scripted, voiced and animated in-house. Press play on any of them.</p></div><div><button type=\"button\"><svg><path></path></svg></button><button type=\"button\"><svg><path></path></svg></button></div></div><div><div><div><video></video></div><div><h3>Product explainer</h3><span>2D explainer</span></div></div><div><div><video></video></div><div><h3>Brand explainer</h3><span>2D explainer</span></div></div><div><div><video></video></div><div><h3>Service explainer</h3><span>2D explainer</span></div></div><div><div><video></video></div><div><h3>Story-led explainer</h3><span>Character explainer</span></div></div><div><div><video></video></div><div><h3>Software development explainer</h3><span>Tech explainer</span></div></div><div><div><video></video></div><div><h3>Coding platform explainer</h3><span>Tech explainer</span></div></div><div><div><video></video></div><div><h3>SaaS product explainer</h3><span>SaaS explainer</span></div></div></div><div></div><div><a href=\"/animation-portfolio/\">See the full portfolio</a></div></div></section></div>",
+      "media": [
+        {
+          "type": "video",
+          "src": ""
+        },
+        {
+          "type": "video",
+          "src": ""
+        },
+        {
+          "type": "video",
+          "src": ""
+        },
+        {
+          "type": "video",
+          "src": ""
+        },
+        {
+          "type": "video",
+          "src": ""
+        },
+        {
+          "type": "video",
+          "src": ""
+        },
+        {
+          "type": "video",
+          "src": ""
+        }
+      ],
+      "items": [
+        {
+          "title": "Product explainer",
+          "html": "<span>2D explainer</span>"
+        },
+        {
+          "title": "Brand explainer",
+          "html": "<span>2D explainer</span>"
+        },
+        {
+          "title": "Service explainer",
+          "html": "<span>2D explainer</span>"
+        },
+        {
+          "title": "Story-led explainer",
+          "html": "<span>Character explainer</span>"
+        },
+        {
+          "title": "Software development explainer",
+          "html": "<span>Tech explainer</span>"
+        },
+        {
+          "title": "Coding platform explainer",
+          "html": "<span>Tech explainer</span>"
+        },
+        {
+          "title": "SaaS product explainer",
+          "html": "<span>SaaS explainer</span>"
+        }
+      ],
+      "eyebrow": "Our explainer work"
+    },
+    {
+      "kind": "prose",
+      "heading": "Get your free quote",
+      "html": "<div><div><div><button type=\"button\"><svg><line></line><line></line></svg></button><div><div><svg><polyline></polyline></svg></div><div>You're all set!</div><p>We've received your details and will send your Calendly booking link within a few minutes. Check your inbox, we'll be in touch shortly.</p></div><div data-form=\"evpModalForm\"><h2>Get your free quote</h2><p>Fill in your details and we'll send your Calendly booking link straight to your inbox.</p><p>Something went wrong. Please email us at <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a></p></div></div></div></div>"
+    },
+    {
+      "kind": "pricing",
+      "heading": "Every explainer video production price, published",
+      "html": "<div><section><div><div><div>Production Pricing</div><h2>Every explainer video production price, <span>published</span></h2><p>We do not run a quote wall. Both production plans are listed in full here and broken down factor by factor on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>. You decide before you speak to anyone. The same fixed pricing applies wherever you are, including for the <a href=\"/animation-studio-houston/\">animation studio Houston</a> buyers compare us against, and for teams working with an animation studio in <a href=\"/animation-studio-boston/\">Boston</a>, <a href=\"/animation-studio-dallas/\">Dallas</a>, <a href=\"/animation-studio-atlanta/\">Atlanta</a>, <a href=\"/animation-studio-washington-dc/\">Washington DC</a>, or <a href=\"/animation-studio-philadelphia/\">Philadelphia</a>. Midwest teams can start with our <a href=\"/animation-studio-chicago/\">animation studio Chicago</a> page.</p><ul><li><svg><path></path></svg> Fixed price agreed before production starts, never revised upward </li><li><svg><path></path></svg> Script, design, animation, voiceover and sound design all included </li><li><svg><path></path></svg> Full ownership on delivery, with no licensing or renewal fees </li><li><svg><path></path></svg> Longer runtimes and series work quoted at a lower rate per minute </li></ul><a href=\"/explainer-video-pricing/\"> See the full cost breakdown <svg><path></path></svg></a></div><div><div><div>Choose your plan</div><div><button type=\"button\">Standard</button><button type=\"button\">Pro</button></div><div><h3>Standard production plan</h3><div>$2,500 USD</div><p>One complete 60-second animated explainer video, finished and delivered.</p><div></div><div>What's included</div><div><div><div>60 seconds</div><div>Scriptwriting</div><div>Design</div><div>Animation</div></div><div><div>Sound design</div><div>Voiceover</div><div>2 revision rounds</div><div>Marketing advice</div></div></div></div><div><div><span></span>Most chosen plan</div><h3>Pro production plan</h3><div>$5,000 USD</div><p>The main video plus the full campaign asset suite.</p><div></div><div>Everything in Standard, plus</div><div><div><div>60 to 90 seconds</div><div>5 revision rounds</div><div>Social media resizes</div><div>Cutdowns</div></div><div><div>Animated GIFs</div><div>Still images</div><div>Source files</div></div></div></div><button type=\"button\">Get started</button><a href=\"https://calendly.com/masoodusman04/30min\" target=\"_blank\" rel=\"noopener\">or book a call</a></div></div></div></section></div>",
+      "eyebrow": "Production Pricing"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Every type of explainer video we produce.",
+      "html": "<div><section><div><div><div>Animation Styles</div><h2>Every type of <span>explainer video</span> we produce.</h2><p>Not every product calls for the same visual style. We match the animation format to your brand, your audience, and your conversion goal. All styles below are included in our Standard and Pro plans.</p></div><div><a href=\"/2d-animation/\"><div>Most Popular</div><h3>2D Character Animation</h3><p>Custom illustrated characters and environments, fluid movement, and a warm visual style that humanizes even the most technical product. 2D animation is the most versatile explainer format. It works for SaaS, healthcare, finance, education, and consumer apps alike. Our character animation style is completely original, built from scratch for each project.</p><span> Explore 2D Animation <svg><line></line><polyline></polyline></svg></span></a><a href=\"/motion-graphics/\"><div>Best for Data</div><h3>Motion Graphics</h3><p>Clean, kinetic typography, animated icons, and data visualizations that make abstract concepts immediately tangible. Motion graphics are the ideal format for financial products, analytics platforms, enterprise software, and any brand where clarity and professionalism are the primary visual signals. We design motion graphics that move with intention. Every transition communicates something.</p><span> Explore Motion Graphics <svg><line></line><polyline></polyline></svg></span></a><a href=\"/anime-animation/\"><div>Unique to MMS</div><h3>Anime-Style Animation</h3><p>Genuine Japanese anime visual language applied to commercial brand storytelling. Dynamic frame composition, expressive characters, bold color palettes, and cinematic motion, all in a 60 to 90 second explainer format. Magic Motion Studio is one of the only US-based animation studios producing authentic anime-style commercial video at a flat-rate price point. Ideal for gaming, tech, consumer apps, and brands targeting a Gen Z or Millennial audience.</p><span> Explore Anime Animation <svg><line></line><polyline></polyline></svg></span></a></div><div><a href=\"/corporate-explainer-video/\"><div>Enterprise</div><h3>Corporate Explainer Video</h3><p>Polished, brand-consistent animated videos built for enterprise sales cycles, internal communications, and investor relations. Corporate explainer videos follow stricter brand guidelines, require more precise messaging, and often serve multiple stakeholder audiences simultaneously. Our team has produced corporate explainer videos for healthcare organizations, financial institutions, and Fortune 500 vendors that needed broadcast-quality output aligned with existing brand systems.</p><span> Explore Corporate Video <svg><line></line><polyline></polyline></svg></span></a><div><div>Custom Quote</div><h3>3D Animation</h3><p>Three-dimensional product visualization, architectural walkthroughs, and photorealistic character animation for brands that need depth, realism, and technical precision. 3D animation operates on a separate production pipeline from our 2D and motion graphics work and is priced on a custom quote basis. If you need a product demo that shows your hardware from every angle, a medical animation with anatomical accuracy, or a real estate walkthrough, contact us for a custom scope and timeline.</p><span> Request a Custom Quote <svg><line></line><polyline></polyline></svg></span></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "2D Character Animation",
+          "html": "<p>Custom illustrated characters and environments, fluid movement, and a warm visual style that humanizes even the most technical product. 2D animation is the most versatile explainer format. It works for SaaS, healthcare, finance, education, and consumer apps alike. Our character animation style is completely original, built from scratch for each project.</p><span> Explore 2D Animation <svg><line></line><polyline></polyline></svg></span>"
+        },
+        {
+          "title": "Motion Graphics",
+          "html": "<p>Clean, kinetic typography, animated icons, and data visualizations that make abstract concepts immediately tangible. Motion graphics are the ideal format for financial products, analytics platforms, enterprise software, and any brand where clarity and professionalism are the primary visual signals. We design motion graphics that move with intention. Every transition communicates something.</p><span> Explore Motion Graphics <svg><line></line><polyline></polyline></svg></span>"
+        },
+        {
+          "title": "Anime-Style Animation",
+          "html": "<p>Genuine Japanese anime visual language applied to commercial brand storytelling. Dynamic frame composition, expressive characters, bold color palettes, and cinematic motion, all in a 60 to 90 second explainer format. Magic Motion Studio is one of the only US-based animation studios producing authentic anime-style commercial video at a flat-rate price point. Ideal for gaming, tech, consumer apps, and brands targeting a Gen Z or Millennial audience.</p><span> Explore Anime Animation <svg><line></line><polyline></polyline></svg></span>"
+        },
+        {
+          "title": "Corporate Explainer Video",
+          "html": "<p>Polished, brand-consistent animated videos built for enterprise sales cycles, internal communications, and investor relations. Corporate explainer videos follow stricter brand guidelines, require more precise messaging, and often serve multiple stakeholder audiences simultaneously. Our team has produced corporate explainer videos for healthcare organizations, financial institutions, and Fortune 500 vendors that needed broadcast-quality output aligned with existing brand systems.</p><span> Explore Corporate Video <svg><line></line><polyline></polyline></svg></span>"
+        },
+        {
+          "title": "3D Animation",
+          "html": "<p>Three-dimensional product visualization, architectural walkthroughs, and photorealistic character animation for brands that need depth, realism, and technical precision. 3D animation operates on a separate production pipeline from our 2D and motion graphics work and is priced on a custom quote basis. If you need a product demo that shows your hardware from every angle, a medical animation with anatomical accuracy, or a real estate walkthrough, contact us for a custom scope and timeline.</p><span> Request a Custom Quote <svg><line></line><polyline></polyline></svg></span>"
+        }
+      ],
+      "eyebrow": "Animation Styles"
+    },
+    {
+      "kind": "prose",
+      "heading": "The fastest way to explain anything.",
+      "html": "<div><section><div><div><div>What Is an Explainer Video</div><h2>The fastest way to explain <span>anything.</span></h2></div><div><p> An <strong>animated explainer video</strong> is a short, professionally produced video, typically 60 to 90 seconds, that uses custom animation, a clear voiceover, and purposeful sound design to explain a product, service, or idea in a way that audiences immediately understand and remember. </p><p> Every frame guides the viewer from confusion to clarity, and from clarity to action. The best explainer videos do not just explain. They <strong>sell</strong>. Brands use them on homepage heroes, product pages, investor decks, ad campaigns, and onboarding flows. Learn more about video marketing statistics from Wyzowl's annual research. </p></div><div><div><div>01</div><div>Clarify complex products in under 90 seconds</div><p>If your sales team spends the first 10 minutes of every call explaining what your product does, an animated explainer video solves that permanently. A 60-second video communicates what a 2,000-word landing page cannot: how your product feels to use, why it matters, and what life looks like after buying it.</p></div><div><div>02</div><div>Increase landing page conversions</div><p>Embedding an animated explainer video on your landing page is one of the highest-ROI marketing investments a brand can make. Video keeps visitors on the page longer, reduces bounce rate, and builds trust faster than any other medium. Brands consistently report higher form completions and lower cost per acquisition.</p></div><div><div>03</div><div>Build lasting brand trust</div><p>A professionally produced animated explainer video signals that your brand is serious. Prospects judge the quality of your product by the quality of the content they see first. A polished, custom-animated video tells them you invest in excellence and that you will bring that same standard to their experience as a customer.</p></div></div></div></section></div>",
+      "eyebrow": "What Is an Explainer Video"
+    },
+    {
+      "kind": "cta",
+      "html": "<div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "The numbers behind animated video.",
+      "html": "<div><section><div><div><div>Why It Works</div><h2>The numbers behind <span>animated video.</span></h2><p>Explainer videos are not a nice-to-have. They are one of the most measurable ROI-positive marketing investments available to modern brands.</p></div><div><div><div><span>91</span>%</div><div>of businesses use video as a marketing tool</div><div>Wyzowl, State of Video Marketing 2024</div></div><div><div><span>96</span>%</div><div>of people have watched an explainer video to learn about a product</div><div>Wyzowl, 2024</div></div><div><div><span>89</span>%</div><div>of people say watching a video convinced them to buy a product</div><div>Wyzowl, 2024</div></div><div><div><span>3–4</span></div><div>weeks from kickoff to final delivery at Magic Motion Studio</div><div>Magic Motion Studio average</div></div></div><div><div><h3>Why animation outperforms every other video format</h3><p> Live-action video is constrained by what exists in the real world. Animation is constrained only by imagination. When your product is software, an abstract process, or a concept that cannot be filmed, animation is the only format that can bring it to life visually. </p><p> Animation also removes the limitations of live production: no shooting schedule, no location costs, no talent availability conflicts, and no footage that becomes outdated when your product updates. An animated explainer video can be updated, recut, and repurposed across platforms for years. </p><p> Most importantly, animation gives you complete creative control over every visual detail. <strong>Your brand colors, your characters, your world.</strong> Nothing is generic or stock. According to HubSpot's marketing research, video content generates 1,200% more shares than text and image content combined, and animated content consistently outperforms live-action for B2B brands with complex products. </p></div><div><h3>What a great explainer video actually does for your business</h3><div><div><div><svg><polyline></polyline></svg></div><span><strong>Reduces sales cycle length.</strong> Prospects who watch your explainer video arrive at demos already understanding your core value proposition. Sales conversations start at a higher level.</span></div><div><div><svg><polyline></polyline></svg></div><span><strong>Improves SEO and dwell time.</strong> Pages with video see significantly lower bounce rates and higher average session duration, two signals Google uses to evaluate page quality and rank content higher.</span></div><div><div><svg><polyline></polyline></svg></div><span><strong>Powers multi-channel campaigns.</strong> One explainer video becomes your homepage hero, your YouTube pre-roll ad, your LinkedIn organic post, your email signature, and your trade show loop. One production, infinite placements.</span></div><div><div><svg><polyline></polyline></svg></div><span><strong>Accelerates investor pitches.</strong> A 90-second animated explainer video communicates your product, market, and vision to investors faster and more memorably than any slide deck. Many of our clients use their video as the opening of every pitch.</span></div><div><div><svg><polyline></polyline></svg></div><span><strong>Improves onboarding completion.</strong> New users who watch an animated onboarding video activate features faster, have higher 30-day retention, and submit fewer support tickets. Video is the most efficient onboarding format that exists.</span></div></div></div></div></div></section></div>",
+      "eyebrow": "Why It Works"
+    },
+    {
+      "kind": "prose",
+      "heading": "From brief to final file in 3 to 4 weeks.",
+      "html": "<div><section><div><div><div>Our Process</div><h2>From brief to final file in <span>3 to 4 weeks.</span></h2><p>Five structured stages. You approve every milestone before we move forward. Nothing is a surprise.</p></div><div><div><div><div><div>01</div><div>Strategy Call</div><p>We learn your product, audience, and conversion goal before writing a single word. The strategy session is what makes the final video convert — not just look good.</p></div><div><div></div><div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div><div>✦</div></div></div><div><div><div>02</div><div>Script Writing</div><p>Our creative team writes a conversion-focused script from scratch. You review and approve it in writing before a single frame of animation is planned.</p></div><div><div><div><div></div><div></div><div></div><div></div></div><div><div></div></div></div></div></div><div><div><div>03</div><div>Storyboard &amp; Design</div><p>Every scene is laid out in a full storyboard with style frames at final resolution. You see the video before we animate it. No surprises in production.</p></div><div><div><svg width=\"36\" height=\"36\"><polygon></polygon></svg></div><div><svg width=\"32\" height=\"32\"><circle></circle><circle></circle><circle></circle></svg></div><div><svg width=\"28\" height=\"28\"><rect width=\"16\" height=\"16\"></rect></svg></div></div></div><div><div><div>04</div><div>Animation, Voiceover &amp; Sound</div><p>Characters, scenes, and motion are built. Voiceover is recorded with professional talent. Original music and SFX are mixed to picture. Full draft delivered for review.</p></div><div><div><div></div><div></div><div></div><div></div><div></div></div></div></div><div><div><div>05</div><div>Final Delivery</div><p>Approved files are exported and delivered via private download link within 24 hours. MP4, MOV, HD + 4K. Full ownership transfers on final payment. No ongoing fees, ever.</p></div><div><div><div></div><div></div><div></div><div><svg width=\"14\" height=\"14\"><polyline></polyline></svg></div></div></div></div></div></div><div><button><svg><polyline></polyline></svg></button><div></div><button><svg><polyline></polyline></svg></button></div></div></section></div>",
+      "eyebrow": "Our Process"
+    },
+    {
+      "kind": "testimonials",
+      "heading": "What our clients say about their explainer videos.",
+      "html": "<div><section><div><div><div>Client Results</div><h2>What our clients say about their <span>explainer videos.</span></h2></div><div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><div><span></span>Demo-to-close rate up 34%</div><p>We had tried two other animation studios before Magic Motion. Both delivered generic-looking videos that felt like they could have been made for any software company. Magic Motion actually studied our product before writing a single word. The video they produced explains our platform in 75 seconds better than our entire sales team had in three years. Our demo-to-close rate went up 34% in the first quarter after we added it to our homepage.</p><div><div></div><div><div>Sarah Mitchell</div><div>VP Marketing, CloudBase (SaaS)</div></div></div></div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><div><span></span>Delivered 4 days ahead of schedule</div><p>We were launching a new patient monitoring device and needed an explainer video that could work for both clinicians and hospital procurement teams — two very different audiences. Magic Motion nailed the balance. The video is medically credible without being dry, and visually engaging without being cartoonish. It has been the centerpiece of our trade show booth and our investor deck. They also delivered four days ahead of our deadline, which in my experience is unheard of in animation production.</p><div><div></div><div><div>James Okafor</div><div>CEO, HealthTrack Pro (MedTech)</div></div></div></div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><div><span></span>Used in Series A pitch deck</div><p>I was skeptical about getting a quality animated explainer for view our pricing. Every other studio I contacted was quoting us $5,000 to $12,000. But after seeing the portfolio, I decided to try Magic Motion on a smaller project first. The quality was better than videos I have seen from studios charging four times as much. We ended up booking the Pro plan for our main product video and used it as the opening slide in our Series A pitch. Our lead investor specifically commented on how clear it made our value proposition.</p><div><div></div><div><div>Rachel Chen</div><div>Co-Founder, Finvault (Fintech)</div></div></div></div></div></div></section></div>",
+      "eyebrow": "Client Results"
+    },
+    {
+      "kind": "prose",
+      "heading": "We have animated it all.",
+      "html": "<div><section><div><div><div>Industries</div><h2>We have animated it <span>all.</span></h2><p>Over 1,000 completed projects across every major industry. We understand the compliance requirements, audience expectations, and conversion mechanics that vary by sector.</p></div><div><div><div><svg><rect width=\"18\" height=\"14\"></rect><path></path></svg></div><div>SaaS &amp; Software</div><p>Product demos, onboarding videos, and feature explainers for B2B and B2C software companies. We specialize in making complex software feel simple and compelling on first view.</p></div><div><div><svg><path></path><path></path></svg></div><div>Healthcare &amp; Medical</div><p>Medical device explainers, patient education videos, and healthcare platform demos. We understand HIPAA-adjacent communication requirements and medical accuracy standards.</p></div><div><div><svg><rect width=\"16\" height=\"12\"></rect><path></path><line></line></svg></div><div>Fintech &amp; Finance</div><p>Payment platform explainers, investment product videos, and banking app demos that communicate trust and security without sacrificing engagement. Motion graphics are the dominant format in this sector.</p></div><div><div><svg><path></path><rect width=\"6\" height=\"7\"></rect></svg></div><div>Real Estate &amp; PropTech</div><p>Property platform explainers, development launch videos, and investment opportunity animations that communicate value to buyers, renters, and investors across every deal size.</p></div><div><div><svg><path></path></svg></div><div>E-Commerce &amp; Retail</div><p>Product launch videos, brand story animations, and category explainers that drive add-to-cart conversion and reduce return rates by setting accurate expectations before purchase.</p></div><div><div><svg><path></path><circle></circle></svg></div><div>Education &amp; EdTech</div><p>Online course promos, LMS platform demos, and curriculum explainers for education startups, universities, and corporate training programs. Animated explainers increase course enrollment rates significantly.</p></div><div><div><svg><polygon></polygon></svg></div><div>Gaming &amp; Entertainment</div><p>Cinematic anime-style trailers, game mechanic explainers, and character introduction videos. Our anime animation style is purpose-built for gaming brands and entertainment audiences who demand high visual standards.</p></div><div><div><svg><circle></circle><path></path></svg></div><div>Nonprofits &amp; NGOs</div><p>Mission explainers, fundraising campaign videos, and impact report animations for nonprofit organizations. We offer nonprofit pricing on a case-by-case basis. Contact us to discuss your project.</p></div></div></div></section></div>",
+      "eyebrow": "Industries"
+    },
+    {
+      "kind": "prose",
+      "heading": "Questions about explainer videos.",
+      "html": "<div><section><div><div>FAQ</div><h2>Questions about <span>explainer videos.</span></h2><p>Everything you need to know before starting your project. Still have a question? Email us at <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a> and we will reply within one business day.</p><div><div><button><span>What is an animated explainer video and do I actually need one?</span><span><svg><line></line><line></line></svg></span></button><div><p>An <strong>animated explainer video</strong> is a short, professionally produced video — typically 60 to 90 seconds — that uses custom animation, voiceover, and sound design to explain your product or service clearly and compellingly. If your product is complex, if your sales team spends time explaining what you do before they can sell, or if your homepage bounce rate is high, you need one. A well-produced explainer video solves all three of those problems simultaneously. It does the explaining so your team can focus on closing. It keeps visitors on your page longer. And it communicates your value proposition in the first 30 seconds before a reader decides to leave.</p></div></div><div><button><span>How much does an animated explainer video cost?</span><span><svg><line></line><line></line></svg></span></button><div><p>A complete animated explainer video from Magic Motion Studio starts at <strong><a href=\"/explainer-video-pricing/\">view our pricing</a> for the Standard plan</strong> and <strong>$5,000 for the Pro plan</strong>. Both prices are all-inclusive — script, voiceover, animation, sound design, and delivery are all included at that price. There are no add-ons, no hidden fees, and no change orders unless you request scope changes after production has begun. The market range for a comparable quality explainer video from a mid-market studio typically runs from $3,000 to $15,000. We are able to offer competitive pricing because of our streamlined production process and 10+ years of operational efficiency. View our <a href=\"/explainer-video-pricing/\">full pricing page</a> for a complete breakdown of what each plan includes.</p></div></div><div><button><span>How long does it take to produce an explainer video?</span><span><svg><line></line><line></line></svg></span></button><div><p>Magic Motion Studio delivers completed animated explainer videos in <strong>3 to 4 weeks from project kickoff</strong>. The timeline is structured as follows: Week 1 covers the strategy call, script writing, and your written script approval. Weeks 1 to 2 cover storyboard production and your visual approval before animation begins. Weeks 2 to 4 cover full animation production, professional voiceover recording, sound design, and final delivery. Most of our competitors quote 6 to 12 weeks for the same process. We have invested heavily in our production workflow specifically to cut that timeline in half without compromising quality. We have never missed a client deadline.</p></div></div><div><button><span>What animation styles do you offer?</span><span><svg><line></line><line></line></svg></span></button><div><p>Magic Motion Studio produces <strong><a href=\"/2d-animation/\">2D character animation</a></strong>, <strong><a href=\"/motion-graphics/\">motion graphics</a></strong>, <strong><a href=\"/anime-animation/\">anime-style animation</a></strong>, and <strong>corporate explainer videos</strong>. All four styles are available at the Standard (<a href=\"/explainer-video-pricing/\">view our pricing</a>) and Pro ($5,000) price points. 3D animation is available on a custom quote basis due to its separate rendering pipeline. Each style is built from scratch for your project — we do not use stock templates or pre-made assets from other projects. The visual language is entirely original and specific to your brand.</p></div></div><div><button><span>Do I own the animated video after it is delivered?</span><span><svg><line></line><line></line></svg></span></button><div><p>Yes. <strong>Full file ownership transfers to you upon final payment.</strong> You receive the completed animation in MP4 and MOV format at HD and 4K resolution. Pro plan clients also receive the complete source project files in the native animation software format. There are no licensing fees, no usage restrictions, no platform limitations, and no ongoing costs of any kind. You can use the video on your website, in paid advertising, on social media, in investor presentations, at trade shows, and anywhere else you choose — forever.</p></div></div><div><button><span>Do you write the script or do I need to provide one?</span><span><svg><line></line><line></line></svg></span></button><div><p><strong>We write the script for you.</strong> Custom scriptwriting is included in both the Standard and Pro plans at no additional cost. Our creative team writes a conversion-focused script based on what we learn in your strategy session. We study your product, your audience, your competitors, and your goal for the video before writing a single word. If you already have a script you are happy with, we can work from it — but in our experience, scripts written by our team that go through our internal revision process outperform client-written scripts in conversion testing. You review and approve the script before any production begins, and you can request changes at that stage.</p></div></div><div><button><span>How many revisions are included?</span><span><svg><line></line><line></line></svg></span></button><div><p>The <strong>Standard plan includes 2 revision rounds</strong> and the <strong>Pro plan includes 5 revision rounds</strong>. Each revision round applies to the current production stage — script, storyboard, or animation. We do not move forward from one stage to the next without your written approval. Additional revision rounds beyond your plan limit can be added at a flat rate per round. In practice, most of our projects are completed within the included revision rounds because our structured approval process at each milestone catches issues before they compound into larger changes later in production.</p></div></div><div><button><span>What information do you need to get started?</span><span><svg><line></line><line></line></svg></span></button><div><p>To start your project, we need a basic understanding of your product or service, your target audience, and your goal for the video. Everything else — the script, the visual concept, the voiceover direction, and the animation style — is developed collaboratively during your strategy session. You do not need to provide a script, a storyboard, or any creative assets before we begin. If you have existing brand assets such as a logo, color palette, or brand guidelines, we will incorporate them. If you do not, we will create a visual language from scratch. The best way to start is to <a href=\"/contact/\">fill out our project brief</a> and book a free 30-minute strategy call.</p></div></div><div><button><span>Can I use the explainer video for paid advertising?</span><span><svg><line></line><line></line></svg></span></button><div><p>Yes, and it is one of the highest-performing uses of an explainer video. The completed video is yours to use on any platform including <strong>YouTube, Meta, Google Display, LinkedIn, TikTok, and connected TV</strong>. Pro plan clients also receive 15-second and 30-second cutdowns that are pre-formatted for paid advertising platforms. These shorter versions follow the same visual language as the main video and are optimized for the first 5-second hook that determines whether a viewer skips your ad. If you plan to run paid video campaigns, we strongly recommend the Pro plan specifically for the cutdowns.</p></div></div><div><button><span>Do you offer discounts for multiple videos or series?</span><span><svg><line></line><line></line></svg></span></button><div><p>Yes. Series discounts are available for clients booking three or more videos at the same time. The discount structure depends on the total scope, animation style, and whether the videos share visual assets such as characters, environments, or design systems. If you are planning a multi-video campaign, an onboarding video series, or an investor content package, <a href=\"/contact/\">contact us</a> with the details and we will provide a custom quote that reflects the bundled scope. Series projects also benefit from a unified visual language across all videos, which reduces production time and cost per video significantly.</p></div></div></div></div></section></div>",
+      "eyebrow": "FAQ"
+    },
+    {
+      "kind": "prose",
+      "heading": "Ready to start your explainer video?",
+      "html": "<div><section><div><div>Free strategy call. No obligations.</div><h2>Ready to start your <span>explainer video?</span></h2><p> Tell us about your project and we will get back to you within 24 hours with a <strong>scope, timeline, and fixed price.</strong> No commitments until you approve everything. </p><div><a href=\"/contact/\">Start Your Project</a><a href=\"/pricing/\">View Pricing First</a></div><div><div><svg><polyline></polyline></svg> Fixed price, always </div><div><svg><polyline></polyline></svg> Delivered in 3 to 4 weeks </div><div><svg><polyline></polyline></svg> You own all files </div><div><svg><polyline></polyline></svg> 1,000+ videos produced </div></div></div></section></div>",
+      "eyebrow": "Free strategy call. No obligations."
+    }
+  ],
+  "date": "2026-07-02T00:00:04Z",
+  "modified": "2026-10-25T12:01:07Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Explainer Video"
+  }
+}

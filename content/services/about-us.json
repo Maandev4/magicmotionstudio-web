@@ -1,0 +1,125 @@
+{
+  "variant": "live",
+  "heroStyle": "home",
+  "heroExtras": false,
+  "pricingCategory": "explainer",
+  "preselect": "Not sure",
+  "trustLabel": "",
+  "wall": [
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/bitzer-720.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "INCO Academy",
+      "poster": "/wall/stills/inco-presenter.webp",
+      "youtube": "qxxNJQgj1L8"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-backpack.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-pair.webp",
+      "youtube": "tF6wMh8M2Bw"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/stills/bitzer-house.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-island.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard-2.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-closeup.webp",
+      "youtube": "tF6wMh8M2Bw"
+    }
+  ],
+  "workRows": [],
+  "related": [
+    "/2d-animation-for-marketing/",
+    "/toon-boom-harmony-vs-clip-studio-paint/",
+    "/how-much-does-an-explainer-video-really-cost-in-2026/"
+  ],
+  "processImages": [],
+  "sections": {
+    "hero": 0,
+    "process": -1,
+    "faq": -1,
+    "decor": []
+  },
+  "blocks": {
+    "what": {
+      "tone": "white",
+      "intro": "sentence"
+    },
+    "content2": {
+      "tone": "panel"
+    },
+    "content3": {
+      "tone": "white"
+    },
+    "content4": {
+      "tone": "white"
+    },
+    "content5": {
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "content6": {
+      "tone": "white",
+      "intro": "sentence"
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "what",
+    "content2",
+    "content3",
+    "content5",
+    "content6",
+    "reviews"
+  ],
+  "skip": [
+    "content4"
+  ],
+  "closing": "cta",
+  "edits": [
+    {
+      "find": "<div><div><div>10<span>+</span></div><div>Years in business</div></div><div><div>1,000<span>+</span></div><div>Videos produced</div></div><div><div>50<span>+</span></div><div>Industries served</div></div></div>",
+      "replace": "",
+      "note": "Owner 2026-12-03: clean hero; hero stats removed (repeat the trust band)"
+    },
+    {
+      "find": "<div><span>2016</span><div>Founded in New York</div><div></div><div><div><div><svg><polyline></polyline></svg></div><span>Toon Boom Harmony workflow</span></div><div><div><svg><polyline></polyline></svg></div><span>Delivery in 3 to 4 weeks</span></div><div><div><svg><polyline></polyline></svg></div><span>100% file ownership transferred</span></div><div><div><svg><polyline></polyline></svg></div><span>Starting at <a href=\"/explainer-video-pricing/\">view our pricing</a> per video</span></div></div></div>",
+      "replace": "",
+      "note": "Owner 2026-12-03: clean hero; founded card, ticks and pricing line removed"
+    }
+  ],
+  "closingExtras": false,
+  "closingIntro": false,
+  "relatedHeading": "Related articles"
+}

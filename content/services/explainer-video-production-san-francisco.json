@@ -1,0 +1,277 @@
+{
+  "variant": "live",
+  "pricingCategory": "explainer",
+  "preselect": "Explainer",
+  "wall": [
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/bitzer-720.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "INCO Academy",
+      "poster": "/wall/stills/inco-presenter.webp",
+      "youtube": "qxxNJQgj1L8"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-backpack.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-pair.webp",
+      "youtube": "tF6wMh8M2Bw"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/stills/bitzer-house.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-island.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard-2.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-closeup.webp",
+      "youtube": "tF6wMh8M2Bw"
+    }
+  ],
+  "workRows": [
+    "bitzer-ag",
+    "enter-tech",
+    "llc-booster",
+    "homes-by-westbay",
+    "bee-bot"
+  ],
+  "related": [
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
+  ],
+  "processImages": [],
+  "sections": {
+    "hero": 0,
+    "process": -1,
+    "faq": 6,
+    "decor": []
+  },
+  "blocks": {
+    "what": {
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "uses": {
+      "tone": "white",
+      "intro": "sentence",
+      "carousel": true,
+      "teaser": 2
+    },
+    "why": {
+      "tone": "panel",
+      "intro": "sentence",
+      "compareRows": 6,
+      "reasonIcons": [
+        "briefcase",
+        "clock",
+        "sparkles",
+        "users",
+        "compass",
+        "pen"
+      ]
+    },
+    "content3": {
+      "tone": "ink",
+      "intro": "sentence",
+      "area": true
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "changes",
+    "work",
+    "pricing",
+    "reviews",
+    "band",
+    "what",
+    "uses",
+    "why",
+    "content3",
+    "faq"
+  ],
+  "closing": "cta",
+  "edits": [
+    {
+      "find": "Magic Motion Studio produces custom 2D animated explainer videos for SF startups and Bay Area businesses, delivering the complete package (script, voiceover, animation, and all-format cuts) in 14 business days.",
+      "replace": "Magic Motion Studio produces custom 2D animated explainer videos for SF startups and Bay Area businesses, delivering the complete package (script, voiceover, animation, and all-format cuts) in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "No in-person meetings, no commute, and delivery in 14 business days, faster than Sandwich Video, Thinkmojo, or any other SF studio quotes publicly, and at a fraction of their price.",
+      "replace": "No in-person meetings, no commute, and delivery in 3 to 4 weeks, faster than Sandwich Video, Thinkmojo, or any other SF studio quotes publicly, and at a fraction of their price.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "For YC founders approaching Demo Day or SF startups on a product launch deadline, the 14-day turnaround is the only timeline that actually fits.",
+      "replace": "For YC founders approaching Demo Day or SF startups on a product launch deadline, the 3 to 4 week turnaround is the only timeline that actually fits.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "For YC founders approaching Demo Day or SF startups on a product launch deadline, the 14-day timeline fits the window that most studios cannot.",
+      "replace": "For YC founders approaching Demo Day or SF startups on a product launch deadline, the 3 to 4 week timeline fits the window that most studios cannot.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 business days from brief to final file, including script, voiceover, animation, and all-format cuts.",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from brief to final file, including script, voiceover, animation, and all-format cuts.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Our 14-day production timeline is built for tight product launch windows including YC Demo Day.",
+      "replace": "Our 3 to 4 week production timeline is built for tight product launch windows including YC Demo Day.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": ", delivers in 14 business days, and shows you a full portfolio before you commit to anything.",
+      "replace": ", delivers in 3 to 4 weeks, and shows you a full portfolio before you commit to anything.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 days from approved brief to final delivery.",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from approved brief to final delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Same process, same pricing, same 14-day delivery wherever your team is based.",
+      "replace": "Same process, same pricing, same 3 to 4 week delivery wherever your team is based.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Magic Motion Studio delivers from brief to final file in 14 business days,",
+      "replace": "Magic Motion Studio delivers from brief to final file in 3 to 4 weeks,",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Magic Motion Studio's 14-day timeline was built for exactly this sprint.",
+      "replace": "Magic Motion Studio's 3 to 4 week timeline was built for exactly this sprint.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": ", guarantees 14-day delivery, and shows a full",
+      "replace": ", guarantees 3 to 4 week delivery, and shows a full",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Your San Francisco explainer video in 14 days.",
+      "replace": "Your San Francisco explainer video in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14 days, no SoMa or Mission District overhead",
+      "replace": "3 to 4 weeks, no SoMa or Mission District overhead",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "and full delivery in 14 business days.",
+      "replace": "and full delivery in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "<strong>14 business days</strong>",
+      "replace": "<strong>3 to 4 weeks</strong>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2"
+    },
+    {
+      "find": "<strong>14-day delivery,</strong>",
+      "replace": "<strong>3 to 4 week delivery,</strong>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2"
+    },
+    {
+      "find": "<div>14<span> days</span></div>",
+      "replace": "<div>3 to 4<span> weeks</span></div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: stat tile (and the 500+ to 1,000+ fix)"
+    },
+    {
+      "find": "<span>14 business days</span>",
+      "replace": "<span>3 to 4 weeks</span>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our column in the market comparison table"
+    },
+    {
+      "find": "14 days fits Demo Day",
+      "replace": "3 to 4 weeks fits Demo Day",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14-day delivery.",
+      "replace": "3 to 4 week delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": ">Day 10<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": ">Day 14<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": ">Day 1<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": ">Day 3<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": ">Day 6<",
+      "replace": "><",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": ", faster than Sandwich Video, Thinkmojo, or any other SF studio quotes publicly",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R6: named competitors and an unverifiable speed claim removed"
+    },
+    {
+      "find": "guarantees 3 to 4 week delivery",
+      "replace": "confirms 3 to 4 week delivery",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
+    },
+    {
+      "find": "same 14-business-day delivery, no matter where",
+      "replace": "same 3 to 4 week delivery, no matter where",
+      "note": "R2 (owner standing rule): our delivery as a day count → 3 to 4 weeks (2026-12-03)"
+    }
+  ],
+  "reviewStats": false,
+  "relatedHeading": "Related articles",
+  "skip": [
+    "content2"
+  ],
+  "cleanHero": true,
+  "closingExtras": false,
+  "closingIntro": false,
+  "heroStyle": "home"
+}

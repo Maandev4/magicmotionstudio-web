@@ -1,0 +1,1179 @@
+{
+  "path": "/",
+  "wpId": 28605,
+  "type": "page",
+  "template": "home",
+  "seo": {
+    "title": "Animated Explainer Video Company | Magic Motion Studio",
+    "description": "Animated explainer video company producing 2D, anime, motion graphics and 3D animation for brands worldwide. 1000+ videos. From $2,500. Free strategy call.",
+    "canonical": "https://magicmotionstudio.com/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "website",
+      "og:title": "Animated Explainer Video Company | Magic Motion Studio",
+      "og:description": "2D Animation",
+      "og:url": "https://magicmotionstudio.com/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-25T11:41:44+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Explainer Video",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-05-26T07:43:44+00:00",
+      "article:modified_time": "2026-10-25T11:41:44+00:00",
+      "og:video": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Animated Explainer Video Company | Magic Motion Studio",
+      "twitter:description": "Animated explainer video company producing 2D, anime, motion graphics and 3D animation for brands worldwide. 1000+ videos. From $2,500. Free strategy call.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Written by",
+      "twitter:data1": "magicmotionstudio.com",
+      "twitter:label2": "Time to read",
+      "twitter:data2": "11 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://magicmotionstudio.com/?s={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/#webpage",
+          "url": "https://magicmotionstudio.com/",
+          "name": "Animated Explainer Video Company | Magic Motion Studio",
+          "datePublished": "2026-05-26T07:43:44+00:00",
+          "dateModified": "2026-10-25T11:41:44+00:00",
+          "about": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Animated Explainer Video Company | Magic Motion Studio",
+          "description": "Animated explainer video company producing 2D, anime, motion graphics and 3D animation for brands worldwide. 1000+ videos. From $2,500. Free strategy call.",
+          "datePublished": "2026-05-26T07:43:44+00:00",
+          "dateModified": "2026-10-25T11:41:44+00:00",
+          "keywords": "Explainer Video",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Animated Explainer Video Company | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/#schema-297450",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
+      },
+      "description": "Professional 2D animation and explainer video production company serving startups, SaaS brands, and enterprises worldwide. Packages from $1,500 with 14-day turnaround.",
+      "email": "info@magicmotionstudio.com",
+      "areaServed": "Worldwide",
+      "sameAs": [
+        "https://www.linkedin.com/company/magic-motion-studio",
+        "https://www.trustpilot.com/review/magicmotionstudio.com"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://magicmotionstudio.com/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Animated Explainer Video Production — Magic Motion Studio Showreel",
+      "description": "A showcase of animated explainer video production by Magic Motion Studio. Custom 2D animation, character animation, and motion graphics for SaaS, startups, and enterprise brands.",
+      "thumbnailUrl": "https://img.youtube.com/vi/3NZpFHLn_yQ/maxresdefault.jpg",
+      "uploadDate": "2024-03-01T00:00:00+00:00",
+      "duration": "PT2M",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "contentUrl": "https://www.youtube.com/watch?v=3NZpFHLn_yQ",
+      "embedUrl": "https://www.youtube.com/embed/3NZpFHLn_yQ"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "2D Animation Studio Portfolio — Magic Motion Studio",
+      "description": "Professional 2D animation portfolio from Magic Motion Studio. Character animation, explainer videos, and motion graphics delivered in 14 days from $1,500.",
+      "thumbnailUrl": "https://img.youtube.com/vi/mxRJSxHpsD4/maxresdefault.jpg",
+      "uploadDate": "2024-03-01T00:00:00+00:00",
+      "duration": "PT1M30S",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "contentUrl": "https://www.youtube.com/watch?v=mxRJSxHpsD4",
+      "embedUrl": "https://www.youtube.com/embed/mxRJSxHpsD4"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Custom Animated Explainer Video — Magic Motion Studio",
+      "description": "Custom animated explainer video produced by Magic Motion Studio. Professional 2D animation with voiceover, sound design, and motion graphics.",
+      "thumbnailUrl": "https://img.youtube.com/vi/Awsj01n5sNY/maxresdefault.jpg",
+      "uploadDate": "2024-06-01T00:00:00+00:00",
+      "duration": "PT1M",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "contentUrl": "https://www.youtube.com/watch?v=Awsj01n5sNY",
+      "embedUrl": "https://www.youtube.com/embed/Awsj01n5sNY"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Motion Graphics & Brand Animation — Magic Motion Studio",
+      "description": "Motion graphics and brand animation produced by Magic Motion Studio. Professional animated video content for SaaS products, startups, and digital brands.",
+      "thumbnailUrl": "https://img.youtube.com/vi/xNGYuMAsJ7k/maxresdefault.jpg",
+      "uploadDate": "2024-06-01T00:00:00+00:00",
+      "duration": "PT1M",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "contentUrl": "https://www.youtube.com/watch?v=xNGYuMAsJ7k",
+      "embedUrl": "https://www.youtube.com/embed/xNGYuMAsJ7k"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Explainer Video Production Sample — Magic Motion Studio",
+      "description": "Sample explainer video production from Magic Motion Studio. Full 2D animation with custom character design, voiceover, and sound design. Packages from $1,500.",
+      "thumbnailUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png",
+      "uploadDate": "2024-03-01T00:00:00+00:00",
+      "duration": "PT1M30S",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/EP-01.mp4"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Anime-Style Animation — Japan Style 2D Animation by Magic Motion Studio",
+      "description": "Anime-style 2D animation produced by Magic Motion Studio using frame-by-frame technique in Toon Boom Harmony and Clip Studio Paint. Professional anime promotional video production.",
+      "thumbnailUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png",
+      "uploadDate": "2024-03-01T00:00:00+00:00",
+      "duration": "PT1M",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Japan-Style-Anime.mp4"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Story Animation — Narrative 2D Animation by Magic Motion Studio",
+      "description": "Narrative story animation produced by Magic Motion Studio. Custom 2D character animation with original storytelling, voiceover, and professional sound design.",
+      "thumbnailUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png",
+      "uploadDate": "2024-03-01T00:00:00+00:00",
+      "duration": "PT2M",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Story-animation-Final.mp4"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Animated Brand Video — Motion Graphics Production by Magic Motion Studio",
+      "description": "Animated brand video and motion graphics production by Magic Motion Studio. Custom animation for digital marketing, social media, and product promotion.",
+      "thumbnailUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png",
+      "uploadDate": "2024-03-01T00:00:00+00:00",
+      "duration": "PT1M",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/videoplayback_3.mp4"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Creative Animation Production — Magic Motion Studio Portfolio",
+      "description": "Creative animation production sample from Magic Motion Studio. Custom 2D animated video content for brands, social media, and digital campaigns.",
+      "thumbnailUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png",
+      "uploadDate": "2025-12-01T00:00:00+00:00",
+      "duration": "PT30S",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Logo-01.png"
+        }
+      },
+      "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2025/12/Meme4_Animation-1223.mp4"
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": [
+            "LocalBusiness",
+            "ProfessionalService"
+          ],
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio"
+          },
+          "image": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+          "description": "Chicago-based animation studio specializing in 2D animation, animated explainer videos, anime animation, and motion graphics for brands worldwide.",
+          "email": "info@magicmotionstudio.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Chicago",
+            "addressLocality": "Chicago",
+            "addressRegion": "IL",
+            "postalCode": "60601",
+            "addressCountry": "US"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "41.8781",
+            "longitude": "-87.6298"
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+              ],
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          ],
+          "priceRange": "$$",
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "United States"
+            },
+            {
+              "@type": "Country",
+              "name": "Canada"
+            },
+            {
+              "@type": "Country",
+              "name": "United Kingdom"
+            }
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Animation Services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Animated Explainer Video",
+                  "url": "https://magicmotionstudio.com/animated-explainer-video/"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "2D Animation",
+                  "url": "https://magicmotionstudio.com/2d-animation/"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Anime Animation",
+                  "url": "https://magicmotionstudio.com/anime-animation/"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Motion Graphics",
+                  "url": "https://magicmotionstudio.com/motion-graphics/"
+                }
+              }
+            ]
+          },
+          "sameAs": [
+            "#",
+            "#",
+            "#",
+            "#"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://magicmotionstudio.com/?s={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is an animated explainer video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An animated explainer video is a short, engaging video typically 60 to 90 seconds long that uses animation, motion graphics, or character illustration to explain a product, service, or concept clearly. Explainer videos are the most effective format for communicating complex ideas quickly. According to Wyzowl's 2026 State of Video Marketing report, 96% of people have watched an explainer video to learn more about a product or service."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does an animated explainer video cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Animated explainer video pricing depends on length, animation style, and production complexity. At Magic Motion Studio, explainer videos start at $2,500 for a 60-second 2D animation. Mid-market studios typically charge $7,500 to $15,000 per video. Premium agencies charge $15,000 to $50,000 or more. We offer full production including scriptwriting, voiceover, animation, and sound design at a fraction of what larger studios charge, without compromising on broadcast quality."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should an explainer video be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The ideal explainer video length is 60 to 90 seconds for most marketing use cases. This is long enough to communicate your value proposition, demonstrate your product, and include a clear call to action, while short enough to retain attention on websites, social media, and landing pages. For more complex products like enterprise software or medical devices, 90 seconds to 2 minutes is appropriate. We write every explainer video script to the exact length required for your specific goal and platform."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to produce an animated explainer video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Magic Motion Studio delivers complete animated explainer videos in 3 to 4 weeks, from approved brief to final file delivery. Most other studios quote 6 to 10 weeks. Our structured 4-phase production process runs scriptwriting, animation, and voiceover simultaneously to hit the faster timeline without cutting corners. Rush delivery options are available for campaigns with hard deadlines."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What types of animated explainer videos do you produce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Magic Motion Studio produces 2D animated explainer videos, motion graphics explainers, anime-style brand films, 3D product animation, corporate training videos, SaaS product demos, startup pitch videos, and character-driven brand stories. We are one of the only US animation studios offering authentic anime-style animation for commercial explainer video production alongside traditional 2D and motion graphics styles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I own the files after my explainer video is complete?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You get full rights to the final video once it is paid for. Source files are available on request for an additional fee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you produce anime-style explainer videos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Magic Motion Studio is one of the only commercial animation studios in the United States producing genuine anime-style animation for brands. This includes character-driven product explainer videos, anime-style brand films, gaming trailers, and youth-focused marketing content. Our anime animation is produced in Toon Boom Harmony, the same software used by professional anime production studios, which means authentic movement, character expression, and visual quality."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What makes an explainer video effective?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An effective explainer video combines three elements: a conversion-focused script that leads with the problem your audience recognizes, a visual style that matches your brand and holds attention, and a single clear call to action at the end. At Magic Motion Studio, every explainer video script is built around a specific conversion goal before any animation begins. Our explainer videos average a 3-minute watch time across 2M+ views on client platforms, which is significantly above industry benchmarks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer revisions on explainer videos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You get up to 3 revision rounds per stage: script, storyboard, and animation. We do not move to the next stage without your written approval."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What information do I need to get started on my explainer video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "To get started, all we need is a brief description of your product or service, your target audience, the platform where the explainer video will be used, your approximate budget, and your delivery deadline. We provide a free 30-minute strategy call where we build the brief together, then deliver a fixed-fee quote within 24 hours. No long forms, no lengthy discovery documents. Contact us and we will handle everything from there."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "description": "Animated explainer video company producing 2D animation, anime-style video, motion graphics, and 3D animation for brands worldwide.",
+          "inLanguage": "en-US",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://magicmotionstudio.com/?s={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "alternateName": "MMS",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/magic-motion-studio-logo.png",
+            "width": 400,
+            "height": 100,
+            "caption": "Magic Motion Studio"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/#logo"
+          },
+          "email": "info@magicmotionstudio.com",
+          "description": "Magic Motion Studio is an animated explainer video company delivering broadcast-quality 2D animation, anime-style video, motion graphics, corporate video animation, and 3D animation. 1,000+ videos produced. 10+ years. 2M+ views on client platforms. 5-star reviews.",
+          "foundingDate": "2014",
+          "areaServed": {
+            "@type": "GeoShape",
+            "name": "Worldwide"
+          },
+          "knowsAbout": [
+            "Animated Explainer Video",
+            "2D Animation",
+            "Anime Animation",
+            "Motion Graphics",
+            "3D Animation",
+            "Corporate Video Animation",
+            "SaaS Explainer Video",
+            "Startup Video Production"
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "Customer Service",
+            "email": "info@magicmotionstudio.com",
+            "availableLanguage": "English",
+            "hoursAvailable": {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+              ],
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          },
+          "sameAs": [
+            "https://www.youtube.com/@magicmotionstudio",
+            "https://www.instagram.com/magicmotionstudio",
+            "https://www.linkedin.com/company/magic-motion-studio",
+            "https://twitter.com/magicmotionstudio"
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/explainer-video-production/#service",
+          "name": "Animated Explainer Video Production",
+          "serviceType": "Video Production",
+          "description": "Custom animated explainer videos from 60 to 90 seconds. Built to increase sign-ups, demos, and sales. Delivered in 3 to 4 weeks starting at published pricing. Used by SaaS brands, startups, and Fortune 500 marketing teams worldwide.",
+          "url": "https://magicmotionstudio.com/explainer-video-production/",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": {
+            "@type": "GeoShape",
+            "name": "Worldwide"
+          },
+          "offers": {
+            "@type": "Offer",
+            "priceCurrency": "USD",
+            "price": 2500,
+            "description": "Starting price for a complete animated explainer video",
+            "eligibleRegion": {
+              "@type": "GeoShape",
+              "name": "Worldwide"
+            }
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio/#service",
+          "name": "Anime Animation for Brands",
+          "serviceType": "Animation Production",
+          "description": "Authentic anime-style animation for commercial brands. Character-driven brand stories, product reveals, and gaming trailers. One of the only US studios producing genuine anime animation for marketing campaigns.",
+          "url": "https://magicmotionstudio.com/anime-animation-studio/",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": {
+            "@type": "GeoShape",
+            "name": "Worldwide"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/2d-animation-studio/#service",
+          "name": "2D Animation Studio",
+          "serviceType": "Animation Production",
+          "description": "Frame-by-frame 2D character animation produced in Toon Boom Harmony — the same pipeline used by Warner Bros and Disney. Broadcast-quality 2D animation for any screen or platform.",
+          "url": "https://magicmotionstudio.com/2d-animation-studio/",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": {
+            "@type": "GeoShape",
+            "name": "Worldwide"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/motion-graphics/#service",
+          "name": "Motion Graphics Animation",
+          "serviceType": "Video Production",
+          "description": "Data visualizations, UI animations, logo reveals, and kinetic typography. Dynamic motion graphics content optimized for web, social media, and investor presentations.",
+          "url": "https://magicmotionstudio.com/motion-graphics/",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": {
+            "@type": "GeoShape",
+            "name": "Worldwide"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/corporate-explainer-video/#service",
+          "name": "Corporate Video Animation",
+          "serviceType": "Video Production",
+          "description": "Animated corporate videos for internal training, onboarding, compliance, and investor relations. Engaging and watchable animation for every audience and every screen.",
+          "url": "https://magicmotionstudio.com/corporate-explainer-video/",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": {
+            "@type": "GeoShape",
+            "name": "Worldwide"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/3d-animation/#service",
+          "name": "3D Animation and Visualization",
+          "serviceType": "Animation Production",
+          "description": "Photorealistic 3D product animations, architectural visualizations, and character animation for product launches. Built for eCommerce, architecture, and tech hardware brands.",
+          "url": "https://magicmotionstudio.com/3d-animation/",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": {
+            "@type": "GeoShape",
+            "name": "Worldwide"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "@id": "https://magicmotionstudio.com/#video-westbay",
+          "name": "Homes by WestBay – Mortgage Tips Animation | Real Estate Explainer Video",
+          "description": "An animated motion graphics explainer video produced by Magic Motion Studio for Homes by WestBay, Tampa Bay's largest private home builder. The video guides new home buyers through mortgage tips and the home buying process in a whimsical, engaging animation style.",
+          "thumbnailUrl": "https://magicmotionstudio.com/wp-content/uploads/2026/06/homes-by-westbay-mortgage-tips-animation-scene-01-magic-motion-studio.jpg",
+          "contentUrl": "https://www.youtube.com/watch?v=p7Cm0RlP62o",
+          "embedUrl": "https://www.youtube.com/embed/p7Cm0RlP62o",
+          "uploadDate": "2019-10-01",
+          "duration": "PT2M",
+          "genre": "Explainer Video",
+          "inLanguage": "en",
+          "isFamilyFriendly": true,
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "@id": "https://magicmotionstudio.com/#video-bitzer",
+          "name": "Bitzer AG – Animated Explainer Video | Magic Motion Studio",
+          "description": "An animated explainer video produced by Magic Motion Studio for Bitzer AG, a global leader in refrigeration and air conditioning compressors. The video communicates Bitzer's product value proposition and technology through clear, compelling animation.",
+          "thumbnailUrl": "https://img.youtube.com/vi/tHPLhVwOXhg/maxresdefault.jpg",
+          "contentUrl": "https://www.youtube.com/watch?v=tHPLhVwOXhg",
+          "embedUrl": "https://www.youtube.com/embed/tHPLhVwOXhg",
+          "uploadDate": "2022-03-01",
+          "duration": "PT2M",
+          "genre": "Explainer Video",
+          "inLanguage": "en",
+          "isFamilyFriendly": true,
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "@id": "https://magicmotionstudio.com/#video-entertech",
+          "name": "Enter Tech – Animated Explainer Video | Magic Motion Studio",
+          "description": "An animated explainer video produced by Magic Motion Studio for Enter Tech. The video breaks down a complex technology product into a clear, engaging animated story that drives audience understanding and conversion.",
+          "thumbnailUrl": "https://img.youtube.com/vi/Zwgd72-fbGU/maxresdefault.jpg",
+          "contentUrl": "https://www.youtube.com/watch?v=Zwgd72-fbGU",
+          "embedUrl": "https://www.youtube.com/embed/Zwgd72-fbGU",
+          "uploadDate": "2023-06-01",
+          "duration": "PT90S",
+          "genre": "Explainer Video",
+          "inLanguage": "en",
+          "isFamilyFriendly": true,
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "We create motionand animation thatconverts.",
+  "h1Html": "<span class=\"row1\">We create <span class=\"acc-pink\">motion</span></span><span class=\"row2\">and <span class=\"acc-gold\">animation</span> that</span><span class=\"row3\">converts.</span>",
+  "title": "Home",
+  "sections": [
+    {
+      "kind": "cta",
+      "html": "<div><section><div><div></div><p>We help SaaS, fintech, and healthcare brands turn complex products into explainer videos people actually watch and act on. 1000+ brands served.</p><div><a href=\"/animation-portfolio/\">See Our Work →</a><a href=\"/contact/\">Get a Free Quote →</a></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Home 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Home 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Home 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Home 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Home 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Home 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Home 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Home 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Home 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Home 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Home 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Home 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Home 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Home 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Home 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Home 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Home 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Home 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Home 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Home 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Home 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Home 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Home 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Home 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Home 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Home 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Home 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Home 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Home 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Home 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Home 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Home 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Home 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Home 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "The work we're proud of.",
+      "html": "<div><section><div><div><h2>The <span>work</span> we're proud of.</h2><p>We animate for everyone, from startup founders to global streaming platforms. Every project gets the same obsessive attention to craft, regardless of the budget.<br><br>Explainer videos, adult animated series, anime, sitcoms and everything in between. If it moves, we make it.<br><br><span>★★★★★</span>&nbsp; Only ever 5-star reviews.</p></div><div><iframe src=\"https://www.youtube.com/embed/qD6y6GNG0Dk\" title=\"Magic Motion Studio — 2D Animation Reel\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></div><div><div><a href=\"/bitzer-ag-animated-explainer-video/\"><img src=\"/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Bitzer AG 2D Corporate Explainer Video\" loading=\"lazy\" title=\"Home 35\"><div><div><svg><polygon></polygon></svg></div></div></a><div>Bitzer AG — Corporate Explainer</div></div><div><a href=\"/educational-animation-series/\"><img src=\"/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png\" alt=\"Enter Tech Educational Animation Series\" loading=\"lazy\" title=\"Home 36\"><div><div><svg><polygon></polygon></svg></div></div></a><div>Enter Tech — Educational Series</div></div><div><a href=\"/bee-bot-educational-animation/\"><img src=\"/wp-content/uploads/2026/06/beebot-character.png\" alt=\"Bee-Bot Educational Animation\" loading=\"lazy\" title=\"Home 37\"><div><div><svg><polygon></polygon></svg></div></div></a><div>Bee-Bot — Educational Animation Series</div></div></div><div><a href=\"/animation-portfolio/\">See All Projects →</a></div></div></section></div>",
+      "media": [
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "title": "Magic Motion Studio — 2D Animation Reel"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Bitzer AG 2D Corporate Explainer Video"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png",
+          "title": "Enter Tech Educational Animation Series"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/beebot-character.png",
+          "title": "Bee-Bot Educational Animation"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "html": "<div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Why 1000+ brands choose us over every other studio.",
+      "html": "<div><section><div><div><div>Why Magic Motion Studio</div><h2>Why <span>1000+</span> brands choose us over every other studio.</h2><p>Most animation studios deliver a video. We deliver a <strong>conversion asset</strong>. Every animated explainer video we produce is built around a single goal: making your audience take action. That is what separates a video that wins awards from a video that wins customers.</p><div><div><span>3-4wk</span><span>Average delivery for a complete animated explainer video, start to finish</span></div><div><span>$2,500</span><span>Starting price. Half the cost of most mid-market studios with no drop in quality</span></div><div><span>100%</span><span>File ownership transferred on final payment. No licensing fees, ever</span></div></div><a href=\"/contact/\">Get a free quote →</a></div><div><div><div><div><svg><polyline></polyline></svg></div><div><div>Toon Boom Harmony + After Effects Pipeline</div><p>The same software pipeline used by Warner Bros and Disney. Broadcast-quality animation without the Hollywood price tag or multi-year wait times.</p></div></div><div><div><svg><circle></circle><polyline></polyline></svg></div><div><div>3 to 4 Week Delivery. No Exceptions.</div><p>Our structured 4-phase process delivers broadcast-quality animated explainer videos in half the time most studios quote. We have never missed a deadline.</p></div></div><div><div><svg><path></path><polyline></polyline></svg></div><div><div>You Own 100% of Everything</div><p>Final MP4, source project files, character rigs, voiceover stems and all assets transfer to you on final payment. No licensing fees, no usage restrictions, no surprises.</p></div></div><div><div><svg><polygon></polygon></svg></div><div><div>Authentic Anime Animation</div><p>One of the only US animation studios producing genuine anime-style video for commercial brands. A differentiation no other explainer video studio can match or replicate.</p></div></div><div><div><svg><polyline></polyline></svg></div><div><div>Conversion-Focused Scripts</div><p>Every explainer video script is built around a call to action. Our videos average a 3-minute watch time across 2M+ views on client platforms, because the script earns every second of attention.</p></div></div><div><div><svg><polyline></polyline><path></path></svg></div><div><div>Revisions at Every Stage</div><p>Script, storyboard, animation, final delivery. We do not move forward without your approval and you get 3 revision rounds per stage (script, storyboard, animation).</p></div></div></div></div></div></section></div>",
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "prose",
+      "heading": "From brief to broadcast in 4 steps.",
+      "html": "<div><section><div><div><div>Our Process</div><h2>From brief to <span>broadcast</span> in 4 steps.</h2><p>A structured process that delivers broadcast-quality animation in 3 to 4 weeks, every time.</p></div><div><div><div><div>01</div><div>Discovery &amp; Strategy</div><p>Free 30-minute strategy call. We learn your brand, audience, and conversion goal, then deliver a fixed-fee quote and full project timeline. No surprises, no hourly billing.</p></div><div><div><div><div></div><div></div><div></div></div><div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div><div></div></div></div></div><div><div><div>02</div><div>Script &amp; Storyboard</div><p>A conversion-focused script built around your call to action. Followed by a full visual storyboard. You approve every scene before animation begins.</p></div><div><div></div><div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div><div>✦</div></div></div><div><div><div>03</div><div>Animation &amp; Voiceover</div><p>Full production runs in parallel. Professional voiceover casting, original sound design, and fluid animation all produced simultaneously to hit the 3 to 4 week window.</p></div><div><div><div><div></div><div></div><div></div><div></div><div></div></div><div><div></div><div></div><div></div></div><div><div></div><div></div><div></div></div></div></div></div><div><div><div>04</div><div>Deliver &amp; Launch</div><p>Final video delivered in all formats: MP4, MOV, GIF, and vertical social cuts. Source files transfer on final payment. Ready to publish on every platform from day one.</p></div><div><div><div><div></div><div><svg width=\"16\" height=\"16\"><polyline></polyline></svg></div><div><svg width=\"14\" height=\"14\"><path></path></svg></div></div><div><div></div><div></div><div></div><div></div><div></div></div></div></div></div></div></div></section></div>",
+      "eyebrow": "Our Process"
+    },
+    {
+      "kind": "testimonials",
+      "heading": "What clients say after we deliver.",
+      "html": "<div><section><div><p>Client reviews</p><h2>What clients say after we deliver.</h2><div><div><b>5.0</b><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span><span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span> reviews</span></div><div><button type=\"button\"><svg width=\"20\" height=\"20\"><path></path></svg></button><button type=\"button\"><svg width=\"20\" height=\"20\"><path></path></svg></button></div></div><div><article><div><div></div><div><div>Luis S.</div><div>Founder &amp; Creative Director, Coat Studio · Bronx, NY</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Sep 2023</span></div><div>“Samsara” anime short film teaser</div><p>“I had the privilege of working with Magic Motion Studio on a 2D animation project, and I must say, they surpassed all expectations. From the outset, their commitment to understanding the vision and nuances of the anime style I was looking for was evident. Communication is key in any project, and with this team, it was nothing short of stellar. They kept me in the loop at every stage, welcomed feedback with grace, and ensured that every detail was in alignment with my vision. It's rare to find a team that not only listens but also anticipates potential challenges and proactively addresses them. What truly stands out about Magic Motion Studio is the confidence they exude in their craft. And it's not just talk, they delivered in every sense of the word. The final product was a testament to their skill, dedication, and passion for animation. For anyone looking to bring their vision to life through animation, I wholeheartedly recommend Magic Motion Studio. Their expertise in the anime style is unparalleled, and their professionalism is unmatched. Thank you for an outstanding job. I look forward to our next collaboration!”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Kole S.</div><div>Client</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Aug 2025</span></div><div>Anime-style cinematic fantasy short (60 sec)</div><p>“Magic Motion Studio was a pleasure to work with. They communicated clearly, responded quickly to feedback, and brought real creativity to the animation process. From storyboards to backgrounds to final animation, they kept everything organized and delivered on time. The final result captured the vision perfectly, and I appreciated their dedication to making adjustments along the way. I'd highly recommend them to anyone looking for high-quality animation and would be happy to work with them again in the future.”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Angelo C.</div><div>Creator, Larry N’ Leonard · Tampa, FL</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Aug 2024</span></div><div>Animated series, 1-minute episodes</div><p>“This was by far my best experience. Communicative, professional, and more importantly efficient with A grade skill.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>J M.</div><div>Client · London, UK</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Apr 2024</span></div><div>1 to 2 minute story animation</div><p>“Amazing work and amazing experience working with Magic Motion Studio. The work and efforts are unmatched and truly admirable. Loyal, hardworking team who will get the job done to a professional level and ensure you as a client are happy. Wouldn't hire any one else. Amazing team who I cannot credit enough!”</p><button type=\"button\">Read more</button><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Tiny Pixel Creative</div><div>Animation studio</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Nov 2023</span></div><div>2D animation, recurring work</div><p>“Incredibly talented animator with access to an equally talented team. Highly recommend Magic Motion Studio's services to anyone in need of quality animation work. I will definitely be hiring again in the future!”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Azhar M.</div><div>Learning Roots</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Nov 2025</span></div><div>Promotional video (Character Animator + After Effects)</div><p>“Professional and courteous; we were very happy with Magic Motion Studio's work and their ability to make required adjustments.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Par J.</div><div>Client</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Oct 2024</span></div><div>Animations in Frank Miller style</div><p>“Fast communication and really good animators.”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article><article><div><div></div><div><div>Ulmeken N.</div><div>Horizon Holdings · Dubai, UAE</div></div><svg width=\"22\" height=\"22\"><path></path><path></path><path></path><path></path></svg></div><div><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><svg width=\"16\" height=\"16\"><path></path></svg><span>Jul 2023</span></div><div>YouTube video editing</div><p>“Great team for your video editing needs! Good communication skills and great attention to detail. Recommended!”</p><div><svg width=\"16\" height=\"16\"><path></path><path></path><path></path><path></path></svg><span>Posted on <span><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></span></div></article></div><div></div></div></section></div>",
+      "eyebrow": "Client reviews"
+    },
+    {
+      "kind": "prose",
+      "heading": "Animation built foryour industry.",
+      "html": "<div><section><div><div>Industry Expertise</div><div><h2>Animation built for<br>your <span>industry.</span></h2><p>We do not produce generic videos. Every <strong>animated explainer video</strong> is built around your industry's specific language, buyer psychology, and conversion goals. We have produced explainer videos for over 20 sectors.</p></div><div><a href=\"/saas-explainer-video/\"><span>💻</span><div>SaaS &amp; Software</div><p>Turn complex product features into 90-second explainer videos that boost trial sign-ups, reduce support volume, and improve user activation rates. Built for B2B and B2C software brands at every growth stage.</p><span>Explore SaaS videos →</span></a><a href=\"/saas-explainer-video/\"><span>🚀</span><div>Startups</div><p>Pitch-perfect explainer videos that raise funding, acquire early users, and build brand presence from day one. Ideal for YC, Techstars, and seed-stage companies that need to communicate complex value instantly.</p><span>Explore startup videos →</span></a><a href=\"/corporate-explainer-video/\"><span>📈</span><div>FinTech &amp; Finance</div><p>Animate complex financial products, regulatory compliance workflows, and app walkthroughs with the kind of clarity that builds trust and drives conversions in a high-scrutiny, compliance-sensitive sector.</p><span>Explore FinTech videos →</span></a><a href=\"/healthcare-explainer-video/\"><span>⚕️</span><div>Healthcare &amp; MedTech</div><p>Patient education videos, medical device explainers, and animations for regulated healthcare industries. We understand compliance requirements and make complex medical topics visually clear for any audience.</p><span>Explore healthcare videos →</span></a><a href=\"/explainer-video-production/\"><span>🛒</span><div>eCommerce &amp; Retail</div><p>Product animations that convert browsers into buyers on Shopify, Amazon, and DTC brand pages. Show customers what product photography cannot. Increase add-to-cart rates with engaging animated product explainer videos.</p><span>Explore eCommerce videos →</span></a><a href=\"/explainer-video-production/\"><span>🧠</span><div>AI &amp; Deep Tech</div><p>Simplify machine learning platforms, AI products, and deep tech solutions for non-technical buyers. The fastest-growing animation vertical in 2026. If your product is difficult to explain, animation is the solution.</p><span>Explore AI tech videos →</span></a></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Everything you need to knowbefore starting your project.",
+      "html": "<div><section><div><div>FAQ</div><h2>Everything you need to know<br>before starting your <span>project.</span></h2><div><div><button><span>What is an animated explainer video?</span><span><svg><line></line><line></line></svg></span></button><div><div><p>An animated explainer video is a short, engaging video typically 60 to 90 seconds long that uses animation, motion graphics, or character illustration to explain a product, service, or concept clearly and compellingly.</p><p>Explainer videos are the most effective format for communicating complex ideas quickly. According to Wyzowl's 2026 State of Video Marketing report, <strong>96% of people have watched an explainer video to learn more about a product or service</strong>, making it the dominant format for product education and brand awareness.</p></div></div></div><div><button><span>How much does an animated explainer video cost?</span><span><svg><line></line><line></line></svg></span></button><div><div><p>Animated explainer video pricing depends on animation style, length, and production complexity. At Magic Motion Studio, <strong>explainer videos start at $2,500</strong> for a 60-second 2D animation, including scriptwriting, storyboarding, voiceover, animation, and sound design.</p><p>Mid-market studios like Yum Yum and Vidico typically charge $7,500 to $15,000 per video. Premium agencies charge $15,000 to $50,000 or more. We offer the same broadcast quality at a significantly lower price point. <a href=\"/how-much-does-an-explainer-video-really-cost-in-2026/\">Read our full explainer video cost breakdown →</a></p></div></div></div><div><button><span>How long should an explainer video be?</span><span><svg><line></line><line></line></svg></span></button><div><div><p>The ideal explainer video length is <strong>60 to 90 seconds</strong> for most marketing use cases. This is long enough to communicate your value proposition and include a call to action, while short enough to retain attention on websites, social media, and landing pages.</p><p>For enterprise software or medical devices, 90 seconds to 2 minutes is appropriate. We write every explainer video script to the exact length your specific platform and conversion goal requires. <a href=\"/how-long-should-an-explainer-video-be/\">See the full platform-by-platform guide →</a></p></div></div></div><div><button><span>How long does it take to produce an animated explainer video?</span><span><svg><line></line><line></line></svg></span></button><div><div><p>Magic Motion Studio delivers complete <strong>animated explainer videos in 3 to 4 weeks</strong>, from approved brief to final file delivery. Most other studios quote 6 to 10 weeks for the same scope of work.</p><p>Our structured 4-phase process runs scriptwriting, animation, and voiceover simultaneously to hit the faster timeline without cutting corners on quality. Rush delivery is available for hard-deadline campaigns.</p></div></div></div><div><button><span>What types of animated videos do you produce?</span><span><svg><line></line><line></line></svg></span></button><div><div><p>We produce <a href=\"/explainer-video-production/\">2D animated explainer videos</a>, motion graphics, <a href=\"/anime-animation-studio/\">anime-style brand films</a>, 3D product animation, corporate training videos, SaaS product demos, startup pitch videos, and character-driven brand stories.</p><p>We are one of the only US animation studios offering <strong>authentic anime-style animation for commercial brands</strong> alongside traditional 2D and motion graphics explainer video production.</p></div></div></div><div><button><span>Do I own the files after my explainer video is complete?</span><span><svg><line></line><line></line></svg></span></button><div><div><p>Yes. You get <strong>full rights to the final video</strong> once it is paid for. Source files are available on request for an additional fee.</p></div></div></div><div><button><span>Can you produce anime-style explainer videos?</span><span><svg><line></line><line></line></svg></span></button><div><div><p>Yes. Magic Motion Studio is one of the only commercial animation studios in the United States producing <strong>genuine anime-style animation for brands</strong>. This includes character-driven product explainer videos, anime brand films, gaming trailers, and youth-focused marketing content.</p><p>Our anime animation is produced in Toon Boom Harmony, the same software used by professional anime studios worldwide, which means authentic movement, character expression, and visual quality. <a href=\"/anime-animation-studio/\">Learn more about our anime animation service →</a></p></div></div></div><div><button><span>What makes an explainer video actually effective?</span><span><svg><line></line><line></line></svg></span></button><div><div><p>An effective explainer video combines three elements: a <strong>conversion-focused script</strong> that leads with the problem your audience recognizes, a visual style that matches your brand and holds attention, and a single clear call to action at the end.</p><p>At Magic Motion Studio, every explainer video script is built around a specific conversion goal before any animation begins. According to Wyzowl 2026, <strong>93% of video marketers say video has helped increase user understanding of their product</strong>, but only when the script is built to explain rather than impress.</p></div></div></div><div><button><span>Do you offer revisions on explainer videos?</span><span><svg><line></line><line></line></svg></span></button><div><div><p>Yes. You get <strong>up to 3 revision rounds per stage</strong>: script, storyboard, and animation. We do not move to the next stage without your written approval.</p></div></div></div><div><button><span>What do I need to get started on my explainer video?</span><span><svg><line></line><line></line></svg></span></button><div><div><p>To get started, all we need is a brief description of your product or service, your target audience, the platform where the explainer video will be used, your approximate budget, and your delivery deadline.</p><p>We provide a <strong>free 30-minute strategy call</strong> where we build the project brief together, then deliver a fixed-fee quote within 24 hours. No long intake forms. <a href=\"/contact/\">Contact us and we will handle everything from there →</a></p></div></div></div></div><div> Still have questions? <strong>Email us at <a href=\"mailto:info@magicmotionstudio.com\">info@magicmotionstudio.com</a></strong> or <a href=\"/contact/\">book a free 30-minute strategy call</a>. We respond to all inquiries within 24 hours, Monday to Friday, 9am to 6pm CST. </div></div></section></div>",
+      "eyebrow": "FAQ"
+    },
+    {
+      "kind": "cta",
+      "heading": "Start a project with us",
+      "html": "<div><section><div><h2>Start a <span>project</span> with us</h2><p>We'd love to chat. No obligations, no hourly rates.<br>Just a free 30-minute strategy call to see what we can build together.</p><a href=\"/contact/\">Get started</a></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Learn beforeyou buy.",
+      "html": "<div><section><div><div>From the Blog</div><div><h2>Learn before<br>you <span>buy.</span></h2><a href=\"/blogs/\">View all articles →</a></div><div><a href=\"/how-long-should-an-explainer-video-be/\"><div>Strategy</div><div><div>How Long Should an Explainer Video Be in 2026?</div><p>60 seconds, 90 seconds, or 2 minutes? The right explainer video length depends on your goal, platform, and audience. Here is the data-backed breakdown by channel.</p><span>Read article →</span></div></a><a href=\"/how-to-write-an-explainer-video-script/\"><div>Scriptwriting</div><div><div>How to Write an Explainer Video Script That Converts</div><p>A weak script kills a great animated video before a single frame is produced. Learn the exact structure, hook formulas, and CTA techniques our writers use on every project.</p><span>Read article →</span></div></a><a href=\"/how-much-does-an-explainer-video-really-cost-in-2026/\"><div>Pricing</div><div><div>How Much Does an Explainer Video Really Cost in 2026?</div><p>From $500 freelancers to $50,000 agencies, we break down what you actually get at each price point, where the sweet spot is, and the hidden costs most quotes skip.</p><span>Read article →</span></div></a></div></div></section></div>"
+    }
+  ],
+  "date": "2026-05-26T07:43:44Z",
+  "modified": "2026-10-25T11:41:44Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Explainer Video"
+  }
+}

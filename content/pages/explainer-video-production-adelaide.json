@@ -1,0 +1,401 @@
+{
+  "path": "/explainer-video-production-adelaide/",
+  "wpId": 29763,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Explainer Video Production Adelaide | Proven 14-Day Delivery",
+    "description": "Explainer Video Production Adelaide startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 14 business days.",
+    "canonical": "https://magicmotionstudio.com/explainer-video-production-adelaide/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Explainer Video Production Adelaide",
+      "og:description": " Adelaide · South Australia · Remote-Friendly Explainer Video ProductionAdelaide Custom animated explainer videos for Adelaide's defence tech, health sciences, Lot Fourteen startups, and South Australian businesses. Script, voiceover, animation, and all social formats. Fixed price. 14-day",
+      "og:url": "https://magicmotionstudio.com/explainer-video-production-adelaide/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-07-21T11:58:09+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Explainer Video Production Adelaide",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-07-20T20:41:48+00:00",
+      "article:modified_time": "2026-07-21T11:58:09+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Explainer Video Production Adelaide | Proven 14-Day Delivery",
+      "twitter:description": "Explainer Video Production Adelaide startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 14 business days.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "10 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/explainer-video-production-adelaide/#webpage",
+          "url": "https://magicmotionstudio.com/explainer-video-production-adelaide/",
+          "name": "Explainer Video Production Adelaide | Proven 14-Day Delivery",
+          "datePublished": "2026-07-20T20:41:48+00:00",
+          "dateModified": "2026-07-21T11:58:09+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Explainer Video Production Adelaide | Proven 14-Day Delivery",
+          "keywords": "Explainer Video Production Adelaide",
+          "datePublished": "2026-07-20T20:41:48+00:00",
+          "dateModified": "2026-07-21T11:58:09+00:00",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Explainer Video Production Adelaide startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 14 business days.",
+          "name": "Explainer Video Production Adelaide | Proven 14-Day Delivery",
+          "@id": "https://magicmotionstudio.com/explainer-video-production-adelaide/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production-adelaide/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production-adelaide/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "name": "Magic Motion Studio",
+          "description": "Explainer video production for Adelaide businesses. Custom 2D animated explainer videos for defence tech, health sciences, Lot Fourteen startups, and South Australian brands. 14-day delivery from $1,500.",
+          "url": "https://magicmotionstudio.com/explainer-video-production-adelaide/",
+          "telephone": "+1-929-000-0000",
+          "email": "info@magicmotionstudio.com",
+          "foundingDate": "2014",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Adelaide"
+            },
+            {
+              "@type": "State",
+              "name": "South Australia"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "New York",
+            "addressRegion": "NY",
+            "addressCountry": "US"
+          },
+          "priceRange": "AU$1,500 to AU$15,000",
+          "serviceType": "Animated Explainer Video Production"
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does explainer video production in Adelaide cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Explainer video production for Adelaide businesses starts at AU$1,500 for a 60-second custom 2D animated video. All pricing is published upfront at our pricing page. The final cost depends on video length, animation complexity, and formats required. There are no hidden fees or hourly rates."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you work with Adelaide defence and defence tech companies?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We work with defence technology companies, aerospace manufacturers, and defence industry suppliers across Adelaide and South Australia. Explainer videos for defence brands explain complex engineering, systems integration, and technology capability to procurement teams, government stakeholders, and industry partners. All scripts are reviewed and approved by your team before production begins."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you produce explainer videos for Lot Fourteen startups?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We work with technology startups, scale-ups, and innovation companies based at Lot Fourteen, South Australia's premier technology precinct. Whether you are a space technology company, a cybersecurity startup, or an advanced manufacturing firm, we produce animated explainer videos that explain your product clearly to investors, enterprise clients, and government partners."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does explainer video production take for Adelaide businesses?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Our standard production timeline is 14 business days from approved brief to final video delivery, regardless of your location. Adelaide clients receive the same 14-day turnaround as our Sydney, Melbourne, and US clients. All production is remote-friendly and fully managed online with no in-person meetings required."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do Adelaide businesses need to meet in person?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Our entire production process runs online. Brief, script approval, storyboard review, voiceover sign-off, and final delivery all happen through email and video call. Adelaide clients work with us exactly as our New York and London clients do. No in-person meetings are required at any stage."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What Adelaide industries do you produce explainer videos for?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We produce explainer videos for Adelaide businesses across defence technology, health sciences and medtech, Lot Fourteen technology startups, mining and resources, agritech and food technology, education technology, aged care, clean energy, and professional services. Any Adelaide business that needs to explain a complex product, service, or investment opportunity can benefit from an animated explainer video."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Explainer Video Production",
+              "item": "https://magicmotionstudio.com/explainer-video-production/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Adelaide",
+              "item": "https://magicmotionstudio.com/explainer-video-production-adelaide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Explainer Video Production Adelaide",
+  "h1Html": "Explainer Video Production<br><span class=\"pac\">Adelaide</span>",
+  "title": "Explainer Video Production Adelaide",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><div></div><span>Adelaide · South Australia · Remote-Friendly</span></div><div></div><p>Custom animated explainer videos for <strong>Adelaide's defence tech, health sciences, Lot Fourteen startups, and South Australian businesses.</strong> Script, voiceover, animation, and all social formats. Fixed price. 14-day delivery.</p><div><a href=\"/contact/\"> Get a Free Quote <svg width=\"15\" height=\"15\"><path></path></svg></a><a href=\"/animation-portfolio/\">View Our Work</a></div><div><div><div><svg width=\"10\" height=\"10\"><path></path></svg></div><span><strong>No in-person meetings required.</strong> Fully remote production, managed online.</span></div><div></div><div><div><svg width=\"10\" height=\"10\"><path></path></svg></div><span><strong>Defence, health, and tech experience.</strong> Industry-specific scripts included.</span></div><div><div><svg width=\"10\" height=\"10\"><path></path></svg></div><span><strong>100% file ownership</strong> on delivery. No licensing or usage fees.</span></div></div></div><div><span>Why Adelaide businesses choose us</span><div><div><div>14<span> days</span></div><div>From approved brief to final delivery</div></div><div><div>$<span>0</span></div><div>Hidden fees, licensing costs, or hourly rates</div></div><div><div>1,000<span>+</span></div><div>Animated videos delivered since 2014</div></div><div><div>100<span>%</span></div><div>Custom animation. No stock templates.</div></div></div><hr><p>Serving Adelaide, South Australia, and all Australian businesses. <strong>No in-person meetings needed.</strong></p></div></div></section></div>"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Explainer video production forAdelaide's key sectors.",
+      "html": "<div><section><div><span>Adelaide Industries</span><h2>Explainer video production for<br><span>Adelaide's key sectors.</span></h2><p>Adelaide's economy is driven by defence technology, health sciences, and a growing innovation ecosystem centred around Lot Fourteen. Every one of these sectors has products or services that are too complex to explain with text alone.</p><div><div><span>Priority Sector</span><div><svg><path></path></svg></div><h3>Defence technology and systems integration</h3><p>Adelaide is Australia's defence capital. Companies delivering naval shipbuilding, aerospace systems, cybersecurity, and land systems need to explain complex capability to procurement teams, government stakeholders, and industry partners. Animated explainer video translates engineering into clear visual communication that non-technical decision makers can evaluate and approve.</p></div><div><span>Priority Sector</span><div><svg><path></path></svg></div><h3>Health sciences, medtech, and digital health</h3><p>South Australia's health sector spans SAHMRI, the Royal Adelaide Hospital, and a growing cluster of medtech and digital health startups. Explaining a clinical device, a diagnostic platform, or a health data system to clinicians, investors, or patients requires the kind of precise visual communication that only animation delivers. We produce health and medtech explainer videos that are both accurate and accessible.</p></div><div><span>Lot Fourteen</span><div><svg><circle></circle><path></path></svg></div><h3>Space technology and SmartSat startups</h3><p>The Australian Space Agency is headquartered at Lot Fourteen, alongside SmartSat CRC and a growing cluster of space technology startups. If you are building satellite communications, remote sensing, or space-enabled services, an animated explainer video communicates your technology to investors, enterprise clients, and government partners who are not engineers.</p></div><div><span>Innovation Precinct</span><div><svg><rect width=\"20\" height=\"14\"></rect><path></path></svg></div><h3>Cybersecurity and advanced technology</h3><p>The Australian Cyber Collaboration Centre at Lot Fourteen has made Adelaide a hub for cybersecurity innovation. Cybersecurity products are inherently complex and invisible. Animation shows how a threat is detected, how a system is protected, and why your approach outperforms alternatives, without exposing IP or overwhelming a non-technical buyer.</p></div><div><span>Resources and Energy</span><div><svg><polygon></polygon></svg></div><h3>Mining, resources, and clean energy</h3><p>South Australia's resources sector and growing clean energy industry both benefit from explainer videos that explain operational processes, environmental credentials, and investment propositions to stakeholders who are not on site. We produce animation for mining technology companies, battery storage platforms, solar energy developers, and resources services firms.</p></div><div><span>Agritech and Food</span><div><svg><path></path></svg></div><h3>Agritech, food technology, and wine industry</h3><p>South Australia produces over 50% of Australia's premium wine and is home to a growing agritech sector. Whether you are an agritech startup solving crop yield problems, a food technology company explaining a new production process, or a wine brand targeting export markets, animated explainer video communicates your value proposition clearly to buyers, distributors, and investors.</p></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Defence technology and systems integration",
+          "html": "<p>Adelaide is Australia's defence capital. Companies delivering naval shipbuilding, aerospace systems, cybersecurity, and land systems need to explain complex capability to procurement teams, government stakeholders, and industry partners. Animated explainer video translates engineering into clear visual communication that non-technical decision makers can evaluate and approve.</p>"
+        },
+        {
+          "title": "Health sciences, medtech, and digital health",
+          "html": "<p>South Australia's health sector spans SAHMRI, the Royal Adelaide Hospital, and a growing cluster of medtech and digital health startups. Explaining a clinical device, a diagnostic platform, or a health data system to clinicians, investors, or patients requires the kind of precise visual communication that only animation delivers. We produce health and medtech explainer videos that are both accurate and accessible.</p>"
+        },
+        {
+          "title": "Space technology and SmartSat startups",
+          "html": "<p>The Australian Space Agency is headquartered at Lot Fourteen, alongside SmartSat CRC and a growing cluster of space technology startups. If you are building satellite communications, remote sensing, or space-enabled services, an animated explainer video communicates your technology to investors, enterprise clients, and government partners who are not engineers.</p>"
+        },
+        {
+          "title": "Cybersecurity and advanced technology",
+          "html": "<p>The Australian Cyber Collaboration Centre at Lot Fourteen has made Adelaide a hub for cybersecurity innovation. Cybersecurity products are inherently complex and invisible. Animation shows how a threat is detected, how a system is protected, and why your approach outperforms alternatives, without exposing IP or overwhelming a non-technical buyer.</p>"
+        },
+        {
+          "title": "Mining, resources, and clean energy",
+          "html": "<p>South Australia's resources sector and growing clean energy industry both benefit from explainer videos that explain operational processes, environmental credentials, and investment propositions to stakeholders who are not on site. We produce animation for mining technology companies, battery storage platforms, solar energy developers, and resources services firms.</p>"
+        },
+        {
+          "title": "Agritech, food technology, and wine industry",
+          "html": "<p>South Australia produces over 50% of Australia's premium wine and is home to a growing agritech sector. Whether you are an agritech startup solving crop yield problems, a food technology company explaining a new production process, or a wine brand targeting export markets, animated explainer video communicates your value proposition clearly to buyers, distributors, and investors.</p>"
+        }
+      ],
+      "eyebrow": "Adelaide Industries"
+    },
+    {
+      "kind": "cta",
+      "html": "<div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Explainer video production for Adelaidebacked by 10 years and 1,000+ videos.",
+      "html": "<div><section><div><span>Why Magic Motion Studio</span><h2>Explainer video production for Adelaide<br>backed by <span>10 years and 1,000+ videos.</span></h2><div><div><div>2014</div><div>A decade of animated explainer video production</div><p>Founded in New York in 2014, Magic Motion Studio has been producing animated explainer videos for tech companies, defence suppliers, health platforms, and B2B brands across 30+ countries for over a decade. Adelaide businesses benefit from a studio with deep production experience and no learning curve on complex technical briefs.</p></div><div><div>14</div><div>Business days from brief to final delivery</div><p>Adelaide businesses on procurement timelines, grant applications, and investor meetings cannot afford open-ended production schedules. Our 14-day production process is fixed and consistent: script on Day 3, storyboard on Day 6, animation complete by Day 12, final delivery on Day 14. No timeline ambiguity, no scope creep.</p></div><div><div>$0</div><div>Hidden costs, hourly billing, or licensing fees</div><p>Every Adelaide explainer video production is quoted as a single fixed price before any work begins. That price covers script, voiceover, custom animation, sound design, revision rounds, and final delivery in three aspect ratios. Nothing is charged separately. View our published pricing at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a> before contacting us.</p></div><div><div>100%</div><div>Custom animation built to your brand</div><p>Every explainer video we produce for Adelaide clients is built from scratch. No template animation, no stock character libraries, no pre-built motion sequences that appear in other companies' videos. Your characters, environments, motion style, and typography are designed exclusively for your brand and delivered to you with full file ownership.</p></div><div><div>✓</div><div>Script reviewed and approved before animation begins</div><p>For Adelaide's defence, health, and technology sectors where precision matters, our script approval process ensures your team reviews and approves every word before a single frame of animation is produced. Technical accuracy is built into the process, not reviewed at the end. Your subject matter experts sign off on the script at Day 3.</p></div><div><div>3</div><div>Social formats delivered at no additional cost</div><p>Every explainer video production includes delivery in three aspect ratios: 16:9 for your website, YouTube, and presentations, 1:1 for LinkedIn and Facebook feed, and 9:16 for Instagram Stories and Reels. All three formats are delivered simultaneously at the end of the 14-day production run. No resizing fee, no separate production pass for social formats.</p></div></div><div><div><h3>Pricing published. No quote wall. No discovery call required.</h3><p>All packages, prices, and inclusions are published openly. See exactly what explainer video production costs for your Adelaide business before you contact us.</p><a href=\"/explainer-video-pricing/\">View Pricing →</a></div><div><h3>See the work before you commit to anything.</h3><p>Browse 1,000+ completed animations including technology, defence, health, SaaS, and B2B productions from across our portfolio.</p><a href=\"/animation-portfolio/\">View Portfolio →</a></div></div></div></section></div>",
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Where in Adelaidedo we serve businesses?",
+      "html": "<div><section><div><div><div><span>Adelaide Innovation Precincts</span><h2>Where in Adelaide<br>do we serve <span>businesses?</span></h2><p>Magic Motion Studio works with Adelaide businesses across every precinct and industry district. Whether you are based at Lot Fourteen on North Terrace, Tonsley Innovation District in the south, or anywhere across greater Adelaide and regional South Australia, our production process is fully remote and requires no in-person meetings at any stage.</p></div><div><div>Fully remote. Zero meetings required.</div><p>Every Adelaide explainer video project runs entirely online. Brief submitted via form, script delivered by email, storyboard reviewed via shared document, voiceover approved on a short video call if needed, and final video delivered as a download link. Your location within Adelaide, South Australia, or anywhere in Australia does not affect the process or timeline.</p></div></div><div><div><span>North Terrace</span><h3>Lot Fourteen</h3><p>Australia's premier technology and innovation precinct, home to the Australian Space Agency, SmartSat CRC, the Australian Cyber Collaboration Centre, and hundreds of deep technology startups. We produce explainer videos for Lot Fourteen companies explaining space technology, cybersecurity platforms, advanced manufacturing, and AI-driven products to investors and enterprise clients.</p><div>Space · Cyber · Advanced Tech</div></div><div><span>Southern Suburbs</span><h3>Tonsley Innovation District</h3><p>Tonsley is South Australia's manufacturing and advanced technology hub, anchored by Flinders University and housing companies in defence manufacturing, clean energy, medtech, and automotive technology. Explainer videos for Tonsley companies typically explain manufacturing processes, product capability, and B2B service offerings to procurement teams and engineering buyers.</p><div>Manufacturing · Medtech · Clean Energy</div></div><div><span>City Centre</span><h3>Adelaide CBD</h3><p>Adelaide's central business district is home to professional services firms, technology companies, health providers, financial services, and government agencies. CBD businesses typically need explainer videos for new service launches, investor pitches, staff onboarding, and government tender submissions where a clear visual explanation of capability makes the difference.</p><div>Professional Services · Fintech · Government</div></div><div><span>Inner Suburbs</span><h3>North Adelaide and Bowden</h3><p>The inner northern suburbs house a mix of creative agencies, early-stage startups, health services, and education providers. Companies in this precinct often need explainer videos to explain digital products, healthcare services, or educational platforms to consumer audiences and institutional buyers who need simple visual communication to make decisions.</p><div>Startups · Health · Education</div></div><div><span>Port and West</span><h3>Port Adelaide and Western Suburbs</h3><p>Port Adelaide's maritime precinct and broader western corridor hosts logistics, shipping, defence maintenance, resources services, and infrastructure companies. These businesses typically need explainer videos to explain operational processes, safety systems, or complex logistics networks to clients, regulators, and procurement decision-makers who are not technical specialists.</p><div>Maritime · Logistics · Defence Maintenance</div></div><div><span>Greater Region</span><h3>Regional South Australia</h3><p>We serve businesses across regional South Australia including the Barossa Valley and Clare Valley wine industry, mining and resources operations in Roxby Downs and Olympic Dam, agritech companies in the Adelaide Hills, and aquaculture and food technology businesses on the Eyre Peninsula. Remote-friendly production means your location is never a constraint.</p><div>Wine · Mining · Agritech · Aquaculture</div></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Lot Fourteen",
+          "html": "<p>Australia's premier technology and innovation precinct, home to the Australian Space Agency, SmartSat CRC, the Australian Cyber Collaboration Centre, and hundreds of deep technology startups. We produce explainer videos for Lot Fourteen companies explaining space technology, cybersecurity platforms, advanced manufacturing, and AI-driven products to investors and enterprise clients.</p><div>Space · Cyber · Advanced Tech</div>"
+        },
+        {
+          "title": "Tonsley Innovation District",
+          "html": "<p>Tonsley is South Australia's manufacturing and advanced technology hub, anchored by Flinders University and housing companies in defence manufacturing, clean energy, medtech, and automotive technology. Explainer videos for Tonsley companies typically explain manufacturing processes, product capability, and B2B service offerings to procurement teams and engineering buyers.</p><div>Manufacturing · Medtech · Clean Energy</div>"
+        },
+        {
+          "title": "Adelaide CBD",
+          "html": "<p>Adelaide's central business district is home to professional services firms, technology companies, health providers, financial services, and government agencies. CBD businesses typically need explainer videos for new service launches, investor pitches, staff onboarding, and government tender submissions where a clear visual explanation of capability makes the difference.</p><div>Professional Services · Fintech · Government</div>"
+        },
+        {
+          "title": "North Adelaide and Bowden",
+          "html": "<p>The inner northern suburbs house a mix of creative agencies, early-stage startups, health services, and education providers. Companies in this precinct often need explainer videos to explain digital products, healthcare services, or educational platforms to consumer audiences and institutional buyers who need simple visual communication to make decisions.</p><div>Startups · Health · Education</div>"
+        },
+        {
+          "title": "Port Adelaide and Western Suburbs",
+          "html": "<p>Port Adelaide's maritime precinct and broader western corridor hosts logistics, shipping, defence maintenance, resources services, and infrastructure companies. These businesses typically need explainer videos to explain operational processes, safety systems, or complex logistics networks to clients, regulators, and procurement decision-makers who are not technical specialists.</p><div>Maritime · Logistics · Defence Maintenance</div>"
+        },
+        {
+          "title": "Regional South Australia",
+          "html": "<p>We serve businesses across regional South Australia including the Barossa Valley and Clare Valley wine industry, mining and resources operations in Roxby Downs and Olympic Dam, agritech companies in the Adelaide Hills, and aquaculture and food technology businesses on the Eyre Peninsula. Remote-friendly production means your location is never a constraint.</p><div>Wine · Mining · Agritech · Aquaculture</div>"
+        }
+      ],
+      "eyebrow": "Adelaide Innovation Precincts"
+    },
+    {
+      "kind": "prose",
+      "heading": "Common questions from Adelaide businesses.",
+      "html": "<div><section><div><div><span>Adelaide FAQ</span><h2>Common questions from <span>Adelaide businesses.</span></h2><p>Questions about our explainer video production process, pricing, and how we work with Adelaide and South Australian businesses.</p><a href=\"/contact/\">Ask Us Directly →</a></div><div><div><button><span>How much does explainer video production cost for an Adelaide business?</span><div><svg width=\"12\" height=\"12\"><path></path></svg></div></button><div>Explainer video production for Adelaide businesses for a 60-second custom 2D animated video. All pricing is published upfront at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>: no discovery call required to see a price. The final cost depends on video length, animation complexity, and any additional formats required. Adelaide businesses pay the same published rates as our Sydney, Melbourne, and international clients.</div></div><div><button><span>Do you produce explainer videos for Adelaide defence technology companies?</span><div><svg width=\"12\" height=\"12\"><path></path></svg></div></button><div>Yes. We work with defence technology companies, aerospace manufacturers, naval systems suppliers, and defence industry services businesses across Adelaide and South Australia. Adelaide is Australia's defence capital, and we understand the precision required when explaining defence capability to procurement teams, government stakeholders, and industry partners. All scripts are approved by your team before any frame of animation is produced, and we can accommodate review processes that involve multiple internal stakeholders.</div></div><div><button><span>Can you produce explainer videos for Lot Fourteen startups and scale-ups?</span><div><svg width=\"12\" height=\"12\"><path></path></svg></div></button><div>Yes. We work with technology companies, startups, and scale-ups based at Lot Fourteen: including space technology companies, cybersecurity startups, AI platforms, advanced manufacturing firms, and innovation precinct tenants. Lot Fourteen companies typically need explainer videos for investor pitches, enterprise sales, government tender submissions, and launch campaigns. Our 14-day production timeline and fixed pricing fits the pace of early-stage and growth-stage technology companies.</div></div><div><button><span>How long does it take to produce an explainer video for an Adelaide company?</span><div><svg width=\"12\" height=\"12\"><path></path></svg></div></button><div>Our standard production timeline is 14 business days from approved brief to final video delivery. The timeline applies to Adelaide businesses exactly as it does to our Sydney, Melbourne, and international clients. Day 1-2: brief and scope. Day 3: script delivered. Day 5: storyboard review. Day 6-12: animation production. Day 14: final delivery. View the full <a href=\"/explainer-video-production/\">explainer video production process</a> for a detailed breakdown of each milestone.</div></div><div><button><span>Do Adelaide businesses need to meet in person for production?</span><div><svg width=\"12\" height=\"12\"><path></path></svg></div></button><div>No. Our entire production process is fully remote. Brief, script review, storyboard approval, voiceover sign-off, and final delivery all happen online via email, shared documents, and video call where needed. Adelaide clients work with us in exactly the same way our New York, London, and Singapore clients do. No travel, no office visit, no in-person meeting required at any stage. This is how we have operated since 2014 and it is why we can serve businesses across Adelaide, regional South Australia, and the rest of Australia efficiently.</div></div><div><button><span>What Adelaide industries do you have the most experience with?</span><div><svg width=\"12\" height=\"12\"><path></path></svg></div></button><div>We produce explainer videos for Adelaide businesses across defence technology and systems integration, health sciences and medtech, Lot Fourteen innovation companies, mining and resources technology, agritech and food technology, clean energy and battery storage, education technology, professional services, and government and public sector agencies. Any Adelaide business that needs to explain a complex product, service, process, or investment opportunity to an audience that is not a technical specialist can benefit from an animated explainer video.</div></div><div><button><span>What is included in an explainer video production for Adelaide clients?</span><div><svg width=\"12\" height=\"12\"><path></path></svg></div></button><div>Every explainer video production includes: a custom script written by our team and approved by yours, professional voiceover recording with your preferred voice profile, fully custom 2D animation built to your brand guidelines, licensed background music and sound design, revision rounds at each production milestone, and final delivery in three aspect ratios: 16:9 for website and presentations, 1:1 for social feed, and 9:16 for Stories and Reels. All files are delivered with 100% ownership transferred to you on completion. See full inclusions at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>.</div></div></div></div></section></div>",
+      "eyebrow": "Adelaide FAQ"
+    },
+    {
+      "kind": "prose",
+      "heading": "Tell us about yourAdelaide project.",
+      "html": "<div><section><div><span>Start Your Adelaide Project</span><h2>Tell us about your<br>Adelaide <span>project.</span></h2><p>Submit a brief and we will reply within 24 hours with a creative approach, format recommendation, and fixed-price quote. No discovery call required to get a price.</p><div><div><div></div>Response within 24 hours. No obligation.</div><div><div></div>Fixed-price quote before any work begins.</div><div><div></div>14-day delivery from approved brief.</div><div><div></div>Pricing published at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a></div><div><div></div>100% file ownership on delivery. No meetings required.</div></div><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a></div></section></div>",
+      "eyebrow": "Start Your Adelaide Project"
+    }
+  ],
+  "date": "2026-07-20T20:41:48Z",
+  "modified": "2026-07-21T11:58:09Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Explainer Video Production Adelaide"
+  }
+}

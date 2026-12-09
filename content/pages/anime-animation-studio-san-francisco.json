@@ -1,0 +1,783 @@
+{
+  "path": "/anime-animation-studio-san-francisco/",
+  "wpId": 30994,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Anime animation studio San Francisco | Magic Motion Studio",
+    "description": "Anime animation studio San Francisco serving IP creators, VTubers and gaming studios. Frame-by-frame production. Home of VIZ Media. Full IP on delivery.",
+    "canonical": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Anime animation studio San Francisco",
+      "og:description": " Anime Animation Studio Los Angeles Anime animation studio San Francisco. ",
+      "og:url": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-10-25T08:11:14+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "718",
+      "og:image:alt": "2D animation character mascot – Magic Motion Studio",
+      "og:image:type": "image/jpeg",
+      "article:published_time": "2026-09-07T18:17:00+00:00",
+      "article:modified_time": "2026-10-25T08:11:14+00:00",
+      "og:video": "https://www.youtube.com/embed/8AusteXObgw",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Anime animation studio San Francisco | Magic Motion Studio",
+      "twitter:description": "Anime animation studio San Francisco serving IP creators, VTubers and gaming studios. Frame-by-frame production. Home of VIZ Media. Full IP on delivery.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "13 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/#webpage",
+          "url": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/",
+          "name": "Anime animation studio San Francisco | Magic Motion Studio",
+          "datePublished": "2026-09-07T18:17:00+00:00",
+          "dateModified": "2026-10-25T08:11:14+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Anime animation studio San Francisco | Magic Motion Studio",
+          "description": "Anime animation studio San Francisco serving IP creators, VTubers and gaming studios. Frame-by-frame production. Home of VIZ Media. Full IP on delivery.",
+          "datePublished": "2026-09-07T18:17:00+00:00",
+          "dateModified": "2026-10-25T08:11:14+00:00",
+          "keywords": "Anime animation studio San Francisco",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Anime animation studio San Francisco | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/#schema-326951",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/#webpage"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime animation studio San Francisco | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-09-07T18:17:00+00:00",
+          "embedUrl": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/#schema-326953",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime animation studio San Francisco | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-09-07T18:17:00+00:00",
+          "embedUrl": "https://www.youtube.com/embed/ryG9mj3Wn9g",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/#schema-327111",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime animation studio San Francisco | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-09-07T18:17:00+00:00",
+          "embedUrl": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/#schema-327112",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Anime animation studio San Francisco | Magic Motion Studio",
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "uploadDate": "2026-09-07T18:17:00+00:00",
+          "embedUrl": "https://www.youtube.com/embed/8AusteXObgw",
+          "isFamilyFriendly": "True",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/#schema-327113",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png"
+          },
+          "description": "Magic Motion Studio is a dedicated anime animation studio serving San Francisco, the Bay Area, and clients across the United States. Frame-by-frame anime production using Toon Boom Harmony, Clip Studio Paint, and Moho."
+        },
+        {
+          "@type": "Service",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/#service",
+          "name": "Anime Animation Studio San Francisco",
+          "description": "Frame-by-frame anime animation production for San Francisco gaming studios, tech companies, streaming platforms, VTubers, IP owners, and brands. Services include anime opening sequences, trailers, pilots, music videos, and VTuber animation produced in Toon Boom Harmony, Clip Studio Paint, and Moho.",
+          "provider": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "San Francisco",
+              "sameAs": "https://www.wikidata.org/wiki/Q62"
+            },
+            {
+              "@type": "City",
+              "name": "San Jose",
+              "sameAs": "https://www.wikidata.org/wiki/Q16553"
+            },
+            {
+              "@type": "City",
+              "name": "Oakland",
+              "sameAs": "https://www.wikidata.org/wiki/Q16568"
+            },
+            {
+              "@type": "Country",
+              "name": "United States"
+            }
+          ],
+          "serviceType": "Anime Animation Production",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Anime Animation Services for San Francisco",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Anime Opening Animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Anime Trailer Production"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Frame-by-Frame Animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "VTuber Animation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Anime Music Video"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Anime Pilot Production"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/",
+          "url": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/",
+          "name": "Anime Animation Studio San Francisco | Magic Motion Studio",
+          "description": "Dedicated anime animation studio serving San Francisco and Bay Area clients. Frame-by-frame opening sequences, trailers, VTuber animation, and pilot production using Toon Boom Harmony, Clip Studio Paint, and Moho.",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@type": "WebSite",
+            "@id": "https://magicmotionstudio.com/#website",
+            "url": "https://magicmotionstudio.com"
+          },
+          "about": {
+            "@id": "https://magicmotionstudio.com/anime-animation-studio-san-francisco/#service"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What makes your anime animation studio right for San Francisco clients?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magic Motion Studio is a dedicated anime animation studio. San Francisco has concentrated demand from gaming companies, tech studios, VTuber talent, Webtoon creators, and brands targeting Gen Z audiences. The Bay Area is also home to Crunchyroll's global headquarters. We work exclusively in anime and anime-adjacent styles using Toon Boom Harmony, Clip Studio Paint, and Moho. No AI-generated animation, no motion graphics rig shortcuts, no template-based production."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to be based in San Francisco to work with you?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Magic Motion Studio operates fully remotely and serves clients in San Francisco, across the Bay Area, across the United States, and internationally. No in-person meetings or scheduled calls are required at any stage of production."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does anime animation cost for a San Francisco project?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Costs depend on project type, runtime, character count, and style complexity. Detailed cost breakdowns are available at magicmotionstudio.com/how-much-does-anime-animation-cost/ and magicmotionstudio.com/anime-animation-studio-pricing-breakdown/."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does an anime animation project take from brief to delivery?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Timelines range from 2 weeks for a short VTuber debut animation to 8 to 16 weeks for a full anime opening or pilot episode. Rush delivery is available for campaigns with fixed launch dates."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you animate an original manga or webtoon into a pitch-ready pilot?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We handle the complete production pipeline from source material: character adaptation, scene selection, storyboarding, full frame-by-frame animation, background art, sound design, and subtitle-ready delivery for international platform submission."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who owns the copyright to the anime animation you produce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You do. Full intellectual property ownership transfers to the client on final payment. No licensing agreements, usage fees, royalty clauses, or credit requirements are attached to any project."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Anime animation studio San Francisco.",
+  "h1Html": "<span class=\"pink\">Anime</span><br> animation studio<br><span class=\"yellow\">San Francisco.\n</span>",
+  "title": "Anime animation studio San Francisco",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><div><video></video></div></div>",
+      "media": [
+        {
+          "type": "video",
+          "src": ""
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><span></span><span> Anime Animation Studio Los Angeles </span></div><div></div><span> Professional Anime Animation Studio for Games, Streaming &amp; Original IP </span><p> Magic Motion Studio is the dedicated anime animation studio San Francisco gaming companies, streaming creators, VTubers, and IP owners use for authentic frame-by-frame production. Toon Boom Harmony. Clip Studio Paint. Moho. <a href=\"/anime-animation-studio-pricing-breakdown/\">See our pricing →</a></p><div><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a><a href=\"/animation-portfolio/\"> View Anime Portfolio </a></div></div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg\" alt=\"2D animated mascot – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 1\"></div><div><span>1K</span><div><div></div><div>1000+</div><div>Videos Delivered</div></div></div><div><img src=\"/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg\" alt=\"2D cinematic fantasy – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 2\"></div><div><img src=\"/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Bob's Burgers style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 3\"></div><div><img src=\"/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg\" alt=\"Adult animated series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 4\"></div><div><span>★★</span><div><div><div><svg><path></path><path></path><path></path><path></path></svg></div><span>Google Rating</span></div><div><div><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><div>5 Stars</div><div>Flawless Google rating</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg\" alt=\"Adult cartoon sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 5\"></div><div><img src=\"/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"King of the Hill style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 6\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg\" alt=\"Anime action fight – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 7\"></div><div><span>100</span><div><div>✓ Verified Studio</div><div><div>100%</div><div>Client Satisfaction</div></div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg\" alt=\"Anime cinematic night scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 8\"></div><div><img src=\"/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg\" alt=\"Mulligan Netflix series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 9\"></div><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"Anime female warrior – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 10\"></div><div><span>50</span><div><div></div><div>50+</div><div>Industries Served</div></div></div><div><img src=\"/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg\" alt=\"Anime driving scene – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 11\"></div><div><img src=\"/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg\" alt=\"Praise Petey series – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 12\"></div><div><img src=\"/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Corporate explainer video – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 13\"></div><div><span>10</span><div><div></div><div>10yrs+</div><div>In Animation</div></div></div><div><img src=\"/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg\" alt=\"Royal Crackers sitcom – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 14\"></div><div><img src=\"/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg\" alt=\"Educational explainer – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 15\"></div><div><img src=\"/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg\" alt=\"Solar Opposites Hulu – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 16\"></div><div><div><div>Our Promise</div><span>Every style,<br>beautifully.</span><div>Anime · Explainer · Sitcom<br><strong>All animation. One studio.</strong></div></div></div><div><img src=\"/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg\" alt=\"South Park style – Magic Motion Studio\" loading=\"lazy\" title=\"Anime animation studio San Francisco 17\"></div><div><span>∞</span><div><div>🎨 All Styles</div><div><div>Every</div><div>Style &amp; Industry</div></div></div></div></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+          "title": "2D animated mascot – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/2d-cinematic-animation-fantasy-epic-scene-magic-motion-studio.jpg",
+          "title": "2D cinematic fantasy – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/bobs-burgers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Bob's Burgers style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-animated-series-sitcom-character-animation-magic-motion-studio.jpg",
+          "title": "Adult animated series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/adult-cartoon-animated-sitcom-bus-station-magic-motion-studio.jpg",
+          "title": "Adult cartoon sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/king-of-the-hill-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "King of the Hill style – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-action-fight-scene-character-animation-magic-motion-studio.jpg",
+          "title": "Anime action fight – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-cinematic-animation-night-car-scene-magic-motion-studio.jpg",
+          "title": "Anime cinematic night scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/mulligan-netflix-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Mulligan Netflix series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "Anime female warrior – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-style-character-animation-driving-scene-magic-motion-studio.jpg",
+          "title": "Anime driving scene – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/praise-petey-freeform-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Praise Petey series – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Corporate explainer video – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/royal-crackers-adult-animated-sitcom-magic-motion-studio.jpg",
+          "title": "Royal Crackers sitcom – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/educational-explainer-video-animation-magic-motion-studio.jpg",
+          "title": "Educational explainer – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/solar-opposites-hulu-adult-animated-series-magic-motion-studio.jpg",
+          "title": "Solar Opposites Hulu – Magic Motion Studio"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/south-park-adult-animated-comedy-series-magic-motion-studio.jpg",
+          "title": "South Park style – Magic Motion Studio"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "Watch our anime animation studio work.",
+      "html": "<div><section><div><div><div>Anime Animation Portfolio</div><h2>Watch our <span>anime animation</span> studio work.</h2><p>Frame-by-frame anime animation, motion manga PVs, and character animation produced at Magic Motion Studio. Every project hand-drawn. No AI. No shortcuts.</p></div><div><div><div><iframe src=\"https://www.youtube.com/embed/ryG9mj3Wn9g?start=6\" title=\"Sweden Rock Festival 2025 — Anime Animation by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Motion Animation</div><div>Sweden Rock Festival 2025</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/qD6y6GNG0Dk\" title=\"BitBrawl Animation Teaser — Frame-by-Frame Anime by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Anime Trailer</div><div>BitBrawl Animation Teaser</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/SRclhWbuwIM\" title=\"Patchy Meme Coin — Anime Character Animation by Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Character Animation</div><div>Patchy — Meme Coin Anime</div></div></div><div><div><iframe src=\"https://www.youtube.com/embed/8AusteXObgw\" title=\"Japanese Style 2D Anime Animation — Magic Motion Studio\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div><div><div>Japanese Style Anime</div><div>Japanese Style 2D Animation</div></div></div></div><div><div>These are four examples from our anime animation studio. The full portfolio has more.</div><a href=\"/animation-portfolio/\"> View Full Anime Portfolio <svg><path></path></svg></a></div></div></section></div>",
+      "media": [
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/ryG9mj3Wn9g?start=6",
+          "title": "Sweden Rock Festival 2025 — Anime Animation by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/qD6y6GNG0Dk",
+          "title": "BitBrawl Animation Teaser — Frame-by-Frame Anime by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/SRclhWbuwIM",
+          "title": "Patchy Meme Coin — Anime Character Animation by Magic Motion Studio"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/8AusteXObgw",
+          "title": "Japanese Style 2D Anime Animation — Magic Motion Studio"
+        }
+      ],
+      "eyebrow": "Anime Animation Portfolio"
+    },
+    {
+      "kind": "prose",
+      "heading": "Why San Francisco is the anime animation studio capital of the West Coast tech scene.",
+      "html": "<div><section><div><div><div>San Francisco Anime Market</div><h2>Why San Francisco is the anime animation studio <span>capital of the West Coast tech scene.</span></h2><div><div>Quick Answer</div><p>Magic Motion Studio is the dedicated anime animation studio San Francisco gaming studios, tech companies, VTubers, and IP owners use for frame-by-frame production. We serve all PST time zones with written quotes in 24 hours and no calls required. <a href=\"/anime-animation-studio-pricing-breakdown/\">Check our anime pricing →</a></p></div><div><p>San Francisco sits at the intersection of the tech industry and anime culture in a way no other US city does. <a href=\"https://en.wikipedia.org/wiki/Crunchyroll,_LLC\" target=\"_blank\" rel=\"noopener\">Crunchyroll</a>, the world's largest dedicated anime streaming platform with 21 million paid subscribers, is headquartered at 835 Market Street in San Francisco. Roblox Corporation, one of the most anime-influenced gaming platforms with millions of anime-themed game experiences, is based in nearby San Mateo. Twitch, the livestreaming platform that hosts a significant share of VTuber activity in North America, operates from San Francisco. For any anime animation studio, San Francisco represents a uniquely dense concentration of anime-adjacent companies in a single metro area.</p><p>FanimeCon 2026, held at the San Jose McEnery Convention Center from May 22 to 25, drew 27,500 attendees, making it the largest anime convention on the West Coast outside of Anime Expo. OffKai Expo 2026, the premier VTuber-focused convention in North America, brought over 9,000 attendees to the San Jose Convention Center in July. Both events demonstrate the depth of Bay Area anime fandom and the commercial activity that surrounds it. For gaming studios, streaming producers, and brands operating in San Francisco, this audience is not abstract, it is local and accessible.</p><p>None of the animation studios currently ranking for San Francisco searches are dedicated anime specialists. Fog Coast Productions, Little Fluffy Clouds, Athena Studios, and Levitate Media all operate as generalist motion design and VFX companies. When a San Francisco tech company or gaming studio needs authentic frame-by-frame anime, there is no specialist studio available locally. Magic Motion Studio fills that gap entirely for anime animation studio San Francisco clients, operating fully remote with zero timezone friction and quotes delivered in writing within 24 hours. For 2D, motion graphics and 3D alongside anime, see our <a href=\"/animation-studio-san-francisco/\">animation studio San Francisco</a> page.</p><p>The Bay Area's tech culture has made it one of the most anime-literate professional environments in the United States. Product teams at gaming companies use anime as a design language. Engineers and developers who grew up watching anime commission character animations for personal IP projects. The demand for a dedicated anime animation studio in San Francisco is structural, not trend-driven, and it is growing alongside the global anime market, which reached $34.9 billion in 2026.</p></div><div><div>San Francisco Bay Area anime industry companies:</div><div><span>Crunchyroll (HQ)</span><span>Roblox Corporation</span><span>Twitch</span><span>FanimeCon</span><span>OffKai Expo</span><span>VTuber Creators</span><span>Webtoon Creators</span><span>Gaming Studios</span><span>Tech Brands</span></div></div></div><div><div><div>27.<span>5K</span></div><div>FanimeCon 2026 attendees, San Jose McEnery Convention Center, May 22-25</div><div>FanimeCon / 8Bit Digi 2026</div></div><div><div>9<span>K</span><span>+</span></div><div>OffKai Expo 2026 VTuber convention attendees, San Jose, July 24-26</div><div>OffKai Expo official press release 2026</div></div><div><div>21<span>M</span></div><div>Crunchyroll paid subscribers, headquartered in San Francisco</div><div>Crunchyroll investor data 2026</div></div><div><div>$34<span>.9B</span></div><div>Global anime market size in 2026, growing to $66.7B by 2032</div><div>Statista Global Anime Market 2026</div></div></div></div></section></div>",
+      "eyebrow": "San Francisco Anime Market"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Every anime client type in the Bay Area, one studio.",
+      "html": "<div><section><div><div><div>Who We Serve in San Francisco</div><h2>Every anime client type in the Bay Area, <span>one studio.</span></h2><p>From gaming studios in SoMa and Mission Bay to VTuber creators in Oakland and manga artists across the Bay Area. We produce anime animation for every client type driving the San Francisco anime economy.</p></div><div><div><div>🎮</div><h3>Gaming and Tech Studios</h3><div>SoMa · Mission Bay · San Mateo</div><p>Gaming companies and tech studios in the Bay Area commission anime-style character animations, in-game cutscenes, and promotional trailers. Roblox, headquartered in San Mateo, hosts millions of anime-themed experiences. Frame-by-frame animation gives characters the expressive, fluid movement that gaming audiences raised on anime expect.</p></div><div><div>📺</div><h3>Streaming Producers</h3><div>SOMA · Tenderloin · Remote</div><p>Content producers creating original anime series and YouTube originals commission opening sequences and episodic animation. With Crunchyroll headquartered in San Francisco, the Bay Area is the closest US city to the anime streaming industry. Our anime animation studio San Francisco clients use for opening production delivers broadcast-quality results from brief to final file.</p></div><div><div>📖</div><h3>Manga and Webtoon Creators</h3><div>Independent Creators · IP Holders</div><p>Independent manga artists and Webtoon creators use our anime animation studio to bring San Francisco-based projects from page to screen. We handle the full pipeline from source material to a pitch-ready pilot. See how to <a href=\"/how-to-get-your-manga-animated/\">get your manga animated</a>.</p></div><div><div>🎙️</div><h3>VTuber Talent</h3><div>Oakland · San Jose · Online</div><p>VTuber talent and agencies commission debut animations, emote packs, and animated overlays. The Bay Area hosts OffKai Expo, the premier VTuber convention in North America, which drew over 9,000 attendees in 2026. Our <a href=\"/vtuber-animation-cost/\">VTuber animation cost guide</a> covers full scope and rates.</p></div><div><div>🏢</div><h3>Tech Brands Targeting Gen Z</h3><div>Consumer Tech · DTC · Social</div><p>With 54% of Gen Z globally identifying as anime fans, anime-style video consistently outperforms traditional formats in engagement and conversion for the 18 to 34 demographic. San Francisco tech brands use anime animation for product launches, social content, and character-driven brand campaigns.</p></div><div><div>🚀</div><h3>Crowdfunding Campaigns</h3><div>Kickstarter · Indiegogo · Independent</div><p>Creators launching anime projects on Kickstarter and Indiegogo commission high-quality trailer and pilot animation to demonstrate production value to backers. The Bay Area has one of the highest concentrations of Kickstarter anime backers in the US. A professionally produced anime trailer can be the difference between a funded and unfunded campaign. See our <a href=\"/motion-manga-pv-vs-full-anime-trailer-cost/\">trailer vs motion manga PV guide</a>.</p></div></div><div><div>Not on the list? <span>We serve any client that needs authentic anime animation for San Francisco or Bay Area projects. Get in touch and we will show you relevant examples.</span></div><a href=\"/contact/\"> Ask About Your Project <svg><path></path></svg></a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Gaming and Tech Studios",
+          "html": "<div>SoMa · Mission Bay · San Mateo</div><p>Gaming companies and tech studios in the Bay Area commission anime-style character animations, in-game cutscenes, and promotional trailers. Roblox, headquartered in San Mateo, hosts millions of anime-themed experiences. Frame-by-frame animation gives characters the expressive, fluid movement that gaming audiences raised on anime expect.</p>"
+        },
+        {
+          "title": "Streaming Producers",
+          "html": "<div>SOMA · Tenderloin · Remote</div><p>Content producers creating original anime series and YouTube originals commission opening sequences and episodic animation. With Crunchyroll headquartered in San Francisco, the Bay Area is the closest US city to the anime streaming industry. Our anime animation studio San Francisco clients use for opening production delivers broadcast-quality results from brief to final file.</p>"
+        },
+        {
+          "title": "Manga and Webtoon Creators",
+          "html": "<div>Independent Creators · IP Holders</div><p>Independent manga artists and Webtoon creators use our anime animation studio to bring San Francisco-based projects from page to screen. We handle the full pipeline from source material to a pitch-ready pilot. See how to <a href=\"/how-to-get-your-manga-animated/\">get your manga animated</a>.</p>"
+        },
+        {
+          "title": "VTuber Talent",
+          "html": "<div>Oakland · San Jose · Online</div><p>VTuber talent and agencies commission debut animations, emote packs, and animated overlays. The Bay Area hosts OffKai Expo, the premier VTuber convention in North America, which drew over 9,000 attendees in 2026. Our <a href=\"/vtuber-animation-cost/\">VTuber animation cost guide</a> covers full scope and rates.</p>"
+        },
+        {
+          "title": "Tech Brands Targeting Gen Z",
+          "html": "<div>Consumer Tech · DTC · Social</div><p>With 54% of Gen Z globally identifying as anime fans, anime-style video consistently outperforms traditional formats in engagement and conversion for the 18 to 34 demographic. San Francisco tech brands use anime animation for product launches, social content, and character-driven brand campaigns.</p>"
+        },
+        {
+          "title": "Crowdfunding Campaigns",
+          "html": "<div>Kickstarter · Indiegogo · Independent</div><p>Creators launching anime projects on Kickstarter and Indiegogo commission high-quality trailer and pilot animation to demonstrate production value to backers. The Bay Area has one of the highest concentrations of Kickstarter anime backers in the US. A professionally produced anime trailer can be the difference between a funded and unfunded campaign. See our <a href=\"/motion-manga-pv-vs-full-anime-trailer-cost/\">trailer vs motion manga PV guide</a>.</p>"
+        }
+      ],
+      "eyebrow": "Who We Serve in San Francisco"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Every anime deliverable for San Francisco clients.",
+      "html": "<div><section><div><div><div>Anime Animation Services</div><h2>Every anime deliverable for <span>San Francisco clients.</span></h2><p>Every project produced by our anime animation studio for San Francisco and Bay Area clients is built with authentic Japanese technique: frame-by-frame keyframing, inbetweening, and expressive character acting on 2s or 3s timing.</p></div><div><div><span>🎬</span><span>Opening Sequence</span><h3>Anime Opening Animation</h3><p>60 to 90 second opening sequences for original anime series, pilots, and YouTube originals. Includes title card design, character introduction cuts, action sequences, and theme audio sync. The format conventions of the anime opening are fully understood and respected.</p><a href=\"/anime-animation-studio/\"> Learn more <svg><path></path></svg></a></div><div><span>📽️</span><span>Trailer</span><h3>Anime Trailer Production</h3><p>30 to 120 second promotional trailers for anime series, game launches, and manga adaptations. Built to pitch to distributors, publishers, and funding partners. Compare <a href=\"/motion-manga-pv-vs-full-anime-trailer-cost/\">motion manga PV vs full trailer</a> options and production costs.</p><a href=\"/motion-manga-pv-vs-full-anime-trailer-cost/\"> Compare options <svg><path></path></svg></a></div><div><span>✏️</span><span>Frame by Frame</span><h3>Frame-by-Frame Animation</h3><p>Authentic Japanese animation with hand-drawn keyframes, inbetweening, and cleanup produced in Toon Boom Harmony and Clip Studio Paint. The standard for broadcast-quality anime. This is what separates genuine anime from motion graphics with anime textures applied on top.</p><a href=\"/anime-animation-studio/\"> View our work <svg><path></path></svg></a></div><div><span>🎙️</span><span>VTuber</span><h3>VTuber Animation</h3><p>Debut animations, emote packs, animated overlays, and idle animations for VTuber talent and agencies. The Bay Area is home to OffKai Expo, North America's premier VTuber convention. Our <a href=\"/vtuber-animation-cost/\">VTuber animation cost guide</a> covers full scope, production stages, and pricing benchmarks.</p><a href=\"/vtuber-animation-cost/\"> View VTuber guide <svg><path></path></svg></a></div><div><span>🎵</span><span>Music Video</span><h3>Anime Music Video</h3><p>Full AMV production for YouTube, Spotify Canvas, and streaming platform delivery. Includes character design, scene composition, and lip sync alignment where audio files are provided. Bay Area artists and independent labels use anime music videos to reach the Gen Z audience that drives streaming growth.</p><a href=\"/contact/\"> Get a quote <svg><path></path></svg></a></div><div><span>📖</span><span>Pilot</span><h3>Anime Pilot Production</h3><p>3 to 12 minute pilot episodes for series pitching to streaming platforms and distributors. Full pipeline: character sheets, background art, full animation, sound design, and subtitle-ready delivery for international submission. See our <a href=\"/how-to-get-your-manga-animated/\">manga-to-anime guide</a> for source material projects.</p><a href=\"/how-to-get-your-manga-animated/\"> Read pilot guide <svg><path></path></svg></a></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Anime Opening Animation",
+          "html": "<p>60 to 90 second opening sequences for original anime series, pilots, and YouTube originals. Includes title card design, character introduction cuts, action sequences, and theme audio sync. The format conventions of the anime opening are fully understood and respected.</p><a href=\"/anime-animation-studio/\"> Learn more <svg><path></path></svg></a>"
+        },
+        {
+          "title": "Anime Trailer Production",
+          "html": "<p>30 to 120 second promotional trailers for anime series, game launches, and manga adaptations. Built to pitch to distributors, publishers, and funding partners. Compare <a href=\"/motion-manga-pv-vs-full-anime-trailer-cost/\">motion manga PV vs full trailer</a> options and production costs.</p><a href=\"/motion-manga-pv-vs-full-anime-trailer-cost/\"> Compare options <svg><path></path></svg></a>"
+        },
+        {
+          "title": "Frame-by-Frame Animation",
+          "html": "<p>Authentic Japanese animation with hand-drawn keyframes, inbetweening, and cleanup produced in Toon Boom Harmony and Clip Studio Paint. The standard for broadcast-quality anime. This is what separates genuine anime from motion graphics with anime textures applied on top.</p><a href=\"/anime-animation-studio/\"> View our work <svg><path></path></svg></a>"
+        },
+        {
+          "title": "VTuber Animation",
+          "html": "<p>Debut animations, emote packs, animated overlays, and idle animations for VTuber talent and agencies. The Bay Area is home to OffKai Expo, North America's premier VTuber convention. Our <a href=\"/vtuber-animation-cost/\">VTuber animation cost guide</a> covers full scope, production stages, and pricing benchmarks.</p><a href=\"/vtuber-animation-cost/\"> View VTuber guide <svg><path></path></svg></a>"
+        },
+        {
+          "title": "Anime Music Video",
+          "html": "<p>Full AMV production for YouTube, Spotify Canvas, and streaming platform delivery. Includes character design, scene composition, and lip sync alignment where audio files are provided. Bay Area artists and independent labels use anime music videos to reach the Gen Z audience that drives streaming growth.</p><a href=\"/contact/\"> Get a quote <svg><path></path></svg></a>"
+        },
+        {
+          "title": "Anime Pilot Production",
+          "html": "<p>3 to 12 minute pilot episodes for series pitching to streaming platforms and distributors. Full pipeline: character sheets, background art, full animation, sound design, and subtitle-ready delivery for international submission. See our <a href=\"/how-to-get-your-manga-animated/\">manga-to-anime guide</a> for source material projects.</p><a href=\"/how-to-get-your-manga-animated/\"> Read pilot guide <svg><path></path></svg></a>"
+        }
+      ],
+      "eyebrow": "Anime Animation Services"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "The tools that make it real. The reasons San Francisco clients choose us.",
+      "html": "<div><section><div><div><div>Tools and Why Magic Motion Studio</div><h2>The tools that make it real. The reasons <span>San Francisco clients choose us.</span></h2><p>Our anime animation studio for San Francisco and Bay Area clients runs on the same professional-grade software used by broadcast studios in Japan and North America. No AI shortcuts, no motion design templates, no rigged puppet systems marketed as anime. Just genuine frame-by-frame production from people who understand the genre.</p></div><div><div>Production software</div><div><span>🎞️</span><span>Toon Boom Harmony</span><span>Frame-by-frame animation</span></div><div><span>✏️</span><span>Clip Studio Paint</span><span>Hand-drawn keyframes</span></div><div><span>🌀</span><span>Moho Pro</span><span>Rigged character work</span></div><div><span>🎨</span><span>Procreate</span><span>Concept and character design</span></div><div><span>🎬</span><span>After Effects</span><span>Compositing and VFX</span></div></div><div><div><div>01</div><h3>We only do anime. Not motion graphics relabelled as anime.</h3><p>San Francisco has no shortage of motion design studios. What it lacks is a studio that exclusively produces authentic frame-by-frame anime. Every other company ranking for animation in the Bay Area is a generalist. When anime is one option in a menu of styles, it gets treated as a template exercise. Our anime animation studio for San Francisco clients produces only anime and anime-adjacent styles using genuine keyframing, inbetweening, and professional-grade timing. Bay Area clients with high visual standards notice this immediately.</p><span>Specialist focus</span></div><div><div>02</div><h3>PST-friendly. Written communication, always.</h3><p>No offshore production delays or timezone mismatches that create multi-day feedback loops. Our studio operates on a fully async model with written briefs, written quotes within 24 hours, and written revision notes at every stage. San Francisco and Bay Area clients work with us on their own schedule without booking calls or waiting on international business hours. See our <a href=\"/anime-animation-studio-pricing-breakdown/\">anime pricing guide</a> for typical timelines by project type.</p><span>Async workflow</span></div><div><div>03</div><h3>Full IP ownership on delivery. No licensing risk, ever.</h3><p>All intellectual property transfers in full to the client on final delivery. No licensing agreements, usage restrictions, royalty clauses, or ongoing fees. Gaming studios, streaming platforms, and tech brand clients working with an anime animation studio for San Francisco projects need clean IP status for distribution, licensing, and platform submission. That is what we provide, documented in writing, with every project.</p><span>IP transfer included</span></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "We only do anime. Not motion graphics relabelled as anime.",
+          "html": "<p>San Francisco has no shortage of motion design studios. What it lacks is a studio that exclusively produces authentic frame-by-frame anime. Every other company ranking for animation in the Bay Area is a generalist. When anime is one option in a menu of styles, it gets treated as a template exercise. Our anime animation studio for San Francisco clients produces only anime and anime-adjacent styles using genuine keyframing, inbetweening, and professional-grade timing. Bay Area clients with high visual standards notice this immediately.</p><span>Specialist focus</span>"
+        },
+        {
+          "title": "PST-friendly. Written communication, always.",
+          "html": "<p>No offshore production delays or timezone mismatches that create multi-day feedback loops. Our studio operates on a fully async model with written briefs, written quotes within 24 hours, and written revision notes at every stage. San Francisco and Bay Area clients work with us on their own schedule without booking calls or waiting on international business hours. See our <a href=\"/anime-animation-studio-pricing-breakdown/\">anime pricing guide</a> for typical timelines by project type.</p><span>Async workflow</span>"
+        },
+        {
+          "title": "Full IP ownership on delivery. No licensing risk, ever.",
+          "html": "<p>All intellectual property transfers in full to the client on final delivery. No licensing agreements, usage restrictions, royalty clauses, or ongoing fees. Gaming studios, streaming platforms, and tech brand clients working with an anime animation studio for San Francisco projects need clean IP status for distribution, licensing, and platform submission. That is what we provide, documented in writing, with every project.</p><span>IP transfer included</span>"
+        }
+      ],
+      "eyebrow": "Tools and Why Magic Motion Studio"
+    },
+    {
+      "kind": "steps",
+      "heading": "From brief to final file in six steps.",
+      "html": "<div><section><div><div><div>How We Work</div><h2>From brief to final file in <span>six steps.</span></h2><p>Every anime animation studio San Francisco project follows a structured production pipeline. Written briefs, written approvals at each stage, and a clear delivery date set at the start. No calls required. No timezone friction.</p></div><div><div><div><div>01</div><div>Discovery</div></div><h3>Written Brief and Scope</h3><p>You send us your project idea, references, and any existing assets. We send back a written scope document covering deliverables, production stages, and a quote. No calls required. Written quote arrives within 24 hours of your initial message.</p><div>Timeline: <span>24 hours</span></div></div><div><div><div>02</div><div>Pre-production</div></div><h3>Character Design and Concept Art</h3><p>Our character designers produce original character sheets based on your approved brief. Front, side, and back reference views, expression sheets, and costume detail pages. Concept art is submitted for written approval before any animation begins.</p><div>Timeline: <span>1 to 2 weeks</span></div></div><div><div><div>03</div><div>Pre-production</div></div><h3>Storyboard and Animatic</h3><p>A scene-by-scene storyboard maps the full sequence before animation begins. The animatic adds timing and rough camera cuts so you can review pacing and composition with real motion. This stage eliminates costly revisions during full animation.</p><div>Timeline: <span>1 to 2 weeks</span></div></div><div><div><div>04</div><div>Production</div></div><h3>Frame-by-Frame Animation</h3><p>Keyframes are hand-drawn in Clip Studio Paint and Toon Boom Harmony. Inbetweening and cleanup follow. Our anime animation studio works on 2s and 3s timing to achieve the characteristic movement language of the genre. Background art, colour, and shading are produced concurrently.</p><div>Timeline: <span>2 to 8 weeks</span></div></div><div><div><div>05</div><div>Post-production</div></div><h3>Compositing, Sound, and Review</h3><p>Animated layers are composited in After Effects with VFX passes, colour grading, and sound design. A password-protected preview link is sent for your review. Revision rounds are documented and turned around within the agreed schedule. Approvals are always written.</p><div>Timeline: <span>3 to 7 days</span></div></div><div><div><div>06</div><div>Delivery</div></div><h3>Final Files and IP Transfer</h3><p>Final delivery includes broadcast-quality MP4, ProRes or DPX master files, and layered project source files where applicable. A written IP transfer document confirms full ownership. All assets, source files, and rights transfer to you on final payment. Nothing is retained or licenced back to our studio.</p><div>Timeline: <span>Agreed date</span></div></div></div><div><div><div>Ready to start? The brief takes two minutes.</div><div>Send us your project idea in plain language. No pitch deck, no call required. We write back with a scope and quote within 24 hours.</div></div><a href=\"/contact/\"> Send Your Brief <svg><path></path></svg></a></div></div></section></div>",
+      "items": [
+        {
+          "title": "Written Brief and Scope",
+          "html": "<p>You send us your project idea, references, and any existing assets. We send back a written scope document covering deliverables, production stages, and a quote. No calls required. Written quote arrives within 24 hours of your initial message.</p><div>Timeline: <span>24 hours</span></div>"
+        },
+        {
+          "title": "Character Design and Concept Art",
+          "html": "<p>Our character designers produce original character sheets based on your approved brief. Front, side, and back reference views, expression sheets, and costume detail pages. Concept art is submitted for written approval before any animation begins.</p><div>Timeline: <span>1 to 2 weeks</span></div>"
+        },
+        {
+          "title": "Storyboard and Animatic",
+          "html": "<p>A scene-by-scene storyboard maps the full sequence before animation begins. The animatic adds timing and rough camera cuts so you can review pacing and composition with real motion. This stage eliminates costly revisions during full animation.</p><div>Timeline: <span>1 to 2 weeks</span></div>"
+        },
+        {
+          "title": "Frame-by-Frame Animation",
+          "html": "<p>Keyframes are hand-drawn in Clip Studio Paint and Toon Boom Harmony. Inbetweening and cleanup follow. Our anime animation studio works on 2s and 3s timing to achieve the characteristic movement language of the genre. Background art, colour, and shading are produced concurrently.</p><div>Timeline: <span>2 to 8 weeks</span></div>"
+        },
+        {
+          "title": "Compositing, Sound, and Review",
+          "html": "<p>Animated layers are composited in After Effects with VFX passes, colour grading, and sound design. A password-protected preview link is sent for your review. Revision rounds are documented and turned around within the agreed schedule. Approvals are always written.</p><div>Timeline: <span>3 to 7 days</span></div>"
+        },
+        {
+          "title": "Final Files and IP Transfer",
+          "html": "<p>Final delivery includes broadcast-quality MP4, ProRes or DPX master files, and layered project source files where applicable. A written IP transfer document confirms full ownership. All assets, source files, and rights transfer to you on final payment. Nothing is retained or licenced back to our studio.</p><div>Timeline: <span>Agreed date</span></div>"
+        }
+      ],
+      "eyebrow": "How We Work"
+    },
+    {
+      "kind": "prose",
+      "heading": "Questions about our anime animation studio.",
+      "html": "<div><section><div><div><div>Frequently Asked Questions</div><h2>Questions about our <span>anime animation studio.</span></h2><p>Common questions from San Francisco and Bay Area clients about process, pricing, timelines, and what makes our studio different from a generalist animation company.</p><a href=\"/contact/\">Ask a Specific Question</a></div><div><div><button><span>What makes your anime animation studio right for San Francisco clients?</span><span><svg><path></path></svg></span></button><div><p>Specialisation is the main difference. San Francisco has concentrated demand from gaming companies, tech studios, VTuber talent, Webtoon creators, and brands targeting Gen Z audiences. The Bay Area is also home to Crunchyroll's global headquarters. Most animation companies serving San Francisco offer anime as one option in a menu of styles. When anime is an afterthought, the result looks wrong to audiences who actually watch it. Magic Motion Studio is a dedicated anime animation studio. San Francisco clients use us because we work exclusively in anime and anime-adjacent styles using Toon Boom Harmony, Clip Studio Paint, and Moho. No AI, no motion graphics rigs dressed as anime.</p></div></div><div><button><span>Do I need to be based in San Francisco to work with you?</span><span><svg><path></path></svg></span></button><div><p>No. Magic Motion Studio operates fully remotely and serves clients in San Francisco, across the Bay Area, across the United States, and internationally. No in-person meetings or scheduled calls are required at any stage of production. All communication, briefs, approvals, and deliveries happen in writing. You can start a project today without a single call regardless of where you are located.</p></div></div><div><button><span>How much does anime animation cost for a San Francisco project?</span><span><svg><path></path></svg></span></button><div><p>Costs vary based on project type, runtime, character count, and style complexity. Rather than publish a single number that will be wrong for most projects, we document real cost drivers by project type. See our <a href=\"/how-much-does-anime-animation-cost/\">anime animation cost guide</a> and the detailed <a href=\"/anime-animation-studio-pricing-breakdown/\">anime pricing breakdown</a> for specific ranges with context. A written quote for your specific project arrives within 24 hours of your initial message.</p></div></div><div><button><span>How long does an anime animation project take from brief to delivery?</span><span><svg><path></path></svg></span></button><div><p>Timelines range from 2 weeks for a short VTuber debut animation to 8 to 16 weeks for a full anime opening or pilot episode. A typical anime opening sequence runs 6 to 10 weeks through the full pipeline: brief, character design, storyboard, animatic, animation, compositing, and final delivery. Rush delivery is available for campaigns with fixed launch dates. Every project receives a delivery date in writing before work begins.</p></div></div><div><button><span>Can you animate an original manga or webtoon into a pitch-ready pilot?</span><span><svg><path></path></svg></span></button><div><p>Yes. We handle the full production pipeline from source material: character adaptation from your existing art, scene selection, storyboarding, full frame-by-frame animation, background art, sound design, and subtitle-ready delivery for international platform submission. Bay Area Webtoon creators and manga artists use this service to build a pitch package for streaming platforms and publishers. The full process is covered in our <a href=\"/how-to-get-your-manga-animated/\">guide to getting your manga animated</a>.</p></div></div><div><button><span>Who owns the copyright to the anime animation you produce?</span><span><svg><path></path></svg></span></button><div><p>You do. Full intellectual property ownership transfers to the client on final payment. This includes all character designs, backgrounds, animation files, and source project files where included in the scope. No licensing agreements, usage fees, royalty clauses, or credit requirements are attached. Gaming studios, tech companies, and IP owners working with an anime animation studio for San Francisco productions need clean rights for distribution, product use, and licensing. That is what we provide in writing with every project.</p></div></div></div></div></section></div>",
+      "eyebrow": "Frequently Asked Questions"
+    },
+    {
+      "kind": "prose",
+      "heading": "Start your San Franciscoanime project.",
+      "html": "<div><section><div><div>Magic Motion Studio</div><h2>Start your San Francisco<br><span>anime project.</span></h2><p>Magic Motion Studio is the dedicated anime animation studio San Francisco gaming studios, streaming creators, VTubers, IP owners, and tech brands use for authentic frame-by-frame production. Send your brief today. A written quote arrives in 24 hours.</p><div><a href=\"/contact/\"> Get a Free Quote <svg><path></path></svg></a><a href=\"/anime-animation-studio/\">View Anime Portfolio</a></div></div></section></div>",
+      "eyebrow": "Magic Motion Studio"
+    }
+  ],
+  "date": "2026-09-07T18:17:00Z",
+  "modified": "2026-10-25T08:11:14Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "alt": "2D animation character mascot – Magic Motion Studio"
+  }
+}

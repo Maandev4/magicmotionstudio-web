@@ -1,0 +1,312 @@
+{
+  "variant": "live",
+  "pricingCategory": "explainer",
+  "preselect": "Explainer",
+  "wall": [
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/bitzer-720.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "INCO Academy",
+      "poster": "/wall/stills/inco-presenter.webp",
+      "youtube": "qxxNJQgj1L8"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-backpack.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-pair.webp",
+      "youtube": "tF6wMh8M2Bw"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/stills/bitzer-house.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-island.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard-2.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-closeup.webp",
+      "youtube": "tF6wMh8M2Bw"
+    }
+  ],
+  "workRows": [
+    "bitzer-ag",
+    "enter-tech",
+    "llc-booster",
+    "homes-by-westbay",
+    "bee-bot"
+  ],
+  "related": [
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
+  ],
+  "processImages": [
+    {
+      "image": "/process/01-strategy-call.webp",
+      "alt": "Video call window, two speech bubbles and a bullseye target"
+    },
+    {
+      "image": "/process/02-script-writing.webp",
+      "alt": "Script page with highlighted lines and a pen"
+    },
+    {
+      "image": "/process/03-storyboard-design.webp",
+      "alt": "Storyboard grid of six sketched frames, one coloured in"
+    },
+    {
+      "image": "/process/03-storyboard-design.webp",
+      "alt": "Storyboard grid of six sketched frames, one coloured in"
+    },
+    {
+      "image": "/process/04-animation-sound.webp",
+      "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+    },
+    {
+      "image": "/process/05-final-delivery.webp",
+      "alt": "Video file flying out of a folder, format tags and a check badge"
+    }
+  ],
+  "sections": {
+    "hero": 0,
+    "process": 4,
+    "faq": 6,
+    "decor": []
+  },
+  "blocks": {
+    "what": {
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "content3": {
+      "tone": "white",
+      "intro": "sentence"
+    },
+    "uses": {
+      "tone": "ink",
+      "intro": "sentence"
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "changes",
+    "work",
+    "pricing",
+    "process",
+    "reviews",
+    "band",
+    "what",
+    "content3",
+    "uses",
+    "faq"
+  ],
+  "closing": "cta",
+  "edits": [
+    {
+      "find": "Perth clients with specific deadline constraints — ASX announcement windows, government tender submission dates, or board presentation schedules — should note the Day 3 script approval checkpoint when planning their project start date.",
+      "replace": "Perth clients with specific deadline constraints — ASX announcement windows, government tender submission dates, or board presentation schedules — should note the script approval checkpoint when planning their project start date.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Perth clients in any suburb, or regional WA clients in Karratha, Port Hedland, or Kalgoorlie, complete projects on the same structured 14-day schedule with AWST communication hours as standard.",
+      "replace": "Perth clients in any suburb, or regional WA clients in Karratha, Port Hedland, or Kalgoorlie, complete projects on the same structured 3 to 4 week schedule with AWST communication hours as standard.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "We do not offer rush delivery outside the standard workflow, so the brief submission date sets the final delivery date exactly.",
+      "replace": "The brief submission date sets the final delivery date exactly. Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R1: rush wording removed; deadlines go through the form"
+    },
+    {
+      "find": "Our Explainer Video Production Perth service runs to a fixed 14-day timeline from script approval to final delivery.",
+      "replace": "Our Explainer Video Production Perth service runs to a fixed 3 to 4 week timeline from script approval to final delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Script is approved by Day 3, storyboard by Day 6, animation complete by Day 12, and final delivery on Day 14.",
+      "replace": "Script is approved, storyboard, animation complete, and final delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Script is approved by Day 3, storyboard by Day 6, draft animation on Day 10, and final delivery on Day 14.",
+      "replace": "Script is approved, storyboard, draft animation, and final delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Our Explainer Video Production Perth timeline is 14 business days from script approval to final delivery.",
+      "replace": "Our Explainer Video Production Perth timeline is 3 to 4 weeks from script approval to final delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Government explainer video production follows the same 14-day structured workflow as all other projects.",
+      "replace": "Government explainer video production follows the same 3 to 4 week structured workflow as all other projects.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "A video brief is submitted at the same time as a project milestone report, and delivered 14 days later.",
+      "replace": "A video brief is submitted at the same time as a project milestone report, and delivered 3 to 4 weeks later.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Our standard production timeline is 14 business days from script approval to final delivery.",
+      "replace": "Our standard production timeline is 3 to 4 weeks from script approval to final delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "If you have a hard deadline, work backwards from Day 14 to set your brief submission date.",
+      "replace": "If you have a hard deadline, work backwards to set your brief submission date.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "A draft is delivered to you by Day 10 for a structured round of consolidated feedback.",
+      "replace": "A draft is delivered to you for a structured round of consolidated feedback.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Every tier includes a fixed total price, a defined scope, and a 14-day timeline.",
+      "replace": "Every tier includes a fixed total price, a defined scope, and a 3 to 4 week timeline.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Every package includes a fixed total price and a 14-day delivery timeline.",
+      "replace": "Every package includes a fixed total price and a 3 to 4 week delivery timeline.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Your Explainer Video Production Perth project is complete on Day 14.",
+      "replace": "Your Explainer Video Production Perth project is complete.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Every package includes a fixed price and a 14-day delivery timeline.",
+      "replace": "Every package includes a fixed price and a 3 to 4 week delivery timeline.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Revisions are applied and the final version is confirmed by Day 12.",
+      "replace": "Revisions are applied and the final version is confirmed.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Custom 2D animation, delivered in 14 business days.",
+      "replace": "Custom 2D animation, delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "The 14-day timeline is fixed, not estimated.",
+      "replace": "The 3 to 4 week timeline is fixed, not estimated.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14-day turnaround from brief to delivery.",
+      "replace": "3 to 4 week turnaround from brief to delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "You review and approve by Day 3.",
+      "replace": "You review and approve.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14-day turnaround, AWST hours.",
+      "replace": "3 to 4 week turnaround, AWST hours.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Storyboard approved by Day 6.",
+      "replace": "Storyboard approved.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14-Day Production Timeline",
+      "replace": "3 to 4 Week Production Timeline",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Draft animation by Day 12.",
+      "replace": "Draft animation.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Final delivery on Day 14.",
+      "replace": "Final delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "<div>Days 13–14</div>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": "Storyboard by Day 6.",
+      "replace": "Storyboard.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "<div>Days 7–12</div>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": "<div>Days 1–3</div>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": "<div>Days 4–6</div>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": "14-day turnaround.",
+      "replace": "3 to 4 week turnaround.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "<div>14 days</div>",
+      "replace": "<div>3 to 4 weeks</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: stat tile"
+    },
+    {
+      "find": "Script by Day 3.",
+      "replace": "Script.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    }
+  ],
+  "currency": "AUD",
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles",
+  "skip": [
+    "content2"
+  ],
+  "cleanHero": true,
+  "heroStyle": "home"
+}

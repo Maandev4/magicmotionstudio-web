@@ -1,0 +1,415 @@
+{
+  "path": "/what-is-frame-by-frame-animation/",
+  "wpId": 31117,
+  "type": "post",
+  "template": "post",
+  "seo": {
+    "title": "What Is Frame-by-Frame Animation? The Complete Guide",
+    "description": "What Is Frame-by-Frame Animation? Draws every pose by hand. Learn how it works, why anime uses it, and what separates it from rig-based digital animation.",
+    "canonical": "https://magicmotionstudio.com/what-is-frame-by-frame-animation/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "What Is Frame-by-Frame Animation",
+      "og:description": " Animation Guide What Is Frame-by-Frame Animation?The Complete Guide Frame-by-frame animation is the craft behind every great animated film, every anime series, and every hand-drawn game you have ever loved. This guide explains exactly how it works, how the production pipeline runs, why it still dominates premium animation in",
+      "og:url": "https://magicmotionstudio.com/what-is-frame-by-frame-animation/",
+      "og:site_name": "Magic Motion Studio",
+      "article:section": "Anime",
+      "og:updated_time": "2026-09-20T10:48:28+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2026/09/what-is-frame-by-frame-animation.jpg",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2026/09/what-is-frame-by-frame-animation.jpg",
+      "og:image:alt": "What Is Frame-by-Frame Animation",
+      "article:published_time": "2026-09-18T11:48:06+00:00",
+      "article:modified_time": "2026-09-20T10:48:28+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "What Is Frame-by-Frame Animation? The Complete Guide",
+      "twitter:description": "What Is Frame-by-Frame Animation? Draws every pose by hand. Learn how it works, why anime uses it, and what separates it from rig-based digital animation.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2026/09/what-is-frame-by-frame-animation.jpg",
+      "twitter:label1": "Written by",
+      "twitter:data1": "magicmotionstudio.com",
+      "twitter:label2": "Time to read",
+      "twitter:data2": "25 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/what-is-frame-by-frame-animation/#webpage",
+          "url": "https://magicmotionstudio.com/what-is-frame-by-frame-animation/",
+          "name": "What Is Frame-by-Frame Animation? The Complete Guide",
+          "datePublished": "2026-09-18T11:48:06+00:00",
+          "dateModified": "2026-09-20T10:48:28+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "What Is Frame-by-Frame Animation? The Complete Guide",
+          "keywords": "What Is Frame-by-Frame Animation",
+          "datePublished": "2026-09-18T11:48:06+00:00",
+          "dateModified": "2026-09-20T10:48:28+00:00",
+          "articleSection": "Anime",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "What Is Frame-by-Frame Animation? Draws every pose by hand. Learn how it works, why anime uses it, and what separates it from rig-based digital animation.",
+          "name": "What Is Frame-by-Frame Animation? The Complete Guide",
+          "@id": "https://magicmotionstudio.com/what-is-frame-by-frame-animation/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/what-is-frame-by-frame-animation/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/what-is-frame-by-frame-animation/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "What Is Frame-by-Frame Animation",
+      "url": "https://magicmotionstudio.com/what-is-frame-by-frame-animation/",
+      "datePublished": "2026-09-18T11:48:06+00:00",
+      "dateModified": "2026-09-20T10:48:28+00:00",
+      "description": "Animation Guide What Is Frame-by-Frame Animation?The Complete Guide Frame-by-frame animation is the craft behind every great animated film, every anime series, and every hand-drawn game you have ever loved. This&hellip;",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://magicmotionstudio.com/what-is-frame-by-frame-animation/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is Frame-by-Frame Animation? The Complete Guide",
+          "description": "A complete guide to frame-by-frame animation: how it works, the keyframe and in-betweening process, frame rates, types, the anime production pipeline, and why it is still the gold standard for hand-crafted motion.",
+          "datePublished": "2026-09-18",
+          "dateModified": "2026-09-18",
+          "author": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://magicmotionstudio.com/wp-content/uploads/2024/01/magic-motion-studio-logo.png"
+            }
+          },
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://magicmotionstudio.com/what-is-frame-by-frame-animation/"
+          },
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2026/09/what-is-frame-by-frame-animation.jpg",
+            "width": 1200,
+            "height": 630
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is frame-by-frame animation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Frame-by-frame animation is a technique where every individual frame of a moving image is drawn or created separately, either by hand on paper or digitally using a drawing tablet. When these individual frames are played in sequence at speed, the brain reads them as continuous motion. It is the oldest and most craft-intensive animation method, used for classic Disney productions, all traditional anime, and modern hand-drawn digital productions. Unlike rig-based or tweened animation, frame-by-frame animation gives animators full control over every drawing in every frame, producing organic, expressive motion that software interpolation cannot replicate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between keyframes and in-betweens in frame-by-frame animation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "In frame-by-frame animation, keyframes (or key drawings) are the principal poses that define the major moments of a motion, such as the start position, the peak of an action, and the end position. They carry the character's weight, personality, and emotional state. In-betweens (or inbetweens) are the transitional drawings that fill the frames between each keyframe, completing the motion arc. In professional animation studios, senior animators typically draw the keyframes and in-between animators fill in the transitional frames. The ratio of keyframes to in-betweens determines the smoothness of the animation and its effective frame rate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What does 'animating on twos' mean?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Animating on twos means that each unique drawing is held for two frames rather than one. At a standard 24fps playback rate, animating on twos produces 12 unique drawings per second. Each drawing appears twice in the final output. This is the standard technique in anime television production and most professional 2D animation. It reduces the total drawing volume by half compared to animating on ones (24 unique drawings per second) while still producing smooth-looking motion for most action types. Animating on threes (8 unique drawings per second, each held for 3 frames) is used for slower, more economical scenes, particularly in budget-conscious TV anime production."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What software do frame-by-frame animators use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Professional frame-by-frame animation studios primarily use Toon Boom Harmony, the industry standard for anime and high-quality commercial animation, which supports both digital drawing and full compositing workflows. TVPaint Animation is widely used in European studios including Cartoon Saloon and Studio Chizu. Clip Studio Paint EX is popular for manga-style and anime frame-by-frame work. Adobe Animate supports frame-by-frame digital animation for web and commercial content. Indie animators frequently use Procreate on iPad, Krita (free), and Moho in its frame-by-frame mode. Every professional workflow uses a drawing tablet, with Wacom Cintiq being the industry standard hardware."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is frame-by-frame animation still used today?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, frame-by-frame animation is actively used today across film, television, games, and commercial production. The global anime industry, valued at approximately $25 billion in 2025, is built entirely on hand-drawn frame-by-frame production. Spider-Man: Into the Spider-Verse used a hybrid frame-by-frame technique to create its distinctive visual identity. Independent animation studios, game developers (Hollow Knight, Cuphead), and commercial brands all continue to commission frame-by-frame animation for its unique visual quality and expressive motion that no other technique produces."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does frame-by-frame animation take to produce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Frame-by-frame animation is significantly more time-intensive than rig-based or 3D animation. A professional anime animation pipeline typically requires four to eight weeks to produce one finished minute of output, including character design sheets (settei), key animation (genga), in-betweening (douga), cleanup and color (shiage), background art, and compositing. The drawing volume is substantial: a standard 25-minute anime television episode requires approximately 1,800 unique drawings using the limited animation approach pioneered by Osamu Tezuka. The time investment is offset by the resulting quality: organic motion, expressive character performances, and a hand-crafted visual identity that other techniques cannot match."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Anime Animation Studio",
+              "item": "https://magicmotionstudio.com/anime-animation-studio/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "What Is Frame-by-Frame Animation",
+              "item": "https://magicmotionstudio.com/what-is-frame-by-frame-animation/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "What Is Frame-by-Frame Animation? The Complete Guide",
+  "h1Html": "What Is <span class=\"pac\">Frame-by-Frame</span> Animation?<br>The Complete Guide",
+  "title": "What Is Frame-by-Frame Animation",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><p>Animation Guide</p><div></div><p>Frame-by-frame animation is the craft behind every great animated film, every anime series, and every hand-drawn game you have ever loved. This guide explains exactly how it works, how the production pipeline runs, why it still dominates premium animation in 2026, and what separates a competent frame-by-frame <a href=\"/2d-animation-studio/\" title=\"animation studio\">animation studio</a> from an exceptional one.</p><div><p>Quick Answer</p><p><strong>Frame-by-frame animation is a production technique where every individual frame is drawn or created separately by hand.</strong> When played in sequence at speed, the brain reads a series of still images as continuous motion. Unlike rig-based or tweened animation, where software generates the frames between poses automatically, frame-by-frame animation gives the animator full creative control over every single drawing in the sequence, producing organic, expressive motion that no other method can replicate. It is the production method behind all traditional anime, classic Disney films, Spider-Man: Into the Spider-Verse, and thousands of commercial productions worldwide.</p></div><div><div><div><span>24</span></div><div>fps standard playback rate for film and animation</div></div><div><div>12</div><div>unique drawings per second animating on twos</div></div><div><div>1,800</div><div>drawings per 25-min anime TV episode (limited animation)</div></div><div><div><span>$25B</span></div><div>Japan anime market, 2025 (AJA / Variety)</div></div></div><nav><p>Contents</p><ol><li><a href=\"#how-it-works\">How frame-by-frame animation Works</a></li><li><a href=\"#frame-rates\">Frame Rates: On Ones, Twos, and Threes</a></li><li><a href=\"#history\">History and Evolution</a></li><li><a href=\"#types\">5 Types of frame-by-frame animation</a></li><li><a href=\"#anime-pipeline\">Anime: The Gold Standard</a></li><li><a href=\"#vs-rig\">Frame-by-Frame vs Rig-Based Animation</a></li><li><a href=\"#software\">Software for frame-by-frame animation</a></li><li><a href=\"#brands\">Why Brands Commission It Today</a></li><li><a href=\"#faq\">FAQ</a></li></ol></nav><div><img src=\"/wp-content/uploads/2026/09/what-is-frame-by-frame-animation.jpg\" alt=\"what is frame-by-frame animation hand drawn sequence showing individual drawings creating motion\" width=\"1200\" height=\"500\" loading=\"eager\" title=\"What Is Frame-by-Frame Animation 2\"></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/09/what-is-frame-by-frame-animation.jpg",
+          "title": "what is frame-by-frame animation hand drawn sequence showing individual drawings creating motion"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "heading": "How Frame-by-Frame Animation Works",
+      "html": "<div><section><div><p>The Fundamentals</p><h2>How Frame-by-Frame Animation Works</h2><p>The principle behind frame-by-frame animation is one of the oldest tricks in visual science: <a href=\"https://en.wikipedia.org/wiki/Persistence_of_vision\" target=\"_blank\" rel=\"noopener\">persistence of vision</a>. The human brain retains an image for a fraction of a second after it disappears. When a sequence of slightly different still images is shown quickly enough, typically at 12 frames per second or faster, the brain interprets the rapid succession of stills as continuous movement. This is the foundation of all film, all animation, and all video.</p><p>What makes frame-by-frame animation distinct from other animation methods is that every frame is created individually by a human hand, either drawn on paper or digitally using a stylus and tablet. There is no software generating the transitions between poses automatically. Every drawing is a deliberate creative decision: where the arm is at this exact moment, how the face is expressing this precise emotion, what the silhouette of the whole figure looks like when it carries maximum weight at the peak of this specific action.</p><p>That deliberateness is what produces the quality. A viewer may not be able to articulate why hand-drawn animation moves differently from digitally rigged animation, but they feel it immediately. The organic variation between frames, the subtle imperfections, the weight and squash and stretch that an animator draws rather than calculates, these qualities register as alive in a way that interpolated motion never quite achieves.</p><p>The process of creating frame-by-frame animation breaks down into four core mechanical stages:</p><div><div><div>01</div><h4>Keyframes (Key Drawings)</h4><p>The animator begins by drawing the principal poses of a motion, called keyframes or key drawings. These are the most important moments in an action: the pose at the start, the extreme pose at the peak of the movement (the \"extreme\"), and the pose at the end. Keyframes define the timing, weight, and emotional content of the scene. In professional studios, senior animators are responsible for keyframes because this is where the character's performance lives. A technically skilled keyframe communicates everything the scene needs to say before a single in-between is drawn.</p></div><div><div>02</div><h4>In-Betweening (Inbetweens)</h4><p>In-between drawings fill the frames between each keyframe, completing the arc of the motion from one pose to the next. The number and placement of in-betweens determines the speed and easing of the movement. An action that needs to feel fast and snappy has very few in-betweens between the key poses. An action that needs to feel slow and heavy has many. In-between animators in professional studios are responsible for this stage; in Japanese anime studios, they are called douga-ka. The quality of in-betweening is what separates fluid, believable animation from jerky, mechanical-looking output.</p></div><div><div>03</div><h4>Timing and Spacing</h4><p>Timing refers to how many frames an action occupies: a fast punch might happen in 4 frames; a slow turn of the head might take 16. Spacing refers to the distance between drawings within a motion arc: drawings bunched close together create the appearance of deceleration; drawings spread far apart create the appearance of acceleration. These two tools, timing and spacing, are the most powerful elements in an animator's vocabulary. They are what allow frame-by-frame animation to convey weight, personality, physical laws, and emotional state through pure drawing rather than dialogue or music.</p></div><div><div>04</div><h4>Cleanup and Color</h4><p>Rough animation drawings are loose, gestural, and often messy. The cleanup stage produces the final clean line art by tracing over the rough drawings with precise, consistent line weights that match the character's established design. In anime production, this stage is called shiage. After cleanup, color is applied to each frame, using flat color fills for characters and detailed painting for background art. Modern digital workflows use compositing software to layer cleaned-up animation over backgrounds, add lighting effects, and render the final output at broadcast or cinema quality.</p></div></div></div></section></div>",
+      "eyebrow": "The Fundamentals"
+    },
+    {
+      "kind": "prose",
+      "heading": "Frame Rates in Frame-by-Frame Animation: On Ones, Twos, and Threes",
+      "html": "<div><section><div><p>Frame Rate Fundamentals</p><h2>Frame Rates in Frame-by-Frame Animation: On Ones, Twos, and Threes</h2><p>One of the most misunderstood aspects of frame-by-frame animation is how professional studios manage frame rates without redrawing every single frame at 24fps. The answer is a simple but powerful technique: holding each drawing for multiple frames rather than one.</p><div><div><div>24fps</div><p>On Ones / Full Animation</p><p>A unique drawing for every single frame. 24 distinct drawings per second. Used for peak action sequences and Disney theatrical animation. Maximally smooth but extraordinarily time-intensive and expensive. Most productions reserve this rate for brief highlight moments rather than entire episodes.</p></div><div><div>12fps</div><p>On Twos / Standard Anime</p><p>Each drawing is held for two frames. 12 unique drawings per second that play back at 24fps. The standard technique for anime television production and most professional <a href=\"/2d-animation-studio/\" title=\"2D animation\">2D animation</a>. Reduces drawing volume by 50% while maintaining smooth, high-quality motion. The visual standard viewers associate with <a href=\"/anime-animation-studio/\" title=\"anime animation\">anime animation</a> quality.</p></div><div><div>8fps</div><p>On Threes / Economy Animation</p><p>Each drawing held for three frames. 8 unique drawings per second. Used for dialogue-heavy scenes, slow movements, and budget-conscious TV production. Noticeably choppier than on twos for fast action, but effective for static character moments. Common in lower-budget anime TV production and webcomics animation.</p></div></div><p>These three rates are not simply budget tiers. Skilled directors use them as creative tools within the same production, even within the same scene. Animating a character on threes during a quiet dialogue exchange and then cutting to the same character on ones during a battle sequence creates a visceral sense of speed contrast that would be impossible to achieve if every scene ran at the same rate. This deliberate manipulation of frame rate is one of the most characteristic and sophisticated techniques in the anime animation tradition.</p><div><p>The Spider-Verse Technique</p><p>Spider-Man: Into the Spider-Verse (2018) used frame rates as a storytelling device in a way no production had attempted before. Miles Morales was animated on twos throughout the film. Kingpin and most background characters were animated on ones. Peter Parker's older, tired aesthetic was emphasized by animating him on threes. Each character's frame rate expressed something true about their personality and status, and the visual contrast between them created one of the most technically innovative animation films ever made.</p></div></div></section></div>",
+      "eyebrow": "Frame Rate Fundamentals"
+    },
+    {
+      "kind": "prose",
+      "heading": "The History of Frame-by-Frame Animation",
+      "html": "<div><section><div><p>From Flipbook to Digital</p><h2>The History of Frame-by-Frame Animation</h2><p>Frame-by-frame animation is not a technique that was invented by any single person at any single moment. It emerged from a century of experimentation with the science of motion and the mechanics of visual perception, and it has evolved continuously from hand-drawn paper cells to fully digital production pipelines without ever losing its fundamental defining characteristic: one human drawing per frame.</p><div><div><div></div><p>1830s</p><p>Pre-Cinema Optical Toys</p><p>The phenakistoscope (1832) and the zoetrope (1834) were the first devices that demonstrated persistence of vision by creating the illusion of movement from a sequence of still images. These toys established the scientific principle that all subsequent animation is built on: a brain shown images fast enough perceives motion where there is none.</p></div><div><div></div><p>1900s</p><p>First Animated Films</p><p>J. Stuart Blackton's \"Humorous Phases of Funny Faces\" (1906) and Emile Cohl's \"Fantasmagorie\" (1908) are among the earliest documented frame-by-frame animated films. Each frame was drawn individually on paper or chalkboard, photographed, then advanced to the next drawing. This is frame-by-frame animation in its purest historical form.</p></div><div><div></div><p>1914</p><p>Cel Animation Invented</p><p>Earl Hurd patented the process of drawing characters on transparent celluloid sheets (cels) laid over painted background art. This separated character animation from background painting for the first time, dramatically reducing the labor involved in redrawing entire scenes. Cel animation became the dominant production method for all studio animation for the next 80 years.</p></div><div><div></div><p>1937</p><p>Disney's Golden Age: Full Animation</p><p>Snow White and the Seven Dwarfs, Disney's first feature film, required approximately 750 artists and produced 2 million hand-drawn images. The production established the \"full animation\" standard with characters animated on ones for peak action, rich secondary motion on hair and clothing, and complex multiplane camera effects. This era defined what frame-by-frame animation could achieve at maximum craft investment.</p></div><div><div></div><p>1963</p><p>Tezuka's Limited Animation Revolution</p><p>Osamu Tezuka's Mushi Productions produced Astro Boy for Japanese television on a budget that required radical efficiency. Tezuka developed what is now called <a href=\"https://en.wikipedia.org/wiki/Limited_animation\" target=\"_blank\" rel=\"noopener\">limited animation</a>: animating on twos and threes, holding frames strategically, using camera pans and zooms to suggest motion without drawing it, and compensating for reduced frame counts with more expressive keyframe art. The result was approximately 1,800 drawings per 25-minute episode versus the 18,000 required for full animation. This approach became the economic and aesthetic foundation of all subsequent TV anime.</p></div><div><div></div><p>1990s</p><p>Digital Production Tools Emerge</p><p>Digital ink-and-paint replaced physical cel production, eliminating the cost of celluloid, reducing physical storage requirements, and allowing for easier corrections and color changes. Studios adopted software like Toon Boom Harmony and TVPaint for the frame-by-frame drawing workflow while retaining the same fundamental production pipeline. The drawings moved from paper to screen, but the craft of creating them remained entirely in human hands.</p></div><div><div></div><p>2018 to Present</p><p>frame-by-frame animation's Modern Renaissance</p><p>Spider-Man: Into the Spider-Verse demonstrated that frame-by-frame techniques could produce theatrical 3D-hybrid animation with a visual identity more distinctive than any fully computer-generated film. Demon Slayer's Ufotable studio pushed the boundaries of hand-drawn animation combined with CG effects. Streaming demand for anime exploded globally, driving massive investment in new frame-by-frame productions. Far from being replaced by digital alternatives, frame-by-frame animation is experiencing the most commercially significant period in its history.</p></div></div></div></section></div>",
+      "eyebrow": "From Flipbook to Digital"
+    },
+    {
+      "kind": "prose",
+      "heading": "5 Types of Frame-by-Frame Animation",
+      "html": "<div><section><div><p>Production Methods</p><h2>5 Types of Frame-by-Frame Animation</h2><p>Frame-by-frame animation is not a single technique but a family of related production methods that all share the same defining characteristic: every frame is created individually. Here are the five main types in active use today.</p><div><div><span>✏️</span><p>Most Common</p><h4>Traditional Hand-Drawn (Cel Animation)</h4><p>Characters and elements drawn on transparent cel sheets over painted background art. The original industrial frame-by-frame method, developed in the 1910s and used for all classic Disney, Warner Bros., and Fleischer productions. Still produced today in hybrid digital workflows that replicate the cel aesthetic digitally. Examples: classic Disney features, Studio Ghibli films, early Looney Tunes.</p></div><div><span>🖥️</span><p>Industry Standard</p><h4>Digital Hand-Drawn Animation</h4><p>The modern professional standard. Animators draw every frame digitally using a stylus and drawing tablet, in software like Toon Boom Harmony or TVPaint. The production pipeline mirrors the traditional cel workflow (keyframes, in-betweening, cleanup, color) but is executed entirely in digital tools. All contemporary anime television and film production uses this method. No paper, no cels, but every drawing is still made by a human hand.</p></div><div><span>📷</span><p>Physical Technique</p><h4>Stop-Motion Animation</h4><p>Physical objects, models, or puppets are repositioned incrementally and photographed frame by frame. Each photograph is one frame; played in sequence, the physical objects appear to move. Subtypes include claymation (clay models: Wallace and Gromit), puppet stop-motion (Kubo and the Two Strings), and object animation. Stop-motion is technically frame-by-frame animation because every frame is a unique captured image, but the creation method is physical rather than drawn.</p></div><div><span>🎭</span><p>Hybrid Technique</p><h4>Rotoscope Animation</h4><p><a href=\"https://en.wikipedia.org/wiki/Rotoscoping\" target=\"_blank\" rel=\"noopener\">Rotoscoping</a> is a frame-by-frame technique where animators trace over live-action footage frame by frame to produce realistic, naturalistic movement. Developed by Max Fleischer in 1915 and still in active use. Disney used rotoscoping extensively for human character motion in Snow White and Fantasia. Richard Linklater's \"Waking Life\" and \"A Scanner Darkly\" are contemporary examples. The drawn result has the fluidity of live-action motion while retaining the visual identity of illustration.</p></div><div><span>🎮</span><p>Games and Digital</p><h4>Pixel Art Animation</h4><p>Frame-by-frame animation at very low resolution, where every pixel is placed deliberately, typically in a grid of 16x16 to 256x256 pixels. Each animation frame is a separate sprite drawn pixel by pixel. The aesthetic communicates retro game culture and is used for indie games (Celeste, Undertale, Hollow Knight), illustrations, and digital art. Despite its constrained format, high-quality pixel art animation applies all the same timing and spacing principles as any other frame-by-frame technique.</p></div><div><span>📖</span><p>Physical Toy Format</p><h4>Flipbook Animation</h4><p>The simplest and oldest form of frame-by-frame animation: sequential drawings on pages of a book, flipped rapidly by thumb. Each page is a unique drawing; flipping through them creates the illusion of motion. Flipbooks have no commercial production use, but they demonstrate the fundamental principle of frame-by-frame animation in a tangible, hands-on form. They remain a valuable learning tool for understanding how timing, spacing, and drawing-per-frame decisions directly produce motion quality.</p></div></div></div></section></div>",
+      "eyebrow": "Production Methods"
+    },
+    {
+      "kind": "prose",
+      "heading": "Anime Animation: The Gold Standard of Frame-by-Frame Production",
+      "html": "<div><section><div><p>The Professional Standard</p><h2>Anime Animation: The Gold Standard of Frame-by-Frame Production</h2><p>Of all the contexts in which frame-by-frame animation is produced commercially today, anime animation represents the most structured, most refined, and most economically significant application of the technique. The global anime industry, valued at approximately $25 billion in 2025 (AJA / Variety), is built entirely on hand-drawn frame-by-frame production. Every anime series, every anime film, and every anime commercial in professional production is created using a pipeline that has been refined over six decades of continuous development.</p><p>Understanding this pipeline is what separates people who can describe frame-by-frame animation theoretically from people who can actually commission, produce, or evaluate it. Here is how the anime frame-by-frame animation pipeline works in practice.</p><div><div><div>01</div><span>Settei</span><h4>Character Design Sheets</h4><p>Every character is fully defined before animation begins. Settei sheets show the character from multiple angles (front, side, three-quarter, rear), with a complete expression sheet for the full emotional range, size comparison sheets relative to other characters, and notes on hair, costume, and design details. These sheets are the production's law: every animator across the production draws to the settei. There is no equivalent of settei in rig-based animation because the character model is built once and reused. In frame-by-frame animation, the model must be re-established by every animator in every drawing.</p></div><div><div>02</div><span>Konte</span><h4>Storyboard and Animatic</h4><p>The episode director draws the konte, a detailed storyboard defining every shot, camera angle, character staging, and approximate timing across the entire episode. The konte determines which scenes will receive high frame-count key animation and which will use economy techniques. An approved konte is then timed into an animatic, a rough moving version of the episode with placeholder drawings and sound, used to lock timing before full animation begins.</p></div><div><div>03</div><span>Layout</span><h4>Scene Composition</h4><p>Layout artists draw precise scene compositions for every shot: exact character positioning, camera angles, perspective grids, and background framing guides. Background artists use layout guides to paint the environments. The layout stage locks all spatial decisions before drawing begins, ensuring that character animation, background art, and camera movement all work together without costly revisions later in the pipeline.</p></div><div><div>04</div><span>Genga</span><h4>Key Animation</h4><p>Senior key animators (genga-ka) draw the principal poses that define each motion: the starting position, the extreme poses at peak action, and the ending position. These are the most creatively significant drawings in the entire production. The quality and expressiveness of a production's animation lives in the genga. At major studios, lead key animators are celebrated for their distinctive personal styles and given significant creative freedom over their assigned cuts. Sakuga, the celebrated \"good drawing\" sequences in anime, is produced by lead key animators at their peak.</p></div><div><div>05</div><span>Douga</span><h4>In-Betweening</h4><p>In-between animators (douga-ka) draw the transitional frames between each key pose. The number of in-betweens per cut is determined by the timing chart on the genga drawings, which specifies whether each section of the motion runs on ones, twos, or threes. A high-action cut might use mostly on-ones for maximum fluidity. A dialogue scene might use on-threes for maximum economy. Skilled douga-ka understand not just how to split the distance between two poses but how to draw in-betweens that enhance the motion's sense of weight and arc.</p></div><div><div>06</div><span>Shiage</span><h4>Cleanup, Color, and Composite</h4><p>Cleanup artists (shiage-ka) trace over rough animation with precise clean lines matching the settei model sheets. Digital coloring applies flat color fills, shadow colors, and highlight colors per-frame according to the production's color scripts. Background art is composited with the cleaned-up character animation layers. Lighting effects, lens flares, particle effects, and color grades are added at the compositing stage using specialist software. The final output is rendered, sound-mixed, and delivered to broadcast specifications.</p></div></div><div><div>1,800</div><div><strong>unique drawings per 25-minute TV episode</strong> in Osamu Tezuka's limited animation system at Mushi Productions, versus approximately 18,000 drawings for a full animation episode of the same length. By animating on twos and threes and using camera techniques strategically, Tezuka reduced the drawing requirement by 90%, making weekly broadcast production economically viable for the first time. This is the foundational technique of all anime television production, refined over six decades into the industry standard pipeline used today.</div></div><p>This pipeline is what makes anime animation different from every other frame-by-frame animation tradition. It is not simply \"drawing a lot of frames\" but a deeply structured collaborative system where each stage feeds the next, every specialist has a defined role, and the accumulated decisions from settei through shiage produce the final quality of motion that audiences experience on screen.</p><p>See our dedicated guide to <a href=\"/what-is-anime-animation/\" target=\"_blank\" rel=\"noopener\">what anime animation is and how it works</a>, and our <a href=\"/frame-by-frame-anime-animation/\" target=\"_blank\" rel=\"noopener\">frame-by-frame anime animation service</a> for production details.</p></div></section></div>",
+      "eyebrow": "The Professional Standard"
+    },
+    {
+      "kind": "prose",
+      "heading": "Frame-by-Frame Animation vs Rig-Based Animation",
+      "html": "<div><section><div><p>Side by Side</p><h2>Frame-by-Frame Animation vs Rig-Based Animation</h2><p>The most common question in commercial animation commissioning is whether to use frame-by-frame animation or rig-based (puppet) animation. Here is a complete comparison across every dimension that matters for a production decision.</p><div><table><thead><tr><th>Dimension</th><th>Frame-by-Frame Animation</th><th>Rig-Based Animation</th></tr></thead><tbody><tr><td>How characters are created</td><td>Every frame drawn by hand. Character re-drawn from scratch in every scene.</td><td>Character built once as a layered digital model. Never redrawn.</td></tr><tr><td>Motion quality</td><td>Organic, expressive, unique variation between every frame</td><td>Software-interpolated between keyframes; smooth but mechanical</td></tr><tr><td>Expressiveness</td><td>Unlimited; every frame can carry unique shape language and exaggeration</td><td>Limited to what the rig allows; controlled via blend shapes and swap layers</td></tr><tr><td>Sakuga potential</td><td>Yes: peak animation quality achievable by skilled key animators</td><td>No: rig interpolation cannot produce sakuga-quality output</td></tr><tr><td>Production time per minute</td><td>4-8 weeks</td><td>1-3 weeks</td></tr><tr><td>Drawing volume</td><td>High (hundreds to thousands of unique drawings per minute)</td><td>Low (character drawn once; poses placed and keyframed)</td></tr><tr><td>Background art</td><td>Painted by dedicated background artists; atmospheric and detailed</td><td>Often simpler flat-color or illustrated environments</td></tr><tr><td>Audience perception</td><td>Anime-literate audiences immediately recognise hand-drawn quality</td><td>Read as commercial or corporate animation by animation-educated viewers</td></tr><tr><td>Primary tools</td><td>Toon Boom Harmony, TVPaint, Clip Studio Paint, RETAS Studio</td><td>Adobe Animate, Moho, Toon Boom Harmony (puppet mode), After Effects rigs</td></tr><tr><td>Best content types</td><td>Anime series, trailers, openings, pilots, brand storytelling</td><td>Explainer videos, corporate training, social content, educational animation</td></tr></tbody></table></div><p>For a detailed breakdown of this comparison, see our complete guide to <a href=\"/anime-vs-2d-animation/\" target=\"_blank\" rel=\"noopener\">anime vs 2D animation</a>, which covers the production method distinction in full.</p></div></section></div>",
+      "eyebrow": "Side by Side"
+    },
+    {
+      "kind": "prose",
+      "heading": "Software Used for Frame-by-Frame Animation",
+      "html": "<div><section><div><p>Production Tools</p><h2>Software Used for Frame-by-Frame Animation</h2><p>The tool does not make the animator, but choosing the right software for your production type makes every stage of the frame-by-frame animation workflow more efficient. Here are the five most widely used tools in professional and independent frame-by-frame production today.</p><div><div><h4>Toon Boom Harmony</h4><p>The professional industry standard for anime and high-quality commercial frame-by-frame animation. Used by major anime studios, Disney Television, Cartoon Network, and most North American commercial animation studios. Harmony supports both hand-drawn frame-by-frame workflows and rig-based puppeting in the same application. Its scene compositing, effects, and camera tools are built for broadcast and cinema output. Steep learning curve; the correct tool for professional production.</p><span>Professional Anime Standard</span></div><div><h4>TVPaint Animation</h4><p>The preferred frame-by-frame tool for European animation studios. Used by Cartoon Saloon (Wolfwalkers, The Secret of Kells), Studio Chizu (Belle), and independent feature animators worldwide. TVPaint's drawing engine is widely regarded as the most natural and responsive digital drawing experience available, making it a favorite for productions where drawing quality is the primary concern. Compositing capabilities are more limited than Toon Boom Harmony.</p><span>European Studio Standard</span></div><div><h4>Clip Studio Paint EX</h4><p>The dominant tool for manga artists and anime-style digital illustrators who need frame-by-frame animation capabilities. Clip Studio Paint EX includes a full animation timeline, onion skinning, and export to standard video formats. Its drawing tools are optimized for manga and anime line art aesthetics, and its lower price point makes it accessible for independent animators and small studios producing anime-style content at shorter formats.</p><span>Anime and Manga Style</span></div><div><h4>Adobe Animate</h4><p>Supports both frame-by-frame and rig-based workflows within the same application. Widely used for commercial and digital frame-by-frame animation, web animation, and short-form content. Less specialized for the full anime production pipeline than Toon Boom Harmony or TVPaint, but more accessible for animators already in the Adobe Creative Cloud ecosystem. Good for shorter-format digital content where the full broadcast-quality pipeline is not required.</p><span>Commercial and Web</span></div><div><h4>Procreate (iPad)</h4><p>Procreate's animation assist mode supports basic frame-by-frame animation on iPad, making it accessible for indie animators and short-form social media content. The drawing experience is widely praised for its natural feel and responsiveness. Not suitable for broadcast-quality production due to its limited compositing and export capabilities, but an excellent starting point for learning frame-by-frame animation and for creating short-form animated content for digital platforms.</p><span>Indie and Social</span></div><div><h4>Krita (Free)</h4><p>A powerful free and open-source digital painting application with a frame-by-frame animation timeline. Krita is used by independent animators, student productions, and budget-constrained projects that need a capable drawing environment without a software subscription cost. Its animation tools are more limited than professional applications, but its drawing engine is high-quality and its output can be composited in other tools to reach broadcast specifications.</p><span>Free / Open Source</span></div></div></div></section></div>",
+      "eyebrow": "Production Tools"
+    },
+    {
+      "kind": "prose",
+      "html": "<div><div><div><div><h3>Need professional frame-by-frame anime animation?</h3><p>Magic Motion Studio produces hand-drawn frame-by-frame anime animation for series, trailers, brand content, and openings. Full pipeline from settei to final composite.</p></div><a href=\"/frame-by-frame-anime-animation/\">See Our Frame-by-Frame Work</a></div></div></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Why Brands Commission Frame-by-Frame Animation Today",
+      "html": "<div><section><div><p>Commercial Application</p><h2>Why Brands Commission Frame-by-Frame Animation Today</h2><p>Frame-by-frame animation is not just a historical technique or an artistic affectation. It is an active commercial production choice that brands, studios, and content creators make for specific strategic reasons. Here is why the demand for genuine hand-drawn frame-by-frame animation is growing, not shrinking, in the current media landscape.</p><div><div><h4>Authentic Quality Signals</h4><p>In a content landscape flooded with rig-based animation, AI-generated imagery, and template-driven <a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a>, frame-by-frame animation stands out immediately as something that required skilled human craft. For brands, this translates directly into perceived quality and production investment. An audience that sees genuine hand-drawn animation associates the brand with care, craft, and seriousness, regardless of whether they can articulate the production method. The quality signal works even on viewers who have no technical knowledge of how animation is produced.</p></div><div><h4>Anime-Native Audience Credibility</h4><p>The global demographic that grew up watching Demon Slayer, Attack on Titan, and My Hero Academia is one of the most commercially valuable and brand-resistant audiences in existence. This audience has watched thousands of hours of anime animation, and they immediately recognize the difference between genuine hand-drawn frame-by-frame production and an approximation of the anime visual style applied to a rig-based puppet. Brands that want credibility with this demographic must invest in the real production method, not the surface aesthetic.</p></div><div><h4>Emotional Depth in Storytelling</h4><p>frame-by-frame animation produces a level of character expressiveness that other techniques cannot match, particularly in close-up emotional scenes. This matters for brand storytelling because emotional connection drives retention and conversion far more effectively than information delivery. A brand film that makes a viewer feel something will be remembered and shared. frame-by-frame animation, with its organic motion arcs, hand-crafted facial expressions, and character performance quality, is uniquely suited to producing that emotional response.</p></div><div><h4>Visual Identity That Stands Alone</h4><p>Every piece of frame-by-frame animation looks different from every other piece of frame-by-frame animation because it carries the mark of the individual animators who made it. Rig-based animation, by contrast, shares visual characteristics with every other production using the same tools and templates. For brands building a visual identity, frame-by-frame animation offers genuine uniqueness: a character design, a motion style, and a visual world that is specific to that brand and cannot be replicated by switching template systems. This differentiation has long-term brand equity value.</p></div></div><p>Brands in healthcare, technology, entertainment, gaming, and consumer goods are actively commissioning original frame-by-frame animation for product launches, brand films, social media campaigns, and long-form content series. The investment is higher than rig-based alternatives, and the production timeline is longer, but the output quality and audience credibility returns are commensurate with that investment.</p><p>For brand commissions, our <a href=\"/anime-style-marketing-video/\" target=\"_blank\" rel=\"noopener\">anime-style marketing video</a> service covers frame-by-frame production for commercial brand content specifically. For series and long-form production, see our <a href=\"/anime-animation-studio/\" target=\"_blank\" rel=\"noopener\">anime animation studio</a> overview.</p></div></section></div>",
+      "eyebrow": "Commercial Application"
+    },
+    {
+      "kind": "faq",
+      "heading": "Frame-by-Frame Animation: FAQ",
+      "html": "<div><section><div><p>Frequently Asked Questions</p><h2>Frame-by-Frame Animation: FAQ</h2><div><div><button><span>What is frame-by-frame animation?</span><span>+</span></button><div>Frame-by-frame animation is a technique where every individual frame of a moving image is drawn or created separately, either by hand on paper or digitally using a drawing tablet. When these individual frames are played in sequence at speed, the brain reads them as continuous motion. It is the oldest and most craft-intensive animation method, used for classic Disney productions, all traditional anime, and modern hand-drawn digital productions. Unlike rig-based or tweened animation, frame-by-frame animation gives animators full control over every drawing in every frame, producing organic, expressive motion that software interpolation cannot replicate.</div></div><div><button><span>What is the difference between keyframes and in-betweens in frame-by-frame animation?</span><span>+</span></button><div>In frame-by-frame animation, keyframes (or key drawings) are the principal poses that define the major moments of a motion, such as the start position, the peak of an action, and the end position. They carry the character's weight, personality, and emotional state. In-betweens (or inbetweens) are the transitional drawings that fill the frames between each keyframe, completing the motion arc. In professional animation studios, senior animators typically draw the keyframes and in-between animators fill in the transitional frames. The ratio of keyframes to in-betweens determines the smoothness of the animation and its effective frame rate.</div></div><div><button><span>What does \"animating on twos\" mean in frame-by-frame animation?</span><span>+</span></button><div>Animating on twos means that each unique drawing is held for two frames rather than one. At a standard 24fps playback rate, animating on twos produces 12 unique drawings per second. Each drawing appears twice in the final output. This is the standard technique in anime television production and most professional 2D animation. It reduces the total drawing volume by half compared to animating on ones (24 unique drawings per second) while still producing smooth-looking motion for most action types. Animating on threes (8 unique drawings per second, each held for 3 frames) is used for slower, more economical scenes, particularly in budget-conscious TV anime production.</div></div><div><button><span>What software do frame-by-frame animators use?</span><span>+</span></button><div>Professional frame-by-frame animation studios primarily use Toon Boom Harmony, the industry standard for anime and high-quality commercial animation, which supports both digital drawing and full compositing workflows. TVPaint Animation is widely used in European studios including Cartoon Saloon and Studio Chizu. Clip Studio Paint EX is popular for manga-style and anime frame-by-frame work. Adobe Animate supports frame-by-frame digital animation for web and commercial content. Indie animators frequently use Procreate on iPad, Krita (free), and Moho in its frame-by-frame mode. Every professional workflow uses a drawing tablet, with Wacom Cintiq being the industry standard hardware.</div></div><div><button><span>Is frame-by-frame animation still used today?</span><span>+</span></button><div>Yes, frame-by-frame animation is actively used today across film, television, games, and commercial production. The global anime industry, valued at approximately $25 billion in 2025, is built entirely on hand-drawn frame-by-frame production. Spider-Man: Into the Spider-Verse used a hybrid frame-by-frame technique to create its distinctive visual identity. Independent animation studios, game developers (Hollow Knight, Cuphead), and commercial brands all continue to commission frame-by-frame animation for its unique visual quality and expressive motion that no other technique produces.</div></div><div><button><span>How long does frame-by-frame animation take to produce?</span><span>+</span></button><div>frame-by-frame animation is significantly more time-intensive than rig-based or <a href=\"/3d-animation/\" title=\"3D animation\">3D animation</a>. A professional anime animation pipeline typically requires four to eight weeks to produce one finished minute of output, including character design sheets (settei), key animation (genga), in-betweening (douga), cleanup and color (shiage), background art, and compositing. The drawing volume is substantial: a standard 25-minute anime television episode requires approximately 1,800 unique drawings using the limited animation approach. The time investment is offset by the resulting quality: organic motion, expressive character performances, and a hand-crafted visual identity that other techniques cannot match.</div></div></div></div></section></div>",
+      "eyebrow": "Frequently Asked Questions"
+    },
+    {
+      "kind": "prose",
+      "heading": "Commission Frame-by-Frame Anime Animation",
+      "html": "<div><section><div><h2>Commission Frame-by-Frame Anime Animation</h2><p>Magic Motion Studio produces authentic hand-drawn frame-by-frame anime animation for series, trailers, openings, and brand films. Every project uses the full professional pipeline: settei, genga, douga, shiage, and final composite.</p><a href=\"/contact/\">Talk to Our Animation Studio</a></div></section></div>"
+    }
+  ],
+  "date": "2026-09-18T11:48:06Z",
+  "modified": "2026-09-20T10:48:28Z",
+  "author": "1",
+  "categories": [
+    "anime"
+  ],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2026/09/what-is-frame-by-frame-animation.jpg",
+    "alt": "What Is Frame-by-Frame Animation"
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "path": "/explainer-video-production-austin/",
+  "wpId": 29470,
+  "type": "page",
+  "template": "location",
+  "seo": {
+    "title": "Explainer Video Production Austin | 14 Days | Magic Motion Studio",
+    "description": "Explainer Video Production Austin startups trust. Custom 2D animated videos for SaaS, tech, and startup brands. Published pricing. No discovery call required.",
+    "canonical": "https://magicmotionstudio.com/explainer-video-production-austin/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Explainer Video Production Austin",
+      "og:description": " Explainer Video Production • Austin, TX Explainer video production for Austin brands. Custom animated explainer videos for Austin startups, SaaS companies, and tech brands. Script, voiceover, animation,",
+      "og:url": "https://magicmotionstudio.com/explainer-video-production-austin/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-07-22T18:23:11+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Explainer Video Production Austin",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-07-16T10:16:44+00:00",
+      "article:modified_time": "2026-07-22T18:23:11+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Explainer Video Production Austin | 14 Days | Magic Motion Studio",
+      "twitter:description": "Explainer Video Production Austin startups trust. Custom 2D animated videos for SaaS, tech, and startup brands. Published pricing. No discovery call required.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "10 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/explainer-video-production-austin/#webpage",
+          "url": "https://magicmotionstudio.com/explainer-video-production-austin/",
+          "name": "Explainer Video Production Austin | 14 Days | Magic Motion Studio",
+          "datePublished": "2026-07-16T10:16:44+00:00",
+          "dateModified": "2026-07-22T18:23:11+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Explainer Video Production Austin | 14 Days | Magic Motion Studio",
+          "keywords": "Explainer Video Production Austin",
+          "datePublished": "2026-07-16T10:16:44+00:00",
+          "dateModified": "2026-07-22T18:23:11+00:00",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Explainer Video Production Austin startups trust. Custom 2D animated videos for SaaS, tech, and startup brands. Published pricing. No discovery call required.",
+          "name": "Explainer Video Production Austin | 14 Days | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/explainer-video-production-austin/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production-austin/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/explainer-video-production-austin/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "name": "Explainer Video Production Austin",
+          "serviceType": "Animated Explainer Video Production",
+          "provider": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio",
+            "url": "https://magicmotionstudio.com",
+            "logo": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Austin",
+              "addressRegion": "TX",
+              "addressCountry": "US"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Texas"
+            }
+          ],
+          "description": "Custom animated explainer video production for Austin startups, SaaS companies, and tech brands. Script, voiceover, animation, and all social formats. 14-day delivery from approved brief.",
+          "url": "https://magicmotionstudio.com/explainer-video-production-austin/",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Explainer Video Packages",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Starter Explainer Video",
+                "description": "60-second custom 2D animated explainer video"
+              },
+              {
+                "@type": "Offer",
+                "name": "Pro Explainer Video",
+                "description": "90-second custom character animation with premium voiceover"
+              },
+              {
+                "@type": "Offer",
+                "name": "Enterprise Explainer Video",
+                "description": "Up to 3-minute premium production with 3 revision rounds per stage (script, storyboard, animation)"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does an explainer video cost in Austin?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magic Motion Studio publishes its pricing online at magicmotionstudio.com/explainer-video-pricing/ so you can see the cost before making any commitment. Pricing varies by video length and production scope. No discovery call is required to access pricing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to be based in Austin to work with Magic Motion Studio?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Magic Motion Studio works fully remote and async with clients worldwide. Austin brands work with us the same way as clients in any other city. No in-person meetings or discovery calls are required. You submit your brief online, we scope and confirm, and production begins."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does explainer video production take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Our standard delivery is 14 days from approved brief to final delivery. This includes script, voiceover, animation, and all format exports. Rush timelines are available on request."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What Austin industries use explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Austin's tech sector is one of the strongest explainer video markets in the US. SaaS companies use explainer video for product pages and onboarding. Startups use it to pitch investors and explain new concepts. Healthcare and med-tech brands use it for patient education and buyer-facing content. Enterprise brands like Dell and Oracle use motion graphics for internal communications, event presentations, and digital advertising."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is included in an explainer video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Every Magic Motion Studio explainer video package includes script writing, professional voiceover, 2D or 3D animation, background music, sound design, and final delivery in all required formats including MP4, social-format cuts, and web-optimised versions. No extras or add-on fees."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between an explainer video and a promo video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An explainer video is designed to explain what a product or service does and how it works. It is educational first, promotional second. A promo video is awareness-focused and typically shorter and more emotionally driven. Explainer videos perform best on product pages, in pitch decks, and during onboarding. Promo videos perform best on social media and paid advertising."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I see the explainer video pricing before I book?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Magic Motion Studio publishes all package pricing at magicmotionstudio.com/explainer-video-pricing/. You can compare options and select a package before submitting a brief or speaking to anyone."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Explainer Video Production",
+              "item": "https://magicmotionstudio.com/explainer-video-production/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Explainer Video Austin",
+              "item": "https://magicmotionstudio.com/explainer-video-production-austin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Explainer video production for Austin brands.",
+  "h1Html": "<span class=\"pac_pink\">Explainer video</span><br> production for Austin brands. ",
+  "title": "Explainer Video Production Austin",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><span></span><span>Explainer Video Production • Austin, TX</span></div><div></div><p>Custom animated explainer videos for Austin startups, SaaS companies, and tech brands. Script, voiceover, animation, and all formats included. 14-day delivery. Published pricing. No discovery call required.</p><div><a href=\"/contact/\"> Tell Us What You Need <svg><path></path></svg></a><a href=\"/explainer-video-pricing/\">See Pricing</a></div><div><div><span>500<span>+</span></span><span>Videos Produced</span></div><div><span>14<span> days</span></span><span>Standard Delivery</span></div><div><span>50<span>+</span></span><span>Brands Served</span></div><div><span>Published</span><span>Pricing. No Surprises.</span></div></div></div></section></div>"
+    },
+    {
+      "kind": "testimonials",
+      "heading": "What clients say aboutworking with us.",
+      "html": "<div><section><div><div><div><div>Client Reviews</div><h2>What clients say about<br><span>working with us.</span></h2></div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><span>4.9 / 5 Google Rating</span></div></div><div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><span>\"</span><p>\"The quality is at a broadcast level. I have worked with studios in LA that charged four times more and took twice as long.\"</p><div><div>LK</div><div><div>Lauren K.</div><div>VP Marketing, Healthcare Tech</div></div></div></div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><span>\"</span><p>\"Magic Motion Studio delivered something our entire sales team now uses on every demo call. Conversions went up 34% in the first month.\"</p><div><div>JM</div><div><div>James M.</div><div>Founder, Series A SaaS</div></div></div></div><div><div><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg><svg><path></path></svg></div><span>\"</span><p>\"The script they wrote captured our brand voice better than our own marketing team had managed in two years.\"</p><div><div>DP</div><div><div>Daniel P.</div><div>CMO, Consumer Goods Brand</div></div></div></div></div><div><div><span>4.9<span>/5</span></span><span>Average Rating</span></div><div><span>98<span>%</span></span><span>On-Time Delivery</span></div><div><span>500<span>+</span></span><span>Videos Produced</span></div><div><span>85<span>%</span></span><span>Client Return Rate</span></div></div></div></section></div>",
+      "eyebrow": "Client Reviews"
+    },
+    {
+      "kind": "card-grid",
+      "heading": "Austin brands that useexplainer video.",
+      "html": "<div><section><div><div>Who We Work With</div><h2>Austin brands that use<br><span>explainer video.</span></h2><div><div><div><span>Startups &amp; Funded Brands</span></div><h3>Silicon Hills startups launching new products</h3><p>Austin has become one of the fastest-growing startup markets in the US, with Capital Factory and a dense network of early-stage investors backing hundreds of new companies each year. A well-produced explainer video is the single most efficient way to explain what your product does before a pitch meeting, on your landing page, or during investor due diligence. We have produced explainer videos for pre-seed startups right through to Series B brands that needed to reposition a product for a new market.</p><a href=\"/contact/\">Discuss Your Project →</a></div><div><div><span>SaaS &amp; Tech Products</span></div><h3>Austin SaaS companies turning features into clarity</h3><p>With Dell, Oracle, Apple, Tesla, and thousands of high-growth SaaS companies based in Austin, the city has one of the highest concentrations of software product teams in the country. We produce animated explainer videos that show how software works without screencasting. We can demonstrate a product workflow, highlight a key integration, or break down a pricing model in 60 seconds flat. Every video includes a social cut for paid advertising on LinkedIn, Meta, and YouTube.</p><a href=\"/contact/\">Discuss Your Project →</a></div><div><div><span>Healthcare &amp; MedTech</span></div><h3>Austin's growing healthcare tech sector</h3><p>Austin's healthcare and medical technology sector has expanded rapidly, attracting clinical-stage companies, digital health startups, and established medtech brands. Explaining a new treatment protocol, a diagnostic device, or a health platform to patients, buyers, or regulators requires a format that is both accurate and accessible. Animated explainer video removes the need for filming and makes complex clinical concepts understandable without oversimplifying them. We have worked with healthcare brands across compliance-sensitive categories.</p><a href=\"/contact/\">Discuss Your Project →</a></div><div><div><span>Enterprise &amp; Events</span></div><h3>Enterprise brands, internal comms, and events</h3><p>Austin's major enterprise employers use motion graphics and animated explainer video for more than just marketing. Internal communications, onboarding programmes, compliance training, investor presentations, and event openers all benefit from professionally produced animation that can be updated without a full reshoot. Our explainer video production service includes broadcast-ready delivery formats, multi-language subtitle tracks on request, and all social aspect ratios as standard. If you need it on a big screen in Austin, we can produce it.</p><a href=\"/contact/\">Discuss Your Project →</a></div></div></div></section></div>",
+      "items": [
+        {
+          "title": "Silicon Hills startups launching new products",
+          "html": "<p>Austin has become one of the fastest-growing startup markets in the US, with Capital Factory and a dense network of early-stage investors backing hundreds of new companies each year. A well-produced explainer video is the single most efficient way to explain what your product does before a pitch meeting, on your landing page, or during investor due diligence. We have produced explainer videos for pre-seed startups right through to Series B brands that needed to reposition a product for a new market.</p><a href=\"/contact/\">Discuss Your Project →</a>"
+        },
+        {
+          "title": "Austin SaaS companies turning features into clarity",
+          "html": "<p>With Dell, Oracle, Apple, Tesla, and thousands of high-growth SaaS companies based in Austin, the city has one of the highest concentrations of software product teams in the country. We produce animated explainer videos that show how software works without screencasting. We can demonstrate a product workflow, highlight a key integration, or break down a pricing model in 60 seconds flat. Every video includes a social cut for paid advertising on LinkedIn, Meta, and YouTube.</p><a href=\"/contact/\">Discuss Your Project →</a>"
+        },
+        {
+          "title": "Austin's growing healthcare tech sector",
+          "html": "<p>Austin's healthcare and medical technology sector has expanded rapidly, attracting clinical-stage companies, digital health startups, and established medtech brands. Explaining a new treatment protocol, a diagnostic device, or a health platform to patients, buyers, or regulators requires a format that is both accurate and accessible. Animated explainer video removes the need for filming and makes complex clinical concepts understandable without oversimplifying them. We have worked with healthcare brands across compliance-sensitive categories.</p><a href=\"/contact/\">Discuss Your Project →</a>"
+        },
+        {
+          "title": "Enterprise brands, internal comms, and events",
+          "html": "<p>Austin's major enterprise employers use motion graphics and animated explainer video for more than just marketing. Internal communications, onboarding programmes, compliance training, investor presentations, and event openers all benefit from professionally produced animation that can be updated without a full reshoot. Our explainer video production service includes broadcast-ready delivery formats, multi-language subtitle tracks on request, and all social aspect ratios as standard. If you need it on a big screen in Austin, we can produce it.</p><a href=\"/contact/\">Discuss Your Project →</a>"
+        }
+      ],
+      "eyebrow": "Who We Work With"
+    },
+    {
+      "kind": "prose",
+      "heading": "Full service. Every format.No surprises.",
+      "html": "<div><section><div><div><div><div>Why Magic Motion Studio</div><h2>Full service. Every format.<br><span>No surprises.</span></h2><p>Austin has no shortage of video production companies. Most require a discovery call before they show you a price. Most quote on request and take four to six weeks to deliver. Most hand off the script to you and animate whatever you send back.</p><p>Magic Motion Studio works differently. We publish our <a href=\"/explainer-video-pricing/\">explainer video pricing</a> online so you can see the cost before you commit. We write the script, direct the creative, record the voiceover, and deliver the finished video in 14 days. Everything is included. Nothing is extra.</p><div><div><span></span><span>14-Day Delivery</span></div><div><span></span><span>Published Pricing</span></div><div><span></span><span>No Discovery Call Required</span></div></div></div><div></div></div><div><div><div><svg><circle></circle><path></path></svg></div><div>14-Day Standard Delivery</div><div>From approved brief to final delivery in 14 days. Script on Day 3, storyboard on Day 6, animation delivered and revised by Day 14. If you need it faster, ask and we will confirm availability.</div></div><div><div><svg><path></path></svg></div><div>Published Pricing, No Surprises</div><div>All packages are listed at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. You know the cost before you submit a brief, before you speak to anyone, and before you commit to anything.</div></div><div><div><svg><path></path></svg></div><div>Script and Creative Direction Included</div><div>You do not need to arrive with a script. We interview you about your product or service, write the script, present it for approval, and handle all creative direction. You review and approve. We animate.</div></div><div><div><svg><path></path></svg></div><div>Async Workflow, No Calls Required</div><div>Every step of our production process is designed to run without a single Zoom call. Austin brands submit a brief online, review deliverables via share link, and leave feedback by text comment. We work when you work.</div></div><div><div><svg><rect width=\"14\" height=\"14\"></rect><path></path></svg></div><div>All Formats Included as Standard</div><div>Every explainer video is delivered in 16:9 for web, 1:1 and 9:16 for social, and MP4 plus ProRes master. No additional charges for format exports. LinkedIn, Meta, YouTube, and web-ready in the same delivery.</div></div><div><div><svg><path></path></svg></div><div>10+ Years of Production Experience</div><div>Magic Motion Studio has produced over 500 animated videos for brands across SaaS, healthcare, fintech, gaming, and enterprise. We have seen every brief and solved every production problem. That experience shortens your delivery time.</div></div></div></div></section></div>",
+      "eyebrow": "Why Magic Motion Studio"
+    },
+    {
+      "kind": "prose",
+      "heading": "From brief to final cutin 14 days.",
+      "html": "<div><section><div><div><div><div>How It Works</div><h2>From brief to final cut<br><span>in 14 days.</span></h2></div><p>Every explainer video produced for Austin brands follows the same five-step process. Predictable, parallel, and entirely async.</p></div><div><div><div><span>Day 1</span><span>01</span><div>Brief and Discovery</div><p>You submit your brief online. We review your product, audience, goals, and any references you have shared. We confirm the scope, timeline, and any questions via email. No call required.</p></div><div><span>Day 3</span><span>02</span><div>Script and Creative Direction</div><p>We deliver a complete script built around your product or service. You review, request edits, and approve. We also confirm the visual style, colour palette, and voiceover direction that will be used in production.</p></div><div><span>Day 6</span><span>03</span><div>Storyboard and Style Frames</div><p>We present a full storyboard and polished style frames showing exactly how the finished video will look. You review, request any changes, and approve the visual direction before a single frame of animation begins.</p></div><div><span>Day 10</span><span>04</span><div>Animation, Voiceover, and Sound</div><p>With the storyboard approved, we animate the full video, record the professional voiceover, add background music, and complete all sound design. We share a review link for your feedback. Two rounds of revisions are included.</p></div><div><span>Day 14</span><span>05</span><div>Final Delivery</div><p>We deliver the finished explainer video in all required formats: 16:9 web master, 1:1 and 9:16 social cuts, MP4 for web and ProRes master. All files delivered via download link. Your video is ready to publish.</p></div></div></div><div><div></div><div><button><svg><path></path></svg></button><button><svg><path></path></svg></button></div></div></div></section></div>",
+      "eyebrow": "How It Works"
+    },
+    {
+      "kind": "prose",
+      "heading": "What is anexplainer video?",
+      "html": "<div><section><div><div>The Format Explained</div><h2>What is an<br><span>explainer video?</span></h2><div><div><p>An explainer video is a short animated video that explains what a product or service does and why it matters. The format typically runs between 30 and 120 seconds, uses a combination of <strong>voiceover, animation, and music</strong>, and is designed to communicate a single clear idea to a specific audience. It answers the question every buyer, investor, or user has when they land on your page: what is this, and why should I care?</p><p>Explainer videos became the default format for <strong>Austin's tech and SaaS market</strong> because they outperform every other content type for explaining software. You cannot film software working. Live-action video shows people talking about a product but rarely shows the product itself in action. Animation shows exactly what the software does, how the interface works, and what the user experience feels like, without a camera, actors, or a location.</p></div><div><p>The format is also the most <strong>cost-effective video investment</strong> for a fast-moving brand. No actors means no re-casting when the team changes. No locations means no re-booking when the shoot day falls through. When your product updates, one scene in the animation file is changed. When you need a Spanish or French version, only the voiceover and subtitle track are swapped. See our <a href=\"/explainer-video-pricing/\">explainer video pricing</a> to understand exactly what is included at each scope.</p><p>An explainer video produced today will remain current for <strong>3 to 5 years</strong> with minimal updates. There are no people on screen whose appearance, clothing, or office setting will date the video. The animation style, colour palette, and typography age with your brand, not against it. For Austin brands operating in high-velocity markets, this longevity is a genuine commercial advantage over live video.</p></div></div><div>Four explainer video formats, one production</div><div><div><div>Brand Explainer</div><div>Company overview, value proposition, and how it works. 60 to 90 seconds. Homepage hero, pitch deck, and investor materials.</div></div><div><div>Product Demo</div><div>Feature walkthrough and UI animation. 60 to 120 seconds. SaaS onboarding, landing pages, and sales enablement.</div></div><div><div>Social Ad Cut</div><div>15 to 30 second attention-grabbing version. 1:1 and 9:16 aspect ratios. LinkedIn, Meta, YouTube pre-roll, and TikTok.</div></div><div><div>Pitch Deck Video</div><div>Autoplay-ready clip for investor decks and due diligence. No voiceover version available. Captioned for silent playback.</div></div></div></div></section></div>",
+      "eyebrow": "The Format Explained"
+    },
+    {
+      "kind": "prose",
+      "heading": "Questions about explainer video.",
+      "html": "<div><section><div><div><div>FAQ</div><h2>Questions about <span>explainer video.</span></h2><p>Common questions from Austin founders, marketing teams, and brand managers before starting their first explainer video project.</p><a href=\"/contact/\">Ask Us Anything</a></div><div><div><button><span>How much does an explainer video cost in Austin?</span><span><svg><path></path></svg></span></button><div>Magic Motion Studio is one of the few explainer video studios that publishes pricing online. You can see every package, what is included, and the price at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a> without speaking to anyone. Pricing varies by video length and production scope. There are no discovery calls or quote requests required to see what a project will cost.</div></div><div><button><span>Do I need to be based in Austin to work with you?</span><span><svg><path></path></svg></span></button><div>No. Our entire production process is designed to run async and remotely. Austin brands work with us exactly the same way as clients in New York, London, or Sydney. You submit your brief online, review deliverables via share link, and leave feedback by text comment at any time. There are no Zoom calls, no in-person meetings, and no location requirements.</div></div><div><button><span>How long does explainer video production take?</span><span><svg><path></path></svg></span></button><div>Our standard timeline is 14 days from approved brief to final delivery. Day 1 is brief and discovery. Day 3 is script delivery. Day 6 is storyboard and style frames. Day 10 is animation, voiceover, and sound. Day 14 is final delivery in all formats. If you have a hard deadline that is tighter than 14 days, include it in your brief and we will confirm whether a rush production is available.</div></div><div><button><span>What is the difference between an explainer video and a promo video?</span><span><svg><path></path></svg></span></button><div>An explainer video is primarily educational. Its job is to explain what a product or service does, how it works, and why it matters. It performs best on product pages, pitch decks, and during onboarding. A promo video is primarily emotional and awareness-focused. It performs best on paid social and brand campaigns. Many brands use both: an explainer on the homepage to convert visitors, and a shorter promo cut on paid social to drive traffic in.</div></div><div><button><span>What Austin industries use explainer video most?</span><span><svg><path></path></svg></span></button><div>SaaS and tech products are the largest category, from early-stage startups that need to explain a new concept to enterprise software teams at Dell, Oracle, and Apple. Healthcare and medtech brands use explainer video to explain devices, clinical processes, and digital health platforms. Fintech companies use it to build trust around new payment or investment products. Enterprise brands use it for internal communications, investor relations, and events. We have worked across all of these verticals.</div></div><div><button><span>What is included in an explainer video production?</span><span><svg><path></path></svg></span></button><div>Every explainer video package includes script writing, professional voiceover recording, full 2D or 3D animation, background music, sound design, and final delivery in all formats: 16:9 web master, 1:1 and 9:16 social cuts, MP4 for web, and ProRes master for broadcast or post-production. Two rounds of revisions are included at every stage. There are no extra charges for format exports or revision rounds within the standard scope.</div></div><div><button><span>Can I see pricing before I book?</span><span><svg><path></path></svg></span></button><div>Yes, all packages and pricing are published at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. There is no need to book a call or submit a form to see what a project costs. You can review the options, compare packages, and select the one that fits your scope before making any commitment. If your project does not fit a standard package, contact us and we will scope it individually.</div></div></div></div></section></div>",
+      "eyebrow": "FAQ"
+    },
+    {
+      "kind": "prose",
+      "heading": "Tell us what you're building in Austin.",
+      "html": "<div><section><div><div><div>Start Your Austin Explainer Video</div><h2>Tell us what you're building in Austin.</h2><p>Submit a brief online and we will come back with a creative approach, confirmed timeline, and quote within 24 hours. No calls required. No obligation until you approve the scope.</p><div><a href=\"/contact/\"> Tell Us What You Need <svg><path></path></svg></a><a href=\"/explainer-video-pricing/\">See Pricing</a></div><div><div><div></div><span>We respond to every brief within 24 hours, no obligation.</span></div><div><div></div><span>14-day standard delivery from approved brief to final cut.</span></div><div><div></div><span>Published pricing at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. No hidden fees.</span></div><div><div></div><span>Script, voiceover, animation, and all social formats included.</span></div></div></div><div><div><div>What to include in your brief</div><h3>The more detail you share, the better our response.</h3><div><div><div></div><span>What your product or service does and who it is for</span></div><div><div></div><span>Where the video will be used (homepage, pitch deck, paid ads)</span></div><div><div></div><span>Approximate length and any format requirements</span></div><div><div></div><span>Any style references or existing brand guidelines</span></div><div><div></div><span>Your deadline, if you have one</span></div></div><a href=\"/contact/\">Start the Brief</a></div><div><div>What happens next</div><div><div><div><svg><path></path></svg></div><span>We review your brief and respond within 24 hours</span></div><div><div><svg><path></path></svg></div><span>We share a creative approach, timeline, and quote</span></div><div><div><svg><path></path></svg></div><span>You approve the scope. Production begins Day 1.</span></div></div></div></div></div></section></div>",
+      "eyebrow": "Start Your Austin Explainer Video"
+    }
+  ],
+  "date": "2026-07-16T10:16:44Z",
+  "modified": "2026-07-22T18:23:11Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Explainer Video Production Austin"
+  }
+}

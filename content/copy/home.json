@@ -1,0 +1,237 @@
+{
+  "_status": "APPROVED 2026-11-02 (content/copy/home-deck.md)",
+  "hero": {
+    "badge": "For SaaS, fintech and healthcare brands",
+    "h1": "Animated explainer videos that drive demos and sign-ups.",
+    "h1Accent": "",
+    "sub": "Our animation studio turns complex products into clear, watchable stories, with 1,000+ videos delivered and millions of views across client work.",
+    "primary": "Get a price in 24h",
+    "secondary": "Watch the reel"
+  },
+  "logos": {
+    "headline": "Recent projects, from pilots to product launches.",
+    "pills": [
+      {
+        "name": "Larry N' Leonard",
+        "format": "Adult 2D pilot",
+        "href": "/larry-n-leonard-adult-animated-comedy-pilot/"
+      },
+      {
+        "name": "BitBrawl",
+        "format": "Anime game trailer",
+        "href": "/bitbrawl/"
+      },
+      {
+        "name": "Bitzer AG",
+        "format": "2D explainer",
+        "href": "/bitzer-ag-animated-explainer-video/"
+      },
+      {
+        "name": "Bee-Bot",
+        "format": "Kids coding series",
+        "href": "/bee-bot-educational-animation/"
+      },
+      {
+        "name": "Enter Tech",
+        "format": "Education series",
+        "href": "/educational-animation-series/"
+      },
+      {
+        "name": "Homes by WestBay",
+        "format": "Real estate explainer",
+        "href": "/homes-by-westbay-real-estate-explainer-video/"
+      }
+    ]
+  },
+  "results": {
+    "h2": "Work that",
+    "h2Accent": "did a job.",
+    "sub": "Real briefs, real deliverables. Here's what we made and what it did.",
+    "rows": [
+      {
+        "client": "Larry N' Leonard",
+        "tag": "2D · Adult comedy pilot",
+        "headline": "A pilot episode, built from a script.",
+        "story": "Character design, 7 backgrounds and a finished 1-minute episode for an indie creator.",
+        "video": "larry-n-leonard",
+        "href": "/larry-n-leonard-adult-animated-comedy-pilot/",
+        "tint": "pink",
+        "metrics": [
+          {
+            "value": "1:06",
+            "label": "pilot episode"
+          },
+          {
+            "value": "7 + 7",
+            "label": "characters · backgrounds"
+          }
+        ],
+        "quote": {
+          "text": "This was by far my best experience. Communicative, professional, and more importantly efficient with A grade skill.",
+          "who": "Angelo C., Creator, Larry N' Leonard · Tampa, FL",
+          "source": "Google review"
+        }
+      },
+      {
+        "client": "BitBrawl",
+        "tag": "Anime · Gaming",
+        "headline": "A game trailer with real anime action.",
+        "story": "Frame-by-frame fight animation and teasers for a game launch.",
+        "video": "bitbrawl-final",
+        "href": "/bitbrawl/",
+        "tint": "yellow",
+        "metrics": [
+          {
+            "value": "210K+",
+            "label": "views on X across 2 launch videos"
+          },
+          {
+            "value": "1 min",
+            "label": "trailer + 10s and 15s teasers"
+          }
+        ],
+        "facts": [
+          "Frame-by-frame 2D fight animation",
+          "3 character turnarounds, full arena environment",
+          "Cinematic sound design"
+        ]
+      },
+      {
+        "client": "Bitzer AG",
+        "tag": "Explainer · Home services",
+        "headline": "A product story in 66 seconds.",
+        "story": "A 2D explainer with German voiceover and subtitles for a Swiss bathroom and plumbing company.",
+        "video": "bitzer-ag-animated-explainer-video-final-magic-motion-studio",
+        "href": "/bitzer-ag-animated-explainer-video/",
+        "tint": "panel",
+        "metrics": [
+          {
+            "value": "8",
+            "label": "scenes"
+          },
+          {
+            "value": "German",
+            "label": "voiceover + subtitles"
+          }
+        ],
+        "facts": [
+          "Character-led 2D explainer",
+          "Bathroom renovation, start to finish",
+          "Home services brand"
+        ]
+      },
+      {
+        "client": "Bee-Bot",
+        "tag": "2D · Kids education",
+        "headline": "Coding lessons kids actually watch.",
+        "story": "A mascot-led 2D series that teaches kids to code through adventure.",
+        "video": "beebot-session1-animation",
+        "href": "/bee-bot-educational-animation/",
+        "tint": "pink",
+        "metrics": [
+          {
+            "value": "6",
+            "label": "sessions"
+          },
+          {
+            "value": "Ages 3–7",
+            "label": "early childhood"
+          }
+        ],
+        "facts": [
+          "Educational coding series",
+          "Treasure Island adventure format",
+          "Pacing tuned for young viewers"
+        ]
+      }
+    ]
+  },
+  "work": {
+    "h2": "Pick a style.",
+    "h2Accent": "See it moving.",
+    "lead": "Explainers, anime, 2D and 3D. Filter by style, then watch the reel."
+  },
+  "why": {
+    "h2": "Why teams",
+    "h2Accent": "pick us.",
+    "sub": "One studio for script, art, voice, animation and sound."
+  },
+  "compare": {
+    "h2": "Need animation?",
+    "h2Accent": "Don't build a team."
+  },
+  "process": {
+    "h2": "Brief to final cut",
+    "h2Accent": "in 3–4 weeks.",
+    "steps": [
+      {
+        "n": "01",
+        "time": "Week 1",
+        "title": "Strategy call",
+        "body": "Free 30-minute call, fixed-fee quote, full timeline."
+      },
+      {
+        "n": "02",
+        "time": "Week 1–2",
+        "title": "Script + storyboard",
+        "body": "One message, one action. You approve every scene."
+      },
+      {
+        "n": "03",
+        "time": "Week 2–3",
+        "title": "Animation + voice",
+        "body": "Pro US voice, original sound, scene-by-scene reviews."
+      },
+      {
+        "n": "04",
+        "time": "Week 3–4",
+        "title": "Delivery",
+        "body": "MP4, MOV, GIF, 16:9 / 1:1 / 9:16. Source files are yours."
+      }
+    ]
+  },
+  "reviews": {
+    "h2": "What clients say",
+    "h2Accent": "after we deliver."
+  },
+  "book": {
+    "h2": "Let's make",
+    "h2Accent": "yours.",
+    "sub": "Two ways in. Both free. Reply within 1 business day (US hours)."
+  },
+  "whatWeDo": {
+    "h2": "What we do",
+    "items": [
+      {
+        "title": "Animated explainer videos",
+        "body": "One idea, explained in 60–90 seconds, built to move a viewer to one action.",
+        "href": "/explainer-video-production/"
+      },
+      {
+        "title": "Anime animation",
+        "body": "Frame-by-frame anime for brands, pilots, openings and music videos.",
+        "href": "/anime-animation-studio/"
+      },
+      {
+        "title": "2D animation studio",
+        "body": "Characters, series and story-driven video.",
+        "href": "/2d-animation-studio/"
+      },
+      {
+        "title": "Motion graphics",
+        "body": "Product UI, data and brand motion.",
+        "href": "/motion-graphics-services/"
+      },
+      {
+        "title": "3D animation",
+        "body": "Characters, products and environments.",
+        "href": "/3d-animation/"
+      }
+    ]
+  },
+  "faq": {
+    "h2": "Questions,",
+    "h2Accent": "answered.",
+    "heldSentence": "96%"
+  }
+}

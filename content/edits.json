@@ -1,0 +1,2456 @@
+{
+  "_about": "Owner-approved, page-scoped text edits for imported pages that are not on the live service template (those use content/services/<slug>.json). Exact match, applied to the page copy and its structured data by lib/content.ts; the build fails if an edit stops matching. Every edit is logged in content/changes.md.",
+  "/animation-video-cost/": [
+    {
+      "find": "<strong>Freelance platforms (Fiverr etc.)</strong>",
+      "replace": "<strong>Freelance platforms</strong>",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "Freelancers on Fiverr or Upwork are the next tier",
+      "replace": "Freelancers are the next tier",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions (structured data)"
+    },
+    {
+      "find": "Animation Video Cost in 2026: Complete Pricing Guide",
+      "replace": "Animation Video Cost (2026): Real Prices From $2,500",
+      "in": "head",
+      "note": "US GSC SEO pass 2026-12-09: added $2,500 CTR price anchor to 13,864-impression Page 1 title (52ch)"
+    }
+  ],
+  "/anime-pilot-production-studio/": [
+    {
+      "find": "Upwork freelancers offer individual production skills",
+      "replace": "Freelancers offer individual production skills",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    }
+  ],
+  "/2d-animation-cost/": [
+    {
+      "find": "<td>Freelancer (platforms like Fiverr, Upwork)</td>",
+      "replace": "<td>Freelancer (freelance marketplaces)</td>",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions · 2026-11-21 R6 wording: \"freelance marketplaces\""
+    },
+    {
+      "find": "Magic Motion Studio produces 2D animation for clients in Australia, the US, and internationally.",
+      "replace": "Magic Motion Studio is a <a href=\"/2d-animation-studio/\">2D animation studio</a> producing work for clients in Australia, the US, and internationally.",
+      "note": "owner SEO/design update 2026-12-01: internal link to /2d-animation-studio/ (anchor \"2D animation studio\")"
+    },
+    {
+      "find": "Simple <a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a> start",
+      "replace": "Simple <a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a> start",
+      "note": "owner SEO/design update 2026-12-01: \"motion graphics\" link pointed at the 2D page; now the motion graphics page"
+    },
+    {
+      "find": "flat 2D character animation, and explainer video production for marketing, SaaS, healthcare, and enterprise clients.",
+      "replace": "flat 2D character animation, and explainer video production for marketing, SaaS, healthcare, and enterprise clients. Our 2D character animation is $2,999 (Launch) or $4,499 (Growth), published on our <a href=\"/2d-animation-studio/\">2D animation page</a>.",
+      "note": "Owner 2026-12-02: 2D prices $2,999 / $4,499 (content/pricing.json \"2d\"), shown where the cost guide discusses our pricing, with a link to the 2D page"
+    }
+  ],
+  "/explainer-video-cost-usa/": [
+    {
+      "find": "<p>Upwork and Fiverr animators. ",
+      "replace": "<p>Freelance animators. ",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "<div><div>14</div><div>Days: MMS vs 6–8 wk US studio average</div></div>",
+      "replace": "<div><div>3–4</div><div>Weeks: MMS vs 6–8 wk US studio average</div></div>",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (stat)"
+    },
+    {
+      "find": "at the same rate and 14-day timeline.",
+      "replace": "at the same rate and 3 to 4 week timeline.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio's standard is 14 days with no rush fee and no timeline negotiation required.",
+      "replace": "Magic Motion Studio's standard is 3 to 4 weeks, with no timeline negotiation required.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R1, R2: 3–4 weeks; \"no rush fee\" removed"
+    },
+    {
+      "find": "Magic Motion Studio's standard is 14 days with no rush fee.</p>",
+      "replace": "Magic Motion Studio's standard is 3 to 4 weeks.</p>",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R1, R2"
+    },
+    {
+      "find": "<div>Delivery time</div><div>6–10 weeks</div><div>14 days</div>",
+      "replace": "<div>Delivery time</div><div>6–10 weeks</div><div>3–4 weeks</div>",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (comparison)"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 business days from script approval, with structured milestones at Day 3 (script), Day 6 (storyboard), Day 12 (draft animation), and Day 14 (final delivery).",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from script approval, with structured milestones for script, storyboard, draft animation and final delivery.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks; day-numbered milestones removed"
+    },
+    {
+      "find": "All US cities, same 14-day timeline, published pricing.",
+      "replace": "All US cities, same 3 to 4 week timeline, published pricing.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    }
+  ],
+  "/explainer-video-cost-australia/": [
+    {
+      "find": "<p>Upwork and Airtasker animators. ",
+      "replace": "<p>Freelance animators. ",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no Fiverr, Upwork or Airtasker"
+    },
+    {
+      "find": "The risk with offshore Fiverr-level studios is",
+      "replace": "The risk with offshore budget studios is",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "<div><div>14</div><div>Days, MMS delivery vs 6–8 wk AU average</div></div>",
+      "replace": "<div><div>3–4</div><div>Weeks, MMS delivery vs 6–8 wk AU average</div></div>",
+      "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (stat tile)"
+    },
+    {
+      "find": "Magic Motion Studio's standard is 14 days with no rush fee.",
+      "replace": "Magic Motion Studio's standard is 3 to 4 weeks. Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R1, R2: 3–4 weeks; deadline line instead of rush wording"
+    },
+    {
+      "find": "Magic Motion Studio's standard timeline is 14 days, no rush fee applies.",
+      "replace": "Magic Motion Studio's standard timeline is 3 to 4 weeks. Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R1, R2"
+    },
+    {
+      "find": "<div>Delivery time</div><div>6–10 weeks</div><div>14 days</div>",
+      "replace": "<div>Delivery time</div><div>6–10 weeks</div><div>3–4 weeks</div>",
+      "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (comparison)"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 business days from script approval, with structured milestones at Day 3 (script), Day 6 (storyboard), Day 12 (draft animation), and Day 14 (final delivery). If your project has a fixed deadline, such as a product launch, an ASX announcement, or a tender submission, work backwards from Day 14 to set your brief submission date.",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from script approval, with structured milestones for script, storyboard, draft animation and final delivery. If your project has a fixed deadline, such as a product launch, an ASX announcement, or a tender submission, tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R1, R2: no day counts as our delivery (body + FAQ schema)"
+    }
+  ],
+  "/how-much-does-an-explainer-video-really-cost-in-2026/": [
+    {
+      "find": "whether they are using Fiverr templates or Toon Boom Harmony animators",
+      "replace": "whether they are using cheap templates or Toon Boom Harmony animators",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "<div>Upwork and Fiverr animators. ",
+      "replace": "<div>Freelance animators. ",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "freelancers on Fiverr or Upwork ($500-2,000)",
+      "replace": "freelancers ($500-2,000)",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions (structured data)"
+    },
+    {
+      "find": "<div><div>14 days</div><div>Magic Motion Studio delivery vs 6–8 wk industry avg</div></div>",
+      "replace": "<div><div>3–4 weeks</div><div>Magic Motion Studio delivery vs 6–8 wk industry avg</div></div>",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (stat tile)"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 days standard with no rush fee. Most studios charge",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks as standard. Tell us your deadline on the form and we'll confirm what's possible. Most studios charge",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R1, R2"
+    },
+    {
+      "find": "Magic Motion Studio's standard timeline is 14 days, so there is no rush fee for that window.",
+      "replace": "Magic Motion Studio's standard timeline is 3 to 4 weeks. Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R1, R2"
+    },
+    {
+      "find": "<td>Delivery time</td><td>6–8 weeks</td><td><strong>14 days</strong></td>",
+      "replace": "<td>Delivery time</td><td>6–8 weeks</td><td><strong>3–4 weeks</strong></td>",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (comparison)"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 days from approved brief to final video,",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from approved brief to final video,",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (body + FAQ schema)"
+    },
+    {
+      "find": "Rush delivery under one week is available at most studios for a 25 to 50 percent premium above the standard rate.",
+      "replace": "Some studios offer delivery under one week for a 25 to 50 percent premium above the standard rate.",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R1, R3: market, not our offer (body + FAQ schema)"
+    },
+    {
+      "find": "<div>Published pricing. 14-day delivery. No discovery call required.</div>",
+      "replace": "<div>Published pricing. 3 to 4 week delivery. No discovery call required.</div>",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "After producing 500+ videos for clients",
+      "replace": "After producing 1,000+ videos for clients",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): Owner 2026-11-21: video count is 1,000+ (as the homepage)"
+    },
+    {
+      "find": "<div>500+ videos &nbsp;·&nbsp; 30+ countries",
+      "replace": "<div>1,000+ videos &nbsp;·&nbsp; 30+ countries",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): Owner 2026-11-21: video count is 1,000+"
+    },
+    {
+      "find": "14-day delivery. No rush fees.</div>",
+      "replace": "3 to 4 week delivery. Tell us your deadline on the form and we'll confirm what's possible.</div>",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R1, R2"
+    },
+    {
+      "find": "All pricing published online. Source files available on request for an additional fee. Revisions",
+      "replace": "All pricing published online. Revisions"
+    }
+  ],
+  "/how-much-does-anime-animation-cost/": [
+    {
+      "find": "<h3>Freelancers on Fiverr and Upwork ($200 to $1,500)</h3>",
+      "replace": "<h3>Freelancers ($200 to $1,500)</h3>",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "Freelance anime animation cost on platforms like Fiverr starts at",
+      "replace": "Freelance anime animation cost starts at",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "<table><thead><tr><th>Project Type</th><th>Length</th><th>Cost Range</th><th>Timeline</th></tr></thead><tbody><tr><td>Motion Manga PV</td><td>60-90 seconds</td><td>$800 – $3,500</td><td>7-14 days</td></tr><tr><td><a href=\"/anime-trailer-production/\">Anime Trailer</a> (Clip Studio Paint)</td><td>30 seconds</td><td>$2,500 – $6,000</td><td>4-5 weeks</td></tr><tr><td>Anime Trailer (Toon Boom Harmony)</td><td>30 seconds</td><td>$5,000 – $12,000</td><td>5-6 weeks</td></tr><tr><td>VTuber Debut Animation</td><td>60-90 seconds</td><td>$1,200 – $4,000</td><td>2-4 weeks</td></tr><tr><td>Anime Character Animation (standalone)</td><td>15-30 seconds</td><td>$600 – $2,500</td><td>1-3 weeks</td></tr><tr><td>Indie Game Cutscene</td><td>30-60 seconds</td><td>$2,000 – $7,000</td><td>3-5 weeks</td></tr><tr><td>Full TV Anime Episode (context only)</td><td>24 minutes</td><td>$160,000 – $320,000+</td><td>6-12 months</td></tr></tbody></table>",
+      "replace": "<table><thead><tr><th>Project Type</th><th>Length</th><th>Cost Range</th></tr></thead><tbody><tr><td>Motion Manga PV</td><td>60-90 seconds</td><td>$800 – $3,500</td></tr><tr><td><a href=\"/anime-trailer-production/\">Anime Trailer</a> (Clip Studio Paint)</td><td>30 seconds</td><td>$2,500 – $6,000</td></tr><tr><td>Anime Trailer (Toon Boom Harmony)</td><td>30 seconds</td><td>$5,000 – $12,000</td></tr><tr><td>VTuber Debut Animation</td><td>60-90 seconds</td><td>$1,200 – $4,000</td></tr><tr><td>Anime Character Animation (standalone)</td><td>15-30 seconds</td><td>$600 – $2,500</td></tr><tr><td>Indie Game Cutscene</td><td>30-60 seconds</td><td>$2,000 – $7,000</td></tr><tr><td>Full TV Anime Episode (context only)</td><td>24 minutes</td><td>$160,000 – $320,000+</td></tr></tbody></table>",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2: Timeline column removed from the project-type table (prices kept)"
+    },
+    {
+      "find": " The right-hand column (timeline) assumes a complete brief and approved character sheets are delivered before production begins.",
+      "replace": "",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2: note about the removed timeline column"
+    },
+    {
+      "find": "a fixed-price contract with a guaranteed delivery date,",
+      "replace": "a fixed-price contract with a confirmed delivery date,",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): no guarantee wording; delivery date confirmed (body)"
+    },
+    {
+      "find": "costs between $800 and $3,500 and can be delivered in 7 to 14 days.",
+      "replace": "costs between $800 and $3,500, with the timeline confirmed in your quote.",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2 (body + FAQ schema)"
+    },
+    {
+      "find": "<p>Anime animation cost ranges from <strong>$800 to $3,500</strong>",
+      "replace": "<p>Anime animation cost is an estimated <strong>$800 to $3,500</strong>",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (quick answer)"
+    },
+    {
+      "find": "This guide breaks down every project type with real numbers.</p>",
+      "replace": "This guide breaks down every project type with real numbers. The prices in this guide are estimates: your exact price is confirmed in your quote.</p>",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (quick answer)"
+    },
+    {
+      "find": "<th>Cost Range</th>",
+      "replace": "<th>Cost Range (estimated)</th>",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (cost table header; applied after the timeline-column edit)"
+    },
+    {
+      "find": "trailer costs between $2,500 and $6,000 when produced in Clip Studio Paint, and $5,000 to $12,000 when produced in Toon Boom Harmony.",
+      "replace": "trailer costs an estimated $2,500 to $6,000 when produced in Clip Studio Paint, and an estimated $5,000 to $12,000 when produced in Toon Boom Harmony. Your exact price is confirmed in your quote.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (FAQ + FAQ schema)"
+    }
+  ],
+  "/vtuber-animation-cost/": [
+    {
+      "find": "quote Fiverr prices without context",
+      "replace": "quote freelancer prices without context",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "<td><strong>Fiverr freelancer</strong></td>",
+      "replace": "<td><strong>Freelancer</strong></td>",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
+    },
+    {
+      "find": "freelance rates on Fiverr and Upwork start lower",
+      "replace": "freelance rates start lower",
+      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions (structured data)"
+    },
+    {
+      "find": "<p>VTuber animation cost starts at <strong>$400 to $1,200</strong>",
+      "replace": "<p>VTuber animation cost starts at an estimated <strong>$400 to $1,200</strong>",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7: prices labelled as estimates (Quick Answer)"
+    },
+    {
+      "find": "Timeline is 1-2 weeks for emotes, 2-4 weeks for debut animations, and 4-6 weeks for lore trailers.</p>",
+      "replace": "Estimated timeline is 1-2 weeks for emotes, 2-4 weeks for debut animations, and 4-6 weeks for lore trailers. Your exact price and timeline are confirmed in your quote.</p>",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7 (Quick Answer)"
+    },
+    {
+      "find": "Here is the complete map before we go into detail on each.</p>",
+      "replace": "Here is the complete map before we go into detail on each. Prices and timelines below are estimates; your exact price and timeline are confirmed in your quote.</p>",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7: price cards labelled as estimates"
+    },
+    {
+      "find": "full pipeline production, guaranteed timelines,",
+      "replace": "full pipeline production, confirmed timelines,",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): no guarantee wording (standing rule)"
+    },
+    {
+      "find": "Rush productions require more communication and sometimes carry a 20 to 35 percent premium on the base VTuber animation cost, but are possible with sufficient notice.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R1: rush offer replaced by the deadline line"
+    },
+    {
+      "find": "An idle animation loop costs $400 to $1,000. These ranges apply to professional studio production.",
+      "replace": "An idle animation loop costs $400 to $1,000. These ranges apply to professional studio production. They are estimates: your exact price is confirmed in your quote.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7 (FAQ)"
+    },
+    {
+      "find": "Rush delivery within 1 to 2 weeks for debut animations is sometimes available at a 20 to 35 percent premium.",
+      "replace": "These are estimates: your exact timeline is confirmed in your quote. Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7, R1: rush offer replaced by the estimate and deadline lines (FAQ)"
+    },
+    {
+      "find": "VTuber animation cost by project type: debut animations ($1,200–$4,000), lore trailers ($2,500–$7,000), emote packs ($400–$1,200). Professional studio.",
+      "replace": "VTuber animation cost estimates: debut animations ($1,200–$4,000), lore trailers ($2,500–$7,000), emote packs ($400–$1,200). Professional studio.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q3): meta description labelled as estimates; shortened by dropping \"by project type\" (also in the title) to stay under 160 characters (also twitter:description, same text)",
+      "in": "head"
+    },
+    {
+      "find": "VTuber animation cost starts at $400 to $1,200",
+      "replace": "VTuber animation cost starts at an estimated $400 to $1,200",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q3): og:description excerpt labelled to match the page",
+      "in": "head"
+    }
+  ],
+  "/startup-explainer-video/": [
+    {
+      "find": "Startup Explainer Video Production in 14 Days",
+      "replace": "Startup Explainer Videos From $2,500 | 3–4 Week Delivery",
+      "in": "head",
+      "note": "US GSC SEO pass 2026-12-09: upgraded 47ch title (1,981 impr, 0.05% CTR @ Pos 7.7) with $2,500 anchor + plural Videos (56ch, keeping R2 3–4 weeks)"
+    },
+    {
+      "find": "Custom 2D animated explainer videos that convert investors and early users. Built for pitch decks, product launches, and Demo Day. Pricing upfront. 14 days.",
+      "replace": "Custom 2D startup explainer videos for seed and Series A launches. Pitch decks, product demos & landing pages from $2,500, in 3 to 4 weeks.",
+      "in": "head",
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 161ch description to 139ch keeping R2 3 to 4 weeks + $2,500"
+    },
+    {
+      "find": "Startup Explainer Video Production in 14 Days",
+      "replace": "Startup Explainer Video Production in 3–4 Weeks",
+      "note": "Same title fix in the structured data (WebPage/Article name, headline)"
+    }
+  ],
+  "/healthcare-explainer-video/": [
+    {
+      "find": "14-day delivery. Published pricing.",
+      "replace": "3 to 4 week delivery. Published pricing.",
+      "in": "head",
+      "note": "Meta description: same wording as the already-approved hero/schema edit"
+    }
+  ],
+  "/fintech-explainer-video/": [
+    {
+      "find": "fixed pricing, 14-day delivery.",
+      "replace": "fixed pricing, 3 to 4 week delivery.",
+      "in": "head",
+      "note": "Meta description: same 3–4 weeks wording as the approved body/schema edit"
+    }
+  ],
+  "/real-estate-explainer-video/": [
+    {
+      "find": "Real Estate Explainer Video | Proven 14-Day Delivery",
+      "replace": "Real Estate Explainer Video | Proven 3–4 Week Delivery",
+      "in": "head",
+      "note": "Same accuracy fix as the startup title (owner 2026-11-19): title, twitter:title"
+    },
+    {
+      "find": "No quote wall. 14 business days. Get in touch",
+      "replace": "No quote wall. 3 to 4 weeks. Get in touch",
+      "in": "head",
+      "note": "Meta description: 3–4 weeks"
+    },
+    {
+      "find": "Real Estate Explainer Video · Since 2014 · 1,000+ Videos Delivered",
+      "replace": "Real Estate Explainer Video · 10+ Years · 1,000+ Videos Delivered",
+      "in": "head",
+      "note": "og:description: same founding fix as the body"
+    }
+  ],
+  "/": [
+    {
+      "find": " Rush delivery is available for hard-deadline campaigns.",
+      "replace": "",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no rush wording"
+    },
+    {
+      "find": " Rush delivery options are available for campaigns with hard deadlines.",
+      "replace": "",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no rush wording (structured data)"
+    },
+    {
+      "find": "delivered in 14 days from $1,500.",
+      "replace": "delivered in 3 to 4 weeks from $2,500.",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): 3–4 weeks; Launch $2,500 (VideoObject description)"
+    },
+    {
+      "find": "Packages from $1,500 with 14-day turnaround.",
+      "replace": "Packages from $2,500 with a 3 to 4 week turnaround.",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): 3–4 weeks; Launch $2,500 (structured data)"
+    },
+    {
+      "find": "Packages from $1,500.",
+      "replace": "Packages from $2,500.",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): Launch $2,500 (structured data)"
+    }
+  ],
+  "/explainer-video-pricing/": [
+    {
+      "find": "Toon Boom Harmony and After Effects — the same pipeline used by Warner Bros and Disney.",
+      "replace": "Toon Boom Harmony and After Effects.",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no Warner Bros or Disney claim"
+    },
+    {
+      "find": "Produced in Toon Boom Harmony, the same package used by Netflix, Disney, Cartoon Network and Nickelodeon.",
+      "replace": "Produced in Toon Boom Harmony.",
+      "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no Warner Bros or Disney claim (whole studio list removed with it)"
+    },
+    {
+      "find": "Explainer video pricing from $2,500. Script, voiceover, animation and revisions included. No hidden fees, every price published upfront.",
+      "replace": "Flat-rate explainer video pricing: $2,500 Launch or $5,000 Growth. No hourly billing, script to 4K delivery in 3 to 4 weeks. See full cost breakdown.",
+      "in": "head",
+      "note": "US GSC SEO pass 2026-12-09: upgraded description (8,370 impr, 0.13% CTR) with flat-rate, Launch/Growth prices, no hourly billing & 3 to 4 weeks (149ch)"
+    }
+  ],
+  "/animation-portfolio/": [
+    {
+      "find": "<div><div><div>1,000+</div><div>Videos produced</div></div><div><div>10+</div><div>Years in production</div></div><div><div>50+</div><div>Industries served</div></div><div><div>5 ★</div><div>Average client rating</div></div></div>",
+      "replace": "",
+      "note": "Owner 2026-11-18 clean hero: hero stat row removed (the trust band carries the verified stats; 50+ industries unverified)"
+    },
+    {
+      "find": "Over 1,000 completed projects across every animation style.",
+      "replace": "Over 1,000 completed projects across every animation style, from <a href=\"/2d-animation-studio/\">2D animation</a> to anime.",
+      "note": "owner SEO/design update 2026-12-01: internal link to /2d-animation-studio/ (anchor \"2D animation\")"
+    }
+  ],
+  "/motion-graphics-services/": [
+    {
+      "find": "Custom motion graphics video for brands, SaaS and broadcast. Script, voiceover, animation and every social format, delivered in 3 to 4 weeks. Free quote in 24 hours.",
+      "replace": "Custom motion graphics video production for US SaaS, finance & tech brands. Script, voiceover & animation from $2,500, delivered in 3 to 4 weeks.",
+      "in": "head",
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 183ch truncated description to 145ch keeping R2 + Growth-only social cuts accuracy"
+    }
+  ],
+  "/2d-animation-styles/": [
+    {
+      "find": "<div>14 days</div><div>standard delivery at Magic Motion Studio</div>",
+      "replace": "<div>3–4 weeks</div><div>standard delivery at Magic Motion Studio</div>",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks (stat tile)"
+    },
+    {
+      "find": "<h3>14 Business Days Standard</h3><p>Standard delivery for a finished 60 to 90 second explainer. Faster than the industry average of 4 to 8 weeks. No rush surcharge at the standard timeline.</p>",
+      "replace": "<h3>3 to 4 Weeks Standard</h3><p>Standard delivery for a finished 60 to 90 second explainer. Faster than the industry average of 4 to 8 weeks.</p>",
+      "note": "Rule check sweep 2026-11-22 (found while running 5g): R2, R1: H3 \"14 Business Days Standard\" → 3–4 weeks; \"No rush surcharge\" sentence removed (missed in its batch)"
+    },
+    {
+      "find": "At Magic Motion Studio, character rigging is produced in",
+      "replace": "At Magic Motion Studio, character rigging for our <a href=\"/2d-animation-studio/\">2D animation services</a> is produced in",
+      "note": "owner SEO/design update 2026-12-01: internal link to /2d-animation-studio/ (anchor \"2D animation services\")"
+    },
+    {
+      "find": "Every major 2D animation styles explained: flat design, frame-by-frame, cutout, motion graphics, whiteboard and more. Includes cost tiers and timelines.",
+      "replace": "Every major 2D animation style explained: flat design, frame-by-frame, cutout, motion graphics, whiteboard and more. Includes cost tiers and timelines.",
+      "in": "head",
+      "note": "US GSC SEO pass 2026-12-09: fixed live grammar typo 'Every major 2D animation styles explained' -> 'style' on 12,814-impression Page 1 post (151ch)"
+    }
+  ],
+  "/how-long-does-2d-animation-take/": [
+    {
+      "find": "explainer videos</a> delivered in 14 business days.",
+      "replace": "explainer videos</a> delivered in 3 to 4 weeks.",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
+    },
+    {
+      "find": "<h3>Need a 60-second video in 14 business days?</h3>",
+      "replace": "<h3>Need a 60-second video in 3 to 4 weeks?</h3>",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks (H3)"
+    },
+    {
+      "find": "and 14 business days at Magic Motion Studio.",
+      "replace": "and 3 to 4 weeks at Magic Motion Studio.",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
+    },
+    {
+      "find": "<strong>MMS delivery</strong>14 business days",
+      "replace": "<strong>MMS delivery</strong>3–4 weeks",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
+    },
+    {
+      "find": "At Magic Motion Studio, 60-second 2D animations are delivered in 14 business days.",
+      "replace": "At Magic Motion Studio, 60-second 2D animations are delivered in 3 to 4 weeks.",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers 60-second 2D animations in 14 business days",
+      "replace": "Magic Motion Studio delivers 60-second 2D animations in 3 to 4 weeks",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks (body + FAQ schema)"
+    },
+    {
+      "find": "Magic Motion Studio's standard delivery for 60-second animations is 14 business days.",
+      "replace": "Magic Motion Studio's standard delivery for 60-second animations is 3 to 4 weeks.",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio's standard delivery is 14 business days for 60-second animations.",
+      "replace": "Magic Motion Studio's standard delivery is 3 to 4 weeks for 60-second animations.",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks (FAQ schema)"
+    },
+    {
+      "find": "<div><h2>Rush Delivery: When Speed Is Worth the Trade-Off</h2><p>Clients often ask how long does 2D animation take when they have a fixed launch date that the standard timeline cannot meet. Rush production is possible, but the trade-offs are real. Here is when it makes sense and what you give up.</p><div><div><h3>When rush delivery makes sense</h3><ul><li>Product launch with a fixed public date that cannot move</li><li>Trade show or conference deadline that was set externally</li><li>Paid campaign with a booked start date and media budget committed</li><li>Time-sensitive brand response to a market event or competitor move</li><li>You have an existing asset library and only need a new edit or cut-down</li></ul></div><div><h3>What you sacrifice on a rush timeline</h3><ul><li>Revision rounds are reduced: typically one round per phase instead of two</li><li>Style options narrow to flat design and motion graphics only</li><li>Custom music composition is replaced by licensed library tracks</li><li>Complex character animation and frame-by-frame are off the table</li><li>Any client feedback delay immediately pushes the delivery date back</li></ul></div></div><p>Rush delivery works best when the scope is simple and the brief is complete on Day 1. How long does 2D animation take on a rush timeline? As few as 10 to 14 business days for a 30-second flat design animation with a finalised script. Asking how long does 2D animation take under rush conditions without a locked script will always produce an honest answer: we cannot know until the script is approved. For anything more complex, the honest answer is that rushing animation past a certain threshold produces a video that underperforms against what a standard timeline would have delivered. For a full breakdown of what investment levels look like across timeline options, see our <a href=\"/animation-video-cost/\">2D animation cost guide</a>, <a href=\"/explainer-video-pricing/\">explainer video pricing</a>, and our guide on <a href=\"/how-to-measure-explainer-video-roi/\">how to measure explainer video ROI</a>.</p>",
+      "replace": "<div><p>For a full breakdown of what investment levels look like across timeline options, see our <a href=\"/animation-video-cost/\">2D animation cost guide</a>, <a href=\"/explainer-video-pricing/\">explainer video pricing</a>, and our guide on <a href=\"/how-to-measure-explainer-video-roi/\">how to measure explainer video ROI</a>.</p>",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5a decision 1 / R1: rush section removed (H2, two H3 lists, paragraphs); its cost-guide links kept"
+    },
+    {
+      "find": "<h2>14 Business Day Delivery. No Compromise on Quality.</h2>",
+      "replace": "<h2>3 to 4 Week Delivery. No Compromise on Quality.</h2>",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): R2: no \"14 days\" (H2 missed in batch 5a)"
+    },
+    {
+      "find": "The follow-up is always \"can it be done faster?\" At Magic Motion Studio, 60-second 2D animations are delivered in 3 to 4 weeks. Here is how we do it without cutting corners.",
+      "replace": "At Magic Motion Studio, 60-second 2D animations are delivered in 3 to 4 weeks. Here is how we keep that timeline without cutting corners.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5a decision 3 / R4: \"faster\" framing removed"
+    },
+    {
+      "find": "The fastest realistic timeline for a 30-second flat design animation is 10 to 14 business days, provided the script is finalised, brand guidelines are supplied, and there is one approver available to give feedback within 24 hours at each stage. Magic Motion Studio's standard delivery for 60-second animations is 3 to 4 weeks. Rush timelines below 10 business days are possible but limit the animation style to simple motion graphics and remove custom music.",
+      "replace": "Across the market, the fastest realistic timeline for a 30-second flat design animation is 10 to 14 business days, provided the script is finalised, brand guidelines are supplied, and there is one approver available to give feedback within 24 hours at each stage. Magic Motion Studio's standard delivery for 60-second animations is 3 to 4 weeks. Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5a decisions 1-2 / R1, R3: rush sentence replaced by the deadline line; market timeline framed as market (body + FAQ schema)"
+    },
+    {
+      "find": "The table below is the quickest answer to how long does 2D animation take at each video length.",
+      "replace": "The table below is the quickest answer to how long does 2D animation take at each video length, using typical market timelines.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5a decision 2 / R3: table framed as market"
+    },
+    {
+      "find": "Six to eight weeks at standard pace, 3 to 4 weeks on fast-track, and 3 to 4 weeks at Magic Motion Studio.",
+      "replace": "Across the market, six to eight weeks at standard pace and 3 to 4 weeks on fast-track; at Magic Motion Studio, 3 to 4 weeks.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5a decision 2 / R3: market framing"
+    },
+    {
+      "find": "A social ad and a training module both involve 2D animation but have completely different scope, revision requirements, and delivery timelines.</p>",
+      "replace": "A social ad and a training module both involve 2D animation but have completely different scope, revision requirements, and delivery timelines. The standard and fast-track figures below are typical market timelines.</p>",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5a decision 2 / R3: card figures framed as market"
+    },
+    {
+      "find": "<div><div>14</div><div>Business day delivery at Magic Motion Studio</div></div>",
+      "replace": "<div><div>3–4</div><div>Week delivery at Magic Motion Studio</div></div>",
+      "note": "Rule check sweep 2026-11-22 (found while running 5g): R2: 3–4 weeks (stat, missed in 5a)"
+    },
+    {
+      "find": "At Magic Motion Studio, 60-second 2D animations are delivered in 3 to 4 weeks. Here is how",
+      "replace": "Through Magic Motion Studio's <a href=\"/2d-animation-studio/\">2D animation services</a>, 60-second 2D animations are delivered in 3 to 4 weeks. Here is how",
+      "note": "owner SEO/design update 2026-12-01: internal link to /2d-animation-studio/ (anchor \"2D animation services\")"
+    },
+    {
+      "find": "<a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a> can produce",
+      "replace": "<a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a> can produce",
+      "note": "owner SEO/design update 2026-12-01: \"motion graphics\" link pointed at the 2D page; now the motion graphics page"
+    }
+  ],
+  "/best-explainer-video-examples-2026/": [
+    {
+      "find": "Script, storyboard, and finished animation in 14 days.",
+      "replace": "Script, storyboard, and finished animation in 3 to 4 weeks.",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
+    },
+    {
+      "find": "Packages from $1,500. Delivered in 14 days.",
+      "replace": "Explainer packages from $2,500. Delivered in 3 to 4 weeks.",
+      "note": "Batch 5a (owner rules, 2026-11-21): explainer price Launch $2,500, named; 3–4 weeks"
+    },
+    {
+      "find": "Most high-performing explainer videos are produced in the $1,500 to $10,000 range.",
+      "replace": "Across the market, most high-performing explainer videos are produced in the $1,500 to $10,000 range.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5a decision 5 / R3: framed as market range"
+    }
+  ],
+  "/2d-animation-vs-motion-graphics/": [
+    {
+      "find": "Magic Motion Studio delivers both styles in 14 days from brief to delivery, with no rush fee.",
+      "replace": "Magic Motion Studio delivers both styles in 3 to 4 weeks from brief to delivery, with no rush fee.",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers both styles in 14 business days from approved brief to final delivery",
+      "replace": "Magic Motion Studio delivers both styles in 3 to 4 weeks from approved brief to final delivery",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks (body + FAQ schema)"
+    },
+    {
+      "find": "Published pricing, 14-day delivery, no discovery call required.",
+      "replace": "Published pricing, 3–4 week delivery, no discovery call required.",
+      "note": "Batch 5a (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks"
+    },
+    {
+      "find": "from brief to delivery, with no rush fee.",
+      "replace": "from brief to delivery. Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R1 consistency on a held 5a post: deadline line instead of rush wording"
+    },
+    {
+      "find": "from approved brief to final delivery, with no rush fee",
+      "replace": "from approved brief to final delivery; tell us your deadline on the form and we'll confirm what's possible",
+      "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R1 consistency (body + FAQ schema)"
+    }
+  ],
+  "/how-long-should-an-explainer-video-be/": [
+    {
+      "find": "channel then deliver it in 14 days. Packages from $1,500.",
+      "replace": "channel then deliver it in 3 to 4 weeks. Explainer packages from $2,500.",
+      "note": "Batch 5b (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks; explainer price Launch $2,500, named"
+    },
+    {
+      "find": " Rush 7-day delivery is available on some packages.",
+      "replace": "",
+      "note": "Batch 5b (owner rules, 2026-11-21): no rush (same as /startup-explainer-video/ 2026-11-19): rush sentence removed"
+    },
+    {
+      "find": "Here is what to expect from a professional <a href=\"/explainer-video-production/\">animated explainer video production</a> timeline:",
+      "replace": "Here are typical market ranges for a professional <a href=\"/explainer-video-production/\">animated explainer video production</a> timeline:",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 4 / R3: table labelled as typical market ranges"
+    },
+    {
+      "find": "<th>Approx. Cost</th>",
+      "replace": "<th>Typical market cost</th>",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 4 / R3"
+    },
+    {
+      "find": "video takes 10 to 14 business days to produce from approved script to final delivery.",
+      "replace": "video from Magic Motion Studio takes 3 to 4 weeks to produce from approved script to final delivery.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 4 / R2: our delivery 3–4 weeks (body + FAQ schema)"
+    },
+    {
+      "find": "all Growth and Premium packages include",
+      "replace": "all Growth plans include",
+      "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
+    }
+  ],
+  "/how-to-write-an-explainer-video-script/": [
+    {
+      "find": "Skip the Script and Get a Video in 14 Days",
+      "replace": "Skip the Script and Get a Video in 3 to 4 Weeks",
+      "note": "Batch 5b (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks (H2)"
+    },
+    {
+      "find": "finished 2D animated video in as little as 14 days. Packages from $1,500.",
+      "replace": "finished 2D animated video in 3 to 4 weeks. Explainer packages from $2,500.",
+      "note": "Batch 5b (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks; explainer price Launch $2,500, named"
+    },
+    {
+      "find": "script development is included in all packages starting at $1,500 for a complete 60-second animated video.",
+      "replace": "script development is included in all explainer packages, starting at $2,500 for a complete 60-second animated video.",
+      "note": "Batch 5b (owner rules, 2026-11-21): explainer price Launch $2,500 (one 60-second explainer), named"
+    },
+    {
+      "find": "Total production time from approved script to final delivery is typically 10-18 business days depending on complexity and package tier.",
+      "replace": "At Magic Motion Studio, total production time from approved script to final delivery is 3 to 4 weeks.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 5 / R2: our delivery 3–4 weeks"
+    }
+  ],
+  "/how-to-get-a-vtuber-model-made/": [
+    {
+      "find": "<div><div>Fiverr</div><p>A large general freelance marketplace with a substantial VTuber modelling and rigging section. The lower end of Fiverr's VTuber listings",
+      "replace": "<div><div>Freelance marketplaces</div><p>Large general freelance marketplaces with substantial VTuber modelling and rigging sections. The lower end of their VTuber listings",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 1 / R6: marketplace not named"
+    },
+    {
+      "find": "packages from established Fiverr sellers",
+      "replace": "packages from established marketplace sellers",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 1 / R6"
+    },
+    {
+      "find": "Fiverr (a general freelance marketplace with a large VTuber section)",
+      "replace": "general freelance marketplaces (with large VTuber sections)",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 1 / R6 (body + FAQ schema)"
+    }
+  ],
+  "/how-to-get-your-manga-animated/": [
+    {
+      "find": "The full process takes 7 to 14 days for a motion manga PV and 4 to 6 weeks for a frame-by-frame anime trailer.",
+      "replace": "The timeline for both formats is confirmed in your quote.",
+      "note": "Owner 2026-11-22 (manga prices restored as estimates, delivery stays out): R2: our delivery"
+    },
+    {
+      "find": "It delivers in 7 to 14 days and costs $800 to $3,500.",
+      "replace": "It costs $800 to $3,500.",
+      "note": "Owner 2026-11-22 (manga prices restored as estimates, delivery stays out): R2: delivery removed, price estimate kept"
+    },
+    {
+      "find": "It takes 4 to 6 weeks and costs $2,500 to $12,000.",
+      "replace": "It costs $2,500 to $12,000.",
+      "note": "Owner 2026-11-22 (manga prices restored as estimates, delivery stays out): R2"
+    },
+    {
+      "find": "<div>$800 – $3,500</div><ul><li>Delivers in 7 – 14 days</li>",
+      "replace": "<div>$800 – $3,500</div><ul>",
+      "note": "Owner 2026-11-22 (manga prices restored as estimates, delivery stays out): R2: card delivery line removed"
+    },
+    {
+      "find": "<div>$2,500 – $12,000</div><ul><li>Delivers in 4 – 6 weeks</li>",
+      "replace": "<div>$2,500 – $12,000</div><ul>",
+      "note": "Owner 2026-11-22 (manga prices restored as estimates, delivery stays out): R2: card delivery line removed"
+    },
+    {
+      "find": "A motion manga PV takes 7 to 14 days from delivery of approved panels. A full frame-by-frame anime trailer takes 4 to 6 weeks for a 30-second production.",
+      "replace": "For both a motion manga PV and a full frame-by-frame anime trailer, the timeline is confirmed in your quote, counted from delivery of approved panels.",
+      "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 3 / R2 (body + FAQ schema)"
+    },
+    {
+      "find": "It costs $800 to $3,500.",
+      "replace": "It costs an estimated $800 to $3,500.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (applied after the delivery-time edit)"
+    },
+    {
+      "find": "It costs $2,500 to $12,000.",
+      "replace": "It costs an estimated $2,500 to $12,000.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (applied after the delivery-time edit)"
+    },
+    {
+      "find": "<div>$800 – $3,500</div><ul>",
+      "replace": "<div>$800 – $3,500 estimated</div><ul>",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (price card; applied after the delivery-line edit)"
+    },
+    {
+      "find": "<div>$2,500 – $12,000</div><ul>",
+      "replace": "<div>$2,500 – $12,000 estimated</div><ul>",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (price card; applied after the delivery-line edit)"
+    },
+    {
+      "find": "A professional motion manga PV at $1,200 to $2,000 delivers",
+      "replace": "A professional motion manga PV at an estimated $1,200 to $2,000 delivers",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\""
+    },
+    {
+      "find": "Getting your manga animated starts at $800 to $3,500 for a professional motion manga PV (60 to 90 seconds), which animates your existing panels without drawing new frames. A full frame-by-frame anime trailer costs $2,500 to $12,000 for 30 seconds of finished animation.",
+      "replace": "Getting your manga animated starts at an estimated $800 to $3,500 for a professional motion manga PV (60 to 90 seconds), which animates your existing panels without drawing new frames. A full frame-by-frame anime trailer costs an estimated $2,500 to $12,000 for 30 seconds of finished animation. Your exact price is confirmed in your quote.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (FAQ + FAQ schema)"
+    },
+    {
+      "find": "A professional motion manga PV starts at $800 and is the most budget-efficient",
+      "replace": "A professional motion manga PV starts at an estimated $800 and is the most budget-efficient",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (FAQ + FAQ schema)"
+    }
+  ],
+  "/explainer-video-examples-that-convert/": [
+    {
+      "find": "builds animated explainer videos in 14 business days, with",
+      "replace": "builds animated explainer videos in 3 to 4 weeks, with",
+      "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<h3>14-business-day delivery</h3>",
+      "replace": "<h3>3 to 4 week delivery</h3>",
+      "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (H3)"
+    },
+    {
+      "find": "Our standard turnaround is 14 business days from approved script",
+      "replace": "Our standard turnaround is 3 to 4 weeks from approved script",
+      "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "we produce animated explainer videos in 14 business days.",
+      "replace": "we produce animated explainer videos in 3 to 4 weeks.",
+      "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "produces animated explainer videos in 14 business days, with a conversion-first",
+      "replace": "produces animated explainer videos in 3 to 4 weeks, with a conversion-first",
+      "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "That Convert, Delivered in 14 Business Days</h2>",
+      "replace": "That Convert, Delivered in 3 to 4 Weeks</h2>",
+      "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (H2)"
+    },
+    {
+      "find": "title=\"HubSpot <a href=\">Animated Explainer</a> Video: Inbound Marketing\" allow=",
+      "replace": "title=\"HubSpot Animated Explainer Video: Inbound Marketing\" allow=",
+      "note": "Batch 5c defect fix (2026-11-21): the live auto-linker put a link inside the YouTube iframe's title attribute, breaking the tag (title read \"HubSpot <a href=\", the rest became hidden fallback text). Title restored; nothing visible changes."
+    },
+    {
+      "find": "Two revision rounds included",
+      "replace": "Up to 3 revision rounds per stage included",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "Two rounds of revisions are built into every production",
+      "replace": "Up to 3 rounds of revisions per stage are built into every production",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    }
+  ],
+  "/how-to-commission-anime-animation/": [
+    {
+      "find": "A 30-second anime trailer produced with the full frame-by-frame pipeline typically takes 8 to 12 weeks.",
+      "replace": "Across the market, a 30-second anime trailer produced with the full frame-by-frame pipeline typically takes 8 to 12 weeks.",
+      "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R3: market timelines framed as market (body + FAQ schema)"
+    },
+    {
+      "find": "Rush production is possible but generally requires",
+      "replace": "Some studios offer rush production, but it generally requires",
+      "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R1, R3: not our offer (body + FAQ schema)"
+    }
+  ],
+  "/how-much-does-an-anime-opening-cost/": [
+    {
+      "find": "Rushed timelines below 10 weeks are possible but typically require",
+      "replace": "Some studios offer timelines below 10 weeks, but they typically require",
+      "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R1, R3 consistency on a batch 5b post: not our offer (body + FAQ schema)"
+    }
+  ],
+  "/how-to-explain-a-complex-saas-product/": [
+    {
+      "find": "for SaaS companies in 14 business days, with a complexity-first",
+      "replace": "for SaaS companies in 3 to 4 weeks, with a complexity-first",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<h3>14-business-day delivery</h3><p>Script, storyboard, illustration, animation, sound, and final delivery in 14 business days.",
+      "replace": "<h3>3 to 4 week delivery</h3><p>Script, storyboard, illustration, animation, sound, and final delivery in 3 to 4 weeks.",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (H3 + text)"
+    },
+    {
+      "find": "produces animated explainer videos for SaaS companies in 14 business days. We start",
+      "replace": "produces animated explainer videos for SaaS companies in 3 to 4 weeks. We start",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "Two revision rounds included",
+      "replace": "Up to 3 revision rounds per stage included",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "Two structured revision rounds are built into every project",
+      "replace": "Up to 3 structured revision rounds per stage are built into every project",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    }
+  ],
+  "/voiceover-for-explainer-videos/": [
+    {
+      "find": "Rush turnarounds of 24 hours are available at a premium.",
+      "replace": "Some voice actors offer 24-hour turnarounds at a premium.",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R1, R3: market, not our offer (body + FAQ schema)"
+    }
+  ],
+  "/anime-style-video-for-brands/": [
+    {
+      "find": "A 60 to 90 second anime style brand video with full character design and frame-by-frame animation typically takes 8 to 14 weeks from brief to delivery.",
+      "replace": "Across the market, a 60 to 90 second anime style brand video with full character design and frame-by-frame animation typically takes 8 to 14 weeks from brief to delivery.",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R3: market timeline framed as market (body + FAQ schema)"
+    }
+  ],
+  "/explainer-video-production-austin/": [
+    {
+      "find": "has produced over 500 animated videos",
+      "replace": "has produced over 1,000 animated videos",
+      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): Owner 2026-11-21: video count is 1,000+ (as /healthcare-explainer-video/)"
+    },
+    {
+      "find": "| 14 Days |",
+      "replace": "| 3–4 Weeks |",
+      "note": "Owner 2026-11-23: R2 applies to titles too. Only the day count changes; the rest of the title is byte for byte as live. Replaces the revert earlier today.",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-company-in-brisbane/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 14 business days.",
+      "replace": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "explainer videos in <strong>14 business days</strong> from approved brief",
+      "replace": "explainer videos in <strong>3 to 4 weeks</strong> from approved brief",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "Custom 2D animated explainer videos delivered in 14 business days.",
+      "replace": "Custom 2D animated explainer videos delivered in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Custom animation",
+      "replace": "<div>3 to 4 week delivery · Custom animation",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<table><thead><tr><th>Stage</th><th>What Happens</th><th>Timeline</th></tr></thead><tbody><tr><td>Creative Brief</td><td>Audience, key message, call to action, tone, style direction, and platform requirements confirmed in writing and signed off by both parties</td><td>Day 1</td></tr><tr><td>Script</td><td>First draft written to brief with key message front-loaded in the opening ten seconds. Client review, feedback, revisions, script locked before storyboard begins</td><td>Days 2–4</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, every scene reviewed and approved by client before animation begins</td><td>Days 4–6</td></tr><tr><td>Voiceover</td><td>Talent shortlist presented, client selects preferred voice, professional recording session completed and mixed to the approved script</td><td>Days 5–7</td></tr><tr><td>Character and Scene Design</td><td>Custom characters, environments, brand colour system, and all illustration assets designed, reviewed, and approved</td><td>Days 6–9</td></tr><tr><td>Animation</td><td>Full motion production completed and synced to the approved voiceover track, including all scene sequences and transitions</td><td>Days 9–12</td></tr><tr><td>Sound Design and Music</td><td>Music selection, sound effects, and full audio master completed</td><td>Day 12</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds completed, final render produced, export in all agreed file formats including social media cuts</td><td>Days 13–14</td></tr></tbody></table>",
+      "replace": "<table><thead><tr><th>Stage</th><th>What Happens</th></tr></thead><tbody><tr><td>Creative Brief</td><td>Audience, key message, call to action, tone, style direction, and platform requirements confirmed in writing and signed off by both parties</td></tr><tr><td>Script</td><td>First draft written to brief with key message front-loaded in the opening ten seconds. Client review, feedback, revisions, script locked before storyboard begins</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, every scene reviewed and approved by client before animation begins</td></tr><tr><td>Voiceover</td><td>Talent shortlist presented, client selects preferred voice, professional recording session completed and mixed to the approved script</td></tr><tr><td>Character and Scene Design</td><td>Custom characters, environments, brand colour system, and all illustration assets designed, reviewed, and approved</td></tr><tr><td>Animation</td><td>Full motion production completed and synced to the approved voiceover track, including all scene sequences and transitions</td></tr><tr><td>Sound Design and Music</td><td>Music selection, sound effects, and full audio master completed</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds completed, final render produced, export in all agreed file formats including social media cuts</td></tr></tbody></table>",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: our schedule was stated in day counts; the Timeline column is removed (stages and what happens kept)"
+    },
+    {
+      "find": "producing custom 2D animation in 14 business days.",
+      "replace": "producing custom 2D animation in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (meta description)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-company-in-melbourne/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 14 business days.",
+      "replace": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "explainer videos in <strong>14 business days</strong> from approved brief",
+      "replace": "explainer videos in <strong>3 to 4 weeks</strong> from approved brief",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "Custom 2D animated explainer videos delivered in 14 business days.",
+      "replace": "Custom 2D animated explainer videos delivered in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Custom animation",
+      "replace": "<div>3 to 4 week delivery · Custom animation",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<table><thead><tr><th>Stage</th><th>What Happens</th><th>Timeline</th></tr></thead><tbody><tr><td>Brief and Strategy</td><td>Audience definition, key message, call to action, tone, animation style direction</td><td>1-2 days</td></tr><tr><td>Script</td><td>First draft written to brief, client feedback, revisions, script lock</td><td>2-3 days</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client approval before animation begins</td><td>2-3 days</td></tr><tr><td>Voiceover</td><td>Talent selection from shortlist, studio recording, delivery</td><td>1-2 days</td></tr><tr><td>Character and Scene Design</td><td>Visual style, custom characters and environments designed to brand</td><td>2-3 days</td></tr><tr><td>Animation</td><td>Full motion production synced to approved voiceover track</td><td>3-5 days</td></tr><tr><td>Sound Design and Music</td><td>Soundtrack selection, sound effects, full audio mix</td><td>1 day</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, file export in all required formats</td><td>1-2 days</td></tr></tbody></table>",
+      "replace": "<table><thead><tr><th>Stage</th><th>What Happens</th></tr></thead><tbody><tr><td>Brief and Strategy</td><td>Audience definition, key message, call to action, tone, animation style direction</td></tr><tr><td>Script</td><td>First draft written to brief, client feedback, revisions, script lock</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client approval before animation begins</td></tr><tr><td>Voiceover</td><td>Talent selection from shortlist, studio recording, delivery</td></tr><tr><td>Character and Scene Design</td><td>Visual style, custom characters and environments designed to brand</td></tr><tr><td>Animation</td><td>Full motion production synced to approved voiceover track</td></tr><tr><td>Sound Design and Music</td><td>Soundtrack selection, sound effects, full audio mix</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, file export in all required formats</td></tr></tbody></table>",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: our schedule was stated in day counts; the Timeline column is removed (stages and what happens kept)"
+    },
+    {
+      "find": "including two revision rounds at script and animation stages",
+      "replace": "including up to 3 revision rounds per stage",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    }
+  ],
+  "/explainer-video-company-in-sydney/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 14 business days.",
+      "replace": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "explainer videos in <strong>14 business days</strong> from approved brief",
+      "replace": "explainer videos in <strong>3 to 4 weeks</strong> from approved brief",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "Custom 2D animated explainer videos delivered in 14 business days.",
+      "replace": "Custom 2D animated explainer videos delivered in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Custom animation",
+      "replace": "<div>3 to 4 week delivery · Custom animation",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<table><thead><tr><th>Stage</th><th>What Happens</th><th>Timeline</th></tr></thead><tbody><tr><td>Creative Brief</td><td>Audience, key message, call to action, tone, style direction, and platform requirements confirmed in writing</td><td>Day 1</td></tr><tr><td>Script</td><td>First draft written to brief, client feedback, revisions, script locked before animation begins</td><td>Days 2–4</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client reviews and approves before animation begins</td><td>Days 4–6</td></tr><tr><td>Voiceover</td><td>Talent shortlist presented, client selects, professional studio recording completed</td><td>Days 5–7</td></tr><tr><td>Character and Scene Design</td><td>Custom characters, environments, and brand visual system designed and approved</td><td>Days 6–9</td></tr><tr><td>Animation</td><td>Full motion production completed, synced to approved voiceover track</td><td>Days 9–12</td></tr><tr><td>Sound Design and Music</td><td>Music selection, sound effects, full audio mix</td><td>Day 12</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, export in all agreed file formats</td><td>Days 13–14</td></tr></tbody></table>",
+      "replace": "<table><thead><tr><th>Stage</th><th>What Happens</th></tr></thead><tbody><tr><td>Creative Brief</td><td>Audience, key message, call to action, tone, style direction, and platform requirements confirmed in writing</td></tr><tr><td>Script</td><td>First draft written to brief, client feedback, revisions, script locked before animation begins</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client reviews and approves before animation begins</td></tr><tr><td>Voiceover</td><td>Talent shortlist presented, client selects, professional studio recording completed</td></tr><tr><td>Character and Scene Design</td><td>Custom characters, environments, and brand visual system designed and approved</td></tr><tr><td>Animation</td><td>Full motion production completed, synced to approved voiceover track</td></tr><tr><td>Sound Design and Music</td><td>Music selection, sound effects, full audio mix</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, export in all agreed file formats</td></tr></tbody></table>",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: our schedule was stated in day counts; the Timeline column is removed (stages and what happens kept)"
+    },
+    {
+      "find": "For full pricing details and rush delivery options, <a",
+      "replace": "For full pricing details, <a",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R1: no rush offer"
+    },
+    {
+      "find": "including two revision rounds at script and animation stages",
+      "replace": "including up to 3 revision rounds per stage",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    }
+  ],
+  "/explainer-video-company-in-perth/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "A standard 60 to 90 second explainer video takes four to six weeks from confirmed brief to final delivery. Rush production timelines of two to three weeks are available for time-sensitive requirements such as investor roadshows, conference presentations, or AUKUS tender submissions.",
+      "replace": "A standard 60 to 90 second explainer video from Magic Motion Studio takes 3 to 4 weeks from confirmed brief to final delivery. For time-sensitive requirements such as investor roadshows, conference presentations, or AUKUS tender submissions, tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R1, R2: our timeline 3–4 weeks; deadline line instead of the rush offer (body + FAQ schema)"
+    },
+    {
+      "find": "Two revision rounds are included.",
+      "replace": "Up to 3 revision rounds per stage are included.",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    }
+  ],
+  "/what-are-motion-graphics/": [
+    {
+      "find": "Magic Motion Studio delivers 60-second motion graphics videos in 14 business days.",
+      "replace": "Magic Motion Studio delivers 60-second motion graphics videos in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (as /motion-graphics-services/)"
+    },
+    {
+      "find": "Magic Motion Studio compresses this to 14 business days through parallel production",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks through parallel production",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "delivered in 14 business days.",
+      "replace": "delivered in 3 to 4 weeks.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "<h3>14 business day delivery</h3>",
+      "replace": "<h3>3 to 4 week delivery</h3>",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (H3)"
+    },
+    {
+      "find": "17 to 34 business days under standard conditions.",
+      "replace": "17 to 34 business days under typical market conditions.",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R3: the phase table is the market standard; framed as market"
+    },
+    {
+      "find": "Magic Motion Studio delivers the same quality in 14 business days",
+      "replace": "Magic Motion Studio delivers the same quality in 3 to 4 weeks",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers 60-second motion graphics in 14 business days through",
+      "replace": "Magic Motion Studio delivers 60-second motion graphics in 3 to 4 weeks through",
+      "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (body + FAQ schema)"
+    }
+  ],
+  "/anime-animation-studio-pricing-breakdown/": [
+    {
+      "find": "<p><strong>A short timeline.</strong> A rushed schedule compresses production and may require overtime rates or priority placement in the queue. Standard timelines of four to six weeks for a 30 second trailer are priced at standard rates. Delivery inside two to three weeks typically adds 20 to 35 percent.</p>",
+      "replace": "<p><strong>A short timeline.</strong> Tell us your deadline on the form and we'll confirm what's possible.</p>",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R1, R2: rush surcharge and our standard timeline removed"
+    },
+    {
+      "find": "<div>per finished minute</div>",
+      "replace": "<div>estimated, per finished minute</div>",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (pipeline comparison cards)"
+    },
+    {
+      "find": "Magic Motion Studio publishes three per-minute ranges:",
+      "replace": "Magic Motion Studio publishes three estimated per-minute ranges:",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (FAQ + FAQ schema)"
+    },
+    {
+      "find": "The choice should be driven by where your content is going, not by cost alone.",
+      "replace": "The choice should be driven by where your content is going, not by cost alone. Your exact price is confirmed in your quote.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (FAQ + FAQ schema)"
+    }
+  ],
+  "/motion-manga-pv-vs-full-anime-trailer-cost/": [
+    {
+      "find": "<strong>$800 to $3,500</strong> and delivers in 7 to 14 days.",
+      "replace": "<strong>$800 to $3,500</strong>.",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2: delivery time removed"
+    },
+    {
+      "find": "<strong>$2,500 to $12,000</strong> and takes 4 to 6 weeks.",
+      "replace": "<strong>$2,500 to $12,000</strong>.",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2"
+    },
+    {
+      "find": "This is why a professional motion manga PV can be delivered in 7 to 14 days and costs a fraction of what a full anime trailer requires.",
+      "replace": "This is why a professional motion manga PV costs a fraction of what a full anime trailer requires.",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2"
+    },
+    {
+      "find": "<div>60-90 seconds · 7-14 days</div>",
+      "replace": "<div>60-90 seconds</div>",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2 (card)"
+    },
+    {
+      "find": "<div>30 seconds · 4-6 weeks</div>",
+      "replace": "<div>30 seconds</div>",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2 (card)"
+    },
+    {
+      "find": "<tr><td>Delivery timeline</td><td>7 – 14 days</td><td>4 – 6 weeks</td></tr>",
+      "replace": "",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2: table row removed"
+    },
+    {
+      "find": "<tr><td>Rush delivery possible?</td><td>Yes (4-5 days, +25%)</td><td>Limited</td></tr>",
+      "replace": "",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R1: table row removed"
+    },
+    {
+      "find": "Delivery is typically 7 to 14 days from approved panel delivery. ",
+      "replace": "The timeline is confirmed in your quote. ",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2"
+    },
+    {
+      "find": "platforms like Fiverr",
+      "replace": "freelance marketplaces",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R6"
+    },
+    {
+      "find": "The motion manga PV costs 40 to 70 percent less and delivers 3 to 4 times faster.",
+      "replace": "The motion manga PV costs 40 to 70 percent less.",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2: delivery comparison removed"
+    },
+    {
+      "find": "A professional motion manga PV takes 7 to 14 days from delivery of approved manga panels. This assumes the brief is clear, panel selection is confirmed, and music direction is agreed before production begins. Rush delivery within 4 to 5 days is sometimes available at additional cost. A full anime trailer by comparison takes 4 to 6 weeks for a 30-second production.",
+      "replace": "For both a motion manga PV and a full anime trailer, the timeline is confirmed in your quote, counted from delivery of approved manga panels. This assumes the brief is clear, panel selection is confirmed, and music direction is agreed before production begins. Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R1, R2 (body + FAQ schema)"
+    },
+    {
+      "find": "Motion manga PV costs $800–$3,500 and delivers in 7–14 days. Full anime trailer costs $2,500–$12,000 in 4–6 weeks.",
+      "replace": "Motion manga PV costs $800–$3,500. Full anime trailer costs $2,500–$12,000.",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2 (meta description)",
+      "in": "head"
+    },
+    {
+      "find": "costs $800 to $3,500 and delivers in 7 to 14 days. A full",
+      "replace": "costs $800 to $3,500. A full",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2 (og:description)",
+      "in": "head"
+    },
+    {
+      "find": "costs <strong>$800 to $3,500</strong>. A full anime trailer (30 seconds, frame-by-frame) costs <strong>$2,500 to $12,000</strong>.",
+      "replace": "costs an estimated <strong>$800 to $3,500</strong>. A full anime trailer (30 seconds, frame-by-frame) costs an estimated <strong>$2,500 to $12,000</strong>. Your exact price is confirmed in your quote.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (short answer; applied after the delivery-time edits)"
+    },
+    {
+      "find": "<td>Starting price</td>",
+      "replace": "<td>Starting price (estimated)</td>",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (comparison table)"
+    },
+    {
+      "find": "<td>Professional studio range</td>",
+      "replace": "<td>Professional studio range (estimated)</td>",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (comparison table)"
+    },
+    {
+      "find": "from a dedicated studio costs between $800 and $3,500.",
+      "replace": "from a dedicated studio costs an estimated $800 to $3,500. Your exact price is confirmed in your quote.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (FAQ + FAQ schema)"
+    },
+    {
+      "find": "The motion manga PV typically costs $1,500 to $2,500 at this stage",
+      "replace": "The motion manga PV typically costs an estimated $1,500 to $2,500 at this stage",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\""
+    }
+  ],
+  "/how-long-does-anime-animation-take/": [
+    {
+      "find": "<p>Anime animation takes <strong>7 to 14 days</strong>",
+      "replace": "<p>Anime animation takes an estimated <strong>7 to 14 days</strong>",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): estimate label (Quick Answer)"
+    },
+    {
+      "find": "Every timeline in this guide reflects real production experience, not estimates from a rate card.",
+      "replace": "Every timeline in this guide reflects real production experience. They are estimates: your exact timeline is confirmed in your quote.",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): estimate label (replaces \"not estimates from a rate card\")"
+    },
+    {
+      "find": "<li><a href=\"#speeds-up\">What shortens the anime animation timeline</a></li>",
+      "replace": "",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): R1: contents entry for the removed rush section"
+    },
+    {
+      "find": "These are the production timelines at Magic Motion Studio for standard delivery — not rush, not extended scope.",
+      "replace": "These are estimated production timelines at Magic Motion Studio for standard scope. Your exact timeline is confirmed in your quote.",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): estimate label; R1: \"not rush\" removed"
+    },
+    {
+      "find": "<th>Length</th><th>Timeline</th>",
+      "replace": "<th>Length</th><th>Estimated timeline</th>",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): estimate label (table header)"
+    },
+    {
+      "find": "Here is an exact breakdown of how long anime animation takes",
+      "replace": "Here is an estimated breakdown of how long anime animation takes",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): estimate label"
+    },
+    {
+      "find": "<div><h2>Can Anime Animation Be Rushed?</h2><p>Rush delivery is possible for most project types at Magic Motion Studio, but within limits set by the physical reality of frame-by-frame production.</p><p>For a motion manga PV, rush delivery in 4 to 5 days is achievable because the primary labor is compositing and sound production, not drawing hundreds of individual frames. A 20 to 30 percent premium applies.</p><p>For a full anime trailer, rush delivery compresses the timeline by 30 to 40 percent at most. A standard 5-week production might deliver in 3 to 3.5 weeks under rush conditions. The constraint is that key animators and cleanup artists have physical drawing speed limits — there is a point beyond which rushing produces visible quality degradation, and we do not accept rush commissions that require us to cross that line.</p><p>Rush commissions are accepted based on current studio capacity. The earlier you communicate a deadline, the more options exist for accommodating it without a premium. Contact us about your timeline before assuming rush rates apply.</p></div>",
+      "replace": "",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): R1: rush section removed (H2 \"Can Anime Animation Be Rushed?\" and its four paragraphs)"
+    },
+    {
+      "find": "whether standard delivery is possible, whether a rush arrangement is needed, or whether",
+      "replace": "whether standard delivery is possible or whether",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): R1"
+    },
+    {
+      "find": "Rush delivery in 4 to 5 days is sometimes available at an additional cost of 20 to 35 percent.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): R1 (FAQ body + schema)"
+    },
+    {
+      "find": "Yes, within limits. Rush production is generally available at a 20 to 35 percent premium and can compress the timeline by 30 to 40 percent. A standard 5-week anime trailer could potentially deliver in 3 to 3.5 weeks under a rush arrangement. Motion manga PVs can be rushed to 4 to 5 days. ",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible. ",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): R1: rush offer replaced by the deadline line (FAQ); question and the frame-limit explanation kept"
+    },
+    {
+      "find": "Yes, within limits. Rush production is generally available at a 20 to 35 percent premium on the standard rate, and typically compresses the timeline by 30 to 40 percent. A standard 5-week anime trailer could potentially be delivered in 3 to 3.5 weeks under a rush arrangement. ",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible. ",
+      "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): R1 (FAQ schema wording)"
+    },
+    {
+      "find": "How Long Does Anime Animation Take? motion manga PV (7–14 days)",
+      "replace": "How Long Does Anime Animation Take? Estimated: motion manga PV (7–14 days)",
+      "note": "Owner 2026-11-22 (9befcc6 follow-up 1): meta description labels the timelines as estimated, matching the page (also twitter:description and WebPage schema, same text)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-company-in-miami/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 14 business days.",
+      "replace": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 3 to 4 weeks.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<table><thead><tr><th>Stage</th><th>What Happens</th><th>Typical Duration</th></tr></thead><tbody><tr><td>Brief and Strategy</td><td>Audience definition, key message, call to action, tone, style direction</td><td>1-2 days</td></tr><tr><td>Script</td><td>First draft written, client feedback, revisions, script lock</td><td>2-3 days</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client approval</td><td>2-3 days</td></tr><tr><td>Voiceover</td><td>Talent selection, recording, delivery, bilingual adds 1-2 days per language</td><td>1-2 days</td></tr><tr><td>Character and Scene Design</td><td>Visual style, characters, environments designed to brand</td><td>2-3 days</td></tr><tr><td>Animation</td><td>Full motion production synced to voiceover</td><td>3-5 days</td></tr><tr><td>Sound Design and Music</td><td>Soundtrack, sound effects, audio mix</td><td>1 day</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, file export</td><td>1-2 days</td></tr></tbody></table>",
+      "replace": "<table><thead><tr><th>Stage</th><th>What Happens</th></tr></thead><tbody><tr><td>Brief and Strategy</td><td>Audience definition, key message, call to action, tone, style direction</td></tr><tr><td>Script</td><td>First draft written, client feedback, revisions, script lock</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client approval</td></tr><tr><td>Voiceover</td><td>Talent selection, recording, delivery, bilingual adds 1-2 days per language</td></tr><tr><td>Character and Scene Design</td><td>Visual style, characters, environments designed to brand</td></tr><tr><td>Animation</td><td>Full motion production synced to voiceover</td></tr><tr><td>Sound Design and Music</td><td>Soundtrack, sound effects, audio mix</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, file export</td></tr></tbody></table>",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: the process table's day counts add up to our 14-day delivery; the Typical Duration column is removed (stages and what happens kept)"
+    },
+    {
+      "find": "explainer videos in <strong>14 business days</strong> from approved brief",
+      "replace": "explainer videos in <strong>3 to 4 weeks</strong> from approved brief",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Custom 2D animated explainer videos delivered in 14 business days.",
+      "replace": "Custom 2D animated explainer videos delivered in 3 to 4 weeks.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · ",
+      "replace": "<div>3 to 4 week delivery · ",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "including two revision rounds at script and animation stages",
+      "replace": "including up to 3 revision rounds per stage",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    }
+  ],
+  "/explainer-video-company-in-austin/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 14 business days.",
+      "replace": "Magic Motion Studio delivers broadcast-quality animated explainer videos in 3 to 4 weeks.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<table><thead><tr><th>Stage</th><th>What Happens</th><th>Typical Duration</th></tr></thead><tbody><tr><td>Brief and Strategy</td><td>Audience definition, key message, call to action, tone, animation style direction</td><td>1-2 days</td></tr><tr><td>Script</td><td>First draft written, client feedback incorporated, revisions, script lock</td><td>2-3 days</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client approval before animation begins</td><td>2-3 days</td></tr><tr><td>Voiceover</td><td>Talent selection, studio recording, delivery</td><td>1-2 days</td></tr><tr><td>Character and Scene Design</td><td>Visual style, custom characters, environments designed to brand</td><td>2-3 days</td></tr><tr><td>Animation</td><td>Full motion production synced to voiceover track</td><td>3-5 days</td></tr><tr><td>Sound Design and Music</td><td>Soundtrack selection, sound effects, full audio mix</td><td>1 day</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, file export in all required formats</td><td>1-2 days</td></tr></tbody></table>",
+      "replace": "<table><thead><tr><th>Stage</th><th>What Happens</th></tr></thead><tbody><tr><td>Brief and Strategy</td><td>Audience definition, key message, call to action, tone, animation style direction</td></tr><tr><td>Script</td><td>First draft written, client feedback incorporated, revisions, script lock</td></tr><tr><td>Storyboard</td><td>Visual narrative mapped frame by frame, client approval before animation begins</td></tr><tr><td>Voiceover</td><td>Talent selection, studio recording, delivery</td></tr><tr><td>Character and Scene Design</td><td>Visual style, custom characters, environments designed to brand</td></tr><tr><td>Animation</td><td>Full motion production synced to voiceover track</td></tr><tr><td>Sound Design and Music</td><td>Soundtrack selection, sound effects, full audio mix</td></tr><tr><td>Revisions and Final Delivery</td><td>Client revision rounds, final render, file export in all required formats</td></tr></tbody></table>",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: the process table's day counts add up to our 14-day delivery; the Typical Duration column is removed (stages and what happens kept)"
+    },
+    {
+      "find": "explainer videos in <strong>14 business days</strong> from approved brief",
+      "replace": "explainer videos in <strong>3 to 4 weeks</strong> from approved brief",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Custom 2D animated explainer videos delivered in 14 business days.",
+      "replace": "Custom 2D animated explainer videos delivered in 3 to 4 weeks.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · ",
+      "replace": "<div>3 to 4 week delivery · ",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "including two revision rounds at script and animation stages",
+      "replace": "including up to 3 revision rounds per stage",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    }
+  ],
+  "/explainer-video-company-in-chicago/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div><div>14</div><div>Business Day Delivery</div></div>",
+      "replace": "<div><div>3–4</div><div>Week Delivery</div></div>",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (stat)"
+    },
+    {
+      "find": "a video that does not perform.</p><div><table><thead><tr><th>Format</th>",
+      "replace": "a video that does not perform. Timelines in the table below are typical market ranges.</p><div><table><thead><tr><th>Format</th>",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R3: format timelines framed as market"
+    },
+    {
+      "find": "Script-first process. 14-day turnaround.",
+      "replace": "Script-first process. 3 to 4 week turnaround.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Standard delivery for a 60-second animated explainer is 14 business days from an approved brief",
+      "replace": "Standard delivery for a 60-second animated explainer is 3 to 4 weeks from an approved brief",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers standard 60-second animated explainer videos in 14 business days from an approved brief.",
+      "replace": "Magic Motion Studio delivers standard 60-second animated explainer videos in 3 to 4 weeks from an approved brief.",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Get a Broadcast-Quality Explainer Video in 14 Business Days",
+      "replace": "Get a Broadcast-Quality Explainer Video in 3 to 4 Weeks",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "We deliver animated explainer videos in 14 business days with",
+      "replace": "We deliver animated explainer videos in 3 to 4 weeks with",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div><div>14</div><div>Day Delivery</div></div>",
+      "replace": "<div><div>3–4</div><div>Week Delivery</div></div>",
+      "note": "Rule check sweep 2026-11-22 (found while running 5g): R2: 3–4 weeks (FAQ stat strip, missed in 5f)"
+    }
+  ],
+  "/what-is-2d-animation/": [
+    {
+      "find": "<div><div>14 days</div><div>standard delivery for a professional 2D animation",
+      "replace": "<div><div>3–4 weeks</div><div>standard delivery for a professional 2D animation",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (stat)"
+    },
+    {
+      "find": "<h3>14 Business Days</h3>",
+      "replace": "<h3>3 to 4 Weeks</h3>",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (H3)"
+    },
+    {
+      "find": "At Magic Motion Studio, standard delivery is 14 business days for a finished explainer video",
+      "replace": "At Magic Motion Studio, standard delivery is 3 to 4 weeks for a finished explainer video",
+      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "At Magic Motion Studio, standard delivery is 3 to 4 weeks",
+      "replace": "For <a href=\"/2d-animation-studio/\">2D animation services</a> at Magic Motion Studio, standard delivery is 3 to 4 weeks",
+      "note": "owner SEO/design update 2026-12-01: internal link to /2d-animation-studio/ (anchor \"2D animation services\")"
+    },
+    {
+      "find": "12 Explainer Video Examples That Convert</a>.</p></div><div><h2>How Ma",
+      "replace": "12 Explainer Video Examples That Convert</a>.</p><h3>Where 2D animation beats live action</h3><p>Unlike live action video, <strong>2D animation has no limits</strong>. It can show a product that does not yet exist, visualize a process that is invisible to the naked eye, simplify a concept that is impossible to film, and adapt a character to speak any language for any market. This is why SaaS companies, healthcare brands, fintech platforms, and enterprise businesses consistently choose 2D animation over live action for their core marketing and educational content.</p><p>2D animation is also the most versatile format across business size and budget. An early-stage startup can produce a high-quality 2D explainer video for the same investment a larger company might spend on a single day of live action filming. And because the source files are digital, updating a 2D animated video as your product evolves costs a fraction of reshooting live action footage.</p><ul><li><strong>No physical limits.</strong> Show products, processes, and concepts that cannot be filmed. Visualize the inside of a machine, a chemical reaction, or a future state of your software.</li><li><strong>Faster than live action.</strong> No sets, no crews, no scheduling. A complete 60-second 2D animated video is produced and delivered in 3 to 4 weeks from approved script.</li><li><strong>Scalable across markets.</strong> Swap voiceover for any language and localize on-screen text without reshooting. One production, every market.</li><li><strong>Works on every platform.</strong> Every delivery includes 16:9 web, 1:1 social, and 9:16 vertical cuts ready for YouTube, LinkedIn, Instagram, TikTok, and paid ads.</li><li><strong>100% original assets.</strong> No stock libraries, no recycled templates. Every character, environment, and motion element is built from scratch for your brand and owned by you after delivery.</li><li><strong>Updateable over time.</strong> When your product changes, updating a 2D animated video costs a fraction of reshooting live action. Digital source files make future edits fast and affordable.</li></ul></div><div><h2>How Ma",
+      "note": "owner SEO/design update 2026-12-01 (hide-text spec): moved from /2d-animation-studio/ (\"What is 2D animation and why does it work?\": the live-action paragraph, the versatility paragraph and the six advantages)"
+    }
+  ],
+  "/startup-explainer-video-examples/": [
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=4z7LaNdTgZU\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=POM5zRV8rmI\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=W38Xhg0afWs\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=ZUG9qYTJMsI\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=dCtNzAcCw5M\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=jNQl3X0JlxQ\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=oufeciODPuo\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=q19RtuCHt1Q\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=r0lsyTaAuJE\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=sjCGgQggKgs\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"https://www.youtube.com/watch?v=uGKnc6zVluw\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
+      "replace": "",
+      "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    }
+  ],
+  "/explainer-video-company-in-adelaide/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "prevent scope creep during the project.</p><div><table><thead><tr><th>Animation Style</th>",
+      "replace": "prevent scope creep during the project. Timelines in the table below are typical market ranges.</p><div><table><thead><tr><th>Animation Style</th>",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R3: style timelines framed as market"
+    },
+    {
+      "find": "Rush production of two to three weeks is available for conference presentations, tender submissions, or investor roadshows with fixed deadlines.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R1: rush offer replaced by the deadline line (FAQ body + schema)"
+    }
+  ],
+  "/explainer-video-company-in-canberra/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "even when the studio is delivering to schedule.</p><div><table><thead><tr><th>Production Stage</th>",
+      "replace": "even when the studio is delivering to schedule. The stage timelines below are typical market ranges.</p><div><table><thead><tr><th>Production Stage</th>",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R3: stage timelines framed as market"
+    },
+    {
+      "find": "A standard 60 to 90 second animation can be produced in two to three weeks with rush production, which compresses the approval window and may require client availability for same-day feedback at key stages. Rush production should be discussed before brief sign-off, not after the standard timeline proves too long.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R1: rush offer replaced by the deadline line"
+    },
+    {
+      "find": "Rush production timelines of two to three weeks are available for Senate committee deadlines, budget announcement communications, or defence tender submissions with a fixed close date.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R1 (FAQ body + schema)"
+    },
+    {
+      "find": "Two revision rounds are included.",
+      "replace": "Up to 3 revision rounds per stage are included.",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    }
+  ],
+  "/explainer-video-company-in-los-angeles/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div><div>14</div><div>Business Day Delivery</div></div>",
+      "replace": "<div><div>3–4</div><div>Week Delivery</div></div>",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (stat)"
+    },
+    {
+      "find": "<div><div>14</div><div>Day Delivery</div></div>",
+      "replace": "<div><div>3–4</div><div>Week Delivery</div></div>",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (FAQ stat)"
+    },
+    {
+      "find": "rather than tell a story about why it matters.</p><div><table><thead><tr><th>Format</th>",
+      "replace": "rather than tell a story about why it matters. Timelines in the table below are typical market ranges.</p><div><table><thead><tr><th>Format</th>",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R3: format timelines framed as market"
+    },
+    {
+      "find": "1,000+ videos delivered. 14-day turnaround.",
+      "replace": "1,000+ videos delivered. 3 to 4 week turnaround.",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Standard delivery for a 60-second animated explainer is 14 business days from an approved brief",
+      "replace": "Standard delivery for a 60-second animated explainer is 3 to 4 weeks from an approved brief",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Magic Motion Studio delivers standard 60-second explainer videos in 14 business days from an approved brief.",
+      "replace": "Magic Motion Studio delivers standard 60-second explainer videos in 3 to 4 weeks from an approved brief.",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Get a Broadcast-Quality Explainer Video in 14 Business Days",
+      "replace": "Get a Broadcast-Quality Explainer Video in 3 to 4 Weeks",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "We deliver 60-second animated explainer videos in 14 business days with",
+      "replace": "We deliver 60-second animated explainer videos in 3 to 4 weeks with",
+      "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    }
+  ],
+  "/saas-onboarding-vs-explainer-video/": [
+    {
+      "find": "<h3>14-business-day delivery</h3>",
+      "replace": "<h3>3 to 4 week delivery</h3>",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (H3)"
+    },
+    {
+      "find": "is 14 business days from a locked script.",
+      "replace": "is 3 to 4 weeks from a locked script.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    }
+  ],
+  "/vtuber-animation-studio-usa/": [
+    {
+      "find": "<div>4–12 wks</div><div>Production timeline from brief to delivery</div>",
+      "replace": "<div>4–12 wks</div><div>Estimated production timeline from brief to delivery</div>",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7: timeline labelled as an estimate (stat)"
+    },
+    {
+      "find": "A standard 2D Live2D commission takes 4 to 6 weeks",
+      "replace": "A standard 2D Live2D commission takes an estimated 4 to 6 weeks",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7 (FAQ body + schema)"
+    },
+    {
+      "find": "can take 10 to 12 weeks.",
+      "replace": "can take 10 to 12 weeks. Your exact timeline is confirmed in your quote.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7: quote line (FAQ body + schema)"
+    }
+  ],
+  "/explainer-video-company-in-new-york/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Get your explainer video in 14 business days",
+      "replace": "Get your explainer video in 3 to 4 weeks",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "deliver all platform-ready formats within 14 business days.",
+      "replace": "deliver all platform-ready formats within 3 to 4 weeks.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div>14 days</div><div>Standard delivery</div>",
+      "replace": "<div>3–4 weeks</div><div>Standard delivery</div>",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (stat)"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 business days from approved brief",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from approved brief",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (body + FAQ schema)"
+    },
+    {
+      "find": "Your New York explainer video. 14 business days.",
+      "replace": "Your New York explainer video. 3 to 4 weeks.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<span>Days 1–2</span>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<span>Days 2–4</span>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<span>Days 3–6</span>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<span>Days 4–7</span>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<span>Days 6–12</span>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<span>Days 12–14</span>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "Ask for a guaranteed delivery date in the contract, not an estimate.",
+      "replace": "Ask for a confirmed delivery date in the contract, not an estimate.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q4): buyer advice: \"guaranteed\" becomes \"confirmed\""
+    },
+    {
+      "find": "a guaranteed timeline commitment,",
+      "replace": "a confirmed timeline commitment,",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q4): buyer advice: \"guaranteed\" becomes \"confirmed\""
+    },
+    {
+      "find": "with two revision rounds included",
+      "replace": "with up to 3 revision rounds per stage included",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "and two revision rounds per stage",
+      "replace": "and up to 3 revision rounds per stage",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    }
+  ],
+  "/explainer-video-company-in-san-francisco/": [
+    {
+      "find": "service: fixed published pricing and 14-day delivery.",
+      "replace": "service: fixed published pricing and 3 to 4 week delivery.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "for SF tech companies in 14 business days.",
+      "replace": "for SF tech companies in 3 to 4 weeks.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "Delivered in 14 business days. Pricing published upfront.",
+      "replace": "Delivered in 3 to 4 weeks. Pricing published upfront.",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · ",
+      "replace": "<div>3 to 4 week delivery · ",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "<div>1 – 2 days</div>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<div>2 – 4 days</div>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<div>3 – 5 days</div>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<div>1 – 3 days</div>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<div>5 – 10 days</div>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "<div>1 day</div>",
+      "replace": "",
+      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    }
+  ],
+  "/2d-animation-services-in-new-york/": [
+    {
+      "find": "<div><div>14</div><div>Business Day Delivery</div></div>",
+      "replace": "<div><div>3–4</div><div>Week Delivery</div></div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: hero stat strip"
+    },
+    {
+      "find": "<div><div>14</div><div>Day Delivery</div></div>",
+      "replace": "<div><div>3–4</div><div>Week Delivery</div></div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: closing stat strip"
+    },
+    {
+      "find": "1,000+ videos. Original assets. 14-day delivery. 5.0 stars from verified reviews.",
+      "replace": "1,000+ videos. Original assets. 3 to 4 week delivery. 5.0 stars from verified reviews.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: studio card"
+    },
+    {
+      "find": "Magic Motion Studio delivers standard 60-second 2D animation projects in 14 business days from approved brief with named milestones at every stage.",
+      "replace": "Magic Motion Studio delivers standard 60-second 2D animation projects in 3 to 4 weeks from approved brief with named milestones at every stage.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2"
+    },
+    {
+      "find": "Standard delivery for a 60-second 2D animation project is 14 business days from an approved brief.",
+      "replace": "Standard delivery for a 60-second 2D animation project is 3 to 4 weeks from an approved brief.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2"
+    },
+    {
+      "find": "Magic Motion Studio delivers standard 60-second projects in 14 business days from an approved brief.",
+      "replace": "Magic Motion Studio delivers standard 60-second projects in 3 to 4 weeks from an approved brief.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2 (body + FAQ schema)"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 business days from an approved brief,",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from an approved brief,",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: FAQ answer in the structured data"
+    },
+    {
+      "find": "<div>Get Broadcast-Quality 2D Animation in 14 Business Days</div>",
+      "replace": "<div>Get Broadcast-Quality 2D Animation in 3 to 4 Weeks</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: closing heading"
+    },
+    {
+      "find": "not simply drawing characters with large eyes.</p>",
+      "replace": "not simply drawing characters with large eyes. The production times in the table below are typical market ranges.</p>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R3: the style table's Production Time column is framed as the market (precedent: Adelaide and Canberra)"
+    },
+    {
+      "find": "<span>Days 1–2</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 2–4</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: process step day label"
+    },
+    {
+      "find": "<span>Days 4–7</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: process step day label"
+    },
+    {
+      "find": "<span>Days 7–8</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: process step day label"
+    },
+    {
+      "find": "<span>Days 8–12</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: process step day label"
+    },
+    {
+      "find": "<span>Days 12–14</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: process step day label"
+    }
+  ],
+  "/2d-animation-services-in-adelaide/": [
+    {
+      "find": "Rush timelines are possible but attract a premium because they require rescheduling other active projects.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R1: no rush offer; deadlines go through the form"
+    },
+    {
+      "find": "Here is how the two formats compare across the criteria that matter most to Adelaide buyers sourcing 2D animation services.",
+      "replace": "Here is how the two formats compare across the criteria that matter most to Adelaide buyers sourcing 2D animation services. The costs and timelines below are typical market ranges.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the 2D versus 3D table is framed as the market"
+    }
+  ],
+  "/2d-animation-services-in-canberra/": [
+    {
+      "find": "Rush timelines of two to three weeks are available for Senate committee deadlines, budget announcement communications, or ministerial office requirements, but require the client to be available for same-day approvals at key milestones.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R1 (precedent: /explainer-video-company-in-canberra/, batch 5g)"
+    },
+    {
+      "find": "Here is the honest comparison.",
+      "replace": "Here is the honest comparison. The costs and timelines below are typical market ranges.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the 2D versus 3D table is framed as the market"
+    },
+    {
+      "find": "Two revision rounds are included at animation stage",
+      "replace": "Up to 3 revision rounds per stage are included",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    }
+  ],
+  "/2d-animation-services-in-perth/": [
+    {
+      "find": "4 to 6 weeks for 60 to 90 seconds. Rush options available.",
+      "replace": "4 to 6 weeks for 60 to 90 seconds.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R1: rush offer removed from the comparison table"
+    },
+    {
+      "find": "Rush production of two to three weeks is available for time-sensitive requirements such as investor roadshows, conference presentations, or AUKUS tender submissions. Always request a milestone schedule with confirmed dates at each production stage before signing any contract.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible. Always request a milestone schedule with confirmed dates at each production stage before signing any contract.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R1 (precedent: /explainer-video-company-in-canberra/, batch 5g)"
+    },
+    {
+      "find": "This comparison covers the key decision factors for Perth's dominant industries.",
+      "replace": "This comparison covers the key decision factors for Perth's dominant industries. The costs and timelines below are typical market ranges.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the 2D versus 3D table is framed as the market"
+    }
+  ],
+  "/2d-animation-services-in-austin/": [
+    {
+      "find": "<div>1 – 2 days</div>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<div>2 – 4 days</div>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<div>3 – 5 days</div>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<div>1 – 3 days</div>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<div>4 – 6 days</div>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "Austin represents one of the best-value professional animation markets in the country.",
+      "replace": "Austin represents one of the best-value professional animation markets in the country. The prices and timelines in the table below are typical market ranges.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the style table's production times are framed as typical market ranges"
+    },
+    {
+      "find": "semiconductor, clean energy, and HealthTech companies in 14 business days.",
+      "replace": "semiconductor, clean energy, and HealthTech companies in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "launch dates, 14-day delivery is achievable at full professional quality.",
+      "replace": "launch dates, 3 to 4 week delivery is achievable at full professional quality.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Delivered in 14 business days. Pricing published upfront, no discovery call required.",
+      "replace": "Delivered in 3 to 4 weeks. Pricing published upfront, no discovery call required.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Script to final file · Full commercial rights included</div>",
+      "replace": "<div>3 to 4 week delivery · Script to final file · Full commercial rights included</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    }
+  ],
+  "/2d-animation-services-in-brisbane/": [
+    {
+      "find": "<td>Days 2–4</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 4–6</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 5–7</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 6–9</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 9–12</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 13–14</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "delivers broadcast-quality 2D animated videos in 14 business days.",
+      "replace": "delivers broadcast-quality 2D animated videos in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "<td>14–21 business days for a 60–90 second video with a specialist boutique studio</td>",
+      "replace": "<td>3 to 4 weeks for a 60–90 second video with a specialist boutique studio</td>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "delivers completed 2D animated videos in <strong>14 business days</strong> from approved brief to final files",
+      "replace": "delivers completed 2D animated videos in <strong>3 to 4 weeks</strong> from approved brief to final files",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "For more information and rush delivery options, see our ",
+      "replace": "For more information, see our ",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R1: no rush offer"
+    },
+    {
+      "find": "Custom 2D animated videos delivered in 14 business days.",
+      "replace": "Custom 2D animated videos delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Custom 2D animation · Full commercial rights · Australian-owned studio</div>",
+      "replace": "<div>3 to 4 week delivery · Custom 2D animation · Full commercial rights · Australian-owned studio</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    }
+  ],
+  "/2d-animation-services-in-chicago/": [
+    {
+      "find": "<span>Days 1–2</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 2–4</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 4–7</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 7–8</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 8–12</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 12–14</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<div>Toon Boom Harmony studio. Script-first process. 14-day delivery. Full commercial rights and source files on every project.</div>",
+      "replace": "<div>Toon Boom Harmony studio. Script-first process. 3 to 4 week delivery. Full commercial rights and source files on every project.</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Standard delivery for a 60-second animated video is 14 business days from an approved brief",
+      "replace": "Standard delivery for a 60-second animated video is 3 to 4 weeks from an approved brief",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "delivers standard 60-second animated videos in 14 business days from an approved brief",
+      "replace": "delivers standard 60-second animated videos in 3 to 4 weeks from an approved brief",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "delivering animated video in 14 business days with voiceover in 20+ languages",
+      "replace": "delivering animated video in 3 to 4 weeks with voiceover in 20+ languages",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Choosing the right style for your objective is the first production decision and the one with the most downstream impact on how your content performs.",
+      "replace": "Choosing the right style for your objective is the first production decision and the one with the most downstream impact on how your content performs. The production times in the table below are typical market ranges.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the style table's production times are framed as typical market ranges"
+    }
+  ],
+  "/2d-animation-services-in-los-angeles/": [
+    {
+      "find": "<span>Days 1–2</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 2–4</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 4–8</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 7–9</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 9–10</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<span>Days 10–14</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "14-day turnaround. Full commercial rights on every project.",
+      "replace": "3 to 4 week turnaround. Full commercial rights on every project.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Standard delivery for a 60-second 2D animated explainer video is 14 business days from an approved brief.",
+      "replace": "Standard delivery for a 60-second 2D animated explainer video is 3 to 4 weeks from an approved brief.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "delivers standard 60-second 2D animated explainer videos in 14 business days from an approved brief.",
+      "replace": "delivers standard 60-second 2D animated explainer videos in 3 to 4 weeks from an approved brief.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "explainer videos in 14 business days with professional voiceover in 20+ languages",
+      "replace": "explainer videos in 3 to 4 weeks with professional voiceover in 20+ languages",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "It is the production standard that Los Angeles sets and the format that distinguishes studios with genuine entertainment production experience from agencies that produce commercial animation only.",
+      "replace": "It is the production standard that Los Angeles sets and the format that distinguishes studios with genuine entertainment production experience from agencies that produce commercial animation only. The production times in the table below are typical market ranges.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the style table's production times are framed as typical market ranges"
+    }
+  ],
+  "/2d-animation-services-in-melbourne/": [
+    {
+      "find": "<td>Days 2-4</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 4-6</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 5-7</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 6-9</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 9-12</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 13-14</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "produces fully custom 2D animation in 14 business days.",
+      "replace": "produces fully custom 2D animation in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "delivers completed 2D animation projects in <strong>14 business days</strong> from approved brief to final files.",
+      "replace": "delivers completed 2D animation projects in <strong>3 to 4 weeks</strong> from approved brief to final files.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Rush delivery in 7 business days is available for time-critical campaigns. For pricing details on 2D animation packages and rush delivery, ",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible. For pricing details on 2D animation packages, ",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R1: no rush offer; deadlines go through the form"
+    },
+    {
+      "find": "Custom 2D animated videos delivered in 14 business days.",
+      "replace": "Custom 2D animated videos delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Custom animation · Full commercial rights · Australian-owned studio</div>",
+      "replace": "<div>3 to 4 week delivery · Custom animation · Full commercial rights · Australian-owned studio</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "includes two revision rounds at script stage and two at animation stage",
+      "replace": "includes up to 3 revision rounds per stage",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    }
+  ],
+  "/2d-animation-services-in-miami/": [
+    {
+      "find": "Magic Motion Studio delivers the same output in 14 business days on its standard timeline",
+      "replace": "Magic Motion Studio delivers the same output in 3 to 4 weeks on its standard timeline",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "delivers custom 2D animation in 14 business days. Bilingual English and Spanish production available.",
+      "replace": "delivers custom 2D animation in 3 to 4 weeks. Bilingual English and Spanish production available.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Custom 2D animation delivered in 14 business days.",
+      "replace": "Custom 2D animation delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Bilingual production · Full commercial rights included</div>",
+      "replace": "<div>3 to 4 week delivery · Bilingual production · Full commercial rights included</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Two revision rounds at this stage cost nothing extra",
+      "replace": "Up to 3 revision rounds per stage cost nothing extra",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "with two revision rounds included",
+      "replace": "with up to 3 revision rounds per stage included",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "with two revision rounds.",
+      "replace": "with up to 3 revision rounds per stage.",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    }
+  ],
+  "/2d-animation-services-in-san-francisco/": [
+    {
+      "find": "fintech, and biotech companies in 14 business days. Pricing published upfront.",
+      "replace": "fintech, and biotech companies in 3 to 4 weeks. Pricing published upfront.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "deadlines, 14-day delivery is achievable without quality compromise.",
+      "replace": "deadlines, 3 to 4 week delivery is achievable without quality compromise.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Delivered in 14 business days. Every style from motion graphics to full character animation.",
+      "replace": "Delivered in 3 to 4 weeks. Every style from motion graphics to full character animation.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Script to final file · Full commercial rights included</div>",
+      "replace": "<div>3 to 4 week delivery · Script to final file · Full commercial rights included</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    }
+  ],
+  "/2d-animation-services-in-sydney/": [
+    {
+      "find": "<td>Days 2–4</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 4–6</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 5–7</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 6–9</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 9–12</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "<td>Days 13–14</td>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: process step day labels removed, steps kept (precedent: /explainer-video-company-in-new-york/, batch 5h)"
+    },
+    {
+      "find": "delivers broadcast-quality 2D animation in 14 business days.",
+      "replace": "delivers broadcast-quality 2D animation in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "delivers completed 2D animated videos in <strong>14 business days</strong> from approved brief to final files",
+      "replace": "delivers completed 2D animated videos in <strong>3 to 4 weeks</strong> from approved brief to final files",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "Custom 2D animated videos delivered in 14 business days.",
+      "replace": "Custom 2D animated videos delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "<div>14-day delivery · Custom 2D animation · Full commercial rights · Australian-owned studio</div>",
+      "replace": "<div>3 to 4 week delivery · Custom 2D animation · Full commercial rights · Australian-owned studio</div>",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    }
+  ],
+  "/explainer-video-production-adelaide/": [
+    {
+      "find": "Explainer Video Production Adelaide startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 14 business days.",
+      "replace": "Explainer Video Production Adelaide startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": " Adelaide · South Australia · Remote-Friendly Explainer Video ProductionAdelaide Custom animated explainer videos for Adelaide's defence tech, health sciences, Lot Fourteen startups, and South Australian businesses. Script, voiceover, animation, and all social formats. Fixed price. 14-day",
+      "replace": "Adelaide · South Australia · Remote-Friendly Explainer Video ProductionAdelaide Custom animated explainer videos for Adelaide's defence tech, health sciences, Lot Fourteen startups, and South Australian businesses. Script, voiceover, animation, and all social formats. Fixed price. 3 to 4 week",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": "Proven 14-Day Delivery",
+      "replace": "Proven 3–4 Weeks",
+      "note": "Owner 2026-11-23: R2 applies to titles too. Only the day count changes; the rest of the title is byte for byte as live. Replaces the revert earlier today.",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-brisbane/": [
+    {
+      "find": "Explainer Video Production Brisbane startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 14 business days.",
+      "replace": "Explainer Video Production Brisbane startups and fintech brands trust. Custom 2D animation. Pricing published upfront. No quote wall. 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": " Brisbane Explainer Video Studio Animated Explainer Videos for Brisbane Businesses Custom 2D animated explainer videos for Brisbane companies in construction, resources, tourism, tech, and professional services. Delivered in 14 business days. ",
+      "replace": "Brisbane Explainer Video Studio Animated Explainer Videos for Brisbane Businesses Custom 2D animated explainer videos for Brisbane companies in construction, resources, tourism, tech, and professional services. Delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": "Proven 14-Day Delivery",
+      "replace": "Proven 3–4 Weeks",
+      "note": "Owner 2026-11-23: R2 applies to titles too. Only the day count changes; the rest of the title is byte for byte as live. Replaces the revert earlier today.",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-canberra/": [
+    {
+      "find": "Animated explainer video production Canberra for government agencies, defence contractors and research institutions. 14 business days. Fixed pricing.",
+      "replace": "Animated explainer video production Canberra for government agencies, defence contractors and research institutions. 3 to 4 weeks. Fixed pricing.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": " Canberra Explainer Video Studio Animated Explainer Videos for Canberra Organisations Canberra explainer video production for government agencies, defence contractors, research institutions, healthcare providers, and professional services firms. Custom 2D animation, delivered in 14 business days. ",
+      "replace": "Canberra Explainer Video Studio Animated Explainer Videos for Canberra Organisations Canberra explainer video production for government agencies, defence contractors, research institutions, healthcare providers, and professional services firms. Custom 2D animation, delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-chicago/": [
+    {
+      "find": "Explainer video production Chicago businesses, Fulton Market startups, and enterprise brands. Pricing upfront. Delivered in 14 business days.",
+      "replace": "Explainer video production Chicago businesses, Fulton Market startups, and enterprise brands. Pricing upfront. Delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-los-angeles/": [
+    {
+      "find": "Explainer video production Los Angeles startups trust. Custom 2D animated videos for Silicon Beach, LA fintech, and entertainment tech. 14-day delivery.",
+      "replace": "Explainer video production Los Angeles startups trust. Custom 2D animated videos for Silicon Beach, LA fintech, and entertainment tech. 3 to 4 week delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-melbourne/": [
+    {
+      "find": "Explainer Video Production Melbourne for tech companies, fintech startups, and healthcare organisations. 14 business days. Fixed pricing.",
+      "replace": "Explainer Video Production Melbourne for tech companies, fintech startups, and healthcare organisations. 3 to 4 weeks. Fixed pricing.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": " Melbourne Explainer Video Studio Animated Explainer Videos for Melbourne Businesses Explainer Video Production Melbourne for tech companies, fintech startups, healthcare organisations, universities, and professional services firms. Custom 2D animation, delivered in 14 business days. ",
+      "replace": "Melbourne Explainer Video Studio Animated Explainer Videos for Melbourne Businesses Explainer Video Production Melbourne for tech companies, fintech startups, healthcare organisations, universities, and professional services firms. Custom 2D animation, delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": "Proven 14-Day Delivery",
+      "replace": "Proven 3–4 Weeks",
+      "note": "Owner 2026-11-23: R2 applies to titles too. Only the day count changes; the rest of the title is byte for byte as live. Replaces the revert earlier today.",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-miami/": [
+    {
+      "find": "Custom 2D animated explainer videos for Miami businesses. English and Spanish delivery. Pricing published upfront, no quote wall. 14 business days.",
+      "replace": "Custom 2D animated explainer videos for Miami businesses. English and Spanish delivery. Pricing published upfront, no quote wall. 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": "14 Days, Pricing Upfront",
+      "replace": "3–4 Weeks, Pricing Upfront",
+      "note": "Owner 2026-11-23: R2 applies to titles too. Only the day count changes; the rest of the title is byte for byte as live. Replaces the revert earlier today.",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-perth/": [
+    {
+      "find": "Explainer Video Production Perth for mining, energy, defence, and government organisations. Fixed pricing published upfront. 14-day turnaround, AWST hours.",
+      "replace": "Explainer Video Production Perth for mining, energy, defence, and government organisations. Fixed pricing published upfront. 3 to 4 week turnaround, AWST hours.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": " Perth Explainer Video Studio Animated Explainer Videos for Perth Businesses Explainer Video Production Perth for mining and resources companies, energy firms, defence contractors, technology startups, healthcare organisations, and government agencies. Custom 2D animation, delivered in 14 business days. ",
+      "replace": "Perth Explainer Video Studio Animated Explainer Videos for Perth Businesses Explainer Video Production Perth for mining and resources companies, energy firms, defence contractors, technology startups, healthcare organisations, and government agencies. Custom 2D animation, delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-san-francisco/": [
+    {
+      "find": "Explainer Video Production San Francisco. Custom animation for startups, SaaS, and tech brands. 14-day delivery. Published pricing. No discovery call.",
+      "replace": "Explainer Video Production San Francisco. Custom animation for startups, SaaS, and tech brands. 3 to 4 week delivery. Published pricing. No discovery call.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    }
+  ],
+  "/explainer-video-production-sydney/": [
+    {
+      "find": "Explainer video production Sydney companies trust for custom 2D animation. Pricing published upfront, no quote wall. 14 business days. Magic Motion Studio.",
+      "replace": "Explainer video production Sydney companies trust for custom 2D animation. Pricing published upfront, no quote wall. 3 to 4 weeks. Magic Motion Studio.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: head tag (title, meta description, OG and Twitter copies of the same text)",
+      "in": "head"
+    },
+    {
+      "find": "14 Days, Pricing Upfront",
+      "replace": "3–4 Weeks, Pricing Upfront",
+      "note": "Owner 2026-11-23: R2 applies to titles too. Only the day count changes; the rest of the title is byte for byte as live. Replaces the revert earlier today.",
+      "in": "head"
+    }
+  ],
+  "/best-explainer-video-companies-in-australia/": [
+    {
+      "find": "with our Pro package",
+      "replace": "with our Growth plan",
+      "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
+    }
+  ],
+  "/about-us/": [
+    {
+      "find": "since 2014.",
+      "replace": "since 2016.",
+      "in": "head",
+      "note": "Owner 2026-12-01 (batch A question 2): the founding year is 2016, as in the founder block (meta, OG, Twitter descriptions)"
+    },
+    {
+      "find": "2014",
+      "replace": "2016",
+      "note": "Owner 2026-12-01 (batch A question 2): the founding year is 2016, as in the founder block (story, timeline, numbers card, schema description and foundingDate)"
+    }
+  ],
+  "/bitzer-ag-animated-explainer-video/": [
+    {
+      "find": "Two revision rounds are included as standard",
+      "replace": "Up to 3 revision rounds per stage are included as standard",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    }
+  ],
+  "/2d-animation-studio/": [
+    {
+      "find": "2D Animation Studio | Character Animation & Video Production | Magic Motion Studio",
+      "replace": "2D Animation Studio & Services | Magic Motion Studio",
+      "in": "head",
+      "note": "owner SEO/design update 2026-12-01: title (also twitter:title)"
+    },
+    {
+      "find": "Professional 2D animation studio delivering character animation, explainer videos, and brand stories. Toon Boom Harmony studio. Free quote in 24 hours.",
+      "replace": "2D animation studio for brands: character animation, explainers and series made in Toon Boom Harmony. Fixed-price quote within 24 hours.",
+      "in": "head",
+      "note": "owner SEO/design update 2026-12-01: meta description (also twitter:description)"
+    },
+    {
+      "find": "2d Animation",
+      "replace": "2D Animation Studio & Services | Magic Motion Studio",
+      "in": "head",
+      "note": "owner SEO/design update 2026-12-01: og:title matched to the title"
+    },
+    {
+      "find": " Professional 2D Animation Studio 2D animation company built for your brand. Magic Motion Studio is a 2D animation company producing custom animated video with original characters, hand-crafted environments",
+      "replace": "2D animation studio for brands: character animation, explainers and series made in Toon Boom Harmony. Fixed-price quote within 24 hours.",
+      "in": "head",
+      "note": "owner SEO/design update 2026-12-01: og:description matched to the meta description"
+    },
+    {
+      "find": "<span class=\"acc\">2D animation company</span> built for your brand.",
+      "replace": "The <span class=\"acc\">2D animation studio</span> built for your brand.",
+      "in": "h1",
+      "note": "owner SEO/design update 2026-12-01: H1"
+    }
+  ],
+  "/2d-animation-vs-3d-animation/": [
+    {
+      "find": "and <a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a> for clients",
+      "replace": "and <a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a> for clients",
+      "note": "owner SEO/design update 2026-12-01: \"motion graphics\" link pointed at the 2D page; now the motion graphics page"
+    }
+  ],
+  "/saas-explainer-video/": [
+    {
+      "find": "SaaS Explainer Video Production | Animated Product Demo Videos | Magic Motion Studio",
+      "replace": "SaaS Explainer Video Production | Fixed Price From $2,500",
+      "in": "head",
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 84ch truncated title to 57ch with $2,500 CTR hook"
+    },
+    {
+      "find": "Animated SaaS explainer videos that convert free trials into paying customers. Custom UI animation, product demos, and onboarding videos. Free quote in 24 hours.",
+      "replace": "Custom SaaS explainer videos built to drive demos and trial sign-ups. Script, voiceover & animation from $2,500, delivered in 3 to 4 weeks.",
+      "in": "head",
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 161ch description to 139ch"
+    }
+  ],
+  "/3d-animation/": [
+    {
+      "find": "3D Animation Studio | 3D Animation Services | Magic Motion Studio",
+      "replace": "3D Animation Studio & Services | Magic Motion Studio",
+      "in": "head",
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 65ch title to 52ch"
+    },
+    {
+      "find": "3D animation studio producing character animation, kids and family content, commercials and 3D explainer video. Modelled, rigged and rendered in-house. Free quote in 24 hours.",
+      "replace": "3D animation studio producing character reels, product visualizations & commercials for US brands. Modelled, rigged & rendered in-house. Quote in 24h.",
+      "in": "head",
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 175ch description to 150ch (R7 compliant)"
+    }
+  ],
+  "/what-is-anime-animation/": [
+    {
+      "find": "What Is Anime Animation? A Complete Guide from a Working Anime Studio",
+      "replace": "What Is Anime Animation? A Studio Guide (2026)",
+      "in": "head",
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 69ch title to 46ch for higher CTR from US pos #11"
+    },
+    {
+      "find": "What Is Anime Animation? its definition, history from 1917 to today, how it is made, visual techniques, genres, major studios and why it has become a $25 billion industry.",
+      "replace": "What is anime animation, how is it made frame by frame, and how does it differ from Western cartoons? A practical guide from a working anime studio.",
+      "in": "head",
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 171ch description to 148ch"
+    }
+  ],
+  "/explainer-video-production-new-york/": [
+    {
+      "find": "Explainer Video Production Company in New York | From $2,500",
+      "replace": "Explainer Video Production New York (NYC) | From $2,500",
+      "in": "head",
+      "note": "US GSC SEO pass 2026-12-09: added NYC alongside New York (319 impr @ Pos 2.8 + 279 NYC impr @ Pos 4.3, 0.33% CTR, 55ch)"
+    },
+    {
+      "find": "Explainer video production for New York startups and fintech brands. Custom 2D animation with every price published upfront. No quote wall.",
+      "replace": "NYC explainer video production for New York startups, SaaS & fintech brands. Fixed pricing from $2,500, delivered in 3 to 4 weeks. No quote wall.",
+      "in": "head",
+      "note": "US GSC SEO pass 2026-12-09: added NYC, SaaS, $2,500 & 3 to 4 week delivery to NY description (145ch)"
+    }
+  ],
+  "/explainer-video-production/": [
+    {
+      "find": "Custom animated explainer videos built to convert. 1,000+ videos delivered worldwide. SaaS, startups, enterprise brands. Get a free quote in 24 hours.",
+      "replace": "Custom animated explainer video production for US startups, SaaS & enterprise brands. Fixed pricing from $2,500, 1,000+ delivered in 3 to 4 weeks.",
+      "in": "head",
+      "note": "US GSC SEO pass 2026-12-09: upgraded core pillar description (3,229 impr, 0.12% CTR) with US focus, $2,500 fixed pricing & 3 to 4 weeks (146ch)"
+    }
+  ]
+}

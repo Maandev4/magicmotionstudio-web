@@ -1,0 +1,209 @@
+{
+  "path": "/terms/",
+  "wpId": 30306,
+  "type": "page",
+  "template": "legal",
+  "seo": {
+    "title": "Terms & Conditions",
+    "description": "Terms & Conditions",
+    "canonical": "https://magicmotionstudio.com/terms/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Terms & Conditions",
+      "og:description": " Legal Terms of Service Magic Motion Studio Please read these Terms of Service carefully before engaging Magic Motion Studio for any animation or video production services. By proceeding with a project, submitting a deposit, or signing a project proposal, you confirm that you have read, understood, and",
+      "og:url": "https://magicmotionstudio.com/terms/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-08-05T16:03:00+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Terms & Conditions",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-08-05T15:53:22+00:00",
+      "article:modified_time": "2026-08-05T16:03:00+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Terms & Conditions",
+      "twitter:description": "Terms & Conditions",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "8 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/terms/#webpage",
+          "url": "https://magicmotionstudio.com/terms/",
+          "name": "Terms &amp; Conditions",
+          "datePublished": "2026-08-05T15:53:22+00:00",
+          "dateModified": "2026-08-05T16:03:00+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "headline": "Terms &amp; Conditions",
+          "description": "Terms &amp; Conditions",
+          "datePublished": "2026-08-05T15:53:22+00:00",
+          "dateModified": "2026-08-05T16:03:00+00:00",
+          "keywords": "Terms &amp; Conditions",
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "@type": "Article",
+          "name": "Terms &amp; Conditions",
+          "@id": "https://magicmotionstudio.com/terms/#schema-313392",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/terms/#webpage"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/terms/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Terms of Service",
+  "h1Html": "Terms of Service",
+  "title": "Terms & Conditions",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div>Legal</div><div></div><div>Magic Motion Studio</div></section></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "About Magic Motion Studio",
+      "html": "<div><div><div> Please read these Terms of Service carefully before engaging Magic Motion Studio for any animation or video production services. By proceeding with a project, submitting a deposit, or signing a project proposal, you confirm that you have read, understood, and agreed to these terms. </div><div><div>01</div><h2>About Magic Motion Studio</h2><p>Magic Motion Studio is an animation and explainer video production studio. These Terms of Service govern all projects, services, and commercial relationships between Magic Motion Studio (\"we\", \"us\", \"our\") and any individual or organisation (\"Client\", \"you\") that engages our services.</p><p>These terms apply to all explainer video production, 2D animation, motion graphics, anime-style animation, whiteboard animation, and any related creative or post-production services we provide.</p></div><hr><div><div>02</div><h2>Project Engagement and Scope</h2><p>All projects begin with a written proposal or statement of work (\"SOW\") that defines the scope, deliverables, timeline, revision rounds, and fees. The SOW forms part of these Terms of Service and takes precedence where there is any conflict.</p><p>Work begins only after the Client has accepted the proposal in writing (by email or digital signature) and paid the required deposit as stated in the SOW. Verbal agreements do not constitute an accepted scope of work.</p><p>Any changes to scope, deliverables, or timeline requested after project commencement may result in additional fees and a revised timeline. We will provide a written change order for any such additions before proceeding.</p></div><hr><div><div>03</div><h2>Payment Terms</h2><p>Payment terms are as follows unless otherwise stated in your project proposal:</p><ul><li><strong>Deposit:</strong> 50% of the total project fee is due before work commences. No work begins until the deposit is received.</li><li><strong>Final payment:</strong> The remaining 50% is due before the final video file is delivered. We do not release final files until all outstanding invoices are paid in full.</li><li><strong>Milestone payments:</strong> For larger projects, a milestone payment schedule may be agreed and documented in the SOW.</li></ul><p>All invoices are due within 7 days of issue unless otherwise agreed in writing. Overdue invoices may attract a late payment fee of 2% per month on the outstanding balance. We reserve the right to pause work on any project with an overdue invoice until payment is received.</p><p>Prices are quoted in the currency specified in your proposal (AUD or USD). Applicable taxes are the responsibility of the Client and will be added to invoices where required by law.</p></div><hr><div><div>04</div><h2>Revisions and Approvals</h2><p>Each project includes a defined number of revision rounds at the script, storyboard, and animation stages, as specified in your SOW. Revision rounds are defined as one consolidated set of changes submitted in a single feedback document or annotated file per round.</p><p>Revisions beyond the agreed rounds are available at our standard hourly rate, which will be confirmed in writing before any additional work commences.</p><p>Client approval at each stage is required before the next stage begins. Written approval (by email or annotation on a shared document) constitutes sign-off. If written approval is not received within 10 business days of a deliverable being submitted for review, we will treat the deliverable as approved and proceed to the next stage.</p><p>Magic Motion Studio is not liable for errors, inaccuracies, or omissions in the final video that were present in Client-approved scripts, storyboards, or style frames.</p></div><hr><div><div>05</div><h2>Intellectual Property and Ownership</h2><p>Upon receipt of full payment, the Client receives full ownership of the final delivered video file(s) for use in any medium, territory, or channel without restriction.</p><p>Magic Motion Studio retains ownership of all intermediate work product, including scripts, storyboards, style frames, and animation project files, unless otherwise agreed in writing. Ownership of project source files (After Effects, Toon Boom Harmony, or equivalent) may be transferred at an additional fee upon written request.</p><p>Magic Motion Studio retains a non-exclusive, royalty-free right to display the completed video in our portfolio, showreel, website, and marketing materials unless the Client requests confidentiality in writing at the time of project sign-off. Confidential project requests will be honoured and the work will not be displayed publicly.</p><p>The Client warrants that all materials, assets, logos, scripts, and content provided to Magic Motion Studio are owned by the Client or that the Client has the necessary rights and licences to use them. The Client agrees to indemnify Magic Motion Studio against any claims arising from third-party intellectual property infringement in Client-supplied materials.</p></div><hr><div><div>06</div><h2>Client Responsibilities</h2><p>To ensure projects are delivered on time and to the agreed standard, the Client agrees to:</p><ul><li>Provide all required assets, briefs, brand guidelines, and reference materials within the timeframes agreed at project kick-off.</li><li>Provide consolidated feedback from all internal stakeholders in a single document per review round. Fragmented or sequential feedback rounds that exceed the agreed revision count will be treated as additional revision rounds.</li><li>Nominate a single point of contact with authority to approve deliverables on behalf of the Client.</li><li>Respond to review requests within the timeframes set out in the project schedule. Delays caused by the Client may result in timeline adjustments.</li></ul><p>Project timelines quoted in the SOW assume timely Client responses and approvals. Magic Motion Studio is not responsible for delivery delays caused by late feedback, late asset delivery, or extended approval chains on the Client side.</p></div><hr><div><div>07</div><h2>Confidentiality</h2><p>Both parties agree to keep confidential all non-public information shared during the course of a project, including business strategies, product development plans, financial information, and proprietary processes.</p><p>This obligation does not apply to information that is publicly available, independently developed by either party, or required to be disclosed by law or regulation.</p><p>If a project requires a formal non-disclosure agreement (NDA), please raise this before project commencement. We are happy to sign a mutual NDA where the project scope warrants it.</p></div><hr><div><div>08</div><h2>Cancellation and Refunds</h2><p>The Client may cancel a project at any time by written notice. Cancellation terms are as follows:</p><ul><li><strong>Cancellation before work commences:</strong> Full deposit refund, less a 10% administration fee.</li><li><strong>Cancellation after script delivery:</strong> 50% of the total project fee is due regardless of whether the final video is delivered.</li><li><strong>Cancellation after storyboard delivery:</strong> 75% of the total project fee is due.</li><li><strong>Cancellation after animation commences:</strong> 100% of the total project fee is due.</li></ul><p>All work completed to the point of cancellation will be delivered to the Client upon receipt of the applicable cancellation fee.</p><p>Magic Motion Studio reserves the right to cancel a project if the Client fails to provide required materials or approvals within 30 days of a documented request, or if the Client's conduct makes it unreasonable to continue the engagement. In such cases, fees for work completed to date will apply.</p></div><hr><div><div>09</div><h2>Limitation of Liability</h2><p>Magic Motion Studio's total liability to the Client for any claim arising out of or in connection with a project, whether in contract, tort, or otherwise, is limited to the total fees paid by the Client for the specific project to which the claim relates.</p><p>Magic Motion Studio is not liable for any indirect, consequential, or incidental loss, including loss of revenue, loss of profit, loss of business opportunity, or reputational damage, arising from or related to our services.</p><p>We make no warranty that any video produced will achieve specific business outcomes, conversion rates, search rankings, audience engagement levels, or other performance metrics. Results depend on distribution, audience targeting, and factors entirely outside our control.</p></div><hr><div><div>10</div><h2>Third-Party Assets and Licensing</h2><p>Where a project requires licensed music, stock footage, stock illustrations, typefaces, or other third-party assets, the cost of those licences will be included in the project quote or invoiced separately with prior written agreement.</p><p>Music licences are typically purchased for online use (YouTube, website, social media). Additional licences for broadcast, cinema, or other distribution channels may be required and will be quoted separately.</p><p>Magic Motion Studio will not use unlicensed third-party assets in any client project.</p></div><hr><div><div>11</div><h2>Force Majeure</h2><p>Neither party is liable for delays or failures in performance caused by circumstances beyond their reasonable control, including but not limited to natural disasters, pandemics, government actions, internet or infrastructure outages, or industrial action. The affected party will notify the other as soon as reasonably practicable and both parties will work in good faith to agree on a revised timeline.</p></div><hr><div><div>12</div><h2>Governing Law and Disputes</h2><p>These Terms of Service are governed by the laws of New South Wales, Australia. Both parties agree to submit to the non-exclusive jurisdiction of the courts of New South Wales for any dispute arising from these terms or from a project engagement.</p><p>Before initiating formal proceedings, both parties agree to attempt to resolve any dispute in good faith through direct negotiation. If a dispute cannot be resolved within 30 days of written notice by either party, either party may pursue formal resolution.</p></div><hr><div><div>13</div><h2>Changes to These Terms</h2><p>Magic Motion Studio may update these Terms of Service from time to time. Updated terms will be published on this page with a revised date. Continued engagement with our services after any update constitutes acceptance of the revised terms. We recommend reviewing this page periodically.</p><p>Changes to these terms do not affect projects already in progress under a previously agreed SOW unless both parties agree in writing.</p></div><hr><div><div>14</div><h2>Entire Agreement</h2><p>These Terms of Service, together with any signed project proposal or SOW, constitute the entire agreement between Magic Motion Studio and the Client. They supersede all prior discussions, representations, or agreements, whether written or verbal.</p><p>If any provision of these terms is found to be unenforceable by a court of competent jurisdiction, the remaining provisions continue in full force and effect.</p></div><div><h3>Questions About These Terms?</h3><p>If you have any questions about these Terms of Service or would like to discuss a project, please get in touch. We are happy to clarify anything before you proceed.</p><a href=\"/contact/\">Contact Magic Motion Studio</a></div></div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div></div>",
+      "eyebrow": "01"
+    }
+  ],
+  "date": "2026-08-05T15:53:22Z",
+  "modified": "2026-08-05T16:03:00Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Terms & Conditions"
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "path": "/case-studies/",
+  "wpId": 29177,
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Animation Case Studies | Magic Motion Studio",
+    "description": "Behind the scenes of our best projects. Explainer videos, anime action shorts, educational series, adult animation pilots, and more — built for real clients.",
+    "canonical": "https://magicmotionstudio.com/case-studies/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Case Studies",
+      "og:description": " Case Studies Projects we've built. A behind-the-scenes look at some of our most interesting projects. Every one is built differently. ",
+      "og:url": "https://magicmotionstudio.com/case-studies/",
+      "og:site_name": "Magic Motion Studio",
+      "og:updated_time": "2026-07-17T11:20:08+00:00",
+      "og:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:secure_url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "og:image:width": "1152",
+      "og:image:height": "576",
+      "og:image:alt": "Case Studies",
+      "og:image:type": "image/png",
+      "article:published_time": "2026-07-02T10:08:24+00:00",
+      "article:modified_time": "2026-07-17T11:20:08+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Animation Case Studies | Magic Motion Studio",
+      "twitter:description": "Behind the scenes of our best projects. Explainer videos, anime action shorts, educational series, adult animation pilots, and more — built for real clients.",
+      "twitter:image": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "twitter:label1": "Time to read",
+      "twitter:data1": "1 minute"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://magicmotionstudio.com/#organization",
+          "name": "Magic Motion Studio",
+          "url": "https://magicmotionstudio.com",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://magicmotionstudio.com/#logo",
+            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
+            "caption": "Magic Motion Studio",
+            "inLanguage": "en-US",
+            "width": "1004",
+            "height": "852"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://magicmotionstudio.com/#website",
+          "url": "https://magicmotionstudio.com",
+          "name": "Magic Motion Studio",
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+          "width": "1152",
+          "height": "576",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/case-studies/#webpage",
+          "url": "https://magicmotionstudio.com/case-studies/",
+          "name": "Animation Case Studies | Magic Motion Studio",
+          "datePublished": "2026-07-02T10:08:24+00:00",
+          "dateModified": "2026-07-17T11:20:08+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "name": "magicmotionstudio.com",
+          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
+            "caption": "magicmotionstudio.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "http://magicmotionstudio.com"
+          ],
+          "worksFor": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Animation Case Studies | Magic Motion Studio",
+          "keywords": "Case Studies",
+          "datePublished": "2026-07-02T10:08:24+00:00",
+          "dateModified": "2026-07-17T11:20:08+00:00",
+          "author": {
+            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
+            "name": "magicmotionstudio.com"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "description": "Behind the scenes of our best projects. Explainer videos, anime action shorts, educational series, adult animation pilots, and more — built for real clients.",
+          "name": "Animation Case Studies | Magic Motion Studio",
+          "@id": "https://magicmotionstudio.com/case-studies/#richSnippet",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/case-studies/#webpage"
+          },
+          "image": {
+            "@id": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/case-studies/#webpage"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Animation Case Studies | Magic Motion Studio",
+      "description": "Behind the scenes of our best projects. Explainer videos, anime action shorts, educational series, adult animation pilots, and more — built for real clients.",
+      "url": "https://magicmotionstudio.com/case-studies/",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Magic Motion Studio",
+        "url": "https://magicmotionstudio.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png"
+        }
+      },
+      "hasPart": [
+        {
+          "@type": "Article",
+          "headline": "BitBrawl — Anime Action Animation Case Study",
+          "url": "https://magicmotionstudio.com/bitbrawl/",
+          "image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Bitzer AG — Corporate Explainer Video Case Study",
+          "url": "https://magicmotionstudio.com/bitzer-ag-animated-explainer-video/",
+          "image": "https://magicmotionstudio.com/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Larry N Leonard — Adult Animated Comedy Pilot Case Study",
+          "url": "https://magicmotionstudio.com/larry-n-leonard-adult-animated-comedy-pilot/",
+          "image": "https://magicmotionstudio.com/wp-content/uploads/2026/05/larry-n-leonard-poster-1-scaled.png",
+          "author": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Dolan Christmas — Meme Coin Animation Case Study",
+          "url": "https://magicmotionstudio.com/dolan-christmas-animation/",
+          "image": "https://magicmotionstudio.com/wp-content/uploads/2026/06/dolan-christmas-animation-home-interior-scene-magic-motion-studio.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Enter Tech — Educational Animation Series Case Study",
+          "url": "https://magicmotionstudio.com/educational-animation-series/",
+          "image": "https://magicmotionstudio.com/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png",
+          "author": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Bee-Bot — Educational Animation Series Case Study",
+          "url": "https://magicmotionstudio.com/bee-bot-educational-animation/",
+          "image": "https://magicmotionstudio.com/wp-content/uploads/2026/06/beebot-character.png",
+          "author": {
+            "@type": "Organization",
+            "name": "Magic Motion Studio"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Magic Motion Studio",
+      "url": "https://magicmotionstudio.com",
+      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+      "email": "info@magicmotionstudio.com",
+      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
+      "knowsAbout": [
+        "Explainer video production",
+        "2D animation",
+        "Anime animation",
+        "Motion graphics",
+        "3D animation"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@magicmotionstudio.com",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@magicmotionstudio1",
+        "https://www.instagram.com/magicmotionstudio1/",
+        "https://www.facebook.com/profile.php?id=61593195283174",
+        "https://x.com/MagicmotionStud",
+        "https://www.linkedin.com/company/magic-motion/"
+      ]
+    }
+  ],
+  "h1": "Projects we've built.",
+  "h1Html": "Projects we've <span class=\"acc\">built.</span>",
+  "title": "Case Studies",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><section><div><div><div>Case Studies</div><div></div><p>A behind-the-scenes look at some of our most interesting projects. Every one is built differently.</p></div><div><a href=\"/bitbrawl/\"><div><img src=\"/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg\" alt=\"BitBrawl Anime Action Animation\" loading=\"lazy\" title=\"Case Studies 1\"><div><svg><line></line><polyline></polyline></svg></div><div></div></div><div><div>Anime Animation</div><div>BitBrawl</div><p>Adult animated action short in authentic anime style. 20 to 30 seconds of high-intensity character animation with cinematic composition, dynamic frame cuts, and expressive fight choreography.</p><span> View Case Study <svg><line></line><polyline></polyline></svg></span></div></a><a href=\"/bitzer-ag-animated-explainer-video/\"><div><img src=\"/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg\" alt=\"Bitzer AG Corporate Explainer Video\" loading=\"lazy\" title=\"Case Studies 2\"><div><svg><line></line><polyline></polyline></svg></div><div></div></div><div><div>Corporate Explainer</div><div>Bitzer AG</div><p>2D animated explainer video for Bitzer AG, a German sanitary and heating company. The video explains their service offering to homeowners with warm character animation and clean motion graphics.</p><span> View Case Study <svg><line></line><polyline></polyline></svg></span></div></a><a href=\"/larry-n-leonard-adult-animated-comedy-pilot/\"><div><img src=\"/wp-content/uploads/2026/05/larry-n-leonard-poster-1-scaled.png\" alt=\"Larry N Leonard Adult Animated Comedy Pilot\" loading=\"lazy\" title=\"Case Studies 3\"><div><svg><line></line><polyline></polyline></svg></div><div></div></div><div><div>Adult Animation</div><div>Larry N Leonard</div><p>Pilot episode of an original adult animated comedy series created for director Michael Lovasco. Full character design, environment art, voice acting, and post-production delivered by Magic Motion Studio.</p><span> View Case Study <svg><line></line><polyline></polyline></svg></span></div></a><a href=\"/dolan-christmas-animation/\"><div><img src=\"/wp-content/uploads/2026/06/dolan-christmas-animation-home-interior-scene-magic-motion-studio.jpg\" alt=\"Dolan Christmas Animation\" loading=\"lazy\" title=\"Case Studies 4\"><div><svg><line></line><polyline></polyline></svg></div><div></div></div><div><div>Animation Short</div><div>Dolan Christmas</div><p>Christmas animated short produced for the Dolan meme coin project on the Solana blockchain. Cinematic 2D animation with a full interior Christmas scene, character animation, and seasonal storytelling.</p><span> View Case Study <svg><line></line><polyline></polyline></svg></span></div></a><a href=\"/educational-animation-series/\"><div><img src=\"/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png\" alt=\"Enter Tech Educational Animation Series\" loading=\"lazy\" title=\"Case Studies 5\"><div><svg><line></line><polyline></polyline></svg></div><div></div></div><div><div>Educational Series</div><div>Enter Tech — Educational Animation Series</div><p>Multi-episode educational animation series covering AI, coding, cybersecurity, data analytics, game design, software development, and UX design. Produced for Enter Tech's INCO Academy platform.</p><span> View Case Study <svg><line></line><polyline></polyline></svg></span></div></a><a href=\"/bee-bot-educational-animation/\"><div><img src=\"/wp-content/uploads/2026/06/beebot-character.png\" alt=\"Bee-Bot Educational Animation\" loading=\"lazy\" title=\"Case Studies 6\"><div><svg><line></line><polyline></polyline></svg></div><div></div></div><div><div>Educational Animation</div><div>Bee-Bot</div><p>6-episode educational animation series for early childhood audiences. Session 1: Treasure Island Adventure. Custom character design, original environments, and age-appropriate storytelling for the classroom.</p><span> View Case Study <svg><line></line><polyline></polyline></svg></span></div></a></div><div><a href=\"/contact/\">Start Your Project →</a></div></div></section></div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/anime-female-warrior-character-design-animation-magic-motion-studio.jpg",
+          "title": "BitBrawl Anime Action Animation"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/corporate-explainer-video-2d-animation-magic-motion-studio.jpg",
+          "title": "Bitzer AG Corporate Explainer Video"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/05/larry-n-leonard-poster-1-scaled.png",
+          "title": "Larry N Leonard Adult Animated Comedy Pilot"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/dolan-christmas-animation-home-interior-scene-magic-motion-studio.jpg",
+          "title": "Dolan Christmas Animation"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/Screenshot-2026-06-14-at-3.21.37-PM-scaled.png",
+          "title": "Enter Tech Educational Animation Series"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/06/beebot-character.png",
+          "title": "Bee-Bot Educational Animation"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "html": "<div><div><a href=\"/contact/\"><div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div><div><span></span><span>Get in touch →</span></div></div></a></div><div></div></div>"
+    }
+  ],
+  "date": "2026-07-02T10:08:24Z",
+  "modified": "2026-07-17T11:20:08Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "alt": "Case Studies"
+  }
+}
