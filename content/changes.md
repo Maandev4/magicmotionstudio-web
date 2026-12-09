@@ -1768,3 +1768,7 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 
 ## 2026-12-09 (11): Edge Geo-Blocking for India (IN), Bangladesh (BD), and Sri Lanka (LK)
 - **`proxy.ts`, `.env.example`**: Added Vercel Edge country blocking via the verified `x-vercel-ip-country` header defaulting to `IN,BD,LK` (overridable via `GEO_BLOCK_COUNTRIES`). Returns HTTP `403` with `Cache-Control: private, no-store`, `Vary: x-vercel-ip-country`, and `X-Robots-Tag: noindex, nofollow` for pages and `/api/contact`, while keeping `/robots.txt` and XML sitemaps accessible so US Googlebot crawling is never impacted.
+
+
+## 2026-12-09 (12): Hostinger + Cloudflare Compatibility
+- **`proxy.ts`, `package.json`**: Added Cloudflare/Hostinger CDN country header support (`cf-ipcountry`, `x-country-code`, `geoip-country-code`) alongside `x-vercel-ip-country` with `Vary: cf-ipcountry, x-vercel-ip-country`, and added `"engines": { "node": ">=20.9.0" }` so Hostinger Node.js Web Apps auto-select Node 20/22.

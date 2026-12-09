@@ -28,7 +28,7 @@ function safeEqual(a: string, b: string): boolean {
 function geoBlockedResponse(pathname: string) {
   const baseHeaders = {
     "Cache-Control": "private, no-store",
-    "Vary": "x-vercel-ip-country",
+    "Vary": "cf-ipcountry, x-vercel-ip-country",
     "X-Robots-Tag": noindex,
     "X-Content-Type-Options": "nosniff",
   };
@@ -70,8 +70,15 @@ export function proxy(req: NextRequest) {
   // Block protocol-relative open redirects (e.g. //evil.com/path or /\evil.com) before canonicalization.
   const normalizedPath = "/" + pathname.replace(/^[/\\]+/, "");
 
-  // Edge geo-blocking using Vercel's verified x-vercel-ip-country header (never cached across regions).
-  const country = req.headers.get("x-vercel-ip-country")?.trim().toUpperCase();
+  // Edge geo-blocking using verified CDN headers: Cloudflare/Hostinger CDN (cf-ipcountry), Vercel (x-vercel-ip-country), or GeoIP proxy headers.
+  const country = (
+    req.headers.get("cf-ipcountry") ??
+    req.headers.get("x-vercel-ip-country") ??
+    req.headers.get("x-country-code") ??
+    req.headers.get("geoip-country-code")
+  )
+    ?.trim()
+    .toUpperCase();
   if (country && BLOCKED_COUNTRIES.has(country) && !CRAWLER_META.test(normalizedPath)) {
     return geoBlockedResponse(normalizedPath);
   }
