@@ -1,0 +1,146 @@
+{
+  "variant": "live",
+  "pricingCategory": "anime",
+  "preselect": "Anime",
+  "trustLabel": "",
+  "wall": [
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Anime: neon city chase",
+      "poster": "/video/anime-neon-city-poster.webp",
+      "loop": "/video/anime-neon-city-preview.mp4"
+    },
+    {
+      "name": "Japanese style 2D animation",
+      "poster": "/video/Japanese-Style-Animation_2-poster.webp",
+      "youtube": "8AusteXObgw"
+    },
+    {
+      "name": "Anime: reaching for the stars",
+      "poster": "/video/anime-constellation-poster.webp",
+      "loop": "/video/anime-constellation-preview.mp4"
+    },
+    {
+      "name": "Hyper",
+      "poster": "/wall/stills/hyper-alley.webp"
+    },
+    {
+      "name": "Anime: future city",
+      "poster": "/video/anime-future-city-poster.webp",
+      "loop": "/video/anime-future-city-preview.mp4"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/video/bitbrawl-final-poster.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Anime: city in flames",
+      "poster": "/video/anime-city-in-flames-poster.webp",
+      "loop": "/video/anime-city-in-flames-preview.mp4"
+    },
+    {
+      "name": "Anime style ad",
+      "poster": "/video/Japan-Style-Anime-poster.webp"
+    },
+    {
+      "name": "Anime: historical ensemble",
+      "poster": "/video/anime-historical-ensemble-poster.webp",
+      "loop": "/video/anime-historical-ensemble-preview.mp4"
+    }
+  ],
+  "workRows": [],
+  "related": [
+    "/what-is-anime-animation/",
+    "/how-to-commission-anime-animation/",
+    "/how-to-get-your-manga-animated/"
+  ],
+  "processImages": [],
+  "sections": {
+    "hero": 1,
+    "process": -1,
+    "faq": 9,
+    "decor": [
+      0
+    ]
+  },
+  "blocks": {
+    "content2": {
+      "layout": "videos",
+      "tone": "ink"
+    },
+    "content3": {
+      "section": 4,
+      "tone": "white",
+      "intro": "sentence",
+      "carousel": true,
+      "teaser": 2
+    },
+    "content4": {
+      "section": 5,
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "uses": {
+      "section": 6,
+      "tone": "white",
+      "intro": "sentence",
+      "carousel": true,
+      "teaser": 2
+    },
+    "why": {
+      "section": 7,
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "uses2": {
+      "section": 8,
+      "tone": "ink",
+      "intro": "sentence"
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "content2",
+    "content3",
+    "reviews",
+    "content4",
+    "uses",
+    "why",
+    "uses2",
+    "faq"
+  ],
+  "closing": "cta",
+  "edits": [
+    {
+      "find": " Rush delivery options are available for campaigns with hard deadlines.",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, anime city pages): R1: no rush offer, as on the six anime style pages in batch 4"
+    },
+    {
+      "find": " Rush delivery is available for time-sensitive campaigns.",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, anime city pages): R1: no rush offer, as on the six anime style pages in batch 4"
+    },
+    {
+      "find": "<a href=\"/anime-animation-studio/\"> Learn more <svg>",
+      "replace": "<a href=\"/anime-animation-studio/\"> See our anime animation studio <svg>",
+      "note": "Lighthouse SEO 2026-11-24 (owner-approved): a generic \"Learn more\" anchor describes nothing to a crawler or a screen reader. Anchor text now names the page it points at; the href and everything else are unchanged."
+    }
+  ],
+  "skip": [
+    "what"
+  ],
+  "videosAsRows": true,
+  "heroStyle": "home",
+  "heroExtras": false,
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles"
+}

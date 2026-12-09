@@ -1,0 +1,247 @@
+{
+  "variant": "live",
+  "pricingCategory": "anime",
+  "preselect": "Anime",
+  "trustLabel": "",
+  "wall": [
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Anime: neon city chase",
+      "poster": "/video/anime-neon-city-poster.webp",
+      "loop": "/video/anime-neon-city-preview.mp4"
+    },
+    {
+      "name": "Japanese style 2D animation",
+      "poster": "/video/Japanese-Style-Animation_2-poster.webp",
+      "youtube": "8AusteXObgw"
+    },
+    {
+      "name": "Anime: reaching for the stars",
+      "poster": "/video/anime-constellation-poster.webp",
+      "loop": "/video/anime-constellation-preview.mp4"
+    },
+    {
+      "name": "Hyper",
+      "poster": "/wall/stills/hyper-alley.webp"
+    },
+    {
+      "name": "Anime: future city",
+      "poster": "/video/anime-future-city-poster.webp",
+      "loop": "/video/anime-future-city-preview.mp4"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/video/bitbrawl-final-poster.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Anime: city in flames",
+      "poster": "/video/anime-city-in-flames-poster.webp",
+      "loop": "/video/anime-city-in-flames-preview.mp4"
+    },
+    {
+      "name": "Anime style ad",
+      "poster": "/video/Japan-Style-Anime-poster.webp"
+    },
+    {
+      "name": "Anime: historical ensemble",
+      "poster": "/video/anime-historical-ensemble-poster.webp",
+      "loop": "/video/anime-historical-ensemble-preview.mp4"
+    }
+  ],
+  "workRows": [],
+  "related": [
+    "/what-is-anime-animation/",
+    "/how-to-commission-anime-animation/",
+    "/how-to-get-your-manga-animated/"
+  ],
+  "processImages": [
+    {
+      "image": "/process/01-strategy-call.webp",
+      "alt": "Video call window, two speech bubbles and a bullseye target"
+    },
+    {
+      "image": "/process/04-animation-sound.webp",
+      "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+    },
+    {
+      "image": "/process/03-storyboard-design.webp",
+      "alt": "Storyboard grid of six sketched frames, one coloured in"
+    },
+    {
+      "image": "/process/04-animation-sound.webp",
+      "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+    },
+    {
+      "image": "/process/3d-05-lighting.webp",
+      "alt": "Spotlight shining on a shaded sphere inside a render frame"
+    },
+    {
+      "image": "/process/05-final-delivery.webp",
+      "alt": "Video file flying out of a folder, format tags and a check badge"
+    }
+  ],
+  "sections": {
+    "hero": 1,
+    "process": 10,
+    "faq": 12,
+    "decor": [
+      0
+    ]
+  },
+  "blocks": {
+    "content2": {
+      "layout": "videos"
+    },
+    "content5": {
+      "stack": "panel",
+      "carousel": true,
+      "teaser": 2
+    },
+    "content4": {
+      "stack": "blue",
+      "carousel": true,
+      "teaser": 2
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "content2",
+    "content3",
+    "content5",
+    "process",
+    "content4",
+    "content6",
+    "content7",
+    "content8",
+    "faq",
+    "reviews"
+  ],
+  "skip": [
+    "what"
+  ],
+  "closing": "content9",
+  "edits": [
+    {
+      "find": "<div><p>Not sure which service fits your project? <a href=\"/contact/\">Tell us what you are building</a> and we will recommend the right format and pipeline.</p></div>",
+      "replace": "",
+      "note": "Owner 2026-12-02: \"not sure\" recommendation line removed from the page"
+    },
+    {
+      "find": "<div> Not sure which pipeline is right for your project? Most indie manga creators get better ROI from the CSP pipeline. The raw, hand-crafted style resonates more authentically with manga readers than polished studio animation. <a href=\"/contact/\">Ask us directly</a> and we will give you a straight recommendation. </div>",
+      "replace": "",
+      "note": "Owner 2026-12-02: \"not sure\" recommendation line removed from the page"
+    },
+    {
+      "find": "<div><strong>Still not sure?</strong> Most creators at the early stage of a manga launch get better ROI from a motion manga PV. It is faster, uses your existing art, and creates real impact before your full anime production budget is available. <a href=\"/contact/\">Tell us your situation</a> and we will recommend the right format. </div>",
+      "replace": "",
+      "note": "Owner 2026-12-02: \"not sure\" recommendation line removed from the page"
+    },
+    {
+      "find": ">4 to 6 week delivery<",
+      "replace": ">Timeline based on scope<",
+      "note": "Owner 2026-12-02: no delivery dates on quote-only pages"
+    },
+    {
+      "find": ">4 to 5 week timeline<",
+      "replace": ">Timeline based on scope<",
+      "note": "Owner 2026-12-02: no delivery dates on quote-only pages"
+    },
+    {
+      "find": ">7 to 10 day delivery<",
+      "replace": ">Timeline based on scope<",
+      "note": "Owner 2026-12-02: no delivery dates on quote-only pages"
+    },
+    {
+      "find": ">5 to 6 week timeline<",
+      "replace": ">Timeline based on scope<",
+      "note": "Owner 2026-12-02: no delivery dates on quote-only pages"
+    }
+  ],
+  "trustStats": [
+    {
+      "value": "4.9",
+      "label": "from 100+ Google reviews"
+    },
+    {
+      "value": "1,000+",
+      "label": "videos delivered",
+      "count": true
+    },
+    {
+      "value": "3M+",
+      "label": "views across client work",
+      "count": true
+    },
+    {
+      "value": "47+",
+      "label": "anime projects",
+      "count": true
+    }
+  ],
+  "videosAsRows": true,
+  "videoWork": {
+    "BitBrawl Animation Teaser": "bitbrawl"
+  },
+  "closingExtras": false,
+  "packageTiming": {
+    "Anime Character Animation": "Timeline based on scope"
+  },
+  "videoOrder": [
+    "BitBrawl Animation Teaser",
+    "Patchy, Meme Coin Anime",
+    "Japanese Style 2D Animation"
+  ],
+  "relatedHeading": "Related articles",
+  "videoDetails": {
+    "Patchy — Meme Coin Anime": {
+      "story": "Anime character animation for Patchy, a meme coin: an original cast of characters in a full anime scene.",
+      "stats": [
+        {
+          "value": "0:59",
+          "label": "anime film"
+        }
+      ],
+      "bullets": [
+        "Anime character animation",
+        "Original character cast and backgrounds"
+      ]
+    },
+    "Patchy, Meme Coin Anime": {
+      "story": "Anime character animation for Patchy, a meme coin: an original cast of characters in a full anime scene.",
+      "stats": [
+        {
+          "value": "0:59",
+          "label": "anime film"
+        }
+      ],
+      "bullets": [
+        "Anime character animation",
+        "Original character cast and backgrounds"
+      ]
+    },
+    "Japanese Style 2D Animation": {
+      "story": "An anime-style 2D animation sample: character design, backgrounds and effects.",
+      "stats": [
+        {
+          "value": "1:13",
+          "label": "anime film"
+        },
+        {
+          "value": "1080p",
+          "label": "16:9"
+        }
+      ],
+      "bullets": [
+        "Japanese-style character design",
+        "Backgrounds and effects animation"
+      ]
+    }
+  },
+  "heroStyle": "home"
+}

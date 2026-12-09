@@ -34,7 +34,7 @@ for (const p of baseline) {
       continue;
     }
     if (r === 410 && approved410.test(p.path)) ok410++;
-    else if (r !== null && /^\/author\//.test(p.path)) ok301++; // approved: noindex author archive → /about-us/
+    else if (r !== null && (/^\/(author|category\/uncategorized)\//.test(p.path))) ok301++; // approved: noindex author archive → /about-us/ & /category/uncategorized/* → /blogs/ (owner 2026-11-21)
     else if (r !== null) fail.push(`live 200 URL is redirected: ${p.path} → ${r}`);
     else if (!served.has(key) && !generated.test(p.path)) fail.push(`live 200 URL not served: ${p.path}`);
     else ok200++;

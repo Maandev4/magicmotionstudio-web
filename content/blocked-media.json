@@ -1,0 +1,21 @@
+{
+  "_why": "Owner exclusions (2026-11-02): never render these files, even where live copy embeds them. 2026-11-03: Japan-Style-Anime allowed (owner); other studios' TV-show stills blocked (SEO-AUDIT C5b). 2026-11-20: Dolan published (owner plan): Meme4_ (= the Dolan film and animatic) and dolan-christmas-animation-final unblocked; Dolan stays off the homepage hero, ads and share images.",
+  "patterns": [
+    "SAAS4",
+    "swordsman",
+    "Story-animation-Final",
+    "bobs-burgers",
+    "king-of-the-hill",
+    "solar-opposites",
+    "mulligan-netflix",
+    "royal-crackers",
+    "praise-petey",
+    "south-park-adult"
+  ],
+  "onHold": {
+    "_why": "Owner 2026-12-01: projects on hold site-wide. Their video tiles (player + label) are removed wherever live copy embeds them, and they stay out of every portfolio, card, row and share image.",
+    "youtube": {
+      "ryG9mj3Wn9g": "Sweden Rock Festival 2025"
+    }
+  }
+}

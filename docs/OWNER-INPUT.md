@@ -25,8 +25,8 @@ Placeholders on the site stay `[bracketed]` until these are answered. Never inve
 | 19 | US working hours (ET/PT) | `[hours ET/PT]` |
 | 20 | Client logos with permission | None shown |
 | 21 | Google Business Profile: only with a real US address | Not created |
-| 22 | **Security:** ask Hostinger for a malware scan of the whole account; delete `ALFA_DATA/` and `345461/` in magicmotionstudio.com, reputical.com and homelink.pk; remove the old helper `check_lscache.php` and `public_html/public_html/` (nested old scripts) | I changed nothing on the server |
-| 23 | **Change the SSH password** (it was pasted in chat) and add the read-only key below in hPanel → SSH Access, then I stop using the password: `ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO8QalZUv/CWQAXKEuABhjBM66SCYe+Taypx7O1g5z6B mms-migration-readonly` | Password still used |
+| 22 | **Security:** DONE 2026-11-02 on magicmotionstudio.com: `ALFA_DATA/`, `345461/`, `check_lscache.php` copied to `wp-export/quarantine/` (SHA-256 verified) and removed; site checked (200). Remaining: Hostinger full-account scan (owner), reputical.com + homelink.pk (Hostinger), old nested `public_html/public_html/` scripts (owner call) | Owner + Hostinger |
+| 23 | SSH: RSA key `mms-migration-readonly-rsa` active; password no longer used | Done |
 | 24 | Rotate WP admin + database passwords; turn on 2FA (SEO-AUDIT §7) | – |
 | 25 | ~~Approve redirect changes~~ approved 2026-11-02, PR #4 merged | Done |
 | 26 | Video/media CDN pick (Mux / Bunny Stream / Cloudflare Stream) also hosts the full `/wp-content/uploads/` library (1.2 GB) at the same paths | 59 MB of referenced images in repo |
@@ -45,3 +45,26 @@ Placeholders on the site stay `[bracketed]` until these are answered. Never inve
 | Security | #22, #23, #24 |
 | Off-page | Upload disavow (#18) |
 | Launch day | Vercel Pro (#17) · GSC DNS TXT check · Bing Webmaster Tools (import from GSC) · IndexNow key · GBP only with a real US address (#21) · final sign-off |
+
+## Homepage + portfolio inputs (2026-11-02)
+
+| # | Needed | Where it shows | Default |
+|---|---|---|---|
+| 29 | ~~Approve homepage copy deck~~ APPROVED 2026-11-02 (ship at launch, 14-day monitoring) (`content/copy/home-deck.md`), incl. new H1 on a top-20 page | Homepage | DRAFT live on PR #6 |
+| 30 | 8 client logos + written permission | Homepage logo strip | `[CLIENT LOGO]` |
+| 31 | 2 metrics + approved quote + client name/title for Larry N' Leonard, BitBrawl, Bitzer AG, Bee-Bot | Homepage results rows, case studies | `[0] [metric]`, `[approved client quote]` |
+| 32 | Confirm "1,000+ videos delivered" and "5.0 on Google" | Hero trust row | shown (on live today) |
+| 33 | Confirm the 8 reviews may be shown (Luis S., Kole S., Angelo C., J M., Tiny Pixel Creative, Azhar M., Par J., Ulmeken N.) | Testimonials | shown verbatim |
+| 34 | Challenge + result text for each case study, in the client's words | Case studies | `[placeholder]` |
+| 35 | ~~D-4 Dolan~~ DECIDED: 301 → /2d-animation-studio/ at launch; retired from build | Done |
+| 36 | Project names + permission for PORTFOLIO-PLAN rows 8–28 (FK, Hyper, pilots, EP-01, white-label work) | Portfolio + /work/ pages | 🔒 not built |
+| 37 | Bee-Bot real client name (index says "John Smith") | Bee-Bot case study | `[client]` |
+| 38 | **Trust row answer still a template:** "[I confirm both are true / remove them]" for "1,000+ videos delivered" + "5.0 on Google" | Hero + reviews header (DEMO-marked; production build fails until answered) | DEMO |
+| 39 | Upload the 6 new /work/ films to YouTube (content/youtube-uploads.md) and send the IDs | /work/* pages (DEMO "full film on YouTube soon"; production build fails until set) | preview loop |
+| 40 | `Japan-Style-Anime.mp4`: characters resemble Mo Dao Zu Shi (white-robed swordsman, long-haired figure in black). Commission/original? | Removed from hero + /work/japanese-style-anime/ until confirmed | excluded |
+| 41 | SaaS explainer (white-label?): removed from build, portfolio, homepage and sitemaps until written permission | Removed |
+| 42 | Google Business Profile URL (to link the "5.0 on Google" badge) and a real Clutch profile URL (badge hidden until it exists) | Footer trust strip | text badge only |
+| 43 | Video testimonials: none found in projects-src / PORT folders | Reviews section | skipped |
+| 44 | True line-art + colour passes of one shot (for a 4-stage "making of"); today it uses Hyper animatic → painted BG08 → final | Process story | real 3-stage + styled brief note |
+| 45 | Client logos for the homepage proof strip: which clients allow their logo (SVG/PNG)? Until then the strip shows text names of clients with published case studies. Also confirm the line "Trusted by startups, schools and public-health teams across the US" (several named clients are outside the US). | Open |
+| 46 | Resend API key + verified sending domain, and CONTACT_TO address, for /api/contact. Until set, the quote form shows its error state (no lead is lost silently). | Open |

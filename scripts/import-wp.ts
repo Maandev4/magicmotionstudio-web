@@ -111,10 +111,13 @@ function clean($: cheerio.CheerioAPI, el: cheerio.Cheerio<AnyNode>): string {
     const set = $i.attr("data-srcset") ?? $i.attr("srcset");
     if (set) $i.attr("srcset", set.replace(/https?:\/\/(www\.)?magicmotionstudio\.com/gi, ""));
   });
+  // A list item the live page marks as not included (li.missing, /animation-video-cost/ budget tiers) keeps that
+  // meaning once classes are gone, so it is never shown as included (owner, 2026-12-01).
+  c.find("li.missing").attr("data-missing", "");
   c.find("*").addBack().each((_, n) => {
     if (n.type !== "tag") return;
     for (const attr of Object.keys((n as Element).attribs)) {
-      if (!/^(href|src|srcset|sizes|alt|width|height|title|colspan|rowspan|scope|start|type|datetime|loading|allow|allowfullscreen|data-form|target|rel)$/.test(attr)) $(n).removeAttr(attr);
+      if (!/^(href|src|srcset|sizes|alt|width|height|title|colspan|rowspan|scope|start|type|datetime|loading|allow|allowfullscreen|data-form|data-missing|target|rel)$/.test(attr)) $(n).removeAttr(attr);
     }
   });
   return c.toString().replace(/\n\s*\n+/g, "\n").trim();
@@ -354,7 +357,8 @@ function extract(html: string, path: string, it: WpItem, categories: string[]) {
 
   // The single H1 lives in doc.h1, not inside sections.
   const h1s = root.find("h1").toArray();
-  let h1 = h1s.length ? norm($(h1s[0]).text()) : "";
+  // <br> counts as a space, so "Production<br>Adelaide" never becomes "ProductionAdelaide" (h1Html keeps the <br>).
+  let h1 = h1s.length ? norm($(h1s[0]).clone().find("br").replaceWith(" ").end().text()) : "";
   if (h1s.length > 1) {
     fixes.push({ path, rule: "D2", detail: `${h1s.length} H1s → 1 (duplicate "${norm($(h1s[1]).text()).slice(0, 60)}" removed)` });
     h1s.slice(1).forEach((h) => {

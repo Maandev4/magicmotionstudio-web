@@ -1,0 +1,149 @@
+{
+  "_source": "Owner pricing, 2026-11-02. \"From\" prices in USD; the final price is fixed in the quote. Anime and 3D: no prices anywhere. 2026-11-20 (owner plan): one explainer price (explainer, SaaS, fintech/healthcare/government), Launch $2,500 / Growth $5,000. 2D character animation and motion graphics unchanged pending owner.",
+  "categories": [
+    {
+      "id": "explainer",
+      "label": "Explainer video",
+      "starter": 2500,
+      "pro": 5000
+    },
+    {
+      "id": "saas",
+      "label": "SaaS / tech / app explainer",
+      "starter": 2500,
+      "pro": 5000
+    },
+    {
+      "id": "motion",
+      "label": "Motion graphics",
+      "starter": 2500,
+      "pro": 3450
+    },
+    {
+      "id": "regulated",
+      "label": "Fintech / healthcare / government",
+      "starter": 2500,
+      "pro": 5000
+    },
+    {
+      "id": "2d",
+      "label": "2D character animation",
+      "starter": 2999,
+      "pro": 4499
+    }
+  ],
+  "currencies": {
+    "_about": "Owner 2026-11-22: published Australian prices for the AU city pages. One USD equalled 1.51 AUD on the day they were set; these are published prices, not a live conversion, so they do not move with the rate. Magic Motion Studio is not registered for GST and charges none, so the AU figures are the full price: never write \"inc. GST\" or \"+GST\".",
+    "AUD": {
+      "symbol": "AU$",
+      "categories": {
+        "explainer": {
+          "starter": 3950,
+          "pro": 7900
+        }
+      },
+      "note": "No GST applies"
+    }
+  },
+  "packs": [
+    {
+      "name": "Launch Pack",
+      "price": 8950
+    },
+    {
+      "name": "Growth Pack",
+      "price": 12450
+    },
+    {
+      "name": "Scale Pack",
+      "price": 17950
+    }
+  ],
+  "subscription": {
+    "monthly": 4750,
+    "discount": "15% off for 3+ months"
+  },
+  "customQuote": [
+    "anime",
+    "3d"
+  ],
+  "revisions": "3 revision rounds per stage (script, storyboard, animation)",
+  "plans": [
+    {
+      "name": "Launch",
+      "category": "explainer",
+      "tier": "starter",
+      "who": "Your first explainer, for your homepage or a product launch.",
+      "headline": "One 60-second explainer",
+      "summary": "One 60-second explainer: 16:9 master in HD + 4K, script and storyboard, professional voiceover, 3 revision rounds per stage.",
+      "includes": [
+        "16:9 master in HD + 4K",
+        "Script & storyboard",
+        "Professional voiceover",
+        "Up to 3 revision rounds per stage"
+      ]
+    },
+    {
+      "name": "Growth",
+      "category": "explainer",
+      "tier": "pro",
+      "featured": true,
+      "badge": "Best for ads",
+      "who": "One video, rolled out across your site, ads and social.",
+      "headline": "One 90-second explainer + 4 ad-ready versions",
+      "summary": "One 90-second explainer plus 9:16 and 1:1 versions, 15s and 30s cutdowns and licensed music.",
+      "includes": [
+        "Everything in Launch",
+        "9:16 and 1:1 versions",
+        "15s + 30s cutdowns",
+        "Licensed music"
+      ]
+    },
+    {
+      "name": "Motion graphics, Launch",
+      "category": "motion",
+      "tier": "starter",
+      "who": "Your first motion graphics video, for your homepage or a product launch.",
+      "headline": "One 60-second motion graphics video",
+      "summary": "One 60-second motion graphics video: 16:9 master in HD + 4K, script and storyboard, professional voiceover, 3 revision rounds per stage.",
+      "includes": [
+        "16:9 master in HD + 4K",
+        "Script & storyboard",
+        "Professional voiceover",
+        "Up to 3 revision rounds per stage"
+      ]
+    },
+    {
+      "name": "Motion graphics, Growth",
+      "category": "motion",
+      "tier": "pro",
+      "featured": true,
+      "badge": "Best for ads",
+      "who": "One video, rolled out across your site, ads and social.",
+      "headline": "One 90-second motion graphics video + 4 ad-ready versions",
+      "summary": "One 90-second motion graphics video plus 9:16 and 1:1 versions, 15s and 30s cutdowns and licensed music.",
+      "includes": [
+        "Everything in Launch",
+        "9:16 and 1:1 versions",
+        "15s + 30s cutdowns",
+        "Licensed music"
+      ]
+    }
+  ],
+  "custom": {
+    "from": 8000,
+    "line": "Series, 3D or longer runtimes?",
+    "cta": "Talk to us"
+  },
+  "includedInEvery": [
+    "Scriptwriting",
+    "Storyboard",
+    "Custom illustration",
+    "Animation",
+    "Voiceover",
+    "Sound design",
+    "Full ownership",
+    "3–4 week delivery"
+  ],
+  "promise": "Fixed price. If the scope changes, we tell you before we start, never after."
+}

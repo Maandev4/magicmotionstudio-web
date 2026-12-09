@@ -1,0 +1,75 @@
+{
+  "slug": "bitbrawl",
+  "path": "/bitbrawl/",
+  "title": "BitBrawl",
+  "industry": "gaming",
+  "format": "anime",
+  "tags": [
+    "Anime",
+    "Gaming"
+  ],
+  "year": 2023,
+  "duration": "1 min trailer + teasers",
+  "source": "PORT/2023-12_Bitbrawl_Game-Trailer-and-Teasers.zip",
+  "summary": "A cinematic 2D fight scene for a game launch: a female warrior against an alien adversary in a full arena.",
+  "approach": "Frame-by-frame fight choreography, three character turnarounds, a complete arena environment and cinematic sound design.",
+  "metrics": [
+    {
+      "value": "210K+",
+      "label": "views on X across 2 launch videos"
+    },
+    {
+      "value": "1 min",
+      "label": "trailer + 10s and 15s teasers"
+    }
+  ],
+  "facts": [
+    "Frame-by-frame 2D fight animation",
+    "3 character turnarounds, full arena environment",
+    "Cinematic sound design"
+  ],
+  "video": {
+    "youtube": "mxRJSxHpsD4",
+    "preview": "/video/bitbrawl-final-preview.mp4",
+    "poster": "/video/bitbrawl-final-poster.webp",
+    "durationISO": "PT1M",
+    "uploadDate": "2026-06-03T09:28:13+00:00",
+    "aspect": "16/9"
+  },
+  "credits": [
+    "Character design, environment, animation, sound: Magic Motion Studio"
+  ],
+  "services": [
+    "/anime-animation-studio/",
+    "/2d-animation-studio/"
+  ],
+  "related": [
+    "/larry-n-leonard-adult-animated-comedy-pilot/",
+    "/work/anime-style-ad/"
+  ],
+  "clips": [
+    {
+      "id": "animatic",
+      "title": "From animatic",
+      "accent": "to final",
+      "items": [
+        {
+          "title": "Animatic",
+          "poster": "/video/bitbrawl-animatic-poster.webp",
+          "posterSm": "/video/bitbrawl-animatic-poster-sm.webp",
+          "preview": "/video/bitbrawl-animatic-preview.mp4",
+          "youtube": "",
+          "duration": "1:10"
+        },
+        {
+          "title": "Final animation",
+          "poster": "/video/bitbrawl-final-poster.webp",
+          "posterSm": "/video/bitbrawl-final-poster-sm.webp",
+          "preview": "/video/bitbrawl-final-preview.mp4",
+          "youtube": "mxRJSxHpsD4",
+          "duration": "1:15"
+        }
+      ]
+    }
+  ]
+}

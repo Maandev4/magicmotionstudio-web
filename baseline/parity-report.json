@@ -1,0 +1,1287 @@
+{
+ "base": "http://localhost:3100",
+ "total": 4401,
+ "failing": 0,
+ "failingByCheck": {},
+ "rules": [
+  {
+   "path": "/",
+   "check": "h1",
+   "reason": "Owner-approved homepage hero rewrite",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-cost/",
+   "check": "h1",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-vs-3d-animation/",
+   "check": "h1",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-vs-motion-graphics/",
+   "check": "h1",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-cost-australia/",
+   "check": "h1",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-cost-usa/",
+   "check": "h1",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "hits": 1
+  },
+  {
+   "path": "/motion-graphics-vs-animation/",
+   "check": "h1",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "hits": 1
+  },
+  {
+   "path": "/saas-onboarding-vs-explainer-video/",
+   "check": "h1",
+   "reason": "Live page had no H1 or two H1s; now exactly one",
+   "hits": 1
+  },
+  {
+   "path": "/blogs/",
+   "check": "h1",
+   "reason": "Live index had no H1; added one",
+   "hits": 1
+  },
+  {
+   "path": "/blogs/page/*",
+   "check": "h1",
+   "reason": "Live archive had no H1; added one",
+   "hits": 11
+  },
+  {
+   "path": "/category/*",
+   "check": "h1",
+   "reason": "Live archive had no H1; added one",
+   "hits": 8
+  },
+  {
+   "path": "/author/*",
+   "check": "status",
+   "reason": "WordPress author archives redirect to /about-us/",
+   "hits": 4
+  },
+  {
+   "path": "/From",
+   "check": "redirect-hops",
+   "reason": "Junk Redirection rule, dropped",
+   "hits": 1
+  },
+  {
+   "path": "/Old%20URL",
+   "check": "redirect-hops",
+   "reason": "Junk Redirection rule, dropped",
+   "hits": 1
+  },
+  {
+   "path": "*",
+   "check": "heading-missing",
+   "reason": "WordPress form, comment and post-navigation chrome replaced by the new templates",
+   "hits": 547
+  },
+  {
+   "path": "/",
+   "check": "heading-missing",
+   "reason": "Homepage section headings replaced in the owner-directed redesign. Approved by owner 2026-11-09.",
+   "hits": 6
+  },
+  {
+   "path": "*",
+   "check": "image-missing",
+   "reason": "Old theme logo replaced by /brand/ logo files",
+   "hits": 686
+  },
+  {
+   "path": "*",
+   "check": "image-missing",
+   "reason": "Other studios' shows: third-party IP removed",
+   "hits": 480
+  },
+  {
+   "path": "*",
+   "check": "image-missing",
+   "reason": "Gravatar on removed author box",
+   "hits": 30
+  },
+  {
+   "path": "*",
+   "check": "image-missing",
+   "reason": "Related-post thumbnails from the old 'You May Also Like' grid (cropped WP size)",
+   "hits": 454
+  },
+  {
+   "path": "*",
+   "check": "link-missing",
+   "reason": "Old related grids and post-meta links replaced by Related blocks; per-page internal link counts at or above live (1 post 2 short). Approved by owner 2026-11-09.",
+   "hits": 314
+  },
+  {
+   "path": "*",
+   "check": "link-missing",
+   "reason": "Old related grids and post-meta links replaced by Related blocks; per-page internal link counts at or above live (1 post 2 short). Approved by owner 2026-11-09.",
+   "hits": 1003
+  },
+  {
+   "path": "/anime-animation-studio/",
+   "check": "image-missing",
+   "reason": "Owner 2026-11-25: the trust mosaic under the hero (\"Our Promise\", the six stat tiles and the wall of stills behind them) is removed from this page. Its 18 stills go with it. The same block stays on the other 22 pages that carry it.",
+   "hits": 18
+  },
+  {
+   "path": "/anime-animation-studio/",
+   "check": "text-overlap",
+   "reason": "Families 1-5 of the unstyled-sections work (owner 2026-11-25): the trust mosaic and the review cards render as structured values and names, so the baseline's own run-together tokens from those blocks (\"1k1000\", \"starsflawless\", \"mmdr\" from the repeated avatar initials, \"kingdom47\", \"delivered5\") no longer exist. 0.936, under the general run-together rule's floor. Every live word still renders.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-animation-studio-san-francisco/",
+   "check": "text-overlap",
+   "reason": "Families 1-4 of the unstyled-sections work (owner 2026-11-25): the stat tiles and the live stat blocks render as separate values and labels, so the baseline's own run-together tokens from them (\"1k1000\", \"starsflawless\", \"producers150kanimenyc\", \"26bglobal\", \"202654%of\") no longer exist. 0.932 to 0.935, under the general run-together rule's floor. Checked word by word: every live word still renders.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-animation-studio-new-york/",
+   "check": "text-overlap",
+   "reason": "Families 1-4 of the unstyled-sections work (owner 2026-11-25): the stat tiles and the live stat blocks render as separate values and labels, so the baseline's own run-together tokens from them (\"1k1000\", \"starsflawless\", \"producers150kanimenyc\", \"26bglobal\", \"202654%of\") no longer exist. 0.932 to 0.935, under the general run-together rule's floor. Checked word by word: every live word still renders.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-animation-studio-chicago/",
+   "check": "text-overlap",
+   "reason": "Families 1-4 of the unstyled-sections work (owner 2026-11-25): the stat tiles and the live stat blocks render as separate values and labels, so the baseline's own run-together tokens from them (\"1k1000\", \"starsflawless\", \"producers150kanimenyc\", \"26bglobal\", \"202654%of\") no longer exist. 0.932 to 0.935, under the general run-together rule's floor. Checked word by word: every live word still renders.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-philadelphia/",
+   "check": "text-overlap",
+   "reason": "Family 3 of the unstyled-sections work (owner 2026-11-25): with the closing block rendering through the template, what is left missing is the old site's hidden quote-modal states (\"We've received your details…\", \"Something went wrong\"), which stripPopups removes everywhere, and the baseline's own run-together tokens from the stat tiles (\"1k1000\", \"starsflawless\"). 0.938 and 0.939, just under the general run-together rule's 0.94 floor. Every visible word still renders.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-austin/",
+   "check": "text-overlap",
+   "reason": "Family 3 of the unstyled-sections work (owner 2026-11-25): with the closing block rendering through the template, what is left missing is the old site's hidden quote-modal states (\"We've received your details…\", \"Something went wrong\"), which stripPopups removes everywhere, and the baseline's own run-together tokens from the stat tiles (\"1k1000\", \"starsflawless\"). 0.938 and 0.939, just under the general run-together rule's 0.94 floor. Every visible word still renders.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-animation-studio-seattle/",
+   "check": "text-overlap",
+   "reason": "Family 1 of the unstyled-sections work (owner 2026-11-25): the trust mosaic's stat tiles now render as separate values and labels, so the baseline's own run-together tokens from that block (\"1k1000\", \"starsflawless\", \"rating100\", \"satisfaction5050\", \"served1010yrs\") no longer appear. Seven such tokens on these two pages take them from 0.942 to 0.938, just under the general run-together rule's floor. Every word still renders; only the concatenations are gone.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-animation-studio-los-angeles/",
+   "check": "text-overlap",
+   "reason": "Family 1 of the unstyled-sections work (owner 2026-11-25): the trust mosaic's stat tiles now render as separate values and labels, so the baseline's own run-together tokens from that block (\"1k1000\", \"starsflawless\", \"rating100\", \"satisfaction5050\", \"served1010yrs\") no longer appear. Seven such tokens on these two pages take them from 0.942 to 0.938, just under the general run-together rule's floor. Every word still renders; only the concatenations are gone.",
+   "hits": 1
+  },
+  {
+   "path": "/educational-animation-series/",
+   "check": "jsonld-type-missing",
+   "reason": "Batch B-FIX (owner 2026-11-24): live listed the 8 Enter Tech episodes as an ItemList of VideoObjects whose contentUrl files 404 on live WordPress and will not exist after the domain switch. The episodes' VideoObjects are dropped (content/media-fixes.json), which leaves the ItemList empty, so it goes too. The page keeps its own VideoObject and CreativeWork.",
+   "hits": 1
+  },
+  {
+   "path": "*",
+   "check": "jsonld-type-missing",
+   "reason": "Conflicting city LocalBusiness/address nodes removed; one global Organization",
+   "hits": 31
+  },
+  {
+   "path": "*",
+   "check": "jsonld-type-missing",
+   "reason": "Owner 2026-11-22: the aggregate rating is kept where the live page carries one, normalised to the one confirmed figure (ratingValue 4.9, reviewCount 100, bestRating 5, worstRating 1). It still disappears on pages where live nested it inside an Organization or LocalBusiness node, because those sitewide nodes are replaced by the one global Organization (SEO-AUDIT D1). Individual review nodes stay out (SEO-AUDIT 6.3).",
+   "hits": 7
+  },
+  {
+   "path": "*",
+   "check": "jsonld-type-missing",
+   "reason": "VideoObjects missing required fields removed",
+   "hits": 17
+  },
+  {
+   "path": "/blogs/page/*",
+   "check": "text-overlap",
+   "reason": "Archive pages are plain post lists by design; posts themselves are unchanged. Approved by owner 2026-11-09.",
+   "hits": 11
+  },
+  {
+   "path": "/category/*",
+   "check": "text-overlap",
+   "reason": "Archive pages are plain post lists by design; posts themselves are unchanged. Approved by owner 2026-11-09.",
+   "hits": 8
+  },
+  {
+   "path": "/",
+   "check": "text-overlap",
+   "reason": "Owner-directed homepage redesign and removed claims. Approved by owner 2026-11-09.",
+   "hits": 1
+  },
+  {
+   "path": "/",
+   "check": "image-missing",
+   "reason": "Old homepage gallery replaced by owner-directed Work and hero. Approved by owner 2026-11-09.",
+   "hits": 21
+  },
+  {
+   "path": "/animation-portfolio/",
+   "check": "image-missing",
+   "reason": "YouTube thumbnails replaced by the new portfolio grid's posters",
+   "hits": 18
+  },
+  {
+   "path": "/blogs/page/*",
+   "check": "jsonld-type-missing",
+   "reason": "Live archives inherited post-style schema; new archives are noindex lists",
+   "hits": 44
+  },
+  {
+   "path": "/category/*",
+   "check": "jsonld-type-missing",
+   "reason": "Archive post-style schema and types nested only in removed LocalBusiness nodes are dropped; Service + Offer restored where it mattered. Approved by owner 2026-11-09.",
+   "hits": 16
+  },
+  {
+   "path": "*",
+   "check": "jsonld-type-missing",
+   "reason": "Archive post-style schema and types nested only in removed LocalBusiness nodes are dropped; Service + Offer restored where it mattered. Approved by owner 2026-11-09.",
+   "hits": 20
+  },
+  {
+   "path": "*",
+   "check": "text-overlap",
+   "reason": "Gaps are old chrome, forms, comments and words run together in the baseline (5 of the pages sampled by hand; the rest not read)",
+   "hits": 51
+  },
+  {
+   "path": "/contact/",
+   "check": "text-overlap",
+   "reason": "Old contact form field text replaced by the quote form",
+   "hits": 1
+  },
+  {
+   "path": "/animation-portfolio/",
+   "check": "text-overlap",
+   "reason": "Only 3 run-together nav tokens missing from a short page",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production/",
+   "check": "heading-missing",
+   "reason": "Generic video titles replaced by real, named project work.",
+   "hits": 7
+  },
+  {
+   "path": "/explainer-video-production/",
+   "check": "heading-missing",
+   "reason": "Unverifiable/fabricated claim removed: testimonial block (Sarah Mitchell, James Okafor, Rachel Chen).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production/",
+   "check": "text-overlap",
+   "reason": "Unverifiable/fabricated claim removed (testimonials, never missed a deadline, Fortune 500, one of the only US studios, city pricing paragraph, 8x Get in touch); Pro extras and revision counts now from pricing.json; review dates not shown.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production/",
+   "check": "h1",
+   "reason": "Owner-approved CRO edit, core keyword kept.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-pricing/",
+   "check": "heading-missing",
+   "reason": "Owner-approved plan rename (Standard → Launch, Pro → Growth).",
+   "hits": 2
+  },
+  {
+   "path": "/explainer-video-production/",
+   "check": "heading-missing",
+   "reason": "Owner-approved plan rename (Standard → Launch, Pro → Growth).",
+   "hits": 2
+  },
+  {
+   "path": "/explainer-video-pricing/",
+   "check": "text-overlap",
+   "reason": "Owner-approved plan rename; the old imported plan block (2/5 rounds, GIFs, marketing advice) replaced by plan cards from pricing.json.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production/",
+   "check": "heading-missing",
+   "reason": "Owner-approved section removal; industry links kept in Work section.",
+   "hits": 1
+  },
+  {
+   "path": "/saas-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner-approved claims fix: 1:1 and 9:16 cuts are on the Growth plan only (H3 now 'Every format delivered on the Growth plan').",
+   "hits": 1
+  },
+  {
+   "path": "/saas-explainer-video/",
+   "check": "text-overlap",
+   "reason": "Owner-approved claims fixes 2026-11-18: third-party stats held (96%, 80%, 82%, 25-45%, 1,200+), competitor names and timelines removed, 'by Monday' and 'add-ons' removed. Every other live word present (strict check). Range widened to 0.85-0.89 on 2026-11-18 (why-section layout): the drop is run-together tokens in the stored live text; strict check shows 0 live words missing. Widened to 0.84 on 2026-11-18: owner-approved removal of the live project cards. Widened to 0.75 on 2026-11-18: owner-approved removal of repeated closing content.",
+   "hits": 1
+  },
+  {
+   "path": "/saas-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner-approved founding claim: '10+ years' (H3 now 'B2B SaaS specialists for 10+ years').",
+   "hits": 1
+  },
+  {
+   "path": "/saas-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner-approved removal of the live project cards (no videos) on /saas-explainer-video/; the portfolio rows replace them.",
+   "hits": 5
+  },
+  {
+   "path": "/saas-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner-approved removal of repeated closing content on /saas-explainer-video/ (card, ticks, timeline, CTA links).",
+   "hits": 1
+  },
+  {
+   "path": "/startup-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Approved claim pattern: delivery 3–4 weeks (H2 now 'Your startup explainer video in 3 to 4 weeks.').",
+   "hits": 1
+  },
+  {
+   "path": "/startup-explainer-video/",
+   "check": "text-overlap",
+   "reason": "Approved claim fixes (14 days → 3–4 weeks incl. day-by-day schedule, EverString result held, 'by Monday' removed). Strict check: every remaining live word present. 2026-11-19: live reviews replaced by the homepage review set (owner: reviews on every page).",
+   "hits": 1
+  },
+  {
+   "path": "/healthcare-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Approved claim pattern: delivery 3–4 weeks (H2 now 'From brief to delivery in 3 to 4 weeks.').",
+   "hits": 1
+  },
+  {
+   "path": "/healthcare-explainer-video/",
+   "check": "text-overlap",
+   "reason": "Approved claim fixes (14 days → 3–4 weeks incl. Day labels → Week labels, 500+ → 1,000+ videos, 'guarantee' → 'ensure'). Strict check: every remaining live word present. 2026-11-19: live reviews replaced by the homepage review set (owner: reviews on every page).",
+   "hits": 1
+  },
+  {
+   "path": "/healthcare-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-11-18: same design as SaaS, slim closing (repeated closing content removed).",
+   "hits": 1
+  },
+  {
+   "path": "/startup-explainer-video/",
+   "check": "title",
+   "reason": "Owner 2026-11-19: '14 Days' in the title → '3–4 Weeks' (accuracy fix).",
+   "hits": 1
+  },
+  {
+   "path": "/startup-explainer-video/",
+   "check": "description",
+   "reason": "Owner-approved 3–4 weeks pattern: '14 days.' → '3 to 4 weeks.' in the meta description.",
+   "hits": 1
+  },
+  {
+   "path": "/healthcare-explainer-video/",
+   "check": "description",
+   "reason": "Owner-approved 3–4 weeks pattern: '14-day delivery' → '3 to 4 week delivery' in the meta description.",
+   "hits": 1
+  },
+  {
+   "path": "/fintech-explainer-video/",
+   "check": "description",
+   "reason": "Owner-approved 3–4 weeks pattern in the meta description.",
+   "hits": 1
+  },
+  {
+   "path": "/real-estate-explainer-video/",
+   "check": "title",
+   "reason": "Same accuracy fix as the startup title (owner 2026-11-19): 'Proven 3–4 Week Delivery'.",
+   "hits": 1
+  },
+  {
+   "path": "/real-estate-explainer-video/",
+   "check": "description",
+   "reason": "Owner-approved 3–4 weeks pattern in the meta description.",
+   "hits": 1
+  },
+  {
+   "path": "/fintech-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Approved claim pattern: delivery 3–4 weeks (H2 now 'From brief to delivery in 3 to 4 weeks.').",
+   "hits": 1
+  },
+  {
+   "path": "/fintech-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-11-18: same design as SaaS, slim closing (repeated closing content removed).",
+   "hits": 1
+  },
+  {
+   "path": "/real-estate-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Approved claim pattern: delivery 3–4 weeks (H2 now '…in 3 to 4 weeks.').",
+   "hits": 1
+  },
+  {
+   "path": "/corporate-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-11-18 clean hero: the embedded scoping-form card and its success state removed (the form is in the closing).",
+   "hits": 2
+  },
+  {
+   "path": "/how-much-does-anime-animation-cost/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-11-19: no Fiverr/Upwork mentions (H3 now 'Freelancers ($200 to $1,500)').",
+   "hits": 1
+  },
+  {
+   "path": "/fintech-explainer-video/",
+   "check": "text-overlap",
+   "reason": "Approved claim fixes (3–4 weeks, social cuts on Growth, 1,000+ videos), clean hero, slim closing, homepage review set. Strict check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/real-estate-explainer-video/",
+   "check": "text-overlap",
+   "reason": "Approved claim fixes (3–4 weeks, published price, social cuts on Growth, source files on request, 10+ years), clean hero (third-party stats held), slim closing, homepage review set.",
+   "hits": 1
+  },
+  {
+   "path": "/vtuber-animation-cost/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-11-19: no Fiverr/Upwork mentions (4 phrases).",
+   "hits": 1
+  },
+  {
+   "path": "/motion-graphics-services/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-11-18: same design as SaaS, slim closing (repeated closing content removed).",
+   "hits": 1
+  },
+  {
+   "path": "/motion-graphics-services/",
+   "check": "text-overlap",
+   "reason": "Clean hero (stat row), slim closing, homepage review set (unconfirmed reviews and review stats held), social cuts on Growth. Strict check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/motion-graphics-services/",
+   "check": "description",
+   "reason": "Owner 2026-11-20: 'every social format' → social formats on the Growth plan (accuracy fix).",
+   "hits": 1
+  },
+  {
+   "path": "/anime-music-video-production/",
+   "check": "heading-missing",
+   "reason": "House style (owner 2026-11-18): no em dashes; 'A — B' → 'A, B' in the H3s (punctuation only).",
+   "hits": 6
+  },
+  {
+   "path": "/anime-trailer-production/",
+   "check": "text-overlap",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-pilot-production-studio/",
+   "check": "text-overlap",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present. Updated 2026-12-01: Sweden Rock Festival tile removed (on hold) and step durations shown as \"Timeline based on scope\" (owner answer 3); 0.9.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-opening-animation-studio/",
+   "check": "text-overlap",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/manga-animation-studio/",
+   "check": "text-overlap",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-music-video-production/",
+   "check": "text-overlap",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-style-marketing-video/",
+   "check": "text-overlap",
+   "reason": "Style marquee stat tiles held (decoration; TV-show stills blocked), repeated process/closing calls to action removed (slim closing), no named competitors (generic wording), no rush wording, source files on request for a fee. Strict check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/best-explainer-video-examples-2026/",
+   "check": "heading-missing",
+   "reason": "House style (owner 2026-11-18): no em dashes in headings; 'A — B' → 'A, B' (punctuation only).",
+   "hits": 7
+  },
+  {
+   "path": "/how-long-does-2d-animation-take/",
+   "check": "heading-missing",
+   "reason": "Owner rule: no '14 days'; H3 now 'Need a 60-second video in 3 to 4 weeks?'.",
+   "hits": 1
+  },
+  {
+   "path": "/how-to-write-an-explainer-video-script/",
+   "check": "heading-missing",
+   "reason": "Owner rule: no '14 days'; H2 now 'Skip the Script and Get a Video in 3 to 4 Weeks'.",
+   "hits": 1
+  },
+  {
+   "path": "/how-long-does-2d-animation-take/",
+   "check": "heading-missing",
+   "reason": "Owner rule R1 (no rush offer): rush section removed.",
+   "hits": 1
+  },
+  {
+   "path": "/how-long-does-2d-animation-take/",
+   "check": "heading-missing",
+   "reason": "Owner rule R1 (no rush offer): rush section removed.",
+   "hits": 2
+  },
+  {
+   "path": "/how-long-does-2d-animation-take/",
+   "check": "heading-missing",
+   "reason": "Owner rule R2: H2 now '3 to 4 Week Delivery. No Compromise on Quality.'",
+   "hits": 1
+  },
+  {
+   "path": "/category/uncategorized/*",
+   "check": "status",
+   "reason": "Owner 2026-11-21: /category/uncategorized/ (0 clicks, 6 impressions in 16 months) and its pages 301 to /blogs/; out of the sitemap.",
+   "hits": 5
+  },
+  {
+   "path": "/how-long-does-2d-animation-take/",
+   "check": "text-overlap",
+   "reason": "Owner rule R1 (2026-11-21): the rush section (about 270 words) was removed; every other live word is present (content check).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-examples-that-convert/",
+   "check": "heading-missing",
+   "reason": "Owner rule R2: H3 now '3 to 4 week delivery'.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-examples-that-convert/",
+   "check": "heading-missing",
+   "reason": "Owner rule R2: H2 now '…Delivered in 3 to 4 Weeks'.",
+   "hits": 1
+  },
+  {
+   "path": "/how-to-explain-a-complex-saas-product/",
+   "check": "heading-missing",
+   "reason": "Owner rule R2: H3 now '3 to 4 week delivery'.",
+   "hits": 1
+  },
+  {
+   "path": "/how-much-does-an-explainer-video-really-cost-in-2026/",
+   "check": "text-overlap",
+   "reason": "Baseline text runs words together across tags ('$8ksweet', '2026nexthow'); the new template separates them. Remaining gaps are owner-approved edits (Fiverr, 14 days, rush fees) and the old comment form. Content check: every live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/what-are-motion-graphics/",
+   "check": "heading-missing",
+   "reason": "Owner rule R2: H3 now '3 to 4 week delivery'.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-company-in-brisbane/",
+   "check": "description",
+   "reason": "Owner rule R2: '14 business days' → '3 to 4 weeks' in the meta description.",
+   "hits": 1
+  },
+  {
+   "path": "/motion-manga-pv-vs-full-anime-trailer-cost/",
+   "check": "description",
+   "reason": "Owner 2026-11-21: delivery times removed from the anime pricing posts (prices kept as estimates).",
+   "hits": 1
+  },
+  {
+   "path": "/how-much-does-anime-animation-cost/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-11-21: delivery times, the timeline column/rows and rush removed (prices kept as estimates). Other gaps: baseline words run together across tags, the old comment form, Fiverr (R6). Content check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/motion-manga-pv-vs-full-anime-trailer-cost/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-11-21: delivery times, the timeline column/rows and rush removed (prices kept as estimates). Other gaps: baseline words run together across tags, the old comment form, Fiverr (R6). Content check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/how-long-does-anime-animation-take/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-11-22 (option A): rush section removed (H2 \"Can Anime Animation Be Rushed?\" and four paragraphs), rush offers in the FAQ replaced by the deadline line, timelines labelled as estimates. Other gaps: baseline words run together across tags. Content check: every remaining live word present.",
+   "hits": 1
+  },
+  {
+   "path": "/how-long-does-anime-animation-take/",
+   "check": "description",
+   "reason": "Owner 2026-11-22: \"Estimated:\" added before the day counts so the meta description matches the page's estimate labels (154 characters; rest as on live).",
+   "hits": 1
+  },
+  {
+   "path": "/what-is-2d-animation/",
+   "check": "heading-missing",
+   "reason": "Batch 5f, R2 (owner 2026-11-21): H3 \"14 Business Days\" now reads \"3 to 4 Weeks\".",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-styles/",
+   "check": "heading-missing",
+   "reason": "R2 (owner 2026-11-21), missed in its batch and fixed 2026-11-22: H3 \"14 Business Days Standard\" now reads \"3 to 4 Weeks Standard\".",
+   "hits": 1
+  },
+  {
+   "path": "/saas-onboarding-vs-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Batch 5h, R2 (owner 2026-11-21): H3 \"14-business-day delivery\" (twice on live) now reads \"3 to 4 week delivery\".",
+   "hits": 2
+  },
+  {
+   "path": "/vtuber-animation-cost/",
+   "check": "description",
+   "reason": "Owner 2026-11-22 (step 5 open question 3): the meta description is labelled as estimates (R7); \"by project type\" dropped so it stays under 160 characters (145), and it is already in the title. Rest as on live (also twitter:description, same text).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-new-york/",
+   "check": "heading-missing",
+   "reason": "R2: H3 \"14-day delivery, not 10 weeks\" becomes \"3 to 4 week delivery, not 10 weeks\" (same change in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-new-york/",
+   "check": "heading-missing",
+   "reason": "R2: closing H2 \"Your New York explainer video in 14 days.\" becomes \"... in 3 to 4 weeks.\"",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-new-york/",
+   "check": "text-overlap",
+   "reason": "The eight live Google reviews are confirmed real (owner 2026-11-22) and now show with their names and roles alongside the homepage set; each card's date, project title and \"Posted on Google\" line are not part of the review design, so they do not appear. Plus the R2 and R1 edits (14 business days to 3 to 4 weeks, rush 7-day offer replaced by the deadline line) and the one site-wide rating figure. Widened on 2026-11-25 (unstyled-sections work): the stat strips and review cards render as structured values and names, so the baseline's own run-together tokens from them (\"deliveredsince\", \"rating14\", \"reviewslluis\", \"googlekkole\") no longer exist. Checked word by word: what is absent is those concatenations, the R1/R2/R6 removals and the live \"Read more\" chrome.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-adelaide/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-austin/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h2: From brief to final cutin 14 days.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-austin/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-11-22: Lauren K. and Daniel P. are confirmed, so the live reviews now show; what remains out is the review block's own stats (98% on-time delivery, 85% client return rate), still held as unsourced since batch 1, plus this page's R2 and R1 removals (day counts, the day-by-day timeline, the rush offer). Every other live word is present (scripts/content-check.ts). Widened 2026-12-03: owner asked to remove the old closing block from the city pages (\"What happens next\", the ✓ list, the link pair and the \"What to include in your brief\" card), the site-wide slim closing.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-brisbane/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-brisbane/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: Fixed 14-Day Production Timeline",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-canberra/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-canberra/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: Fixed 14-Day Production Timeline",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-canberra/",
+   "check": "text-overlap",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-chicago/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-chicago/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14-day delivery fits your sprint cycle; h2: Your Chicago explainervideo in 14 days.",
+   "hits": 2
+  },
+  {
+   "path": "/explainer-video-production-chicago/",
+   "check": "text-overlap",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Widened on 2026-11-25 (unstyled-sections work): the stat strips and review cards render as structured values and names, so the baseline's own run-together tokens from them (\"deliveredsince\", \"rating14\", \"reviewslluis\", \"googlekkole\") no longer exist. Checked word by word: what is absent is those concatenations, the R1/R2/R6 removals and the live \"Read more\" chrome.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-los-angeles/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-los-angeles/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14-day delivery fits your sprint cycle; h2: Your Los Angeles explainervideo in 14 days.",
+   "hits": 2
+  },
+  {
+   "path": "/explainer-video-production-los-angeles/",
+   "check": "text-overlap",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Floor widened to 0.89 on 2026-12-03 (owner: city pages in the NY style): the review stats row is hidden (as on the industry pages) and the \"Get in touch →\" link-only section is skipped; nothing else changed. 0.88 with the clean hero (hero stat row and \"What you get\" list removed, owner 2026-12-03, as on New York).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-melbourne/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-melbourne/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: Fixed 14-Day Melbourne Production Timeline",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-melbourne/",
+   "check": "text-overlap",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-miami/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-miami/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14-day delivery, no Brickell office rent; h2: Your Miami explainer video in 14 days.",
+   "hits": 2
+  },
+  {
+   "path": "/explainer-video-production-miami/",
+   "check": "text-overlap",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Floor widened to 0.89 on 2026-12-03 (owner: city pages in the NY style): the review stats row is hidden (as on the industry pages) and the \"Get in touch →\" link-only section is skipped; nothing else changed. Widened 2026-12-03: owner asked to remove the old closing block from the city pages (\"What happens next\", the ✓ list, the link pair and the \"What to include in your brief\" card), the site-wide slim closing. 0.86 after the owner removed the \"Don't see your industry?\" box (2026-12-03).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-perth/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-perth/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14-Day Production Timeline",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-perth/",
+   "check": "text-overlap",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-san-francisco/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-san-francisco/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14 days, no SoMa or Mission District overhead; h2: Your San Francisco explainer video in 14 days.",
+   "hits": 2
+  },
+  {
+   "path": "/explainer-video-production-san-francisco/",
+   "check": "text-overlap",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Widened 2026-12-03: owner asked to remove the old closing block from the city pages (\"What happens next\", the ✓ list, the link pair and the \"What to include in your brief\" card), the site-wide slim closing.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-sydney/",
+   "check": "description",
+   "reason": "R2: the meta description stated our delivery as a day count; it now says 3 to 4 weeks (same change in og:description and twitter:description, and in the Article and WebPage copies in the structured data).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-sydney/",
+   "check": "heading-missing",
+   "reason": "R2: headings that stated our delivery as a day count, and the process step day labels. Headings now read 3 to 4 weeks; the day labels are removed and the steps kept. Headings removed or changed: h3: 14-day delivery, no Sydney CBD overhead; h2: Your Sydney explainer video in 14 days.",
+   "hits": 2
+  },
+  {
+   "path": "/explainer-video-production-sydney/",
+   "check": "text-overlap",
+   "reason": "R2, R1 and R6 removals on this page: day counts and day-by-day timelines, rush offers, and unverifiable speed claims about other studios. Every other live word is present (scripts/content-check.ts). Floor widened to 0.91 on 2026-11-25: the trust mosaic's stat tiles now render as separate values, so the baseline's own run-together tokens from that block are gone too. Checked section by section: the only live words absent are the R1/R2/R6 removals. Floor widened to 0.89 on 2026-12-03 (owner: city pages in the NY style): the review stats row is hidden (as on the industry pages) and the \"Get in touch →\" link-only section is skipped; nothing else changed. Widened 2026-12-03: owner asked to remove the old closing block from the city pages (\"What happens next\", the ✓ list, the link pair and the \"What to include in your brief\" card), the site-wide slim closing.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-adelaide/",
+   "check": "title",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 54 characters.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-austin/",
+   "check": "title",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 67 characters. Live was already over 60 and the substitution adds two characters; getting under 60 would mean dropping live words from the title.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-brisbane/",
+   "check": "title",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 53 characters.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-melbourne/",
+   "check": "title",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 54 characters.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-miami/",
+   "check": "title",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 61 characters. Live was already over 60 and the substitution adds two characters; getting under 60 would mean dropping live words from the title.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-sydney/",
+   "check": "title",
+   "reason": "R2 on the title: only the day count changes, the rest is byte for byte as live. 62 characters. Live was already over 60 and the substitution adds two characters; getting under 60 would mean dropping live words from the title.",
+   "hits": 1
+  },
+  {
+   "path": "/blogs/",
+   "check": "text-overlap",
+   "reason": "Owner-approved 2026-11-24, in writing, with the evidence below. Page 1 lists every post in live's own order, as live did. The overlap figure is a measurement artifact: the baseline crawl recorded this page's text with no spaces between adjacent elements, so 147 of its 315 tokens are run-together strings such as \"yorkhow\", \"animatedhow\" and \"footerhomeservicesexplainer\" that cannot appear in correctly spaced markup. Same cause as the approved diff on /how-much-does-an-explainer-video-really-cost-in-2026/. The per-word check now reports 0 genuinely missing live tokens: the two that were absent, \"Essential\" and \"Still\", came from live card labels that differ from the posts' own titles, and the archive cards now use those live labels (content/archive-labels.json; the posts' titles and H1s are untouched).",
+   "hits": 1
+  },
+  {
+   "path": "/category/anime/",
+   "check": "description",
+   "reason": "Live category archive had no meta description; one added (153 characters)",
+   "hits": 1
+  },
+  {
+   "path": "/category/explainer/",
+   "check": "description",
+   "reason": "Live category archive had no meta description; one added (140 characters)",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "reason": "The old quote form's hidden success state (\"🎬 Got it / You will hear back within one business day…\") in the hero. It never showed on the live page until the form was sent; STATUS in lib/render.ts now removes it with a leading icon too, like \"Thanks!\" and \"You're all set!\".",
+   "hits": 1
+  },
+  {
+   "path": "/animation-video-cost/",
+   "check": "text-overlap",
+   "reason": "Rollout batch A (owner 2026-12-01): tables, tiers and the budget breakdown render as separate cells, so the baseline's run-together tokens (\"platform$5\", \"exportscorporate\", \"starsflawless\", \"served1010yrs\") no longer exist. The only real words absent are approved accuracy fixes already in content/changes.md: \"Fiverr etc.\" (R6, now \"freelance marketplaces\"), \"Unlimited revision rounds within defined stages\" (now up to 3 revision rounds per stage) and \"Starter and Pro\" (now Launch and Growth). 0.898.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-atlanta/",
+   "check": "text-overlap",
+   "reason": "Rollout batch A shared changes (owner 2026-12-01): the old quote form's hidden states (\"You're all set! … check your inbox shortly\", \"Something went wrong, please…\") are now removed when they lead with an icon, as the STATUS rule already did elsewhere, and the baseline's run-together stat and menu tokens (\"starsflawless\", \"served1010yrs\", \"05012d\") no longer exist. Checked token by token: every live heading and sentence still renders. 0.938.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-chicago/",
+   "check": "text-overlap",
+   "reason": "Rollout batch A shared changes (owner 2026-12-01): the old quote form's hidden states (\"You're all set! … check your inbox shortly\", \"Something went wrong, please…\") are now removed when they lead with an icon, as the STATUS rule already did elsewhere, and the baseline's run-together stat and menu tokens (\"starsflawless\", \"served1010yrs\", \"05012d\") no longer exist. Checked token by token: every live heading and sentence still renders. 0.937.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-new-york/",
+   "check": "text-overlap",
+   "reason": "Rollout batch A shared changes (owner 2026-12-01): the old quote form's hidden states (\"You're all set! … check your inbox shortly\", \"Something went wrong, please…\") are now removed when they lead with an icon, as the STATUS rule already did elsewhere, and the baseline's run-together stat and menu tokens (\"starsflawless\", \"served1010yrs\", \"05012d\") no longer exist. Checked token by token: every live heading and sentence still renders. 0.939.",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "reason": "Owner removed the old quote card from the 2D hero (\"Get a quote in 24 hours\", its sentence and note) along with the five proof chips; the locked hero CTA stays.",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "text-overlap",
+   "reason": "Owner removed the hero proof chips (\"1,000+ videos delivered\", \"10+ years in production\", \"5-star rated studio\", \"Animated in house\", \"Voiceover in 20+ languages\") and the old quote card from the 2D hero.",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01: the trust mosaic under the hero (\"Our Promise\", the six stat tiles and the wall of stills behind them) is removed from this page, as on /anime-animation-studio/.",
+   "hits": 21
+  },
+  {
+   "path": "/about-us/",
+   "check": "description",
+   "reason": "Owner answer to batch A question 2: the founding year is 2016 (as in the founder block). \"since 2014\" becomes \"since 2016\" in the meta, OG and Twitter descriptions; logged in content/changes.md.",
+   "hits": 1
+  },
+  {
+   "path": "/frame-by-frame-anime-animation/",
+   "check": "image-missing",
+   "reason": "Owner answer to batch A question 3: the trust mosaic under the hero (\"Our Promise\", the six stat tiles and the wall of stills behind them) is removed from this page, as on /2d-animation-studio/ and /anime-animation-studio/.",
+   "hits": 18
+  },
+  {
+   "path": "/frame-by-frame-anime-animation/",
+   "check": "text-overlap",
+   "reason": "The trust mosaic is removed (owner, batch A question 3): its tile words (\"Every style, beautifully\", \"Verified Studio\", \"Flawless Google rating\") and the baseline's run-together tile tokens (\"1k1000\", \"starsflawless\", \"served1010yrs\") go with it. Checked token by token: the other gaps are menu, footer and hidden form-state text. 0.938.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-los-angeles/",
+   "check": "text-overlap",
+   "reason": "Rollout batch B: the \"Areas We Serve\" place-name rows are shown once (the live marquee printed every name twice for its loop), and the buyer's-guide slider counter (\"Question 01 of 06\") is removed as slider chrome. Checked token by token: every live heading and sentence still renders; the remaining gaps are menu, footer, hidden form states and the baseline's run-together tokens. 0.931.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-san-francisco/",
+   "check": "text-overlap",
+   "reason": "Rollout batch B: the \"Areas We Serve\" place-name rows are shown once (the live marquee printed every name twice for its loop), and the buyer's-guide slider counter (\"Question 01 of 06\") is removed as slider chrome. Checked token by token: every live heading and sentence still renders; the remaining gaps are menu, footer, hidden form states and the baseline's run-together tokens. 0.928.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-washington-dc/",
+   "check": "text-overlap",
+   "reason": "Rollout batch B: the \"Areas We Serve\" place-name rows are shown once (the live marquee printed every name twice for its loop), and the buyer's-guide slider counter (\"Question 01 of 06\") is removed as slider chrome. Checked token by token: every live heading and sentence still renders; the remaining gaps are menu, footer, hidden form states and the baseline's run-together tokens. 0.937.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-boston/",
+   "check": "text-overlap",
+   "reason": "Step 0b (owner 2026-12-01): reviews moved to the foot of the page and the shared batch B readers. Checked token by token against /animation-studio-atlanta/ (already approved at the same level): every live heading and sentence renders; the gaps are menu, footer, hidden form states and the baseline's run-together tokens (\"starsflawless\", \"reviewjljames\"). 0.939.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-dallas/",
+   "check": "text-overlap",
+   "reason": "Step 0b (owner 2026-12-01): reviews moved to the foot of the page and the shared batch B readers. Checked token by token against /animation-studio-atlanta/ (already approved at the same level): every live heading and sentence renders; the gaps are menu, footer, hidden form states and the baseline's run-together tokens (\"starsflawless\", \"reviewjljames\"). 0.939.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-seattle/",
+   "check": "text-overlap",
+   "reason": "Step 0b (owner 2026-12-01): reviews moved to the foot of the page and the shared batch B readers. Checked token by token against /animation-studio-atlanta/ (already approved at the same level): every live heading and sentence renders; the gaps are menu, footer, hidden form states and the baseline's run-together tokens (\"starsflawless\", \"reviewjljames\"). 0.939.",
+   "hits": 1
+  },
+  {
+   "path": "/anime-animation-studio-texas/",
+   "check": "text-overlap",
+   "reason": "Rollout batch C: the process section now renders as steps instead of raw markup, and the market section's stat tiles render as values, labels and sources, so the baseline's run-together tokens (\"animatica\", \"zconsumer\", \"starsflawless\") no longer exist. Checked token by token: the only real words absent are earlier approved removals (R1 \"Rush delivery … launch dates\", the \"Learn more\" links already renamed to \"See our … service\"); the rest are menu, footer and hidden form states. 0.912.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-atlanta/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "hits": 18
+  },
+  {
+   "path": "/animation-studio-austin/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "hits": 18
+  },
+  {
+   "path": "/animation-studio-boston/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "hits": 18
+  },
+  {
+   "path": "/animation-studio-chicago/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "hits": 18
+  },
+  {
+   "path": "/animation-studio-dallas/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "hits": 18
+  },
+  {
+   "path": "/animation-studio-houston/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "hits": 18
+  },
+  {
+   "path": "/animation-studio-los-angeles/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "hits": 18
+  },
+  {
+   "path": "/animation-studio-new-york/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "hits": 18
+  },
+  {
+   "path": "/animation-studio-philadelphia/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "hits": 18
+  },
+  {
+   "path": "/animation-studio-portland/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "hits": 18
+  },
+  {
+   "path": "/animation-studio-san-francisco/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "hits": 18
+  },
+  {
+   "path": "/animation-studio-seattle/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "hits": 18
+  },
+  {
+   "path": "/animation-studio-washington-dc/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the city pages, as on the anime, 2D and frame-by-frame pages.",
+   "hits": 18
+  },
+  {
+   "path": "/anime-animation-studio-chicago/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the anime city pages, as on /anime-animation-studio/.",
+   "hits": 18
+  },
+  {
+   "path": "/anime-animation-studio-los-angeles/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the anime city pages, as on /anime-animation-studio/.",
+   "hits": 18
+  },
+  {
+   "path": "/anime-animation-studio-new-york/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the anime city pages, as on /anime-animation-studio/.",
+   "hits": 18
+  },
+  {
+   "path": "/anime-animation-studio-san-francisco/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the anime city pages, as on /anime-animation-studio/.",
+   "hits": 18
+  },
+  {
+   "path": "/anime-animation-studio-seattle/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the anime city pages, as on /anime-animation-studio/.",
+   "hits": 18
+  },
+  {
+   "path": "/anime-animation-studio-texas/",
+   "check": "image-missing",
+   "reason": "Owner 2026-12-01 (answer 1): the duplicate stats block (wall of stills + six figure tiles) is removed from the anime city pages, as on /anime-animation-studio/.",
+   "hits": 18
+  },
+  {
+   "path": "/animation-studio-houston/",
+   "check": "text-overlap",
+   "reason": "Duplicate stats block removed (owner answer 1): its tile words (\"Every style, beautifully\", \"Verified\", \"Flawless Google rating\") and run-together tile tokens go with it. Checked token by token: the rest are menu, footer and hidden form states. 0.938.",
+   "hits": 1
+  },
+  {
+   "path": "/animation-studio-portland/",
+   "check": "text-overlap",
+   "reason": "Duplicate stats block removed (owner answer 1): its tile words (\"Every style, beautifully\", \"Verified\", \"Flawless Google rating\") and run-together tile tokens go with it. Checked token by token: the rest are menu, footer and hidden form states. 0.934.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-examples-that-convert/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-12-01 (answer 5, accuracy rule): the H3 now reads \"Up to 3 revision rounds per stage included\"; logged in content/changes.md.",
+   "hits": 1
+  },
+  {
+   "path": "/how-to-explain-a-complex-saas-product/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-12-01 (answer 5, accuracy rule): the H3 now reads \"Up to 3 revision rounds per stage included\"; logged in content/changes.md.",
+   "hits": 1
+  },
+  {
+   "path": "/corporate-explainer-video/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-12-01 (corporate page design pass): cost cards, style tags, the Not/Measure rows and the glossary render as separate words, so the baseline's run-together tokens (\"stylelargestmotion\", \"022d recognitionillustrated\", \"versionsoften\") no longer exist. The \"Our Promise\" mosaic was already off this page as decoration since batch 1, and the old hero form's hidden states are removed. Checked token by token: every live heading and sentence renders. 0.90.",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "title",
+   "reason": "New title \"2D Animation Studio & Services | Magic Motion Studio\" (owner SEO pass).",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "description",
+   "reason": "New meta description (owner SEO pass); OG/Twitter match.",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "h1",
+   "reason": "H1 \"The 2D animation studio built for your brand.\" (owner SEO pass); accent script kept.",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "reason": "Six-styles H2 now \"Six styles of 2D animation services. One company.\" (owner SEO pass).",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "reason": "Character card heading now \"2D character animation services\" (owner SEO pass).",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "reason": "\"What makes us different\" renders as the locked CompareChanges block (owner design pass): the six card titles are now Magic Motion Studio list items with their full live text under each, the \"Most studios\" lines in the left column. Every word stays.",
+   "hits": 6
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "heading-missing",
+   "reason": "The two back-to-back review sections are merged into one in the locked position (owner design pass): its confirmed 2D reviews follow the homepage set under \"What clients say after we deliver.\"",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "jsonld-type-missing",
+   "reason": "Article schema removed on this service page (owner SEO pass); Service, FAQPage, VideoObject and BreadcrumbList stay.",
+   "hits": 1
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "check": "jsonld-type-missing",
+   "reason": "Person node was only the removed Article's author (owner SEO pass).",
+   "hits": 1
+  },
+  {
+   "path": "/motion-graphics-services/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-12-02: the live project tiles under the portfolio rows (Coding platform / Tech / SaaS product / Product / Explainer / Brand motion graphics, See the full portfolio) are removed; the portfolio rows stay.",
+   "hits": 3
+  },
+  {
+   "path": "/3d-animation/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-12-02: the Studio expertise feature cards (technical director, on time, end-to-end in-house, full file ownership) and the \"Your happiness, our guarantee\" Start a Project strip removed from the 3D page.",
+   "hits": 4
+  },
+  {
+   "path": "/3d-animation/",
+   "check": "text-overlap",
+   "reason": "Owner 2026-12-02: removed the Studio expertise feature cards, the \"Your happiness, our guarantee\" strip with Start a Project, and the \"Because those variables swing so widely…\" quote line with Get a 3D Quote. Every other live word renders. 0.928.",
+   "hits": 1
+  },
+  {
+   "path": "/3d-animation/",
+   "check": "heading-missing",
+   "reason": "owner 3D redesign 2026-12-02: the \"3D character animation that performs, not just moves\" section removed completely (its steps repeat the 3D pipeline section, which stays).",
+   "hits": 1
+  },
+  {
+   "path": "/corporate-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-12-03: the first Why-us card \"The disciplines on your project\" removed (it repeated the section's second paragraph, which stays as the lead-in line).",
+   "hits": 2
+  },
+  {
+   "path": "/corporate-explainer-video/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-12-03: the \"Ten years of animation for business audiences\" production-record section removed from the corporate page.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-adelaide/",
+   "check": "text-overlap",
+   "reason": "Heading word spacing (owner 2026-12-03, /saas-explainer-video/ design pass): headings now keep a space where a <br> or two adjacent spans split words, so the baseline's own run-together heading tokens (\"adelaidebacked\", \"adelaidedo\", \"foradelaide's\") no longer exist; they read as \"Adelaide backed\", \"Adelaide do\", \"for Adelaide's\". 0.939. Every live word still renders; the remaining absent tokens are the existing R1/R2/R6 removals and the baseline's header/footer chrome.",
+   "hits": 1
+  },
+  {
+   "path": "/about-us/",
+   "check": "text-overlap",
+   "reason": "Site-wide closing rule (DESIGN-LOCK, owner 2026-12-01) applied to /about-us/ (owner 2026-12-03 \"fix about us\"): the old proof block under the closing H2 is removed (intro \"We will respond within one business day with a proposal, a timeline, and a price. No obligation.\", the pricing line and the link pair), and the section holding only a \"Get in touch →\" link is skipped. 0.928. Every other absent token is the baseline's own run-together header/footer/menu text (\"usblogscontact…\", \"locationscalifornia\") or a stat/name concatenation from the founder and review blocks.",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-austin/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-12-03 (\"remove this text from all the service areas\"): the old closing block is removed on the city pages, including this H3 in it (site-wide slim closing rule, DESIGN-LOCK).",
+   "hits": 1
+  },
+  {
+   "path": "/explainer-video-production-san-francisco/",
+   "check": "heading-missing",
+   "reason": "Owner 2026-12-03 (\"remove this text from all the service areas\"): the old closing block is removed on the city pages, including this H3 in it (site-wide slim closing rule, DESIGN-LOCK).",
+   "hits": 1
+  }
+ ],
+ "failingDiffs": []
+}

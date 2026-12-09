@@ -89,6 +89,8 @@ for (const p of baseline) {
 for (const p of baseline)
   if (/^\/author\//.test(p.path) && p.finalStatus === 200 && !p.hops)
     rules.set(p.path, { source: p.path, to: "/about-us/", status: 301, why: "CLAUDE.md 3.4: noindex author archive → /about-us/", liveStatus: 200, liveTo: "(200, noindex)" });
+// Owner decision D-4 (2026-11-02): retire the Dolan case study (Disney-character resemblance) at launch.
+// Dolan: retired 2026-11 (owner D-4), published again 2026-11-20 (owner plan): no redirect.
 for (const [src, [to, why]] of Object.entries(added)) {
   const l = live.get(src) ?? live.get(src.replace(/\/$/, ""));
   if (rules.has(src) || (l && l.finalStatus === 200 && !l.hops)) continue;

@@ -1,0 +1,118 @@
+{
+  "slug": "young-lyre-animated-series",
+  "path": "/work/young-lyre-animated-series/",
+  "title": "Young Lyre",
+  "industry": "entertainment",
+  "format": "2d",
+  "tags": [
+    "2D",
+    "Series"
+  ],
+  "year": 2024,
+  "duration": "5:09",
+  "source": "PORT/2024-09_Young-Lyre_Animated-Series.zip",
+  "seo": {
+    "title": "Young Lyre Animated Series Case Study | Magic Motion Studio",
+    "description": "A 5-minute episode of an animated adventure series, with a full cast of character designs, storyboards and finished 2D animation."
+  },
+  "summary": "A 5-minute episode of an animated adventure series, with a full cast of character designs and storyboards.",
+  "approach": "Cast design (from the lead to a lion, a king and a queen), storyboarded episode by episode, then full 2D animation.",
+  "metrics": [
+    {
+      "value": "5:09",
+      "label": "finished episode"
+    },
+    {
+      "value": "9",
+      "label": "characters designed"
+    }
+  ],
+  "facts": [
+    "Animated adventure series",
+    "Full cast designed in house",
+    "Storyboarded before animation"
+  ],
+  "video": {
+    "preview": "/video/young-lyre-animated-series-preview.mp4",
+    "poster": "/video/young-lyre-animated-series-poster.webp",
+    "durationISO": "PT5M9S",
+    "aspect": "16/9"
+  },
+  "frames": {
+    "Character designs": [
+      {
+        "src": "/work-assets/young-lyre-animated-series/h1-final-young-lyre-color-1.jpg",
+        "alt": "Young Lyre: turnaround, line and color",
+        "w": 2000,
+        "h": 836
+      },
+      {
+        "src": "/work-assets/young-lyre-animated-series/h1-miata-final.jpg",
+        "alt": "Miata: character design",
+        "w": 2000,
+        "h": 836
+      },
+      {
+        "src": "/work-assets/young-lyre-animated-series/h2-lion-character-design-color-2.jpg",
+        "alt": "Lion: character design",
+        "w": 2000,
+        "h": 1125
+      },
+      {
+        "src": "/work-assets/young-lyre-animated-series/king.jpg",
+        "alt": "The king: character design",
+        "w": 374,
+        "h": 855
+      },
+      {
+        "src": "/work-assets/young-lyre-animated-series/queen-2.jpg",
+        "alt": "The queen: character design",
+        "w": 719,
+        "h": 891
+      },
+      {
+        "src": "/work-assets/young-lyre-animated-series/kitonga-1.jpg",
+        "alt": "Kitonga: character design",
+        "w": 462,
+        "h": 832
+      }
+    ],
+    "Storyboards": [
+      {
+        "src": "/work-assets/young-lyre-animated-series/storyboard-r.jpg",
+        "alt": "Episode storyboard, part 1",
+        "w": 348,
+        "h": 2000
+      },
+      {
+        "src": "/work-assets/young-lyre-animated-series/ps-1.jpg",
+        "alt": "Episode storyboard, part 2",
+        "w": 373,
+        "h": 2000
+      },
+      {
+        "src": "/work-assets/young-lyre-animated-series/ps-2.jpg",
+        "alt": "Episode storyboard, part 3",
+        "w": 348,
+        "h": 2000
+      },
+      {
+        "src": "/work-assets/young-lyre-animated-series/ps-3.jpg",
+        "alt": "Episode storyboard, part 4",
+        "w": 654,
+        "h": 2000
+      }
+    ]
+  },
+  "credits": [
+    "Character design, storyboard, animation: Magic Motion Studio"
+  ],
+  "services": [
+    "/2d-animation-studio/"
+  ],
+  "related": [
+    "/bee-bot-educational-animation/",
+    "/larry-n-leonard-adult-animated-comedy-pilot/",
+    "/work/character-animator-promo/"
+  ]
+}

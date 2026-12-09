@@ -27,6 +27,9 @@ jobs:
         run: npm run validate
       - name: Build
         run: npm run build
+      # Placeholder/DEMO gate: report on PRs into staging, hard fail on PRs into main (production).
+      - name: Placeholder gate
+        run: npm run placeholders -- ${{ github.base_ref == 'main' && '--strict' || '' }}
       # The checks below are added as their scripts land (Phases 3, 5, 6). Each fails the PR once present.
       - name: Schema validator
         run: if npm run | grep -q " schema:check"; then npm run schema:check; else echo "::warning::schema:check not built yet"; fi

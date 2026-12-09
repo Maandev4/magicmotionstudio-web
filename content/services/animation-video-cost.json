@@ -1,0 +1,204 @@
+{
+  "variant": "live",
+  "pricingCategory": "explainer",
+  "preselect": "Explainer",
+  "wall": [
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/bitzer-720.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "INCO Academy",
+      "poster": "/wall/stills/inco-presenter.webp",
+      "youtube": "qxxNJQgj1L8"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-backpack.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-pair.webp",
+      "youtube": "tF6wMh8M2Bw"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/stills/bitzer-house.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-island.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard-2.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-closeup.webp",
+      "youtube": "tF6wMh8M2Bw"
+    }
+  ],
+  "workRows": [],
+  "related": [
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/2d-animation-cost/",
+    "/how-long-should-an-explainer-video-be/"
+  ],
+  "processImages": [],
+  "sections": {
+    "hero": 0,
+    "process": -1,
+    "faq": 14,
+    "decor": []
+  },
+  "blocks": {
+    "content2": {
+      "section": 2,
+      "tone": "ink",
+      "layout": "videos"
+    },
+    "what": {
+      "section": 1,
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "why": {
+      "section": 3,
+      "tone": "white",
+      "intro": "sentence",
+      "compareRows": 6
+    },
+    "uses": {
+      "section": 11,
+      "tone": "panel",
+      "intro": "sentence",
+      "carousel": true,
+      "teaser": 2
+    },
+    "uses2": {
+      "section": 12,
+      "tone": "white",
+      "intro": "sentence",
+      "carousel": true,
+      "teaser": 2
+    },
+    "content4": {
+      "section": 5,
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "content5": {
+      "section": 9,
+      "tone": "white",
+      "intro": "sentence"
+    },
+    "content3": {
+      "section": 4,
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "why2": {
+      "section": 6,
+      "tone": "white",
+      "intro": "sentence",
+      "compareRows": 6,
+      "scrollX": true
+    },
+    "why3": {
+      "section": 7,
+      "tone": "panel",
+      "intro": "sentence",
+      "compareRows": 6
+    },
+    "why4": {
+      "section": 8,
+      "tone": "white",
+      "intro": "sentence",
+      "compareRows": 6
+    },
+    "why5": {
+      "section": 10,
+      "tone": "ink",
+      "intro": "sentence",
+      "compareRows": 6
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "changes",
+    "content2",
+    "pricing",
+    "reviews",
+    "band",
+    "what",
+    "why",
+    "uses",
+    "uses2",
+    "content4",
+    "content5",
+    "content3",
+    "why2",
+    "why3",
+    "why4",
+    "why5",
+    "faq"
+  ],
+  "skip": [],
+  "closing": "content6",
+  "edits": [
+    {
+      "find": "Magic Motion Studio's standard turnaround is 14 business days for approved projects",
+      "replace": "Magic Motion Studio's standard turnaround is 3 to 4 weeks for approved projects",
+      "note": "Owner rules R1-R11 (step 7): R2, our delivery is 3 to 4 weeks (body + FAQ schema)"
+    },
+    {
+      "find": "The Starter package includes",
+      "replace": "The Launch plan includes",
+      "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
+    },
+    {
+      "find": "Starter and Pro packages",
+      "replace": "Launch and Growth plans",
+      "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
+    },
+    {
+      "find": "The Pro package adds",
+      "replace": "The Growth plan adds",
+      "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
+    },
+    {
+      "find": "<li>Two revision rounds</li>",
+      "replace": "<li>Up to 3 revision rounds per stage</li>",
+      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    }
+  ],
+  "videosAsRows": true,
+  "heroStyle": "home",
+  "heroExtras": false,
+  "pricingTitle": "Animation video cost",
+  "pricingHeading": {
+    "before": "Animation video pricing,",
+    "accent": "published."
+  },
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles"
+}

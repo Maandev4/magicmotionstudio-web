@@ -1,0 +1,52 @@
+{
+  "slug": "bitzer-ag",
+  "path": "/bitzer-ag-animated-explainer-video/",
+  "title": "Bitzer AG",
+  "client": "Bitzer AG",
+  "industry": "home-services",
+  "format": "explainer",
+  "tags": [
+    "Explainer",
+    "Home services"
+  ],
+  "year": 2024,
+  "duration": "1:06",
+  "source": "PORT/2024-11_Bitzer-Sanitaer_Explainer-Video.zip + PORT2 Bitzer Final Cut_2.mp4",
+  "summary": "An 8-scene, character-led 2D explainer in German for a bathroom renovation and plumbing company.",
+  "approach": "Character-led 2D animation that follows a family from an outdated bathroom to a finished renovation, with German voiceover and subtitles.",
+  "metrics": [
+    {
+      "value": "8",
+      "label": "scenes"
+    },
+    {
+      "value": "German",
+      "label": "voiceover + subtitles"
+    }
+  ],
+  "facts": [
+    "Character-led 2D explainer",
+    "Bathroom renovation, from planning to installation",
+    "Home services brand"
+  ],
+  "video": {
+    "youtube": "tHPLhVwOXhg",
+    "preview": "/video/bitzer-ag-animated-explainer-video-final-magic-motion-studio-preview.mp4",
+    "poster": "/video/bitzer-ag-animated-explainer-video-final-magic-motion-studio-poster.webp",
+    "durationISO": "PT1M6S",
+    "uploadDate": "2026-06-26T10:16:36+00:00",
+    "aspect": "16/9"
+  },
+  "credits": [
+    "Script, character design, animation: Magic Motion Studio"
+  ],
+  "services": [
+    "/explainer-video-production/",
+    "/corporate-explainer-video/"
+  ],
+  "related": [
+    "/bee-bot-educational-animation/",
+    "/homes-by-westbay-real-estate-explainer-video/",
+    "/educational-animation-series/"
+  ]
+}

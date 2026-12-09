@@ -1,0 +1,340 @@
+{
+  "variant": "live",
+  "pricingCategory": "3d",
+  "preselect": "Not sure",
+  "wall": [
+    {
+      "name": "3D animation",
+      "poster": "/wall/stills/3d-general.webp",
+      "youtube": "S6VMDkNB4bI"
+    },
+    {
+      "name": "3D animation",
+      "poster": "/wall/stills/3d-ice-cave.webp",
+      "youtube": "S6VMDkNB4bI"
+    },
+    {
+      "name": "3D animation",
+      "poster": "/wall/stills/3d-island-tower.webp",
+      "youtube": "S6VMDkNB4bI"
+    },
+    {
+      "name": "3D animation",
+      "poster": "/wall/stills/3d-forest-bear.webp",
+      "youtube": "S6VMDkNB4bI"
+    },
+    {
+      "name": "3D animation",
+      "poster": "/wall/stills/3d-general-and-aide.webp",
+      "youtube": "S6VMDkNB4bI"
+    },
+    {
+      "name": "3D animation",
+      "poster": "/wall/stills/3d-panther-blocking.webp",
+      "youtube": "S6VMDkNB4bI"
+    },
+    {
+      "name": "3D animation",
+      "poster": "/wall/stills/3d-phone-call.webp",
+      "youtube": "S6VMDkNB4bI"
+    },
+    {
+      "name": "3D animation",
+      "poster": "/wall/stills/3d-medals.webp",
+      "youtube": "S6VMDkNB4bI"
+    },
+    {
+      "name": "3D animation",
+      "poster": "/wall/stills/3d-island-office.webp",
+      "youtube": "S6VMDkNB4bI"
+    },
+    {
+      "name": "3D animation",
+      "poster": "/wall/stills/3d-salute.webp",
+      "youtube": "S6VMDkNB4bI"
+    }
+  ],
+  "workRows": [],
+  "related": [
+    "/2d-animation-vs-3d-animation/",
+    "/what-is-an-explainer-video/",
+    "/motion-graphics-vs-animation/"
+  ],
+  "processImages": [
+    {
+      "image": "/process/02-script-writing.webp",
+      "alt": "Script page with highlighted lines and a pen"
+    },
+    {
+      "image": "/process/03-storyboard-design.webp",
+      "alt": "Storyboard grid of six sketched frames, one coloured in"
+    },
+    {
+      "image": "/process/3d-01-character-design.webp",
+      "alt": "Character turnaround: the same figure from the front, side and back"
+    },
+    {
+      "image": "/process/3d-02-modelling.webp",
+      "alt": "Wireframe cube mesh with vertices and one selected face"
+    },
+    {
+      "image": "/process/3d-03-texturing.webp",
+      "alt": "Sphere wrapped in a checker texture beside a grid of material swatches"
+    },
+    {
+      "image": "/process/3d-04-rigging.webp",
+      "alt": "Jointed character skeleton with a control circle on one hand"
+    },
+    {
+      "image": "/process/3d-05-lighting.webp",
+      "alt": "Spotlight shining on a shaded sphere inside a render frame"
+    },
+    {
+      "image": "/process/05-final-delivery.webp",
+      "alt": "Video file flying out of a folder, format tags and a check badge"
+    }
+  ],
+  "faqFromSchema": true,
+  "blocks": {
+    "uses": {
+      "id": "our-3d-work",
+      "rows": [
+        {
+          "name": "SYYX",
+          "href": "/animation-portfolio/",
+          "cta": "See the full portfolio →",
+          "headline": "SYYX",
+          "story": "Rigged human characters moving through a sci-fi interior. Blocking, camera work and performance animation for a narrative sequence.",
+          "badge": "3D character animation",
+          "stats": [
+            {
+              "value": "In-house",
+              "label": "modelled, rigged, lit and rendered"
+            },
+            {
+              "value": "Narrative",
+              "label": "sequence"
+            }
+          ],
+          "bullets": [
+            "Rigged human characters",
+            "Blocking, camera work and performance animation"
+          ],
+          "poster": "/video/3D-Animation-poster.webp",
+          "posterAlt": "SYYX: 3D character animation by Magic Motion Studio",
+          "preview": "/video/3D-Animation-preview.mp4"
+        },
+        {
+          "name": "Kids Cartoon",
+          "href": "/animation-portfolio/",
+          "cta": "See the full portfolio →",
+          "headline": "Kids Cartoon",
+          "story": "Stylised animal character in a sculpted ice cave environment. Readable silhouette and exaggerated performance built for a young audience.",
+          "badge": "Kids and family 3D",
+          "stats": [
+            {
+              "value": "In-house",
+              "label": "modelled, rigged, lit and rendered"
+            },
+            {
+              "value": "Kids",
+              "label": "built for a young audience"
+            }
+          ],
+          "bullets": [
+            "Stylised animal character, sculpted ice cave",
+            "Readable silhouette, exaggerated performance"
+          ],
+          "poster": "/wall/stills/3d-ice-cave.webp",
+          "posterAlt": "Kids Cartoon: Kids and family 3D by Magic Motion Studio"
+        },
+        {
+          "name": "Forest Sequence",
+          "href": "/animation-portfolio/",
+          "cta": "See the full portfolio →",
+          "headline": "Forest Sequence",
+          "story": "Character animation through a dense natural environment. Foliage scattering, depth of field and atmospheric lighting carry the shot.",
+          "badge": "Environment and character",
+          "stats": [
+            {
+              "value": "In-house",
+              "label": "modelled, rigged, lit and rendered"
+            },
+            {
+              "value": "Environment",
+              "label": "and character"
+            }
+          ],
+          "bullets": [
+            "Foliage scattering and depth of field",
+            "Atmospheric lighting"
+          ],
+          "poster": "/wall/stills/3d-forest-bear.webp",
+          "posterAlt": "Forest Sequence: Environment and character by Magic Motion Studio"
+        },
+        {
+          "name": "Kids Series Sequence",
+          "href": "/animation-portfolio/",
+          "cta": "See the full portfolio →",
+          "headline": "Kids Series Sequence",
+          "story": "Episodic children's 3D animation. Rigs and environments built for reuse so later episodes cost a fraction of the first.",
+          "badge": "Series production",
+          "stats": [
+            {
+              "value": "In-house",
+              "label": "modelled, rigged, lit and rendered"
+            },
+            {
+              "value": "Episodic",
+              "label": "children's 3D animation"
+            }
+          ],
+          "bullets": [
+            "Rigs and environments built for reuse",
+            "Later episodes cost a fraction of the first"
+          ],
+          "poster": "/video/3d-reel-final-poster.webp",
+          "posterAlt": "Kids Series Sequence: Series production by Magic Motion Studio",
+          "preview": "/video/3d-reel-final-preview.mp4"
+        }
+      ]
+    },
+    "what": {
+      "section": 2,
+      "tone": "white",
+      "stack": "panel",
+      "carousel": true,
+      "teaser": 2
+    },
+    "content2": {
+      "section": 3,
+      "tone": "white",
+      "stack": "blue",
+      "carousel": true,
+      "teaser": 2
+    },
+    "content6": {
+      "section": 8,
+      "tone": "panel",
+      "three": {
+        "kind": "stack"
+      }
+    },
+    "content4": {
+      "section": 5,
+      "tone": "ink",
+      "three": {
+        "kind": "dimension",
+        "merge": "content5",
+        "media": {
+          "image": "/video/3d-reel-final-poster.webp",
+          "alt": "3D animation by Magic Motion Studio: a character in a ship's cabin, rendered and lit",
+          "w": 1280,
+          "h": 720,
+          "video": "/video/3d-reel-final-preview.mp4"
+        },
+        "tail": false
+      }
+    },
+    "content5": {
+      "section": 6,
+      "tone": "white",
+      "carousel": true
+    },
+    "content3": {
+      "section": 4,
+      "tone": "white",
+      "three": {
+        "kind": "perform",
+        "media": {
+          "image": "/video/3D-Animation-poster.webp",
+          "alt": "SYYX: rigged human characters moving through an interior, 3D animation by Magic Motion Studio",
+          "w": 1280,
+          "h": 720,
+          "video": "/video/3D-Animation-preview.mp4",
+          "caption": "SYYX: rigged human characters moving through an interior."
+        },
+        "timeline": false
+      }
+    },
+    "content7": {
+      "section": 9,
+      "tone": "panel",
+      "three": {
+        "kind": "cost",
+        "lowers": [
+          "Existing assets",
+          "Reuse across a series"
+        ]
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "uses",
+    "what",
+    "content2",
+    "content4",
+    "content6",
+    "process",
+    "content7",
+    "faq",
+    "reviews",
+    "cta"
+  ],
+  "edits": [
+    {
+      "find": "<div><div><div><svg><path></path><circle></circle><path></path></svg></div><h3>Dedicated technical director</h3><p>Every project gets a Technical Director and Project Manager overseeing the team from script through final render.</p></div><div><div><svg><circle></circle><path></path></svg></div><h3>On time, every time</h3><p>Timelines are written into the contract and treated as commitments, not estimates.</p></div><div><div><svg><path></path></svg></div><h3>End-to-end in-house</h3><p>Modelling, rigging, animation, lighting, rendering and compositing all happen internally. Nothing is handed to a subcontractor.</p></div><div><div><svg><rect width=\"18\" height=\"11\"></rect><path></path></svg></div><h3>Full file ownership</h3><p>Rendered files plus models, rigs and scene files transfer to you on final payment. No licensing fees, ever.</p></div></div>",
+      "replace": "",
+      "note": "Owner 2026-12-02: removed from the 3D page (Studio expertise feature cards: technical director, on time, in-house, file ownership)"
+    },
+    {
+      "find": "<div><div><div>Your happiness, our guarantee.</div><p>We review at every stage of production and will not finalise the video until every detail meets your approval.</p></div><a href=\"/contact/\">Start a Project <svg><path></path></svg></a></div>",
+      "replace": "",
+      "note": "Owner 2026-12-02: removed from the 3D page (\"Your happiness, our guarantee.\" + Start a Project)"
+    },
+    {
+      "find": "<div><p>Because those variables swing so widely, we quote every 3D project individually and send it <strong>within 24 hours</strong> of your brief. For a sense of published pricing, compare our <a href=\"/explainer-video-pricing/\">explainer video pricing</a>.</p><a href=\"/contact/\">Get a 3D Quote <svg><path></path></svg></a></div>",
+      "replace": "",
+      "note": "Owner 2026-12-02: removed from the 3D page (\"Because those variables swing…\" + Get a 3D Quote)"
+    },
+    {
+      "find": "with full commercial rights and source files included.",
+      "replace": "with full commercial rights; source files on request for an additional fee.",
+      "note": "Owner plan 2026-11-20 (approved patterns): source files on request for an additional fee (hero + og:description stays live: head untouched)"
+    },
+    {
+      "find": "Project source files, including models, rigs and scene files, are available so your animation",
+      "replace": "Project source files, including models, rigs and scene files, are available on request for an additional fee, so your animation",
+      "note": "Owner plan 2026-11-20 (approved patterns): source files on request for an additional fee (FAQ + schema)"
+    },
+    {
+      "find": "<div><div><div>1,000<span>+</span></div><div>Videos delivered</div></div><div><div>10<span>+</span></div><div>Years in production</div></div><div><div>50<span>+</span></div><div>Industries served</div></div><div><div>100<span>%</span></div><div>In-house 3D team</div></div></div>",
+      "replace": "",
+      "note": "Owner 2026-11-18 clean hero: hero stat row removed (the trust band carries the verified stats)"
+    },
+    {
+      "find": "<div><a href=\"/contact/\">Start Your 3D Project <svg><path></path></svg></a><a href=\"https://calendly.com/masoodusman04/30min\" target=\"_blank\" rel=\"noopener\">Book a Free Call</a></div><div><span>1,000+ videos delivered</span><span>In-house 3D team</span><span>Full commercial rights</span><span>Source files included</span></div>",
+      "replace": "",
+      "note": "Owner 2026-11-18: same design as SaaS: slim closing (heading, intro, form); repeated links, ticks and cards removed"
+    },
+    {
+      "find": "<p>A 3D explainer video lets a camera move around an object, cut inside it, and show a mechanism working. For hardware, packaging, devices and anything with moving parts, that is the difference between a viewer understanding the product and merely being told about it.</p>",
+      "replace": "",
+      "note": "Owner 2026-12-02: \"A 3D explainer video lets a camera move…\" and \"Done well…\" removed (were behind Read more); the software/service line stays"
+    },
+    {
+      "find": "<p>Done well, the product is the hero, a brand character gives it personality, and the camera does work that a 2D version would have to explain in words.</p>",
+      "replace": "",
+      "note": "Owner 2026-12-02: \"A 3D explainer video lets a camera move…\" and \"Done well…\" removed (were behind Read more); the software/service line stays"
+    }
+  ],
+  "trustLabel": "",
+  "skip": [
+    "content3",
+    "content5"
+  ],
+  "relatedHeading": "Related articles",
+  "heroStyle": "home"
+}

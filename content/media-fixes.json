@@ -1,0 +1,37 @@
+{
+  "_about": "Batch B-FIX (owner, 2026-11-24): media URLs in the imported live copy and structured data that will not exist after the domain switch, because the new site serves every upload from its own public/ and WordPress is gone. Applied by lib/schema.ts (structured data) and lib/render.ts (live copy). Logged in content/changes.md; parity rules in baseline/approved-diffs.json. Checked by `npm run uploads`.",
+
+  "_replaceUrl": "Dead on live WordPress too (checked 2026-11-24): a 404 in a schema logo/image field, not a visible image. Each is repointed at a file that exists in public/. Matched as a substring, so an absolute live URL keeps its origin.",
+  "replaceUrl": {
+    "/wp-content/uploads/mms-logo.png": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "/wp-content/uploads/logo.png": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "/wp-content/uploads/2024/01/magic-motion-studio-logo.png": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "/wp-content/uploads/2023/07/magic-motion-studio-logo.svg": "/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
+    "/wp-content/uploads/animation-video-cost-guide-2026.jpg": "/wp-content/uploads/2026/05/2d-animated-mascot-character-childrens-animation-magic-motion-studio.jpg",
+    "/wp-content/uploads/explainer-video-cost.jpg": "/blog/explainer-video-pricing.webp",
+    "/wp-content/uploads/how-long-explainer-video.jpg": "/blog/explainer-video-length.webp",
+    "/wp-content/uploads/2026/06/homes-by-westbay-mortgage-tips-animation-scene-01-magic-motion-studio.jpg": "/wp-content/uploads/2026/07/HOMES-BY-WESTBAY-EXPLAINER-1024x575.png"
+  },
+
+  "_dropVideoObject": "A VideoObject whose contentUrl is one of these is removed from the page's structured data: the file is not in public/ and there is no YouTube upload to point at (content/youtube-uploads.md). The 8 enter-tech episodes 404 on live today as well.",
+  "dropVideoObject": [
+    "/wp-content/uploads/2024/03/EP-01.mp4",
+    "/wp-content/uploads/2024/03/Japan-Style-Anime.mp4",
+    "/wp-content/uploads/2024/03/Story-animation-Final.mp4",
+    "/wp-content/uploads/2024/03/videoplayback_3.mp4",
+    "/wp-content/uploads/2025/12/Meme4_Animation-1223.mp4",
+    "/wp-content/uploads/2026/06/enter-tech-artificial-intelligence-educational-animation-magic-motion-studio.mp4",
+    "/wp-content/uploads/2026/06/enter-tech-coding-educational-animation-magic-motion-studio.mp4",
+    "/wp-content/uploads/2026/06/enter-tech-cybersecurity-educational-animation-magic-motion-studio.mp4",
+    "/wp-content/uploads/2026/06/enter-tech-data-analytics-educational-animation-magic-motion-studio.mp4",
+    "/wp-content/uploads/2026/06/enter-tech-educational-animation-series-introduction-magic-motion-studio.mp4",
+    "/wp-content/uploads/2026/06/enter-tech-game-design-educational-animation-magic-motion-studio.mp4",
+    "/wp-content/uploads/2026/06/enter-tech-software-development-educational-animation-magic-motion-studio.mp4",
+    "/wp-content/uploads/2026/06/enter-tech-ux-design-educational-animation-magic-motion-studio.mp4"
+  ],
+
+  "_uploadToYouTube": "An <iframe> in live copy pointing straight at an uploaded video file: the same video on YouTube, so the click-to-play facade replaces it (lib/render.ts uploadEmbeds, then ytFacade). IDs from content/youtube-uploads.md.",
+  "uploadToYouTube": {
+    "/wp-content/uploads/2026/06/beebot-session1-animation.mp4": "xNGYuMAsJ7k"
+  }
+}

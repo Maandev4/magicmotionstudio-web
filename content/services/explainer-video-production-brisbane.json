@@ -1,0 +1,226 @@
+{
+  "variant": "live",
+  "pricingCategory": "explainer",
+  "preselect": "Explainer",
+  "wall": [
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/bitzer-720.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "INCO Academy",
+      "poster": "/wall/stills/inco-presenter.webp",
+      "youtube": "qxxNJQgj1L8"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-backpack.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-pair.webp",
+      "youtube": "tF6wMh8M2Bw"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/stills/bitzer-house.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-island.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard-2.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-closeup.webp",
+      "youtube": "tF6wMh8M2Bw"
+    }
+  ],
+  "workRows": [
+    "bitzer-ag",
+    "enter-tech",
+    "llc-booster",
+    "homes-by-westbay",
+    "bee-bot"
+  ],
+  "related": [
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
+  ],
+  "processImages": [],
+  "sections": {
+    "hero": 0,
+    "process": -1,
+    "faq": 4,
+    "decor": []
+  },
+  "blocks": {
+    "what": {
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "content3": {
+      "tone": "ink",
+      "intro": "sentence"
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "changes",
+    "work",
+    "pricing",
+    "reviews",
+    "band",
+    "what",
+    "content3",
+    "faq"
+  ],
+  "closing": "cta",
+  "edits": [
+    {
+      "find": "The timeline is structured as follows: brief review and script writing in Days 1 to 3; script revisions and sign-off in Days 3 to 4; storyboard design in Days 4 to 6; storyboard approval in Days 6 to 7; animation production in Days 7 to 12; final audio mix and colour grade in Days 12 to 13; and final delivery on Day 14.",
+      "replace": "The timeline is structured as follows: brief review and script writing to 3; script revisions and sign-off to 4; storyboard design to 6; storyboard approval to 7; animation production to 12; final audio mix and colour grade to 13; and final delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "This remote model is what allows us to deliver a professional explainer video in 14 business days at a price point that studio-based local Brisbane video production companies cannot match.",
+      "replace": "This remote model is what allows us to deliver a professional explainer video in 3 to 4 weeks at a price point that studio-based local Brisbane video production companies cannot match.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 business days from brief to final file, including script, voiceover, animation, and all-format cuts, faster than any Sydney-based studio quotes.",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from brief to final file, including script, voiceover, animation, and all-format cuts, faster than any Sydney-based studio quotes.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Script, voiceover, animation, and all-format cuts delivered in 14 business days with pricing published at magicmotionstudio.com/explainer-video-pricing/.",
+      "replace": "Script, voiceover, animation, and all-format cuts delivered in 3 to 4 weeks with pricing published at magicmotionstudio.com/explainer-video-pricing/.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Our standard Brisbane explainer video production runs over 14 business days from the date your brief is approved.",
+      "replace": "Our standard Brisbane explainer video production runs over 3 to 4 weeks from the date your brief is approved.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Magic Motion Studio produces custom 2D animated explainer videos with full delivery in 14 business days.",
+      "replace": "Magic Motion Studio produces custom 2D animated explainer videos with full delivery in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Delivery in 14 business days with pricing published at magicmotionstudio.com/explainer-video-pricing/.",
+      "replace": "Delivery in 3 to 4 weeks with pricing published at magicmotionstudio.com/explainer-video-pricing/.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Magic Motion Studio publishes pricing upfront and guarantees 14-day delivery.",
+      "replace": "Magic Motion Studio publishes pricing upfront and guarantees 3 to 4 week delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Explainer Video Production Brisbane| Proven 14-Day Delivery",
+      "replace": "Explainer Video Production Brisbane| Proven 3 to 4 Week Delivery",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "14-day delivery from approved brief.",
+      "replace": "3 to 4 week delivery from approved brief.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Fixed 14-Day Production Timeline",
+      "replace": "Fixed 3 to 4 Week Production Timeline",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Delivered in 14 business days.",
+      "replace": "Delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "All three delivered on Day 14.",
+      "replace": "All three delivered.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Storyboard signed off Day 6.",
+      "replace": "Storyboard signed off.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Animation complete Day 12.",
+      "replace": "Animation complete.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Script approved Day 3.",
+      "replace": "Script approved.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Final delivery Day 14.",
+      "replace": "Final delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14-day turnaround.",
+      "replace": "3 to 4 week turnaround.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14 business days.",
+      "replace": "3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Rush delivery in 7 business days is available as an add-on. ",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R1: no rush offer"
+    },
+    {
+      "find": "starts at AU$1,500 for a 60-second custom 2D animated video",
+      "replace": "starts at AU$3,950 for a 60-second custom 2D animated video",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R5: only the approved price (Launch $2,500); Owner 2026-11-22 (AUD on the AU city pages): the published Australian prices are AU$3,950 (Launch) and AU$7,900 (Growth) (body + FAQ schema)"
+    },
+    {
+      "find": ", faster than any Sydney-based studio quotes.",
+      "replace": ".",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R6: unverifiable speed claim removed"
+    },
+    {
+      "find": "guarantees 3 to 4 week delivery",
+      "replace": "confirms 3 to 4 week delivery",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
+    }
+  ],
+  "currency": "AUD",
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles",
+  "skip": [
+    "content2"
+  ],
+  "cleanHero": true,
+  "heroStyle": "home"
+}

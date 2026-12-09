@@ -50,3 +50,17 @@ projects-src/*
 *.sql.gz
 baseline/*.raw/
 baseline/_originals/
+shots/
+.next-prod/
+
+# Local credentials (Search Console service-account key etc.): never commit
+.secrets/
+
+# local review screenshots
+/review/
+
+# Local measurement builds (NEXT_DIST_DIR): never commit
+.next-prod/
+.next-base/
+.next-*/
+baseline/design-lock/diff-*

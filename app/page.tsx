@@ -1,103 +1,225 @@
-import Image from "next/image";
+import Link from "next/link";
+import { getHome } from "@/lib/home";
+import { toMetadata } from "@/lib/seo";
+import site from "@/content/site.json";
+import copy from "@/content/copy/home.json";
+import { WorkRows } from "@/components/home/WorkRows";
+import { Hero } from "@/components/home/Hero";
+import { ProofBand } from "@/components/home/ProofBand";
+import { ReelSelector, type ReelService } from "@/components/home/ReelSelector";
+import { MakingOf } from "@/components/home/MakingOf";
+import { BlogFeature } from "@/components/home/BlogFeature";
+import { HomeReviews } from "@/components/reviews/HomeReviews";
+import { RevealHeading } from "@/components/RevealHeading";
+import { homeWorkRows } from "@/lib/homeWork";
+import { QuotePanel } from "@/components/QuotePanel";
+import { StickyCta } from "@/components/StickyCta";
+import { PrimaryCta } from "@/components/Button";
+import { stripHeldClaims } from "@/lib/render";
+import * as cheerio from "cheerio";
+import { jsonLd, pageSchema } from "@/lib/schema";
+
+export const dynamic = "force-static";
+export function generateMetadata() {
+  return toMetadata(getHome().doc);
+}
+
+// Reel Selector media: the most commercial approved clip per service, captioned with the real project.
+const CLIP: Record<string, { clip: string; caption: string; tone: string }> = {
+  "/explainer-video-production/": { clip: "bitzer-ag-business", caption: "Bitzer AG · 2D explainer for a plumbing and renovation company", tone: "#78d8d8" },
+  "/anime-animation-studio/": { clip: "bitbrawl-final", caption: "BitBrawl · anime fight scene for a game launch", tone: "#080818" },
+  "/2d-animation-studio/": { clip: "beebot-session1-animation", caption: "Bee-Bot · educational 2D series", tone: "#58b8e8" },
+  "/motion-graphics-services/": { clip: "Video-05_Software-Development_V3", caption: "Enter Tech for INCO Academy · IT careers series", tone: "#182848" },
+  "/3d-animation/": { clip: "3d-reel-final", caption: "3D character animation reel", tone: "#884828" },
+};
+const REEL: ReelService[] = copy.whatWeDo.items.map((i) => ({ title: i.title, href: i.href, body: i.body, ...CLIP[i.href] }));
+
+const Accent = ({ children }: { children: React.ReactNode }) => (
+  <span className="font-serif font-normal italic text-pink">{children}</span>
+);
+const H2 = ({
+  a,
+  b,
+  className = "",
+}: {
+  a: string;
+  b?: string;
+  className?: string;
+}) => <RevealHeading a={a} b={b} className={className} />;
+const Sub = ({
+  children,
+  className = "",
+}: {
+  children: React.ReactNode;
+  className?: string;
+}) => (
+  <p
+    className={`mt-4 max-w-[56ch] text-lg leading-relaxed text-muted ${className}`}
+  >
+    {children}
+  </p>
+);
 
 export default function Home() {
+  const h = getHome();
+  const workRows = homeWorkRows();
+  // Order set by owner 2026-11-09; every other project lives on /animation-portfolio/.
+  // Held claim (owner, 2026-11-02): drop the FAQ paragraph citing "96%" until a source is confirmed.
+  const faq = h.faq.items.map((f) => ({ ...f, a: stripHeldClaims(f.a) }));
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((f) => {
+      const $ = cheerio.load(f.a, null, false);
+      const text = $("p").toArray().map((p) => $(p).text().replace(/\s+/g, " ").trim()).join(" ");
+      return { "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text } };
+    }),
+  };
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    // One yellow on the homepage (owner 2026-11-04): re-point the older gold (#FFC42F) and star colour to lemon
+    // for everything rendered by this page (incl. QuotePanel + StickyCta). Other pages keep the token as is.
+    <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
+      {/* 1. Hero (opening shot) */}
+      <Hero reel={h.work.reel} reelTitle={h.work.reelTitle} />
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+      {/* 2. Proof Band (stage, rounded top edge over the paper hero) */}
+      <ProofBand eyebrow="Trusted by startups, product teams and educators across the US" />
+
+      {/* 3. Work: ink section, pinned heading, 3-column case rows (owner brief 2026-11-04) */}
+      <WorkRows
+        rows={workRows}
+        heading={
+          <h2>
+            Work that <span className="font-serif text-[#fff259]">did a job.</span>
+          </h2>
+        }
+      />
+
+      {/* Mid-page CTA strip after Work (owner 2026-11-04; the only extra CTA). */}
+      <section aria-label="Get a price" className="bg-[var(--color-lemon)] text-ink">
+        <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-5 px-4 py-9 text-center sm:flex-row sm:px-8 sm:text-left lg:py-10">
+          <p className="font-[family-name:var(--font-display)] text-[28px] font-black tracking-[-0.025em] lg:text-[36px]">Want a video like these?</p>
+          <div className="flex w-full flex-col items-center gap-3 sm:w-auto sm:flex-row sm:gap-6">
+            <Link href="/animation-portfolio/" className="order-last inline-flex min-h-11 items-center font-[family-name:var(--font-display)] font-bold underline underline-offset-4 sm:order-none">
+              See all work <span aria-hidden className="ml-1.5">→</span>
+            </Link>
+            <a
+            href="#book"
+            className="inline-flex min-h-[52px] w-full items-center justify-center rounded-full bg-ink px-8 font-[family-name:var(--font-display)] text-[18px] font-bold text-white transition hover:bg-ink-2 sm:w-auto"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
+            Get a price in 24h <span aria-hidden className="ml-2">→</span>
           </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+      </section>
+
+      {/* 5. Reel Selector + Industries (white, ink text; owner 2026-11-04) */}
+      <ReelSelector
+        items={REEL}
+        heading={
+          <h2 className="text-[clamp(40px,4.6vw,64px)] font-semibold leading-[1.02] tracking-[-0.04em]">
+            What we <span className="font-serif font-normal italic text-pink">make</span>
+          </h2>
+        }
+        after={
+          <>
+            <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4">
+              <PrimaryCta />
+              <Link href="/explainer-video-pricing/" className="uline inline-flex min-h-11 items-center text-[15px] text-muted hover:text-ink">
+                Explainer, 2D and motion prices are published; anime and 3D are quoted per project. See pricing →
+              </Link>
+            </div>
+            <nav aria-label="Industries" className="mt-16 border-t border-line-3 pt-10">
+              <p className="text-[clamp(24px,2.6vw,36px)] font-semibold leading-snug tracking-[-0.02em]">
+                <span className="mr-3 font-serif font-normal italic text-muted">Built for</span>
+                {/* One industry per line on phones, with no separators, so a "·" can never end a line
+                    ("Healthcare & MedTech ·"). One line with separators from 640px up (owner, 2026-11-24). */}
+                {h.industries.items.map((c, i) => (
+                  <span key={c.title} className="block sm:inline">
+                    <Link href={c.href!} className="uline inline-block py-1 hover:text-pink-ink">
+                      {c.title}
+                    </Link>
+                    {i < h.industries.items.length - 1 && <span aria-hidden className="mx-3 hidden text-muted sm:inline">·</span>}
+                  </span>
+                ))}
+              </p>
+            </nav>
+          </>
+        }
+      />
+
+      {/* 7. Process as a story: "The making of your film" */}
+      <MakingOf
+        heading={
+          <>
+            <H2 a="The making of" b="your film." />
+            <Sub>
+              {copy.process.h2} {copy.process.h2Accent}
+            </Sub>
+          </>
+        }
+        cta={<PrimaryCta />}
+      />
+
+      {/* 8. Reviews (live reviews, verbatim): the locked testimonial design (components/reviews/ReviewsSection). */}
+      <HomeReviews />
+
+      {/* 9. FAQ (answers in the DOM) */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqSchema)} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(pageSchema(h.doc, ["FAQPage", "Question", "Answer"]))} />
+      <section className="mx-auto max-w-[960px] px-4 py-16 [contain-intrinsic-size:auto_1050px] [content-visibility:auto] sm:px-8 lg:py-20">
+        <H2 a={copy.faq.h2} b={copy.faq.h2Accent} className="text-center" />
+        {(() => {
+          // Top 5 buyer questions visible (cost, timeline, ownership, revisions, getting started); the rest stay in the
+          // HTML behind "More questions" (owner 2026-11-04). Answers are the live copy, unchanged.
+          const TOP = [1, 3, 5, 8, 9];
+          const item = (f: (typeof faq)[number]) => (
+            <details key={f.q} className="group rounded-2xl border border-line bg-panel">
+              <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-5 px-6 py-5 text-lg font-medium [&::-webkit-details-marker]:hidden">
+                <h3>{f.q}</h3>
+                <span aria-hidden className="text-faint transition group-open:rotate-45">
+                  +
+                </span>
+              </summary>
+              <div className="prose-live px-6 pb-5 text-base leading-relaxed text-muted" dangerouslySetInnerHTML={{ __html: f.a }} />
+            </details>
+          );
+          const top = TOP.map((i) => faq[i]).filter(Boolean);
+          const rest = faq.filter((_, i) => !TOP.includes(i));
+          return (
+            <div className="mt-10 flex flex-col gap-3">
+              {top.map(item)}
+              {rest.length > 0 && (
+                <details className="group/more mt-2">
+                  <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 self-start font-[family-name:var(--font-display)] font-bold underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden">
+                    More questions ({rest.length})
+                    <span aria-hidden className="transition group-open/more:rotate-45">+</span>
+                  </summary>
+                  <div className="mt-3 flex flex-col gap-3">{rest.map(item)}</div>
+                </details>
+              )}
+            </div>
+          );
+        })()}
+      </section>
+
+      {/* 10. Blog feature */}
+      <BlogFeature allHref={h.blog.all.href} />
+
+      {/* Closing: booking stage (runs into the stage footer) */}
+      <section id="book" className="stage stage-glow stage-in [--gx:50%] [--gy:100%]">
+        <div className="mx-auto max-w-[1200px] px-4 py-14 sm:px-8 lg:py-16">
+          <h2 className="text-center text-[clamp(38px,4.4vw,64px)] font-semibold tracking-[-0.04em]">
+            {copy.book.h2} <Accent>{copy.book.h2Accent}</Accent>
+          </h2>
+          <p className="mx-auto mt-4 max-w-[60ch] text-center text-[17px] text-on-stage-muted">
+            {copy.book.sub}
+          </p>
+          <QuotePanel calendly={site.calendly} proof needs={["Explainer", "Anime", "2D animation", "Not sure"]} submitLabel="Get my price" marks="ink" heard={false} guarantees={["Full rights to your video", "3 revision rounds", "3–4 weeks, brief to final", "One team, no handoffs"]} />
+        </div>
+      </section>
+
+      <StickyCta />
     </div>
   );
 }

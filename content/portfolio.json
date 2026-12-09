@@ -1,0 +1,126 @@
+{
+  "_about": "Portfolio grid items without a case study page (owner 2026-11-19: all work is MMS's own; anime clips without client names). youtube is filled in after the owner uploads the full videos (content/youtube-uploads.md); until then the card plays the 7 s preview.",
+  "items": [
+    {
+      "title": "Anime short film: a period fantasy drama",
+      "poster": "/video/anime-period-fantasy-short-poster.webp",
+      "posterSm": "/video/anime-period-fantasy-short-poster-sm.webp",
+      "preview": "/video/anime-period-fantasy-short-preview.mp4",
+      "youtube": "",
+      "duration": "9:46",
+      "tags": [
+        "Anime"
+      ],
+      "alt": "Anime short film: an old house interior at night, seen from the ceiling"
+    },
+    {
+      "title": "Anime: historical ensemble scene",
+      "poster": "/video/anime-historical-ensemble-poster.webp",
+      "posterSm": "/video/anime-historical-ensemble-poster-sm.webp",
+      "preview": "/video/anime-historical-ensemble-preview.mp4",
+      "youtube": "",
+      "duration": "1:39",
+      "tags": [
+        "Anime"
+      ],
+      "alt": "Anime: a large family group portrait in period costume"
+    },
+    {
+      "title": "Anime process: a violin scene from rough to final",
+      "poster": "/video/anime-violin-scene-process-poster.webp",
+      "posterSm": "/video/anime-violin-scene-process-poster-sm.webp",
+      "preview": "/video/anime-violin-scene-process-preview.mp4",
+      "youtube": "",
+      "duration": "1:37",
+      "tags": [
+        "Anime"
+      ],
+      "alt": "Anime production breakdown: rough animation of two girls with a violin"
+    },
+    {
+      "title": "Anime: city in flames",
+      "poster": "/video/anime-city-in-flames-poster.webp",
+      "posterSm": "/video/anime-city-in-flames-poster-sm.webp",
+      "preview": "/video/anime-city-in-flames-preview.mp4",
+      "youtube": "",
+      "duration": "0:20",
+      "tags": [
+        "Anime"
+      ],
+      "alt": "Anime: a girl's face over a burning night city"
+    },
+    {
+      "title": "Anime: reaching for the stars",
+      "poster": "/video/anime-constellation-poster.webp",
+      "posterSm": "/video/anime-constellation-poster-sm.webp",
+      "preview": "/video/anime-constellation-preview.mp4",
+      "youtube": "",
+      "duration": "0:31",
+      "tags": [
+        "Anime"
+      ],
+      "alt": "Anime: a girl on a rock tracing a constellation in the night sky"
+    },
+    {
+      "title": "Anime: future city",
+      "poster": "/video/anime-future-city-poster.webp",
+      "posterSm": "/video/anime-future-city-poster-sm.webp",
+      "preview": "/video/anime-future-city-preview.mp4",
+      "youtube": "",
+      "duration": "2:02",
+      "tags": [
+        "Anime"
+      ],
+      "alt": "Anime: a cyclist crossing a bridge above a misty forest"
+    },
+    {
+      "title": "Anime: runner, dragonfly and shadow",
+      "poster": "/video/anime-runner-and-dragonfly-poster.webp",
+      "posterSm": "/video/anime-runner-and-dragonfly-poster-sm.webp",
+      "preview": "/video/anime-runner-and-dragonfly-preview.mp4",
+      "youtube": "",
+      "duration": "0:56",
+      "tags": [
+        "Anime"
+      ],
+      "alt": "Anime: a dark close-up of a sleeping boy at night"
+    },
+    {
+      "title": "Anime: neon city chase",
+      "poster": "/video/anime-neon-city-poster.webp",
+      "posterSm": "/video/anime-neon-city-poster-sm.webp",
+      "preview": "/video/anime-neon-city-preview.mp4",
+      "youtube": "",
+      "duration": "0:54",
+      "tags": [
+        "Anime"
+      ],
+      "alt": "Anime: riders on a motorbike and a sports car on a neon city highway"
+    },
+    {
+      "title": "3D animation reel",
+      "tags": [
+        "3D"
+      ],
+      "poster": "/video/3D-Animation-poster.webp",
+      "posterSm": "/video/3D-Animation-poster-sm.webp",
+      "preview": "/video/3D-Animation-preview.mp4",
+      "youtube": "S6VMDkNB4bI",
+      "duration": "",
+      "alt": "3D animation reel by Magic Motion Studio"
+    },
+    {
+      "title": "Lobee Learning: kids education series",
+      "tags": [
+        "2D",
+        "Education"
+      ],
+      "poster": "/video/lobee-video-01-poster.webp",
+      "posterSm": "/video/lobee-video-01-poster-sm.webp",
+      "preview": "/video/lobee-video-01-preview.mp4",
+      "youtube": "",
+      "duration": "",
+      "alt": "Lobee Learning episode 1: scientist and kids in a space lab"
+    }
+  ]
+}

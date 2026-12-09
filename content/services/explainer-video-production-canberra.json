@@ -1,0 +1,257 @@
+{
+  "variant": "live",
+  "pricingCategory": "explainer",
+  "preselect": "Explainer",
+  "wall": [
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/bitzer-720.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "INCO Academy",
+      "poster": "/wall/stills/inco-presenter.webp",
+      "youtube": "qxxNJQgj1L8"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-backpack.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-pair.webp",
+      "youtube": "tF6wMh8M2Bw"
+    },
+    {
+      "name": "BitBrawl",
+      "poster": "/wall/stills/bitbrawl-mech.webp",
+      "youtube": "mxRJSxHpsD4"
+    },
+    {
+      "name": "Bitzer AG",
+      "poster": "/wall/stills/bitzer-house.webp",
+      "youtube": "tHPLhVwOXhg"
+    },
+    {
+      "name": "Bee-Bot",
+      "poster": "/wall/stills/beebot-island.webp",
+      "youtube": "xNGYuMAsJ7k"
+    },
+    {
+      "name": "LLC Booster",
+      "poster": "/wall/stills/llc-dashboard-2.webp",
+      "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+    },
+    {
+      "name": "Larry N' Leonard",
+      "poster": "/wall/stills/larry-closeup.webp",
+      "youtube": "tF6wMh8M2Bw"
+    }
+  ],
+  "workRows": [
+    "bitzer-ag",
+    "enter-tech",
+    "llc-booster",
+    "homes-by-westbay",
+    "bee-bot"
+  ],
+  "related": [
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
+  ],
+  "processImages": [
+    {
+      "image": "/process/01-strategy-call.webp",
+      "alt": "Video call window, two speech bubbles and a bullseye target"
+    },
+    {
+      "image": "/process/02-script-writing.webp",
+      "alt": "Script page with highlighted lines and a pen"
+    },
+    {
+      "image": "/process/03-storyboard-design.webp",
+      "alt": "Storyboard grid of six sketched frames, one coloured in"
+    },
+    {
+      "image": "/process/03-storyboard-design.webp",
+      "alt": "Storyboard grid of six sketched frames, one coloured in"
+    },
+    {
+      "image": "/process/04-animation-sound.webp",
+      "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+    },
+    {
+      "image": "/process/05-final-delivery.webp",
+      "alt": "Video file flying out of a folder, format tags and a check badge"
+    }
+  ],
+  "sections": {
+    "hero": 0,
+    "process": 4,
+    "faq": 6,
+    "decor": []
+  },
+  "blocks": {
+    "what": {
+      "tone": "panel",
+      "intro": "sentence"
+    },
+    "content3": {
+      "tone": "white",
+      "intro": "sentence"
+    },
+    "content4": {
+      "tone": "ink",
+      "intro": "sentence"
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "changes",
+    "work",
+    "pricing",
+    "process",
+    "reviews",
+    "band",
+    "what",
+    "content3",
+    "content4",
+    "faq"
+  ],
+  "closing": "cta",
+  "edits": [
+    {
+      "find": "Our Canberra explainer video production runs to a fixed 14-day timeline: script by Day 3, storyboard by Day 6, animation by Day 12, final delivery on Day 14.",
+      "replace": "Our Canberra explainer video production runs to a fixed 3 to 4 week timeline: script, storyboard, animation, final delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Your Canberra explainer video production is complete on Day 14 with no in-person meetings required throughout.",
+      "replace": "Your Canberra explainer video production is complete with no in-person meetings required throughout.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Our Canberra explainer video production timeline is 14 business days from script approval to final delivery.",
+      "replace": "Our Canberra explainer video production timeline is 3 to 4 weeks from script approval to final delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Script approved by Day 3, storyboard by Day 6, animation complete by Day 12, final delivery Day 14.",
+      "replace": "Script approved, storyboard, animation complete, final delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "From approved brief to final delivery in 14 business days, with clear sign-off at every stage.",
+      "replace": "From approved brief to final delivery in 3 to 4 weeks, with clear sign-off at every stage.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Government explainer video production follows our standard 14-day structured workflow.",
+      "replace": "Government explainer video production follows our standard 3 to 4 week structured workflow.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Magic Motion Studio delivers in 14 days from approved brief to final delivery.",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from approved brief to final delivery.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "All revision feedback collected in writing and completed by Day 12.",
+      "replace": "All revision feedback collected in writing and completed.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "All three delivered simultaneously on Day 14 with closed captions.",
+      "replace": "All three delivered simultaneously with closed captions.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Custom 2D animation, delivered in 14 business days.",
+      "replace": "Custom 2D animation, delivered in 3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14-day delivery from approved brief to final video.",
+      "replace": "3 to 4 week delivery from approved brief to final video.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Fixed 14-Day Production Timeline",
+      "replace": "Fixed 3 to 4 Week Production Timeline",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Draft for review on Day 10.",
+      "replace": "Draft for review.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Script approved by Day 3.",
+      "replace": "Script approved.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "<span>Days 13–14</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": "<span>Days 7–12</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": "<span>Days 4–6</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": "<span>Days 1–3</span>",
+      "replace": "",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: process step day label removed, the step kept"
+    },
+    {
+      "find": "14-day turnaround.",
+      "replace": "3 to 4 week turnaround.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "Approved by Day 6.",
+      "replace": "Approved.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "14 business days.",
+      "replace": "3 to 4 weeks.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "Rush timelines are available on request via <a href=\"/contact/\">/contact/</a>.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R1: no rush offer"
+    },
+    {
+      "find": "Rush timelines are available on request.",
+      "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
+      "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R1: no rush offer"
+    }
+  ],
+  "currency": "AUD",
+  "closingExtras": false,
+  "closingIntro": false,
+  "reviewStats": false,
+  "relatedHeading": "Related articles",
+  "skip": [
+    "content2"
+  ],
+  "cleanHero": true,
+  "heroStyle": "home"
+}

@@ -1,5 +1,10 @@
 # Magic Motion Studio: WordPress → Next.js migration
 
+## DESIGN LOCK (owner, 2026-12-01)
+- **`/explainer-video-production/` is the locked design reference** for the whole site.
+- **Every page must match `docs/DESIGN-LOCK.md`** (section order, backgrounds, components, widths, spacing, headings, buttons, 390px behaviour).
+- **The reference page and its components must not be changed without explicit owner approval.** `npm run gates` includes `design-lock`, a pixel diff of the reference page at 1440 and 390 against `baseline/design-lock/`; it fails on any change. Re-baseline (`npm run design-lock -- <base> --update`) only after written owner approval.
+
 You are rebuilding https://magicmotionstudio.com (WordPress + Elementor + Rank Math, theme "otaku")
 as a Next.js site. The owner's two non-negotiables:
 

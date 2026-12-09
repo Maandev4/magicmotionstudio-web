@@ -1,0 +1,107 @@
+{
+  "slug": "sweden-rock-festival",
+  "path": "/work/sweden-rock-festival/",
+  "title": "Sweden Rock Festival",
+  "industry": "entertainment",
+  "format": "2d",
+  "tags": [
+    "2D",
+    "Entertainment"
+  ],
+  "year": 2024,
+  "duration": "1:02",
+  "source": "PORT/2024-07_Par-Johansson…zip + PORT2 fk_10.15 (4K)",
+  "seo": {
+    "title": "Sweden Rock Festival Animation Case Study | Magic Motion Studio",
+    "description": "A 62-second noir action short for Sweden Rock Festival in a high-contrast graphic style: a night car chase in red and black. 4K film plus a vertical cut."
+  },
+  "summary": "A 62-second noir action short for Sweden Rock Festival in a high-contrast graphic style: a night car chase in red and black.",
+  "approach": "A graphic, two-tone visual language with character design, background paintings and shot-by-shot frames, delivered as a 4K film and a vertical cut.",
+  "metrics": [
+    {
+      "value": "1:02",
+      "label": "short film"
+    },
+    {
+      "value": "4K",
+      "label": "film + vertical cut"
+    }
+  ],
+  "quote": {
+    "text": "“Fast communication and really good animators.”",
+    "who": "Par J., Client",
+    "source": "Google review"
+  },
+  "video": {
+    "preview": "/video/noir-action-animation-preview.mp4",
+    "poster": "/video/noir-action-animation-poster.webp",
+    "durationISO": "PT1M2S",
+    "aspect": "16/9"
+  },
+  "frames": {
+    "Character design + background": [
+      {
+        "src": "/work-assets/noir-action-animation/character-design.jpg",
+        "alt": "The driver: character design, night car interior",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "/work-assets/noir-action-animation/bg-1.jpg",
+        "alt": "Background: red-sky street at dusk",
+        "w": 1920,
+        "h": 1081
+      }
+    ],
+    "Shot frames": [
+      {
+        "src": "/work-assets/noir-action-animation/002.jpg",
+        "alt": "Close-up: driver in red-lens sunglasses",
+        "w": 2000,
+        "h": 1125
+      },
+      {
+        "src": "/work-assets/noir-action-animation/005.jpg",
+        "alt": "Speedometer needle hitting max",
+        "w": 2000,
+        "h": 1125
+      },
+      {
+        "src": "/work-assets/noir-action-animation/010.jpg",
+        "alt": "Muscle car tearing down a night street",
+        "w": 2000,
+        "h": 1125
+      },
+      {
+        "src": "/work-assets/noir-action-animation/015.jpg",
+        "alt": "Driver close-up, side angle",
+        "w": 2000,
+        "h": 1125
+      },
+      {
+        "src": "/work-assets/noir-action-animation/020.jpg",
+        "alt": "Car launching past a road sign at dusk",
+        "w": 2000,
+        "h": 1125
+      },
+      {
+        "src": "/work-assets/noir-action-animation/023.jpg",
+        "alt": "Car heading down an empty road under a red sky",
+        "w": 1920,
+        "h": 1080
+      }
+    ]
+  },
+  "credits": [
+    "Character design, backgrounds, animation: Magic Motion Studio"
+  ],
+  "services": [
+    "/2d-animation-studio/",
+    "/anime-animation-studio/"
+  ],
+  "related": [
+    "/bitbrawl/",
+    "/larry-n-leonard-adult-animated-comedy-pilot/",
+    "/work/anime-style-ad/"
+  ]
+}

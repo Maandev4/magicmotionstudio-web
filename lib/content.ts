@@ -1,0 +1,82 @@
+import "server-only";
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+
+export type Section = {
+  kind: string;
+  heading?: string;
+  eyebrow?: string;
+  html: string;
+  items?: { title?: string; html: string }[];
+  faq?: { q: string; a: string }[];
+  media?: { type: string; src: string; title?: string }[];
+};
+export type Doc = {
+  path: string;
+  type: "page" | "post";
+  template: string;
+  seo: { title: string; description: string; canonical: string; robots: string; og: Record<string, string> };
+  schemaLive: unknown[];
+  h1: string;
+  h1Html: string;
+  title: string;
+  sections: Section[];
+  date: string;
+  modified: string;
+  categories: string[];
+  featuredImage?: { src: string; alt: string };
+};
+
+let cache: Map<string, Doc> | null = null;
+
+/** Space before a <br> and between adjacent inline tags, so heading words never run together in textContent. */
+export const headingSpace = (h: string) =>
+  h.replace(/(?<!\s)(<br\s*\/?>)/g, " $1").replace(/(<\/(?:span|em|strong|b|i)>)(<(?:span|em|strong|b|i)\b)/g, "$1 $2");
+
+/** All imported pages and posts, keyed by path (read once at build time). */
+export function allDocs(): Map<string, Doc> {
+  if (cache) return cache;
+  cache = new Map();
+  for (const dir of ["content/pages", "content/posts"]) {
+    const abs = join(process.cwd(), dir);
+    for (const f of readdirSync(abs)) {
+      const d = JSON.parse(readFileSync(join(abs, f), "utf8")) as Doc;
+      cache.set(d.path, d);
+    }
+  }
+  // Owner-approved page-scoped edits (content/edits.json): exact match, applied to copy and structured data, or with
+  // "in": "head" to the head tags only (title, description, OG/Twitter). The build fails if an edit stops matching.
+  type Edit = { find: string; replace: string; in?: "head" | "h1" };
+  const edits = JSON.parse(readFileSync(join(process.cwd(), "content/edits.json"), "utf8")) as Record<string, Edit[] | string>;
+  for (const [path, list] of Object.entries(edits)) {
+    if (typeof list === "string") continue;
+    const d = cache.get(path);
+    if (!d) throw new Error(`content/edits.json: no page ${path}`);
+    const hits = new Set<string>();
+    const run = (es: Edit[]) => (s: string) =>
+      es.reduce((acc, e) => {
+        if (!acc.includes(e.find)) return acc;
+        hits.add(e.find);
+        return acc.split(e.find).join(e.replace);
+      }, s);
+    const walk = (f: (s: string) => string) => (n: unknown): unknown =>
+      typeof n === "string" ? f(n) : Array.isArray(n) ? n.map(walk(f)) : n && typeof n === "object" ? Object.fromEntries(Object.entries(n).map(([k, v]) => [k, walk(f)(v)])) : n;
+    const head = run(list.filter((e) => e.in === "head"));
+    const body = run(list.filter((e) => !e.in));
+    // "in": "h1" rewrites the page H1 (owner SEO pass 2026-12-01).
+    const h1 = run(list.filter((e) => e.in === "h1"));
+    cache.set(path, { ...d, h1: list.some((e) => e.in === "h1") ? h1(d.h1Html).replace(/<[^>]+>/g, "") : d.h1, h1Html: h1(d.h1Html), seo: walk(head)(d.seo) as Doc["seo"], sections: d.sections.map((x) => ({ ...x, html: body(x.html) })), schemaLive: walk(body)(d.schemaLive) as unknown[] });
+    const stale = list.filter((e) => !hits.has(e.find));
+    if (stale.length) throw new Error(`content/edits.json ${path}: edits no longer match: ${stale.map((e) => e.find.slice(0, 60)).join(" | ")}`);
+  }
+  // Headings keep a space where a <br> or two adjacent spans split words: "explainer<br>videos" reads as
+  // "explainervideos" in textContent (what crawlers index). Visual output is unchanged (owner 2026-12-03).
+  const spaced = (html: string) => html.replace(/<(h[1-3])\b[^>]*>[\s\S]*?<\/\1>/g, headingSpace);
+  for (const [path, d] of cache) {
+    const h1Html = spaced(`<h1>${d.h1Html}</h1>`).slice(4, -5);
+    cache.set(path, { ...d, h1Html, sections: d.sections.map((x) => ({ ...x, html: spaced(x.html) })) });
+  }
+  return cache;
+}
+
+export const getDoc = (path: string) => allDocs().get(path);

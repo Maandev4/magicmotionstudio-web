@@ -13,7 +13,9 @@ function goneResponse() {
 
 export function proxy(req: NextRequest) {
   // Staging, previews and the *.vercel.app URL: basic auth on every response (fails closed if unset).
-  if (!isProduction) {
+  // Local review only: `next dev` with LOCAL_NO_AUTH=1 skips basic auth (never applies to builds or deployments).
+  const localReview = process.env.NODE_ENV === "development" && process.env.LOCAL_NO_AUTH === "1";
+  if (!isProduction && !localReview) {
     const expected = process.env.STAGING_BASIC_AUTH;
     if (!expected || req.headers.get("authorization") !== `Basic ${btoa(expected)}`) {
       return new NextResponse("Authentication required", {
@@ -25,7 +27,8 @@ export function proxy(req: NextRequest) {
 
   const { pathname, search } = req.nextUrl;
   const isFile = /\.[a-z0-9]{2,5}$/i.test(pathname);
-  if (!pathname.startsWith("/_next/") && !pathname.startsWith("/api/") && !isFile) {
+  const isDomainTypo = /^\/magicmotionstudio\.com(\/|$)/i.test(pathname);
+  if (!pathname.startsWith("/_next/") && !pathname.startsWith("/api/") && (!isFile || isDomainTypo)) {
     const key = canonicalKey(pathname);
     const target = resolve(key) ?? (key !== pathname ? key : null);
     if (target === 410) return goneResponse();
