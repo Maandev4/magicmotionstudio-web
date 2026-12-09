@@ -1,4 +1,6 @@
 import { NextResponse } from "next/server";
+import { captureLead, isDbConfigured } from "@/lib/crm/db";
+import { sendPushAlert } from "@/lib/crm/push";
 
 const MAX_BODY_BYTES = 16_384; // 16 KB cap against memory/payload abuse
 const RATE_WINDOW_MS = 10 * 60 * 1000; // 10 minutes
@@ -112,13 +114,20 @@ export async function POST(req: Request) {
     if (!verifyJson.success) return reply(false, 403);
   }
 
+  const rawSource = cleanLine(form.get("source"), 120);
+  let refererPath = "";
+  try {
+    const ref = req.headers.get("referer");
+    if (ref) refererPath = new URL(ref).pathname.slice(0, 120);
+  } catch {}
+
   const lead = {
     name: cleanLine(form.get("name"), 120),
     email: cleanLine(form.get("email"), 254),
     need: cleanLine(form.get("need"), 80) || "Explainer",
     budget: cleanLine(form.get("budget"), 80) || "Not sure yet",
     message: cleanMessage(form.get("message"), 2000),
-    source: cleanLine(form.get("source"), 120) || "site",
+    source: rawSource && rawSource !== "site" ? rawSource : refererPath || "site",
     heard: cleanLine(form.get("heard"), 120) || "(not given)",
   };
 
@@ -127,10 +136,35 @@ export async function POST(req: Request) {
     return reply(false, 400);
   }
 
+  // Persist to Studio CRM (Supabase Postgres) & trigger instant phone Web Push whenever DATABASE_URL is configured.
+  let savedToCrm = false;
+  if (isDbConfigured()) {
+    try {
+      const saved = await captureLead({
+        name: lead.name,
+        email: lead.email,
+        need: lead.need,
+        budget: lead.budget,
+        source_url: lead.source,
+        heard_about: lead.heard,
+        message: lead.message,
+      });
+      savedToCrm = true;
+      await sendPushAlert({
+        title: `New Lead: ${lead.name}`,
+        body: `${lead.need} (${lead.budget}) from ${lead.source}`,
+        url: `/crm?lead=${saved.id}`,
+        tag: `lead-${saved.id}`,
+      }).catch(() => {});
+    } catch {
+      // Never block lead email delivery if Postgres is temporarily unreachable.
+    }
+  }
+
   const key = process.env.RESEND_API_KEY;
   const to = process.env.CONTACT_TO || "info@magicmotionstudio.com";
   const from = process.env.CONTACT_FROM || "Magic Motion Studio <quotes@magicmotionstudio.com>";
-  if (!key) return reply(false, 503);
+  if (!key) return reply(savedToCrm, savedToCrm ? 200 : 503);
 
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
@@ -146,5 +180,6 @@ export async function POST(req: Request) {
       text: `Name: ${lead.name}\nEmail: ${lead.email}\nNeed: ${lead.need}\nBudget: ${lead.budget}\nSource: ${lead.source}\nHeard about us: ${lead.heard}\n\nMessage:\n${lead.message || "(none)"}`,
     }),
   });
-  return reply(res.ok, res.ok ? 200 : 502);
+  const ok = res.ok || savedToCrm;
+  return reply(ok, ok ? 200 : 502);
 }
