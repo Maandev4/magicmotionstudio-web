@@ -83,6 +83,12 @@ export function proxy(req: NextRequest) {
     return geoBlockedResponse(normalizedPath);
   }
 
+  const rawHost = (req.headers.get("x-forwarded-host") || req.headers.get("host") || "")
+    .split(",")[0]
+    .trim()
+    .toLowerCase();
+  const isWww = rawHost === "www.magicmotionstudio.com";
+
   const isFile = /\.[a-z0-9]{2,5}$/i.test(normalizedPath);
   const isDomainTypo = /^\/magicmotionstudio\.com(\/|$)/i.test(normalizedPath);
   if (!normalizedPath.startsWith("/_next/") && !normalizedPath.startsWith("/api/") && (!isFile || isDomainTypo)) {
@@ -94,10 +100,21 @@ export function proxy(req: NextRequest) {
       if (!target.startsWith("/") || target.startsWith("//") || target.includes("\\")) {
         return new NextResponse("Bad Request", { status: 400 });
       }
-      const dest = new URL(target + search, req.nextUrl.origin);
-      if (dest.origin !== req.nextUrl.origin) {
+      const origin = isWww ? "https://magicmotionstudio.com" : req.nextUrl.origin;
+      const dest = new URL(target + search, origin);
+      if (dest.origin !== origin) {
         return new NextResponse("Bad Request", { status: 400 });
       }
+      const res = NextResponse.redirect(dest, 301);
+      if (!isProduction) res.headers.set("X-Robots-Tag", noindex);
+      return res;
+    }
+  }
+
+  // Force non-www canonical host in a single 301 hop (consolidates SEO equity onto https://magicmotionstudio.com).
+  if (isWww && !normalizedPath.startsWith("/_next/") && !normalizedPath.startsWith("/api/")) {
+    const dest = new URL(normalizedPath + search, "https://magicmotionstudio.com");
+    if (dest.origin === "https://magicmotionstudio.com") {
       const res = NextResponse.redirect(dest, 301);
       if (!isProduction) res.headers.set("X-Robots-Tag", noindex);
       return res;

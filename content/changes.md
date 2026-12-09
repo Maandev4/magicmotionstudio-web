@@ -1772,3 +1772,8 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 
 ## 2026-12-09 (12): Hostinger + Cloudflare Compatibility
 - **`proxy.ts`, `package.json`**: Added Cloudflare/Hostinger CDN country header support (`cf-ipcountry`, `x-country-code`, `geoip-country-code`) alongside `x-vercel-ip-country` with `Vary: cf-ipcountry, x-vercel-ip-country`, and added `"engines": { "node": ">=20.9.0" }` so Hostinger Node.js Web Apps auto-select Node 20/22.
+
+
+## 2026-12-09 (13): Force Single-Hop www -> Apex 301 Redirect & Dev Audit Fix
+- **`proxy.ts`**: Added single-hop `www.magicmotionstudio.com` -> `https://magicmotionstudio.com` 301 canonical host redirect (including combining path redirects into a single hop so no redirect chains occur).
+- **`package-lock.json`**: Ran `npm audit fix` (non-breaking) to clear dev-dependency audit notices.
