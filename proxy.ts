@@ -4,7 +4,7 @@ import { canonicalKey, resolve } from "@/lib/redirects";
 
 const noindex = "noindex, nofollow";
 
-// ISO 3166-1 alpha-2 country codes blocked at the Vercel Edge (overridable via GEO_BLOCK_COUNTRIES env var).
+// ISO 3166-1 alpha-2 country codes blocked at the Edge/CDN (overridable via GEO_BLOCK_COUNTRIES env var).
 // Default: India (IN), Bangladesh (BD), Sri Lanka (LK).
 const BLOCKED_COUNTRIES = new Set(
   (process.env.GEO_BLOCK_COUNTRIES ?? "IN,BD,LK")
@@ -45,10 +45,13 @@ function geoBlockedResponse(pathname: string) {
 }
 
 function goneResponse() {
-  return new NextResponse("<!doctype html><title>410 Gone</title><h1>Gone</h1><p>This page was removed. <a href=\"/\">Magic Motion Studio home</a></p>", {
-    status: 410,
-    headers: { "content-type": "text/html; charset=utf-8", ...(isProduction ? {} : { "X-Robots-Tag": noindex }) },
-  });
+  return new NextResponse(
+    '<!doctype html><title>410 Gone</title><h1>Gone</h1><p>This page was removed. <a href="/">Magic Motion Studio home</a></p>',
+    {
+      status: 410,
+      headers: { "content-type": "text/html; charset=utf-8", ...(isProduction ? {} : { "X-Robots-Tag": noindex }) },
+    },
+  );
 }
 
 export function proxy(req: NextRequest) {
@@ -70,46 +73,7 @@ export function proxy(req: NextRequest) {
   // Block protocol-relative open redirects (e.g. //evil.com/path or /\evil.com) before canonicalization.
   const normalizedPath = "/" + pathname.replace(/^[/\\]+/, "");
 
-  const rawHost = (req.headers.get("x-forwarded-host") || req.headers.get("host") || "")
-    .split(",")[0]
-    .trim()
-    .toLowerCase();
-  const isWww = rawHost === "www.magicmotionstudio.com";
-  const isCrmHost = rawHost === "crm.magicmotionstudio.com";
-  const isCrmPath =
-    normalizedPath === "/crm" || normalizedPath.startsWith("/crm/") || normalizedPath.startsWith("/api/crm");
-  const isFile = /\.[a-z0-9]{2,5}$/i.test(normalizedPath);
-
-  // Private Studio CRM subdomain (crm.magicmotionstudio.com):
-  // Always noindex, never geo-blocked for the owner, and rewrites "/" -> "/crm/" and "/login" -> "/crm/login/".
-  if (isCrmHost) {
-    if (normalizedPath === "/robots.txt") {
-      return new NextResponse("User-agent: *\nDisallow: /\n", {
-        status: 200,
-        headers: {
-          "content-type": "text/plain; charset=utf-8",
-          "X-Robots-Tag": noindex,
-          "Cache-Control": "private, no-store",
-        },
-      });
-    }
-    if (!normalizedPath.startsWith("/crm") && !normalizedPath.startsWith("/api/") && !normalizedPath.startsWith("/_next/") && !isFile) {
-      const targetPath = normalizedPath === "/" ? "/crm/" : `/crm${normalizedPath.endsWith("/") ? normalizedPath : `${normalizedPath}/`}`;
-      const res = NextResponse.rewrite(new URL(targetPath + search, req.url));
-      res.headers.set("X-Robots-Tag", noindex);
-      res.headers.set("Cache-Control", "private, no-store");
-      return res;
-    }
-    const res = NextResponse.next();
-    res.headers.set("X-Robots-Tag", noindex);
-    if (!normalizedPath.startsWith("/_next/") && !isFile) {
-      res.headers.set("Cache-Control", "private, no-store");
-    }
-    return res;
-  }
-
   // Edge geo-blocking using verified CDN headers: Cloudflare/Hostinger CDN (cf-ipcountry), Vercel (x-vercel-ip-country), or GeoIP proxy headers.
-  // Skips crawler meta files and private CRM routes so the owner can manage leads from anywhere.
   const country = (
     req.headers.get("cf-ipcountry") ??
     req.headers.get("x-vercel-ip-country") ??
@@ -118,10 +82,17 @@ export function proxy(req: NextRequest) {
   )
     ?.trim()
     .toUpperCase();
-  if (country && BLOCKED_COUNTRIES.has(country) && !CRAWLER_META.test(normalizedPath) && !isCrmPath) {
+  if (country && BLOCKED_COUNTRIES.has(country) && !CRAWLER_META.test(normalizedPath)) {
     return geoBlockedResponse(normalizedPath);
   }
 
+  const rawHost = (req.headers.get("x-forwarded-host") || req.headers.get("host") || "")
+    .split(",")[0]
+    .trim()
+    .toLowerCase();
+  const isWww = rawHost === "www.magicmotionstudio.com";
+
+  const isFile = /\.[a-z0-9]{2,5}$/i.test(normalizedPath);
   const isDomainTypo = /^\/magicmotionstudio\.com(\/|$)/i.test(normalizedPath);
   if (!normalizedPath.startsWith("/_next/") && !normalizedPath.startsWith("/api/") && (!isFile || isDomainTypo)) {
     const key = canonicalKey(normalizedPath);
@@ -138,7 +109,7 @@ export function proxy(req: NextRequest) {
         return new NextResponse("Bad Request", { status: 400 });
       }
       const res = NextResponse.redirect(dest, 301);
-      if (!isProduction || isCrmPath) res.headers.set("X-Robots-Tag", noindex);
+      if (!isProduction) res.headers.set("X-Robots-Tag", noindex);
       return res;
     }
   }
@@ -154,8 +125,7 @@ export function proxy(req: NextRequest) {
   }
 
   const res = NextResponse.next();
-  if (!isProduction || isCrmPath) res.headers.set("X-Robots-Tag", noindex);
-  if (isCrmPath) res.headers.set("Cache-Control", "private, no-store");
+  if (!isProduction) res.headers.set("X-Robots-Tag", noindex);
   return res;
 }
 

@@ -1,11 +1,11 @@
 import { NextResponse } from "next/server";
-import { captureLead, isDbConfigured } from "@/lib/crm/db";
-import { sendPushAlert } from "@/lib/crm/push";
 
 const MAX_BODY_BYTES = 16_384; // 16 KB cap against memory/payload abuse
 const RATE_WINDOW_MS = 10 * 60 * 1000; // 10 minutes
 const RATE_MAX_HITS = 5; // max 5 quote submissions per IP per 10 minutes
 const RATE_MAX_KEYS = 5_000;
+const CRM_WEBHOOK_URL = "https://crm.magicmotionstudio.com/api/webhooks/lead";
+const CRM_WEBHOOK_TIMEOUT_MS = 2_500;
 const rateBuckets = new Map<string, number[]>();
 
 const ALLOWED_HOSTS = new Set([
@@ -67,6 +67,48 @@ const cleanMessage = (raw: FormDataEntryValue | null, max = 2000) =>
     .trim()
     .slice(0, max);
 
+/**
+ * Optional fire-and-forget webhook to the standalone CRM (crm.magicmotionstudio.com).
+ * Skipped unless CRM_WEBHOOK_SECRET is configured. Hard-capped at 2.5s and swallows all errors
+ * so a slow or offline CRM can never slow down or break quote form delivery.
+ */
+function forwardLeadToCrm(lead: {
+  name: string;
+  email: string;
+  need: string;
+  budget: string;
+  message: string;
+  source: string;
+  heard: string;
+}): Promise<void> {
+  const secret = process.env.CRM_WEBHOOK_SECRET?.trim();
+  if (!secret) return Promise.resolve();
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), CRM_WEBHOOK_TIMEOUT_MS);
+
+  return fetch(CRM_WEBHOOK_URL, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "x-webhook-secret": secret,
+    },
+    body: JSON.stringify({
+      name: lead.name,
+      email: lead.email,
+      need: lead.need,
+      budget: lead.budget,
+      message: lead.message,
+      source_url: lead.source,
+      heard_about: lead.heard,
+    }),
+    signal: controller.signal,
+  })
+    .then(() => undefined)
+    .catch(() => undefined)
+    .finally(() => clearTimeout(timer));
+}
+
 // Quote form endpoint. Sends the lead by email through Resend to info@magicmotionstudio.com once RESEND_API_KEY is set;
 // until then it answers 503 so the form shows its error state instead of pretending a lead was delivered.
 export async function POST(req: Request) {
@@ -100,7 +142,7 @@ export async function POST(req: Request) {
 
   if (cleanLine(form.get("website"), 200)) return reply(true, 200); // honeypot: pretend success for bots
 
-  // Optional Cloudflare Turnstile verification whenever TURNSTILE_SECRET is configured in Vercel.
+  // Optional Cloudflare Turnstile verification whenever TURNSTILE_SECRET is configured.
   const turnstileSecret = process.env.TURNSTILE_SECRET;
   if (turnstileSecret) {
     const token = cleanLine(form.get("cf-turnstile-response"), 2048);
@@ -136,50 +178,28 @@ export async function POST(req: Request) {
     return reply(false, 400);
   }
 
-  // Persist to Studio CRM (Supabase Postgres) & trigger instant phone Web Push whenever DATABASE_URL is configured.
-  let savedToCrm = false;
-  if (isDbConfigured()) {
-    try {
-      const saved = await captureLead({
-        name: lead.name,
-        email: lead.email,
-        need: lead.need,
-        budget: lead.budget,
-        source_url: lead.source,
-        heard_about: lead.heard,
-        message: lead.message,
-      });
-      savedToCrm = true;
-      await sendPushAlert({
-        title: `New Lead: ${lead.name}`,
-        body: `${lead.need} (${lead.budget}) from ${lead.source}`,
-        url: `/crm?lead=${saved.id}`,
-        tag: `lead-${saved.id}`,
-      }).catch(() => {});
-    } catch {
-      // Never block lead email delivery if Postgres is temporarily unreachable.
-    }
-  }
-
   const key = process.env.RESEND_API_KEY;
   const to = process.env.CONTACT_TO || "info@magicmotionstudio.com";
   const from = process.env.CONTACT_FROM || "Magic Motion Studio <quotes@magicmotionstudio.com>";
-  if (!key) return reply(savedToCrm, savedToCrm ? 200 : 503);
+  if (!key) return reply(false, 503);
 
-  const res = await fetch("https://api.resend.com/emails", {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${key}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      from,
-      to,
-      reply_to: lead.email,
-      subject: `New quote request: ${lead.need} (${lead.budget})`,
-      text: `Name: ${lead.name}\nEmail: ${lead.email}\nNeed: ${lead.need}\nBudget: ${lead.budget}\nSource: ${lead.source}\nHeard about us: ${lead.heard}\n\nMessage:\n${lead.message || "(none)"}`,
+  // Run Resend email delivery and optional CRM webhook concurrently; CRM failures never block or fail the form.
+  const [resendRes] = await Promise.all([
+    fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${key}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        from,
+        to,
+        reply_to: lead.email,
+        subject: `New quote request: ${lead.need} (${lead.budget})`,
+        text: `Name: ${lead.name}\nEmail: ${lead.email}\nNeed: ${lead.need}\nBudget: ${lead.budget}\nSource: ${lead.source}\nHeard about us: ${lead.heard}\n\nMessage:\n${lead.message || "(none)"}`,
+      }),
     }),
-  });
-  const ok = res.ok || savedToCrm;
-  return reply(ok, ok ? 200 : 502);
+    forwardLeadToCrm(lead),
+  ]);
+  return reply(resendRes.ok, resendRes.ok ? 200 : 502);
 }
