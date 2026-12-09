@@ -32,8 +32,9 @@ export async function POST(req: Request) {
     return reply(false, 400);
 
   const key = process.env.RESEND_API_KEY;
-  const to = process.env.CONTACT_TO;
-  if (!key || !to) return reply(false, 503);
+  const to = process.env.CONTACT_TO || "info@magicmotionstudio.com";
+  const from = process.env.CONTACT_FROM || "Magic Motion Studio <quotes@magicmotionstudio.com>";
+  if (!key) return reply(false, 503);
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: {
@@ -41,7 +42,7 @@ export async function POST(req: Request) {
       "Content-Type": "application/json",
     },
     body: JSON.stringify({
-      from: "Magic Motion Studio <quotes@magicmotionstudio.com>",
+      from,
       to,
       reply_to: lead.email,
       subject: `New quote request: ${lead.need} (${lead.budget})`,

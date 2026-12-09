@@ -3,9 +3,12 @@ import { DM_Sans, Pacifico, Roboto } from "next/font/google";
 import { Header } from "@/components/Header";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import { Footer } from "@/components/Footer";
-import { SITE_URL } from "@/lib/env";
+import { GoogleAnalytics } from "@/components/GoogleAnalytics";
+import { isProduction, SITE_URL } from "@/lib/env";
 import site from "@/content/site.json";
 import "./globals.css";
+
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "GT-MRMRHF57";
 
 // Self-hosted at build time by next/font (no Google Fonts request from the browser).
 // Brand type (matches magicmotionstudio.com): DM Sans (headings 900, nav/buttons 700; one variable file),
@@ -17,6 +20,10 @@ const pacifico = Pacifico({ subsets: ["latin"], weight: "400", variable: "--font
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  verification: {
+    // Preserves live Google Search Console HTML verification tag across WordPress -> Next.js cutover.
+    google: "lyzuIMcy27zjH9-XLIgirx0s_iRZw0C6L25Tty3kWKk",
+  },
 };
 
 const ORGANIZATION = {
@@ -61,6 +68,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        {isProduction && GA_ID && <GoogleAnalytics id={GA_ID} />}
       </body>
     </html>
   );
