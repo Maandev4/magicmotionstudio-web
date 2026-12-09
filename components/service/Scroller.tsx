@@ -12,12 +12,24 @@ export function Scroller({ label, children }: { label: string; children: React.R
     setEdge({ start: el.scrollLeft < 4, end: el.scrollLeft + el.clientWidth >= el.scrollWidth - 4 });
   }, []);
   useEffect(() => {
-    sync();
     const el = track.current;
     if (!el) return;
-    const ro = new ResizeObserver(sync);
-    ro.observe(el);
-    return () => ro.disconnect();
+    let ro: ResizeObserver | null = null;
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (!e.isIntersecting) return;
+        sync();
+        ro = new ResizeObserver(sync);
+        ro.observe(el);
+        io.disconnect();
+      },
+      { rootMargin: "300px 0px" },
+    );
+    io.observe(el);
+    return () => {
+      io.disconnect();
+      ro?.disconnect();
+    };
   }, [sync]);
   const go = (dir: 1 | -1) => {
     const el = track.current;

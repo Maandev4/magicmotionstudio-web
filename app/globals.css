@@ -176,6 +176,8 @@
 
 /* Home: the booking stage runs straight into the footer (one continuous stage). */
 body:has(#book.stage) footer { margin-top: 0; border-top: 1px solid rgb(245 245 247 / 0.12); }
+/* Skip off-screen layout/paint for the large footer until scrolled near viewport. */
+footer { content-visibility: auto; contain-intrinsic-size: auto 760px; }
 
 /* Hero: hand-drawn underline draws on once. */
 .draw-on { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw-on 900ms var(--ease-out) 350ms forwards; }

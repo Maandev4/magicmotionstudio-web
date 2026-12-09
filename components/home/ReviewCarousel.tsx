@@ -113,24 +113,32 @@ function fitWords(el: HTMLElement, text: string, lines: number): string | null {
 
 const LINES = 4;
 
-function Card({ r }: { r: Review }) {
+function Card({ r, active }: { r: Review; active: boolean }) {
   const quote = useRef<HTMLQuoteElement>(null);
   const [clamped, setClamped] = useState(false);
   const [shown, setShown] = useState(r.text);
   const [open, setOpen] = useState(false);
   useEffect(() => {
+    if (!active) return;
     const el = quote.current;
     if (!el) return;
+    let raf = 0;
     const measure = () => {
-      const cut = fitWords(el, r.text, LINES);
-      setShown(cut ?? r.text);
-      setClamped(cut !== null);
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        const cut = fitWords(el, r.text, LINES);
+        setShown(cut ?? r.text);
+        setClamped(cut !== null);
+      });
     };
     const ro = new ResizeObserver(measure);
     ro.observe(el);
     document.fonts?.ready.then(measure);
-    return () => ro.disconnect();
-  }, [r.text]);
+    return () => {
+      cancelAnimationFrame(raf);
+      ro.disconnect();
+    };
+  }, [r.text, active]);
   return (
     <figure className="relative flex h-[320px] flex-col overflow-hidden rounded-[20px] border hair bg-stage-2 p-6 transition duration-200 hover:!border-[var(--color-lemon)] motion-safe:hover:-translate-y-1">
       <span aria-hidden className="pointer-events-none absolute right-5 top-1 font-serif text-[88px] leading-none text-[var(--color-lemon)] opacity-20">
@@ -168,9 +176,28 @@ function Card({ r }: { r: Review }) {
 const ARROW = "flex size-12 items-center justify-center rounded-full border-2 border-[var(--color-lemon)] text-[20px] text-[var(--color-lemon)] transition hover:bg-[var(--color-lemon)] hover:text-ink disabled:pointer-events-none disabled:opacity-35";
 
 export function ReviewCarousel({ reviews }: { reviews: Review[] }) {
+  const root = useRef<HTMLDivElement>(null);
   const track = useRef<HTMLUListElement>(null);
+  const [near, setNear] = useState(false);
   const [index, setIndex] = useState(0);
   const [stops, setStops] = useState(reviews.length);
+
+  // Defer DOM measurement (fitWords + carousel stop math) until the carousel nears the viewport so
+  // initial page load never pays forced reflows for a section far below the fold.
+  useEffect(() => {
+    const el = root.current;
+    if (!el) return;
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (!e.isIntersecting) return;
+        setNear(true);
+        io.disconnect();
+      },
+      { rootMargin: "300px 0px" },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
 
   const step = () => {
     const el = track.current;
@@ -187,20 +214,21 @@ export function ReviewCarousel({ reviews }: { reviews: Review[] }) {
     setIndex(el.scrollLeft >= el.scrollWidth - el.clientWidth - 1 ? max : Math.round(el.scrollLeft / s));
   }, []);
   useEffect(() => {
+    if (!near) return;
     const el = track.current;
     if (!el) return;
     sync();
     const ro = new ResizeObserver(sync);
     ro.observe(el);
     return () => ro.disconnect();
-  }, [sync]);
+  }, [sync, near]);
   const go = (i: number) => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     track.current?.scrollTo({ left: i * step(), behavior: reduce ? "auto" : "smooth" });
   };
 
   return (
-    <div role="group" aria-roledescription="carousel" aria-label="Client reviews" className="mt-6">
+    <div ref={root} role="group" aria-roledescription="carousel" aria-label="Client reviews" className="mt-6">
       {/* Vertical padding keeps the hover lift from being clipped by the scroll container. */}
       <ul
         ref={track}
@@ -211,7 +239,7 @@ export function ReviewCarousel({ reviews }: { reviews: Review[] }) {
       >
         {reviews.map((r) => (
           <li key={r.name} className="min-w-0 shrink-0 basis-[85%] snap-start md:basis-[calc((100%-16px)/2)] lg:basis-[calc((100%-32px)/3)]">
-            <Card r={r} />
+            <Card r={r} active={near} />
           </li>
         ))}
       </ul>

@@ -49,7 +49,17 @@ function Monitor({
   playing: boolean;
   only?: boolean;
 }) {
+  const box = useRef<HTMLDivElement>(null);
   const video = useRef<HTMLVideoElement>(null);
+  const [waveActive, setWaveActive] = useState(false);
+  // Only run the 48-bar CSS waveform animation while scene 03 is actually visible in the viewport.
+  useEffect(() => {
+    const el = box.current;
+    if (!el || step !== 2) return;
+    const io = new IntersectionObserver(([e]) => setWaveActive(e.isIntersecting), { threshold: 0.1 });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [step]);
   useEffect(() => {
     const v = video.current;
     if (!v) return;
@@ -75,7 +85,7 @@ function Monitor({
   // Stacked (mobile) monitors render only their own scene; the pinned monitor renders all four for crossfades.
   const show = (i: number) => !only || step === i;
   return (
-    <div className="relative aspect-video overflow-hidden rounded-[18px] border-[6px] border-ink bg-ink shadow-[0_30px_80px_rgb(18_18_20/0.25)]">
+    <div ref={box} className="relative aspect-video overflow-hidden rounded-[18px] border-[6px] border-ink bg-ink shadow-[0_30px_80px_rgb(18_18_20/0.25)]">
       {/* 01 brief: sticky note on paper (studio UI, not a client document) */}
       {show(0) && (
         <div
@@ -136,7 +146,7 @@ function Monitor({
             {Array.from({ length: 48 }, (_, i) => (
               <span
                 key={i}
-                className={`w-full rounded-full bg-yellow ${step === 2 ? "motion-safe:animate-[wave_1.1s_ease-in-out_infinite]" : ""}`}
+                className={`w-full rounded-full bg-yellow ${step === 2 && waveActive ? "motion-safe:animate-[wave_1.1s_ease-in-out_infinite]" : ""}`}
                 style={{
                   height: `${25 + ((i * 37) % 70)}%`,
                   animationDelay: `${(i % 12) * 70}ms`,
@@ -210,22 +220,29 @@ export function MakingOf({
   useEffect(() => {
     if (!pinned) return;
     let raf = 0;
-    const frame = () => {
+    const measure = () => {
+      raf = 0;
       const s = section.current;
       const st = stage.current;
-      if (s && st) {
-        // Progress over the pinned distance: the stage sticks under the header (88px) for the spacer's height.
-        const p = Math.min(
-          0.999,
-          Math.max(0, (88 - s.getBoundingClientRect().top) / Math.max(1, s.offsetHeight - st.offsetHeight)),
-        );
-        const i = Math.floor(p * steps.length);
-        setStep((prev) => (prev === i ? prev : i));
-      }
-      raf = requestAnimationFrame(frame);
+      if (!s || !st) return;
+      // Progress over the pinned distance: the stage sticks under the header (88px) for the spacer's height.
+      const p = Math.min(
+        0.999,
+        Math.max(0, (88 - s.getBoundingClientRect().top) / Math.max(1, s.offsetHeight - st.offsetHeight)),
+      );
+      const i = Math.floor(p * steps.length);
+      setStep((prev) => (prev === i ? prev : i));
     };
-    raf = requestAnimationFrame(frame);
-    return () => cancelAnimationFrame(raf);
+    const on = () => {
+      if (!raf) raf = requestAnimationFrame(measure);
+    };
+    window.addEventListener("scroll", on, { passive: true });
+    window.addEventListener("resize", on, { passive: true });
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener("scroll", on);
+      window.removeEventListener("resize", on);
+    };
   }, [pinned, steps.length]);
 
   const list = (
@@ -251,7 +268,7 @@ export function MakingOf({
 
   if (!pinned)
     return (
-      <section className="mx-auto max-w-[1200px] px-4 pb-[72px] pt-8 sm:px-8 lg:pb-[120px] lg:pt-10">
+      <section className="mx-auto max-w-[1200px] px-4 pb-[72px] pt-8 [contain-intrinsic-size:auto_1600px] [content-visibility:auto] sm:px-8 lg:pb-[120px] lg:pt-10">
         {heading}
         {list}
         <div className="mt-12">{cta}</div>

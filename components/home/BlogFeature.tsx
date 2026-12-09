@@ -27,7 +27,7 @@ export function BlogFeature({ allHref }: { allHref: string }) {
     })),
   };
   return (
-    <section aria-labelledby="learn-before" className="mx-auto max-w-[1200px] px-4 pb-16 pt-4 sm:px-8 lg:pb-20">
+    <section aria-labelledby="learn-before" className="mx-auto max-w-[1200px] px-4 pb-16 pt-4 [contain-intrinsic-size:auto_650px] [content-visibility:auto] sm:px-8 lg:pb-20">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
       <div id="learn-before">
         <RevealHeading a="Learn before you" b="buy." />

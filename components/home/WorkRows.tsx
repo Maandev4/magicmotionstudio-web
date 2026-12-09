@@ -184,7 +184,7 @@ export function WorkRows({
   };
 
   return (
-    <section id="work" className="bg-ink text-white">
+    <section id="work" className="bg-ink text-white [contain-intrinsic-size:auto_1100px] [content-visibility:auto]">
       {/* Heading scrolls with the section. Not sticky (owner, final 2026-11-04). */}
       <div className="px-4 pb-8 pt-14 text-center sm:px-8 lg:px-16 lg:pb-10 lg:pt-16">
         {heading}

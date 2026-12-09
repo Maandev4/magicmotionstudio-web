@@ -42,24 +42,26 @@ export function LivingWall({ columns }: { columns: WallTile[][] }) {
     const el = root.current;
     if (!el) return;
     const tracks = [...el.querySelectorAll<HTMLElement>("[data-track]")];
+    // Batch all layout reads before writing styles so we never trigger interleaved read/write reflows.
     const tune = () => {
       const mobile = window.innerWidth < 768;
+      const halves = tracks.map((t) => t.scrollHeight / 2);
       tracks.forEach((t, i) => {
-        const half = t.scrollHeight / 2;
         const v = SPEED[i % SPEED.length] * (mobile ? 0.65 : 1);
-        t.style.animationDuration = `${Math.max(10, half / v)}s`;
+        t.style.animationDuration = `${Math.max(10, halves[i] / v)}s`;
       });
     };
-    tune();
-    const ro = new ResizeObserver(tune);
-    tracks.forEach((t) => ro.observe(t));
-    // Drift starts only once the page is idle (after load), then pauses off screen / tab hidden.
+    let ro: ResizeObserver | null = null;
+    // Drift and height measurement start only once the page is idle (after load), keeping initial hydration/TBT clean.
     let visible = true;
     let idle = false;
     const apply = () => el.style.setProperty("--wall-state", idle && visible && !document.hidden ? "running" : "paused");
     apply();
     const start = () => {
       idle = true;
+      tune();
+      ro = new ResizeObserver(tune);
+      tracks.forEach((t) => ro!.observe(t));
       apply();
     };
     const whenIdle = () => {
@@ -75,7 +77,7 @@ export function LivingWall({ columns }: { columns: WallTile[][] }) {
     io.observe(el);
     document.addEventListener("visibilitychange", apply);
     return () => {
-      ro.disconnect();
+      ro?.disconnect();
       io.disconnect();
       window.removeEventListener("load", whenIdle);
       document.removeEventListener("visibilitychange", apply);
