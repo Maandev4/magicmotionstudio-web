@@ -1,5 +1,3 @@
-import type { NextConfig } from "next";
-
 const CSP = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://challenges.cloudflare.com",
@@ -9,8 +7,6 @@ const CSP = [
   "connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://stats.g.doubleclick.net",
   "media-src 'self' blob:",
   "frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://calendly.com https://challenges.cloudflare.com",
-  "worker-src 'self'",
-  "manifest-src 'self'",
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'",
@@ -33,7 +29,8 @@ const SECURITY_HEADERS = [
   { key: "X-DNS-Prefetch-Control", value: "on" },
 ];
 
-const nextConfig: NextConfig = {
+/** @type {import('next').NextConfig} */
+const nextConfig = {
   // URLs are frozen with a trailing slash (CLAUDE.md golden rule 1).
   trailingSlash: true,
   // proxy.ts adds the slash itself with a single 301 (matches live; Next's default is a 308 that would chain).
@@ -44,8 +41,6 @@ const nextConfig: NextConfig = {
   images: { formats: ["image/avif", "image/webp"], minimumCacheTTL: 31536000 },
   // Inline critical CSS directly into static HTML to eliminate render-blocking stylesheet round-trips (~1s LCP/FCP win on mobile).
   experimental: { inlineCss: true },
-  // Keep Node-native CRM server packages external so Turbopack never tries to bundle raw TCP/TLS drivers.
-  serverExternalPackages: ["pg", "imapflow", "nodemailer", "web-push"],
   async headers() {
     const immutable = [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }];
     return [

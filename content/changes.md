@@ -2,13 +2,14 @@
 
 Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly Standard, tier `starter`) and **Growth** (formerly Pro, tier `pro`); quoted "Before" copy keeps the old names verbatim. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
-## /crm/ & crm.magicmotionstudio.com · 2026-12-09 · Private Studio CRM (owner approved) · SHIPPED
+## Sitewide · 2026-12-09 · Standalone CRM split & Hostinger build compatibility · SHIPPED
 
 | Field | Detail |
 |---|---|
-| Public SEO impact | Zero. Zero CRM JS/CSS loaded on public pages; `crm.magicmotionstudio.com` and `/crm/*` return `X-Robots-Tag: noindex, nofollow`, `Cache-Control: private, no-store`, and `Disallow: /` on `crm.magicmotionstudio.com/robots.txt`. |
-| Lead capture | `POST /api/contact` persists leads to Supabase Postgres (`crm_leads`), records SEO `source_url` from form/referer, and fires Web Push alerts alongside Resend email delivery. |
-| Features | Private admin auth, Today follow-up queue, 7-stage Kanban pipeline, 2-way `info@magicmotionstudio.com` IMAP/SMTP inbox with 1-tap studio quote templates, Calendly webhook, revenue & SEO-page attribution, installable mobile PWA (`crm-manifest.json`, `crm-sw.js`) + VAPID push notifications. |
+| Isolation | Moved all CRM code, routes, and dependencies (`pg`, `imapflow`, `nodemailer`, `web-push`) out of `magicmotionstudio-web` into private standalone repo `Maandev4/magicmotionstudio-crm` so CRM deploys never touch `magicmotionstudio.com`. |
+| Lead forwarding | `POST /api/contact` forwards quote leads to `https://crm.magicmotionstudio.com/api/webhooks/lead` (`x-webhook-secret` header, 2.5s timeout, fire-and-forget, skipped if `CRM_WEBHOOK_SECRET` is unset). Resend delivery to `info@magicmotionstudio.com` is unaffected if the CRM is slow or offline. |
+| Hostinger fixes | Converted `next.config.ts` to plain JS `next.config.mjs`, switched `"build"` to `"next build --webpack"`, and added `.gitattributes` (`docs/` and `baseline/` `export-ignore`) to keep GitHub Download ZIP lean (~130 MB). |
+| Public SEO impact | Zero. All pages, redirects, sitemaps, and `robots.txt` rules are unchanged (`seo:parity` 0 failing across 1,148 URLs). |
 
 ## / (homepage) · 2026-11-04 · owner brief (Living Filmstrip hero copy) · PENDING owner review
 
