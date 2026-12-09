@@ -87,9 +87,10 @@ export function QuotePanel({
     }
   };
   const [cal, setCal] = useState(false);
+  const [calLoaded, setCalLoaded] = useState(false);
   const [calReady, setCalReady] = useState(false);
-  // Calendly can be slow, blocked by a content blocker, or load an empty frame. After 4 seconds the placeholder
-  // stops pretending it is still coming and offers the direct link instead (owner, 2026-11-24).
+  // Calendly can be slow, blocked by a content blocker, or load an empty frame. After 4 seconds (or 1.8s after
+  // an empty/blocked iframe finishes loading without a handshake) the placeholder offers the direct link instead.
   const [calSlow, setCalSlow] = useState(false);
   const calBox = useRef<HTMLDivElement>(null);
   // Load the Calendly embed only when the booking card is about to scroll into view.
@@ -121,9 +122,9 @@ export function QuotePanel({
   }, []);
   useEffect(() => {
     if (!cal || calReady) return;
-    const t = setTimeout(() => setCalSlow(true), 4000);
+    const t = setTimeout(() => setCalSlow(true), calLoaded ? 1800 : 4000);
     return () => clearTimeout(t);
-  }, [cal, calReady]);
+  }, [cal, calLoaded, calReady]);
   return (
     <div className={`mt-11 grid gap-5 ${noCalendar ? "" : "md:grid-cols-2"}`}>
       {state === "sent" ? (
@@ -323,6 +324,7 @@ export function QuotePanel({
             <iframe
               src={`${calendly}?hide_gdpr_banner=1&hide_event_type_details=1&primary_color=ffc531&text_color=121214&embed_type=Inline&embed_domain=${encodeURIComponent(window.location.host)}`}
               title="Book a 30-minute call"
+              onLoad={() => setCalLoaded(true)}
               className={`absolute inset-0 h-full w-full border-0 bg-transparent transition-opacity duration-300 ${calReady ? "" : "opacity-0"}`}
             />
           )}

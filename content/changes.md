@@ -1757,3 +1757,10 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 
 ## 2026-12-09 (9): Footer Locations Directory Cleanup
 - **`components/Footer.tsx`**: Removed the nested `More locations` overflow accordion and the 6-city truncation that split US Animation Studio cities across two lists mixed with Australian links. Grouped all 41 city links cleanly into **United States** (4 balanced 6-row columns: Explainer Video Production, 2D Animation, Anime Animation, and Animation Studio with all 11 cities in a 2-column subgrid) and **Australia** (2 columns: Explainer Video Production and 2D Animation with clean city labels). Closed `<details>` state unchanged (`design-lock` unaffected).
+
+
+## 2026-12-09 (10): Full Security Hardening Pass
+- **Open Redirect Fix & Timing-Safe Auth (`proxy.ts`)**: Normalized leading slashes/backslashes and enforced strict same-origin redirect verification (closing a `//evil.com/path` protocol-relative open redirect vulnerability). Upgraded staging basic auth comparison to constant-time `safeEqual`.
+- **Enterprise HTTP Security Headers & Strict CSP (`next.config.ts`)**: Added `Content-Security-Policy` (strict host allowlist for GA4/YouTube/Calendly/Turnstile, `object-src 'none'`, `base-uri 'self'`, `form-action 'self'`, `frame-ancestors 'none'`, `upgrade-insecure-requests` on Vercel), `Strict-Transport-Security` (2-year HSTS + preload), `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy`, and `Cross-Origin-Opener-Policy: same-origin-allow-popups`.
+- **Quote API Hardening (`app/api/contact/route.ts`)**: Added CSRF `Origin`/`Referer` host verification (`403`), 16 KB payload limit (`413`), bounded per-IP rate limiting (5 requests per 10 min -> `429` + `Retry-After`), CR/LF & control-character sanitization against email header injection, optional Cloudflare Turnstile server-side verification, and `Cache-Control: no-store`.
+- **RFC 9116 Security Policy (`public/.well-known/security.txt`)**: Published standard vulnerability disclosure contact for `info@magicmotionstudio.com`.
