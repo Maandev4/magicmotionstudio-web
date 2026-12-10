@@ -54,6 +54,11 @@ export function HeroVideoStage({
   posterSm,
   duration,
   vertical = false,
+  captions,
+  film,
+  id = "hero-cinema",
+  listenForPlay = true,
+  lazy = false,
 }: {
   title: string;
   youtube?: string;
@@ -62,16 +67,27 @@ export function HeroVideoStage({
   posterSm?: string;
   duration?: string;
   vertical?: boolean;
+  /** Full local film played on click (no hover loading); falls back to the preview loop when absent. */
+  film?: string;
+  /** WebVTT tracks for the local MP4 (standard case studies). */
+  captions?: { src: string; lang: string; label: string; default?: boolean }[];
+  /** Element id; a page with more than one film gives each its own. */
+  id?: string;
+  /** Only the hero film answers the "Watch the film" button. */
+  listenForPlay?: boolean;
+  /** Below-the-fold film: lazy poster, normal priority. */
+  lazy?: boolean;
 }) {
   const [playing, setPlaying] = useState(false);
   const [hovering, setHovering] = useState(false);
   const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
+    if (!listenForPlay) return;
     const onPlay = () => setPlaying(true);
     window.addEventListener(PLAY_EVENT, onPlay);
     return () => window.removeEventListener(PLAY_EVENT, onPlay);
-  }, []);
+  }, [listenForPlay]);
 
   useEffect(() => {
     const v = videoRef.current;
@@ -90,7 +106,7 @@ export function HeroVideoStage({
 
   return (
     <div
-      id="hero-cinema"
+      id={id}
       className={`relative mx-auto overflow-hidden rounded-[22px] border border-white/15 bg-stage-2 shadow-[0_32px_90px_rgb(0_0_0/0.55)] lg:rounded-[28px] ${
         vertical ? "aspect-[9/16] max-w-[420px]" : "aspect-video w-full"
       }`}
@@ -104,15 +120,19 @@ export function HeroVideoStage({
             allowFullScreen
             className="absolute inset-0 size-full border-0"
           />
-        ) : preview ? (
+        ) : film || preview ? (
           <video
-            src={preview}
+            src={film ?? preview}
             controls
             autoPlay
             playsInline
             aria-label={`${title} film`}
             className="absolute inset-0 size-full object-cover"
-          />
+          >
+            {captions?.map((c) => (
+              <track key={c.src} kind="captions" src={c.src} srcLang={c.lang} label={c.label} default={c.default} />
+            ))}
+          </video>
         ) : null
       ) : (
         <button
@@ -133,8 +153,8 @@ export function HeroVideoStage({
                 alt=""
                 width={1280}
                 height={720}
-                loading="eager"
-                fetchPriority="high"
+                loading={lazy ? "lazy" : "eager"}
+                fetchPriority={lazy ? "auto" : "high"}
                 decoding="async"
                 className="absolute inset-0 size-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
               />
@@ -146,8 +166,8 @@ export function HeroVideoStage({
               alt=""
               width={1280}
               height={720}
-              loading="eager"
-              fetchPriority="high"
+              loading={lazy ? "lazy" : "eager"}
+              fetchPriority={lazy ? "auto" : "high"}
               decoding="async"
               className="absolute inset-0 size-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
             />

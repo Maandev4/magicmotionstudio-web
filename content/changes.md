@@ -1864,3 +1864,9 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - **Other MMS statements**: corporate explainer FAQ ("handed over at no additional fee"), `/animation-video-cost/` (both plans include source files; the "Pro package adds" plan-name edit now matches lower case), `/anime-animation-studio-pricing-breakdown/`, `/how-much-does-anime-animation-cost/`, `/how-to-get-your-manga-animated/`, `/2d-animation-services-in-{adelaide,canberra}/`, `/best-explainer-video-companies-in-australia/` (edits.json: "with every plan").
 - **`/terms/`**: full project source files are included with every project at no additional fee and transferred on final payment.
 - Not changed: buyer advice about other studios (e.g. "confirm whether source files are included or available at an additional fee").
+
+## 2026-12-10: case studies branch (pending owner approval)
+- New standard case studies (content/work/*.json, `layout: "standard"`, `approved: false`): /cataract-patient-education-video/, /atrial-fibrillation-explainer-video/, /saas-platform-explainer-video/, /google-workspace-security-video/, /ideaboard-product-demo-video/. Hidden (404, not in sitemap) until approved.
+- New service page /product-demo-video-production/ (content/services + content/pages).
+- /healthcare-explainer-video/ and /saas-explainer-video/: `caseRows` put the new projects first once approved; current rows unchanged until then.
+- Internal links to /healthcare-explainer-video/ added in /what-is-an-explainer-video/, /2d-animation-vs-3d-animation/, /motion-graphics-vs-animation/ (content/edits.json).

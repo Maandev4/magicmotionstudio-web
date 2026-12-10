@@ -2640,6 +2640,11 @@
       "replace": "2D Animation vs 3D Animation: How to Choose the Right Style",
       "in": "h1",
       "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    },
+    {
+      "find": "Abstract services, software, financial products, healthcare services, and value propositions: lean toward 2D.",
+      "replace": "Abstract services, software, financial products, <a href=\"/healthcare-explainer-video/\">healthcare services</a>, and value propositions: lean toward 2D.",
+      "note": "Owner request 2026-12-10 (case-studies branch): natural internal link to the healthcare explainer page"
     }
   ],
   "/saas-explainer-video/": [
@@ -2760,6 +2765,11 @@
       "replace": "Motion Graphics vs Animation: Key Differences and When to Use Each",
       "in": "h1",
       "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    },
+    {
+      "find": "A character animation explainer for a healthcare app might open",
+      "replace": "A character animation <a href=\"/healthcare-explainer-video/\">explainer for a healthcare app</a> might open",
+      "note": "Owner request 2026-12-10 (case-studies branch): natural internal link to the healthcare explainer page"
     }
   ],
   "/what-is-an-explainer-video/": [
@@ -2768,6 +2778,11 @@
       "replace": "What Is an Explainer Video? A Guide to Types, Styles and Examples",
       "in": "h1",
       "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    },
+    {
+      "find": "<p>Healthcare animation must work simultaneously",
+      "replace": "<p><a href=\"/healthcare-explainer-video/\">Healthcare animation</a> must work simultaneously",
+      "note": "Owner request 2026-12-10 (case-studies branch): natural internal link to the healthcare explainer page"
     }
   ]
 }

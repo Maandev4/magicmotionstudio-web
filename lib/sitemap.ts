@@ -18,6 +18,9 @@ export function urlset(type?: Doc["type"]) {
   // (SEO_FIXES §7, 2026-12-10). The data carries no modified date, so no <lastmod> rather than a made-up one.
   if (!type || type === "page")
     for (const w of allWork().filter((w) => w.path.startsWith("/work/"))) rows.push(`  <url><loc>${esc(SITE_URL + w.path)}</loc></url>`);
+  // Standard case studies (2026-12-10) only once the owner approves them; the local preview never lists unapproved ones.
+  if (!type || type === "page")
+    for (const w of allWork().filter((w) => w.layout === "standard" && w.approved === true)) rows.push(`  <url><loc>${esc(SITE_URL + w.path)}</loc></url>`);
   // /sitemap.xml (submitted in Search Console) also lists the category archives, as on live; Rank Math's
   // post/page sitemaps do not. /category/uncategorized/ now redirects to /blogs/ (owner 2026-11-21) and is left out.
   if (!type)

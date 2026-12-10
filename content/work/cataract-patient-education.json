@@ -1,0 +1,255 @@
+{
+  "approved": false,
+  "anonymous": false,
+  "notFeatured": true,
+  "layout": "standard",
+  "metrics": [],
+  "credits": [
+    "Magic Motion Studio"
+  ],
+  "slug": "cataract-patient-education",
+  "path": "/cataract-patient-education-video/",
+  "title": "Cataract surgery patient guide",
+  "client": "Augenzentrum Frauenfeld",
+  "summary": "An 8-minute, three-part 2.5D animated guide in German for a Swiss eye clinic, following one patient from diagnosis through the day of cataract surgery to recovery and lens choice.",
+  "seo": {
+    "title": "Cataract Explainer Video Case Study | Magic Motion Studio",
+    "description": "A three-part 2.5D patient guide for a Swiss eye clinic: one patient's path from cataract diagnosis to surgery day, recovery and lens choice, in German."
+  },
+  "industry": "healthcare",
+  "format": "explainer",
+  "tags": [
+    "Explainer",
+    "Healthcare"
+  ],
+  "year": 2025,
+  "duration": "8:00",
+  "source": "PORT/2024-11_Augenklinik-Frauenfeld_Cataract-Surgery-Explainer.zip",
+  "facts": [
+    "Three-part patient guide, about 8 minutes",
+    "2.5D illustrated animation, German"
+  ],
+  "video": {
+    "preview": "",
+    "poster": "",
+    "durationISO": "PT2M50S",
+    "aspect": "16/9"
+  },
+  "services": [
+    "/healthcare-explainer-video/"
+  ],
+  "related": [
+    "/atrial-fibrillation-explainer-video/"
+  ],
+  "row": {
+    "headline": "One patient's cataract journey, in three short films.",
+    "story": "A 2.5D animated guide for a Swiss eye clinic: diagnosis, the day of surgery, recovery and lens choice, told through one recurring patient.",
+    "stats": [
+      {
+        "value": "3",
+        "label": "films, about 8 min"
+      },
+      {
+        "value": "German",
+        "label": "narration"
+      }
+    ]
+  },
+  "standard": {
+    "mediaKey": "cataract-explainer",
+    "h1": {
+      "lead": "Guiding cataract patients from diagnosis to",
+      "accent": "recovery"
+    },
+    "eyebrow": "Healthcare · Patient education",
+    "quickFacts": {
+      "industry": "Healthcare (ophthalmology)",
+      "audience": "Patients booked for cataract surgery at the clinic, and their families",
+      "length": "About 8 min in three parts (2:50, 3:35, 1:35)",
+      "style": "2.5D illustrated animation",
+      "language": "German narration; English captions translated for this page",
+      "role": "Visual theme, illustrated storyboard and 2.5D animation"
+    },
+    "challenge": [
+      "An eye clinic in Frauenfeld, Switzerland, wanted patients to arrive for cataract surgery already knowing what would happen: how to prepare, how the day runs, what the operation involves and how the weeks afterwards go.",
+      "That is a lot of practical information for an older audience who may be anxious about an operation on their eyes. It also has to stay accurate to the clinic's own procedures, because patients act on it."
+    ],
+    "approach": [
+      "We split the material into three short films instead of one long one, so patients can watch the part they need, when they need it, and the clinic can send each part at the right moment.",
+      "One recurring patient, a woman with grey hair and reading glasses, carries all three films. Viewers see her notice the problem, talk to the surgeon, sit in the day clinic and follow the aftercare rules, so every step has a familiar face."
+    ],
+    "script": [
+      "The narration went through several rounds: the project folder holds script versions dated 21 October 2024 and 31 March 2025, and a revised voiceover script from 7 April 2025.",
+      "Before animation, we produced a visual theme (November 2024) and a fully illustrated storyboard (December 2024), so every scene could be checked against the clinic's procedures before anything moved."
+    ],
+    "design": [
+      "The 2.5D style mixes flat illustrated characters with layered depth and soft lighting. It is warm enough to reassure and clean enough for anatomy: the clouded lens and the lens implant are drawn as simple, labelled close-ups rather than surgical footage.",
+      "Rules that patients must remember, such as what to avoid in the first week, appear as large signs and icons next to the patient, so the instruction is visible as well as spoken."
+    ],
+    "finished": [
+      "The finished guide is three films of 2 minutes 50 seconds, 3 minutes 35 seconds and 1 minute 35 seconds, all in 16:9 with German narration. Part 1 plays at the top of this page; parts 2 and 3 are below. English captions are a translation made for this page."
+    ],
+    "results": [],
+    "films": [
+      {
+        "title": "Cataract patient guide, part 1",
+        "file": "part-1.mp4",
+        "poster": "poster.webp",
+        "duration": "2:50",
+        "durationISO": "PT2M50S",
+        "captions": [
+          {
+            "file": "captions-1-en.vtt",
+            "lang": "en",
+            "label": "English (translated)",
+            "default": true
+          },
+          {
+            "file": "captions-1-de.vtt",
+            "lang": "de",
+            "label": "Deutsch"
+          }
+        ],
+        "identifying": true
+      },
+      {
+        "title": "Cataract patient guide, part 2",
+        "file": "part-2.mp4",
+        "poster": "poster-part-2.webp",
+        "duration": "3:35",
+        "durationISO": "PT3M35S",
+        "captions": [
+          {
+            "file": "captions-2-en.vtt",
+            "lang": "en",
+            "label": "English (translated)",
+            "default": true
+          },
+          {
+            "file": "captions-2-de.vtt",
+            "lang": "de",
+            "label": "Deutsch"
+          }
+        ],
+        "identifying": true
+      },
+      {
+        "title": "Cataract patient guide, part 3",
+        "file": "part-3.mp4",
+        "poster": "poster-part-3.webp",
+        "duration": "1:35",
+        "durationISO": "PT1M35S",
+        "captions": [
+          {
+            "file": "captions-3-en.vtt",
+            "lang": "en",
+            "label": "English (translated)",
+            "default": true
+          },
+          {
+            "file": "captions-3-de.vtt",
+            "lang": "de",
+            "label": "Deutsch"
+          }
+        ],
+        "identifying": true
+      }
+    ],
+    "gallery": [
+      {
+        "file": "frame-clouded-lens-diagram.webp",
+        "alt": "Illustrated patient in reading glasses beside two eye diagrams labelled Linse eingetrübt (clouded lens)",
+        "caption": "The clouded lens, shown as a simple labelled close-up.",
+        "w": 1280,
+        "h": 720
+      },
+      {
+        "file": "frame-consultation.webp",
+        "alt": "Illustrated surgeon at a desk talking with the patient, an eye anatomy poster on the wall",
+        "caption": "The consultation that opens the patient's journey.",
+        "w": 1280,
+        "h": 720
+      },
+      {
+        "file": "frame-reception.webp",
+        "alt": "Illustrated patient in a surgical cap waiting in a treatment chair at the day clinic",
+        "caption": "The day of surgery, from the patient's seat.",
+        "w": 1280,
+        "h": 720
+      },
+      {
+        "file": "frame-lens-implant.webp",
+        "alt": "Close-up illustration of an eye with an injector placing the folded artificial lens",
+        "caption": "The lens implant as a clean illustration, not surgical footage.",
+        "w": 1280,
+        "h": 720
+      },
+      {
+        "file": "frame-aftercare-reminder.webp",
+        "alt": "Illustrated patient next to a sign reading 1 Woche lang vermeiden (avoid for 1 week) and a no-bending icon",
+        "caption": "Aftercare rules appear as signs patients can remember.",
+        "w": 1280,
+        "h": 720
+      },
+      {
+        "file": "frame-patients.webp",
+        "alt": "A group of illustrated patients of different ages standing with the surgeon",
+        "caption": "The closing scene: the patients the clinic treats.",
+        "w": 1280,
+        "h": 720
+      }
+    ],
+    "transcript": {
+      "kind": "summary",
+      "heading": "English summary",
+      "note": "The films are narrated in German. This is a short English summary of what they cover, for readers of this case study. It describes the project and is not medical advice; patients should follow their own clinic's instructions.",
+      "parts": [
+        {
+          "paragraphs": [
+            "The guide opens by explaining what a cataract is: the eye's lens slowly becomes cloudy over the years, so colours fade, things look less sharp and glare becomes a problem. It tells the patient that the clinic has recommended surgery to improve their sight.",
+            "It then walks through how to prepare for the day of surgery, how the visit to the day clinic runs, and who to bring along for the journey home.",
+            "The operation itself is shown step by step in illustration: the cloudy lens is removed and replaced with a folded artificial lens that unfolds inside the eye, and the patient is told what their vision will be like straight afterwards.",
+            "The aftercare section sets out what to avoid in the first days and weeks, when the first check-up takes place, and how long full recovery takes.",
+            "The last part explains the lens options the clinic offers for different distances and needs, so patients can think about their everyday vision before choosing. It closes by noting that the clinic will discuss risks with each patient and inviting questions."
+          ]
+        }
+      ]
+    },
+    "links": {
+      "service": {
+        "href": "/healthcare-explainer-video/",
+        "label": "Healthcare explainer videos"
+      },
+      "related": {
+        "href": "/atrial-fibrillation-explainer-video/",
+        "label": "Case study: AFib patient education video"
+      },
+      "pricing": {
+        "href": "/explainer-video-pricing/",
+        "label": "Explainer video pricing"
+      }
+    },
+    "anonymize": [
+      [
+        "Augenzentrum Frauenfeld",
+        "a Swiss eye clinic"
+      ],
+      [
+        "An eye clinic in Frauenfeld, Switzerland,",
+        "A Swiss eye clinic"
+      ],
+      [
+        "Frauenfeld",
+        "Switzerland"
+      ]
+    ],
+    "unknown": [
+      "Which name to publish: the project folder says Augenklinik Frauenfeld, the narration says Augenzentrum Frauenfeld",
+      "Whether the clinic or we wrote the script (a script PDF carries the initials CMO)",
+      "Who produced the voiceover (the chat mentions ElevenLabs, Play.ht and Murf)",
+      "A clean master without the faint \"Preview\" watermark",
+      "Upload dates and YouTube IDs",
+      "Any result or outcome"
+    ]
+  }
+}

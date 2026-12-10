@@ -329,3 +329,11 @@ The importer must also fail loudly if any page contains betting/casino terms or 
 - OptinMonster campaigns, Trustpilot widget, Instagram feed, Events Calendar: keep, replace, or drop?
 - Which form does the contact page actually use (Gravity Forms, WPForms, or the custom `mms_*` form)? Where do leads go today?
 - Hosting: Vercel OK? (Hostinger currently hosts WP; DNS stays where it is.)
+
+## Standard case studies + permission switch (2026-12-10, branch case-studies)
+- Data: `content/work/<slug>.json` with `layout: "standard"`, rendered by `components/case-study/StandardCaseStudy.tsx` (Bitzer design). Facts and sources: `~/Desktop/case-study-facts.md`.
+- `"approved": false` (default): page, cards, rows and links exist only in the local preview (`npm run dev:cases`, needs `CASE_STUDY_PREVIEW=1`, never with SITE_ENV=production). Production/staging: 404, not in sitemap, current rows kept.
+- Media originals live in git-ignored `private-media/<mediaKey>/` (served only in preview by `app/case-media/`). To publish: set `"approved": true`, then `npm run case-media -- publish <slug>` (copies to `public/work-assets/`). `npm run validate` fails on unapproved media in public/ or missing approved media.
+- `"anonymous": true` drops client name, frames/films marked `identifying`, and applies `standard.anonymize` text pairs.
+- VideoObject is emitted only when a film has a real `uploadDate`.
+- Service pages: `caseRows` in content/services/{healthcare,saas}-explainer-video.json; new page /product-demo-video-production/ uses ServiceTemplate with `labels` overrides.

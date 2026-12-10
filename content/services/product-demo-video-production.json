@@ -1,0 +1,585 @@
+{
+  "_note": "Product demo service page (new, 2026-12-10). Same master template as /explainer-video-production/; copy written for this page. Tokens {{standard}}, {{pro}}, {{revisions}} come from content/pricing.json (saas row: Launch 2,500 / Growth 5,000).",
+  "path": "/product-demo-video-production/",
+  "pricingCategory": "saas",
+  "preselect": "Explainer",
+  "breadcrumb": "Product Demo Video Production",
+  "hero": {
+    "h1": {
+      "before": "Animated product demo videos that show your",
+      "accent": "software working."
+    },
+    "proof": [
+      "1,000+ videos",
+      "From {{standard}}",
+      "3–4 weeks",
+      "4.9 from 100+ Google reviews"
+    ],
+    "sub": "We turn your interface into a clear, animated walkthrough: the problem, the workflow and the result. From {{standard}}, delivered in 3–4 weeks.",
+    "wall": [
+      {
+        "name": "Bitzer AG",
+        "poster": "/wall/bitzer-720.webp",
+        "youtube": "tHPLhVwOXhg"
+      },
+      {
+        "name": "INCO Academy",
+        "poster": "/wall/stills/inco-presenter.webp",
+        "youtube": "qxxNJQgj1L8"
+      },
+      {
+        "name": "Bee-Bot",
+        "poster": "/wall/stills/beebot-backpack.webp",
+        "youtube": "xNGYuMAsJ7k"
+      },
+      {
+        "name": "LLC Booster",
+        "poster": "/wall/stills/llc-dashboard.webp",
+        "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+      },
+      {
+        "name": "Larry N' Leonard",
+        "poster": "/wall/stills/larry-pair.webp",
+        "youtube": "tF6wMh8M2Bw"
+      },
+      {
+        "name": "BitBrawl",
+        "poster": "/wall/stills/bitbrawl-mech.webp",
+        "youtube": "mxRJSxHpsD4"
+      },
+      {
+        "name": "Bitzer AG",
+        "poster": "/wall/stills/bitzer-house.webp",
+        "youtube": "tHPLhVwOXhg"
+      },
+      {
+        "name": "Bee-Bot",
+        "poster": "/wall/stills/beebot-island.webp",
+        "youtube": "xNGYuMAsJ7k"
+      },
+      {
+        "name": "LLC Booster",
+        "poster": "/wall/stills/llc-dashboard-2.webp",
+        "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+      },
+      {
+        "name": "Larry N' Leonard",
+        "poster": "/wall/stills/larry-closeup.webp",
+        "youtube": "tF6wMh8M2Bw"
+      },
+      {
+        "name": "BitBrawl",
+        "poster": "/wall/bitbrawl-island-720.webp",
+        "youtube": "mxRJSxHpsD4"
+      },
+      {
+        "name": "Hyper",
+        "poster": "/wall/stills/hyper-alley.webp",
+        "full": "/video/hyper-ep02-preview.mp4"
+      }
+    ],
+    "microcopy": "Instant estimate · Fixed quote in 24h · Full rights to your video"
+  },
+  "inShort": "Magic Motion Studio makes animated product demo videos for software companies. The Launch plan is {{standard}} for a 60-second video with script, UI design, animation, voiceover, sound design, {{revisions}} and full source files. Growth is {{pro}} for up to 90 seconds and adds 15-second and 30-second cutdowns, 9:16 and 1:1 versions and licensed music. Standard delivery takes 3 to 4 weeks from kickoff.",
+  "featured": {
+    "label": "LLC Booster",
+    "headline": "A SaaS launch, shown in the product itself.",
+    "story": "A product launch explainer for LLC Booster: company formation, EIN and compliance deadlines, shown in one dashboard.",
+    "facts": [
+      {
+        "value": "36s",
+        "label": "runtime"
+      },
+      {
+        "value": "SaaS",
+        "label": "product launch"
+      }
+    ],
+    "video": {
+      "name": "LLC Booster: SaaS product launch video",
+      "label": "LLC Booster SaaS product launch video: animated walkthrough of the LLC Booster dashboard for company formation, EIN and compliance deadlines",
+      "description": "A 36-second animated SaaS product launch video for LLC Booster by Magic Motion Studio, showing how US and international founders manage company formation, EIN applications and compliance deadlines in one dashboard.",
+      "base": "/work/llc-booster/llc-booster-saas-launch",
+      "width": 1280,
+      "height": 720,
+      "duration": "PT36S",
+      "uploadDate": "2026-11-09"
+    },
+    "more": {
+      "label": "See more explainers",
+      "href": "/animation-portfolio/"
+    }
+  },
+  "work": {
+    "eyebrow": "Product and SaaS work",
+    "h2": {
+      "before": "Software videos we have",
+      "accent": "produced."
+    },
+    "intro": "Recent product and SaaS videos, scripted, designed and animated in-house. Press play on any of them.",
+    "items": [
+      {
+        "work": "ideaboard-product-demo",
+        "chip": "AI feature demo",
+        "industry": "saas",
+        "row": {
+          "headline": "An AI whiteboard feature, shown in 29 seconds.",
+          "story": "A short product demo for MockFlow IdeaBoard: a prompt to the AI assistant turns into a document, then a mind map and a sprint board, all inside the real interface."
+        }
+      },
+      {
+        "work": "saas-platform-explainer",
+        "chip": "SaaS platform explainer",
+        "industry": "saas",
+        "row": {
+          "headline": "One workspace for leads, deals and finances.",
+          "story": "A 75-second motion graphics video that moves from a scattered set of tools to one platform, screen by screen."
+        }
+      },
+      {
+        "work": "llc-booster",
+        "chip": "SaaS launch explainer",
+        "industry": "saas",
+        "local": {
+          "title": "LLC Booster",
+          "summary": "A 36-second SaaS product launch video: company formation, EIN and compliance deadlines in one dashboard.",
+          "video": {
+            "name": "LLC Booster: SaaS product launch video",
+            "label": "LLC Booster SaaS product launch video: animated walkthrough of the LLC Booster dashboard for company formation, EIN and compliance deadlines",
+            "description": "A 36-second animated SaaS product launch video for LLC Booster by Magic Motion Studio, showing how US and international founders manage company formation, EIN applications and compliance deadlines in one dashboard.",
+            "base": "/work/llc-booster/llc-booster-saas-launch",
+            "width": 1280,
+            "height": 720,
+            "duration": "PT36S",
+            "uploadDate": "2026-11-09"
+          }
+        },
+        "featured": {
+          "label": "Featured · SaaS launch",
+          "headline": "A SaaS launch, explained in 36 seconds.",
+          "story": "A product launch explainer for LLC Booster: company formation, EIN and compliance deadlines, shown in one dashboard.",
+          "fact": {
+            "value": "36s",
+            "label": "runtime"
+          }
+        },
+        "row": {
+          "headline": "A SaaS launch, explained in 36 seconds.",
+          "story": "A product launch explainer for LLC Booster: company formation, EIN and compliance deadlines, shown in one dashboard.",
+          "stats": [
+            {
+              "value": "36s",
+              "label": "runtime"
+            },
+            {
+              "value": "SaaS",
+              "label": "product launch"
+            }
+          ],
+          "bullets": [
+            "Product walkthrough of the LLC Booster dashboard",
+            "Formation, EIN and compliance in one story"
+          ]
+        }
+      },
+      {
+        "work": "cybersecurity-explainer",
+        "chip": "Security product video",
+        "industry": "saas",
+        "row": {
+          "headline": "Data protection for Google Workspace, made visual.",
+          "story": "A 104-second product video for a security vendor: how documents stay encrypted and shareable, with compliance badges and key management on screen."
+        }
+      }
+    ],
+    "more": {
+      "label": "See the full portfolio",
+      "href": "/animation-portfolio/"
+    },
+    "filters": [],
+    "industryLinks": {
+      "label": "Related services:",
+      "links": [
+        {
+          "label": "SaaS explainers",
+          "href": "/saas-explainer-video/"
+        },
+        {
+          "label": "Explainer videos",
+          "href": "/explainer-video-production/"
+        },
+        {
+          "label": "Motion graphics",
+          "href": "/motion-graphics-services/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/explainer-video-pricing/"
+        }
+      ]
+    }
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "h2": {
+      "before": "Product demo video pricing,",
+      "accent": "published"
+    },
+    "intro": "Two fixed-price plans. Launch is {{standard}} for a 60-second product demo. Growth is {{pro}} for up to 90 seconds with cutdowns and social versions. Every factor is broken down on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>.",
+    "points": [
+      "Fixed price agreed before production starts",
+      "Script, UI design, animation, voiceover and sound design included",
+      "Full source files on both plans",
+      "Standard delivery in 3–4 weeks"
+    ],
+    "planTitles": {
+      "Launch": "Launch production plan",
+      "Growth": "Growth production plan"
+    },
+    "more": {
+      "label": "See the full cost breakdown",
+      "href": "/explainer-video-pricing/"
+    },
+    "short": "Launch {{standard}} for 60 seconds. Growth {{pro}} for up to 90 seconds. Standard delivery 3–4 weeks."
+  },
+  "types": {
+    "eyebrow": "Who it is for",
+    "h2": {
+      "before": "Product demos for teams that sell",
+      "accent": "software."
+    },
+    "intro": "A product demo video earns its place wherever a buyer asks \"but what does it actually do?\" These are the teams we make them for, and where they use them.",
+    "items": [
+      {
+        "title": "SaaS founders before a launch",
+        "body": "You have a working product and a launch date. A 60-second demo shows the core workflow on your landing page, Product Hunt listing and launch emails before anyone books a call.",
+        "tag": "Launch",
+        "href": "/saas-explainer-video/",
+        "cta": "SaaS explainer videos"
+      },
+      {
+        "title": "Product marketing teams",
+        "body": "New feature, new tier, new integration. A short animated demo per release gives sales, social and the changelog the same clear explanation, without screen recordings that date the day the UI changes.",
+        "tag": "Features",
+        "href": "/motion-graphics-services/",
+        "cta": "Motion graphics"
+      },
+      {
+        "title": "Sales teams with long demos",
+        "body": "If the first ten minutes of every sales call are spent showing the basics, a demo video covers them before the call, so the meeting starts at the buyer's real question.",
+        "tag": "Sales",
+        "href": "/explainer-video-pricing/",
+        "cta": "See the pricing"
+      },
+      {
+        "title": "B2B and security software",
+        "body": "Products whose value happens out of sight (encryption, permissions, data flows) need animation to show what a screen recording cannot. We visualise the invisible step and keep the real UI around it.",
+        "tag": "B2B",
+        "href": "/corporate-explainer-video/",
+        "cta": "Corporate explainers"
+      },
+      {
+        "title": "Apps with onboarding drop-off",
+        "body": "A short walkthrough of the first three actions in the product, embedded in onboarding or the help center, so new users reach the useful part faster.",
+        "tag": "Onboarding",
+        "href": "/explainer-video-production/",
+        "cta": "Explainer videos"
+      },
+      {
+        "title": "Not sure a demo is the right format?",
+        "body": "Tell us what the video needs to do and where it will run. If an explainer, a feature teaser or a longer walkthrough fits better, we will say so before you pay anything.",
+        "href": "#book",
+        "cta": "Ask us which format fits",
+        "tag": "Not sure?"
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Demo vs explainer video",
+    "h2": {
+      "before": "A demo shows the product. An explainer sells the",
+      "accent": "idea."
+    },
+    "paragraphs": [
+      "An animated product demo video shows your software being used: real screens, real clicks, one workflow from start to finish. Its job is to answer \"how does it work?\" for someone who already understands the problem.",
+      "An explainer video starts one step earlier. It explains the problem, the idea behind the solution and why it matters, often with characters or metaphors and only a glimpse of the interface. Many teams need both: an explainer on the homepage for cold visitors, and a demo on the product, pricing or feature pages for buyers who are comparing tools."
+    ],
+    "benefits": [
+      {
+        "title": "Demo: the interface is the star",
+        "body": "We rebuild your UI as clean vector screens, so text stays sharp, sensitive data never appears and the video does not break when a button moves. Cursor moves, zooms and highlights steer the eye to the one thing that matters on each screen."
+      },
+      {
+        "title": "Explainer: the story is the star",
+        "body": "Explainers lead with the customer's problem and use characters, metaphors and motion graphics to make an idea memorable. The product appears, but as the answer, not the subject."
+      },
+      {
+        "title": "Where each one works",
+        "body": "Demos work best on feature and pricing pages, in sales follow-ups and in onboarding. Explainers work best on the homepage, in ads and in investor decks. Our <a href=\"/saas-explainer-video/\">SaaS explainer videos</a> page covers the explainer side."
+      }
+    ],
+    "numbers": {
+      "eyebrow": "What is included",
+      "h2": {
+        "before": "Everything in a product demo",
+        "accent": "production."
+      },
+      "intro": "Both plans include the full production, from the first call to the final files. Growth adds the versions you need for ads and social.",
+      "stats": [],
+      "outperforms": {
+        "h3": "Why animate the UI instead of recording it",
+        "paragraphs": [
+          "A screen recording shows everything on the screen at once, including the parts that do not matter, at the speed of a real user. Animation lets us remove clutter, slow down the important click and zoom in on the result.",
+          "Animated UI also lasts longer. When a menu or colour changes, we update the affected scenes from the source files instead of re-recording the whole video."
+        ]
+      },
+      "does": {
+        "h3": "Included on every plan",
+        "items": [
+          {
+            "title": "Script and storyboard",
+            "body": "We write the script around one workflow and storyboard every screen before animation starts. You approve both."
+          },
+          {
+            "title": "UI design and animation",
+            "body": "Your interface rebuilt as clean, on-brand screens, animated with cursor moves, zooms and highlights."
+          },
+          {
+            "title": "Voiceover and sound design",
+            "body": "A professional voiceover, music and interface sound effects, mixed for laptop and phone speakers."
+          },
+          {
+            "title": "Revisions at every stage",
+            "body": "{{revisions}}, so you can adjust the script, the screens and the animation before the final render."
+          },
+          {
+            "title": "Full source files",
+            "body": "The project files are yours on both plans, so the video can be updated when the product changes."
+          }
+        ]
+      }
+    },
+    "visible": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "process": {
+    "h2": {
+      "before": "From brief to final file in 3 to",
+      "accent": "4 weeks."
+    },
+    "sub": "Five structured stages. You approve every milestone before we move forward. Nothing is a surprise.",
+    "steps": [
+      {
+        "n": "01",
+        "week": "WK 1",
+        "scene": 0,
+        "title": "Strategy call",
+        "fullTitle": "Strategy Call",
+        "line": "We learn your product, audience and goal before writing a word.",
+        "caption": "We learn your product, audience, and conversion goal before writing a single word. The strategy session is what makes the final video convert, not just look good.",
+        "image": "/process/01-strategy-call.webp",
+        "alt": "Video call window, two speech bubbles and a bullseye target"
+      },
+      {
+        "n": "02",
+        "week": "WK 1",
+        "scene": 0,
+        "title": "Script",
+        "fullTitle": "Script Writing",
+        "line": "A conversion-focused script, written from scratch. You approve it.",
+        "caption": "Our creative team writes a conversion-focused script from scratch. You review and approve it in writing before a single frame of animation is planned.",
+        "image": "/process/02-script-writing.webp",
+        "alt": "Script page with highlighted lines and a pen"
+      },
+      {
+        "n": "03",
+        "week": "WK 1–2",
+        "scene": 1,
+        "title": "Storyboard & design",
+        "fullTitle": "Storyboard & Design",
+        "line": "Every scene laid out with style frames before animation starts.",
+        "caption": "Every scene is laid out in a full storyboard with style frames at final resolution. You see the video before we animate it. No surprises in production.",
+        "image": "/process/03-storyboard-design.webp",
+        "alt": "Storyboard grid of six sketched frames, one coloured in"
+      },
+      {
+        "n": "04",
+        "week": "WK 2–4",
+        "scene": 2,
+        "title": "Animation & sound",
+        "fullTitle": "Animation, Voiceover & Sound",
+        "line": "Characters, voiceover, music and sound, built and mixed.",
+        "caption": "Characters, scenes, and motion are built. Voiceover is recorded with professional talent. Original music and SFX are mixed to picture. Full draft delivered for review.",
+        "image": "/process/04-animation-sound.webp",
+        "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+      },
+      {
+        "n": "05",
+        "week": "WK 4",
+        "scene": 3,
+        "title": "Delivery",
+        "fullTitle": "Final Delivery",
+        "line": "Final files in 4K via private link, full ownership on payment.",
+        "caption": "Approved files are exported and delivered via private download link within 24 hours. MP4, MOV, HD + 4K. Full ownership transfers on final payment. No ongoing fees, ever.",
+        "image": "/process/05-final-delivery.webp",
+        "alt": "Video file flying out of a folder, format tags and a check badge"
+      }
+    ]
+  },
+  "reviews": {
+    "h2": {
+      "before": "What clients say after we",
+      "accent": "deliver."
+    },
+    "videos": [],
+    "_videosNote": "Add { youtube, title } entries to show real video testimonials; the slot stays hidden while empty."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "h2": {
+      "before": "Questions about product demo",
+      "accent": "videos."
+    },
+    "introHtml": "Still have a question? We reply within one business day.",
+    "top": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "items": [
+      {
+        "q": "How much does an animated product demo video cost?",
+        "a": "Our Launch plan is {{standard}} for a 60-second product demo with script, UI design, animation, voiceover, sound design and full source files. The Growth plan is {{pro}} for up to 90 seconds and adds 15-second and 30-second cutdowns, 9:16 and 1:1 versions and licensed music. See the <a href=\"/explainer-video-pricing/\">pricing page</a> for the full breakdown."
+      },
+      {
+        "q": "How long does a product demo video take to make?",
+        "a": "Standard delivery is 3 to 4 weeks from kickoff: script in the first week, storyboard and UI design next, then animation, voiceover and sound. You approve each stage before we start the next one."
+      },
+      {
+        "q": "What do you need from us to start?",
+        "a": "Access to the product or a set of current screenshots, the one workflow the video should show, who will watch it and where it will run. If you have brand guidelines, a logo file and a preferred voice, send those too."
+      },
+      {
+        "q": "Do you use our real interface or a simplified version?",
+        "a": "We rebuild your real interface as clean vector screens. The layout, colours and labels match your product, but we can hide clutter, replace real customer data with neutral sample data and simplify a step so the viewer follows it."
+      },
+      {
+        "q": "Can we update the video when the product changes?",
+        "a": "Yes. Full source files are included on both plans, and because the UI is animated rather than recorded, changed screens can be updated without re-recording the whole video. Ask us for a quote when you need an update."
+      }
+    ]
+  },
+  "articles": [
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/how-long-should-an-explainer-video-be/",
+    "/how-to-write-an-explainer-video-script/"
+  ],
+  "book": {
+    "eyebrow": "Free strategy call. No obligations.",
+    "h2": {
+      "before": "Ready to start your product demo",
+      "accent": "video?"
+    },
+    "sub": "Tell us about your product and we will get back to you within 24 hours with a scope, timeline and fixed price. No commitments until you approve everything.",
+    "stats": [
+      "1,000+ videos",
+      "4.9 from 100+ Google reviews",
+      "3–4 weeks",
+      "USA & Australia"
+    ]
+  },
+  "compare": {
+    "eyebrow": "Why teams switch",
+    "h2": {
+      "before": "What changes when you",
+      "accent": "work with us."
+    },
+    "before": {
+      "title": "Typical studio",
+      "items": [
+        "Price only after a sales call",
+        "No fixed timeline, often 6–8 weeks",
+        "Weeks without an update",
+        "Revisions with unclear limits and extra fees",
+        "Video often licensed, not owned",
+        "Ad cutdowns and formats billed extra",
+        "Handoffs between script, design and animation vendors"
+      ],
+      "subhead": "Slow, vague and over budget:"
+    },
+    "after": {
+      "title": "The Magic Motion way",
+      "items": [
+        "Price published, from {{standard}}",
+        "Fixed 3–4 week timeline with clear milestones",
+        "You approve every stage before we move on",
+        "3 revision rounds per stage",
+        "Full rights to your video on delivery",
+        "Ad cutdowns and social versions included in Growth",
+        "One team from script to final cut"
+      ],
+      "subhead": "Published price, fixed timeline, one team."
+    }
+  },
+  "quiz": {
+    "standardIncludes": [
+      "16:9 master in HD + 4K",
+      "Script & storyboard",
+      "Professional voiceover",
+      "3 revision rounds per stage",
+      "Full source files"
+    ],
+    "proIncludes": [
+      "Everything in Launch",
+      "9:16 and 1:1 versions",
+      "15s + 30s cutdowns",
+      "Licensed music",
+      "Full source files"
+    ]
+  },
+  "band": {
+    "text": "Product demos from {{standard}}.",
+    "cta": "Get my estimate in 60 seconds"
+  },
+  "trust": {
+    "label": "Product demo videos for SaaS and software teams",
+    "heading": {
+      "before": "Every screen made to make",
+      "accent": "sense."
+    },
+    "summary": "Animated product demo videos from {{standard}}, delivered in 3–4 weeks with script, UI animation, voiceover and sound included.",
+    "stats": [
+      {
+        "value": "4.9",
+        "label": "from 100+ Google reviews"
+      },
+      {
+        "value": "1,000+",
+        "label": "videos delivered",
+        "count": true
+      },
+      {
+        "value": "3M+",
+        "label": "views across client work",
+        "count": true
+      },
+      {
+        "value": "3–4",
+        "label": "weeks, brief to final"
+      }
+    ]
+  },
+  "labels": {
+    "eyebrow": "Animated Product Demo Video Agency",
+    "priceLine": "Product demos",
+    "schemaName": "Animated Product Demo Video Production",
+    "serviceType": "Product demo video production",
+    "styles": "Product demo formats"
+  }
+}

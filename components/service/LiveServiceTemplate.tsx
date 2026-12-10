@@ -35,7 +35,7 @@ import { StackCard } from "@/components/service/StackCard";
 import { RelatedArticles } from "@/components/service/sections/RelatedArticles";
 import { AreaBand, cleanHeroHtml, parseArea } from "@/components/service/sections/AreaBand";
 import { Collapse, ContentSection as LiveBlock, Extras, Raw, SectionHead, textOf } from "@/components/service/sections/ContentSection";
-import { allWork } from "@/lib/work";
+import { allWork, filmOf } from "@/lib/work";
 import { isBlocked } from "@/lib/render";
 import { relatedDocs } from "@/lib/related";
 
@@ -67,7 +67,26 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   const faqItems = faq.items;
   // Shared work rows (added): the explainer page's verified rows for the listed projects.
   const works = allWork();
-  const rows: WorkRow[] = data.workRows.flatMap((slug) => {
+  // Standard case studies placed first (data.caseRows), each optionally replacing one shared row. Only visible ones count
+  // (approved, or the local preview), so production keeps the current rows until the owner approves (lib/work.ts).
+  const cases = (data.caseRows ?? []).flatMap((c) => {
+    const w = works.find((x) => x.slug === c.work && x.layout === "standard" && x.row);
+    return w ? [{ w, replaces: c.replaces }] : [];
+  });
+  const replaced = new Set(cases.flatMap((c) => (c.replaces ? [c.replaces] : [])));
+  const caseRows: WorkRow[] = cases.map(({ w }) => ({
+    name: w.client || w.title,
+    href: w.path,
+    headline: w.row!.headline,
+    story: w.row!.story,
+    stats: w.row!.stats ?? w.metrics,
+    bullets: (w.facts ?? []).slice(0, 2),
+    poster: w.video.poster,
+    youtube: w.video.youtube || undefined,
+    preview: filmOf(w),
+    tag: w.industry,
+  }));
+  const sharedRows: WorkRow[] = data.workRows.filter((slug) => !replaced.has(slug)).flatMap((slug) => {
     const it = shared.work.items.find((x) => x.work === slug);
     if (!it) return [];
     const w = it.local ? null : works.find((x) => x.slug === it.work);
@@ -89,6 +108,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       },
     ];
   });
+  const rows: WorkRow[] = [...caseRows, ...sharedRows];
   // Live decorative pattern images (kept for parity: same src + alt), lazy and faint in the closing ink section so they never become the LCP.
   // Blocked files (owner exclusions, content/blocked-media.json) never render; marquee clones appear once.
   const decor = [...new Set(data.sections.decor.flatMap((i) => [...S[i].matchAll(/<img[^>]*>/g)].map((m) => m[0]).filter((t) => !isBlocked(t))))].map((t) => t.replace(/\sloading="[^"]*"/, "").replace("<img", '<img loading="lazy" decoding="async"'));

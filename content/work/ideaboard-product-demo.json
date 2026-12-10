@@ -1,0 +1,216 @@
+{
+  "approved": false,
+  "anonymous": false,
+  "notFeatured": true,
+  "layout": "standard",
+  "metrics": [],
+  "credits": [
+    "Magic Motion Studio"
+  ],
+  "slug": "ideaboard-product-demo",
+  "path": "/ideaboard-product-demo-video/",
+  "title": "MockFlow IdeaBoard product demo",
+  "client": "MockFlow",
+  "summary": "A 29-second product demo for MockFlow IdeaBoard, an AI whiteboard: one prompt to the assistant becomes a document, then a mind map and a sprint board, all inside the real interface.",
+  "seo": {
+    "title": "Product Demo Video Case Study | Magic Motion Studio",
+    "description": "A 29-second animated product demo for MockFlow IdeaBoard: an AI prompt becomes a doc, a mind map and a sprint board, shown in the real interface."
+  },
+  "industry": "saas",
+  "format": "motion",
+  "tags": [
+    "Product demo",
+    "SaaS"
+  ],
+  "year": 2026,
+  "duration": "0:29",
+  "source": "PORT2/Videos/V2.mp4",
+  "facts": [
+    "29-second product demo",
+    "Animated real UI"
+  ],
+  "video": {
+    "preview": "",
+    "poster": "",
+    "durationISO": "PT29S",
+    "aspect": "16/9"
+  },
+  "services": [
+    "/product-demo-video-production/"
+  ],
+  "related": [
+    "/saas-platform-explainer-video/"
+  ],
+  "row": {
+    "headline": "An AI whiteboard feature, shown in 29 seconds.",
+    "story": "A prompt to the AI assistant turns into a document, then a mind map and a sprint board, all inside the real interface.",
+    "stats": [
+      {
+        "value": "0:29",
+        "label": "runtime"
+      },
+      {
+        "value": "AI",
+        "label": "feature demo"
+      }
+    ]
+  },
+  "standard": {
+    "mediaKey": "product-demo",
+    "h1": {
+      "lead": "One AI prompt, three boards,",
+      "accent": "29 seconds"
+    },
+    "eyebrow": "SaaS · Product demo",
+    "quickFacts": {
+      "industry": "SaaS (collaboration and diagramming)",
+      "audience": "Product teams, founders and consultants who brainstorm on a whiteboard",
+      "length": "29 s",
+      "style": "Animated product UI with motion graphics",
+      "language": "English",
+      "role": "UI animation, motion design and sound"
+    },
+    "challenge": [
+      "IdeaBoard is a whiteboard with an AI assistant. The feature is easy to describe and hard to believe: you type a prompt and the board fills itself with something useful.",
+      "The video had to show that happen in under half a minute, using the real product, so a viewer could see exactly what they would get after signing up."
+    ],
+    "approach": [
+      "The whole demo is built around one continuous action. The viewer sees the assistant button, a prompt, the generated document and then the same content turned into other formats, without cutting away from the product.",
+      "The voiceover is three short lines. The interface does the rest of the talking."
+    ],
+    "script": [
+      "Three lines carry the script: what IdeaBoard is, what you do with it, and where to try it. Each line maps to a stage of the workflow: brand reveal, AI prompt, generated output, then the shared board.",
+      "Because the runtime is so short, every scene is timed to the voiceover, so no screen stays up longer than it needs to."
+    ],
+    "design": [
+      "We animated the real IdeaBoard interface rather than a mock-up. Cursor moves, zooms and soft highlights guide the eye: from the Ask Mida button, to the generated product overview, to the menu that converts it into a Kanban board, Gantt chart, mind map or cloud architecture diagram.",
+      "The closing shot pulls back to a busy shared board with named cursors, to show that the output is a starting point for a team."
+    ],
+    "finished": [
+      "The final demo runs 29 seconds in 16:9 with English voiceover. We added English captions for this page."
+    ],
+    "results": [],
+    "films": [
+      {
+        "title": "MockFlow IdeaBoard product demo",
+        "file": "film.mp4",
+        "poster": "poster.webp",
+        "duration": "0:29",
+        "durationISO": "PT29S",
+        "captions": [
+          {
+            "file": "captions-en.vtt",
+            "lang": "en",
+            "label": "English",
+            "default": true
+          }
+        ],
+        "identifying": true
+      }
+    ],
+    "gallery": [
+      {
+        "file": "frame-board-overview.webp",
+        "alt": "MockFlow IdeaBoard title over a collage of whiteboard screens with diagrams and sticky notes",
+        "caption": "The opening frame: product name over the real interface.",
+        "w": 1280,
+        "h": 720,
+        "identifying": true
+      },
+      {
+        "file": "frame-ai-assistant.webp",
+        "alt": "Glowing Ask Mida button, the AI assistant in MockFlow IdeaBoard",
+        "caption": "The AI assistant gets its own moment before the output appears.",
+        "w": 1280,
+        "h": 720,
+        "identifying": true
+      },
+      {
+        "file": "frame-generated-doc.webp",
+        "alt": "AI-generated document card with product overview and problem statement sections",
+        "caption": "The first output: a structured document from one prompt.",
+        "w": 1280,
+        "h": 720,
+        "identifying": true
+      },
+      {
+        "file": "frame-convert-options.webp",
+        "alt": "Generated document in the centre with options for Kanban, Gantt chart, mind map and cloud architecture diagram",
+        "caption": "One document, four ways to visualise it.",
+        "w": 1280,
+        "h": 720,
+        "identifying": true
+      },
+      {
+        "file": "frame-mind-map-board.webp",
+        "alt": "Mind map on the IdeaBoard canvas branching from GTM strategy into target audience, marketing channels and growth loops",
+        "caption": "The same content as a mind map.",
+        "w": 1280,
+        "h": 720,
+        "identifying": true
+      },
+      {
+        "file": "frame-sprint-board.webp",
+        "alt": "Shared IdeaBoard canvas with several diagrams and named collaborator cursors",
+        "caption": "The closing shot: a shared board the whole team works on.",
+        "w": 1280,
+        "h": 720,
+        "identifying": true
+      }
+    ],
+    "transcript": {
+      "kind": "transcript",
+      "heading": "Video transcript",
+      "parts": [
+        {
+          "paragraphs": [
+            "Meet MockFlow IdeaBoard, an AI whiteboard that transforms ideas into visual thinking. Brainstorm, diagram and organize together on one canvas. Try it free at MockFlow.com."
+          ]
+        }
+      ]
+    },
+    "links": {
+      "service": {
+        "href": "/product-demo-video-production/",
+        "label": "Product demo video production"
+      },
+      "related": {
+        "href": "/saas-platform-explainer-video/",
+        "label": "Case study: SaaS platform explainer video"
+      },
+      "pricing": {
+        "href": "/explainer-video-pricing/",
+        "label": "Explainer video pricing"
+      }
+    },
+    "anonymize": [
+      [
+        "MockFlow IdeaBoard",
+        "an AI whiteboard"
+      ],
+      [
+        "MockFlow.com",
+        "the product website"
+      ],
+      [
+        "MockFlow",
+        "the client"
+      ],
+      [
+        "IdeaBoard",
+        "the whiteboard"
+      ],
+      [
+        "Ask Mida",
+        "the AI assistant"
+      ]
+    ],
+    "unknown": [
+      "Year of delivery (file date 2026-09-21)",
+      "Whether MockFlow or we wrote the script",
+      "Upload date and YouTube ID",
+      "Any result or outcome",
+      "The page URL contains the product name, so anonymous mode cannot hide it"
+    ]
+  }
+}

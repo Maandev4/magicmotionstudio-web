@@ -1,0 +1,187 @@
+{
+  "approved": false,
+  "anonymous": false,
+  "notFeatured": true,
+  "layout": "standard",
+  "metrics": [],
+  "credits": [
+    "Magic Motion Studio"
+  ],
+  "slug": "saas-platform-explainer",
+  "path": "/saas-platform-explainer-video/",
+  "title": "All-in-one SaaS platform video",
+  "summary": "A 75-second motion graphics video for an all-in-one business platform: it names the cost of scattered tools, then walks through leads, deals, contracts, projects, finances and HR in one workspace.",
+  "seo": {
+    "title": "SaaS Explainer Video Case Study | Magic Motion Studio",
+    "description": "A 75-second SaaS explainer for an all-in-one business platform: problem first, then a fast tour of the real UI, from leads and contracts to finances."
+  },
+  "industry": "saas",
+  "format": "motion",
+  "tags": [
+    "Explainer",
+    "SaaS"
+  ],
+  "year": 2026,
+  "duration": "1:15",
+  "source": "PORT2/Videos/V1.mp4",
+  "facts": [
+    "75-second SaaS explainer",
+    "Animated product UI"
+  ],
+  "video": {
+    "preview": "",
+    "poster": "",
+    "durationISO": "PT1M15S",
+    "aspect": "16/9"
+  },
+  "services": [
+    "/saas-explainer-video/"
+  ],
+  "related": [
+    "/google-workspace-security-video/"
+  ],
+  "row": {
+    "headline": "Ten features, one workspace, 75 seconds.",
+    "story": "A problem-first SaaS video: missed deadlines and slipped deals, then a quick tour of one platform for leads, contracts, projects, invoices and HR.",
+    "stats": [
+      {
+        "value": "1:15",
+        "label": "runtime"
+      },
+      {
+        "value": "SaaS",
+        "label": "platform explainer"
+      }
+    ]
+  },
+  "standard": {
+    "mediaKey": "saas-platform",
+    "h1": {
+      "lead": "Ten product modules, one clear",
+      "accent": "75-second story"
+    },
+    "eyebrow": "SaaS · Platform explainer",
+    "quickFacts": {
+      "industry": "SaaS (business management software)",
+      "audience": "Small business owners and teams juggling several tools",
+      "length": "1 min 15 s",
+      "style": "Flat motion graphics with animated product UI",
+      "language": "English",
+      "role": "Motion design, UI animation and sound"
+    },
+    "challenge": [
+      "The platform does a lot: lead and client management, deals, digital contracts, projects and tasks, a ticketing system, invoices and payment gateways, HR and payroll, inventory, file storage and analytics.",
+      "The risk with a product this broad is a feature list that nobody remembers. The video had to make one point stick (everything in one place) and still show enough of each module to feel real."
+    ],
+    "approach": [
+      "The video opens on the viewer, not the product: \"You're not lazy, you're not disorganized, you're just working without the right system.\" Missed deadlines, slipped deals and delayed payments appear as small labelled icons, so the cost of scattered tools is on screen before the platform is.",
+      "After that, the pace picks up. Each module gets one line of voiceover and one animated screen, then the video lands on a three-part promise: one workspace, every workflow, zero chaos."
+    ],
+    "script": [
+      "The script runs in three beats: the problem (too many tools), the switch (one place to plan, manage and grow) and the tour (one sentence per module). The opening and closing lines repeat the same promise, so the message is the first and last thing the viewer hears.",
+      "In the storyboard each module gets a single screen, which keeps the whole tour under a minute."
+    ],
+    "design": [
+      "The look is white space, green accents and simple line icons, matched to the product's own interface. UI screens such as the contracts table and the finance chart slide in as clean panels rather than full screenshots, so each one reads at a glance on a phone.",
+      "Transitions follow the voiceover: a branching line splits into time, money and peace of mind, and stacked cards resolve into the closing message."
+    ],
+    "finished": [
+      "The final film runs 1 minute 15 seconds in 16:9 with English voiceover. We added English captions for this page."
+    ],
+    "results": [],
+    "films": [
+      {
+        "title": "All-in-one SaaS platform video",
+        "file": "film.mp4",
+        "poster": "poster.webp",
+        "duration": "1:15",
+        "durationISO": "PT1M15S",
+        "captions": [
+          {
+            "file": "captions-en.vtt",
+            "lang": "en",
+            "label": "English",
+            "default": true
+          }
+        ],
+        "identifying": true
+      }
+    ],
+    "gallery": [
+      {
+        "file": "frame-problem.webp",
+        "alt": "Line icons labelled missed deadlines and fall through on a white background, the problem scene of the SaaS video",
+        "caption": "The opening names the cost of scattered tools.",
+        "w": 1280,
+        "h": 720
+      },
+      {
+        "file": "frame-benefits.webp",
+        "alt": "A green branching line splitting into three icons labelled time, money and peace of mind",
+        "caption": "What the scattered tools cost: time, money and peace of mind.",
+        "w": 1280,
+        "h": 720
+      },
+      {
+        "file": "frame-dashboard.webp",
+        "alt": "Animated contracts table from the platform's interface with an action menu open",
+        "caption": "Contracts module: one screen, one line of voiceover.",
+        "w": 1280,
+        "h": 720,
+        "identifying": true
+      },
+      {
+        "file": "frame-finance-chart.webp",
+        "alt": "Finance dashboard with a blue bar chart in the platform's interface",
+        "caption": "Finance module shown as a clean UI panel.",
+        "w": 1280,
+        "h": 720,
+        "identifying": true
+      },
+      {
+        "file": "frame-one-workspace.webp",
+        "alt": "Two stacked cards reading one workspace and every workflow",
+        "caption": "The closing promise, one card at a time.",
+        "w": 1280,
+        "h": 720
+      }
+    ],
+    "transcript": {
+      "kind": "transcript",
+      "heading": "Video transcript",
+      "note": "The product name is replaced with [product name] until its spelling is confirmed.",
+      "parts": [
+        {
+          "paragraphs": [
+            "Get your work done in one tool. You're not lazy, you're not disorganized, you're just working without the right system. When work lives in too many places, things fall through: missed deadlines, slipped deals, delayed payments. And all those tools and subscriptions are costing you time, money and peace of mind.",
+            "[product name] changes that, bringing everything into one place so you can plan, manage and grow smoothly without leaving anything behind.",
+            "Manage your leads and clients, track every deal, and send contracts they can sign digitally. Plan their projects, execute tasks, and even give them access to collaborate. Help and support them through the built-in ticketing system. Send them invoices, manage your finances, and connect payment gateways to get paid faster. Manage teams, attendance and payroll under HR. Manage your products, pricing and inventory. Upload and organize your assets with ease. Unlock real-time insights with powerful analytics and more.",
+            "One workspace, every workflow, zero chaos. Try [product name] today and get your work done in one tool."
+          ]
+        }
+      ]
+    },
+    "links": {
+      "service": {
+        "href": "/saas-explainer-video/",
+        "label": "SaaS explainer videos"
+      },
+      "related": {
+        "href": "/google-workspace-security-video/",
+        "label": "Case study: cybersecurity explainer video"
+      },
+      "pricing": {
+        "href": "/explainer-video-pricing/",
+        "label": "Explainer video pricing"
+      }
+    },
+    "anonymize": [],
+    "unknown": [
+      "Client and product name (spoken as \"Olcon\" or \"Ulcon\"; spelling unconfirmed)",
+      "Year of delivery (file date 2026-09-21)",
+      "Whether we wrote the script or received it",
+      "Upload date and YouTube ID",
+      "Any result or outcome"
+    ]
+  }
+}

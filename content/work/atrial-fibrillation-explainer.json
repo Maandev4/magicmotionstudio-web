@@ -1,0 +1,216 @@
+{
+  "approved": false,
+  "anonymous": false,
+  "notFeatured": true,
+  "layout": "standard",
+  "metrics": [],
+  "credits": [
+    "Magic Motion Studio"
+  ],
+  "slug": "atrial-fibrillation-explainer",
+  "path": "/atrial-fibrillation-explainer-video/",
+  "title": "AFib patient education video",
+  "summary": "A 5-minute patient education video in which a cardiac electrophysiologist explains atrial fibrillation, built from on-camera presenter footage, an animated heart and on-screen treatment graphics.",
+  "seo": {
+    "title": "AFib Explainer Video Case Study | Magic Motion Studio",
+    "description": "How we turned a cardiologist's talk on atrial fibrillation into a 5-minute patient video: animated heart, rhythm graphics and clear on-screen lists."
+  },
+  "industry": "healthcare",
+  "format": "explainer",
+  "tags": [
+    "Explainer",
+    "Healthcare"
+  ],
+  "year": 2026,
+  "duration": "5:15",
+  "source": "PORT2/Videos/Final Video.mp4 (plus First Sample, First Cut, Second Cut, Third-Cut)",
+  "facts": [
+    "5:15 patient education video",
+    "Animated heart and rhythm graphics"
+  ],
+  "video": {
+    "preview": "",
+    "poster": "",
+    "durationISO": "PT5M15S",
+    "aspect": "16/9"
+  },
+  "services": [
+    "/healthcare-explainer-video/"
+  ],
+  "related": [
+    "/cataract-patient-education-video/"
+  ],
+  "row": {
+    "headline": "Atrial fibrillation, explained by a cardiologist in five minutes.",
+    "story": "A patient education video that pairs a doctor's own explanation with an animated heart, rhythm comparisons and on-screen treatment lists.",
+    "stats": [
+      {
+        "value": "5:15",
+        "label": "runtime"
+      },
+      {
+        "value": "English",
+        "label": "narration + captions"
+      }
+    ]
+  },
+  "standard": {
+    "mediaKey": "afib-explainer",
+    "h1": {
+      "lead": "A cardiologist's AFib talk, turned into a",
+      "accent": "patient video"
+    },
+    "eyebrow": "Healthcare · Patient education",
+    "quickFacts": {
+      "industry": "Healthcare (cardiology)",
+      "audience": "Patients told they have atrial fibrillation, and their families",
+      "length": "5 min 15 s",
+      "style": "Presenter footage with 2D medical animation and motion graphics",
+      "language": "English",
+      "role": "Editing, medical animation, motion graphics and captions"
+    },
+    "challenge": [
+      "A cardiac electrophysiologist wanted one video that patients could watch after being told they have atrial fibrillation: what the condition is, why it matters and which treatment options exist.",
+      "The talk covers a lot of ground in a few minutes, from the heart's conduction system to stroke risk and ablation. Spoken on its own, that is easy to lose track of, especially for someone who has just heard the diagnosis."
+    ],
+    "approach": [
+      "We kept the doctor at the centre. The presenter footage carries the explanation, and the animation only appears where a picture does the job better than words: the heart's chambers, the difference between a regular and an irregular beat, and the list of treatment options.",
+      "A calm blue palette, rounded shapes and slow transitions keep the tone reassuring rather than clinical."
+    ],
+    "script": [
+      "The video follows the order of the doctor's talk: what atrial fibrillation is, common symptoms, risk factors, why it matters, how it is treated, and a closing message.",
+      "Each section got a matching on-screen title and a short bullet list, so a viewer who drifts for a moment can see where the talk has got to. The project folder holds a first sample, three cuts and the final, so the edit was refined over several review rounds."
+    ],
+    "design": [
+      "The heart illustration is drawn as a simplified cutaway with labelled chambers, then reused across the film so the viewer always sees the same heart: first for anatomy, then for the regular and irregular rhythm, then for the treatment steps.",
+      "Lifestyle footage, such as a healthy meal, sits behind the treatment list to give the abstract options a real-world image."
+    ],
+    "finished": [
+      "The final film runs 5 minutes 15 seconds in 16:9, with English narration. We added English captions for this page."
+    ],
+    "results": [],
+    "films": [
+      {
+        "title": "AFib patient education video",
+        "file": "film.mp4",
+        "poster": "poster.webp",
+        "duration": "5:15",
+        "durationISO": "PT5M15S",
+        "captions": [
+          {
+            "file": "captions-en.vtt",
+            "lang": "en",
+            "label": "English",
+            "default": true
+          }
+        ],
+        "identifying": true
+      }
+    ],
+    "gallery": [
+      {
+        "file": "frame-heart-anatomy.webp",
+        "alt": "Animated cutaway of the heart with the right atrium, left atrium and both ventricles labelled",
+        "caption": "The same heart illustration returns throughout the film.",
+        "w": 1280,
+        "h": 720
+      },
+      {
+        "file": "frame-heartbeat-compare.webp",
+        "alt": "Two animated hearts side by side, labelled normal heartbeat and irregular heartbeat, each with a rhythm line",
+        "caption": "A side-by-side comparison of a regular and an irregular rhythm.",
+        "w": 1280,
+        "h": 720
+      },
+      {
+        "file": "frame-presenter-symptoms.webp",
+        "alt": "Doctor in scrubs speaking to camera beside an on-screen list of symptoms",
+        "caption": "Presenter footage with the section's bullet list.",
+        "w": 1280,
+        "h": 720,
+        "identifying": true
+      },
+      {
+        "file": "frame-ablation-graphic.webp",
+        "alt": "Animated heart beside an on-screen list of treatment options with ablation highlighted",
+        "caption": "Treatment options as an on-screen list, one item highlighted at a time.",
+        "w": 1280,
+        "h": 720
+      },
+      {
+        "file": "frame-broll-treatment.webp",
+        "alt": "Close-up of a person eating a salad behind an on-screen list of treatment options with lifestyle highlighted",
+        "caption": "Lifestyle footage gives the first treatment pillar a real-world image.",
+        "w": 1280,
+        "h": 720
+      }
+    ],
+    "transcript": {
+      "kind": "transcript",
+      "heading": "Video transcript",
+      "note": "The doctor's narration as spoken in the video, lightly cleaned for reading. It documents the project and is not medical advice from Magic Motion Studio.",
+      "parts": [
+        {
+          "heading": "What atrial fibrillation is",
+          "paragraphs": [
+            "Hi, I'm Dr. Cherry. I am a cardiac electrophysiologist, which means I focus on the conduction system in the heart. If you're watching this video, you or someone you know may have been told that you have atrial fibrillation, in short AFib. So what is atrial fibrillation?",
+            "Your heart has two top chambers, called atria, and two bottom chambers, called ventricles. Typically, the heart has its own pacemaker system that sends a signal from the very top to the top chambers to squeeze, and then down to the bottom chambers to squeeze. In atrial fibrillation, you have chaotic motion in the top chambers, causing the heart to fibrillate. That signal travels down to the bottom chambers in a very irregular fashion, causing folks to have all kinds of symptoms. Sometimes there's palpitation, your heart goes fast, you feel short of breath, you feel very anxious. Everyone's different, but there are a number of different symptoms that this chaotic motion can cause."
+          ]
+        },
+        {
+          "heading": "Risk factors",
+          "paragraphs": [
+            "Now that we have talked about some of those symptoms, let's talk about some of the risk factors. The way I think about it, many folks have the substrate, meaning they have fertile ground, and different risk factors, some of which include blood pressure that is not well controlled, obesity, heart failure, thyroid dysfunction, kidney dysfunction and drinking. All those factors play a role in predisposing someone to atrial fibrillation. Another way to think about it: all those risk factors are pieces of the pie. If you put all those pieces together, you have a big pie, and hence you have atrial fibrillation."
+          ]
+        },
+        {
+          "heading": "Why it matters",
+          "paragraphs": [
+            "Why do we care about atrial fibrillation? One of the biggest reasons is that the blood pools: the heart doesn't squeeze as much, and that can predispose folks to having a stroke. Any time the blood pools in a top chamber because the heart fibrillates, it can form a clot, and that clot can go to your brain and cause a stroke. So one of the things I tell folks when they come see us is that you have to be on a blood thinner. If you're not a candidate for a blood thinner, we certainly offer something called a left atrial appendage occlusion device. That's when we put a small device in that little pouch to prevent or mitigate the risk of stroke."
+          ]
+        },
+        {
+          "heading": "How it is treated",
+          "paragraphs": [
+            "So how do we treat atrial fibrillation? There are various pillars. The first one is lifestyle changes: are you eating well, are you taking care of yourself, is your blood pressure well controlled, are you sleeping okay? We have to do our best to address those. Another pillar is medication. Based on your medical condition and history, some candidates may be eligible for some medications or not, and that's something we work through in our clinic to understand what fits people best. We also have something called cardioversion. That's when we give an electrical shock to the heart to restart its natural conduction system. And we have another very powerful tool called ablation. An AFib ablation is a procedure where we put a catheter through your groin and go to the top two chambers. As you remember, there's a lot of chaos happening there, and we go after those chaotic cells to try to get rid of as much of the AFib as possible.",
+            "With those different pillars, everyone is different, and our goal is to find the right treatment that works for you. We take a holistic approach, with all those pillars on the table when you and I discuss the best treatment for you."
+          ]
+        },
+        {
+          "heading": "Closing message",
+          "paragraphs": [
+            "I want you to leave this video with one thing: hope. While atrial fibrillation is a serious medical condition, with the right plan you can live a full and active life. My goal in creating this platform is for you to feel empowered and educated, to understand what atrial fibrillation is, and to come up with a treatment plan that works for you. If you have more questions, please visit our platform, where you can send us questions and learn more about atrial fibrillation."
+          ]
+        }
+      ]
+    },
+    "links": {
+      "service": {
+        "href": "/healthcare-explainer-video/",
+        "label": "Healthcare explainer videos"
+      },
+      "related": {
+        "href": "/cataract-patient-education-video/",
+        "label": "Case study: cataract patient education video"
+      },
+      "pricing": {
+        "href": "/explainer-video-pricing/",
+        "label": "Explainer video pricing"
+      }
+    },
+    "anonymize": [
+      [
+        "Dr. Cherry",
+        "the doctor"
+      ]
+    ],
+    "unknown": [
+      "Client organisation name",
+      "Whether the presenter footage was filmed by the client or by us",
+      "Year of delivery (file date 2026-07-29)",
+      "Upload date and YouTube ID",
+      "Stock footage licence (earlier cuts carry a PREVIEW watermark)",
+      "Any result or outcome"
+    ]
+  }
+}
