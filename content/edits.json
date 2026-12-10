@@ -194,7 +194,7 @@
     },
     {
       "find": "All pricing published online. Source files available on request for an additional fee. Revisions",
-      "replace": "All pricing published online. Revisions"
+      "replace": "All pricing published online. Full source files included on both the Launch and Growth plans. Revisions"
     }
   ],
   "/how-much-does-anime-animation-cost/": [
@@ -396,7 +396,7 @@
     },
     {
       "find": "Source files are available on request for an additional fee.",
-      "replace": "Full source files are included with the Growth plan; on other plans they are available on request for an additional fee.",
+      "replace": "Full source files are included on both the Launch and Growth plans.",
       "note": "SEO_FIXES §8 (owner 2026-12-10): Growth is $5,000, up to 90 seconds, full source files included (FAQ + FAQ schema)"
     }
   ],
@@ -419,7 +419,7 @@
     },
     {
       "find": "Source project files are available on request for an additional fee.",
-      "replace": "Full source project files are included with the Growth plan; on other plans they are available on request for an additional fee.",
+      "replace": "Full source project files are included on both the Launch and Growth plans.",
       "note": "SEO_FIXES §8 (owner 2026-12-10): Growth is $5,000, up to 90 seconds, full source files included (FAQ + FAQ schema)"
     },
     {
