@@ -3,6 +3,7 @@ import "server-only";
 import * as cheerio from "cheerio";
 import blocked from "@/content/blocked-media.json";
 import mediaFixes from "@/content/media-fixes.json";
+import { FOUNDING } from "@/lib/founding";
 
 /** C1 (SEO-AUDIT §8): carousels render cloned slides. Drop any element that is an exact copy of an earlier sibling. */
 export function dedupeClones(html: string): { html: string; removed: number } {
@@ -222,13 +223,6 @@ const HELD = [/one of the only US/i, /only ever 5-star/i, /1,?000\+ brands/i, /9
 // Owner-approved wording (2026-11-03, revised 2026-11-22): location line, views claim and the one site-wide rating
 // (sources: content/claims-sources.md). The Woodhaven, Queens studio is a confirmed real location (owner 2026-11-22),
 // so the live "Based in NYC" wording now stays as written; only the page that denied it is corrected.
-// One founding year everywhere (owner 2026-12-10, SEO_FIXES §8): Magic Motion Studio was founded in 2016. Only the
-// studio's own phrasing is matched, so third-party dates ("raised $878,000 on Kickstarter in 2014", "curriculum in
-// England since 2014") stay as they are.
-export const FOUNDING: [RegExp, string][] = [
-  [/\b([Ff]ounded (?:in New York )?in) 2014\b/g, "$1 2016"],
-  [/(?<!England )\b([Ss]ince) 2014\b/g, "$1 2016"],
-];
 const REWRITE: [RegExp, string][] = [
   ...FOUNDING,
   // The timeline tile's year sits alone in its own text node ("2014" / "A decade of animated ... production").

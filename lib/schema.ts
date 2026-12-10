@@ -1,6 +1,7 @@
 import "server-only";
 import type { Doc } from "@/lib/content";
-import { FOUNDING, stripHeldClaims } from "@/lib/render";
+import { stripHeldClaims } from "@/lib/render";
+import { founding } from "@/lib/founding";
 import { anchorPrice, publishedPrices } from "@/lib/anchor";
 import site from "@/content/site.json";
 import mediaFixes from "@/content/media-fixes.json";
@@ -49,7 +50,7 @@ const emptyList = (n: Node) => typesOf(n).includes("ItemList") && Array.isArray(
 
 function clean(value: unknown): unknown {
   if (Array.isArray(value)) return value.map(clean);
-  if (typeof value === "string") return FOUNDING.reduce((acc, [re, to]) => acc.replace(re, to), fixUrls(value));
+  if (typeof value === "string") return founding(fixUrls(value));
   if (!value || typeof value !== "object") return value;
   const out: Node = {};
   for (const [k, v] of Object.entries(value)) {

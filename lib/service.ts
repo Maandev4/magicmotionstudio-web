@@ -3,6 +3,7 @@ import type { WallTile } from "@/components/service/WorkWall";
 import type { ProcessStep } from "@/components/service/ProcessSteps";
 import "server-only";
 import { existsSync, readFileSync } from "node:fs";
+import { founding } from "@/lib/founding";
 import { join } from "node:path";
 import pricing from "@/content/pricing.json";
 import { parseFaq } from "@/lib/liveSections";
@@ -283,7 +284,7 @@ export function applyEdits<T extends { sections: { html: string }[]; schemaLive:
 export function getLiveService(path: string, sections?: { html: string }[]): LiveServiceData | null {
   const file = join(process.cwd(), "content/services", `${slugOf(path)}.json`);
   if (!existsSync(file)) return null;
-  const raw = JSON.parse(readFileSync(file, "utf8"));
+  const raw = JSON.parse(founding(readFileSync(file, "utf8")));
   if (raw.variant !== "live") return null;
   if (!sections) return raw as LiveServiceData;
   const auto = autoLayout(sections);
@@ -308,7 +309,7 @@ export function getLiveService(path: string, sections?: { html: string }[]): Liv
 export function getService(path: string): ServiceData | null {
   const file = join(process.cwd(), "content/services", `${slugOf(path)}.json`);
   if (!existsSync(file)) return null;
-  const raw = JSON.parse(readFileSync(file, "utf8")) as ServiceData;
+  const raw = JSON.parse(founding(readFileSync(file, "utf8"))) as ServiceData;
   if ((raw as unknown as { variant?: string }).variant === "live") return null;
   const { fill } = servicePricing(raw.pricingCategory);
   return JSON.parse(fill(JSON.stringify(raw))) as ServiceData;
