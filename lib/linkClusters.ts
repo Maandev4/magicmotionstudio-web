@@ -22,6 +22,8 @@ type Cluster = {
   pricing?: Link;
   /** Extra link used only when its page exists in this build. */
   extra?: Link;
+  /** Labels for the post's sidebar and closing "Related service" link (default: the money page's title). */
+  labels?: string[];
   /** Sentences with {service} and optional {pricing}/{extra} placeholders; one is picked per post. */
   lines: string[];
 };
@@ -32,12 +34,14 @@ const PRICING: Link = { href: "/explainer-video-pricing/", anchors: ["published 
 const CLUSTERS: Record<ClusterId, Cluster> = {
   healthcare: {
     eyebrow: "Healthcare video production",
-    service: { href: "/healthcare-explainer-video/", anchors: ["healthcare explainer videos", "medical animation videos", "animated healthcare videos"] },
+    service: { href: "/healthcare-explainer-video/", anchors: ["healthcare explainer videos", "medical animation videos", "animated healthcare videos", "patient education videos"] },
+    labels: ["Healthcare explainer video production", "Medical animation for healthcare brands", "Animated videos for health tech and providers", "Patient education video production"],
     pricing: PRICING,
     lines: [
       "Planning a patient education or medical product video? We make {service} with clinical review built into every stage, and our {pricing} are online before you call.",
       "If your team needs to explain a condition, a procedure or a device, our {service} keep the science accurate and the tone calm. Compare our {pricing} to budget it.",
       "We produce {service} for providers, health tech and medical device teams, with every script checked before animation starts. See our {pricing}.",
+      "Choosing a format for your patients? Our {service} pair plain-language scripts with clinical sign-off, and you can check our {pricing} first.",
     ],
   },
   saas: {
@@ -152,11 +156,11 @@ const CLUSTERS: Record<ClusterId, Cluster> = {
 };
 
 /** Posts that clearly match one commercial cluster. Unlisted posts get no callout. Anime sub-services set their own money page. */
-const POSTS: Record<string, { cluster: ClusterId; service?: Link }> = {
-  "/explainer-videos-for-healthcare/": { cluster: "healthcare" },
-  "/healthcare-explainer-video-examples/": { cluster: "healthcare" },
-  "/medical-device-explainer-videos/": { cluster: "healthcare" },
-  "/patient-education-videos-animated-vs-live-action/": { cluster: "healthcare" },
+const POSTS: Record<string, { cluster: ClusterId; service?: Link; /** Fixed anchor/label slot, so posts in a small cluster never share one. */ n?: number }> = {
+  "/explainer-videos-for-healthcare/": { cluster: "healthcare", n: 0 },
+  "/healthcare-explainer-video-examples/": { cluster: "healthcare", n: 1 },
+  "/medical-device-explainer-videos/": { cluster: "healthcare", n: 2 },
+  "/patient-education-videos-animated-vs-live-action/": { cluster: "healthcare", n: 3 },
   "/explainer-videos-for-saas-companies/": { cluster: "saas" },
   "/how-to-explain-a-complex-saas-product/": { cluster: "saas" },
   "/saas-onboarding-vs-explainer-video/": { cluster: "saas" },
@@ -247,12 +251,12 @@ export function calloutFor(path: string): Callout | null {
   const service = entry.service ?? c.service;
   if (!linkable(service.href)) return null;
   const tokens: Record<string, { href: string; text: string } | null> = {
-    service: { href: service.href, text: pick(service.anchors, path) },
-    pricing: c.pricing && c.pricing.href !== path && linkable(c.pricing.href) ? { href: c.pricing.href, text: pick(c.pricing.anchors, path, 7) } : null,
+    service: { href: service.href, text: entry.n !== undefined ? service.anchors[entry.n % service.anchors.length] : pick(service.anchors, path) },
+    pricing: c.pricing && c.pricing.href !== path && linkable(c.pricing.href) ? { href: c.pricing.href, text: entry.n !== undefined ? c.pricing.anchors[entry.n % c.pricing.anchors.length] : pick(c.pricing.anchors, path, 7) } : null,
     extra: c.extra && linkable(c.extra.href) ? { href: c.extra.href, text: pick(c.extra.anchors, path, 3) } : null,
   };
   // On the pricing guide itself (2D cost post) the pricing link would point at the page: use a service-only line.
-  const line = tokens.pricing || !c.pricing ? pick(c.lines, path, 11) : pick(["Planning a project like this? See our {service}.", "Want it made for you? Talk to our {service}.", "Ready for a quote? Start with our {service}."], path, 11);
+  const line = tokens.pricing || !c.pricing ? (entry.n !== undefined ? c.lines[entry.n % c.lines.length] : pick(c.lines, path, 11)) : pick(["Planning a project like this? See our {service}.", "Want it made for you? Talk to our {service}.", "Ready for a quote? Start with our {service}."], path, 11);
   const parts: Callout["parts"] = [];
   for (const seg of line.split(/(\{\w+\})/)) {
     const m = seg.match(/^\{(\w+)\}$/);
@@ -269,7 +273,7 @@ export function calloutFor(path: string): Callout | null {
   return {
     eyebrow: c.eyebrow,
     parts,
-    service: { href: service.href, label: getDoc(service.href)?.title ?? service.anchors[0] },
+    service: { href: service.href, label: c.labels && !entry.service ? (entry.n !== undefined ? c.labels[entry.n % c.labels.length] : pick(c.labels, path, 23)) : (getDoc(service.href)?.title ?? service.anchors[0]) },
     caseStudy: cs ? { href: cs.path, title: cs.client || cs.title, lead: pick(CASE_LEADS, path, 5) } : undefined,
     related,
   };
