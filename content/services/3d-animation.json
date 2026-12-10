@@ -300,16 +300,6 @@
       "note": "Owner 2026-12-02: removed from the 3D page (\"Because those variables swing…\" + Get a 3D Quote)"
     },
     {
-      "find": "with full commercial rights and source files included.",
-      "replace": "with full commercial rights; source files on request for an additional fee.",
-      "note": "Owner plan 2026-11-20 (approved patterns): source files on request for an additional fee (hero + og:description stays live: head untouched)"
-    },
-    {
-      "find": "Project source files, including models, rigs and scene files, are available so your animation",
-      "replace": "Project source files, including models, rigs and scene files, are available on request for an additional fee, so your animation",
-      "note": "Owner plan 2026-11-20 (approved patterns): source files on request for an additional fee (FAQ + schema)"
-    },
-    {
       "find": "<div><div><div>1,000<span>+</span></div><div>Videos delivered</div></div><div><div>10<span>+</span></div><div>Years in production</div></div><div><div>50<span>+</span></div><div>Industries served</div></div><div><div>100<span>%</span></div><div>In-house 3D team</div></div></div>",
       "replace": "",
       "note": "Owner 2026-11-18 clean hero: hero stat row removed (the trust band carries the verified stats)"

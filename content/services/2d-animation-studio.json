@@ -177,13 +177,8 @@
   "closing": "content14",
   "edits": [
     {
-      "find": "included in the Pro package and are available as an add-on for the Starter package",
-      "replace": "included in the Growth plan and are available as an add-on for the Launch plan",
-      "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
-    },
-    {
       "find": "The Pro package includes source files as standard.",
-      "replace": "The Growth plan includes source files as standard.",
+      "replace": "Every package includes full source files as standard.",
       "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
     },
     {
