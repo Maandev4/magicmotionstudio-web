@@ -142,16 +142,6 @@
   ],
   "edits": [
     {
-      "find": "are transferred on request.",
-      "replace": "are available on request for an additional fee.",
-      "note": "Owner plan 2026-11-20 (approved patterns): source files on request for an additional fee"
-    },
-    {
-      "find": "composited video, and working source files.",
-      "replace": "and composited video. Working source files are available on request for an additional fee.",
-      "note": "Owner plan 2026-11-20 (approved patterns): source files on request for an additional fee"
-    },
-    {
       "find": "<span>Rush delivery available for fixed launch dates and convention deadlines.</span>",
       "replace": "",
       "note": "Owner plan 2026-11-20 (approved patterns): no rush wording"
