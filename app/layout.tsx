@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 };
 
 const ORGANIZATION = {
-  "@type": ["Organization", "ProfessionalService"],
+  "@type": "Organization",
   "@id": "https://magicmotionstudio.com/#organization",
   name: site.name,
   url: "https://magicmotionstudio.com",
@@ -35,7 +35,6 @@ const ORGANIZATION = {
   description:
     "Animated explainer video company and 2D, anime, motion graphics, and 3D animation studio serving brands across the United States and Australia.",
   email: site.email,
-  priceRange: "$2,500 - $5,000",
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: site.rating.value,

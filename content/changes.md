@@ -1786,3 +1786,72 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 ## 2026-12-09 (13): Force Single-Hop www -> Apex 301 Redirect & Dev Audit Fix
 - **`proxy.ts`**: Added single-hop `www.magicmotionstudio.com` -> `https://magicmotionstudio.com` 301 canonical host redirect (including combining path redirects into a single hop so no redirect chains occur).
 - **`package-lock.json`**: Ran `npm audit fix` (non-breaking) to clear dev-dependency audit notices.
+
+
+## 2026-12-10 (1): SEO_FIXES §1, Organization schema
+- **`app/layout.tsx`**: Sitewide `#organization` node is now `"@type": "Organization"` (was `["Organization", "ProfessionalService"]`) and `priceRange` is removed. ProfessionalService is a LocalBusiness subtype, so Semrush flagged the missing `address` on every page (159 errors). Same `@id`, every other field (incl. `aggregateRating`) unchanged. Page-level LocalBusiness/ProfessionalService nodes were already stripped by `lib/schema.ts` (`SITEWIDE`).
+
+
+## 2026-12-10 (2): SEO_FIXES §2, internal links that passed through redirects
+- **`content/pages/*.json`, `content/posts/*.json`, `content/services/*.json` (40 files, 119 hrefs)**: Every in-content `href` to one of the 23 legacy paths in SEO_FIXES §2 now points straight at its final page (e.g. `/explainer-video/` -> `/explainer-video-production/`, `/portfolio/bitbrawl/` -> `/bitbrawl/`). Fragments kept. Redirects themselves unchanged. Schema `url`/`@id`/breadcrumb values imported from live were not touched.
+
+
+## 2026-12-10 (3): SEO_FIXES §3, redirects corrected and added
+- **`content/redirects.json`, `scripts/build-redirects.ts`, `content/redirects-changes.md`**: `/how-to-use-explainer-video-on-a-landing-page/` now 301s to `/how-to-use-an-explainer-video-on-a-landing-page/` and `/animated-real-estate-video-vs-property-walkthrough/` to `/animated-real-estate-video/`. Five new single-hop 301s for 404 URLs with a close match (see redirects-changes.md). `redirects.json` was patched by hand: re-running `redirects:build` today would drop 13 hand-added entries (`/category/uncategorized/*`, `/magicmotionstudio.com/*`, `/explainer-video-new-york/`, etc.), so do not regenerate without merging those into the builder first.
+
+
+## 2026-12-10 (4): SEO_FIXES §4, broken external links
+- **Canberra (`explainer-video-company-in-canberra`, `2d-animation-services-in-canberra`)**: ACT health budget link -> ACT Government media release "Largest health investment in the Territory's history" (cmtedd.act.gov.au, 2025). Defence link -> same CMTEDD "Economic opportunities" page at its new path (`/business-and-innovation/` replaced `/innovation-industry-investment/`), which carries the KPMG $4.3 billion GSP / 25,300 jobs figure. Claims unchanged. Both ACT sites block automated fetches: confirmed via search index, owner to click-check.
+- **Perth (`explainer-video-company-in-perth`)**: `$226 billion` link -> WA Government announcement "WA's world-leading resources sector continues to drive economy" (wa.gov.au, 28 May 2026), which states $226 billion in mineral and petroleum sales, iron ore sales of $126 billion and record gold sales of $36 billion. Removed "a decade-high result" (contradicted: 2022-23 was $254 billion) and reworded "Iron ore exports set new volume records at $126 billion" to "Iron ore sales reached $126 billion", in both places on the page.
+- **Sydney (`explainer-video-production-sydney`)**: No live source for "3,500+ startups across Greater Sydney" (StartupAUS Crossroads page is gone; no edition found with that figure). Removed the link, the claim in the intro, and both "3,500+ startups" stat tiles.
+- **`best-explainer-video-examples-2026`**: Vidyard report link 404s and no Vidyard report supports "explainer videos are the most commonly produced video type ... 72% of marketers saying video has directly improved their conversion rate". Removed the sentence and link (this also removes one in-sentence internal link to `/explainer-video-production/`).
+
+
+## 2026-12-10 (5): SEO_FIXES §5, long titles on the 12 explainer city guides
+- **`content/edits.json` (`"in": "head"`)**: `/explainer-video-company-in-[city]/` titles changed from `How to Choose an Explainer Video Company in [City] (2026 Guide) - Magic Motion Studio` (84-92 chars) to `Explainer Video Company in [City]: How to Choose (2026)` (54-62 chars), no brand suffix. Same text applied to `og:title` and `twitter:title`. Cities: Adelaide, Austin, Brisbane, Canberra, Chicago, Los Angeles, Melbourne, Miami, New York, Perth, San Francisco, Sydney. H1s and URLs unchanged.
+
+
+## 2026-12-10 (6): SEO_FIXES §6, internal nofollow
+- **`content/posts/2d-animation-services-in-{austin,miami,san-francisco}.json`**: Removed `nofollow` from the 4 internal links (`/animation-video-cost/` x3, `/how-long-does-2d-animation-take/` x1); `rel="noopener"` kept. A scan of all content and components found no other internal nofollow. External nofollow links untouched.
+
+
+## 2026-12-10 (7): SEO_FIXES §7, sitemap and orphan category pages
+- **`lib/sitemap.ts`**: `/page-sitemap.xml` and `/sitemap.xml` now list every published (not `held`) case study under `/work/` from `content/work/*.json`: hyper-episode-2, 3d-character-animation-reel, anime-style-ad, character-animator-promo, sweden-rock-festival, young-lyre-animated-series. No `<lastmod>` (the data has no modified date).
+- **`components/ArchiveList.tsx`, `app/[...slug]/page.tsx`, `app/blogs/page/[n]/page.tsx`**: `/blogs/` and its paginated pages get a "Browse by topic" link row in the hero linking `/category/anime/` and `/category/explainer/` (same pill style as the services row). Category pages themselves unchanged.
+
+
+## 2026-12-10 (8): SEO_FIXES §8, pricing wording and founding year
+- **Growth = $5,000, up to 90 seconds, full source files included (owner 2026-12-10)**:
+  - `content/pricing.json` (explainer Growth plan, feeds every PlanCards/PricingTable/schema offer): headline `One explainer up to 90 seconds + 4 ad-ready versions`, summary now ends `licensed music and full source files`, new include `Full source files`.
+  - `content/services/explainer-video-production.json` `quiz.proIncludes` (quick-quote modal, Growth bullets): + `Full source files`.
+  - `content/edits.json` `/explainer-video-pricing/`: FAQ "Do I own the video files?" (visible + FAQ schema) now `Full source project files are included with the Growth plan; on other plans they are available on request for an additional fee.`; FAQ schema `plus a 90-second video` -> `plus a video up to 90 seconds`; Growth Service/Offer schema descriptions `60 to 90 second` -> `up to 90 seconds`.
+  - `content/edits.json` `/`: homepage FAQ "Do I own the files…?" (visible + schema) same Growth wording.
+  - `content/services/startup-explainer-video.json` edits 15 and 17: Growth includes full source files (was "on request for an additional fee").
+  - The rule for Launch and other plans ("on request for an additional fee") is unchanged everywhere, pending owner confirmation.
+  - Quote widgets already map 30s/60s to Launch and 60-90s/90s to Growth (`components/Pricing.tsx` Estimator, `components/EstimateQuiz.tsx`): no change needed.
+- **Founding year 2016 everywhere**: `lib/founding.ts` rules turn the studio's own `founded (in New York) in 2014` / `since 2014` into 2016. They run when content loads, on every doc after `content/edits.json` (`lib/content.ts`) and on every `content/services/*.json` (`lib/service.ts`, so service edit finds still match). That covers body, FAQ, head tags and JSON-LD on every render path. `lib/render.ts` `REWRITE` also turns the standalone timeline tile `2014` into 2016. `lib/schema.ts` sets every page-level `foundingDate` to `2016`. Third-party dates (Under the Dog Kickstarter 2014, England curriculum since 2014, Brightcove 2014, survey 2014, video uploadDate) are untouched. Verified on the production build: no studio 2014 claim left on any sitemap URL. Parity approvals for the text-overlap dip on the NY, Chicago, Perth and Sydney explainer pages.
+- Number of countries served: left as is (20+, 30, 30+ in different places), pending owner.
+
+
+## 2026-12-10 (9): SEO_FIXES §10, H1 identical to title
+- **`content/edits.json` (`"in": "h1"`)**: 22 posts whose H1 matched the title word for word get a reworded H1; the keyword phrase before the colon is unchanged and titles are untouched. The 10 `/2d-animation-services-in-[city]/` guides now read `2D Animation Services in [City]: What to Know Before You Hire in 2026`; also 2d-animation-vs-3d-animation, explainer-video-storyboard, explainer-videos-for-saas-companies, explainer-videos-for-startups-and-investors, how-to-commission-anime-animation, how-to-make-an-anime-pilot, how-to-measure-explainer-video-roi, how-to-use-explainer-videos-in-a-sales-funnel, how-to-write-an-explainer-video-script, motion-graphics-vs-animation, what-is-2d-animation, what-is-an-explainer-video.
+- **Not changed (GSC top-20 by clicks, CLAUDE.md batch rule)**: /2d-animation-cost/, /anime-vs-cartoon-animation/, /best-explainer-video-examples-2026/, /vtuber-animation-cost/, /what-is-frame-by-frame-animation/.
+
+
+## 2026-12-10 (10): Broken image markup from the WordPress import
+- **`content/posts/{what-is-2d-animation, how-to-explain-a-complex-saas-product, how-to-write-an-explainer-video-script, best-explainer-video-examples-2026 (x2)}.json`**: An auto-linker had put `<a href=" title="...">` inside five `<img alt="...">` attributes. That broke each tag and printed `motion graphics" width="900" height="500" loading="lazy" />` as visible text under the image. The alt is now the intended plain text and the tag closes properly. Found by the SEO_FIXES internal-link crawl (it showed up as a link to `/title=`). Parity approvals added (`image-alt`, plus text overlap on best-explainer-video-examples-2026).
+
+
+## 2026-12-10 (11): Owner decisions: 30+ countries, source files on Launch and Growth
+- **Countries served = 30+ (owner 2026-12-10)**: `content/pages/about-us.json` (founder card "20+ countries"), `content/pages/anime-animation-studio.json` ("over 20 countries", FAQ + FAQ schema), `content/pages/educational-animation-series.json` and `content/posts/how-much-does-an-explainer-video-really-cost-in-2026.json` ("30 countries") now say 30+. "20+ languages" and third-party counts (Bluey, festivals, METS exports) untouched.
+- **Full source files included on both Launch ($2,500) and Growth ($5,000) (owner 2026-12-10)**:
+  - `content/pricing.json`: explainer Launch summary + includes gain full source files; "Included in every video" item `Full ownership` → `Full ownership + source files`.
+  - `content/services/explainer-video-production.json`: inShort, FAQ "Do I own…", `quiz.standardIncludes` + `Full source files`.
+  - `content/edits.json`: pricing FAQ, homepage FAQ (visible + schema) and the cost-guide "None of these apply" box now say source files are included on both plans.
+  - `content/pages/explainer-video-pricing.json`: Launch Offer schema description and the two FAQ answers listing Launch deliverables now include full source project files.
+  - Service edits now say included on both plans: `startup-explainer-video` (2), `corporate-explainer-video`, `real-estate-explainer-video` (2), `saas-explainer-video`.
+  - `content/posts/explainer-video-company-in-canberra.json` and `content/pages/terms.json` (included with Launch and Growth explainer plans; other projects keep the transfer-for-a-fee clause).
+  - **Not changed, pending owner**: anime, manga, 3D, 2D-studio and motion graphics pages. They are priced per minute or on separate plans, not Launch/Growth, so the owner rule does not clearly cover them.
+- **Redirects**: the 11 hand-added rules (`/category/uncategorized/` + pages 2-5, `/explainer-video-new-york/`, `/magic-motion-studio-explainer-video-pricing/`, `/magic-motion-studio/`, `/magicmotionstudio.com/*` x3) now live in a `manual` map in `scripts/build-redirects.ts`, applied last. `npm run redirects:build` reproduces all 536 exact rules, the 410 list and the patterns with zero loss.
+- **JSON-LD URLs**: `lib/schema.ts` rewrites every own-site URL whose path is a redirect source to its final URL (query and #fragment kept), including the re-attached Service catalog (`/2d-animation/`, `/anime-animation/`, `/motion-graphics/`, `/animated-explainer-video/` on the homepage). Content fixes for self-URLs that 404: 7 posts with `/blog/<slug>/` @ids, `investor-relations-video`, 3 case studies with `/portfolio/...` urls, the healthcare + fintech "Services" crumb (`/services/` is 410 → Explainer Video Production), and the Amoeboids CreativeWork url (no page exists; url removed, name kept). aggregateRating untouched. Result: 0 non-200 URLs in 329 JSON-LD blocks.
+- **Design lock re-baselined** (owner approved the updated Launch and Growth cards on `/explainer-video-production/`): `baseline/design-lock/explainer-video-production-{1440,390}.png`.

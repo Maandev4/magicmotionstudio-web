@@ -71,10 +71,16 @@ const added: Record<string, [string, string]> = {
   "/anime-pilot-production/": ["/anime-pilot-production-studio/", "owner-approved: dead internal link → exact match"],
   "/educational-animation/": ["/explainer-video-production/", "owner: dead internal link"],
   "/explainer-videos-for-pitch-decks/": ["/startup-explainer-video/", "dead internal link → closest live page"],
-  "/how-to-use-explainer-video-on-a-landing-page/": ["/explainer-video-production/", "dead internal link → closest live page"],
-  "/animated-real-estate-video-vs-property-walkthrough/": ["/real-estate-explainer-video/", "dead internal link → closest live page"],
+  "/how-to-use-explainer-video-on-a-landing-page/": ["/how-to-use-an-explainer-video-on-a-landing-page/", "SEO_FIXES §3: dead internal link → same post"],
+  "/animated-real-estate-video-vs-property-walkthrough/": ["/animated-real-estate-video/", "SEO_FIXES §3: dead internal link → same topic post"],
   "/blog/explainer-video-cost-australia/": ["/explainer-video-cost-australia/", "dead internal link → same post"],
   "/blog/explainer-video-cost-usa/": ["/explainer-video-cost-usa/", "dead internal link → same post"],
+  // SEO_FIXES §3 (2026-12-10): old URLs that 404 and have a close match.
+  "/animated-explainer-video/": ["/explainer-video-production/", "SEO_FIXES §3: 404 → closest live page"],
+  "/animated-explainer-videos/": ["/explainer-video-production/", "SEO_FIXES §3: 404 → closest live page"],
+  "/corporate-video-animation/": ["/corporate-explainer-video/", "SEO_FIXES §3: 404 → closest live page"],
+  "/explainer-video-company-australia/": ["/best-explainer-video-companies-in-australia/", "SEO_FIXES §3: 404 → closest live page"],
+  "/explainer-video-script/": ["/how-to-write-an-explainer-video-script/", "SEO_FIXES §3: 404 → closest live page"],
 };
 
 const rules = new Map<string, Rule>();
@@ -104,6 +110,26 @@ for (const line of readFileSync("baseline/gsc-performance-US-16m/Pages.csv", "ut
   if (rules.has(src) || live.get(src)?.finalStatus !== 404) continue;
   const r = retarget(src, "/");
   if (r) rules.set(src, { source: src, ...r, liveStatus: 404 });
+}
+
+// Hand-added rules (owner-approved, previously patched into redirects.json by hand). Applied last and
+// unconditionally, so they win over live 200s and live targets and survive every rebuild.
+const manual: Record<string, [string, string]> = {
+  "/category/uncategorized/": ["/blogs/", "owner: empty category archive → blog index"],
+  "/category/uncategorized/page/2/": ["/blogs/", "owner: empty category archive → blog index"],
+  "/category/uncategorized/page/3/": ["/blogs/", "owner: empty category archive → blog index"],
+  "/category/uncategorized/page/4/": ["/blogs/", "owner: empty category archive → blog index"],
+  "/category/uncategorized/page/5/": ["/blogs/", "owner: empty category archive → blog index"],
+  "/explainer-video-new-york/": ["/explainer-video-production-new-york/", "owner: duplicate NY page → NY city page"],
+  "/magic-motion-studio-explainer-video-pricing/": ["/explainer-video-pricing/", "owner: duplicate pricing page → pricing"],
+  "/magic-motion-studio/": ["/", "owner: brand duplicate → home"],
+  "/magicmotionstudio.com/": ["/", "malformed self-domain path → home"],
+  "/magicmotionstudio.com/how-long-does-2d-animation-take/": ["/how-long-does-2d-animation-take/", "malformed self-domain path → same post"],
+  "/magicmotionstudio.com/how-much-does-anime-animation-cost/": ["/how-much-does-anime-animation-cost/", "malformed self-domain path → same post"],
+};
+for (const [src, [to, why]] of Object.entries(manual)) {
+  const l = live.get(src) ?? live.get(src.replace(/\/$/, ""));
+  rules.set(src, { source: src, to, status: 301, why, liveTo: l?.final, liveStatus: l?.finalStatus ?? 404 });
 }
 
 // Pattern rules from mms-explainer-seo.php (catch any future/unknown city), re-targeted per §6.2 at runtime.

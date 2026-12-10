@@ -136,7 +136,7 @@
     },
     {
       "find": " Source files are delivered with every enterprise package for future updates.",
-      "replace": " Source files are available on request for an additional fee, for future updates.",
+      "replace": " Full source files are included on both the Launch and Growth plans, for future updates.",
       "note": "Source files on request for a fee"
     },
     {
@@ -156,7 +156,7 @@
     },
     {
       "find": " Enterprise packages also include full source files transferred to your team.",
-      "replace": " Source files are available on request for an additional fee.",
+      "replace": " Full source files are included on both the Launch and Growth plans.",
       "note": "Source files on request for a fee"
     },
     {
@@ -181,8 +181,8 @@
     },
     {
       "find": "The Pro package at $5,000 includes up to 90 seconds with custom character design, social media cuts, and source files.",
-      "replace": "The Growth plan at $5,000 includes up to 90 seconds with custom character design and social media cuts; source files are available on request for an additional fee.",
-      "note": "Growth plan name/price; source files on request (schema)"
+      "replace": "The Growth plan at $5,000 includes up to 90 seconds with custom character design, social media cuts and full source files.",
+      "note": "Growth plan name/price; source files on request (schema); SEO_FIXES §8 (owner 2026-12-10): Growth is $5,000, up to 90 seconds, full source files included"
     },
     {
       "find": "Our standard production timeline is 14 business days from brief to final delivery.",
@@ -191,8 +191,8 @@
     },
     {
       "find": "Every package includes MP4 (web-optimised), MOV (broadcast quality), 1:1 square cut for Instagram and Facebook, and 9:16 vertical cut for TikTok, Reels, and YouTube Shorts. Pro packages include full source files.",
-      "replace": "Every package includes MP4 (web-optimised) and MOV (broadcast quality). The Growth plan adds a 1:1 square cut for Instagram and Facebook and a 9:16 vertical cut for TikTok, Reels, and YouTube Shorts. Source files are available on request for an additional fee.",
-      "note": "Social cuts on Growth; source files on request (schema)"
+      "replace": "Every package includes MP4 (web-optimised) and MOV (broadcast quality). The Growth plan adds a 1:1 square cut for Instagram and Facebook and a 9:16 vertical cut for TikTok, Reels, and YouTube Shorts. Full source files are included on both the Launch and Growth plans.",
+      "note": "Social cuts on Growth; source files on request (schema); SEO_FIXES §8 (owner 2026-12-10): Growth is $5,000, up to 90 seconds, full source files included"
     },
     {
       "find": "<td>Production timeline</td><td><span>14 business days</span></td>",
