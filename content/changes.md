@@ -1809,3 +1809,7 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 
 ## 2026-12-10 (5): SEO_FIXES §5, long titles on the 12 explainer city guides
 - **`content/edits.json` (`"in": "head"`)**: `/explainer-video-company-in-[city]/` titles changed from `How to Choose an Explainer Video Company in [City] (2026 Guide) - Magic Motion Studio` (84-92 chars) to `Explainer Video Company in [City]: How to Choose (2026)` (54-62 chars), no brand suffix. Same text applied to `og:title` and `twitter:title`. Cities: Adelaide, Austin, Brisbane, Canberra, Chicago, Los Angeles, Melbourne, Miami, New York, Perth, San Francisco, Sydney. H1s and URLs unchanged.
+
+
+## 2026-12-10 (6): SEO_FIXES §6, internal nofollow
+- **`content/posts/2d-animation-services-in-{austin,miami,san-francisco}.json`**: Removed `nofollow` from the 4 internal links (`/animation-video-cost/` x3, `/how-long-does-2d-animation-take/` x1); `rel="noopener"` kept. A scan of all content and components found no other internal nofollow. External nofollow links untouched.
