@@ -1700,6 +1700,41 @@
    "path": "/what-is-an-explainer-video/",
    "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
    "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "image-alt",
+   "path": "/best-explainer-video-examples-2026/",
+   "match": "<a href=",
+   "reason": "Import corruption repaired (2026-12-10): an auto-linker had injected <a href=\" title=...> into the img alt, breaking the <img> tag and printing its width/height/loading attributes as page text. Alt is now the intended plain text.",
+   "source": "SEO_FIXES verification 2026-12-10; content/changes.md"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/best-explainer-video-examples-2026/",
+   "match": "^0\\.98 0\\.9[3-9]",
+   "reason": "SEO_FIXES §4 removed the unsupported Vidyard sentence, and the broken-img repair removed stray attribute text (width, height, loading values) that the baseline counted as words.",
+   "source": "owner 2026-12-10 (SEO_FIXES §4); content/changes.md"
+  },
+  {
+   "check": "image-alt",
+   "path": "/how-to-explain-a-complex-saas-product/",
+   "match": "<a href=",
+   "reason": "Import corruption repaired (2026-12-10): an auto-linker had injected <a href=\" title=...> into the img alt, breaking the <img> tag and printing its width/height/loading attributes as page text. Alt is now the intended plain text.",
+   "source": "SEO_FIXES verification 2026-12-10; content/changes.md"
+  },
+  {
+   "check": "image-alt",
+   "path": "/how-to-write-an-explainer-video-script/",
+   "match": "<a href=",
+   "reason": "Import corruption repaired (2026-12-10): an auto-linker had injected <a href=\" title=...> into the img alt, breaking the <img> tag and printing its width/height/loading attributes as page text. Alt is now the intended plain text.",
+   "source": "SEO_FIXES verification 2026-12-10; content/changes.md"
+  },
+  {
+   "check": "image-alt",
+   "path": "/what-is-2d-animation/",
+   "match": "<a href=",
+   "reason": "Import corruption repaired (2026-12-10): an auto-linker had injected <a href=\" title=...> into the img alt, breaking the <img> tag and printing its width/height/loading attributes as page text. Alt is now the intended plain text.",
+   "source": "SEO_FIXES verification 2026-12-10; content/changes.md"
   }
  ]
 }
