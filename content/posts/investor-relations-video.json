@@ -176,10 +176,10 @@
       "@graph": [
         {
           "@type": "BlogPosting",
-          "@id": "https://magicmotionstudio.com/investor-relations-explainer-video/",
+          "@id": "https://magicmotionstudio.com/investor-relations-video/",
           "mainEntityOfPage": {
             "@type": "WebPage",
-            "@id": "https://magicmotionstudio.com/investor-relations-explainer-video/"
+            "@id": "https://magicmotionstudio.com/investor-relations-video/"
           },
           "headline": "Corporate Explainer Video for Investor Relations",
           "description": "An investor relations video is a disclosure document. What Regulation FD, safe harbor and Reg G mean for IR video, and the statistic the industry invented.",
@@ -223,7 +223,7 @@
               "@type": "ListItem",
               "position": 3,
               "name": "Investor Relations Explainer Video",
-              "item": "https://magicmotionstudio.com/investor-relations-explainer-video/"
+              "item": "https://magicmotionstudio.com/investor-relations-video/"
             }
           ]
         },
