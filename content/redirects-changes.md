@@ -67,9 +67,9 @@ Generated 2026-11-02 by `scripts/build-redirects.ts`. 917 rules total: 373 uncha
 
 | Source | Live today | New |
 |---|---|---|
-| `/animated-real-estate-video-vs-property-walkthrough/` | 404 | 301 → `/real-estate-explainer-video/` |
+| `/animated-real-estate-video-vs-property-walkthrough/` | 404 | 301 → `/animated-real-estate-video/` (SEO_FIXES §3, 2026-12-10; was `/real-estate-explainer-video/`) |
 | `/explainer-videos-for-pitch-decks/` | 404 | 301 → `/startup-explainer-video/` |
-| `/how-to-use-explainer-video-on-a-landing-page/` | 404 | 301 → `/explainer-video-production/` |
+| `/how-to-use-explainer-video-on-a-landing-page/` | 404 | 301 → `/how-to-use-an-explainer-video-on-a-landing-page/` (SEO_FIXES §3, 2026-12-10; was `/explainer-video-production/`) |
 
 ## SEO-AUDIT §6.2: anime intent → anime page (96)
 
@@ -633,3 +633,14 @@ Generated 2026-11-02 by `scripts/build-redirects.ts`. 917 rules total: 373 uncha
 | `/portfolio/selection-project/` | 301 → `/` | 301 → `/animation-portfolio/` |
 | `/portfolio/under-the-clouds/` | 301 → `/` | 301 → `/animation-portfolio/` |
 
+## SEO_FIXES §3 (2026-12-10): old URLs that 404 with a close match (5)
+
+Added by hand to `content/redirects.json` and to the `added` map in `scripts/build-redirects.ts`. `/ecommerce-product-animation/` and `/animated-explainer-video-services-all-us-cities/` stay 404 (no close match).
+
+| Source | Live today | New |
+|---|---|---|
+| `/animated-explainer-video/` | 404 | 301 → `/explainer-video-production/` |
+| `/animated-explainer-videos/` | 404 | 301 → `/explainer-video-production/` |
+| `/corporate-video-animation/` | 404 | 301 → `/corporate-explainer-video/` |
+| `/explainer-video-company-australia/` | 404 | 301 → `/best-explainer-video-companies-in-australia/` |
+| `/explainer-video-script/` | 404 | 301 → `/how-to-write-an-explainer-video-script/` |

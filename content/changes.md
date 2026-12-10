@@ -1794,3 +1794,7 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 
 ## 2026-12-10 (2): SEO_FIXES §2, internal links that passed through redirects
 - **`content/pages/*.json`, `content/posts/*.json`, `content/services/*.json` (40 files, 119 hrefs)**: Every in-content `href` to one of the 23 legacy paths in SEO_FIXES §2 now points straight at its final page (e.g. `/explainer-video/` -> `/explainer-video-production/`, `/portfolio/bitbrawl/` -> `/bitbrawl/`). Fragments kept. Redirects themselves unchanged. Schema `url`/`@id`/breadcrumb values imported from live were not touched.
+
+
+## 2026-12-10 (3): SEO_FIXES §3, redirects corrected and added
+- **`content/redirects.json`, `scripts/build-redirects.ts`, `content/redirects-changes.md`**: `/how-to-use-explainer-video-on-a-landing-page/` now 301s to `/how-to-use-an-explainer-video-on-a-landing-page/` and `/animated-real-estate-video-vs-property-walkthrough/` to `/animated-real-estate-video/`. Five new single-hop 301s for 404 URLs with a close match (see redirects-changes.md). `redirects.json` was patched by hand: re-running `redirects:build` today would drop 13 hand-added entries (`/category/uncategorized/*`, `/magicmotionstudio.com/*`, `/explainer-video-new-york/`, etc.), so do not regenerate without merging those into the builder first.

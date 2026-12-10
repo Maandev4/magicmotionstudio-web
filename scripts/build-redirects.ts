@@ -71,10 +71,16 @@ const added: Record<string, [string, string]> = {
   "/anime-pilot-production/": ["/anime-pilot-production-studio/", "owner-approved: dead internal link → exact match"],
   "/educational-animation/": ["/explainer-video-production/", "owner: dead internal link"],
   "/explainer-videos-for-pitch-decks/": ["/startup-explainer-video/", "dead internal link → closest live page"],
-  "/how-to-use-explainer-video-on-a-landing-page/": ["/explainer-video-production/", "dead internal link → closest live page"],
-  "/animated-real-estate-video-vs-property-walkthrough/": ["/real-estate-explainer-video/", "dead internal link → closest live page"],
+  "/how-to-use-explainer-video-on-a-landing-page/": ["/how-to-use-an-explainer-video-on-a-landing-page/", "SEO_FIXES §3: dead internal link → same post"],
+  "/animated-real-estate-video-vs-property-walkthrough/": ["/animated-real-estate-video/", "SEO_FIXES §3: dead internal link → same topic post"],
   "/blog/explainer-video-cost-australia/": ["/explainer-video-cost-australia/", "dead internal link → same post"],
   "/blog/explainer-video-cost-usa/": ["/explainer-video-cost-usa/", "dead internal link → same post"],
+  // SEO_FIXES §3 (2026-12-10): old URLs that 404 and have a close match.
+  "/animated-explainer-video/": ["/explainer-video-production/", "SEO_FIXES §3: 404 → closest live page"],
+  "/animated-explainer-videos/": ["/explainer-video-production/", "SEO_FIXES §3: 404 → closest live page"],
+  "/corporate-video-animation/": ["/corporate-explainer-video/", "SEO_FIXES §3: 404 → closest live page"],
+  "/explainer-video-company-australia/": ["/best-explainer-video-companies-in-australia/", "SEO_FIXES §3: 404 → closest live page"],
+  "/explainer-video-script/": ["/how-to-write-an-explainer-video-script/", "SEO_FIXES §3: 404 → closest live page"],
 };
 
 const rules = new Map<string, Rule>();
