@@ -1790,3 +1790,7 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 
 ## 2026-12-10 (1): SEO_FIXES §1, Organization schema
 - **`app/layout.tsx`**: Sitewide `#organization` node is now `"@type": "Organization"` (was `["Organization", "ProfessionalService"]`) and `priceRange` is removed. ProfessionalService is a LocalBusiness subtype, so Semrush flagged the missing `address` on every page (159 errors). Same `@id`, every other field (incl. `aggregateRating`) unchanged. Page-level LocalBusiness/ProfessionalService nodes were already stripped by `lib/schema.ts` (`SITEWIDE`).
+
+
+## 2026-12-10 (2): SEO_FIXES §2, internal links that passed through redirects
+- **`content/pages/*.json`, `content/posts/*.json`, `content/services/*.json` (40 files, 119 hrefs)**: Every in-content `href` to one of the 23 legacy paths in SEO_FIXES §2 now points straight at its final page (e.g. `/explainer-video/` -> `/explainer-video-production/`, `/portfolio/bitbrawl/` -> `/bitbrawl/`). Fragments kept. Redirects themselves unchanged. Schema `url`/`@id`/breadcrumb values imported from live were not touched.
