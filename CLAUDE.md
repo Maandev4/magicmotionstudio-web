@@ -329,3 +329,7 @@ The importer must also fail loudly if any page contains betting/casino terms or 
 - OptinMonster campaigns, Trustpilot widget, Instagram feed, Events Calendar: keep, replace, or drop?
 - Which form does the contact page actually use (Gravity Forms, WPForms, or the custom `mms_*` form)? Where do leads go today?
 - Hosting: Vercel OK? (Hostinger currently hosts WP; DNS stays where it is.)
+
+## Internal linking (2026-12-11, branch internal-linking)
+- Post clusters and callout copy: `lib/linkClusters.ts` (unlisted posts get no callout). Targets are linked only if they exist in the build (`linkable`), and case studies only via `allWork()`, so unapproved work is never linked.
+- Service pages list case studies whose `services` include the page (`casesForService`). Audit: `npx tsx scripts/link-audit.mts <base>`.

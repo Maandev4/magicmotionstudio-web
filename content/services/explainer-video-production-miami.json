@@ -281,6 +281,11 @@
       "find": "<div><div>Don't see your industry? <span>Our explainer video production Miami service covers 50+ sectors in English and Spanish. Get in touch and we will show you relevant examples.</span></div><a href=\"/contact/\"> Ask About Your Industry <svg><path></path></svg></a></div>",
       "replace": "",
       "note": "Owner 2026-12-03: \"Do not see your industry?\" box and its Ask About Your Industry link removed"
+    },
+    {
+      "find": "has been producing explainer videos for US and Latin American businesses",
+      "replace": "has been producing <a href=\"/explainer-video-production/\">explainer videos for US and Latin American businesses</a>",
+      "note": "Owner request 2026-12-11 (internal-linking): in-text link up to the national pillar (US city pages only)"
     }
   ],
   "reviewStats": false,
