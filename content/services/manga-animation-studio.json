@@ -153,11 +153,6 @@
   ],
   "edits": [
     {
-      "find": "are transferred on request.",
-      "replace": "are available on request for an additional fee.",
-      "note": "Owner plan 2026-11-20 (approved patterns): source files on request for an additional fee"
-    },
-    {
       "find": "Two rounds of storyboard revisions are included",
       "replace": "Up to 3 rounds of storyboard revisions are included",
       "note": "Owner plan 2026-11-20 (approved patterns): up to 3 revision rounds per stage"
