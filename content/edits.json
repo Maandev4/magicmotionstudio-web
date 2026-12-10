@@ -886,6 +886,18 @@
       "replace": "producing custom 2D animation in 3 to 4 weeks.",
       "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (meta description)",
       "in": "head"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Brisbane (2026 Guide) - Magic Motion Studio",
+      "replace": "Explainer Video Company in Brisbane: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix (57ch); also twitter:title"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Brisbane (2026 Guide)",
+      "replace": "Explainer Video Company in Brisbane: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
     }
   ],
   "/explainer-video-company-in-melbourne/": [
@@ -923,6 +935,18 @@
       "find": "including two revision rounds at script and animation stages",
       "replace": "including up to 3 revision rounds per stage",
       "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Melbourne (2026 Guide) - Magic Motion Studio",
+      "replace": "Explainer Video Company in Melbourne: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix (58ch); also twitter:title"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Melbourne (2026 Guide)",
+      "replace": "Explainer Video Company in Melbourne: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
     }
   ],
   "/explainer-video-company-in-sydney/": [
@@ -965,6 +989,18 @@
       "find": "including two revision rounds at script and animation stages",
       "replace": "including up to 3 revision rounds per stage",
       "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Sydney (2026 Guide) - Magic Motion Studio",
+      "replace": "Explainer Video Company in Sydney: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix (55ch); also twitter:title"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Sydney (2026 Guide)",
+      "replace": "Explainer Video Company in Sydney: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
     }
   ],
   "/explainer-video-company-in-perth/": [
@@ -982,6 +1018,18 @@
       "find": "Two revision rounds are included.",
       "replace": "Up to 3 revision rounds per stage are included.",
       "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Perth (2026 Guide) - Magic Motion Studio",
+      "replace": "Explainer Video Company in Perth: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix (54ch); also twitter:title"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Perth (2026 Guide)",
+      "replace": "Explainer Video Company in Perth: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
     }
   ],
   "/what-are-motion-graphics/": [
@@ -1235,6 +1283,18 @@
       "find": "including two revision rounds at script and animation stages",
       "replace": "including up to 3 revision rounds per stage",
       "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Miami (2026 Guide) - Magic Motion Studio",
+      "replace": "Explainer Video Company in Miami: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix (54ch); also twitter:title"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Miami (2026 Guide)",
+      "replace": "Explainer Video Company in Miami: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
     }
   ],
   "/explainer-video-company-in-austin/": [
@@ -1272,6 +1332,18 @@
       "find": "including two revision rounds at script and animation stages",
       "replace": "including up to 3 revision rounds per stage",
       "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Austin (2026 Guide) - Magic Motion Studio",
+      "replace": "Explainer Video Company in Austin: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix (55ch); also twitter:title"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Austin (2026 Guide)",
+      "replace": "Explainer Video Company in Austin: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
     }
   ],
   "/explainer-video-company-in-chicago/": [
@@ -1319,6 +1391,18 @@
       "find": "<div><div>14</div><div>Day Delivery</div></div>",
       "replace": "<div><div>3–4</div><div>Week Delivery</div></div>",
       "note": "Rule check sweep 2026-11-22 (found while running 5g): R2: 3–4 weeks (FAQ stat strip, missed in 5f)"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Chicago (2026 Guide) - Magic Motion Studio",
+      "replace": "Explainer Video Company in Chicago: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix (56ch); also twitter:title"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Chicago (2026 Guide)",
+      "replace": "Explainer Video Company in Chicago: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
     }
   ],
   "/what-is-2d-animation/": [
@@ -1420,6 +1504,18 @@
       "find": "Rush production of two to three weeks is available for conference presentations, tender submissions, or investor roadshows with fixed deadlines.",
       "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
       "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R1: rush offer replaced by the deadline line (FAQ body + schema)"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Adelaide (2026 Guide) - Magic Motion Studio",
+      "replace": "Explainer Video Company in Adelaide: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix (57ch); also twitter:title"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Adelaide (2026 Guide)",
+      "replace": "Explainer Video Company in Adelaide: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
     }
   ],
   "/explainer-video-company-in-canberra/": [
@@ -1447,6 +1543,18 @@
       "find": "Two revision rounds are included.",
       "replace": "Up to 3 revision rounds per stage are included.",
       "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Canberra (2026 Guide) - Magic Motion Studio",
+      "replace": "Explainer Video Company in Canberra: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix (57ch); also twitter:title"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Canberra (2026 Guide)",
+      "replace": "Explainer Video Company in Canberra: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
     }
   ],
   "/explainer-video-company-in-los-angeles/": [
@@ -1494,6 +1602,18 @@
       "find": "We deliver 60-second animated explainer videos in 14 business days with",
       "replace": "We deliver 60-second animated explainer videos in 3 to 4 weeks with",
       "note": "Batch 5g (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Los Angeles (2026 Guide) - Magic Motion Studio",
+      "replace": "Explainer Video Company in Los Angeles: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix (60ch); also twitter:title"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Los Angeles (2026 Guide)",
+      "replace": "Explainer Video Company in Los Angeles: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
     }
   ],
   "/saas-onboarding-vs-explainer-video/": [
@@ -1605,6 +1725,18 @@
       "find": "and two revision rounds per stage",
       "replace": "and up to 3 revision rounds per stage",
       "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in New York (2026 Guide) - Magic Motion Studio",
+      "replace": "Explainer Video Company in New York: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix (57ch); also twitter:title"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in New York (2026 Guide)",
+      "replace": "Explainer Video Company in New York: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
     }
   ],
   "/explainer-video-company-in-san-francisco/": [
@@ -1657,6 +1789,18 @@
       "find": "<div>1 day</div>",
       "replace": "",
       "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: day labels in the process list (adding up to our old 14-day delivery) removed; steps kept"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in San Francisco (2026 Guide) - Magic Motion Studio",
+      "replace": "Explainer Video Company in San Francisco: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix (62ch); also twitter:title"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in San Francisco (2026 Guide)",
+      "replace": "Explainer Video Company in San Francisco: How to Choose (2026)",
+      "in": "head",
+      "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
     }
   ],
   "/2d-animation-services-in-new-york/": [
