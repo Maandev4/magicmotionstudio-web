@@ -669,6 +669,12 @@
       "find": "Total production time from approved script to final delivery is typically 10-18 business days depending on complexity and package tier.",
       "replace": "At Magic Motion Studio, total production time from approved script to final delivery is 3 to 4 weeks.",
       "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 5 / R2: our delivery 3–4 weeks"
+    },
+    {
+      "find": "How to Write an Explainer Video Script (With Template)",
+      "replace": "How to Write an Explainer Video Script: A Practical Guide With Template",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
     }
   ],
   "/how-to-get-a-vtuber-model-made/": [
@@ -812,6 +818,12 @@
       "find": "Rush production is possible but generally requires",
       "replace": "Some studios offer rush production, but it generally requires",
       "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R1, R3: not our offer (body + FAQ schema)"
+    },
+    {
+      "find": " Animation: The Complete Guide",
+      "replace": " Animation: What to Know Before You Start",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
     }
   ],
   "/how-much-does-an-anime-opening-cost/": [
@@ -1455,6 +1467,12 @@
       "find": "12 Explainer Video Examples That Convert</a>.</p></div><div><h2>How Ma",
       "replace": "12 Explainer Video Examples That Convert</a>.</p><h3>Where 2D animation beats live action</h3><p>Unlike live action video, <strong>2D animation has no limits</strong>. It can show a product that does not yet exist, visualize a process that is invisible to the naked eye, simplify a concept that is impossible to film, and adapt a character to speak any language for any market. This is why SaaS companies, healthcare brands, fintech platforms, and enterprise businesses consistently choose 2D animation over live action for their core marketing and educational content.</p><p>2D animation is also the most versatile format across business size and budget. An early-stage startup can produce a high-quality 2D explainer video for the same investment a larger company might spend on a single day of live action filming. And because the source files are digital, updating a 2D animated video as your product evolves costs a fraction of reshooting live action footage.</p><ul><li><strong>No physical limits.</strong> Show products, processes, and concepts that cannot be filmed. Visualize the inside of a machine, a chemical reaction, or a future state of your software.</li><li><strong>Faster than live action.</strong> No sets, no crews, no scheduling. A complete 60-second 2D animated video is produced and delivered in 3 to 4 weeks from approved script.</li><li><strong>Scalable across markets.</strong> Swap voiceover for any language and localize on-screen text without reshooting. One production, every market.</li><li><strong>Works on every platform.</strong> Every delivery includes 16:9 web, 1:1 social, and 9:16 vertical cuts ready for YouTube, LinkedIn, Instagram, TikTok, and paid ads.</li><li><strong>100% original assets.</strong> No stock libraries, no recycled templates. Every character, environment, and motion element is built from scratch for your brand and owned by you after delivery.</li><li><strong>Updateable over time.</strong> When your product changes, updating a 2D animated video costs a fraction of reshooting live action. Digital source files make future edits fast and affordable.</li></ul></div><div><h2>How Ma",
       "note": "owner SEO/design update 2026-12-01 (hide-text spec): moved from /2d-animation-studio/ (\"What is 2D animation and why does it work?\": the live-action paragraph, the versatility paragraph and the six advantages)"
+    },
+    {
+      "find": "<em>A Complete Guide for Businesses</em>",
+      "replace": "<em>A Practical Guide for Businesses</em>",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
     }
   ],
   "/startup-explainer-video-examples/": [
@@ -1932,6 +1950,12 @@
       "find": "Two revision rounds are included at animation stage",
       "replace": "Up to 3 revision rounds per stage are included",
       "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "2D Animation Services in Canberra: The Complete 2026 Buyer's Guide",
+      "replace": "2D Animation Services in Canberra: What to Know Before You Hire in 2026",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
     }
   ],
   "/2d-animation-services-in-perth/": [
@@ -1949,6 +1973,12 @@
       "find": "This comparison covers the key decision factors for Perth's dominant industries.",
       "replace": "This comparison covers the key decision factors for Perth's dominant industries. The costs and timelines below are typical market ranges.",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the 2D versus 3D table is framed as the market"
+    },
+    {
+      "find": "2D Animation Services in Perth: The Complete 2026 Buyer's Guide",
+      "replace": "2D Animation Services in Perth: What to Know Before You Hire in 2026",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
     }
   ],
   "/2d-animation-services-in-austin/": [
@@ -2001,6 +2031,12 @@
       "find": "<div>14-day delivery · Script to final file · Full commercial rights included</div>",
       "replace": "<div>3 to 4 week delivery · Script to final file · Full commercial rights included</div>",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "2D Animation Services in Austin: The Complete 2026 Guide",
+      "replace": "2D Animation Services in Austin: What to Know Before You Hire in 2026",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
     }
   ],
   "/2d-animation-services-in-brisbane/": [
@@ -2063,6 +2099,12 @@
       "find": "<div>14-day delivery · Custom 2D animation · Full commercial rights · Australian-owned studio</div>",
       "replace": "<div>3 to 4 week delivery · Custom 2D animation · Full commercial rights · Australian-owned studio</div>",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "2D Animation Services in Brisbane: The Complete 2026 Guide",
+      "replace": "2D Animation Services in Brisbane: What to Know Before You Hire in 2026",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
     }
   ],
   "/2d-animation-services-in-chicago/": [
@@ -2120,6 +2162,12 @@
       "find": "Choosing the right style for your objective is the first production decision and the one with the most downstream impact on how your content performs.",
       "replace": "Choosing the right style for your objective is the first production decision and the one with the most downstream impact on how your content performs. The production times in the table below are typical market ranges.",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the style table's production times are framed as typical market ranges"
+    },
+    {
+      "find": "2D Animation Services in Chicago: The Complete 2026 Guide",
+      "replace": "2D Animation Services in Chicago: What to Know Before You Hire in 2026",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
     }
   ],
   "/2d-animation-services-in-los-angeles/": [
@@ -2177,6 +2225,12 @@
       "find": "It is the production standard that Los Angeles sets and the format that distinguishes studios with genuine entertainment production experience from agencies that produce commercial animation only.",
       "replace": "It is the production standard that Los Angeles sets and the format that distinguishes studios with genuine entertainment production experience from agencies that produce commercial animation only. The production times in the table below are typical market ranges.",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the style table's production times are framed as typical market ranges"
+    },
+    {
+      "find": "2D Animation Services in Los Angeles: The Complete 2026 Guide",
+      "replace": "2D Animation Services in Los Angeles: What to Know Before You Hire in 2026",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
     }
   ],
   "/2d-animation-services-in-melbourne/": [
@@ -2239,6 +2293,12 @@
       "find": "includes two revision rounds at script stage and two at animation stage",
       "replace": "includes up to 3 revision rounds per stage",
       "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "2D Animation Services in Melbourne: The Complete 2026 Buyer's Guide",
+      "replace": "2D Animation Services in Melbourne: What to Know Before You Hire in 2026",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
     }
   ],
   "/2d-animation-services-in-miami/": [
@@ -2276,6 +2336,12 @@
       "find": "with two revision rounds.",
       "replace": "with up to 3 revision rounds per stage.",
       "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "2D Animation Services in Miami: The Complete 2026 Guide",
+      "replace": "2D Animation Services in Miami: What to Know Before You Hire in 2026",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
     }
   ],
   "/2d-animation-services-in-san-francisco/": [
@@ -2298,6 +2364,12 @@
       "find": "<div>14-day delivery · Script to final file · Full commercial rights included</div>",
       "replace": "<div>3 to 4 week delivery · Script to final file · Full commercial rights included</div>",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "2D Animation Services in San Francisco: The Complete 2026 Guide",
+      "replace": "2D Animation Services in San Francisco: What to Know Before You Hire in 2026",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
     }
   ],
   "/2d-animation-services-in-sydney/": [
@@ -2350,6 +2422,12 @@
       "find": "<div>14-day delivery · Custom 2D animation · Full commercial rights · Australian-owned studio</div>",
       "replace": "<div>3 to 4 week delivery · Custom 2D animation · Full commercial rights · Australian-owned studio</div>",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R2: our delivery is 3 to 4 weeks"
+    },
+    {
+      "find": "2D Animation Services in Sydney: The Complete 2026 Guide",
+      "replace": "2D Animation Services in Sydney: What to Know Before You Hire in 2026",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
     }
   ],
   "/explainer-video-production-adelaide/": [
@@ -2556,6 +2634,12 @@
       "find": "and <a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a> for clients",
       "replace": "and <a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a> for clients",
       "note": "owner SEO/design update 2026-12-01: \"motion graphics\" link pointed at the 2D page; now the motion graphics page"
+    },
+    {
+      "find": "2D Animation vs 3D Animation: Which Is Right for You?",
+      "replace": "2D Animation vs 3D Animation: How to Choose the Right Style",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
     }
   ],
   "/saas-explainer-video/": [
@@ -2620,6 +2704,70 @@
       "replace": "Custom animated explainer video production for US startups, SaaS & enterprise brands. Fixed pricing from $2,500, 1,000+ delivered in 3 to 4 weeks.",
       "in": "head",
       "note": "US GSC SEO pass 2026-12-09: upgraded core pillar description (3,229 impr, 0.12% CTR) with US focus, $2,500 fixed pricing & 3 to 4 weeks (146ch)"
+    }
+  ],
+  "/explainer-video-storyboard/": [
+    {
+      "find": "Explainer Video Storyboard: What to Expect at Every Stage (2026)",
+      "replace": "Explainer Video Storyboard: What Happens at Each Stage",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    }
+  ],
+  "/explainer-videos-for-saas-companies/": [
+    {
+      "find": "Explainer Videos for SaaS Companies: The Complete Guide (2026)",
+      "replace": "Explainer Videos for SaaS Companies: A Practical 2026 Guide",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    }
+  ],
+  "/explainer-videos-for-startups-and-investors/": [
+    {
+      "find": "Explainer Videos for Startups and Investors: The Complete Guide (2026)",
+      "replace": "Explainer Videos for Startups and Investors: A Practical 2026 Guide",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    }
+  ],
+  "/how-to-make-an-anime-pilot/": [
+    {
+      "find": "<br>The Complete Production Guide",
+      "replace": "<br>A Practical Production Guide",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    }
+  ],
+  "/how-to-measure-explainer-video-roi/": [
+    {
+      "find": "How to Measure Explainer Video ROI: The Complete Framework (2026)",
+      "replace": "How to Measure Explainer Video ROI: A Practical Framework for 2026",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    }
+  ],
+  "/how-to-use-explainer-videos-in-a-sales-funnel/": [
+    {
+      "find": "How to Use Explainer Videos in a Sales Funnel: The Complete 2026 Guide",
+      "replace": "How to Use Explainer Videos in a Sales Funnel: A Practical 2026 Guide",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    }
+  ],
+  "/motion-graphics-vs-animation/": [
+    {
+      "find": "Motion Graphics vs Animation: What's the Difference?",
+      "replace": "Motion Graphics vs Animation: Key Differences and When to Use Each",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    }
+  ],
+  "/what-is-an-explainer-video/": [
+    {
+      "find": "What Is an Explainer Video? Types, Styles and Examples (2026 Guide)",
+      "replace": "What Is an Explainer Video? A Guide to Types, Styles and Examples",
+      "in": "h1",
+      "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
     }
   ]
 }
