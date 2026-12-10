@@ -112,6 +112,26 @@ for (const line of readFileSync("baseline/gsc-performance-US-16m/Pages.csv", "ut
   if (r) rules.set(src, { source: src, ...r, liveStatus: 404 });
 }
 
+// Hand-added rules (owner-approved, previously patched into redirects.json by hand). Applied last and
+// unconditionally, so they win over live 200s and live targets and survive every rebuild.
+const manual: Record<string, [string, string]> = {
+  "/category/uncategorized/": ["/blogs/", "owner: empty category archive → blog index"],
+  "/category/uncategorized/page/2/": ["/blogs/", "owner: empty category archive → blog index"],
+  "/category/uncategorized/page/3/": ["/blogs/", "owner: empty category archive → blog index"],
+  "/category/uncategorized/page/4/": ["/blogs/", "owner: empty category archive → blog index"],
+  "/category/uncategorized/page/5/": ["/blogs/", "owner: empty category archive → blog index"],
+  "/explainer-video-new-york/": ["/explainer-video-production-new-york/", "owner: duplicate NY page → NY city page"],
+  "/magic-motion-studio-explainer-video-pricing/": ["/explainer-video-pricing/", "owner: duplicate pricing page → pricing"],
+  "/magic-motion-studio/": ["/", "owner: brand duplicate → home"],
+  "/magicmotionstudio.com/": ["/", "malformed self-domain path → home"],
+  "/magicmotionstudio.com/how-long-does-2d-animation-take/": ["/how-long-does-2d-animation-take/", "malformed self-domain path → same post"],
+  "/magicmotionstudio.com/how-much-does-anime-animation-cost/": ["/how-much-does-anime-animation-cost/", "malformed self-domain path → same post"],
+};
+for (const [src, [to, why]] of Object.entries(manual)) {
+  const l = live.get(src) ?? live.get(src.replace(/\/$/, ""));
+  rules.set(src, { source: src, to, status: 301, why, liveTo: l?.final, liveStatus: l?.finalStatus ?? 404 });
+}
+
 // Pattern rules from mms-explainer-seo.php (catch any future/unknown city), re-targeted per §6.2 at runtime.
 const patterns = [
   { match: "^/(?:animated-explainer-videos/)?(?:animated-explainer-video-services-in|explainer-video-services-in|animated-explainer-videos-in|explainer-videos-in|explainer-video-production-in|best-explainer-video-company-in)-([a-z0-9-]+)/?$", kind: "explainer-city" },
