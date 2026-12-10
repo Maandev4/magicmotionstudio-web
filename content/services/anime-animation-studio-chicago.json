@@ -161,8 +161,8 @@
       "note": "Lighthouse SEO 2026-11-24 (owner-approved): a generic \"Learn more\" anchor describes nothing to a crawler or a screen reader. Anchor text now names the page it points at; the href and everything else are unchanged."
     },
     {
-      "find": "<a href=\"/vtuber-animation-studio/\"> Learn more <svg>",
-      "replace": "<a href=\"/vtuber-animation-studio/\"> See our VTuber animation service <svg>",
+      "find": "<a href=\"/vtuber-animation-studio-usa/\"> Learn more <svg>",
+      "replace": "<a href=\"/vtuber-animation-studio-usa/\"> See our VTuber animation service <svg>",
       "note": "Lighthouse SEO 2026-11-24 (owner-approved): a generic \"Learn more\" anchor describes nothing to a crawler or a screen reader. Anchor text now names the page it points at; the href and everything else are unchanged."
     },
     {

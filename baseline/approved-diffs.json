@@ -1501,6 +1501,261 @@
    "match": "^0\\.98 0\\.9[3-9]",
    "reason": "Footer Locations directory cleanup (owner 2026-12-09): removing repeated 'Locations' suffixes from footer column headings took overlap from 0.940 to 0.939 (0.001 below the general 0.94 floor); every body word on the post renders unchanged.",
    "source": "owner 2026-12-09 (footer locations cleanup)"
+  },
+  {
+   "check": "h1",
+   "path": "/2d-animation-services-in-austin/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/2d-animation-services-in-brisbane/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/2d-animation-services-in-canberra/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/2d-animation-services-in-melbourne/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/2d-animation-services-in-los-angeles/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/2d-animation-services-in-chicago/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/2d-animation-services-in-miami/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/2d-animation-services-in-perth/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/2d-animation-services-in-sydney/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/2d-animation-services-in-san-francisco/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-company-in-adelaide/",
+   "reason": "SEO_FIXES §5: title was over 70 characters; now 'Explainer Video Company in [City]: How to Choose (2026)', no brand suffix (also og:title, twitter:title)",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §5); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-company-in-canberra/",
+   "reason": "SEO_FIXES §5: title was over 70 characters; now 'Explainer Video Company in [City]: How to Choose (2026)', no brand suffix (also og:title, twitter:title)",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §5); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-company-in-austin/",
+   "reason": "SEO_FIXES §5: title was over 70 characters; now 'Explainer Video Company in [City]: How to Choose (2026)', no brand suffix (also og:title, twitter:title)",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §5); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-company-in-brisbane/",
+   "reason": "SEO_FIXES §5: title was over 70 characters; now 'Explainer Video Company in [City]: How to Choose (2026)', no brand suffix (also og:title, twitter:title)",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §5); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-company-in-chicago/",
+   "reason": "SEO_FIXES §5: title was over 70 characters; now 'Explainer Video Company in [City]: How to Choose (2026)', no brand suffix (also og:title, twitter:title)",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §5); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-company-in-los-angeles/",
+   "reason": "SEO_FIXES §5: title was over 70 characters; now 'Explainer Video Company in [City]: How to Choose (2026)', no brand suffix (also og:title, twitter:title)",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §5); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-company-in-melbourne/",
+   "reason": "SEO_FIXES §5: title was over 70 characters; now 'Explainer Video Company in [City]: How to Choose (2026)', no brand suffix (also og:title, twitter:title)",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §5); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-company-in-miami/",
+   "reason": "SEO_FIXES §5: title was over 70 characters; now 'Explainer Video Company in [City]: How to Choose (2026)', no brand suffix (also og:title, twitter:title)",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §5); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-company-in-new-york/",
+   "reason": "SEO_FIXES §5: title was over 70 characters; now 'Explainer Video Company in [City]: How to Choose (2026)', no brand suffix (also og:title, twitter:title)",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §5); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-company-in-perth/",
+   "reason": "SEO_FIXES §5: title was over 70 characters; now 'Explainer Video Company in [City]: How to Choose (2026)', no brand suffix (also og:title, twitter:title)",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §5); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-company-in-san-francisco/",
+   "reason": "SEO_FIXES §5: title was over 70 characters; now 'Explainer Video Company in [City]: How to Choose (2026)', no brand suffix (also og:title, twitter:title)",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §5); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/explainer-video-company-in-sydney/",
+   "reason": "SEO_FIXES §5: title was over 70 characters; now 'Explainer Video Company in [City]: How to Choose (2026)', no brand suffix (also og:title, twitter:title)",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §5); content/changes.md"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-production-new-york/",
+   "match": "^0\\.98 0\\.89",
+   "reason": "SEO_FIXES §8: one founding year (2016). The page's five 'since 2014' claims now read 'since 2016', so the live token '2014' is gone; on top of the R1/R2 and review-card changes already approved above, overlap is 0.898.",
+   "source": "owner 2026-12-10 (founding year 2016); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/explainer-video-storyboard/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/explainer-videos-for-startups-and-investors/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/explainer-videos-for-saas-companies/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/how-to-commission-anime-animation/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/how-to-measure-explainer-video-roi/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/how-to-make-an-anime-pilot/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/how-to-write-an-explainer-video-script/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/how-to-use-explainer-videos-in-a-sales-funnel/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/what-is-2d-animation/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/what-is-an-explainer-video/",
+   "reason": "SEO_FIXES §10: H1 matched the title exactly; reworded after the colon, keyword phrase and title unchanged",
+   "source": "owner 2026-12-10 (SEO_FIXES.md §10); content/changes.md"
+  },
+  {
+   "check": "image-alt",
+   "path": "/best-explainer-video-examples-2026/",
+   "match": "<a href=",
+   "reason": "Import corruption repaired (2026-12-10): an auto-linker had injected <a href=\" title=...> into the img alt, breaking the <img> tag and printing its width/height/loading attributes as page text. Alt is now the intended plain text.",
+   "source": "SEO_FIXES verification 2026-12-10; content/changes.md"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/best-explainer-video-examples-2026/",
+   "match": "^0\\.98 0\\.9[3-9]",
+   "reason": "SEO_FIXES §4 removed the unsupported Vidyard sentence, and the broken-img repair removed stray attribute text (width, height, loading values) that the baseline counted as words.",
+   "source": "owner 2026-12-10 (SEO_FIXES §4); content/changes.md"
+  },
+  {
+   "check": "image-alt",
+   "path": "/how-to-explain-a-complex-saas-product/",
+   "match": "<a href=",
+   "reason": "Import corruption repaired (2026-12-10): an auto-linker had injected <a href=\" title=...> into the img alt, breaking the <img> tag and printing its width/height/loading attributes as page text. Alt is now the intended plain text.",
+   "source": "SEO_FIXES verification 2026-12-10; content/changes.md"
+  },
+  {
+   "check": "image-alt",
+   "path": "/how-to-write-an-explainer-video-script/",
+   "match": "<a href=",
+   "reason": "Import corruption repaired (2026-12-10): an auto-linker had injected <a href=\" title=...> into the img alt, breaking the <img> tag and printing its width/height/loading attributes as page text. Alt is now the intended plain text.",
+   "source": "SEO_FIXES verification 2026-12-10; content/changes.md"
+  },
+  {
+   "check": "image-alt",
+   "path": "/what-is-2d-animation/",
+   "match": "<a href=",
+   "reason": "Import corruption repaired (2026-12-10): an auto-linker had injected <a href=\" title=...> into the img alt, breaking the <img> tag and printing its width/height/loading attributes as page text. Alt is now the intended plain text.",
+   "source": "SEO_FIXES verification 2026-12-10; content/changes.md"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-production-chicago/",
+   "match": "^0\\.98 0\\.88",
+   "reason": "SEO_FIXES §8: one founding year. The page's 'since 2014' claims now read 'since 2016', so the live token '2014' is gone, on top of the R1/R2/R6 removals approved above.",
+   "source": "owner 2026-12-10 (SEO_FIXES §4/§8); content/changes.md"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-production-perth/",
+   "match": "^0\\.98 0\\.91",
+   "reason": "SEO_FIXES §8: one founding year ('since 2014' now 'since 2016'), on top of the R1/R2/R6 removals approved above.",
+   "source": "owner 2026-12-10 (SEO_FIXES §4/§8); content/changes.md"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-production-sydney/",
+   "match": "^0\\.98 0\\.85",
+   "reason": "SEO_FIXES §4: the unsourced '3,500+ startups' claim and its two stat tiles are removed (StartupAUS link dead, no source found), and SEO_FIXES §8 changes the founding year, on top of the R1/R2/R6 removals approved above.",
+   "source": "owner 2026-12-10 (SEO_FIXES §4/§8); content/changes.md"
   }
  ]
 }

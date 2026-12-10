@@ -176,10 +176,10 @@
       "@graph": [
         {
           "@type": "BlogPosting",
-          "@id": "https://magicmotionstudio.com/investor-relations-explainer-video/",
+          "@id": "https://magicmotionstudio.com/investor-relations-video/",
           "mainEntityOfPage": {
             "@type": "WebPage",
-            "@id": "https://magicmotionstudio.com/investor-relations-explainer-video/"
+            "@id": "https://magicmotionstudio.com/investor-relations-video/"
           },
           "headline": "Corporate Explainer Video for Investor Relations",
           "description": "An investor relations video is a disclosure document. What Regulation FD, safe harbor and Reg G mean for IR video, and the statistic the industry invented.",
@@ -223,7 +223,7 @@
               "@type": "ListItem",
               "position": 3,
               "name": "Investor Relations Explainer Video",
-              "item": "https://magicmotionstudio.com/investor-relations-explainer-video/"
+              "item": "https://magicmotionstudio.com/investor-relations-video/"
             }
           ]
         },
@@ -432,7 +432,7 @@
     {
       "kind": "prose",
       "heading": "An Investor Relations Video Is Not a Pitch Video",
-      "html": "<div><h2>An Investor Relations Video Is Not a Pitch Video</h2><p>A distinction worth stating plainly about investor relations video, because advice intended for one context circulates freely into the other.</p><div><table><thead><tr><th>Factor</th><th>Startup pitch video</th><th>Listed company IR video</th></tr></thead><tbody><tr><td>Audience</td><td>A small number of targeted investors</td><td>The market, including holders you cannot identify</td></tr><tr><td>Distribution</td><td>Selective by design</td><td>Selective distribution is the risk</td></tr><tr><td>Forward-looking claims</td><td>Expected, projections are the product</td><td>Constrained, requires cautionary treatment</td></tr><tr><td>Confidentiality</td><td>Negotiated, often under agreement</td><td>Disclosure obligations run the other way</td></tr><tr><td>Review</td><td>Founders, sometimes counsel</td><td>Legal, IR, finance, sometimes the board</td></tr><tr><td>Consequence of error</td><td>Commercial</td><td>Regulatory</td></tr></tbody></table></div><p>For private fundraising specifically, see our guides to <a href=\"/explainer-videos-for-startups-and-investors/\">explainer videos for startups and investors</a> and <a href=\"/explainer-videos-for-pitch-decks/\">explainer videos for pitch decks</a>, which address that context on its own terms.</p><p>The risk of importing pitch advice into an investor relations video is concrete. Guidance to share a video with a shortlist of interested parties, or to lead with an ambitious growth projection, is sound for a private raise and describes conduct a listed company should not engage in without considerable care.</p></div>"
+      "html": "<div><h2>An Investor Relations Video Is Not a Pitch Video</h2><p>A distinction worth stating plainly about investor relations video, because advice intended for one context circulates freely into the other.</p><div><table><thead><tr><th>Factor</th><th>Startup pitch video</th><th>Listed company IR video</th></tr></thead><tbody><tr><td>Audience</td><td>A small number of targeted investors</td><td>The market, including holders you cannot identify</td></tr><tr><td>Distribution</td><td>Selective by design</td><td>Selective distribution is the risk</td></tr><tr><td>Forward-looking claims</td><td>Expected, projections are the product</td><td>Constrained, requires cautionary treatment</td></tr><tr><td>Confidentiality</td><td>Negotiated, often under agreement</td><td>Disclosure obligations run the other way</td></tr><tr><td>Review</td><td>Founders, sometimes counsel</td><td>Legal, IR, finance, sometimes the board</td></tr><tr><td>Consequence of error</td><td>Commercial</td><td>Regulatory</td></tr></tbody></table></div><p>For private fundraising specifically, see our guides to <a href=\"/explainer-videos-for-startups-and-investors/\">explainer videos for startups and investors</a> and <a href=\"/startup-explainer-video/\">explainer videos for pitch decks</a>, which address that context on its own terms.</p><p>The risk of importing pitch advice into an investor relations video is concrete. Guidance to share a video with a shortlist of interested parties, or to lead with an ambitious growth projection, is sound for a private raise and describes conduct a listed company should not engage in without considerable care.</p></div>"
     },
     {
       "kind": "card-grid",

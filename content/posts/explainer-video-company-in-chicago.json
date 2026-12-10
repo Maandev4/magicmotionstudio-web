@@ -169,10 +169,10 @@
       "@graph": [
         {
           "@type": "BlogPosting",
-          "@id": "https://magicmotionstudio.com/blog/explainer-video-company-in-chicago/",
+          "@id": "https://magicmotionstudio.com/explainer-video-company-in-chicago/",
           "mainEntityOfPage": {
             "@type": "WebPage",
-            "@id": "https://magicmotionstudio.com/blog/explainer-video-company-in-chicago/"
+            "@id": "https://magicmotionstudio.com/explainer-video-company-in-chicago/"
           },
           "headline": "Explainer Video Company in Chicago: The Complete 2026 Buyer's Guide",
           "description": "A complete guide to choosing an explainer video company in Chicago. Covers the city's enterprise B2B economy, animation formats, top industries, studio selection criteria, pricing, production process, and questions to ask before signing.",

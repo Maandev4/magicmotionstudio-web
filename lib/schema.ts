@@ -1,6 +1,8 @@
 import "server-only";
 import type { Doc } from "@/lib/content";
 import { stripHeldClaims } from "@/lib/render";
+import { founding } from "@/lib/founding";
+import { resolve, canonicalKey } from "@/lib/redirects";
 import { anchorPrice, publishedPrices } from "@/lib/anchor";
 import site from "@/content/site.json";
 import mediaFixes from "@/content/media-fixes.json";
@@ -19,6 +21,16 @@ const typesOf = (n: Node) => [n["@type"]].flat().map(String);
 const REPLACE = Object.entries(mediaFixes.replaceUrl);
 const DROP_VIDEO: string[] = mediaFixes.dropVideoObject;
 const fixUrls = (s: string) => REPLACE.reduce((acc, [dead, live]) => acc.split(dead).join(live), s);
+// Owner 2026-12-10: imported JSON-LD still names old URLs (/about/, /portfolio/…) that now 301. Point every own-site
+// URL whose path is a redirect source at its final 200 URL, keeping any ?query and #fragment (e.g. #webpage).
+const SITE_URL = /https:\/\/(?:www\.)?magicmotionstudio\.com(\/[^\s"'<>?#]*)?([?][^\s"'<>#]*)?(#[^\s"'<>]*)?/g;
+const finalPath = (path: string) => {
+  if (/\.[a-z0-9]{2,5}$/i.test(path) || path.startsWith("/wp-content/")) return path;
+  const to = resolve(canonicalKey(path));
+  return typeof to === "string" ? to : path;
+};
+const finalUrls = (s: string) =>
+  /^\/[a-z0-9\-/]+\/$/i.test(s) ? finalPath(s) : s.replace(SITE_URL, (m, path: string | undefined, q = "", frag = "") => (path && path !== "/" ? `https://magicmotionstudio.com${finalPath(path)}${q}${frag}` : m));
 const deadVideo = (n: Node) => typesOf(n).includes("VideoObject") && DROP_VIDEO.some((u) => String(n.contentUrl ?? "").includes(u));
 /** A dead VideoObject, or the ListItem that carries one (live lists the 8 episodes as an ItemList of VideoObjects). */
 const deadItem = (v: unknown): boolean => {
@@ -47,15 +59,24 @@ function pruneDeadVideo(value: unknown): unknown {
 /** An ItemList left with nothing in it says nothing; it goes rather than publish an empty list. */
 const emptyList = (n: Node) => typesOf(n).includes("ItemList") && Array.isArray(n.itemListElement) && !n.itemListElement.length;
 
+/** finalUrls over every string, for nodes built after clean() (e.g. the re-attached Service catalog). */
+const finalDeep = (v: unknown): unknown =>
+  typeof v === "string" ? finalUrls(v) : Array.isArray(v) ? v.map(finalDeep) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, finalDeep(x)])) : v;
+
 function clean(value: unknown): unknown {
   if (Array.isArray(value)) return value.map(clean);
-  if (typeof value === "string") return fixUrls(value);
+  if (typeof value === "string") return founding(finalUrls(fixUrls(value)));
   if (!value || typeof value !== "object") return value;
   const out: Node = {};
   for (const [k, v] of Object.entries(value)) {
     // Individual reviews stay out of the structured data (SEO-AUDIT 6.3). The aggregate rating is the owner's one
     // confirmed figure (2026-11-22): every live AggregateRating is normalised to it, wherever live carries one.
     if (k === "review") continue;
+    // One founding year everywhere (owner 2026-12-10): some imported nodes still carried 2014.
+    if (k === "foundingDate") {
+      out[k] = "2016";
+      continue;
+    }
     if (k === "aggregateRating") {
       out[k] = { "@type": "AggregateRating", ratingValue: site.rating.value, reviewCount: String(site.rating.count), bestRating: String(site.rating.best), worstRating: "1" };
       continue;
@@ -95,7 +116,7 @@ export function pageSchema(doc: Doc, drop: string[] = []) {
   // A page's own Service node wins; only what it lacks is added, under one @id.
   const own = service && (graph as Node[]).find((n) => n["@id"] === service["@id"]);
   if (own) for (const [k, v] of Object.entries(service)) own[k] ??= v;
-  return { "@context": "https://schema.org", "@graph": service && !own ? [...graph, service] : graph };
+  return { "@context": "https://schema.org", "@graph": finalDeep(service && !own ? [...graph, service] : graph) as unknown[] };
 }
 
 /** Service details that lived on the removed LocalBusiness nodes, re-attached with provider = Organization. */

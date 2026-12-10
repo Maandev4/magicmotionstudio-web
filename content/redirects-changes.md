@@ -1,22 +1,30 @@
 # Redirect changes for owner approval
 
-Generated 2026-11-02 by `scripts/build-redirects.ts`. 917 rules total: 373 unchanged from live, **544 changed or new** (below). All 301s are single-hop to a page that returns 200 on the new site.
+Generated 2026-12-10 by `scripts/build-redirects.ts`. 932 rules total: 373 unchanged from live, **559 changed or new** (below). All 301s are single-hop to a page that returns 200 on the new site.
 
 | Group | Rules |
 |---|---|
 | SEO-AUDIT §6.2: redirect-to-home → relevant page | 8 |
 | 404 with impressions | 9 |
 | SEO-AUDIT §6.2: matching explainer city page | 12 |
-| dead internal link → closest live page | 3 |
+| SEO_FIXES §3: 404 → closest live page | 5 |
+| SEO_FIXES §3: dead internal link → same topic post | 1 |
 | SEO-AUDIT §6.2: anime intent → anime page | 96 |
 | owner-approved: dead internal link → exact match | 2 |
 | CLAUDE.md 3.4: noindex author archive → /about-us/ | 4 |
 | SEO-AUDIT §6.2 / CLAUDE.md 3.4 | 2 |
 | dead internal link → same post | 2 |
+| owner: empty category archive → blog index | 5 |
 | CLAUDE.md Phase 3.4 | 1 |
-| owner D-4: Dolan retired → 2D studio | 1 |
 | owner: dead internal link | 1 |
 | owner-approved 410 (WP/WooCommerce/Events junk) | 396 |
+| owner: duplicate NY page → NY city page | 1 |
+| dead internal link → closest live page | 1 |
+| SEO_FIXES §3: dead internal link → same post | 1 |
+| owner: duplicate pricing page → pricing | 1 |
+| owner: brand duplicate → home | 1 |
+| malformed self-domain path → home | 1 |
+| malformed self-domain path → same post | 2 |
 | owner: /portfolio/* → case study else /animation-portfolio/ | 7 |
 
 ## SEO-AUDIT §6.2: redirect-to-home → relevant page (8)
@@ -63,13 +71,21 @@ Generated 2026-11-02 by `scripts/build-redirects.ts`. 917 rules total: 373 uncha
 | `/animated-explainer-videos/animated-explainer-video-services-in-gilbert-az/` | 404 | 301 → `/explainer-video-production/` |
 | `/explainer-video-services-in-los-angeles/` | 301 → `/explainer-video-production/` | 301 → `/explainer-video-production-los-angeles/` |
 
-## dead internal link → closest live page (3)
+## SEO_FIXES §3: 404 → closest live page (5)
 
 | Source | Live today | New |
 |---|---|---|
-| `/animated-real-estate-video-vs-property-walkthrough/` | 404 | 301 → `/real-estate-explainer-video/` |
-| `/explainer-videos-for-pitch-decks/` | 404 | 301 → `/startup-explainer-video/` |
-| `/how-to-use-explainer-video-on-a-landing-page/` | 404 | 301 → `/explainer-video-production/` |
+| `/animated-explainer-video/` | 404 | 301 → `/explainer-video-production/` |
+| `/animated-explainer-videos/` | 404 | 301 → `/explainer-video-production/` |
+| `/corporate-video-animation/` | 404 | 301 → `/corporate-explainer-video/` |
+| `/explainer-video-company-australia/` | 404 | 301 → `/best-explainer-video-companies-in-australia/` |
+| `/explainer-video-script/` | 404 | 301 → `/how-to-write-an-explainer-video-script/` |
+
+## SEO_FIXES §3: dead internal link → same topic post (1)
+
+| Source | Live today | New |
+|---|---|---|
+| `/animated-real-estate-video-vs-property-walkthrough/` | 404 | 301 → `/animated-real-estate-video/` |
 
 ## SEO-AUDIT §6.2: anime intent → anime page (96)
 
@@ -202,17 +218,21 @@ Generated 2026-11-02 by `scripts/build-redirects.ts`. 917 rules total: 373 uncha
 | `/blog/explainer-video-cost-australia/` | 404 | 301 → `/explainer-video-cost-australia/` |
 | `/blog/explainer-video-cost-usa/` | 404 | 301 → `/explainer-video-cost-usa/` |
 
+## owner: empty category archive → blog index (5)
+
+| Source | Live today | New |
+|---|---|---|
+| `/category/uncategorized/` | 200 (noindex) | 301 → `/blogs/` |
+| `/category/uncategorized/page/2/` | 200 (noindex) | 301 → `/blogs/` |
+| `/category/uncategorized/page/3/` | 200 (noindex) | 301 → `/blogs/` |
+| `/category/uncategorized/page/4/` | 200 (noindex) | 301 → `/blogs/` |
+| `/category/uncategorized/page/5/` | 200 (noindex) | 301 → `/blogs/` |
+
 ## CLAUDE.md Phase 3.4 (1)
 
 | Source | Live today | New |
 |---|---|---|
 | `/comments/feed/` | 301 → `/` | 301 → `/feed/` |
-
-## owner D-4: Dolan retired → 2D studio (1)
-
-| Source | Live today | New |
-|---|---|---|
-| `/dolan-christmas-animation/` | 200 (noindex) | ~~301 → `/2d-animation-studio/`~~ 200, published (owner plan 2026-11-20) |
 
 ## owner: dead internal link (1)
 
@@ -620,6 +640,49 @@ Generated 2026-11-02 by `scripts/build-redirects.ts`. 917 rules total: 373 uncha
 | `/shop/page/3/?add-to-cart=18410` | 301 → `/` | **410 Gone** |
 | `/shop/page/3/?add-to-cart=18411` | 301 → `/` | **410 Gone** |
 | `/top-animation-services-for-your-business/feed/` | 301 → `/` | **410 Gone** |
+
+## owner: duplicate NY page → NY city page (1)
+
+| Source | Live today | New |
+|---|---|---|
+| `/explainer-video-new-york/` | 404 | 301 → `/explainer-video-production-new-york/` |
+
+## dead internal link → closest live page (1)
+
+| Source | Live today | New |
+|---|---|---|
+| `/explainer-videos-for-pitch-decks/` | 404 | 301 → `/startup-explainer-video/` |
+
+## SEO_FIXES §3: dead internal link → same post (1)
+
+| Source | Live today | New |
+|---|---|---|
+| `/how-to-use-explainer-video-on-a-landing-page/` | 404 | 301 → `/how-to-use-an-explainer-video-on-a-landing-page/` |
+
+## owner: duplicate pricing page → pricing (1)
+
+| Source | Live today | New |
+|---|---|---|
+| `/magic-motion-studio-explainer-video-pricing/` | 404 | 301 → `/explainer-video-pricing/` |
+
+## owner: brand duplicate → home (1)
+
+| Source | Live today | New |
+|---|---|---|
+| `/magic-motion-studio/` | 404 | 301 → `/` |
+
+## malformed self-domain path → home (1)
+
+| Source | Live today | New |
+|---|---|---|
+| `/magicmotionstudio.com/` | 404 | 301 → `/` |
+
+## malformed self-domain path → same post (2)
+
+| Source | Live today | New |
+|---|---|---|
+| `/magicmotionstudio.com/how-long-does-2d-animation-take/` | 404 | 301 → `/how-long-does-2d-animation-take/` |
+| `/magicmotionstudio.com/how-much-does-anime-animation-cost/` | 404 | 301 → `/how-much-does-anime-animation-cost/` |
 
 ## owner: /portfolio/* → case study else /animation-portfolio/ (7)
 
