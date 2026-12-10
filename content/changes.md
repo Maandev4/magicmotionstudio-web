@@ -1813,3 +1813,8 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 
 ## 2026-12-10 (6): SEO_FIXES §6, internal nofollow
 - **`content/posts/2d-animation-services-in-{austin,miami,san-francisco}.json`**: Removed `nofollow` from the 4 internal links (`/animation-video-cost/` x3, `/how-long-does-2d-animation-take/` x1); `rel="noopener"` kept. A scan of all content and components found no other internal nofollow. External nofollow links untouched.
+
+
+## 2026-12-10 (7): SEO_FIXES §7, sitemap and orphan category pages
+- **`lib/sitemap.ts`**: `/page-sitemap.xml` and `/sitemap.xml` now list every published (not `held`) case study under `/work/` from `content/work/*.json`: hyper-episode-2, 3d-character-animation-reel, anime-style-ad, character-animator-promo, sweden-rock-festival, young-lyre-animated-series. No `<lastmod>` (the data has no modified date).
+- **`components/ArchiveList.tsx`, `app/[...slug]/page.tsx`, `app/blogs/page/[n]/page.tsx`**: `/blogs/` and its paginated pages get a "Browse by topic" link row in the hero linking `/category/anime/` and `/category/explainer/` (same pill style as the services row). Category pages themselves unchanged.

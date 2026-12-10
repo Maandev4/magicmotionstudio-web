@@ -111,7 +111,7 @@ function Body({ path, doc }: { path: string; doc: Doc }) {
   if (path === "/animation-portfolio/") return <PortfolioPage doc={doc} />;
   if (path === "/case-studies/") return <CaseStudiesIndex doc={doc} />;
   // The blog index uses the same archive design as /blogs/page/2/ and the category archives (step 7).
-  if (path === "/blogs/") return <ArchiveList title={doc.h1 || "Blogs"} posts={archivePosts("/blogs/", undefined, 1)} />;
+  if (path === "/blogs/") return <ArchiveList title={doc.h1 || "Blogs"} posts={archivePosts("/blogs/", undefined, 1)} topics />;
   // Legal pages: one readable column in the new type scale, no sales blocks (step 7).
   if (doc.template === "legal") return <LegalPage doc={doc} />;
   if (path === "/contact/") return <ContactPage doc={doc} />;

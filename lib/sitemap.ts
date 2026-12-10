@@ -1,6 +1,7 @@
 import "server-only";
 import { allDocs, type Doc } from "@/lib/content";
 import { SITE_URL } from "@/lib/env";
+import { allWork } from "@/lib/work";
 
 const xml = (body: string) =>
   new Response(`<?xml version="1.0" encoding="UTF-8"?>\n${body}\n`, { headers: { "content-type": "application/xml; charset=utf-8" } });
@@ -13,6 +14,10 @@ const CATEGORY_SITEMAP = ["anime", "explainer"] as const;
 export function urlset(type?: Doc["type"]) {
   const docs = indexable().filter((d) => !type || d.type === type);
   const rows = docs.map((d) => `  <url><loc>${esc(d.seo.canonical)}</loc><lastmod>${d.modified}</lastmod></url>`);
+  // New case studies under /work/ (content/work/*.json) are pages too; held ones are noindex and stay out
+  // (SEO_FIXES §7, 2026-12-10). The data carries no modified date, so no <lastmod> rather than a made-up one.
+  if (!type || type === "page")
+    for (const w of allWork().filter((w) => w.path.startsWith("/work/"))) rows.push(`  <url><loc>${esc(SITE_URL + w.path)}</loc></url>`);
   // /sitemap.xml (submitted in Search Console) also lists the category archives, as on live; Rank Math's
   // post/page sitemaps do not. /category/uncategorized/ now redirects to /blogs/ (owner 2026-11-21) and is left out.
   if (!type)

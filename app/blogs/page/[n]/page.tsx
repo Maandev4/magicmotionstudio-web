@@ -18,5 +18,5 @@ export default async function Page({ params }: Props) {
   const { n } = await params;
   const a = getArchive(`/blogs/page/${n}/`);
   if (!a) notFound();
-  return <ArchiveList title={a.h1 || `Blog: page ${n}`} posts={archivePosts("/blogs/", undefined, Number(n))} />;
+  return <ArchiveList title={a.h1 || `Blog: page ${n}`} posts={archivePosts("/blogs/", undefined, Number(n))} topics />;
 }

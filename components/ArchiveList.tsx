@@ -13,7 +13,14 @@ function bucketOf(doc: Doc): ArchiveItem["bucket"] {
   return "guides";
 }
 
-export function ArchiveList({ title, posts }: { title: string; posts: Doc[] }) {
+// Category archives that exist live and sit in /sitemap.xml; the blog index links them so they are not orphans
+// (SEO_FIXES §7, 2026-12-10).
+const TOPICS = [
+  { label: "Anime articles", href: "/category/anime/" },
+  { label: "Explainer video articles", href: "/category/explainer/" },
+];
+
+export function ArchiveList({ title, posts, topics = false }: { title: string; posts: Doc[]; topics?: boolean }) {
   const items: ArchiveItem[] = posts.map((p, i) => ({
     path: p.path,
     bucket: bucketOf(p),
@@ -69,6 +76,20 @@ export function ArchiveList({ title, posts }: { title: string; posts: Doc[] }) {
               </Link>
             ))}
           </nav>
+          {topics && (
+            <nav aria-label="Blog topics" className="mt-3 flex flex-wrap items-center justify-center gap-2">
+              <span className="text-[13px] font-medium text-white/60">Browse by topic:</span>
+              {TOPICS.map((l) => (
+                <Link
+                  key={l.href}
+                  href={l.href}
+                  className="inline-flex min-h-10 items-center rounded-full border border-white/15 bg-white/[0.06] px-4 font-[family-name:var(--font-display)] text-[13px] font-bold text-white transition hover:border-[var(--color-lemon)] hover:text-[var(--color-lemon)]"
+                >
+                  {l.label} <span aria-hidden className="ml-1.5">→</span>
+                </Link>
+              ))}
+            </nav>
+          )}
         </div>
       </header>
       <div className="bg-panel">
