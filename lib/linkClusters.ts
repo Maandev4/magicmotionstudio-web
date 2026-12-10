@@ -38,7 +38,7 @@ const CLUSTERS: Record<ClusterId, Cluster> = {
     labels: ["Healthcare explainer video production", "Medical animation for healthcare brands", "Animated videos for health tech and providers", "Patient education video production"],
     pricing: PRICING,
     lines: [
-      "Planning a patient education or medical product video? We make {service} with clinical review built into every stage, and our {pricing} are online before you call.",
+      "Planning a patient education or medical product video? We make {service} and we build review rounds for your medical or compliance team into the script and storyboard stages, and our {pricing} are online before you call.",
       "If your team needs to explain a condition, a procedure or a device, our {service} keep the science accurate and the tone calm. Compare our {pricing} to budget it.",
       "We produce {service} for providers, health tech and medical device teams, with every script checked before animation starts. See our {pricing}.",
       "Choosing a format for your patients? Our {service} pair plain-language scripts with clinical sign-off, and you can check our {pricing} first.",
@@ -156,6 +156,26 @@ const CLUSTERS: Record<ClusterId, Cluster> = {
 };
 
 /** Posts that clearly match one commercial cluster. Unlisted posts get no callout. Anime sub-services set their own money page. */
+/** Sidebar and closing "Related service" labels: sentence case, one per money page. */
+const SERVICE_LABELS: Record<string, string> = {
+  "/healthcare-explainer-video/": "Healthcare explainer video production",
+  "/saas-explainer-video/": "SaaS explainer video production",
+  "/startup-explainer-video/": "Startup explainer video production",
+  "/fintech-explainer-video/": "Fintech explainer video production",
+  "/real-estate-explainer-video/": "Real estate explainer video production",
+  "/corporate-explainer-video/": "Corporate explainer video production",
+  "/explainer-video-production/": "Explainer video production",
+  "/product-demo-video-production/": "Product demo video production",
+  "/2d-animation-studio/": "2D animation studio",
+  "/motion-graphics-services/": "Motion graphics studio",
+  "/anime-animation-studio/": "Anime animation studio",
+  "/anime-pilot-production-studio/": "Anime pilot production",
+  "/manga-animation-studio/": "Manga animation studio",
+  "/anime-trailer-production/": "Anime trailer production",
+  "/anime-opening-animation-studio/": "Anime opening animation",
+  "/anime-style-marketing-video/": "Anime-style marketing video production",
+};
+
 const POSTS: Record<string, { cluster: ClusterId; service?: Link; /** Fixed anchor/label slot, so posts in a small cluster never share one. */ n?: number }> = {
   "/explainer-videos-for-healthcare/": { cluster: "healthcare", n: 0 },
   "/healthcare-explainer-video-examples/": { cluster: "healthcare", n: 1 },
@@ -273,7 +293,7 @@ export function calloutFor(path: string): Callout | null {
   return {
     eyebrow: c.eyebrow,
     parts,
-    service: { href: service.href, label: c.labels && !entry.service ? (entry.n !== undefined ? c.labels[entry.n % c.labels.length] : pick(c.labels, path, 23)) : (getDoc(service.href)?.title ?? service.anchors[0]) },
+    service: { href: service.href, label: c.labels && !entry.service ? (entry.n !== undefined ? c.labels[entry.n % c.labels.length] : pick(c.labels, path, 23)) : (SERVICE_LABELS[service.href] ?? getDoc(service.href)?.title ?? service.anchors[0]) },
     caseStudy: cs ? { href: cs.path, title: cs.client || cs.title, lead: pick(CASE_LEADS, path, 5) } : undefined,
     related,
   };

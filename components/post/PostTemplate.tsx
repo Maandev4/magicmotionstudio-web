@@ -98,8 +98,8 @@ const eagerFirst = (h: string) =>
 /** The one related service a post points to (closing link), by topic. */
 function serviceFor(path: string) {
   if (/anime|manga|vtuber|chibi|webtoon/.test(path)) return { href: "/anime-animation-studio/", label: "Anime animation studio", anime: true, category: "explainer" };
-  if (/motion-graphics/.test(path)) return { href: "/motion-graphics-services/", label: "Motion graphics services", anime: false, category: "motion" };
-  if (/3d/.test(path)) return { href: "/3d-animation/", label: "3D animation", anime: false, category: "explainer" };
+  if (/motion-graphics/.test(path)) return { href: "/motion-graphics-services/", label: "Motion graphics studio", anime: false, category: "motion" };
+  if (/3d/.test(path)) return { href: "/3d-animation/", label: "3D animation studio", anime: false, category: "explainer" };
   if (/2d|frame-by-frame|toon-boom|animation-styles/.test(path)) return { href: "/2d-animation-studio/", label: "2D animation studio", anime: false, category: "2d" };
   return { href: "/explainer-video-production/", label: "Explainer video production", anime: false, category: "explainer" };
 }
