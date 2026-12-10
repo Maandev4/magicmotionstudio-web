@@ -263,6 +263,11 @@
       "find": "same 14-business-day delivery, no matter where",
       "replace": "same 3 to 4 week delivery, no matter where",
       "note": "R2 (owner standing rule): our delivery as a day count → 3 to 4 weeks (2026-12-03)"
+    },
+    {
+      "find": "operate out of the Mission District. Explainer videos translate",
+      "replace": "operate out of the Mission District. <a href=\"/explainer-video-production/\">Explainer videos</a> translate",
+      "note": "Owner request 2026-12-11 (internal-linking): in-text link up to the national pillar (US city pages only)"
     }
   ],
   "reviewStats": false,

@@ -87,7 +87,7 @@ export function CaseStudiesIndex({ doc }: { doc: Doc }) {
     return "2D & Series";
   };
 
-  const cards: CaseStudyCard[] = $("a")
+  const liveCards: CaseStudyCard[] = $("a")
     .filter((_, a) => $(a).find("img").length > 0)
     .map((_, a) => {
       const el = $(a);
@@ -110,6 +110,24 @@ export function CaseStudiesIndex({ doc }: { doc: Doc }) {
       };
     })
     .get();
+  // Every published case study is on this index (2026-12-11, internal-linking): work that the live page has no card for
+  // is added after the live cards, from its own data. Held or unapproved work never appears (allWork).
+  const cards: CaseStudyCard[] = [
+    ...liveCards,
+    ...works
+      .filter((w) => !liveCards.some((c) => c.href.replace(/^https?:\/\/[^/]+/, "") === w.path))
+      .map((w) => ({
+        href: w.path,
+        src: w.video.heroPoster ?? w.video.poster,
+        alt: `${w.title}: ${w.summary}`,
+        label: w.tags.join(" · "),
+        title: w.client || w.title,
+        body: w.summary,
+        cta: liveCards[0]?.cta || "View case study",
+        preview: w.video.preview || undefined,
+        category: catOf(w.tags.join(" "), w.format),
+      })),
+  ];
 
   const hero = { eyebrow, leadHtml: lead, ctas: [], bullets: [], items: [], links: [], stats: [], extraHtml: [], source: "" } as unknown as ReturnType<typeof parseHero>;
   return (

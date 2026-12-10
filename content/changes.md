@@ -1871,3 +1871,10 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - /healthcare-explainer-video/ and /saas-explainer-video/: `caseRows` put the new projects first once approved; current rows unchanged until then.
 - Internal links to /healthcare-explainer-video/ added in /what-is-an-explainer-video/, /2d-animation-vs-3d-animation/, /motion-graphics-vs-animation/ (content/edits.json).
 - 2026-12-11: internal links to /product-demo-video-production/ from /how-to-use-explainer-videos-in-a-sales-funnel/, /what-are-motion-graphics/, /explainer-video-company-in-san-francisco/ (content/edits.json). Verified: an approved case study builds as index, follow with sitemap entry; unapproved stay 404.
+
+## 2026-12-11: internal linking (branch internal-linking, off origin/main)
+- Blog posts with a clear commercial topic get one mid-article callout (lib/linkClusters.ts, components/post/PostCallout.tsx): money page, pricing page where one exists, and one matching published case study, 3 wordings per cluster. No callout on general anime, software comparison or Australian posts. Their sidebar and closing "Related service" now point at the cluster's money page; same-cluster posts lead "Related reading".
+- Live service pages: "Case studies for this service" block, from each case study's own `services` list (published work only).
+- /case-studies/: every published case study now has a card (7 added after the live cards).
+- US city pages: in-text links up to the national pillar on /anime-animation-studio-chicago/, -seattle/, -texas/, /explainer-video-production-austin/, -miami/, -san-francisco/ (content/services edits). No Australian page changed.
+- New audit: `npx tsx scripts/link-audit.mts <base> [--out=f.json] [--compare=before.json]`.

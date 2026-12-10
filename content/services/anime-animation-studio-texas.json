@@ -179,6 +179,11 @@
       "find": "Two revision rounds are included at this stage",
       "replace": "Up to 3 revision rounds per stage are included at this stage",
       "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "is the dedicated anime animation studio Texas gaming studios, streaming platforms",
+      "replace": "is the dedicated <a href=\"/anime-animation-studio/\">anime animation studio</a> Texas gaming studios, streaming platforms",
+      "note": "Owner request 2026-12-11 (internal-linking): in-text link up to the national pillar (US city pages only)"
     }
   ],
   "skip": [

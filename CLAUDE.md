@@ -337,3 +337,7 @@ The importer must also fail loudly if any page contains betting/casino terms or 
 - `"anonymous": true` drops client name, frames/films marked `identifying`, and applies `standard.anonymize` text pairs.
 - VideoObject is emitted only when a film has a real `uploadDate`.
 - Service pages: `caseRows` in content/services/{healthcare,saas}-explainer-video.json; new page /product-demo-video-production/ uses ServiceTemplate with `labels` overrides.
+
+## Internal linking (2026-12-11, branch internal-linking)
+- Post clusters and callout copy: `lib/linkClusters.ts` (unlisted posts get no callout). Targets are linked only if they exist in the build (`linkable`), and case studies only via `allWork()`, so unapproved work is never linked.
+- Service pages list case studies whose `services` include the page (`casesForService`). Audit: `npx tsx scripts/link-audit.mts <base>`.
