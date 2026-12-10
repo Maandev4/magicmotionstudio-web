@@ -1104,6 +1104,11 @@
       "find": "Magic Motion Studio delivers 60-second motion graphics in 14 business days through",
       "replace": "Magic Motion Studio delivers 60-second motion graphics in 3 to 4 weeks through",
       "note": "Batch 5e (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (body + FAQ schema)"
+    },
+    {
+      "find": "Animated product walkthroughs that show how a software or physical product works",
+      "replace": "<a href=\"/product-demo-video-production/\">Animated product walkthroughs</a> that show how a software or physical product works",
+      "note": "Owner request 2026-12-11 (case-studies branch): natural internal link to the new product demo service page"
     }
   ],
   "/anime-animation-studio-pricing-breakdown/": [
@@ -1844,6 +1849,11 @@
       "replace": "Explainer Video Company in San Francisco: How to Choose (2026)",
       "in": "head",
       "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
+    },
+    {
+      "find": "A product demo video shows how the product works in practice",
+      "replace": "A <a href=\"/product-demo-video-production/\">product demo video</a> shows how the product works in practice",
+      "note": "Owner request 2026-12-11 (case-studies branch): natural internal link to the new product demo service page"
     }
   ],
   "/2d-animation-services-in-new-york/": [
@@ -2757,6 +2767,11 @@
       "replace": "How to Use Explainer Videos in a Sales Funnel: A Practical 2026 Guide",
       "in": "h1",
       "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    },
+    {
+      "find": "The MoFu video is a product demo showing the interface in motion",
+      "replace": "The MoFu video is a <a href=\"/product-demo-video-production/\">product demo</a> showing the interface in motion",
+      "note": "Owner request 2026-12-11 (case-studies branch): natural internal link to the new product demo service page"
     }
   ],
   "/motion-graphics-vs-animation/": [

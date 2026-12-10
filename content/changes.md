@@ -1870,3 +1870,4 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - New service page /product-demo-video-production/ (content/services + content/pages).
 - /healthcare-explainer-video/ and /saas-explainer-video/: `caseRows` put the new projects first once approved; current rows unchanged until then.
 - Internal links to /healthcare-explainer-video/ added in /what-is-an-explainer-video/, /2d-animation-vs-3d-animation/, /motion-graphics-vs-animation/ (content/edits.json).
+- 2026-12-11: internal links to /product-demo-video-production/ from /how-to-use-explainer-videos-in-a-sales-funnel/, /what-are-motion-graphics/, /explainer-video-company-in-san-francisco/ (content/edits.json). Verified: an approved case study builds as index, follow with sitemap entry; unapproved stay 404.
