@@ -1818,3 +1818,16 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 ## 2026-12-10 (7): SEO_FIXES §7, sitemap and orphan category pages
 - **`lib/sitemap.ts`**: `/page-sitemap.xml` and `/sitemap.xml` now list every published (not `held`) case study under `/work/` from `content/work/*.json`: hyper-episode-2, 3d-character-animation-reel, anime-style-ad, character-animator-promo, sweden-rock-festival, young-lyre-animated-series. No `<lastmod>` (the data has no modified date).
 - **`components/ArchiveList.tsx`, `app/[...slug]/page.tsx`, `app/blogs/page/[n]/page.tsx`**: `/blogs/` and its paginated pages get a "Browse by topic" link row in the hero linking `/category/anime/` and `/category/explainer/` (same pill style as the services row). Category pages themselves unchanged.
+
+
+## 2026-12-10 (8): SEO_FIXES §8, pricing wording and founding year
+- **Growth = $5,000, up to 90 seconds, full source files included (owner 2026-12-10)**:
+  - `content/pricing.json` (explainer Growth plan, feeds every PlanCards/PricingTable/schema offer): headline `One explainer up to 90 seconds + 4 ad-ready versions`, summary now ends `licensed music and full source files`, new include `Full source files`.
+  - `content/services/explainer-video-production.json` `quiz.proIncludes` (quick-quote modal, Growth bullets): + `Full source files`.
+  - `content/edits.json` `/explainer-video-pricing/`: FAQ "Do I own the video files?" (visible + FAQ schema) now `Full source project files are included with the Growth plan; on other plans they are available on request for an additional fee.`; FAQ schema `plus a 90-second video` -> `plus a video up to 90 seconds`; Growth Service/Offer schema descriptions `60 to 90 second` -> `up to 90 seconds`.
+  - `content/edits.json` `/`: homepage FAQ "Do I own the files…?" (visible + schema) same Growth wording.
+  - `content/services/startup-explainer-video.json` edits 15 and 17: Growth includes full source files (was "on request for an additional fee").
+  - The rule for Launch and other plans ("on request for an additional fee") is unchanged everywhere, pending owner confirmation.
+  - Quote widgets already map 30s/60s to Launch and 60-90s/90s to Growth (`components/Pricing.tsx` Estimator, `components/EstimateQuiz.tsx`): no change needed.
+- **Founding year 2016 everywhere**: `lib/render.ts` `FOUNDING` rules (in `REWRITE`, applied to every rendered text node and FAQ answer) turn the studio's own `founded (in New York) in 2014` / `since 2014` / standalone timeline `2014` into 2016; `lib/schema.ts` applies the same rules to all page JSON-LD strings and normalises every `foundingDate` to `2016`. Third-party dates (Under the Dog Kickstarter 2014, England curriculum since 2014, Brightcove 2014, survey 2014, video uploadDate) are untouched.
+- Number of countries served: left as is (20+, 30, 30+ in different places), pending owner.

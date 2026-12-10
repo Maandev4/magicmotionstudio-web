@@ -1,6 +1,6 @@
 import "server-only";
 import type { Doc } from "@/lib/content";
-import { stripHeldClaims } from "@/lib/render";
+import { FOUNDING, stripHeldClaims } from "@/lib/render";
 import { anchorPrice, publishedPrices } from "@/lib/anchor";
 import site from "@/content/site.json";
 import mediaFixes from "@/content/media-fixes.json";
@@ -49,13 +49,18 @@ const emptyList = (n: Node) => typesOf(n).includes("ItemList") && Array.isArray(
 
 function clean(value: unknown): unknown {
   if (Array.isArray(value)) return value.map(clean);
-  if (typeof value === "string") return fixUrls(value);
+  if (typeof value === "string") return FOUNDING.reduce((acc, [re, to]) => acc.replace(re, to), fixUrls(value));
   if (!value || typeof value !== "object") return value;
   const out: Node = {};
   for (const [k, v] of Object.entries(value)) {
     // Individual reviews stay out of the structured data (SEO-AUDIT 6.3). The aggregate rating is the owner's one
     // confirmed figure (2026-11-22): every live AggregateRating is normalised to it, wherever live carries one.
     if (k === "review") continue;
+    // One founding year everywhere (owner 2026-12-10): some imported nodes still carried 2014.
+    if (k === "foundingDate") {
+      out[k] = "2016";
+      continue;
+    }
     if (k === "aggregateRating") {
       out[k] = { "@type": "AggregateRating", ratingValue: site.rating.value, reviewCount: String(site.rating.count), bestRating: String(site.rating.best), worstRating: "1" };
       continue;
