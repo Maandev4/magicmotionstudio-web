@@ -1786,3 +1786,7 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 ## 2026-12-09 (13): Force Single-Hop www -> Apex 301 Redirect & Dev Audit Fix
 - **`proxy.ts`**: Added single-hop `www.magicmotionstudio.com` -> `https://magicmotionstudio.com` 301 canonical host redirect (including combining path redirects into a single hop so no redirect chains occur).
 - **`package-lock.json`**: Ran `npm audit fix` (non-breaking) to clear dev-dependency audit notices.
+
+
+## 2026-12-10 (1): SEO_FIXES §1, Organization schema
+- **`app/layout.tsx`**: Sitewide `#organization` node is now `"@type": "Organization"` (was `["Organization", "ProfessionalService"]`) and `priceRange` is removed. ProfessionalService is a LocalBusiness subtype, so Semrush flagged the missing `address` on every page (159 errors). Same `@id`, every other field (incl. `aggregateRating`) unchanged. Page-level LocalBusiness/ProfessionalService nodes were already stripped by `lib/schema.ts` (`SITEWIDE`).
