@@ -80,7 +80,7 @@
     ],
     "microcopy": "Instant estimate · Fixed quote in 24h · Full rights to your video"
   },
-  "inShort": "Magic Motion Studio makes custom animated explainer videos for startups, SaaS companies and enterprise brands. The Launch plan is {{standard}} for a 60-second video with script, design, animation, voiceover, sound design, {{revisions}} and full source files. Growth is {{pro}} for up to 90 seconds and adds 15-second and 30-second cutdowns, 9:16 and 1:1 versions and licensed music; full source files are included on both plans. Delivery takes 3 to 4 weeks from kickoff.",
+  "inShort": "Magic Motion Studio makes custom animated explainer videos for startups, SaaS companies and enterprise brands. The Launch plan is {{standard}} for a 60-second video from your approved script, with storyboard, design, animation, voiceover, sound design, 3 revision rounds per stage and full source files. Growth is {{pro}} with the script written for you and adds 15-second and 30-second cutdowns and square and vertical versions. Premium is {{premium}} for delivery in about 2 weeks. Full source files are included on every plan, and delivery takes about 3 to 4 weeks from kickoff.",
   "featured": {
     "label": "LLC Booster",
     "headline": "A SaaS launch, explained in 36 seconds.",
@@ -302,7 +302,7 @@
       "label": "See the full cost breakdown",
       "href": "/explainer-video-pricing/"
     },
-    "short": "Two fixed-price plans, published in full. You decide before you speak to anyone."
+    "short": "Fixed-price plans, published in full. You decide before you speak to anyone."
   },
   "types": {
     "eyebrow": "Animation Styles",
@@ -310,7 +310,7 @@
       "before": "Every type of explainer video we",
       "accent": "produce."
     },
-    "intro": "Not every product calls for the same visual style. We match the animation format to your brand, your audience, and your conversion goal. All styles below are included in our Launch and Growth plans.",
+    "intro": "Not every product calls for the same visual style. We match the animation format to your brand, your audience, and your conversion goal. All styles below are included in our Launch, Growth and Premium plans.",
     "items": [
       {
         "tag": "Most versatile",
@@ -543,7 +543,7 @@
       },
       {
         "q": "How much does an animated explainer video cost?",
-        "a": "<p>A complete animated explainer video from Magic Motion Studio starts at <strong>{{standard}}</strong> for the Launch plan and <strong>{{pro}}</strong> for the Growth plan. Launch covers a 60-second video with script, design, animation, voiceover and sound design; Growth covers up to 90 seconds and adds 15-second and 30-second cutdowns, 9:16 and 1:1 versions and licensed music. There are no add-ons, no hidden fees, and no change orders unless you request scope changes after production has begun. The market range for a comparable quality explainer video from a mid-market studio typically runs from $3,000 to $15,000. We are able to offer competitive pricing because of our streamlined production process and 10+ years of operational efficiency. <a href=\"/explainer-video-pricing/\">View our full pricing page</a> for a complete breakdown of what each plan includes.</p>"
+        "a": "<p>A complete animated explainer video from Magic Motion Studio starts at <strong>{{standard}}</strong> with your script, or <strong>{{pro}}</strong> with ours. Launch covers a 60-second video from your approved script with storyboard, design, animation, voiceover and sound design; Growth adds the script, 15-second and 30-second cutdowns and square and vertical versions; Premium ({{premium}}) delivers in about 2 weeks. Extra length is $500 per 30 seconds. There are no add-ons, no hidden fees, and no change orders unless you request scope changes after production has begun. The market range for a comparable quality explainer video from a mid-market studio typically runs from $3,000 to $15,000. We are able to offer competitive pricing because of our streamlined production process and 10+ years of operational efficiency. <a href=\"/explainer-video-pricing/\">View our full pricing page</a> for a complete breakdown of what each plan includes.</p>"
       },
       {
         "q": "How long does it take to produce an explainer video?",
@@ -551,19 +551,19 @@
       },
       {
         "q": "What animation styles do you offer?",
-        "a": "<p>Magic Motion Studio produces <a href=\"/2d-animation-studio/\">2D character animation</a>, <a href=\"/motion-graphics-services/\">motion graphics</a>, <a href=\"/anime-animation-studio/\">anime-style animation</a>, and corporate explainer videos. All four styles are available at the Launch ({{standard}}) and Growth ({{pro}}) price points. 3D animation is available on a custom quote basis due to its separate rendering pipeline. Each style is built from scratch for your project; we do not use stock templates or pre-made assets from other projects. The visual language is entirely original and specific to your brand.</p>"
+        "a": "<p>Magic Motion Studio produces <a href=\"/2d-animation-studio/\">2D character animation</a>, <a href=\"/motion-graphics-services/\">motion graphics</a>, <a href=\"/anime-animation-studio/\">anime-style animation</a>, and corporate explainer videos. 2D character animation, motion graphics and corporate explainers are available on the Launch ({{standard}}), Growth ({{pro}}) and Premium ({{premium}}) plans, and motion graphics is $500 less on every plan. Anime-style animation and 3D are quoted per project. Each style is built from scratch for your project; we do not use stock templates or pre-made assets from other projects. The visual language is entirely original and specific to your brand.</p>"
       },
       {
         "q": "Do I own the animated video after it is delivered?",
-        "a": "<p>Yes. On both plans, including Growth, you own the final delivered video once it is paid for. You receive the completed animation in MP4 and MOV format at HD and 4K resolution. Full source project files are included on both the Launch and Growth plans. Third-party licences (music, stock and fonts) are included in your quote or invoiced separately. There are no usage restrictions, no platform limitations, and no ongoing costs. You can use the video on your website, in paid advertising, on social media, in investor presentations, at trade shows, and anywhere else you choose, forever.</p>"
+        "a": "<p>Yes. On every plan you own the final delivered video once it is paid for. You receive the completed animation in MP4 and MOV format at HD and 4K resolution. Full source project files are included on every plan. Third-party licences (music, stock and fonts) are included in your quote or invoiced separately. There are no usage restrictions, no platform limitations, and no ongoing costs. You can use the video on your website, in paid advertising, on social media, in investor presentations, at trade shows, and anywhere else you choose, forever.</p>"
       },
       {
         "q": "Do you write the script or do I need to provide one?",
-        "a": "<p>We write the script for you. Custom scriptwriting is included in both the Launch and Growth plans at no additional cost. Our creative team writes a conversion-focused script based on what we learn in your strategy session. We study your product, your audience, your competitors, and your goal for the video before writing a single word. If you already have a script you are happy with, we can work from it, but in our experience, scripts written by our team that go through our internal revision process outperform client-written scripts in conversion testing. You review and approve the script before any production begins, and you can request changes at that stage.</p>"
+        "a": "<p>Either. On the Growth and Premium plans we write the script for you, and our fresh script promise applies: if the script still isn't right after your revision rounds, we write a new one from scratch at no extra cost. Our creative team writes a conversion-focused script based on what we learn in your strategy session, after studying your product, your audience, your competitors and your goal for the video. On the Launch plan you bring an approved script and we storyboard, voice and animate it. You review and approve the script before any production begins, and you can request changes at that stage.</p>"
       },
       {
         "q": "How many revisions are included?",
-        "a": "<p>The Launch and Growth plans both include {{revisions}}. We do not move forward from one stage to the next without your written approval. Additional revision rounds beyond your plan limit can be added at a flat rate per round. In practice, most of our projects are completed within the included revision rounds because our structured approval process at each milestone catches issues before they compound into larger changes later in production.</p>"
+        "a": "<p>Launch includes 3 revision rounds per stage, Growth 4 and Premium 5, across script, storyboard and animation. We do not move forward from one stage to the next without your written approval. Additional revision rounds beyond your plan limit can be added at a flat rate per round. In practice, most of our projects are completed within the included revision rounds because our structured approval process at each milestone catches issues before they compound into larger changes later in production.</p>"
       },
       {
         "q": "What information do you need to get started?",
@@ -657,7 +657,7 @@
       "before": "Every frame made to earn",
       "accent": "attention."
     },
-    "summary": "Custom animated explainer videos from {{standard}}, delivered in 3–4 weeks with script, voiceover, animation and sound included.",
+    "summary": "Custom animated explainer videos from {{standard}} with your script, or {{pro}} with ours, delivered in about 3–4 weeks with voiceover, animation and sound included.",
     "stats": [
       {
         "value": "4.9",

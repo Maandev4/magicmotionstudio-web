@@ -64,7 +64,7 @@ export function PricingPanel({ title, plans, calendly }: { title: string; plans:
               location="service-pricing"
               preset={{
                 need: /^Motion/i.test(p.label ?? title) ? "Motion graphics" : /^2D/i.test(p.label ?? title) ? "2D animation" : "Explainer",
-                length: p.tier === "pro" ? "90s" : "60s",
+                length: "60s",
               }}
               className="inline-flex min-h-14 flex-1 items-center justify-center rounded-full bg-[var(--color-lemon)] px-8 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95"
             >

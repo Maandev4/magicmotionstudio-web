@@ -47,15 +47,19 @@ import { relatedDocs } from "@/lib/related";
  * `data-block="live"`. A live section that the parsers cannot reproduce word for word renders raw instead (never dropped).
  */
 
-export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: LiveServiceData; shared: ServiceData }) {
+/** Page-specific blocks and hero copy (the pricing page, owner 2026-12-12): blocks replace or add keys named in `order`. */
+export type LiveExtras = { blocks?: Record<string, React.ReactNode>; heroLeadHtml?: string; priceLine?: string };
+
+export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; data: LiveServiceData; shared: ServiceData; extras?: LiveExtras }) {
   const S = doc.sections.map((s) => s.html);
   // Clean hero (owner 2026-12-03): the hero stat row and the "What you get" card come out (they repeat the trust band).
   if (data.cleanHero) S[data.sections.hero] = cleanHeroHtml(S[data.sections.hero]);
   // Custom-quote formats (pricing.json customQuote: anime, 3D): no price card, no price quiz; buttons open the quote form.
   const custom = (pricingData.customQuote as string[]).includes(data.pricingCategory);
   const { plans } = custom ? { plans: [] } : servicePricing(data.pricingCategory, data.currency);
-  const hero = parseHero(S[data.sections.hero]);
-  const heroOk = covers(hero.source, [hero.eyebrow, hero.leadHtml, ...hero.ctas.map((c) => c.text), ...hero.bullets, ...hero.items, hero.itemsTitle ?? "", hero.itemsSub ?? "", ...hero.links.map((l) => l.text), hero.statsTitle ?? "", ...hero.stats.flatMap((s) => [s.value, s.label]), ...hero.buttons, ...hero.chips, ...(hero.card ? [hero.card.title, ...hero.card.textHtml] : []), ...hero.extraHtml]);
+  const parsedHero = parseHero(S[data.sections.hero]);
+  const hero = extras?.heroLeadHtml ? { ...parsedHero, leadHtml: extras.heroLeadHtml } : parsedHero;
+  const heroOk = covers(parsedHero.source, [parsedHero.eyebrow, parsedHero.leadHtml, ...parsedHero.ctas.map((c) => c.text), ...parsedHero.bullets, ...parsedHero.items, parsedHero.itemsTitle ?? "", parsedHero.itemsSub ?? "", ...parsedHero.links.map((l) => l.text), parsedHero.statsTitle ?? "", ...parsedHero.stats.flatMap((s) => [s.value, s.label]), ...parsedHero.buttons, ...parsedHero.chips, ...(parsedHero.card ? [parsedHero.card.title, ...parsedHero.card.textHtml] : []), ...parsedHero.extraHtml]);
   // Pages whose live copy has no process section (city pages) set process: -1 and never place "process" in the order.
   const proc = data.sections.process >= 0 ? parseProcess(S[data.sections.process]) : null;
   // Anime is quote-only (owner rule R7): a step's duration chip ("1-2 weeks", "Day 3") reads "Timeline based on scope"
@@ -144,7 +148,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
         ? "Motion graphics"
         : "Explainers";
   const heroSym = data.currency === "AUD" ? "AU$" : "$";
-  const heroPriceLine = !custom && plans[0] ? `${heroPriceLabel} from ${heroSym}${plans[0].price.toLocaleString("en-US")}` : undefined;
+  const heroPriceLine = extras?.priceLine ? extras.priceLine : !custom && plans[0] ? `${heroPriceLabel} from ${heroSym}${plans[0].price.toLocaleString("en-US")}` : undefined;
   const blocks: Record<string, React.ReactNode> = {
     auLine: auBlock,
     hero: <LiveHero key="hero" h1Html={doc.h1Html} hero={data.heroExtras === false ? { ...hero, chips: [], card: undefined } : hero} ok={heroOk} wall={data.wall} heroStyle={data.heroStyle} custom={custom} priceLine={heroPriceLine} />,
@@ -797,6 +801,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       </div>
     );
 
+  if (extras?.blocks) Object.assign(blocks, extras.blocks);
   return (
     <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
       {(blocks.caseLinks ? (order.includes("faq") ? order.flatMap((k) => (k === "faq" ? ["caseLinks", k] : [k])) : [...order, "caseLinks"]) : order).filter((k) => k !== closingKey).map((k) => blocks[k])}

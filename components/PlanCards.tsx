@@ -45,7 +45,7 @@ export function PlanCards({ category, titles }: { category: string; titles?: Rec
             <div className="mt-12">
               <h3 className="font-[family-name:var(--font-display)] !text-[15px] !font-bold uppercase !tracking-[0.06em] text-muted">Included in every video</h3>
               <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
-                {pricingData.includedInEvery.map((x) => (
+                {pricingData.includedEverywhere.map((x) => (
                   <li key={x} className="flex items-center gap-2.5 rounded-2xl bg-panel px-4 py-3 text-[15px] font-semibold">
                     <span aria-hidden className="flex size-7 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] text-[13px] text-ink">✓</span>
                     {x}
@@ -56,7 +56,7 @@ export function PlanCards({ category, titles }: { category: string; titles?: Rec
             <p className="mt-8 font-[family-name:var(--font-display)] text-[19px] font-bold">{pricingData.promise}</p>
             <div className="mt-6 flex flex-col gap-3 rounded-[20px] bg-ink px-6 py-5 text-white sm:flex-row sm:items-center sm:justify-between">
               <p className="text-[17px]">
-                {custom.line} <strong>Custom projects from {usd(custom.from)}</strong>
+                {custom.line} <strong>{custom.text}</strong>
               </p>
               <a href="#book" className="inline-flex min-h-11 items-center self-start whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-6 font-[family-name:var(--font-display)] font-bold text-ink sm:self-auto">
                 {custom.cta} <span aria-hidden className="ml-1.5">→</span>

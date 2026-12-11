@@ -1,5 +1,9 @@
 "use client";
 
+import pricing from "@/content/pricing.json";
+
+const from = (id: string) => `From $${pricing.categories.find((c) => c.id === id)!.starter.toLocaleString("en-US")}`;
+
 import Link from "next/link";
 import {
   ArrowRight,
@@ -34,7 +38,7 @@ const SERVICES = [
     title: "Explainer Videos",
     href: "/explainer-video-production/",
     desc: "Turn complex products into demos that convert.",
-    badge: "From $2,500",
+    badge: from("explainer"),
     tone: "text-[var(--color-lemon)]",
     icon: Play,
   },
@@ -42,7 +46,7 @@ const SERVICES = [
     title: "2D Character Animation",
     href: "/2d-animation-studio/",
     desc: "Original characters, worlds, and fluid storytelling.",
-    badge: "From $2,999",
+    badge: from("2d"),
     tone: "text-pink",
     icon: Palette,
   },
@@ -50,7 +54,7 @@ const SERVICES = [
     title: "Motion Graphics",
     href: "/motion-graphics-services/",
     desc: "Kinetic UI walkthroughs, icons, and data stories.",
-    badge: "From $2,500",
+    badge: from("motion"),
     tone: "text-[#60a5f5]",
     icon: Layers,
   },

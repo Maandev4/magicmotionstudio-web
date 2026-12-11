@@ -1,0 +1,397 @@
+import Link from "next/link";
+import site from "@/content/site.json";
+import { allWork, standardSmSrc, type Work } from "@/lib/work";
+import { extraLine, lengths, motion, multiPct, perMinute, priceFor, pricing, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
+import { PRICING_PATH, bestFitLine, heroAnswerHtml, lengthRows, pricingConcerns } from "@/lib/pricingPage";
+import { WRAP } from "@/components/service/sections/ui";
+import { Calculator, PlanCards, type CalcData, type PlanView } from "./PricingClient";
+
+export { PRICING_PATH };
+
+/**
+ * /explainer-video-pricing/ rebuild (owner spec 2026-12-11, prompt 2026-12-12): new sections slotted into the live
+ * template around the kept hero, reviews, FAQ and closing form. Every number comes from content/pricing.json.
+ */
+const H2 = "max-w-[26ch] [&_span]:font-serif [&_span]:!font-normal [&_span]:text-pink-ink";
+const EYEBROW = "font-[family-name:var(--font-display)] text-[15px] font-bold text-pink-ink";
+const TH = "px-4 py-3 text-left font-[family-name:var(--font-display)] text-[15px] font-bold";
+const TD = "px-4 py-3.5 align-top text-[16px]";
+
+function Section({ id, tone = "white", eyebrow, title, intro, children }: { id: string; tone?: "white" | "panel"; eyebrow?: string; title: React.ReactNode; intro?: React.ReactNode; children: React.ReactNode }) {
+  return (
+    <section id={id} aria-labelledby={`${id}-h`} data-block="added" className={`scroll-mt-24 ${tone === "panel" ? "bg-panel" : "bg-white"}`}>
+      <div className={`${WRAP} py-14 lg:py-20`}>
+        {eyebrow && <p className={EYEBROW}>{eyebrow}</p>}
+        <h2 id={`${id}-h`} className={`${H2} ${eyebrow ? "mt-3" : ""}`}>
+          {title}
+        </h2>
+        {intro && <div className="mt-4 max-w-[68ch] text-[17px] leading-relaxed text-ink-2 [&_strong]:text-ink">{intro}</div>}
+        <div className="mt-8 lg:mt-10">{children}</div>
+      </div>
+    </section>
+  );
+}
+
+const planViews = (): PlanView[] =>
+  tiers.map((t) => ({
+    id: t.id,
+    name: t.name,
+    subtitle: t.subtitle,
+    pitch: t.pitch,
+    badge: (t as { badge?: string }).badge,
+    price: t.price,
+    upfront: upfront(t.price),
+    revisions: t.revisions,
+    delivery: t.delivery,
+    deliveryNote: (t as { deliveryNote?: string }).deliveryNote,
+    button: t.button,
+    features: pricing.features.map((f) => ({ label: f.label, value: (f as Record<string, string | null>)[t.id] ?? null })),
+  }));
+
+const JUMPS = [
+  ["plans", "Plans"],
+  ["by-length", "By length"],
+  ["rush", "Rush"],
+  ["included", "Included"],
+  ["compare", "Compare"],
+  ["faq", "FAQs"],
+] as const;
+
+function Jump() {
+  return (
+    <nav key="jump" aria-label="On this page" data-block="added" className="border-b border-line bg-white">
+      <ul className={`${WRAP} flex gap-2 overflow-x-auto py-4 [scrollbar-width:none]`}>
+        {JUMPS.map(([id, label]) => (
+          <li key={id} className="shrink-0">
+            <a href={`#${id}`} className="inline-flex min-h-11 items-center rounded-full border-2 border-line px-4 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink hover:border-ink">
+              {label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}
+
+function Plans() {
+  const custom = pricing.custom;
+  return (
+    <Section key="plans" id="plans" eyebrow="Explainer video plans" title={<>How much does an animated explainer video <span>cost?</span></>}>
+      <PlanCards
+        plans={planViews()}
+        budgets={pricing.budgets}
+        aboveLine="Editable source files on every plan. Social versions included. Built for healthcare, SaaS and education teams."
+        copy={{ pct: upfrontPct, priceLine: `First ${pricing.baseSeconds} sec, ${extraLine}` }}
+      />
+      <p className="mt-8 max-w-[80ch] text-[16px] leading-relaxed text-ink-2">
+        <strong className="text-ink">Up to {pricing.extraLength.freeSeconds} extra seconds free on every plan.</strong> Included with us, often extra elsewhere: editable source files, 4K master, ad cutdowns, vertical versions, strategy call.
+      </p>
+      <p className="mt-3 text-[16px] text-ink-2">
+        {motion.line.replace(/\$\d[\d,]*/, usd(-motion.delta))} Launch {usd(priceFor("launch", 60, "motion"))}, Growth {usd(priceFor("growth", 60, "motion"))}, Premium {usd(priceFor("premium", 60, "motion"))}.{" "}
+        <Link href="/motion-graphics-services/" className="font-semibold text-pink-ink underline underline-offset-4">
+          Motion graphics services
+        </Link>
+      </p>
+      <div className="mt-8 flex flex-col gap-4 rounded-[24px] bg-ink px-6 py-6 text-white sm:flex-row sm:items-center sm:justify-between lg:px-8">
+        <p className="text-[17px]">
+          <strong className="font-[family-name:var(--font-display)] text-[19px]">{custom.line}</strong> {custom.text}
+        </p>
+        <a href="#book" className="inline-flex min-h-12 items-center self-start whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-6 font-[family-name:var(--font-display)] font-bold text-ink sm:self-auto">
+          {custom.cta} <span aria-hidden className="ml-1.5">→</span>
+        </a>
+      </div>
+    </Section>
+  );
+}
+
+function ByLength() {
+  const rows = lengthRows();
+  return (
+    <Section key="length" id="by-length" tone="panel" title={<>Explainer video cost <span>by length</span></>} intro={<p>Every plan adds {usd(pricing.extraLength.price)} per extra {pricing.extraLength.perSeconds} seconds, pro-rated, and the first {pricing.extraLength.freeSeconds} extra seconds are free. Prices below are 50/50; paying upfront takes {upfrontPct} off.</p>}>
+      <div className="overflow-x-auto rounded-[20px] border-2 border-line bg-white">
+        <table className="w-full min-w-[560px] border-collapse">
+          <caption className="sr-only">Explainer video price by plan and length, USD, 50/50 payment</caption>
+          <thead className="bg-ink text-white">
+            <tr>
+              <th scope="col" className={TH}>Plan</th>
+              {lengths.map((l) => (
+                <th key={l.seconds} scope="col" className={TH}>{l.label}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr key={r.id} className={`border-t border-line ${r.id === "growth" ? "bg-[var(--color-lemon)]/25" : ""}`}>
+                <th scope="row" className={`${TD} text-left font-bold`}>
+                  {r.name}
+                  {r.note && <span className="block text-[14px] font-normal text-muted">{r.note}</span>}
+                </th>
+                {r.cells.map((c, i) => (
+                  <td key={i} className={`${TD} font-[family-name:var(--font-display)] font-bold`}>{usd(c)}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="mt-4 text-[15px] text-muted">Prices are for 2D animation and motion graphics. Heavy 3D, live action and broadcast rights are quoted separately. Videos over 2 minutes may take longer.</p>
+    </Section>
+  );
+}
+
+function Rush() {
+  const [l, g, p] = tiers;
+  return (
+    <Section key="rush" id="rush" title={<>Rush <span>delivery</span></>} intro={<p><strong>Premium is the fast plan:</strong> about 2 weeks for 60 seconds, with storyboard, subtitles in 2 languages and a dedicated project manager. There is no separate rush fee. It depends on our schedule and is confirmed before payment. Faster than 2 weeks is quoted only when the schedule allows.</p>}>
+      <div className="grid gap-5 sm:grid-cols-2">
+        <div className="rounded-[24px] border-2 border-line p-6 lg:p-8">
+          <p className="font-[family-name:var(--font-display)] text-[19px] font-bold">Standard</p>
+          <p className="mt-3 text-[16px] text-ink-2">
+            Launch: {l.delivery.toLowerCase()}, {usd(l.price)}
+            <br />
+            Growth: {g.delivery.toLowerCase()}, {usd(g.price)}
+          </p>
+        </div>
+        <div className="rounded-[24px] border-2 border-ink bg-[var(--color-lemon)]/30 p-6 lg:p-8">
+          <p className="font-[family-name:var(--font-display)] text-[19px] font-bold">Rush: Premium</p>
+          <p className="mt-3 text-[16px] text-ink-2">
+            {p.delivery}, {usd(p.price)} for 60 seconds ({usd(upfront(p.price))} paid upfront)
+          </p>
+        </div>
+      </div>
+    </Section>
+  );
+}
+
+function Calc() {
+  const table = Object.fromEntries(tiers.map((t) => [t.id, Object.fromEntries(lengths.map((l) => [l.seconds, priceFor(t.id, l.seconds)]))]));
+  const d: CalcData = {
+    plans: planViews(),
+    table,
+    lengths,
+    motionDelta: motion.delta,
+    discount: pricing.upfrontDiscount,
+    budgets: pricing.budgets,
+    calendly: site.calendly,
+    days: Object.fromEntries(tiers.map((t) => [t.id, t.deliveryDays])),
+  };
+  return (
+    <Section key="calc" id="estimate" tone="panel" title={<>Estimate your <span>price</span></>} intro={<p>Five quick choices, one price. No email needed to see it; we only ask when you lock it in.</p>}>
+      <Calculator d={d} />
+    </Section>
+  );
+}
+
+function Included() {
+  const rows: [string, string][] = [
+    ["Scriptwriting", "Included with Growth and Premium"],
+    ["Storyboard", "Included"],
+    ["Professional voiceover", "Included"],
+    ["Music and sound design", "Included"],
+    ["4K master", "Included"],
+    ["Editable source files", "Included"],
+    ["Social cutdowns and aspect ratios", "Included with Growth"],
+    ["Rush delivery", "Premium plan, published price"],
+  ];
+  return (
+    <Section key="included" id="included" title={<>What&apos;s <span>included</span></>} intro={<p>What other studios often bill as an extra, compared with what you get here.</p>}>
+      <div className="overflow-x-auto rounded-[20px] border-2 border-line">
+        <table className="w-full border-collapse">
+          <thead className="bg-panel">
+            <tr>
+              <th scope="col" className={TH}>Often billed as an extra elsewhere</th>
+              <th scope="col" className={TH}>At Magic Motion Studio</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map(([a, b]) => (
+              <tr key={a} className="border-t border-line">
+                <th scope="row" className={`${TD} text-left font-semibold`}>{a}</th>
+                <td className={TD}>{b}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </Section>
+  );
+}
+
+function PerMinute() {
+  const rows: [string, string, string, boolean?][] = [
+    ["Freelancer", "$1,000–$3,000", "Quality and reliability vary"],
+    ["Magic Motion Studio", perMinute, "Full studio team, fixed price, source files included", true],
+    ["Boutique studio", "$3,000–$7,000", "Script to delivery from one team"],
+    ["Established studio", "$5,000–$15,000", "Larger team and brand clients"],
+    ["Agency", "$15,000–$30,000+", "Campaigns, heavy 3D, live action"],
+  ];
+  return (
+    <Section
+      key="perMinute"
+      id="compare"
+      tone="panel"
+      title={<>Explainer video cost <span>per minute</span></>}
+      intro={
+        <p>
+          Our videos cost <strong>{perMinute} per finished minute</strong>, or {upfrontPct} less paid upfront. Longer videos cost less per minute: Growth is {usd(priceFor("growth", 60))} for 1 minute and {usd(priceFor("growth", 180) / 3)} per minute at 3 minutes.
+        </p>
+      }
+    >
+      <div className="overflow-x-auto rounded-[20px] border-2 border-line bg-white">
+        <table className="w-full min-w-[560px] border-collapse">
+          <thead className="bg-ink text-white">
+            <tr>
+              <th scope="col" className={TH}>Who makes it</th>
+              <th scope="col" className={TH}>Typical cost per finished minute</th>
+              <th scope="col" className={TH}>What you get</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map(([who, cost, get, us]) => (
+              <tr key={who} className={`border-t border-line ${us ? "bg-[var(--color-lemon)]/25" : ""}`}>
+                <th scope="row" className={`${TD} text-left font-semibold`}>{who}</th>
+                <td className={`${TD} font-[family-name:var(--font-display)] font-bold`}>{cost}</td>
+                <td className={TD}>{get}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="mt-4 text-[15px] text-muted">Typical market ranges, not quotes from any company.</p>
+    </Section>
+  );
+}
+
+/** Live case studies, healthcare and SaaS first (owner prompt 2026-12-12). Facts are the case studies' own quick facts. */
+function Proof() {
+  const rank = (w: Work) => (w.industry === "healthcare" ? 0 : w.industry === "saas" ? 1 : 2);
+  const works = allWork()
+    .filter((w) => w.layout === "standard")
+    .sort((a, b) => rank(a) - rank(b));
+  if (!works.length) return null;
+  return (
+    <Section key="proof" id="projects" title={<>Recent <span>projects</span></>} intro={<p>A low price raises a fair question: is the quality good? Here is recent work, with the length and style of each video.</p>}>
+      <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {works.map((w) => {
+          const f = w.standard!.films[0];
+          const q = w.standard!.quickFacts as Record<string, string>;
+          return (
+            <li key={w.slug}>
+              <Link href={w.path} className="group flex h-full flex-col overflow-hidden rounded-[24px] border-2 border-line bg-white transition hover:border-ink">
+                {/* eslint-disable-next-line @next/next/no-img-element -- case-study poster, fixed size, lazy */}
+                <img src={standardSmSrc(w, f.poster)} alt="" width={640} height={360} loading="lazy" decoding="async" className="aspect-video w-full object-cover" />
+                <span className="flex flex-1 flex-col p-5">
+                  <span className="font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.06em] text-pink-ink">{q.industry}</span>
+                  <span className="mt-1.5 font-[family-name:var(--font-display)] text-[19px] font-bold leading-snug text-ink">{w.client || w.title}</span>
+                  <span className="mt-3 grid gap-1 text-[15px] text-ink-2">
+                    <span>
+                      <strong className="text-ink">Length:</strong> {q.length}
+                    </span>
+                    <span>
+                      <strong className="text-ink">Style:</strong> {q.style}
+                    </span>
+                  </span>
+                  <span className="mt-auto pt-4 font-[family-name:var(--font-display)] text-[15px] font-bold text-pink-ink">
+                    Read the case study <span aria-hidden className="inline-block transition-transform group-hover:translate-x-1">→</span>
+                  </span>
+                </span>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </Section>
+  );
+}
+
+function Concerns() {
+  return (
+    <Section key="concerns" id="concerns" tone="panel" title={<>Common <span>concerns</span></>}>
+      <div className="overflow-x-auto rounded-[20px] border-2 border-line bg-white">
+        <table className="w-full border-collapse">
+          <thead className="bg-ink text-white">
+            <tr>
+              <th scope="col" className={TH}>The concern</th>
+              <th scope="col" className={TH}>How it works at Magic Motion Studio</th>
+            </tr>
+          </thead>
+          <tbody>
+            {pricingConcerns().map(([c, a]) => (
+              <tr key={c} className="border-t border-line">
+                <th scope="row" className={`${TD} w-[34%] text-left font-semibold`}>{c}</th>
+                <td className={TD}>{a}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </Section>
+  );
+}
+
+function Owner() {
+  return (
+    <section key="owner" aria-labelledby="owner-h" data-block="added" className="border-t border-line bg-white">
+      <div className={`${WRAP} flex flex-col gap-2 py-10 sm:flex-row sm:items-center sm:justify-between`}>
+        <h2 id="owner-h" className="!text-[22px] !tracking-[-0.02em]">
+          Who&apos;s behind this page
+        </h2>
+        <p className="text-[16px] text-ink-2">
+          Prices set by <strong className="text-ink">{pricing.owner.name}</strong>, {pricing.owner.role}, Magic Motion Studio. Prices last updated{" "}
+          <time dateTime={pricing.updated}>{updatedLabel()}</time>. {multiPct} off 3+ videos ordered together.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+/** Blocks, hero answer and price line handed to LiveServiceTemplate for the pricing page. */
+export function pricingExtras() {
+  return {
+    heroLeadHtml: heroAnswerHtml(),
+    priceLine: bestFitLine(),
+    blocks: {
+      jump: <Jump key="jump" />,
+      pricing: <Plans key="pricing" />,
+      length: <ByLength key="length" />,
+      rush: <Rush key="rush" />,
+      calc: <Calc key="calc" />,
+      included: <Included key="included" />,
+      perMinute: <PerMinute key="perMinute" />,
+      proof: <Proof key="proof" />,
+      concerns: <Concerns key="concerns" />,
+      owner: <Owner key="owner" />,
+    } as Record<string, React.ReactNode>,
+  };
+}
+
+/** Pricing page structured data: the live plan Service nodes give way to one OfferCatalog from pricing.json. */
+export function pricingSchema<T extends { "@graph"?: unknown[] } | null>(schema: T, url: string): T {
+  if (!schema?.["@graph"]) return schema;
+  const graph = (schema["@graph"] as Record<string, unknown>[]).filter((n) => !(n["@type"] === "Service" && /#(standard|pro)$/.test(String(n["@id"]))) && n["@type"] !== "Service");
+  graph.push({
+    "@type": "Service",
+    "@id": `${url}#service`,
+    name: "Animated explainer video production",
+    serviceType: "Animated explainer video production",
+    url,
+    provider: { "@id": "https://magicmotionstudio.com/#organization" },
+    areaServed: [{ "@type": "Country", name: "United States" }, { "@type": "Country", name: "Australia" }],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      "@id": `${url}#plans`,
+      name: "Explainer video plans",
+      itemListElement: tiers.map((t) => ({
+        "@type": "Offer",
+        name: `${t.name} plan`,
+        description: `${t.subtitle}. One 60-second animated explainer, ${t.delivery.toLowerCase()}, ${t.revisions} revision rounds per stage, editable source files. ${extraLine}. Pay upfront: ${usd(upfront(t.price))}.`,
+        price: t.price,
+        priceCurrency: "USD",
+        url: `${url}#plans`,
+        availability: "https://schema.org/InStock",
+        itemOffered: { "@type": "Service", name: `${t.name} explainer video plan` },
+      })),
+    },
+  });
+  return { ...schema, "@graph": graph };
+}

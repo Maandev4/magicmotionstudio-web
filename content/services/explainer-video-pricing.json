@@ -93,7 +93,7 @@
   ],
   "sections": {
     "hero": 0,
-    "process": 5,
+    "process": -1,
     "faq": 13,
     "decor": []
   },
@@ -129,23 +129,30 @@
   },
   "order": [
     "hero",
-    "trust",
+    "jump",
     "pricing",
-    "content3",
-    "process",
+    "length",
+    "rush",
+    "calc",
+    "included",
+    "perMinute",
+    "proof",
     "reviews",
+    "concerns",
     "content4",
     "content5",
-    "content6",
-    "content7",
-    "content8",
     "content9",
     "content10",
-    "faq"
+    "faq",
+    "owner"
   ],
   "skip": [
     "content2",
-    "what"
+    "what",
+    "content3",
+    "content6",
+    "content7",
+    "content8"
   ],
   "closing": "cta",
   "auLine": false,
@@ -199,6 +206,16 @@
       "find": "<div><a href=\"/contact/\">Book a Free Strategy Call</a><a href=\"/animation-portfolio/\">View Our Portfolio</a></div>",
       "replace": "",
       "note": "Owner 2026-12-01 (tracker row 3): the closing's two links removed (the form sits directly below; both pages stay linked from the header and footer); the four tick lines go via closingExtras: false, so the heading and intro centre over the form"
+    },
+    {
+      "find": "<div>05</div><div><h3>How animation style changes the price</h3>",
+      "replace": "<div>02</div><div><h3>How animation style changes the price</h3>",
+      "note": "Owner 2026-12-12 (pricing rebuild): guide sections 02-04 dropped as superseded, so the kept ones renumber"
+    },
+    {
+      "find": "<div>06</div><div><h3>Why quotes vary so much",
+      "replace": "<div>03</div><div><h3>Why quotes vary so much",
+      "note": "Owner 2026-12-12 (pricing rebuild): renumbered"
     }
   ],
   "heroExtras": false,
@@ -209,5 +226,18 @@
   },
   "pricingHeadingTag": "h2",
   "pricingMoreHref": "#cost-guide",
-  "heroStyle": "home"
+  "heroStyle": "home",
+  "faqSource": "pricing",
+  "extraBlocks": [
+    "jump",
+    "length",
+    "rush",
+    "calc",
+    "included",
+    "perMinute",
+    "proof",
+    "concerns",
+    "owner"
+  ],
+  "_rebuild": "Owner 2026-12-12 (pricing-page-spec.md + prompt): rebuilt around the new plans. Kept: URL, H1, hero, reviews, the still-true cost guide (s6 intro, s7 six variables, s11 style, s12 quotes vary), FAQ heading and the closing. Dropped as superseded: s4 'Turn viewers into customers', s5 process, s8 'What $2,500 covers', s9 provider tiers (now the cost-per-minute table), s10 length (now the length table). New sections from components/pricing/PricingBlocks.tsx."
 }

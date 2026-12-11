@@ -145,9 +145,10 @@ function dropUnpublished(value: unknown, published: number[]) {
   const stale = Object.keys(node).some((k) => PRICE_KEY.test(k) && !published.includes(Number(String(node[k]).replace(/,/g, ""))));
   if (stale) {
     for (const k of Object.keys(node)) if (/price/i.test(k)) delete node[k];
-    // Nearest published price, so an old Pro price maps to today's Pro, not to Starter.
+    // Nearest of today's Launch/Growth prices, so an old Pro price maps to today's Growth, not to Launch or Premium
+    // (published = [starter, pro, premium], lib/anchor.ts).
     if (typesOf(node).includes("Offer") && published.length)
-      Object.assign(node, { price: published.reduce((b, p) => (Math.abs(p - old) < Math.abs(b - old) ? p : b)), priceCurrency: "USD" });
+      Object.assign(node, { price: published.slice(0, 2).reduce((b, p) => (Math.abs(p - old) < Math.abs(b - old) ? p : b)), priceCurrency: "USD" });
   }
   Object.values(node).forEach((v) => dropUnpublished(v, published));
   // Stale tiers can collapse onto the same published price: keep one Offer per price.

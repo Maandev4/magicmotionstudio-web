@@ -1,3 +1,4 @@
+import { pricing, usd as usdPrice } from "@/lib/pricing";
 import Link from "next/link";
 import { ArrowRight, Film, Home, Mail, Sparkles } from "lucide-react";
 
@@ -69,7 +70,7 @@ export default function NotFound() {
         <nav aria-label="Helpful links" className="mt-12 grid w-full max-w-[680px] gap-3 sm:grid-cols-3">
           {[
             { href: "/case-studies/", label: "Case studies", sub: "Behind-the-scenes breakdowns" },
-            { href: "/explainer-video-pricing/", label: "Published pricing", sub: "Packages from $2,500" },
+            { href: "/explainer-video-pricing/", label: "Published pricing", sub: `Plans from ${usdPrice(pricing.categories.find((c) => c.id === "explainer")!.starter)}` },
             { href: "/contact/", label: "Start a project", sub: "Fixed quote in 24 hours", icon: Mail },
           ].map((l) => (
             <Link

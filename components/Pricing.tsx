@@ -5,7 +5,7 @@ import pricing from "@/content/pricing.json";
 
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 
-// Owner pricing (content/pricing.json): Launch / Growth per category, packs, subscription. Anime + 3D never priced.
+// Owner pricing (content/pricing.json): Launch / Growth per category (packs and subscription removed by the owner 2026-12-12). Anime + 3D never priced.
 export function PricingTable() {
   const [cat, setCat] = useState(pricing.categories[0].id);
   const c = pricing.categories.find((x) => x.id === cat)!;
@@ -119,20 +119,6 @@ export function Estimator({ onPick }: { onPick?: (need: string) => void }) {
         <a href="#book" onClick={() => onPick?.(c.label)} className="min-h-12 rounded-full bg-yellow px-6 py-3 font-semibold text-ink">
           Get my exact price
         </a>
-      </div>
-      <div className="mt-6 grid gap-3 text-sm sm:grid-cols-4">
-        {pricing.packs.map((p) => (
-          <div key={p.name} className="rounded-2xl border border-line bg-paper p-4">
-            <p className="font-semibold">{p.name}</p>
-            <p className="text-faint">{usd(p.price)}</p>
-          </div>
-        ))}
-        <div className="rounded-2xl border border-line bg-paper p-4">
-          <p className="font-semibold">Monthly subscription</p>
-          <p className="text-faint">
-            {usd(pricing.subscription.monthly)}/mo · {pricing.subscription.discount}
-          </p>
-        </div>
       </div>
     </div>
   );

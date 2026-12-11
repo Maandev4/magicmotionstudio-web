@@ -18,7 +18,8 @@ export function toPanelPlans(plans: { name: string; tier: string; badge?: string
     who: p.who,
     srTitle: titles[p.name],
     note: p.note,
-    includes: [p.headline, ...p.includes.filter((x) => !/^Everything in/.test(x)), ...(p.tier === "starter" ? ["Sound design"] : ["Everything in Launch"])],
+    // AU pages keep the old card copy (owner 2026-12-12); the new plans list their own items, "Everything in Launch" first.
+    includes: currency ? [p.headline, ...p.includes.filter((x) => !/^Everything in/.test(x)), ...(p.tier === "starter" ? ["Sound design"] : ["Everything in Launch"])] : [p.headline, ...p.includes],
   }));
 }
 

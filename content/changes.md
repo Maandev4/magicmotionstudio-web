@@ -2,6 +2,18 @@
 
 Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly Standard, tier `starter`) and **Growth** (formerly Pro, tier `pro`); quoted "Before" copy keeps the old names verbatim. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
+## Sitewide · 2026-12-12 · New pricing (owner spec docs/pricing/pricing-page-spec.md + prompt) · BRANCH pricing-page, not deployed
+
+| Field | Detail |
+|---|---|
+| Price file | `content/pricing.json` rewritten: Launch $3,500 (your script), Growth $4,000 (we write it, "Best value"), Premium $5,500 (about 2 weeks), all on 60 s; +$500 per extra 30 s, first 10 s free; upfront saves 10%; 10% off 3+ videos; motion graphics $500 less ($3,000 / $3,500 / $5,000); 2D uses the main plans. Removed: packs ($8,950 / $12,450 / $17,950), the $4,750 subscription, "custom from $8,000". AU pages keep AU$3,950 / AU$7,900 and their old plan copy (`currencies.AUD.plans`, `.shared`) until the AU phase. |
+| Read from the file | `lib/pricing.ts` (+ `lib/pricingPage.ts`, `lib/pricingText.ts`): plan cards, quiz, hero lines, menu badges, quote-form budgets, 404, blog sidebar/closing, schema offers, /pricing.md, /llms.txt. |
+| /explainer-video-pricing/ | Title "Explainer Video Pricing 2027: Honest Rates From $3,500"; meta "Fixed explainer video prices: $3,500 with your script, $4,000 with ours, $5,500 in 2 weeks. Source files on every plan. Save 10% upfront." H1, review text and rating schema unchanged. New: hero answer, best-fit line, jump links, 3 plan cards with Pay 50/50 / upfront toggle (Growth first on mobile), price by length, rush, calculator (GA4 `calculator_used`, `lock_price_click`), what's included, cost per minute, live case studies, concerns, 16 FAQs from the price file, "Who's behind this page" + last updated. Schema: OfferCatalog (3 plans), FAQPage, BreadcrumbList. Dropped as superseded: "Turn viewers into customers", process, "What $2,500 covers", provider tiers, length (approved-diffs rules added). |
+| Titles (price only, keywords kept) | Chicago, NY, SaaS, startup, product demo ("Animated Product Demo Video Agency \| From $3,500"): $2,500 → $3,500. /animation-video-cost/: "Real Prices From $3,000" (lowest plan: motion graphics). |
+| Wording rule | Where the script is mentioned: "from $3,500 with your script, or $4,000 with ours"; elsewhere "from $3,500"; motion graphics "from $3,000". |
+| Contradictions fixed | Anime pricing breakdown: "Unlimited revisions included" list item removed. Chicago/LA/NY tables and NY copy: source files "Included on every plan" (was "Enterprise package"). Miami 2D: "included on every plan". /animation-video-cost/: our plan paragraph rewritten, market "Premium packages" no longer list source files. |
+| Checks | `scripts/check-pro-price.ts` now scans the built pages for Launch, Growth, Premium and motion prices from the price file. |
+
 ## Sitewide · 2026-12-09 · Standalone CRM split & Hostinger build compatibility · SHIPPED
 
 | Field | Detail |

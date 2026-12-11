@@ -1,35 +1,208 @@
 {
-  "_source": "Owner pricing, 2026-11-02. \"From\" prices in USD; the final price is fixed in the quote. Anime and 3D: no prices anywhere. 2026-11-20 (owner plan): one explainer price (explainer, SaaS, fintech/healthcare/government), Launch $2,500 / Growth $5,000. 2D character animation and motion graphics unchanged pending owner.",
+  "_source": "Owner pricing, 2026-12-11 (docs/pricing/pricing-page-spec.md + owner prompt 2026-12-12). Every plan is priced on 60 seconds; extra length +$500 per 30 seconds, pro-rated, first 10 extra seconds free. Upfront payment saves 10%. Anime and 3D: custom quote, no prices. AU pages keep their published AUD prices until the AU phase (owner 2026-12-12).",
+  "updated": "2026-12-12",
+  "owner": {
+    "name": "Usman Masood",
+    "role": "Founder"
+  },
+  "baseSeconds": 60,
+  "extraLength": {
+    "perSeconds": 30,
+    "price": 500,
+    "freeSeconds": 10,
+    "proRated": true
+  },
+  "lengths": [
+    {
+      "seconds": 60,
+      "label": "60 sec"
+    },
+    {
+      "seconds": 90,
+      "label": "90 sec"
+    },
+    {
+      "seconds": 120,
+      "label": "2 min"
+    },
+    {
+      "seconds": 180,
+      "label": "3 min"
+    }
+  ],
+  "upfrontDiscount": 0.1,
+  "multiVideo": {
+    "min": 3,
+    "discount": 0.1
+  },
+  "costPerMinute": {
+    "min": 1800,
+    "max": 5500
+  },
+  "tiers": [
+    {
+      "id": "launch",
+      "name": "Launch",
+      "subtitle": "You bring the script",
+      "pitch": "Have an approved script? We'll storyboard, voice and animate it. Perfect for agencies and in-house teams.",
+      "price": 3500,
+      "revisions": 3,
+      "delivery": "About 3 weeks",
+      "deliveryDays": [
+        15,
+        15
+      ],
+      "button": "Start with Launch"
+    },
+    {
+      "id": "growth",
+      "name": "Growth",
+      "subtitle": "Everything done for you",
+      "badge": "Best value",
+      "featured": true,
+      "pitch": "We handle it all, from strategy to final files, plus versions for ads and social.",
+      "price": 4000,
+      "revisions": 4,
+      "delivery": "About 3–4 weeks",
+      "deliveryDays": [
+        15,
+        20
+      ],
+      "button": "Start with Growth"
+    },
+    {
+      "id": "premium",
+      "name": "Premium",
+      "subtitle": "Everything, faster",
+      "pitch": "Growth on a fast track. A dedicated team puts your project first.",
+      "price": 5500,
+      "revisions": 5,
+      "delivery": "About 2 weeks",
+      "deliveryDays": [
+        10,
+        10
+      ],
+      "deliveryNote": "Subject to our schedule, confirmed before payment.",
+      "button": "Start with Premium"
+    }
+  ],
+  "features": [
+    {
+      "label": "Strategy call",
+      "launch": "Included",
+      "growth": "Included",
+      "premium": "Included"
+    },
+    {
+      "label": "Script written for you",
+      "launch": null,
+      "growth": "Included",
+      "premium": "Included"
+    },
+    {
+      "label": "Full storyboard",
+      "launch": "Included",
+      "growth": "Included",
+      "premium": "Included, always"
+    },
+    {
+      "label": "Professional voiceover",
+      "launch": "Included",
+      "growth": "Included",
+      "premium": "Included"
+    },
+    {
+      "label": "Custom illustration and animation",
+      "launch": "Included",
+      "growth": "Included",
+      "premium": "Included"
+    },
+    {
+      "label": "Music and sound design",
+      "launch": "Included",
+      "growth": "Included",
+      "premium": "Included"
+    },
+    {
+      "label": "Editable source files and full rights",
+      "launch": "Included",
+      "growth": "Included",
+      "premium": "Included"
+    },
+    {
+      "label": "HD and 4K master",
+      "launch": "Included",
+      "growth": "Included",
+      "premium": "Included"
+    },
+    {
+      "label": "15- and 30-second ad cutdowns",
+      "launch": null,
+      "growth": "Included",
+      "premium": "Included"
+    },
+    {
+      "label": "Square and vertical versions",
+      "launch": null,
+      "growth": "Included",
+      "premium": "Included"
+    },
+    {
+      "label": "Subtitles in 2 languages",
+      "launch": null,
+      "growth": null,
+      "premium": "Included"
+    },
+    {
+      "label": "Dedicated project manager",
+      "launch": null,
+      "growth": null,
+      "premium": "Included"
+    }
+  ],
+  "styleModifiers": [
+    {
+      "id": "motion",
+      "label": "Motion graphics (no characters)",
+      "delta": -500,
+      "line": "Prefer motion graphics without characters? $500 less on every plan."
+    }
+  ],
   "categories": [
     {
       "id": "explainer",
       "label": "Explainer video",
-      "starter": 2500,
-      "pro": 5000
+      "starter": 3500,
+      "pro": 4000,
+      "premium": 5500
     },
     {
       "id": "saas",
       "label": "SaaS / tech / app explainer",
-      "starter": 2500,
-      "pro": 5000
-    },
-    {
-      "id": "motion",
-      "label": "Motion graphics",
-      "starter": 2500,
-      "pro": 3450
+      "starter": 3500,
+      "pro": 4000,
+      "premium": 5500
     },
     {
       "id": "regulated",
       "label": "Fintech / healthcare / government",
-      "starter": 2500,
-      "pro": 5000
+      "starter": 3500,
+      "pro": 4000,
+      "premium": 5500
     },
     {
       "id": "2d",
       "label": "2D character animation",
-      "starter": 2999,
-      "pro": 4499
+      "starter": 3500,
+      "pro": 4000,
+      "premium": 5500
+    },
+    {
+      "id": "motion",
+      "label": "Motion graphics",
+      "starter": 3000,
+      "pro": 3500,
+      "premium": 5000
     }
   ],
   "currencies": {
@@ -42,46 +215,95 @@
           "pro": 7900
         }
       },
-      "note": "No GST applies"
+      "note": "No GST applies",
+      "plans": [
+        {
+          "name": "Launch",
+          "category": "explainer",
+          "tier": "starter",
+          "who": "Your first explainer, for your homepage or a product launch.",
+          "headline": "One 60-second explainer",
+          "summary": "One 60-second explainer: 16:9 master in HD + 4K, script and storyboard, professional voiceover, 3 revision rounds per stage and full source files.",
+          "includes": [
+            "16:9 master in HD + 4K",
+            "Script & storyboard",
+            "Professional voiceover",
+            "Up to 3 revision rounds per stage",
+            "Full source files"
+          ]
+        },
+        {
+          "name": "Growth",
+          "category": "explainer",
+          "tier": "pro",
+          "featured": true,
+          "badge": "Best for ads",
+          "who": "One video, rolled out across your site, ads and social.",
+          "headline": "One explainer up to 90 seconds + 4 ad-ready versions",
+          "summary": "One explainer up to 90 seconds plus 9:16 and 1:1 versions, 15s and 30s cutdowns, licensed music and full source files.",
+          "includes": [
+            "Everything in Launch",
+            "9:16 and 1:1 versions",
+            "15s + 30s cutdowns",
+            "Licensed music",
+            "Full source files"
+          ]
+        }
+      ],
+      "revisions": "3 revision rounds per stage (script, storyboard, animation)",
+      "_plans": "Owner 2026-12-12: the 6 AU city pages stay unchanged until the AU phase, so they keep the old plan copy and revision line.",
+      "shared": {
+        "trust": {
+          "summary": "Custom animated explainer videos from {{standard}}, delivered in 3–4 weeks with script, voiceover, animation and sound included."
+        },
+        "pricing": {
+          "short": "Two fixed-price plans, published in full. You decide before you speak to anyone."
+        }
+      }
     }
-  },
-  "packs": [
-    {
-      "name": "Launch Pack",
-      "price": 8950
-    },
-    {
-      "name": "Growth Pack",
-      "price": 12450
-    },
-    {
-      "name": "Scale Pack",
-      "price": 17950
-    }
-  ],
-  "subscription": {
-    "monthly": 4750,
-    "discount": "15% off for 3+ months"
   },
   "customQuote": [
     "anime",
     "3d"
   ],
-  "revisions": "3 revision rounds per stage (script, storyboard, animation)",
+  "customQuoteFor": [
+    "Anime-style",
+    "2.5D",
+    "Detailed medical visuals",
+    "3D",
+    "Over 3 minutes",
+    "A series of videos"
+  ],
+  "budgets": [
+    "Under $3,500",
+    "$3,500-$5,000",
+    "$5,000-$10,000",
+    "$10,000+"
+  ],
+  "revisions": "3 to 5 revision rounds per stage (script, storyboard, animation), depending on the plan",
+  "terms": {
+    "payment": "50% to start and 50% on delivery, or pay upfront and save 10%.",
+    "multiVideo": "10% off when you order 3 or more videos together.",
+    "freshScript": "Fresh script promise on Growth and Premium: if the script still isn't right after your revision rounds, we write a new one from scratch at no extra cost.",
+    "noUnlimited": "Revisions are 3, 4 or 5 rounds per stage depending on the plan. We never promise unlimited revisions.",
+    "noRefund": "We do not offer a money-back guarantee. Nothing is animated until you approve the script and storyboard."
+  },
   "plans": [
     {
       "name": "Launch",
       "category": "explainer",
       "tier": "starter",
-      "who": "Your first explainer, for your homepage or a product launch.",
-      "headline": "One 60-second explainer",
-      "summary": "One 60-second explainer: 16:9 master in HD + 4K, script and storyboard, professional voiceover, 3 revision rounds per stage and full source files.",
+      "who": "Have an approved script? We'll storyboard, voice and animate it.",
+      "headline": "One 60-second explainer from your script",
+      "summary": "One 60-second explainer from your approved script: storyboard, professional voiceover, custom animation, music and sound, HD and 4K master, 3 revision rounds per stage and editable source files.",
       "includes": [
-        "16:9 master in HD + 4K",
-        "Script & storyboard",
+        "Strategy call",
+        "Full storyboard",
         "Professional voiceover",
-        "Up to 3 revision rounds per stage",
-        "Full source files"
+        "Music and sound design",
+        "HD and 4K master",
+        "Editable source files",
+        "3 revision rounds per stage"
       ]
     },
     {
@@ -89,31 +311,35 @@
       "category": "explainer",
       "tier": "pro",
       "featured": true,
-      "badge": "Best for ads",
-      "who": "One video, rolled out across your site, ads and social.",
-      "headline": "One explainer up to 90 seconds + 4 ad-ready versions",
-      "summary": "One explainer up to 90 seconds plus 9:16 and 1:1 versions, 15s and 30s cutdowns, licensed music and full source files.",
+      "badge": "Best value",
+      "who": "We handle it all, from strategy to final files, plus versions for ads and social.",
+      "headline": "One 60-second explainer, script written for you",
+      "summary": "One 60-second explainer with the script written for you, plus 15- and 30-second ad cutdowns, square and vertical versions, 4 revision rounds per stage and editable source files.",
       "includes": [
         "Everything in Launch",
-        "9:16 and 1:1 versions",
-        "15s + 30s cutdowns",
-        "Licensed music",
-        "Full source files"
-      ]
+        "Script written for you",
+        "15- and 30-second ad cutdowns",
+        "Square and vertical versions",
+        "4 revision rounds per stage",
+        "Editable source files"
+      ],
+      "note": "Need it in about 2 weeks? Premium is {{premium}}."
     },
     {
       "name": "Motion graphics, Launch",
       "category": "motion",
       "tier": "starter",
-      "who": "Your first motion graphics video, for your homepage or a product launch.",
-      "headline": "One 60-second motion graphics video",
-      "summary": "One 60-second motion graphics video: 16:9 master in HD + 4K, script and storyboard, professional voiceover, 3 revision rounds per stage and full source files.",
+      "who": "Have an approved script? We'll storyboard, voice and animate it, without characters.",
+      "headline": "One 60-second motion graphics video from your script",
+      "summary": "One 60-second motion graphics video from your approved script: storyboard, professional voiceover, music and sound, HD and 4K master, 3 revision rounds per stage and editable source files.",
       "includes": [
-        "16:9 master in HD + 4K",
-        "Script & storyboard",
+        "Strategy call",
+        "Full storyboard",
         "Professional voiceover",
-        "Up to 3 revision rounds per stage",
-        "Full source files"
+        "Music and sound design",
+        "HD and 4K master",
+        "Editable source files",
+        "3 revision rounds per stage"
       ]
     },
     {
@@ -121,33 +347,34 @@
       "category": "motion",
       "tier": "pro",
       "featured": true,
-      "badge": "Best for ads",
-      "who": "One video, rolled out across your site, ads and social.",
-      "headline": "One 90-second motion graphics video + 4 ad-ready versions",
-      "summary": "One 90-second motion graphics video plus 9:16 and 1:1 versions, 15s and 30s cutdowns, licensed music and full source files.",
+      "badge": "Best value",
+      "who": "We handle it all, from strategy to final files, plus versions for ads and social.",
+      "headline": "One 60-second motion graphics video, script written for you",
+      "summary": "One 60-second motion graphics video with the script written for you, plus 15- and 30-second ad cutdowns, square and vertical versions, 4 revision rounds per stage and editable source files.",
       "includes": [
         "Everything in Launch",
-        "9:16 and 1:1 versions",
-        "15s + 30s cutdowns",
-        "Licensed music",
-        "Full source files"
-      ]
+        "Script written for you",
+        "15- and 30-second ad cutdowns",
+        "Square and vertical versions",
+        "4 revision rounds per stage",
+        "Editable source files"
+      ],
+      "note": "Need it in about 2 weeks? Premium is {{premium}}."
     }
   ],
   "custom": {
-    "from": 8000,
-    "line": "Series, 3D or longer runtimes?",
-    "cta": "Talk to us"
+    "line": "Premium styles, longer videos or a series?",
+    "text": "Anime-style, 2.5D, detailed medical visuals or several videos.",
+    "cta": "Get a custom quote"
   },
-  "includedInEvery": [
-    "Scriptwriting",
-    "Storyboard",
-    "Custom illustration",
-    "Animation",
-    "Voiceover",
-    "Sound design",
-    "Full ownership + source files",
-    "3–4 week delivery"
+  "includedEverywhere": [
+    "Strategy call",
+    "Full storyboard",
+    "Professional voiceover",
+    "Custom illustration and animation",
+    "Music and sound design",
+    "Editable source files and full rights",
+    "HD and 4K master"
   ],
   "promise": "Fixed price. If the scope changes, we tell you before we start, never after."
 }
