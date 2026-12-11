@@ -23,6 +23,8 @@ export const metadata: Metadata = {
   verification: {
     // Preserves live Google Search Console HTML verification tag across WordPress -> Next.js cutover.
     google: "lyzuIMcy27zjH9-XLIgirx0s_iRZw0C6L25Tty3kWKk",
+    // Pinterest domain claim (owner request 2026-12-11).
+    other: { "p:domain_verify": "3eab6d8e92ecfdd9a5b6b888e418a5b7" },
   },
 };
 

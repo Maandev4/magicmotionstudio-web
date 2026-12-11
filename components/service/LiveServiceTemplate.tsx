@@ -35,7 +35,8 @@ import { StackCard } from "@/components/service/StackCard";
 import { RelatedArticles } from "@/components/service/sections/RelatedArticles";
 import { AreaBand, cleanHeroHtml, parseArea } from "@/components/service/sections/AreaBand";
 import { Collapse, ContentSection as LiveBlock, Extras, Raw, SectionHead, textOf } from "@/components/service/sections/ContentSection";
-import { allWork } from "@/lib/work";
+import { allWork, filmOf } from "@/lib/work";
+import { casesForService } from "@/lib/linkClusters";
 import { isBlocked } from "@/lib/render";
 import { relatedDocs } from "@/lib/related";
 
@@ -67,7 +68,26 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
   const faqItems = faq.items;
   // Shared work rows (added): the explainer page's verified rows for the listed projects.
   const works = allWork();
-  const rows: WorkRow[] = data.workRows.flatMap((slug) => {
+  // Standard case studies placed first (data.caseRows), each optionally replacing one shared row. Only visible ones count
+  // (approved, or the local preview), so production keeps the current rows until the owner approves (lib/work.ts).
+  const cases = (data.caseRows ?? []).flatMap((c) => {
+    const w = works.find((x) => x.slug === c.work && x.layout === "standard" && x.row);
+    return w ? [{ w, replaces: c.replaces }] : [];
+  });
+  const replaced = new Set(cases.flatMap((c) => (c.replaces ? [c.replaces] : [])));
+  const caseRows: WorkRow[] = cases.map(({ w }) => ({
+    name: w.client || w.title,
+    href: w.path,
+    headline: w.row!.headline,
+    story: w.row!.story,
+    stats: w.row!.stats ?? w.metrics,
+    bullets: (w.facts ?? []).slice(0, 2),
+    poster: w.video.poster,
+    youtube: w.video.youtube || undefined,
+    preview: filmOf(w),
+    tag: w.industry,
+  }));
+  const sharedRows: WorkRow[] = data.workRows.filter((slug) => !replaced.has(slug)).flatMap((slug) => {
     const it = shared.work.items.find((x) => x.work === slug);
     if (!it) return [];
     const w = it.local ? null : works.find((x) => x.slug === it.work);
@@ -89,6 +109,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       },
     ];
   });
+  const rows: WorkRow[] = [...caseRows, ...sharedRows];
   // Live decorative pattern images (kept for parity: same src + alt), lazy and faint in the closing ink section so they never become the LCP.
   // Blocked files (owner exclusions, content/blocked-media.json) never render; marquee clones appear once.
   const decor = [...new Set(data.sections.decor.flatMap((i) => [...S[i].matchAll(/<img[^>]*>/g)].map((m) => m[0]).filter((t) => !isBlocked(t))))].map((t) => t.replace(/\sloading="[^"]*"/, "").replace("<img", '<img loading="lazy" decoding="async"'));
@@ -722,6 +743,32 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
       </div>
     );
   }
+  // Case studies for this service (2026-12-11, internal-linking): published work whose own `services` list names this page,
+  // minus any already shown in the rows. Unapproved or held work never appears (allWork). City pages match nothing.
+  const caseLinks = casesForService(doc.path, rows.map((r) => r.href)).slice(0, 4);
+  if (caseLinks.length)
+    blocks.caseLinks = (
+      <section key="caseLinks" data-block="added" aria-labelledby="case-links" className="border-t border-line bg-white">
+        <div className={`${WRAP} py-14 lg:py-16`}>
+          <h2 id="case-links" className="!text-[clamp(26px,2.6vw,34px)] tracking-[-0.03em] text-ink">
+            Case studies for this <span className="font-serif !font-normal text-pink">service</span>
+          </h2>
+          <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {caseLinks.map((w) => (
+              <li key={w.path}>
+                <Link href={w.path} className="group flex h-full flex-col rounded-[20px] border-2 border-line bg-panel p-5 transition hover:border-ink">
+                  <span className="font-[family-name:var(--font-display)] text-[18px] font-bold leading-snug text-ink">{w.client || w.title}</span>
+                  <span className="mt-2 line-clamp-3 text-[15px] leading-relaxed text-muted">{w.summary}</span>
+                  <span className="mt-auto pt-3 font-[family-name:var(--font-display)] text-[15px] font-bold text-pink-ink">
+                    Read the case study <span aria-hidden className="inline-block transition-transform group-hover:translate-x-1">→</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    );
   // Closing: the live CTA section merged with the form into one ending (owner 2026-11-18). Falls back to the
   // generic block + separate form if the live section cannot be reproduced word for word.
   const closingKey = data.closing;
@@ -752,7 +799,7 @@ export function LiveServiceTemplate({ doc, data, shared }: { doc: Doc; data: Liv
 
   return (
     <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
-      {order.filter((k) => k !== closingKey).map((k) => blocks[k])}
+      {(blocks.caseLinks ? (order.includes("faq") ? order.flatMap((k) => (k === "faq" ? ["caseLinks", k] : [k])) : [...order, "caseLinks"]) : order).filter((k) => k !== closingKey).map((k) => blocks[k])}
       {data.relatedHeading ? <RelatedArticles docs={related.slice(0, 3)} /> : <RelatedServices docs={related} quoteOnly={custom} />}
       {closing}
       {custom ? <QuoteRedirect /> : <EstimateQuiz pricing={quizPricingFor(data.pricingCategory, data.currency)} />}

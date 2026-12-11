@@ -1,0 +1,40 @@
+{
+  "path": "/product-demo-video-production/",
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Animated Product Demo Video Agency | From $2,500",
+    "description": "Animated product demo videos for SaaS and software companies: script, UI animation, voiceover and sound. Launch $2,500 for 60s, Growth $5,000 for up to 90s.",
+    "canonical": "https://magicmotionstudio.com/product-demo-video-production/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Animated Product Demo Video Agency | From $2,500",
+      "og:description": "Animated product demo videos for SaaS and software companies: script, UI animation, voiceover and sound. Launch $2,500 for 60s, Growth $5,000 for up to 90s.",
+      "og:url": "https://magicmotionstudio.com/product-demo-video-production/",
+      "og:site_name": "Magic Motion Studio",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Animated Product Demo Video Agency | From $2,500",
+      "twitter:description": "Animated product demo videos for SaaS and software companies: script, UI animation, voiceover and sound. Launch $2,500 for 60s, Growth $5,000 for up to 90s.",
+      "og:image": "https://magicmotionstudio.com/work/llc-booster/llc-booster-saas-launch-poster.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "720",
+      "og:image:alt": "LLC Booster SaaS product launch video dashboard, animated by Magic Motion Studio",
+      "twitter:image": "https://magicmotionstudio.com/work/llc-booster/llc-booster-saas-launch-poster.jpg"
+    }
+  },
+  "schemaLive": [],
+  "h1": "Animated product demo videos that show your software working.",
+  "h1Html": "Animated product demo videos that show your software working.",
+  "title": "Product Demo Video Production",
+  "sections": [],
+  "date": "2026-12-10T00:00:00Z",
+  "modified": "2026-12-10T00:00:00Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/work/llc-booster/llc-booster-saas-launch-poster.jpg",
+    "alt": "LLC Booster SaaS product launch video dashboard, animated by Magic Motion Studio"
+  }
+}

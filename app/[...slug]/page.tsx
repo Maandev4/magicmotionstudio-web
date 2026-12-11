@@ -4,7 +4,9 @@ import { allDocs, getDoc } from "@/lib/content";
 import { toMetadata } from "@/lib/seo";
 import { liveHtml } from "@/lib/render";
 import { CaseStudy } from "@/components/CaseStudy";
-import { workByPath } from "@/lib/work";
+import { standardWork, workByPath } from "@/lib/work";
+import { StandardCaseStudy } from "@/components/case-study/StandardCaseStudy";
+import type { Metadata } from "next";
 import { ServicePage } from "@/components/ServicePage";
 import { PostPage } from "@/components/PostPage";
 import { PreFooterCta } from "@/components/PreFooterCta";
@@ -26,19 +28,26 @@ import type { Doc } from "@/lib/content";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return [...allDocs().keys()].filter((p) => p !== "/").map((p) => ({ slug: p.replace(/^\/|\/$/g, "").split("/") }));
+  // Standard case studies have no WordPress doc; unapproved ones exist only in the local preview build (lib/work.ts).
+  const paths = [...allDocs().keys(), ...standardWork().map((w) => w.path)];
+  return paths.filter((p) => p !== "/").map((p) => ({ slug: p.replace(/^\/|\/$/g, "").split("/") }));
 }
 
 const pathOf = (slug: string[]) => `/${slug.join("/")}/`;
 const words = (html: string) => cheerio.load(html, null, false).root().text().replace(/\s+/g, " ").trim().split(" ").filter(Boolean).length;
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string[] }> }) {
-  const doc = getDoc(pathOf((await params).slug));
+  const path = pathOf((await params).slug);
+  const std = standardWork().find((w) => w.path === path);
+  if (std) return standardMetadata(std);
+  const doc = getDoc(path);
   return doc ? toMetadata(doc) : {};
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string[] }> }) {
   const path = pathOf((await params).slug);
+  const std = standardWork().find((w) => w.path === path);
+  if (std) return <StandardCaseStudy work={std} />;
   const doc = getDoc(path);
   if (!doc) notFound();
   const work = workByPath(path);
@@ -102,6 +111,21 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
       <Body path={path} doc={doc} />
     </>
   );
+}
+
+/** Head for a standard case study: own title and description, self canonical, OG title + poster. Unapproved pages never reach production (404). */
+function standardMetadata(w: ReturnType<typeof standardWork>[number]): Metadata {
+  const url = `https://magicmotionstudio.com${w.path}`;
+  const image = w.video.poster.startsWith("http") ? w.video.poster : `https://magicmotionstudio.com${w.video.poster}`;
+  const preview = w.approved !== true;
+  return {
+    title: { absolute: w.seo!.title },
+    description: w.seo!.description,
+    alternates: { canonical: url },
+    robots: preview ? { index: false, follow: false } : { index: true, follow: true, "max-snippet": -1, "max-video-preview": -1, "max-image-preview": "large" },
+    openGraph: { locale: "en_US", type: "article", title: w.seo!.title, description: w.seo!.description, url, siteName: "Magic Motion Studio", images: [{ url: image, width: 1280, height: 720, alt: w.standard!.gallery[0]?.alt ?? w.title }] },
+    twitter: { card: "summary_large_image", title: w.seo!.title, description: w.seo!.description, images: [image] },
+  };
 }
 
 const rolledOutPosts = new Set(Object.entries(blogRollout).flatMap(([k, v]) => (k.startsWith("_") ? [] : (v as string[]))));
