@@ -631,22 +631,6 @@
       "subhead": "Published price, fixed timeline, one team."
     }
   },
-  "quiz": {
-    "standardIncludes": [
-      "16:9 master in HD + 4K",
-      "Script & storyboard",
-      "Professional voiceover",
-      "3 revision rounds per stage",
-      "Full source files"
-    ],
-    "proIncludes": [
-      "Everything in Launch",
-      "9:16 and 1:1 versions",
-      "15s + 30s cutdowns",
-      "Licensed music",
-      "Full source files"
-    ]
-  },
   "band": {
     "text": "Fixed price from {{standard}}.",
     "cta": "Get my estimate in 60 seconds"

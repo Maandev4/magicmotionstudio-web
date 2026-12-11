@@ -1,4 +1,4 @@
-import { pricing, usd as usdPrice } from "@/lib/pricing";
+import { pricing, revisionsLine, usd as usdPrice } from "@/lib/pricing";
 import Link from "next/link";
 import * as cheerio from "cheerio";
 import type { Doc } from "@/lib/content";
@@ -20,7 +20,7 @@ import { HomeReviews } from "@/components/reviews/HomeReviews";
 import { ProofBand } from "@/components/home/ProofBand";
 import { type WorkRow } from "@/components/home/WorkRows";
 import { PortfolioSection } from "@/components/service/sections/PortfolioSection";
-import { PricingSection, toPanelPlans } from "@/components/service/sections/PricingSection";
+import { PricingSection } from "@/components/service/sections/PricingSection";
 import { FaqSection } from "@/components/service/sections/FaqSection";
 import { CompareChanges } from "@/components/service/sections/CompareChanges";
 import { RelatedArticles } from "@/components/service/sections/RelatedArticles";
@@ -270,7 +270,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         short={d.pricing.short}
         moreHref={d.pricing.more.href}
         textClass="text-muted"
-        plans={toPanelPlans(plans, d.pricing.planTitles)}
+        cards={{ category: d.pricingCategory, srSuffix: "production plan" }}
       />
 
       {/* 8. Process (homepage component, white) */}
@@ -463,7 +463,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             title="Get my estimate"
             heard={false}
             marks="ink"
-            guarantees={["Full rights to your video", "3 revision rounds", "3–4 weeks, brief to final", "One team, no handoffs"]}
+            guarantees={["Full rights to your video", revisionsLine, "3–4 weeks, brief to final", "One team, no handoffs"]}
           />
         </div>
       </section>

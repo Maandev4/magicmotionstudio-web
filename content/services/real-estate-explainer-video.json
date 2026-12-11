@@ -220,7 +220,7 @@
     },
     {
       "find": "starts at $1,500 for a 60-second animated video.",
-      "replace": "starts at $3,500 for a 60-second animated video.",
+      "replace": "starts at {{price.launch}} for a 60-second animated video.",
       "note": "Owner 2026-11-19: published plan price (pricing.json; the schema answer already says $2,500)"
     },
     {

@@ -118,7 +118,14 @@
     "homes-by-westbay",
     "bee-bot"
   ],
-  "caseRows": [{"work": "saas-platform-explainer"}, {"work": "cybersecurity-explainer"}],
+  "caseRows": [
+    {
+      "work": "saas-platform-explainer"
+    },
+    {
+      "work": "cybersecurity-explainer"
+    }
+  ],
   "workTabs": true,
   "workPosters": {
     "bitzer-ag": "/wall/bitzer-720.webp"

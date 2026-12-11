@@ -21,15 +21,15 @@ export type PlanView = {
 };
 
 const money = (n: number) => `$${n.toLocaleString("en-US")}`;
-const BTN = "inline-flex min-h-14 w-full items-center justify-center rounded-full px-6 font-[family-name:var(--font-display)] text-[17px] font-bold transition";
+const BTN = "inline-flex min-h-14 w-full items-center justify-center rounded-full px-4 sm:px-6 font-[family-name:var(--font-display)] text-[17px] font-bold transition";
 
 /** Hands the chosen plan or calculator inputs to the quote form (QuotePanel listens for "mms:lock") and scrolls to it. */
-function lock(message: string, budget: string | undefined, label: string) {
+function lock(message: string, budget: string | undefined, label: string, location = "pricing") {
   window.dispatchEvent(new CustomEvent("mms:lock", { detail: { message, budget } }));
   const book = document.getElementById("book");
   book?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   window.setTimeout(() => book?.querySelector<HTMLElement>("input[name=name], input, textarea")?.focus({ preventScroll: true }), 450);
-  track("cta_click", { label, location: "pricing" });
+  track("cta_click", { label, location });
 }
 
 function budgetFor(n: number, budgets: string[]) {
@@ -42,12 +42,31 @@ function budgetFor(n: number, budgets: string[]) {
 }
 
 /** Pay 50/50 | Pay upfront toggle + the three plan cards (Growth first on mobile). */
-export function PlanCards({ plans, budgets, aboveLine, copy }: { plans: PlanView[]; budgets: string[]; aboveLine: string; copy: { pct: string; priceLine: string } }) {
+export function PlanCards({
+  plans,
+  budgets,
+  aboveLine,
+  copy,
+  srSuffix = "explainer video plan",
+  location = "pricing",
+  mobile = "stack",
+}: {
+  /** Under lg: "stack" (Growth first) on the pricing page; "swipe" (one row, Growth first, next card peeking) on service pages. */
+  mobile?: "stack" | "swipe";
+  plans: PlanView[];
+  budgets: string[];
+  aboveLine?: string;
+  copy: { pct: string; priceLine: string };
+  /** Screen-reader words after the plan name in its H3 (page wording, e.g. "production plan"). */
+  srSuffix?: string;
+  /** GA4 cta_click location. */
+  location?: string;
+}) {
   const [upfront, setUpfront] = useState(false);
   return (
     <div>
-      <p className="max-w-[60ch] text-[17px] leading-relaxed text-ink-2">{aboveLine}</p>
-      <div role="radiogroup" aria-label="Payment terms" className="mt-5 inline-flex rounded-full border-2 border-line bg-white p-1">
+      {aboveLine && <p className="mb-5 max-w-[60ch] text-[17px] leading-relaxed text-ink-2">{aboveLine}</p>}
+      <div role="radiogroup" aria-label="Payment terms" className="inline-flex rounded-full border-2 border-line bg-white p-1">
         {[
           { v: false, label: "Pay 50/50" },
           { v: true, label: `Pay upfront, save ${copy.pct}` },
@@ -64,7 +83,14 @@ export function PlanCards({ plans, budgets, aboveLine, copy }: { plans: PlanView
           </button>
         ))}
       </div>
-      <div className="mt-8 grid gap-6 lg:grid-cols-3 lg:items-stretch">
+      <div
+        className={
+          mobile === "swipe"
+            ? "relative mt-8 -mx-6 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-6 px-6 pb-4 [scrollbar-width:none] sm:-mx-10 sm:scroll-px-10 sm:px-10 lg:mx-0 lg:grid lg:grid-cols-3 lg:items-stretch lg:gap-6 lg:overflow-visible lg:px-0 lg:pb-0"
+            : "mt-8 grid gap-6 lg:grid-cols-3 lg:items-stretch"
+        }
+        {...(mobile === "swipe" ? { role: "region", "aria-label": "Plans, swipe for more", tabIndex: 0 } : {})}
+      >
         {plans.map((p) => {
           const featured = !!p.badge;
           const shown = upfront ? p.upfront : p.price;
@@ -72,12 +98,12 @@ export function PlanCards({ plans, budgets, aboveLine, copy }: { plans: PlanView
             <article
               key={p.id}
               aria-labelledby={`plan-${p.id}`}
-              className={`flex flex-col rounded-[28px] p-6 lg:p-8 ${featured ? "order-first border-2 border-ink bg-white shadow-[0_20px_60px_rgb(13_13_30/0.12)] lg:order-none" : "border-2 border-line bg-white"}`}
+              className={`flex flex-col rounded-[28px] p-6 lg:p-8 ${mobile === "swipe" ? "w-[85%] max-w-[380px] shrink-0 snap-start lg:w-auto lg:max-w-none" : ""} ${featured ? "order-first border-2 border-ink bg-white shadow-[0_20px_60px_rgb(13_13_30/0.12)] lg:order-none" : "border-2 border-line bg-white"}`}
             >
               <div className="flex items-center justify-between gap-3">
                 <h3 id={`plan-${p.id}`} className="font-[family-name:var(--font-display)] !text-[28px] font-black tracking-[-0.02em]">
                   {p.name}
-                  <span className="sr-only"> explainer video plan</span>
+                  <span className="sr-only"> {srSuffix}</span>
                 </h3>
                 {p.badge && <span className="whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-3 py-1 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink">{p.badge}</span>}
               </div>
@@ -120,8 +146,8 @@ export function PlanCards({ plans, budgets, aboveLine, copy }: { plans: PlanView
               <div className="mt-auto pt-7">
                 <button
                   type="button"
-                  onClick={() => lock(`Plan: ${p.name} (${p.subtitle}), 60 seconds. ${upfront ? `Pay upfront: ${money(p.upfront)}` : `Pay 50/50: ${money(p.price)}`}.`, budgetFor(shown, budgets), `start_${p.id}`)}
-                  className={`${BTN} ${featured ? "bg-[var(--color-lemon)] text-ink hover:brightness-95" : "border-2 border-ink text-ink hover:bg-ink hover:text-white"}`}
+                  onClick={() => lock(`Plan: ${p.name} (${p.subtitle}), 60 seconds. ${upfront ? `Pay upfront: ${money(p.upfront)}` : `Pay 50/50: ${money(p.price)}`}.`, budgetFor(shown, budgets), `start_${p.id}`, location)}
+                  className={`${BTN} whitespace-nowrap ${featured ? "bg-[var(--color-lemon)] text-ink hover:brightness-95" : "border-2 border-ink text-ink hover:bg-ink hover:text-white"}`}
                 >
                   {p.button} <span aria-hidden className="ml-1.5">→</span>
                 </button>
@@ -262,7 +288,7 @@ export function Calculator({ d }: { d: CalcData }) {
                 {secs > 120 ? " Videos over 2 minutes may take longer." : ""}
               </span>
             </p>
-            <ul className="mt-5 grid gap-2 text-[15px] text-white/90">
+            <ul data-plan={plan.id} className="mt-5 grid gap-2 text-[15px] text-white/90">
               {[...plan.features.filter((f) => f.value).map((f) => f.label).slice(0, 5), `${plan.revisions} revision rounds per stage`].map((x) => (
                 <li key={x} className="flex gap-2">
                   <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-[var(--color-lemon)]" strokeWidth={3} />

@@ -353,3 +353,5 @@ The importer must also fail loudly if any page contains betting/casino terms or 
 - Wording: where the script is mentioned "from $3,500 with your script, or $4,000 with ours"; otherwise "from $3,500"; motion "from $3,000".
 - AU pages keep AU$3,950 / AU$7,900 and their old plan copy until the AU phase (`currencies.AUD` in the price file).
 - Pricing page sections: `components/pricing/` + `lib/pricingPage.ts`; /pricing.md and /llms.txt from `lib/pricingText.ts`. Postbuild `check-pro-price.ts` fails on any other plan price in the build.
+- Every non-AU page with plans shows the same three cards (`PricingSection` `cards` → `PlanCards`, data from `planViews()`). Hand-written prices in edits/configs use `{{price.launch}}`-style tokens (`fillPrices`). Old two-plan wording is rewritten by `lib/planWording.ts`.
+- Postbuild `check-plan-consistency.ts` lists every plan name, price, revision count, delivery time and "source files" mention per URL (`.next/plan-mentions.md`) and fails the build on any mismatch. Fix the copy, never loosen the check to pass.

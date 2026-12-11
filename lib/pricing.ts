@@ -35,4 +35,46 @@ export function updatedLabel() {
   return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 }
 
+/** Plan card data for any page, identical to /explainer-video-pricing/; "motion" applies the motion graphics modifier. */
+export function planViews(category = "explainer") {
+  const style = category === "motion" ? "motion" : "2d";
+  return tiers.map((t) => {
+    const price = priceFor(t.id, pricing.baseSeconds, style);
+    return {
+      id: t.id,
+      name: t.name,
+      subtitle: t.subtitle,
+      pitch: t.pitch,
+      badge: (t as { badge?: string }).badge,
+      price,
+      upfront: upfront(price),
+      revisions: t.revisions,
+      delivery: t.delivery,
+      deliveryNote: (t as { deliveryNote?: string }).deliveryNote,
+      button: t.button,
+      features: pricing.features.map((f) => ({ label: f.label, value: (f as Record<string, string | null>)[t.id] ?? null })),
+    };
+  });
+}
+
+/** Short trust lines for forms and bands, from the plan rows (3 to 5 rounds). */
+const revs = tiers.map((t) => t.revisions);
+export const revisionsLine = `${Math.min(...revs)} to ${Math.max(...revs)} revision rounds`;
+export const planPriceLine = `First ${pricing.baseSeconds} sec, ${extraLine}`;
+
+/**
+ * Price tokens for copy in content/edits.json and content/services/*.json: {{price.launch}}, {{price.growth}},
+ * {{price.premium}}, {{price.motionLaunch}}, {{price.motionGrowth}}, {{price.motionPremium}}, {{price.extra}}.
+ * Filled at load, so a hand-written page sentence still reads its numbers from the price file.
+ */
+export function fillPrices(text: string) {
+  const t: Record<string, string> = { extra: usd(pricing.extraLength.price) };
+  for (const x of tiers) {
+    t[x.id] = usd(priceFor(x.id));
+    t[`motion${x.id[0].toUpperCase()}${x.id.slice(1)}`] = usd(priceFor(x.id, pricing.baseSeconds, "motion"));
+    t[`${x.id}Upfront`] = usd(upfront(priceFor(x.id)));
+  }
+  return text.replace(/\{\{price\.(\w+)\}\}/g, (m, k: string) => t[k] ?? m);
+}
+
 export { pricing };

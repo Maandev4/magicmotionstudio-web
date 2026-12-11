@@ -1,3 +1,5 @@
+import { revisionsLine } from "@/lib/pricing";
+import { planWording } from "@/lib/planWording";
 import Link from "next/link";
 import type { Doc } from "@/lib/content";
 import { blockPieces, covers, parseBlock, parseHero, parseProcess, parseStepCarousel, parseTestimonials, parseVideos } from "@/lib/liveSections";
@@ -189,7 +191,8 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
         }
         short={shared.pricing.short}
         moreHref={data.pricingMoreHref ?? shared.pricing.more.href}
-        plans={toPanelPlans(plans, undefined, data.currency)}
+        plans={data.currency ? toPanelPlans(plans, undefined, data.currency) : undefined}
+        cards={data.currency ? undefined : { category: data.pricingCategory }}
         note={pricesIn(data.pricingCategory, data.currency)?.note}
         title={data.pricingTitle}
         glass={data.pricingGlass}
@@ -228,7 +231,7 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
     blocks.changes = (
       <div key="changes" data-block="added">
         {/* Tokens ({{standard}} …) filled from this page's own pricing, as the explainer page fills them (owner 2026-12-01). */}
-        <CompareChanges c={data.changes ? (JSON.parse(servicePricing(data.pricingCategory, data.currency).fill(JSON.stringify(data.changes))) as Changes) : (JSON.parse(servicePricing(data.pricingCategory, data.currency).fill(JSON.stringify(explainerData.compare))) as Changes)} />
+        <CompareChanges c={JSON.parse((data.currency ? (t: string) => t : planWording)(servicePricing(data.pricingCategory, data.currency).fill(JSON.stringify(data.changes ?? explainerData.compare)))) as Changes} />
       </div>
     );
   // The lemon CTA band of the reference page (docs/DESIGN-LOCK.md 7b), on pages that place `band` (owner 2026-12-01).
@@ -788,7 +791,7 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
       marks="ink"
       heard={false}
       // Same rule as the trust band stat (owner 2026-11-23): pages that sell custom-quote formats do not promise a timeline.
-      guarantees={["Full rights to your video", "3 revision rounds", ...(custom || data.noTimelineStat || data.formTimeline === false ? [] : ["3–4 weeks, brief to final"]), "One team, no handoffs"]}
+      guarantees={["Full rights to your video", data.currency ? "3 revision rounds" : revisionsLine, ...(custom || data.noTimelineStat || data.formTimeline === false ? [] : ["3–4 weeks, brief to final"]), "One team, no handoffs"]}
     />
   );
   const closing =

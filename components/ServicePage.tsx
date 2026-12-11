@@ -2,8 +2,6 @@ import Link from "next/link";
 import type { Doc } from "@/lib/content";
 import { formHead, liveHtml } from "@/lib/render";
 import { matchingWork, ResultsRows } from "@/components/ResultsRows";
-import { PricingTable, Estimator } from "@/components/Pricing";
-import { PlanCards } from "@/components/PlanCards";
 import { EstimateQuiz } from "@/components/EstimateQuiz";
 import { quizPricingFor } from "@/lib/service";
 import * as cheerio from "cheerio";
@@ -91,20 +89,6 @@ export function ServicePage({ doc }: { doc: Doc }) {
             Recent <span className="font-serif font-normal italic text-pink">work.</span>
           </h2>
           <ResultsRows works={works} />
-        </section>
-      )}
-
-      {isPricing && (
-        <section className="mx-auto max-w-[1360px] px-4 pt-20 sm:px-8">
-          <h2 className="mb-8 text-[clamp(30px,3.4vw,50px)] font-semibold tracking-[-0.035em]">
-            Published <span className="font-serif font-normal italic text-pink">pricing.</span>
-          </h2>
-          <PlanCards category="explainer" />
-          <h3 className="mb-6 mt-16 text-[clamp(24px,2.4vw,32px)] font-semibold tracking-[-0.03em]">Prices by video type</h3>
-          <PricingTable />
-          <div className="mt-10">
-            <Estimator />
-          </div>
         </section>
       )}
 

@@ -1,6 +1,8 @@
 import "server-only";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { fillPrices } from "@/lib/pricing";
+import { isAuPage, planWordingDeep } from "@/lib/planWording";
 import { foundingDeep } from "@/lib/founding";
 
 export type Section = {
@@ -48,7 +50,7 @@ export function allDocs(): Map<string, Doc> {
   // Owner-approved page-scoped edits (content/edits.json): exact match, applied to copy and structured data, or with
   // "in": "head" to the head tags only (title, description, OG/Twitter). The build fails if an edit stops matching.
   type Edit = { find: string; replace: string; in?: "head" | "h1" };
-  const edits = JSON.parse(readFileSync(join(process.cwd(), "content/edits.json"), "utf8")) as Record<string, Edit[] | string>;
+  const edits = JSON.parse(fillPrices(readFileSync(join(process.cwd(), "content/edits.json"), "utf8"))) as Record<string, Edit[] | string>;
   for (const [path, list] of Object.entries(edits)) {
     if (typeof list === "string") continue;
     const d = cache.get(path);
@@ -70,6 +72,8 @@ export function allDocs(): Map<string, Doc> {
     const stale = list.filter((e) => !hits.has(e.find));
     if (stale.length) throw new Error(`content/edits.json ${path}: edits no longer match: ${stale.map((e) => e.find.slice(0, 60)).join(" | ")}`);
   }
+  // One plan description everywhere (lib/planWording.ts), after the page edits; AU pages keep their plans.
+  for (const [path, d] of cache) if (!isAuPage(path)) cache.set(path, planWordingDeep(d) as Doc);
   // One founding year (lib/founding.ts), after the page-scoped edits so their finds still match the live copy.
   for (const [path, d] of cache) cache.set(path, foundingDeep(d) as Doc);
   // Headings keep a space where a <br> or two adjacent spans split words: "explainer<br>videos" reads as

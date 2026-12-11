@@ -2,6 +2,8 @@ import { CalendarDays, FileText } from "lucide-react";
 import site from "@/content/site.json";
 import pricingData from "@/content/pricing.json";
 import { PricingPanel, type PanelPlan } from "@/components/service/PricingPanel";
+import { PlanCards, type PlanView } from "@/components/pricing/PricingClient";
+import { planPriceLine, planViews, upfrontPct } from "@/lib/pricing";
 import { WRAP, usd } from "./ui";
 
 /** Launch/Growth plans from pricing.json → plan-card rows (headline first, "Everything in Launch" last on Growth). */
@@ -40,7 +42,10 @@ export function PricingSection({
   textClass = "text-ink-2",
   title = "Explainer video cost",
   glass,
+  cards,
 }: {
+  /** USD pages: the three plan cards from /explainer-video-pricing/ (owner 2026-12-12). Omitted on AU pages, which keep the old panel. */
+  cards?: { category: string; srSuffix?: string };
   /** Glass fill (owner 2026-12-03, SaaS first): plan facts as frosted tiles + frosted link cards. Off on the reference page. */
   glass?: boolean;
   eyebrow: string;
@@ -48,7 +53,7 @@ export function PricingSection({
   short: string;
   /** Small line under the plan card: the GST note on the Australian pages. */
   note?: string;
-  plans: PanelPlan[];
+  plans?: PanelPlan[];
   moreHref: string;
   /** id of the heading when it is a real H2 (curated pages). */
   labelledBy?: string;
@@ -64,6 +69,56 @@ export function PricingSection({
     // "Custom projects from $8,000" card removed everywhere (owner 2026-12-02).
     { icon: FileText, href: moreHref, title: "See the full cost breakdown", body: "Every factor that moves an explainer video's price." },
   ];
+  const linkList = (cls: string) => (
+    <ul className={cls}>
+              {links.map((c) => (
+                <li key={c.title} className={`${glass ? "lg:flex lg:flex-1" : ""} max-lg:border-b max-lg:border-line-3 max-lg:last:border-b-0`}>
+                  <a
+                    href={c.href}
+                    className={`group relative flex min-h-12 items-center justify-between gap-4 py-2 lg:block lg:rounded-[20px] lg:p-5 lg:pr-14 lg:transition ${glass ? "lg:flex lg:w-full lg:flex-col lg:items-start lg:justify-center lg:text-left lg:!p-7 lg:!pr-16 lg:border lg:border-white/80 lg:bg-white/55 lg:shadow-[0_8px_32px_rgb(13_13_30/0.08)] lg:backdrop-blur-xl lg:hover:border-ink lg:hover:bg-white/80" : "lg:border-2 lg:border-line lg:bg-white/60 lg:hover:border-ink lg:hover:bg-white"}`}
+                  >
+                    {glass && (
+                      <span aria-hidden className="mb-4 hidden size-12 items-center justify-center rounded-[14px] bg-ink text-[var(--color-lemon)] lg:flex">
+                        <c.icon className="size-[22px]" strokeWidth={2} />
+                      </span>
+                    )}
+                    <span className={`block font-[family-name:var(--font-display)] text-[17px] font-bold text-pink-ink ${glass ? "lg:text-[22px]" : "lg:text-[19px]"}`}>{c.title}</span>
+                    <span className={`mt-1 hidden lg:block ${glass ? "text-[16px]" : "text-[15px]"} ${textClass}`}>{c.body}</span>
+                    <span aria-hidden className={`text-[20px] text-pink-ink lg:absolute ${glass ? "lg:right-7 lg:top-7" : "lg:right-5 lg:top-5"} lg:text-[22px] lg:transition lg:group-hover:-translate-y-0.5 lg:group-hover:translate-x-0.5`}>↗</span>
+                  </a>
+                </li>
+              ))}
+    </ul>
+  );
+  if (cards) {
+    return (
+      <section aria-labelledby={labelledBy} aria-label={labelledBy ? undefined : "Pricing"} data-block={added ? "added" : undefined} className="bg-white">
+        <div className={`${WRAP} py-10 lg:py-14`}>
+          <div className="rounded-[32px] bg-panel p-6 sm:p-10 lg:p-14">
+            <div className="grid items-end gap-6 lg:grid-cols-2 lg:gap-12">
+              <div className="flex flex-col">
+                <p className="self-start rounded-full border-2 border-line-3 bg-white px-4 py-1.5 font-[family-name:var(--font-display)] text-[15px] font-bold">{eyebrow}</p>
+                {heading}
+                <p className={`mt-4 max-w-[46ch] text-[17px] leading-relaxed ${textClass}`}>{short}</p>
+              </div>
+              {linkList(`flex flex-col lg:gap-4`)}
+            </div>
+            <div className="mt-10">
+              <PlanCards
+                plans={planViews(cards.category) as PlanView[]}
+                budgets={pricingData.budgets}
+                copy={{ pct: upfrontPct, priceLine: planPriceLine }}
+                srSuffix={cards.srSuffix ?? (cards.category === "motion" ? "motion graphics plan" : cards.category === "2d" ? "2D animation plan" : "explainer video plan")}
+                location="service-pricing"
+                mobile="swipe"
+              />
+            </div>
+            {note && <p className={`mt-3 text-[15px] ${textClass}`}>{note}</p>}
+          </div>
+        </div>
+      </section>
+    );
+  }
   return (
     <section aria-labelledby={labelledBy} aria-label={labelledBy ? undefined : "Pricing"} data-block={added ? "added" : undefined} className="bg-white">
       <div className={`${WRAP} py-10 lg:py-14`}>
@@ -93,7 +148,7 @@ export function PricingSection({
             </ul>
           </div>
           <div className="flex flex-col">
-            <PricingPanel title={title} calendly={site.calendly} plans={plans} />
+            <PricingPanel title={title} calendly={site.calendly} plans={plans ?? []} />
             {note && <p className={`mt-3 text-[15px] ${textClass}`}>{note}</p>}
           </div>
         </div>

@@ -2,6 +2,21 @@
 
 Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly Standard, tier `starter`) and **Growth** (formerly Pro, tier `pro`); quoted "Before" copy keeps the old names verbatim. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
+## Sitewide · 2026-12-12 (2) · One plan description everywhere, three plan cards on every page · BRANCH pricing-page, not deployed
+
+| Field | Detail |
+|---|---|
+| Owner decision | "Pricing must be identical across the whole website" and "No page may describe a plan differently from the pricing page." Design lock re-baseline approved for this change only. |
+| Three plan cards | Every non-AU service, industry and US city page, and the reference page `/explainer-video-production/`, now shows the pricing page's three cards (`PlanCards` in `components/pricing/PricingClient.tsx`, data from `planViews()` in `lib/pricing.ts`) instead of the Launch/Growth tab panel. Motion graphics shows $3,000 / $3,500 / $5,000. Under lg the cards are one swipeable row with Growth first (the smaller change against the design lock); the pricing page keeps its stacked cards. The Growth note "Need it in about 2 weeks? Premium is $5,500" is gone. AU pages keep the old panel. |
+| Design lock | Re-baselined 2026-12-12 (owner-approved): pricing section on `/explainer-video-production/` = copy and link cards on top, three cards below. 1440 11451 → 12281 px, 390 16167 → 16636 px. Layout and other components unchanged. |
+| Old plan copy | `lib/planWording.ts` rewrites old two-plan wording after the page edits (like the founding year): "both plans" → "all three plans"; "up to 3 revision rounds" → "3 to 5 revision rounds" (Launch sentences keep 3); "two rounds of revisions" (our claims only) → "3 to 5"; the Standard/Pro table on the 7 `/animation-studio-*` pages → Launch / Growth / Premium rows; "recommend Launch or Growth" → all three. Market statements ("two rounds is the professional standard") are not touched. AU pages excluded. |
+| Price tokens | Hand-written prices in `content/edits.json` and live service configs are now `{{price.launch}}`, `{{price.growth}}`, `{{price.premium}}`, `{{price.motionLaunch}}` etc., filled from `content/pricing.json` at load. |
+| Forms and bands | Quote form guarantees, contact page, homepage bento, "The Magic Motion way" list: "3 revision rounds" → "3 to 5 revision rounds" (AU pages keep theirs). |
+| /animation-video-cost/ | Our plan paragraph: "start at $3,500 for character animation, or $3,000 for motion graphics without characters". Title "From $3,000" kept. |
+| Blog hero | `/how-much-does-an-explainer-video-really-cost-in-2026/`: new image `/blog/explainer-video-fixed-price.webp` (same artwork, tag reads "Fixed price", no amount); alt, og:image and schema image updated: "Yellow price tag reading Fixed price above a price range slider". Old file left in place, unreferenced. |
+| Removed | `components/Pricing.tsx`, `components/PlanCards.tsx` (old two-plan cards, unreachable since the pricing page moved to the live template); unused `quiz` blocks in the explainer and product demo configs; `pricing.plans` in the price file. |
+| Check | `scripts/check-plan-consistency.ts` (postbuild): lists every plan name, price, revision count, delivery time and "source files" mention per URL and fails the build on any mismatch with `content/pricing.json`. AU pages and market ranges are listed but not checked. Report: `.next/plan-mentions.md`, copy in `docs/pricing/plan-mentions.md`. |
+
 ## Sitewide · 2026-12-12 · New pricing (owner spec docs/pricing/pricing-page-spec.md + prompt) · BRANCH pricing-page, not deployed
 
 | Field | Detail |

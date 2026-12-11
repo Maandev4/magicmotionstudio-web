@@ -19,13 +19,13 @@
     },
     {
       "find": "How much does animation video cost? From $2,500 motion graphics",
-      "replace": "How much does animation video cost? From $3,000 motion graphics",
+      "replace": "How much does animation video cost? From {{price.motionLaunch}} motion graphics",
       "in": "head",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
       "find": "How much does animation video cost? From $2,500 motion graphics",
-      "replace": "How much does animation video cost? From $3,000 motion graphics",
+      "replace": "How much does animation video cost? From {{price.motionLaunch}} motion graphics",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "find": "flat 2D character animation, and explainer video production for marketing, SaaS, healthcare, and enterprise clients.",
-      "replace": "flat 2D character animation, and explainer video production for marketing, SaaS, healthcare, and enterprise clients. Our 2D character animation is $3,500 (Launch, with your script) or $4,000 (Growth, script written for you), published on our <a href=\"/2d-animation-studio/\">2D animation page</a>.",
+      "replace": "flat 2D character animation, and explainer video production for marketing, SaaS, healthcare, and enterprise clients. Our 2D character animation is {{price.launch}} (Launch, with your script) or {{price.growth}} (Growth, script written for you), published on our <a href=\"/2d-animation-studio/\">2D animation page</a>.",
       "note": "Owner 2026-12-02: 2D prices $2,999 / $4,499 (content/pricing.json \"2d\"), shown where the cost guide discusses our pricing, with a link to the 2D page | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     }
   ],
@@ -333,13 +333,13 @@
   "/startup-explainer-video/": [
     {
       "find": "Startup Explainer Video Production in 14 Days",
-      "replace": "Startup Explainer Videos From $3,500 | 3–4 Week Delivery",
+      "replace": "Startup Explainer Videos From {{price.launch}} | 3–4 Week Delivery",
       "in": "head",
       "note": "US GSC SEO pass 2026-12-09: upgraded 47ch title (1,981 impr, 0.05% CTR @ Pos 7.7) with $2,500 anchor + plural Videos (56ch, keeping R2 3–4 weeks) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
       "find": "Custom 2D animated explainer videos that convert investors and early users. Built for pitch decks, product launches, and Demo Day. Pricing upfront. 14 days.",
-      "replace": "Custom 2D startup explainer videos for seed and Series A launches. Pitch decks, product demos & landing pages from $3,500, in 3 to 4 weeks.",
+      "replace": "Custom 2D startup explainer videos for seed and Series A launches. Pitch decks, product demos & landing pages from {{price.launch}}, in 3 to 4 weeks.",
       "in": "head",
       "note": "US SEMrush SEO pass 2026-12-09: shortened 161ch description to 139ch keeping R2 3 to 4 weeks + $2,500 | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
@@ -386,7 +386,7 @@
     },
     {
       "find": "starts at $2,500 for a 60-second animated video.",
-      "replace": "starts at $3,500 for a 60-second animated video.",
+      "replace": "starts at {{price.launch}} for a 60-second animated video.",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     }
   ],
@@ -403,17 +403,17 @@
     },
     {
       "find": "delivered in 14 days from $1,500.",
-      "replace": "delivered in 3 to 4 weeks from $3,500.",
+      "replace": "delivered in 3 to 4 weeks from {{price.launch}}.",
       "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): 3–4 weeks; Launch $2,500 (VideoObject description) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
       "find": "Packages from $1,500 with 14-day turnaround.",
-      "replace": "Packages from $3,500 with a 3 to 4 week turnaround.",
+      "replace": "Packages from {{price.launch}} with a 3 to 4 week turnaround.",
       "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): 3–4 weeks; Launch $2,500 (structured data) | Owner 2026-12-12 (new pricing)"
     },
     {
       "find": "Packages from $1,500.",
-      "replace": "Packages from $3,500.",
+      "replace": "Packages from {{price.launch}}.",
       "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): Launch $2,500 (structured data) | Owner 2026-12-12 (new pricing)"
     },
     {
@@ -423,18 +423,18 @@
     },
     {
       "find": "<strong>explainer videos start at $2,500</strong> for a 60-second 2D animation, including scriptwriting, storyboarding, voiceover, animation, and sound design.",
-      "replace": "<strong>explainer videos start at $3,500</strong> for a 60-second 2D animation with your script, or $4,000 with ours, including storyboarding, voiceover, animation, and sound design.",
+      "replace": "<strong>explainer videos start at {{price.launch}}</strong> for a 60-second 2D animation with your script, or {{price.growth}} with ours, including storyboarding, voiceover, animation, and sound design.",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
       "find": "1000+ videos. From $2,500. Free strategy call.",
-      "replace": "1000+ videos. From $3,500. Free strategy call.",
+      "replace": "1000+ videos. From {{price.launch}}. Free strategy call.",
       "in": "head",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
       "find": "1000+ videos. From $2,500. Free strategy call.",
-      "replace": "1000+ videos. From $3,500. Free strategy call.",
+      "replace": "1000+ videos. From {{price.launch}}. Free strategy call.",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     }
   ],
@@ -451,7 +451,7 @@
     },
     {
       "find": "Explainer video pricing from $2,500. Script, voiceover, animation and revisions included. No hidden fees, every price published upfront.",
-      "replace": "Fixed explainer video prices: $3,500 with your script, $4,000 with ours, $5,500 in 2 weeks. Source files on every plan. Save 10% upfront.",
+      "replace": "Fixed explainer video prices: {{price.launch}} with your script, {{price.growth}} with ours, {{price.premium}} in 2 weeks. Source files on every plan. Save 10% upfront.",
       "in": "head",
       "note": "US GSC SEO pass 2026-12-09: upgraded description (8,370 impr, 0.13% CTR) with flat-rate, Launch/Growth prices, no hourly billing & 3 to 4 weeks (149ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
@@ -477,23 +477,23 @@
     },
     {
       "find": "Explainer Video Pricing 2026: Honest Rates From $2,500",
-      "replace": "Explainer Video Pricing 2027: Honest Rates From $3,500",
+      "replace": "Explainer Video Pricing 2027: Honest Rates From {{price.launch}}",
       "in": "head",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
       "find": "Explainer Video Pricing 2026: Honest Rates From $2,500",
-      "replace": "Explainer Video Pricing 2027: Honest Rates From $3,500",
+      "replace": "Explainer Video Pricing 2027: Honest Rates From {{price.launch}}",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
       "find": "Explainer video pricing from $2,500. Script, voiceover, animation and revisions included. No hidden fees, every price published upfront.",
-      "replace": "Fixed explainer video prices: $3,500 with your script, $4,000 with ours, $5,500 in 2 weeks. Source files on every plan. Save 10% upfront.",
+      "replace": "Fixed explainer video prices: {{price.launch}} with your script, {{price.growth}} with ours, {{price.premium}} in 2 weeks. Source files on every plan. Save 10% upfront.",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
       "find": " Explainer Video Pricing Animated explainer video pricing.Fair, fixed, transparent. Full script, professional voiceover, custom 2D animation and 3 revision rounds per stage (script, storyboard, animation), starting at $2,500. No hourly rates, no surprise invoices, and no ongoing fees for your final video. Every price on this page is the",
-      "replace": "Fixed explainer video prices: $3,500 with your script, $4,000 with ours, $5,500 in 2 weeks. Source files on every plan. Save 10% upfront.",
+      "replace": "Fixed explainer video prices: {{price.launch}} with your script, {{price.growth}} with ours, {{price.premium}} in 2 weeks. Source files on every plan. Save 10% upfront.",
       "in": "head",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     }
@@ -641,7 +641,7 @@
     },
     {
       "find": "Packages from $1,500. Delivered in 14 days.",
-      "replace": "Explainer packages from $3,500. Delivered in 3 to 4 weeks.",
+      "replace": "Explainer packages from {{price.launch}}. Delivered in 3 to 4 weeks.",
       "note": "Batch 5a (owner rules, 2026-11-21): explainer price Launch $2,500, named; 3–4 weeks | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
@@ -680,7 +680,7 @@
   "/how-long-should-an-explainer-video-be/": [
     {
       "find": "channel then deliver it in 14 days. Packages from $1,500.",
-      "replace": "channel then deliver it in 3 to 4 weeks. Explainer packages from $3,500.",
+      "replace": "channel then deliver it in 3 to 4 weeks. Explainer packages from {{price.launch}}.",
       "note": "Batch 5b (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks; explainer price Launch $2,500, named | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
@@ -717,12 +717,12 @@
     },
     {
       "find": "finished 2D animated video in as little as 14 days. Packages from $1,500.",
-      "replace": "finished 2D animated video in 3 to 4 weeks. Explainer packages from $3,500.",
+      "replace": "finished 2D animated video in 3 to 4 weeks. Explainer packages from {{price.launch}}.",
       "note": "Batch 5b (owner rules, 2026-11-21): no \"14 days\": 3–4 weeks; explainer price Launch $2,500, named | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
       "find": "script development is included in all packages starting at $1,500 for a complete 60-second animated video.",
-      "replace": "script development is included on our Growth and Premium plans, from $4,000 for a complete 60-second animated video, or $3,500 on Launch if you bring your own script.",
+      "replace": "script development is included on our Growth and Premium plans, from {{price.growth}} for a complete 60-second animated video, or {{price.launch}} on Launch if you bring your own script.",
       "note": "Batch 5b (owner rules, 2026-11-21): explainer price Launch $2,500 (one 60-second explainer), named | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
@@ -2573,13 +2573,13 @@
     },
     {
       "find": "Explainer Video Production Company in Chicago | From $2,500",
-      "replace": "Explainer Video Production Company in Chicago | From $3,500",
+      "replace": "Explainer Video Production Company in Chicago | From {{price.launch}}",
       "in": "head",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
       "find": "Explainer Video Production Company in Chicago | From $2,500",
-      "replace": "Explainer Video Production Company in Chicago | From $3,500",
+      "replace": "Explainer Video Production Company in Chicago | From {{price.launch}}",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
@@ -2751,13 +2751,13 @@
   "/saas-explainer-video/": [
     {
       "find": "SaaS Explainer Video Production | Animated Product Demo Videos | Magic Motion Studio",
-      "replace": "SaaS Explainer Video Production | Fixed Price From $3,500",
+      "replace": "SaaS Explainer Video Production | Fixed Price From {{price.launch}}",
       "in": "head",
       "note": "US SEMrush SEO pass 2026-12-09: shortened 84ch truncated title to 57ch with $2,500 CTR hook | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
       "find": "Animated SaaS explainer videos that convert free trials into paying customers. Custom UI animation, product demos, and onboarding videos. Free quote in 24 hours.",
-      "replace": "Custom SaaS explainer videos built to drive demos and trial sign-ups. From $3,500 with your script or $4,000 with ours, delivered in 3 to 4 weeks.",
+      "replace": "Custom SaaS explainer videos built to drive demos and trial sign-ups. From {{price.launch}} with your script or {{price.growth}} with ours, delivered in 3 to 4 weeks.",
       "in": "head",
       "note": "US SEMrush SEO pass 2026-12-09: shortened 161ch description to 139ch | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     }
@@ -2793,13 +2793,13 @@
   "/explainer-video-production-new-york/": [
     {
       "find": "Explainer Video Production Company in New York | From $2,500",
-      "replace": "Explainer Video Production New York (NYC) | From $3,500",
+      "replace": "Explainer Video Production New York (NYC) | From {{price.launch}}",
       "in": "head",
       "note": "US GSC SEO pass 2026-12-09: added NYC alongside New York (319 impr @ Pos 2.8 + 279 NYC impr @ Pos 4.3, 0.33% CTR, 55ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
       "find": "Explainer video production for New York startups and fintech brands. Custom 2D animation with every price published upfront. No quote wall.",
-      "replace": "NYC explainer video production for New York startups, SaaS & fintech brands. Fixed pricing from $3,500, delivered in 3 to 4 weeks. No quote wall.",
+      "replace": "NYC explainer video production for New York startups, SaaS & fintech brands. Fixed pricing from {{price.launch}}, delivered in 3 to 4 weeks. No quote wall.",
       "in": "head",
       "note": "US GSC SEO pass 2026-12-09: added NYC, SaaS, $2,500 & 3 to 4 week delivery to NY description (145ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
@@ -2810,7 +2810,7 @@
     },
     {
       "find": "Explainer Video Production Company in New York | From $2,500",
-      "replace": "Explainer Video Production Company in New York | From $3,500",
+      "replace": "Explainer Video Production Company in New York | From {{price.launch}}",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     },
     {
@@ -2822,7 +2822,7 @@
   "/explainer-video-production/": [
     {
       "find": "Custom animated explainer videos built to convert. 1,000+ videos delivered worldwide. SaaS, startups, enterprise brands. Get a free quote in 24 hours.",
-      "replace": "Custom animated explainer video production for US startups, SaaS & enterprise brands. Fixed pricing from $3,500, 1,000+ delivered in 3 to 4 weeks.",
+      "replace": "Custom animated explainer video production for US startups, SaaS & enterprise brands. Fixed pricing from {{price.launch}}, 1,000+ delivered in 3 to 4 weeks.",
       "in": "head",
       "note": "US GSC SEO pass 2026-12-09: upgraded core pillar description (3,229 impr, 0.12% CTR) with US focus, $2,500 fixed pricing & 3 to 4 weeks (146ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     }

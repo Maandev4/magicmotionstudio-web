@@ -1,7 +1,7 @@
 import Link from "next/link";
 import site from "@/content/site.json";
 import { allWork, standardSmSrc, type Work } from "@/lib/work";
-import { extraLine, lengths, motion, multiPct, perMinute, priceFor, pricing, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
+import { extraLine, planViews as sharedPlanViews, lengths, motion, multiPct, perMinute, priceFor, pricing, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
 import { PRICING_PATH, bestFitLine, heroAnswerHtml, lengthRows, pricingConcerns } from "@/lib/pricingPage";
 import { WRAP } from "@/components/service/sections/ui";
 import { Calculator, PlanCards, type CalcData, type PlanView } from "./PricingClient";
@@ -32,21 +32,7 @@ function Section({ id, tone = "white", eyebrow, title, intro, children }: { id: 
   );
 }
 
-const planViews = (): PlanView[] =>
-  tiers.map((t) => ({
-    id: t.id,
-    name: t.name,
-    subtitle: t.subtitle,
-    pitch: t.pitch,
-    badge: (t as { badge?: string }).badge,
-    price: t.price,
-    upfront: upfront(t.price),
-    revisions: t.revisions,
-    delivery: t.delivery,
-    deliveryNote: (t as { deliveryNote?: string }).deliveryNote,
-    button: t.button,
-    features: pricing.features.map((f) => ({ label: f.label, value: (f as Record<string, string | null>)[t.id] ?? null })),
-  }));
+const planViews = (): PlanView[] => sharedPlanViews() as PlanView[];
 
 const JUMPS = [
   ["plans", "Plans"],
