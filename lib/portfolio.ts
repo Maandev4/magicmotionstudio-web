@@ -4,18 +4,18 @@ import portfolio from "@/content/portfolio.json";
 import type { GridItem } from "@/components/portfolio/WorkGrid";
 
 const FORMAT: Record<string, string> = { explainer: "Explainer", anime: "Anime", "2d": "2D", "3d": "3D", motion: "Motion graphics" };
-const INDUSTRY: Record<string, string> = { saas: "SaaS", education: "Education", gaming: "Gaming", entertainment: "Entertainment", "real-estate": "Real estate", "home-services": "Corporate" };
-const sm = (poster: string) => poster.replace(/-poster\.(webp|jpg)$/, "-poster-sm.webp");
+const INDUSTRY: Record<string, string> = { saas: "SaaS", education: "Education", gaming: "Gaming", entertainment: "Entertainment", "real-estate": "Real estate", "home-services": "Corporate", healthcare: "Healthcare" };
+const sm = (poster: string) => (/\/poster(-part-\d)?\.webp$/.test(poster) ? poster.replace(/\.webp$/, "-sm.webp") : poster.replace(/-poster\.(webp|jpg)$/, "-poster-sm.webp"));
 
 /** Filter chips, in this order, shown only when an item carries them. */
-export const PORTFOLIO_TAGS = ["Explainer", "SaaS", "Education", "Anime", "2D", "3D", "Motion graphics", "Gaming", "Entertainment", "Real estate", "Corporate"];
+export const PORTFOLIO_TAGS = ["Explainer", "SaaS", "Education", "Anime", "2D", "3D", "Motion graphics", "Gaming", "Entertainment", "Real estate", "Corporate", "Healthcare", "Product demo"];
 
 /**
  * Every published video for /animation-portfolio/ (owner 2026-11-19: all case studies and videos, old and new):
  * case studies (link to their page), their extra footage (episodes, animatic), LLC Booster, and portfolio-only clips.
  */
 /** Case studies first, strongest first; the rest follow in file order. */
-const ORDER = ["bitbrawl", "larry-n-leonard", "bitzer-ag", "enter-tech", "homes-by-westbay", "bee-bot", "hyper-episode-2", "dolan-christmas-animation"];
+const ORDER = ["bitbrawl", "larry-n-leonard", "bitzer-ag", "cataract-patient-education", "atrial-fibrillation-explainer", "saas-platform-explainer", "cybersecurity-explainer", "ideaboard-product-demo", "enter-tech", "homes-by-westbay", "bee-bot", "hyper-episode-2", "dolan-christmas-animation"];
 const rank = (slug: string) => (ORDER.indexOf(slug) + 1 || ORDER.length + 1);
 
 export function portfolioItems(): GridItem[] {
@@ -23,7 +23,7 @@ export function portfolioItems(): GridItem[] {
   const footage: GridItem[] = [];
   const items: GridItem[] = [];
   for (const w of works) {
-    const tags = [FORMAT[w.format], INDUSTRY[w.industry]].filter(Boolean);
+    const tags = [FORMAT[w.format], INDUSTRY[w.industry], ...(w.tags.includes("Product demo") ? ["Product demo"] : [])].filter(Boolean);
     items.push({ title: w.title, sub: w.tags.join(" · "), tags, href: w.path, poster: w.video.heroPoster ?? w.video.poster, posterSm: sm(w.video.heroPoster ?? w.video.poster), preview: w.video.preview, youtube: w.video.youtube, alt: `${w.title}: ${w.summary}` });
     for (const g of w.clips ?? [])
       for (const c of g.items) {

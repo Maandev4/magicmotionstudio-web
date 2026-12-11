@@ -64,3 +64,6 @@ shots/
 .next-base/
 .next-*/
 baseline/design-lock/diff-*
+
+# Unapproved case-study media (owner 2026-12-10): never committed, never in public/. Served only by the local preview route.
+/private-media/

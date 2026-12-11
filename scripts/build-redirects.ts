@@ -126,6 +126,7 @@ const manual: Record<string, [string, string]> = {
   "/magicmotionstudio.com/": ["/", "malformed self-domain path → home"],
   "/magicmotionstudio.com/how-long-does-2d-animation-take/": ["/how-long-does-2d-animation-take/", "malformed self-domain path → same post"],
   "/magicmotionstudio.com/how-much-does-anime-animation-cost/": ["/how-much-does-anime-animation-cost/", "malformed self-domain path → same post"],
+  "/google-workspace-security-video/": ["/cybersecurity-explainer-video/", "owner 2026-12-11: case study renamed (Google was not the client)"],
 };
 for (const [src, [to, why]] of Object.entries(manual)) {
   const l = live.get(src) ?? live.get(src.replace(/\/$/, ""));

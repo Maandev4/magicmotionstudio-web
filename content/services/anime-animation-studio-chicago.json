@@ -174,6 +174,11 @@
       "find": "<a href=\"/how-to-get-your-manga-animated/\"> Learn more <svg>",
       "replace": "<a href=\"/how-to-get-your-manga-animated/\"> Read our guide to getting your manga animated <svg>",
       "note": "Lighthouse SEO 2026-11-24 (owner-approved): a generic \"Learn more\" anchor describes nothing to a crawler or a screen reader. Anchor text now names the page it points at; the href and everything else are unchanged."
+    },
+    {
+      "find": "We are the dedicated anime animation studio Chicago creators",
+      "replace": "We are the dedicated <a href=\"/anime-animation-studio/\">anime animation studio</a> Chicago creators",
+      "note": "Owner request 2026-12-11 (internal-linking): in-text link up to the national pillar (US city pages only)"
     }
   ],
   "skip": [

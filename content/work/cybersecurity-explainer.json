@@ -1,0 +1,194 @@
+{
+  "approved": true,
+  "anonymous": false,
+  "notFeatured": true,
+  "layout": "standard",
+  "metrics": [],
+  "credits": [
+    "Magic Motion Studio"
+  ],
+  "slug": "cybersecurity-explainer",
+  "path": "/cybersecurity-explainer-video/",
+  "title": "Cybersecurity explainer for government teams",
+  "summary": "A 104-second explainer for a security software vendor whose product adds end-to-end encryption and zero trust controls to Google Workspace for US government agencies.",
+  "seo": {
+    "title": "Cybersecurity Explainer Video Case Study | Magic Motion",
+    "description": "A 104-second cybersecurity explainer for a security vendor's Google Workspace add-on: encryption, key control and secure sharing, made visual."
+  },
+  "industry": "saas",
+  "format": "motion",
+  "tags": [
+    "Explainer",
+    "Cybersecurity"
+  ],
+  "year": 2026,
+  "duration": "1:44",
+  "source": "PORT2/Videos/V3.mp4",
+  "facts": [
+    "104-second security explainer",
+    "Government buyers"
+  ],
+  "video": {
+    "preview": "",
+    "poster": "",
+    "durationISO": "PT1M44S",
+    "aspect": "16/9"
+  },
+  "services": [
+    "/saas-explainer-video/"
+  ],
+  "related": [
+    "/saas-platform-explainer-video/"
+  ],
+  "row": {
+    "headline": "Encryption you cannot see, made visible.",
+    "story": "A security vendor's Google Workspace add-on for government teams: who can open a shared document, where the keys live, and how fast it deploys.",
+    "stats": [
+      {
+        "value": "1:44",
+        "label": "runtime"
+      },
+      {
+        "value": "B2G",
+        "label": "security software"
+      }
+    ]
+  },
+  "standard": {
+    "mediaKey": "cybersecurity-explainer",
+    "h1": {
+      "lead": "Making invisible data security",
+      "accent": "easy to see"
+    },
+    "eyebrow": "Cybersecurity · Government SaaS",
+    "quickFacts": {
+      "industry": "Cybersecurity software (B2G)",
+      "audience": "IT and security leads at US government agencies that use Google Workspace",
+      "length": "1 min 44 s",
+      "style": "Flat motion graphics with simplified UI",
+      "language": "English",
+      "role": "Motion design, UI animation and sound"
+    },
+    "challenge": [
+      "The client is a security software vendor. Its product works inside Google Workspace and protects what agencies already use every day: documents, sharing links and email. Google was not the client; the video explains a third-party product built for Workspace.",
+      "Almost everything the product does is invisible. Encryption, key management and email signing happen in the background, and a video can't film them. The viewer also has to trust the product within a minute, because the audience is cautious and short on time."
+    ],
+    "approach": [
+      "The video opens with the questions a security lead already asks: who can access cloud data, whether anyone with a link can open a document, whether an email really came from the sender. Each question gets a simple scene, so the risk is clear before the product is named.",
+      "From there, every abstract feature gets a concrete image: a document inside a shield, a key that stays with the agency, an encrypted line between two people, and a short list of what deployment does not need."
+    ],
+    "script": [
+      "The script moves from risk, to the product, to how it works, to how easy it is to roll out. The how-it-works part names three features in a fixed order (key management, live redaction in documents, signed and encrypted email), and each one gets its own scene.",
+      "The closing lines are short and rhythmic (easy to deploy, effortless to manage, secure by design) so the end card reads as one idea."
+    ],
+    "design": [
+      "A white canvas, the product's green and soft line icons keep the look close to Google Workspace without copying it. Simplified UI panels, such as a Docs menu with an encrypted-document option, show where the feature lives without a full screenshot.",
+      "Trust markers, like the FedRAMP High Ready badge the vendor cites, get a full frame of their own, because for this audience they answer the first question before it is asked."
+    ],
+    "finished": [
+      "The final film runs 1 minute 44 seconds in 16:9 with English voiceover. We added English captions for this page."
+    ],
+    "results": [],
+    "films": [
+      {
+        "title": "Cybersecurity explainer for government teams",
+        "file": "film.mp4",
+        "poster": "poster.webp",
+        "duration": "1:44",
+        "durationISO": "PT1M44S",
+        "captions": [
+          {
+            "file": "captions-en.vtt",
+            "lang": "en",
+            "label": "English",
+            "default": true
+          }
+        ],
+        "identifying": true
+      }
+    ],
+    "gallery": [
+      {
+        "file": "frame-sharing-question.webp",
+        "alt": "A shared document between three people with a warning dot over the share button",
+        "caption": "The opening question: who can open a shared document?",
+        "w": 1280,
+        "h": 720
+      },
+      {
+        "file": "frame-protected-doc.webp",
+        "alt": "A green document inside a shield with a government building badge",
+        "caption": "Agency data, protected: the core image of the film.",
+        "w": 1280,
+        "h": 720
+      },
+      {
+        "file": "frame-compliance-badge.webp",
+        "alt": "Shield badge with the caption FedRAMP High Ready, U.S. based solution",
+        "caption": "A trust marker gets its own frame.",
+        "w": 1280,
+        "h": 720
+      },
+      {
+        "file": "frame-encryption.webp",
+        "alt": "Two user avatars joined by an encrypted line with documents moving between them, labelled end-to-end encryption",
+        "caption": "End-to-end encryption shown as a protected line between people.",
+        "w": 1280,
+        "h": 720,
+        "identifying": true
+      },
+      {
+        "file": "frame-key-management.webp",
+        "alt": "Simplified Google Docs menu with an option to create a new encrypted document, labelled key management service",
+        "caption": "Key management shown where users meet it: the new-document menu.",
+        "w": 1280,
+        "h": 720
+      },
+      {
+        "file": "frame-setup.webp",
+        "alt": "Three pills reading no downloads, no end-user plugins and no engineering",
+        "caption": "Deployment, summed up in three lines.",
+        "w": 1280,
+        "h": 720
+      }
+    ],
+    "transcript": {
+      "kind": "transcript",
+      "heading": "Video transcript",
+      "note": "The vendor's name is replaced with [vendor name]. The claims in the narration are the vendor's own.",
+      "parts": [
+        {
+          "paragraphs": [
+            "Is your cloud data truly protected? When working with government data, security isn't optional. It's mission critical.",
+            "Once your data is in the cloud, who can access it? Can anyone with a link view your documents? Can you trust that an email came from who it claims to? Can you collaborate with all your colleagues while restricting sensitive information to only those who require access to it? With [vendor name], you can.",
+            "Secure your agency with the Zero Trust Federal Bundle for Google Workspace, a FedRAMP High Ready, US-based solution built to protect your agency's most sensitive data without limiting collaboration. [vendor name] adds a powerful layer of end-to-end encryption and zero trust security directly into Google Workspace, so only the right people can access the right data, without constraining collaboration.",
+            "Here's how it works. Our key management service enables client-side encryption, keeping your encryption keys in your control, not the cloud provider's. Live redaction for Google Docs lets you encrypt specific content inside a document, allowing multi-level classification in a single document. And our hosted S/MIME encrypts and signs emails, stopping phishing and impersonation at the source.",
+            "No downloads, no end-user plugins, no engineering team required. Deploy across your organization in under five minutes. [vendor name]: easy to deploy, effortless to manage, secure by design. Request your demo today."
+          ]
+        }
+      ]
+    },
+    "links": {
+      "service": {
+        "href": "/saas-explainer-video/",
+        "label": "SaaS explainer videos"
+      },
+      "related": {
+        "href": "/saas-platform-explainer-video/",
+        "label": "Case study: SaaS platform explainer video"
+      },
+      "pricing": {
+        "href": "/explainer-video-pricing/",
+        "label": "Explainer video pricing"
+      }
+    },
+    "anonymize": [],
+    "unknown": [
+      "Client (vendor) name: spoken like \"Quantipi\", the logo looks like \"qanapi\"; spelling unconfirmed",
+      "Year of delivery (file date 2026-09-21)",
+      "Whether we wrote the script",
+      "Upload date and YouTube ID",
+      "Any result or outcome"
+    ]
+  }
+}

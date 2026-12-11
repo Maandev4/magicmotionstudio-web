@@ -1864,3 +1864,24 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - **Other MMS statements**: corporate explainer FAQ ("handed over at no additional fee"), `/animation-video-cost/` (both plans include source files; the "Pro package adds" plan-name edit now matches lower case), `/anime-animation-studio-pricing-breakdown/`, `/how-much-does-anime-animation-cost/`, `/how-to-get-your-manga-animated/`, `/2d-animation-services-in-{adelaide,canberra}/`, `/best-explainer-video-companies-in-australia/` (edits.json: "with every plan").
 - **`/terms/`**: full project source files are included with every project at no additional fee and transferred on final payment.
 - Not changed: buyer advice about other studios (e.g. "confirm whether source files are included or available at an additional fee").
+
+## 2026-12-10: case studies branch (pending owner approval)
+- New standard case studies (content/work/*.json, `layout: "standard"`, `approved: false`): /cataract-patient-education-video/, /atrial-fibrillation-explainer-video/, /saas-platform-explainer-video/, /google-workspace-security-video/, /ideaboard-product-demo-video/. Hidden (404, not in sitemap) until approved.
+- New service page /product-demo-video-production/ (content/services + content/pages).
+- /healthcare-explainer-video/ and /saas-explainer-video/: `caseRows` put the new projects first once approved; current rows unchanged until then.
+- Internal links to /healthcare-explainer-video/ added in /what-is-an-explainer-video/, /2d-animation-vs-3d-animation/, /motion-graphics-vs-animation/ (content/edits.json).
+- 2026-12-11: internal links to /product-demo-video-production/ from /how-to-use-explainer-videos-in-a-sales-funnel/, /what-are-motion-graphics/, /explainer-video-company-in-san-francisco/ (content/edits.json). Verified: an approved case study builds as index, follow with sitemap entry; unapproved stay 404.
+
+## 2026-12-11: internal linking (branch internal-linking, off origin/main)
+- Blog posts with a clear commercial topic get one mid-article callout (lib/linkClusters.ts, components/post/PostCallout.tsx): money page, pricing page where one exists, and one matching published case study, 3 wordings per cluster. No callout on general anime, software comparison or Australian posts. Their sidebar and closing "Related service" now point at the cluster's money page; same-cluster posts lead "Related reading".
+- Live service pages: "Case studies for this service" block, from each case study's own `services` list (published work only).
+- /case-studies/: every published case study now has a card (7 added after the live cards).
+- US city pages: in-text links up to the national pillar on /anime-animation-studio-chicago/, -seattle/, -texas/, /explainer-video-production-austin/, -miami/, -san-francisco/ (content/services edits). No Australian page changed.
+- New audit: `npx tsx scripts/link-audit.mts <base> [--out=f.json] [--compare=before.json]`.
+
+- 2026-12-11: owner approved all five new case studies (cataract, AFib, SaaS platform, cybersecurity/Google Workspace, IdeaBoard). `approved: true`, media published to public/work-assets/.
+
+## 2026-12-11: case studies confirmed live, cybersecurity URL renamed
+- Owner keeps all five case studies approved and live. Owner confirms permission from the AFib client and the doctor shown, and the AFib stock footage licence.
+- Cataract: the published films still carry a faint "Preview" watermark. Owner says a clean master is coming; it will replace part-1/2/3.mp4 and the posters in public/work-assets/cataract-explainer/ at the same URL.
+- /google-workspace-security-video/ renamed to /cybersecurity-explainer-video/ (Google was not the client). 301 from the old URL (content/redirects.json + scripts/build-redirects.ts manual list); links, sitemap, canonical and schema follow the new path.

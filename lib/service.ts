@@ -15,6 +15,8 @@ type Accent = { before: string; accent: string };
 type Card = { title: string; body: string; href?: string; tag?: string; cta?: string };
 export type ServiceData = {
   path: string;
+  /** Page-specific labels for template text that defaults to the explainer wording (product demo page, 2026-12-10). */
+  labels?: { eyebrow?: string; priceLine?: string; schemaName?: string; serviceType?: string; styles?: string };
   pricingCategory: string;
   preselect: string;
   breadcrumb: string;
@@ -132,6 +134,8 @@ export type LiveServiceData = {
   wall: WallTile[];
   /** Shared work rows (from the explainer page's work items), in this order. */
   workRows: string[];
+  /** Standard case studies shown first (lib/work.ts layout "standard"); each may replace one shared row. Hidden until approved. */
+  caseRows?: { work: string; replaces?: string }[];
   /** Show the explainer page's industry tabs and "Explainers for:" links line above the work rows. */
   workTabs?: boolean;
   /** Per-project poster overrides for the work rows (e.g. a business-context frame). */

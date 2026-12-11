@@ -7,6 +7,8 @@
   },
   "scripts": {
     "dev": "next dev",
+    "dev:cases": "CASE_STUDY_PREVIEW=1 LOCAL_NO_AUTH=1 next dev",
+    "case-media": "tsx scripts/case-study-media.ts",
     "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint",

@@ -2,7 +2,7 @@ import Link from "next/link";
 import * as cheerio from "cheerio";
 import type { Doc } from "@/lib/content";
 import { getDoc } from "@/lib/content";
-import { allWork } from "@/lib/work";
+import { allWork, filmOf } from "@/lib/work";
 import { jsonLd, pageSchema } from "@/lib/schema";
 import { quizPricingFor, servicePricing, type ServiceData } from "@/lib/service";
 import site from "@/content/site.json";
@@ -66,8 +66,8 @@ function schema(doc: Doc, d: ServiceData) {
       {
         "@type": "Service",
         "@id": `${url}#service`,
-        name: "Animated Explainer Video Production",
-        serviceType: "Explainer video production",
+        name: d.labels?.schemaName ?? "Animated Explainer Video Production",
+        serviceType: d.labels?.serviceType ?? "Explainer video production",
         url,
         description: d.inShort,
         provider: { "@id": "https://magicmotionstudio.com/#organization" },
@@ -129,7 +129,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         bullets: it.row.bullets ?? (w?.facts ?? []).slice(0, 2),
         poster: it.local ? `${it.local.video.base}-poster.jpg` : w!.video.poster,
         youtube: w?.video.youtube || undefined,
-        preview: it.local ? `${it.local.video.base}.mp4` : w?.video.preview || undefined,
+        preview: it.local ? `${it.local.video.base}.mp4` : w?.video.preview || filmOf(w),
         quote: w?.quote ? { text: w.quote.text, who: w.quote.who } : undefined,
         tag: it.industry ?? w?.industry,
       },
@@ -168,7 +168,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         />
         <div className="relative z-10 mx-auto flex max-w-[1180px] flex-col items-center px-4 text-center sm:px-8">
           <p className="mb-5 font-[family-name:var(--font-display)] text-[17px] font-bold leading-snug text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.5)] lg:text-[18px]">
-            Explainer Video Production Studio
+            {d.labels?.eyebrow ?? "Explainer Video Production Studio"}
           </p>
           <h1
             className="max-w-[1060px] text-white [text-wrap:balance] lg:[text-shadow:0_2px_22px_rgb(13_13_30/0.45)]"
@@ -220,7 +220,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             </VideoLightboxButton>
           </div>
           <p className="mt-4 font-[family-name:var(--font-display)] text-[17px] font-bold text-white [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">
-            Explainers from ${plans[0]?.price.toLocaleString("en-US") ?? "2,500"}
+            {d.labels?.priceLine ?? "Explainers"} from ${plans[0]?.price.toLocaleString("en-US") ?? "2,500"}
           </p>
           <p className="mt-2 flex flex-col items-center text-[17px] text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] sm:block lg:text-[18px]">
             <span className="whitespace-nowrap">
@@ -322,7 +322,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             <H2 h={d.types.h2} className="mt-2" />
           </div>
           <p className="mt-4 max-w-[64ch] text-lg text-muted">{d.types.intro}</p>
-          <Scroller label="Explainer video styles">
+          <Scroller label={d.labels?.styles ?? "Explainer video styles"}>
             {d.types.items.map((t, i) => (
               <li key={t.title} className="flex w-[78vw] max-w-[320px] shrink-0 snap-start flex-col rounded-[20px] border-2 border-line bg-white p-5 sm:w-[300px]">
                 <span className={`self-start rounded-full px-3 py-1 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink ${CHIP[i % 3]}`}>{t.tag}</span>
@@ -349,7 +349,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
           <div id="why" className={ON_INK_H2}>
             <H2 h={d.why.h2} className="mt-2" />
           </div>
-          <dl className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          {d.why.numbers.stats.length > 0 && <dl className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
             {d.why.numbers.stats.map((s) => (
               <div key={s.value} className="flex flex-col rounded-[20px] bg-white/5 p-5 lg:p-6">
                 <dd className="font-[family-name:var(--font-display)] text-[clamp(40px,4.4vw,60px)] font-black leading-none tracking-[-0.03em] text-[var(--color-lemon)]">{s.value}</dd>
@@ -359,7 +359,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
                 </dt>
               </div>
             ))}
-          </dl>
+          </dl>}
           <details className="group/why mt-6">
             <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 font-[family-name:var(--font-display)] font-bold text-[var(--color-lemon)] underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden">
               <span className="group-open/why:hidden">Read more</span>

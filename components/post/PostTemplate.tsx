@@ -10,6 +10,8 @@ import { faqChunkIndex, faqRemainder, postChunks } from "@/lib/postChunks";
 import { enhanceProse } from "@/lib/postProse";
 import { restoreSectionAnchors } from "@/lib/tocAnchors";
 import { relatedDocs } from "@/lib/related";
+import { calloutFor } from "@/lib/linkClusters";
+import { PostCallout } from "@/components/post/PostCallout";
 import { FaqSection } from "@/components/service/sections/FaqSection";
 import { RelatedServices } from "@/components/service/sections/RelatedSection";
 import { SlimClosing } from "@/components/portfolio/SlimClosing";
@@ -96,8 +98,8 @@ const eagerFirst = (h: string) =>
 /** The one related service a post points to (closing link), by topic. */
 function serviceFor(path: string) {
   if (/anime|manga|vtuber|chibi|webtoon/.test(path)) return { href: "/anime-animation-studio/", label: "Anime animation studio", anime: true, category: "explainer" };
-  if (/motion-graphics/.test(path)) return { href: "/motion-graphics-services/", label: "Motion graphics services", anime: false, category: "motion" };
-  if (/3d/.test(path)) return { href: "/3d-animation/", label: "3D animation", anime: false, category: "explainer" };
+  if (/motion-graphics/.test(path)) return { href: "/motion-graphics-services/", label: "Motion graphics studio", anime: false, category: "motion" };
+  if (/3d/.test(path)) return { href: "/3d-animation/", label: "3D animation studio", anime: false, category: "explainer" };
   if (/2d|frame-by-frame|toon-boom|animation-styles/.test(path)) return { href: "/2d-animation-studio/", label: "2D animation studio", anime: false, category: "2d" };
   return { href: "/explainer-video-production/", label: "Explainer video production", anime: false, category: "explainer" };
 }
@@ -119,7 +121,11 @@ export function PostTemplate({ doc }: { doc: Doc }) {
     const set = heroSrcSet(firstTag);
     if (src) preload(src, { as: "image", fetchPriority: "high", ...(set ? { imageSrcSet: set, imageSizes: HERO_SIZES } : {}) });
   }
-  const svc = serviceFor(doc.path);
+  // Hub-and-spoke (2026-12-11): posts with a clear commercial cluster point their sidebar and closing links at that
+  // cluster's money page and get one mid-article callout (lib/linkClusters.ts). Other posts are unchanged.
+  const callout = calloutFor(doc.path);
+  const base = serviceFor(doc.path);
+  const svc = callout ? { ...base, href: callout.service.href, label: callout.service.label } : base;
   const serviceDoc = getDoc(svc.href);
   const priceEducation = ANIME_PRICE_POSTS.includes(doc.path);
   const faqAt = faqChunkIndex(chunks);
@@ -183,7 +189,16 @@ export function PostTemplate({ doc }: { doc: Doc }) {
   ));
   // Every section but the FAQ reads in the article column (some live posts put a guide after their FAQ, e.g. the
   // New York company post's market guide); the FAQ closes the article, full width (owner 2026-12-04).
-  const main = anchored.filter((_, i) => i !== faqAt);
+  const main: React.ReactNode[] = anchored.filter((_, i) => i !== faqAt);
+  if (callout && main.length > 2) {
+    // About a third of the way into the reading text (by words, not sections), never first or last.
+    const lens = chunks.filter((_, i) => i !== faqAt).map((h) => plain(h).length);
+    const total = lens.reduce((x, y) => x + y, 0);
+    let acc = 0;
+    let at = lens.findIndex((l) => (acc += l) >= total * 0.3) + 1;
+    at = Math.min(Math.max(at, 1), main.length - 1);
+    main.splice(at, 0, <PostCallout key="callout" c={callout} />);
+  }
   const after = faqAt < 0 ? [] : [anchored[faqAt]];
   const tocList = (
     <ol className="flex flex-col gap-1">
@@ -198,7 +213,9 @@ export function PostTemplate({ doc }: { doc: Doc }) {
     </ol>
   );
   // Related reading: blog posts only (the city landing pages are WordPress posts too, but not reading).
-  const related = relatedDocs(doc, 12).filter((d) => d.template === "post").slice(0, 4);
+  // Same-cluster posts first (lib/linkClusters.ts), then the usual topical matches.
+  const clusterDocs = (callout?.related ?? []).flatMap((p) => getDoc(p) ?? []).filter((d) => d.template === "post");
+  const related = [...clusterDocs.slice(0, 2), ...relatedDocs(doc, 12).filter((d) => d.template === "post")].filter((d, i, all) => all.findIndex((x) => x.path === d.path) === i).slice(0, 4);
   return (
     <article className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
       <section data-block="added" className="stage stage-glow relative isolate -mt-[84px] overflow-hidden pb-14 pt-[134px] text-center text-white [--gx:50%] [--gy:0%] lg:pb-20 lg:pt-[148px]">

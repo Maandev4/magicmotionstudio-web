@@ -269,6 +269,11 @@
       "find": "Rush timelines are available on request.",
       "replace": "Tell us your deadline on the form and we'll confirm what's possible.",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R1: no rush offer"
+    },
+    {
+      "find": "Every explainer video produced for Austin brands follows",
+      "replace": "Every <a href=\"/explainer-video-production/\">explainer video</a> produced for Austin brands follows",
+      "note": "Owner request 2026-12-11 (internal-linking): in-text link up to the national pillar (US city pages only)"
     }
   ],
   "reviewStats": false,
