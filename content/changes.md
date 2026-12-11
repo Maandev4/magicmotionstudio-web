@@ -1880,3 +1880,8 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - New audit: `npx tsx scripts/link-audit.mts <base> [--out=f.json] [--compare=before.json]`.
 
 - 2026-12-11: owner approved all five new case studies (cataract, AFib, SaaS platform, cybersecurity/Google Workspace, IdeaBoard). `approved: true`, media published to public/work-assets/.
+
+## 2026-12-11: case studies confirmed live, cybersecurity URL renamed
+- Owner keeps all five case studies approved and live. Owner confirms permission from the AFib client and the doctor shown, and the AFib stock footage licence.
+- Cataract: the published films still carry a faint "Preview" watermark. Owner says a clean master is coming; it will replace part-1/2/3.mp4 and the posters in public/work-assets/cataract-explainer/ at the same URL.
+- /google-workspace-security-video/ renamed to /cybersecurity-explainer-video/ (Google was not the client). 301 from the old URL (content/redirects.json + scripts/build-redirects.ts manual list); links, sitemap, canonical and schema follow the new path.

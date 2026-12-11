@@ -341,3 +341,8 @@ The importer must also fail loudly if any page contains betting/casino terms or 
 ## Internal linking (2026-12-11, branch internal-linking)
 - Post clusters and callout copy: `lib/linkClusters.ts` (unlisted posts get no callout). Targets are linked only if they exist in the build (`linkable`), and case studies only via `allWork()`, so unapproved work is never linked.
 - Service pages list case studies whose `services` include the page (`casesForService`). Audit: `npx tsx scripts/link-audit.mts <base>`.
+
+## Deploying (owner rule, 2026-12-11)
+- **Always deploy from `main`.** Production on Hostinger builds from GitHub `main`; never upload a zip from another branch. Flow: feature branch → PR into staging → PR staging → main.
+- **Always purge the CDN cache after every deploy.** Pages are cached at the edge with `s-maxage=31536000`, so without a purge visitors can see old pages. hPanel → Websites → magicmotionstudio.com → Performance → CDN → Flush cache.
+- After the purge, check the changed URLs on the live site with a cache-busting query (`?cb=<timestamp>`).
