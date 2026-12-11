@@ -1878,3 +1878,5 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - /case-studies/: every published case study now has a card (7 added after the live cards).
 - US city pages: in-text links up to the national pillar on /anime-animation-studio-chicago/, -seattle/, -texas/, /explainer-video-production-austin/, -miami/, -san-francisco/ (content/services edits). No Australian page changed.
 - New audit: `npx tsx scripts/link-audit.mts <base> [--out=f.json] [--compare=before.json]`.
+
+- 2026-12-11: owner approved all five new case studies (cataract, AFib, SaaS platform, cybersecurity/Google Workspace, IdeaBoard). `approved: true`, media published to public/work-assets/.
