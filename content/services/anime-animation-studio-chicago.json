@@ -176,8 +176,8 @@
       "note": "Lighthouse SEO 2026-11-24 (owner-approved): a generic \"Learn more\" anchor describes nothing to a crawler or a screen reader. Anchor text now names the page it points at; the href and everything else are unchanged."
     },
     {
-      "find": "Dedicated anime animation studio serving Chicago",
-      "replace": "Dedicated <a href=\"/anime-animation-studio/\">anime animation studio</a> serving Chicago",
+      "find": "Dedicated anime animation studio serving Chicago, Illinois",
+      "replace": "Dedicated <a href=\"/anime-animation-studio/\">anime animation studio</a> serving Chicago, Illinois",
       "note": "Owner request 2026-12-11 (internal-linking): in-text link up to the national pillar (US city pages only)"
     }
   ],
