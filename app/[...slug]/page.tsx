@@ -17,6 +17,15 @@ import { ContactPage } from "@/components/ContactPage";
 import { enrichSchema, jsonLd, pageSchema } from "@/lib/schema";
 import { applyEdits, getLiveService, getService, liveFaq, servicePricing, withOneFaq } from "@/lib/service";
 import pricingData from "@/content/pricing.json";
+import { PRICING_PATH, pricingExtras, pricingSchema } from "@/components/pricing/PricingBlocks";
+import type { ServiceData } from "@/lib/service";
+
+/** AU pages keep their old shared copy until the AU phase (owner 2026-12-12), filled with the explainer USD prices as before. */
+function auShared(shared: ServiceData): ServiceData {
+  const legacy = pricingData.currencies.AUD.shared;
+  const fill = servicePricing("explainer").fill;
+  return { ...shared, trust: { ...shared.trust, summary: fill(legacy.trust.summary) }, pricing: { ...shared.pricing, short: legacy.pricing.short } };
+}
 import { ServiceTemplate } from "@/components/service/ServiceTemplate";
 import { CaseStudiesIndex, PortfolioPage } from "@/components/portfolio/PortfolioPages";
 import { LiveServiceTemplate } from "@/components/service/LiveServiceTemplate";
@@ -82,11 +91,13 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
         city,
       },
     });
-    const liveSchema = faqItems.length > 0 ? withOneFaq(enriched, edited.seo.canonical, faqItems) : enriched;
+    const withFaq = faqItems.length > 0 ? withOneFaq(enriched, edited.seo.canonical, faqItems) : enriched;
+    // Pricing page (owner 2026-12-12): one OfferCatalog for Launch, Growth and Premium from content/pricing.json.
+    const liveSchema = path === PRICING_PATH ? pricingSchema(withFaq, edited.seo.canonical) : withFaq;
     return (
       <>
         {liveSchema && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(liveSchema)} />}
-        <LiveServiceTemplate doc={edited} data={live} shared={getService("/explainer-video-production/")!} />
+        <LiveServiceTemplate doc={edited} data={live} shared={live.currency === "AUD" ? auShared(getService("/explainer-video-production/")!) : getService("/explainer-video-production/")!} extras={path === PRICING_PATH ? pricingExtras() : undefined} />
       </>
     );
   }

@@ -71,7 +71,16 @@
     "homes-by-westbay",
     "bee-bot"
   ],
-  "caseRows": [{"work": "cataract-patient-education", "replaces": "homes-by-westbay"}, {"work": "atrial-fibrillation-explainer", "replaces": "bee-bot"}],
+  "caseRows": [
+    {
+      "work": "cataract-patient-education",
+      "replaces": "homes-by-westbay"
+    },
+    {
+      "work": "atrial-fibrillation-explainer",
+      "replaces": "bee-bot"
+    }
+  ],
   "workTabs": true,
   "workPosters": {
     "bitzer-ag": "/wall/bitzer-720.webp"

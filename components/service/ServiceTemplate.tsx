@@ -1,3 +1,4 @@
+import { pricing, revisionsLine, usd as usdPrice } from "@/lib/pricing";
 import Link from "next/link";
 import * as cheerio from "cheerio";
 import type { Doc } from "@/lib/content";
@@ -19,7 +20,7 @@ import { HomeReviews } from "@/components/reviews/HomeReviews";
 import { ProofBand } from "@/components/home/ProofBand";
 import { type WorkRow } from "@/components/home/WorkRows";
 import { PortfolioSection } from "@/components/service/sections/PortfolioSection";
-import { PricingSection, toPanelPlans } from "@/components/service/sections/PricingSection";
+import { PricingSection } from "@/components/service/sections/PricingSection";
 import { FaqSection } from "@/components/service/sections/FaqSection";
 import { CompareChanges } from "@/components/service/sections/CompareChanges";
 import { RelatedArticles } from "@/components/service/sections/RelatedArticles";
@@ -220,7 +221,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             </VideoLightboxButton>
           </div>
           <p className="mt-4 font-[family-name:var(--font-display)] text-[17px] font-bold text-white [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">
-            {d.labels?.priceLine ?? "Explainers"} from ${plans[0]?.price.toLocaleString("en-US") ?? "2,500"}
+            {d.labels?.priceLine ?? "Explainers"} from {usdPrice(plans[0]?.price ?? pricing.categories.find((c) => c.id === "explainer")!.starter)}
           </p>
           <p className="mt-2 flex flex-col items-center text-[17px] text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] sm:block lg:text-[18px]">
             <span className="whitespace-nowrap">
@@ -269,7 +270,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
         short={d.pricing.short}
         moreHref={d.pricing.more.href}
         textClass="text-muted"
-        plans={toPanelPlans(plans, d.pricing.planTitles)}
+        cards={{ category: d.pricingCategory, srSuffix: "production plan" }}
       />
 
       {/* 8. Process (homepage component, white) */}
@@ -462,7 +463,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
             title="Get my estimate"
             heard={false}
             marks="ink"
-            guarantees={["Full rights to your video", "3 revision rounds", "3–4 weeks, brief to final", "One team, no handoffs"]}
+            guarantees={["Full rights to your video", revisionsLine, "3–4 weeks, brief to final", "One team, no handoffs"]}
           />
         </div>
       </section>

@@ -2,6 +2,35 @@
 
 Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly Standard, tier `starter`) and **Growth** (formerly Pro, tier `pro`); quoted "Before" copy keeps the old names verbatim. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
+## Sitewide · 2026-12-12 (2) · One plan description everywhere, three plan cards on every page · BRANCH pricing-page, not deployed
+
+| Field | Detail |
+|---|---|
+| Owner decision | "Pricing must be identical across the whole website" and "No page may describe a plan differently from the pricing page." Design lock re-baseline approved for this change only. |
+| Three plan cards | Every non-AU service, industry and US city page, and the reference page `/explainer-video-production/`, now shows the pricing page's three cards (`PlanCards` in `components/pricing/PricingClient.tsx`, data from `planViews()` in `lib/pricing.ts`) instead of the Launch/Growth tab panel. Motion graphics shows $3,000 / $3,500 / $5,000. Under lg the cards are one swipeable row with Growth first (the smaller change against the design lock); the pricing page keeps its stacked cards. The Growth note "Need it in about 2 weeks? Premium is $5,500" is gone. AU pages keep the old panel. |
+| Design lock | Re-baselined 2026-12-12 (owner-approved): pricing section on `/explainer-video-production/` = copy and link cards on top, three cards below. 1440 11451 → 12281 px, 390 16167 → 16636 px. Layout and other components unchanged. |
+| Old plan copy | `lib/planWording.ts` rewrites old two-plan wording after the page edits (like the founding year): "both plans" → "all three plans"; "up to 3 revision rounds" → "3 to 5 revision rounds" (Launch sentences keep 3); "two rounds of revisions" (our claims only) → "3 to 5"; the Standard/Pro table on the 7 `/animation-studio-*` pages → Launch / Growth / Premium rows; "recommend Launch or Growth" → all three. Market statements ("two rounds is the professional standard") are not touched. AU pages excluded. |
+| Price tokens | Hand-written prices in `content/edits.json` and live service configs are now `{{price.launch}}`, `{{price.growth}}`, `{{price.premium}}`, `{{price.motionLaunch}}` etc., filled from `content/pricing.json` at load. |
+| Forms and bands | Quote form guarantees, contact page, homepage bento, "The Magic Motion way" list: "3 revision rounds" → "3 to 5 revision rounds" (AU pages keep theirs). |
+| /animation-video-cost/ | Our plan paragraph: "start at $3,500 for character animation, or $3,000 for motion graphics without characters". Title "From $3,000" kept. |
+| Blog hero | `/how-much-does-an-explainer-video-really-cost-in-2026/`: new image `/blog/explainer-video-fixed-price.webp` (same artwork, tag reads "Fixed price", no amount); alt, og:image and schema image updated: "Yellow price tag reading Fixed price above a price range slider". Old file left in place, unreferenced. |
+| Removed | `components/Pricing.tsx`, `components/PlanCards.tsx` (old two-plan cards, unreachable since the pricing page moved to the live template); unused `quiz` blocks in the explainer and product demo configs; `pricing.plans` in the price file. |
+| Social versions (owner 2026-12-12) | Pricing page: "Social versions included on Growth and Premium"; "Included with us, often extra elsewhere: editable source files, 4K master, strategy call. Ad cutdowns and vertical versions come with Growth and Premium." Sitewide, `lib/planWording.ts` (late rules, after page edits) qualifies every "1:1 and 9:16 / social cuts included in every package / every delivery" claim with "on Growth and Premium": 2D studio FAQ and features, NY production FAQ and table, NY company page, Chicago/LA/Miami/SF/SaaS comparison tables and checklists, Austin and SF copy, blogs (explainer examples, 2D, motion graphics, cost 2026 table, video length). Past-project cards that list social cuts are left as they are. |
+| Project manager (owner 2026-12-12) | "Dedicated project manager" removed as a plan feature: the feature row in `content/pricing.json` (cards, comparison, /pricing.md, /llms.txt), the Rush section and the FAQ "Can you deliver faster?" (now "with storyboard and subtitles in 2 languages"), and the Premium row of the /animation-studio-* tables. Market and buyer-advice copy about studios with project managers is unchanged. The check fails the build on any claim that our plans include one. Design lock re-baselined (owner-approved 2026-12-12): cards one line shorter, 1440 −34px, 390 −56px. |
+| Check | `scripts/check-plan-consistency.ts` (postbuild): lists every plan name, price, revision count, delivery time and "source files" mention per URL and fails the build on any mismatch with `content/pricing.json`. AU pages and market ranges are listed but not checked. Report: `.next/plan-mentions.md`, copy in `docs/pricing/plan-mentions.md`. |
+
+## Sitewide · 2026-12-12 · New pricing (owner spec docs/pricing/pricing-page-spec.md + prompt) · BRANCH pricing-page, not deployed
+
+| Field | Detail |
+|---|---|
+| Price file | `content/pricing.json` rewritten: Launch $3,500 (your script), Growth $4,000 (we write it, "Best value"), Premium $5,500 (about 2 weeks), all on 60 s; +$500 per extra 30 s, first 10 s free; upfront saves 10%; 10% off 3+ videos; motion graphics $500 less ($3,000 / $3,500 / $5,000); 2D uses the main plans. Removed: packs ($8,950 / $12,450 / $17,950), the $4,750 subscription, "custom from $8,000". AU pages keep AU$3,950 / AU$7,900 and their old plan copy (`currencies.AUD.plans`, `.shared`) until the AU phase. |
+| Read from the file | `lib/pricing.ts` (+ `lib/pricingPage.ts`, `lib/pricingText.ts`): plan cards, quiz, hero lines, menu badges, quote-form budgets, 404, blog sidebar/closing, schema offers, /pricing.md, /llms.txt. |
+| /explainer-video-pricing/ | Title "Explainer Video Pricing 2027: Honest Rates From $3,500"; meta "Fixed explainer video prices: $3,500 with your script, $4,000 with ours, $5,500 in 2 weeks. Source files on every plan. Save 10% upfront." H1, review text and rating schema unchanged. New: hero answer, best-fit line, jump links, 3 plan cards with Pay 50/50 / upfront toggle (Growth first on mobile), price by length, rush, calculator (GA4 `calculator_used`, `lock_price_click`), what's included, cost per minute, live case studies, concerns, 16 FAQs from the price file, "Who's behind this page" + last updated. Schema: OfferCatalog (3 plans), FAQPage, BreadcrumbList. Dropped as superseded: "Turn viewers into customers", process, "What $2,500 covers", provider tiers, length (approved-diffs rules added). |
+| Titles (price only, keywords kept) | Chicago, NY, SaaS, startup, product demo ("Animated Product Demo Video Agency \| From $3,500"): $2,500 → $3,500. /animation-video-cost/: "Real Prices From $3,000" (lowest plan: motion graphics). |
+| Wording rule | Where the script is mentioned: "from $3,500 with your script, or $4,000 with ours"; elsewhere "from $3,500"; motion graphics "from $3,000". |
+| Contradictions fixed | Anime pricing breakdown: "Unlimited revisions included" list item removed. Chicago/LA/NY tables and NY copy: source files "Included on every plan" (was "Enterprise package"). Miami 2D: "included on every plan". /animation-video-cost/: our plan paragraph rewritten, market "Premium packages" no longer list source files. |
+| Checks | `scripts/check-pro-price.ts` now scans the built pages for Launch, Growth, Premium and motion prices from the price file. |
+
 ## Sitewide · 2026-12-09 · Standalone CRM split & Hostinger build compatibility · SHIPPED
 
 | Field | Detail |
@@ -1885,3 +1914,22 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - Owner keeps all five case studies approved and live. Owner confirms permission from the AFib client and the doctor shown, and the AFib stock footage licence.
 - Cataract: the published films still carry a faint "Preview" watermark. Owner says a clean master is coming; it will replace part-1/2/3.mp4 and the posters in public/work-assets/cataract-explainer/ at the same URL.
 - /google-workspace-security-video/ renamed to /cybersecurity-explainer-video/ (Google was not the client). 301 from the old URL (content/redirects.json + scripts/build-redirects.ts manual list); links, sitemap, canonical and schema follow the new path.
+
+## 2026-12-12: Plan-card section redesign, round 4 (owner brief; design-lock re-baseline pending approval)
+- Shared component (pricing page, /explainer-video-production/, every non-AU page with the three cards): grey panel removed, cards row about 1280px (`WIDE`), intro and link boxes aligned to the card edges, toggle centred.
+- Cards: name, short line, price + "First 60 sec, +$500 per extra 30 sec (pro-rated)", description in a tinted box, tick list without "not included" lines (each card lists everything it includes in short labels, `card` in the pricing.json feature rows), clock + delivery for 60 sec, button at the bottom, equal heights. Tick lists come from `cardTicks()` in lib/pricing.ts.
+- Growth: ink card, white text, 16px taller top and bottom, "Best value" badge on the edge, solid yellow button. All text on it meets WCAG AA (lowest 9.2:1).
+- The two note lines and the custom-quote bar merged into one dark band (`PlanNotes`): +10 seconds free, motion graphics $500 less (link to /motion-graphics-services/), never extra, custom quote.
+- Pricing page: new "Every feature, plan by plan" table in the Included section keeps the full feature list (incl. "full rights", which the card line drops). Included row fixed to "Social cutdowns and aspect ratios: Included with Growth and Premium".
+- check-plan-consistency: retired "Everything in Launch" rule removed (the card now uses that wording correctly).
+
+## 2026-12-12: First plan renamed "Animate Only", strategy call moved to Growth and Premium (owner)
+- The first plan, "Launch", is now **Animate Only** (button "Animate my script"). The name comes from `tiers[0].name` in content/pricing.json; code and the checkers read it from there. AU pages keep "Launch" until the AU phase.
+- The strategy call is no longer in the first plan (pricing.json features row, cards, plan table, FAQ, notes band: "Editable source files and 4K master on every plan. Strategy call, ad cutdowns and vertical versions come with Growth and Premium.").
+- Service-page copy and edits that named the plan were renamed (content/services/*.json, content/edits.json; `find` texts kept). planWording two-plan rules accept both names.
+- check-plan-consistency fails on the old name used as a plan, and on a strategy call claimed for the first plan. check-pro-price reads plan names from pricing.json.
+- Plan cards made compact so the row fits one screen (owner, same day): row 1140px, card padding 28/32px, price 40–46px with the upfront strike-through beside it, tighter list and timeline. Cards 756px tall (Growth 780px), down from 910/942px.
+- Pricing page dark notes band: each note has a proper H3 heading with an icon tile; "Premium styles, longer videos or a series?" is an H3 too (owner, same day).
+- Pricing page jump links redesigned as a "Jump straight to it" panel: 6 numbered tiles (Plans, By length, Rush, Included, Compare, FAQs), each with a short line read from the price file, and "Every plan: editable source files + 4K master". 2 columns on mobile, 3 on tablet, 6 from 1280px.
+- Pricing hero lead rearranged: answer line, three price chips ($3,500 / $4,000 / $5,500 with what each means), then one smaller line with what every plan includes and the industry range. Shared hero design unchanged (owner, same day).
+- 2026-12-12: design lock re-baselined for the plan-card redesign (owner approved).

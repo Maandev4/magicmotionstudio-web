@@ -1,5 +1,5 @@
 {
-  "_note": "Product demo service page (new, 2026-12-10). Same master template as /explainer-video-production/; copy written for this page. Tokens {{standard}}, {{pro}}, {{revisions}} come from content/pricing.json (saas row: Launch 2,500 / Growth 5,000).",
+  "_note": "Product demo service page (new, 2026-12-10). Same master template as /explainer-video-production/; copy written for this page. Tokens {{standard}}, {{pro}}, {{revisions}} come from content/pricing.json (saas row).",
   "path": "/product-demo-video-production/",
   "pricingCategory": "saas",
   "preselect": "Explainer",
@@ -80,7 +80,7 @@
     ],
     "microcopy": "Instant estimate · Fixed quote in 24h · Full rights to your video"
   },
-  "inShort": "Magic Motion Studio makes animated product demo videos for software companies. The Launch plan is {{standard}} for a 60-second video with script, UI design, animation, voiceover, sound design, {{revisions}} and full source files. Growth is {{pro}} for up to 90 seconds and adds 15-second and 30-second cutdowns, 9:16 and 1:1 versions and licensed music. Standard delivery takes 3 to 4 weeks from kickoff.",
+  "inShort": "Magic Motion Studio makes animated product demo videos for software companies. The Animate Only plan is {{standard}} for a 60-second video from your approved script, with UI design, animation, voiceover, sound design, 3 revision rounds per stage and full source files. Growth is {{pro}} with the script written for you and adds 15-second and 30-second cutdowns and 9:16 and 1:1 versions. Premium is {{premium}} for delivery in about 2 weeks. Standard delivery takes about 3 to 4 weeks from kickoff.",
   "featured": {
     "label": "LLC Booster",
     "headline": "A SaaS launch, shown in the product itself.",
@@ -225,22 +225,22 @@
       "before": "Product demo video pricing,",
       "accent": "published"
     },
-    "intro": "Two fixed-price plans. Launch is {{standard}} for a 60-second product demo. Growth is {{pro}} for up to 90 seconds with cutdowns and social versions. Every factor is broken down on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>.",
+    "intro": "Fixed-price plans. Animate Only is {{standard}} for a 60-second product demo from your script. Growth is {{pro}} with the script written for you, plus cutdowns and social versions. Every factor is broken down on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>.",
     "points": [
       "Fixed price agreed before production starts",
       "Script, UI design, animation, voiceover and sound design included",
-      "Full source files on both plans",
+      "Full source files on every plan",
       "Standard delivery in 3–4 weeks"
     ],
     "planTitles": {
-      "Launch": "Launch production plan",
+      "Animate Only": "Animate Only production plan",
       "Growth": "Growth production plan"
     },
     "more": {
       "label": "See the full cost breakdown",
       "href": "/explainer-video-pricing/"
     },
-    "short": "Launch {{standard}} for 60 seconds. Growth {{pro}} for up to 90 seconds. Standard delivery 3–4 weeks."
+    "short": "Animate Only {{standard}} with your script, Growth {{pro}} with ours, both for 60 seconds. Standard delivery about 3–4 weeks."
   },
   "types": {
     "eyebrow": "Who it is for",
@@ -354,7 +354,7 @@
           },
           {
             "title": "Full source files",
-            "body": "The project files are yours on both plans, so the video can be updated when the product changes."
+            "body": "The project files are yours on every plan, so the video can be updated when the product changes."
           }
         ]
       }
@@ -455,7 +455,7 @@
     "items": [
       {
         "q": "How much does an animated product demo video cost?",
-        "a": "Our Launch plan is {{standard}} for a 60-second product demo with script, UI design, animation, voiceover, sound design and full source files. The Growth plan is {{pro}} for up to 90 seconds and adds 15-second and 30-second cutdowns, 9:16 and 1:1 versions and licensed music. See the <a href=\"/explainer-video-pricing/\">pricing page</a> for the full breakdown."
+        "a": "Our Animate Only plan is {{standard}} for a 60-second product demo from your script, with UI design, animation, voiceover, sound design and full source files. The Growth plan is {{pro}} with the script written for you and adds 15-second and 30-second cutdowns and 9:16 and 1:1 versions. Premium is {{premium}} for delivery in about 2 weeks. See the <a href=\"/explainer-video-pricing/\">pricing page</a> for the full breakdown."
       },
       {
         "q": "How long does a product demo video take to make?",
@@ -471,7 +471,7 @@
       },
       {
         "q": "Can we update the video when the product changes?",
-        "a": "Yes. Full source files are included on both plans, and because the UI is animated rather than recorded, changed screens can be updated without re-recording the whole video. Ask us for a quote when you need an update."
+        "a": "Yes. Full source files are included on every plan, and because the UI is animated rather than recorded, changed screens can be updated without re-recording the whole video. Ask us for a quote when you need an update."
       }
     ]
   },
@@ -527,22 +527,6 @@
       "subhead": "Published price, fixed timeline, one team."
     }
   },
-  "quiz": {
-    "standardIncludes": [
-      "16:9 master in HD + 4K",
-      "Script & storyboard",
-      "Professional voiceover",
-      "3 revision rounds per stage",
-      "Full source files"
-    ],
-    "proIncludes": [
-      "Everything in Launch",
-      "9:16 and 1:1 versions",
-      "15s + 30s cutdowns",
-      "Licensed music",
-      "Full source files"
-    ]
-  },
   "band": {
     "text": "Product demos from {{standard}}.",
     "cta": "Get my estimate in 60 seconds"
@@ -553,7 +537,7 @@
       "before": "Every screen made to make",
       "accent": "sense."
     },
-    "summary": "Animated product demo videos from {{standard}}, delivered in 3–4 weeks with script, UI animation, voiceover and sound included.",
+    "summary": "Animated product demo videos from {{standard}} with your script, or {{pro}} with ours, delivered in about 3–4 weeks with UI animation, voiceover and sound included.",
     "stats": [
       {
         "value": "4.9",

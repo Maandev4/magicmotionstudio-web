@@ -21,6 +21,6 @@ function category(path: string) {
 /** Every price published for a page's category. Empty for custom-quote formats. */
 export function publishedPrices(path: string): number[] {
   if (anchorPrice(path) === null) return [];
-  const { starter, ...rest } = category(path);
-  return [starter, ...Object.values(rest).filter((v): v is number => typeof v === "number")];
+  const { starter, pro, premium } = category(path);
+  return [starter, pro, premium];
 }

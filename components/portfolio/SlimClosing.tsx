@@ -1,3 +1,4 @@
+import { revisionsLine } from "@/lib/pricing";
 import site from "@/content/site.json";
 import { QuotePanel } from "@/components/QuotePanel";
 import { WRAP, H2_LIVE as H2 } from "@/components/service/sections/ui";
@@ -26,7 +27,7 @@ export function SlimClosing({ heading, intro, after, needs, preselect }: { headi
             submitLabel="Get my price"
             marks="ink"
             heard={false}
-            guarantees={["Full rights to your video", "3 revision rounds", "3–4 weeks, brief to final", "One team, no handoffs"]}
+            guarantees={["Full rights to your video", revisionsLine, "3–4 weeks, brief to final", "One team, no handoffs"]}
           />
         </div>
       </div>

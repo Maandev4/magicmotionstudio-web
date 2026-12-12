@@ -1,5 +1,6 @@
 "use client";
 
+import { revisionsLine } from "@/lib/pricing";
 import site from "@/content/site.json";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 
@@ -222,7 +223,7 @@ export function WhyBento({ heading }: { heading: React.ReactNode }) {
             ))}
           </ol>
           <p className="mt-4 text-sm text-muted">
-            Up to 3 revision rounds at each stage.
+            {revisionsLine} at each stage, by plan.
           </p>
         </Tile>
 

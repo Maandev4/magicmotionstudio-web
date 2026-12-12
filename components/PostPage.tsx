@@ -1,3 +1,4 @@
+import { pricing, usd as usdPrice } from "@/lib/pricing";
 import Image from "next/image";
 import Link from "next/link";
 import * as cheerio from "cheerio";
@@ -27,7 +28,7 @@ export function PostPage({ doc }: { doc: Doc }) {
   const Cta = () => (
     <aside className="not-prose my-12 rounded-[24px] border border-line bg-yellow-tint p-6 sm:p-8">
       <p className="text-xl font-semibold">{anime ? "Planning an anime project?" : "Need an explainer video?"}</p>
-      <p className="mt-2 text-muted">{anime ? "Tell us your idea and runtime. We reply within 1 business day (US hours)." : "Plans start at $2,500. Fixed price, 3–4 week delivery."}</p>
+      <p className="mt-2 text-muted">{anime ? "Tell us your idea and runtime. We reply within 1 business day (US hours)." : `Plans start at ${usdPrice(pricing.categories.find((c) => c.id === "explainer")!.starter)}. Fixed price, about 3–4 weeks.`}</p>
       <a href="#book" className="mt-4 inline-flex min-h-12 items-center rounded-full bg-ink px-6 font-semibold text-paper">
         {anime ? "Get a custom anime quote" : "Get a price in 24h"}
       </a>

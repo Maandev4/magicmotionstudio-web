@@ -1,5 +1,7 @@
 "use client";
 
+import pricing from "@/content/pricing.json";
+
 import site from "@/content/site.json";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
@@ -14,7 +16,8 @@ const NEEDS = [
   "Not sure",
 ];
 export const HEARD = ["Google search", "ChatGPT / Gemini / AI search", "YouTube", "Referral", "Social media", "Other"];
-const BUDGETS = ["$2,500–5k", "$5k–10k", "$10k–20k", "$20k+"];
+// Budget options from content/pricing.json (owner 2026-12-12).
+const BUDGETS = pricing.budgets;
 
 // Two paths side by side (DESIGN v4 §8): short quote form + inline Calendly.
 // The form posts to /api/contact (integration step 8.2); Calendly's script loads only when asked for.
@@ -61,6 +64,18 @@ export function QuotePanel({
     const on = (e: Event) => setNeed(normNeed(needsKey.split("|"), (e as CustomEvent<string>).detail));
     window.addEventListener("mms:need", on);
     return () => window.removeEventListener("mms:need", on);
+  }, [needsKey]);
+  // The pricing calculator's "Lock this price" (owner 2026-12-12) sends its inputs here: they fill the message and budget.
+  const message = useRef<HTMLTextAreaElement>(null);
+  useEffect(() => {
+    const on = (e: Event) => {
+      const d = (e as CustomEvent<{ message: string; budget?: string }>).detail;
+      if (message.current) message.current.value = d.message;
+      if (d.budget && BUDGETS.includes(d.budget)) setBudget(d.budget);
+      setNeed(normNeed(needsKey.split("|"), "Explainer"));
+    };
+    window.addEventListener("mms:lock", on);
+    return () => window.removeEventListener("mms:lock", on);
   }, [needsKey]);
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">(
     "idle",
@@ -236,6 +251,7 @@ export function QuotePanel({
           <label className="text-sm font-medium text-ink-2">
             Tell us about your project <span className="font-normal text-muted">(optional)</span>
             <textarea
+              ref={message}
               name="message"
               rows={2}
               maxLength={2000}
