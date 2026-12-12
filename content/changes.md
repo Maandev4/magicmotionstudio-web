@@ -1932,3 +1932,4 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - Pricing page dark notes band: each note has a proper H3 heading with an icon tile; "Premium styles, longer videos or a series?" is an H3 too (owner, same day).
 - Pricing page jump links redesigned as a "Jump straight to it" panel: 6 numbered tiles (Plans, By length, Rush, Included, Compare, FAQs), each with a short line read from the price file, and "Every plan: editable source files + 4K master". 2 columns on mobile, 3 on tablet, 6 from 1280px.
 - Pricing hero lead rearranged: answer line, three price chips ($3,500 / $4,000 / $5,500 with what each means), then one smaller line with what every plan includes and the industry range. Shared hero design unchanged (owner, same day).
+- 2026-12-12: design lock re-baselined for the plan-card redesign (owner approved).
