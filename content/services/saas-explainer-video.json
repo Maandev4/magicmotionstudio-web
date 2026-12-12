@@ -118,7 +118,14 @@
     "homes-by-westbay",
     "bee-bot"
   ],
-  "caseRows": [{"work": "saas-platform-explainer"}, {"work": "cybersecurity-explainer"}],
+  "caseRows": [
+    {
+      "work": "saas-platform-explainer"
+    },
+    {
+      "work": "cybersecurity-explainer"
+    }
+  ],
   "workTabs": true,
   "workPosters": {
     "bitzer-ag": "/wall/bitzer-720.webp"
@@ -287,7 +294,7 @@
     },
     {
       "find": "Final MP4 files delivered in every format: 16:9 for homepage and YouTube, 1:1 for LinkedIn, 9:16 for Instagram and TikTok. Subtitled versions and full source files included.",
-      "replace": "Final MP4 files delivered: 16:9 for homepage and YouTube, plus 1:1 for LinkedIn and 9:16 for Instagram and TikTok on the Growth plan. Subtitled versions and full source files included on both the Launch and Growth plans.",
+      "replace": "Final MP4 files delivered: 16:9 for homepage and YouTube, plus 1:1 for LinkedIn and 9:16 for Instagram and TikTok on the Growth plan. Subtitled versions and full source files included on every plan.",
       "note": "Social cuts Growth only; source files on request for a fee"
     },
     {

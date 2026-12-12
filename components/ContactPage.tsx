@@ -1,3 +1,4 @@
+import { revisionsLine } from "@/lib/pricing";
 import * as cheerio from "cheerio";
 import Link from "next/link";
 import { CalendarDays, Clock, Mail, MapPin } from "lucide-react";
@@ -151,7 +152,7 @@ export function ContactPage({ doc }: { doc: Doc }) {
               noCalendar
               guarantees={[
                 "Full rights to your video",
-                "3 revision rounds",
+                revisionsLine,
                 "3–4 weeks, brief to final",
                 "One team, no handoffs",
               ]}

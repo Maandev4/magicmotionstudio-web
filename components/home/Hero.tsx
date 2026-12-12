@@ -1,3 +1,4 @@
+import { pricing, usd as usdPrice } from "@/lib/pricing";
 import { PrimaryCta } from "@/components/Button";
 import site from "@/content/site.json";
 import { LivingWall, type WallTile } from "@/components/home/LivingWall";
@@ -96,7 +97,7 @@ export function Hero({ reel, reelTitle }: { reel?: string; reelTitle?: string })
             </ReelButton>
           )}
         </div>
-        <p className="mt-4 font-[family-name:var(--font-display)] text-[17px] font-bold text-white [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">Explainers from $2,500</p>
+        <p className="mt-4 font-[family-name:var(--font-display)] text-[17px] font-bold text-white [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">Explainers from {usdPrice(pricing.categories.find((c) => c.id === "explainer")!.starter)}</p>
         {/* Two centred lines on phones, one line with the separator from 640px up: "Delivered in 3-4 weeks" never
             breaks, and the "·" is never left at the end of a line (owner, 2026-11-24). */}
         <p className="mt-2 flex flex-col items-center text-[17px] text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] sm:block lg:text-[18px]">

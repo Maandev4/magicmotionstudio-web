@@ -6,6 +6,9 @@ import { existsSync, readFileSync } from "node:fs";
 import { founding } from "@/lib/founding";
 import { join } from "node:path";
 import pricing from "@/content/pricing.json";
+import { pricingFaq } from "@/lib/pricingPage";
+import { fillPrices, planViews } from "@/lib/pricing";
+import { isAuPage, planWording, planWordingDeep } from "@/lib/planWording";
 import { parseFaq } from "@/lib/liveSections";
 import { headingSpace } from "@/lib/content";
 import { autoLayout } from "@/lib/serviceLayout";
@@ -46,7 +49,6 @@ export type ServiceData = {
   reviews: { h2: Accent; videos: { youtube: string; title: string }[] };
   band: { text: string; cta: string };
   compare: { eyebrow: string; h2: Accent; before: { title: string; subhead: string; items: string[] }; after: { title: string; subhead: string; items: string[] } };
-  quiz: { standardIncludes: string[]; proIncludes: string[] };
   faq: { eyebrow: string; h2: Accent; introHtml: string; top: number[]; items: { q: string; a: string }[] };
   articles: string[];
   book: { eyebrow: string; h2: Accent; sub: string; stats: string[] };
@@ -71,18 +73,38 @@ export function localiseMoney(category: string, currency: Currency) {
   return (t: string) => t.split(usd(base.starter)).join(local.money(local.starter)).split(usd(base.pro)).join(local.money(local.pro));
 }
 
+type PlanDef = { name: string; category: string; tier: string; featured?: boolean; badge?: string; who: string; headline: string; summary: string; includes: string[]; note?: string };
+/** AU pages keep their old plan copy and revision line until the AU phase (owner 2026-12-12); see currencies.AUD in pricing.json. */
+const localCopy = (currency: Currency) => (currency ? (currencies[currency] as unknown as { plans?: PlanDef[]; revisions?: string }) : undefined);
+
 /** Prices, plan names and revision policy for a service, all from content/pricing.json. */
 export function servicePricing(category: string, currency?: Currency) {
   const local = pricesIn(category, currency);
   const base = pricing.categories.find((c) => c.id === category)!;
   const cat = local ? { ...base, starter: local.starter, pro: local.pro } : base;
   const money = local ? local.money : usd;
-  const plans = (pricing.plans as { name: string; category: string; tier: string; featured?: boolean; badge?: string; who: string; headline: string; summary: string; includes: string[]; note?: string }[])
-    // Categories without their own plan definitions (e.g. "saas") use the explainer Launch/Growth plans, priced from their row.
-    .filter((p) => p.category === (pricing.plans.some((x) => x.category === category) ? category : "explainer"))
-    .map((p) => ({ ...p, price: p.tier === "pro" ? cat.pro : cat.starter }));
-  const tokens: Record<string, string> = { standard: money(cat.starter), pro: money(cat.pro), revisions: pricing.revisions };
+  const copy = local ? localCopy(currency) : undefined;
+  const tokens: Record<string, string> = { standard: money(cat.starter), pro: money(cat.pro), premium: money(base.premium), revisions: copy?.revisions ?? pricing.revisions };
   const fill = (s: string) => s.replace(/\{\{(\w+)\}\}/g, (m, k: string) => tokens[k] ?? m);
+  // USD pages: the three plans exactly as /explainer-video-pricing/ shows them (lib/pricing.ts planViews, owner 2026-12-12).
+  // AU pages keep their old Launch/Growth copy (currencies.AUD.plans) until the AU phase.
+  const plans = copy?.plans
+    ? copy.plans
+        .filter((p) => p.category === (copy.plans!.some((x) => x.category === category) ? category : "explainer"))
+        .map((p) => ({ ...p, note: p.note ? fill(p.note) : undefined, price: p.tier === "pro" ? cat.pro : cat.starter }))
+    : planViews(category).map((v) => ({
+        name: v.name,
+        category,
+        tier: v.id === "launch" ? "starter" : v.id === "growth" ? "pro" : "premium",
+        featured: Boolean(v.badge),
+        badge: v.badge,
+        who: v.subtitle,
+        headline: v.pitch,
+        summary: v.pitch,
+        includes: v.features.filter((f) => f.value).map((f) => f.label),
+        note: undefined as string | undefined,
+        price: v.price,
+      }));
   return { plans, fill, usd: money };
 }
 
@@ -93,7 +115,9 @@ export function quizPricingFor(category: string, currency?: Currency) {
   return {
     symbol: local && currency ? currencies[currency].symbol : "$",
     categories: local ? pricing.categories.map((c) => (c.id === category ? { ...c, starter: local.starter, pro: local.pro } : c)) : pricing.categories,
-    revisions: pricing.revisions,
+    revisions: (local ? localCopy(currency)?.revisions : undefined) ?? pricing.revisions,
+    legacy: !!local,
+    extra: pricing.extraLength,
     standardIncludes: plans.find((p) => p.tier === "starter")?.includes ?? [],
     proIncludes: plans.find((p) => p.tier === "pro")?.includes ?? [],
     standardNote: plans.find((p) => p.tier === "starter")?.note,
@@ -107,6 +131,10 @@ const slugOf = (path: string) => path.split("/").filter(Boolean).join("/");
 /** Per-page data for the service master template, or null when a page has not been moved to it yet. */
 /** Live-content variant: layout from the template, every word from the live page (content/pages). */
 export type LiveServiceData = {
+  /** "pricing": FAQ items come from lib/pricingPage.ts (prices from content/pricing.json), not the live accordion. */
+  faqSource?: "pricing";
+  /** Order keys whose blocks the page passes in itself (LiveServiceTemplate `extras`). */
+  extraBlocks?: string[];
   /** Trust band stats for this page, when the shared four do not fit (anime is quoted, so it has no week stat). */
   trustStats?: { value: string; label: string; count?: boolean }[];
   /** Drop the live lines above the closing form where they only repeat it (owner 2026-11-25, anime page). */
@@ -212,6 +240,8 @@ export function liveFaq(doc: { sections: { html: string }[]; schemaLive: unknown
   // Pages with no live FAQ section (about us) set faq: -1 and never place "faq" in the order.
   if (data.sections.faq < 0) return { head: undefined, items: [] as { q: string; a: string }[] };
   const live = parseFaq(doc.sections[data.sections.faq].html);
+  // The pricing page's questions and answers are built from content/pricing.json (owner 2026-12-12); the live heading stays.
+  if (data.faqSource === "pricing") return { head: live.head, items: pricingFaq() };
   const drop = new Set((data.faqMerge ?? []).map(([, d]) => normQ(d)));
   const seen = new Set(live.items.map((x) => normQ(x.q)));
   const fromSchema = data.faqFromSchema
@@ -275,7 +305,10 @@ export function applyEdits<T extends { sections: { html: string }[]; schemaLive:
     );
   const walk = (n: unknown): unknown =>
     typeof n === "string" ? run(n) : Array.isArray(n) ? n.map(walk) : n && typeof n === "object" ? Object.fromEntries(Object.entries(n).map(([k, v]) => [k, walk(v)])) : n;
-  const out = { ...doc, sections: doc.sections.map((x) => ({ ...x, html: run(x.html) })), schemaLive: walk(doc.schemaLive) };
+  // Plan wording (lib/planWording.ts) again after the page's own edits, which may bring old plan copy back in.
+  const path = (doc as { path?: string }).path;
+  const words = (t: string) => (path && isAuPage(path) ? t : planWording(t));
+  const out = { ...doc, sections: doc.sections.map((x) => ({ ...x, html: words(run(x.html)) })), schemaLive: path && isAuPage(path) ? walk(doc.schemaLive) : planWordingDeep(walk(doc.schemaLive)) };
   const stale = edits.filter((e) => !hits.has(e.find));
   if (stale.length) throw new Error(`Live edits no longer match: ${stale.map((e) => e.find.slice(0, 60)).join(" | ")}`);
   return out;
@@ -288,7 +321,8 @@ export function applyEdits<T extends { sections: { html: string }[]; schemaLive:
 export function getLiveService(path: string, sections?: { html: string }[]): LiveServiceData | null {
   const file = join(process.cwd(), "content/services", `${slugOf(path)}.json`);
   if (!existsSync(file)) return null;
-  const raw = JSON.parse(founding(readFileSync(file, "utf8")));
+  const text = fillPrices(founding(readFileSync(file, "utf8")));
+  const raw = JSON.parse(isAuPage(path) ? text : planWording(text, false));
   if (raw.variant !== "live") return null;
   if (!sections) return raw as LiveServiceData;
   const auto = autoLayout(sections);
@@ -303,7 +337,7 @@ export function getLiveService(path: string, sections?: { html: string }[]): Liv
     if (lost.length) throw new Error(`${path}: live sections missing from the config order: ${lost.join(", ")}`);
     // A live process section must be placed too: it is not a block, so the check above cannot see it (step 6 pilot).
     if (out.sections.process >= 0 && !out.order.includes("process")) throw new Error(`${path}: live process section (s${out.sections.process}) missing from the config order`);
-    const known = new Set(["hero", "trust", "work", "pricing", "process", "faq", "reviews", "auLine", "changes", "band", ...Object.keys(out.blocks)]);
+    const known = new Set(["hero", "trust", "work", "pricing", "process", "faq", "reviews", "auLine", "changes", "band", ...((raw.extraBlocks as string[] | undefined) ?? []), ...Object.keys(out.blocks)]);
     const stale = out.order.filter((k) => !known.has(k));
     if (stale.length) throw new Error(`${path}: config order names sections that no longer exist: ${stale.join(", ")}`);
   }
@@ -316,5 +350,5 @@ export function getService(path: string): ServiceData | null {
   const raw = JSON.parse(founding(readFileSync(file, "utf8"))) as ServiceData;
   if ((raw as unknown as { variant?: string }).variant === "live") return null;
   const { fill } = servicePricing(raw.pricingCategory);
-  return JSON.parse(fill(JSON.stringify(raw))) as ServiceData;
+  return JSON.parse(planWording(fillPrices(fill(JSON.stringify(raw))))) as ServiceData;
 }

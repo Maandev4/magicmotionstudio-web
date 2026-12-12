@@ -170,12 +170,12 @@
     },
     {
       "find": "The Starter package includes",
-      "replace": "The Launch plan includes",
+      "replace": "The Animate Only plan includes",
       "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
     },
     {
       "find": "Starter and Pro packages",
-      "replace": "Launch and Growth plans",
+      "replace": "Animate Only and Growth plans",
       "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
     },
     {
@@ -187,6 +187,11 @@
       "find": "<li>Two revision rounds</li>",
       "replace": "<li>Up to 3 revision rounds per stage</li>",
       "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "Animate Only and Growth plans</a> cover the first two tiers above. The Animate Only plan includes script, storyboard, animation, voiceover, and sound. Both include full source files; the Growth plan adds custom character design and additional revision rounds. Both are fixed-price with no hidden extras.",
+      "replace": "Animate Only, Growth and Premium plans</a> start at {{price.launch}} for character animation, or {{price.motionLaunch}} for motion graphics without characters. Animate Only turns your approved script into a finished video with storyboard, animation, voiceover and sound; Growth ({{price.growth}}) adds the script, ad cutdowns and square and vertical versions; Premium ({{price.premium}}) delivers in about 2 weeks. Every plan includes full source files and a fixed price with no hidden extras.",
+      "note": "Owner 2026-12-12 (new pricing): three plans, Launch is your script, source files on every plan (applies after the 2026-11-23 renames above)"
     }
   ],
   "videosAsRows": true,

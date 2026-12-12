@@ -1,5 +1,9 @@
 "use client";
 
+import pricing from "@/content/pricing.json";
+
+const from = (id: string) => `From $${pricing.categories.find((c) => c.id === id)!.starter.toLocaleString("en-US")}`;
+
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, Calendar, ChevronDown, Sparkles, X, Menu } from "lucide-react";
@@ -12,9 +16,9 @@ const DRAWER_GROUPS: Group[] = [
   {
     title: "Services",
     links: [
-      { label: "Explainer videos", href: "/explainer-video-production/", badge: "From $2,500" },
-      { label: "2D animation", href: "/2d-animation-studio/", badge: "From $2,999" },
-      { label: "Motion graphics", href: "/motion-graphics-services/", badge: "From $2,500" },
+      { label: "Explainer videos", href: "/explainer-video-production/", badge: from("explainer") },
+      { label: "2D animation", href: "/2d-animation-studio/", badge: from("2d") },
+      { label: "Motion graphics", href: "/motion-graphics-services/", badge: from("motion") },
       { label: "Anime animation", href: "/anime-animation-studio/", badge: "Custom" },
       { label: "3D animation", href: "/3d-animation/", badge: "Custom" },
       { label: "Published pricing", href: "/explainer-video-pricing/" },

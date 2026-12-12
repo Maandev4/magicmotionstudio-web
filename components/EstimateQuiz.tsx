@@ -9,8 +9,12 @@ import { track } from "@/lib/track";
 export type QuizPricing = {
   /** Currency symbol for the published prices ("$" unless the page sets another currency). */
   symbol?: string;
-  categories: { id: string; starter: number; pro: number }[];
+  categories: { id: string; starter: number; pro: number; premium?: number }[];
   revisions: string;
+  /** AU pages keep the old quiz (Launch 60s / Growth 90s) until the AU phase (owner 2026-12-12). */
+  legacy?: boolean;
+  /** Extra length rule from pricing.json: +price per perSeconds over 60, first freeSeconds free. */
+  extra?: { perSeconds: number; price: number; freeSeconds: number };
   standardIncludes: string[];
   proIncludes: string[];
   standardNote?: string;
@@ -25,11 +29,18 @@ const NEEDS = [
   { label: "Not sure", category: "explainer" },
 ] as const;
 
-const LENGTHS = [
+const LEGACY_LENGTHS = [
   { value: "60s", label: "60s · Launch" },
   { value: "90s", label: "90s · Growth" },
   { value: "30s", label: "30s" },
   { value: "Not sure", label: "Not sure" },
+] as const;
+// Every plan is priced on 60 seconds (owner 2026-12-12); shorter videos cost the same as 60 seconds.
+const LENGTHS = [
+  { value: "60s", label: "Up to 60s", seconds: 60 },
+  { value: "90s", label: "90s", seconds: 90 },
+  { value: "2 min", label: "2 min", seconds: 120 },
+  { value: "Not sure", label: "Not sure", seconds: 60 },
 ] as const;
 
 const OPEN_EVENT = "mms:estimate";
@@ -110,17 +121,35 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
   const cat =
     pricing.categories.find((c) => c.id === (NEEDS.find((n) => n.label === need)?.category ?? "explainer")) ??
     pricing.categories[0];
-  const pro = length === "90s";
+  const legacy = !!pricing.legacy;
+  const pro = legacy && length === "90s";
   const unsure = need === "Not sure" || length === "Not sure";
   const sym = pricing.symbol ?? "$";
-  const priceLabel = unsure
-    ? `${money(cat.starter, sym)}–${money(cat.pro, sym)}`
-    : pro
-      ? money(cat.pro, sym)
-      : money(cat.starter, sym);
-  const tierLabel = unsure ? "Estimated range" : pro ? "Growth plan · fixed price" : "Launch plan · fixed price";
+  // New plans: Launch (your script) and Growth (our script) at the chosen length, +$500 per extra 30 seconds.
+  const secs = LENGTHS.find((l) => l.value === length)?.seconds ?? 60;
+  const x = pricing.extra;
+  const add = !x || secs - 60 <= x.freeSeconds ? 0 : Math.round(((secs - 60) / x.perSeconds) * x.price);
+  const priceLabel = legacy
+    ? unsure
+      ? `${money(cat.starter, sym)}–${money(cat.pro, sym)}`
+      : pro
+        ? money(cat.pro, sym)
+        : money(cat.starter, sym)
+    : unsure
+      ? `${money(cat.starter, sym)}–${money(cat.premium ?? cat.pro, sym)}`
+      : money(cat.starter + add, sym);
+  const tierLabel = legacy
+    ? unsure
+      ? "Estimated range"
+      : pro
+        ? "Growth plan · fixed price"
+        : "Launch plan · fixed price"
+    : unsure
+      ? "Estimated range"
+      : `with your script, or ${money(cat.pro + add, sym)} with ours`;
+  const delivery = legacy ? "3–4 week delivery" : "About 3 weeks";
   const bullets = pro ? pricing.proIncludes : pricing.standardIncludes;
-  const note = pro ? pricing.proNote : pricing.standardNote;
+  const note = legacy ? (pro ? pricing.proNote : pricing.standardNote) : undefined;
 
   const send = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -245,7 +274,7 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
                   <span className="ml-2 text-[13px] font-semibold text-white/75">{tierLabel}</span>
                 </div>
                 <span className="rounded-full bg-white/10 px-2.5 py-1 font-[family-name:var(--font-display)] text-[11px] font-bold text-white/90">
-                  3–4 week delivery
+                  {delivery}
                 </span>
               </div>
               <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1.5 text-[12.5px] text-white/80">
@@ -285,7 +314,7 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
                   Length
                 </p>
                 <div role="group" aria-label="Video length" className="mt-1.5 flex flex-wrap gap-1.5">
-                  {LENGTHS.map((l) => (
+                  {(legacy ? LEGACY_LENGTHS : LENGTHS).map((l) => (
                     <button
                       key={l.value}
                       type="button"

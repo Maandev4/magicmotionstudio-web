@@ -1,3 +1,4 @@
+import { pricing, usd as usdPrice } from "@/lib/pricing";
 import { EstimateButton } from "@/components/EstimateQuiz";
 import { LivingWall, type WallTile as LivingTile } from "@/components/home/LivingWall";
 import { ReelButton } from "@/components/home/ReelButton";
@@ -110,7 +111,7 @@ export function LiveHero({
           </div>
           {!custom && (
             <p data-block="added" className="mt-4 font-[family-name:var(--font-display)] text-[17px] font-bold text-white [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">
-              {priceLine ?? "Explainers from $2,500"}
+              {priceLine ?? `Explainers from ${usdPrice(pricing.categories.find((c) => c.id === "explainer")!.starter)}`}
             </p>
           )}
           <p data-block="added" className="mt-2 flex flex-col items-center text-[17px] text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] sm:block lg:text-[18px]">

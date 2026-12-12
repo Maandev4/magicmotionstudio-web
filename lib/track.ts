@@ -2,7 +2,7 @@
 // gtag.js finishes lazyOnload are replayed cleanly once Google Tag initializes.
 type Params = Record<string, string | number | undefined>;
 
-export function track(event: "video_play" | "cta_click" | "form_start" | "form_step" | "generate_lead", params: Params = {}) {
+export function track(event: "video_play" | "cta_click" | "form_start" | "form_step" | "generate_lead" | "calculator_used" | "lock_price_click", params: Params = {}) {
   if (typeof window === "undefined") return;
   const w = window as unknown as { dataLayer?: unknown[]; gtag?: (...args: unknown[]) => void };
   if (typeof w.gtag !== "function") {

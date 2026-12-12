@@ -1,3 +1,4 @@
+import { revisionsLine } from "@/lib/pricing";
 import Link from "next/link";
 import { getHome } from "@/lib/home";
 import { toMetadata } from "@/lib/seo";
@@ -215,7 +216,7 @@ export default function Home() {
           <p className="mx-auto mt-4 max-w-[60ch] text-center text-[17px] text-on-stage-muted">
             {copy.book.sub}
           </p>
-          <QuotePanel calendly={site.calendly} proof needs={["Explainer", "Anime", "2D animation", "Not sure"]} submitLabel="Get my price" marks="ink" heard={false} guarantees={["Full rights to your video", "3 revision rounds", "3–4 weeks, brief to final", "One team, no handoffs"]} />
+          <QuotePanel calendly={site.calendly} proof needs={["Explainer", "Anime", "2D animation", "Not sure"]} submitLabel="Get my price" marks="ink" heard={false} guarantees={["Full rights to your video", revisionsLine, "3–4 weeks, brief to final", "One team, no handoffs"]} />
         </div>
       </section>
 

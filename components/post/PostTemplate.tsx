@@ -1,3 +1,4 @@
+import { pricing, usd as usdPrice } from "@/lib/pricing";
 import { join } from "node:path";
 import { preload } from "react-dom";
 import type { Doc } from "@/lib/content";
@@ -269,7 +270,7 @@ export function PostTemplate({ doc }: { doc: Doc }) {
                     ? "Frame-by-frame anime trailers, PVs & pilots. Fixed quote in 24h."
                     : svc.href === "/3d-animation/"
                       ? "3D product demos, character reels & visualization. Custom quote in 24h."
-                      : "Explainers from $2,500. Delivered in 3–4 weeks. ★ 4.9 Google."}
+                      : `Explainers from ${usdPrice(pricing.categories.find((c) => c.id === "explainer")!.starter)}. Delivered in about 3–4 weeks. ★ 4.9 Google.`}
                 </p>
                 <a
                   href="#book"
@@ -306,7 +307,7 @@ export function PostTemplate({ doc }: { doc: Doc }) {
               </>
             )
           }
-          intro={svc.anime ? "Tell us your idea and runtime. We reply within 1 business day (US hours)." : "Explainer videos from $2,500. Fixed price, 3–4 week delivery."}
+          intro={svc.anime ? "Tell us your idea and runtime. We reply within 1 business day (US hours)." : `Explainer videos from ${usdPrice(pricing.categories.find((c) => c.id === "explainer")!.starter)}. Fixed price, about 3–4 weeks.`}
           after={
             serviceDoc && (
               <p className="mt-4 text-[17px] text-white/80">
