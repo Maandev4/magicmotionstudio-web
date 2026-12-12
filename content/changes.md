@@ -1914,3 +1914,11 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - Owner keeps all five case studies approved and live. Owner confirms permission from the AFib client and the doctor shown, and the AFib stock footage licence.
 - Cataract: the published films still carry a faint "Preview" watermark. Owner says a clean master is coming; it will replace part-1/2/3.mp4 and the posters in public/work-assets/cataract-explainer/ at the same URL.
 - /google-workspace-security-video/ renamed to /cybersecurity-explainer-video/ (Google was not the client). 301 from the old URL (content/redirects.json + scripts/build-redirects.ts manual list); links, sitemap, canonical and schema follow the new path.
+
+## 2026-12-12: Plan-card section redesign, round 4 (owner brief; design-lock re-baseline pending approval)
+- Shared component (pricing page, /explainer-video-production/, every non-AU page with the three cards): grey panel removed, cards row about 1280px (`WIDE`), intro and link boxes aligned to the card edges, toggle centred.
+- Cards: name, short line, price + "First 60 sec, +$500 per extra 30 sec (pro-rated)", description in a tinted box, tick list without "not included" lines (Launch full list; Growth/Premium "Everything in X, plus:"), clock + delivery for 60 sec, button at the bottom, equal heights. Tick lists come from `cardTicks()` in lib/pricing.ts.
+- Growth: ink card, white text, 16px taller top and bottom, "Best value" badge on the edge, solid yellow button. All text on it meets WCAG AA (lowest 9.2:1).
+- The two note lines and the custom-quote bar merged into one dark band (`PlanNotes`): +10 seconds free, motion graphics $500 less (link to /motion-graphics-services/), never extra, custom quote.
+- Pricing page: new "Every feature, plan by plan" table in the Included section keeps the full feature list (incl. "full rights", which the card line drops). Included row fixed to "Social cutdowns and aspect ratios: Included with Growth and Premium".
+- check-plan-consistency: retired "Everything in Launch" rule removed (the card now uses that wording correctly).

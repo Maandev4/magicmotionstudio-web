@@ -4,7 +4,7 @@ import pricingData from "@/content/pricing.json";
 import { PricingPanel, type PanelPlan } from "@/components/service/PricingPanel";
 import { PlanCards, type PlanView } from "@/components/pricing/PricingClient";
 import { planPriceLine, planViews, upfrontPct } from "@/lib/pricing";
-import { WRAP, usd } from "./ui";
+import { WIDE, WRAP, usd } from "./ui";
 
 /** Launch/Growth plans from pricing.json → plan-card rows (headline first, "Everything in Launch" last on Growth). */
 export function toPanelPlans(plans: { name: string; tier: string; badge?: string; price: number; who: string; headline: string; includes: string[]; note?: string }[], titles: Record<string, string> = {}, currency?: "AUD"): PanelPlan[] {
@@ -91,30 +91,29 @@ export function PricingSection({
     </ul>
   );
   if (cards) {
+    // Owner redesign 2026-12-12: no grey panel; a 1280px row on the page background. Intro left and link cards right
+    // share the cards' outer edges.
     return (
       <section aria-labelledby={labelledBy} aria-label={labelledBy ? undefined : "Pricing"} data-block={added ? "added" : undefined} className="bg-white">
-        <div className={`${WRAP} py-10 lg:py-14`}>
-          <div className="rounded-[32px] bg-panel p-6 sm:p-10 lg:p-14">
-            <div className="grid items-end gap-6 lg:grid-cols-2 lg:gap-12">
-              <div className="flex flex-col">
-                <p className="self-start rounded-full border-2 border-line-3 bg-white px-4 py-1.5 font-[family-name:var(--font-display)] text-[15px] font-bold">{eyebrow}</p>
-                {heading}
-                <p className={`mt-4 max-w-[46ch] text-[17px] leading-relaxed ${textClass}`}>{short}</p>
-              </div>
-              {linkList(`flex flex-col lg:gap-4`)}
+        <div className={`${WIDE} py-14 lg:py-20`}>
+          <div className="grid items-end gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,460px)] lg:gap-16">
+            <div className="flex flex-col">
+              <p className="self-start rounded-full border-2 border-line-3 bg-white px-4 py-1.5 font-[family-name:var(--font-display)] text-[15px] font-bold">{eyebrow}</p>
+              {heading}
+              <p className={`mt-4 max-w-[46ch] text-[17px] leading-relaxed ${textClass}`}>{short}</p>
             </div>
-            <div className="mt-10">
-              <PlanCards
-                plans={planViews(cards.category) as PlanView[]}
-                budgets={pricingData.budgets}
-                copy={{ pct: upfrontPct, priceLine: planPriceLine }}
-                srSuffix={cards.srSuffix ?? (cards.category === "motion" ? "motion graphics plan" : cards.category === "2d" ? "2D animation plan" : "explainer video plan")}
-                location="service-pricing"
-                mobile="swipe"
-              />
-            </div>
-            {note && <p className={`mt-3 text-[15px] ${textClass}`}>{note}</p>}
+            {linkList(`flex flex-col lg:gap-4`)}
           </div>
+          <div className="mt-12">
+            <PlanCards
+              plans={planViews(cards.category) as PlanView[]}
+              budgets={pricingData.budgets}
+              copy={{ pct: upfrontPct, priceLine: planPriceLine }}
+              srSuffix={cards.srSuffix ?? (cards.category === "motion" ? "motion graphics plan" : cards.category === "2d" ? "2D animation plan" : "explainer video plan")}
+              location="service-pricing"
+            />
+          </div>
+          {note && <p className={`mt-6 text-[15px] ${textClass}`}>{note}</p>}
         </div>
       </section>
     );

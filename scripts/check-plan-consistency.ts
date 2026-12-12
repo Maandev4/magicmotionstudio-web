@@ -79,7 +79,6 @@ const NEGATED = /\b(no|not|never|without|isn't|aren't|don't|doesn't|won't|instea
 
 // Phrases from the old plans that must never come back.
 const RETIRED: [RegExp, string][] = [
-  [/Everything in Launch/, "old Growth card line"],
   [/Everything in Standard|\bboth (?:production )?plans\b|\bLaunch (?:and|or) Growth(?:,| plans?\b)(?! and Premium)/i, "old two-plan wording"],
   [/Best for ads/, "old badge"],
   [/Need it in about 2 weeks\?/, "Premium note retired once Premium has its own card"],

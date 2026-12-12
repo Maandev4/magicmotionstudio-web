@@ -53,8 +53,38 @@ export function planViews(category = "explainer") {
       deliveryNote: (t as { deliveryNote?: string }).deliveryNote,
       button: t.button,
       features: pricing.features.map((f) => ({ label: f.label, value: (f as Record<string, string | null>)[t.id] ?? null })),
+      ...cardTicks(t.id),
     };
   });
+}
+
+/**
+ * Card tick list (owner 2026-12-12 redesign): Launch lists everything it includes; Growth and Premium say
+ * "Everything in [previous plan], plus:" and list only what changes, all read from the features rows.
+ */
+function cardTicks(id: TierId) {
+  const i = tiers.findIndex((t) => t.id === id);
+  const val = (f: (typeof pricing.features)[number], tid: TierId) => (f as Record<string, string | null>)[tid] ?? null;
+  const t = tiers[i];
+  const revisions = `${t.revisions} revision rounds per stage`;
+  if (i === 0) {
+    const has = pricing.features.filter((f) => val(f, id)).map((f) => f.label);
+    // "Editable source files" + "HD and 4K master" read as one line on the card (owner wording); "full rights" stays in
+    // the plan-by-plan table on the pricing page.
+    const files = has.findIndex((l) => /^Editable source files/.test(l));
+    const master = has.findIndex((l) => /^HD and 4K master/.test(l));
+    if (files >= 0 && master >= 0) {
+      has[files] = `${has[files].replace(/ and full rights$/, "")}, ${has[master]}`;
+      has.splice(master, 1);
+    }
+    return { plusOf: undefined as string | undefined, ticks: [...has, revisions] };
+  }
+  const prev = tiers[i - 1];
+  const added = pricing.features.filter((f) => val(f, id) && !val(f, prev.id)).map((f) => f.label);
+  const upgraded = pricing.features
+    .filter((f) => val(f, id) && val(f, prev.id) && val(f, id) !== val(f, prev.id))
+    .map((f) => `${f.label}${(val(f, id) ?? "").replace(/^Included/, "")}`);
+  return { plusOf: prev.name, ticks: [...added, ...upgraded, revisions] };
 }
 
 /** Short trust lines for forms and bands, from the plan rows (3 to 5 rounds). */

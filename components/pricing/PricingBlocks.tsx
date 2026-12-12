@@ -1,9 +1,10 @@
 import Link from "next/link";
+import { BadgeCheck, Shapes, Timer } from "lucide-react";
 import site from "@/content/site.json";
 import { allWork, standardSmSrc, type Work } from "@/lib/work";
 import { extraLine, planViews as sharedPlanViews, lengths, motion, multiPct, perMinute, priceFor, pricing, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
 import { PRICING_PATH, bestFitLine, heroAnswerHtml, lengthRows, pricingConcerns } from "@/lib/pricingPage";
-import { WRAP } from "@/components/service/sections/ui";
+import { WIDE, WRAP } from "@/components/service/sections/ui";
 import { Calculator, PlanCards, type CalcData, type PlanView } from "./PricingClient";
 
 export { PRICING_PATH };
@@ -17,10 +18,10 @@ const EYEBROW = "font-[family-name:var(--font-display)] text-[15px] font-bold te
 const TH = "px-4 py-3 text-left font-[family-name:var(--font-display)] text-[15px] font-bold";
 const TD = "px-4 py-3.5 align-top text-[16px]";
 
-function Section({ id, tone = "white", eyebrow, title, intro, children }: { id: string; tone?: "white" | "panel"; eyebrow?: string; title: React.ReactNode; intro?: React.ReactNode; children: React.ReactNode }) {
+function Section({ id, tone = "white", eyebrow, title, intro, wide, children }: { id: string; tone?: "white" | "panel"; eyebrow?: string; title: React.ReactNode; intro?: React.ReactNode; wide?: boolean; children: React.ReactNode }) {
   return (
     <section id={id} aria-labelledby={`${id}-h`} data-block="added" className={`scroll-mt-24 ${tone === "panel" ? "bg-panel" : "bg-white"}`}>
-      <div className={`${WRAP} py-14 lg:py-20`}>
+      <div className={`${wide ? WIDE : WRAP} py-14 lg:py-20`}>
         {eyebrow && <p className={EYEBROW}>{eyebrow}</p>}
         <h2 id={`${id}-h`} className={`${H2} ${eyebrow ? "mt-3" : ""}`}>
           {title}
@@ -59,33 +60,64 @@ function Jump() {
   );
 }
 
-function Plans() {
+/**
+ * One dark band under the cards (owner 2026-12-12): three notes on the left, the custom quote on the right; stacked on
+ * mobile. The claims are read by scripts/check-plan-consistency.ts, so the wording stays as approved.
+ */
+function PlanNotes() {
   const custom = pricing.custom;
+  const items = [
+    { icon: Timer, lead: `+${pricing.extraLength.freeSeconds} seconds free`, body: <>Up to {pricing.extraLength.freeSeconds} extra seconds free on every plan.</> },
+    {
+      icon: Shapes,
+      lead: `Motion graphics only, ${usd(-motion.delta)} less`,
+      body: (
+        <>
+          Launch {usd(priceFor("launch", 60, "motion"))}, Growth {usd(priceFor("growth", 60, "motion"))}, Premium {usd(priceFor("premium", 60, "motion"))}.{" "}
+          <Link href="/motion-graphics-services/" className="font-semibold text-[var(--color-lemon)] underline underline-offset-4">
+            Motion graphics services
+          </Link>
+        </>
+      ),
+    },
+    { icon: BadgeCheck, lead: "Never extra", body: <>Editable source files, 4K master and strategy call on every plan. Ad cutdowns and vertical versions come with Growth and Premium.</> },
+  ];
   return (
-    <Section key="plans" id="plans" eyebrow="Explainer video plans" title={<>How much does an animated explainer video <span>cost?</span></>}>
+    <div className="mt-14 grid gap-8 rounded-[28px] bg-ink p-7 text-white sm:p-10 lg:mt-16 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-12">
+      <ul className="grid gap-6 md:grid-cols-3 md:gap-8">
+        {items.map((x) => (
+          <li key={x.lead} className="flex gap-3.5">
+            <x.icon aria-hidden className="mt-0.5 size-5 shrink-0 text-[var(--color-lemon)]" strokeWidth={2.25} />
+            <p className="text-[15px] leading-relaxed text-white/80">
+              <strong className="block font-[family-name:var(--font-display)] text-[16px] text-white">{x.lead}</strong>
+              {x.body}
+            </p>
+          </li>
+        ))}
+      </ul>
+      <div className="flex flex-col items-start gap-4 border-t border-white/15 pt-8 lg:max-w-[300px] lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
+        <p className="text-[15px] leading-relaxed text-white/80">
+          <strong className="block font-[family-name:var(--font-display)] text-[19px] leading-snug text-white">{custom.line}</strong>
+          {custom.text}
+        </p>
+        <a href="#book" className="inline-flex min-h-12 items-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-6 font-[family-name:var(--font-display)] font-bold text-ink hover:brightness-95">
+          {custom.cta} <span aria-hidden className="ml-1.5">→</span>
+        </a>
+      </div>
+    </div>
+  );
+}
+
+function Plans() {
+  return (
+    <Section key="plans" id="plans" wide eyebrow="Explainer video plans" title={<>How much does an animated explainer video <span>cost?</span></>}>
       <PlanCards
         plans={planViews()}
         budgets={pricing.budgets}
         aboveLine="Editable source files on every plan. Social versions included on Growth and Premium. Built for healthcare, SaaS and education teams."
         copy={{ pct: upfrontPct, priceLine: `First ${pricing.baseSeconds} sec, ${extraLine}` }}
       />
-      <p className="mt-8 max-w-[80ch] text-[16px] leading-relaxed text-ink-2">
-        <strong className="text-ink">Up to {pricing.extraLength.freeSeconds} extra seconds free on every plan.</strong> Included with us, often extra elsewhere: editable source files, 4K master, strategy call. Ad cutdowns and vertical versions come with Growth and Premium.
-      </p>
-      <p className="mt-3 text-[16px] text-ink-2">
-        {motion.line.replace(/\$\d[\d,]*/, usd(-motion.delta))} Launch {usd(priceFor("launch", 60, "motion"))}, Growth {usd(priceFor("growth", 60, "motion"))}, Premium {usd(priceFor("premium", 60, "motion"))}.{" "}
-        <Link href="/motion-graphics-services/" className="font-semibold text-pink-ink underline underline-offset-4">
-          Motion graphics services
-        </Link>
-      </p>
-      <div className="mt-8 flex flex-col gap-4 rounded-[24px] bg-ink px-6 py-6 text-white sm:flex-row sm:items-center sm:justify-between lg:px-8">
-        <p className="text-[17px]">
-          <strong className="font-[family-name:var(--font-display)] text-[19px]">{custom.line}</strong> {custom.text}
-        </p>
-        <a href="#book" className="inline-flex min-h-12 items-center self-start whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-6 font-[family-name:var(--font-display)] font-bold text-ink sm:self-auto">
-          {custom.cta} <span aria-hidden className="ml-1.5">→</span>
-        </a>
-      </div>
+      <PlanNotes />
     </Section>
   );
 }
@@ -168,6 +200,63 @@ function Calc() {
   );
 }
 
+/** Every feature, plan by plan, from the features rows in content/pricing.json (the cards list only what each plan adds). */
+function PlanTable() {
+  const cell = (v: string | null) =>
+    v ? (
+      <>
+        <span aria-hidden className="font-bold text-pink-ink">✓</span>
+        <span className="sr-only">Included</span>
+        {v !== "Included" && <span className="ml-1.5">{v.replace(/^Included, /, "").replace(/^\w/, (c) => c.toUpperCase())}</span>}
+      </>
+    ) : (
+      <>
+        <span aria-hidden className="text-faint">–</span>
+        <span className="sr-only">Not included</span>
+      </>
+    );
+  return (
+    <>
+      <h3 className="mb-4 font-[family-name:var(--font-display)] !text-[22px] font-bold">Every feature, plan by plan</h3>
+      {/* relative: the sr-only labels in the cells stay inside the scroll box at 390px. */}
+      <div className="relative overflow-x-auto rounded-[20px] border-2 border-line">
+        <table className="w-full min-w-[560px] border-collapse">
+          <thead className="bg-panel">
+            <tr>
+              <th scope="col" className={TH}>Feature</th>
+              {tiers.map((t) => (
+                <th key={t.id} scope="col" className={`${TH} text-center`}>{t.name}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {pricing.features.map((f) => (
+              <tr key={f.label} className="border-t border-line">
+                <th scope="row" className={`${TD} text-left font-semibold`}>{f.label}</th>
+                {tiers.map((t) => (
+                  <td key={t.id} className={`${TD} text-center`}>{cell((f as Record<string, string | null>)[t.id] ?? null)}</td>
+                ))}
+              </tr>
+            ))}
+            <tr className="border-t border-line">
+              <th scope="row" className={`${TD} text-left font-semibold`}>Revision rounds per stage</th>
+              {tiers.map((t) => (
+                <td key={t.id} className={`${TD} text-center`}>{t.revisions}</td>
+              ))}
+            </tr>
+            <tr className="border-t border-line">
+              <th scope="row" className={`${TD} text-left font-semibold`}>Delivery for 60 sec</th>
+              {tiers.map((t) => (
+                <td key={t.id} className={`${TD} text-center`}>{t.delivery}</td>
+              ))}
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </>
+  );
+}
+
 function Included() {
   const rows: [string, string][] = [
     ["Scriptwriting", "Included with Growth and Premium"],
@@ -176,11 +265,13 @@ function Included() {
     ["Music and sound design", "Included"],
     ["4K master", "Included"],
     ["Editable source files", "Included"],
-    ["Social cutdowns and aspect ratios", "Included with Growth"],
+    ["Social cutdowns and aspect ratios", "Included with Growth and Premium"],
     ["Rush delivery", "Premium plan, published price"],
   ];
   return (
     <Section key="included" id="included" title={<>What&apos;s <span>included</span></>} intro={<p>What other studios often bill as an extra, compared with what you get here.</p>}>
+      <PlanTable />
+      <h3 className="mb-4 mt-12 font-[family-name:var(--font-display)] !text-[22px] font-bold">Often billed as an extra elsewhere</h3>
       <div className="overflow-x-auto rounded-[20px] border-2 border-line">
         <table className="w-full border-collapse">
           <thead className="bg-panel">

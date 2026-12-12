@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState, useSyncExternalStore } from "react";
-import { Check, Minus } from "lucide-react";
+import { Check, Clock } from "lucide-react";
 import { track } from "@/lib/track";
 
 /** Plan data handed down from content/pricing.json by the server (PricingBlocks), so no price is typed here. */
@@ -18,6 +18,10 @@ export type PlanView = {
   deliveryNote?: string;
   button: string;
   features: { label: string; value: string | null }[];
+  /** Card tick list (lib/pricing.ts cardTicks): Launch lists everything, later plans only what they add. */
+  ticks: string[];
+  /** "Everything in [plusOf], plus:" above the ticks (Growth, Premium). */
+  plusOf?: string;
 };
 
 const money = (n: number) => `$${n.toLocaleString("en-US")}`;
@@ -41,7 +45,12 @@ function budgetFor(n: number, budgets: string[]) {
   return bands.find((x) => n >= x.lo && n < x.hi)?.b ?? bands.find((x) => n === x.hi)?.b;
 }
 
-/** Pay 50/50 | Pay upfront toggle + the three plan cards (Growth first on mobile). */
+/**
+ * Pay 50/50 | Pay upfront toggle (centred) + the three plan cards (owner redesign 2026-12-12): name and subtitle, price,
+ * the plan description in a tinted box, the tick list ("Everything in [plan], plus:" on Growth and Premium), the
+ * timeline, then the button. Equal height, buttons on one line. Growth is the dark card, 16px taller at top and bottom
+ * on desktop. Under lg the cards stack in plan order.
+ */
 export function PlanCards({
   plans,
   budgets,
@@ -49,10 +58,7 @@ export function PlanCards({
   copy,
   srSuffix = "explainer video plan",
   location = "pricing",
-  mobile = "stack",
 }: {
-  /** Under lg: "stack" (Growth first) on the pricing page; "swipe" (one row, Growth first, next card peeking) on service pages. */
-  mobile?: "stack" | "swipe";
   plans: PlanView[];
   budgets: string[];
   aboveLine?: string;
@@ -65,89 +71,92 @@ export function PlanCards({
   const [upfront, setUpfront] = useState(false);
   return (
     <div>
-      {aboveLine && <p className="mb-5 max-w-[60ch] text-[17px] leading-relaxed text-ink-2">{aboveLine}</p>}
-      <div role="radiogroup" aria-label="Payment terms" className="inline-flex rounded-full border-2 border-line bg-white p-1">
-        {[
-          { v: false, label: "Pay 50/50" },
-          { v: true, label: `Pay upfront, save ${copy.pct}` },
-        ].map((o) => (
-          <button
-            key={o.label}
-            type="button"
-            role="radio"
-            aria-checked={upfront === o.v}
-            onClick={() => setUpfront(o.v)}
-            className={`min-h-11 whitespace-nowrap rounded-full px-4 font-[family-name:var(--font-display)] text-[15px] font-bold transition-colors sm:px-5 ${upfront === o.v ? "bg-ink text-white" : "text-ink hover:bg-panel"}`}
-          >
-            {o.label}
-          </button>
-        ))}
+      {aboveLine && <p className="mb-6 max-w-[60ch] text-[17px] leading-relaxed text-ink-2">{aboveLine}</p>}
+      <div className="flex justify-center">
+        <div role="radiogroup" aria-label="Payment terms" className="inline-flex rounded-full border-2 border-line bg-white p-1">
+          {[
+            { v: false, label: "Pay 50/50" },
+            { v: true, label: `Pay upfront, save ${copy.pct}` },
+          ].map((o) => (
+            <button
+              key={o.label}
+              type="button"
+              role="radio"
+              aria-checked={upfront === o.v}
+              onClick={() => setUpfront(o.v)}
+              className={`min-h-11 whitespace-nowrap rounded-full px-4 font-[family-name:var(--font-display)] text-[15px] font-bold transition-colors sm:px-5 ${upfront === o.v ? "bg-ink text-white" : "text-ink hover:bg-panel"}`}
+            >
+              {o.label}
+            </button>
+          ))}
+        </div>
       </div>
-      <div
-        className={
-          mobile === "swipe"
-            ? "relative mt-8 -mx-6 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-6 px-6 pb-4 [scrollbar-width:none] sm:-mx-10 sm:scroll-px-10 sm:px-10 lg:mx-0 lg:grid lg:grid-cols-3 lg:items-stretch lg:gap-6 lg:overflow-visible lg:px-0 lg:pb-0"
-            : "mt-8 grid gap-6 lg:grid-cols-3 lg:items-stretch"
-        }
-        {...(mobile === "swipe" ? { role: "region", "aria-label": "Plans, swipe for more", tabIndex: 0 } : {})}
-      >
+      <div className="mt-12 grid gap-8 lg:mt-14 lg:grid-cols-3 lg:items-stretch lg:gap-6">
         {plans.map((p) => {
-          const featured = !!p.badge;
+          const dark = !!p.badge;
           const shown = upfront ? p.upfront : p.price;
+          // Text on the dark card (WCAG on #0d0d1e, owner AA check 2026-12-12): white 19.2:1, #ff8fcd 9.2:1,
+          // white/75 10.8:1, white/85 in the tinted box 11.9:1, ink on yellow 16.6:1.
+          const sub = dark ? "text-[#ff8fcd]" : "text-pink-ink";
+          const soft = dark ? "text-white/75" : "text-muted";
           return (
             <article
               key={p.id}
               aria-labelledby={`plan-${p.id}`}
-              className={`flex flex-col rounded-[28px] p-6 lg:p-8 ${mobile === "swipe" ? "w-[85%] max-w-[380px] shrink-0 snap-start lg:w-auto lg:max-w-none" : ""} ${featured ? "order-first border-2 border-ink bg-white shadow-[0_20px_60px_rgb(13_13_30/0.12)] lg:order-none" : "border-2 border-line bg-white"}`}
+              className={`relative flex flex-col rounded-[28px] p-8 sm:p-10 ${
+                dark
+                  ? "border border-ink bg-ink text-white shadow-[0_30px_70px_rgb(13_13_30/0.35)] lg:-my-4 lg:py-14"
+                  : "border border-line bg-white shadow-[0_10px_30px_rgb(13_13_30/0.07)]"
+              }`}
             >
-              <div className="flex items-center justify-between gap-3">
-                <h3 id={`plan-${p.id}`} className="font-[family-name:var(--font-display)] !text-[28px] font-black tracking-[-0.02em]">
-                  {p.name}
-                  <span className="sr-only"> {srSuffix}</span>
-                </h3>
-                {p.badge && <span className="whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-3 py-1 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink">{p.badge}</span>}
-              </div>
-              <p className="mt-1 font-[family-name:var(--font-display)] text-[17px] font-bold text-pink-ink">{p.subtitle}</p>
-              <p className="mt-3 text-[16px] leading-relaxed text-muted lg:min-h-[4.875em]">{p.pitch}</p>
-              <div className="mt-6" aria-live="polite">
+              {p.badge && (
+                <span className="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-4 py-1.5 font-[family-name:var(--font-display)] text-[13px] font-bold text-ink">
+                  {p.badge}
+                </span>
+              )}
+              <h3 id={`plan-${p.id}`} className={`font-[family-name:var(--font-display)] !text-[28px] font-black tracking-[-0.02em] ${dark ? "!text-white" : ""}`}>
+                {p.name}
+                <span className="sr-only"> {srSuffix}</span>
+              </h3>
+              <p className={`mt-1 font-[family-name:var(--font-display)] text-[17px] font-bold ${sub}`}>{p.subtitle}</p>
+              <div className="mt-5" aria-live="polite">
                 {/* Upfront: the 50/50 price struck through and the tag sit on their own line, so every card's price lines up. */}
                 <p className={`flex h-7 items-center gap-2.5 ${upfront ? "" : "invisible"}`} aria-hidden={!upfront}>
-                  <s className="text-[19px] font-semibold text-muted">
+                  <s className={`text-[19px] font-semibold ${soft}`}>
                     <span className="sr-only">Was </span>
                     {money(p.price)}
                   </s>
-                  <span className="rounded-full bg-pink px-2.5 py-0.5 font-[family-name:var(--font-display)] text-[13px] font-bold text-white">{copy.pct} off</span>
+                  <span className={`rounded-full px-2.5 py-0.5 font-[family-name:var(--font-display)] text-[13px] font-bold ${dark ? "bg-[var(--color-lemon)] text-ink" : "bg-pink-ink text-white"}`}>{copy.pct} off</span>
                 </p>
                 <p className="mt-1 font-[family-name:var(--font-display)] text-[clamp(44px,4.4vw,52px)] font-black leading-none tracking-[-0.03em]">{money(shown)}</p>
               </div>
-              <p className="mt-2 text-[15px] text-muted">{copy.priceLine}</p>
-              <ul className="mt-6 grid gap-2.5 border-t border-line pt-6 text-[15.5px]">
-                {p.features.map((f) => (
-                  <li key={f.label} className={`flex gap-2.5 ${f.value ? "" : "text-muted"}`}>
-                    {f.value ? <Check aria-hidden className="mt-0.5 size-[18px] shrink-0 text-pink-ink" strokeWidth={3} /> : <Minus aria-hidden className="mt-0.5 size-[18px] shrink-0 text-line-3" strokeWidth={3} />}
+              <p className={`mt-2 text-[15px] ${soft}`}>{copy.priceLine}</p>
+              <p className={`mt-6 max-w-[34ch] rounded-[16px] px-4 py-3.5 text-[16px] leading-relaxed lg:min-h-[6.6em] ${dark ? "bg-white/[0.08] text-white/85" : "bg-[var(--color-pink-tint)] text-ink-2"}`}>{p.pitch}</p>
+              <div className="mt-7">
+                {p.plusOf && <p className="mb-3.5 font-[family-name:var(--font-display)] text-[16px] font-bold">Everything in {p.plusOf}, plus:</p>}
+                <ul className="grid gap-3.5 text-[16px] leading-snug">
+                  {p.ticks.map((t) => (
+                    <li key={t} className="flex gap-3">
+                      <Check aria-hidden className={`mt-0.5 size-[18px] shrink-0 ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`} strokeWidth={3} />
+                      <span>{t}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="mt-auto pt-8">
+                <div className={`border-t pt-5 lg:min-h-[5.75rem] ${dark ? "border-white/15" : "border-line"}`}>
+                  <p className="flex items-start gap-2.5 text-[16px]">
+                    <Clock aria-hidden className={`mt-0.5 size-[18px] shrink-0 ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`} strokeWidth={2.5} />
                     <span>
-                      {f.label}
-                      {f.value && f.value !== "Included" ? <span className="text-muted">, {f.value.replace(/^Included, /, "").toLowerCase()}</span> : null}
-                      {!f.value && <span className="sr-only">: not included</span>}
+                      <strong>{p.delivery}</strong> for 60 sec
+                      {p.deliveryNote ? <span className={`mt-1 block text-[14px] ${soft}`}>{p.deliveryNote}</span> : null}
                     </span>
-                  </li>
-                ))}
-                <li className="flex gap-2.5">
-                  <Check aria-hidden className="mt-0.5 size-[18px] shrink-0 text-pink-ink" strokeWidth={3} />
-                  <span>{p.revisions} revision rounds per stage</span>
-                </li>
-                <li className="flex gap-2.5">
-                  <Check aria-hidden className="mt-0.5 size-[18px] shrink-0 text-pink-ink" strokeWidth={3} />
-                  <span>
-                    {p.delivery} for 60 sec{p.deliveryNote ? <span className="block text-[14px] text-muted">{p.deliveryNote}</span> : null}
-                  </span>
-                </li>
-              </ul>
-              <div className="mt-auto pt-7">
+                  </p>
+                </div>
                 <button
                   type="button"
                   onClick={() => lock(`Plan: ${p.name} (${p.subtitle}), 60 seconds. ${upfront ? `Pay upfront: ${money(p.upfront)}` : `Pay 50/50: ${money(p.price)}`}.`, budgetFor(shown, budgets), `start_${p.id}`, location)}
-                  className={`${BTN} whitespace-nowrap ${featured ? "bg-[var(--color-lemon)] text-ink hover:brightness-95" : "border-2 border-ink text-ink hover:bg-ink hover:text-white"}`}
+                  className={`${BTN} mt-5 whitespace-nowrap ${dark ? "bg-[var(--color-lemon)] text-ink hover:brightness-95" : "border-2 border-ink text-ink hover:bg-ink hover:text-white"}`}
                 >
                   {p.button} <span aria-hidden className="ml-1.5">→</span>
                 </button>
