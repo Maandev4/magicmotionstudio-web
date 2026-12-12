@@ -1928,3 +1928,4 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - The strategy call is no longer in the first plan (pricing.json features row, cards, plan table, FAQ, notes band: "Editable source files and 4K master on every plan. Strategy call, ad cutdowns and vertical versions come with Growth and Premium.").
 - Service-page copy and edits that named the plan were renamed (content/services/*.json, content/edits.json; `find` texts kept). planWording two-plan rules accept both names.
 - check-plan-consistency fails on the old name used as a plan, and on a strategy call claimed for the first plan. check-pro-price reads plan names from pricing.json.
+- Plan cards made compact so the row fits one screen (owner, same day): row 1140px, card padding 28/32px, price 40–46px with the upfront strike-through beside it, tighter list and timeline. Cards 756px tall (Growth 780px), down from 910/942px.

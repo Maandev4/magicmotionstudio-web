@@ -89,7 +89,7 @@ export function PlanCards({
           ))}
         </div>
       </div>
-      <div className="mt-12 grid gap-8 lg:mt-14 lg:grid-cols-3 lg:items-stretch lg:gap-6">
+      <div className="mx-auto mt-10 grid max-w-[1140px] gap-8 lg:mt-12 lg:grid-cols-3 lg:items-stretch lg:gap-5">
         {plans.map((p) => {
           const dark = !!p.badge;
           const shown = upfront ? p.upfront : p.price;
@@ -101,9 +101,9 @@ export function PlanCards({
             <article
               key={p.id}
               aria-labelledby={`plan-${p.id}`}
-              className={`relative flex flex-col rounded-[28px] p-8 sm:p-10 ${
+              className={`relative flex flex-col rounded-[24px] p-7 lg:px-8 ${
                 dark
-                  ? "border border-ink bg-ink text-white shadow-[0_30px_70px_rgb(13_13_30/0.35)] lg:-my-4 lg:py-14"
+                  ? "border border-ink bg-ink text-white shadow-[0_30px_70px_rgb(13_13_30/0.35)] lg:-my-3 lg:py-10"
                   : "border border-line bg-white shadow-[0_10px_30px_rgb(13_13_30/0.07)]"
               }`}
             >
@@ -112,48 +112,50 @@ export function PlanCards({
                   {p.badge}
                 </span>
               )}
-              <h3 id={`plan-${p.id}`} className={`font-[family-name:var(--font-display)] !text-[28px] font-black tracking-[-0.02em] ${dark ? "!text-white" : ""}`}>
+              <h3 id={`plan-${p.id}`} className={`font-[family-name:var(--font-display)] !text-[26px] font-black leading-tight tracking-[-0.02em] ${dark ? "!text-white" : ""}`}>
                 {p.name}
                 <span className="sr-only"> {srSuffix}</span>
               </h3>
-              <p className={`mt-1 font-[family-name:var(--font-display)] text-[17px] font-bold ${sub}`}>{p.subtitle}</p>
-              <div className="mt-5" aria-live="polite">
-                {/* Upfront: the 50/50 price struck through and the tag sit on their own line, so every card's price lines up. */}
-                <p className={`flex h-7 items-center gap-2.5 ${upfront ? "" : "invisible"}`} aria-hidden={!upfront}>
-                  <s className={`text-[19px] font-semibold ${soft}`}>
-                    <span className="sr-only">Was </span>
-                    {money(p.price)}
-                  </s>
-                  <span className={`rounded-full px-2.5 py-0.5 font-[family-name:var(--font-display)] text-[13px] font-bold ${dark ? "bg-[var(--color-lemon)] text-ink" : "bg-pink-ink text-white"}`}>{copy.pct} off</span>
-                </p>
-                <p className="mt-1 font-[family-name:var(--font-display)] text-[clamp(44px,4.4vw,52px)] font-black leading-none tracking-[-0.03em]">{money(shown)}</p>
+              <p className={`mt-0.5 font-[family-name:var(--font-display)] text-[16px] font-bold ${sub}`}>{p.subtitle}</p>
+              <div className="mt-4 flex flex-wrap items-end gap-x-3 gap-y-1" aria-live="polite">
+                {/* Upfront: the 50/50 price struck through and the tag sit next to the price, so every card's price lines up. */}
+                <p className="font-[family-name:var(--font-display)] text-[clamp(40px,3.6vw,46px)] font-black leading-none tracking-[-0.03em]">{money(shown)}</p>
+                {upfront && (
+                  <p className="flex items-center gap-2 pb-1">
+                    <s className={`text-[16px] font-semibold ${soft}`}>
+                      <span className="sr-only">Was </span>
+                      {money(p.price)}
+                    </s>
+                    <span className={`rounded-full px-2 py-0.5 font-[family-name:var(--font-display)] text-[12px] font-bold ${dark ? "bg-[var(--color-lemon)] text-ink" : "bg-pink-ink text-white"}`}>{copy.pct} off</span>
+                  </p>
+                )}
               </div>
-              <p className={`mt-2 text-[15px] ${soft}`}>{copy.priceLine}</p>
-              <p className={`mt-6 max-w-[34ch] rounded-[16px] px-4 py-3.5 text-[16px] leading-relaxed lg:min-h-[6.6em] ${dark ? "bg-white/[0.08] text-white/85" : "bg-[var(--color-pink-tint)] text-ink-2"}`}>{p.pitch}</p>
-              <div className="mt-7">
-                <ul className="grid gap-3.5 text-[16px] leading-snug">
+              <p className={`mt-2 text-[14px] ${soft}`}>{copy.priceLine}</p>
+              <p className={`mt-4 rounded-[14px] px-4 py-3 text-[15px] leading-relaxed lg:min-h-[5.2em] ${dark ? "bg-white/[0.08] text-white/85" : "bg-[var(--color-pink-tint)] text-ink-2"}`}>{p.pitch}</p>
+              <div className="mt-5">
+                <ul className="grid gap-2.5 text-[15px] leading-snug">
                   {p.ticks.map((t) => (
-                    <li key={t} className="flex gap-3">
-                      <Check aria-hidden className={`mt-0.5 size-[18px] shrink-0 ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`} strokeWidth={3} />
+                    <li key={t} className="flex gap-2.5">
+                      <Check aria-hidden className={`mt-px size-[17px] shrink-0 ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`} strokeWidth={3} />
                       <span>{t}</span>
                     </li>
                   ))}
                 </ul>
               </div>
-              <div className="mt-auto pt-8">
-                <div className={`border-t pt-5 lg:min-h-[5.75rem] ${dark ? "border-white/15" : "border-line"}`}>
-                  <p className="flex items-start gap-2.5 text-[16px]">
+              <div className="mt-auto pt-6">
+                <div className={`border-t pt-4 lg:min-h-[4.5rem] ${dark ? "border-white/15" : "border-line"}`}>
+                  <p className="flex items-start gap-2.5 text-[15px]">
                     <Clock aria-hidden className={`mt-0.5 size-[18px] shrink-0 ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`} strokeWidth={2.5} />
                     <span>
                       <strong>{p.delivery}</strong> for 60 sec
-                      {p.deliveryNote ? <span className={`mt-1 block text-[14px] ${soft}`}>{p.deliveryNote}</span> : null}
+                      {p.deliveryNote ? <span className={`mt-0.5 block text-[13px] ${soft}`}>{p.deliveryNote}</span> : null}
                     </span>
                   </p>
                 </div>
                 <button
                   type="button"
                   onClick={() => lock(`Plan: ${p.name} (${p.subtitle}), 60 seconds. ${upfront ? `Pay upfront: ${money(p.upfront)}` : `Pay 50/50: ${money(p.price)}`}.`, budgetFor(shown, budgets), `start_${p.id}`, location)}
-                  className={`${BTN} mt-5 whitespace-nowrap ${dark ? "bg-[var(--color-lemon)] text-ink hover:brightness-95" : "border-2 border-ink text-ink hover:bg-ink hover:text-white"}`}
+                  className={`${BTN} mt-4 !min-h-12 whitespace-nowrap ${dark ? "bg-[var(--color-lemon)] text-ink hover:brightness-95" : "border-2 border-ink text-ink hover:bg-ink hover:text-white"}`}
                 >
                   {p.button} <span aria-hidden className="ml-1.5">→</span>
                 </button>

@@ -1,7 +1,7 @@
 /** Shared layout and type tokens for the service section library (docs/TEMPLATE.md). Colours/type come from DESIGN.md tokens. */
 export const WRAP = "mx-auto max-w-[1200px] px-4 sm:px-8";
 /** Wider row for the plan cards (owner 2026-12-12): 1280px of content with the same side padding. */
-export const WIDE = "mx-auto max-w-[1344px] px-4 sm:px-8";
+export const WIDE = "mx-auto max-w-[1204px] px-4 sm:px-8";
 export const SECTION = `${WRAP} py-14 lg:py-16`;
 export const SECTION_LG = `${WRAP} py-14 lg:py-20`;
 export const EYEBROW = "font-[family-name:var(--font-display)] text-[15px] font-bold";

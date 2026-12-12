@@ -83,7 +83,7 @@ function PlanNotes() {
     { icon: BadgeCheck, lead: "Never extra", body: <>Editable source files and 4K master on every plan. Strategy call, ad cutdowns and vertical versions come with Growth and Premium.</> },
   ];
   return (
-    <div className="mt-14 grid gap-8 rounded-[28px] bg-ink p-7 text-white sm:p-10 lg:mt-16 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-12">
+    <div className="mt-10 grid gap-8 rounded-[24px] bg-ink p-7 text-white sm:p-9 lg:mt-12 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-12">
       <ul className="grid gap-6 md:grid-cols-3 md:gap-8">
         {items.map((x) => (
           <li key={x.lead} className="flex gap-3.5">
