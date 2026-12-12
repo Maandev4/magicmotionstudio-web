@@ -11,8 +11,17 @@ const G = tier("growth");
 const P = tier("premium");
 const at = (id: "launch" | "growth" | "premium", s: number) => usd(priceFor(id, s));
 
+/**
+ * Pricing hero lead (owner 2026-12-12: "arrange this text properly"): the answer line, the three prices as chips, then
+ * one smaller line with what every plan includes. Still one sentence-by-sentence answer for search and AI readers
+ * (the sr-only commas keep the price list readable as text).
+ */
+const chip = (price: number, text: string) =>
+  `<span class="inline-flex items-baseline gap-1.5 rounded-full bg-white/[0.12] px-4 py-1.5 text-[17px] ring-1 lg:text-[19px] ring-white/25 backdrop-blur-sm"><strong>${usd(price)}</strong> ${text}</span>`;
 export const heroAnswerHtml = () =>
-  `A custom 60-second animated explainer from Magic Motion Studio costs <strong>${usd(L.price)}</strong> if you bring the script, <strong>${usd(G.price)}</strong> if we write it, or <strong>${usd(P.price)}</strong> in about 2 weeks. Every plan includes voiceover, animation, sound, a 4K master and editable source files. Extra length is ${usd(pricing.extraLength.price)} per ${pricing.extraLength.perSeconds} seconds, and paying upfront saves ${upfrontPct}. Across the industry, explainers range from about $1,000 with freelancers to $50,000+ at large agencies.`;
+  `<span class="block">A custom 60-second animated explainer from Magic Motion Studio costs</span>` +
+  `<span class="mt-3.5 flex flex-wrap justify-center gap-2.5">${chip(L.price, "if you bring the script")}<span class="sr-only">, </span>${chip(G.price, "if we write it")}<span class="sr-only">, or </span>${chip(P.price, "in about 2 weeks")}<span class="sr-only">.</span></span>` +
+  `<span class="mx-auto mt-4 block max-w-[700px] text-[16px] text-white/80 lg:text-[17px]">Every plan includes voiceover, animation, sound, a 4K master and editable source files. Extra length is ${usd(pricing.extraLength.price)} per ${pricing.extraLength.perSeconds} seconds, and paying upfront saves ${upfrontPct}. Across the industry, explainers range from about $1,000 with freelancers to $50,000+ at large agencies.</span>`;
 
 export const bestFitLine = () => `Best fit: healthcare, SaaS and education teams with a budget from ${usd(L.price)}.`;
 
