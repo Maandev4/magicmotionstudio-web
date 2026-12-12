@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BadgeCheck, Shapes, Timer } from "lucide-react";
+import { ArrowDown, BadgeCheck, Play, Shapes, Timer } from "lucide-react";
 import site from "@/content/site.json";
 import { allWork, standardSmSrc, type Work } from "@/lib/work";
 import { extraLine, planViews as sharedPlanViews, lengths, motion, multiPct, perMinute, priceFor, pricing, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
@@ -35,27 +35,48 @@ function Section({ id, tone = "white", eyebrow, title, intro, wide, children }: 
 
 const planViews = (): PlanView[] => sharedPlanViews() as PlanView[];
 
-const JUMPS = [
-  ["plans", "Plans"],
-  ["by-length", "By length"],
-  ["rush", "Rush"],
-  ["included", "Included"],
-  ["compare", "Compare"],
-  ["faq", "FAQs"],
-] as const;
+/** Jump links (owner 2026-12-12): numbered tiles with a short line each; every line is read from the price file. */
+const JUMPS: [string, string, string][] = [
+  ["plans", "Plans", `From ${usd(tiers[0].price)}`],
+  ["by-length", "By length", `+${usd(pricing.extraLength.price)} per ${pricing.extraLength.perSeconds} sec`],
+  ["rush", "Rush", `${tiers[2].name}, ${tiers[2].delivery.toLowerCase()}`],
+  ["included", "Included", "vs. studio add-ons"],
+  ["compare", "Compare", "Cost per minute"],
+  ["faq", "FAQs", "Straight answers"],
+];
 
 function Jump() {
   return (
-    <nav key="jump" aria-label="On this page" data-block="added" className="border-b border-line bg-white">
-      <ul className={`${WRAP} flex gap-2 overflow-x-auto py-4 [scrollbar-width:none]`}>
-        {JUMPS.map(([id, label]) => (
-          <li key={id} className="shrink-0">
-            <a href={`#${id}`} className="inline-flex min-h-11 items-center rounded-full border-2 border-line px-4 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink hover:border-ink">
-              {label}
-            </a>
-          </li>
-        ))}
-      </ul>
+    <nav key="jump" aria-label="On this page" data-block="added" className="bg-white">
+      <div className={`${WIDE} pt-8 lg:pt-10`}>
+        <div className="rounded-[24px] border border-line bg-panel p-4 sm:p-6">
+          <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 px-1">
+            <p className="flex items-center gap-2.5 font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.14em] text-pink-ink">
+              <span aria-hidden className="grid size-6 place-items-center rounded-[7px] bg-pink-ink">
+                <Play className="size-3 fill-white text-white" />
+              </span>
+              Jump straight to it
+            </p>
+            <p className="hidden text-[14px] text-muted md:block">
+              Every plan: <strong className="font-semibold text-ink">editable source files + 4K master</strong>
+            </p>
+          </div>
+          <ul className="mt-4 grid grid-cols-2 gap-2.5 sm:gap-3 md:grid-cols-3 xl:grid-cols-6">
+            {JUMPS.map(([id, label, line], i) => (
+              <li key={id}>
+                <a href={`#${id}`} className="group relative block h-full rounded-[16px] border border-line bg-white p-3.5 transition-colors hover:border-ink sm:p-4">
+                  <span className="block font-[family-name:var(--font-display)] text-[13px] font-bold tabular-nums text-pink-ink">{String(i + 1).padStart(2, "0")}</span>
+                  <span aria-hidden className="absolute right-3 top-3 grid size-7 place-items-center rounded-full bg-[var(--color-pink-tint)] text-pink-ink transition-colors group-hover:bg-pink-ink group-hover:text-white">
+                    <ArrowDown className="size-3.5" strokeWidth={2.5} />
+                  </span>
+                  <span className="mt-1 block font-[family-name:var(--font-display)] text-[17px] font-bold leading-tight text-ink">{label}</span>
+                  <span className="mt-1 block whitespace-nowrap text-[13px] leading-snug text-muted">{line}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
     </nav>
   );
 }
@@ -84,23 +105,21 @@ function PlanNotes() {
   ];
   return (
     <div className="mt-10 grid gap-8 rounded-[24px] bg-ink p-7 text-white sm:p-9 lg:mt-12 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-12">
-      <ul className="grid gap-6 md:grid-cols-3 md:gap-8">
+      <ul className="grid gap-8 md:grid-cols-3 md:gap-8">
         {items.map((x) => (
-          <li key={x.lead} className="flex gap-3.5">
-            <x.icon aria-hidden className="mt-0.5 size-5 shrink-0 text-[var(--color-lemon)]" strokeWidth={2.25} />
-            <p className="text-[15px] leading-relaxed text-white/80">
-              <strong className="block font-[family-name:var(--font-display)] text-[16px] text-white">{x.lead}</strong>
-              {x.body}
-            </p>
+          <li key={x.lead}>
+            <span aria-hidden className="grid size-10 place-items-center rounded-[12px] bg-white/[0.08]">
+              <x.icon className="size-5 text-[var(--color-lemon)]" strokeWidth={2.25} />
+            </span>
+            <h3 className="mt-4 text-balance font-[family-name:var(--font-display)] !text-[18px] font-bold leading-snug tracking-[-0.01em] !text-white">{x.lead}</h3>
+            <p className="mt-1.5 text-[14.5px] leading-relaxed text-white/75">{x.body}</p>
           </li>
         ))}
       </ul>
-      <div className="flex flex-col items-start gap-4 border-t border-white/15 pt-8 lg:max-w-[300px] lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
-        <p className="text-[15px] leading-relaxed text-white/80">
-          <strong className="block font-[family-name:var(--font-display)] text-[19px] leading-snug text-white">{custom.line}</strong>
-          {custom.text}
-        </p>
-        <a href="#book" className="inline-flex min-h-12 items-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-6 font-[family-name:var(--font-display)] font-bold text-ink hover:brightness-95">
+      <div className="flex flex-col items-start border-t border-white/15 pt-8 lg:max-w-[300px] lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
+        <h3 className="text-balance font-[family-name:var(--font-display)] !text-[22px] font-bold leading-tight tracking-[-0.02em] !text-white">{custom.line}</h3>
+        <p className="mt-2 text-[14.5px] leading-relaxed text-white/75">{custom.text}</p>
+        <a href="#book" className="mt-5 inline-flex min-h-12 items-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-6 font-[family-name:var(--font-display)] font-bold text-ink hover:brightness-95">
           {custom.cta} <span aria-hidden className="ml-1.5">→</span>
         </a>
       </div>

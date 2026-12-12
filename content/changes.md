@@ -1929,3 +1929,5 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - Service-page copy and edits that named the plan were renamed (content/services/*.json, content/edits.json; `find` texts kept). planWording two-plan rules accept both names.
 - check-plan-consistency fails on the old name used as a plan, and on a strategy call claimed for the first plan. check-pro-price reads plan names from pricing.json.
 - Plan cards made compact so the row fits one screen (owner, same day): row 1140px, card padding 28/32px, price 40–46px with the upfront strike-through beside it, tighter list and timeline. Cards 756px tall (Growth 780px), down from 910/942px.
+- Pricing page dark notes band: each note has a proper H3 heading with an icon tile; "Premium styles, longer videos or a series?" is an H3 too (owner, same day).
+- Pricing page jump links redesigned as a "Jump straight to it" panel: 6 numbered tiles (Plans, By length, Rush, Included, Compare, FAQs), each with a short line read from the price file, and "Every plan: editable source files + 4K master". 2 columns on mobile, 3 on tablet, 6 from 1280px.
