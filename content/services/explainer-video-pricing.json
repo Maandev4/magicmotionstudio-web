@@ -174,7 +174,7 @@
     },
     {
       "find": "The <strong>Launch plan includes 2 revision rounds</strong> and the <strong>Growth plan includes 5 revision rounds</strong>",
-      "replace": "The <strong>Launch plan includes up to 3 revision rounds per stage</strong> and the <strong>Growth plan includes up to 3 revision rounds per stage</strong>",
+      "replace": "The <strong>Animate Only plan includes up to 3 revision rounds per stage</strong> and the <strong>Growth plan includes up to 3 revision rounds per stage</strong>",
       "note": "Owner 2026-12-01 (Batch B browser review, step 0b item 3): accuracy rule, up to 3 revision rounds per stage (FAQ)"
     },
     {

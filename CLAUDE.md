@@ -349,7 +349,7 @@ The importer must also fail loudly if any page contains betting/casino terms or 
 
 ## Pricing (owner 2026-12-12, branch pricing-page)
 - **One price file: `content/pricing.json`.** Never type a price in code or copy; read it via `lib/pricing.ts` (`priceFor`, `upfront`, `usd`) or the `{{standard}}`/`{{pro}}`/`{{premium}}` tokens in service JSON.
-- Plans (60 s): Launch $3,500 (your script), Growth $4,000 (script written, "Best value"), Premium $5,500 (about 2 weeks, schedule permitting). +$500 per 30 s, first 10 s free; upfront −10%; 10% off 3+ videos; motion graphics −$500. Anime-style, 2.5D, medical, 3D, over 3 min, series: custom quote. Never "unlimited revisions", no money-back guarantee.
+- Plans (60 s): Animate Only $3,500 (your script; called "Launch" until 2026-12-12, AU pages still say Launch; no strategy call), Growth $4,000 (script written, "Best value"), Premium $5,500 (about 2 weeks, schedule permitting). +$500 per 30 s, first 10 s free; upfront −10%; 10% off 3+ videos; motion graphics −$500. Anime-style, 2.5D, medical, 3D, over 3 min, series: custom quote. Never "unlimited revisions", no money-back guarantee.
 - Wording: where the script is mentioned "from $3,500 with your script, or $4,000 with ours"; otherwise "from $3,500"; motion "from $3,000".
 - AU pages keep AU$3,950 / AU$7,900 and their old plan copy until the AU phase (`currencies.AUD` in the price file).
 - Pricing page sections: `components/pricing/` + `lib/pricingPage.ts`; /pricing.md and /llms.txt from `lib/pricingText.ts`. Postbuild `check-pro-price.ts` fails on any other plan price in the build.

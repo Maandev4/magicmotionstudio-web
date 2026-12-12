@@ -21,6 +21,11 @@ type Mention = { page: string; kind: string; text: string; verdict: Verdict; why
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 const base = pricing.baseSeconds;
 const tiers = pricing.tiers as { id: Id; name: string; price: number; revisions: number; delivery: string }[];
+// Plan names from content/pricing.json, plus "Launch" (the first plan's old name, owner renamed it 2026-12-12) so a
+// leftover use of the old name is caught below.
+const OLD_FIRST = "Launch";
+const ALT = [...tiers.map((t) => t.name), OLD_FIRST].map((n) => n.replace(/ /g, "\\s+")).join("|");
+const reOf = (src: string, flags = "") => new RegExp(src.replace(/NAMES/g, ALT), flags);
 const byName = Object.fromEntries(tiers.map((t) => [t.name, t])) as Record<string, (typeof tiers)[number]>;
 const motionDelta = pricing.styleModifiers.find((m) => m.id === "motion")!.delta;
 const up = (n: number) => Math.round(n * (1 - pricing.upfrontDiscount));
@@ -70,6 +75,8 @@ const FEATURE_WORDS: [RegExp, string][] = [
   [/\b(square and vertical|vertical versions?|social versions?|social cuts?|9:16)\b/i, "Square and vertical versions"],
   [/\bsubtitles?\b/i, "Subtitles in 2 languages"],
   [/\b(dedicated project manager)\b/i, "Dedicated project manager"],
+  // Growth and Premium only (owner 2026-12-12). The free pre-sale call ("book a free strategy call") names no plan.
+  [/\bstrategy calls?\b/i, "Strategy call"],
 ];
 
 // Market and comparison language: the sentence is about the industry, other studios or a general range, not our plans.
@@ -79,7 +86,7 @@ const NEGATED = /\b(no|not|never|without|isn't|aren't|don't|doesn't|won't|instea
 
 // Phrases from the old plans that must never come back.
 const RETIRED: [RegExp, string][] = [
-  [/Everything in Standard|\bboth (?:production )?plans\b|\bLaunch (?:and|or) Growth(?:,| plans?\b)(?! and Premium)/i, "old two-plan wording"],
+  [reOf(String.raw`Everything in Standard|\bboth (?:production )?plans\b|\b(?:Launch|${tiers[0].name}) (?:and|or) Growth(?:,| plans?\b)(?! and Premium)`, "i"), "old two-plan wording"],
   [/Best for ads/, "old badge"],
   [/Need it in about 2 weeks\?/, "Premium note retired once Premium has its own card"],
   [/\b[Cc]ustom (?:projects?|quotes?) from \$/, "custom-quote banner shows no price"],
@@ -169,8 +176,12 @@ const sentences = (t: string) =>
     .filter((s) => s.length > 2);
 
 // A plan name used as a plan, not "Launch your product" or "Premium studios".
-const PLAN_RE = /\b(Launch|Growth|Premium)\b(?!\s+(?:your(?! script)|a |an |the |in |studios?|agenc|explainer studios?|animation|tier|packages?|brands?|quality|US|plans? for|pricing tier))/g;
-const planNames = (s: string) => [...new Set([...s.matchAll(PLAN_RE)].filter((m) => (m.index! <= 12 && s[m.index! + m[1].length] === ":") || /plan|\$|revision|week|script|includ|adds?|deliver|cutdown|vertical|subtitle|source|storyboard|Launch|Growth|Premium/.test(s.slice(m.index!, m.index! + 160)) && (/(plan|\$)/i.test(s) || /\b(Launch|Growth|Premium)\b[\s\S]*\b(Launch|Growth|Premium)\b/.test(s) || /\b(on|with|choose|pick|our)\s+(Launch|Growth|Premium)\b/.test(s) || /\b(Launch|Growth|Premium)\s+(?:includes?|adds?|gives|delivers|comes with|has)\b/.test(s))).map((m) => m[1]))];
+const PLAN_RE = reOf(String.raw`(?<!-)\b(NAMES)\b(?!\s+Systems|\s+(?:your(?! script)|a |an |the |in |studios?|agenc|explainer studios?|animation|tier|packages?|brands?|quality|US|plans? for|pricing tier))`, "g");
+const PLAN_CTX = reOf(String.raw`plan|\$|revision|week|script|includ|adds?|deliver|cutdown|vertical|subtitle|source|storyboard|NAMES`);
+const TWO = reOf(String.raw`\b(NAMES)\b[\s\S]*\b(NAMES)\b`);
+const ON = reOf(String.raw`\b(on|with|choose|pick|our)\s+(NAMES)\b`);
+const VERB = reOf(String.raw`\b(NAMES)\s+(?:includes?|adds?|gives|delivers|comes with|has)\b`);
+const planNames = (s: string) => [...new Set([...s.matchAll(PLAN_RE)].filter((m) => (m.index! <= 12 && s[m.index! + m[1].length] === ":") || PLAN_CTX.test(s.slice(m.index!, m.index! + 160)) && (/(plan|\$)/i.test(s) || TWO.test(s) || ON.test(s) || VERB.test(s))).map((m) => m[1].replace(/\s+/g, " ")))];
 
 const mentions: Mention[] = [];
 const add = (page: string, kind: string, text: string, verdict: Verdict, why?: string) => mentions.push({ page, kind, text: text.length > 220 ? `${text.slice(0, 217)}…` : text, verdict, why });
@@ -202,6 +213,7 @@ for (const file of files(root)) {
     // "Growth is $4,000 … You get 4 revision rounds": a sentence with no plan name continues the one before it.
     const plans = own.length ? own : /^(You|It|This plan|That plan|The plan)\b/.test(s) ? carried : [];
     carried = own.length ? own : carried;
+    if (own.includes(OLD_FIRST)) add(page, "plan name", s, "FAIL", `old plan name "${OLD_FIRST}": the plan is now "${tiers[0].name}"`);
     const market = MARKET.test(s.replace(/Magic Motion Studio/g, ""));
 
     for (const [re, why] of RETIRED) if (re.test(s) && !NEGATED.test(s)) add(page, "retired", s, "FAIL", why);
@@ -276,7 +288,9 @@ for (const file of files(root)) {
     // Source files: included on every plan.
     if (/source files/i.test(s)) {
       const extra = /\b((?<!per )extra|additional fee|add-on|billed|upgrade|not included|charged|costs? more|\+\$)\b/i.test(s) && !/\bno (?:additional|extra)\b|\bat no\b|\bnot (?:billed|charged)\b/i.test(s) && (plans.length > 0 || /\b(our|we|Magic Motion)\b/.test(s));
-      const onlySome = /\bsource files\b[^.]*\bonly\b|\bonly\b[^.]*\bsource files\b/i.test(s) && plans.length > 0;
+      // Plan names are masked first: "Animate Only" is a name, not "only some plans".
+      const unnamed = s.replace(reOf(String.raw`\b(NAMES)\b`, "g"), "PLAN");
+      const onlySome = /\bsource files\b[^.]*\bonly\b|\bonly\b[^.]*\bsource files\b/i.test(unnamed) && plans.length > 0;
       add(page, "source files", s, market ? "market" : extra || onlySome ? (market ? "market" : "FAIL") : "ok", extra || onlySome ? "source files are included on every plan" : undefined);
     }
 
@@ -290,7 +304,7 @@ for (const file of files(root)) {
       }
       if (/Best value/.test(s)) {
         const near = s.slice(Math.max(0, s.indexOf("Best value") - 80), s.indexOf("Best value") + 40);
-        const names = [...near.matchAll(/\b(Launch|Growth|Premium)\b/g)].map((m) => m[1]);
+        const names = [...near.matchAll(reOf(String.raw`\b(NAMES)\b`, "g"))].map((m) => m[1].replace(/\s+/g, " "));
         add(page, "badge", s, names.includes("Growth") || names.length === 0 ? "ok" : "FAIL", names.includes("Growth") ? undefined : "Best value belongs to Growth only");
       }
       if (!mentions.some((x) => x.page === page && x.text === s)) add(page, "plan name", s, "info");
@@ -332,7 +346,7 @@ const esc = (s: string) => s.replace(/\|/g, "\\|");
 const report = [
   `# Plan mentions in the built site`,
   ``,
-  `Generated by scripts/check-plan-consistency.ts from content/pricing.json: Launch ${usd(tiers[0].price)}, Growth ${usd(tiers[1].price)}, Premium ${usd(tiers[2].price)} (motion graphics ${usd(-motionDelta)} less), revisions ${revs.join("/")}, delivery ${tiers.map((t) => t.delivery.toLowerCase()).join(" / ")}.`,
+  `Generated by scripts/check-plan-consistency.ts from content/pricing.json: ${tiers[0].name} ${usd(tiers[0].price)}, Growth ${usd(tiers[1].price)}, Premium ${usd(tiers[2].price)} (motion graphics ${usd(-motionDelta)} less), revisions ${revs.join("/")}, delivery ${tiers.map((t) => t.delivery.toLowerCase()).join(" / ")}.`,
   ``,
   `${pagesChecked} pages. ${counts("ok")} match, ${fails.length} mismatches, ${counts("market")} market ranges or other studios (not checked), ${counts("info")} other mentions (no plan claim). AU pages skipped: ${[...AU].join(", ")}.`,
   ``,

@@ -280,7 +280,7 @@ export default function MegaMenu({
                 onClick={onClose}
                 className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-full border border-white/15 px-4 font-[family-name:var(--font-display)] text-[13px] font-bold text-white/85 transition hover:border-white/40 hover:text-white"
               >
-                Compare Launch &amp; Growth plans <ArrowUpRight className="size-3.5" />
+                Compare all three plans <ArrowUpRight className="size-3.5" />
               </Link>
             </div>
           </div>

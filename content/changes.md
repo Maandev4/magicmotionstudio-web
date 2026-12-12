@@ -1922,3 +1922,9 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - The two note lines and the custom-quote bar merged into one dark band (`PlanNotes`): +10 seconds free, motion graphics $500 less (link to /motion-graphics-services/), never extra, custom quote.
 - Pricing page: new "Every feature, plan by plan" table in the Included section keeps the full feature list (incl. "full rights", which the card line drops). Included row fixed to "Social cutdowns and aspect ratios: Included with Growth and Premium".
 - check-plan-consistency: retired "Everything in Launch" rule removed (the card now uses that wording correctly).
+
+## 2026-12-12: First plan renamed "Animate Only", strategy call moved to Growth and Premium (owner)
+- The first plan, "Launch", is now **Animate Only** (button "Animate my script"). The name comes from `tiers[0].name` in content/pricing.json; code and the checkers read it from there. AU pages keep "Launch" until the AU phase.
+- The strategy call is no longer in the first plan (pricing.json features row, cards, plan table, FAQ, notes band: "Editable source files and 4K master on every plan. Strategy call, ad cutdowns and vertical versions come with Growth and Premium.").
+- Service-page copy and edits that named the plan were renamed (content/services/*.json, content/edits.json; `find` texts kept). planWording two-plan rules accept both names.
+- check-plan-consistency fails on the old name used as a plan, and on a strategy call claimed for the first plan. check-pro-price reads plan names from pricing.json.

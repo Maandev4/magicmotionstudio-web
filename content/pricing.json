@@ -42,7 +42,7 @@
   "tiers": [
     {
       "id": "launch",
-      "name": "Launch",
+      "name": "Animate Only",
       "subtitle": "You bring the script",
       "pitch": "Have an approved script? We'll storyboard, voice and animate it. Perfect for agencies and in-house teams.",
       "price": 3500,
@@ -52,7 +52,7 @@
         15,
         15
       ],
-      "button": "Start with Launch"
+      "button": "Animate my script"
     },
     {
       "id": "growth",
@@ -89,7 +89,7 @@
   "features": [
     {
       "label": "Strategy call",
-      "launch": "Included",
+      "launch": null,
       "growth": "Included",
       "premium": "Included",
       "card": "Strategy call"
@@ -299,7 +299,6 @@
     "cta": "Get a custom quote"
   },
   "includedEverywhere": [
-    "Strategy call",
     "Full storyboard",
     "Professional voiceover",
     "Custom illustration and animation",

@@ -73,14 +73,14 @@ function PlanNotes() {
       lead: `Motion graphics only, ${usd(-motion.delta)} less`,
       body: (
         <>
-          Launch {usd(priceFor("launch", 60, "motion"))}, Growth {usd(priceFor("growth", 60, "motion"))}, Premium {usd(priceFor("premium", 60, "motion"))}.{" "}
+          {tiers[0].name} {usd(priceFor("launch", 60, "motion"))}, Growth {usd(priceFor("growth", 60, "motion"))}, Premium {usd(priceFor("premium", 60, "motion"))}.{" "}
           <Link href="/motion-graphics-services/" className="font-semibold text-[var(--color-lemon)] underline underline-offset-4">
             Motion graphics services
           </Link>
         </>
       ),
     },
-    { icon: BadgeCheck, lead: "Never extra", body: <>Editable source files, 4K master and strategy call on every plan. Ad cutdowns and vertical versions come with Growth and Premium.</> },
+    { icon: BadgeCheck, lead: "Never extra", body: <>Editable source files and 4K master on every plan. Strategy call, ad cutdowns and vertical versions come with Growth and Premium.</> },
   ];
   return (
     <div className="mt-14 grid gap-8 rounded-[28px] bg-ink p-7 text-white sm:p-10 lg:mt-16 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-12">
@@ -165,9 +165,9 @@ function Rush() {
         <div className="rounded-[24px] border-2 border-line p-6 lg:p-8">
           <p className="font-[family-name:var(--font-display)] text-[19px] font-bold">Standard</p>
           <p className="mt-3 text-[16px] text-ink-2">
-            Launch: {l.delivery.toLowerCase()}, {usd(l.price)}
+            {l.name}: {l.delivery.toLowerCase()}, {usd(l.price)}
             <br />
-            Growth: {g.delivery.toLowerCase()}, {usd(g.price)}
+            {g.name}: {g.delivery.toLowerCase()}, {usd(g.price)}
           </p>
         </div>
         <div className="rounded-[24px] border-2 border-ink bg-[var(--color-lemon)]/30 p-6 lg:p-8">

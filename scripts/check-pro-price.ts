@@ -22,7 +22,7 @@ for (const c of pricing.categories) {
   const got = [c.starter, c.pro, c.premium];
   if (want.join() !== got.join()) bad.push(`content/pricing.json category ${c.id}: ${got.join("/")} should be ${want.join("/")}`);
 }
-if (!(tier.launch < tier.growth && tier.growth < tier.premium)) bad.push("content/pricing.json: plans must rise Launch < Growth < Premium");
+if (!(tier.launch < tier.growth && tier.growth < tier.premium)) bad.push("content/pricing.json: plans must rise in price, first to last");
 
 // 2. Every price a page may print for each plan: the 60-second price in both styles, 50/50 or upfront, and (when the
 //    sentence names a length) the listed lengths too.
@@ -31,7 +31,9 @@ const allowed = (id: keyof typeof tier, lengths: boolean, style: "any" | "motion
   const styles = style === "motion" ? [motion] : [0, motion];
   return new Set(secs.flatMap((s) => styles.flatMap((d) => [at(tier[id] + d, s), up(at(tier[id] + d, s))])));
 };
-const NAME: Record<string, keyof typeof tier> = { Launch: "launch", Growth: "growth", Premium: "premium" };
+// Plan names from content/pricing.json, plus "Launch" (the first plan's old name, still used on the AU pages).
+const NAME: Record<string, keyof typeof tier> = { Launch: "launch", ...Object.fromEntries(pricing.tiers.map((t) => [t.name, t.id as keyof typeof tier])) };
+const NAMES = Object.keys(NAME).map((n) => n.replace(/ /g, "\\s+")).join("|");
 const LENGTH = /\b(90|120|180)[- ]?sec|\b[23][- ]min|minute/i;
 
 function* pages(dir: string): Generator<string> {
@@ -56,9 +58,9 @@ for (const file of pages(root)) {
   checked++;
   // "Growth $4,000", "Launch plan at $3,500", "Premium ($5,500)", "$3,500 (Launch" ...
   // Only plan name + connector words + price, so a button arrow or a market tier ("Premium US agencies") never counts.
-  const re = /\b(Launch|Growth|Premium)(?: plan| explainer video plan| production plan)?(?: is| at| costs?| for| starts at| from)*:?\s*\(?(?<!AU)\$([\d,]+)|(?<!AU)\$([\d,]+)\s*\((Launch|Growth|Premium)\b/g;
+  const re = new RegExp(`\\b(${NAMES})(?: plan| explainer video plan| production plan)?(?: is| at| costs?| for| starts at| from)*:?\\s*\\(?(?<!AU)\\$([\\d,]+)|(?<!AU)\\$([\\d,]+)\\s*\\((${NAMES})\\b`, "g");
   for (const m of text.matchAll(re)) {
-    const name = (m[1] ?? m[4]) as string;
+    const name = (m[1] ?? m[4]).replace(/\s+/g, " ");
     const n = Number((m[2] ?? m[3]).replace(/,/g, ""));
     const ctx = text.slice(Math.max(0, m.index! - 40), m.index! + m[0].length + 40);
     // Five-figure amounts next to a tier word are market tables ("Premium $20,000"), never one of our plans.
@@ -78,6 +80,6 @@ for (const file of pages(root)) {
   if (motionPage && !text.includes(`from ${usd(tier.launch + motion)}`)) bad.push(`${route}: no "from ${usd(tier.launch + motion)}"`);
 }
 
-console.log(`price check: Launch ${usd(tier.launch)} / Growth ${usd(tier.growth)} / Premium ${usd(tier.premium)}, motion ${usd(motion)}; ${checked} pages, ${bad.length} problems`);
+console.log(`price check: ${pricing.tiers.map((t) => `${t.name} ${usd(t.price)}`).join(" / ")}, motion ${usd(motion)}; ${checked} pages, ${bad.length} problems`);
 bad.forEach((b) => console.log("  " + b));
 process.exit(bad.length ? 1 : 0);

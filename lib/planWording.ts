@@ -14,10 +14,10 @@ const L = tier("launch");
 const G = tier("growth");
 const P = tier("premium");
 const span = `${L.revisions} to ${P.revisions}`;
-/** The sentence before `at` names Launch (and no other plan), so a single count there is Launch's. */
+/** The sentence before `at` names the first plan (old name Launch, or its current name) and no other plan, so a single count there is Launch's. */
 const aboutLaunch = (all: string, at: number) => {
   const before = all.slice(Math.max(0, at - 400), at).split(/[.!?]\s|<\/(?:p|li|h\d)>|<tr>/).pop() ?? "";
-  return /\bLaunch\b/.test(before) && !/\b(Growth|Premium)\b/.test(before);
+  return (/\bLaunch\b/.test(before) || before.includes(L.name)) && !/\b(Growth|Premium)\b/.test(before);
 };
 
 const RULES: [RegExp, string | ((m: string, ...a: never[]) => string)][] = [
@@ -32,9 +32,9 @@ const RULES: [RegExp, string | ((m: string, ...a: never[]) => string)][] = [
       `<tr><td>$1${P.name}</td>$2<td>Everything in ${G.name}, faster: ${P.delivery.toLowerCase()} for 60 seconds, subtitles in 2 languages and ${P.revisions} revision rounds per stage.</td></tr>`,
   ],
   // Two plans → three.
-  [/\bBoth the Launch and Growth plans (include|cover)\b/g, `${L.name}, ${G.name} and ${P.name} all $1`],
-  [/\bboth the Launch and Growth plans\b/g, `all three plans (${L.name}, ${G.name} and ${P.name})`],
-  [/\brecommend Launch or Growth\b/g, `recommend ${L.name}, ${G.name} or ${P.name}`],
+  [new RegExp(String.raw`\bBoth the (?:Launch|${L.name}) and Growth plans (include|cover)\b`, "g"), `${L.name}, ${G.name} and ${P.name} all $1`],
+  [new RegExp(String.raw`\bboth the (?:Launch|${L.name}) and Growth plans\b`, "g"), `all three plans (${L.name}, ${G.name} and ${P.name})`],
+  [new RegExp(String.raw`\brecommend (?:Launch|${L.name}) or Growth\b`, "g"), `recommend ${L.name}, ${G.name} or ${P.name}`],
   [/\bBoth production plans\b/g, "All three production plans"],
   [/\bboth production plans\b/g, "all three production plans"],
   [/\bBoth plans\b/g, "All three plans"],

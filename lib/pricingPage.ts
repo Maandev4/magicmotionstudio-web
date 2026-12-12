@@ -12,7 +12,7 @@ const P = tier("premium");
 const at = (id: "launch" | "growth" | "premium", s: number) => usd(priceFor(id, s));
 
 export const heroAnswerHtml = () =>
-  `A custom 60-second animated explainer from Magic Motion Studio costs <strong>${usd(L.price)}</strong> if you bring the script, <strong>${usd(G.price)}</strong> if we write it, or <strong>${usd(P.price)}</strong> in about 2 weeks. Every plan includes a strategy call, voiceover, animation, sound, a 4K master and editable source files. Extra length is ${usd(pricing.extraLength.price)} per ${pricing.extraLength.perSeconds} seconds, and paying upfront saves ${upfrontPct}. Across the industry, explainers range from about $1,000 with freelancers to $50,000+ at large agencies.`;
+  `A custom 60-second animated explainer from Magic Motion Studio costs <strong>${usd(L.price)}</strong> if you bring the script, <strong>${usd(G.price)}</strong> if we write it, or <strong>${usd(P.price)}</strong> in about 2 weeks. Every plan includes voiceover, animation, sound, a 4K master and editable source files. Extra length is ${usd(pricing.extraLength.price)} per ${pricing.extraLength.perSeconds} seconds, and paying upfront saves ${upfrontPct}. Across the industry, explainers range from about $1,000 with freelancers to $50,000+ at large agencies.`;
 
 export const bestFitLine = () => `Best fit: healthcare, SaaS and education teams with a budget from ${usd(L.price)}.`;
 
@@ -26,16 +26,16 @@ export function pricingFaq(): { q: string; a: string }[] {
       a: `<p>A 60-second animated explainer from Magic Motion Studio costs <strong>${usd(L.price)}</strong> with your script, <strong>${usd(G.price)}</strong> with ours, or <strong>${usd(P.price)}</strong> in about 2 weeks. Longer videos add ${usd(pricing.extraLength.price)} per ${pricing.extraLength.perSeconds} seconds, and paying upfront saves ${upfrontPct}. The market range runs from about $1,000 with a freelancer to $50,000 or more with a large agency; most brands working with a reliable boutique studio spend between $2,000 and $10,000.</p>`,
     },
     {
-      q: `What is included in the Launch plan at ${usd(L.price)}?`,
-      a: `<p>Launch turns <strong>your approved script</strong> into a finished 60-second explainer for ${usd(L.price)}. It includes a strategy call, a full storyboard, professional voiceover, custom illustration and animation, music and sound design, an HD and 4K master, editable source files with full rights, and ${L.revisions} revision rounds per stage. Delivery takes about 3 weeks.</p>`,
+      q: `What is included in the ${L.name} plan at ${usd(L.price)}?`,
+      a: `<p>${L.name} turns <strong>your approved script</strong> into a finished 60-second explainer for ${usd(L.price)}. It includes a full storyboard, professional voiceover, custom illustration and animation, music and sound design, an HD and 4K master, editable source files with full rights, and ${L.revisions} revision rounds per stage. Delivery takes about 3 weeks.</p>`,
     },
     {
       q: `What extra do I get with the Growth plan at ${usd(G.price)}?`,
-      a: `<p>Growth adds <strong>the script, written for you</strong>, plus <strong>15- and 30-second ad cutdowns</strong> and <strong>square and vertical versions</strong> for social, on top of everything in Launch. You get ${G.revisions} revision rounds per stage and the fresh script promise. Delivery takes about 3 to 4 weeks.</p>`,
+      a: `<p>Growth adds <strong>a strategy call and the script, written for you</strong>, plus <strong>15- and 30-second ad cutdowns</strong> and <strong>square and vertical versions</strong> for social, on top of everything in ${L.name}. You get ${G.revisions} revision rounds per stage and the fresh script promise. Delivery takes about 3 to 4 weeks.</p>`,
     },
     {
       q: "How long does it take to produce an explainer video?",
-      a: `<p>A 60-second explainer takes <strong>about 3 weeks on Launch, about 3 to 4 weeks on Growth, or about 2 weeks on Premium</strong>. Premium's timing depends on our schedule and is confirmed before payment. You approve the script and the storyboard before animation starts. Videos over 2 minutes may take longer.</p>`,
+      a: `<p>A 60-second explainer takes <strong>about 3 weeks on ${L.name}, about 3 to 4 weeks on Growth, or about 2 weeks on Premium</strong>. Premium's timing depends on our schedule and is confirmed before payment. You approve the script and the storyboard before animation starts. Videos over 2 minutes may take longer.</p>`,
     },
     {
       q: "Do I own the video files after it's complete?",
@@ -43,7 +43,7 @@ export function pricingFaq(): { q: string; a: string }[] {
     },
     {
       q: "How many revisions are included?",
-      a: `<p><strong>${L.revisions} revision rounds per stage on Launch, ${G.revisions} on Growth and ${P.revisions} on Premium</strong>, at the script, storyboard and animation stages. We don't move to the next stage without your written approval. We never offer unlimited revisions; extra rounds beyond your plan are quoted before we start them.</p>`,
+      a: `<p><strong>${L.revisions} revision rounds per stage on ${L.name}, ${G.revisions} on Growth and ${P.revisions} on Premium</strong>, at the script, storyboard and animation stages. We don't move to the next stage without your written approval. We never offer unlimited revisions; extra rounds beyond your plan are quoted before we start them.</p>`,
     },
     {
       q: "What animation styles are available at these prices?",
@@ -71,7 +71,7 @@ export function pricingFaq(): { q: string; a: string }[] {
     },
     {
       q: "What payment terms do you offer?",
-      a: `<p><strong>50% to start and 50% on delivery, or pay upfront and save ${upfrontPct}.</strong> Upfront, a 60-second video is ${usd(upfront(L.price))} on Launch, ${usd(upfront(G.price))} on Growth and ${usd(upfront(P.price))} on Premium. Your price is fixed before we start.</p>`,
+      a: `<p><strong>50% to start and 50% on delivery, or pay upfront and save ${upfrontPct}.</strong> Upfront, a 60-second video is ${usd(upfront(L.price))} on ${L.name}, ${usd(upfront(G.price))} on Growth and ${usd(upfront(P.price))} on Premium. Your price is fixed before we start.</p>`,
     },
     {
       q: "Do you offer a discount for several videos?",
@@ -79,7 +79,7 @@ export function pricingFaq(): { q: string; a: string }[] {
     },
     {
       q: "Is there anything you charge extra for?",
-      a: `<p><strong>Only what sits outside the plans:</strong> extra length (${extraLine}, the first ${pricing.extraLength.freeSeconds} extra seconds free), premium styles such as anime-style, 2.5D, detailed medical visuals or 3D, live action and broadcast rights. Third-party licences (music, stock and fonts) are included in your quote or invoiced separately. Source files, the 4K master and the strategy call are never extra.</p>`,
+      a: `<p><strong>Only what sits outside the plans:</strong> extra length (${extraLine}, the first ${pricing.extraLength.freeSeconds} extra seconds free), premium styles such as anime-style, 2.5D, detailed medical visuals or 3D, live action and broadcast rights. Third-party licences (music, stock and fonts) are included in your quote or invoiced separately. Source files and the 4K master are never extra. The strategy call comes with ${G.name} and ${P.name}.</p>`,
     },
     {
       q: "What happens if we don't like the script?",
@@ -95,7 +95,7 @@ export function pricingConcerns(): [string, string][] {
     ["“Why choose you over a cheaper studio?”", "Every video is custom-illustrated by our own team. See the projects above."],
     ["“Will the price change later?”", "No. Your quote is fixed before we start."],
     ["“What if we don't like a draft?”", `You get ${L.revisions} to ${P.revisions} revision rounds per stage, depending on the plan, and you approve the script and storyboard before animation starts.`],
-    ["“It will take too long”", "About 3 weeks for Launch, 3–4 weeks for Growth, or about 2 weeks with Premium."],
+    ["“It will take too long”", `About 3 weeks for ${L.name}, 3–4 weeks for Growth, or about 2 weeks with Premium.`],
     ["“Do we own the video?”", "Yes, on every plan. You get the final files, the editable source files and full rights."],
     ["“Can our medical or legal team review it?”", "Yes. We build their review rounds into the script and storyboard stages."],
     ["“How do we pay?”", `50% to start and 50% on delivery, or pay upfront and save ${upfrontPct}.`],

@@ -37,7 +37,7 @@ export function pricingMarkdown() {
     "",
     "## Motion graphics",
     "",
-    `${motion.line} Launch ${usd(priceFor("launch", 60, "motion"))}, Growth ${usd(priceFor("growth", 60, "motion"))}, Premium ${usd(priceFor("premium", 60, "motion"))} (upfront ${usd(upfront(priceFor("launch", 60, "motion")))} / ${usd(upfront(priceFor("growth", 60, "motion")))} / ${usd(upfront(priceFor("premium", 60, "motion")))}).`,
+    `${motion.line} ${tiers[0].name} ${usd(priceFor("launch", 60, "motion"))}, Growth ${usd(priceFor("growth", 60, "motion"))}, Premium ${usd(priceFor("premium", 60, "motion"))} (upfront ${usd(upfront(priceFor("launch", 60, "motion")))} / ${usd(upfront(priceFor("growth", 60, "motion")))} / ${usd(upfront(priceFor("premium", 60, "motion")))}).`,
     "",
     "## Rush delivery",
     "",
