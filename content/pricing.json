@@ -91,67 +91,78 @@
       "label": "Strategy call",
       "launch": "Included",
       "growth": "Included",
-      "premium": "Included"
+      "premium": "Included",
+      "card": "Strategy call"
     },
     {
       "label": "Script written for you",
       "launch": null,
       "growth": "Included",
-      "premium": "Included"
+      "premium": "Included",
+      "card": "Script written for you"
     },
     {
       "label": "Full storyboard",
       "launch": "Included",
       "growth": "Included",
-      "premium": "Included, always"
+      "premium": "Included, always",
+      "card": "Full storyboard"
     },
     {
       "label": "Professional voiceover",
       "launch": "Included",
       "growth": "Included",
-      "premium": "Included"
+      "premium": "Included",
+      "card": "Voiceover, music and sound design"
     },
     {
       "label": "Custom illustration and animation",
       "launch": "Included",
       "growth": "Included",
-      "premium": "Included"
+      "premium": "Included",
+      "card": "Custom illustration and animation"
     },
     {
       "label": "Music and sound design",
       "launch": "Included",
       "growth": "Included",
-      "premium": "Included"
+      "premium": "Included",
+      "card": "Voiceover, music and sound design"
     },
     {
       "label": "Editable source files and full rights",
       "launch": "Included",
       "growth": "Included",
-      "premium": "Included"
+      "premium": "Included",
+      "card": "Source files and 4K master"
     },
     {
       "label": "HD and 4K master",
       "launch": "Included",
       "growth": "Included",
-      "premium": "Included"
+      "premium": "Included",
+      "card": "Source files and 4K master"
     },
     {
       "label": "15- and 30-second ad cutdowns",
       "launch": null,
       "growth": "Included",
-      "premium": "Included"
+      "premium": "Included",
+      "card": "Ad cutdowns and vertical versions"
     },
     {
       "label": "Square and vertical versions",
       "launch": null,
       "growth": "Included",
-      "premium": "Included"
+      "premium": "Included",
+      "card": "Ad cutdowns and vertical versions"
     },
     {
       "label": "Subtitles in 2 languages",
       "launch": null,
       "growth": null,
-      "premium": "Included"
+      "premium": "Included",
+      "card": "Subtitles in 2 languages"
     }
   ],
   "styleModifiers": [

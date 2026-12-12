@@ -20,8 +20,6 @@ export type PlanView = {
   features: { label: string; value: string | null }[];
   /** Card tick list (lib/pricing.ts cardTicks): Launch lists everything, later plans only what they add. */
   ticks: string[];
-  /** "Everything in [plusOf], plus:" above the ticks (Growth, Premium). */
-  plusOf?: string;
 };
 
 const money = (n: number) => `$${n.toLocaleString("en-US")}`;
@@ -133,7 +131,6 @@ export function PlanCards({
               <p className={`mt-2 text-[15px] ${soft}`}>{copy.priceLine}</p>
               <p className={`mt-6 max-w-[34ch] rounded-[16px] px-4 py-3.5 text-[16px] leading-relaxed lg:min-h-[6.6em] ${dark ? "bg-white/[0.08] text-white/85" : "bg-[var(--color-pink-tint)] text-ink-2"}`}>{p.pitch}</p>
               <div className="mt-7">
-                {p.plusOf && <p className="mb-3.5 font-[family-name:var(--font-display)] text-[16px] font-bold">Everything in {p.plusOf}, plus:</p>}
                 <ul className="grid gap-3.5 text-[16px] leading-snug">
                   {p.ticks.map((t) => (
                     <li key={t} className="flex gap-3">
