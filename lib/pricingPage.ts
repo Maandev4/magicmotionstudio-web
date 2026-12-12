@@ -67,7 +67,7 @@ export function pricingFaq(): { q: string; a: string }[] {
     },
     {
       q: "Can you deliver faster?",
-      a: `<p>Yes: <strong>Premium delivers a 60-second explainer in about 2 weeks for ${usd(P.price)}</strong>, with storyboard, subtitles in 2 languages and a dedicated project manager. It depends on our schedule and is confirmed before payment. Faster than 2 weeks is quoted only when the schedule allows.</p>`,
+      a: `<p>Yes: <strong>Premium delivers a 60-second explainer in about 2 weeks for ${usd(P.price)}</strong>, with storyboard and subtitles in 2 languages. It depends on our schedule and is confirmed before payment. Faster than 2 weeks is quoted only when the schedule allows.</p>`,
     },
     {
       q: "What payment terms do you offer?",

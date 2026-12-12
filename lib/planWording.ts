@@ -29,7 +29,7 @@ const RULES: [RegExp, string | ((m: string, ...a: never[]) => string)][] = [
   [
     /<tr><td>(Explainer, )?Pro<\/td>(<td>Published<\/td>)?<td>Everything in Standard, plus 60 to 90 second runtime, (?:up to 3|3 to 5) revision rounds per stage, social resizes, cutdowns, animated GIFs, still images and source files\.<\/td><\/tr>/g,
     `<tr><td>$1${G.name}</td>$2<td>Everything done for you: the script written for you, storyboard, custom animation, professional voiceover, music and sound design, 15- and 30-second ad cutdowns, square and vertical versions, editable source files and ${G.revisions} revision rounds per stage.</td></tr>` +
-      `<tr><td>$1${P.name}</td>$2<td>Everything in ${G.name}, faster: ${P.delivery.toLowerCase()} for 60 seconds, a dedicated project manager, subtitles in 2 languages and ${P.revisions} revision rounds per stage.</td></tr>`,
+      `<tr><td>$1${P.name}</td>$2<td>Everything in ${G.name}, faster: ${P.delivery.toLowerCase()} for 60 seconds, subtitles in 2 languages and ${P.revisions} revision rounds per stage.</td></tr>`,
   ],
   // Two plans → three.
   [/\bBoth the Launch and Growth plans (include|cover)\b/g, `${L.name}, ${G.name} and ${P.name} all $1`],

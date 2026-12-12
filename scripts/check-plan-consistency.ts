@@ -303,6 +303,9 @@ for (const file of files(root)) {
         if (re.test(s) && !NEGATED.test(s) && has(label).size < tiers.length) add(page, "includes", s, "FAIL", `"${label}" is not on every plan`);
       }
     }
+    // No plan includes a dedicated project manager (owner 2026-12-12). Market and advice copy ("a professional studio
+    // assigns a dedicated project manager") is fine; a claim about our plans is not.
+    if (/dedicated project manager/i.test(s) && !market && (plans.length > 0 || /\b(we|our|us|Magic Motion|every plan|all plans)\b/i.test(s.replace(/Magic Motion Studio's? (?:assigns|offers)/g, "")))) add(page, "includes", s, "FAIL", "no plan includes a dedicated project manager");
     // Growth and Premium extras (social versions, ad cutdowns, square and vertical versions) said to be included with no
     // plan named: "Social versions included." reads as every plan, which Launch is not (owner 2026-12-12).
     // Questions and buyer advice ("are social cuts included?", "should be included", "confirm the package includes") are not

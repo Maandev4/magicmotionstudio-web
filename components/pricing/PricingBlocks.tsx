@@ -128,7 +128,7 @@ function ByLength() {
 function Rush() {
   const [l, g, p] = tiers;
   return (
-    <Section key="rush" id="rush" title={<>Rush <span>delivery</span></>} intro={<p><strong>Premium is the fast plan:</strong> about 2 weeks for 60 seconds, with storyboard, subtitles in 2 languages and a dedicated project manager. There is no separate rush fee. It depends on our schedule and is confirmed before payment. Faster than 2 weeks is quoted only when the schedule allows.</p>}>
+    <Section key="rush" id="rush" title={<>Rush <span>delivery</span></>} intro={<p><strong>Premium is the fast plan:</strong> about 2 weeks for 60 seconds, with storyboard and subtitles in 2 languages. There is no separate rush fee. It depends on our schedule and is confirmed before payment. Faster than 2 weeks is quoted only when the schedule allows.</p>}>
       <div className="grid gap-5 sm:grid-cols-2">
         <div className="rounded-[24px] border-2 border-line p-6 lg:p-8">
           <p className="font-[family-name:var(--font-display)] text-[19px] font-bold">Standard</p>
