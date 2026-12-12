@@ -2,7 +2,7 @@ import "server-only";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fillPrices } from "@/lib/pricing";
-import { isAuPage, planWordingDeep } from "@/lib/planWording";
+import { hasLiveConfig, isAuPage, planWordingDeep } from "@/lib/planWording";
 import { foundingDeep } from "@/lib/founding";
 
 export type Section = {
@@ -73,7 +73,7 @@ export function allDocs(): Map<string, Doc> {
     if (stale.length) throw new Error(`content/edits.json ${path}: edits no longer match: ${stale.map((e) => e.find.slice(0, 60)).join(" | ")}`);
   }
   // One plan description everywhere (lib/planWording.ts), after the page edits; AU pages keep their plans.
-  for (const [path, d] of cache) if (!isAuPage(path)) cache.set(path, planWordingDeep(d) as Doc);
+  for (const [path, d] of cache) if (!isAuPage(path)) cache.set(path, planWordingDeep(d, !hasLiveConfig(path)) as Doc);
   // One founding year (lib/founding.ts), after the page-scoped edits so their finds still match the live copy.
   for (const [path, d] of cache) cache.set(path, foundingDeep(d) as Doc);
   // Headings keep a space where a <br> or two adjacent spans split words: "explainer<br>videos" reads as

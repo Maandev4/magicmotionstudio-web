@@ -1,5 +1,5 @@
 import "server-only";
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { tier } from "@/lib/pricing";
 
@@ -50,15 +50,43 @@ const RULES: [RegExp, string | ((m: string, ...a: never[]) => string)][] = [
   [/\bwith two included revision rounds at script and animation stages\b/g, `with ${span} included revision rounds per stage`],
 ];
 
-export function planWording(text: string) {
-  return RULES.reduce((s, [re, to]) => s.replace(re, to as string), text);
+/**
+ * Social cuts (1:1 and 9:16) are Growth and Premium only (owner 2026-12-12). These run after a page's own edits
+ * ("late"), because some live-page edits search for text that contains them.
+ */
+const GP = `${G.name} and ${P.name}`;
+const LATE: [RegExp, string][] = [
+  [/Every delivery package includes: MP4 \(web-optimized H\.264\), MOV \(broadcast quality ProRes\), 1:1 square cut for Instagram and Facebook, and 9:16 vertical cut/g, `Every delivery package includes MP4 (web-optimized H.264) and MOV (broadcast quality ProRes); ${GP} add a 1:1 square cut for Instagram and Facebook and a 9:16 vertical cut`],
+  [/Every project includes MP4 \(web-optimised\), MOV \(broadcast quality\), 1:1 square cut for Instagram and Facebook, and 9:16 vertical cut/g, `Every project includes MP4 (web-optimised) and MOV (broadcast quality); ${GP} add a 1:1 square cut for Instagram and Facebook and a 9:16 vertical cut`],
+  [/Final delivery includes all aspect ratio cuts: 16:9 for web and YouTube, 1:1 for Instagram and LinkedIn, and 9:16 vertical for TikTok, Reels, and YouTube Shorts\./g, `Final delivery includes the 16:9 master for web and YouTube; on ${GP} it also includes 1:1 for Instagram and LinkedIn and 9:16 vertical for TikTok, Reels, and YouTube Shorts.`],
+  [/Final delivery includes 16:9, 1:1, and 9:16 formats plus the original project file\./g, `Final delivery includes the 16:9 master plus the original project file, with 1:1 and 9:16 formats on ${GP}.`],
+  [/Every delivery includes 16:9 web, 1:1 social, and 9:16 vertical cuts/g, `Every delivery includes a 16:9 web master; ${GP} add 1:1 social and 9:16 vertical cuts`],
+  [/Every production includes exports for all agreed platforms: 16:9 for web, 9:16 for social, 1:1 for Instagram, GIF for email, WebM for web performance\./g, `Every production includes exports for the agreed platforms: 16:9 for web, GIF for email and WebM for web performance, plus 9:16 for social and 1:1 for Instagram on ${GP}.`],
+  [/(<td>Social cuts 1:1 \+ 9:16<\/td><td><span>)Included (?:in every package|on the Growth plan)(<\/span>)/g, `$1Included on ${GP}$2`],
+  [/(<td>Social cuts included<\/td><td><span>)1:1 and 9:16 included(<\/span>)/g, `$11:1 and 9:16 on ${GP}$2`],
+  [/Social cuts: 1:1 and 9:16 included/g, `Social cuts: 1:1 and 9:16 on ${GP}`],
+  [/Script, voiceover, and social cuts all included\./g, `Script, voiceover, and social cuts all included on ${GP}.`],
+  [/Every video includes a social cut for paid advertising/g, `${GP} include a social cut for paid advertising`],
+  [/This is why all (<a href="\/motion-graphics-services\/">motion graphics<\/a>) and explainer video packages at Magic Motion Studio include all aspect ratios and a 15-second social cut as standard\./g, `This is why the ${GP} $1 and explainer video plans at Magic Motion Studio include all aspect ratios and a 15-second social cut as standard.`],
+  [/(1:1, 9:16\)<\/td><td><span>Usually extra<\/span><\/td><td><span>)Included in every delivery(<\/span>)/g, `$1Included on ${GP}$2`],
+];
+
+/** `late`: also the social-cut rules (after a live page's own edits, or at load for pages without a live config). */
+export function planWording(text: string, late = true) {
+  const base = RULES.reduce((s, [re, to]) => s.replace(re, to as string), text);
+  return late ? LATE.reduce((s, [re, to]) => s.replace(re, to), base) : base;
+}
+
+/** A page with a live service config (content/services): its own edits run later, so late rules wait for them. */
+export function hasLiveConfig(path: string) {
+  return existsSync(join(process.cwd(), "content/services", `${path.split("/").filter(Boolean).join("/")}.json`));
 }
 
 /** Deep version for a page document (head, H1, sections, schema). */
-export function planWordingDeep(n: unknown): unknown {
-  if (typeof n === "string") return planWording(n);
-  if (Array.isArray(n)) return n.map(planWordingDeep);
-  if (n && typeof n === "object") return Object.fromEntries(Object.entries(n).map(([k, v]) => [k, planWordingDeep(v)]));
+export function planWordingDeep(n: unknown, late = true): unknown {
+  if (typeof n === "string") return planWording(n, late);
+  if (Array.isArray(n)) return n.map((x) => planWordingDeep(x, late));
+  if (n && typeof n === "object") return Object.fromEntries(Object.entries(n).map(([k, v]) => [k, planWordingDeep(v, late)]));
   return n;
 }
 

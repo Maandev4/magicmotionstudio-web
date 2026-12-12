@@ -66,11 +66,11 @@ function Plans() {
       <PlanCards
         plans={planViews()}
         budgets={pricing.budgets}
-        aboveLine="Editable source files on every plan. Social versions included. Built for healthcare, SaaS and education teams."
+        aboveLine="Editable source files on every plan. Social versions included on Growth and Premium. Built for healthcare, SaaS and education teams."
         copy={{ pct: upfrontPct, priceLine: `First ${pricing.baseSeconds} sec, ${extraLine}` }}
       />
       <p className="mt-8 max-w-[80ch] text-[16px] leading-relaxed text-ink-2">
-        <strong className="text-ink">Up to {pricing.extraLength.freeSeconds} extra seconds free on every plan.</strong> Included with us, often extra elsewhere: editable source files, 4K master, ad cutdowns, vertical versions, strategy call.
+        <strong className="text-ink">Up to {pricing.extraLength.freeSeconds} extra seconds free on every plan.</strong> Included with us, often extra elsewhere: editable source files, 4K master, strategy call. Ad cutdowns and vertical versions come with Growth and Premium.
       </p>
       <p className="mt-3 text-[16px] text-ink-2">
         {motion.line.replace(/\$\d[\d,]*/, usd(-motion.delta))} Launch {usd(priceFor("launch", 60, "motion"))}, Growth {usd(priceFor("growth", 60, "motion"))}, Premium {usd(priceFor("premium", 60, "motion"))}.{" "}

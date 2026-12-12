@@ -67,7 +67,7 @@ const has = (label: string) => new Set(tiers.filter((t) => featureRows.find((f) 
 const FEATURE_WORDS: [RegExp, string][] = [
   [/\b(script written|we write (?:the|your) script|writes? the script|adds? the script|scriptwriting included|script included)\b/i, "Script written for you"],
   [/\bad cutdowns?\b/i, "15- and 30-second ad cutdowns"],
-  [/\b(square and vertical|vertical versions?|social versions?|9:16)\b/i, "Square and vertical versions"],
+  [/\b(square and vertical|vertical versions?|social versions?|social cuts?|9:16)\b/i, "Square and vertical versions"],
   [/\bsubtitles?\b/i, "Subtitles in 2 languages"],
   [/\b(dedicated project manager)\b/i, "Dedicated project manager"],
 ];
@@ -87,10 +87,12 @@ const RETIRED: [RegExp, string][] = [
   [/\b(?:video packs?|subscription plans?|monthly subscription)\b/i, "packs and subscription removed"],
 ];
 
+const CUSTOM = new Set<string>();
 const AU = new Set<string>();
 for (const f of readdirSync("content/services")) {
-  const d = JSON.parse(readFileSync(join("content/services", f), "utf8")) as { currency?: string };
+  const d = JSON.parse(readFileSync(join("content/services", f), "utf8")) as { currency?: string; pricingCategory?: string };
   if (d.currency) AU.add(`/${f.replace(/\.json$/, "")}/`);
+  if ((pricing.customQuote as string[]).includes(d.pricingCategory ?? "")) CUSTOM.add(`/${f.replace(/\.json$/, "")}/`);
 }
 
 function* files(dir: string): Generator<string> {
@@ -154,6 +156,8 @@ function textOf(file: string) {
     .replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<template[\s\S]*?<\/template>/g, " ")
     // A table row header reads with its cells: "Growth: Everything done for you…".
     .replace(/<tr[\s\S]*?<\/tr>/g, (row) => ` ${row.split(/<\/t[hd]>/).map((c) => c.replace(/<[^>]+>|✓/g, " ").trim()).filter(Boolean).join(": ")}. `)
+    // An inline link or emphasis mid-sentence ("all <a>motion graphics</a> and explainer…") does not end the sentence.
+    .replace(/<\/(a|span|strong|em|b|i)>(?=\s*[a-z,;:)])/g, " ")
     .replace(/<\/(p|li|h[1-6]|td|div|section|article|button|a|span|figcaption|dt|dd)>/g, "$&. ")
     .replace(/<[^>]+>/g, " ");
   return decode(`${head}. ${ld}. ${body}`).replace(/\s+/g, " ");
@@ -297,6 +301,18 @@ for (const file of files(root)) {
     if (every && !market) {
       for (const [re, label] of FEATURE_WORDS) {
         if (re.test(s) && !NEGATED.test(s) && has(label).size < tiers.length) add(page, "includes", s, "FAIL", `"${label}" is not on every plan`);
+      }
+    }
+    // Growth and Premium extras (social versions, ad cutdowns, square and vertical versions) said to be included with no
+    // plan named: "Social versions included." reads as every plan, which Launch is not (owner 2026-12-12).
+    // Questions and buyer advice ("are social cuts included?", "should be included", "confirm the package includes") are not
+    // our claims; custom-quote pages (anime, 3D) have no plans.
+    // A past project's scope ("Project: 4-video series… social cuts included") describes that client's order, not a plan.
+    const advice = /\?\s*$|\b(should|confirm|ask|check whether|make sure)\b/i.test(s) || /^Project:/.test(s);
+    if (!plans.length && !market && !advice && !CUSTOM.has(page) && !NEGATED.test(s) && !/\b(Growth|Premium)\b/.test(s)) {
+      const included = /\b(includ(?:ed|es|ing)?|come with|comes with|with us|as standard|at no extra|free)\b/i;
+      for (const [re, label] of FEATURE_WORDS.filter(([, l]) => l === "15- and 30-second ad cutdowns" || l === "Square and vertical versions")) {
+        if (re.test(s) && included.test(s) && (aboutUs || /\bwith us\b/i.test(s))) add(page, "includes", s, "FAIL", `"${label}" shown as included without naming Growth and Premium`);
       }
     }
   }

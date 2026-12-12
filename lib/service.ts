@@ -322,7 +322,7 @@ export function getLiveService(path: string, sections?: { html: string }[]): Liv
   const file = join(process.cwd(), "content/services", `${slugOf(path)}.json`);
   if (!existsSync(file)) return null;
   const text = fillPrices(founding(readFileSync(file, "utf8")));
-  const raw = JSON.parse(isAuPage(path) ? text : planWording(text));
+  const raw = JSON.parse(isAuPage(path) ? text : planWording(text, false));
   if (raw.variant !== "live") return null;
   if (!sections) return raw as LiveServiceData;
   const auto = autoLayout(sections);
