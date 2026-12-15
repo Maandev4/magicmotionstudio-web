@@ -239,7 +239,7 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
   if (data.order.includes("videoBox"))
     blocks.videoBox = (
       <aside key="videoBox" data-block="added" aria-label="Animated video for your business" className="bg-white">
-        <div className="mx-auto flex max-w-[1200px] justify-center px-4 py-8 sm:px-8"><VideoBox /></div>
+        <div className="mx-auto flex max-w-[1200px] justify-center px-4 py-8 sm:px-8"><VideoBox price={!custom} /></div>
       </aside>
     );
   // The lemon CTA band of the reference page (docs/DESIGN-LOCK.md 7b), on pages that place `band` (owner 2026-12-01).

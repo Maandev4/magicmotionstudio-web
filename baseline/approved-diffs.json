@@ -499,8 +499,8 @@
   {
    "check": "text-overlap",
    "path": "/vtuber-animation-cost/",
-   "match": "^0\\.98 0\\.9[0-3]",
-   "reason": "Owner 2026-11-19: no Fiverr/Upwork mentions (4 phrases).",
+   "match": "^0\\.98 0\\.(89[5-9]|9[0-3])",
+   "reason": "Owner 2026-11-19: no Fiverr/Upwork mentions (4 phrases). Updated 2026-12-16: market-range labels and description (0.899).",
    "source": "owner brief 2026-11-19"
   },
   {
@@ -1801,6 +1801,53 @@
    "match": "^Looking for 2D animation services in Miami",
    "reason": "Meta description rewritten with the starting price, under 155 characters.",
    "source": "owner 2026-12-16 (seo-dec16)"
+  },
+  {
+   "check": "h1",
+   "path": "/animation-video-cost/",
+   "reason": "H1 year 2026 → 2027 (owner-approved exception).",
+   "source": "owner 2026-12-16 (seo-dec16, round 2)"
+  },
+  {
+   "check": "h1",
+   "path": "/best-explainer-video-companies-in-australia/",
+   "reason": "H1 now matches the URL and title; live carried the government and education H1.",
+   "source": "owner 2026-12-16 (seo-dec16, round 2)"
+  },
+  {
+   "check": "description",
+   "path": "/anime-animation-studio-pricing-breakdown/",
+   "match": "^Transparent anime animation studio pricing",
+   "reason": "Description labels the figures as typical market ranges, not our explainer pricing.",
+   "source": "owner 2026-12-16 (seo-dec16, round 2)"
+  },
+  {
+   "check": "description",
+   "path": "/how-much-does-anime-animation-cost/",
+   "match": "^How Much Does Anime Animation Cost\\? motion manga",
+   "reason": "Description labels the figures as typical market ranges, not our explainer pricing.",
+   "source": "owner 2026-12-16 (seo-dec16, round 2)"
+  },
+  {
+   "check": "description",
+   "path": "/vtuber-animation-cost/",
+   "match": "^VTuber animation cost by project type",
+   "reason": "Description labels the figures as typical market ranges, not our explainer pricing.",
+   "source": "owner 2026-12-16 (seo-dec16, round 2)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/anime-animation-studio-pricing-breakdown/",
+   "match": "^h2: Anime animation studio pricing, published in full",
+   "reason": "Ranges are labelled as market ranges; our anime work is a custom quote.",
+   "source": "owner 2026-12-16 (seo-dec16, round 2)"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/anime-animation-studio-pricing-breakdown/",
+   "match": "^0\\.98 0\\.9[2-4]",
+   "reason": "Studio-attributed rate wording became market-range wording. Checked word by word: the other gaps are run-together baseline tokens, menu and footer.",
+   "source": "owner 2026-12-16 (seo-dec16, round 2)"
   }
  ]
 }

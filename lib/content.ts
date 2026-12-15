@@ -3,6 +3,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fillPrices } from "@/lib/pricing";
 import { hasLiveConfig, isAuPage, planWordingDeep } from "@/lib/planWording";
+import { labelAnimeRanges } from "@/lib/animeRange";
 import { foundingDeep } from "@/lib/founding";
 
 export type Section = {
@@ -76,6 +77,8 @@ export function allDocs(): Map<string, Doc> {
   for (const [path, d] of cache) if (!isAuPage(path)) cache.set(path, planWordingDeep(d, !hasLiveConfig(path)) as Doc);
   // One founding year (lib/founding.ts), after the page-scoped edits so their finds still match the live copy.
   for (const [path, d] of cache) cache.set(path, foundingDeep(d) as Doc);
+  // Anime and VTuber guides: label market ranges so they are never read as our explainer prices (lib/animeRange.ts).
+  for (const [path, d] of cache) cache.set(path, labelAnimeRanges(d));
   // Headings keep a space where a <br> or two adjacent spans split words: "explainer<br>videos" reads as
   // "explainervideos" in textContent (what crawlers index). Visual output is unchanged (owner 2026-12-03).
   const spaced = (html: string) => html.replace(/<(h[1-3])\b[^>]*>[\s\S]*?<\/\1>/g, headingSpace);

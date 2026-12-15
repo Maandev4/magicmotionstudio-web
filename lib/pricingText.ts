@@ -71,6 +71,8 @@ export function llmsText() {
     "",
     `> Animation studio making custom animated explainer videos, 2D character animation, motion graphics, anime-style animation and 3D for brands in the US and Australia. Explainers from ${usd(l.price)} with your script, ${usd(g.price)} with ours, or ${usd(p.price)} in about 2 weeks. Source files on every plan. Save ${upfrontPct} paying upfront; ${multiPct} off 3 or more videos.`,
     "",
+    `Main office: ${site.address.locality}, ${site.address.region}, ${site.address.country} (addressLocality "${site.address.locality}", addressRegion "${site.address.region}", addressCountry "${site.address.country}"). Serving the US and Australia.`,
+    "",
     "## Pricing",
     "",
     `- [Pricing summary (plain text)](${SITE}/pricing.md): plans, price by length, what's included, terms. Updated ${updatedLabel()}.`,

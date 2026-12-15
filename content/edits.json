@@ -32,6 +32,17 @@
       "find": "Premium packages add custom music composition, source files, multiple output formats",
       "replace": "Premium studio packages add custom music composition, multiple output formats",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+    },
+    {
+      "find": " in 2026? Complete Pricing Guide",
+      "replace": " in 2027? Complete Pricing Guide",
+      "in": "h1",
+      "note": "Owner 2026-12-16 (seo-dec16, round 2)"
+    },
+    {
+      "find": "How Much Does an Animation Video Cost in 2026? Complete Pricing Guide",
+      "replace": "How Much Does an Animation Video Cost in 2027? Complete Pricing Guide",
+      "note": "Owner 2026-12-16 (seo-dec16, round 2): structured data follows the H1"
     }
   ],
   "/anime-pilot-production-studio/": [
@@ -222,6 +233,12 @@
       "find": "trailer costs between $2,500 and $6,000 when produced in Clip Studio Paint, and $5,000 to $12,000 when produced in Toon Boom Harmony.",
       "replace": "trailer costs an estimated $2,500 to $6,000 when produced in Clip Studio Paint, and an estimated $5,000 to $12,000 when produced in Toon Boom Harmony. Your exact price is confirmed in your quote.",
       "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\" (FAQ + FAQ schema)"
+    },
+    {
+      "find": "How Much Does Anime Animation Cost? motion manga PVs ($800–$3,500), anime trailers ($2,500–$12,000). Real data from a New York anime studio.",
+      "replace": "Typical market range for anime-style animation: motion manga PVs $800–$3,500, trailers $2,500–$12,000. Not our explainer pricing.",
+      "in": "head",
+      "note": "Owner 2026-12-16 (seo-dec16, round 2)"
     }
   ],
   "/vtuber-animation-cost/": [
@@ -277,8 +294,8 @@
     },
     {
       "find": "VTuber animation cost by project type: debut animations ($1,200–$4,000), lore trailers ($2,500–$7,000), emote packs ($400–$1,200). Professional studio.",
-      "replace": "VTuber animation cost estimates: debut animations ($1,200–$4,000), lore trailers ($2,500–$7,000), emote packs ($400–$1,200). Professional studio.",
-      "note": "Owner 2026-11-22 (step 5 open questions, Q3): meta description labelled as estimates; shortened by dropping \"by project type\" (also in the title) to stay under 160 characters (also twitter:description, same text)",
+      "replace": "Typical market range for VTuber animation: debuts $1,200–$4,000, lore trailers $2,500–$7,000, emote packs $400–$1,200. Not our explainer pricing.",
+      "note": "Owner 2026-11-22 (step 5 open questions, Q3): meta description labelled as estimates; shortened by dropping \"by project type\" (also in the title) to stay under 160 characters (also twitter:description, same text) | Owner 2026-12-16 (seo-dec16, round 2)",
       "in": "head"
     },
     {
@@ -291,7 +308,7 @@
   "/startup-explainer-video/": [
     {
       "find": "Startup Explainer Video Production in 14 Days",
-      "replace": "Startup Explainer Video | Fixed Price From {{price.launch}}, Ready in 3 Weeks",
+      "replace": "Startup Explainer Video | Fixed Price From {{price.launch}}, Delivered in 2–4 Weeks",
       "in": "head",
       "note": "US GSC SEO pass 2026-12-09: upgraded 47ch title (1,981 impr, 0.05% CTR @ Pos 7.7) with $2,500 anchor + plural Videos (56ch, keeping R2 3–4 weeks) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
     },
@@ -1154,6 +1171,32 @@
       "find": "<li><strong>Unlimited revisions included.</strong> Either the studio has priced revision risk in as a premium, or it will implement revisions without proper review cycles and the quality will drift. Fixed price studios with structured revision stages are more reliable.</li>",
       "replace": "",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+    },
+    {
+      "find": "That is our $6,500 to $10,000 per finished minute Clip Studio Paint range across 30 seconds",
+      "replace": "That matches the typical market range of $6,500 to $10,000 per finished minute for Clip Studio Paint work, across 30 seconds",
+      "note": "Owner 2026-12-16 (seo-dec16, round 2)"
+    },
+    {
+      "find": "Magic Motion Studio publishes three estimated per-minute ranges: Moho at",
+      "replace": "Typical market ranges per finished minute are: Moho at",
+      "note": "Owner 2026-12-16 (seo-dec16, round 2): our anime work is custom quote, so the ranges are market ranges"
+    },
+    {
+      "find": "Transparent anime animation studio pricing by stage: pre-production, key animation, compositing, and sound. Real cost ranges from Magic Motion Studio.",
+      "replace": "Anime animation studio pricing by stage: pre-production, key animation, compositing and sound. Typical market ranges, with a custom quote for your project.",
+      "in": "head",
+      "note": "Owner 2026-12-16 (seo-dec16, round 2)"
+    },
+    {
+      "find": "<div>Published rates</div><h2>Anime animation studio pricing, published in full</h2><p>Three pipelines, three ranges, all published. Treat",
+      "replace": "<div>Market ranges</div><h2>Anime animation studio pricing: typical market ranges</h2><p>Three pipelines, three typical ranges. Our own anime work is always a custom quote. Treat",
+      "note": "Owner 2026-12-16 (seo-dec16, round 2)"
+    },
+    {
+      "find": "Anime animation studio pricing published in full: Moho, Clip Studio Paint and Toon Boom Harmony per-minute rates,",
+      "replace": "Typical market ranges for anime animation: Moho, Clip Studio Paint and Toon Boom Harmony per finished minute,",
+      "note": "Owner 2026-12-16 (seo-dec16, round 2)"
     }
   ],
   "/motion-manga-pv-vs-full-anime-trailer-cost/": [
@@ -1213,9 +1256,9 @@
       "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R1, R2 (body + FAQ schema)"
     },
     {
-      "find": "Motion manga PV costs $800–$3,500 and delivers in 7–14 days. Full anime trailer costs $2,500–$12,000 in 4–6 weeks.",
-      "replace": "Motion manga PV costs $800–$3,500. Full anime trailer costs $2,500–$12,000.",
-      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2 (meta description)",
+      "find": "Motion manga PV costs $800–$3,500 and delivers in 7–14 days. Full anime trailer costs $2,500–$12,000 in 4–6 weeks. Which format is right for your IP stage?",
+      "replace": "Motion manga PV ($800–$3,500) or full anime trailer ($2,500–$12,000)? Typical market range for anime-style animation, not our explainer pricing.",
+      "note": "Owner 2026-11-21 (anime pricing posts: prices stay as estimates, delivery times and rush removed): R2 (meta description) | Owner 2026-12-16 (seo-dec16, round 2)",
       "in": "head"
     },
     {
@@ -2646,6 +2689,17 @@
       "find": "with our Pro package",
       "replace": "with every plan",
       "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
+    },
+    {
+      "find": "Explainer Videos for Government and Education: The Complete Guide",
+      "replace": "Best Explainer Video Companies in Australia (2026 Guide)",
+      "in": "h1",
+      "note": "Owner 2026-12-16 (seo-dec16, round 2)"
+    },
+    {
+      "find": "our studios in <a href=\"/explainer-video-company-in-melbourne/\">Melbourne</a> and our US project teams serving clients in <a href=\"/explainer-video-company-in-new-york/\">New York</a> and across the country handle the market-specific considerations that make a video accurate and effective in both contexts.",
+      "replace": "our New York studio handles both, and our guides for <a href=\"/explainer-video-company-in-melbourne/\">Melbourne</a> and <a href=\"/explainer-video-company-in-new-york/\">New York</a> cover the market-specific considerations that make a video accurate and effective in each place.",
+      "note": "Owner 2026-12-16 (seo-dec16, round 2)"
     }
   ],
   "/about-us/": [

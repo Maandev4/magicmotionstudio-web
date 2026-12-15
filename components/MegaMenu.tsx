@@ -161,7 +161,7 @@ const MORE_WORK = [
 ] as const;
 
 const STUDIO_LINKS = [
-  { title: "About Magic Motion", href: "/about-us/", desc: "10+ years, 1,000+ videos, USA & Australia.", icon: Users },
+  { title: "About Magic Motion", href: "/about-us/", desc: "10+ years, 1,000+ videos, based in New York.", icon: Users },
   { title: "Animation Blog & Guides", href: "/blogs/", desc: "Deep dives on budgets, scripts & styles.", icon: BookOpen },
   {
     title: "Explainer Cost Guide",
