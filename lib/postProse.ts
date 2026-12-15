@@ -9,10 +9,11 @@ const statValue = (t: string) => t.length <= 14 && /^[~≈<>+$¥€£#]?\d/.test
 /**
  * Blog prose (Phase 1 step 5): live posts carry small div blocks inside their narrative sections (stat strips, label +
  * description lists, "Quick Answer" labels, loose text blocks). This only adds classes so .post-prose can style them;
- * no element, word, link or image is added, moved or removed.
+ * no word, link or image is added, moved or removed. Tables get a .swipe wrapper for the mobile scroll hint.
  */
 export function enhanceProse(html: string): string {
   const $ = cheerio.load(html, null, false);
+  $("table").wrap('<div class="swipe"></div>');
   // Stat strips: a div whose 2+ children are each [value leaf, label leaf], values numeric ("80%+", "$9,680", "4").
   $("div").each((_, g) => {
     const kids = $(g).children();

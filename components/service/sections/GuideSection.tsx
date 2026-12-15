@@ -1,3 +1,4 @@
+import { SwipeTable } from "@/components/pricing/SwipeTable";
 import "server-only";
 import { ArrowRight, Check, Lightbulb } from "lucide-react";
 import type { GuideSection as Guide } from "@/lib/liveSections";
@@ -183,12 +184,12 @@ export function TableStackBlock({ t, dark }: { t: import("@/lib/liveSections").T
   return (
     <div className="mt-10 grid gap-6 lg:grid-cols-2">
       {t.items.map((it) => (
-        <section key={it.h3} className={`flex flex-col rounded-[28px] border-2 p-6 lg:p-7 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`}>
+        <section key={it.h3} className={`flex min-w-0 flex-col rounded-[28px] border-2 p-6 lg:p-7 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`}>
           <h3 className={`!text-[clamp(20px,2vw,24px)] !font-black !leading-[1.2] !tracking-[-0.015em] ${dark ? "text-white" : "text-ink"}`}>{it.h3}</h3>
           {it.bodyHtml.map((p, i) => (
             <p key={i} className={`prose-live mt-3 text-[16px] leading-relaxed [&_a]:underline [&_a]:underline-offset-4 ${dark ? "text-white/80 [&_a]:text-[var(--color-lemon)]" : "text-ink-2 [&_a]:text-pink-ink"}`} dangerouslySetInnerHTML={{ __html: p }} />
           ))}
-          {it.tableHtml && <div className="svc-table mt-5 overflow-x-auto rounded-[16px] border-2 border-line" dangerouslySetInnerHTML={{ __html: it.tableHtml }} />}
+          {it.tableHtml && <div className="mt-5"><SwipeTable><div className="svc-table" dangerouslySetInnerHTML={{ __html: it.tableHtml }} /></SwipeTable></div>}
           {it.note && <QuickAnswer label={it.note.label} bodyHtml={it.note.bodyHtml} dark={dark} className="mt-5" />}
         </section>
       ))}

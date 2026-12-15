@@ -12,6 +12,7 @@ import { enhanceProse } from "@/lib/postProse";
 import { restoreSectionAnchors } from "@/lib/tocAnchors";
 import { relatedDocs } from "@/lib/related";
 import { calloutFor } from "@/lib/linkClusters";
+import { SwipeWatch } from "@/components/post/SwipeWatch";
 import { PostCallout } from "@/components/post/PostCallout";
 import { FaqSection } from "@/components/service/sections/FaqSection";
 import { RelatedServices } from "@/components/service/sections/RelatedSection";
@@ -205,7 +206,7 @@ export function PostTemplate({ doc }: { doc: Doc }) {
     <ol className="flex flex-col gap-1">
       {toc.map((t, n) => (
         <li key={t.i}>
-          <a href={`#s-${t.i}`} className="group flex min-h-10 gap-3 rounded-[12px] px-3 py-2 text-[15px] leading-snug text-ink-2 transition hover:bg-panel hover:text-ink aria-[current=location]:bg-[rgb(255_242_89/0.35)] aria-[current=location]:font-semibold aria-[current=location]:text-ink">
+          <a href={`#s-${t.i}`} className="group flex min-h-10 max-md:min-h-11 max-md:items-center gap-3 rounded-[12px] px-3 py-2 text-[15px] leading-snug text-ink-2 transition hover:bg-panel hover:text-ink aria-[current=location]:bg-[rgb(255_242_89/0.35)] aria-[current=location]:font-semibold aria-[current=location]:text-ink">
             <span className="w-5 shrink-0 font-[family-name:var(--font-display)] text-[13px] font-bold tabular-nums text-pink-ink">{String(n + 1).padStart(2, "0")}</span>
             <span>{t.text}</span>
           </a>
@@ -324,6 +325,7 @@ export function PostTemplate({ doc }: { doc: Doc }) {
       </div>
       {/* One call to action on posts (brief, step 5): every "Get a price" goes to the closing form; no quiz dialog. */}
       <QuoteRedirect />
+      <SwipeWatch />
       <StickyCta href="#book" hideOn={["book"]} />
     </article>
   );

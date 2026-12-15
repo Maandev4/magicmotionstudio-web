@@ -1933,3 +1933,10 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - Pricing page jump links redesigned as a "Jump straight to it" panel: 6 numbered tiles (Plans, By length, Rush, Included, Compare, FAQs), each with a short line read from the price file, and "Every plan: editable source files + 4K master". 2 columns on mobile, 3 on tablet, 6 from 1280px.
 - Pricing hero lead rearranged: answer line, three price chips ($3,500 / $4,000 / $5,500 with what each means), then one smaller line with what every plan includes and the industry range. Shared hero design unchanged (owner, same day).
 - 2026-12-12: design lock re-baselined for the plan-card redesign (owner approved).
+
+## 2026-12-15: Mobile fixes + pricing FAQ (owner, branch mobile-fixes; design-lock 390 re-baseline pending approval)
+- Plan cards under 768px: Growth, Premium, Animate Only (CSS order, `MOBILE_ORDER` in PricingClient). Plan order from 768px.
+- Every table that scrolls sideways under 768px gets a right-edge fade (gone at the last column) and "Swipe to see more →": `SwipeTable` on /explainer-video-pricing/ and /animation-video-cost/, `.swipe` + `SwipeWatch` on posts. Tables on /animation-video-cost/ now scroll inside their cards.
+- Tap height: text links in copy and footer links are 44px tall on phones and touch screens (padding / min-height, text size unchanged).
+- Footer column titles are plain text, not H2.
+- Pricing FAQ added (page + FAQPage schema): "Why is your price lower than many US studios?". "Strategy call, script" is scoped to Growth and Premium, because Animate Only has neither.

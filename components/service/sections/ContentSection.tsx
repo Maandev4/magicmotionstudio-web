@@ -1,3 +1,4 @@
+import { SwipeTable } from "@/components/pricing/SwipeTable";
 import { fixHeadingOrder, liveHtml, responsiveLive, ytFacade } from "@/lib/render";
 import { blockPieces, covers, type Block, type Head, parseCompareGrid, parseComparePanels, parseCtaOnly, parseGuideSection, parseLongForm, parseArticleAside, parseTileCards, parseTableStack, tableGrid, parsePackageCards, parseIconCards, parseStatsMosaic, parseAreaChips, parseBuyerGuide, parseLivePlans, parseChapter, parseBeforeAfter, parseFounder } from "@/lib/liveSections";
 import { StatsMosaic } from "@/components/service/sections/StatsMosaic";
@@ -670,7 +671,7 @@ export function ContentSection({ noSide, featuresRow, intro, calloutSide, b, ton
           // A yes/no comparison table renders in the approved compare-table design; any other table stays a table.
           const tg = tableGrid(b.tableHtml);
           if (tg && b.head) return <CompareTable grid={{ head: b.head, columns: tg.columns, rows: tg.rows, extraHtml: [] }} corner={tg.corner} highlight={tg.highlight} dark={dark} />;
-          return <div className="svc-table mt-10 overflow-x-auto rounded-[20px] border-2 border-line" dangerouslySetInnerHTML={{ __html: b.tableHtml }} />;
+          return <div className="mt-10"><SwipeTable><div className="svc-table" dangerouslySetInnerHTML={{ __html: b.tableHtml }} /></SwipeTable></div>;
         })()}
         {/* Card-grid subheading from the live label line (owner 2026-11-20: template subheading, not a stray line). */}
         {b.cards.length > 0 && b.cardsTitle && <p className={`${EYEBROW} -mb-6 mt-12 ${dark ? "text-[var(--color-lemon)]" : "text-ink-2"}`}>{b.cardsTitle}</p>}

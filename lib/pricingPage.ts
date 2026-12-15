@@ -91,6 +91,10 @@ export function pricingFaq(): { q: string; a: string }[] {
       a: `<p><strong>Only what sits outside the plans:</strong> extra length (${extraLine}, the first ${pricing.extraLength.freeSeconds} extra seconds free), premium styles such as anime-style, 2.5D, detailed medical visuals or 3D, live action and broadcast rights. Third-party licences (music, stock and fonts) are included in your quote or invoiced separately. Source files and the 4K master are never extra. The strategy call comes with ${G.name} and ${P.name}.</p>`,
     },
     {
+      q: "Why is your price lower than many US studios?",
+      a: `<p>We're a distributed studio with our main office in New York. Our animators, illustrators and writers work remotely, so we skip the overhead of a large office and pass the savings to you. On ${G.name} and ${P.name} you get the same full process (strategy call, script, storyboard, custom animation, voiceover) at a fixed price. Source files come with every plan. You can judge the quality yourself in the projects and reviews on this page.</p>`,
+    },
+    {
       q: "What happens if we don't like the script?",
       a: `<p><strong>On Growth and Premium, our fresh script promise applies:</strong> if the script still isn't right after your revision rounds, we write a new one from scratch at no extra cost. Nothing is animated until you approve the script and storyboard.</p>`,
     },

@@ -21,7 +21,7 @@ const socials = SOCIAL_ORDER.map((n) => site.socials.find((s) => s.label === n))
 
 const Col = ({ title, links }: { title: string; links: L[] }) => (
   <div>
-    <h2 className={HEADING}>{title}</h2>
+    <p className={HEADING}>{title}</p>
     <ul className="mt-2 flex flex-col text-[15px] lg:mt-3">
       {links.map((l) => (
         <li key={l.label}>
@@ -65,9 +65,9 @@ function Locations() {
               const wide = c.links.length > 6;
               return (
                 <div key={c.title} className={`min-w-0 ${wide ? "col-span-2 lg:col-span-1" : ""}`}>
-                  <h2 className="!text-sm !font-semibold !leading-snug !tracking-normal text-white">
+                  <p className="font-[family-name:var(--font-display)] !text-sm !font-semibold !leading-snug !tracking-normal text-white">
                     {c.title.replace(/\s+Locations$/i, "")}
-                  </h2>
+                  </p>
                   <ul className={`mt-2 ${wide ? "grid grid-cols-2 gap-x-4" : ""}`}>
                     {c.links.map((l) => (
                       <li key={l.href}>
@@ -90,7 +90,7 @@ function Locations() {
           <div className="grid grid-cols-1 gap-x-8 gap-y-6 md:grid-cols-2">
             {auCols.map((c) => (
               <div key={c.title} className="min-w-0">
-                <h2 className="!text-sm !font-semibold !leading-snug !tracking-normal text-white">{c.title}</h2>
+                <p className="font-[family-name:var(--font-display)] !text-sm !font-semibold !leading-snug !tracking-normal text-white">{c.title}</p>
                 <ul className="mt-2 grid grid-cols-2 gap-x-6 sm:grid-cols-3">
                   {c.links.map((l) => (
                     <li key={l.href}>
@@ -156,7 +156,7 @@ export function Footer() {
           <Col key={c.title} {...c} />
         ))}
         <div className="col-span-2 flex flex-col items-start self-start rounded-[20px] border border-white/15 bg-stage-2 p-5 md:col-span-3 lg:col-span-1">
-          <h2 className={HEADING}>Start a project</h2>
+          <p className={HEADING}>Start a project</p>
           <p className="mt-2 text-[15px] leading-snug text-white/70">Price in 24h. Reply within 1 business day.</p>
           <FooterEstimate className={`mt-4 inline-flex min-h-12 w-full items-center justify-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-3 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink transition hover:brightness-95 ${FOCUS}`} />
           <a href={site.calendly} className={`mt-1 inline-flex min-h-11 items-center self-center text-[15px] text-white underline underline-offset-4 hover:text-[var(--color-lemon)] ${FOCUS}`}>
