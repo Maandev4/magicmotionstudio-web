@@ -1,5 +1,5 @@
 import site from "@/content/site.json";
-import { extraLine, lengths, motion, multiPct, perMinute, priceFor, pricing, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
+import { extraLine, lengths, motion, multiPct, perMinute, priceFor, pricing, revisionLine, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
 
 const SITE = "https://magicmotionstudio.com";
 
@@ -52,7 +52,7 @@ export function pricingMarkdown() {
     `- ${pricing.terms.payment}`,
     `- ${pricing.terms.multiVideo}`,
     `- ${pricing.terms.freshScript}`,
-    `- ${pricing.terms.noUnlimited}`,
+    `- ${revisionLine()}`,
     `- ${pricing.terms.noRefund}`,
     `- Cost per finished minute: ${perMinute}.`,
     `- Editable source files and full rights on every plan.`,
@@ -75,6 +75,12 @@ export function llmsText() {
     "",
     `- [Pricing summary (plain text)](${SITE}/pricing.md): plans, price by length, what's included, terms. Updated ${updatedLabel()}.`,
     `- [Explainer video pricing](${SITE}/explainer-video-pricing/)`,
+    "",
+    "## Revisions and terms",
+    "",
+    `- ${revisionLine()}`,
+    `- Rounds per stage by plan: ${tiers.map((t) => `${t.name} ${t.revisions}`).join(", ")}.`,
+    `- ${pricing.terms.noRefund}`,
     "",
     "## Services",
     "",

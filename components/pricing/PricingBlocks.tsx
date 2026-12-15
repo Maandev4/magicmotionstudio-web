@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowDown, BadgeCheck, Play, Shapes, Timer } from "lucide-react";
 import site from "@/content/site.json";
 import { allWork, standardSmSrc, type Work } from "@/lib/work";
-import { extraLine, planViews as sharedPlanViews, lengths, motion, multiPct, perMinute, priceFor, pricing, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
+import { extraLine, planViews as sharedPlanViews, lengths, motion, multiPct, perMinute, priceFor, pricing, revisionLine, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
 import { PRICING_PATH, bestFitLine, heroAnswerHtml, lengthRows, pricingConcerns } from "@/lib/pricingPage";
 import { WIDE, WRAP } from "@/components/service/sections/ui";
 import { SwipeTable } from "./SwipeTable";
@@ -137,6 +137,7 @@ function Plans() {
         aboveLine="Editable source files on every plan. Social versions included on Growth and Premium. Built for healthcare, SaaS and education teams."
         copy={{ pct: upfrontPct, priceLine: `First ${pricing.baseSeconds} sec, ${extraLine}` }}
       />
+      <p className="mx-auto mt-8 max-w-[760px] text-center text-[17px] leading-relaxed text-ink-2">{revisionLine()}</p>
       <PlanNotes />
     </Section>
   );

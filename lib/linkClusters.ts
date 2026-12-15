@@ -194,7 +194,6 @@ const POSTS: Record<string, { cluster: ClusterId; service?: Link; /** Fixed anch
   "/explainer-videos-for-employee-onboarding/": { cluster: "corporate" },
   "/internal-comms-video-animated-vs-talking-head/": { cluster: "corporate" },
   "/how-much-does-an-explainer-video-really-cost-in-2026/": { cluster: "explainer" },
-  "/explainer-video-cost-usa/": { cluster: "explainer" },
   "/how-to-measure-explainer-video-roi/": { cluster: "explainer" },
   "/how-to-use-explainer-videos-in-a-sales-funnel/": { cluster: "explainer" },
   "/how-to-use-an-explainer-video-on-a-landing-page/": { cluster: "explainer" },
@@ -236,6 +235,26 @@ const POSTS: Record<string, { cluster: ClusterId; service?: Link; /** Fixed anch
   "/how-much-does-an-anime-opening-cost/": { cluster: "anime", service: { href: "/anime-opening-animation-studio/", anchors: ["anime opening animation studio", "anime opening team", "opening animation studio"] } },
   "/anime-style-video-for-brands/": { cluster: "anime", service: { href: "/anime-style-marketing-video/", anchors: ["anime-style marketing team", "anime marketing video studio", "anime-style video studio"] } },
 };
+
+/** Posts with the light "Need an animated video" box a third of the way in (owner 2026-12-16): the owner's list, then posts that mention explainer cost but had no link to the pricing page. /frame-by-frame-anime-animation/ is a service page and places it through `order`. */
+export const VIDEO_BOX_POSTS = new Set([
+  "/what-software-do-anime-studios-use/",
+  "/how-much-does-anime-animation-cost/",
+  "/2d-animation-styles/",
+  "/what-is-anime-animation/",
+  "/best-anime-animation-studios-usa/",
+  "/how-long-does-anime-animation-take/",
+  "/2d-animation-vs-3d-animation/",
+  "/anime-vs-2d-animation/",
+  "/best-explainer-video-examples-2026/",
+  "/explainer-video-storyboard/",
+  "/how-long-should-an-explainer-video-be/",
+  "/how-to-write-an-explainer-video-script/",
+  "/voiceover-for-explainer-videos/",
+  "/2d-animation-services-in-chicago/",
+  "/2d-animation-services-in-los-angeles/",
+  "/2d-animation-services-in-new-york/",
+]);
 
 /** Stable small hash so each post keeps the same wording on every build. */
 const pick = <T,>(arr: T[], key: string, salt = 0) => {

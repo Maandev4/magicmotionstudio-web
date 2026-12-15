@@ -19,9 +19,14 @@ const at = (id: "launch" | "growth" | "premium", s: number) => usd(priceFor(id, 
 const chip = (price: number, text: string) =>
   `<span class="inline-flex items-baseline gap-1.5 rounded-full bg-white/[0.12] px-4 py-1.5 text-[17px] ring-1 lg:text-[19px] ring-white/25 backdrop-blur-sm"><strong>${usd(price)}</strong> ${text}</span>`;
 export const heroAnswerHtml = () =>
-  `<span class="block">A custom 60-second animated explainer from Magic Motion Studio costs</span>` +
-  `<span class="mt-3.5 flex flex-wrap justify-center gap-2.5">${chip(L.price, "if you bring the script")}<span class="sr-only">, </span>${chip(G.price, "if we write it")}<span class="sr-only">, or </span>${chip(P.price, "in about 2 weeks")}<span class="sr-only">.</span></span>` +
-  `<span class="mx-auto mt-4 block max-w-[700px] text-[16px] text-white/80 lg:text-[17px]">Every plan includes voiceover, animation, sound, a 4K master and editable source files. Extra length is ${usd(pricing.extraLength.price)} per ${pricing.extraLength.perSeconds} seconds, and paying upfront saves ${upfrontPct}. Across the industry, explainers range from about $1,000 with freelancers to $50,000+ at large agencies.</span>`;
+  `<span class="block">A custom 60-second animated explainer from Magic Motion Studio costs </span>` +
+  `<span class="mt-3.5 flex flex-wrap justify-center gap-2.5">${chip(L.price, "with your script")}<span class="sr-only">, </span>${chip(G.price, "if we write it")}<span class="sr-only">, or </span>${chip(P.price, `delivered in ${P.delivery.toLowerCase()}`)}<span class="sr-only">. </span></span>` +
+  `<span class="mx-auto mt-4 block max-w-[700px] text-[16px] text-white/80 lg:text-[17px]">Every plan includes voiceover, a 4K master and editable source files. </span>` +
+  `<span class="mx-auto mt-2 block max-w-[700px] text-[15px] text-white/75">Extra length is ${usd(pricing.extraLength.price)} per ${pricing.extraLength.perSeconds} seconds, and paying upfront saves ${upfrontPct}. Across the industry, explainers range from about $1,000 with freelancers to $50,000+ at large agencies.</span>`;
+
+/** Direct answer under the H1 of /animation-video-cost/ (owner 2026-12-16): two sentences and a link, prices from pricing.json. */
+export const costAnswerHtml = () =>
+  `<span class="block rounded-[18px] bg-white/[0.12] px-5 py-4 ring-1 ring-white/25 backdrop-blur-sm">A custom 60-second animated video from Magic Motion Studio costs <strong>${usd(L.price)}</strong> with your script, <strong>${usd(G.price)}</strong> if we write it, or <strong>${usd(P.price)}</strong> delivered in ${P.delivery.toLowerCase()}. Motion graphics without characters start at <strong>${usd(priceFor("launch", 60, "motion"))}</strong>, and across the industry the same length runs from about $1,000 with freelancers to $50,000+ at large agencies. <a href="/explainer-video-pricing/">See explainer video pricing</a></span>`;
 
 export const bestFitLine = () => `Best fit: healthcare, SaaS and education teams with a budget from ${usd(L.price)}.`;
 

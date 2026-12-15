@@ -58,7 +58,7 @@ Keep three kinds of change separate, never on the same page at the same time:
 2. **Accuracy fixes (at launch, logged):**
    - 3–4 week delivery; up to 3 revision rounds per stage; source files on request for an additional fee; social cuts on Growth.
    - "10+ years"; "1,000+ videos".
-   - One Growth price, $5,000 (Launch $2,500).
+   - One Growth price (superseded 2026-12-12: all prices are in content/pricing.json).
    - No refund, guarantee or "rush" wording; no named competitors; no Fiverr, Upwork or Airtasker; no Warner Bros or Disney claim.
    - Hold unsourced stats.
    - Keep "30+ countries" and the confirmed real testimonials (including James M.'s 34% quote).

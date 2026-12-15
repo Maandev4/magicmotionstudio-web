@@ -59,7 +59,7 @@
 > Inspired by the *patterns* (not the visuals or copy) of zelios.agency (results-led B2B video agency) and explanimate.com (friendly
 > animation studio with strong social proof). Structure, in order:
 > 1. Floating pill nav (logo · Work · Explainers · Anime · Industries · Pricing · yellow "Book a call").
-> 2. Split hero: left card with H1, sub, 2 CTAs, star rating + "1,000+ videos" + "from $2,500"; right: 3 columns of **auto-scrolling work
+> 2. Split hero: left card with H1, sub, 2 CTAs, star rating + "1,000+ videos" + "from {{price.launch}}"; right: 3 columns of **auto-scrolling work
 >    tiles** (opposite directions, pause on hover, off for reduced-motion) mixing real frames/preview loops with stat cards.
 >    **No full-bleed upscaled stills in the banner.** Hero media must be ≥ 2× its display size (use video loops or originals).
 > 3. Infinite client-logo marquee ("Trusted by startups, studios and public-health teams"); CDPH only once approved in writing.

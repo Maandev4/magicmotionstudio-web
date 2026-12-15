@@ -21,6 +21,8 @@ const mediaServed = (p: string) => existsSync("public" + decodeURIComponent(p));
 
 const fail: string[] = [];
 let ok200 = 0, ok301 = 0, ok410 = 0;
+/** Pages the owner merged into another one, with the exact target (2026-12-16). */
+const merged: Record<string, string> = { "/explainer-video-cost-usa/": "/how-much-does-an-explainer-video-really-cost-in-2026/" };
 for (const p of baseline) {
   if (p.path === "/From" || /old%20url/i.test(p.path)) continue; // placeholder rules, deleted (CLAUDE.md Phase 3.2)
   const isFile = /\.[a-z0-9]{2,5}$/i.test(p.path);
@@ -35,6 +37,7 @@ for (const p of baseline) {
     }
     if (r === 410 && approved410.test(p.path)) ok410++;
     else if (r !== null && (/^\/(author|category\/uncategorized)\//.test(p.path))) ok301++; // approved: noindex author archive → /about-us/ & /category/uncategorized/* → /blogs/ (owner 2026-11-21)
+    else if (r !== null && r === merged[p.path]) ok301++;
     else if (r !== null) fail.push(`live 200 URL is redirected: ${p.path} → ${r}`);
     else if (!served.has(key) && !generated.test(p.path)) fail.push(`live 200 URL not served: ${p.path}`);
     else ok200++;

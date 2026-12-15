@@ -1,3 +1,4 @@
+import { costAnswerHtml } from "@/lib/pricingPage";
 import * as cheerio from "cheerio";
 import { notFound } from "next/navigation";
 import { allDocs, getDoc } from "@/lib/content";
@@ -97,7 +98,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
     return (
       <>
         {liveSchema && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(liveSchema)} />}
-        <LiveServiceTemplate doc={edited} data={live} shared={live.currency === "AUD" ? auShared(getService("/explainer-video-production/")!) : getService("/explainer-video-production/")!} extras={path === PRICING_PATH ? pricingExtras() : undefined} />
+        <LiveServiceTemplate doc={edited} data={live} shared={live.currency === "AUD" ? auShared(getService("/explainer-video-production/")!) : getService("/explainer-video-production/")!} extras={path === PRICING_PATH ? pricingExtras() : path === "/animation-video-cost/" ? { heroLeadHtml: costAnswerHtml() } : undefined} />
       </>
     );
   }

@@ -32,12 +32,6 @@
   },
   {
    "check": "h1",
-   "path": "/explainer-video-cost-usa/",
-   "reason": "Live page had no H1 or two H1s; now exactly one",
-   "source": "SEO-AUDIT D2"
-  },
-  {
-   "check": "h1",
    "path": "/motion-graphics-vs-animation/",
    "reason": "Live page had no H1 or two H1s; now exactly one",
    "source": "SEO-AUDIT D2"
@@ -1787,6 +1781,26 @@
    "path": "/explainer-video-production-chicago/",
    "reason": "New pricing: '| From $3,500' (was $2,500). Only the price changes.",
    "source": "owner 2026-12-12 (new pricing: docs/pricing/pricing-page-spec.md + prompt)"
+  },
+  {
+   "check": "status",
+   "path": "/explainer-video-cost-usa/",
+   "reason": "Merged: 301 to /how-much-does-an-explainer-video-really-cost-in-2026/",
+   "source": "owner 2026-12-16 (seo-dec16)"
+  },
+  {
+   "check": "title",
+   "path": "/2d-animation-services-in-miami/",
+   "match": "^2D Animation Services in Miami: The Complete 2026 Guide",
+   "reason": "Title rewritten with the starting price.",
+   "source": "owner 2026-12-16 (seo-dec16)"
+  },
+  {
+   "check": "description",
+   "path": "/2d-animation-services-in-miami/",
+   "match": "^Looking for 2D animation services in Miami",
+   "reason": "Meta description rewritten with the starting price, under 155 characters.",
+   "source": "owner 2026-12-16 (seo-dec16)"
   }
  ]
 }

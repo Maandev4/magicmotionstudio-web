@@ -13,15 +13,15 @@
     },
     {
       "find": "Animation Video Cost in 2026: Complete Pricing Guide",
-      "replace": "Animation Video Cost (2026): Real Prices From $3,000",
+      "replace": "Animation Video Cost in 2027: Real Prices Per Minute",
       "in": "head",
-      "note": "US GSC SEO pass 2026-12-09: added $2,500 CTR price anchor to 13,864-impression Page 1 title (52ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+      "note": "US GSC SEO pass 2026-12-09: added $2,500 CTR price anchor to 13,864-impression Page 1 title (52ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
     },
     {
-      "find": "How much does animation video cost? From $2,500 motion graphics",
-      "replace": "How much does animation video cost? From {{price.motionLaunch}} motion graphics",
+      "find": "How much does animation video cost? From $2,500 motion graphics to $50,000+ custom 2D animation. Full 2026 pricing by style, length, and studio type.",
+      "replace": "What does an animated video cost? From {{price.motionLaunch}} for motion graphics or {{price.launch}} for 2D characters. Compare real prices by style, length and studio.",
       "in": "head",
-      "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+      "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
     },
     {
       "find": "How much does animation video cost? From $2,500 motion graphics",
@@ -61,48 +61,6 @@
       "find": "flat 2D character animation, and explainer video production for marketing, SaaS, healthcare, and enterprise clients.",
       "replace": "flat 2D character animation, and explainer video production for marketing, SaaS, healthcare, and enterprise clients. Our 2D character animation is {{price.launch}} (Animate Only, with your script) or {{price.growth}} (Growth, script written for you), published on our <a href=\"/2d-animation-studio/\">2D animation page</a>.",
       "note": "Owner 2026-12-02: 2D prices $2,999 / $4,499 (content/pricing.json \"2d\"), shown where the cost guide discusses our pricing, with a link to the 2D page | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
-    }
-  ],
-  "/explainer-video-cost-usa/": [
-    {
-      "find": "<p>Upwork and Fiverr animators. ",
-      "replace": "<p>Freelance animators. ",
-      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
-    },
-    {
-      "find": "<div><div>14</div><div>Days: MMS vs 6–8 wk US studio average</div></div>",
-      "replace": "<div><div>3–4</div><div>Weeks: MMS vs 6–8 wk US studio average</div></div>",
-      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (stat)"
-    },
-    {
-      "find": "at the same rate and 14-day timeline.",
-      "replace": "at the same rate and 3 to 4 week timeline.",
-      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
-    },
-    {
-      "find": "Magic Motion Studio's standard is 14 days with no rush fee and no timeline negotiation required.",
-      "replace": "Magic Motion Studio's standard is 3 to 4 weeks, with no timeline negotiation required.",
-      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R1, R2: 3–4 weeks; \"no rush fee\" removed"
-    },
-    {
-      "find": "Magic Motion Studio's standard is 14 days with no rush fee.</p>",
-      "replace": "Magic Motion Studio's standard is 3 to 4 weeks.</p>",
-      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R1, R2"
-    },
-    {
-      "find": "<div>Delivery time</div><div>6–10 weeks</div><div>14 days</div>",
-      "replace": "<div>Delivery time</div><div>6–10 weeks</div><div>3–4 weeks</div>",
-      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (comparison)"
-    },
-    {
-      "find": "Magic Motion Studio delivers in 14 business days from script approval, with structured milestones at Day 3 (script), Day 6 (storyboard), Day 12 (draft animation), and Day 14 (final delivery).",
-      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from script approval, with structured milestones for script, storyboard, draft animation and final delivery.",
-      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks; day-numbered milestones removed"
-    },
-    {
-      "find": "All US cities, same 14-day timeline, published pricing.",
-      "replace": "All US cities, same 3 to 4 week timeline, published pricing.",
-      "note": "Batch 5f (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
     }
   ],
   "/explainer-video-cost-australia/": [
@@ -333,15 +291,15 @@
   "/startup-explainer-video/": [
     {
       "find": "Startup Explainer Video Production in 14 Days",
-      "replace": "Startup Explainer Videos From {{price.launch}} | 3–4 Week Delivery",
+      "replace": "Startup Explainer Video | Fixed Price From {{price.launch}}, Ready in 3 Weeks",
       "in": "head",
-      "note": "US GSC SEO pass 2026-12-09: upgraded 47ch title (1,981 impr, 0.05% CTR @ Pos 7.7) with $2,500 anchor + plural Videos (56ch, keeping R2 3–4 weeks) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+      "note": "US GSC SEO pass 2026-12-09: upgraded 47ch title (1,981 impr, 0.05% CTR @ Pos 7.7) with $2,500 anchor + plural Videos (56ch, keeping R2 3–4 weeks) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
     },
     {
       "find": "Custom 2D animated explainer videos that convert investors and early users. Built for pitch decks, product launches, and Demo Day. Pricing upfront. 14 days.",
-      "replace": "Custom 2D startup explainer videos for seed and Series A launches. Pitch decks, product demos & landing pages from {{price.launch}}, in 3 to 4 weeks.",
+      "replace": "Startup explainer videos from {{price.launch}}, ready in about 3 weeks with your script. Voiceover and source files included. Get a price in 24 hours.",
       "in": "head",
-      "note": "US SEMrush SEO pass 2026-12-09: shortened 161ch description to 139ch keeping R2 3 to 4 weeks + $2,500 | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+      "note": "US SEMrush SEO pass 2026-12-09: shortened 161ch description to 139ch keeping R2 3 to 4 weeks + $2,500 | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
     },
     {
       "find": "Startup Explainer Video Production in 14 Days",
@@ -2422,6 +2380,18 @@
       "find": "Source files and full commercial rights included in Pro and Enterprise packages.",
       "replace": "Source files and full commercial rights included on every plan.",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+    },
+    {
+      "find": "2D Animation Services in Miami: The Complete 2026 Guide",
+      "replace": "2D Animation Services in Miami | Fixed Prices From {{price.launch}}",
+      "in": "head",
+      "note": "Owner 2026-12-16 (seo-dec16): title and meta description"
+    },
+    {
+      "find": "Looking for 2D animation services in Miami? This guide covers every animation style, verified pricing, the full production process, and exactly how to choose the right studio.",
+      "replace": "2D animation services in Miami from {{price.launch}}, fixed before work starts. Compare styles, real prices and timelines, and get a quote in 24 hours.",
+      "in": "head",
+      "note": "Owner 2026-12-16 (seo-dec16): title and meta description"
     }
   ],
   "/2d-animation-services-in-san-francisco/": [
@@ -2701,27 +2671,27 @@
   "/2d-animation-studio/": [
     {
       "find": "2D Animation Studio | Character Animation & Video Production | Magic Motion Studio",
-      "replace": "2D Animation Studio & Services | Magic Motion Studio",
+      "replace": "2D Animation Studio | Custom Explainers From {{price.launch}} | Magic Motion",
       "in": "head",
-      "note": "owner SEO/design update 2026-12-01: title (also twitter:title)"
+      "note": "owner SEO/design update 2026-12-01: title (also twitter:title) | Owner 2026-12-16 (seo-dec16): title and meta description"
     },
     {
       "find": "Professional 2D animation studio delivering character animation, explainer videos, and brand stories. Toon Boom Harmony studio. Free quote in 24 hours.",
-      "replace": "2D animation studio for brands: character animation, explainers and series made in Toon Boom Harmony. Fixed-price quote within 24 hours.",
+      "replace": "2D animation studio for brands. Custom 60-second explainers from {{price.launch}}, with voiceover, 4K master and editable source files on every plan.",
       "in": "head",
-      "note": "owner SEO/design update 2026-12-01: meta description (also twitter:description)"
+      "note": "owner SEO/design update 2026-12-01: meta description (also twitter:description) | Owner 2026-12-16 (seo-dec16): title and meta description"
     },
     {
       "find": "2d Animation",
-      "replace": "2D Animation Studio & Services | Magic Motion Studio",
+      "replace": "2D Animation Studio | Custom Explainers From {{price.launch}} | Magic Motion",
       "in": "head",
-      "note": "owner SEO/design update 2026-12-01: og:title matched to the title"
+      "note": "owner SEO/design update 2026-12-01: og:title matched to the title | Owner 2026-12-16 (seo-dec16): title and meta description"
     },
     {
       "find": " Professional 2D Animation Studio 2D animation company built for your brand. Magic Motion Studio is a 2D animation company producing custom animated video with original characters, hand-crafted environments",
-      "replace": "2D animation studio for brands: character animation, explainers and series made in Toon Boom Harmony. Fixed-price quote within 24 hours.",
+      "replace": "2D animation studio for brands. Custom 60-second explainers from {{price.launch}}, with voiceover, 4K master and editable source files on every plan.",
       "in": "head",
-      "note": "owner SEO/design update 2026-12-01: og:description matched to the meta description"
+      "note": "owner SEO/design update 2026-12-01: og:description matched to the meta description | Owner 2026-12-16 (seo-dec16): title and meta description"
     },
     {
       "find": "<span class=\"acc\">2D animation company</span> built for your brand.",
@@ -2793,15 +2763,15 @@
   "/explainer-video-production-new-york/": [
     {
       "find": "Explainer Video Production Company in New York | From $2,500",
-      "replace": "Explainer Video Production New York (NYC) | From {{price.launch}}",
+      "replace": "Explainer Video Production Company NYC | Fixed Price From {{price.launch}}",
       "in": "head",
-      "note": "US GSC SEO pass 2026-12-09: added NYC alongside New York (319 impr @ Pos 2.8 + 279 NYC impr @ Pos 4.3, 0.33% CTR, 55ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+      "note": "US GSC SEO pass 2026-12-09: added NYC alongside New York (319 impr @ Pos 2.8 + 279 NYC impr @ Pos 4.3, 0.33% CTR, 55ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
     },
     {
       "find": "Explainer video production for New York startups and fintech brands. Custom 2D animation with every price published upfront. No quote wall.",
-      "replace": "NYC explainer video production for New York startups, SaaS & fintech brands. Fixed pricing from {{price.launch}}, delivered in 3 to 4 weeks. No quote wall.",
+      "replace": "Fixed-price explainer videos for New York startups, SaaS and fintech teams. From {{price.launch}} with voiceover, 4K master and source files. See every price.",
       "in": "head",
-      "note": "US GSC SEO pass 2026-12-09: added NYC, SaaS, $2,500 & 3 to 4 week delivery to NY description (145ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+      "note": "US GSC SEO pass 2026-12-09: added NYC, SaaS, $2,500 & 3 to 4 week delivery to NY description (145ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
     },
     {
       "find": "Enterprise packages include source files with full commercial rights transferred on delivery.",
