@@ -1848,6 +1848,120 @@
    "match": "^0\\.98 0\\.9[2-4]",
    "reason": "Studio-attributed rate wording became market-range wording. Checked word by word: the other gaps are run-together baseline tokens, menu and footer.",
    "source": "owner 2026-12-16 (seo-dec16, round 2)"
+  },
+  {
+   "check": "title",
+   "path": "/how-much-does-an-explainer-video-really-cost-in-2026/",
+   "reason": "2027 wave-1 full blog refresh approved by owner (updated pricing, 2027 rates, zero competitor links).",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "description",
+   "path": "/how-much-does-an-explainer-video-really-cost-in-2026/",
+   "reason": "2027 wave-1 full blog refresh approved by owner (updated pricing, 2027 rates, zero competitor links).",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/how-much-does-an-explainer-video-really-cost-in-2026/",
+   "reason": "2027 wave-1 full blog refresh approved by owner (updated H1 for 2027 cost-per-minute guide).",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/how-much-does-an-explainer-video-really-cost-in-2026/",
+   "reason": "2027 wave-1 full blog refresh approved by owner: old 2026 headings replaced with 2027 cost-per-minute sections and FAQs.",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "image-missing",
+   "path": "/how-much-does-an-explainer-video-really-cost-in-2026/",
+   "reason": "2027 wave-1 full blog refresh approved by owner: legacy 2026 body image removed pending 2027 creative assets.",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "jsonld-type-missing",
+   "path": "/how-much-does-an-explainer-video-really-cost-in-2026/",
+   "reason": "2027 wave-1 full blog refresh approved by owner: schema standardized to WebPage, BlogPosting, BreadcrumbList, FAQPage.",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/healthcare-explainer-video-examples/",
+   "reason": "2027 wave-1 full blog refresh approved by owner (12 verified healthcare examples, zero competitor links).",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "description",
+   "path": "/healthcare-explainer-video-examples/",
+   "reason": "2027 wave-1 full blog refresh approved by owner (12 verified healthcare examples, zero competitor links).",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/healthcare-explainer-video-examples/",
+   "reason": "2027 wave-1 full blog refresh approved by owner (updated H1 for 2027 healthcare examples guide).",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/healthcare-explainer-video-examples/",
+   "reason": "2027 wave-1 full blog refresh approved by owner: replaced legacy headings with 12 verified examples and FAQs.",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "image-missing",
+   "path": "/healthcare-explainer-video-examples/",
+   "reason": "2027 wave-1 full blog refresh approved by owner: legacy 2026 body image removed pending 2027 creative assets.",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "jsonld-type-missing",
+   "path": "/healthcare-explainer-video-examples/",
+   "reason": "2027 wave-1 full blog refresh approved by owner: schema standardized to WebPage, BlogPosting, BreadcrumbList, FAQPage.",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/healthcare-explainer-video-examples/",
+   "reason": "2027 wave-1 full blog refresh approved by owner: full editorial rewrite with 12 verified official-channel examples.",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/2d-animation-cost/",
+   "reason": "2027 wave-1 full blog refresh approved by owner (updated 2027 2D animation cost-per-minute rates).",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "description",
+   "path": "/2d-animation-cost/",
+   "reason": "2027 wave-1 full blog refresh approved by owner (updated 2027 2D animation cost-per-minute rates).",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/2d-animation-cost/",
+   "reason": "2027 wave-1 full blog refresh approved by owner: replaced legacy 2026 headings with 2027 2D cost tables and FAQs.",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "image-missing",
+   "path": "/2d-animation-cost/",
+   "reason": "2027 wave-1 full blog refresh approved by owner: legacy 2026 body image removed pending 2027 creative assets.",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "jsonld-type-missing",
+   "path": "/2d-animation-cost/",
+   "reason": "2027 wave-1 full blog refresh approved by owner: schema standardized to WebPage, BlogPosting, BreadcrumbList, FAQPage.",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/2d-animation-cost/",
+   "reason": "2027 wave-1 full blog refresh approved by owner: full editorial rewrite with 2027 pricing tables.",
+   "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
   }
  ]
 }

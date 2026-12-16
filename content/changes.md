@@ -2,6 +2,23 @@
 
 Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly Standard, tier `starter`) and **Growth** (formerly Pro, tier `pro`); quoted "Before" copy keeps the old names verbatim. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
+## 2027 Blog Program Wave 1 (9 posts) · 2026-12-16 · APPROVED by owner · BRANCH blog-2027-wave-1, rebased on main (dc03428)
+
+| Slug | Action | New Title | Money Page |
+|---|---|---|---|
+| `/how-much-does-an-explainer-video-really-cost-in-2026/` | Refresh (URL kept; refocused on cost per minute) | Explainer Video Cost Per Minute (2027): $1,800 to $5,500 | `/explainer-video-pricing/` |
+| `/best-healthcare-video-production-companies/` | New (updated with standing list-post rule) | Healthcare Video Production Company: 8 US Picks (2027) | `/healthcare-explainer-video/` |
+| `/healthcare-explainer-video-examples/` | Refresh (URL kept) | 12 Medical Explainer Videos That Work (2027 Guide) | `/healthcare-explainer-video/` |
+| `/2d-animation-cost/` | Refresh (URL kept) | How Much Does 2D Animation Cost Per Minute? (2027) | `/2d-animation-studio/` |
+| `/animated-product-demo-vs-screen-recording/` | New | Animated Product Demo vs Screen Recording (2027) | `/product-demo-video-production/` |
+| `/how-to-choose-an-explainer-video-company/` | New | How to Choose an Explainer Video Company: 12 Questions | `/explainer-video-production/` |
+| `/saas-explainer-video-cost/` | New | SaaS Explainer Video Cost: $3,500, $4,000 & $5,500 | `/saas-explainer-video/` |
+| `/best-saas-explainer-videos/` | New (`/startup-explainer-video-examples/` untouched) | 15 Best SaaS Explainer Videos (2027 Breakdowns) | `/saas-explainer-video/` |
+| `/explainer-video-freelancer-vs-studio/` | New | Explainer Video Freelancer vs Studio vs Agency (2027) | `/explainer-video-production/` |
+
+- **Blog card blurb (`components/home/BlogFeature.tsx`):** Updated Post 1 teaser from "What explainer videos cost in 2026, and what moves the price." to "2027".
+- **Design lock:** Re-baselined 2026-12-16 (owner-approved after rebase on main `dc03428`): +26px height on `/explainer-video-production/` from Post 1's longer 2027 title in the "From the blog" card plus 2027 blurb update, combined with `seo-dec16` mobile/footer changes on `main`.
+
 ## Sitewide · 2026-12-12 (2) · One plan description everywhere, three plan cards on every page · BRANCH pricing-page, not deployed
 
 | Field | Detail |

@@ -52,28 +52,6 @@
       "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
     }
   ],
-  "/2d-animation-cost/": [
-    {
-      "find": "<td>Freelancer (platforms like Fiverr, Upwork)</td>",
-      "replace": "<td>Freelancer (freelance marketplaces)</td>",
-      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions · 2026-11-21 R6 wording: \"freelance marketplaces\""
-    },
-    {
-      "find": "Magic Motion Studio produces 2D animation for clients in Australia, the US, and internationally.",
-      "replace": "Magic Motion Studio is a <a href=\"/2d-animation-studio/\">2D animation studio</a> producing work for clients in Australia, the US, and internationally.",
-      "note": "owner SEO/design update 2026-12-01: internal link to /2d-animation-studio/ (anchor \"2D animation studio\")"
-    },
-    {
-      "find": "Simple <a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a> start",
-      "replace": "Simple <a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a> start",
-      "note": "owner SEO/design update 2026-12-01: \"motion graphics\" link pointed at the 2D page; now the motion graphics page"
-    },
-    {
-      "find": "flat 2D character animation, and explainer video production for marketing, SaaS, healthcare, and enterprise clients.",
-      "replace": "flat 2D character animation, and explainer video production for marketing, SaaS, healthcare, and enterprise clients. Our 2D character animation is {{price.launch}} (Animate Only, with your script) or {{price.growth}} (Growth, script written for you), published on our <a href=\"/2d-animation-studio/\">2D animation page</a>.",
-      "note": "Owner 2026-12-02: 2D prices $2,999 / $4,499 (content/pricing.json \"2d\"), shown where the cost guide discusses our pricing, with a link to the 2D page | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
-    }
-  ],
   "/explainer-video-cost-australia/": [
     {
       "find": "<p>Upwork and Airtasker animators. ",
@@ -109,78 +87,6 @@
       "find": "Magic Motion Studio delivers in 14 business days from script approval, with structured milestones at Day 3 (script), Day 6 (storyboard), Day 12 (draft animation), and Day 14 (final delivery). If your project has a fixed deadline, such as a product launch, an ASX announcement, or a tender submission, work backwards from Day 14 to set your brief submission date.",
       "replace": "Magic Motion Studio delivers in 3 to 4 weeks from script approval, with structured milestones for script, storyboard, draft animation and final delivery. If your project has a fixed deadline, such as a product launch, an ASX announcement, or a tender submission, tell us your deadline on the form and we'll confirm what's possible.",
       "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R1, R2: no day counts as our delivery (body + FAQ schema)"
-    }
-  ],
-  "/how-much-does-an-explainer-video-really-cost-in-2026/": [
-    {
-      "find": "whether they are using Fiverr templates or Toon Boom Harmony animators",
-      "replace": "whether they are using cheap templates or Toon Boom Harmony animators",
-      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
-    },
-    {
-      "find": "<div>Upwork and Fiverr animators. ",
-      "replace": "<div>Freelance animators. ",
-      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions"
-    },
-    {
-      "find": "freelancers on Fiverr or Upwork ($500-2,000)",
-      "replace": "freelancers ($500-2,000)",
-      "note": "Owner 2026-11-19: no Fiverr/Upwork mentions (structured data)"
-    },
-    {
-      "find": "<div><div>14 days</div><div>Magic Motion Studio delivery vs 6–8 wk industry avg</div></div>",
-      "replace": "<div><div>3–4 weeks</div><div>Magic Motion Studio delivery vs 6–8 wk industry avg</div></div>",
-      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (stat tile)"
-    },
-    {
-      "find": "Magic Motion Studio delivers in 14 days standard with no rush fee. Most studios charge",
-      "replace": "Magic Motion Studio delivers in 3 to 4 weeks as standard. Tell us your deadline on the form and we'll confirm what's possible. Most studios charge",
-      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R1, R2"
-    },
-    {
-      "find": "Magic Motion Studio's standard timeline is 14 days, so there is no rush fee for that window.",
-      "replace": "Magic Motion Studio's standard timeline is 3 to 4 weeks. Tell us your deadline on the form and we'll confirm what's possible.",
-      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R1, R2"
-    },
-    {
-      "find": "<td>Delivery time</td><td>6–8 weeks</td><td><strong>14 days</strong></td>",
-      "replace": "<td>Delivery time</td><td>6–8 weeks</td><td><strong>3–4 weeks</strong></td>",
-      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (comparison)"
-    },
-    {
-      "find": "Magic Motion Studio delivers in 14 days from approved brief to final video,",
-      "replace": "Magic Motion Studio delivers in 3 to 4 weeks from approved brief to final video,",
-      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (body + FAQ schema)"
-    },
-    {
-      "find": "Rush delivery under one week is available at most studios for a 25 to 50 percent premium above the standard rate.",
-      "replace": "Some studios offer delivery under one week for a 25 to 50 percent premium above the standard rate.",
-      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R1, R3: market, not our offer (body + FAQ schema)"
-    },
-    {
-      "find": "<div>Published pricing. 14-day delivery. No discovery call required.</div>",
-      "replace": "<div>Published pricing. 3 to 4 week delivery. No discovery call required.</div>",
-      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
-    },
-    {
-      "find": "After producing 500+ videos for clients",
-      "replace": "After producing 1,000+ videos for clients",
-      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): Owner 2026-11-21: video count is 1,000+ (as the homepage)"
-    },
-    {
-      "find": "<div>500+ videos &nbsp;·&nbsp; 30+ countries",
-      "replace": "<div>1,000+ videos &nbsp;·&nbsp; 30+ countries",
-      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): Owner 2026-11-21: video count is 1,000+"
-    },
-    {
-      "find": "14-day delivery. No rush fees.</div>",
-      "replace": "3 to 4 week delivery. Tell us your deadline on the form and we'll confirm what's possible.</div>",
-      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R1, R2"
-    },
-    {
-      "find": "All pricing published online. Source files available on request for an additional fee. Revisions",
-      "replace": "All pricing published online. Full source files included on every plan. Revisions",
-      "note": " | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
     }
   ],
   "/how-much-does-anime-animation-cost/": [
