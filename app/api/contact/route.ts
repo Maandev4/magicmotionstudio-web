@@ -1,3 +1,4 @@
+import { isIP } from "node:net";
 import { NextResponse } from "next/server";
 import { ELAPSED_FIELD, MIN_FILL_MS, TRAP_FIELD } from "@/lib/leadForm";
 
@@ -31,15 +32,46 @@ function isAllowedOrigin(req: Request): boolean {
   }
 }
 
-function getClientIp(req: Request): string {
-  const xff = req.headers.get("x-forwarded-for");
-  if (xff) return xff.split(",")[0].trim().slice(0, 64);
-  return (req.headers.get("x-real-ip") || "unknown").trim().slice(0, 64);
+/** A real visitor address: valid, and not loopback, private, link-local or carrier-shared. */
+function isPublicIp(ip: string): boolean {
+  if (isIP(ip) === 4) {
+    const [a, b] = ip.split(".").map(Number);
+    return !(
+      a === 0 || a === 10 || a === 127 || a >= 224 ||
+      (a === 100 && b >= 64 && b <= 127) ||
+      (a === 169 && b === 254) ||
+      (a === 172 && b >= 16 && b <= 31) ||
+      (a === 192 && b === 168)
+    );
+  }
+  return isIP(ip) === 6 && /^[23]/.test(ip); // global unicast only (2000::/3)
 }
 
-/** Loopback, private or missing addresses are the proxy, not a visitor: limiting them would block everyone at once. */
-const isSharedIp = (ip: string) =>
-  ip === "unknown" || /^(::ffff:)?(127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)/.test(ip) || /^(::1$|f[cd])/i.test(ip);
+/** Drops an IPv4 port, IPv6 brackets and the IPv4-mapped prefix. */
+const normalizeIp = (raw: string) =>
+  raw
+    .trim()
+    .replace(/^\[([^\]]+)\](:\d+)?$/, "$1")
+    .replace(/^(\d+\.\d+\.\d+\.\d+):\d+$/, "$1")
+    .replace(/^::ffff:(?=\d+\.)/i, "")
+    .toLowerCase();
+
+/** The visitor's public IP: first x-forwarded-for entry, then x-real-ip. Null when neither holds a public address. */
+function getClientIp(req: Request): { ip: string | null; via: string } {
+  const candidates: [string, string | undefined][] = [
+    ["x-forwarded-for", req.headers.get("x-forwarded-for")?.split(",")[0]],
+    ["x-real-ip", req.headers.get("x-real-ip") ?? undefined],
+  ];
+  for (const [via, raw] of candidates) {
+    const ip = normalizeIp(raw ?? "");
+    if (isPublicIp(ip)) return { ip, via };
+  }
+  return { ip: null, via: "none" };
+}
+
+/** First half of the address only, enough to tell a visitor from a CDN server without logging who it was. */
+const maskIp = (ip: string | null) =>
+  !ip ? "none" : ip.includes(":") ? `${ip.split(":").slice(0, 2).join(":")}:*` : `${ip.split(".").slice(0, 2).join(".")}.*.*`;
 
 /** Undo one hit when delivery failed, so a visitor who retries after our error isn't locked out. */
 function releaseRateLimit(ip: string) {
@@ -47,7 +79,6 @@ function releaseRateLimit(ip: string) {
 }
 
 function checkRateLimit(ip: string): { ok: boolean; retryAfterSec: number } {
-  if (isSharedIp(ip)) return { ok: true, retryAfterSec: 0 };
   const now = Date.now();
   const cutoff = now - RATE_WINDOW_MS;
   const recent = (rateBuckets.get(ip) ?? []).filter((ts) => ts > cutoff);
@@ -141,7 +172,7 @@ export async function POST(req: Request) {
   const contentLength = Number(req.headers.get("content-length") || "0");
   if (Number.isFinite(contentLength) && contentLength > MAX_BODY_BYTES) return reply(false, 413);
 
-  const ip = getClientIp(req);
+  const { ip, via } = getClientIp(req);
   let form: FormData;
   try {
     form = await req.formData();
@@ -165,7 +196,7 @@ export async function POST(req: Request) {
     const verifyRes = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
       method: "POST",
       headers: { "Content-Type": "application/x-www-form-urlencoded" },
-      body: new URLSearchParams({ secret: turnstileSecret, response: token, remoteip: ip }),
+      body: new URLSearchParams({ secret: turnstileSecret, response: token, ...(ip ? { remoteip: ip } : {}) }),
     });
     const verifyJson = (await verifyRes.json().catch(() => ({ success: false }))) as { success?: boolean };
     if (!verifyJson.success) return reply(false, 403);
@@ -198,7 +229,11 @@ export async function POST(req: Request) {
   const from = process.env.CONTACT_FROM || "Magic Motion Studio <quotes@magicmotionstudio.com>";
   if (!key) return reply(false, 503);
 
-  const limit = checkRateLimit(ip);
+  // TEMPORARY (2026-12-16): shows which header carries the visitor IP on Hostinger. Remove once confirmed.
+  console.log(`[contact] ip-source=${via} ip=${maskIp(ip)} rate-limit=${ip ? "on" : "skipped"}`);
+
+  // Without a public visitor address there is nobody to count against, so the limit is skipped.
+  const limit = ip ? checkRateLimit(ip) : { ok: true, retryAfterSec: 0 };
   if (!limit.ok) return reply(false, 429, { "Retry-After": String(limit.retryAfterSec) });
 
   // Run Resend email delivery and optional CRM webhook concurrently; CRM failures never block or fail the form.
@@ -220,7 +255,7 @@ export async function POST(req: Request) {
     forwardLeadToCrm(lead),
   ]);
   if (!resendRes?.ok) {
-    releaseRateLimit(ip);
+    if (ip) releaseRateLimit(ip);
     return reply(false, 502);
   }
   return reply(true, 200, undefined, true);
