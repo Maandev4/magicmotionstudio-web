@@ -67,7 +67,7 @@ Read these before writing code:
 | Images | `next/image` with local files under `public/wp-content/uploads/...` (same paths as WP) |
 | Video | YouTube via facade (`lite-youtube` pattern: poster first, iframe on click). Self-hosted reels → Mux or Bunny Stream later |
 | Content | Imported JSON/MDX in `content/` (git-tracked). Optional later: Sanity/Payload |
-| Forms | Route handler `app/api/contact/route.ts` → Resend email + optional webhook. Honeypot + Turnstile |
+| Forms | Route handler `app/api/contact/route.ts` → Resend email + optional webhook. Honeypot, 3s minimum fill time, 3 submissions per IP per hour (`lib/leadForm.ts`) |
 | Analytics | GA4 via `@next/third-parties` (ID `GT-MRMRHF57` today, confirm the GA4 Measurement ID), loaded after consent |
 | Consent | Lightweight custom banner (Consent Mode v2), replacing the "Cookie Information" plugin |
 | Booking | Calendly link `https://calendly.com/masoodusman04/30min` (link out; popup lazy-loaded on click only) |

@@ -1,8 +1,9 @@
 import { NextResponse } from "next/server";
+import { ELAPSED_FIELD, MIN_FILL_MS, TRAP_FIELD } from "@/lib/leadForm";
 
 const MAX_BODY_BYTES = 16_384; // 16 KB cap against memory/payload abuse
-const RATE_WINDOW_MS = 10 * 60 * 1000; // 10 minutes
-const RATE_MAX_HITS = 5; // max 5 quote submissions per IP per 10 minutes
+const RATE_WINDOW_MS = 60 * 60 * 1000; // 1 hour
+const RATE_MAX_HITS = 3; // max 3 quote submissions per IP per hour
 const RATE_MAX_KEYS = 5_000;
 const CRM_WEBHOOK_URL = "https://crm.magicmotionstudio.com/api/webhooks/lead";
 const CRM_WEBHOOK_TIMEOUT_MS = 2_500;
@@ -36,7 +37,17 @@ function getClientIp(req: Request): string {
   return (req.headers.get("x-real-ip") || "unknown").trim().slice(0, 64);
 }
 
+/** Loopback, private or missing addresses are the proxy, not a visitor: limiting them would block everyone at once. */
+const isSharedIp = (ip: string) =>
+  ip === "unknown" || /^(::ffff:)?(127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)/.test(ip) || /^(::1$|f[cd])/i.test(ip);
+
+/** Undo one hit when delivery failed, so a visitor who retries after our error isn't locked out. */
+function releaseRateLimit(ip: string) {
+  rateBuckets.get(ip)?.pop();
+}
+
 function checkRateLimit(ip: string): { ok: boolean; retryAfterSec: number } {
+  if (isSharedIp(ip)) return { ok: true, retryAfterSec: 0 };
   const now = Date.now();
   const cutoff = now - RATE_WINDOW_MS;
   const recent = (rateBuckets.get(ip) ?? []).filter((ts) => ts > cutoff);
@@ -113,14 +124,15 @@ function forwardLeadToCrm(lead: {
 // until then it answers 503 so the form shows its error state instead of pretending a lead was delivered.
 export async function POST(req: Request) {
   const wantsJson = req.headers.get("accept")?.includes("application/json");
-  const reply = (ok: boolean, status: number, extraHeaders?: Record<string, string>) => {
+  // `lead` is true only for a delivered lead; the forms fire GA4 generate_lead on it (lib/leadForm.ts).
+  const reply = (ok: boolean, status: number, extraHeaders?: Record<string, string>, lead = false) => {
     const headers: Record<string, string> = {
       "Cache-Control": "no-store",
       "X-Content-Type-Options": "nosniff",
       ...extraHeaders,
     };
     return wantsJson
-      ? NextResponse.json({ ok }, { status, headers })
+      ? NextResponse.json(lead ? { ok, lead } : { ok }, { status, headers })
       : NextResponse.redirect(new URL(ok ? "/?sent=1#book" : "/contact/", req.url), { status: 303, headers });
   };
 
@@ -130,9 +142,6 @@ export async function POST(req: Request) {
   if (Number.isFinite(contentLength) && contentLength > MAX_BODY_BYTES) return reply(false, 413);
 
   const ip = getClientIp(req);
-  const limit = checkRateLimit(ip);
-  if (!limit.ok) return reply(false, 429, { "Retry-After": String(limit.retryAfterSec) });
-
   let form: FormData;
   try {
     form = await req.formData();
@@ -140,7 +149,13 @@ export async function POST(req: Request) {
     return reply(false, 400);
   }
 
-  if (cleanLine(form.get("website"), 200)) return reply(true, 200); // honeypot: pretend success for bots
+  // Spam checks. Bots get a success reply so they don't adapt; nothing is sent or counted.
+  if (cleanLine(form.get(TRAP_FIELD), 200)) return reply(true, 200);
+  // No timing at all means the post didn't come from our form script (a direct post, or a page opened before this
+  // shipped). Refused openly instead of silently, so a real person sees the error with our email address.
+  const elapsed = cleanLine(form.get(ELAPSED_FIELD), 20);
+  if (!/^\d+$/.test(elapsed)) return reply(false, 400);
+  if (Number(elapsed) < MIN_FILL_MS) return reply(true, 200);
 
   // Optional Cloudflare Turnstile verification whenever TURNSTILE_SECRET is configured.
   const turnstileSecret = process.env.TURNSTILE_SECRET;
@@ -183,6 +198,9 @@ export async function POST(req: Request) {
   const from = process.env.CONTACT_FROM || "Magic Motion Studio <quotes@magicmotionstudio.com>";
   if (!key) return reply(false, 503);
 
+  const limit = checkRateLimit(ip);
+  if (!limit.ok) return reply(false, 429, { "Retry-After": String(limit.retryAfterSec) });
+
   // Run Resend email delivery and optional CRM webhook concurrently; CRM failures never block or fail the form.
   const [resendRes] = await Promise.all([
     fetch("https://api.resend.com/emails", {
@@ -198,8 +216,12 @@ export async function POST(req: Request) {
         subject: `New quote request: ${lead.need} (${lead.budget})`,
         text: `Name: ${lead.name}\nEmail: ${lead.email}\nNeed: ${lead.need}\nBudget: ${lead.budget}\nSource: ${lead.source}\nHeard about us: ${lead.heard}\n\nMessage:\n${lead.message || "(none)"}`,
       }),
-    }),
+    }).catch(() => null),
     forwardLeadToCrm(lead),
   ]);
-  return reply(resendRes.ok, resendRes.ok ? 200 : 502);
+  if (!resendRes?.ok) {
+    releaseRateLimit(ip);
+    return reply(false, 502);
+  }
+  return reply(true, 200, undefined, true);
 }

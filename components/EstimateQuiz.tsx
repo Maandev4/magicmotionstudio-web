@@ -4,6 +4,8 @@ import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowRight, Calendar, Check, Lock, X } from "lucide-react";
 import site from "@/content/site.json";
+import { FormTrap } from "@/components/FormTrap";
+import { submitLead } from "@/lib/leadForm";
 import { track } from "@/lib/track";
 
 export type QuizPricing = {
@@ -101,7 +103,11 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
   const [length, setLength] = useState<string>("60s");
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
 
+  // When the form loaded (with the page, not when the dialog opens), for the minimum fill time checked in /api/contact.
+  const loadedAt = useRef(0);
+
   useEffect(() => {
+    loadedAt.current = performance.now();
     const open = (e: Event) => {
       const preset = (e as CustomEvent<{ need: string; length: string } | undefined>).detail;
       setNeed(preset?.need || "Explainer");
@@ -163,9 +169,7 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
     f.delete("note");
     setState("sending");
     try {
-      const res = await fetch("/api/contact", { method: "POST", body: f, headers: { Accept: "application/json" } });
-      if (!res.ok) throw new Error(String(res.status));
-      track("generate_lead", { need, location: source });
+      await submitLead(f, loadedAt.current, { need, location: source });
       setState("sent");
     } catch {
       setState("error");
@@ -367,7 +371,7 @@ export function EstimateQuiz({ pricing, source = "estimate-quiz" }: { pricing: Q
               />
             </label>
 
-            <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />
+            <FormTrap />
 
             <button
               type="submit"
