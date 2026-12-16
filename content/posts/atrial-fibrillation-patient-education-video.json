@@ -1,0 +1,202 @@
+{
+  "path": "/atrial-fibrillation-patient-education-video/",
+  "type": "post",
+  "template": "post",
+  "seo": {
+    "title": "How We Made an AFib Patient Education Video (Case Study)",
+    "description": "Inside our 5:15 atrial fibrillation patient education video: pairing a cardiologist with 2D heart rhythm animation, 3 review cuts, captions, and costs.",
+    "canonical": "https://magicmotionstudio.com/atrial-fibrillation-patient-education-video/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "How We Made an AFib Patient Education Video (Case Study)",
+      "og:description": "Inside our 5:15 atrial fibrillation patient education video: pairing a cardiologist with 2D heart rhythm animation, 3 review cuts, captions, and costs.",
+      "og:url": "https://magicmotionstudio.com/atrial-fibrillation-patient-education-video/",
+      "og:site_name": "Magic Motion Studio",
+      "article:section": "Explainer",
+      "article:published_time": "2026-12-16T00:00:00+00:00",
+      "article:modified_time": "2026-12-16T00:00:00+00:00",
+      "og:updated_time": "2026-12-16T00:00:00+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "How We Made an AFib Patient Education Video (Case Study)",
+      "twitter:description": "Inside our 5:15 atrial fibrillation patient education video: pairing a cardiologist with 2D heart rhythm animation, 3 review cuts, captions, and costs.",
+      "twitter:label1": "Written by",
+      "twitter:data1": "Usman Masood",
+      "twitter:label2": "Time to read",
+      "twitter:data2": "7 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/atrial-fibrillation-patient-education-video/#webpage",
+          "url": "https://magicmotionstudio.com/atrial-fibrillation-patient-education-video/",
+          "name": "How We Made an AFib Patient Education Video (Case Study)",
+          "datePublished": "2026-12-16T00:00:00+00:00",
+          "dateModified": "2026-12-16T00:00:00+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://magicmotionstudio.com/atrial-fibrillation-patient-education-video/#article",
+          "headline": "How We Made an Atrial Fibrillation Patient Education Video (Behind-the-Scenes Case Study)",
+          "name": "How We Made an AFib Patient Education Video (Case Study)",
+          "description": "Inside our 5:15 atrial fibrillation patient education video: pairing a cardiologist with 2D heart rhythm animation, 3 review cuts, captions, and costs.",
+          "keywords": "atrial fibrillation patient education video",
+          "datePublished": "2026-12-16T00:00:00+00:00",
+          "dateModified": "2026-12-16T00:00:00+00:00",
+          "articleSection": "Explainer",
+          "inLanguage": "en-US",
+          "author": {
+            "@type": "Person",
+            "name": "Usman Masood",
+            "url": "https://magicmotionstudio.com/about-us/"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/atrial-fibrillation-patient-education-video/#webpage"
+          },
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/atrial-fibrillation-patient-education-video/#webpage"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://magicmotionstudio.com/atrial-fibrillation-patient-education-video/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://magicmotionstudio.com/blogs/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "How We Made an Atrial Fibrillation Patient Education Video (Behind-the-Scenes Case Study)",
+              "item": "https://magicmotionstudio.com/atrial-fibrillation-patient-education-video/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://magicmotionstudio.com/atrial-fibrillation-patient-education-video/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can you turn an existing physician talk into an animated patient education video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, just as we did for our 5:15 AFib patient education video, we can pair your recorded clinician explanation with custom 2D anatomical cutaways, rhythm or process diagrams, clean on-screen summaries, and synchronized captions."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long should an atrial fibrillation or cardiology patient education video be?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most single-topic patient videos work best at 2 to 5 minutes (staying under 6 minutes based on educational video research compiled by Vanderbilt University). If you cover diagnosis, procedure prep, and long-term recovery, splitting them into three 2-to-3-minute chapters works even better."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why combine on-camera doctor footage with 2D heart animation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Seeing a real cardiologist builds immediate personal trust and warmth, while simplified 2D animation makes invisible electrical rhythms and heart chambers crystal clear without overwhelming newly diagnosed patients."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does a 3-to-5-minute patient education video cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "At Magic Motion Studio, 3-minute custom 2D pricing is $5,500 (Animate Only, 3-min), $6,000 (Growth, 3-min), or $7,500 (Premium, 3-min), or $500 less in motion graphics. Videos over 3 minutes or custom hybrid presenter-plus-animation edits receive a fixed-price scope within one business day."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are captions and multi-language subtitles available for patient education videos?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, SRT/VTT caption files are included on every plan for patient portals and waiting rooms. Our Premium plan also includes subtitles in 2 languages, and multi-language voiceover and localized on-screen text are available at a fixed add-on rate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do we need to share any patient data (PHI) to produce a cardiology video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No, patient education videos use general clinical explanations and illustrated diagrams, so zero Protected Health Information (PHI) ever needs to be shared during production."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "h1": "How We Made an Atrial Fibrillation Patient Education Video (Behind-the-Scenes Case Study)",
+  "h1Html": "How We Made an Atrial Fibrillation Patient Education Video (Behind-the-Scenes Case Study)",
+  "title": "How We Made an AFib Patient Education Video (Case Study)",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><p>When a cardiac electrophysiologist asked Magic Motion Studio to turn his patient explanation into a 5-minute <strong>atrial fibrillation patient education video</strong>, our goal was simple: keep the physician on camera for human trust while using clean 2D medical animation wherever a visual explains heart rhythm faster than words alone. The finished 5-minute-15-second film (viewable on our <a href=\"/atrial-fibrillation-explainer-video/\">AFib explainer case study page</a>) pairs a reusable cutaway animated heart, a side-by-side normal vs. irregular heartbeat comparison, highlighted on-screen treatment lists, and English captions. Through our <a href=\"/healthcare-explainer-video/\">healthcare explainer video</a> service, standard 60-second custom 2D videos start at <strong>$3,500 to $5,500</strong> (<strong>$3,000 to $5,000</strong> in motion graphics), while 5-minute custom clinical edits like this are scoped via a clear fixed quote before kickoff.</p><p>Below is the exact production breakdown of how we structured, illustrated, reviewed, and delivered this <strong>medical explainer video</strong> so newly diagnosed patients and their families could follow every step without feeling overwhelmed.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Project snapshot: Atrial Fibrillation Patient Education Video",
+      "html": "<div><h2>Project snapshot: Atrial Fibrillation Patient Education Video</h2><table><thead><tr><th>Project Attribute</th><th>Verified Details</th></tr></thead><tbody><tr><td><strong>Specialty &amp; clinical presenter</strong></td><td>Cardiology (cardiac electrophysiologist, Dr. Cherry)</td></tr><tr><td><strong>Target audience</strong></td><td>Patients newly diagnosed with atrial fibrillation (AFib) and their families</td></tr><tr><td><strong>Final runtime</strong></td><td>5 minutes 15 seconds (16:9 HD master with English captions)</td></tr><tr><td><strong>Visual format</strong></td><td>Hybrid: on-camera physician footage + custom 2D cutaway medical animation + motion graphics treatment lists</td></tr><tr><td><strong>Magic Motion Studio role</strong></td><td>Video editing, 2D medical heart animation, rhythm graphics, on-screen bullet lists, and English captions</td></tr><tr><td><strong>Review milestones</strong></td><td>First sample, three iterative review cuts (First Cut, Second Cut, Third Cut), and final master</td></tr><tr><td><strong>Live case study page</strong></td><td><a href=\"/atrial-fibrillation-explainer-video/\">AFib Explainer Video Case Study</a></td></tr></tbody></table></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Why atrial fibrillation is difficult to explain verbally alone",
+      "html": "<div><h2>Why atrial fibrillation is difficult to explain verbally alone</h2><p>According to the <a href=\"https://www.nhlbi.nih.gov/health/atrial-fibrillation\" target=\"_blank\" rel=\"noopener noreferrer\">National Heart, Lung, and Blood Institute (NHLBI, NIH)</a>, atrial fibrillation is a common heart rhythm disorder caused by irregular electrical signals in the upper chambers of the heart (the atria). Explaining electrical conduction, chaotic upper-chamber motion, stroke risk, and multi-pillar treatment options (lifestyle changes, medications, and procedures like ablation) during a short office visit is a lot for an anxious patient to retain.</p><p>Spoken explanation alone is easy to lose track of five minutes after leaving the exam room. At the same time, purely graphic 3D surgical animation can feel cold or intimidating to a patient who just heard a heart diagnosis for the first time. That is why we kept the cardiologist at the center of the film and used calm, reassuring 2D medical animation specifically for the concepts patients cannot see.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "How we structured the 5:15 film into clear visual beats",
+      "html": "<div><h2>How we structured the 5:15 film into clear visual beats</h2><p>Instead of running uninterrupted talking-head footage for five minutes, we structured the physician's explanation into six clear chapters, each anchored by a matching section title and short on-screen bullet list:</p><ol><li><strong>What atrial fibrillation is:</strong> Introduces the heart's two upper chambers (atria) and two lower chambers (ventricles) using a clean, simplified 2D cutaway illustration.</li><li><strong>Normal vs. irregular rhythm:</strong> Places two animated hearts side by side, labelled normal heartbeat and irregular heartbeat, each paired with a visual rhythm line so patients instantly see what \"chaotic motion\" means.</li><li><strong>Common symptoms:</strong> Returns to the doctor on camera beside a calm, high-contrast bullet list (palpitations, fast heartbeat, shortness of breath, anxiety) so viewers who drift for a moment immediately see where the talk is.</li><li><strong>Risk factors and why AFib matters:</strong> Connects irregular pumping clearly to clinical risk without alarmist visuals.</li><li><strong>Treatment options:</strong> Displays treatment pillars (such as lifestyle adjustments and catheter ablation) one highlighted item at a time beside the same familiar animated heart and gentle real-world lifestyle footage.</li><li><strong>Closing message:</strong> Brings the physician back on camera for a warm, reassuring sign-off patients can rewatch with family members at home.</li></ol><h3>Three design choices that kept the tone calm and legible</h3><ul><li><strong>One recurring heart illustration:</strong> Rather than switching art styles mid-video, we designed a single simplified cutaway heart with clearly labelled chambers and reused it across anatomy, rhythm comparison, and ablation visuals. Familiarity lowers cognitive load (a core principle highlighted by the <a href=\"https://cft.vanderbilt.edu/guides-sub-pages/effective-educational-videos/\" target=\"_blank\" rel=\"noopener noreferrer\">Vanderbilt University Center for Teaching</a>).</li><li><strong>Calm palette and paced transitions:</strong> Soft blues, rounded shapes, and unhurried transitions keep the visual tone reassuring instead of clinical or jarring.</li><li><strong>Plain-language health literacy and captions:</strong> Aligned with <a href=\"https://odphp.health.gov/our-work/national-health-initiatives/health-literacy\" target=\"_blank\" rel=\"noopener noreferrer\">ODPHP health literacy principles</a> and <a href=\"https://www.ada.gov/resources/web-guidance/\" target=\"_blank\" rel=\"noopener noreferrer\">ADA.gov web accessibility guidance</a>, on-screen bullet lists stay short and readable, and synchronized English captions support older patients and sound-off viewing in waiting rooms or portals.</li></ul></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "How clinical review worked across multiple cuts",
+      "html": "<div><h2>How clinical review worked across multiple cuts</h2><p>Medical videos require disciplined review gates so physicians stay confident in every anatomical label and visual transition. For this AFib film, our team delivered an initial sample first to lock visual tone and pacing, then refined the edit through three structured review cuts (First Cut, Second Cut, and Third Cut) before exporting the final 5:15 master with captions.</p><p>Every frame was checked against the cardiologist's own narration (note: the film documents the physician's clinical explanation and is not medical advice from Magic Motion Studio). Because we also work on multi-part animated clinical guides such as our 3-part 2.5D <a href=\"/cataract-patient-education-video/\">Cataract Surgery Patient Guide</a>, the same staged sign-off habit keeps cardiology, ophthalmology, and <strong>heart failure patient education video</strong> projects accurate from first draft to final export.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "What a cardiology or patient education video costs in 2027",
+      "html": "<div><h2>What a cardiology or patient education video costs in 2027</h2><p>Every standard 60-second to 3-minute 2D patient video at Magic Motion Studio follows our fixed published pricing, while longer 5-minute custom presenter-plus-animation builds (like this 5:15 AFib film) receive a fixed custom quote upfront:</p><table><thead><tr><th>Project Type</th><th>Typical Length</th><th>Pricing at Magic Motion Studio</th><th>Turnaround</th><th>Editable Source Files</th></tr></thead><tbody><tr><td><strong>Standard 2D patient explainer (1 topic)</strong></td><td>60 seconds</td><td><strong>$3,500</strong> (Animate Only), <strong>$4,000</strong> (Growth), <strong>$5,500</strong> (Premium)</td><td>2 to 4 weeks</td><td><strong>Included</strong> + full rights</td></tr><tr><td><strong>Motion graphics clinic / health-tech video</strong></td><td>60 seconds</td><td><strong>$3,000</strong> (Animate Only), <strong>$3,500</strong> (Growth), <strong>$5,000</strong> (Premium)</td><td>2 to 4 weeks</td><td><strong>Included</strong> + full rights</td></tr><tr><td><strong>Longer single patient guide</strong></td><td>90s to 3 minutes</td><td><strong>+$500 per extra 30 seconds</strong> (first 10s free): e.g., 2-minute 2D is $4,500 / $5,000 / $6,500</td><td>3 to 4 weeks</td><td><strong>Included</strong> + full rights</td></tr><tr><td><strong>Multi-video condition series (3+ modules)</strong></td><td>60s to 3 min each</td><td><strong>10% off 3 or more videos</strong> ordered together</td><td>Staggered schedule</td><td><strong>Included</strong> + full rights</td></tr><tr><td><strong>5+ minute custom hybrid or 2.5D series</strong></td><td>Over 3 minutes</td><td>Fixed custom quote before kickoff (10% upfront discount available)</td><td>Custom schedule</td><td><strong>Included</strong> + full rights</td></tr></tbody></table><p>Every plan includes <strong>3 to 5 revision rounds per stage</strong> (3 on Animate Only, 4 on Growth, 5 on Premium), <strong>SRT/VTT caption files</strong>, <strong>editable source files</strong>, full commercial rights, HD + 4K masters, and our <strong>fresh script promise</strong> on Growth and Premium. Multi-language voiceover and localized on-screen text are available at a fixed add-on rate.</p><p>Exploring a patient education video for your clinic or specialty practice? Compare <a href=\"/patient-education-videos-animated-vs-live-action/\">custom patient education videos vs. stock libraries</a>, check our <a href=\"/healthcare-animation-cost/\">2027 medical animation pricing guide</a>, or review our <a href=\"/hiring-a-healthcare-animation-studio/\">10-point checklist for hiring a healthcare animation studio</a>.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Ready to turn your clinical talk into a patient education video?",
+      "html": "<div><h2>Ready to turn your clinical talk into a patient education video?</h2><ul><li><strong><a href=\"/atrial-fibrillation-explainer-video/\">Watch the live AFib case study</a>:</strong> View the finished film, visual gallery, and full transcript.</li><li><strong><a href=\"/healthcare-explainer-video/\">Explore our healthcare explainer video service</a>:</strong> See how we work with physicians and healthcare teams.</li><li><strong><a href=\"/explainer-video-pricing/\">Get a fixed price in 24 hours</a></strong> or <strong><a href=\"/contact/\">book a 30-minute call</a></strong> for a fixed-price scope within one business day.</li></ul></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "FAQs",
+      "html": "<div><h2>FAQs</h2><h3>Can you turn an existing physician talk into an animated patient education video?</h3><p>Yes, just as we did for our 5:15 <a href=\"/atrial-fibrillation-explainer-video/\">AFib patient education video</a>, we can pair your recorded clinician explanation with custom 2D anatomical cutaways, rhythm or process diagrams, clean on-screen summaries, and synchronized captions.</p><h3>How long should an atrial fibrillation or cardiology patient education video be?</h3><p>Most single-topic patient videos work best at <strong>2 to 5 minutes</strong> (staying under 6 minutes based on educational video research compiled by Vanderbilt University). If you cover diagnosis, procedure prep, and long-term recovery, splitting them into three 2-to-3-minute chapters works even better.</p><h3>Why combine on-camera doctor footage with 2D heart animation?</h3><p>Seeing a real cardiologist builds immediate personal trust and warmth, while simplified 2D animation makes invisible electrical rhythms and heart chambers crystal clear without overwhelming newly diagnosed patients.</p><h3>How much does a 3-to-5-minute patient education video cost?</h3><p>At Magic Motion Studio, 3-minute custom 2D pricing is <strong>$5,500</strong> (Animate Only, 3-min), <strong>$6,000</strong> (Growth, 3-min), or <strong>$7,500</strong> (Premium, 3-min), or <strong>$500 less</strong> in motion graphics. Videos over 3 minutes or custom hybrid presenter-plus-animation edits receive a fixed-price scope within one business day.</p><h3>Are captions and multi-language subtitles available for patient education videos?</h3><p>Yes, <strong>SRT/VTT caption files are included on every plan</strong> for patient portals and waiting rooms. Our <strong>Premium</strong> plan also includes <strong>subtitles in 2 languages</strong>, and <strong>multi-language voiceover and localized on-screen text</strong> are available at a fixed add-on rate.</p><h3>Do we need to share any patient data (PHI) to produce a cardiology video?</h3><p>No, patient education videos use general clinical explanations and illustrated diagrams, so zero Protected Health Information (PHI) ever needs to be shared during production.</p></div>"
+    }
+  ],
+  "date": "2026-12-16T00:00:00+00:00",
+  "modified": "2026-12-16T00:00:00+00:00",
+  "categories": [
+    "explainer"
+  ]
+}

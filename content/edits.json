@@ -774,33 +774,6 @@
       "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R1, R3 consistency on a batch 5b post: not our offer (body + FAQ schema)"
     }
   ],
-  "/how-to-explain-a-complex-saas-product/": [
-    {
-      "find": "for SaaS companies in 14 business days, with a complexity-first",
-      "replace": "for SaaS companies in 3 to 4 weeks, with a complexity-first",
-      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
-    },
-    {
-      "find": "<h3>14-business-day delivery</h3><p>Script, storyboard, illustration, animation, sound, and final delivery in 14 business days.",
-      "replace": "<h3>3 to 4 week delivery</h3><p>Script, storyboard, illustration, animation, sound, and final delivery in 3 to 4 weeks.",
-      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks (H3 + text)"
-    },
-    {
-      "find": "produces animated explainer videos for SaaS companies in 14 business days. We start",
-      "replace": "produces animated explainer videos for SaaS companies in 3 to 4 weeks. We start",
-      "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R2: 3–4 weeks"
-    },
-    {
-      "find": "Two revision rounds included",
-      "replace": "Up to 3 revision rounds per stage included",
-      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
-    },
-    {
-      "find": "Two structured revision rounds are built into every project",
-      "replace": "Up to 3 structured revision rounds per stage are built into every project",
-      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
-    }
-  ],
   "/voiceover-for-explainer-videos/": [
     {
       "find": "Rush turnarounds of 24 hours are available at a premium.",
@@ -1634,18 +1607,6 @@
       "replace": "Explainer Video Company in Los Angeles: How to Choose (2026)",
       "in": "head",
       "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
-    }
-  ],
-  "/saas-onboarding-vs-explainer-video/": [
-    {
-      "find": "<h3>14-business-day delivery</h3>",
-      "replace": "<h3>3 to 4 week delivery</h3>",
-      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks (H3)"
-    },
-    {
-      "find": "is 14 business days from a locked script.",
-      "replace": "is 3 to 4 weeks from a locked script.",
-      "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R2: 3–4 weeks"
     }
   ],
   "/vtuber-animation-studio-usa/": [
