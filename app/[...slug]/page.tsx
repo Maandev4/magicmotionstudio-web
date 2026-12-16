@@ -32,7 +32,6 @@ import { CaseStudiesIndex, PortfolioPage } from "@/components/portfolio/Portfoli
 import { LiveServiceTemplate } from "@/components/service/LiveServiceTemplate";
 import { PostTemplate } from "@/components/post/PostTemplate";
 import { postFaqItems } from "@/lib/postChunks";
-import blogRollout from "@/content/blog-rollout.json";
 import type { Doc } from "@/lib/content";
 
 export const dynamicParams = false;
@@ -102,13 +101,13 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
       </>
     );
   }
-  // Blog posts on the new template (Phase 1 step 5, content/blog-rollout.json): house-style punctuation (em dashes) and
-  // one FAQPage that matches the visible questions.
-  // City pages that are WordPress posts (template "location", step 6) use the same post template.
-  if ((doc.template === "post" || doc.template === "location") && rolledOutPosts.has(path)) {
+  // All blog posts and city guide posts use the unified PostTemplate so every existing and future article
+  // shares the same design, scroll-spy TOC, video cards, FAQ accordions, and central pricing config.
+  if (doc.template === "post" || doc.template === "location") {
     const edited = applyEdits(doc, []);
     const base = enrichSchema(pageSchema(edited), edited);
-    const postSchema = /"FAQPage"/.test(JSON.stringify(base)) ? withOneFaq(base, edited.seo.canonical, postFaqItems(edited.sections.map((s) => s.html))) : base;
+    const faqItems = postFaqItems(edited.sections.map((s) => s.html));
+    const postSchema = faqItems.length > 0 && /"FAQPage"/.test(JSON.stringify(base)) ? withOneFaq(base, edited.seo.canonical, faqItems) : base;
     return (
       <>
         {postSchema && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(postSchema)} />}
@@ -139,8 +138,6 @@ function standardMetadata(w: ReturnType<typeof standardWork>[number]): Metadata 
     twitter: { card: "summary_large_image", title: w.seo!.title, description: w.seo!.description, images: [image] },
   };
 }
-
-const rolledOutPosts = new Set(Object.entries(blogRollout).flatMap(([k, v]) => (k.startsWith("_") ? [] : (v as string[]))));
 
 function Body({ path, doc }: { path: string; doc: Doc }) {
   // Portfolio + case-study index on the locked design (2026-11-20): every video in one filterable grid.

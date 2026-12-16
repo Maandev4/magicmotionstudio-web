@@ -2,6 +2,16 @@
 
 Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly Standard, tier `starter`) and **Growth** (formerly Pro, tier `pro`); quoted "Before" copy keeps the old names verbatim. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
+## Shared Blog Template & Index Redesign · 2026-12-16 · DRAFT (owner reviewing) · BRANCH blog-redesign
+
+| Field | Detail |
+|---|---|
+| Scope | Shared blog post template (`PostTemplate.tsx`), `/blogs/` index (`ArchiveList.tsx`, `ArchiveFilter.tsx`), and reusable components (`components/post/*`). Zero URL, slug, meta tag, schema, or article text changes; zero changes to `components/home/BlogCard.tsx`. |
+| Bug fixes (all 103 posts) | Fixed residual raw `**bold**` / nested `*italic*` markdown in tables, lists, and callouts (`lib/postProse.ts`); removed forced `<br>` inside H1–H4 headings with `text-wrap: balance`; centralized starting prices via `startingPriceFor()` in `lib/pricing.ts` (`$3,000` motion / `$3,500` 2D); unified all 103 posts onto `PostTemplate` (removed `blog-rollout.json` gate); fixed `parseFaq` (`lib/liveSections.ts`) so `## FAQs` sections render as collapsible accordions without duplicating answers. |
+| Reading layout & hero | Wider `1380px` 3-column desktop reading canvas (sticky left share rail, `876px` content column with `74ch` body prose + `1000px` wide tables, sticky right TOC with scroll-spy progress + dark navy CTA card), top reading progress bar, compact balanced H1, Usman Masood author + `★ 4.9 from 100+ Google reviews` trust row, optional `heroMedia` / branded gradient fallback banner, mobile collapsible TOC + sticky bottom CTA bar. |
+| Reusable components | Wide tables (sticky dark header, zebra rows, non-wrapping price cells, mobile swipe fade), 3-card `BlogPricingCards`, 2-column `VideoExampleGrid` (lite-YouTube click-to-play facade), `KeyTakeawaysBox`, `StatCallout`, `PullQuote`, `NoteCallout`, high-contrast `InlineBlogCta`, `AuthorBioCard`, and 3-card `EditorialBlogCard` related reading grid. |
+| `/blogs/` index | Added 2-column Featured Guide hero card, live search input, category filter chips, and 3-column `EditorialBlogCard` grid with branded fallback thumbnails (all links preserved in SSR HTML). |
+
 ## Sitewide · 2026-12-16 · SRT/VTT caption files on every plan + mobile footer tap width · APPROVED by owner · BRANCH site-fixes-dec16
 
 | Field | Detail |
