@@ -5,7 +5,8 @@ import pricing from "@/content/pricing.json";
 import site from "@/content/site.json";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { track } from "@/lib/track";
+import { FormTrap } from "@/components/FormTrap";
+import { submitLead } from "@/lib/leadForm";
 
 const NEEDS = [
   "Explainer",
@@ -80,7 +81,11 @@ export function QuotePanel({
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">(
     "idle",
   );
-  // Progressive enhancement: without JS the form still posts natively to /api/contact.
+  // When the form loaded, for the minimum fill time checked in /api/contact.
+  const loadedAt = useRef(0);
+  useEffect(() => {
+    loadedAt.current = performance.now();
+  }, []);
   const submit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setState("sending");
@@ -89,13 +94,7 @@ export function QuotePanel({
       if (!String(data.get("message") ?? "").trim()) {
         data.set("message", `Quote request: ${need} (${budget})`);
       }
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        body: data,
-        headers: { Accept: "application/json" },
-      });
-      if (!res.ok) throw new Error(String(res.status));
-      track("generate_lead", { need, location: "quote_panel" });
+      await submitLead(data, loadedAt.current, { need, location: "quote_panel" });
       setState("sent");
     } catch {
       setState("error");
@@ -259,14 +258,7 @@ export function QuotePanel({
               className="mt-1 block w-full resize-y rounded-t-md border-0 border-b-2 border-ink/35 bg-transparent px-1 py-2 text-base text-ink placeholder:text-muted/70 focus:border-pink focus:bg-panel focus:outline-none"
             />
           </label>
-          <input
-            type="text"
-            name="website"
-            tabIndex={-1}
-            autoComplete="off"
-            aria-hidden
-            className="hidden"
-          />
+          <FormTrap />
           <button
             type="submit"
             disabled={state === "sending"}
