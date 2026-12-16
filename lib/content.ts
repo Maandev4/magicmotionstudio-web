@@ -29,6 +29,7 @@ export type Doc = {
   modified: string;
   categories: string[];
   featuredImage?: { src: string; alt: string };
+  heroMedia?: { type: "image" | "video"; src: string; poster?: string; alt?: string };
 };
 
 let cache: Map<string, Doc> | null = null;

@@ -1,23 +1,33 @@
 import * as cheerio from "cheerio";
-import { tier, usd } from "@/lib/pricing";
+import { startingPriceFor } from "@/lib/pricing";
 
-const LINK = "font-semibold text-ink underline decoration-2 underline-offset-4 hover:text-pink-ink";
-const BOX = "max-w-[780px] rounded-[16px] border border-line bg-panel px-5 py-4 sm:px-6";
+const LINK = "font-semibold text-[var(--color-lemon)] underline decoration-2 underline-offset-4 hover:text-white";
+const BOX = "rounded-[22px] bg-[#0d0d1e] px-6 py-6 text-white shadow-[0_18px_42px_rgb(13_13_30/0.2)] sm:px-7";
 
-/** `price: false` on our anime service pages, which show no dollar figures (owner 2026-12-16). */
-const inner = (price = true) =>
-  `<p class="font-[family-name:var(--font-display)] !text-[18px] font-bold text-ink !m-0">Need an animated video for your business?</p>` +
-  `<p class="!mb-0 !mt-1 !text-[16px] leading-relaxed text-ink-2">${price ? `Custom explainers start at ${usd(tier("launch").price)}, fixed before work starts.` : "Custom explainers come at a fixed price, agreed before work starts."} See ` +
-  `<a href="/explainer-video-pricing/" class="${LINK}">explainer video pricing</a> or our <a href="/2d-animation-studio/" class="${LINK}">2D animation studio</a>.</p>`;
+/** `price: false` on anime service pages, which show no dollar figures (owner 2026-12-16). */
+const inner = (price = true, category?: string) => {
+  const start = startingPriceFor(category);
+  const priceLine = price
+    ? `${start.summaryLine} See `
+    : "Custom explainers come at a fixed price, agreed before work starts. See ";
+  return (
+    `<p class="font-[family-name:var(--font-display)] !text-[12px] font-bold uppercase tracking-[0.1em] text-[var(--color-lemon)] !m-0">Magic Motion Studio</p>` +
+    `<p class="font-[family-name:var(--font-display)] !text-[20px] font-black text-white !m-0 !mt-1.5">Need an animated video for your business?</p>` +
+    `<p class="!mb-0 !mt-2 !text-[15.5px] leading-relaxed text-white/85">${priceLine}` +
+    `<a href="/explainer-video-pricing/" class="${LINK}">explainer video pricing</a> or our <a href="/2d-animation-studio/" class="${LINK}">2D animation studio</a>.</p>` +
+    `<p class="!mb-0 !mt-4"><a href="#book" class="inline-flex min-h-11 items-center rounded-full bg-[var(--color-lemon)] px-5 font-[family-name:var(--font-display)] text-[14px] font-bold !text-ink !no-underline transition hover:brightness-95">Get a price in 24h →</a></p>`
+  );
+};
 
-/** Light box on general posts (owner 2026-12-16): one line to the pricing page and the 2D studio. Plain links, no JS. */
-export const VideoBox = ({ price = true }: { price?: boolean }) => <div className={BOX} dangerouslySetInnerHTML={{ __html: inner(price) }} />;
+/** High-contrast navy + yellow CTA box on general posts. Central starting price from lib/pricing.ts. */
+export const VideoBox = ({ price = true, category }: { price?: boolean; category?: string }) => (
+  <div className={BOX} dangerouslySetInnerHTML={{ __html: inner(price, category) }} />
+);
 
 /**
- * The same box placed inside one very long section, between two of its blocks, `share` of the way through it. Used when a
- * post keeps most of its text in a single section, so no section break falls near the first third.
+ * The same box placed inside one very long section, between two of its blocks, `share` of the way through it.
  */
-export function withVideoBox(html: string, share: number): string {
+export function withVideoBox(html: string, share: number, category?: string): string {
   const $ = cheerio.load(html, null, false);
   let node = $.root() as unknown as cheerio.Cheerio<never>;
   while (node.children().length === 1) node = node.children() as unknown as cheerio.Cheerio<never>;
@@ -26,6 +36,6 @@ export function withVideoBox(html: string, share: number): string {
   let acc = 0;
   const at = kids.findIndex((k) => (acc += $(k).text().length) >= total * share);
   if (at < 0 || at >= kids.length - 1) return html;
-  $(kids[at]).after(`<aside data-block="added" aria-label="Animated video for your business" class="my-8 ${BOX}">${inner()}</aside>`);
+  $(kids[at]).after(`<aside data-block="added" aria-label="Animated video for your business" class="my-8 ${BOX}">${inner(true, category)}</aside>`);
   return $.html();
 }

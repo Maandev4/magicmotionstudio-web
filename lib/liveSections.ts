@@ -673,7 +673,7 @@ export function parseFaq(html: string) {
   const $ = cheerio.load(liveHtml(html), null, false);
   const h = head($);
   // Div accordions (anime pages): <div><span>Question?</span><span><svg/></span></div><div>answer</div>, in a FAQ-marked section.
-  if (!items.length && /\b(faq|questions?)\b/i.test(`${h?.eyebrow ?? ""} ${raw("h2").first().text()}`)) {
+  if (!items.length && /\b(faqs?|questions?)\b/i.test(`${h?.eyebrow ?? ""} ${raw("h2").first().text()}`)) {
     raw("div").each((_, q) => {
       const kids = raw(q).children();
       const first = kids.first();
@@ -685,7 +685,7 @@ export function parseFaq(html: string) {
   }
   // Paragraph pairs (blog posts): <div><p>Question?</p><p>Answer</p></div>, or the question as a plain text div
   // (<div><div>Question?</div><p>Answer</p></div>, the question may hold a link) and the answer as an inline-only div, in a FAQ-marked section.
-  if (!items.length && /\b(faq|questions?)\b/i.test(`${h?.eyebrow ?? ""} ${raw("h2").first().text()}`)) {
+  if (!items.length && /\b(faqs?|questions?)\b/i.test(`${h?.eyebrow ?? ""} ${raw("h2").first().text()}`)) {
     raw("div").each((_, q) => {
       const k = raw(q).children();
       const qEl = k.eq(0).is("p") || (k.eq(0).is("div") && k.eq(0).children().filter((_, c) => !raw(c).is("a, strong, b, em, i, span, br")).length === 0);
@@ -694,14 +694,20 @@ export function parseFaq(html: string) {
       if (k.length === 2 && qEl && aEl && norm(k.eq(0).text()).endsWith("?")) items.push({ q: norm(k.eq(0).text()), a: stripHeldClaims(norm(raw.html(k.eq(1).contents()) ?? "")) });
     });
   }
-  // Question cards (corporate page): H3 questions ending in "?", each followed by its answer paragraph, in a section
+  // Question cards (corporate page & Wave 1/2 blog posts): H3 questions ending in "?", each followed by its answer paragraph, in a section
   // whose eyebrow or H2 marks it as the FAQ. Only when there is no accordion.
-  if (!items.length && /\b(faq|questions?)\b/i.test(`${h?.eyebrow ?? ""} ${raw("h2").first().text()}`)) {
+  if (!items.length && /\b(faqs?|questions?)\b/i.test(`${h?.eyebrow ?? ""} ${raw("h2").first().text()}`)) {
     raw("h3").each((_, q) => {
       const t = norm(raw(q).text());
       const a = raw(q).next("p").length ? raw(q).next("p") : raw(q).parent().next("p");
       if (t.endsWith("?") && a.length) items.push({ q: t, a: stripHeldClaims(norm(raw.html(a.contents()) ?? "")) });
     });
+  }
+  // When FAQ items live directly as sibling <h3>/<p> elements after <h2>, head() also collects those <p> answers in introHtml.
+  // Strip any intro paragraph already represented in an accordion item so answers never duplicate next to the accordion.
+  if (h && items.length && h.introHtml.length) {
+    const ansKeys = new Set(items.map((x) => textKey(x.a)));
+    h.introHtml = h.introHtml.filter((p) => !ansKeys.has(textKey(p)));
   }
   return { head: h, items, source: html };
 }
