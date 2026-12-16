@@ -59,7 +59,7 @@ function Jump() {
               Jump straight to it
             </p>
             <p className="hidden text-[14px] text-muted md:block">
-              Every plan: <strong className="font-semibold text-ink">editable source files + 4K master</strong>
+              Every plan: <strong className="font-semibold text-ink">editable source files, SRT/VTT caption files + 4K master</strong>
             </p>
           </div>
           <ul className="mt-4 grid grid-cols-2 gap-2.5 sm:gap-3 md:grid-cols-3 xl:grid-cols-6">
@@ -102,7 +102,7 @@ function PlanNotes() {
         </>
       ),
     },
-    { icon: BadgeCheck, lead: "Never extra", body: <>Editable source files and 4K master on every plan. Strategy call, ad cutdowns and vertical versions come with Growth and Premium.</> },
+    { icon: BadgeCheck, lead: "Never extra", body: <>Editable source files, SRT/VTT caption files and 4K master on every plan. Strategy call, ad cutdowns and vertical versions come with Growth and Premium.</> },
   ];
   return (
     <div className="mt-10 grid gap-8 rounded-[24px] bg-ink p-7 text-white sm:p-9 lg:mt-12 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-12">
@@ -285,6 +285,7 @@ function Included() {
     ["Music and sound design", "Included"],
     ["4K master", "Included"],
     ["Editable source files", "Included"],
+    ["SRT/VTT caption files", "Included"],
     ["Social cutdowns and aspect ratios", "Included with Growth and Premium"],
     ["Rush delivery", "Premium plan, published price"],
   ];
@@ -481,7 +482,7 @@ export function pricingSchema<T extends { "@graph"?: unknown[] } | null>(schema:
       itemListElement: tiers.map((t) => ({
         "@type": "Offer",
         name: `${t.name} plan`,
-        description: `${t.subtitle}. One 60-second animated explainer, ${t.delivery.toLowerCase()}, ${t.revisions} revision rounds per stage, editable source files. ${extraLine}. Pay upfront: ${usd(upfront(t.price))}.`,
+        description: `${t.subtitle}. One 60-second animated explainer, ${t.delivery.toLowerCase()}, ${t.revisions} revision rounds per stage, SRT/VTT caption files, editable source files. ${extraLine}. Pay upfront: ${usd(upfront(t.price))}.`,
         price: t.price,
         priceCurrency: "USD",
         url: `${url}#plans`,

@@ -1,6 +1,6 @@
 {
   "_source": "Owner pricing, 2026-12-11 (docs/pricing/pricing-page-spec.md + owner prompt 2026-12-12). Every plan is priced on 60 seconds; extra length +$500 per 30 seconds, pro-rated, first 10 extra seconds free. Upfront payment saves 10%. Anime and 3D: custom quote, no prices. AU pages keep their published AUD prices until the AU phase (owner 2026-12-12).",
-  "updated": "2026-12-12",
+  "updated": "2026-12-16",
   "owner": {
     "name": "Usman Masood",
     "role": "Founder"
@@ -142,6 +142,13 @@
       "growth": "Included",
       "premium": "Included",
       "card": "Source files and 4K master"
+    },
+    {
+      "label": "SRT/VTT caption files",
+      "launch": "Included",
+      "growth": "Included",
+      "premium": "Included",
+      "card": "SRT/VTT caption files"
     },
     {
       "label": "15- and 30-second ad cutdowns",
@@ -304,7 +311,8 @@
     "Custom illustration and animation",
     "Music and sound design",
     "Editable source files and full rights",
-    "HD and 4K master"
+    "HD and 4K master",
+    "SRT/VTT caption files"
   ],
   "promise": "Fixed price. If the scope changes, we tell you before we start, never after."
 }

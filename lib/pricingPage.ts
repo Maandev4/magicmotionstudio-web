@@ -21,7 +21,7 @@ const chip = (price: number, text: string) =>
 export const heroAnswerHtml = () =>
   `<span class="block">A custom 60-second animated explainer from Magic Motion Studio costs </span>` +
   `<span class="mt-3.5 flex flex-wrap justify-center gap-2.5">${chip(L.price, "with your script")}<span class="sr-only">, </span>${chip(G.price, "if we write it")}<span class="sr-only">, or </span>${chip(P.price, `delivered in ${P.delivery.toLowerCase()}`)}<span class="sr-only">. </span></span>` +
-  `<span class="mx-auto mt-4 block max-w-[700px] text-[16px] text-white/80 lg:text-[17px]">Every plan includes voiceover, a 4K master and editable source files. </span>` +
+  `<span class="mx-auto mt-4 block max-w-[700px] text-[16px] text-white/80 lg:text-[17px]">Every plan includes voiceover, SRT/VTT caption files, a 4K master and editable source files. </span>` +
   `<span class="mx-auto mt-2 block max-w-[700px] text-[15px] text-white/75">Extra length is ${usd(pricing.extraLength.price)} per ${pricing.extraLength.perSeconds} seconds, and paying upfront saves ${upfrontPct}. Across the industry, explainers range from about $1,000 with freelancers to $50,000+ at large agencies.</span>`;
 
 /** Direct answer under the H1 of /animation-video-cost/ (owner 2026-12-16): two sentences and a link, prices from pricing.json. */
@@ -41,7 +41,7 @@ export function pricingFaq(): { q: string; a: string }[] {
     },
     {
       q: `What is included in the ${L.name} plan at ${usd(L.price)}?`,
-      a: `<p>${L.name} turns <strong>your approved script</strong> into a finished 60-second explainer for ${usd(L.price)}. It includes a full storyboard, professional voiceover, custom illustration and animation, music and sound design, an HD and 4K master, editable source files with full rights, and ${L.revisions} revision rounds per stage. Delivery takes about 3 weeks.</p>`,
+      a: `<p>${L.name} turns <strong>your approved script</strong> into a finished 60-second explainer for ${usd(L.price)}. It includes a full storyboard, professional voiceover, custom illustration and animation, music and sound design, SRT/VTT caption files, an HD and 4K master, editable source files with full rights, and ${L.revisions} revision rounds per stage. Delivery takes about 3 weeks.</p>`,
     },
     {
       q: `What extra do I get with the Growth plan at ${usd(G.price)}?`,
@@ -93,7 +93,7 @@ export function pricingFaq(): { q: string; a: string }[] {
     },
     {
       q: "Is there anything you charge extra for?",
-      a: `<p><strong>Only what sits outside the plans:</strong> extra length (${extraLine}, the first ${pricing.extraLength.freeSeconds} extra seconds free), premium styles such as anime-style, 2.5D, detailed medical visuals or 3D, live action and broadcast rights. Third-party licences (music, stock and fonts) are included in your quote or invoiced separately. Source files and the 4K master are never extra. The strategy call comes with ${G.name} and ${P.name}.</p>`,
+      a: `<p><strong>Only what sits outside the plans:</strong> extra length (${extraLine}, the first ${pricing.extraLength.freeSeconds} extra seconds free), premium styles such as anime-style, 2.5D, detailed medical visuals or 3D, live action and broadcast rights. Third-party licences (music, stock and fonts) are included in your quote or invoiced separately. Source files, SRT/VTT caption files and the 4K master are never extra. The strategy call comes with ${G.name} and ${P.name}.</p>`,
     },
     {
       q: "Why is your price lower than many US studios?",
