@@ -181,7 +181,7 @@ const PLAN_CTX = reOf(String.raw`plan|\$|revision|week|script|includ|adds?|deliv
 const TWO = reOf(String.raw`\b(NAMES)\b[\s\S]*\b(NAMES)\b`);
 const ON = reOf(String.raw`\b(on|with|choose|pick|our)\s+(NAMES)\b`);
 const VERB = reOf(String.raw`\b(NAMES)\s+(?:includes?|adds?|gives|delivers|comes with|has)\b`);
-const planNames = (s: string) => [...new Set([...s.matchAll(PLAN_RE)].filter((m) => (m.index! <= 12 && s[m.index! + m[1].length] === ":") || PLAN_CTX.test(s.slice(m.index!, m.index! + 160)) && (/(plan|\$)/i.test(s) || TWO.test(s) || ON.test(s) || VERB.test(s))).map((m) => m[1].replace(/\s+/g, " ")))];
+const planNames = (s: string) => [...new Set([...s.matchAll(PLAN_RE)].filter((m) => (m.index! <= 12 && s[m.index! + m[1].length] === ":") || /^Magic Motion Studio:\s*$/.test(s.slice(0, m.index!)) || PLAN_CTX.test(s.slice(m.index!, m.index! + 160)) && (/(plan|\$)/i.test(s) || TWO.test(s) || ON.test(s) || VERB.test(s))).map((m) => m[1].replace(/\s+/g, " ")))];
 
 const mentions: Mention[] = [];
 const add = (page: string, kind: string, text: string, verdict: Verdict, why?: string) => mentions.push({ page, kind, text: text.length > 220 ? `${text.slice(0, 217)}…` : text, verdict, why });

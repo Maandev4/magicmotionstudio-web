@@ -84,6 +84,26 @@ const revs = tiers.map((t) => t.revisions);
 export const revisionsLine = `${Math.min(...revs)} to ${Math.max(...revs)} revision rounds`;
 export const planPriceLine = `First ${pricing.baseSeconds} sec, ${extraLine}`;
 
+/** Single central starting-price helper for blog/service CTAs (zero hardcoded prices in templates). */
+export function startingPriceFor(category?: string) {
+  const twoD = priceFor("launch");
+  const motionStart = priceFor("launch", pricing.baseSeconds, "motion");
+  const isMotion = category === "motion";
+  const primary = isMotion ? motionStart : twoD;
+  return {
+    price: primary,
+    formatted: usd(primary),
+    motionPrice: motionStart,
+    motionFormatted: usd(motionStart),
+    twoDPrice: twoD,
+    twoDFormatted: usd(twoD),
+    rangeLabel: `From ${usd(motionStart)} (motion graphics) or ${usd(twoD)} (2D)`,
+    summaryLine: isMotion
+      ? `Motion graphics from ${usd(motionStart)}, character 2D from ${usd(twoD)}. Fixed price, 3 to 4 weeks.`
+      : `Fixed pricing from ${usd(motionStart)} (motion graphics) or ${usd(twoD)} (character 2D).`,
+  };
+}
+
 /**
  * Price tokens for copy in content/edits.json and content/services/*.json: {{price.launch}}, {{price.growth}},
  * {{price.premium}}, {{price.motionLaunch}}, {{price.motionGrowth}}, {{price.motionPremium}}, {{price.extra}}.
