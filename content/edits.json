@@ -308,7 +308,7 @@
   "/startup-explainer-video/": [
     {
       "find": "Startup Explainer Video Production in 14 Days",
-      "replace": "Startup Explainer Video | Fixed Price From {{price.launch}}, Delivered in 2–4 Weeks",
+      "replace": "Startup Explainer Video | From {{price.launch}}, Ready in 2–4 Weeks",
       "in": "head",
       "note": "US GSC SEO pass 2026-12-09: upgraded 47ch title (1,981 impr, 0.05% CTR @ Pos 7.7) with $2,500 anchor + plural Videos (56ch, keeping R2 3–4 weeks) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
     },
