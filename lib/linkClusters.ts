@@ -13,7 +13,7 @@ import { getDoc } from "@/lib/content";
  * so a page that is not on this branch yet (e.g. /product-demo-video-production/) is never linked.
  */
 
-export type ClusterId = "healthcare" | "saas" | "startup" | "fintech" | "realestate" | "corporate" | "explainer" | "usCity" | "twoD" | "twoDCity" | "motion" | "anime";
+export type ClusterId = "healthcare" | "saas" | "startup" | "fintech" | "realestate" | "corporate" | "education" | "explainer" | "usCity" | "twoD" | "twoDCity" | "motion" | "anime";
 
 type Link = { href: string; anchors: string[] };
 type Cluster = {
@@ -95,6 +95,16 @@ const CLUSTERS: Record<ClusterId, Cluster> = {
       "If a talking head is not landing, try animation. See our {service} and our {pricing}.",
     ],
   },
+  education: {
+    eyebrow: "Educational & training video production",
+    service: { href: "/educational-video-production/", anchors: ["educational and training videos", "animated learning modules", "educational video production"] },
+    pricing: PRICING,
+    lines: [
+      "Planning an animated lesson, eLearning module or corporate training series? We produce {service} with SRT/VTT captions and source files included, and our {pricing} are published upfront.",
+      "Turn dense curriculum or SOP decks into clear visual modules with our {service}. Check our {pricing} to budget single videos or multi-episode series.",
+      "We build repeatable {service} for schools, edtech teams and L&D departments. Compare our {pricing} before booking a call.",
+    ],
+  },
   explainer: {
     eyebrow: "Explainer video production",
     service: { href: "/explainer-video-production/", anchors: ["custom explainer videos", "animated explainer videos", "explainer videos"] },
@@ -164,6 +174,7 @@ const SERVICE_LABELS: Record<string, string> = {
   "/fintech-explainer-video/": "Fintech explainer video production",
   "/real-estate-explainer-video/": "Real estate explainer video production",
   "/corporate-explainer-video/": "Corporate explainer video production",
+  "/educational-video-production/": "Educational & training video production",
   "/explainer-video-production/": "Explainer video production",
   "/product-demo-video-production/": "Product demo video production",
   "/2d-animation-studio/": "2D animation studio",
@@ -193,6 +204,9 @@ const POSTS: Record<string, { cluster: ClusterId; service?: Link; /** Fixed anch
   "/residential-vs-commercial-real-estate-video/": { cluster: "realestate" },
   "/explainer-videos-for-employee-onboarding/": { cluster: "corporate" },
   "/internal-comms-video-animated-vs-talking-head/": { cluster: "corporate" },
+  "/animated-training-videos/": { cluster: "education" },
+  "/educational-video-production-companies/": { cluster: "education" },
+  "/best-training-video-production-companies/": { cluster: "education" },
   "/how-much-does-an-explainer-video-really-cost-in-2026/": { cluster: "explainer" },
   "/how-to-measure-explainer-video-roi/": { cluster: "explainer" },
   "/how-to-use-explainer-videos-in-a-sales-funnel/": { cluster: "explainer" },

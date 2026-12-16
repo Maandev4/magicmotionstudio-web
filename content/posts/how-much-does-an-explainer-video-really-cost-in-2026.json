@@ -4,35 +4,28 @@
   "type": "post",
   "template": "post",
   "seo": {
-    "title": "How Much Does an Explainer Video Cost in 2026? Honest Breakdown",
-    "description": "How Much Does an Explainer Video Cost in 2026? We analyzed 100+ real studio quotes. Explainer video production costs $500 to $25k in 2026. Full breakdown.",
+    "title": "Explainer Video Cost Per Minute (2027): $1,800 to $5,500",
+    "description": "Explainer video cost per minute in 2027: $1,800 to $5,500 at our studio, or $4,000 to $15,000+ across US studios. See real fixed prices by length.",
     "canonical": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/",
     "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
     "og": {
       "og:locale": "en_US",
       "og:type": "article",
-      "og:title": "How much does an explainer video really cost in 2026",
-      "og:description": " Updated July 2026  ·  12-min read How much does anexplainer video cost? How much does an explainer video cost? We analyzed 100+ studio quotes, broke down every pricing tier, and included the one number",
+      "og:title": "Explainer Video Cost Per Minute (2027): $1,800 to $5,500",
+      "og:description": "Explainer video cost per minute in 2027: $1,800 to $5,500 at our studio, or $4,000 to $15,000+ across US studios. See real fixed prices by length.",
       "og:url": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/",
       "og:site_name": "Magic Motion Studio",
       "article:section": "Explainer",
-      "og:updated_time": "2026-10-25T11:03:08+00:00",
-      "og:image": "https://magicmotionstudio.com/blog/explainer-video-fixed-price.webp",
-      "og:image:secure_url": "https://magicmotionstudio.com/blog/explainer-video-fixed-price.webp",
-      "og:image:width": "1600",
-      "og:image:height": "900",
-      "og:image:alt": "Yellow price tag reading Fixed price above a price range slider",
-      "og:image:type": "image/webp",
-      "article:published_time": "2026-07-16T11:26:48+00:00",
-      "article:modified_time": "2026-10-25T11:03:08+00:00",
+      "article:published_time": "2026-07-16T11:26:48Z",
+      "article:modified_time": "2026-12-16T00:00:00+00:00",
+      "og:updated_time": "2026-12-16T00:00:00+00:00",
       "twitter:card": "summary_large_image",
-      "twitter:title": "How Much Does an Explainer Video Cost in 2026? Honest Breakdown",
-      "twitter:description": "How Much Does an Explainer Video Cost in 2026? We analyzed 100+ real studio quotes. Explainer video production costs $500 to $25k in 2026. Full breakdown.",
-      "twitter:image": "https://magicmotionstudio.com/blog/explainer-video-fixed-price.webp",
+      "twitter:title": "Explainer Video Cost Per Minute (2027): $1,800 to $5,500",
+      "twitter:description": "Explainer video cost per minute in 2027: $1,800 to $5,500 at our studio, or $4,000 to $15,000+ across US studios. See real fixed prices by length.",
       "twitter:label1": "Written by",
-      "twitter:data1": "magicmotionstudio.com",
+      "twitter:data1": "Usman Masood",
       "twitter:label2": "Time to read",
-      "twitter:data2": "14 minutes"
+      "twitter:data2": "12 minutes"
     }
   },
   "schemaLive": [
@@ -40,296 +33,46 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Organization",
-          "@id": "https://magicmotionstudio.com/#organization",
-          "name": "Magic Motion Studio",
-          "url": "https://magicmotionstudio.com",
-          "logo": {
-            "@type": "ImageObject",
-            "@id": "https://magicmotionstudio.com/#logo",
-            "url": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
-            "contentUrl": "https://magicmotionstudio.com/wp-content/uploads/2024/03/Magic-Mption-Studio-Transparent_Artboard-1.png",
-            "caption": "Magic Motion Studio",
-            "inLanguage": "en-US",
-            "width": "1004",
-            "height": "852"
-          }
-        },
-        {
-          "@type": "WebSite",
-          "@id": "https://magicmotionstudio.com/#website",
-          "url": "https://magicmotionstudio.com",
-          "name": "Magic Motion Studio",
-          "publisher": {
-            "@id": "https://magicmotionstudio.com/#organization"
-          },
-          "inLanguage": "en-US"
-        },
-        {
-          "@type": "ImageObject",
-          "@id": "https://magicmotionstudio.com/blog/explainer-video-fixed-price.webp",
-          "url": "https://magicmotionstudio.com/blog/explainer-video-fixed-price.webp",
-          "width": "1600",
-          "height": "900",
-          "inLanguage": "en-US",
-          "caption": "Yellow price tag reading Fixed price above a price range slider"
-        },
-        {
           "@type": "WebPage",
           "@id": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/#webpage",
           "url": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/",
-          "name": "How Much Does an Explainer Video Cost in 2026? Honest Breakdown",
-          "datePublished": "2026-07-16T11:26:48+00:00",
-          "dateModified": "2026-10-25T11:03:08+00:00",
+          "name": "Explainer Video Cost Per Minute (2027): $1,800 to $5,500",
+          "datePublished": "2026-07-16T11:26:48Z",
+          "dateModified": "2026-12-16T00:00:00+00:00",
           "isPartOf": {
             "@id": "https://magicmotionstudio.com/#website"
-          },
-          "primaryImageOfPage": {
-            "@id": "https://magicmotionstudio.com/blog/explainer-video-fixed-price.webp"
           },
           "inLanguage": "en-US"
         },
         {
-          "@type": "Person",
-          "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
-          "name": "magicmotionstudio.com",
-          "url": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
-          "image": {
-            "@type": "ImageObject",
-            "@id": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
-            "url": "https://secure.gravatar.com/avatar/7c9055b3e588e696da4e76f8406a589fca36fe6c4d5b9bf8dfd87c8bef480584?s=96&amp;d=mm&amp;r=g",
-            "caption": "magicmotionstudio.com",
-            "inLanguage": "en-US"
-          },
-          "sameAs": [
-            "http://magicmotionstudio.com"
-          ],
-          "worksFor": {
-            "@id": "https://magicmotionstudio.com/#organization"
-          }
-        },
-        {
           "@type": "BlogPosting",
-          "headline": "How Much Does an Explainer Video Cost in 2026? Honest Breakdown",
-          "keywords": "how much does an explainer video cost",
-          "datePublished": "2026-07-16T11:26:48+00:00",
-          "dateModified": "2026-10-25T11:03:08+00:00",
-          "articleSection": "Explainer, Uncategorized",
+          "@id": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/#article",
+          "headline": "Explainer Video Cost Per Minute in 2027: Real Prices From a Working Studio",
+          "name": "Explainer Video Cost Per Minute (2027): $1,800 to $5,500",
+          "description": "Explainer video cost per minute in 2027: $1,800 to $5,500 at our studio, or $4,000 to $15,000+ across US studios. See real fixed prices by length.",
+          "keywords": "explainer video cost per minute",
+          "datePublished": "2026-07-16T11:26:48Z",
+          "dateModified": "2026-12-16T00:00:00+00:00",
+          "articleSection": "Explainer",
+          "inLanguage": "en-US",
           "author": {
-            "@id": "https://magicmotionstudio.com/author/magicmotionstudio-com/",
-            "name": "magicmotionstudio.com"
+            "@type": "Person",
+            "name": "Usman Masood",
+            "url": "https://magicmotionstudio.com/about-us/"
           },
           "publisher": {
             "@id": "https://magicmotionstudio.com/#organization"
           },
-          "description": "How Much Does an Explainer Video Cost in 2026? We analyzed 100+ real studio quotes. Explainer video production costs $500 to $25k in 2026. Full breakdown.",
-          "name": "How Much Does an Explainer Video Cost in 2026? Honest Breakdown",
-          "@id": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/#richSnippet",
           "isPartOf": {
             "@id": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/#webpage"
           },
-          "image": {
-            "@id": "https://magicmotionstudio.com/blog/explainer-video-fixed-price.webp"
-          },
-          "inLanguage": "en-US",
           "mainEntityOfPage": {
             "@id": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/#webpage"
           }
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Article",
-      "headline": "How Much Does an Explainer Video Cost in 2026?",
-      "description": "Explainer video production costs range from $1,000 to $50,000+ depending on style, length, and studio. Full 2026 pricing breakdown by animation type.",
-      "url": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/",
-      "image": "https://magicmotionstudio.com/wp-content/uploads/explainer-video-cost.jpg",
-      "datePublished": "2026-04-20T00:00:00+00:00",
-      "dateModified": "2026-04-20T00:00:00+00:00",
-      "author": {
-        "@type": "Organization",
-        "name": "Magic Motion Studio",
-        "url": "https://magicmotionstudio.com"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Magic Motion Studio",
-        "url": "https://magicmotionstudio.com",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
-        }
-      },
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/"
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How much does an explainer video cost in 2026?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Explainer video costs range from $1,000 for basic template-based videos to $50,000+ for premium studio productions. A professional 60-90 second 2D animated explainer typically costs $3,000 to $10,000."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How much does a 60-second explainer video cost?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A 60-second professionally animated explainer video costs $3,000 to $8,000 from a mid-tier studio. Budget options start at $1,500. Top agencies charge $15,000 to $30,000 for the same length."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why are explainer videos so expensive?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Explainer videos require scriptwriting, voiceover, storyboarding, illustration, animation, sound design, and revisions. A 60-second video can take 3 to 6 weeks of skilled work across multiple specialists."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How can I get a cheap explainer video?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Options include DIY tools like Vyond or Animaker ($50-200/month), freelancers on Fiverr or Upwork ($500-2,000), and boutique studios like Magic Motion Studio starting at $1,500."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is it worth paying more for a professional explainer video?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, if the video will be on your homepage or in paid ad campaigns. A $5,000 video that converts 2% better than a $500 video pays for itself quickly at scale."
-          }
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BlogPosting",
-      "headline": "How much does an explainer video really cost in 2026",
-      "url": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/",
-      "datePublished": "2026-07-16T11:26:48+00:00",
-      "dateModified": "2026-10-25T11:03:08+00:00",
-      "description": "Updated July 2026 &nbsp;&middot;&nbsp; 12-min read How much does anexplainer video cost? How much does an explainer video cost? We analyzed 100+ studio quotes, broke down every pricing tier, and&hellip;",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/"
-      },
-      "author": {
-        "@type": "Organization",
-        "name": "Magic Motion Studio",
-        "url": "https://magicmotionstudio.com"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Magic Motion Studio",
-        "url": "https://magicmotionstudio.com",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://magicmotionstudio.com/wp-content/uploads/mms-logo.png"
-        }
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Article",
-          "headline": "How Much Does an Explainer Video Cost in 2026?",
-          "description": "Real pricing data across all 5 tiers, 7 price factors, hidden costs, and what you actually get at each budget. Based on 100+ studio quotes.",
-          "datePublished": "2026-04-20",
-          "dateModified": "2026-07-16",
-          "author": {
-            "@type": "Organization",
-            "name": "Magic Motion Studio",
-            "url": "https://magicmotionstudio.com"
-          },
-          "publisher": {
-            "@type": "Organization",
-            "name": "Magic Motion Studio",
-            "url": "https://magicmotionstudio.com",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://magicmotionstudio.com/wp-content/uploads/2024/01/magic-motion-studio-logo.png"
-            }
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/"
-          }
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "How much does a 60-second explainer video cost in 2026?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A professional 60-second explainer video costs between $3,000 and $10,000 from a dedicated studio in 2026. Template tools start at $0 to $500. Freelancers charge $500 to $3,000. Custom studio work falls between $3,000 and $10,000. Premium agencies charge $10,000 to $25,000 and above. The sweet spot for most SaaS and B2B brands is $4,000 to $8,000 with a custom 2D animation studio."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the lowest budget that produces a professional result?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The lowest budget that still produces a professional result is a mid-market studio in the $3,000 to $5,000 range with a clear brief and all brand assets ready. DIY tools cost less upfront but produce generic results that damage brand perception. Freelancers in the $500 to $1,500 range can work if you provide a complete, approved script, but quality is inconsistent."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Does a more expensive explainer video always perform better?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. Performance is driven by script quality and clarity, not production budget. A $15,000 video with a weak script will underperform a $5,000 video with a precise, audience-specific message. Beyond the $3,000 to $8,000 range, additional spend goes toward more refined animation, 3D elements, and creative direction rather than higher conversion rates."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How long does it take to make an explainer video?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Most professional studios take 6 to 8 weeks from contract to final delivery. Magic Motion Studio delivers in 14 days from approved brief to final video, including script writing, voiceover recording, animation, revisions, and all format exports. Rush delivery under one week is available at most studios for a 25 to 50 percent premium."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is AI making explainer videos cheaper in 2026?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "AI tools have reduced the cost of template-based videos, but they have not changed the price of custom animation that converts. AI voiceover has brought voiceover costs to near zero at the budget end, but for brand-facing video, human voiceover remains the standard. AI-generated character animation is still distinguishable from custom work and can damage brand perception at first impression."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What should I watch out for in an explainer video contract?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Watch for: source file retention clauses where the studio keeps your After Effects files unless you pay extra, limited voiceover licenses requiring renewal after 12 to 24 months, per-round revision charges after a capped number of rounds, social format cuts billed separately, and 100 percent upfront payment with no delivery guarantee. Always confirm you receive all source files, a perpetual voiceover license, and at least two structured revision rounds in the base price."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I see explainer video pricing before I book?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Magic Motion Studio publishes all package pricing at magicmotionstudio.com/explainer-video-pricing/. You can review all options and costs without speaking to anyone or submitting a quote request. Most studios do not publish pricing and require a discovery call before sharing any numbers."
-              }
-            }
-          ]
         },
         {
           "@type": "BreadcrumbList",
+          "@id": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/#breadcrumb",
           "itemListElement": [
             {
               "@type": "ListItem",
@@ -346,141 +89,129 @@
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "How Much Does an Explainer Video Cost?",
+              "name": "Explainer Video Cost Per Minute in 2027: Real Prices From a Working Studio",
               "item": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://magicmotionstudio.com/how-much-does-an-explainer-video-really-cost-in-2026/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does a 60-second explainer video cost in 2027?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "At Magic Motion Studio, a fixed-price 60-second custom 2D explainer costs $3,500 if you provide the script (Animate Only), $4,000 for full-service production with ad cutdowns (Growth), or $5,500 for two-week fast-track delivery (Premium). Across the wider US market, boutique studios typically range from $4,000 to $15,000+ per minute."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the average explainer video cost per minute?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Our explainer video cost per minute ranges from $1,800 to $5,500, depending on plan tier and runtime, with longer videos costing less per minute. Across the US market, a 2026 study of 110 studio quotes found US studios averaged about $12,700 for a 60-second explainer."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why does a 30-second explainer video cost almost as much as a 60-second video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A 30-second explainer still requires the same discovery, messaging, style frames, character or UI design, voiceover casting, and sound setup as a 60-second video. If you need 15-second or 30-second ad clips, our $4,000 Growth plan gives you a full 60-second master plus 15-second and 30-second cutdowns in 16:9, square, and vertical formats for one fixed price."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does a 90-second or 2-minute explainer video cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "At Magic Motion Studio, every extra 30 seconds beyond 60 seconds adds $500 (pro-rated, with the first 10 extra seconds free). A 90-second video costs $4,000 (Animate Only), $4,500 (Growth), or $6,000 (Premium), and a 2-minute video costs $4,500, $5,000, or $6,500."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are editable source files included in the explainer video price?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, editable source files and full commercial rights are included on every Magic Motion Studio plan (Animate Only, Growth, and Premium) at no extra charge, along with HD and 4K master exports."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I lower my explainer video cost without sacrificing quality?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can lower your cost in four concrete ways at our studio: bring your own approved script (Animate Only, $3,500), choose clean motion graphics without characters ($500 off any plan), pay upfront (10% off), or order 3 or more videos together (10% off the bundle)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What happens if we don't like the script after the revision rounds?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Growth and Premium plans include our fresh script promise: if the script still isn't right after your included revision rounds (4 rounds on Growth, 5 rounds on Premium), we write a brand-new script from scratch at no extra cost. See full terms on our explainer video pricing page."
+              }
             }
           ]
         }
       ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Magic Motion Studio",
-      "url": "https://magicmotionstudio.com",
-      "logo": "https://magicmotionstudio.com/wp-content/uploads/2020/06/Magicmotionstudiologo.png",
-      "email": "info@magicmotionstudio.com",
-      "description": "Animation studio producing explainer videos, 2D animation, anime animation, motion graphics and 3D animation for brands worldwide.",
-      "knowsAbout": [
-        "Explainer video production",
-        "2D animation",
-        "Anime animation",
-        "Motion graphics",
-        "3D animation"
-      ],
-      "areaServed": [
-        {
-          "@type": "Country",
-          "name": "United States"
-        },
-        {
-          "@type": "Country",
-          "name": "Australia"
-        },
-        {
-          "@type": "Country",
-          "name": "United Kingdom"
-        },
-        {
-          "@type": "Country",
-          "name": "Canada"
-        }
-      ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "sales",
-        "email": "info@magicmotionstudio.com",
-        "availableLanguage": [
-          "English"
-        ]
-      },
-      "sameAs": [
-        "https://www.youtube.com/@magicmotionstudio1",
-        "https://www.instagram.com/magicmotionstudio1/",
-        "https://www.facebook.com/profile.php?id=61593195283174",
-        "https://x.com/MagicmotionStud",
-        "https://www.linkedin.com/company/magic-motion/"
-      ]
     }
   ],
-  "h1": "How much does an explainer video cost?",
-  "h1Html": "How much does an<br><span class=\"pac\">explainer video</span> cost?",
-  "title": "How much does an explainer video really cost in 2026",
+  "h1": "Explainer Video Cost Per Minute in 2027: Real Prices From a Working Studio",
+  "h1Html": "Explainer Video Cost Per Minute in 2027: Real Prices From a Working Studio",
+  "title": "Explainer Video Cost Per Minute (2027): $1,800 to $5,500",
   "sections": [
     {
       "kind": "prose",
-      "html": "<div><section><div><div>Updated July 2026 &nbsp;·&nbsp; 12-min read</div><div></div><p>How much does an <a href=\"/explainer-video-production/\" title=\"explainer video\">explainer video</a> cost? We analyzed 100+ studio quotes, broke down every pricing tier, and included the one number most guides hide: what you actually get for the money. Real numbers. No fluff.</p><p>Need a video made? Magic Motion Studio is an <a href=\"/explainer-video-production/\"><strong>explainer video production company</strong></a> with published pricing and 3 to 4 week delivery.</p><div><div><div>$500–$25k+</div><div>2026 full market range, 60-sec video</div></div><div><div>$4k–$8k</div><div>Sweet spot for most SaaS and B2B brands</div></div><div><div>$8,746</div><div>Average from 100+ real studio quotes</div></div><div><div>14 days</div><div>Magic Motion Studio delivery vs 6–8 wk industry avg</div></div></div><div><div>In this guide</div><ul><li><a href=\"#quick-answer\">Quick answer: what does it cost?</a></li><li><a href=\"#pricing-tiers\">The 5 pricing tiers explained</a></li><li><a href=\"#price-factors\">7 factors that drive your price</a></li><li><a href=\"#animation-style\">Cost by animation style</a></li><li><a href=\"#cost-by-city\">Cost by city</a></li><li><a href=\"#cost-by-industry\">Cost by industry</a></li><li><a href=\"#hidden-costs\">Hidden costs studios don't mention</a></li><li><a href=\"#roi\">ROI: is it worth it?</a></li><li><a href=\"#comparison\">Magic Motion Studio vs the market</a></li><li><a href=\"#faq\">Frequently asked questions</a></li></ul></div></div></section></div>"
+      "html": "<div><p>In 2027, the <strong>explainer video cost per minute</strong> at Magic Motion Studio runs from <strong>$1,800 to $5,500</strong> depending on plan and runtime, with fixed 60-second packages starting at <strong>$3,500</strong> (Animate Only) and <strong>$4,000</strong> (Growth, everything done for you). Across the broader US market, typical market ranges run from <strong>$1,000 to $4,000</strong> with freelancers, <strong>$4,000 to $15,000+</strong> with boutique studios, and <strong>$15,000 to $50,000+</strong> with full-service agencies. You can check every plan, discount, and deliverable upfront on our <a href=\"/explainer-video-pricing/\">explainer video pricing</a> page before ever getting on a sales call.</p><p>Most cost guides online give you a giant range like \"$1,000 to $50,000\" and stop right when you actually want numbers. That happens because very few studios publish their real rates. Below is the full 2027 breakdown from a working studio that has delivered more than 1,000 animated videos: what the US market charges per minute, our exact fixed prices by length, why longer videos cost less per minute, and which line items quietly inflate other quotes.</p></div>"
     },
     {
       "kind": "prose",
-      "heading": "How much does an explainer video cost in 2026?",
-      "html": "<div><section><div><h2>How much does an explainer video cost in <span>2026?</span></h2><p>The short answer, and then we will show you where every dollar actually goes.</p><div><div>Quick Answer</div><div>A professional 60-second explainer video costs $3,000 to $10,000 for most brands in 2026.</div><div>The full market runs from <strong>$0 to $500</strong> (DIY template tools) up to <strong>$50,000 and above</strong> (enterprise 3D campaigns). The sweet spot for custom <a href=\"/2d-animation-studio/\" title=\"2D animation\">2D animation</a> with a real script strategy behind it is <strong>$4,000 to $8,000</strong>. Our average across 100+ studio quotes is $8,746, which reflects the premium end of the professional tier skewing the mean upward.</div></div><img src=\"/wp-content/uploads/2026/07/Explainer-Video-Cost-USA-2026.jpg\" alt=\"How much does an explainer video cost in 2026, full market pricing guide\" width=\"1232\" height=\"848\" title=\"How much does an explainer video really cost in 2026 2\"><p>The frustrating reality: every studio calls their product a professional explainer video, whether they are using Fiverr templates or Toon Boom Harmony animators. That is why the range is so extreme. What actually changes across that range is the script quality, the visual system, the production pipeline, and whether anyone with real expertise is looking at your creative decisions before they go to production.</p><p>After producing 500+ videos for clients across 30+ countries, we have a clear picture of where the money goes and where it gets wasted. Here is our honest breakdown. If you are looking for market-specific pricing, see our dedicated guide: <a href=\"/explainer-video-cost-australia/\">explainer video cost in Australia (AUD)</a>.</p></div></section></div>",
-      "media": [
-        {
-          "type": "image",
-          "src": "/wp-content/uploads/2026/07/Explainer-Video-Cost-USA-2026.jpg",
-          "title": "How much does an explainer video cost in 2026, full market pricing guide"
-        }
-      ]
-    },
-    {
-      "kind": "pricing",
-      "heading": "The 5 pricing tiers explained",
-      "html": "<div><section><div><h2>The 5 <span>pricing tiers</span> explained</h2><p>What you actually get at each price point, not what the studio promises, but what lands in your inbox when the project is done.</p><div><div><div><div><div>Tier 1</div><div>DIY and AI Tools</div></div><div><div>$0 – $500</div><div>per video</div></div></div><div>Platforms like Animaker, Vyond, and Canva Video. Drag-and-drop templates with stock characters you have almost certainly seen in a competitor's video.</div><ul><li>Template-based, zero custom illustration</li><li>Generic stock characters not tied to your brand</li><li>No script strategy or production management</li><li>Output looks identical to template videos from other brands</li></ul><div><strong>When it works:</strong> Concept validation, internal training, or testing an idea before committing to a full production.</div></div><div><div><div><div>Tier 2</div><div>Freelancers</div></div><div><div>$500 – $3,000</div><div>per video</div></div></div><div>Upwork and Fiverr animators. One person wearing five hats: writer, animator, voiceover director, sound designer, and client manager. The result varies entirely by which freelancer you find.</div><ul><li>No dedicated creative director or production management</li><li>Revision rounds often charged as extras beyond scope</li><li>Timeline slippage is common with no accountability</li><li>Risky for brand-facing content where first impressions matter</li></ul><div><strong>When it works:</strong> You already have a complete, approved script and specific design assets ready. Your bar is functional, not premium.</div></div><div><div><div><div>Tier 3</div><div>Professional Studio <span>Recommended</span></div></div><div><div>$3,000 – $10,000</div><div>per video</div></div></div><div>Custom script, original illustration, professional voiceover, and dedicated production management. This is where genuine business ROI lives. The video is built for your audience, your product, and your specific conversion goal.</div><ul><li>Full production pipeline with structured milestones</li><li>Custom character and scene design, zero templates</li><li>Professional voiceover included in base price</li><li>Two to three structured revision rounds</li><li>Delivered in MP4 master plus social-ready format cuts</li></ul><div><strong>When it works:</strong> Homepage hero, product demo, investor pitch, SaaS onboarding, launch campaign. Any video that represents your brand to a cold audience.</div></div><div><div><div>Magic Motion Studio sits in Tier 3</div><div>Published pricing. 14-day delivery. No discovery call required.</div><div>500+ videos &nbsp;·&nbsp; 30+ countries &nbsp;·&nbsp; 4.9 / 5 rating</div></div><a href=\"/explainer-video-pricing/\"> See Our Packages <svg><path></path></svg></a></div><div><div><div><div>Tier 4</div><div>Premium Agency</div></div><div><div>$10,000 – $25,000</div><div>per video</div></div></div><div>Established agencies with larger teams, brand strategists, and creative directors. More concept directions, more rounds, and longer timelines.</div><ul><li>Multiple concept directions before any production begins</li><li>3D elements, complex character rigs, composited live footage</li><li>Account management and dedicated creative direction</li><li>Typical timeline: 6 to 10 weeks</li></ul><div><strong>When it works:</strong> Series B+ brand campaigns, major product launches with large paid media budgets behind the video.</div></div><div><div><div><div>Tier 5</div><div>Elite and Enterprise</div></div><div><div>$25,000+</div><div>per video</div></div></div><div>Studios behind Apple product launches and Super Bowl campaigns. Bespoke illustration systems, original music composition, celebrity voiceover, and 6 to 12 month production cycles.</div><ul><li>Custom illustration system built from brand identity</li><li>Original music score, not licensed stock</li><li>Broadcast-quality final delivery</li><li>Timeline: 3 to 12 months depending on scope</li></ul><div><strong>When it works:</strong> Fortune 500 brand campaigns, Super Bowl spots, major product category launches.</div></div></div></div></section></div>"
-    },
-    {
-      "kind": "pricing",
-      "heading": "7 factors that drive your price",
-      "html": "<div><section><div><h2>7 factors that <span>drive your price</span></h2><p>Within any tier, these variables move your quote up or down. Understanding them lets you make smart trade-offs without sacrificing what matters.</p><div><table><thead><tr><th>Factor</th><th>Impact</th><th>Price effect</th><th>What to know</th></tr></thead><tbody><tr><td>Video length</td><td><span>High</span></td><td>+25–40% per extra 30 sec</td><td>Start with 60 seconds. It covers most products and holds a cold visitor's attention. Go longer only when product complexity demands it.</td></tr><tr><td>Animation style</td><td><span>High</span></td><td>3D is 2–3x the cost of 2D</td><td>Custom 2D character animation costs 30–50% more than <a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a>. 3D doubles or triples the baseline.</td></tr><tr><td>Script complexity</td><td><span>Medium</span></td><td>+$100–$1,000</td><td>Technical SaaS, healthcare, and fintech scripts require more research time. Budget for it or the script will be generic.</td></tr><tr><td>Voiceover</td><td><span>Medium</span></td><td>Human: $200–$1,000. AI: $0–$99</td><td>For any brand-facing video, always use a human voiceover. AI voice is detectable and signals low production value to your audience.</td></tr><tr><td>Number of scenes</td><td><span>Medium</span></td><td>Each scene adds animation hours</td><td>A 60-second video typically has 6 to 10 scenes. More scenes equal more illustration and animation time.</td></tr><tr><td>Rush delivery</td><td><span>High</span></td><td>Under 1 week adds 25–50%</td><td>Magic Motion Studio delivers in 14 days standard with no rush fee. Most studios charge a significant premium for anything under 4 weeks.</td></tr><tr><td>Revision rounds</td><td><span>Low</span></td><td>Extra rounds: $200–$800 each</td><td>Studios that include revisions until you are satisfied are worth the premium. Always confirm what is included before signing.</td></tr></tbody></table></div></div></section></div>"
+      "heading": "What is the explainer video cost per minute across the US market in 2027?",
+      "html": "<div><h2>What is the explainer video cost per minute across the US market in 2027?</h2><p>For a custom 60-second animated explainer in the United States, the typical market range for boutique studio production is about <strong>$4,000 to $15,000 per finished minute</strong> (typical market range, not a formal quote from any single company). A 2026 study of 110 studio quotes found US studios averaged about <strong>$12,700</strong> for a 60-second explainer. Across all video types, <a href=\"https://wistia.com/blog/video-marketing-statistics\" target=\"_blank\" rel=\"noopener noreferrer\">Wistia's 2026 State of Video Report</a> (surveying 900+ professionals) found that almost <strong>40% of companies</strong> spent under $5,000 producing videos in the prior year, while just over <strong>30%</strong> spent more than $5,000.</p><p>The table below shows how the cost of an explainer video breaks down per finished minute by provider type. Outside rows reflect typical market ranges, not formal quotes from any single company.</p><table><thead><tr><th>Provider type</th><th>Typical cost per finished minute</th><th>Typical turnaround</th><th>What you usually get</th></tr></thead><tbody><tr><td>DIY and AI video tools</td><td>$30 to $100+/month (subscription)</td><td>Hours to days</td><td>Pre-built templates, stock icons, synthetic voiceover; fast, but rarely distinct for B2B buyers</td></tr><tr><td>Freelancers (marketplaces or solo)</td><td>$1,000 to $4,000 (typical market range)</td><td>2 to 6 weeks (typical)</td><td>One person handling design and animation; lower cost, higher risk on scripting and schedule</td></tr><tr><td><strong>Magic Motion Studio (Our studio)</strong></td><td><strong>$1,800 to $5,500 (fixed, published)</strong></td><td><strong>2 to 4 weeks</strong></td><td><strong>Custom 2D animation, storyboard, pro voiceover, music, sound design, editable source files, full rights</strong></td></tr><tr><td>Boutique US studios</td><td>$4,000 to $15,000+ (typical market range)</td><td>4 to 8 weeks (typical)</td><td>Dedicated creative team, custom illustration, structured approvals; source files and ad cutdowns often extra</td></tr><tr><td>Established full-service agencies</td><td>$15,000 to $50,000+ (typical market range)</td><td>8 to 12+ weeks (typical)</td><td>Deep brand strategy, multi-person account teams, bespoke art direction or live-action/3D hybrids</td></tr></tbody></table><p>Why do our fixed prices sit well below the roughly $12,700 US studio average? Magic Motion Studio is a distributed animation studio with our main office in New York. Our illustrators, scriptwriters, and animators work remotely, so clients pay for production craft rather than large-office real estate and layers of account managers.</p></div>"
     },
     {
       "kind": "prose",
-      "heading": "Cost by animation style",
-      "html": "<div><section><div><h2>Cost by <span>animation style</span></h2><p>Style choice has the single largest impact on your quote within any tier. Here is what each style costs at the professional studio level.</p><div><table><thead><tr><th>Animation Style</th><th>Typical cost (60 sec)</th><th>Best for</th><th>What you get</th></tr></thead><tbody><tr><td>2D Motion Graphics</td><td>$3,000–$6,000</td><td>SaaS, fintech, data products</td><td>Clean shapes, text animation, icon-driven visuals. No characters. Fast to produce.</td></tr><tr><td>2D Character Animation</td><td>$5,000–$10,000</td><td>Consumer apps, healthcare, B2B storytelling</td><td>Custom illustrated characters, scene backgrounds, narrative arc. Highest emotional range in 2D.</td></tr><tr><td>Whiteboard Animation</td><td>$2,000–$5,000</td><td>Education, training, professional services</td><td>Hand-drawn style, simple and direct. Works well for complex concepts. Dated aesthetic for most consumer brands.</td></tr><tr><td>3D Animation</td><td>$8,000–$25,000+</td><td>Medical devices, product demos, enterprise</td><td>Three-dimensional product renders, environments, complex motion. Highest production cost and longest timeline.</td></tr><tr><td>Mixed Media (2D + Live)</td><td>$6,000–$15,000</td><td>Brand campaigns, testimonial hybrids</td><td>Combines filmed footage with 2D overlay animation. Requires separate filming logistics and budget.</td></tr></tbody></table></div></div></section></div>"
+      "heading": "How much does an explainer video cost by length at Magic Motion Studio?",
+      "html": "<div><h2>How much does an explainer video cost by length at Magic Motion Studio?</h2><p>A 60-second animated explainer from Magic Motion Studio costs <strong>$3,500</strong> with your approved script (Animate Only), <strong>$4,000</strong> if we handle everything from strategy and script to ad cutdowns (Growth), or <strong>$5,500</strong> on a fast-track two-week schedule (Premium).</p><p>Every additional 30 seconds adds <strong>$500</strong> (pro-rated), and the <strong>first 10 extra seconds are free</strong>. That pricing structure drops your effective explainer video cost per minute sharply as your runtime grows:</p><table><thead><tr><th>Video length</th><th>Animate Only (total / per min)</th><th>Growth: Best value (total / per min)</th><th>Premium: Fast track (total / per min)</th></tr></thead><tbody><tr><td><strong>60 seconds (1 min)</strong></td><td>$3,500 ($3,500/min)</td><td>$4,000 ($4,000/min)</td><td>$5,500 ($5,500/min)</td></tr><tr><td><strong>90 seconds (1.5 min)</strong></td><td>$4,000 ($2,667/min)</td><td>$4,500 ($3,000/min)</td><td>$6,000 ($4,000/min)</td></tr><tr><td><strong>2 minutes (120 s)</strong></td><td>$4,500 ($2,250/min)</td><td>$5,000 ($2,500/min)</td><td>$6,500 ($3,250/min)</td></tr><tr><td><strong>3 minutes (180 s)</strong></td><td>$5,500 ($1,833/min)</td><td>$6,000 ($2,000/min)</td><td>$7,500 ($2,500/min)</td></tr></tbody></table><p>Three transparent discounts apply directly to the table above:</p><ul><li><strong>Pay upfront and save 10%:</strong> A 60-second video drops to <strong>$3,150</strong> (Animate Only), <strong>$3,600</strong> (Growth), or <strong>$4,950</strong> (Premium). If you prefer milestone billing, we offer a standard 50/50 split.</li><li><strong>Motion graphics without characters save $500:</strong> For clean UI, typography, and icon-led explainers with no character rigging, 60-second plans are <strong>$3,000</strong> (Animate Only), <strong>$3,500</strong> (Growth), and <strong>$5,000</strong> (Premium).</li><li><strong>Multi-video volume discount:</strong> Ordering <strong>3 or more videos</strong> together takes <strong>10% off</strong> the total order.</li></ul><p>Some production styles require a custom quote rather than flat-rate tiers: anime-style animation, 2.5D parallax work, detailed medical visuals, 3D animation, runtimes over 3 minutes, and multi-episode series. If your project is strictly 2D character or UI work, you can also compare style-level pricing in our <a href=\"/2d-animation-cost/\">2D animation cost</a> guide or review broader formats on our <a href=\"/animation-video-cost/\">animation video cost</a> page.</p></div>"
     },
     {
       "kind": "prose",
-      "heading": "Explainer video cost by city",
-      "html": "<div><section><div><h2>Explainer video cost <span>by city</span></h2><p>Local studio quotes vary by market. Here is what brands in major tech cities should expect, and how remote production changes the equation.</p><p>Brands in <strong>San Francisco and New York</strong> are typically quoted the highest rates because local studios price for local commercial rent and overhead. A San Francisco studio charging $12,000 to $18,000 for a 60-second video is not necessarily delivering better work than a remote studio at $5,000 to $8,000. Animation is fully remote. The brief, the script, the review, and the delivery all happen online regardless of where the studio is based.</p><p><strong>Austin</strong> sits slightly below SF and NY in typical local rates, reflecting its lower cost of living and growing but still emerging animation market. Enterprise and tech clients in Austin pay $8,000 to $15,000 locally for studio-level work.</p><div><a href=\"/explainer-video-production-san-francisco/\"><div>San Francisco</div><div>AI, SaaS, YC startups, fintech. Local rates: $10,000–$20,000. Remote equivalent: $4,000–$8,000.</div><div>Explainer video for SF brands <svg width=\"12\" height=\"12\"><path></path></svg></div></a><a href=\"/explainer-video-production-new-york/\"><div>New York</div><div>Fintech, SaaS, Silicon Alley, enterprise. Local rates: $12,000–$25,000. Remote equivalent: $4,000–$8,000.</div><div>Explainer video for NYC brands <svg width=\"12\" height=\"12\"><path></path></svg></div></a><a href=\"/explainer-video-production-austin/\"><div>Austin</div><div>Silicon Hills, Capital Factory, Dell, Apple, Oracle. Local rates: $8,000–$15,000. Remote equivalent: $4,000–$8,000.</div><div>Explainer video for Austin brands <svg width=\"12\" height=\"12\"><path></path></svg></div></a><div><div>Other cities</div><div>Dallas, Seattle, Denver, Chicago, Boston, LA. Remote production means the same rate and timeline applies regardless of your location.</div><div>See our pricing page</div></div></div><p>The key point: <strong>animation production is fully remote and async</strong>. You submit a brief online, review deliverables via share link, and provide feedback by text comment. No in-person meetings or local presence changes your final result. The premium on local studio rates reflects location costs, not quality of output.</p></div></section></div>"
+      "heading": "Why do longer explainer videos cost less per minute?",
+      "html": "<div><h2>Why do longer explainer videos cost less per minute?</h2><p>Doubling the length of an explainer video does not double the price, because the heaviest creative work happens once at the start of the project.</p><p>Before a single second is animated, a studio still has to run discovery, lock down your core message, design the visual style, build characters or UI components, cast a voice actor, and set up the sound palette. Extending a storyboard from 60 seconds to 120 seconds reuses those same approved assets, characters, and voice talent.</p><p>Here is a worked example on our <strong>Growth</strong> plan:</p><ul><li><strong>60-second Growth video:</strong> <strong>$4,000 total</strong> = <strong>$4,000 per finished minute</strong>. You pay for the full setup (strategy call, scriptwriting, visual style, storyboard, voiceover casting, music, animation, and social cutdowns).</li><li><strong>2-minute Growth video:</strong> <strong>$5,000 total</strong> = <strong>$2,500 per finished minute</strong>. Adding a second full minute only adds <strong>$1,000</strong> (two 30-second blocks at $500 each), cutting your per-minute cost by 37.5%.</li><li><strong>3-minute Growth video:</strong> <strong>$6,000 total</strong> = <strong>$2,000 per finished minute</strong>. Your effective rate per minute is half of a standalone 60-second video.</li></ul><p>This is also why bundling a homepage explainer with two onboarding or feature walkthrough videos (and taking the 10% multi-video discount) delivers much better value per minute than commissioning three disconnected one-off videos months apart.</p></div>"
     },
     {
       "kind": "prose",
-      "heading": "Cost by industry",
-      "html": "<div><section><div><h2>Cost by <span>industry</span></h2><p>Some industries carry higher production costs because of script complexity, compliance requirements, or the technical depth of the subject matter.</p><div><table><thead><tr><th>Industry</th><th>Typical range</th><th>Why it costs more</th></tr></thead><tbody><tr><td>SaaS and B2B Tech</td><td>$4,000–$9,000</td><td>Standard professional tier. Script requires product understanding but no specialist review.</td></tr><tr><td>Fintech and Payments</td><td>$5,000–$12,000</td><td>Compliance review window at script stage. Script must avoid financial claims and regulatory statements. Longer iteration on wording.</td></tr><tr><td>Healthcare and Medtech</td><td>$5,000–$15,000</td><td>Clinical accuracy review required. FDA or MDR considerations for device or pharma content. Script must be approved by medical or legal team before animation begins.</td></tr><tr><td>Crypto and DeFi</td><td>$5,000–$12,000</td><td>Complex invisible mechanisms (smart contracts, liquidity pools) require more animation scenes to explain correctly. Multi-jurisdiction compliance review often needed.</td></tr><tr><td>Enterprise and Corporate</td><td>$6,000–$20,000</td><td>Multiple stakeholder review rounds, brand compliance, procurement process. Budget reflects approval cycles, not animation complexity.</td></tr><tr><td>Education and E-learning</td><td>$3,000–$8,000</td><td>Content is typically pre-written and structured. Lower script iteration cost. Higher scene count for curriculum-based content.</td></tr></tbody></table></div><div><a href=\"/healthcare-explainer-video/\"><div>Healthcare Explainer Video</div><div>Medtech, digital health, pharma, health insurance. Compliance-safe scripts. Clinical review built in.</div><div>Healthcare video production <svg width=\"12\" height=\"12\"><path></path></svg></div></a><a href=\"/fintech-explainer-video/\"><div>Fintech Explainer Video</div><div>Neobanks, crypto, InsurTech, investment platforms. No financial claims. Compliance review window on every production.</div><div>Fintech video production <svg width=\"12\" height=\"12\"><path></path></svg></div></a></div></div></section></div>"
+      "heading": "What pushes an explainer video's cost per minute up or down?",
+      "html": "<div><h2>What pushes an explainer video's cost per minute up or down?</h2><p>Seven practical decisions control where your quote lands, whether you hire Magic Motion Studio or another US production company:</p><ol><li><strong>Motion graphics vs. custom character animation:</strong> Moving clean UI screens, data charts, and brand shapes takes fewer illustration and rigging hours than custom characters with facial expressions and acting. At our studio, choosing motion graphics without characters automatically reduces any plan by <strong>$500</strong>.</li><li><strong>Whether you bring a finished script:</strong> If your internal marketing team or agency already has an approved, timed script (roughly 130 to 150 words per minute), our <strong>Animate Only</strong> tier saves $500 compared to full-service <strong>Growth</strong>.</li><li><strong>Turnaround speed:</strong> Standard custom 2D production takes <strong>3 to 4 weeks</strong> (Growth) or about <strong>3 weeks</strong> (Animate Only). Compressing the entire pipeline into <strong>about 2 weeks</strong> requires a dedicated fast-track team, which is what our <strong>$5,500 Premium</strong> plan covers (subject to schedule, confirmed before payment).</li><li><strong>Voiceover, music, and multilingual versions:</strong> A professional voiceover, licensed music, and sound design are built into every Magic Motion Studio plan. Adding subtitles in <strong>2 languages</strong> is included on Premium, while extra translated voiceover tracks add casting and studio recording costs.</li><li><strong>Custom illustration vs. stock templates:</strong> Template-based explainers look cheaper per minute upfront, but they recycle the same generic characters and icons seen on dozens of competitor websites. Custom artwork built to your brand guidelines costs more to create and gives you an asset you actually own.</li><li><strong>Specialty pipelines and compliance review:</strong> Heavy 3D animation, anime-style frame-by-frame action, or intricate clinical visuals multiply artist hours per second and require custom quoting. We focus on custom 2D explainers, motion graphics, SaaS product demos, and clear healthcare patient education rather than heavy 3D pharma mechanism-of-action videos.</li><li><strong>Revision structure:</strong> Revision limits vary by studio; ask how many rounds are included per stage. Clear milestone sign-offs (script, then storyboard, then animation) keep your budget and schedule predictable.</li></ol></div>"
     },
     {
       "kind": "prose",
-      "heading": "Hidden costs studios don't tell you",
-      "html": "<div><section><div><h2>Hidden costs studios <span>don't tell you</span></h2><p>When researching how much does an explainer video cost, the quote you receive from most studios is not the final bill. These extras appear in contracts after you have already committed.</p><div><div><div><svg><rect width=\"10\" height=\"12\"></rect><path></path></svg></div><div><div>Source file retention</div><div>Many studios retain your After Effects project files and Illustrator assets and charge a separate \"source file export fee\" of $500 to $2,000 if you want to edit the video later. Always confirm in writing: \"Do I receive all source files on final payment?\" At Magic Motion Studio, source files are included in every delivery.</div></div></div><div><div><svg><circle></circle><path></path></svg></div><div><div>Voiceover licensing</div><div>Some studios charge for limited voiceover licenses, meaning you can only use the recorded audio for 12 or 24 months before paying a renewal fee. Insist on a full perpetual buyout license before signing the contract. A time-limited license on your brand voiceover is a liability.</div></div></div><div><div><svg><path></path></svg></div><div><div>Revision round caps</div><div>Studios that advertise \"2 revision rounds\" often charge $200 to $800 per additional round after that. If your first draft comes back needing significant rework, that cost adds up fast. Always ask what the per-round charge is and whether rounds roll over from one stage to the next.</div></div></div><div><div><svg><rect width=\"12\" height=\"9\"></rect><path></path></svg></div><div><div>Social format re-cuts</div><div>Many studios deliver a single 16:9 master and charge $300 to $600 per format for the 1:1 square (LinkedIn) and 9:16 vertical (Instagram Reels, TikTok) cuts you need for any real distribution. These cuts should be included by default. We include all social format cuts in every delivery at no extra charge.</div></div></div><div><div><svg><path></path></svg></div><div><div>Rush delivery premiums</div><div>Most studios charge 25 to 50 percent above their base rate for delivery under two weeks. If your product launch is on a fixed date, this premium can push a $6,000 project to $9,000. Magic Motion Studio's standard timeline is 14 days, so there is no rush fee for that window.</div></div></div></div><div><div><svg width=\"12\" height=\"12\"><path></path><circle></circle></svg> Red flags in any explainer video quote </div><ul><li>\"From $99\" pricing with no explanation of what is actually included</li><li>Revision round caps with no per-round fee disclosed upfront</li><li>Voiceover listed as a separate line item or not mentioned at all</li><li>No portfolio examples in your specific industry</li><li>100% upfront payment required before any work begins</li><li>Source files not mentioned in the contract or deliverables list</li></ul></div><div><div><div>None of these apply to Magic Motion Studio.</div><div>All pricing published online. Source files available on request for an additional fee. Revisions until you are satisfied. No hidden line items.</div></div><a href=\"/explainer-video-pricing/\"> See Published Pricing <svg><path></path></svg></a></div></div></section></div>"
+      "heading": "30-second vs. 60-second vs. 90-second vs. 2-minute explainers: which length should you buy?",
+      "html": "<div><h2>30-second vs. 60-second vs. 90-second vs. 2-minute explainers: which length should you buy?</h2><p>Choosing the right runtime comes down to where viewers will watch the video and how complex your product is.</p><p>According to <a href=\"https://wistia.com/blog/optimal-video-length\" target=\"_blank\" rel=\"noopener noreferrer\">Wistia's video length benchmarks</a>, videos <strong>under 1 minute</strong> average a <strong>52% engagement rate</strong> (and <strong>50%</strong> for product videos), making short runtimes ideal for paid ads and social feeds. For educating buyers on homepages and product pages, Wistia identifies the <strong>1 to 5 minute</strong> window as the sweet spot, where viewers typically watch <strong>over 50%</strong> of educational and tutorial videos. Wistia also notes that most drop-off happens around the halfway point, so your core value proposition belongs in the first half of the video regardless of total length.</p><table><thead><tr><th>Target length</th><th>Typical word count</th><th>Best placement</th><th>How to budget for it</th></tr></thead><tbody><tr><td><strong>30 second explainer video</strong></td><td>65 to 80 words</td><td>Paid social ads (LinkedIn, YouTube, Meta), retargeting, hero teasers</td><td>Rarely half the price of a 60s video because setup is fixed. With our <strong>Growth ($4,000)</strong> plan, 15s and 30s ad cutdowns are already included alongside your 60s master.</td></tr><tr><td><strong>60 seconds</strong></td><td>130 to 150 words</td><td>SaaS homepages, landing pages, investor decks</td><td>Standard benchmark for most B2B teams ($3,500 to $5,500 at our studio). Enough time for problem, solution, product view, and CTA.</td></tr><tr><td><strong>90 seconds</strong></td><td>195 to 225 words</td><td>Multi-feature SaaS products, regulated healthcare topics, B2B sales decks</td><td>Strong balance of depth and completion rate ($4,000 to $6,000 at our studio, or $2,667 to $4,000/min).</td></tr><tr><td><strong>2 to 3 minutes</strong></td><td>260 to 450 words</td><td>Deep product walkthroughs, patient education, onboarding, trade-show loops</td><td>Lowest explainer video cost per minute ($1,833 to $3,250/min at our studio). Best when buyers already have high intent.</td></tr></tbody></table><p>If you want to see how 60-second and 90-second pacing plays out across real industries, review our <a href=\"/saas-platform-explainer-video/\">SaaS platform explainer case study</a> and our <a href=\"/cataract-patient-education-video/\">cataract patient education video case study</a>.</p></div>"
     },
     {
       "kind": "prose",
-      "heading": "Is it worth the investment?",
-      "html": "<div><section><div><h2>Is it worth <span>the investment?</span></h2><p>The question is not whether explainer video costs money. The question is what it costs you to not have one.</p><div><div><div>80%</div><div>average increase in landing page conversions with a product explainer video</div></div><div><div>93%</div><div>of marketers say video delivers positive ROI in 2026</div></div><div><div>2.6x</div><div>average increase in time on page when a video is present</div></div></div><div><div>\"Adding an explainer video to a landing page increases conversion rates by up to 80%. Product pages with video boost purchase likelihood by 73%.\"</div><div>Wyzowl State of Video Marketing 2026</div></div><p>For most SaaS companies, the ROI math is straightforward. How much does an explainer video cost versus how much revenue does it generate? If your average deal size is $5,000 and your landing page converts at 2% with text alone, a video that lifts conversion to 3% means 50% more revenue from exactly the same traffic. That is a one-time investment of $5,000 to $8,000 generating compounding returns for as long as the page runs.</p><p>Explainer videos also reduce sales call length because prospects arrive already understanding the product. They increase email click-through rates by 65% when included in campaigns, according to HubSpot marketing data. And unlike paid ads, the video keeps working long after you stop spending. It is an asset, not an expense.</p><p>The real cost of not having a quality explainer video is not the production fee. It is the revenue you are leaving on the table from visitors who click away before they understand what your product does.</p></div></section></div>"
+      "heading": "What usually costs extra elsewhere vs. what is included at Magic Motion Studio?",
+      "html": "<div><h2>What usually costs extra elsewhere vs. what is included at Magic Motion Studio?</h2><p>Two quotes with the exact same headline price can differ by thousands of dollars once you read the fine print. Many studios quote a base 60-second 16:9 export and then bill extra for source files, social aspect ratios, or additional script work.</p><p>Here is how common line items compare:</p><table><thead><tr><th>Deliverable or term</th><th>Common practice across US studios</th><th>Magic Motion Studio</th></tr></thead><tbody><tr><td><strong>Editable source files &amp; full rights</strong></td><td>Many studios hold back or charge extra for project files</td><td><strong>Included on every plan</strong> (Animate Only, Growth, Premium)</td></tr><tr><td><strong>HD + 4K master files</strong></td><td>4K sometimes priced as an upgrade</td><td><strong>Included on every plan</strong></td></tr><tr><td><strong>Strategy call &amp; scriptwriting</strong></td><td>Usually included on full-service quotes; extra on animation-only quotes</td><td><strong>Included on Growth ($4,000) and Premium ($5,500)</strong>; bring your own script on Animate Only ($3,500)</td></tr><tr><td><strong>Storyboard</strong></td><td>Standard on mid-tier and up</td><td><strong>Included on every plan</strong> (always included on Premium)</td></tr><tr><td><strong>15s &amp; 30s ad cutdowns + 9:16 &amp; 1:1 versions</strong></td><td>Almost always billed as extra deliverables</td><td><strong>Included on Growth ($4,000) and Premium ($5,500)</strong></td></tr><tr><td><strong>Subtitles in 2 languages</strong></td><td>Extra localization fee</td><td><strong>Included on Premium ($5,500)</strong></td></tr><tr><td><strong>Revision rounds</strong></td><td>Revision limits vary by studio; ask how many rounds are included per stage</td><td><strong>3 rounds per stage</strong> (Animate Only), <strong>4 per stage</strong> (Growth), <strong>5 per stage</strong> (Premium)</td></tr><tr><td><strong>Script safety net</strong></td><td>Extra writing fee if direction changes</td><td><strong>Fresh script promise</strong> on Growth and Premium: if the script still isn't right after your revision rounds, we write a new one at no extra cost</td></tr></tbody></table><p>With a <strong>4.9 rating from 100+ Google reviews</strong> and over <strong>1,000 videos delivered</strong>, we publish every deliverable in writing up front so there are no surprise invoices after storyboard approval.</p></div>"
     },
     {
       "kind": "prose",
-      "heading": "Magic Motion Studio vs the market",
-      "html": "<div><section><div><h2>Magic Motion Studio <span>vs the market</span></h2><p>How we compare on the factors that actually matter to SaaS, startup, and B2B brands.</p><div><table><thead><tr><th>What matters to you</th><th>Typical Studio</th><th>Magic Motion Studio</th></tr></thead><tbody><tr><td>Delivery time</td><td>6–8 weeks</td><td><strong>14 days</strong></td></tr><tr><td>Animation software</td><td>Template or generic tools</td><td><strong>Toon Boom Harmony studio</strong></td></tr><tr><td>Source files included</td><td><span>Often an extra fee</span></td><td><span>Always included</span></td></tr><tr><td>Social-ready cuts (1:1, 9:16)</td><td><span>Usually extra</span></td><td><span>Included in every delivery</span></td></tr><tr><td>Published pricing</td><td><span>Quote wall</span></td><td><span>All packages online</span></td></tr><tr><td>Custom characters</td><td>Stock or template only</td><td><strong>100% custom. Zero templates.</strong></td></tr><tr><td>Countries served</td><td>Usually 1–3</td><td><strong>30+ countries</strong></td></tr><tr><td>Discovery call required</td><td>Yes, mandatory</td><td><strong>No. Submit a brief online.</strong></td></tr></tbody></table></div><p>Full pricing for all packages is available at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. You can review every option and cost before submitting a brief or speaking to anyone.</p></div></section></div>"
-    },
-    {
-      "kind": "faq",
-      "heading": "Frequently asked questions",
-      "html": "<div><section><div><h2>Frequently asked <span>questions</span></h2><p>Common questions from founders, marketing teams, and procurement managers before starting a production.</p><div><div><button><span>How much does a 60-second explainer video cost in 2026?</span><span><svg><path></path></svg></span></button><div>A professional 60-second explainer video costs between $3,000 and $10,000 from a dedicated studio in 2026. Template tools start at $0 to $500. Freelancers charge $500 to $3,000. Custom studio work falls in the $3,000 to $10,000 range. Premium agencies charge $10,000 to $25,000 and above. The sweet spot for most SaaS and B2B brands is $4,000 to $8,000 with a custom 2D <a href=\"/2d-animation-studio/\" title=\"animation studio\">animation studio</a>.</div></div><div><button><span>What is the lowest budget that produces a professional result?</span><span><svg><path></path></svg></span></button><div>The lowest budget that still produces a professional result is a mid-market studio in the $3,000 to $5,000 range with a clear brief and all brand assets ready upfront. DIY tools cost less but produce generic results that damage brand perception. Freelancers in the $500 to $1,500 range can work if you provide a complete, approved script, but output quality is highly variable and timeline risk is significant.</div></div><div><button><span>Does a more expensive explainer video always perform better?</span><span><svg><path></path></svg></span></button><div>No. Performance is driven by script quality and message clarity, not production budget. A $15,000 video with a weak script will consistently underperform a $5,000 video with a precise, audience-specific message. Beyond the $3,000 to $8,000 range, additional spend goes toward more refined animation, 3D elements, and creative direction. These improve the visual quality but do not automatically improve conversion.</div></div><div><button><span>How long does it take to make an explainer video?</span><span><svg><path></path></svg></span></button><div>Most professional studios take 6 to 8 weeks from contract to final delivery. Magic Motion Studio delivers in 14 days from approved brief to final video, covering script writing, voiceover recording, animation, revisions, and all format exports. Rush delivery under one week is available at most studios for a 25 to 50 percent premium above the standard rate.</div></div><div><button><span>Is AI making <a href=\"/explainer-video-production/\" title=\"explainer videos\">explainer videos</a> cheaper in 2026?</span><span><svg><path></path></svg></span></button><div>AI tools have reduced the cost of template-based videos, but they have not changed the price of custom animation that converts. AI voiceover has brought voiceover costs to near zero at the budget end, but for brand-facing content, human voiceover is still the standard because AI voice is identifiable and signals low production value to a discerning audience. AI-generated character animation remains distinguishable from hand-crafted custom work.</div></div><div><button><span>What should I watch out for in an explainer video contract?</span><span><svg><path></path></svg></span></button><div>Watch for: source file retention clauses where the studio keeps your After Effects files unless you pay extra; limited voiceover licenses requiring renewal after 12 to 24 months; per-round revision charges after a capped number of rounds; social format cuts billed separately; and 100 percent upfront payment with no delivery guarantee. Always confirm in writing that you receive all source files, a perpetual voiceover license, and at least two structured revision rounds in the base price.</div></div><div><button><span>Can I see explainer video pricing before I book?</span><span><svg><path></path></svg></span></button><div>Yes. Magic Motion Studio publishes all package pricing at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a>. You can review every option and cost without speaking to anyone or submitting a quote request. Most studios do not publish pricing and require a discovery call before sharing any numbers. We find that unnecessary for both parties.</div></div></div></div></section></div>"
+      "heading": "Ready to lock in your exact explainer video cost?",
+      "html": "<div><h2>Ready to lock in your exact explainer video cost?</h2><p>If you already know your rough runtime and goal, you don't need a week of back-and-forth emails to budget your project.</p><ul><li><strong><a href=\"/explainer-video-pricing/\">Get a fixed price in 24 hours</a>:</strong> Compare Animate Only ($3,500), Growth ($4,000), and Premium ($5,500), calculate your exact length, and check upfront or multi-video discounts.</li><li><strong><a href=\"/contact/\">Book a 30-minute call</a>:</strong> Talk directly with our team about your script, timeline, and whether 60 or 90 seconds fits your funnel best.</li><li>Want to see our full production process from brief to final 4K files? Visit our <a href=\"/explainer-video-production/\">explainer video production</a> page.</li></ul></div>"
     },
     {
       "kind": "prose",
-      "heading": "Tell us what you need. We will take it from there.",
-      "html": "<div><div><div><div>Start your project</div><h2>Tell us what you need. We will take it from there.</h2><p>Send us a brief and we will respond within 24 hours with a creative approach, confirmed timeline, and quote. No calls required.</p><div><a href=\"/contact/\">Get in Touch <svg><path></path></svg></a></div><div><div><div></div>Response within 24 hours. No obligation.</div><div><div></div>14-day delivery. No rush fees.</div><div><div></div>Published pricing at <a href=\"/explainer-video-pricing/\">/explainer-video-pricing/</a></div></div></div></div></div>",
-      "eyebrow": "Start your project"
+      "heading": "FAQs",
+      "html": "<div><h2>FAQs</h2><h3>How much does a 60-second explainer video cost in 2027?</h3><p>At Magic Motion Studio, a fixed-price 60-second custom 2D explainer costs <strong>$3,500</strong> if you provide the script (Animate Only), <strong>$4,000</strong> for full-service production with ad cutdowns (Growth), or <strong>$5,500</strong> for two-week fast-track delivery (Premium). Across the wider US market, boutique studios typically range from <strong>$4,000 to $15,000+</strong> per minute.</p><h3>What is the average explainer video cost per minute?</h3><p>Our explainer video cost per minute ranges from <strong>$1,800 to $5,500</strong>, depending on plan tier and runtime, with longer videos costing less per minute. Across the US market, a 2026 study of 110 studio quotes found US studios averaged about <strong>$12,700</strong> for a 60-second explainer.</p><h3>Why does a 30-second explainer video cost almost as much as a 60-second video?</h3><p>A 30-second explainer still requires the same discovery, messaging, style frames, character or UI design, voiceover casting, and sound setup as a 60-second video. If you need 15-second or 30-second ad clips, our <strong>$4,000 Growth</strong> plan gives you a full 60-second master plus 15-second and 30-second cutdowns in 16:9, square, and vertical formats for one fixed price.</p><h3>How much does a 90-second or 2-minute explainer video cost?</h3><p>At Magic Motion Studio, every extra 30 seconds beyond 60 seconds adds <strong>$500</strong> (pro-rated, with the first 10 extra seconds free). A <strong>90-second</strong> video costs <strong>$4,000</strong> (Animate Only), <strong>$4,500</strong> (Growth), or <strong>$6,000</strong> (Premium), and a <strong>2-minute</strong> video costs <strong>$4,500</strong>, <strong>$5,000</strong>, or <strong>$6,500</strong>.</p><h3>Are editable source files included in the explainer video price?</h3><p>Yes, editable source files and full commercial rights are included on every Magic Motion Studio plan (Animate Only, Growth, and Premium) at no extra charge, along with HD and 4K master exports.</p><h3>How can I lower my explainer video cost without sacrificing quality?</h3><p>You can lower your cost in four concrete ways at our studio: bring your own approved script (<strong>Animate Only</strong>, $3,500), choose clean motion graphics without characters (<strong>$500 off</strong> any plan), pay upfront (<strong>10% off</strong>), or order <strong>3 or more videos</strong> together (<strong>10% off</strong> the bundle).</p><h3>What happens if we don't like the script after the revision rounds?</h3><p>Growth and Premium plans include our <strong>fresh script promise</strong>: if the script still isn't right after your included revision rounds (4 rounds on Growth, 5 rounds on Premium), we write a brand-new script from scratch at no extra cost. See full terms on our <a href=\"/explainer-video-pricing/\">explainer video pricing</a> page.</p></div>"
     }
   ],
   "date": "2026-07-16T11:26:48Z",
-  "modified": "2026-10-25T11:03:08Z",
-  "author": "1",
+  "modified": "2026-12-16T00:00:00+00:00",
   "categories": [
-    "explainer",
-    "uncategorized"
+    "explainer"
   ],
   "featuredImage": {
     "src": "/blog/explainer-video-fixed-price.webp",

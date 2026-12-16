@@ -2,6 +2,57 @@
 
 Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly Standard, tier `starter`) and **Growth** (formerly Pro, tier `pro`); quoted "Before" copy keeps the old names verbatim. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
+## Sitewide · 2026-12-16 · SRT/VTT caption files on every plan + mobile footer tap width · APPROVED by owner · BRANCH site-fixes-dec16
+
+| Field | Detail |
+|---|---|
+| `content/pricing.json` | Added `SRT/VTT caption files` as `Included` on Animate Only, Growth and Premium (both `features` and `includedEverywhere`, kept separate from Premium's `Subtitles in 2 languages`). Updated `updated` to `2026-12-16`. No prices changed. |
+| `/explainer-video-pricing/` | Shows `SRT/VTT caption files` on all three plan cards, in the plan-by-plan feature table, in "Often billed as an extra elsewhere", in the hero answer, plan notes, jump bar, FAQs and `OfferCatalog` schema. |
+| `/pricing.md` & `/llms.txt` | Added `SRT/VTT caption files` to the plan-by-plan table and terms in `/pricing.md` and to the summary in `/llms.txt`. |
+| Mobile tap targets | Added `min-width: 44px` alongside `min-height: 44px` on `footer a[href]` below 768px (`app/globals.css`) so short footer links (`Blog`, `Terms`) meet 44×44px. Mobile plan order, table swipe hints, FAQ/card 44px tap targets and non-H2 footer headings were already live on `main` (commit `a1917ed`). |
+| Design lock | Re-baselined 2026-12-16 (owner-approved): +31px at 1440px and +92px at 390px from the new `SRT/VTT caption files` bullet on all three plan cards. |
+
+## 2027 Blog Program Wave 2 (1 new service page + 15 posts) · 2026-12-16 · APPROVED by owner · BRANCH blog-2027-wave-2, stacked on blog-2027-wave-1 (567ae7c)
+
+| Slug | Action | New Title | Money Page |
+|---|---|---|---|
+| `/educational-video-production/` | New service page (Bee-Bot & INCO Academy) | Educational & Training Video Production \| From $3,000 | `/educational-video-production/` |
+| `/explainer-video-production-companies/` | New (standing list-post rule) | 9 Explainer Video Production Companies in the US (2027) | `/explainer-video-production/` |
+| `/best-training-video-production-companies/` | New (standing list-post rule) | 8 Best Training Video Production Companies (2027 Guide) | `/educational-video-production/` |
+| `/educational-video-production-companies/` | New (`/explainer-videos-for-government-and-education/` untouched) | Educational Video Production Companies: Checklist & Costs | `/educational-video-production/` |
+| `/animated-training-videos/` | New | Animated Training Videos: Styles, Costs & 10 Examples | `/educational-video-production/` |
+| `/patient-education-videos-animated-vs-live-action/` | Refresh (URL kept) | Patient Education Videos: Custom Animation vs Libraries | `/healthcare-explainer-video/` |
+| `/hiring-a-healthcare-animation-studio/` | New | Hiring a Healthcare Animation Agency: 10-Point Checklist | `/healthcare-explainer-video/` |
+| `/healthcare-animation-cost/` | New | Medical Animation Pricing (2027): Patient & Device Costs | `/healthcare-explainer-video/` |
+| `/medical-device-explainer-videos/` | Refresh (URL kept) | Medical Device Animation: 2D vs 3D, Cost & Timeline | `/healthcare-explainer-video/` |
+| `/atrial-fibrillation-patient-education-video/` | New (real clinical case study) | How We Made an AFib Patient Education Video (Case Study) | `/healthcare-explainer-video/` |
+| `/how-to-explain-a-complex-saas-product/` | Refresh (URL kept) | B2B Explainer Videos: Explain Complex Tech in 60s (2027) | `/saas-explainer-video/` |
+| `/best-product-demo-video-agencies/` | New (standing list-post rule) | 8 Best Product Demo Video Agencies for SaaS (2027) | `/product-demo-video-production/` |
+| `/saas-onboarding-vs-explainer-video/` | Refresh (URL kept) | Customer Onboarding Videos for SaaS: Types & 2027 Costs | `/saas-explainer-video/` |
+| `/product-demo-video-brief/` | New (copy-paste one-page brief template) | Product Demo Video Brief: Free Template & 2027 Guide | `/product-demo-video-production/` |
+| `/how-long-does-an-explainer-video-take/` | New (typical-windows schedule) | How Long Does an Explainer Video Take? (2027 Timeline) | `/explainer-video-production/` |
+| `/explainer-video-source-files/` | New | Explainer Video Source Files: What You Should Own (2027) | `/explainer-video-pricing/` |
+
+- **Link clusters (`lib/linkClusters.ts`):** Added `/educational-video-production/` service label and `education` hub-and-spoke cluster for the 3 new Wave 2 education posts (zero existing pages affected).
+- **Superseded edits (`content/edits.json`):** Removed old find/replace rules for `/how-to-explain-a-complex-saas-product/` and `/saas-onboarding-vs-explainer-video/`.
+
+## 2027 Blog Program Wave 1 (9 posts) · 2026-12-16 · APPROVED by owner · BRANCH blog-2027-wave-1, rebased on main (dc03428)
+
+| Slug | Action | New Title | Money Page |
+|---|---|---|---|
+| `/how-much-does-an-explainer-video-really-cost-in-2026/` | Refresh (URL kept; refocused on cost per minute) | Explainer Video Cost Per Minute (2027): $1,800 to $5,500 | `/explainer-video-pricing/` |
+| `/best-healthcare-video-production-companies/` | New (updated with standing list-post rule) | Healthcare Video Production Company: 8 US Picks (2027) | `/healthcare-explainer-video/` |
+| `/healthcare-explainer-video-examples/` | Refresh (URL kept) | 12 Medical Explainer Videos That Work (2027 Guide) | `/healthcare-explainer-video/` |
+| `/2d-animation-cost/` | Refresh (URL kept) | How Much Does 2D Animation Cost Per Minute? (2027) | `/2d-animation-studio/` |
+| `/animated-product-demo-vs-screen-recording/` | New | Animated Product Demo vs Screen Recording (2027) | `/product-demo-video-production/` |
+| `/how-to-choose-an-explainer-video-company/` | New | How to Choose an Explainer Video Company: 12 Questions | `/explainer-video-production/` |
+| `/saas-explainer-video-cost/` | New | SaaS Explainer Video Cost: $3,500, $4,000 & $5,500 | `/saas-explainer-video/` |
+| `/best-saas-explainer-videos/` | New (`/startup-explainer-video-examples/` untouched) | 15 Best SaaS Explainer Videos (2027 Breakdowns) | `/saas-explainer-video/` |
+| `/explainer-video-freelancer-vs-studio/` | New | Explainer Video Freelancer vs Studio vs Agency (2027) | `/explainer-video-production/` |
+
+- **Blog card blurb (`components/home/BlogFeature.tsx`):** Updated Post 1 teaser from "What explainer videos cost in 2026, and what moves the price." to "2027".
+- **Design lock:** Re-baselined 2026-12-16 (owner-approved after rebase on main `dc03428`): +26px height on `/explainer-video-production/` from Post 1's longer 2027 title in the "From the blog" card plus 2027 blurb update, combined with `seo-dec16` mobile/footer changes on `main`.
+
 ## Sitewide · 2026-12-12 (2) · One plan description everywhere, three plan cards on every page · BRANCH pricing-page, not deployed
 
 | Field | Detail |

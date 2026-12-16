@@ -1,0 +1,573 @@
+{
+  "_note": "Educational and training video production service page (new, 2026-12-16, Wave 2 Item A). Same master template as /product-demo-video-production/; tokens {{standard}}, {{pro}}, {{premium}}, {{revisions}} come from content/pricing.json (explainer row).",
+  "path": "/educational-video-production/",
+  "pricingCategory": "explainer",
+  "preselect": "Explainer",
+  "breadcrumb": "Educational & Training Video Production",
+  "hero": {
+    "h1": {
+      "before": "Educational and training video production built for",
+      "accent": "clarity and retention."
+    },
+    "proof": [
+      "1,000+ videos",
+      "From $3,000 motion / {{standard}} 2D",
+      "3–4 weeks",
+      "4.9 from 100+ Google reviews"
+    ],
+    "sub": "Custom 2D animated lessons, eLearning modules and corporate training videos for schools, edtech brands and L&D teams. Fixed plans from {{standard}} for character 2D ($500 less for motion graphics), with SRT/VTT captions and editable source files on every plan.",
+    "wall": [
+      {
+        "name": "Bee-Bot",
+        "poster": "/wall/stills/beebot-backpack.webp",
+        "youtube": "xNGYuMAsJ7k"
+      },
+      {
+        "name": "INCO Academy",
+        "poster": "/wall/stills/inco-presenter.webp",
+        "youtube": "qxxNJQgj1L8"
+      },
+      {
+        "name": "Bee-Bot",
+        "poster": "/wall/stills/beebot-island.webp",
+        "youtube": "xNGYuMAsJ7k"
+      },
+      {
+        "name": "LLC Booster",
+        "poster": "/wall/stills/llc-dashboard.webp",
+        "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+      },
+      {
+        "name": "Bitzer AG",
+        "poster": "/wall/bitzer-720.webp",
+        "youtube": "tHPLhVwOXhg"
+      },
+      {
+        "name": "Bee-Bot",
+        "poster": "/wall/stills/beebot-hello.webp",
+        "youtube": "xNGYuMAsJ7k"
+      },
+      {
+        "name": "INCO Academy",
+        "poster": "/wall/stills/inco-presenter.webp",
+        "youtube": "qxxNJQgj1L8"
+      },
+      {
+        "name": "LLC Booster",
+        "poster": "/wall/stills/llc-dashboard-2.webp",
+        "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+      },
+      {
+        "name": "Bitzer AG",
+        "poster": "/wall/stills/bitzer-house.webp",
+        "youtube": "tHPLhVwOXhg"
+      },
+      {
+        "name": "Bee-Bot",
+        "poster": "/wall/stills/beebot-island.webp",
+        "youtube": "xNGYuMAsJ7k"
+      },
+      {
+        "name": "Larry N' Leonard",
+        "poster": "/wall/stills/larry-pair.webp",
+        "youtube": "tF6wMh8M2Bw"
+      },
+      {
+        "name": "BitBrawl",
+        "poster": "/wall/bitbrawl-island-720.webp",
+        "youtube": "mxRJSxHpsD4"
+      }
+    ],
+    "microcopy": "Fixed-price scope within 1 business day · SRT/VTT captions + editable source files on every plan"
+  },
+  "inShort": "Magic Motion Studio is a US-facing educational and training video production company (distributed team, main office in New York). Character 2D plans are {{standard}} (Animate Only), {{pro}} (Growth) and {{premium}} (Premium) for 60 seconds; character-free motion graphics cost $500 less ($3,000 / $3,500 / $5,000). Every plan includes voiceover, custom design, 3 to 5 revision rounds per stage, SRT/VTT caption files, editable source files, full rights and HD + 4K masters, with 10% off orders of 3 or more videos and a fixed-price scope within one business day.",
+  "featured": {
+    "label": "Bee-Bot & INCO Academy",
+    "headline": "Curriculum-ready animated series for classrooms and adult learners.",
+    "story": "From Bee-Bot's 6-session early childhood coding adventure to INCO Academy's 7-episode Enter Tech IT career series, we build repeatable animated learning modules.",
+    "facts": [
+      {
+        "value": "6–7",
+        "label": "episode series"
+      },
+      {
+        "value": "10% off",
+        "label": "3+ videos"
+      }
+    ],
+    "video": {
+      "name": "Magic Motion Studio: Educational and explainer showcase",
+      "label": "Magic Motion Studio educational and explainer animation showcase",
+      "description": "Animated explainer and educational showcase from Magic Motion Studio, demonstrating clean visual clarity for software, onboarding and learning modules.",
+      "base": "/work/llc-booster/llc-booster-saas-launch",
+      "width": 1280,
+      "height": 720,
+      "duration": "PT36S",
+      "uploadDate": "2026-11-09"
+    },
+    "more": {
+      "label": "See full education portfolio",
+      "href": "/animation-portfolio/"
+    }
+  },
+  "work": {
+    "eyebrow": "Education and training work",
+    "h2": {
+      "before": "Educational and training series we have",
+      "accent": "produced."
+    },
+    "intro": "Real classroom, workforce career and software walkthrough animations built in-house. Press play on any project.",
+    "items": [
+      {
+        "work": "bee-bot",
+        "chip": "Early childhood STEM",
+        "industry": "education",
+        "row": {
+          "headline": "Six coding sessions built around a Treasure Island adventure.",
+          "story": "A 6-session 2D educational animation series for Bee-Bot (EYFS, KS1 and CSTA K-2 classrooms): each episode teaches one vocabulary word and hands the learning to a physical classroom coding activity.",
+          "stats": [
+            {
+              "value": "6",
+              "label": "sessions"
+            },
+            {
+              "value": "Ages 3–7",
+              "label": "early childhood"
+            }
+          ],
+          "bullets": [
+            "Consistent character design and calm pacing for pre-literate learners",
+            "Structured around classroom hands-on floor-robot activities"
+          ]
+        }
+      },
+      {
+        "work": "enter-tech",
+        "chip": "Workforce career series",
+        "industry": "education",
+        "row": {
+          "headline": "Seven IT career episodes for INCO Academy's Get Into Tech.",
+          "story": "An intro plus 7 dedicated 2D animated episodes covering Cybersecurity, AI, Game Design, UX Design, Software Development, Data Analytics and Coding for adult learners.",
+          "stats": [
+            {
+              "value": "7",
+              "label": "episodes"
+            },
+            {
+              "value": "Adult L&D",
+              "label": "INCO Academy"
+            }
+          ],
+          "bullets": [
+            "Reusable visual system across all 7 career episodes",
+            "Bite-sized lesson structure built for online learning portals"
+          ]
+        }
+      },
+      {
+        "work": "ideaboard-product-demo",
+        "chip": "Software workflow training",
+        "industry": "saas",
+        "row": {
+          "headline": "A complex AI whiteboard workflow taught in 29 seconds.",
+          "story": "Clean animated UI training for MockFlow IdeaBoard: one prompt turns into a document, mind map and sprint board inside the real interface."
+        }
+      },
+      {
+        "work": "saas-platform-explainer",
+        "chip": "Platform onboarding",
+        "industry": "saas",
+        "row": {
+          "headline": "Ten software modules explained cleanly in 75 seconds.",
+          "story": "Flat motion graphics and zoomed UI panels showing how one workspace handles leads, contracts, projects, invoicing and HR."
+        }
+      }
+    ],
+    "more": {
+      "label": "See the full portfolio",
+      "href": "/animation-portfolio/"
+    },
+    "filters": [],
+    "industryLinks": {
+      "label": "Related services and guides:",
+      "links": [
+        {
+          "label": "Motion graphics (-$500)",
+          "href": "/motion-graphics-services/"
+        },
+        {
+          "label": "Educational video checklist",
+          "href": "/educational-video-production-companies/"
+        },
+        {
+          "label": "Training video companies",
+          "href": "/best-training-video-production-companies/"
+        },
+        {
+          "label": "Animated training examples",
+          "href": "/animated-training-videos/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/explainer-video-pricing/"
+        }
+      ]
+    }
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "h2": {
+      "before": "Educational video production pricing,",
+      "accent": "published"
+    },
+    "intro": "Many studios quote only after a call; we publish ours. Character 2D plans are {{standard}} (Animate Only), {{pro}} (Growth) and {{premium}} (Premium) for 60 seconds; character-free motion graphics cost $500 less ($3,000 / $3,500 / $5,000). Extra length is +$500 per 30 seconds (first 10 seconds free), and 3 or more videos take 10% off. See the full breakdown on our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a>.",
+    "points": [
+      "Fixed-price scope within one business day",
+      "Motion graphics without characters: $500 less ($3,000 / $3,500 / $5,000)",
+      "SRT/VTT caption files and editable source files included on every plan",
+      "10% off 3 or more videos ordered together; 10% off upfront payment"
+    ],
+    "planTitles": {
+      "Animate Only": "Animate Only education plan",
+      "Growth": "Growth education plan"
+    },
+    "more": {
+      "label": "See the full cost breakdown",
+      "href": "/explainer-video-pricing/"
+    },
+    "short": "Character 2D from {{standard}} (Animate Only), {{pro}} (Growth) or {{premium}} (Premium) for 60s; motion graphics $500 less. 10% off 3+ videos."
+  },
+  "types": {
+    "eyebrow": "What we produce",
+    "h2": {
+      "before": "Educational and training formats built for",
+      "accent": "real learners."
+    },
+    "intro": "We deliver LMS-ready MP4/4K video modules, SRT/VTT captions and editable source files. We do not build custom SCORM authoring portals, VR/AR simulations, live-action shoots or AI-template videos.",
+    "items": [
+      {
+        "title": "Curriculum and K-12 lessons",
+        "body": "Character 2D animated series for edtech platforms, classroom publishers and STEM toys, aligned to learning objectives and age-appropriate pacing (like our 6-session Bee-Bot series).",
+        "tag": "K-12 & STEM",
+        "href": "/bee-bot-educational-animation/",
+        "cta": "See the Bee-Bot case study"
+      },
+      {
+        "title": "Corporate onboarding and compliance",
+        "body": "Clean character-free motion graphics ($500 less per plan) for HR orientation, workplace safety, security awareness and policy refreshers that stay easy to update.",
+        "tag": "Corporate L&D",
+        "href": "/explainer-videos-for-employee-onboarding/",
+        "cta": "Employee onboarding guide"
+      },
+      {
+        "title": "Software and workflow training",
+        "body": "Simplified UI motion graphics that teach SaaS customers or internal teams exact click paths without cluttered full-screen recordings.",
+        "tag": "Software training",
+        "href": "/motion-graphics-services/",
+        "cta": "Motion graphics services"
+      },
+      {
+        "title": "Higher-ed and workforce career modules",
+        "body": "Consistent multi-episode 2D series for academies, universities and nonprofits introducing technical concepts and career pathways (like INCO Academy's 7-episode Enter Tech series).",
+        "tag": "Higher-ed & L&D",
+        "href": "/educational-animation-series/",
+        "cta": "See the INCO Academy series"
+      },
+      {
+        "title": "Multi-episode course libraries",
+        "body": "Reusable character rigs, shared style guides and 10% off orders of 3 or more videos, with fixed custom quotes for series over 3 minutes per episode.",
+        "tag": "Series (-10%)",
+        "href": "/explainer-video-pricing/",
+        "cta": "See series pricing"
+      },
+      {
+        "title": "Multi-language localization",
+        "body": "SRT/VTT caption files are included on every plan. Premium includes subtitles in 2 languages, and multi-language voiceover and localized on-screen text are available at a fixed add-on rate.",
+        "tag": "Accessibility",
+        "href": "#book",
+        "cta": "Request a fixed-price scope"
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Why animated training works",
+    "h2": {
+      "before": "Built for cognitive clarity, accessibility and",
+      "accent": "easy updates."
+    },
+    "paragraphs": [
+      "Educational video research compiled by Vanderbilt University highlights three fundamentals: keep segments short (under 6 minutes) to manage cognitive load, use visual signaling to highlight key ideas, and pair conversational narration with complementary visuals instead of walls of redundant text.",
+      "Custom 2D animation and clean motion graphics give instructional designers control over every frame. When a policy, curriculum standard or software menu changes next year, your team can update a single scene from the editable source files instead of booking a reshoot."
+    ],
+    "benefits": [
+      {
+        "title": "Accessibility built into every plan",
+        "body": "ADA.gov web accessibility guidance and W3C WAI standards recommend accurate synchronized captions for prerecorded educational video. SRT/VTT caption files are included on every Magic Motion Studio plan."
+      },
+      {
+        "title": "Update-proof editable source files",
+        "body": "Every plan ships with organized source files and full commercial rights on final payment, so swapping an updated date, formula or UI screen takes hours instead of a full remake."
+      },
+      {
+        "title": "LMS-ready delivery without bloat",
+        "body": "Clean 16:9 HD (1080p) and 4K MP4 masters compressed smoothly for Canvas, Moodle, Blackboard, Cornerstone, Docebo, Thinkific and Teachable, plus 1:1 and 9:16 cuts on Growth and Premium."
+      }
+    ],
+    "numbers": {
+      "eyebrow": "What is included",
+      "h2": {
+        "before": "Everything in an educational video",
+        "accent": "production."
+      },
+      "intro": "Structured subject-matter expert (SME) review gates keep instructional accuracy locked before animation starts.",
+      "stats": [],
+      "outperforms": {
+        "h3": "Honest scope boundaries before you book",
+        "paragraphs": [
+          "We specialize in custom 2D educational animation, motion graphics and multi-episode learning series. Many studios quote only after a call; we publish every standard tier upfront and send a fixed-price scope within one business day.",
+          "If your project requires full custom SCORM/xAPI interactive courseware authoring, VR/AR simulations or on-site live-action filming, we will tell you upfront rather than stretching outside our core craft."
+        ]
+      },
+      "does": {
+        "h3": "Included on every plan",
+        "items": [
+          {
+            "title": "SME script and storyboard gates",
+            "body": "Your educators or compliance reviewers approve the script and illustrated storyboard before animation begins. Growth and Premium include our fresh script promise."
+          },
+          {
+            "title": "Custom 2D art or motion graphics",
+            "body": "Character 2D animation or character-free motion graphics ($500 less), matched to learner age and topic complexity."
+          },
+          {
+            "title": "Professional voiceover and sound",
+            "body": "Clear human narration paced for retention, paired with subtle music and audio cues. Multi-language voiceover and localized on-screen text are available at a fixed add-on rate."
+          },
+          {
+            "title": "Revisions at every stage",
+            "body": "{{revisions}}, so SMEs and stakeholders can refine wording and diagrams before final export."
+          },
+          {
+            "title": "SRT/VTT captions and editable source files",
+            "body": "Synchronized SRT/VTT caption files, organized editable source files, full commercial rights and HD + 4K masters are included on every plan."
+          }
+        ]
+      }
+    },
+    "visible": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "process": {
+    "h2": {
+      "before": "From learning goal to final module in 3 to",
+      "accent": "4 weeks."
+    },
+    "sub": "Five structured stages with SME sign-off before animation begins. Multi-episode series run on staggered schedules.",
+    "steps": [
+      {
+        "n": "01",
+        "week": "WK 1",
+        "scene": 0,
+        "title": "Curriculum kickoff",
+        "fullTitle": "Curriculum & Training Kickoff",
+        "line": "We align on learner level, objectives, terminology and LMS context.",
+        "caption": "We align on learner age or role, core learning objectives, terminology and LMS or classroom context before writing a single line.",
+        "image": "/process/01-strategy-call.webp",
+        "alt": "Video call window, two speech bubbles and a bullseye target"
+      },
+      {
+        "n": "02",
+        "week": "WK 1",
+        "scene": 0,
+        "title": "Script & SME review",
+        "fullTitle": "Script Writing & SME Review",
+        "line": "Conversational script paced for retention; your SMEs approve it.",
+        "caption": "We write a clear, conversational script paced for comprehension and route it through your subject-matter experts before visual production begins.",
+        "image": "/process/02-script-writing.webp",
+        "alt": "Script page with highlighted lines and a pen"
+      },
+      {
+        "n": "03",
+        "week": "WK 2",
+        "scene": 1,
+        "title": "Style & storyboard",
+        "fullTitle": "Visual Style & Storyboard",
+        "line": "Characters, diagrams and contrast approved as static frames first.",
+        "caption": "Every character, icon, diagram and on-screen label is laid out in a storyboard so accuracy and readability are verified before animation.",
+        "image": "/process/03-storyboard-design.webp",
+        "alt": "Storyboard grid of six sketched frames, one coloured in"
+      },
+      {
+        "n": "04",
+        "week": "WK 2–3",
+        "scene": 2,
+        "title": "Animation & voiceover",
+        "fullTitle": "Voiceover, Animation & Sound",
+        "line": "Clear narration, custom 2D motion and clean audio cues.",
+        "caption": "Professional voiceover is recorded with verified pronunciation, then custom 2D animation, music and subtle sound cues are built and synced.",
+        "image": "/process/04-animation-sound.webp",
+        "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+      },
+      {
+        "n": "05",
+        "week": "WK 3–4",
+        "scene": 3,
+        "title": "Captions & handoff",
+        "fullTitle": "Final Delivery, Captions & Source Files",
+        "line": "HD + 4K masters, SRT/VTT captions and editable source files.",
+        "caption": "Approved modules are delivered in 16:9 HD and 4K MP4 alongside SRT/VTT caption files and full editable source files on final payment.",
+        "image": "/process/05-final-delivery.webp",
+        "alt": "Video file flying out of a folder, format tags and a check badge"
+      }
+    ]
+  },
+  "reviews": {
+    "h2": {
+      "before": "What clients say after we",
+      "accent": "deliver."
+    },
+    "videos": [],
+    "_videosNote": "Add { youtube, title } entries to show real video testimonials; the slot stays hidden while empty."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "h2": {
+      "before": "Questions about educational and training",
+      "accent": "videos."
+    },
+    "introHtml": "Still have a question? We send a fixed-price scope within one business day.",
+    "top": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "items": [
+      {
+        "q": "How much does an educational or training video cost at Magic Motion Studio?",
+        "a": "A 60-second educational or training video costs $3,000 (Animate Only), $3,500 (Growth) or $5,000 (Premium) in character-free motion graphics, or {{standard}} (Animate Only), {{pro}} (Growth) or {{premium}} (Premium) in custom character 2D animation. Extra length adds $500 per 30 seconds (first 10 seconds free), and orders of 3 or more videos receive 10% off. See our <a href=\"/explainer-video-pricing/\">explainer video pricing page</a> for full details."
+      },
+      {
+        "q": "Can you produce a multi-episode educational or training series?",
+        "a": "Yes. We produced the 6-session <a href=\"/bee-bot-educational-animation/\">Bee-Bot early childhood coding series</a> and the 7-episode <a href=\"/educational-animation-series/\">INCO Academy Enter Tech series</a>. Orders of 3 or more standard videos automatically get 10% off, and larger series or videos over 3 minutes receive a fixed custom quote."
+      },
+      {
+        "q": "Should we choose character 2D animation or motion graphics for corporate training?",
+        "a": "Choose character-free motion graphics ($500 less per plan) for software walkthroughs, compliance policies, data processes and onboarding modules. Choose character 2D animation for K-12 classrooms, scenario-based learning and relatable storytelling."
+      },
+      {
+        "q": "Are SRT/VTT caption files and editable source files included?",
+        "a": "Yes. SRT/VTT caption files, editable source files, full commercial rights and HD + 4K masters are included on every Magic Motion Studio plan at no extra charge."
+      },
+      {
+        "q": "Do you support multi-language subtitles and voiceovers?",
+        "a": "Yes. Our Premium plan includes subtitles in 2 languages, and multi-language voiceover and localized on-screen text are available at a fixed add-on rate."
+      },
+      {
+        "q": "How do you handle subject-matter expert (SME) reviews?",
+        "a": "We lock instructional accuracy before animation starts using structured sign-off gates at both the script stage and storyboard stage, with 3 revision rounds per stage on Animate Only, 4 rounds on Growth and 5 rounds on Premium."
+      },
+      {
+        "q": "How long does it take to produce an educational or training video?",
+        "a": "A single 60-to-90-second video takes about 3 weeks on Animate Only, about 3 to 4 weeks on Growth, or about 2 weeks on Premium (confirmed before payment). Multi-episode series run on staggered milestone schedules."
+      }
+    ]
+  },
+  "articles": [
+    "/educational-video-production-companies/",
+    "/best-training-video-production-companies/",
+    "/animated-training-videos/"
+  ],
+  "book": {
+    "eyebrow": "Fixed-price scope within one business day.",
+    "h2": {
+      "before": "Ready to scope your educational or training",
+      "accent": "video?"
+    },
+    "sub": "Share your curriculum outline, training script or target launch date and we will reply within one business day with a clear fixed-price scope and timeline.",
+    "stats": [
+      "1,000+ videos",
+      "4.9 from 100+ Google reviews",
+      "3–4 weeks",
+      "10% off 3+ videos"
+    ]
+  },
+  "compare": {
+    "eyebrow": "Why L&D and edtech teams switch",
+    "h2": {
+      "before": "What changes when you",
+      "accent": "work with us."
+    },
+    "before": {
+      "title": "Typical studio",
+      "items": [
+        "Price only after multiple sales calls",
+        "No fixed timeline, often 6–8 weeks",
+        "Captions and localization billed as surprise extras",
+        "Unclear revision limits during SME reviews",
+        "Source files withheld or sold as a separate buyout",
+        "Every episode priced at full custom setup cost",
+        "Handoffs between script, art and animation vendors"
+      ],
+      "subhead": "Slow, vague and hard to update:"
+    },
+    "after": {
+      "title": "The Magic Motion way",
+      "items": [
+        "Prices published upfront ($3,000+ motion / {{standard}}+ 2D)",
+        "Clear 2 to 4 week timelines by plan",
+        "SRT/VTT caption files included on every plan",
+        "3 to 5 revision rounds per stage, clearly defined",
+        "Editable source files and full rights on final payment",
+        "10% off orders of 3 or more videos",
+        "One team from script and SME review to 4K master"
+      ],
+      "subhead": "Published price, clear milestones, update-proof files."
+    }
+  },
+  "band": {
+    "text": "Educational & training videos from $3,000 (motion) or {{standard}} (2D).",
+    "cta": "Get my estimate in 60 seconds"
+  },
+  "trust": {
+    "label": "Educational and training video production for US teams",
+    "heading": {
+      "before": "Complex lessons made clear and",
+      "accent": "repeatable."
+    },
+    "summary": "Custom 2D educational and training videos from {{standard}} (or $3,000 in character-free motion graphics), delivered in 2 to 4 weeks with SRT/VTT captions and editable source files on every plan.",
+    "stats": [
+      {
+        "value": "4.9",
+        "label": "from 100+ Google reviews"
+      },
+      {
+        "value": "1,000+",
+        "label": "videos delivered",
+        "count": true
+      },
+      {
+        "value": "10% off",
+        "label": "orders of 3+ videos"
+      },
+      {
+        "value": "3–4",
+        "label": "weeks, brief to final"
+      }
+    ]
+  },
+  "labels": {
+    "eyebrow": "Educational & Training Video Production Company",
+    "priceLine": "Educational videos",
+    "schemaName": "Educational & Training Video Production",
+    "serviceType": "Educational and training video production",
+    "styles": "Educational video formats"
+  }
+}
