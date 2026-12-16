@@ -11,7 +11,9 @@ import { faqChunkIndex, faqRemainder, postChunks } from "@/lib/postChunks";
 import { enhanceProse } from "@/lib/postProse";
 import { restoreSectionAnchors } from "@/lib/tocAnchors";
 import { relatedDocs } from "@/lib/related";
-import { calloutFor } from "@/lib/linkClusters";
+import { VIDEO_BOX_POSTS, calloutFor } from "@/lib/linkClusters";
+import { SwipeWatch } from "@/components/post/SwipeWatch";
+import { VideoBox, withVideoBox } from "./VideoBox";
 import { PostCallout } from "@/components/post/PostCallout";
 import { FaqSection } from "@/components/service/sections/FaqSection";
 import { RelatedServices } from "@/components/service/sections/RelatedSection";
@@ -132,6 +134,12 @@ export function PostTemplate({ doc }: { doc: Doc }) {
   const faqAt = faqChunkIndex(chunks);
   // Only the first image on the page is made eager: the first of the opening two sections that has one.
   const firstImgAt = [0, 1].find((i) => /<img\b/.test(chunks[i] ?? "")) ?? -1;
+  // A post that keeps most of its text in one section has no section break near the first third: its video box goes inside.
+  const textLen = chunks.map((h) => h.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").length);
+  const textTotal = textLen.reduce((x, y, i) => x + (i === faqAt ? 0 : y), 0);
+  const longAt = VIDEO_BOX_POSTS.has(doc.path) ? textLen.findIndex((l, i) => i !== faqAt && l > textTotal * 0.45) : -1;
+  const longShare = longAt < 0 ? 0 : (textTotal * 0.33 - textLen.slice(0, longAt).reduce((x, y) => x + y, 0)) / textLen[longAt];
+  const boxInside = longAt >= 0 && longShare > 0.05 && longShare < 0.95;
   const body = chunks.map((h, i) => {
     const label = `p${i}`;
     const f = parseFaq(h);
@@ -173,7 +181,7 @@ export function PostTemplate({ doc }: { doc: Doc }) {
       // Below the first two sections, the browser skips layout until a section nears the viewport (long posts).
       <section key={label} data-block="live" data-live={label} className={`bg-white ${i > 1 ? "[content-visibility:auto] [contain-intrinsic-size:auto_900px]" : ""}`}>
         <div className={`${WRAP} ${/<h2\b/.test(h) ? "py-8 lg:py-10" : "py-2 lg:py-3"}`}>
-          <div className="post-prose max-w-[780px]" dangerouslySetInnerHTML={{ __html: fixHeadingOrder(lazy(i === firstImgAt ? eagerFirst(enhanceProse(liveHtml(h))) : enhanceProse(liveHtml(h)))) }} />
+          <div className="post-prose max-w-[780px]" dangerouslySetInnerHTML={{ __html: ((x: string) => (boxInside && i === longAt ? withVideoBox(x, longShare) : x))(fixHeadingOrder(lazy(i === firstImgAt ? eagerFirst(enhanceProse(liveHtml(h))) : enhanceProse(liveHtml(h))))) }} />
         </div>
       </section>
     );
@@ -191,21 +199,26 @@ export function PostTemplate({ doc }: { doc: Doc }) {
   // Every section but the FAQ reads in the article column (some live posts put a guide after their FAQ, e.g. the
   // New York company post's market guide); the FAQ closes the article, full width (owner 2026-12-04).
   const main: React.ReactNode[] = anchored.filter((_, i) => i !== faqAt);
-  if (callout && main.length > 2) {
-    // About a third of the way into the reading text (by words, not sections), never first or last.
+  const box = VIDEO_BOX_POSTS.has(doc.path);
+  if ((callout || box) && main.length > 2) {
+    // About a third of the way into the reading text (by words, not sections), never first or last. When a post has both
+    // the light video box and the service callout, the box takes the third and the callout moves to about two thirds.
     const lens = chunks.filter((_, i) => i !== faqAt).map((h) => plain(h).length);
     const total = lens.reduce((x, y) => x + y, 0);
-    let acc = 0;
-    let at = lens.findIndex((l) => (acc += l) >= total * 0.3) + 1;
-    at = Math.min(Math.max(at, 1), main.length - 1);
-    main.splice(at, 0, <PostCallout key="callout" c={callout} />);
+    const spot = (share: number) => {
+      let acc = 0;
+      return Math.min(Math.max(lens.findIndex((l) => (acc += l) >= total * share) + 1, 1), main.length - 1);
+    };
+    const third = spot(0.3);
+    if (callout) main.splice(box ? Math.max(spot(0.62), Math.min(third + 1, main.length - 1)) : third, 0, <PostCallout key="callout" c={callout} />);
+    if (box && !boxInside) main.splice(third, 0, <aside key="video-box" data-block="added" aria-label="Animated video for your business" className="py-4 lg:py-6"><VideoBox /></aside>);
   }
   const after = faqAt < 0 ? [] : [anchored[faqAt]];
   const tocList = (
     <ol className="flex flex-col gap-1">
       {toc.map((t, n) => (
         <li key={t.i}>
-          <a href={`#s-${t.i}`} className="group flex min-h-10 gap-3 rounded-[12px] px-3 py-2 text-[15px] leading-snug text-ink-2 transition hover:bg-panel hover:text-ink aria-[current=location]:bg-[rgb(255_242_89/0.35)] aria-[current=location]:font-semibold aria-[current=location]:text-ink">
+          <a href={`#s-${t.i}`} className="group flex min-h-10 max-md:min-h-11 max-md:items-center gap-3 rounded-[12px] px-3 py-2 text-[15px] leading-snug text-ink-2 transition hover:bg-panel hover:text-ink aria-[current=location]:bg-[rgb(255_242_89/0.35)] aria-[current=location]:font-semibold aria-[current=location]:text-ink">
             <span className="w-5 shrink-0 font-[family-name:var(--font-display)] text-[13px] font-bold tabular-nums text-pink-ink">{String(n + 1).padStart(2, "0")}</span>
             <span>{t.text}</span>
           </a>
@@ -324,6 +337,7 @@ export function PostTemplate({ doc }: { doc: Doc }) {
       </div>
       {/* One call to action on posts (brief, step 5): every "Get a price" goes to the closing form; no quiz dialog. */}
       <QuoteRedirect />
+      <SwipeWatch />
       <StickyCta href="#book" hideOn={["book"]} />
     </article>
   );

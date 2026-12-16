@@ -70,7 +70,7 @@ export function ArchiveList({ title, posts, topics = false }: { title: string; p
               <Link
                 key={l.href}
                 href={l.href}
-                className="inline-flex min-h-10 items-center rounded-full border border-white/15 bg-white/[0.06] px-4 font-[family-name:var(--font-display)] text-[13px] font-bold text-white transition hover:border-[var(--color-lemon)] hover:text-[var(--color-lemon)]"
+                className="inline-flex min-h-10 max-md:min-h-11 items-center rounded-full border border-white/15 bg-white/[0.06] px-4 font-[family-name:var(--font-display)] text-[13px] font-bold text-white transition hover:border-[var(--color-lemon)] hover:text-[var(--color-lemon)]"
               >
                 {l.label} <span aria-hidden className="ml-1.5">→</span>
               </Link>
@@ -83,7 +83,7 @@ export function ArchiveList({ title, posts, topics = false }: { title: string; p
                 <Link
                   key={l.href}
                   href={l.href}
-                  className="inline-flex min-h-10 items-center rounded-full border border-white/15 bg-white/[0.06] px-4 font-[family-name:var(--font-display)] text-[13px] font-bold text-white transition hover:border-[var(--color-lemon)] hover:text-[var(--color-lemon)]"
+                  className="inline-flex min-h-10 max-md:min-h-11 items-center rounded-full border border-white/15 bg-white/[0.06] px-4 font-[family-name:var(--font-display)] text-[13px] font-bold text-white transition hover:border-[var(--color-lemon)] hover:text-[var(--color-lemon)]"
                 >
                   {l.label} <span aria-hidden className="ml-1.5">→</span>
                 </Link>

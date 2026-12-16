@@ -37,6 +37,8 @@ const ORGANIZATION = {
   description:
     "Animated explainer video company and 2D, anime, motion graphics, and 3D animation studio serving brands across the United States and Australia.",
   email: site.email,
+  // City only, no street address: a street line must match the Google Business Profile exactly (owner 2026-12-16).
+  address: { "@type": "PostalAddress", addressLocality: site.address.locality, addressRegion: site.address.region, addressCountry: site.address.country },
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: site.rating.value,

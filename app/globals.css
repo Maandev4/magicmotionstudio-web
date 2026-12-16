@@ -451,3 +451,23 @@ header a, header summary, a.rounded-full, button.rounded-full, .btn { font-famil
 .cs-editorial details.faq > div { margin-top: 10px; }
 .cs-editorial div:has(> article) { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 16px; margin-top: 24px; }
 .cs-editorial article { border: 1px solid var(--color-line-2); border-radius: 22px; background: var(--color-paper); padding: 22px; font-size: 15px; }
+
+/* Tap height (owner 2026-12-15): text links get a 44px tall tap area on phones and touch screens. Padding on an inline
+   link changes neither the text size nor the line spacing. Links that already set a min-height are left alone. */
+@media (max-width: 767px), (pointer: coarse) {
+  main a[href]:not([class]), main a[href][class=""], main .post-prose a[href],
+  main a[href]:is(.underline, .underline-offset-4, .uline):not([class*="min-h-"]) {
+    padding-block: max(0px, calc((44px - 1.15em) / 2));
+    background-origin: content-box;
+  }
+  footer a[href] { min-height: 44px; }
+}
+
+/* Article tables wider than a phone (owner 2026-12-15): right-edge fade + label; SwipeWatch turns them off as needed. */
+.post-prose .swipe { position: relative; margin-top: 1.2em; }
+.post-prose .swipe table { margin-top: 0; }
+@media (max-width: 767px) {
+  .swipe:not([data-fits])::before { content: ""; position: absolute; z-index: 1; inset: 0 0 30px auto; width: 56px; background: linear-gradient(to left, #fff, rgb(255 255 255 / 0)); pointer-events: none; transition: opacity 150ms; }
+  .swipe[data-end]::before { opacity: 0; }
+  .swipe:not([data-fits])::after { content: "Swipe to see more →"; display: block; margin-top: 10px; text-align: right; font-size: 14px; line-height: 20px; font-weight: 600; color: var(--color-muted); }
+}

@@ -10,6 +10,11 @@ export type Tier = (typeof pricing.tiers)[number] & { id: TierId };
 export const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 export const tiers = pricing.tiers as Tier[];
 export const tier = (id: TierId) => tiers.find((t) => t.id === id)!;
+/** The one revision sentence (pricing page, /pricing.md, /llms.txt): wording and round counts both from content/pricing.json. */
+export const revisionLine = () => {
+  const n = tiers.map((t) => t.revisions);
+  return pricing.terms.noUnlimited.replace("{rounds}", `${n.slice(0, -1).join(", ")} or ${n.at(-1)}`);
+};
 export const lengths = pricing.lengths;
 export const motion = pricing.styleModifiers.find((m) => m.id === "motion")!;
 

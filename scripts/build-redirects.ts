@@ -74,7 +74,7 @@ const added: Record<string, [string, string]> = {
   "/how-to-use-explainer-video-on-a-landing-page/": ["/how-to-use-an-explainer-video-on-a-landing-page/", "SEO_FIXES §3: dead internal link → same post"],
   "/animated-real-estate-video-vs-property-walkthrough/": ["/animated-real-estate-video/", "SEO_FIXES §3: dead internal link → same topic post"],
   "/blog/explainer-video-cost-australia/": ["/explainer-video-cost-australia/", "dead internal link → same post"],
-  "/blog/explainer-video-cost-usa/": ["/explainer-video-cost-usa/", "dead internal link → same post"],
+  "/blog/explainer-video-cost-usa/": ["/how-much-does-an-explainer-video-really-cost-in-2026/", "dead internal link → merged post (owner 2026-12-16)"],
   // SEO_FIXES §3 (2026-12-10): old URLs that 404 and have a close match.
   "/animated-explainer-video/": ["/explainer-video-production/", "SEO_FIXES §3: 404 → closest live page"],
   "/animated-explainer-videos/": ["/explainer-video-production/", "SEO_FIXES §3: 404 → closest live page"],
@@ -126,6 +126,7 @@ const manual: Record<string, [string, string]> = {
   "/magicmotionstudio.com/": ["/", "malformed self-domain path → home"],
   "/magicmotionstudio.com/how-long-does-2d-animation-take/": ["/how-long-does-2d-animation-take/", "malformed self-domain path → same post"],
   "/magicmotionstudio.com/how-much-does-anime-animation-cost/": ["/how-much-does-anime-animation-cost/", "malformed self-domain path → same post"],
+  "/explainer-video-cost-usa/": ["/how-much-does-an-explainer-video-really-cost-in-2026/", "owner 2026-12-16: US cost post merged into the main explainer cost guide"],
   "/google-workspace-security-video/": ["/cybersecurity-explainer-video/", "owner 2026-12-11: case study renamed (Google was not the client)"],
 };
 for (const [src, [to, why]] of Object.entries(manual)) {

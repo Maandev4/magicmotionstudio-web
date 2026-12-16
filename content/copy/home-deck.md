@@ -7,7 +7,7 @@ Voice: short, punchy, results-first. One headline + one line per section. The lo
 | Item | Live | New | Contract |
 |---|---|---|---|
 | `<title>` | Animated Explainer Video Company \| Magic Motion Studio | **unchanged** | ✅ |
-| Meta description | Animated explainer video company producing 2D, anime, motion graphics and 3D animation for brands worldwide. 1000+ videos. From $2,500. Free strategy call. | **unchanged** | ✅ |
+| Meta description | Animated explainer video company producing 2D, anime, motion graphics and 3D animation for brands worldwide. 1000+ videos. From {{price.launch}}. Free strategy call. | **unchanged** | ✅ |
 | Canonical / robots | https://magicmotionstudio.com/ · index, follow | **unchanged** | ✅ |
 | H1 | We create motion and animation that converts. | **Animated explainer videos *that convert.*** | Carries "animated explainer video" (the title's head term) |
 | US primary queries (16 mo) | brand "magic motion" 1,176 impr · p14; "video animation services" 304 · p19; "animation studio" 278 · p45; "explainer video animation company" 42 · p57 | All kept in the first 100 words (hero sub + badge) and in "What we do" | ✅ |
@@ -28,9 +28,9 @@ Also please confirm: **"1,000+ videos delivered"** and **"5.0 on Google"** (used
 ## 1. Hero
 - Badge: **Animation studio for US brands**
 - H1: **Animated explainer videos** *that convert.* (pink italic accent on "that convert.")
-- Sub: **Magic Motion Studio is the video animation studio for SaaS, fintech and healthcare teams: explainers, anime and 2D, from $2,500, in 3–4 weeks.**
+- Sub: **Magic Motion Studio is the video animation studio for SaaS, fintech and healthcare teams: explainers, anime and 2D, from {{price.launch}}, in 3–4 weeks.**
 - CTAs: **Get a price in 24h** (yellow) · **▶ Watch the reel** (outline)
-- Trust row: ★★★★★ **5.0** on Google · **1,000+** videos delivered · From **$2,500**
+- Trust row: ★★★★★ **5.0** on Google · **1,000+** videos delivered · From **{{price.launch}}**
 
 ## 2. Logo strip
 - Headline: **Trusted by founders, studios and brand teams.**
@@ -53,7 +53,7 @@ Also please confirm: **"1,000+ videos delivered"** and **"5.0 on Google"** (used
 
 ## 5. Why us (short)
 - H2: **Why teams** *pick us.*
-- **3–4 weeks** average delivery · **$2,500** starting price · **100%** file ownership
+- **3–4 weeks** average delivery · **{{price.launch}}** starting price · **100%** file ownership
 - Bullets: **Toon Boom Harmony + After Effects pipeline.** · **You own every file**, no licensing fees. · **Revisions at every stage**, script to final. · **Scripts built for one action.**
 
 ## 6. Comparison

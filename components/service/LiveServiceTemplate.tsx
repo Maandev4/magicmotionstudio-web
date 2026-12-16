@@ -1,3 +1,4 @@
+import { VideoBox } from "@/components/post/VideoBox";
 import { revisionsLine } from "@/lib/pricing";
 import { planWording } from "@/lib/planWording";
 import Link from "next/link";
@@ -233,6 +234,13 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
         {/* Tokens ({{standard}} …) filled from this page's own pricing, as the explainer page fills them (owner 2026-12-01). */}
         <CompareChanges c={JSON.parse((data.currency ? (t: string) => t : planWording)(servicePricing(data.pricingCategory, data.currency).fill(JSON.stringify(data.changes ?? explainerData.compare)))) as Changes} />
       </div>
+    );
+  // Light link box to the pricing page and the 2D studio (owner 2026-12-16), on pages that place `videoBox`.
+  if (data.order.includes("videoBox"))
+    blocks.videoBox = (
+      <aside key="videoBox" data-block="added" aria-label="Animated video for your business" className="bg-white">
+        <div className="mx-auto flex max-w-[1200px] justify-center px-4 py-8 sm:px-8"><VideoBox price={!custom} /></div>
+      </aside>
     );
   // The lemon CTA band of the reference page (docs/DESIGN-LOCK.md 7b), on pages that place `band` (owner 2026-12-01).
   if (data.order.includes("band") && !custom)

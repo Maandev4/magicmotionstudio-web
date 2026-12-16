@@ -1933,3 +1933,29 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - Pricing page jump links redesigned as a "Jump straight to it" panel: 6 numbered tiles (Plans, By length, Rush, Included, Compare, FAQs), each with a short line read from the price file, and "Every plan: editable source files + 4K master". 2 columns on mobile, 3 on tablet, 6 from 1280px.
 - Pricing hero lead rearranged: answer line, three price chips ($3,500 / $4,000 / $5,500 with what each means), then one smaller line with what every plan includes and the industry range. Shared hero design unchanged (owner, same day).
 - 2026-12-12: design lock re-baselined for the plan-card redesign (owner approved).
+
+## 2026-12-15: Mobile fixes + pricing FAQ (owner, branch mobile-fixes; design-lock 390 re-baseline pending approval)
+- Plan cards under 768px: Growth, Premium, Animate Only (CSS order, `MOBILE_ORDER` in PricingClient). Plan order from 768px.
+- Every table that scrolls sideways under 768px gets a right-edge fade (gone at the last column) and "Swipe to see more →": `SwipeTable` on /explainer-video-pricing/ and /animation-video-cost/, `.swipe` + `SwipeWatch` on posts. Tables on /animation-video-cost/ now scroll inside their cards.
+- Tap height: text links in copy and footer links are 44px tall on phones and touch screens (padding / min-height, text size unchanged).
+- Footer column titles are plain text, not H2.
+- Pricing FAQ added (page + FAQPage schema): "Why is your price lower than many US studios?". "Strategy call, script" is scoped to Growth and Premium, because Animate Only has neither.
+
+## 2026-12-16: SEO batch (owner, branch seo-dec16)
+- **Facts**: no page stated an explainer price of $2,500 or offered unlimited revisions or a money-back guarantee. Old repo drafts that still gave $2,500 as our price now use `{{price.launch}}`. One revision sentence (`revisionLine()` in lib/pricing.ts, wording and round counts from content/pricing.json) shows under the plan cards and in /pricing.md and /llms.txt; /llms.txt also gets rounds per plan and the no-refund line.
+- **/explainer-video-pricing/** hero: two-sentence direct answer. **/animation-video-cost/** hero: two-sentence answer box with a link to the pricing page, in place of "From simple motion graphics to full 2D character animation, here is what you will actually pay...".
+- **Titles and meta descriptions** (URLs and H1s unchanged):
+  - /explainer-video-production-new-york/: "Explainer Video Production New York (NYC) | From $3,500" → "Explainer Video Production Company NYC | Fixed Price From $3,500"
+  - /startup-explainer-video/: "Startup Explainer Videos From $3,500 | 3–4 Week Delivery" → "Startup Explainer Video | Fixed Price From $3,500, Ready in 3 Weeks"
+  - /2d-animation-services-in-miami/: "2D Animation Services in Miami: The Complete 2026 Guide" → "2D Animation Services in Miami | Fixed Prices From $3,500"
+  - /animation-video-cost/: "Animation Video Cost (2026): Real Prices From $3,000" → "Animation Video Cost in 2027: Real Prices Per Minute"
+  - /2d-animation-studio/: "2D Animation Studio & Services | Magic Motion Studio" → "2D Animation Studio | Custom Explainers From $3,500 | Magic Motion"
+- **Internal links**: light "Need an animated video for your business?" box (components/post/VideoBox.tsx, `VIDEO_BOX_POSTS`) about a third of the way into the owner's 8 pages, plus 9 posts that mention explainer cost but had no link to /explainer-video-pricing/. Where a post also has the service callout, the callout moves to about two thirds.
+- **Redirect**: /explainer-video-cost-usa/ → 301 → /how-much-does-an-explainer-video-really-cost-in-2026/. Post removed, 17 files relinked, old /blog/ URL retargeted (single hop).
+
+## 2026-12-16 (2): owner answers (branch seo-dec16)
+- **Anime and VTuber prices**: service pages show no dollar figure for our work (custom quote). In the blog guides every price section, quick answer and FAQ answer (page and FAQPage schema) carries "Typical market range for anime-style animation (not our explainer pricing)." (lib/animeRange.ts). /anime-animation-studio-pricing-breakdown/ no longer calls the ranges our published rates. Meta descriptions of 4 guides reworded.
+- **Address**: Organization schema and /llms.txt: New York, NY, US (no street line). Footer and menu: "Main office: New York, NY". /locations.kml: "New York, NY". "Our studios in Melbourne" removed from /best-explainer-video-companies-in-australia/.
+- **H1s**: /animation-video-cost/ 2026 → 2027; /best-explainer-video-companies-in-australia/ → "Best Explainer Video Companies in Australia (2026 Guide)". The article body there is still the government and education guide (so on live before the rebuild), and /explainer-videos-for-government-and-education/ carries the fintech guide.
+- **Title**: /startup-explainer-video/ → "Startup Explainer Video | From $3,500, Ready in 2–4 Weeks".
+- **Design lock**: 390px baseline re-saved (owner approved); 1440px unchanged.
