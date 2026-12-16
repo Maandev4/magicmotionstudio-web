@@ -460,7 +460,7 @@ header a, header summary, a.rounded-full, button.rounded-full, .btn { font-famil
     padding-block: max(0px, calc((44px - 1.15em) / 2));
     background-origin: content-box;
   }
-  footer a[href] { min-height: 44px; }
+  footer a[href] { min-height: 44px; min-width: 44px; }
 }
 
 /* Article tables wider than a phone (owner 2026-12-15): right-edge fade + label; SwipeWatch turns them off as needed. */

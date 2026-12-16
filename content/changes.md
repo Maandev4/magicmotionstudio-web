@@ -2,6 +2,16 @@
 
 Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly Standard, tier `starter`) and **Growth** (formerly Pro, tier `pro`); quoted "Before" copy keeps the old names verbatim. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
+## Sitewide · 2026-12-16 · SRT/VTT caption files on every plan + mobile footer tap width · APPROVED by owner · BRANCH site-fixes-dec16
+
+| Field | Detail |
+|---|---|
+| `content/pricing.json` | Added `SRT/VTT caption files` as `Included` on Animate Only, Growth and Premium (both `features` and `includedEverywhere`, kept separate from Premium's `Subtitles in 2 languages`). Updated `updated` to `2026-12-16`. No prices changed. |
+| `/explainer-video-pricing/` | Shows `SRT/VTT caption files` on all three plan cards, in the plan-by-plan feature table, in "Often billed as an extra elsewhere", in the hero answer, plan notes, jump bar, FAQs and `OfferCatalog` schema. |
+| `/pricing.md` & `/llms.txt` | Added `SRT/VTT caption files` to the plan-by-plan table and terms in `/pricing.md` and to the summary in `/llms.txt`. |
+| Mobile tap targets | Added `min-width: 44px` alongside `min-height: 44px` on `footer a[href]` below 768px (`app/globals.css`) so short footer links (`Blog`, `Terms`) meet 44×44px. Mobile plan order, table swipe hints, FAQ/card 44px tap targets and non-H2 footer headings were already live on `main` (commit `a1917ed`). |
+| Design lock | Re-baselined 2026-12-16 (owner-approved): +31px at 1440px and +92px at 390px from the new `SRT/VTT caption files` bullet on all three plan cards. |
+
 ## 2027 Blog Program Wave 2 (1 new service page + 15 posts) · 2026-12-16 · APPROVED by owner · BRANCH blog-2027-wave-2, stacked on blog-2027-wave-1 (567ae7c)
 
 | Slug | Action | New Title | Money Page |
