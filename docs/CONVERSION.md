@@ -18,7 +18,7 @@ Design for **trust → clarity → low-friction action**. Every rule here applie
 
 1. **Above the fold (≤ 1 viewport on a 390×844 phone):** outcome-led H1 (live text kept at launch), 1-line sub,
    **primary CTA "Get a quote in 24 hours"** + secondary "Book a 30-min call", and a proof strip
-   ("1,000+ videos · from $2,500 · 3–4 week delivery" plus rating badge if genuine). The showreel poster is visible.
+   ("1,000+ videos · from {{price.launch}} · 3–4 week delivery" plus rating badge if genuine). The showreel poster is visible.
 2. **Proof early:** client logos (real, with permission) → 1 relevant case study with a number.
 3. **What you get:** deliverables, timeline, price anchor ("From $X"), and what's included.
 4. **Work:** 6 relevant pieces filtered to that service/industry/city.

@@ -43,11 +43,14 @@ function budgetFor(n: number, budgets: string[]) {
   return bands.find((x) => n >= x.lo && n < x.hi)?.b ?? bands.find((x) => n === x.hi)?.b;
 }
 
+/** Under 768px the stack leads with Growth, then Premium, then the first plan (owner 2026-12-15). */
+const MOBILE_ORDER: Record<string, string> = { growth: "max-md:order-1", premium: "max-md:order-2", launch: "max-md:order-3" };
+
 /**
  * Pay 50/50 | Pay upfront toggle (centred) + the three plan cards (owner redesign 2026-12-12): name and subtitle, price,
  * the plan description in a tinted box, the tick list ("Everything in [plan], plus:" on Growth and Premium), the
  * timeline, then the button. Equal height, buttons on one line. Growth is the dark card, 16px taller at top and bottom
- * on desktop. Under lg the cards stack in plan order.
+ * on desktop. Under lg the cards stack: plan order from 768px, MOBILE_ORDER below.
  */
 export function PlanCards({
   plans,
@@ -101,7 +104,7 @@ export function PlanCards({
             <article
               key={p.id}
               aria-labelledby={`plan-${p.id}`}
-              className={`relative flex flex-col rounded-[24px] p-7 lg:px-8 ${
+              className={`relative flex flex-col rounded-[24px] p-7 lg:px-8 ${MOBILE_ORDER[p.id] ?? ""} ${
                 dark
                   ? "border border-ink bg-ink text-white shadow-[0_30px_70px_rgb(13_13_30/0.35)] lg:-my-3 lg:py-10"
                   : "border border-line bg-white shadow-[0_10px_30px_rgb(13_13_30/0.07)]"

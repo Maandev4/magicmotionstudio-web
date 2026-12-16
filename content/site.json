@@ -1,5 +1,10 @@
 {
-  "location": "LOCATION · USA & Australia",
+  "location": "Main office: New York, NY",
+  "address": {
+    "locality": "New York",
+    "region": "NY",
+    "country": "US"
+  },
   "name": "Magic Motion Studio",
   "rating": {
     "_about": "Owner-confirmed 2026-11-22: 4.9 from 100+ Google reviews. One figure for every rating on the site, visible and structured data (reviewCount 100 is the true lower bound).",

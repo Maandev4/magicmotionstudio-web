@@ -1,6 +1,6 @@
 # Redirect changes for owner approval
 
-Generated 2026-12-10 by `scripts/build-redirects.ts`. 932 rules total: 373 unchanged from live, **559 changed or new** (below). All 301s are single-hop to a page that returns 200 on the new site.
+Generated 2026-12-15 by `scripts/build-redirects.ts`. 934 rules total: 373 unchanged from live, **561 changed or new** (below). All 301s are single-hop to a page that returns 200 on the new site.
 
 | Group | Rules |
 |---|---|
@@ -13,13 +13,16 @@ Generated 2026-12-10 by `scripts/build-redirects.ts`. 932 rules total: 373 uncha
 | owner-approved: dead internal link → exact match | 2 |
 | CLAUDE.md 3.4: noindex author archive → /about-us/ | 4 |
 | SEO-AUDIT §6.2 / CLAUDE.md 3.4 | 2 |
-| dead internal link → same post | 2 |
+| dead internal link → same post | 1 |
+| dead internal link → merged post (owner 2026-12-16) | 1 |
 | owner: empty category archive → blog index | 5 |
 | CLAUDE.md Phase 3.4 | 1 |
 | owner: dead internal link | 1 |
 | owner-approved 410 (WP/WooCommerce/Events junk) | 396 |
+| owner 2026-12-16: US cost post merged into the main explainer cost guide | 1 |
 | owner: duplicate NY page → NY city page | 1 |
 | dead internal link → closest live page | 1 |
+| owner 2026-12-11: case study renamed (Google was not the client) | 1 |
 | SEO_FIXES §3: dead internal link → same post | 1 |
 | owner: duplicate pricing page → pricing | 1 |
 | owner: brand duplicate → home | 1 |
@@ -211,12 +214,17 @@ Generated 2026-12-10 by `scripts/build-redirects.ts`. 932 rules total: 373 uncha
 | `/author/usman/` | 301 → `/` | 301 → `/about-us/` |
 | `/team/jenny-sanders/` | 301 → `/` | 301 → `/about-us/` |
 
-## dead internal link → same post (2)
+## dead internal link → same post (1)
 
 | Source | Live today | New |
 |---|---|---|
 | `/blog/explainer-video-cost-australia/` | 404 | 301 → `/explainer-video-cost-australia/` |
-| `/blog/explainer-video-cost-usa/` | 404 | 301 → `/explainer-video-cost-usa/` |
+
+## dead internal link → merged post (owner 2026-12-16) (1)
+
+| Source | Live today | New |
+|---|---|---|
+| `/blog/explainer-video-cost-usa/` | 404 | 301 → `/how-much-does-an-explainer-video-really-cost-in-2026/` |
 
 ## owner: empty category archive → blog index (5)
 
@@ -641,6 +649,12 @@ Generated 2026-12-10 by `scripts/build-redirects.ts`. 932 rules total: 373 uncha
 | `/shop/page/3/?add-to-cart=18411` | 301 → `/` | **410 Gone** |
 | `/top-animation-services-for-your-business/feed/` | 301 → `/` | **410 Gone** |
 
+## owner 2026-12-16: US cost post merged into the main explainer cost guide (1)
+
+| Source | Live today | New |
+|---|---|---|
+| `/explainer-video-cost-usa/` | 200 (noindex) | 301 → `/how-much-does-an-explainer-video-really-cost-in-2026/` |
+
 ## owner: duplicate NY page → NY city page (1)
 
 | Source | Live today | New |
@@ -652,6 +666,12 @@ Generated 2026-12-10 by `scripts/build-redirects.ts`. 932 rules total: 373 uncha
 | Source | Live today | New |
 |---|---|---|
 | `/explainer-videos-for-pitch-decks/` | 404 | 301 → `/startup-explainer-video/` |
+
+## owner 2026-12-11: case study renamed (Google was not the client) (1)
+
+| Source | Live today | New |
+|---|---|---|
+| `/google-workspace-security-video/` | 404 | 301 → `/cybersecurity-explainer-video/` |
 
 ## SEO_FIXES §3: dead internal link → same post (1)
 

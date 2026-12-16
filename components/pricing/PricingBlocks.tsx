@@ -2,9 +2,10 @@ import Link from "next/link";
 import { ArrowDown, BadgeCheck, Play, Shapes, Timer } from "lucide-react";
 import site from "@/content/site.json";
 import { allWork, standardSmSrc, type Work } from "@/lib/work";
-import { extraLine, planViews as sharedPlanViews, lengths, motion, multiPct, perMinute, priceFor, pricing, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
+import { extraLine, planViews as sharedPlanViews, lengths, motion, multiPct, perMinute, priceFor, pricing, revisionLine, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
 import { PRICING_PATH, bestFitLine, heroAnswerHtml, lengthRows, pricingConcerns } from "@/lib/pricingPage";
 import { WIDE, WRAP } from "@/components/service/sections/ui";
+import { SwipeTable } from "./SwipeTable";
 import { Calculator, PlanCards, type CalcData, type PlanView } from "./PricingClient";
 
 export { PRICING_PATH };
@@ -136,6 +137,7 @@ function Plans() {
         aboveLine="Editable source files on every plan. Social versions included on Growth and Premium. Built for healthcare, SaaS and education teams."
         copy={{ pct: upfrontPct, priceLine: `First ${pricing.baseSeconds} sec, ${extraLine}` }}
       />
+      <p className="mx-auto mt-8 max-w-[760px] text-center text-[17px] leading-relaxed text-ink-2">{revisionLine()}</p>
       <PlanNotes />
     </Section>
   );
@@ -145,7 +147,7 @@ function ByLength() {
   const rows = lengthRows();
   return (
     <Section key="length" id="by-length" tone="panel" title={<>Explainer video cost <span>by length</span></>} intro={<p>Every plan adds {usd(pricing.extraLength.price)} per extra {pricing.extraLength.perSeconds} seconds, pro-rated, and the first {pricing.extraLength.freeSeconds} extra seconds are free. Prices below are 50/50; paying upfront takes {upfrontPct} off.</p>}>
-      <div className="overflow-x-auto rounded-[20px] border-2 border-line bg-white">
+      <SwipeTable className="bg-white">
         <table className="w-full min-w-[560px] border-collapse">
           <caption className="sr-only">Explainer video price by plan and length, USD, 50/50 payment</caption>
           <thead className="bg-ink text-white">
@@ -170,7 +172,7 @@ function ByLength() {
             ))}
           </tbody>
         </table>
-      </div>
+      </SwipeTable>
       <p className="mt-4 text-[15px] text-muted">Prices are for 2D animation and motion graphics. Heavy 3D, live action and broadcast rights are quoted separately. Videos over 2 minutes may take longer.</p>
     </Section>
   );
@@ -237,8 +239,7 @@ function PlanTable() {
   return (
     <>
       <h3 className="mb-4 font-[family-name:var(--font-display)] !text-[22px] font-bold">Every feature, plan by plan</h3>
-      {/* relative: the sr-only labels in the cells stay inside the scroll box at 390px. */}
-      <div className="relative overflow-x-auto rounded-[20px] border-2 border-line">
+      <SwipeTable>
         <table className="w-full min-w-[560px] border-collapse">
           <thead className="bg-panel">
             <tr>
@@ -271,7 +272,7 @@ function PlanTable() {
             </tr>
           </tbody>
         </table>
-      </div>
+      </SwipeTable>
     </>
   );
 }
@@ -333,7 +334,7 @@ function PerMinute() {
         </p>
       }
     >
-      <div className="overflow-x-auto rounded-[20px] border-2 border-line bg-white">
+      <SwipeTable className="bg-white">
         <table className="w-full min-w-[560px] border-collapse">
           <thead className="bg-ink text-white">
             <tr>
@@ -352,7 +353,7 @@ function PerMinute() {
             ))}
           </tbody>
         </table>
-      </div>
+      </SwipeTable>
       <p className="mt-4 text-[15px] text-muted">Typical market ranges, not quotes from any company.</p>
     </Section>
   );

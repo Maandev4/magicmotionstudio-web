@@ -1,5 +1,5 @@
 import site from "@/content/site.json";
-import { extraLine, lengths, motion, multiPct, perMinute, priceFor, pricing, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
+import { extraLine, lengths, motion, multiPct, perMinute, priceFor, pricing, revisionLine, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
 
 const SITE = "https://magicmotionstudio.com";
 
@@ -52,7 +52,7 @@ export function pricingMarkdown() {
     `- ${pricing.terms.payment}`,
     `- ${pricing.terms.multiVideo}`,
     `- ${pricing.terms.freshScript}`,
-    `- ${pricing.terms.noUnlimited}`,
+    `- ${revisionLine()}`,
     `- ${pricing.terms.noRefund}`,
     `- Cost per finished minute: ${perMinute}.`,
     `- Editable source files and full rights on every plan.`,
@@ -71,10 +71,18 @@ export function llmsText() {
     "",
     `> Animation studio making custom animated explainer videos, 2D character animation, motion graphics, anime-style animation and 3D for brands in the US and Australia. Explainers from ${usd(l.price)} with your script, ${usd(g.price)} with ours, or ${usd(p.price)} in about 2 weeks. Source files on every plan. Save ${upfrontPct} paying upfront; ${multiPct} off 3 or more videos.`,
     "",
+    `Main office: ${site.address.locality}, ${site.address.region}, ${site.address.country} (addressLocality "${site.address.locality}", addressRegion "${site.address.region}", addressCountry "${site.address.country}"). Serving the US and Australia.`,
+    "",
     "## Pricing",
     "",
     `- [Pricing summary (plain text)](${SITE}/pricing.md): plans, price by length, what's included, terms. Updated ${updatedLabel()}.`,
     `- [Explainer video pricing](${SITE}/explainer-video-pricing/)`,
+    "",
+    "## Revisions and terms",
+    "",
+    `- ${revisionLine()}`,
+    `- Rounds per stage by plan: ${tiers.map((t) => `${t.name} ${t.revisions}`).join(", ")}.`,
+    `- ${pricing.terms.noRefund}`,
     "",
     "## Services",
     "",
