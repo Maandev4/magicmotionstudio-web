@@ -1,0 +1,202 @@
+{
+  "path": "/product-demo-video-brief/",
+  "type": "post",
+  "template": "post",
+  "seo": {
+    "title": "Product Demo Video Brief: Free Template & 2027 Guide",
+    "description": "Write a tight product demo video brief in 20 minutes: free copy-paste template, UI click-list example, Figma prep checklist, and fixed costs from $3,000.",
+    "canonical": "https://magicmotionstudio.com/product-demo-video-brief/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Product Demo Video Brief: Free Template & 2027 Guide",
+      "og:description": "Write a tight product demo video brief in 20 minutes: free copy-paste template, UI click-list example, Figma prep checklist, and fixed costs from $3,000.",
+      "og:url": "https://magicmotionstudio.com/product-demo-video-brief/",
+      "og:site_name": "Magic Motion Studio",
+      "article:section": "Explainer",
+      "article:published_time": "2026-12-16T00:00:00+00:00",
+      "article:modified_time": "2026-12-16T00:00:00+00:00",
+      "og:updated_time": "2026-12-16T00:00:00+00:00",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Product Demo Video Brief: Free Template & 2027 Guide",
+      "twitter:description": "Write a tight product demo video brief in 20 minutes: free copy-paste template, UI click-list example, Figma prep checklist, and fixed costs from $3,000.",
+      "twitter:label1": "Written by",
+      "twitter:data1": "Usman Masood",
+      "twitter:label2": "Time to read",
+      "twitter:data2": "8 minutes"
+    }
+  },
+  "schemaLive": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://magicmotionstudio.com/product-demo-video-brief/#webpage",
+          "url": "https://magicmotionstudio.com/product-demo-video-brief/",
+          "name": "Product Demo Video Brief: Free Template & 2027 Guide",
+          "datePublished": "2026-12-16T00:00:00+00:00",
+          "dateModified": "2026-12-16T00:00:00+00:00",
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/#website"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://magicmotionstudio.com/product-demo-video-brief/#article",
+          "headline": "How to Write a Product Demo Video Brief (Free 2027 Template)",
+          "name": "Product Demo Video Brief: Free Template & 2027 Guide",
+          "description": "Write a tight product demo video brief in 20 minutes: free copy-paste template, UI click-list example, Figma prep checklist, and fixed costs from $3,000.",
+          "keywords": "product demo video brief",
+          "datePublished": "2026-12-16T00:00:00+00:00",
+          "dateModified": "2026-12-16T00:00:00+00:00",
+          "articleSection": "Explainer",
+          "inLanguage": "en-US",
+          "author": {
+            "@type": "Person",
+            "name": "Usman Masood",
+            "url": "https://magicmotionstudio.com/about-us/"
+          },
+          "publisher": {
+            "@id": "https://magicmotionstudio.com/#organization"
+          },
+          "isPartOf": {
+            "@id": "https://magicmotionstudio.com/product-demo-video-brief/#webpage"
+          },
+          "mainEntityOfPage": {
+            "@id": "https://magicmotionstudio.com/product-demo-video-brief/#webpage"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://magicmotionstudio.com/product-demo-video-brief/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://magicmotionstudio.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://magicmotionstudio.com/blogs/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "How to Write a Product Demo Video Brief (Free 2027 Template)",
+              "item": "https://magicmotionstudio.com/product-demo-video-brief/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://magicmotionstudio.com/product-demo-video-brief/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What must be included in a product demo video brief?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A complete product demo video brief needs five core items: one target buyer persona, one main outcome, a 3-to-4-step UI click list, target runtime and aspect ratios (16:9 plus any 1:1 or 9:16 cuts), and clean UI assets (Figma link or high-res screenshots) with one designated approver."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to write the script before sending a brief to a studio?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No, on Magic Motion Studio's Growth ($3,500 UI motion graphics) and Premium ($5,000 UI motion graphics) plans, our team runs a kickoff call and writes the full script from your brief (backed by our fresh script promise). If your team already wrote an approved script, our Animate Only ($3,000) plan saves you $500."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should I send Figma files or a screen recording in my brief?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Send Figma links if your design team has them, plus a quick 60-second raw screen recording walking through the exact clicks so the animator understands real product transitions and timing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long should a SaaS product demo video be?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Target 30 to 60 seconds for a homepage hero or feature launch (for example, our MockFlow IdeaBoard demo runs 29 seconds). Reserve 90-second to 2-minute runtimes for multi-step onboarding or technical B2B walkthroughs."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How many features should I put in one product demo brief?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Limit a 60-second demo to one flagship workflow (3 to 4 UI steps) or at most three tightly connected benefits. Trying to show every menu tab turns the video into an unmemorable feature list."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How fast can you quote and start once we send our brief?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Send your brief through our contact page and we reply with a fixed-price scope within one business day. Active production takes about 2 weeks (Premium), 3 weeks (Animate Only), or 3 to 4 weeks (Growth)."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "h1": "How to Write a Product Demo Video Brief (Free 2027 Template)",
+  "h1Html": "How to Write a Product Demo Video Brief (Free 2027 Template)",
+  "title": "Product Demo Video Brief: Free Template & 2027 Guide",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<div><p>A sharp <strong>product demo video brief</strong> fits on one page and locks down five essentials before anyone writes a script or animates a frame: one target buyer, one core workflow (3 to 4 UI steps max), target runtime (usually 30 to 60 seconds), clean UI/Figma assets, and one final approver. When you send a tight brief to our <a href=\"/product-demo-video-production/\">product demo video production</a> team at Magic Motion Studio, we can turn around a fixed-price UI motion graphics demo in <strong>2 to 4 weeks</strong> starting at <strong>$3,000</strong> (Animate Only), <strong>$3,500</strong> (Growth), or <strong>$5,000</strong> (Premium) for 60 seconds, with <strong>editable source files</strong> included on every plan.</p><p>Most software demo projects stall because internal stakeholders disagree on which of 15 features belong in a 60-second video. Use the free copy-and-paste template below (built from the exact inputs we ask for on our kickoff brief) to align your product and marketing teams in 20 minutes.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Why a one-page product demo video brief saves weeks of revisions",
+      "html": "<div><h2>Why a one-page product demo video brief saves weeks of revisions</h2><p>Unlike a live sales call where an account executive can pivot mid-demo, a recorded product video gets one shot to hold attention. <a href=\"https://wistia.com/blog/optimal-video-length\" target=\"_blank\" rel=\"noopener noreferrer\">Wistia's video length benchmarks</a> show product videos under 1 minute average <strong>50% engagement</strong> (52% across all videos under 1 minute), and <a href=\"https://www.nngroup.com/articles/video-usability/\" target=\"_blank\" rel=\"noopener noreferrer\">Nielsen Norman Group's video usability research</a> stresses clear viewer expectations and focused visual detail.</p><p>Learning <strong>how to write a video brief for a product demo</strong> is really about deciding what to leave <em>out</em>. Lock your brief before scripting so your team does not rewrite the scope halfway through animation.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Free copy-and-paste SaaS product demo video brief template",
+      "html": "<div><h2>Free copy-and-paste SaaS product demo video brief template</h2><p>Copy the 9-section template below into Google Docs or Notion, fill in the brackets, and get sign-off from your single project approver before handing it to your studio.</p><pre><code># Product Demo Video Brief\n\n## 1. Project Snapshot &amp; Approvers\n- Product / Feature Name: [e.g., IdeaBoard AI Assistant]\n- Where the video will live: [Homepage hero / Feature page / Product Hunt / Paid ads / Sales email]\n- Target Launch Date: [Exact date or flexible window]\n- Project Owner (Day-to-Day Contact): [Name + Email]\n- Single Final Approver: [Name; avoids conflicting stakeholder edits]\n\n## 2. Target Buyer (Pick ONE)\n- Role &amp; Company Size: [e.g., Product managers at 20–200 person SaaS teams]\n- Current Pain / Friction: [What slow or frustrating workflow are they stuck with today?]\n\n## 3. Single Outcome (\"Aha Moment\")\n- After watching, the viewer should immediately understand:\n  [One plain sentence, e.g., \"One AI prompt turns a rough idea into a structured doc, mind map, and sprint board inside the same canvas.\"]\n\n## 4. The Click List (3 to 4 Core UI Steps Max)\n*Do not list every tab. Map only the exact path from input to payoff:*\n1. Starting screen: [e.g., Blank or active canvas with the AI button visible]\n2. Core action: [e.g., User clicks \"Ask Mida\" and enters a short GTM prompt]\n3. Primary output: [e.g., Structured product overview card generates on screen]\n4. Payoff / next view: [e.g., One click converts the card into a mind map and shared sprint board]\n\n## 5. Call to Action (Pick ONE)\n- Exact end-card CTA: [e.g., \"Try it free at YourDomain.com\" or \"Book a 15-min demo\"]\n\n## 6. Format, Length &amp; Deliverables\n- Target Length: [30s / 60s / 90s]\n- Primary Aspect Ratio: [x] 16:9 (HD + 4K for web/YouTube)\n- Extra Social Cutdowns Needed? [ ] 15s &amp; 30s ad cuts  [ ] 1:1 square  [ ] 9:16 vertical\n- Captions / Languages: [x] English SRT/VTT captions  [ ] Second language subtitles\n\n## 7. Script &amp; Style Preference\n- Script status: [ ] We need the studio to write it (Growth/Premium)  [ ] We have an approved script (Animate Only)\n- Visual style: [x] Character-free animated UI motion graphics (-$500)  [ ] Character 2D + UI\n- Voiceover tone: [Confident, clear, conversational US English; avoid hype]\n\n## 8. UI Files &amp; Brand Assets (Attach Links)\n- Figma / Design System link (best): [URL]\n- Or clean 1080p/4K screen recording of the exact click list: [URL]\n- Brand kit (logo SVG, hex colors, fonts): [URL]\n- Dummy data rules: [Use realistic names/metrics; hide real customer PII or emails]\n\n## 9. References &amp; Must-Avoid List\n- 1–2 pacing or visual references (and WHY you like them): [Links + 1-line notes]\n- Claims, old UI screens, or competitor phrases to avoid: [Notes]</code></pre></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Worked example: How a real 29-second SaaS demo brief maps to finished scenes",
+      "html": "<div><h2>Worked example: How a real 29-second SaaS demo brief maps to finished scenes</h2><p>To see how a tight brief translates into production, compare our real 29-second <a href=\"/ideaboard-product-demo-video/\">MockFlow IdeaBoard Product Demo</a> brief inputs against the finished scenes:</p><table><thead><tr><th>Brief Input</th><th>How It Appeared in the Finished 29-Second Video</th></tr></thead><tbody><tr><td><strong>Target buyer:</strong> Product teams, founders, and consultants brainstorming on a whiteboard</td><td>Opened immediately over a clean collage of real IdeaBoard diagrams and sticky notes</td></tr><tr><td><strong>Single outcome:</strong> Show one AI prompt turning into multiple visual formats in under 30 seconds</td><td>Built around one unbroken product workflow with just three short voiceover lines</td></tr><tr><td><strong>Click list (4 steps):</strong> Ask Mida button -&gt; prompt -&gt; generated doc -&gt; convert to Kanban/Gantt/mind map -&gt; shared team board</td><td>Animated the real interface with crisp cursor paths, zooms, and soft highlights (no cluttered browser chrome)</td></tr><tr><td><strong>Single CTA:</strong> \"Try it free at MockFlow.com\"</td><td>Clean closing pullback showing named collaborator cursors plus one direct URL</td></tr></tbody></table></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "5 prep checks before sending your UI files to a studio",
+      "html": "<div><h2>5 prep checks before sending your UI files to a studio</h2><table><thead><tr><th>Prep Check</th><th>Why It Saves Time &amp; Money</th></tr></thead><tbody><tr><td><strong>1. Share Figma frames if you have them</strong></td><td>Vector layers import straight into animation software, cutting UI rebuild hours and keeping text razor-sharp at 4K</td></tr><tr><td><strong>2. Replace \"Test User 123\" with realistic dummy data</strong></td><td>Authentic sample names, plausible charts, and zero real customer PII make the demo look enterprise-ready</td></tr><tr><td><strong>3. Name one final approver</strong></td><td>Conflicting feedback from four managers at animation stage is the #1 cause of missed launch dates</td></tr><tr><td><strong>4. Confirm whether you need social cutdowns upfront</strong></td><td>Magic Motion Studio's <strong>Growth ($3,500 motion graphics)</strong> and <strong>Premium ($5,000 motion graphics)</strong> plans include 15s/30s cutdowns and 1:1/9:16 formats automatically</td></tr><tr><td><strong>5. Lock your script before animation starts</strong></td><td>Our plans include 3 to 5 revision rounds per stage plus our <strong>fresh script promise</strong> on Growth and Premium so wording is 100% locked before motion begins</td></tr></tbody></table></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "What your briefed product demo will cost at Magic Motion Studio",
+      "html": "<div><h2>What your briefed product demo will cost at Magic Motion Studio</h2><table><thead><tr><th>Plan (60 Seconds, Character-Free UI Motion Graphics)</th><th>Fixed Price</th><th>Turnaround</th><th>Best Brief Fit</th></tr></thead><tbody><tr><td><strong>Animate Only</strong></td><td><strong>$3,000</strong> ($2,700 upfront)</td><td>About 3 weeks</td><td>Your product marketing team already wrote and approved the exact voiceover script</td></tr><tr><td><strong>Growth</strong> <em>(Best value)</em></td><td><strong>$3,500</strong> ($3,150 upfront)</td><td>About 3 to 4 weeks</td><td>You send the one-page brief above; we write the script, animate, and deliver 15s/30s + 1:1 &amp; 9:16 cuts</td></tr><tr><td><strong>Premium</strong> <em>(Fast track)</em></td><td><strong>$5,000</strong> ($4,500 upfront)</td><td>About 2 weeks <em>(confirmed before payment)</em></td><td>Hard launch deadline, 5 revision rounds per stage, storyboard always, and subtitles in 2 languages</td></tr></tbody></table><ul><li>Character 2D animation adds $500 ($3,500 / $4,000 / $5,500 for 60s). Extra length adds <strong>$500 per extra 30 seconds</strong> (first 10 seconds free). Ordering <strong>3 or more videos</strong> saves <strong>10%</strong>.</li><li>Every plan includes <strong>SRT/VTT caption files</strong>, <strong>editable source files</strong>, full commercial rights, and HD + 4K masters. Multi-language voiceover and localized on-screen text are available at a fixed add-on rate.</li></ul><p>Still weighing formats or studios? Read our comparison of <a href=\"/animated-product-demo-vs-screen-recording/\">animated product demo vs. screen recording</a>, browse our <a href=\"/best-product-demo-video-agencies/\">8 best product demo video agencies for SaaS</a>, or see <a href=\"/how-long-does-an-explainer-video-take/\">how long an explainer video takes</a>.</p></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "Ready to turn your brief into a fixed quote?",
+      "html": "<div><h2>Ready to turn your brief into a fixed quote?</h2><ul><li><strong><a href=\"/product-demo-video-production/\">Explore our product demo video production service</a>:</strong> Watch our IdeaBoard and LLC Booster demos.</li><li><strong><a href=\"/explainer-video-pricing/\">Get a fixed price in 24 hours</a>:</strong> Review every fixed tier with zero sales-call wall.</li><li><strong><a href=\"/contact/\">Send us your brief or book a 30-minute call</a>:</strong> Paste your filled-out brief into our quote form and we will reply within one business day.</li></ul></div>"
+    },
+    {
+      "kind": "prose",
+      "heading": "FAQs",
+      "html": "<div><h2>FAQs</h2><h3>What must be included in a product demo video brief?</h3><p>A complete <strong>product demo video brief</strong> needs five core items: one target buyer persona, one main outcome, a 3-to-4-step UI click list, target runtime and aspect ratios (16:9 plus any 1:1 or 9:16 cuts), and clean UI assets (Figma link or high-res screenshots) with one designated approver.</p><h3>Do I need to write the script before sending a brief to a studio?</h3><p>No, on Magic Motion Studio's <strong>Growth ($3,500 UI motion graphics)</strong> and <strong>Premium ($5,000 UI motion graphics)</strong> plans, our team runs a kickoff call and writes the full script from your brief (backed by our fresh script promise). If your team already wrote an approved script, our <strong>Animate Only ($3,000)</strong> plan saves you $500.</p><h3>Should I send Figma files or a screen recording in my brief?</h3><p>Send <strong>Figma links</strong> if your design team has them, plus a quick 60-second raw screen recording walking through the exact clicks so the animator understands real product transitions and timing.</p><h3>How long should a SaaS product demo video be?</h3><p>Target <strong>30 to 60 seconds</strong> for a homepage hero or feature launch (for example, our <a href=\"/ideaboard-product-demo-video/\">MockFlow IdeaBoard demo</a> runs 29 seconds). Reserve 90-second to 2-minute runtimes for multi-step onboarding or technical B2B walkthroughs.</p><h3>How many features should I put in one product demo brief?</h3><p>Limit a 60-second demo to <strong>one flagship workflow (3 to 4 UI steps)</strong> or at most three tightly connected benefits. Trying to show every menu tab turns the video into an unmemorable feature list.</p><h3>How fast can you quote and start once we send our brief?</h3><p>Send your brief through our <a href=\"/contact/\">contact page</a> and we reply with a <strong>fixed-price scope within one business day</strong>. Active production takes about <strong>2 weeks</strong> (Premium), <strong>3 weeks</strong> (Animate Only), or <strong>3 to 4 weeks</strong> (Growth).</p></div>"
+    }
+  ],
+  "date": "2026-12-16T00:00:00+00:00",
+  "modified": "2026-12-16T00:00:00+00:00",
+  "categories": [
+    "explainer"
+  ]
+}

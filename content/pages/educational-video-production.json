@@ -1,0 +1,40 @@
+{
+  "path": "/educational-video-production/",
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "Educational & Training Video Production | From $3,000",
+    "description": "Custom 2D educational and training video production for schools, edtech, and L&D teams. Fixed pricing from $3,000 (motion graphics) or $3,500 (2D).",
+    "canonical": "https://magicmotionstudio.com/educational-video-production/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Educational & Training Video Production | From $3,000",
+      "og:description": "Custom 2D educational and training video production for schools, edtech, and L&D teams. Fixed pricing from $3,000 (motion graphics) or $3,500 (2D).",
+      "og:url": "https://magicmotionstudio.com/educational-video-production/",
+      "og:site_name": "Magic Motion Studio",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Educational & Training Video Production | From $3,000",
+      "twitter:description": "Custom 2D educational and training video production for schools, edtech, and L&D teams. Fixed pricing from $3,000 (motion graphics) or $3,500 (2D).",
+      "og:image": "https://magicmotionstudio.com/video/beebot-session1-animation-poster.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "720",
+      "og:image:alt": "Bee-Bot 6-session early childhood educational animation series produced by Magic Motion Studio",
+      "twitter:image": "https://magicmotionstudio.com/video/beebot-session1-animation-poster.jpg"
+    }
+  },
+  "schemaLive": [],
+  "h1": "Educational and training video production built for clarity and retention.",
+  "h1Html": "Educational and training video production built for clarity and retention.",
+  "title": "Educational & Training Video Production",
+  "sections": [],
+  "date": "2026-12-16T00:00:00Z",
+  "modified": "2026-12-16T00:00:00Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/video/beebot-session1-animation-poster.jpg",
+    "alt": "Bee-Bot 6-session early childhood educational animation series produced by Magic Motion Studio"
+  }
+}

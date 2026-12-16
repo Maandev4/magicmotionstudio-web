@@ -1962,6 +1962,162 @@
    "path": "/2d-animation-cost/",
    "reason": "2027 wave-1 full blog refresh approved by owner: full editorial rewrite with 2027 pricing tables.",
    "source": "owner 2026-12-16 (blog-2027-wave-1); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/how-to-explain-a-complex-saas-product/",
+   "reason": "2027 wave-2 full blog refresh approved by owner (B2B/cybersecurity 60s explainer guide, updated 2027 pricing, zero competitor links).",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "description",
+   "path": "/how-to-explain-a-complex-saas-product/",
+   "reason": "2027 wave-2 full blog refresh approved by owner (B2B/cybersecurity 60s explainer guide, updated 2027 pricing, zero competitor links).",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/how-to-explain-a-complex-saas-product/",
+   "reason": "2027 wave-2 full blog refresh approved by owner (updated H1 for 2027 complex B2B & cybersecurity explainer guide).",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/how-to-explain-a-complex-saas-product/",
+   "reason": "2027 wave-2 full blog refresh approved by owner: replaced legacy headings with 2027 5-beat framework, case breakdowns and FAQs.",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "image-missing",
+   "path": "/how-to-explain-a-complex-saas-product/",
+   "reason": "2027 wave-2 full blog refresh approved by owner: legacy body images removed pending 2027 creative assets.",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "jsonld-type-missing",
+   "path": "/how-to-explain-a-complex-saas-product/",
+   "reason": "2027 wave-2 full blog refresh approved by owner: schema standardized to WebPage, BlogPosting, BreadcrumbList, FAQPage.",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/how-to-explain-a-complex-saas-product/",
+   "reason": "2027 wave-2 full blog refresh approved by owner: full editorial rewrite for 2027 B2B SaaS and cybersecurity buyers.",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/medical-device-explainer-videos/",
+   "reason": "2027 wave-2 full blog refresh approved by owner (Medical Device Animation 2D vs 3D cost & timeline guide).",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "description",
+   "path": "/medical-device-explainer-videos/",
+   "reason": "2027 wave-2 full blog refresh approved by owner (Medical Device Animation 2D vs 3D cost & timeline guide).",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/medical-device-explainer-videos/",
+   "reason": "2027 wave-2 full blog refresh approved by owner (updated H1 for 2027 medical device 2D vs 3D guide).",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/medical-device-explainer-videos/",
+   "reason": "2027 wave-2 full blog refresh approved by owner: replaced legacy headings with 2D vs 3D matrix, 2027 pricing and FAQs.",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "image-missing",
+   "path": "/medical-device-explainer-videos/",
+   "reason": "2027 wave-2 full blog refresh approved by owner: legacy body image removed pending 2027 creative assets.",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "jsonld-type-missing",
+   "path": "/medical-device-explainer-videos/",
+   "reason": "2027 wave-2 full blog refresh approved by owner: schema standardized to WebPage, BlogPosting, BreadcrumbList, FAQPage.",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/medical-device-explainer-videos/",
+   "reason": "2027 wave-2 full blog refresh approved by owner: full editorial rewrite with 2027 2D vs 3D decision tables.",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/patient-education-videos-animated-vs-live-action/",
+   "reason": "2027 wave-2 full blog refresh approved by owner (Patient Education Videos: Custom Animation vs Libraries).",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "description",
+   "path": "/patient-education-videos-animated-vs-live-action/",
+   "reason": "2027 wave-2 full blog refresh approved by owner (Patient Education Videos: Custom Animation vs Libraries).",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/patient-education-videos-animated-vs-live-action/",
+   "reason": "2027 wave-2 full blog refresh approved by owner (updated H1 for 2027 patient education comparison).",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/patient-education-videos-animated-vs-live-action/",
+   "reason": "2027 wave-2 full blog refresh approved by owner: replaced legacy headings with custom animation vs library comparison and FAQs.",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "jsonld-type-missing",
+   "path": "/patient-education-videos-animated-vs-live-action/",
+   "reason": "2027 wave-2 full blog refresh approved by owner: schema standardized to WebPage, BlogPosting, BreadcrumbList, FAQPage.",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/patient-education-videos-animated-vs-live-action/",
+   "reason": "2027 wave-2 full blog refresh approved by owner: full editorial rewrite comparing custom 2D animation against stock libraries.",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "title",
+   "path": "/saas-onboarding-vs-explainer-video/",
+   "reason": "2027 wave-2 full blog refresh approved by owner (Customer Onboarding Videos for SaaS: Types & 2027 Costs).",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "description",
+   "path": "/saas-onboarding-vs-explainer-video/",
+   "reason": "2027 wave-2 full blog refresh approved by owner (Customer Onboarding Videos for SaaS: Types & 2027 Costs).",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/saas-onboarding-vs-explainer-video/",
+   "reason": "2027 wave-2 full blog refresh approved by owner: replaced legacy headings with 6 onboarding video types, 2027 pricing and FAQs.",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "image-missing",
+   "path": "/saas-onboarding-vs-explainer-video/",
+   "reason": "2027 wave-2 full blog refresh approved by owner: legacy body images removed pending 2027 creative assets.",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "jsonld-type-missing",
+   "path": "/saas-onboarding-vs-explainer-video/",
+   "reason": "2027 wave-2 full blog refresh approved by owner: schema standardized to WebPage, BlogPosting, BreadcrumbList, FAQPage.",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/saas-onboarding-vs-explainer-video/",
+   "reason": "2027 wave-2 full blog refresh approved by owner: full editorial rewrite for 2027 SaaS customer onboarding video programs.",
+   "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
   }
  ]
 }

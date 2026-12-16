@@ -2,6 +2,30 @@
 
 Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly Standard, tier `starter`) and **Growth** (formerly Pro, tier `pro`); quoted "Before" copy keeps the old names verbatim. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
+## 2027 Blog Program Wave 2 (1 new service page + 15 posts) · 2026-12-16 · APPROVED by owner · BRANCH blog-2027-wave-2, stacked on blog-2027-wave-1 (567ae7c)
+
+| Slug | Action | New Title | Money Page |
+|---|---|---|---|
+| `/educational-video-production/` | New service page (Bee-Bot & INCO Academy) | Educational & Training Video Production \| From $3,000 | `/educational-video-production/` |
+| `/explainer-video-production-companies/` | New (standing list-post rule) | 9 Explainer Video Production Companies in the US (2027) | `/explainer-video-production/` |
+| `/best-training-video-production-companies/` | New (standing list-post rule) | 8 Best Training Video Production Companies (2027 Guide) | `/educational-video-production/` |
+| `/educational-video-production-companies/` | New (`/explainer-videos-for-government-and-education/` untouched) | Educational Video Production Companies: Checklist & Costs | `/educational-video-production/` |
+| `/animated-training-videos/` | New | Animated Training Videos: Styles, Costs & 10 Examples | `/educational-video-production/` |
+| `/patient-education-videos-animated-vs-live-action/` | Refresh (URL kept) | Patient Education Videos: Custom Animation vs Libraries | `/healthcare-explainer-video/` |
+| `/hiring-a-healthcare-animation-studio/` | New | Hiring a Healthcare Animation Agency: 10-Point Checklist | `/healthcare-explainer-video/` |
+| `/healthcare-animation-cost/` | New | Medical Animation Pricing (2027): Patient & Device Costs | `/healthcare-explainer-video/` |
+| `/medical-device-explainer-videos/` | Refresh (URL kept) | Medical Device Animation: 2D vs 3D, Cost & Timeline | `/healthcare-explainer-video/` |
+| `/atrial-fibrillation-patient-education-video/` | New (real clinical case study) | How We Made an AFib Patient Education Video (Case Study) | `/healthcare-explainer-video/` |
+| `/how-to-explain-a-complex-saas-product/` | Refresh (URL kept) | B2B Explainer Videos: Explain Complex Tech in 60s (2027) | `/saas-explainer-video/` |
+| `/best-product-demo-video-agencies/` | New (standing list-post rule) | 8 Best Product Demo Video Agencies for SaaS (2027) | `/product-demo-video-production/` |
+| `/saas-onboarding-vs-explainer-video/` | Refresh (URL kept) | Customer Onboarding Videos for SaaS: Types & 2027 Costs | `/saas-explainer-video/` |
+| `/product-demo-video-brief/` | New (copy-paste one-page brief template) | Product Demo Video Brief: Free Template & 2027 Guide | `/product-demo-video-production/` |
+| `/how-long-does-an-explainer-video-take/` | New (typical-windows schedule) | How Long Does an Explainer Video Take? (2027 Timeline) | `/explainer-video-production/` |
+| `/explainer-video-source-files/` | New | Explainer Video Source Files: What You Should Own (2027) | `/explainer-video-pricing/` |
+
+- **Link clusters (`lib/linkClusters.ts`):** Added `/educational-video-production/` service label and `education` hub-and-spoke cluster for the 3 new Wave 2 education posts (zero existing pages affected).
+- **Superseded edits (`content/edits.json`):** Removed old find/replace rules for `/how-to-explain-a-complex-saas-product/` and `/saas-onboarding-vs-explainer-video/`.
+
 ## 2027 Blog Program Wave 1 (9 posts) · 2026-12-16 · APPROVED by owner · BRANCH blog-2027-wave-1, rebased on main (dc03428)
 
 | Slug | Action | New Title | Money Page |
