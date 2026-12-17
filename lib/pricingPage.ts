@@ -97,7 +97,7 @@ export function pricingFaq(): { q: string; a: string }[] {
     },
     {
       q: "Why is your price lower than many US studios?",
-      a: `<p>We're a distributed studio with our main office in New York. Our animators, illustrators and writers work remotely, so we skip the overhead of a large office and pass the savings to you. On ${G.name} and ${P.name} you get the same full process (strategy call, script, storyboard, custom animation, voiceover) at a fixed price. Source files come with every plan. You can judge the quality yourself in the projects and reviews on this page.</p>`,
+      a: `<p>We're a distributed studio with our main office in New York (see our <a href="/explainer-video-production-new-york/">New York explainer video studio</a>). Our animators, illustrators and writers work remotely, so we skip the overhead of a large office and pass the savings to you. On ${G.name} and ${P.name} you get the same full process (strategy call, script, storyboard, custom animation, voiceover) at a fixed price. Source files come with every plan. You can judge the quality yourself in the projects and reviews on this page.</p>`,
     },
     {
       q: "What happens if we don't like the script?",
