@@ -6,7 +6,8 @@ import { extraLine, planViews as sharedPlanViews, lengths, motion, multiPct, per
 import { PRICING_PATH, bestFitLine, heroAnswerHtml, lengthRows, pricingConcerns } from "@/lib/pricingPage";
 import { WIDE, WRAP } from "@/components/service/sections/ui";
 import { SwipeTable } from "./SwipeTable";
-import { Calculator, PlanCards, type CalcData, type PlanView } from "./PricingClient";
+import { Calculator, EmbedBox, PlanCards, type CalcData, type PlanView } from "./PricingClient";
+import { CHART_TITLE, chartFootnote, pricingChartEmbed, pricingChartSvg } from "@/lib/pricingChart";
 
 export { PRICING_PATH };
 
@@ -215,8 +216,23 @@ function Calc() {
     days: Object.fromEntries(tiers.map((t) => [t.id, t.deliveryDays])),
   };
   return (
-    <Section key="calc" id="estimate" tone="panel" title={<>Estimate your <span>price</span></>} intro={<p>Five quick choices, one price. No email needed to see it; we only ask when you lock it in.</p>}>
+    <Section key="calc" id="calculator" tone="panel" title={<>Estimate your <span>price</span></>} intro={<p>Five quick choices, one price. No email needed to see it; we only ask when you lock it in.</p>}>
       <Calculator d={d} />
+    </Section>
+  );
+}
+
+/** Embeddable price chart (seo-ctr-dec17): SVG and embed code from content/pricing.json via lib/pricingChart.ts. */
+function Chart() {
+  return (
+    <Section key="chart" id="price-chart" title={<>{CHART_TITLE.replace(/ Pricing$/, "")} <span>Pricing</span></>} intro={<p>Our fixed prices at a glance. {chartFootnote()} Free to share with a link back.</p>}>
+      <figure className="mx-auto max-w-[560px] overflow-hidden rounded-[24px] border border-line bg-white p-4 sm:p-6">
+        <div dangerouslySetInnerHTML={{ __html: pricingChartSvg() }} />
+        <figcaption className="sr-only">{CHART_TITLE}, Magic Motion Studio</figcaption>
+      </figure>
+      <div className="mx-auto max-w-[560px]">
+        <EmbedBox code={pricingChartEmbed()} />
+      </div>
     </Section>
   );
 }
@@ -331,7 +347,7 @@ function PerMinute() {
       title={<>Explainer video cost <span>per minute</span></>}
       intro={
         <p>
-          Our videos cost <strong>{perMinute} per finished minute</strong>, or {upfrontPct} less paid upfront. Longer videos cost less per minute: Growth is {usd(priceFor("growth", 60))} for 1 minute and {usd(priceFor("growth", 180) / 3)} per minute at 3 minutes.
+          Our videos cost <strong>{perMinute} per finished minute</strong>, or {upfrontPct} less paid upfront. Longer videos cost less per minute: Growth is {usd(priceFor("growth", 60))} for 1 minute and {usd(priceFor("growth", 180) / 3)} per minute at 3 minutes. For 30, 60, 90 second and 2 minute benchmarks, see our <Link href="/how-much-does-an-explainer-video-really-cost-in-2026/" className="font-semibold text-ink underline underline-offset-4">explainer video cost per minute breakdown</Link>. Pricing a style other than an explainer? Start with our guide <Link href="/animation-video-cost/" className="font-semibold text-ink underline underline-offset-4">comparing 2D, 3D, motion graphics and whiteboard animation costs</Link>.
         </p>
       }
     >
@@ -454,6 +470,7 @@ export function pricingExtras() {
       length: <ByLength key="length" />,
       rush: <Rush key="rush" />,
       calc: <Calc key="calc" />,
+      chart: <Chart key="chart" />,
       included: <Included key="included" />,
       perMinute: <PerMinute key="perMinute" />,
       proof: <Proof key="proof" />,

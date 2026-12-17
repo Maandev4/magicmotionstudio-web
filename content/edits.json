@@ -13,9 +13,9 @@
     },
     {
       "find": "Animation Video Cost in 2026: Complete Pricing Guide",
-      "replace": "Animation Video Cost in 2027: Real Prices Per Minute",
+      "replace": "Animation Video Cost 2027: 2D, 3D, Motion & Whiteboard",
       "in": "head",
-      "note": "US GSC SEO pass 2026-12-09: added $2,500 CTR price anchor to 13,864-impression Page 1 title (52ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
+      "note": "seo-ctr-dec17 (owner 2026-12-17): 'Per Minute' moved to the cost-per-minute post; title now owns multi-style comparison (54ch). US GSC SEO pass 2026-12-09: added $2,500 CTR price anchor to 13,864-impression Page 1 title (52ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
     },
     {
       "find": "How much does animation video cost? From $2,500 motion graphics to $50,000+ custom 2D animation. Full 2026 pricing by style, length, and studio type.",
@@ -43,6 +43,11 @@
       "find": "How Much Does an Animation Video Cost in 2026? Complete Pricing Guide",
       "replace": "How Much Does an Animation Video Cost in 2027? Complete Pricing Guide",
       "note": "Owner 2026-12-16 (seo-dec16, round 2): structured data follows the H1"
+    },
+    {
+      "find": "Motion graphics projects run 30 to 50 percent lower at each length tier.</p>",
+      "replace": "Motion graphics projects run 30 to 50 percent lower at each length tier. For 30, 60 and 90 second benchmarks from one studio, see our <a href=\"/how-much-does-an-explainer-video-really-cost-in-2026/\">explainer video cost per minute breakdown</a>.</p>",
+      "note": "seo-ctr-dec17 (owner 2026-12-17): internal link to the cost-per-minute post"
     }
   ],
   "/anime-pilot-production-studio/": [
@@ -220,14 +225,25 @@
     },
     {
       "find": "Custom 2D animated explainer videos that convert investors and early users. Built for pitch decks, product launches, and Demo Day. Pricing upfront. 14 days.",
-      "replace": "Startup explainer videos from {{price.launch}}, ready in about 3 weeks with your script. Voiceover and source files included. Get a price in 24 hours.",
+      "replace": "Startup explainer videos from {{price.launch}}, ready in 2–4 weeks. Fixed-price scope within one business day. Voiceover and source files included.",
       "in": "head",
-      "note": "US SEMrush SEO pass 2026-12-09: shortened 161ch description to 139ch keeping R2 3 to 4 weeks + $2,500 | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
+      "note": "seo-ctr-dec17 (owner 2026-12-17): meta: price, 2–4 weeks, fixed scope in 1 business day. US SEMrush SEO pass 2026-12-09: shortened 161ch description to 139ch keeping R2 3 to 4 weeks + $2,500 | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
     },
     {
       "find": "Startup Explainer Video Production in 14 Days",
       "replace": "Startup Explainer Video Production in 3–4 Weeks",
       "note": "Same title fix in the structured data (WebPage/Article name, headline)"
+    },
+    {
+      "find": "Get funded.<br>Get <span class=\"acc\">understood.</span><br>Get customers.",
+      "replace": "Startup Explainer Video <span class=\"acc\">Production</span>",
+      "in": "h1",
+      "note": "seo-ctr-dec17 (owner 2026-12-17): H1 carries the head term; the tagline moves to the first line of the hero lead"
+    },
+    {
+      "find": "<p>Magic Motion Studio produces custom 2D animated explainer videos for startups",
+      "replace": "<p><strong>Get funded. Get understood. Get customers.</strong><br>Magic Motion Studio produces custom 2D animated explainer videos for startups",
+      "note": "seo-ctr-dec17 (owner 2026-12-17): tagline kept directly under the H1"
     }
   ],
   "/healthcare-explainer-video/": [
@@ -2795,6 +2811,13 @@
       "find": "<p>Healthcare animation must work simultaneously",
       "replace": "<p><a href=\"/healthcare-explainer-video/\">Healthcare animation</a> must work simultaneously",
       "note": "Owner request 2026-12-10 (case-studies branch): natural internal link to the healthcare explainer page"
+    }
+  ],
+  "/how-much-does-an-explainer-video-really-cost-in-2026/": [
+    {
+      "find": "review broader formats on our <a href=\"/animation-video-cost/\">animation video cost</a> page.",
+      "replace": "review broader formats in our guide <a href=\"/animation-video-cost/\">comparing 2D, 3D, motion graphics and whiteboard animation costs</a>.",
+      "note": "seo-ctr-dec17 (owner 2026-12-17): distinct anchor for /animation-video-cost/"
     }
   ]
 }
