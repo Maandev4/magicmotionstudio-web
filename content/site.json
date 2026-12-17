@@ -466,5 +466,15 @@
       "label": "Sitemap",
       "href": "/sitemap.xml"
     }
+  ],
+  "profiles": [
+    {
+      "label": "Clutch",
+      "href": "https://clutch.co/profile/magic-motion-studio"
+    },
+    {
+      "label": "Substack",
+      "href": "https://magicmotionstudio.substack.com/"
+    }
   ]
 }

@@ -252,6 +252,11 @@
       "replace": "3 to 4 week delivery. Published pricing.",
       "in": "head",
       "note": "Meta description: same wording as the already-approved hero/schema edit"
+    },
+    {
+      "find": "public health groups in <a href=\"/animation-studio-washington-dc/\">Washington DC</a>.</p>",
+      "replace": "public health groups in <a href=\"/animation-studio-washington-dc/\">Washington DC</a>. Hospital and health teams in the city can work with our <a href=\"/explainer-video-production-new-york/\">New York explainer video studio</a>.</p>",
+      "note": "internal-links-dec17 (owner 2026-12-17): NY link"
     }
   ],
   "/fintech-explainer-video/": [
@@ -333,6 +338,11 @@
       "find": "1000+ videos. From $2,500. Free strategy call.",
       "replace": "1000+ videos. From {{price.launch}}. Free strategy call.",
       "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+    },
+    {
+      "find": "Most other studios quote 6 to 10 weeks for the same scope of work.</p>",
+      "replace": "Most other studios quote 6 to 10 weeks for the same scope of work. Based in the city? See our <a href=\"/explainer-video-production-new-york/\">explainer video production in New York</a>.</p>",
+      "note": "internal-links-dec17 (owner 2026-12-17): NY link"
     }
   ],
   "/explainer-video-pricing/": [
@@ -2667,6 +2677,16 @@
       "replace": "Custom SaaS explainer videos built to drive demos and trial sign-ups. From {{price.launch}} with your script or {{price.growth}} with ours, delivered in 3 to 4 weeks.",
       "in": "head",
       "note": "US SEMrush SEO pass 2026-12-09: shortened 161ch description to 139ch | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+    },
+    {
+      "find": "For YC Demo Day, the explainer video is often the only thing an investor watches before the in-person pitch.</p>",
+      "replace": "For YC Demo Day, the explainer video is often the only thing an investor watches before the in-person pitch. Raising a round? See our <a href=\"/startup-explainer-video/\">startup explainer video production</a> service.</p>",
+      "note": "internal-links-dec17 (owner 2026-12-17): startup link"
+    },
+    {
+      "find": "specifically designed around the tight windows SaaS companies actually operate in.</p>",
+      "replace": "specifically designed around the tight windows SaaS companies actually operate in. Software teams in the city can also brief our <a href=\"/explainer-video-production-new-york/\">NYC explainer animation</a> team directly.</p>",
+      "note": "internal-links-dec17 (owner 2026-12-17): NY link"
     }
   ],
   "/3d-animation/": [
@@ -2818,6 +2838,62 @@
       "find": "review broader formats on our <a href=\"/animation-video-cost/\">animation video cost</a> page.",
       "replace": "review broader formats in our guide <a href=\"/animation-video-cost/\">comparing 2D, 3D, motion graphics and whiteboard animation costs</a>.",
       "note": "seo-ctr-dec17 (owner 2026-12-17): distinct anchor for /animation-video-cost/"
+    }
+  ],
+  "/explainer-video-production-companies/": [
+    {
+      "find": "Because our team operates remotely",
+      "replace": "Teams in the city can start with our <a href=\"/explainer-video-production-new-york/\">NYC explainer animation</a> page. Because our team operates remotely",
+      "note": "internal-links-dec17 (owner 2026-12-17): NY link"
+    }
+  ],
+  "/how-to-choose-an-explainer-video-company/": [
+    {
+      "find": "with our main office in New York;",
+      "replace": "with our main office in New York (see <a href=\"/explainer-video-production-new-york/\">explainer video production in New York</a>);",
+      "note": "internal-links-dec17 (owner 2026-12-17): NY link"
+    }
+  ],
+  "/how-to-explain-a-complex-saas-product/": [
+    {
+      "find": "so buyers actually watch to the call to action.</p>",
+      "replace": "so buyers actually watch to the call to action. Early-stage teams can use the same structure for a <a href=\"/startup-explainer-video/\">startup explainer video</a> built for investors and first customers.</p>",
+      "note": "internal-links-dec17 (owner 2026-12-17): startup link"
+    }
+  ],
+  "/saas-onboarding-vs-explainer-video/": [
+    {
+      "find": "onboarding formats below before scoping your library.</p>",
+      "replace": "onboarding formats below before scoping your library. Still pre-launch? Start with a <a href=\"/startup-explainer-video/\">startup explainer video</a> before you build an onboarding library.</p>",
+      "note": "internal-links-dec17 (owner 2026-12-17): startup link"
+    }
+  ],
+  "/best-saas-explainer-videos/": [
+    {
+      "find": "takeaway you can apply to your own video.</p>",
+      "replace": "takeaway you can apply to your own video. If you are a young company planning your first one, see how we approach <a href=\"/startup-explainer-video/\">explainer videos for startups</a>.</p>",
+      "note": "internal-links-dec17 (owner 2026-12-17): startup link"
+    }
+  ],
+  "/saas-explainer-video-cost/": [
+    {
+      "find": "launching across LinkedIn ads, YouTube, and two languages in 14 days.</p>",
+      "replace": "launching across LinkedIn ads, YouTube, and two languages in 14 days. At the pre-seed or seed stage, our <a href=\"/startup-explainer-video/\">startup explainer video</a> page shows how founders scope a first video.</p>",
+      "note": "internal-links-dec17 (owner 2026-12-17): startup link"
+    }
+  ],
+  "/product-demo-video-brief/": [
+    {
+      "find": "multi-step onboarding or technical B2B walkthroughs.</p>",
+      "replace": "multi-step onboarding or technical B2B walkthroughs. A startup introducing its product for the first time may need a <a href=\"/startup-explainer-video/\">startup explainer video</a> for investors and launch pages before a feature demo.</p>",
+      "note": "internal-links-dec17 (owner 2026-12-17): startup link"
+    }
+  ],
+  "/how-much-do-motion-graphics-cost/": [
+    {
+      "find": "and you will not be surprised by the number when it arrives.</p>",
+      "replace": "and you will not be surprised by the number when it arrives. For our own figures, see our <a href=\"/explainer-video-pricing/\">fixed motion graphics and explainer video prices</a>.</p>",
+      "note": "internal-links-dec17 (owner 2026-12-17): pricing link"
     }
   ]
 }
