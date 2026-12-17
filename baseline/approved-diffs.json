@@ -2118,6 +2118,13 @@
    "path": "/saas-onboarding-vs-explainer-video/",
    "reason": "2027 wave-2 full blog refresh approved by owner: full editorial rewrite for 2027 SaaS customer onboarding video programs.",
    "source": "owner 2026-12-16 (blog-2027-wave-2); content/changes.md"
+  },
+  {
+   "check": "h1",
+   "path": "/startup-explainer-video/",
+   "match": "Get customers\\.? ?Startup Explainer Video Production$",
+   "reason": "H1 now carries the head term 'Startup Explainer Video'; the tagline 'Get funded. Get understood. Get customers.' stays directly under it as the first line of the hero lead.",
+   "source": "owner 2026-12-17 (seo-ctr-dec17)"
   }
  ]
 }

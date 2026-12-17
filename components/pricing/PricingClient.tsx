@@ -22,6 +22,7 @@ export type PlanView = {
   ticks: string[];
 };
 
+const CALC_URL = "https://magicmotionstudio.com/explainer-video-pricing/#calculator";
 const money = (n: number) => `$${n.toLocaleString("en-US")}`;
 const BTN = "inline-flex min-h-14 w-full items-center justify-center rounded-full px-4 sm:px-6 font-[family-name:var(--font-display)] text-[17px] font-bold transition";
 
@@ -248,6 +249,26 @@ export function Calculator({ d }: { d: CalcData }) {
   const lenLabel = d.lengths.find((l) => l.seconds === secs)?.label ?? `${secs} sec`;
   const styleLabel = style === "motion" ? "Motion graphics" : "2D character";
   const pct = `${Math.round(d.discount * 100)}%`;
+  const [copied, setCopied] = useState(false);
+  const estimate = [
+    "My explainer video estimate (Magic Motion Studio)",
+    `Plan: ${custom ? "Custom quote" : plan.name}`,
+    `Style: ${style === "custom" ? "Anime-style, 2.5D, medical or 3D" : styleLabel}`,
+    `Length: ${secs > 180 ? "Over 3 min" : lenLabel}`,
+    `Payment: ${upfront ? `Upfront (${pct} off)` : "50/50"}`,
+    `Price: ${custom ? "Custom quote" : money(price)}`,
+    `Link: ${CALC_URL}`,
+  ].join("\n");
+  const copyEstimate = async () => {
+    try {
+      await navigator.clipboard.writeText(estimate);
+      setCopied(true);
+      track("cta_click", { label: "copy_estimate", location: "pricing" });
+      window.setTimeout(() => setCopied(false), 2500);
+    } catch {
+      setCopied(false);
+    }
+  };
   const summary = `Calculator: ${plan.name} (${script ? "our approved script" : "script written for us"}), ${lenLabel}, ${fast ? "about 2 weeks" : "standard speed"}, ${styleLabel}, ${upfront ? "pay upfront" : "pay 50/50"}. Price shown: ${money(price)}.`;
 
   return (
@@ -320,11 +341,48 @@ export function Calculator({ d }: { d: CalcData }) {
           >
             {custom ? "Get a custom quote" : "Lock this price: get a fixed quote in 24 hours"}
           </button>
+          <button
+            type="button"
+            onClick={copyEstimate}
+            className={`${BTN} min-h-12 border-2 border-white/70 bg-transparent py-2.5 text-white hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-lemon)]`}
+          >
+            {copied ? "Copied!" : "Copy my estimate"}
+          </button>
+          <span role="status" className="sr-only">{copied ? "Estimate copied to clipboard" : ""}</span>
           <a href={d.calendly} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center font-semibold text-white underline underline-offset-4">
             Book a 30-minute call
           </a>
         </div>
       </div>
     </div>
+  );
+}
+
+/** "Embed this chart" box (seo-ctr-dec17): the embed code is built on the server from content/pricing.json. */
+export function EmbedBox({ code }: { code: string }) {
+  const [copied, setCopied] = useState(false);
+  return (
+    <details className="mt-6 rounded-[20px] border border-line bg-white p-5 [&_summary::-webkit-details-marker]:hidden">
+      <summary className="flex min-h-11 cursor-pointer items-center font-[family-name:var(--font-display)] text-[17px] font-bold text-ink">Embed this chart</summary>
+      <label htmlFor="chart-embed" className="mt-3 block text-[15px] text-ink-2">Paste this HTML into your page. It includes a credit link to the source.</label>
+      <textarea id="chart-embed" readOnly value={code} rows={4} className="mt-2 w-full resize-y rounded-[12px] border border-line bg-panel p-3 font-mono text-[13px] text-ink" onFocus={(e) => e.currentTarget.select()} />
+      <button
+        type="button"
+        onClick={async () => {
+          try {
+            await navigator.clipboard.writeText(code);
+            setCopied(true);
+            track("cta_click", { label: "copy_chart_embed", location: "pricing" });
+            window.setTimeout(() => setCopied(false), 2500);
+          } catch {
+            setCopied(false);
+          }
+        }}
+        className={`${BTN} mt-3 min-h-12 bg-ink text-white hover:brightness-110 sm:w-auto`}
+      >
+        {copied ? "Copied!" : "Copy embed code"}
+      </button>
+      <span role="status" className="sr-only">{copied ? "Embed code copied to clipboard" : ""}</span>
+    </details>
   );
 }
