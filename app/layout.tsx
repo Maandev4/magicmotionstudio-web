@@ -51,7 +51,8 @@ const ORGANIZATION = {
     { "@type": "Country", name: "Australia" },
   ],
   contactPoint: { "@type": "ContactPoint", email: site.email, contactType: "sales" },
-  sameAs: site.socials.map((s) => s.href),
+  // Schema-only profiles (site.profiles) sit beside the footer socials; real profiles only (owner 2026-12-17).
+  sameAs: [...site.socials, ...site.profiles].map((s) => s.href),
 };
 const WEBSITE = {
   "@type": "WebSite",
