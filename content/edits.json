@@ -48,6 +48,17 @@
       "find": "Motion graphics projects run 30 to 50 percent lower at each length tier.</p>",
       "replace": "Motion graphics projects run 30 to 50 percent lower at each length tier. For 30, 60 and 90 second benchmarks from one studio, see our <a href=\"/how-much-does-an-explainer-video-really-cost-in-2026/\">explainer video cost per minute breakdown</a>.</p>",
       "note": "seo-ctr-dec17 (owner 2026-12-17): internal link to the cost-per-minute post"
+    },
+    {
+      "find": " Pricing Guide • Updated August 2026 How Much Does an Animation Video Cost in 2026? Complete Pricing Guide From simple motion graphics to full 2D character animation, here is what you will actually pay, broken down by style, length, studio type, and",
+      "replace": " Pricing Guide • Updated August 2027 How Much Does an Animation Video Cost in 2027? Complete Pricing Guide From simple motion graphics to full 2D character animation, here is what you will actually pay, broken down by style, length, studio type, and",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "Animation Video Cost in 2026: Complete Pricing Guide",
+      "replace": "Animation Video Cost in 2027: Complete Pricing Guide",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/anime-pilot-production-studio/": [
@@ -150,6 +161,34 @@
       "replace": "Typical market range for anime-style animation: motion manga PVs $800–$3,500, trailers $2,500–$12,000. Not our explainer pricing.",
       "in": "head",
       "note": "Owner 2026-12-16 (seo-dec16, round 2)"
+    },
+    {
+      "find": "How Much Does Anime Animation Cost? (2026 Pricing Guide)",
+      "replace": "How Much Does Anime Animation Cost? (2027 Pricing Guide)",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " How Much Does Anime Animation Cost? A Studio's Direct Answer (2026) Quick Answer Anime animation cost ranges from $800 to $3,500 for a professional motion manga PV (60-90 seconds) and $2,500 to $12,000 for a 30-second frame-by-frame anime promotional trailer, depending on the production tool and",
+      "replace": " How Much Does Anime Animation Cost? A Studio's Direct Answer (2027) Quick Answer Anime animation cost ranges from $800 to $3,500 for a professional motion manga PV (60-90 seconds) and $2,500 to $12,000 for a 30-second frame-by-frame anime promotional trailer, depending on the production tool and",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "How Much Does Anime Animation Cost in 2026? A Studio's Direct Answer",
+      "replace": "How Much Does Anime Animation Cost in 2027? A Studio's Direct Answer",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "How Much Does Anime Animation Cost? (2026 Pricing Guide)",
+      "replace": "How Much Does Anime Animation Cost? (2027 Pricing Guide)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/vtuber-animation-cost/": [
@@ -214,6 +253,28 @@
       "replace": "VTuber animation cost starts at an estimated $400 to $1,200",
       "note": "Owner 2026-11-22 (step 5 open questions, Q3): og:description excerpt labelled to match the page",
       "in": "head"
+    },
+    {
+      "find": "VTuber Animation Cost in 2026: Every Project Type Explained",
+      "replace": "VTuber Animation Cost in 2027: Every Project Type Explained",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "VTuber Animation Cost in 2026: What Every Project Type Actually Costs",
+      "replace": "VTuber Animation Cost in 2027: What Every Project Type Actually Costs",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "VTuber Animation Cost in 2026: Every Project Type Explained",
+      "replace": "VTuber Animation Cost in 2027: Every Project Type Explained",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/startup-explainer-video/": [
@@ -446,6 +507,28 @@
       "replace": "Every major 2D animation style explained: flat design, frame-by-frame, cutout, motion graphics, whiteboard and more. Includes cost tiers and timelines.",
       "in": "head",
       "note": "US GSC SEO pass 2026-12-09: fixed live grammar typo 'Every major 2D animation styles explained' -> 'style' on 12,814-impression Page 1 post (151ch)"
+    },
+    {
+      "find": "2D Animation Styles: 8 Types With Examples (2026)",
+      "replace": "2D Animation Styles: 8 Types With Examples (2027)",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " 2D Animation Style Guide 2D Animation Styles: Flat Design, Frame-by-Frame, Cutout and More 📅 August 2026 ⏱ 18 min read ",
+      "replace": " 2D Animation Style Guide 2D Animation Styles: Flat Design, Frame-by-Frame, Cutout and More 📅 August 2027 ⏱ 18 min read ",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2D Animation Styles: Flat Design, Frame-by-Frame, Cutout and More (2026)",
+      "replace": "2D Animation Styles: Flat Design, Frame-by-Frame, Cutout and More (2027)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "2D Animation Styles: 8 Types With Examples (2026)",
+      "replace": "2D Animation Styles: 8 Types With Examples (2027)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/how-long-does-2d-animation-take/": [
@@ -538,6 +621,11 @@
       "find": "<a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a> can produce",
       "replace": "<a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a> can produce",
       "note": "owner SEO/design update 2026-12-01: \"motion graphics\" link pointed at the 2D page; now the motion graphics page"
+    },
+    {
+      "find": "How Long Does 2D Animation Take? The Complete Production Guide (2026)",
+      "replace": "How Long Does 2D Animation Take? The Complete Production Guide (2027)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/best-explainer-video-examples-2026/": [
@@ -555,6 +643,35 @@
       "find": "Most high-performing explainer videos are produced in the $1,500 to $10,000 range.",
       "replace": "Across the market, most high-performing explainer videos are produced in the $1,500 to $10,000 range.",
       "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5a decision 5 / R3: framed as market range"
+    },
+    {
+      "find": "Best Explainer Video Examples 2026 (And Why They Work)",
+      "replace": "Best Explainer Video Examples 2027 (And Why They Work)",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "The best explainer video examples of 2026, broken down by style, script structure, and what makes each one convert. Use these as your creative brief.",
+      "replace": "The best explainer video examples of 2027, broken down by style, script structure, and what makes each one convert. Use these as your creative brief.",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "Best Explainer Video Examples 2026 (And Why They Work",
+      "replace": "Best Explainer Video Examples 2027 (And Why They Work",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "Best Explainer Video Examples 2026 (And Why They Work",
+      "replace": "Best Explainer Video Examples 2027 (And Why They Work",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/2d-animation-vs-motion-graphics/": [
@@ -614,6 +731,29 @@
       "find": "all Growth and Premium packages include",
       "replace": "all Growth plans include",
       "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "How Long Should an Explainer Video Be? [2026 Guide]",
+      "replace": "How Long Should an Explainer Video Be? [2027 Guide]",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " How Long Should an Explainer Video Be? (2026 Data and Platform Guide) Quick Answer The ideal explainer video length is 60 to 90 seconds for homepage and landing page use. This is long enough to explain your value proposition, show your product, and include a call",
+      "replace": " How Long Should an Explainer Video Be? (2027 Data and Platform Guide) Quick Answer The ideal explainer video length is 60 to 90 seconds for homepage and landing page use. This is long enough to explain your value proposition, show your product, and include a call",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "How Long Should an Explainer Video Be? [2026 Guide]",
+      "replace": "How Long Should an Explainer Video Be? [2027 Guide]",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/how-to-write-an-explainer-video-script/": [
@@ -773,6 +913,11 @@
       "find": "Two rounds of revisions are built into every production",
       "replace": "Up to 3 rounds of revisions per stage are built into every production",
       "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
+    },
+    {
+      "find": "Explainer Video Examples That Convert (2026 Guide)",
+      "replace": "Explainer Video Examples That Convert (2027 Guide)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/how-to-commission-anime-animation/": [
@@ -798,6 +943,12 @@
       "find": "Rushed timelines below 10 weeks are possible but typically require",
       "replace": "Some studios offer timelines below 10 weeks, but they typically require",
       "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R1, R3 consistency on a batch 5b post: not our offer (body + FAQ schema)"
+    },
+    {
+      "find": " Cost Guide 2026 How Much Does an Anime Opening Cost? An anime opening is the most animation-dense format in the entire anime production catalogue. Ninety seconds. Hundreds of cuts. Thousands of drawings. Understanding anime opening cost means understanding why every second of that sequence costs more to produce",
+      "replace": " Cost Guide 2027 How Much Does an Anime Opening Cost? An anime opening is the most animation-dense format in the entire anime production catalogue. Ninety seconds. Hundreds of cuts. Thousands of drawings. Understanding anime opening cost means understanding why every second of that sequence costs more to produce",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
     }
   ],
   "/voiceover-for-explainer-videos/": [
@@ -1049,6 +1200,11 @@
       "find": "Animated product walkthroughs that show how a software or physical product works",
       "replace": "<a href=\"/product-demo-video-production/\">Animated product walkthroughs</a> that show how a software or physical product works",
       "note": "Owner request 2026-12-11 (case-studies branch): natural internal link to the new product demo service page"
+    },
+    {
+      "find": "What Are Motion Graphics? Complete Guide for Businesses (2026)",
+      "replace": "What Are Motion Graphics? Complete Guide for Businesses (2027)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/anime-animation-studio-pricing-breakdown/": [
@@ -1102,6 +1258,12 @@
       "find": "Anime animation studio pricing published in full: Moho, Clip Studio Paint and Toon Boom Harmony per-minute rates,",
       "replace": "Typical market ranges for anime animation: Moho, Clip Studio Paint and Toon Boom Harmony per finished minute,",
       "note": "Owner 2026-12-16 (seo-dec16, round 2)"
+    },
+    {
+      "find": " MMS Magic Motion Studio · Updated 11 October 2026 · 11 min read Anime Animation Studio Pricing: where every dollar goes Anime animation studio pricing is driven by three",
+      "replace": " MMS Magic Motion Studio · Updated 11 October 2027 · 11 min read Anime Animation Studio Pricing: where every dollar goes Anime animation studio pricing is driven by three",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
     }
   ],
   "/motion-manga-pv-vs-full-anime-trailer-cost/": [
@@ -1259,6 +1421,11 @@
       "replace": "How Long Does Anime Animation Take? Estimated: motion manga PV (7–14 days)",
       "note": "Owner 2026-11-22 (9befcc6 follow-up 1): meta description labels the timelines as estimated, matching the page (also twitter:description and WebPage schema, same text)",
       "in": "head"
+    },
+    {
+      "find": "How Long Does Anime Animation Take? Production Timelines Explained (2026)",
+      "replace": "How Long Does Anime Animation Take? Production Timelines Explained (2027)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/explainer-video-company-in-miami/": [
@@ -1308,6 +1475,39 @@
       "replace": "Explainer Video Company in Miami: How to Choose (2026)",
       "in": "head",
       "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
+    },
+    {
+      "find": "Explainer Video Company in Miami: How to Choose (2026)",
+      "replace": "Explainer Video Company in Miami: How to Choose (2027)",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " By Magic Motion Studio Updated: July 2026 Read time: 14 min Category: Explainer Video Production How to Choose the Best Explainer Video Company in Miami (2026 Guide) Quick Answer The best explainer video company",
+      "replace": " By Magic Motion Studio Updated: July 2027 Read time: 14 min Category: Explainer Video Production How to Choose the Best Explainer Video Company in Miami (2027 Guide) Quick Answer The best explainer video company",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "How to Choose the Best Explainer Video Company in Miami (2026 Guide)",
+      "replace": "How to Choose the Best Explainer Video Company in Miami (2027 Guide)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Miami (2026 Guide) - Magic Motion Studio",
+      "replace": "How to Choose an Explainer Video Company in Miami (2027 Guide) - Magic Motion Studio",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Miami (2026 Guide)",
+      "replace": "How to Choose an Explainer Video Company in Miami (2027 Guide)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/explainer-video-company-in-austin/": [
@@ -1357,6 +1557,39 @@
       "replace": "Explainer Video Company in Austin: How to Choose (2026)",
       "in": "head",
       "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
+    },
+    {
+      "find": "Explainer Video Company in Austin: How to Choose (2026)",
+      "replace": "Explainer Video Company in Austin: How to Choose (2027)",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " By Magic Motion Studio Updated: August 2026 Read time: 15 min Category: Explainer Video Production How to Choose the Best Explainer Video Company in Austin (2026 Guide) Quick Answer The best explainer video company",
+      "replace": " By Magic Motion Studio Updated: August 2027 Read time: 15 min Category: Explainer Video Production How to Choose the Best Explainer Video Company in Austin (2027 Guide) Quick Answer The best explainer video company",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "How to Choose the Best Explainer Video Company in Austin (2026 Guide)",
+      "replace": "How to Choose the Best Explainer Video Company in Austin (2027 Guide)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Austin (2026 Guide) - Magic Motion Studio",
+      "replace": "How to Choose an Explainer Video Company in Austin (2027 Guide) - Magic Motion Studio",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Austin (2026 Guide)",
+      "replace": "How to Choose an Explainer Video Company in Austin (2027 Guide)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/explainer-video-company-in-chicago/": [
@@ -1416,6 +1649,39 @@
       "replace": "Explainer Video Company in Chicago: How to Choose (2026)",
       "in": "head",
       "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
+    },
+    {
+      "find": "Explainer Video Company in Chicago: How to Choose (2026)",
+      "replace": "Explainer Video Company in Chicago: How to Choose (2027)",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " Explainer Video Production Explainer Video Company in Chicago: The Complete 2026 Buyer's Guide Chicago is the third-largest economy in the United States and one of the most concentrated enterprise B2B markets in",
+      "replace": " Explainer Video Production Explainer Video Company in Chicago: The Complete 2027 Buyer's Guide Chicago is the third-largest economy in the United States and one of the most concentrated enterprise B2B markets in",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "Explainer Video Company in Chicago: The Complete 2026 Buyer's Guide",
+      "replace": "Explainer Video Company in Chicago: The Complete 2027 Buyer's Guide",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Chicago (2026 Guide) - Magic Motion Studio",
+      "replace": "How to Choose an Explainer Video Company in Chicago (2027 Guide) - Magic Motion Studio",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Chicago (2026 Guide)",
+      "replace": "How to Choose an Explainer Video Company in Chicago (2027 Guide)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/what-is-2d-animation/": [
@@ -1449,6 +1715,17 @@
       "replace": "<em>A Practical Guide for Businesses</em>",
       "in": "h1",
       "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    },
+    {
+      "find": " Animation Fundamentals What Is 2D Animation? A Complete Guide for Businesses 📅 August 2026 ⏱ 10 min read ✍ Magic",
+      "replace": " Animation Fundamentals What Is 2D Animation? A Complete Guide for Businesses 📅 August 2027 ⏱ 10 min read ✍ Magic",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "What Is 2D Animation? A Complete Guide for Businesses (2026)",
+      "replace": "What Is 2D Animation? A Complete Guide for Businesses (2027)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/startup-explainer-video-examples/": [
@@ -1633,6 +1910,39 @@
       "replace": "Explainer Video Company in Los Angeles: How to Choose (2026)",
       "in": "head",
       "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
+    },
+    {
+      "find": "Explainer Video Company in Los Angeles: How to Choose (2026)",
+      "replace": "Explainer Video Company in Los Angeles: How to Choose (2027)",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " Explainer Video Production Explainer Video Company in Los Angeles: The Complete Buyer's Guide (2026) Los Angeles is one of the few cities where a SaaS startup, an entertainment platform, a healthcare brand,",
+      "replace": " Explainer Video Production Explainer Video Company in Los Angeles: The Complete Buyer's Guide (2027) Los Angeles is one of the few cities where a SaaS startup, an entertainment platform, a healthcare brand,",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "Explainer Video Company in Los Angeles: The Complete Buyer's Guide (2026)",
+      "replace": "Explainer Video Company in Los Angeles: The Complete Buyer's Guide (2027)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Los Angeles (2026 Guide) - Magic Motion Studio",
+      "replace": "How to Choose an Explainer Video Company in Los Angeles (2027 Guide) - Magic Motion Studio",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in Los Angeles (2026 Guide)",
+      "replace": "How to Choose an Explainer Video Company in Los Angeles (2027 Guide)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/vtuber-animation-studio-usa/": [
@@ -1744,6 +2054,39 @@
       "replace": "Explainer Video Company in New York: How to Choose (2026)",
       "in": "head",
       "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
+    },
+    {
+      "find": "Explainer Video Company in New York: How to Choose (2026)",
+      "replace": "Explainer Video Company in New York: How to Choose (2027)",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " Explainer Video Production Explainer Video Company in New York: The Complete Buyer's Guide (2026) New York is one of the most competitive business markets in the world. If your landing page, pitch",
+      "replace": " Explainer Video Production Explainer Video Company in New York: The Complete Buyer's Guide (2027) New York is one of the most competitive business markets in the world. If your landing page, pitch",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "Explainer Video Company in New York: The Complete Buyer's Guide (2026)",
+      "replace": "Explainer Video Company in New York: The Complete Buyer's Guide (2027)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in New York (2026 Guide) - Magic Motion Studio",
+      "replace": "How to Choose an Explainer Video Company in New York (2027 Guide) - Magic Motion Studio",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in New York (2026 Guide)",
+      "replace": "How to Choose an Explainer Video Company in New York (2027 Guide)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/explainer-video-company-in-san-francisco/": [
@@ -1813,6 +2156,45 @@
       "find": "A product demo video shows how the product works in practice",
       "replace": "A <a href=\"/product-demo-video-production/\">product demo video</a> shows how the product works in practice",
       "note": "Owner request 2026-12-11 (case-studies branch): natural internal link to the new product demo service page"
+    },
+    {
+      "find": "Explainer Video Company in San Francisco: How to Choose (2026)",
+      "replace": "Explainer Video Company in San Francisco: How to Choose (2027)",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "Looking for an explainer video company in San Francisco? This 2026 guide covers formats, pricing, SF industry use cases, 8 questions to ask, and 7 red flags before you hire.",
+      "replace": "Looking for an explainer video company in San Francisco? This 2027 guide covers formats, pricing, SF industry use cases, 8 questions to ask, and 7 red flags before you hire.",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " By Magic Motion Studio Updated: August 2026 Read time: 17 min Category: Explainer Video Explainer Video Company in San Francisco: The Complete 2026 Buyer's Guide Quick Answer The best explainer video company in San",
+      "replace": " By Magic Motion Studio Updated: August 2027 Read time: 17 min Category: Explainer Video Explainer Video Company in San Francisco: The Complete 2027 Buyer's Guide Quick Answer The best explainer video company in San",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "Explainer Video Company in San Francisco: The Complete 2026 Buyer's Guide",
+      "replace": "Explainer Video Company in San Francisco: The Complete 2027 Buyer's Guide",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in San Francisco (2026 Guide) - Magic Motion Studio",
+      "replace": "How to Choose an Explainer Video Company in San Francisco (2027 Guide) - Magic Motion Studio",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "How to Choose an Explainer Video Company in San Francisco (2026 Guide)",
+      "replace": "How to Choose an Explainer Video Company in San Francisco (2027 Guide)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/2d-animation-services-in-new-york/": [
@@ -2006,6 +2388,34 @@
       "replace": "2D Animation Services in Austin: What to Know Before You Hire in 2026",
       "in": "h1",
       "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    },
+    {
+      "find": "2D animation services in Austin: The Complete 2026 Guide",
+      "replace": "2D animation services in Austin: The Complete 2027 Guide",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " By Magic Motion Studio Updated: August 2026 Read time: 17 min Category: 2D Animation 2D Animation Services in Austin: The Complete 2026 Guide Quick Answer Professional 2D animation services in Austin cover six core",
+      "replace": " By Magic Motion Studio Updated: August 2027 Read time: 17 min Category: 2D Animation 2D Animation Services in Austin: The Complete 2027 Guide Quick Answer Professional 2D animation services in Austin cover six core",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2D animation services in Austin: The Complete 2026 Guide",
+      "replace": "2D animation services in Austin: The Complete 2027 Guide",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "2D Animation Services in Austin: The Complete 2026 Guide",
+      "replace": "2D Animation Services in Austin: The Complete 2027 Guide",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/2d-animation-services-in-brisbane/": [
@@ -2137,6 +2547,23 @@
       "replace": "2D Animation Services in Chicago: What to Know Before You Hire in 2026",
       "in": "h1",
       "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    },
+    {
+      "find": "2D Animation Services in Chicago: The Complete 2026 Guide",
+      "replace": "2D Animation Services in Chicago: The Complete 2027 Guide",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2D Animation Services in Chicago: The Complete 2026 Guide",
+      "replace": "2D Animation Services in Chicago: The Complete 2027 Guide",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/2d-animation-services-in-los-angeles/": [
@@ -2200,6 +2627,23 @@
       "replace": "2D Animation Services in Los Angeles: What to Know Before You Hire in 2026",
       "in": "h1",
       "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    },
+    {
+      "find": "2D Animation Services in Los Angeles: The Complete 2026 Guide",
+      "replace": "2D Animation Services in Los Angeles: The Complete 2027 Guide",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2D Animation Services in Los Angeles: The Complete 2026 Guide",
+      "replace": "2D Animation Services in Los Angeles: The Complete 2027 Guide",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/2d-animation-services-in-melbourne/": [
@@ -2328,6 +2772,23 @@
       "replace": "2D animation services in Miami from {{price.launch}}, fixed before work starts. Compare styles, real prices and timelines, and get a quote in 24 hours.",
       "in": "head",
       "note": "Owner 2026-12-16 (seo-dec16): title and meta description"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " By Magic Motion Studio Updated: August 2026 Read time: 16 min Category: 2D Animation 2D Animation Services in Miami | Fixed Prices From $3,500 Quick Answer Professional 2D animation services in Miami cover six distinct",
+      "replace": " By Magic Motion Studio Updated: August 2027 Read time: 16 min Category: 2D Animation 2D Animation Services in Miami | Fixed Prices From $3,500 Quick Answer Professional 2D animation services in Miami cover six distinct",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2D Animation Services in Miami: The Complete 2026 Guide",
+      "replace": "2D Animation Services in Miami: The Complete 2027 Guide",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/2d-animation-services-in-san-francisco/": [
@@ -2356,6 +2817,29 @@
       "replace": "2D Animation Services in San Francisco: What to Know Before You Hire in 2026",
       "in": "h1",
       "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    },
+    {
+      "find": "2D Animation Services in San Francisco: The Complete 2026 Guide",
+      "replace": "2D Animation Services in San Francisco: The Complete 2027 Guide",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " By Magic Motion Studio Updated: August 2026 Read time: 17 min Category: 2D Animation 2D Animation Services in San Francisco: The Complete 2027 Guide Quick Answer Professional 2D animation services in San Francisco cover",
+      "replace": " By Magic Motion Studio Updated: August 2027 Read time: 17 min Category: 2D Animation 2D Animation Services in San Francisco: The Complete 2027 Guide Quick Answer Professional 2D animation services in San Francisco cover",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2D Animation Services in San Francisco: The Complete 2026 Guide",
+      "replace": "2D Animation Services in San Francisco: The Complete 2027 Guide",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/2d-animation-services-in-sydney/": [
@@ -2715,6 +3199,18 @@
       "replace": "What is anime animation, how is it made frame by frame, and how does it differ from Western cartoons? A practical guide from a working anime studio.",
       "in": "head",
       "note": "US SEMrush SEO pass 2026-12-09: shortened 171ch description to 148ch"
+    },
+    {
+      "find": "What Is Anime Animation? A Studio Guide (2026)",
+      "replace": "What Is Anime Animation? A Studio Guide (2027)",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " Complete Guide · Updated September 2026 What Is Anime Animation?A Guide from a Working Studio Anime is a style of hand-drawn and computer-generated animation originating in Japan, now one of the most influential creative forces in global entertainment. This guide",
+      "replace": " Complete Guide · Updated September 2027 What Is Anime Animation?A Guide from a Working Studio Anime is a style of hand-drawn and computer-generated animation originating in Japan, now one of the most influential creative forces in global entertainment. This guide",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
     }
   ],
   "/explainer-video-production-new-york/": [
@@ -2760,6 +3256,23 @@
       "replace": "Explainer Video Storyboard: What Happens at Each Stage",
       "in": "h1",
       "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    },
+    {
+      "find": "Explainer Video Storyboard: What to Expect at Every Stage (2026)",
+      "replace": "Explainer Video Storyboard: What to Expect at Every Stage (2027)",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " By Magic Motion Studio Updated: August 2026 Read time: 17 min Category: Explainer Video Production Explainer Video Storyboard: What to Expect at Every Stage (2027) Quick Answer An explainer video storyboard is a frame-by-frame",
+      "replace": " By Magic Motion Studio Updated: August 2027 Read time: 17 min Category: Explainer Video Production Explainer Video Storyboard: What to Expect at Every Stage (2027) Quick Answer An explainer video storyboard is a frame-by-frame",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "Explainer Video Storyboard: What to Expect at Every Stage (2026)",
+      "replace": "Explainer Video Storyboard: What to Expect at Every Stage (2027)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/explainer-videos-for-saas-companies/": [
@@ -2768,6 +3281,29 @@
       "replace": "Explainer Videos for SaaS Companies: A Practical 2026 Guide",
       "in": "h1",
       "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    },
+    {
+      "find": "Explainer Videos for SaaS Companies: The Complete Guide (2026)",
+      "replace": "Explainer Videos for SaaS Companies: The Complete Guide (2027)",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " By Magic Motion Studio Updated: August 2026 Read time: 24 min Category: Explainer Video Production Explainer Videos for SaaS Companies: The Complete Guide (2027) Quick Answer Explainer videos for SaaS companies work because software",
+      "replace": " By Magic Motion Studio Updated: August 2027 Read time: 24 min Category: Explainer Video Production Explainer Videos for SaaS Companies: The Complete Guide (2027) Quick Answer Explainer videos for SaaS companies work because software",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "Explainer Videos for SaaS Companies: The Complete Guide (2026)",
+      "replace": "Explainer Videos for SaaS Companies: The Complete Guide (2027)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/explainer-videos-for-startups-and-investors/": [
@@ -2776,6 +3312,29 @@
       "replace": "Explainer Videos for Startups and Investors: A Practical 2026 Guide",
       "in": "h1",
       "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    },
+    {
+      "find": "Explainer Videos for Startups and Investors: The Complete Guide (2026)",
+      "replace": "Explainer Videos for Startups and Investors: The Complete Guide (2027)",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " By Magic Motion Studio Updated: August 2026 Read time: 15 min Category: Explainer Video Production Explainer Videos for Startups and Investors: The Complete Guide (2027) Quick Answer Explainer videos for startups and investors are",
+      "replace": " By Magic Motion Studio Updated: August 2027 Read time: 15 min Category: Explainer Video Production Explainer Videos for Startups and Investors: The Complete Guide (2027) Quick Answer Explainer videos for startups and investors are",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "Explainer Videos for Startups and Investors: The Complete Guide (2026)",
+      "replace": "Explainer Videos for Startups and Investors: The Complete Guide (2027)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/how-to-make-an-anime-pilot/": [
@@ -2792,6 +3351,29 @@
       "replace": "How to Measure Explainer Video ROI: A Practical Framework for 2026",
       "in": "h1",
       "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    },
+    {
+      "find": "How to Measure Explainer Video ROI: The Complete Framework (2026)",
+      "replace": "How to Measure Explainer Video ROI: The Complete Framework (2027)",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " By Magic Motion Studio Updated: August 2026 Read time: 16 min Category: Explainer Video Strategy How to Measure Explainer Video ROI: The Complete Framework (2027) Quick Answer To measure explainer video ROI, apply this",
+      "replace": " By Magic Motion Studio Updated: August 2027 Read time: 16 min Category: Explainer Video Strategy How to Measure Explainer Video ROI: The Complete Framework (2027) Quick Answer To measure explainer video ROI, apply this",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "How to Measure Explainer Video ROI: The Complete Framework (2026)",
+      "replace": "How to Measure Explainer Video ROI: The Complete Framework (2027)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/how-to-use-explainer-videos-in-a-sales-funnel/": [
@@ -2805,6 +3387,29 @@
       "find": "The MoFu video is a product demo showing the interface in motion",
       "replace": "The MoFu video is a <a href=\"/product-demo-video-production/\">product demo</a> showing the interface in motion",
       "note": "Owner request 2026-12-11 (case-studies branch): natural internal link to the new product demo service page"
+    },
+    {
+      "find": "How to Use Explainer Videos in a Sales Funnel: The Complete 2026 Guide",
+      "replace": "How to Use Explainer Videos in a Sales Funnel: The Complete 2027 Guide",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " By Magic Motion Studio Updated: August 2026 Read time: 18 min Category: Explainer Video Strategy How to Use Explainer Videos in a Sales Funnel: The Complete 2027 Guide Quick Answer ",
+      "replace": " By Magic Motion Studio Updated: August 2027 Read time: 18 min Category: Explainer Video Strategy How to Use Explainer Videos in a Sales Funnel: The Complete 2027 Guide Quick Answer ",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "How to Use Explainer Videos in a Sales Funnel: The Complete 2026 Guide",
+      "replace": "How to Use Explainer Videos in a Sales Funnel: The Complete 2027 Guide",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/motion-graphics-vs-animation/": [
@@ -2831,6 +3436,23 @@
       "find": "<p>Healthcare animation must work simultaneously",
       "replace": "<p><a href=\"/healthcare-explainer-video/\">Healthcare animation</a> must work simultaneously",
       "note": "Owner request 2026-12-10 (case-studies branch): natural internal link to the healthcare explainer page"
+    },
+    {
+      "find": "What Is an Explainer Video? Types, Styles and Examples (2026 Guide)",
+      "replace": "What Is an Explainer Video? Types, Styles and Examples (2027 Guide)",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " By Magic Motion Studio Updated: August 2026 Read time: 22 min Category: Explainer Video Production What Is an Explainer Video? Types, Styles and Examples (2027 Guide) Quick Answer An explainer video is a short",
+      "replace": " By Magic Motion Studio Updated: August 2027 Read time: 22 min Category: Explainer Video Production What Is an Explainer Video? Types, Styles and Examples (2027 Guide) Quick Answer An explainer video is a short",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "What Is an Explainer Video? Types, Styles and Examples (2026 Guide)",
+      "replace": "What Is an Explainer Video? Types, Styles and Examples (2027 Guide)",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
     }
   ],
   "/how-much-does-an-explainer-video-really-cost-in-2026/": [
@@ -2894,6 +3516,94 @@
       "find": "and you will not be surprised by the number when it arrives.</p>",
       "replace": "and you will not be surprised by the number when it arrives. For our own figures, see our <a href=\"/explainer-video-pricing/\">fixed motion graphics and explainer video prices</a>.</p>",
       "note": "internal-links-dec17 (owner 2026-12-17): pricing link"
+    }
+  ],
+  "/best-anime-animation-studios-usa/": [
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " Studio Guide 2026 Best Anime AnimationStudios USA: The 2026 Guide The best anime animation studios in the USA serve the world's largest anime consumer market outside Japan, and demand for original anime production from US-based clients has never been higher. This guide covers the real anime animation studios",
+      "replace": " Studio Guide 2027 Best Anime AnimationStudios USA: The 2027 Guide The best anime animation studios in the USA serve the world's largest anime consumer market outside Japan, and demand for original anime production from US-based clients has never been higher. This guide covers the real anime animation studios",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "Best Anime Animation Studios USA: The 2026 Definitive Guide",
+      "replace": "Best Anime Animation Studios USA: The 2027 Definitive Guide",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    }
+  ],
+  "/explainer-videos-for-healthcare/": [
+    {
+      "find": "2026",
+      "replace": "2027",
+      "in": "h1",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": " By Magic Motion Studio Updated: August 2026 Read time: 19 min Category: Healthcare Animation Explainer Videos for Healthcare and Medical Devices: The Complete 2026 Guide Quick Answer Explainer videos for",
+      "replace": " By Magic Motion Studio Updated: August 2027 Read time: 19 min Category: Healthcare Animation Explainer Videos for Healthcare and Medical Devices: The Complete 2027 Guide Quick Answer Explainer videos for",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "Explainer Videos for Healthcare and Medical Devices: The Complete 2026 Guide",
+      "replace": "Explainer Videos for Healthcare and Medical Devices: The Complete 2027 Guide",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    }
+  ],
+  "/motion-graphics-for-social-media/": [
+    {
+      "find": "The 2026 guide to motion graphics for social media. Verified platform specs, safe zones, six core formats, sound-off design rules, and how to measure results.",
+      "replace": "The 2027 guide to motion graphics for social media. Verified platform specs, safe zones, six core formats, sound-off design rules, and how to measure results.",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    }
+  ],
+  "/2d-animation-for-marketing/": [
+    {
+      "find": "2D Animation for Marketing: Does It Still Work in 2026?",
+      "replace": "2D Animation for Marketing: Does It Still Work in 2027?",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "2D Animation for Marketing: Does It Still Work in 2026?",
+      "replace": "2D Animation for Marketing: Does It Still Work in 2027?",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    }
+  ],
+  "/explainer-videos-for-fintech-and-financial-services/": [
+    {
+      "find": " By Magic Motion Studio Updated: August 2026 Read time: 15 min Category: Explainer Video Production Explainer Videos for Fintech and Financial Services: The Complete Guide Quick Answer Explainer videos for fintech and financial services",
+      "replace": " By Magic Motion Studio Updated: August 2027 Read time: 15 min Category: Explainer Video Production Explainer Videos for Fintech and Financial Services: The Complete Guide Quick Answer Explainer videos for fintech and financial services",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    }
+  ],
+  "/explainer-videos-for-government-and-education/": [
+    {
+      "find": " By Magic Motion Studio Updated: August 2026 Read time: 15 min Category: Explainer Video Production Explainer Videos for Fintech and Financial Services: The Complete Guide Quick Answer Explainer videos for fintech and financial services",
+      "replace": " By Magic Motion Studio Updated: August 2027 Read time: 15 min Category: Explainer Video Production Explainer Videos for Fintech and Financial Services: The Complete Guide Quick Answer Explainer videos for fintech and financial services",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    }
+  ],
+  "/blogs/": [
+    {
+      "find": "How Long Should an Explainer Video Be? [2026 Guide]",
+      "replace": "How Long Should an Explainer Video Be? [2027 Guide]",
+      "in": "head",
+      "note": "Year freshness sweep 2026-12-19: blog index card for /how-long-should-an-explainer-video-be/, 2026 to 2027"
+    },
+    {
+      "find": "How Long Should an Explainer Video Be? [2026 Guide]",
+      "replace": "How Long Should an Explainer Video Be? [2027 Guide]",
+      "note": "Year freshness sweep 2026-12-19: blog index card for /how-long-should-an-explainer-video-be/, 2026 to 2027"
     }
   ]
 }
