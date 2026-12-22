@@ -180,9 +180,9 @@ export function ArticleAsideBlock({ a, dark, more }: { a: import("@/lib/liveSect
  * Several sub-sections under one heading, each an H3, its text and its own table (or a labelled note): two columns
  * from 1024px, in the site's table and card styles. Generic: any live section of repeated H3 + table blocks.
  */
-export function TableStackBlock({ t, dark }: { t: import("@/lib/liveSections").TableStack; dark?: boolean }) {
+export function TableStackBlock({ t, dark, cols }: { t: import("@/lib/liveSections").TableStack; dark?: boolean; cols?: 1 | 2 }) {
   return (
-    <div className="mt-10 grid gap-6 lg:grid-cols-2">
+    <div className={`mt-10 grid gap-6 ${cols === 1 ? "" : "lg:grid-cols-2"}`}>
       {t.items.map((it) => (
         <section key={it.h3} className={`flex min-w-0 flex-col rounded-[28px] border-2 p-6 lg:p-7 ${dark ? "border-white/20 bg-white/[0.04]" : "border-line-2 bg-white"}`}>
           <h3 className={`!text-[clamp(20px,2vw,24px)] !font-black !leading-[1.2] !tracking-[-0.015em] ${dark ? "text-white" : "text-ink"}`}>{it.h3}</h3>

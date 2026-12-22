@@ -62,8 +62,13 @@
     },
     {
       "find": "<h2>Animation Video Cost <span>at a Glance</span></h2><p>All prices below are for a 60-second video at professional studio quality. Figures sourced from 2026 industry benchmarks and production data.</p>",
-      "replace": "<h2>How much does an animated video cost?</h2><p>At Magic Motion Studio, a 60-second animated video starts at {{price.launch}} for custom 2D character animation and {{price.motionLaunch}} for motion graphics. Every extra 30 seconds adds $500 (pro-rated). We give a custom quote for 3D animation, anime-style projects, and videos over 3 minutes. All fixed plans include voiceover and source files.</p>",
+      "replace": "<h2>How much does an animated video cost?</h2><p>At Magic Motion Studio, a 60-second animated video starts at {{price.launch}} for custom 2D character animation and {{price.motionLaunch}} for motion graphics. Every extra 30 seconds adds $500 (pro-rated). We give a custom quote for 3D animation, anime-style projects, and videos over 3 minutes. All fixed plans include voiceover and source files.</p><div></div>",
       "note": "PR C (owner 2026-12-22): AI Overview direct answer right under intro with existing price table directly below"
+    },
+    {
+      "find": "<div><div>$<b>9,680</b></div><div>Median quote for a 60-sec animated explainer (2026 survey)</div></div><div><div><b>7</b> wks</div><div>Median production timeline for a professional video</div></div><div><div>$<b>2.5K</b></div><div>Entry-level professional studio starting rate</div></div><div><div>$<b>150K</b>+</div><div>Premium broadcast and global campaign ceiling</div></div>",
+      "replace": "<div><div>$<span>9,680</span></div><div>Median quote for a 60-sec animated explainer (2026 survey)</div></div><div><div><span>7</span> wks</div><div>Median production timeline for a professional video</div></div><div><div>$<span>2.5K</span></div><div>Entry-level professional studio starting rate</div></div><div><div>$<span>150K</span>+</div><div>Premium broadcast and global campaign ceiling</div></div>",
+      "note": "Hotfix (2026-12-23): use <span> instead of <b> in stat tiles so liveSections.stats parses them into the 4-column stat grid instead of unstyled vertical text"
     }
   ],
   "/anime-pilot-production-studio/": [
