@@ -6,8 +6,12 @@
   "breadcrumb": "Explainer Video Production",
   "hero": {
     "h1": {
-      "before": "Explainer video production built to",
-      "accent": "convert."
+      "before": "Animated explainer video production",
+      "accent": "company.",
+      "lines": [
+        2,
+        2
+      ]
     },
     "proof": [
       "1,000+ videos",
@@ -15,7 +19,7 @@
       "3–4 weeks",
       "4.9 from 100+ Google reviews"
     ],
-    "sub": "Animated explainers that make complex products click, and turn visitors into demos. From {{standard}}, delivered in 3–4 weeks.",
+    "sub": "Magic Motion Studio is a distributed explainer video production company with its main office in New York. Since 2016 we've made 1,000+ animated explainer videos that make complex products click, from {{standard}}.",
     "wall": [
       {
         "name": "Bitzer AG",
@@ -78,7 +82,8 @@
         "full": "/video/hyper-ep02-preview.mp4"
       }
     ],
-    "microcopy": "Instant estimate · Fixed quote in 24h · Full rights to your video"
+    "microcopy": "Instant estimate · Fixed quote in 24h · Full rights to your video",
+    "grow": true
   },
   "inShort": "Magic Motion Studio makes custom animated explainer videos for startups, SaaS companies and enterprise brands. The Animate Only plan is {{standard}} for a 60-second video from your approved script, with storyboard, design, animation, voiceover, sound design, 3 revision rounds per stage and full source files. Growth is {{pro}} with the script written for you and adds 15-second and 30-second cutdowns and square and vertical versions. Premium is {{premium}} for delivery in about 2 weeks. Full source files are included on every plan, and delivery takes about 3 to 4 weeks from kickoff.",
   "featured": {
@@ -629,7 +634,8 @@
         "One team from script to final cut"
       ],
       "subhead": "Published price, fixed timeline, one team."
-    }
+    },
+    "table": true
   },
   "band": {
     "text": "Fixed price from {{standard}}.",
@@ -638,10 +644,10 @@
   "trust": {
     "label": "Explainer videos for startups, SaaS and product teams across the US & Australia",
     "heading": {
-      "before": "Every frame made to earn",
-      "accent": "attention."
+      "before": "How to choose an explainer video production",
+      "accent": "company"
     },
-    "summary": "Custom animated explainer videos from {{standard}} with your script, or {{pro}} with ours, delivered in about 3–4 weeks with voiceover, animation and sound included.",
+    "summary": "Look for four things: published prices, a fixed timeline, your approval at each stage, and owning the source files. We give you all four. Custom animated explainer videos from {{standard}} with your script, or {{pro}} with ours, delivered in about 3–4 weeks with voiceover, animation and sound included.",
     "stats": [
       {
         "value": "4.9",
@@ -662,5 +668,8 @@
         "label": "weeks, brief to final"
       }
     ]
+  },
+  "labels": {
+    "eyebrow": "Explainer Video Studio"
   }
 }

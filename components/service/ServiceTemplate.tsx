@@ -157,7 +157,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema(doc, d))} />
 
       {/* 1. Hero: Living Wall homepage style (owner-approved 2026-12-09). LCP is the H1 text; wall images load after window load. */}
-      <section className="relative isolate -mt-[84px] flex h-[100svh] min-h-[820px] items-center justify-center overflow-hidden bg-black pb-12 pt-[124px] text-white">
+      <section className={`relative isolate -mt-[84px] flex ${d.hero.grow ? "min-h-[max(100svh,820px)]" : "h-[100svh] min-h-[820px]"} items-center justify-center overflow-hidden bg-black pb-12 pt-[124px] text-white`}>
         <LivingWall columns={HOME_COLUMNS} />
         <div
           aria-hidden
@@ -174,16 +174,46 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
           <h1
             className="max-w-[1060px] text-white [text-wrap:balance] lg:[text-shadow:0_2px_22px_rgb(13_13_30/0.45)]"
             style={{
-              fontSize: "clamp(46px, min(calc(26px + 5.8vw), calc(14.5vh - 32px)), 96px)",
+              // Fixed lines: shrink on narrow phones just enough that each set line fits (owner 2026-12-22, explainer page).
+              fontSize: d.hero.h1.lines
+                ? "clamp(34px, calc((100vw - 32px) * 0.112), clamp(46px, min(calc(26px + 5.8vw), calc(14.5vh - 32px)), 96px))"
+                : "clamp(46px, min(calc(26px + 5.8vw), calc(14.5vh - 32px)), 96px)",
               lineHeight: 1.08,
               WebkitTextStroke: "1px rgb(13 13 30 / 0.55)",
               paintOrder: "stroke fill",
             }}
           >
-            <span className="font-serif text-pink" style={{ lineHeight: "inherit" }}>
-              {d.hero.h1.before.split(" ")[0]}
-            </span>{" "}
-            {d.hero.h1.before.split(" ").slice(1).join(" ")}{" "}
+            {d.hero.h1.lines ? (
+              // Owner 2026-12-22: the same fixed lines at every width, one display:block span each; the accent gets its own
+              // line. Each span ends in a space so the H1 text reads as one plain sentence.
+              (() => {
+                const words = d.hero.h1.before.split(" ");
+                let at = 0;
+                return d.hero.h1.lines.map((n, li) => {
+                  const line = words.slice(at, at + n);
+                  const first = at === 0;
+                  at += n;
+                  return (
+                    <span key={li} className="block">
+                      {first ? (
+                        <>
+                          <span className="font-serif text-pink" style={{ lineHeight: "inherit" }}>{line[0]}</span> {line.slice(1).join(" ")}{" "}
+                        </>
+                      ) : (
+                        <>{line.join(" ")} </>
+                      )}
+                    </span>
+                  );
+                });
+              })()
+            ) : (
+              <>
+                <span className="font-serif text-pink" style={{ lineHeight: "inherit" }}>
+                  {d.hero.h1.before.split(" ")[0]}
+                </span>{" "}
+                {d.hero.h1.before.split(" ").slice(1).join(" ")}{" "}
+              </>
+            )}
             <span className="relative inline-block whitespace-nowrap font-serif text-[#60a5f5]" style={{ lineHeight: "inherit" }}>
               {d.hero.h1.accent}
               <svg

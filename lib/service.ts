@@ -23,7 +23,7 @@ export type ServiceData = {
   pricingCategory: string;
   preselect: string;
   breadcrumb: string;
-  hero: { eyebrow?: string; h1: Accent; sub: string; subHtml?: string; proof: string[]; video?: HeroVideoData; microcopy: string; wall: WallTile[] };
+  hero: { eyebrow?: string; /** Hero grows past one screen when its copy needs it (explainer page, owner 2026-12-22). */ grow?: boolean; h1: Accent & { /** Words per fixed line (display:block spans); the accent then takes its own line. */ lines?: number[] }; sub: string; subHtml?: string; proof: string[]; video?: HeroVideoData; microcopy: string; wall: WallTile[] };
   inShort: string;
   trust: { label: string; heading: Accent; summary: string; stats: { value: string; label: string; count?: boolean }[] };
   featured: { work?: string; label: string; headline: string; story: string; facts: { value: string; label: string }[]; video: HeroVideoData; more: { label: string; href: string } };
@@ -48,7 +48,7 @@ export type ServiceData = {
   process: { h2: Accent; sub: string; steps: (ProcessStep & { scene: number })[] };
   reviews: { h2: Accent; videos: { youtube: string; title: string }[] };
   band: { text: string; cta: string };
-  compare: { eyebrow: string; h2: Accent; before: { title: string; subhead: string; items: string[] }; after: { title: string; subhead: string; items: string[] } };
+  compare: { eyebrow: string; h2: Accent; table?: boolean; before: { title: string; subhead: string; items: string[] }; after: { title: string; subhead: string; items: string[] } };
   faq: { eyebrow: string; h2: Accent; introHtml: string; top: number[]; items: { q: string; a: string }[] };
   articles: string[];
   book: { eyebrow: string; h2: Accent; sub: string; stats: string[] };
