@@ -1,0 +1,522 @@
+{
+  "_note": "B2B explainer video service page (new, 2026-12-22, PR C). Uses master ServiceTemplate; prices and revisions come dynamically from content/pricing.json.",
+  "path": "/b2b-explainer-video/",
+  "pricingCategory": "explainer",
+  "preselect": "Explainer",
+  "breadcrumb": "B2B Explainer Videos",
+  "hero": {
+    "h1": {
+      "before": "B2B explainer videos that shorten your",
+      "accent": "sales cycle."
+    },
+    "proof": [
+      "1,000+ videos",
+      "From {{standard}} 2D / $3,000 motion",
+      "3 to 4 weeks",
+      "4.9 from 100+ Google reviews"
+    ],
+    "sub": "Custom animated B2B explainer videos for B2B SaaS, fintech, corporate, and healthcare teams. Fixed plans start at {{standard}} for character 2D ($500 less for motion graphics), with SRT/VTT captions and editable source files on every plan.",
+    "wall": [
+      {
+        "name": "LLC Booster",
+        "poster": "/wall/stills/llc-dashboard.webp",
+        "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+      },
+      {
+        "name": "Bitzer AG",
+        "poster": "/wall/bitzer-720.webp",
+        "youtube": "tHPLhVwOXhg"
+      },
+      {
+        "name": "LLC Booster",
+        "poster": "/wall/stills/llc-dashboard-2.webp",
+        "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+      },
+      {
+        "name": "INCO Academy",
+        "poster": "/wall/stills/inco-presenter.webp",
+        "youtube": "qxxNJQgj1L8"
+      },
+      {
+        "name": "Bitzer AG",
+        "poster": "/wall/stills/bitzer-house.webp",
+        "youtube": "tHPLhVwOXhg"
+      },
+      {
+        "name": "Bee-Bot",
+        "poster": "/wall/stills/beebot-backpack.webp",
+        "youtube": "xNGYuMAsJ7k"
+      },
+      {
+        "name": "LLC Booster",
+        "poster": "/wall/stills/llc-dashboard.webp",
+        "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+      },
+      {
+        "name": "Bitzer AG",
+        "poster": "/wall/bitzer-720.webp",
+        "youtube": "tHPLhVwOXhg"
+      },
+      {
+        "name": "INCO Academy",
+        "poster": "/wall/stills/inco-presenter.webp",
+        "youtube": "qxxNJQgj1L8"
+      },
+      {
+        "name": "LLC Booster",
+        "poster": "/wall/stills/llc-dashboard-2.webp",
+        "full": "/work/llc-booster/llc-booster-saas-launch.mp4"
+      },
+      {
+        "name": "Bitzer AG",
+        "poster": "/wall/stills/bitzer-house.webp",
+        "youtube": "tHPLhVwOXhg"
+      },
+      {
+        "name": "Bee-Bot",
+        "poster": "/wall/stills/beebot-island.webp",
+        "youtube": "xNGYuMAsJ7k"
+      }
+    ],
+    "microcopy": "Fixed-price scope within 1 business day · SRT/VTT captions + editable source files on every plan",
+    "grow": true
+  },
+  "inShort": "Magic Motion Studio is a distributed B2B explainer video studio with its main office in New York. We make custom animated B2B explainer videos for SaaS, fintech, corporate, and healthcare teams. Character 2D plans are {{standard}} (Animate Only), {{pro}} (Growth), and {{premium}} (Premium) for 60 seconds; motion graphics cost $500 less ($3,000, $3,500, and $5,000). Every plan includes voiceover, custom design, 3 to 5 revision rounds per stage, SRT/VTT captions, editable source files, full rights, and HD + 4K masters.",
+  "featured": {
+    "label": "B2B SaaS & Enterprise",
+    "headline": "Complex B2B products made clear in 60 seconds.",
+    "story": "From a 10-feature B2B SaaS platform explainer and a 104-second cybersecurity video for government buyers to MockFlow IdeaBoard's 29-second product demo, we turn complex decks into clear animated stories.",
+    "facts": [
+      {
+        "value": "3–4 wks",
+        "label": "standard delivery"
+      },
+      {
+        "value": "1,000+",
+        "label": "videos delivered"
+      }
+    ],
+    "video": {
+      "name": "Magic Motion Studio B2B explainer showcase",
+      "label": "Magic Motion Studio B2B animated explainer showcase",
+      "description": "Custom B2B animated explainer video showcase by Magic Motion Studio, built to simplify complex SaaS, fintech, corporate, and healthcare products.",
+      "base": "/work/llc-booster/llc-booster-saas-launch",
+      "width": 1280,
+      "height": 720,
+      "duration": "PT36S",
+      "uploadDate": "2026-11-09"
+    },
+    "more": {
+      "label": "See full B2B portfolio",
+      "href": "/animation-portfolio/"
+    }
+  },
+  "work": {
+    "eyebrow": "Selected B2B work",
+    "h2": {
+      "before": "B2B explainer videos we have",
+      "accent": "produced."
+    },
+    "intro": "Real B2B SaaS, cybersecurity, product demo, and clinical healthcare explainers animated in-house. Press play on any project.",
+    "items": [
+      {
+        "work": "saas-platform-explainer",
+        "chip": "B2B SaaS platform",
+        "industry": "saas",
+        "row": {
+          "headline": "Ten business software modules explained cleanly in 75 seconds.",
+          "story": "Flat motion graphics and clear UI panels showing how one B2B workspace handles leads, contracts, projects, invoicing, and HR without overwhelming the buyer."
+        }
+      },
+      {
+        "work": "cybersecurity-explainer",
+        "chip": "B2G cybersecurity",
+        "industry": "saas",
+        "row": {
+          "headline": "Encryption you cannot see, made visible in 104 seconds.",
+          "story": "A security vendor's Google Workspace add-on for government teams: who can open a shared document, where the keys live, and how fast it deploys."
+        }
+      },
+      {
+        "work": "ideaboard-product-demo",
+        "chip": "B2B product demo",
+        "industry": "saas",
+        "row": {
+          "headline": "A complex AI whiteboard workflow shown in 29 seconds.",
+          "story": "Clean animated UI walkthrough for MockFlow IdeaBoard showing one prompt turn into documents, mind maps, and sprint boards."
+        }
+      },
+      {
+        "work": "cataract-patient-education",
+        "chip": "Healthcare & clinics",
+        "industry": "healthcare",
+        "row": {
+          "headline": "One patient's cataract journey, in three short films.",
+          "story": "A 2.5D animated three-part guide (about 8 minutes total) for Swiss eye clinic Augenzentrum Frauenfeld covering diagnosis, surgery day, recovery, and lens choice."
+        }
+      }
+    ],
+    "more": {
+      "label": "See the full portfolio",
+      "href": "/animation-portfolio/"
+    },
+    "filters": [],
+    "industryLinks": {
+      "label": "Explore related B2B services:",
+      "links": [
+        {
+          "label": "SaaS explainer videos",
+          "href": "/saas-explainer-video/"
+        },
+        {
+          "label": "Fintech explainer videos",
+          "href": "/fintech-explainer-video/"
+        },
+        {
+          "label": "Corporate explainer videos",
+          "href": "/corporate-explainer-video/"
+        },
+        {
+          "label": "Explainer video production",
+          "href": "/explainer-video-production/"
+        },
+        {
+          "label": "Published pricing",
+          "href": "/explainer-video-pricing/"
+        }
+      ]
+    }
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "h2": {
+      "before": "B2B explainer video pricing,",
+      "accent": "published."
+    },
+    "intro": "Every standard plan is published upfront. Character 2D plans are {{standard}} (Animate Only), {{pro}} (Growth), and {{premium}} (Premium) for 60 seconds; motion graphics without characters cost $500 less ($3,000, $3,500, and $5,000). Extra length adds $500 per 30 seconds (first 10 seconds free).",
+    "points": [
+      "Fixed-price scope sent within one business day",
+      "Motion graphics without characters: $500 less ($3,000, $3,500, or $5,000)",
+      "SRT/VTT captions and editable source files included on every plan",
+      "Save 10% when paying upfront, or 10% off 3 or more videos"
+    ],
+    "planTitles": {
+      "Animate Only": "Animate Only B2B plan",
+      "Growth": "Growth B2B plan"
+    },
+    "more": {
+      "label": "See the full pricing breakdown",
+      "href": "/explainer-video-pricing/"
+    },
+    "short": "Character 2D from {{standard}} (Animate Only), {{pro}} (Growth), or {{premium}} (Premium) for 60s; motion graphics $500 less."
+  },
+  "types": {
+    "eyebrow": "Who it is for",
+    "h2": {
+      "before": "Built for complex B2B teams that sell to",
+      "accent": "buying committees."
+    },
+    "intro": "B2B deals involve founders, technical evaluators, compliance reviewers, and executives. We build clear animated stories for four core B2B sectors across our explainer video production studio.",
+    "items": [
+      {
+        "title": "B2B SaaS and software",
+        "body": "Homepage explainers, simplified UI product demos, and onboarding videos that show how your platform works in 60 seconds without messy screen recordings.",
+        "tag": "B2B SaaS",
+        "href": "/saas-explainer-video/",
+        "cta": "See SaaS explainer videos"
+      },
+      {
+        "title": "Fintech and financial platforms",
+        "body": "Clear animated stories for payments, lending, banking, and B2B finance platforms, with compliance sign-off built into the script and storyboard stages.",
+        "tag": "Fintech",
+        "href": "/fintech-explainer-video/",
+        "cta": "See fintech explainer videos"
+      },
+      {
+        "title": "Corporate and enterprise teams",
+        "body": "Sales enablement explainers, partner pitches, internal rollouts, and enterprise product stories that keep global teams and buyers aligned.",
+        "tag": "Corporate",
+        "href": "/corporate-explainer-video/",
+        "cta": "See corporate explainer videos"
+      },
+      {
+        "title": "Healthcare and medtech B2B",
+        "body": "Accurate 2D animation for health tech platforms, medical devices, and clinical workflows, structured for calm medical and legal review before animation begins.",
+        "tag": "Healthcare",
+        "href": "/healthcare-explainer-video/",
+        "cta": "See healthcare explainer videos"
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Why B2B teams use animation",
+    "h2": {
+      "before": "Explain the value before the first",
+      "accent": "discovery call."
+    },
+    "paragraphs": [
+      "Long B2B sales cycles slow down when champions cannot explain your product internally to finance, IT, or leadership. A clear 60 to 90 second animated explainer gives your champion one link they can forward to the entire buying committee.",
+      "Because every Magic Motion Studio plan includes organized editable source files, your marketing team can swap an updated dashboard screen, pricing tier, or product name later without commissioning a brand-new video."
+    ],
+    "benefits": [
+      {
+        "title": "One video across sales and marketing",
+        "body": "Use the 16:9 master on your homepage and demo booking page, embed it in outbound follow-ups, and run the 1:1 and 9:16 Growth cutdowns on LinkedIn."
+      },
+      {
+        "title": "Stakeholder sign-off at every step",
+        "body": "Product, legal, and sales leaders approve the script and illustrated storyboard before animation starts, with 3 to 5 revision rounds per stage."
+      },
+      {
+        "title": "Editable source files on every plan",
+        "body": "You receive full commercial rights, HD + 4K masters, SRT/VTT captions, and editable source files on final payment so your video stays current as your product ships."
+      }
+    ],
+    "numbers": {
+      "eyebrow": "What is included",
+      "h2": {
+        "before": "Everything in a B2B explainer video",
+        "accent": "production."
+      },
+      "intro": "One in-house team handles strategy, script, storyboard, voiceover, custom animation, and final delivery.",
+      "stats": [],
+      "outperforms": {
+        "h3": "Clear scope and pricing before kickoff",
+        "paragraphs": [
+          "We publish every fixed tier online and send a clear fixed-price scope within one business day so procurement and marketing can approve the budget fast.",
+          "Need a video over 3 minutes, 3D animation, or a multi-video B2B series? We send a fixed custom quote upfront, and orders of 3 or more standard videos get 10% off."
+        ]
+      },
+      "does": {
+        "h3": "Included on every plan",
+        "items": [
+          {
+            "title": "Script and storyboard approval",
+            "body": "Your team signs off on the messaging and visual frames before animation starts. Growth and Premium include our fresh script promise."
+          },
+          {
+            "title": "Custom 2D art or clean motion graphics",
+            "body": "Choose custom 2D character animation from {{standard}} or character-free UI motion graphics from $3,000 ($500 less per plan)."
+          },
+          {
+            "title": "Voiceover, music, and sound design",
+            "body": "Professional human voiceover matched to your B2B brand tone, plus licensed music and crisp sound design."
+          },
+          {
+            "title": "Clear revision rounds per stage",
+            "body": "{{revisions}}, keeping feedback organized across product marketing, sales, and compliance reviewers."
+          },
+          {
+            "title": "Captions, 4K masters, and source files",
+            "body": "SRT/VTT caption files, HD + 4K masters, editable source files, and full commercial rights are included on every plan."
+          }
+        ]
+      }
+    },
+    "visible": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "process": {
+    "h2": {
+      "before": "From sales brief to final video in 3 to",
+      "accent": "4 weeks."
+    },
+    "sub": "Five clear stages. Your team signs off on each milestone before we move to the next.",
+    "steps": [
+      {
+        "n": "01",
+        "week": "WK 1",
+        "scene": 0,
+        "title": "Sales kickoff",
+        "fullTitle": "B2B Kickoff & Messaging Brief",
+        "line": "We learn your buyers, top objections, and key product workflow.",
+        "caption": "We review your target buyer personas, sales deck, product screens, and conversion goal before writing a single word.",
+        "image": "/process/01-strategy-call.webp",
+        "alt": "Video call window, two speech bubbles and a bullseye target"
+      },
+      {
+        "n": "02",
+        "week": "WK 1",
+        "scene": 0,
+        "title": "Script & approval",
+        "fullTitle": "Script Writing & Stakeholder Sign-Off",
+        "line": "Plain-language B2B script approved by marketing, sales, and compliance.",
+        "caption": "We write a tight 60 to 90 second script focused on buyer outcomes and route it for team and compliance sign-off.",
+        "image": "/process/02-script-writing.webp",
+        "alt": "Script page with highlighted lines and a pen"
+      },
+      {
+        "n": "03",
+        "week": "WK 2",
+        "scene": 1,
+        "title": "Style & storyboard",
+        "fullTitle": "Visual Style Frames & Storyboard",
+        "line": "Brand colors, UI layouts, and every scene approved as static frames.",
+        "caption": "Every screen, icon, character, and diagram is illustrated in a static storyboard so your team verifies accuracy before animation starts.",
+        "image": "/process/03-storyboard-design.webp",
+        "alt": "Storyboard grid of six sketched frames, one coloured in"
+      },
+      {
+        "n": "04",
+        "week": "WK 2–3",
+        "scene": 2,
+        "title": "Voice & animation",
+        "fullTitle": "Voiceover, Custom Animation & Sound",
+        "line": "Human narration, smooth 2D motion, music, and sound design.",
+        "caption": "We record your chosen voice actor, animate every approved frame in-house, and mix licensed music and clean sound effects.",
+        "image": "/process/04-animation-sound.webp",
+        "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+      },
+      {
+        "n": "05",
+        "week": "WK 3–4",
+        "scene": 3,
+        "title": "Final delivery",
+        "fullTitle": "Revisions, Captions & Source Files",
+        "line": "HD + 4K masters, SRT/VTT captions, ad cuts, and editable files.",
+        "caption": "After final revisions, we deliver HD and 4K MP4 masters, SRT/VTT captions, social cuts on Growth and Premium, and full editable source files.",
+        "image": "/process/05-final-delivery.webp",
+        "alt": "Video file flying out of a folder, format tags and a check badge"
+      }
+    ]
+  },
+  "reviews": {
+    "h2": {
+      "before": "What B2B clients say after we",
+      "accent": "deliver."
+    },
+    "videos": [],
+    "_videosNote": "Add { youtube, title } entries to show real video testimonials; the slot stays hidden while empty."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "h2": {
+      "before": "Questions about B2B explainer",
+      "accent": "videos."
+    },
+    "introHtml": "Have a specific B2B brief? We reply with a fixed-price scope within one business day.",
+    "top": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "items": [
+      {
+        "q": "How much does a B2B explainer video cost?",
+        "a": "At Magic Motion Studio, a 60-second B2B explainer video costs {{standard}} (Animate Only), {{pro}} (Growth), or {{premium}} (Premium) in custom character 2D animation. Character-free motion graphics cost $500 less ($3,000, $3,500, or $5,000). Extra length adds $500 per 30 seconds, with the first 10 extra seconds free."
+      },
+      {
+        "q": "How long does it take to produce a B2B explainer video?",
+        "a": "Standard production takes about 3 weeks on Animate Only (when you bring an approved script) and about 3 to 4 weeks on Growth (full service). Our Premium plan delivers in about 2 weeks, confirmed against our schedule before payment."
+      },
+      {
+        "q": "Should our B2B team choose motion graphics or character 2D animation?",
+        "a": "Choose character-free motion graphics ($500 less per plan) for B2B SaaS UI walkthroughs, cybersecurity workflows, and data stories. Choose custom 2D character animation when you want to show human buyers, workplace pain points, or patient and customer journeys."
+      },
+      {
+        "q": "How do you handle technical, legal, and compliance reviews?",
+        "a": "We lock technical and compliance accuracy before animation begins by getting sign-off on both the script and the static storyboard. Every plan includes clear revision rounds per stage (3 on Animate Only, 4 on Growth, and 5 on Premium)."
+      },
+      {
+        "q": "Are editable source files and captions included?",
+        "a": "Yes. Every Magic Motion Studio plan includes organized editable source files, SRT/VTT caption files, HD and 4K masters, and full commercial rights on final payment, so your team can update the video as your product evolves."
+      }
+    ]
+  },
+  "articles": [
+    "/how-to-explain-a-complex-saas-product/",
+    "/how-much-does-an-explainer-video-really-cost-in-2026/",
+    "/explainer-video-production-companies/"
+  ],
+  "book": {
+    "eyebrow": "Fixed-price scope within one business day.",
+    "h2": {
+      "before": "Ready to scope your B2B explainer",
+      "accent": "video?"
+    },
+    "sub": "Share your website, product deck, or target launch date and we will reply within one business day with a clear fixed-price scope and timeline.",
+    "stats": [
+      "1,000+ videos",
+      "4.9 from 100+ Google reviews",
+      "3 to 4 weeks",
+      "Fixed pricing"
+    ]
+  },
+  "compare": {
+    "eyebrow": "Why B2B marketing teams switch",
+    "h2": {
+      "before": "What changes when B2B teams",
+      "accent": "work with us."
+    },
+    "before": {
+      "title": "Typical B2B agency",
+      "items": [
+        "Pricing hidden behind multiple sales calls",
+        "No fixed timeline confirmed upfront",
+        "Technical concepts lost in generic agency copy",
+        "Captions and social cutdowns billed as extras",
+        "Editable source files withheld or sold separately",
+        "Unclear revision limits during stakeholder reviews",
+        "Multiple handoffs between script and animation vendors"
+      ],
+      "subhead": "Slow, vague, and hard to update:"
+    },
+    "after": {
+      "title": "The Magic Motion way",
+      "items": [
+        "Fixed plans published upfront ({{standard}}+ 2D / $3,000+ motion)",
+        "Clear 2 to 4 week delivery by plan",
+        "B2B scripts built around real buyer workflows",
+        "SRT/VTT captions included on every plan",
+        "Editable source files and full rights on final payment",
+        "3 to 5 revision rounds per stage, clearly defined",
+        "One in-house team from strategy call to 4K master"
+      ],
+      "subhead": "Published price, fast sign-offs, update-proof files."
+    }
+  },
+  "band": {
+    "text": "B2B explainer videos from {{standard}} (2D) or $3,000 (motion graphics).",
+    "cta": "Get my estimate in 60 seconds"
+  },
+  "trust": {
+    "label": "B2B explainer video production for US teams",
+    "heading": {
+      "before": "Complex B2B products made clear in",
+      "accent": "60 seconds."
+    },
+    "summary": "Custom B2B explainer videos from {{standard}} (2D character) or $3,000 (motion graphics), delivered in 3 to 4 weeks with SRT/VTT captions and editable source files on every plan.",
+    "stats": [
+      {
+        "value": "4.9",
+        "label": "from 100+ Google reviews"
+      },
+      {
+        "value": "1,000+",
+        "label": "videos delivered",
+        "count": true
+      },
+      {
+        "value": "3–4",
+        "label": "weeks, brief to final"
+      },
+      {
+        "value": "10%",
+        "label": "off 3+ videos"
+      }
+    ]
+  },
+  "labels": {
+    "eyebrow": "B2B Explainer Video Production Company",
+    "priceLine": "B2B explainers",
+    "schemaName": "B2B Explainer Video Production",
+    "serviceType": "B2B explainer video production",
+    "styles": "B2B explainer sectors"
+  }
+}

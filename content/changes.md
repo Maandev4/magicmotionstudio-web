@@ -2,6 +2,16 @@
 
 Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly Standard, tier `starter`) and **Growth** (formerly Pro, tier `pro`); quoted "Before" copy keeps the old names verbatim. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
+## PR A: Title & Description CTR Rewrites on 5 High-Impression Posts · 2026-12-22 · DRAFT (owner reviewing) · BRANCH ctr-rewrites-5-posts
+
+| Page | New Title (<=60ch) | New Meta Description (140-160ch) | H2 / Notes |
+|---|---|---|---|
+| `/how-much-does-anime-animation-cost/` | `How Much Does It Cost to Make Anime? 2027 Price Table` (53ch) | `Estimated anime prices: motion manga PVs $800 to $3,500, trailers $2,500 to $12,000. Compare studio vs freelancer costs in our per-project table.` (145ch) | Added H2 `Anime cost per episode and motion comic cost` with owner-approved paragraph ($160K-$320K TV episode, $500K+ streaming, $800-$3,500 motion manga PV); removed "Not our explainer pricing." |
+| `/what-software-do-anime-studios-use/` | `What Software Do Anime Studios Use? MAPPA's Tools + More` (56ch) | `See the software anime studios like MAPPA and Ufotable use, from Clip Studio Paint and TVPaint to RETAS, Toon Boom Harmony, and Autodesk Maya.` (142ch) | Added 37-word H2 `What software does MAPPA use?` near top sourced strictly from https://www.mappa.co.jp/recruit/ (logged in `content/claims-sources.md`); removed unsourced MAPPA and Ufotable names from the Autodesk Maya entry. |
+| `/what-is-anime-animation/` | `What Is Anime Animation? How It's Made, Step by Step` (52ch) | `Anime is hand-drawn and digital animation from Japan. Learn how studios make it step by step and how anime differs from Western cartoons today.` (143ch) | Plain 5th-grade English, zero new numbers. |
+| `/how-long-does-anime-animation-take/` | `How Long Does It Take to Make an Anime Episode? (2027)` (54ch) | `A 24-minute TV anime episode takes an estimated 6 to 12 months at a Japanese studio. See estimated times for motion manga PVs, trailers, and VTuber debuts.` (155ch) | Skipped extra H2 because the page already includes the 6 to 12 month 24-minute TV episode timeline in the Quick Answer, table, and FAQ. |
+| `/animation-video-cost/` | `Animated Video Cost 2027: From $3,500, Price by Style` (53ch) | `Compare 2027 animated video costs in one guide: 2D from $3,500, motion graphics from $3,000, plus whiteboard and 3D prices by length and style.` (143ch) | Dynamic `{{price.launch}}` and `{{price.motionLaunch}}` tokens from `content/pricing.json`. |
+
 ## Shared Blog Template & Index Redesign · 2026-12-16 · DRAFT (owner reviewing) · BRANCH blog-redesign
 
 | Field | Detail |
@@ -2034,3 +2044,12 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - **Links to /startup-explainer-video/**: /saas-explainer-video/, /how-to-explain-a-complex-saas-product/, /saas-onboarding-vs-explainer-video/, /best-saas-explainer-videos/, /saas-explainer-video-cost/, /product-demo-video-brief/.
 - **Links to /explainer-video-pricing/**: /how-much-do-motion-graphics-cost/ (the only non-anime cost post without one in its copy). Anime/VTuber cost posts left alone (custom-quote rule).
 - **sameAs**: Organization adds Clutch and Substack (`site.profiles`, schema only, not in the footer). ProvenExpert, Trustpilot, Pinterest and G2 held: no profile URL in the repo.
+
+## 2026-12-22: AI Overview answers + new B2B explainer service page (owner, branch ai-overview-and-b2b, PR C)
+- **/2d-animation-cost/**: added H2 "How much does 2D animation cost per minute?" near the top with a 52-word direct answer and 3-column style/price/deliverables table using only existing page figures.
+- **/animation-video-cost/**: moved the existing price table section directly below the hero and added H2 "How much does an animated video cost?" with a 51-word direct answer (2D from `{{price.launch}}`, motion from `{{price.motionLaunch}}`, +$500/30s, custom quote for 3D/anime/over 3 min). Parity approval added for renamed H2 `Animation Video Cost at a Glance`.
+- **/how-much-does-an-explainer-video-really-cost-in-2026/**: added H2 "How much does an explainer video cost per minute?" with a 51-word direct answer and short cost-per-minute table using existing page figures (title and H1 already contained "Explainer Video Cost Per Minute").
+- **/explainer-video-production-companies/**: title "9 Explainer Video Production Companies in the US (2027)" -> "Best Explainer Video Production Companies in the US (2027)"; H2 renamed to "Compare the 9 best explainer video companies in the US (2027)".
+- **/explainer-video-production/**: added "explainer video creation service", "animated explainer video", and a link to `/b2b-explainer-video/` naturally inside `faq.items[1].a` (FAQPage schema synced; hero, H1, title, "How to choose" and design-lock untouched).
+- **New page `/b2b-explainer-video/`**: created using `ServiceTemplate` (`Title: B2B Explainer Videos | From $3,500`, `H1: B2B explainer videos that shorten your sales cycle.`), added to sitemap and `lib/linkClusters.ts`, linked to `/saas-explainer-video/`, `/fintech-explainer-video/`, `/corporate-explainer-video/`, `/healthcare-explainer-video/`, `/explainer-video-production/`, and `/explainer-video-pricing/`. Added one incoming link each from `/saas-explainer-video/`, `/fintech-explainer-video/`, `/corporate-explainer-video/`, and `/explainer-video-production/`.
+

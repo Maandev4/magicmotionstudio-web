@@ -2349,6 +2349,41 @@
    "reason": "H2 'Every frame made to earn attention.' renamed to 'How to choose an explainer video production company' with 4 buying criteria. Owner-approved copy change.",
    "source": "owner brief 2026-12-22 (explainer video production company, batch 1)",
    "match": "^h2: Every frame made to earn attention"
+  },
+  {
+   "check": "title",
+   "path": "/how-long-does-anime-animation-take/",
+   "reason": "PR A CTR title rewrite targeting anime episode timeline query (54ch)",
+   "source": "owner 2026-12-22 (PR A)",
+   "match": "How Long Does It Take to Make an Anime Episode\\? \\(2027\\)"
+  },
+  {
+   "check": "description",
+   "path": "/how-long-does-anime-animation-take/",
+   "reason": "PR A CTR description rewrite leading with 24-minute TV anime episode estimate (155ch)",
+   "source": "owner 2026-12-22 (PR A)",
+   "match": "A 24-minute TV anime episode takes an estimated 6 to 12 months"
+  },
+  {
+   "check": "title",
+   "path": "/what-software-do-anime-studios-use/",
+   "reason": "PR A CTR title rewrite highlighting MAPPA tools (56ch)",
+   "source": "owner 2026-12-22 (PR A)",
+   "match": "What Software Do Anime Studios Use\\? MAPPA's Tools \\+ More"
+  },
+  {
+   "check": "description",
+   "path": "/what-software-do-anime-studios-use/",
+   "reason": "PR A CTR description rewrite mentioning MAPPA and Ufotable pipeline tools (142ch)",
+   "source": "owner 2026-12-22 (PR A)",
+   "match": "See the software anime studios like MAPPA and Ufotable use"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/animation-video-cost/",
+   "reason": "PR C: H2 Animation Video Cost at a Glance renamed to How much does an animated video cost? with direct AI Overview answer right above the existing price table",
+   "source": "owner 2026-12-22 (PR C)",
+   "match": "^h2: Animation Video Cost at a Glance"
   }
  ]
 }

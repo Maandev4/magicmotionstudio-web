@@ -13,15 +13,15 @@
     },
     {
       "find": "Animation Video Cost in 2026: Complete Pricing Guide",
-      "replace": "Animation Video Cost 2027: 2D, 3D, Motion & Whiteboard",
+      "replace": "Animated Video Cost 2027: From {{price.launch}}, Price by Style",
       "in": "head",
-      "note": "seo-ctr-dec17 (owner 2026-12-17): 'Per Minute' moved to the cost-per-minute post; title now owns multi-style comparison (54ch). US GSC SEO pass 2026-12-09: added $2,500 CTR price anchor to 13,864-impression Page 1 title (52ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
+      "note": "PR A (owner 2026-12-22): CTR title rewrite (53ch)"
     },
     {
       "find": "How much does animation video cost? From $2,500 motion graphics to $50,000+ custom 2D animation. Full 2026 pricing by style, length, and studio type.",
-      "replace": "What does an animated video cost? From {{price.motionLaunch}} for motion graphics or {{price.launch}} for 2D characters. Compare real prices by style, length and studio.",
+      "replace": "Compare 2027 animated video costs in one guide: 2D from {{price.launch}}, motion graphics from {{price.motionLaunch}}, plus whiteboard and 3D prices by length and style.",
       "in": "head",
-      "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
+      "note": "PR A (owner 2026-12-22): CTR description rewrite with 2D, motion graphics, whiteboard, 3D by length (143ch)"
     },
     {
       "find": "How much does animation video cost? From $2,500 motion graphics",
@@ -59,6 +59,11 @@
       "find": "Animation Video Cost in 2026: Complete Pricing Guide",
       "replace": "Animation Video Cost in 2027: Complete Pricing Guide",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "<h2>Animation Video Cost <span>at a Glance</span></h2><p>All prices below are for a 60-second video at professional studio quality. Figures sourced from 2026 industry benchmarks and production data.</p>",
+      "replace": "<h2>How much does an animated video cost?</h2><p>At Magic Motion Studio, a 60-second animated video starts at {{price.launch}} for custom 2D character animation and {{price.motionLaunch}} for motion graphics. Every extra 30 seconds adds $500 (pro-rated). We give a custom quote for 3D animation, anime-style projects, and videos over 3 minutes. All fixed plans include voiceover and source files.</p>",
+      "note": "PR C (owner 2026-12-22): AI Overview direct answer right under intro with existing price table directly below"
     }
   ],
   "/anime-pilot-production-studio/": [
@@ -158,15 +163,15 @@
     },
     {
       "find": "How Much Does Anime Animation Cost? motion manga PVs ($800–$3,500), anime trailers ($2,500–$12,000). Real data from a New York anime studio.",
-      "replace": "Typical market range for anime-style animation: motion manga PVs $800–$3,500, trailers $2,500–$12,000. Not our explainer pricing.",
+      "replace": "Estimated anime prices: motion manga PVs $800 to $3,500, trailers $2,500 to $12,000. Compare studio vs freelancer costs in our per-project table.",
       "in": "head",
-      "note": "Owner 2026-12-16 (seo-dec16, round 2)"
+      "note": "PR A (owner 2026-12-22): CTR description rewrite (145ch), removed Not our explainer pricing"
     },
     {
       "find": "How Much Does Anime Animation Cost? (2026 Pricing Guide)",
-      "replace": "How Much Does Anime Animation Cost? (2027 Pricing Guide)",
+      "replace": "How Much Does It Cost to Make Anime? 2027 Price Table",
       "in": "head",
-      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+      "note": "PR A (owner 2026-12-22): CTR title rewrite (53ch)"
     },
     {
       "find": "2026",
@@ -189,6 +194,11 @@
       "find": "How Much Does Anime Animation Cost? (2026 Pricing Guide)",
       "replace": "How Much Does Anime Animation Cost? (2027 Pricing Guide)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "Toon Boom costs more due to the more rigorous production pipeline and the software's higher licensing cost.</p></div>",
+      "replace": "Toon Boom costs more due to the more rigorous production pipeline and the software's higher licensing cost.</p><h2>Anime cost per episode and motion comic cost</h2><p>A standard 24-minute TV anime episode costs an estimated $160,000 to $320,000 at a Japanese studio, and high-profile streaming shows regularly exceed $500,000 per episode. Motion comics, also called motion manga, are priced per project: a 60 to 90 second motion manga PV runs an estimated $800 to $3,500.</p></div>",
+      "note": "PR #51 Fix 1 (owner 2026-12-22): exact owner-approved paragraph under per-episode / motion comic H2"
     }
   ],
   "/vtuber-animation-cost/": [
@@ -326,6 +336,11 @@
       "replace": "fixed pricing, 3 to 4 week delivery.",
       "in": "head",
       "note": "Meta description: same 3–4 weeks wording as the approved body/schema edit"
+    },
+    {
+      "find": "Compliance review happens at the script stage, before a single frame is animated.</p>",
+      "replace": "Compliance review happens at the script stage, before a single frame is animated. See our broader <a href=\"/b2b-explainer-video/\">B2B explainer video</a> page for cross-sector work.</p>",
+      "note": "PR C (owner 2026-12-22): one internal link to new /b2b-explainer-video/ page"
     }
   ],
   "/real-estate-explainer-video/": [
@@ -1417,15 +1432,21 @@
       "note": "Owner 2026-11-22 (timeline post: option A, timelines kept and labelled as estimates, rush section removed): R1 (FAQ schema wording)"
     },
     {
-      "find": "How Long Does Anime Animation Take? motion manga PV (7–14 days)",
-      "replace": "How Long Does Anime Animation Take? Estimated: motion manga PV (7–14 days)",
-      "note": "Owner 2026-11-22 (9befcc6 follow-up 1): meta description labels the timelines as estimated, matching the page (also twitter:description and WebPage schema, same text)",
+      "find": "How Long Does Anime Animation Take? motion manga PV (7–14 days), anime trailer (4–6 weeks), VTuber debut (2–4 weeks). Plan your schedule right.",
+      "replace": "A 24-minute TV anime episode takes an estimated 6 to 12 months at a Japanese studio. See estimated times for motion manga PVs, trailers, and VTuber debuts.",
+      "note": "PR A (owner 2026-12-22): CTR description rewrite starting with episode estimate (155ch)",
       "in": "head"
     },
     {
       "find": "How Long Does Anime Animation Take? Production Timelines Explained (2026)",
       "replace": "How Long Does Anime Animation Take? Production Timelines Explained (2027)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "How Long Does Anime Animation Take? Timelines by Project Type",
+      "replace": "How Long Does It Take to Make an Anime Episode? (2027)",
+      "in": "head",
+      "note": "PR A (owner 2026-12-22): CTR title rewrite (54ch)"
     }
   ],
   "/explainer-video-company-in-miami/": [
@@ -3171,6 +3192,11 @@
       "find": "specifically designed around the tight windows SaaS companies actually operate in.</p>",
       "replace": "specifically designed around the tight windows SaaS companies actually operate in. Software teams in the city can also brief our <a href=\"/explainer-video-production-new-york/\">NYC explainer animation</a> team directly.</p>",
       "note": "internal-links-dec17 (owner 2026-12-17): NY link"
+    },
+    {
+      "find": "<p>Product explainers, onboarding videos and demos for software teams, scripted and animated in-house.</p>",
+      "replace": "<p>Product explainers, onboarding videos and demos for software teams, scripted and animated in-house. Looking beyond SaaS? See our <a href=\"/b2b-explainer-video/\">B2B explainer video</a> services.</p>",
+      "note": "PR C (owner 2026-12-22): one internal link to new /b2b-explainer-video/ page"
     }
   ],
   "/3d-animation/": [
@@ -3190,21 +3216,15 @@
   "/what-is-anime-animation/": [
     {
       "find": "What Is Anime Animation? A Complete Guide from a Working Anime Studio",
-      "replace": "What Is Anime Animation? A Studio Guide (2026)",
+      "replace": "What Is Anime Animation? How It's Made, Step by Step",
       "in": "head",
-      "note": "US SEMrush SEO pass 2026-12-09: shortened 69ch title to 46ch for higher CTR from US pos #11"
+      "note": "PR A (owner 2026-12-22): CTR title rewrite (52ch)"
     },
     {
       "find": "What Is Anime Animation? its definition, history from 1917 to today, how it is made, visual techniques, genres, major studios and why it has become a $25 billion industry.",
-      "replace": "What is anime animation, how is it made frame by frame, and how does it differ from Western cartoons? A practical guide from a working anime studio.",
+      "replace": "Anime is hand-drawn and digital animation from Japan. Learn how studios make it step by step and how anime differs from Western cartoons today.",
       "in": "head",
-      "note": "US SEMrush SEO pass 2026-12-09: shortened 171ch description to 148ch"
-    },
-    {
-      "find": "What Is Anime Animation? A Studio Guide (2026)",
-      "replace": "What Is Anime Animation? A Studio Guide (2027)",
-      "in": "head",
-      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+      "note": "PR A (owner 2026-12-22): CTR description rewrite (143ch)"
     },
     {
       "find": " Complete Guide · Updated September 2026 What Is Anime Animation?A Guide from a Working Studio Anime is a style of hand-drawn and computer-generated animation originating in Japan, now one of the most influential creative forces in global entertainment. This guide",
@@ -3604,6 +3624,37 @@
       "find": "How Long Should an Explainer Video Be? [2026 Guide]",
       "replace": "How Long Should an Explainer Video Be? [2027 Guide]",
       "note": "Year freshness sweep 2026-12-19: blog index card for /how-long-should-an-explainer-video-be/, 2026 to 2027"
+    }
+  ],
+  "/what-software-do-anime-studios-use/": [
+    {
+      "find": "What Software Do Anime Studios Use? Every Tool Revealed",
+      "replace": "What Software Do Anime Studios Use? MAPPA's Tools + More",
+      "in": "head",
+      "note": "PR A (owner 2026-12-22): CTR title rewrite naming MAPPA (56ch)"
+    },
+    {
+      "find": "What software do anime studios use, broken down by pipeline phase. RETAS, TVPaint, Harmony, Clip Studio and more. The complete list no other guide covers.",
+      "replace": "See the software anime studios like MAPPA and Ufotable use, from Clip Studio Paint and TVPaint to RETAS, Toon Boom Harmony, and Autodesk Maya.",
+      "in": "head",
+      "note": "PR A (owner 2026-12-22): CTR description rewrite naming MAPPA (142ch)"
+    },
+    {
+      "find": "</div><div><h2>Why",
+      "replace": "</div><div><h2>What software does MAPPA use?</h2><p>According to MAPPA's official recruitment listings, the studio uses Clip Studio Paint and RETAS Stylos for 2D animation, RETAS and Photoshop for coloring and backgrounds, 3ds Max and Blender for 3D CGI, and After Effects for compositing.</p></div><div><h2>Why",
+      "note": "PR #51 fix (owner 2026-12-22): 37-word MAPPA tools H2 sourced strictly from https://www.mappa.co.jp/recruit/ (removed Autodesk Maya sentence)"
+    },
+    {
+      "find": "Used by: Ufotable, MAPPA, and studios with heavy CGI sequences",
+      "replace": "Used by studios with heavy CGI sequences",
+      "note": "PR #51 fix (owner 2026-12-22): removed unsourced MAPPA and Ufotable names from Autodesk Maya entry"
+    }
+  ],
+  "/corporate-explainer-video/": [
+    {
+      "find": "every frame animated in house.</p>",
+      "replace": "every frame animated in house. For sales-focused campaigns, see our <a href=\"/b2b-explainer-video/\">B2B explainer video</a> page.</p>",
+      "note": "PR C (owner 2026-12-22): one internal link to new /b2b-explainer-video/ page"
     }
   ]
 }

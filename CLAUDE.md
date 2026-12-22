@@ -355,3 +355,8 @@ The importer must also fail loudly if any page contains betting/casino terms or 
 - Pricing page sections: `components/pricing/` + `lib/pricingPage.ts`; /pricing.md and /llms.txt from `lib/pricingText.ts`. Postbuild `check-pro-price.ts` fails on any other plan price in the build.
 - Every non-AU page with plans shows the same three cards (`PricingSection` `cards` → `PlanCards`, data from `planViews()`). Hand-written prices in edits/configs use `{{price.launch}}`-style tokens (`fillPrices`). Old two-plan wording is rewritten by `lib/planWording.ts`.
 - Postbuild `check-plan-consistency.ts` lists every plan name, price, revision count, delivery time and "source files" mention per URL (`.next/plan-mentions.md`) and fails the build on any mismatch. Fix the copy, never loosen the check to pass.
+
+## Page leak gate (owner 2026-12-22, after the #44 trust-band leak)
+- Postbuild `scripts/check-page-text.ts` hashes every built page's visible text and markup and compares them with `baseline/page-text.json` (the last release). Any changed page not listed in `baseline/approved-text-changes.json` (`{path, reason, source}`, `*` suffix = prefix) fails the build.
+- Each PR lists the pages it means to change. A shared component or shared JSON (e.g. the explainer page's `trust`/`compare`, reused by LiveServiceTemplate) that changes other pages fails here.
+- Release step: after staging → main, run `npm run build && npm run page-text -- --update` on main's code and commit the new snapshot (it also empties the approvals) via a small PR.
