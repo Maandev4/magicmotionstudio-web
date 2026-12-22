@@ -8,7 +8,7 @@ Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly St
 |---|---|---|
 | `/explainer-video-production-new-york/` | Title | Unchanged (`Explainer Video Production Company NYC \| Fixed Price From $3,500`) |
 | | H1 | `Explainer video company in New York.` |
-| | Intro | `Magic Motion Studio is an explainer video production company with its main office in New York. We make animated explainer videos for NYC startups, SaaS and fintech teams, from $3,500, in 3 to 4 weeks.` (35 words; preserves PR #50 link to `/explainer-video-production/` and `/fintech-explainer-video/`) |
+| | Intro | `Magic Motion Studio is a distributed explainer video production company with its main office in New York. We make animated explainer videos for NYC startups, SaaS and fintech teams, from $3,500, in 3 to 4 weeks.` (36 words; preserves PR #50 link to `/explainer-video-production/` and `/fintech-explainer-video/`) |
 | | Desc | `Explainer video company in New York: fixed prices from $3,500 for NYC startups, SaaS and fintech teams, delivered in 3 to 4 weeks with source files.` (148ch) |
 | `/startup-explainer-video/` | Title | `Startup Explainer Video Production \| From $3,500` (48ch) |
 | | H1 | `Startup explainer videos that win users and investors.` (2 lines at 1440px, 3 balanced lines at 390px, zero single-word orphan lines) |
