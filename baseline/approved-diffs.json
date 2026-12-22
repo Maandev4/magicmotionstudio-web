@@ -2349,6 +2349,90 @@
    "reason": "H2 'Every frame made to earn attention.' renamed to 'How to choose an explainer video production company' with 4 buying criteria. Owner-approved copy change.",
    "source": "owner brief 2026-12-22 (explainer video production company, batch 1)",
    "match": "^h2: Every frame made to earn attention"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-adelaide/",
+   "reason": "Batch 2: H2s shared with /explainer-video-production/ renamed to city versions (compare, work, pricing, reviews) so the city page stops competing with the main page. Title and H1 unchanged.",
+   "source": "owner brief 2026-12-22 (explainer video production company, batch 2)",
+   "match": "^h2: (What changes when you work with us|Explainer videos we have produced|Every explainer video production price, published|What clients say after we deliver)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-austin/",
+   "reason": "Batch 2: H2s shared with /explainer-video-production/ renamed to city versions (compare, work, pricing, reviews) so the city page stops competing with the main page. Title and H1 unchanged.",
+   "source": "owner brief 2026-12-22 (explainer video production company, batch 2)",
+   "match": "^h2: (What changes when you work with us|Explainer videos we have produced|Every explainer video production price, published|What clients say after we deliver)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-brisbane/",
+   "reason": "Batch 2: H2s shared with /explainer-video-production/ renamed to city versions (compare, work, pricing, reviews) so the city page stops competing with the main page. Title and H1 unchanged.",
+   "source": "owner brief 2026-12-22 (explainer video production company, batch 2)",
+   "match": "^h2: (What changes when you work with us|Explainer videos we have produced|Every explainer video production price, published|What clients say after we deliver)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-canberra/",
+   "reason": "Batch 2: H2s shared with /explainer-video-production/ renamed to city versions (compare, work, pricing, reviews) so the city page stops competing with the main page. Title and H1 unchanged.",
+   "source": "owner brief 2026-12-22 (explainer video production company, batch 2)",
+   "match": "^h2: (What changes when you work with us|Explainer videos we have produced|Every explainer video production price, published|What clients say after we deliver)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-chicago/",
+   "reason": "Batch 2: H2s shared with /explainer-video-production/ renamed to city versions (compare, work, pricing, reviews) so the city page stops competing with the main page. Title and H1 unchanged.",
+   "source": "owner brief 2026-12-22 (explainer video production company, batch 2)",
+   "match": "^h2: (What changes when you work with us|Explainer videos we have produced|Every explainer video production price, published|What clients say after we deliver)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-los-angeles/",
+   "reason": "Batch 2: H2s shared with /explainer-video-production/ renamed to city versions (compare, work, pricing, reviews) so the city page stops competing with the main page. Title and H1 unchanged.",
+   "source": "owner brief 2026-12-22 (explainer video production company, batch 2)",
+   "match": "^h2: (What changes when you work with us|Explainer videos we have produced|Every explainer video production price, published|What clients say after we deliver)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-melbourne/",
+   "reason": "Batch 2: H2s shared with /explainer-video-production/ renamed to city versions (compare, work, pricing, reviews) so the city page stops competing with the main page. Title and H1 unchanged.",
+   "source": "owner brief 2026-12-22 (explainer video production company, batch 2)",
+   "match": "^h2: (What changes when you work with us|Explainer videos we have produced|Every explainer video production price, published|What clients say after we deliver)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-miami/",
+   "reason": "Batch 2: H2s shared with /explainer-video-production/ renamed to city versions (compare, work, pricing, reviews) so the city page stops competing with the main page. Title and H1 unchanged.",
+   "source": "owner brief 2026-12-22 (explainer video production company, batch 2)",
+   "match": "^h2: (What changes when you work with us|Explainer videos we have produced|Every explainer video production price, published|What clients say after we deliver)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-new-york/",
+   "reason": "Batch 2: H2s shared with /explainer-video-production/ renamed to city versions (compare, work, pricing, reviews) so the city page stops competing with the main page. Title and H1 unchanged.",
+   "source": "owner brief 2026-12-22 (explainer video production company, batch 2)",
+   "match": "^h2: (What changes when you work with us|Explainer videos we have produced|Every explainer video production price, published|What clients say after we deliver)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-perth/",
+   "reason": "Batch 2: H2s shared with /explainer-video-production/ renamed to city versions (compare, work, pricing, reviews) so the city page stops competing with the main page. Title and H1 unchanged.",
+   "source": "owner brief 2026-12-22 (explainer video production company, batch 2)",
+   "match": "^h2: (What changes when you work with us|Explainer videos we have produced|Every explainer video production price, published|What clients say after we deliver)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-san-francisco/",
+   "reason": "Batch 2: H2s shared with /explainer-video-production/ renamed to city versions (compare, work, pricing, reviews) so the city page stops competing with the main page. Title and H1 unchanged.",
+   "source": "owner brief 2026-12-22 (explainer video production company, batch 2)",
+   "match": "^h2: (What changes when you work with us|Explainer videos we have produced|Every explainer video production price, published|What clients say after we deliver)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-production-sydney/",
+   "reason": "Batch 2: H2s shared with /explainer-video-production/ renamed to city versions (compare, work, pricing, reviews) so the city page stops competing with the main page. Title and H1 unchanged.",
+   "source": "owner brief 2026-12-22 (explainer video production company, batch 2)",
+   "match": "^h2: (What changes when you work with us|Explainer videos we have produced|Every explainer video production price, published|What clients say after we deliver)"
   }
  ]
 }

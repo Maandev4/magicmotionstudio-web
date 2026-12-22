@@ -181,6 +181,10 @@ export type LiveServiceData = {
   closing?: string;
   /** Pricing card heading, pattern "[Topic] explainer video pricing, published." (owner 2026-11-18). */
   pricingHeading?: { before: string; accent: string };
+  /** City versions of the H2s the live pages share with the main explainer page (owner 2026-12-22, batch 2). */
+  compareHeading?: { before: string; accent: string };
+  workHeading?: { before: string; accent: string };
+  reviewsHeading?: { before: string; accent: string };
   /** "h2": the pricing heading is a real H2 (the pricing page's own question). */
   pricingHeadingTag?: "h2";
   /** Pricing panel glass fill (owner 2026-12-03). */

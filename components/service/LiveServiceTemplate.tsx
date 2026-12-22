@@ -232,7 +232,7 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
     blocks.changes = (
       <div key="changes" data-block="added">
         {/* Tokens ({{standard}} …) filled from this page's own pricing, as the explainer page fills them (owner 2026-12-01). */}
-        <CompareChanges c={JSON.parse((data.currency ? (t: string) => t : planWording)(servicePricing(data.pricingCategory, data.currency).fill(JSON.stringify(data.changes ?? explainerData.compare)))) as Changes} />
+        <CompareChanges c={{ ...(JSON.parse((data.currency ? (t: string) => t : planWording)(servicePricing(data.pricingCategory, data.currency).fill(JSON.stringify(data.changes ?? explainerData.compare)))) as Changes), ...(data.compareHeading ? { h2: data.compareHeading } : {}) }} />
       </div>
     );
   // Light link box to the pricing page and the 2D studio (owner 2026-12-16), on pages that place `videoBox`.
@@ -259,7 +259,15 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
   if (!Object.keys(data.blocks).some((k) => k.startsWith("reviews")))
     blocks.reviews = (
       <div key="reviews" data-block="added">
-        <HomeReviews />
+        <HomeReviews
+          heading={
+            data.reviewsHeading ? (
+              <>
+                {data.reviewsHeading.before} <span className="font-serif text-[var(--color-lemon)]">{data.reviewsHeading.accent}</span>
+              </>
+            ) : undefined
+          }
+        />
       </div>
     );
   const lastCompare = [...data.order].reverse().find((k) => data.blocks[k]?.layout === "compare");
@@ -295,7 +303,16 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
             // homepage set already ran in the first, and showing it twice read as a repeat (owner, 2026-12-01).
             homeSet={!(own.length > 0 && order.filter((k) => k.startsWith("reviews") && data.blocks[k]).indexOf(key) > 0)}
             eyebrow={head?.eyebrow}
-            heading={head ? <span className="[&_span]:font-serif [&_span]:text-[var(--color-lemon)]" dangerouslySetInnerHTML={{ __html: head.h2Html }} /> : undefined}
+            heading={
+              // Batch 2 (owner 2026-12-22): a live review heading that repeats the main page's H2 gets the city version.
+              data.reviewsHeading && (!head || /What clients say after we deliver/i.test(head.h2Html.replace(/<[^>]+>/g, ""))) ? (
+                <>
+                  {data.reviewsHeading.before} <span className="font-serif text-[var(--color-lemon)]">{data.reviewsHeading.accent}</span>
+                </>
+              ) : head ? (
+                <span className="[&_span]:font-serif [&_span]:text-[var(--color-lemon)]" dangerouslySetInnerHTML={{ __html: head.h2Html }} />
+              ) : undefined
+            }
             after={
               data.reviewStats !== false && live.stats.length ? (
                 <dl data-block="live" data-live={`${key}-stats`} className="mt-10 grid grid-cols-2 gap-6 border-t hair pt-8 lg:grid-cols-4">
@@ -730,7 +747,7 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
       <div data-block="added">
         <p className={`font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]`}>{shared.work.eyebrow}</p>
         <h2 className="mt-2 text-white">
-          {shared.work.h2.before} <span className="font-serif !font-normal text-[var(--color-lemon)]">{shared.work.h2.accent}</span>
+          {(data.workHeading ?? shared.work.h2).before} <span className="font-serif !font-normal text-[var(--color-lemon)]">{(data.workHeading ?? shared.work.h2).accent}</span>
         </h2>
         <p className="mx-auto mt-4 max-w-[60ch] text-lg text-white/70">{shared.work.intro}</p>
       </div>
