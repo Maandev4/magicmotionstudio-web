@@ -634,8 +634,7 @@
         "One team from script to final cut"
       ],
       "subhead": "Published price, fixed timeline, one team."
-    },
-    "table": true
+    }
   },
   "band": {
     "text": "Fixed price from {{standard}}.",
@@ -644,10 +643,10 @@
   "trust": {
     "label": "Explainer videos for startups, SaaS and product teams across the US & Australia",
     "heading": {
-      "before": "How to choose an explainer video production",
-      "accent": "company"
+      "before": "Every frame made to earn",
+      "accent": "attention."
     },
-    "summary": "Look for four things: published prices, a fixed timeline, your approval at each stage, and owning the source files. We give you all four. Custom animated explainer videos from {{standard}} with your script, or {{pro}} with ours, delivered in about 3–4 weeks with voiceover, animation and sound included.",
+    "summary": "Custom animated explainer videos from {{standard}} with your script, or {{pro}} with ours, delivered in about 3–4 weeks with voiceover, animation and sound included.",
     "stats": [
       {
         "value": "4.9",
@@ -667,9 +666,15 @@
         "value": "3–4",
         "label": "weeks, brief to final"
       }
-    ]
+    ],
+    "pageHeading": {
+      "before": "How to choose an explainer video production",
+      "accent": "company"
+    },
+    "pageSummary": "Look for four things: published prices, a fixed timeline, your approval at each stage, and owning the source files. We give you all four. Custom animated explainer videos from {{standard}} with your script, or {{pro}} with ours, delivered in about 3–4 weeks with voiceover, animation and sound included."
   },
   "labels": {
     "eyebrow": "Explainer Video Studio"
-  }
+  },
+  "compareTable": true
 }
