@@ -260,14 +260,14 @@ export function Raw({ html, dark, label }: { html: string; dark?: boolean; label
 }
 
 /** Generic live block: heading, optional stats/table, cards, stand-alone links. */
-export function ContentSection({ noSide, featuresRow, intro, calloutSide, b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop, packageTiming, compact, noTop, teaser = 4, glass }: { /** Side panel (stats, steps, timeline) stacked under the text instead of beside it (blog posts, owner 2026-12-03). */ noSide?: boolean; /** Short feature list as a full-width row of glass cards with icons (owner 2026-12-03). */ featuresRow?: IconName[]; /** Quick answer beside the head (SectionHead). */ calloutSide?: boolean; /** Intro display mode (SectionHead). */ intro?: "sentence" | "clamp"; b: Block; /** Carousel card lines before "Read more". */ teaser?: number; /** Frosted cards over soft lemon/pink glows (owner 2026-12-02). */ glass?: boolean; /** Heading shown in an accordion summary. */ noTop?: boolean; /** Long reads clamped (page config). */ compact?: boolean; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean; /** Package card title -> delivery chip text where live has none (page config). */ packageTiming?: Record<string, string> }) {
+export function ContentSection({ noSide, stepsGrid, featuresRow, intro, calloutSide, b, tone, label, cardsCols = 3, hideHead, mobileInitial, scroller, carousel, flushTop, packageTiming, compact, noTop, teaser = 4, glass }: { /** Side panel (stats, steps, timeline) stacked under the text instead of beside it (blog posts, owner 2026-12-03). */ noSide?: boolean; /** Render b.steps as a full-width 3-column card grid instead of a narrow sidebar. */ stepsGrid?: boolean; /** Short feature list as a full-width row of glass cards with icons (owner 2026-12-03). */ featuresRow?: IconName[]; /** Quick answer beside the head (SectionHead). */ calloutSide?: boolean; /** Intro display mode (SectionHead). */ intro?: "sentence" | "clamp"; b: Block; /** Carousel card lines before "Read more". */ teaser?: number; /** Frosted cards over soft lemon/pink glows (owner 2026-12-02). */ glass?: boolean; /** Heading shown in an accordion summary. */ noTop?: boolean; /** Long reads clamped (page config). */ compact?: boolean; tone: "white" | "panel" | "ink"; label: string; cardsCols?: 1 | 2 | 3; hideHead?: boolean; /** Cards shown under md before "Show more". */ mobileInitial?: number; /** Cards as a horizontal scroller under sm (live project cards). */ scroller?: boolean; /** Cards as a carousel at every width (arrows on desktop, swipe on mobile). */ carousel?: boolean; /** Follows another white section: no double top padding. */ flushTop?: boolean; /** Package card title -> delivery chip text where live has none (page config). */ packageTiming?: Record<string, string> }) {
   const pieces = blockPieces(b);
   const words = (h: string) => h.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
   // Short feature lists (≤5 items, ≤40 words each) sit in a sticky ink aside beside the prose, like the SaaS formula card.
   const featureAside = !featuresRow && b.features.length > 0 && b.features.length <= 5 && b.features.every((f) => words(f.textHtml) <= 40) && !b.steps
     // The same figures read twice (corporate page: the stat tiles also parsed as features) show once, as the stats.
     && !b.features.every((f) => b.stats.some((st) => st.value === f.title.trim()));
-  const side = b.stats.length > 0 || !!b.steps || !!b.timeline || featureAside;
+  const side = b.stats.length > 0 || (!!b.steps && !stepsGrid) || !!b.timeline || featureAside;
   const dark = tone === "ink";
   // Short tick items (≤6 words) read as pills, not a list.
   const pillTicks = b.ticks.length > 0 && b.ticks.length <= 5 && b.ticks.every((t) => words(t) <= 6);
@@ -421,7 +421,7 @@ export function ContentSection({ noSide, featuresRow, intro, calloutSide, b, ton
       <section data-block="live" data-live={label} className={dark ? "stage" : tone === "panel" ? "bg-panel" : "bg-white"}>
         <div className={SECTION}>
           <SectionHead noTop={noTop} intro={intro} calloutSide={calloutSide} h={stack.head} dark={dark} />
-          <TableStackBlock t={stack} dark={dark} />
+          <TableStackBlock t={stack} dark={dark} cols={cardsCols === 1 ? 1 : undefined} />
           <Extras items={stack.extraHtml} dark={dark} />
         </div>
       </section>
@@ -595,7 +595,7 @@ export function ContentSection({ noSide, featuresRow, intro, calloutSide, b, ton
                   </ul>
                 </div>
               )}
-              {b.steps && (
+              {b.steps && !stepsGrid && (
                 // Numbered list (e.g. "The SaaS Explainer Video Formula"): ink card, lemon step numbers joined by a line.
                 <div className="rounded-[28px] bg-ink p-7 text-white lg:p-8">
                   {b.steps.title && <p className={`${EYEBROW} text-[var(--color-lemon)]`}>{b.steps.title}</p>}
@@ -629,7 +629,22 @@ export function ContentSection({ noSide, featuresRow, intro, calloutSide, b, ton
             </div>
           )}
         </div>
-        {b.features.length > 0 && featuresRow && <Extras items={b.extraHtml} dark={dark} className="mt-4" more={!!intro} />}
+        {b.steps && stepsGrid ? (
+          <div className="mt-10">
+            {b.steps.title && <p className={`${EYEBROW} mb-5 ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`}>{b.steps.title}</p>}
+            <ol className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {b.steps.items.map((x) => (
+                <li key={x.n} className={`flex flex-col rounded-[24px] border p-7 ${dark ? "border-white/15 bg-stage-2 text-white" : "border-line bg-white text-ink"}`}>
+                  <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] font-[family-name:var(--font-display)] text-[17px] font-black text-ink">{x.n}</span>
+                  <span className={`mt-4 block font-[family-name:var(--font-display)] text-[20px] font-bold leading-snug ${dark ? "text-white" : "text-ink"}`}>{x.title}</span>
+                  <span className={`mt-2 block text-[16px] leading-relaxed ${dark ? "text-white/80" : "text-ink-2"}`}>{x.text}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+        ) : (
+          b.features.length > 0 && featuresRow && <Extras items={b.extraHtml} dark={dark} className="mt-4" more={!!intro} />
+        )}
         {b.features.length > 0 && featuresRow && (
           <div className="mt-12">
             {b.featuresTitle && <p className={`${EYEBROW} mb-5 ${dark ? "text-[var(--color-lemon)]" : "text-pink-ink"}`}>{b.featuresTitle}</p>}
