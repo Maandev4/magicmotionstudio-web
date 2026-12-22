@@ -192,8 +192,8 @@
     },
     {
       "find": "Toon Boom costs more due to the more rigorous production pipeline and the software's higher licensing cost.</p></div>",
-      "replace": "Toon Boom costs more due to the more rigorous production pipeline and the software's higher licensing cost.</p><h2>Anime cost per episode and motion comic cost</h2><p>A standard 24-minute TV anime episode costs an estimated $160,000 to $320,000 at a Japanese studio, and high-profile streaming shows regularly exceed $500,000 per episode. For shorter panel-based projects, a 60 to 90 second motion manga PV runs an estimated $800 to $3,500. This page does not list a separate motion comic price; your exact quote is confirmed per project.</p></div>",
-      "note": "PR A (owner 2026-12-22): added H2 pulling together the page's existing per-episode and motion manga PV estimates"
+      "replace": "Toon Boom costs more due to the more rigorous production pipeline and the software's higher licensing cost.</p><h2>Anime cost per episode and motion comic cost</h2><p>A standard 24-minute TV anime episode costs an estimated $160,000 to $320,000 at a Japanese studio, and high-profile streaming shows regularly exceed $500,000 per episode. Motion comics, also called motion manga, are priced per project: a 60 to 90 second motion manga PV runs an estimated $800 to $3,500.</p></div>",
+      "note": "PR #51 Fix 1 (owner 2026-12-22): exact owner-approved paragraph under per-episode / motion comic H2"
     }
   ],
   "/vtuber-animation-cost/": [
@@ -3623,6 +3623,11 @@
       "replace": "See the software anime studios like MAPPA and Ufotable use, from Clip Studio Paint and TVPaint to RETAS, Toon Boom Harmony, and Autodesk Maya.",
       "in": "head",
       "note": "PR A (owner 2026-12-22): CTR description rewrite naming MAPPA (142ch)"
+    },
+    {
+      "find": "</div><div><h2>Why",
+      "replace": "</div><div><h2>What software does MAPPA use?</h2><p>According to MAPPA's official recruitment listings, the studio uses Clip Studio Paint and RETAS Stylos for 2D animation, RETAS and Photoshop for coloring and backgrounds, 3ds Max and Blender for 3D CGI, and After Effects for compositing. Like other studios with heavy CGI sequences, MAPPA also uses Autodesk Maya for 3D integration.</p></div><div><h2>Why",
+      "note": "PR #51 Fix 2 (owner 2026-12-22): 52-word MAPPA tools H2 sourced from https://www.mappa.co.jp/recruit/ + existing page Maya CGI mention"
     }
   ]
 }
