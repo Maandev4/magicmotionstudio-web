@@ -1,3 +1,64 @@
 {
- "changes": []
+ "changes": [
+  {
+   "path": "/explainer-video-production-adelaide/",
+   "reason": "Batch 2: city versions of the H2s shared with the main page + one intro link to /explainer-video-production/",
+   "source": "owner 2026-12-22 (PR #50)"
+  },
+  {
+   "path": "/explainer-video-production-austin/",
+   "reason": "Batch 2: city versions of the H2s shared with the main page + one intro link to /explainer-video-production/",
+   "source": "owner 2026-12-22 (PR #50)"
+  },
+  {
+   "path": "/explainer-video-production-brisbane/",
+   "reason": "Batch 2: city versions of the H2s shared with the main page + one intro link to /explainer-video-production/",
+   "source": "owner 2026-12-22 (PR #50)"
+  },
+  {
+   "path": "/explainer-video-production-canberra/",
+   "reason": "Batch 2: city versions of the H2s shared with the main page + one intro link to /explainer-video-production/",
+   "source": "owner 2026-12-22 (PR #50)"
+  },
+  {
+   "path": "/explainer-video-production-chicago/",
+   "reason": "Batch 2: city versions of the H2s shared with the main page + one intro link to /explainer-video-production/",
+   "source": "owner 2026-12-22 (PR #50)"
+  },
+  {
+   "path": "/explainer-video-production-los-angeles/",
+   "reason": "Batch 2: city versions of the H2s shared with the main page + one intro link to /explainer-video-production/",
+   "source": "owner 2026-12-22 (PR #50)"
+  },
+  {
+   "path": "/explainer-video-production-melbourne/",
+   "reason": "Batch 2: city versions of the H2s shared with the main page + one intro link to /explainer-video-production/",
+   "source": "owner 2026-12-22 (PR #50)"
+  },
+  {
+   "path": "/explainer-video-production-miami/",
+   "reason": "Batch 2: city versions of the H2s shared with the main page + one intro link to /explainer-video-production/",
+   "source": "owner 2026-12-22 (PR #50)"
+  },
+  {
+   "path": "/explainer-video-production-new-york/",
+   "reason": "Batch 2: city versions of the H2s shared with the main page + one intro link to /explainer-video-production/",
+   "source": "owner 2026-12-22 (PR #50)"
+  },
+  {
+   "path": "/explainer-video-production-perth/",
+   "reason": "Batch 2: city versions of the H2s shared with the main page + one intro link to /explainer-video-production/",
+   "source": "owner 2026-12-22 (PR #50)"
+  },
+  {
+   "path": "/explainer-video-production-san-francisco/",
+   "reason": "Batch 2: city versions of the H2s shared with the main page + one intro link to /explainer-video-production/",
+   "source": "owner 2026-12-22 (PR #50)"
+  },
+  {
+   "path": "/explainer-video-production-sydney/",
+   "reason": "Batch 2: city versions of the H2s shared with the main page + one intro link to /explainer-video-production/",
+   "source": "owner 2026-12-22 (PR #50)"
+  }
+ ]
 }
