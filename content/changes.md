@@ -2,6 +2,16 @@
 
 Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly Standard, tier `starter`) and **Growth** (formerly Pro, tier `pro`); quoted "Before" copy keeps the old names verbatim. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
+## PR A: Title & Description CTR Rewrites on 5 High-Impression Posts · 2026-12-22 · DRAFT (owner reviewing) · BRANCH ctr-rewrites-5-posts
+
+| Page | New Title (<=60ch) | New Meta Description (140-160ch) | H2 / Notes |
+|---|---|---|---|
+| `/how-much-does-anime-animation-cost/` | `How Much Does It Cost to Make Anime? 2027 Price Table` (53ch) | `Estimated anime prices: motion manga PVs $800 to $3,500, trailers $2,500 to $12,000. Compare studio vs freelancer costs in our per-project table.` (145ch) | Added H2 `Anime cost per episode and motion comic cost` with owner-approved paragraph ($160K-$320K TV episode, $500K+ streaming, $800-$3,500 motion manga PV); removed "Not our explainer pricing." |
+| `/what-software-do-anime-studios-use/` | `What Software Do Anime Studios Use? MAPPA's Tools + More` (56ch) | `See the software anime studios like MAPPA and Ufotable use, from Clip Studio Paint and TVPaint to RETAS, Toon Boom Harmony, and Autodesk Maya.` (142ch) | Added 37-word H2 `What software does MAPPA use?` near top sourced strictly from https://www.mappa.co.jp/recruit/ (logged in `content/claims-sources.md`); removed unsourced MAPPA and Ufotable names from the Autodesk Maya entry. |
+| `/what-is-anime-animation/` | `What Is Anime Animation? How It's Made, Step by Step` (52ch) | `Anime is hand-drawn and digital animation from Japan. Learn how studios make it step by step and how anime differs from Western cartoons today.` (143ch) | Plain 5th-grade English, zero new numbers. |
+| `/how-long-does-anime-animation-take/` | `How Long Does It Take to Make an Anime Episode? (2027)` (54ch) | `A 24-minute TV anime episode takes an estimated 6 to 12 months at a Japanese studio. See estimated times for motion manga PVs, trailers, and VTuber debuts.` (155ch) | Skipped extra H2 because the page already includes the 6 to 12 month 24-minute TV episode timeline in the Quick Answer, table, and FAQ. |
+| `/animation-video-cost/` | `Animated Video Cost 2027: From $3,500, Price by Style` (53ch) | `Compare 2027 animated video costs in one guide: 2D from $3,500, motion graphics from $3,000, plus whiteboard and 3D prices by length and style.` (143ch) | Dynamic `{{price.launch}}` and `{{price.motionLaunch}}` tokens from `content/pricing.json`. |
+
 ## Shared Blog Template & Index Redesign · 2026-12-16 · DRAFT (owner reviewing) · BRANCH blog-redesign
 
 | Field | Detail |
