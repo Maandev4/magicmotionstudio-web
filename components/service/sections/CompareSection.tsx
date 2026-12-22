@@ -44,7 +44,7 @@ const Check = () => (
 );
 const Dot = () => <span aria-hidden className="mr-2.5 inline-block h-[2px] w-3 shrink-0 rounded-full bg-[#9a98a3]" />;
 
-export function CompareSection({ b, accent, label, button = true, noTop, tone = "white", intro, rows, reasonIcons }: { /** Intro display (SectionHead modes). */ intro?: "sentence" | "clamp"; /** Table rows visible before "Show full comparison" (all rows stay in the HTML). */ rows?: number; /** Reason cards as a compact 3-column icon grid. */ reasonIcons?: IconName[]; b: Block; accent?: string; label: string; /** Section background (page config). */ tone?: "white" | "panel" | "ink"; /** Only the last comparison/reasons block on a page carries the button. */ button?: boolean; /** Heading shown in an accordion summary. */ noTop?: boolean }) {
+export function CompareSection({ b, accent, label, button = true, noTop, tone = "white", intro, rows, reasonIcons, wideCard }: { /** Intro display (SectionHead modes). */ intro?: "sentence" | "clamp"; /** Table rows visible before "Show full comparison" (all rows stay in the HTML). */ rows?: number; /** Reason cards as a compact 3-column icon grid. */ reasonIcons?: IconName[]; /** Render a single card full-width instead of 1/3 width. */ wideCard?: boolean; b: Block; accent?: string; label: string; /** Section background (page config). */ tone?: "white" | "panel" | "ink"; /** Only the last comparison/reasons block on a page carries the button. */ button?: boolean; /** Heading shown in an accordion summary. */ noTop?: boolean }) {
   const t = b.tableHtml ? parseTable(b.tableHtml) : null;
   return (
     <section data-block="live" data-live={label} className={tone === "panel" ? "bg-panel" : "bg-white"}>
@@ -112,7 +112,7 @@ export function CompareSection({ b, accent, label, button = true, noTop, tone = 
         {b.cards.length > 0 && reasonIcons && <CardGrid b={b} icons={reasonIcons} cols={3} label={`${label}-reasons`} oneLine />}
         {b.cards.length > 0 && !reasonIcons && (
           <div className="mt-14">
-            <MobileMore initial={3} more="Show 3 more" less="Show fewer" className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3" itemClassName="group flex flex-col rounded-[24px] border border-line bg-white p-8 transition duration-200 hover:-translate-y-1 hover:border-ink motion-reduce:transition-none motion-reduce:hover:translate-y-0">
+            <MobileMore initial={3} more="Show 3 more" less="Show fewer" className={wideCard && b.cards.length === 1 ? "grid grid-cols-1" : "grid gap-6 sm:grid-cols-2 lg:grid-cols-3"} itemClassName={`group flex flex-col rounded-[24px] border border-line ${wideCard && b.cards.length === 1 ? "bg-panel p-8 lg:p-10" : "bg-white p-8 transition duration-200 hover:-translate-y-1 hover:border-ink motion-reduce:transition-none motion-reduce:hover:translate-y-0"}`}>
               {b.cards.map((c) => (
                 <div key={c.h3} className="contents">
                   {c.label && (

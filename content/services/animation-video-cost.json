@@ -75,67 +75,58 @@
     },
     "what": {
       "section": 1,
-      "tone": "panel",
-      "intro": "sentence"
+      "tone": "panel"
     },
     "why": {
       "section": 3,
       "tone": "white",
-      "intro": "sentence",
       "compareRows": 6
     },
     "uses": {
       "section": 11,
       "tone": "panel",
-      "intro": "sentence",
       "carousel": true,
-      "teaser": 2
+      "teaser": 4
     },
     "uses2": {
       "section": 12,
       "tone": "white",
-      "intro": "sentence",
-      "carousel": true,
-      "teaser": 2
+      "cols": 3
     },
     "content4": {
       "section": 5,
       "tone": "panel",
-      "intro": "sentence"
+      "stepsGrid": true
     },
     "content5": {
       "section": 9,
-      "tone": "white",
-      "intro": "sentence"
+      "tone": "white"
     },
     "content3": {
       "section": 4,
-      "tone": "panel",
-      "intro": "sentence"
+      "tone": "panel"
     },
     "why2": {
       "section": 6,
       "tone": "white",
-      "intro": "sentence",
+      "cols": 1,
       "compareRows": 6,
       "scrollX": true
     },
     "why3": {
       "section": 7,
       "tone": "panel",
-      "intro": "sentence",
       "compareRows": 6
     },
     "why4": {
       "section": 8,
       "tone": "white",
-      "intro": "sentence",
-      "compareRows": 6
+      "compareRows": 6,
+      "wideCard": true
     },
     "why5": {
       "section": 10,
       "tone": "ink",
-      "intro": "sentence",
       "compareRows": 6
     }
   },
