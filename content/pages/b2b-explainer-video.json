@@ -1,0 +1,40 @@
+{
+  "path": "/b2b-explainer-video/",
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "B2B Explainer Videos | From $3,500",
+    "description": "Custom B2B explainer videos for SaaS, fintech, corporate, and healthcare teams. Fixed plans from $3,500 (2D) or $3,000 (motion), ready in 3 to 4 weeks.",
+    "canonical": "https://magicmotionstudio.com/b2b-explainer-video/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "B2B Explainer Videos | From $3,500",
+      "og:description": "Custom B2B explainer videos for SaaS, fintech, corporate, and healthcare teams. Fixed plans from $3,500 (2D) or $3,000 (motion), ready in 3 to 4 weeks.",
+      "og:url": "https://magicmotionstudio.com/b2b-explainer-video/",
+      "og:site_name": "Magic Motion Studio",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "B2B Explainer Videos | From $3,500",
+      "twitter:description": "Custom B2B explainer videos for SaaS, fintech, corporate, and healthcare teams. Fixed plans from $3,500 (2D) or $3,000 (motion), ready in 3 to 4 weeks.",
+      "og:image": "https://magicmotionstudio.com/work/llc-booster/llc-booster-saas-launch-poster.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "720",
+      "og:image:alt": "B2B animated explainer video produced by Magic Motion Studio",
+      "twitter:image": "https://magicmotionstudio.com/work/llc-booster/llc-booster-saas-launch-poster.jpg"
+    }
+  },
+  "schemaLive": [],
+  "h1": "B2B explainer videos that shorten your sales cycle.",
+  "h1Html": "B2B explainer videos that shorten your sales cycle.",
+  "title": "B2B Explainer Videos",
+  "sections": [],
+  "date": "2026-12-22T00:00:00Z",
+  "modified": "2026-12-22T00:00:00Z",
+  "author": "1",
+  "categories": [],
+  "featuredImage": {
+    "src": "/work/llc-booster/llc-booster-saas-launch-poster.jpg",
+    "alt": "B2B animated explainer video produced by Magic Motion Studio"
+  }
+}

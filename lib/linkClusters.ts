@@ -175,6 +175,7 @@ const SERVICE_LABELS: Record<string, string> = {
   "/real-estate-explainer-video/": "Real estate explainer video production",
   "/corporate-explainer-video/": "Corporate explainer video production",
   "/educational-video-production/": "Educational & training video production",
+  "/b2b-explainer-video/": "B2B explainer videos",
   "/explainer-video-production/": "Explainer video production",
   "/product-demo-video-production/": "Product demo video production",
   "/2d-animation-studio/": "2D animation studio",
