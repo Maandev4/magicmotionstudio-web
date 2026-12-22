@@ -3626,8 +3626,13 @@
     },
     {
       "find": "</div><div><h2>Why",
-      "replace": "</div><div><h2>What software does MAPPA use?</h2><p>According to MAPPA's official recruitment listings, the studio uses Clip Studio Paint and RETAS Stylos for 2D animation, RETAS and Photoshop for coloring and backgrounds, 3ds Max and Blender for 3D CGI, and After Effects for compositing. Like other studios with heavy CGI sequences, MAPPA also uses Autodesk Maya for 3D integration.</p></div><div><h2>Why",
-      "note": "PR #51 Fix 2 (owner 2026-12-22): 52-word MAPPA tools H2 sourced from https://www.mappa.co.jp/recruit/ + existing page Maya CGI mention"
+      "replace": "</div><div><h2>What software does MAPPA use?</h2><p>According to MAPPA's official recruitment listings, the studio uses Clip Studio Paint and RETAS Stylos for 2D animation, RETAS and Photoshop for coloring and backgrounds, 3ds Max and Blender for 3D CGI, and After Effects for compositing.</p></div><div><h2>Why",
+      "note": "PR #51 fix (owner 2026-12-22): 37-word MAPPA tools H2 sourced strictly from https://www.mappa.co.jp/recruit/ (removed Autodesk Maya sentence)"
+    },
+    {
+      "find": "Used by: Ufotable, MAPPA, and studios with heavy CGI sequences",
+      "replace": "Used by studios with heavy CGI sequences",
+      "note": "PR #51 fix (owner 2026-12-22): removed unsourced MAPPA and Ufotable names from Autodesk Maya entry"
     }
   ]
 }
