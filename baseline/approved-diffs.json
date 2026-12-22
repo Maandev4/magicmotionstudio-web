@@ -2377,6 +2377,13 @@
    "reason": "PR A CTR description rewrite mentioning MAPPA and Ufotable pipeline tools (142ch)",
    "source": "owner 2026-12-22 (PR A)",
    "match": "See the software anime studios like MAPPA and Ufotable use"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/animation-video-cost/",
+   "reason": "PR C: H2 Animation Video Cost at a Glance renamed to How much does an animated video cost? with direct AI Overview answer right above the existing price table",
+   "source": "owner 2026-12-22 (PR C)",
+   "match": "^h2: Animation Video Cost at a Glance"
   }
  ]
 }

@@ -59,6 +59,11 @@
       "find": "Animation Video Cost in 2026: Complete Pricing Guide",
       "replace": "Animation Video Cost in 2027: Complete Pricing Guide",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "<h2>Animation Video Cost <span>at a Glance</span></h2><p>All prices below are for a 60-second video at professional studio quality. Figures sourced from 2026 industry benchmarks and production data.</p>",
+      "replace": "<h2>How much does an animated video cost?</h2><p>At Magic Motion Studio, a 60-second animated video starts at {{price.launch}} for custom 2D character animation and {{price.motionLaunch}} for motion graphics. Every extra 30 seconds adds $500 (pro-rated). We give a custom quote for 3D animation, anime-style projects, and videos over 3 minutes. All fixed plans include voiceover and source files.</p>",
+      "note": "PR C (owner 2026-12-22): AI Overview direct answer right under intro with existing price table directly below"
     }
   ],
   "/anime-pilot-production-studio/": [
@@ -331,6 +336,11 @@
       "replace": "fixed pricing, 3 to 4 week delivery.",
       "in": "head",
       "note": "Meta description: same 3–4 weeks wording as the approved body/schema edit"
+    },
+    {
+      "find": "Compliance review happens at the script stage, before a single frame is animated.</p>",
+      "replace": "Compliance review happens at the script stage, before a single frame is animated. See our broader <a href=\"/b2b-explainer-video/\">B2B explainer video</a> page for cross-sector work.</p>",
+      "note": "PR C (owner 2026-12-22): one internal link to new /b2b-explainer-video/ page"
     }
   ],
   "/real-estate-explainer-video/": [
@@ -3182,6 +3192,11 @@
       "find": "specifically designed around the tight windows SaaS companies actually operate in.</p>",
       "replace": "specifically designed around the tight windows SaaS companies actually operate in. Software teams in the city can also brief our <a href=\"/explainer-video-production-new-york/\">NYC explainer animation</a> team directly.</p>",
       "note": "internal-links-dec17 (owner 2026-12-17): NY link"
+    },
+    {
+      "find": "<p>Product explainers, onboarding videos and demos for software teams, scripted and animated in-house.</p>",
+      "replace": "<p>Product explainers, onboarding videos and demos for software teams, scripted and animated in-house. Looking beyond SaaS? See our <a href=\"/b2b-explainer-video/\">B2B explainer video</a> services.</p>",
+      "note": "PR C (owner 2026-12-22): one internal link to new /b2b-explainer-video/ page"
     }
   ],
   "/3d-animation/": [
@@ -3633,6 +3648,13 @@
       "find": "Used by: Ufotable, MAPPA, and studios with heavy CGI sequences",
       "replace": "Used by studios with heavy CGI sequences",
       "note": "PR #51 fix (owner 2026-12-22): removed unsourced MAPPA and Ufotable names from Autodesk Maya entry"
+    }
+  ],
+  "/corporate-explainer-video/": [
+    {
+      "find": "every frame animated in house.</p>",
+      "replace": "every frame animated in house. For sales-focused campaigns, see our <a href=\"/b2b-explainer-video/\">B2B explainer video</a> page.</p>",
+      "note": "PR C (owner 2026-12-22): one internal link to new /b2b-explainer-video/ page"
     }
   ]
 }
