@@ -2433,6 +2433,34 @@
    "reason": "Batch 2: H2s shared with /explainer-video-production/ renamed to city versions (compare, work, pricing, reviews) so the city page stops competing with the main page. Title and H1 unchanged.",
    "source": "owner brief 2026-12-22 (explainer video production company, batch 2)",
    "match": "^h2: (What changes when you work with us|Explainer videos we have produced|Every explainer video production price, published|What clients say after we deliver)"
+  },
+  {
+   "check": "h1",
+   "path": "/explainer-video-production-new-york/",
+   "reason": "PR B: New York H1 set to Explainer video company in New York.",
+   "source": "owner 2026-12-22 (PR B)",
+   "match": "Explainer video company in New York\\.$"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/explainer-video-production-new-york/",
+   "reason": "PR B: New York hero intro shortened to owner-approved 35-word copy",
+   "source": "owner 2026-12-22 (PR B)",
+   "match": "0\\.8\\d"
+  },
+  {
+   "check": "h1",
+   "path": "/startup-explainer-video/",
+   "reason": "PR B: Startup H1 set to Startup explainer videos that win users and investors.",
+   "source": "owner 2026-12-22 (PR B)",
+   "match": "Startup explainer videos that win users and investors\\.$"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/startup-explainer-video/",
+   "reason": "PR B: H2 Every startup gets 60 seconds to make the right first impression. renamed to Why every startup needs an explainer video",
+   "source": "owner 2026-12-22 (PR B)",
+   "match": "^h2: Every startup gets 60 seconds to make the right first impression\\."
   }
  ]
 }

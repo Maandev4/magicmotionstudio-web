@@ -105,9 +105,9 @@
   "faqFromSchema": true,
   "edits": [
     {
-      "find": "— all in 14 business days.</p>",
-      "replace": "— all in 3 to 4 weeks.</p>",
-      "note": "Delivery 3–4 weeks (not 14 days)"
+      "find": "<p>Magic Motion Studio produces custom 2D animated explainer videos for startups from pre-seed to Series A. Landing page conversions, investor pitches, Product Hunt launches, and onboarding flows — all in 14 business days.</p>",
+      "replace": "<p>An explainer video for startups is a short animated video that turns your product into a clear 60 to 90 second story. Our fixed plans start at {{price.launch}}, delivered in 3 to 4 weeks.</p>",
+      "note": "PR B (owner 2026-12-22): 34-word hero intro answering what an explainer video for startups is and cost from $3,500, replacing old 14-day line"
     },
     {
       "find": "<div><div>14<span>-day</span></div><div>Turnaround</div></div>",

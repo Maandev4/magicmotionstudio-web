@@ -2,6 +2,20 @@
 
 Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly Standard, tier `starter`) and **Growth** (formerly Pro, tier `pro`); quoted "Before" copy keeps the old names verbatim. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
+## PR B: New York & Startup Quick Wins (stacked on PR #50) · 2026-12-22 · DRAFT (owner reviewing) · BRANCH ny-startup-quick-wins
+
+| Page | Field | After |
+|---|---|---|
+| `/explainer-video-production-new-york/` | Title | Unchanged (`Explainer Video Production Company NYC \| Fixed Price From $3,500`) |
+| | H1 | `Explainer video company in New York.` |
+| | Intro | `Magic Motion Studio is an explainer video production company with its main office in New York. We make animated explainer videos for NYC startups, SaaS and fintech teams, from $3,500, in 3 to 4 weeks.` (35 words; preserves PR #50 link to `/explainer-video-production/` and `/fintech-explainer-video/`) |
+| | Desc | `Explainer video company in New York: fixed prices from $3,500 for NYC startups, SaaS and fintech teams, delivered in 3 to 4 weeks with source files.` (148ch) |
+| `/startup-explainer-video/` | Title | `Startup Explainer Video Production \| From $3,500` (48ch) |
+| | H1 | `Startup explainer videos that win users and investors.` (2 lines at 1440px, 3 balanced lines at 390px, zero single-word orphan lines) |
+| | Intro | `An explainer video for startups is a short animated video that turns your product into a clear 60 to 90 second story. Our fixed plans start at $3,500, delivered in 3 to 4 weeks.` (34 words) |
+| | H2 | Renamed `Every startup gets 60 seconds to make the right first impression.` to `Why every startup needs an explainer video` |
+| | Desc | `Startup explainer videos from $3,500, ready in 3 to 4 weeks. Premium delivers in about 2 weeks. Fixed-price scope in 1 business day, source files included.` (155ch; reconciles standard 3 to 4 weeks with the Premium 2-week card on the page) |
+
 ## Shared Blog Template & Index Redesign · 2026-12-16 · DRAFT (owner reviewing) · BRANCH blog-redesign
 
 | Field | Detail |

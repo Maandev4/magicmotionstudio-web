@@ -42,8 +42,8 @@
   },
   {
    "path": "/explainer-video-production-new-york/",
-   "reason": "Batch 2: city versions of the H2s shared with the main page + one intro link to /explainer-video-production/",
-   "source": "owner 2026-12-22 (PR #50)"
+   "reason": "Batch 2 (PR #50) city H2s + PR B: NY H1, 35-word intro with main-page link, and meta description",
+   "source": "owner 2026-12-22 (PR #50 + PR B)"
   },
   {
    "path": "/explainer-video-production-perth/",
@@ -59,6 +59,11 @@
    "path": "/explainer-video-production-sydney/",
    "reason": "Batch 2: city versions of the H2s shared with the main page + one intro link to /explainer-video-production/",
    "source": "owner 2026-12-22 (PR #50)"
+  },
+  {
+   "path": "/startup-explainer-video/",
+   "reason": "PR B: Startup title, H1, 34-word intro, H2 rename, and description timing fix",
+   "source": "owner 2026-12-22 (PR B)"
   }
  ]
 }
