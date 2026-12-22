@@ -266,10 +266,10 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
       </section>
 
       {/* 2. Trust band (homepage component, page-specific label + summary) */}
-      <ProofBand compact eyebrow={d.trust.label} heading={d.trust.heading} headingAs="h2" summary={d.trust.summary} stats={d.trust.stats} />
+      <ProofBand compact eyebrow={d.trust.label} heading={d.trust.pageHeading ?? d.trust.heading} headingAs="h2" summary={d.trust.pageSummary ?? d.trust.summary} stats={d.trust.stats} />
 
       {/* Typical studio vs Magic Motion Studio */}
-      <CompareChanges c={d.compare} />
+      <CompareChanges c={d.compareTable ? { ...d.compare, table: true } : d.compare} />
 
       {/* 4. Work: portfolio rows (library), industry tabs + "Explainers for:" line */}
       <PortfolioSection
