@@ -297,6 +297,11 @@
       "find": "Script by Day 3.",
       "replace": "Script.",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: our delivery is 3 to 4 weeks; day counts removed"
+    },
+    {
+      "find": "government agencies. Custom 2D animation, delivered in 3 to 4 weeks.",
+      "replace": "government agencies. Custom 2D animation, delivered in 3 to 4 weeks. We are a distributed <a href=\"/explainer-video-production/\">explainer video production company</a> with our main office in New York.",
+      "note": "Batch 2 (owner 2026-12-22): one intro link to the main page, anchor 'explainer video production company'."
     }
   ],
   "currency": "AUD",
@@ -308,5 +313,21 @@
     "content2"
   ],
   "cleanHero": true,
-  "heroStyle": "home"
+  "heroStyle": "home",
+  "compareHeading": {
+    "before": "How we work with",
+    "accent": "Perth teams."
+  },
+  "workHeading": {
+    "before": "Explainer work to show",
+    "accent": "Perth teams."
+  },
+  "pricingHeading": {
+    "before": "Explainer video prices for Perth,",
+    "accent": "published"
+  },
+  "reviewsHeading": {
+    "before": "Client reviews for",
+    "accent": "Perth teams."
+  }
 }
