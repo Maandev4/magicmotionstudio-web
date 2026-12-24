@@ -2384,6 +2384,13 @@
    "reason": "PR C: H2 Animation Video Cost at a Glance renamed to How much does an animated video cost? with direct AI Overview answer right above the existing price table",
    "source": "owner 2026-12-22 (PR C)",
    "match": "^h2: Animation Video Cost at a Glance"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/explainer-video-pricing/",
+   "reason": "Wave 1 GEO: Plans H2 tightened from How much does an animated explainer video cost? to How much does an explainer video cost? with direct AI Overview answer",
+   "source": "owner 2026-12-24 (wave1-geo-cluster)",
+   "match": "^h2: How much does an animated explainer video cost\\?"
   }
  ]
 }

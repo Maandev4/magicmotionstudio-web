@@ -1,3 +1,34 @@
 {
- "changes": []
+ "changes": [
+  {
+   "path": "/explainer-video-pricing/",
+   "reason": "Wave 1 GEO: H2 direct answer under hero, 2 new FAQs (Is the price fixed?, What is included in every plan?), and Link 20 to /startup-explainer-video/",
+   "source": "owner 2026-12-24 (wave1-geo-cluster)"
+  },
+  {
+   "path": "/how-much-does-an-explainer-video-really-cost-in-2026/",
+   "reason": "Wave 1 GEO: updated cost-per-minute answer and 60s/90s/120s table using {{price.*}} placeholders",
+   "source": "owner 2026-12-24 (wave1-geo-cluster)"
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "reason": "Wave 1 GEO: added How much do 2D animation services cost? H2, answer, services table, and 3 FAQs synced to FAQPage schema",
+   "source": "owner 2026-12-24 (wave1-geo-cluster)"
+  },
+  {
+   "path": "/animation-video-cost/",
+   "reason": "Wave 1 GEO: added Our prices by style table and How much does whiteboard animation cost? H3 block",
+   "source": "owner 2026-12-24 (wave1-geo-cluster)"
+  },
+  {
+   "path": "/healthcare-explainer-video/",
+   "reason": "Wave 1 GEO: added How much does a healthcare explainer video cost? H2, answer, use-case table, CDC health-literacy source, and Link 15 to /educational-video-production/",
+   "source": "owner 2026-12-24 (wave1-geo-cluster)"
+  },
+  {
+   "path": "/educational-video-production/",
+   "reason": "Wave 1 cluster Link 14: added natural body link to /healthcare-explainer-video/ (patient education videos)",
+   "source": "owner 2026-12-24 (wave1-geo-cluster)"
+  }
+ ]
 }

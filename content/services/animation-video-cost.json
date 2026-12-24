@@ -130,9 +130,49 @@
       "compareRows": 6
     }
   },
+  "geoBlock": {
+    "id": "our-prices-by-style",
+    "tone": "panel",
+    "eyebrow": "Magic Motion Studio fixed plans",
+    "h2": "Our prices by style",
+    "table": {
+      "caption": "Magic Motion Studio 60-second fixed prices by animation style",
+      "head": [
+        "Style",
+        "Animate Only",
+        "Growth",
+        "Premium"
+      ],
+      "rows": [
+        [
+          "2D character",
+          "{{price.launch}}",
+          "{{price.growth}}",
+          "{{price.premium}}"
+        ],
+        [
+          "Motion graphics",
+          "{{price.motionLaunch}}",
+          "{{price.motionGrowth}}",
+          "{{price.motionPremium}}"
+        ],
+        [
+          "3D and anime",
+          "Custom quote",
+          "Custom quote",
+          "Custom quote"
+        ]
+      ]
+    },
+    "subBlock": {
+      "h3": "How much does whiteboard animation cost?",
+      "bodyHtml": "Across the market, a 60-second whiteboard animation runs $500 to $1,500 for template-based videos, $1,500 to $5,000 for custom whiteboard animation, and $3,000 to $8,000 for professional narrated whiteboard production. Whiteboard costs are lower than character animation because the visual system is simpler to produce."
+    }
+  },
   "order": [
     "hero",
     "why",
+    "geo",
     "trust",
     "changes",
     "content2",
