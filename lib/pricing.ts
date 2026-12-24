@@ -14,6 +14,7 @@ export const tiers = pricing.tiers as Tier[];
 export const tier = (id: TierId) => tiers.find((t) => t.id === id)!;
 export const aiPricing = pricing.ai;
 export const aiTiers = pricing.ai.tiers as AiTier[];
+export const aiMonthly = pricing.ai.monthly;
 export const aiTier = (id: AiTierId) => aiTiers.find((t) => t.id === id)!;
 export const aiExtraLine = `+${usd(pricing.ai.extraLength.price)} per extra ${pricing.ai.extraLength.perSeconds} seconds`;
 /** The one revision sentence (pricing page, /pricing.md, /llms.txt): wording and round counts both from content/pricing.json. */
@@ -126,6 +127,7 @@ export function fillPrices(text: string) {
     extra: usd(pricing.extraLength.price),
     motionDelta: usd(-motion.delta),
     "ai.extra": usd(pricing.ai.extraLength.price),
+    "ai.monthly": usd(pricing.ai.monthly.price),
   };
   for (const x of tiers) {
     t[x.id] = usd(priceFor(x.id));

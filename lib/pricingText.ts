@@ -1,6 +1,6 @@
 import site from "@/content/site.json";
 import { aiLaunch } from "@/lib/aiLaunch";
-import { aiExtraLine, aiPricing, aiTiers, extraLine, lengths, motion, multiPct, perMinute, priceFor, pricing, revisionLine, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
+import { aiExtraLine, aiMonthly, aiPricing, aiTiers, extraLine, lengths, motion, multiPct, perMinute, priceFor, pricing, revisionLine, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
 
 const SITE = "https://magicmotionstudio.com";
 
@@ -68,6 +68,8 @@ export function pricingMarkdown() {
           "| Package | Length | Price | Turnaround | Included |",
           "| --- | --- | --- | --- | --- |",
           ...aiTiers.map((t) => `| ${t.name} | ${t.length} | ${usd(t.price)} | ${t.turnaround} | ${t.included} |`),
+          "",
+          `Monthly retainer: ${aiMonthly.name} at ${usd(aiMonthly.price)}/mo (${aiMonthly.minimum}; ${aiMonthly.billingNote}) One active video at a time, any format, 16:9 + one extra format, captions, final files and project files.`,
           "",
           `Extra length: ${aiExtraLine}. Every AI package includes ${aiPricing.includedEverywhere.join(", ").toLowerCase()}.`,
         ]

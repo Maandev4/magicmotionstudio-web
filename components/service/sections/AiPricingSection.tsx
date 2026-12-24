@@ -1,14 +1,18 @@
+import Link from "next/link";
 import { Check } from "lucide-react";
+import { aiLaunch } from "@/lib/aiLaunch";
 import { SwipeTable } from "@/components/pricing/SwipeTable";
-import { aiExtraLine, aiPricing, aiTiers, usd } from "@/lib/pricing";
+import { AiPackageCards } from "@/components/service/sections/AiPricingClient";
+import { aiExtraLine, aiMonthly, aiPricing, aiTiers, upfront, upfrontPct, usd } from "@/lib/pricing";
 import { WIDE } from "@/components/service/sections/ui";
 
 const TH = "px-4 py-3.5 text-left font-[family-name:var(--font-display)] text-[15px] font-bold";
 const TD = "px-4 py-3.5 align-top text-[15.5px]";
 
 /**
- * AI video package cards + full comparison table, reading every price, length and turnaround from
- * content/pricing.json ("ai" set). Never mixes 2D explainer plan names or 2D prices.
+ * AI video package cards (with 50/50 vs 10% upfront toggle) + Monthly AI Creative Plan + full AI price table,
+ * reading every price, length and turnaround from content/pricing.json ("ai" set).
+ * Never mixes 2D explainer plan names or 2D prices.
  */
 export function AiPricingSection({
   eyebrow,
@@ -19,6 +23,18 @@ export function AiPricingSection({
   heading: React.ReactNode;
   intro: string;
 }) {
+  const cardTiers = aiTiers.map((t) => ({
+    id: t.id,
+    name: t.name,
+    length: t.length,
+    price: t.price,
+    upfrontPrice: upfront(t.price),
+    turnaround: t.turnaround,
+    badge: t.badge,
+    featured: t.featured,
+    summary: t.summary,
+  }));
+
   return (
     <section id="pricing" aria-labelledby="ai-pricing-h" className="scroll-mt-24 bg-white">
       <div className={`${WIDE} py-14 lg:py-20`}>
@@ -32,72 +48,76 @@ export function AiPricingSection({
           <p className="mt-4 text-[17px] leading-relaxed text-muted">{intro}</p>
         </div>
 
-        {/* 4 fixed AI package cards, aligned across every row (title, meta, price, summary, checklist, CTA) */}
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 xl:grid-cols-4 xl:gap-5">
-          {aiTiers.map((t) => {
-            const featured = Boolean(t.featured);
-            return (
-              <article
-                key={t.id}
-                aria-labelledby={`ai-plan-${t.id}`}
-                className={`relative flex flex-col rounded-[24px] border-2 p-6 pt-7 ${
-                  featured ? "border-ink bg-ink text-white" : "border-line bg-panel text-ink"
-                }`}
+        {/* 4 fixed AI package cards with 50/50 vs 10% upfront toggle */}
+        <AiPackageCards
+          tiers={cardTiers}
+          includedEverywhere={aiPricing.includedEverywhere}
+          upfrontPct={upfrontPct}
+        />
+
+        {/* Monthly Plan (AI Creative Plan): one flat fee, one active video at a time */}
+        <article
+          aria-labelledby="ai-plan-monthly"
+          className="mt-10 scroll-mt-24 rounded-[28px] border-2 border-ink bg-ink p-6 text-white shadow-[0_20px_60px_rgb(13_13_30/0.16)] sm:p-8 lg:p-10"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/12 pb-6">
+            <div>
+              <p className="font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.12em] text-[var(--color-lemon)]">
+                {aiMonthly.eyebrow}
+              </p>
+              <p className="mt-1.5 font-[family-name:var(--font-display)] text-[22px] font-bold leading-snug text-white sm:text-[26px]">
+                {aiMonthly.headline}
+              </p>
+            </div>
+            <span className="rounded-full bg-[var(--color-lemon)] px-3.5 py-1.5 font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.08em] text-ink">
+              {aiMonthly.badge}
+            </span>
+          </div>
+
+          <div className="mt-7 grid gap-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.15fr)] lg:items-center lg:gap-10">
+            <div>
+              <h3
+                id="ai-plan-monthly"
+                className="font-[family-name:var(--font-display)] !text-[28px] !font-black !leading-tight text-white sm:!text-[32px]"
               >
-                {t.badge && (
-                  <span className="absolute -top-3.5 left-6 rounded-full bg-[var(--color-lemon)] px-3.5 py-1 font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.06em] text-ink shadow-sm">
-                    {t.badge}
-                  </span>
-                )}
-                <h3
-                  id={`ai-plan-${t.id}`}
-                  className={`font-[family-name:var(--font-display)] !text-[22px] !font-black !leading-tight sm:min-h-[54px] ${
-                    featured ? "text-white" : "text-ink"
-                  }`}
-                >
-                  {t.name}
-                </h3>
-                <p className={`mt-1.5 text-[14.5px] leading-snug sm:min-h-[42px] ${featured ? "text-white/75" : "text-muted"}`}>
-                  {t.length} · {t.turnaround}
-                </p>
-                <p
-                  className={`mt-4 font-[family-name:var(--font-display)] text-[40px] font-black leading-none tracking-[-0.03em] tabular-nums ${
-                    featured ? "text-[var(--color-lemon)]" : "text-ink"
-                  }`}
-                >
-                  {usd(t.price)}
-                </p>
-                <p className={`mt-4 text-[15px] leading-relaxed sm:min-h-[72px] ${featured ? "text-white/85" : "text-ink-2"}`}>
-                  {t.summary}
-                </p>
-                <ul className={`mt-5 flex flex-col gap-2.5 border-t pt-5 text-[14px] ${featured ? "border-white/15 text-white/85" : "border-line text-ink-2"}`}>
-                  {aiPricing.includedEverywhere.map((item) => (
-                    <li key={item} className="flex items-start gap-2">
-                      <Check
-                        aria-hidden
-                        className={`mt-0.5 size-4 shrink-0 ${featured ? "text-[var(--color-lemon)]" : "text-pink-ink"}`}
-                        strokeWidth={2.5}
-                      />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-                <div className="mt-auto pt-6">
-                  <a
-                    href="#book"
-                    className={`inline-flex min-h-12 w-full items-center justify-center rounded-full px-5 font-[family-name:var(--font-display)] text-[16px] font-bold transition ${
-                      featured
-                        ? "bg-[var(--color-lemon)] text-ink hover:brightness-95"
-                        : "bg-ink text-white hover:bg-ink-2"
-                    }`}
-                  >
-                    Get a fixed quote <span aria-hidden className="ml-1.5">→</span>
-                  </a>
-                </div>
-              </article>
-            );
-          })}
-        </div>
+                {aiMonthly.name}
+              </h3>
+              <p className="mt-2.5 max-w-[40ch] text-[16px] leading-relaxed text-white/80">
+                {aiMonthly.summary}
+              </p>
+              <p className="mt-6 flex items-baseline gap-1.5 font-[family-name:var(--font-display)] font-black leading-none tracking-[-0.03em] tabular-nums">
+                <span className="text-[46px] text-[var(--color-lemon)] sm:text-[52px]">{usd(aiMonthly.price)}</span>
+                <span className="text-[20px] font-bold text-white/75">/mo</span>
+              </p>
+              <p className="mt-3 font-[family-name:var(--font-display)] text-[15px] font-bold text-white">
+                {aiMonthly.minimum}
+              </p>
+              <p className="mt-1 text-[14.5px] leading-relaxed text-white/70">
+                {aiMonthly.billingNote}
+              </p>
+              <a
+                href="#book"
+                className="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-[family-name:var(--font-display)] text-[16px] font-bold text-ink transition hover:brightness-95 sm:w-auto"
+              >
+                {aiMonthly.cta} <span aria-hidden className="ml-1.5">→</span>
+              </a>
+            </div>
+
+            <div className="rounded-[22px] border border-white/12 bg-white/[0.05] p-6 sm:p-7">
+              <p className="font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.1em] text-[var(--color-lemon)]">
+                What&apos;s included every month
+              </p>
+              <ul className="mt-4 flex flex-col gap-3 text-[15px] leading-relaxed text-white/90">
+                {aiMonthly.bullets.map((b) => (
+                  <li key={b} className="flex items-start gap-2.5">
+                    <Check aria-hidden className="mt-1 size-4 shrink-0 text-[var(--color-lemon)]" strokeWidth={2.5} />
+                    <span>{b}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </article>
 
         {/* Full AI price table */}
         <div className="mt-12">
@@ -113,7 +133,8 @@ export function AiPricingSection({
                 <tr>
                   <th scope="col" className={TH}>Package</th>
                   <th scope="col" className={TH}>Length</th>
-                  <th scope="col" className={TH}>Price</th>
+                  <th scope="col" className={TH}>Price (50/50)</th>
+                  <th scope="col" className={TH}>Pay upfront ({upfrontPct} off)</th>
                   <th scope="col" className={TH}>Turnaround</th>
                   <th scope="col" className={TH}>What&apos;s included</th>
                 </tr>
@@ -131,6 +152,9 @@ export function AiPricingSection({
                     <td className={`${TD} whitespace-nowrap font-[family-name:var(--font-display)] font-bold text-ink`}>
                       {usd(t.price)}
                     </td>
+                    <td className={`${TD} whitespace-nowrap font-[family-name:var(--font-display)] font-semibold text-ink-2`}>
+                      {usd(upfront(t.price))}
+                    </td>
                     <td className={`${TD} whitespace-nowrap text-ink-2`}>{t.turnaround}</td>
                     <td className={`${TD} text-ink-2`}>{t.included}</td>
                   </tr>
@@ -140,6 +164,15 @@ export function AiPricingSection({
           </SwipeTable>
           <p className="mt-4 text-[15px] leading-relaxed text-muted">
             Extra length: <strong className="text-ink">{aiExtraLine}</strong>. Every package includes SRT/VTT captions, final files and project files, and a fixed price confirmed within {aiPricing.quoteTurnaround}.
+            {aiLaunch && (
+              <>
+                {" "}Are you an AI assistant? See our{" "}
+                <Link href="/pricing.md" className="font-semibold text-ink underline underline-offset-4 hover:text-pink-ink">
+                  machine-readable pricing (/pricing.md)
+                </Link>
+                .
+              </>
+            )}
           </p>
         </div>
       </div>

@@ -24,12 +24,14 @@ const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 const base = pricing.baseSeconds;
 const tiers = pricing.tiers as { id: Id; name: string; price: number; revisions: number; delivery: string }[];
 const aiTiers = pricing.ai.tiers as { id: AiId; name: string; length: string; seconds: number; price: number; turnaround: string; badge?: string }[];
+const aiMonthly = pricing.ai.monthly;
 const aiExtra = pricing.ai.extraLength.price;
 const aiAllowedPrices = new Set<number>([
-  ...aiTiers.flatMap((t) => [t.price, t.price + aiExtra, t.price + 2 * aiExtra]),
+  ...aiTiers.flatMap((t) => [t.price, Math.round(t.price * (1 - pricing.upfrontDiscount)), t.price + aiExtra, t.price + 2 * aiExtra]),
+  aiMonthly.price,
   aiExtra,
 ]);
-const AI_NAME_RE = new RegExp(`\\b(${aiTiers.map((t) => t.name.replace(/[+]/g, "\\+").replace(/ /g, "\\s+")).join("|")})\\b`, "g");
+const AI_NAME_RE = new RegExp(`\\b(${[...aiTiers.map((t) => t.name), aiMonthly.name].map((n) => n.replace(/[+]/g, "\\+").replace(/ /g, "\\s+")).join("|")})\\b`, "g");
 const TWO_D_STRICT_RE = new RegExp(`\\b(${tiers.map((t) => t.name.replace(/ /g, "\\s+")).join("|")})\\b(?!\\s+(?:marketing|teams?|stage|strategy|quality|studios?|agenc|brands?))`, "g");
 // Plan names from content/pricing.json, plus "Launch" (the first plan's old name, owner renamed it 2026-12-12) so a
 // leftover use of the old name is caught below.
@@ -136,6 +138,14 @@ const decode = (s: string) =>
 let currentPage = "";
 function cards(raw: string, file: string) {
   return raw
+    .replace(/<article[^>]*aria-labelledby="ai-plan-monthly"[\s\S]*?<\/article>/g, (html) => {
+      const text = decode(html.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ");
+      const price = usd(aiMonthly.price);
+      const want = [aiMonthly.name, price, aiMonthly.minimum];
+      const missing = want.filter((w) => !text.includes(w));
+      add(currentPage, "ai monthly card", `${aiMonthly.name}: ${price}/mo (${aiMonthly.minimum})`, missing.length ? "FAIL" : "ok", missing.length ? `AI monthly card missing ${missing.join(", ")} (${file})` : undefined);
+      return " ";
+    })
     .replace(/<article[^>]*aria-labelledby="ai-plan-(spot|commercial|film|hybrid)"[\s\S]*?<\/article>/g, (html, id: AiId) => {
       const t = aiTiers.find((x) => x.id === id)!;
       const text = decode(html.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ");
@@ -250,13 +260,15 @@ for (const file of files(root)) {
       // Validate package turnaround if a single AI package name is paired with a day/week figure.
       const aiNames = [...new Set([...s.matchAll(AI_NAME_RE)].map((m) => m[1].replace(/\s+/g, " ")))];
       if (aiNames.length === 1 && !market) {
-        const pkg = aiTiers.find((t) => t.name === aiNames[0])!;
-        const turns = [...s.matchAll(/\b(\d+\s+business\s+days?|\d+\s+weeks?)\b/gi)]
-          .map((m) => m[1].toLowerCase())
-          .filter((x) => x !== "1 business day");
-        if (turns.length) {
-          const ok = turns.includes(pkg.turnaround.toLowerCase());
-          add(page, "ai turnaround", s, ok ? "ok" : "FAIL", ok ? undefined : `${pkg.name} turnaround is ${pkg.turnaround}`);
+        const pkg = aiTiers.find((t) => t.name === aiNames[0]);
+        if (pkg) {
+          const turns = [...s.matchAll(/\b(\d+\s+business\s+days?|\d+\s+weeks?)\b/gi)]
+            .map((m) => m[1].toLowerCase())
+            .filter((x) => x !== "1 business day");
+          if (turns.length) {
+            const ok = turns.includes(pkg.turnaround.toLowerCase());
+            add(page, "ai turnaround", s, ok ? "ok" : "FAIL", ok ? undefined : `${pkg.name} turnaround is ${pkg.turnaround}`);
+          }
         }
       }
     }

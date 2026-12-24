@@ -371,6 +371,27 @@
         "summary": "Human-drawn 2D characters set inside AI-made scenes and worlds.",
         "included": "Script, storyboard, human 2D character animation, AI scenes, human editing, voiceover, music, SRT/VTT captions, final files and project files"
       }
-    ]
+    ],
+    "monthly": {
+      "id": "monthly",
+      "eyebrow": "Monthly Plan",
+      "headline": "One flat fee. One video at a time, any length.",
+      "badge": "Best value",
+      "name": "AI Creative Plan",
+      "summary": "One active AI video in production at a time. When it is delivered, send the next brief.",
+      "price": 3950,
+      "minimum": "3-month minimum",
+      "billingNote": "Billed monthly in advance, then month to month with 30 days' notice.",
+      "cta": "Talk about a monthly plan",
+      "bullets": [
+        "One active video in production at a time, with no monthly cap",
+        "Any AI format in any mix: social spots, commercials, brand films and hybrid AI + 2D explainers",
+        "One project at a time, so longer pieces (3+ minutes) take more of the month",
+        "Same turnaround as single packages (7 business days for a 15-second spot, 10 business days for a 30-second commercial)",
+        "16:9 master plus one extra format (9:16 or 1:1) on every video",
+        "SRT/VTT captions, final files and project files included on every delivery",
+        "2 revision rounds per video plus a monthly creative check-in"
+      ]
+    }
   }
 }

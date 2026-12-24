@@ -29,19 +29,24 @@ if (!(tier.launch < tier.growth && tier.growth < tier.premium)) bad.push("conten
 
 // 1b. AI price set self-consistency (separate from 2D).
 const aiTiers = pricing.ai.tiers as { id: string; name: string; length: string; seconds: number; price: number; turnaround: string }[];
+const aiMonthly = pricing.ai.monthly;
 const aiExtra = pricing.ai.extraLength.price;
 for (let i = 1; i < aiTiers.length; i++) {
   if (!(aiTiers[i - 1].price < aiTiers[i].price)) bad.push(`content/pricing.json ai.tiers: prices must rise (${aiTiers[i - 1].name} ${aiTiers[i - 1].price} vs ${aiTiers[i].name} ${aiTiers[i].price})`);
 }
 if (!(aiExtra > 0)) bad.push("content/pricing.json ai.extraLength.price must be positive");
-const aiByName = Object.fromEntries(aiTiers.map((t) => [t.name, t]));
+if (!(aiMonthly.price > 0)) bad.push("content/pricing.json ai.monthly.price must be positive");
+const aiByName = Object.fromEntries([
+  ...aiTiers.map((t) => [t.name, t]),
+  [aiMonthly.name, { id: aiMonthly.id, name: aiMonthly.name, length: "monthly", seconds: 0, price: aiMonthly.price, turnaround: "monthly" }],
+]);
 const aiAllowed = (t: (typeof aiTiers)[number], withExtra: boolean) => {
-  const s = new Set<number>([t.price]);
-  if (withExtra) for (let k = 1; k <= 4; k++) s.add(t.price + k * aiExtra);
+  const s = new Set<number>([t.price, ...(t.id !== "monthly" ? [up(t.price)] : [])]);
+  if (withExtra && t.id !== "monthly") for (let k = 1; k <= 4; k++) s.add(t.price + k * aiExtra);
   return s;
 };
-const AI_NAMES = aiTiers.map((t) => t.name.replace(/[+]/g, "\\+").replace(/ /g, "\\s+")).join("|");
-const AI_ALL_PRICES = new Set<number>(aiTiers.map((t) => t.price));
+const AI_NAMES = [...aiTiers.map((t) => t.name), aiMonthly.name].map((n) => n.replace(/[+]/g, "\\+").replace(/ /g, "\\s+")).join("|");
+const AI_ALL_PRICES = new Set<number>([...aiTiers.flatMap((t) => [t.price, up(t.price)]), aiMonthly.price]);
 
 // 2. Every price a non-AI page may print for each 2D plan.
 const allowed = (id: keyof typeof tier, lengths: boolean, style: "any" | "motion") => {

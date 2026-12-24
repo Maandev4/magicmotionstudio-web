@@ -1,4 +1,4 @@
-import { aiPricing, aiTiers, pricing, revisionsLine, usd as usdPrice } from "@/lib/pricing";
+import { aiMonthly, aiPricing, aiTiers, pricing, revisionsLine, usd as usdPrice } from "@/lib/pricing";
 import { aiLaunch } from "@/lib/aiLaunch";
 import Link from "next/link";
 import * as cheerio from "cheerio";
@@ -24,6 +24,7 @@ import { type WorkRow } from "@/components/home/WorkRows";
 import { PortfolioSection } from "@/components/service/sections/PortfolioSection";
 import { PricingSection } from "@/components/service/sections/PricingSection";
 import { AiPricingSection } from "@/components/service/sections/AiPricingSection";
+import { AiConcernsSection, AiJumpBar, AiOwnerBand, AiVsTwoDSection, universalAiFaqs } from "@/components/service/sections/AiConversionBlocks";
 import { FaqSection } from "@/components/service/sections/FaqSection";
 import { CompareChanges } from "@/components/service/sections/CompareChanges";
 import { RelatedArticles } from "@/components/service/sections/RelatedArticles";
@@ -65,14 +66,24 @@ function schema(doc: Doc, d: ServiceData) {
   const live = (pageSchema(doc, ["FAQPage", "Question", "Answer", "BreadcrumbList", "ListItem"])?.["@graph"] ?? []) as Record<string, unknown>[];
   const kept = live.filter((n) => ![n["@type"]].flat().includes("Service"));
   const offers = isAi
-    ? aiTiers.map((t) => ({
-        "@type": "Offer",
-        name: t.name,
-        description: `${t.length}, ${t.turnaround}. ${t.included}.`,
-        price: t.price,
-        priceCurrency: "USD",
-        url: `${url}#pricing`,
-      }))
+    ? [
+        ...aiTiers.map((t) => ({
+          "@type": "Offer",
+          name: t.name,
+          description: `${t.length}, ${t.turnaround}. ${t.included}.`,
+          price: t.price,
+          priceCurrency: "USD",
+          url: `${url}#pricing`,
+        })),
+        {
+          "@type": "Offer",
+          name: aiMonthly.name,
+          description: `${aiMonthly.headline} ${aiMonthly.minimum}. ${aiMonthly.billingNote}`,
+          price: aiMonthly.price,
+          priceCurrency: "USD",
+          url: `${url}#ai-plan-monthly`,
+        },
+      ]
     : plans.map((p) => ({ "@type": "Offer", name: `${p.name} plan`, description: `${p.headline}. ${p.who}`, price: p.price, priceCurrency: "USD", url }));
   return {
     "@context": "https://schema.org",
@@ -110,7 +121,11 @@ function schema(doc: Doc, d: ServiceData) {
       {
         "@type": "FAQPage",
         "@id": `${url}#faq`,
-        mainEntity: d.faq.items.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: plain(f.a) } })),
+        mainEntity: (isAi ? [...d.faq.items, ...universalAiFaqs()] : d.faq.items).map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: plain(f.a) },
+        })),
       },
       {
         "@type": "BreadcrumbList",
@@ -525,7 +540,9 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
  * Zero 2D plan names, zero 2D prices, zero EstimateQuiz leakage.
  */
 function AiServiceBody({ doc, data: d }: { doc: Doc; data: ServiceData }) {
-  const rest = d.faq.items.filter((_, i) => !d.faq.top.includes(i));
+  const allFaqs = [...d.faq.items, ...universalAiFaqs()];
+  const topFaqs = d.faq.top.map((i) => allFaqs[i]).filter(Boolean);
+  const rest = allFaqs.filter((_, i) => !d.faq.top.includes(i));
   const faqCard = (cls: string) => (
     <div className={`rounded-[20px] bg-ink p-7 text-white ${cls}`}>
       <p className="font-[family-name:var(--font-display)] text-[20px] font-bold">Talk it through</p>
@@ -801,6 +818,9 @@ function AiServiceBody({ doc, data: d }: { doc: Doc; data: ServiceData }) {
         </div>
       </section>
 
+      {/* 1b. In-page 6-item jump bar */}
+      <AiJumpBar />
+
       {/* 2-4. Conversion-focused top sequence:
            - Price guide (/ai-video-cost/): Direct Answer -> AI Pricing -> AI Showcase Video
            - Service pages: AI Showcase Video -> Direct Answer -> AI Pricing */}
@@ -842,6 +862,12 @@ function AiServiceBody({ doc, data: d }: { doc: Doc; data: ServiceData }) {
       {/* 7. Compare (handles buyers comparing DIY / slow shoots vs studio) */}
       <CompareChanges c={d.compare} />
 
+      {/* 7b. Format decision guide (Pure AI vs Hybrid AI + 2D vs Custom 2D + honest fit checklist) */}
+      <AiVsTwoDSection />
+
+      {/* 7c. Common concerns objection table + Enterprise governance strip */}
+      <AiConcernsSection />
+
       {/* 8. Process (shows how simple and low-risk kickoff is) */}
       <ProcessSteps
         steps={d.process.steps}
@@ -858,7 +884,7 @@ function AiServiceBody({ doc, data: d }: { doc: Doc; data: ServiceData }) {
         }
       />
 
-      {/* 10. FAQ (word-for-word parity with FAQPage JSON-LD) */}
+      {/* 10. FAQ (word-for-word parity with FAQPage JSON-LD: page-specific top + 4 universal AI buyer FAQs) */}
       <FaqSection
         eyebrow={d.faq.eyebrow}
         heading={
@@ -867,10 +893,13 @@ function AiServiceBody({ doc, data: d }: { doc: Doc; data: ServiceData }) {
           </div>
         }
         introHtml={[d.faq.introHtml]}
-        top={d.faq.top.map((i) => d.faq.items[i]).filter(Boolean)}
+        top={topFaqs}
         rest={rest}
         card={faqCard}
       />
+
+      {/* 10b. E-E-A-T credibility footer ("Who's behind this page") */}
+      <AiOwnerBand />
 
       {/* 11. Quote Form (AI needs + AI guarantees, zero 2D wording) */}
       <section id="book" className="stage stage-glow stage-in [--gx:50%] [--gy:100%]">
@@ -893,7 +922,7 @@ function AiServiceBody({ doc, data: d }: { doc: Doc; data: ServiceData }) {
             calendly={site.calendly}
             proof
             preselect={d.preselect}
-            needs={["AI Social Spot", "AI Commercial", "AI Brand Film", "Hybrid AI + 2D", "Not sure"]}
+            needs={["AI Social Spot", "AI Commercial", "AI Brand Film", "Hybrid AI + 2D", "AI Monthly Plan", "Not sure"]}
             submitLabel="Get my fixed price"
             title="Get your AI video quote"
             heard={false}
