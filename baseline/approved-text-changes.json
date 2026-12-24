@@ -29,6 +29,16 @@
    "path": "/educational-video-production/",
    "reason": "Wave 1 cluster Link 14: added natural body link to /healthcare-explainer-video/ (patient education videos)",
    "source": "owner 2026-12-24 (wave1-geo-cluster)"
+  },
+  {
+   "path": "/",
+   "reason": "AI video launch (aiLaunch=true): enabled homepage services link to /ai-video-production/ ('AI video production')",
+   "source": "owner 2026-12-24 (ai-pages-v1)"
+  },
+  {
+   "path": "/saas-explainer-video/",
+   "reason": "AI video launch (aiLaunch=true): enabled internal link to /ai-commercial-production/ ('AI product launch videos')",
+   "source": "owner 2026-12-24 (ai-pages-v1)"
   }
  ]
 }

@@ -10,7 +10,7 @@
  *
  * Flip to true in this one file when real AI samples are uploaded and launch is approved.
  */
-export const aiLaunch = false;
+export const aiLaunch = true;
 
 export const AI_PATHS = new Set<string>([
   "/ai-video-production/",
