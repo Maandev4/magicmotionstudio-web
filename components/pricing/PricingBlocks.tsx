@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowDown, BadgeCheck, Play, Shapes, Timer } from "lucide-react";
 import site from "@/content/site.json";
+import { aiLaunch } from "@/lib/aiLaunch";
 import { allWork, standardSmSrc, type Work } from "@/lib/work";
 import { extraLine, planViews as sharedPlanViews, lengths, motion, multiPct, perMinute, priceFor, pricing, revisionLine, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
 import { PRICING_PATH, bestFitLine, heroAnswerHtml, lengthRows, pricingConcerns } from "@/lib/pricingPage";
@@ -359,7 +360,7 @@ function PerMinute() {
       title={<>Explainer video cost <span>per minute</span></>}
       intro={
         <p>
-          Our videos cost <strong>{perMinute} per finished minute</strong>, or {upfrontPct} less paid upfront. Longer videos cost less per minute: Growth is {usd(priceFor("growth", 60))} for 1 minute and {usd(priceFor("growth", 180) / 3)} per minute at 3 minutes. For 30, 60, 90 second and 2 minute benchmarks, see our <Link href="/how-much-does-an-explainer-video-really-cost-in-2026/" className="font-semibold text-ink underline underline-offset-4">explainer video cost per minute breakdown</Link>. Pricing a style other than an explainer? Start with our guide <Link href="/animation-video-cost/" className="font-semibold text-ink underline underline-offset-4">comparing 2D, 3D, motion graphics and whiteboard animation costs</Link>.
+          Our videos cost <strong>{perMinute} per finished minute</strong>, or {upfrontPct} less paid upfront. Longer videos cost less per minute: Growth is {usd(priceFor("growth", 60))} for 1 minute and {usd(priceFor("growth", 180) / 3)} per minute at 3 minutes. For 30, 60, 90 second and 2 minute benchmarks, see our <Link href="/how-much-does-an-explainer-video-really-cost-in-2026/" className="font-semibold text-ink underline underline-offset-4">explainer video cost per minute breakdown</Link>. Pricing a style other than an explainer? Start with our guide <Link href="/animation-video-cost/" className="font-semibold text-ink underline underline-offset-4">comparing 2D, 3D, motion graphics and whiteboard animation costs</Link>.{aiLaunch ? <> Looking for AI spots or commercials? See our <Link href="/ai-video-cost/" className="font-semibold text-ink underline underline-offset-4">AI video pricing</Link>.</> : null}
         </p>
       }
     >

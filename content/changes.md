@@ -2,6 +2,18 @@
 
 Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly Standard, tier `starter`) and **Growth** (formerly Pro, tier `pro`); quoted "Before" copy keeps the old names verbatim. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
+## AI Video Pages v1 (Launched, `aiLaunch = true`) · 2026-12-24 · APPROVED by owner · BRANCH ai-pages-v1
+
+| Page / Component | Summary |
+|---|---|
+| `lib/aiLaunch.ts` | Flipped `aiLaunch = true` (owner-approved launch 2026-12-24). All 4 `/ai-*/` pages are indexable (`index,follow`), included in `/sitemap.xml`, `/page-sitemap.xml`, `/llms.txt`, and `/pricing.md`, and all 9 internal links are live. |
+| `content/pricing.json` (`ai`) | Added separate `"ai"` package set: AI Social Spot (15s `$1,500` / 7 business days), AI Commercial (30s + 15s cutdown `$2,500` / 10 business days, Most popular), AI Brand Film (60s `$3,500` / 3 weeks), Hybrid AI + 2D Explainer (60s `$4,000` / 3 weeks), `+$500` per extra 30s, 10% upfront discount (`$1,350` / `$2,250` / `$3,150` / `$3,600`), and Monthly **AI Creative Plan** (`$3,950/mo`, 3-month minimum, one video at a time, 2 revision rounds). 2D plans untouched. |
+| `/ai-video-production/` | Hub page (`ServiceTemplate`, `pricingCategory: "ai"`): 6-item Jump Bar, embedded 2-minute AI studio showcase video (`public/video/ai-studio-showcase.mp4`) + 6 service cards, 2-column Direct Answer card, interactive 50/50 vs 10% upfront toggle, 4 aligned AI cards + Monthly AI Creative Plan + 6-column price table, verified studio proof stats + Google reviews, AI vs Hybrid vs 2D decision guide, 8-row Common Concerns table + Enterprise Readiness strip, process, 9 FAQs synced word-for-word to `FAQPage` schema, E-E-A-T band, and AI quote form. |
+| `/ai-commercial-production/` | AI commercials page (`$2,500` 30s + 15s cutdown / `$1,500` 15s spot) with full showcase, pricing + monthly plan, decision guide, concerns + governance strip, 9 FAQs + `FAQPage` schema, and AI quote form. |
+| `/ai-video-cost/` | Price-first AI pricing guide (`$1,500` to `$4,000`, `+$500` per extra 30s, `$3,950/mo` monthly plan) with Direct Answer + AI packages + full table above the showcase, 10 FAQs + `FAQPage` schema, and AI quote form. |
+| `/ai-animation-studio/` | Hybrid AI + 2D explainer page (`$4,000` for 60s) with showcase, pricing + monthly plan, decision guide, concerns + governance strip, 9 FAQs + `FAQPage` schema, and AI quote form. |
+| Internal links + validators | Live 9 internal links across `/`, `/2d-animation-studio/`, `/explainer-video-pricing/`, `/saas-explainer-video/`, and between the 4 AI pages (plus `/pricing.md` AI-agent link). Extended `scripts/check-pro-price.ts` and `scripts/check-plan-consistency.ts` to validate AI (including monthly + 10% upfront) and 2D sets separately and forbid cross-mixing. |
+
 ## PR A: Title & Description CTR Rewrites on 5 High-Impression Posts · 2026-12-22 · DRAFT (owner reviewing) · BRANCH ctr-rewrites-5-posts
 
 | Page | New Title (<=60ch) | New Meta Description (140-160ch) | H2 / Notes |
@@ -2061,5 +2073,11 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - **/animation-video-cost/**: added structured `geoBlock` with "Our prices by style" table and "How much does whiteboard animation cost?" H3 using existing page figures.
 - **/healthcare-explainer-video/**: added structured `geoBlock` near top ("How much does a healthcare explainer video cost?", accurate plan wording for Animate Only vs Growth/Premium, use-case table with approved `cataract-patient-education` and `atrial-fibrillation-explainer` cases, verified CDC health-literacy source logged in `content/claims-sources.md`, and Link 15 `educational video production` -> `/educational-video-production/`).
 - **/educational-video-production/**: added Link 14 (`patient education videos` -> `/healthcare-explainer-video/`) in `faq.introHtml`.
+
+## 2026-12-24 (2): Wave 2 accuracy fixes on /animation-video-cost/ (owner, branch wave2-fixes)
+- **Removed `$9,680` median stat**: came from a competitor survey (Yum Yum Videos), so removed from the `why` stat strip, FAQ #1 ("How much does a 60-second animated video cost?"), and `FAQPage` JSON-LD.
+- **Confirmed turnaround wording**: FAQ #3 ("How long does it take to produce an animated video?") already renders "Magic Motion Studio's standard turnaround is 3 to 4 weeks for approved projects" in both visible HTML and `FAQPage` JSON-LD (0 occurrences of "14 business days").
+- **Removed unconfirmed AU claim**: removed "local account management, Australian voiceover options, and GST-compliant invoicing" from the Australia FAQ (+ `FAQPage` schema) and the `why5` Australia body section while keeping the AUD market ranges.
+
 
 

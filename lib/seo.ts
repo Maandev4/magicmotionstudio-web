@@ -1,16 +1,20 @@
 import type { Metadata } from "next";
 import type { Doc } from "@/lib/content";
+import { aiLaunch, isAiPath } from "@/lib/aiLaunch";
 import { rewriteText } from "@/lib/render";
 
 // Head parity (CLAUDE.md golden rule 3): title, description, canonical, robots and OG/Twitter exactly as live.
 export function toMetadata(doc: Doc): Metadata {
   const og = doc.seo.og;
   const robots = doc.seo.robots;
+  const hideAi = !aiLaunch && isAiPath(doc.path);
   return {
     title: { absolute: doc.seo.title },
     description: rewriteText(doc.seo.description),
     alternates: { canonical: doc.seo.canonical },
-    robots: robots
+    robots: hideAi
+      ? "noindex,nofollow"
+      : robots
       ? {
           index: !/noindex/.test(robots),
           follow: !/nofollow/.test(robots),
