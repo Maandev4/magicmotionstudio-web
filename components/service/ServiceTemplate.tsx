@@ -634,81 +634,7 @@ function AiServiceBody({ doc, data: d }: { doc: Doc; data: ServiceData }) {
         </div>
       </section>
 
-      {/* 2. Direct Answer Block directly under the hero: structured 2-column editorial summary card */}
-      {d.aiAnswer && (
-        <section id={d.aiAnswer.id} aria-labelledby={`${d.aiAnswer.id}-h`} className="border-b border-line bg-panel">
-          <div className={`${WRAP} py-10 lg:py-14`}>
-            <div className="grid gap-8 rounded-[28px] border-2 border-line bg-white p-6 shadow-[0_14px_44px_rgb(13_13_30/0.05)] sm:p-8 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.85fr)] lg:items-center lg:gap-10 lg:p-10">
-              <div>
-                {d.aiAnswer.eyebrow && (
-                  <p className="inline-flex items-center gap-2 rounded-full bg-ink px-3.5 py-1 font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.09em] text-[var(--color-lemon)]">
-                    <span aria-hidden className="size-1.5 rounded-full bg-[var(--color-lemon)]" />
-                    {d.aiAnswer.eyebrow}
-                  </p>
-                )}
-                <h2
-                  id={`${d.aiAnswer.id}-h`}
-                  className={`max-w-[26ch] !text-[clamp(26px,2.7vw,38px)] !leading-[1.12] tracking-[-0.03em] text-ink ${d.aiAnswer.eyebrow ? "mt-4" : ""}`}
-                >
-                  {d.aiAnswer.h2}
-                </h2>
-                <p className="mt-4 max-w-[64ch] border-l-4 border-[var(--color-lemon)] pl-4 text-[17.5px] leading-[1.7] text-ink-2 sm:pl-5">
-                  {d.aiAnswer.text}
-                </p>
-                {aiLaunch && d.aiAnswer.links && d.aiAnswer.links.length > 0 && (
-                  <p className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-[15.5px] text-ink-2">
-                    {d.aiAnswer.links.map((l) => (
-                      <span key={l.href}>
-                        {l.prefix ? `${l.prefix} ` : ""}
-                        <Link href={l.href} className="inline-flex min-h-11 items-center font-semibold text-ink underline underline-offset-4 hover:text-pink-ink">
-                          {l.label}
-                        </Link>
-                      </span>
-                    ))}
-                  </p>
-                )}
-              </div>
-
-              <div className="rounded-[22px] bg-ink p-6 text-white sm:p-7">
-                <p className="font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.1em] text-[var(--color-lemon)]">
-                  At a glance
-                </p>
-                <ul className="mt-4 flex flex-col gap-3 text-[15px] leading-snug text-white/90">
-                  {d.hero.proof.map((item) => (
-                    <li key={item} className="flex items-start gap-2.5">
-                      <span
-                        aria-hidden
-                        className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] text-[12px] font-bold text-ink"
-                      >
-                        ✓
-                      </span>
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-                <a
-                  href="#pricing"
-                  className="mt-6 inline-flex min-h-11 w-full items-center justify-center whitespace-nowrap rounded-full border border-white/25 bg-white/10 px-5 font-[family-name:var(--font-display)] text-[15px] font-bold text-white transition hover:border-[var(--color-lemon)] hover:bg-[var(--color-lemon)] hover:text-ink"
-                >
-                  See AI price table <span aria-hidden className="ml-1.5">↓</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* 3. Trust Band */}
-      <ProofBand compact eyebrow={d.trust.label} heading={d.trust.heading} headingAs="h2" summary={d.trust.summary} stats={d.trust.stats} />
-
-      {/* 4. AI Pricing: 4 fixed cards + full AI price table */}
-      <AiPricingSection
-        eyebrow={d.pricing.eyebrow}
-        heading={<H2 h={d.pricing.h2} />}
-        intro={d.pricing.intro}
-      />
-
-      {/* 5. Samples: real AI-generated studio showcase video + all services demonstrated */}
+      {/* 2. AI Showcase Video + Services covered (directly under the hero) */}
       {d.aiSamples && (
         <section id="samples" aria-labelledby="ai-samples-h" className="bg-ink text-white">
           <div className={SECTION}>
@@ -789,6 +715,80 @@ function AiServiceBody({ doc, data: d }: { doc: Doc; data: ServiceData }) {
           </div>
         </section>
       )}
+
+      {/* 3. Direct Answer Block: structured 2-column editorial summary card */}
+      {d.aiAnswer && (
+        <section id={d.aiAnswer.id} aria-labelledby={`${d.aiAnswer.id}-h`} className="border-b border-line bg-panel">
+          <div className={`${WRAP} py-10 lg:py-14`}>
+            <div className="grid gap-8 rounded-[28px] border-2 border-line bg-white p-6 shadow-[0_14px_44px_rgb(13_13_30/0.05)] sm:p-8 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.85fr)] lg:items-center lg:gap-10 lg:p-10">
+              <div>
+                {d.aiAnswer.eyebrow && (
+                  <p className="inline-flex items-center gap-2 rounded-full bg-ink px-3.5 py-1 font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.09em] text-[var(--color-lemon)]">
+                    <span aria-hidden className="size-1.5 rounded-full bg-[var(--color-lemon)]" />
+                    {d.aiAnswer.eyebrow}
+                  </p>
+                )}
+                <h2
+                  id={`${d.aiAnswer.id}-h`}
+                  className={`max-w-[26ch] !text-[clamp(26px,2.7vw,38px)] !leading-[1.12] tracking-[-0.03em] text-ink ${d.aiAnswer.eyebrow ? "mt-4" : ""}`}
+                >
+                  {d.aiAnswer.h2}
+                </h2>
+                <p className="mt-4 max-w-[64ch] border-l-4 border-[var(--color-lemon)] pl-4 text-[17.5px] leading-[1.7] text-ink-2 sm:pl-5">
+                  {d.aiAnswer.text}
+                </p>
+                {aiLaunch && d.aiAnswer.links && d.aiAnswer.links.length > 0 && (
+                  <p className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-[15.5px] text-ink-2">
+                    {d.aiAnswer.links.map((l) => (
+                      <span key={l.href}>
+                        {l.prefix ? `${l.prefix} ` : ""}
+                        <Link href={l.href} className="inline-flex min-h-11 items-center font-semibold text-ink underline underline-offset-4 hover:text-pink-ink">
+                          {l.label}
+                        </Link>
+                      </span>
+                    ))}
+                  </p>
+                )}
+              </div>
+
+              <div className="rounded-[22px] bg-ink p-6 text-white sm:p-7">
+                <p className="font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.1em] text-[var(--color-lemon)]">
+                  At a glance
+                </p>
+                <ul className="mt-4 flex flex-col gap-3 text-[15px] leading-snug text-white/90">
+                  {d.hero.proof.map((item) => (
+                    <li key={item} className="flex items-start gap-2.5">
+                      <span
+                        aria-hidden
+                        className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] text-[12px] font-bold text-ink"
+                      >
+                        ✓
+                      </span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+                <a
+                  href="#pricing"
+                  className="mt-6 inline-flex min-h-11 w-full items-center justify-center whitespace-nowrap rounded-full border border-white/25 bg-white/10 px-5 font-[family-name:var(--font-display)] text-[15px] font-bold text-white transition hover:border-[var(--color-lemon)] hover:bg-[var(--color-lemon)] hover:text-ink"
+                >
+                  See AI price table <span aria-hidden className="ml-1.5">↓</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* 4. Trust Band */}
+      <ProofBand compact eyebrow={d.trust.label} heading={d.trust.heading} headingAs="h2" summary={d.trust.summary} stats={d.trust.stats} />
+
+      {/* 5. AI Pricing: 4 fixed cards + full AI price table */}
+      <AiPricingSection
+        eyebrow={d.pricing.eyebrow}
+        heading={<H2 h={d.pricing.h2} />}
+        intro={d.pricing.intro}
+      />
 
       {/* 6. Compare */}
       <CompareChanges c={d.compare} />
