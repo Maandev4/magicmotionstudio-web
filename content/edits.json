@@ -67,8 +67,23 @@
     },
     {
       "find": "<div><div>$<b>9,680</b></div><div>Median quote for a 60-sec animated explainer (2026 survey)</div></div><div><div><b>7</b> wks</div><div>Median production timeline for a professional video</div></div><div><div>$<b>2.5K</b></div><div>Entry-level professional studio starting rate</div></div><div><div>$<b>150K</b>+</div><div>Premium broadcast and global campaign ceiling</div></div>",
-      "replace": "<div><div>$<span>9,680</span></div><div>Median quote for a 60-sec animated explainer (2026 survey)</div></div><div><div><span>7</span> wks</div><div>Median production timeline for a professional video</div></div><div><div>$<span>2.5K</span></div><div>Entry-level professional studio starting rate</div></div><div><div>$<span>150K</span>+</div><div>Premium broadcast and global campaign ceiling</div></div>",
-      "note": "Hotfix (2026-12-23): use <span> instead of <b> in stat tiles so liveSections.stats parses them into the 4-column stat grid instead of unstyled vertical text"
+      "replace": "<div><div><span>7</span> wks</div><div>Median production timeline for a professional video</div></div><div><div>$<span>2.5K</span></div><div>Entry-level professional studio starting rate</div></div><div><div>$<span>150K</span>+</div><div>Premium broadcast and global campaign ceiling</div></div>",
+      "note": "Wave 2 (2026-12-24): removed $9,680 stat card (sourced from competitor Yum Yum Videos survey, cannot credit under Rule 5); kept <span> on remaining 3 stat tiles"
+    },
+    {
+      "find": " The industry median for a professionally produced 60-second animated explainer is approximately $9,680 based on 2026 survey data.",
+      "replace": "",
+      "note": "Wave 2 (2026-12-24): removed $9,680 median claim from FAQ #1 and FAQPage schema (competitor Yum Yum Videos survey)"
+    },
+    {
+      "find": " Magic Motion Studio produces animation for Australian clients with local account management, Australian voiceover options, and GST-compliant invoicing.",
+      "replace": "",
+      "note": "Wave 2 (2026-12-24): removed unconfirmed local account management / AU voiceover / GST invoicing claim from Australia FAQ and FAQPage schema; kept AUD market ranges"
+    },
+    {
+      "find": " All projects include local account management, Australian voiceover options, and GST-compliant invoicing.",
+      "replace": "",
+      "note": "Wave 2 (2026-12-24): removed matching unconfirmed local account management / AU voiceover / GST invoicing sentence from why5 Australia section"
     }
   ],
   "/anime-pilot-production-studio/": [
