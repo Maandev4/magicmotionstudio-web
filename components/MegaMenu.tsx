@@ -3,6 +3,7 @@
 import pricing from "@/content/pricing.json";
 
 const from = (id: string) => `From $${pricing.categories.find((c) => c.id === id)!.starter.toLocaleString("en-US")}`;
+const aiPrice = (id: string) => `$${pricing.ai.tiers.find((p) => p.id === id)!.price.toLocaleString("en-US")}`;
 
 import Link from "next/link";
 import {
@@ -26,7 +27,10 @@ import {
   Play,
   Rocket,
   Sparkles,
+  Tag,
   Users,
+  Video,
+  Wand2,
 } from "lucide-react";
 import site from "@/content/site.json";
 import { track } from "@/lib/track";
@@ -81,6 +85,41 @@ const SERVICES = [
     badge: "Fixed plans",
     tone: "text-[var(--color-lemon)]",
     icon: Briefcase,
+  },
+] as const;
+
+const AI_SERVICES = [
+  {
+    title: "AI Video Production",
+    href: "/ai-video-production/",
+    desc: "Fixed-price AI commercials, brand films & ads.",
+    badge: `From ${aiPrice("spot")}`,
+    tone: "text-[var(--color-lemon)]",
+    icon: Wand2,
+  },
+  {
+    title: "AI Commercials",
+    href: "/ai-commercial-production/",
+    desc: "30s spots + 15s cutdown in 10 business days.",
+    badge: aiPrice("commercial"),
+    tone: "text-pink",
+    icon: Video,
+  },
+  {
+    title: "AI + 2D Animation",
+    href: "/ai-animation-studio/",
+    desc: "Human-drawn 2D characters inside AI worlds.",
+    badge: aiPrice("hybrid"),
+    tone: "text-[#60a5f5]",
+    icon: Sparkles,
+  },
+  {
+    title: "AI Video Pricing",
+    href: "/ai-video-cost/",
+    desc: "Published AI packages & monthly creative plan.",
+    badge: "Fixed plans",
+    tone: "text-[var(--color-lemon)]",
+    icon: Tag,
   },
 ] as const;
 
@@ -240,6 +279,43 @@ export default function MegaMenu({
                   </Link>
                 );
               })}
+            </div>
+
+            <div className="mt-4 border-t border-white/10 pt-4">
+              <p className="px-2 font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.11em] text-[var(--color-lemon)]">
+                AI Video
+              </p>
+              <div className="mt-2.5 grid gap-2 sm:grid-cols-2">
+                {AI_SERVICES.map((s) => {
+                  const Icon = s.icon;
+                  return (
+                    <Link
+                      key={s.href}
+                      href={s.href}
+                      onClick={onClose}
+                      className="group flex items-start gap-3.5 rounded-[18px] border border-transparent p-3 transition hover:border-white/15 hover:bg-white/[0.06]"
+                    >
+                      <span
+                        aria-hidden
+                        className={`mt-0.5 flex size-10 shrink-0 items-center justify-center rounded-[12px] bg-white/[0.07] ${s.tone} transition group-hover:scale-105 group-hover:bg-white/[0.12]`}
+                      >
+                        <Icon className="size-[18px]" />
+                      </span>
+                      <span className="min-w-0">
+                        <span className="flex flex-wrap items-center gap-2">
+                          <span className="font-[family-name:var(--font-display)] text-[15px] font-bold text-white group-hover:text-[var(--color-lemon)]">
+                            {s.title}
+                          </span>
+                          <span className="rounded-full bg-white/[0.08] px-2 py-0.5 text-[11px] font-semibold text-white/80">
+                            {s.badge}
+                          </span>
+                        </span>
+                        <span className="mt-1 block text-[13px] leading-snug text-white/65">{s.desc}</span>
+                      </span>
+                    </Link>
+                  );
+                })}
+              </div>
             </div>
           </div>
 

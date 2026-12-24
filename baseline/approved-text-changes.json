@@ -39,6 +39,11 @@
    "path": "/saas-explainer-video/",
    "reason": "AI video launch (aiLaunch=true): enabled internal link to /ai-commercial-production/ ('AI product launch videos')",
    "source": "owner 2026-12-24 (ai-pages-v1)"
+  },
+  {
+   "path": "/*",
+   "reason": "Site-wide navigation and footer update (owner 2026-12-24): added AI Video group (4 links) under Services dropdown, mobile drawer, and Footer AI Video column",
+   "source": "owner 2026-12-24 (ai-nav)"
   }
  ]
 }

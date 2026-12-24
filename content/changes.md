@@ -2,6 +2,14 @@
 
 Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly Standard, tier `starter`) and **Growth** (formerly Pro, tier `pro`); quoted "Before" copy keeps the old names verbatim. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
+## Site Navigation & Footer: AI Video Group · 2026-12-24 · APPROVED by owner · BRANCH ai-nav
+
+| Area | Summary |
+|---|---|
+| Main menu (`components/MegaMenu.tsx`) | Added "AI Video" group inside the Services dropdown with 4 links: AI Video Production (`/ai-video-production/`), AI Commercials (`/ai-commercial-production/`), AI + 2D Animation (`/ai-animation-studio/`), and AI Video Pricing (`/ai-video-cost/`). Existing items untouched. |
+| Mobile drawer (`components/MenuPanel.tsx`) | Added "AI Video" sub-group inside the Services accordion with the same 4 links and 44px tap targets. Existing items untouched. |
+| Footer (`content/site.json`, `components/Footer.tsx`) | Added dedicated "AI Video" column with the same 4 links and balanced 4-column desktop/tablet and 2x2 mobile grid. Existing columns and links untouched. |
+
 ## AI Video Pages v1 (Launched, `aiLaunch = true`) · 2026-12-24 · APPROVED by owner · BRANCH ai-pages-v1
 
 | Page / Component | Summary |
