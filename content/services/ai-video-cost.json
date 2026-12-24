@@ -72,13 +72,13 @@
     "story": "Real AI samples for each price tier are in production now.",
     "facts": [],
     "video": {
-      "name": "AI video cost showcase",
-      "label": "AI video cost showcase",
-      "description": "AI video production pricing showcase",
-      "base": "/work/llc-booster/llc-booster-saas-launch",
+      "name": "Magic Motion Studio AI Video Showcase",
+      "label": "Magic Motion Studio AI Video Showcase",
+      "description": "Two-minute AI-generated showcase by Magic Motion Studio demonstrating AI commercials, AI influencers, product promos, 2D explainers, 3D cartoons and anime-style videos.",
+      "base": "/video/ai-studio-showcase",
       "width": 1280,
       "height": 720,
-      "duration": "PT30S",
+      "duration": "PT1M59S",
       "uploadDate": "2026-12-24"
     },
     "more": {
@@ -105,14 +105,53 @@
     }
   },
   "aiSamples": {
-    "eyebrow": "What each package looks like",
+    "eyebrow": "AI video showcase",
     "h2": {
-      "before": "AI samples for every price",
-      "accent": "tier."
+      "before": "See what our AI studio",
+      "accent": "produces."
     },
-    "intro": "Before launch, we will publish real studio-made examples for each package below so you can see exactly what each budget buys.",
-    "emptyTitle": "Samples coming soon",
-    "emptyBody": "We are wrapping up our studio showcase for AI Social Spots, AI Commercials, AI Brand Films and Hybrid AI + 2D Explainers. Reach out below if you want a custom scope or test frame first."
+    "intro": "Watch our 2-minute studio ad, generated through AI by Magic Motion Studio, covering AI commercials, AI influencers, product promos, 2D explainers, 3D cartoons and anime-style video.",
+    "video": {
+      "src": "/video/ai-studio-showcase.mp4",
+      "poster": "/video/ai-studio-showcase-poster.webp",
+      "title": "Magic Motion Studio AI Video Showcase",
+      "badge": "100% AI-generated showcase",
+      "duration": "1:58",
+      "caption": "Every video format our studio produces, showcased in one AI-generated film."
+    },
+    "services": [
+      {
+        "tag": "AI Commercials",
+        "title": "Marketing campaigns & brand ads",
+        "body": "Scroll-stopping social content, marketing campaigns and high-end cinematic commercials at fixed published prices."
+      },
+      {
+        "tag": "AI Influencers",
+        "title": "AI models & virtual brand ambassadors",
+        "body": "Realistic AI presenters and influencer-style product demos built to showcase consumer products without booking talent."
+      },
+      {
+        "tag": "Product Promos",
+        "title": "Product reels & launch videos",
+        "body": "Product promotions ranging from realistic social reels to polished launch commercials for ecommerce and B2B brands."
+      },
+      {
+        "tag": "2D & Motion",
+        "title": "2D explainers & motion graphics",
+        "body": "Engaging 2D animated videos, motion graphics and product explainers that simplify complex ideas."
+      },
+      {
+        "tag": "3D Animation",
+        "title": "3D cartoon & character videos",
+        "body": "Custom 3D cartoon videos and expressive character animations for rich visual storytelling."
+      },
+      {
+        "tag": "Anime Style",
+        "title": "Anime-style videos",
+        "body": "Original anime characters and cinematic storytelling tailored to your brand, game or creative brief."
+      }
+    ],
+    "note": "More tier-by-tier AI spot and hybrid AI + 2D examples will be added here as new projects ship."
   },
   "pricing": {
     "eyebrow": "2027 AI video rate card",

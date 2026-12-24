@@ -72,13 +72,13 @@
     "story": "Real AI commercial samples made by our team are in production now.",
     "facts": [],
     "video": {
-      "name": "AI commercial showcase",
-      "label": "AI commercial showcase",
-      "description": "AI commercial production showcase",
-      "base": "/work/llc-booster/llc-booster-saas-launch",
+      "name": "Magic Motion Studio AI Commercial & Video Showcase",
+      "label": "Magic Motion Studio AI Commercial & Video Showcase",
+      "description": "Two-minute AI-generated showcase by Magic Motion Studio featuring AI commercials, AI influencers, product promotions, 2D explainers, 3D cartoons and anime-style videos.",
+      "base": "/video/ai-studio-showcase",
       "width": 1280,
       "height": 720,
-      "duration": "PT30S",
+      "duration": "PT1M59S",
       "uploadDate": "2026-12-24"
     },
     "more": {
@@ -105,14 +105,53 @@
     }
   },
   "aiSamples": {
-    "eyebrow": "AI commercial samples",
+    "eyebrow": "AI commercial showcase",
     "h2": {
-      "before": "Ad spots built for real",
-      "accent": "campaigns."
+      "before": "Watch our AI-generated studio",
+      "accent": "commercial."
     },
-    "intro": "We do not post stock clips or mockups from other creators. Our own 15-second and 30-second AI commercial spots will be published here before launch.",
-    "emptyTitle": "Samples coming soon",
-    "emptyBody": "Our first AI commercials and 15-second cutdowns are being finalized now. Send your ad brief below to lock in a fixed quote or request a private test clip."
+    "intro": "This 2-minute ad was generated through AI by Magic Motion Studio. It shows AI brand commercials, AI influencer product spots (skincare, fragrance, beverage and tech) and the full range of animation services we offer.",
+    "video": {
+      "src": "/video/ai-studio-showcase.mp4",
+      "poster": "/video/ai-studio-showcase-poster.webp",
+      "title": "Magic Motion Studio AI Commercial Showcase",
+      "badge": "100% AI-generated showcase",
+      "duration": "1:58",
+      "caption": "Featuring AI product commercials, AI influencers and our full creative lineup."
+    },
+    "services": [
+      {
+        "tag": "AI Commercials",
+        "title": "Brand commercials & marketing campaigns",
+        "body": "High-end cinematic product commercials and scroll-stopping ad spots written, directed and edited by people."
+      },
+      {
+        "tag": "AI Influencers",
+        "title": "AI models & virtual brand ambassadors",
+        "body": "Realistic AI presenters and influencer-style demos tailored for skincare, beauty, beverage, consumer tech and ecommerce products."
+      },
+      {
+        "tag": "Product Promos",
+        "title": "Social ad reels & product launches",
+        "body": "Short 15-second and 30-second product spots designed for paid social feeds, YouTube ads and conversion landing pages."
+      },
+      {
+        "tag": "2D & Motion",
+        "title": "2D animation & explainer videos",
+        "body": "Custom 2D character animation, motion graphics and product explainers that make complex offers easy to grasp."
+      },
+      {
+        "tag": "3D Animation",
+        "title": "3D cartoon & character animation",
+        "body": "Custom 3D cartoon videos and expressive characters for memorable product and brand storytelling."
+      },
+      {
+        "tag": "Anime Style",
+        "title": "Anime-style commercials & stories",
+        "body": "Original anime characters and cinematic action scenes for bold launches, gaming and entertainment campaigns."
+      }
+    ],
+    "note": "Additional client-specific 15-second and 30-second AI commercial spots will be added here before launch."
   },
   "pricing": {
     "eyebrow": "AI commercial packages",

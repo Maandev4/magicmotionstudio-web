@@ -72,13 +72,13 @@
     "story": "Real hybrid AI + 2D explainer samples animated by our team are in production now.",
     "facts": [],
     "video": {
-      "name": "AI animation showcase",
-      "label": "AI animation showcase",
-      "description": "Hybrid AI + 2D animation showcase",
-      "base": "/work/llc-booster/llc-booster-saas-launch",
+      "name": "Magic Motion Studio AI & Animation Showcase",
+      "label": "Magic Motion Studio AI & Animation Showcase",
+      "description": "Two-minute AI-generated showcase by Magic Motion Studio covering AI commercials, AI influencers, 2D explainers, 3D cartoon animation and anime-style videos.",
+      "base": "/video/ai-studio-showcase",
       "width": 1280,
       "height": 720,
-      "duration": "PT30S",
+      "duration": "PT1M59S",
       "uploadDate": "2026-12-24"
     },
     "more": {
@@ -105,14 +105,53 @@
     }
   },
   "aiSamples": {
-    "eyebrow": "Hybrid AI + 2D samples",
+    "eyebrow": "AI & animation showcase",
     "h2": {
-      "before": "Human 2D characters in AI-made",
-      "accent": "scenes."
+      "before": "AI visuals paired with real animation",
+      "accent": "craft."
     },
-    "intro": "We will only show real hybrid AI + 2D explainers made by our own animators. Our first showcase pieces are in final animation and will be published here before launch.",
-    "emptyTitle": "Samples coming soon",
-    "emptyBody": "Our team is finishing our first hybrid AI + 2D explainer samples now. Share your brief below if you want to scope a hybrid video or request a custom style frame."
+    "intro": "Watch our 2-minute AI-generated studio showcase to see how Magic Motion Studio blends AI visuals with 2D explainers, 3D character animation and anime-style storytelling.",
+    "video": {
+      "src": "/video/ai-studio-showcase.mp4",
+      "poster": "/video/ai-studio-showcase-poster.webp",
+      "title": "Magic Motion Studio AI & Animation Showcase",
+      "badge": "100% AI-generated showcase",
+      "duration": "1:58",
+      "caption": "Showcasing AI commercials, AI influencers, 2D explainers, 3D cartoons and anime-style videos."
+    },
+    "services": [
+      {
+        "tag": "Hybrid AI + 2D",
+        "title": "Human 2D characters in AI worlds",
+        "body": "Our animators draw and animate consistent 2D characters while AI helps build cinematic worlds and scenes around them."
+      },
+      {
+        "tag": "2D & Motion",
+        "title": "2D animation & explainer videos",
+        "body": "Custom 2D animated videos, motion graphics and clear explainers that turn complex products into simple stories."
+      },
+      {
+        "tag": "3D Animation",
+        "title": "3D cartoon & character videos",
+        "body": "Expressive 3D cartoon characters and immersive visual storytelling built to stand out across campaigns."
+      },
+      {
+        "tag": "Anime Style",
+        "title": "Anime-style storytelling",
+        "body": "Original anime characters and cinematic storytelling for game trailers, brands and creative launches."
+      },
+      {
+        "tag": "AI Commercials",
+        "title": "AI brand commercials & product ads",
+        "body": "High-end cinematic product commercials and social ad campaigns directed and edited by our studio team."
+      },
+      {
+        "tag": "AI Influencers",
+        "title": "AI models & virtual brand ambassadors",
+        "body": "Realistic AI presenters and influencer-style product demos tailored for social feeds and product launches."
+      }
+    ],
+    "note": "Additional hybrid AI + 2D client explainers will be added here as we publish new case studies."
   },
   "pricing": {
     "eyebrow": "AI animation packages",

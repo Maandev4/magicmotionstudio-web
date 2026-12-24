@@ -597,12 +597,27 @@ function AiServiceBody({ doc, data: d }: { doc: Doc; data: ServiceData }) {
             <EstimateButton location="ai-service-hero" className="inline-flex min-h-[52px] w-full items-center justify-center whitespace-nowrap rounded-full bg-[#fff259] px-9 font-[family-name:var(--font-display)] text-[18px] font-bold text-ink transition hover:brightness-95 sm:w-auto lg:min-h-16 lg:text-[19px]">
               Get a price in 24h
             </EstimateButton>
-            <a
-              href="#pricing"
-              className="inline-flex min-h-[52px] w-full items-center justify-center whitespace-nowrap rounded-full border-2 border-white bg-transparent px-8 text-[18px] font-semibold text-white transition hover:bg-white/10 sm:w-auto lg:min-h-16 lg:text-[19px]"
-            >
-              See AI packages
-            </a>
+            {d.aiSamples?.video ? (
+              <VideoLightboxButton
+                src={d.aiSamples.video.src}
+                title={d.aiSamples.video.title}
+                className="group inline-flex min-h-[52px] w-full items-center justify-center gap-3 whitespace-nowrap rounded-full border-2 border-white bg-transparent pl-2.5 pr-8 text-[18px] font-semibold text-white transition hover:bg-white/10 sm:w-auto lg:min-h-16 lg:pl-3 lg:text-[19px]"
+              >
+                <span aria-hidden className="flex size-9 items-center justify-center rounded-full bg-white text-ink lg:size-11">
+                  <svg viewBox="0 0 24 24" className="ml-0.5 size-3.5" fill="currentColor">
+                    <path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z" />
+                  </svg>
+                </span>
+                Watch AI showcase
+              </VideoLightboxButton>
+            ) : (
+              <a
+                href="#pricing"
+                className="inline-flex min-h-[52px] w-full items-center justify-center whitespace-nowrap rounded-full border-2 border-white bg-transparent px-8 text-[18px] font-semibold text-white transition hover:bg-white/10 sm:w-auto lg:min-h-16 lg:text-[19px]"
+              >
+                See AI packages
+              </a>
+            )}
           </div>
           <p className="mt-4 font-[family-name:var(--font-display)] text-[17px] font-bold text-white [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">
             {d.labels?.priceLine ?? `AI video packages from ${usdPrice(aiTiers[0].price)}`}
@@ -619,29 +634,66 @@ function AiServiceBody({ doc, data: d }: { doc: Doc; data: ServiceData }) {
         </div>
       </section>
 
-      {/* 2. Direct Answer Block directly under the hero */}
+      {/* 2. Direct Answer Block directly under the hero: structured 2-column editorial summary card */}
       {d.aiAnswer && (
-        <section id={d.aiAnswer.id} aria-labelledby={`${d.aiAnswer.id}-h`} className="border-b border-line bg-white">
-          <div className={`${WRAP} py-14 lg:py-16`}>
-            {d.aiAnswer.eyebrow && <p className={EYEBROW}>{d.aiAnswer.eyebrow}</p>}
-            <h2 id={`${d.aiAnswer.id}-h`} className={`max-w-[28ch] ${d.aiAnswer.eyebrow ? "mt-3" : ""}`}>
-              {d.aiAnswer.h2}
-            </h2>
-            <p className="mt-5 max-w-[74ch] text-[19px] leading-relaxed text-ink-2">
-              {d.aiAnswer.text}
-            </p>
-            {aiLaunch && d.aiAnswer.links && d.aiAnswer.links.length > 0 && (
-              <p className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-[16px] text-ink-2">
-                {d.aiAnswer.links.map((l) => (
-                  <span key={l.href}>
-                    {l.prefix ? `${l.prefix} ` : ""}
-                    <Link href={l.href} className="inline-flex min-h-11 items-center font-semibold text-ink underline underline-offset-4 hover:text-pink-ink">
-                      {l.label}
-                    </Link>
-                  </span>
-                ))}
-              </p>
-            )}
+        <section id={d.aiAnswer.id} aria-labelledby={`${d.aiAnswer.id}-h`} className="border-b border-line bg-panel">
+          <div className={`${WRAP} py-10 lg:py-14`}>
+            <div className="grid gap-8 rounded-[28px] border-2 border-line bg-white p-6 shadow-[0_14px_44px_rgb(13_13_30/0.05)] sm:p-8 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.85fr)] lg:items-center lg:gap-10 lg:p-10">
+              <div>
+                {d.aiAnswer.eyebrow && (
+                  <p className="inline-flex items-center gap-2 rounded-full bg-ink px-3.5 py-1 font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.09em] text-[var(--color-lemon)]">
+                    <span aria-hidden className="size-1.5 rounded-full bg-[var(--color-lemon)]" />
+                    {d.aiAnswer.eyebrow}
+                  </p>
+                )}
+                <h2
+                  id={`${d.aiAnswer.id}-h`}
+                  className={`max-w-[26ch] !text-[clamp(26px,2.7vw,38px)] !leading-[1.12] tracking-[-0.03em] text-ink ${d.aiAnswer.eyebrow ? "mt-4" : ""}`}
+                >
+                  {d.aiAnswer.h2}
+                </h2>
+                <p className="mt-4 max-w-[64ch] border-l-4 border-[var(--color-lemon)] pl-4 text-[17.5px] leading-[1.7] text-ink-2 sm:pl-5">
+                  {d.aiAnswer.text}
+                </p>
+                {aiLaunch && d.aiAnswer.links && d.aiAnswer.links.length > 0 && (
+                  <p className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-[15.5px] text-ink-2">
+                    {d.aiAnswer.links.map((l) => (
+                      <span key={l.href}>
+                        {l.prefix ? `${l.prefix} ` : ""}
+                        <Link href={l.href} className="inline-flex min-h-11 items-center font-semibold text-ink underline underline-offset-4 hover:text-pink-ink">
+                          {l.label}
+                        </Link>
+                      </span>
+                    ))}
+                  </p>
+                )}
+              </div>
+
+              <div className="rounded-[22px] bg-ink p-6 text-white sm:p-7">
+                <p className="font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.1em] text-[var(--color-lemon)]">
+                  At a glance
+                </p>
+                <ul className="mt-4 flex flex-col gap-3 text-[15px] leading-snug text-white/90">
+                  {d.hero.proof.map((item) => (
+                    <li key={item} className="flex items-start gap-2.5">
+                      <span
+                        aria-hidden
+                        className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-[var(--color-lemon)] text-[12px] font-bold text-ink"
+                      >
+                        ✓
+                      </span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+                <a
+                  href="#pricing"
+                  className="mt-6 inline-flex min-h-11 w-full items-center justify-center whitespace-nowrap rounded-full border border-white/25 bg-white/10 px-5 font-[family-name:var(--font-display)] text-[15px] font-bold text-white transition hover:border-[var(--color-lemon)] hover:bg-[var(--color-lemon)] hover:text-ink"
+                >
+                  See AI price table <span aria-hidden className="ml-1.5">↓</span>
+                </a>
+              </div>
+            </div>
           </div>
         </section>
       )}
@@ -656,7 +708,7 @@ function AiServiceBody({ doc, data: d }: { doc: Doc; data: ServiceData }) {
         intro={d.pricing.intro}
       />
 
-      {/* 5. Samples: clean empty placeholder state ("Samples coming soon") until real AI samples are uploaded */}
+      {/* 5. Samples: real AI-generated studio showcase video + all services demonstrated */}
       {d.aiSamples && (
         <section id="samples" aria-labelledby="ai-samples-h" className="bg-ink text-white">
           <div className={SECTION}>
@@ -664,21 +716,76 @@ function AiServiceBody({ doc, data: d }: { doc: Doc; data: ServiceData }) {
             <div id="ai-samples-h" className={ON_INK_H2}>
               <H2 h={d.aiSamples.h2} className="mt-2" />
             </div>
-            <p className="mt-4 max-w-[64ch] text-lg leading-relaxed text-white/75">{d.aiSamples.intro}</p>
-            <div className="mt-8 rounded-[24px] border-2 border-dashed border-white/25 bg-white/5 p-8 text-center sm:p-12">
-              <span className="inline-block rounded-full bg-[var(--color-lemon)] px-4 py-1.5 font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.08em] text-ink">
-                {d.aiSamples.emptyTitle}
-              </span>
-              <p className="mx-auto mt-4 max-w-[54ch] text-[17px] leading-relaxed text-white/80">
-                {d.aiSamples.emptyBody}
-              </p>
-              <a
-                href="#book"
-                className="mt-6 inline-flex min-h-12 items-center justify-center rounded-full bg-white px-7 font-[family-name:var(--font-display)] text-[16px] font-bold text-ink transition hover:bg-[var(--color-lemon)]"
-              >
-                Request a test frame or scope <span aria-hidden className="ml-1.5">→</span>
-              </a>
-            </div>
+            <p className="mt-4 max-w-[66ch] text-lg leading-relaxed text-white/75">{d.aiSamples.intro}</p>
+
+            {d.aiSamples.video ? (
+              <div className="mt-8 overflow-hidden rounded-[24px] border border-white/15 bg-black/50 shadow-[0_24px_70px_rgb(0_0_0/0.45)]">
+                <div className="relative aspect-video w-full bg-black">
+                  <video
+                    controls
+                    playsInline
+                    preload="none"
+                    poster={d.aiSamples.video.poster}
+                    aria-label={d.aiSamples.video.title}
+                    className="size-full object-cover"
+                  >
+                    <source src={d.aiSamples.video.src} type="video/mp4" />
+                  </video>
+                </div>
+                <div className="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 bg-white/[0.04] px-5 py-4 sm:px-6">
+                  <div className="flex flex-wrap items-center gap-2.5">
+                    <span className="rounded-full bg-[var(--color-lemon)] px-3 py-1 font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.06em] text-ink">
+                      {d.aiSamples.video.badge}
+                    </span>
+                    <span className="text-[14.5px] font-medium text-white/85">{d.aiSamples.video.caption}</span>
+                  </div>
+                  <span className="font-mono text-[13px] text-white/65">{d.aiSamples.video.duration}</span>
+                </div>
+              </div>
+            ) : (
+              <div className="mt-8 rounded-[24px] border-2 border-dashed border-white/25 bg-white/5 p-8 text-center sm:p-12">
+                <span className="inline-block rounded-full bg-[var(--color-lemon)] px-4 py-1.5 font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.08em] text-ink">
+                  {d.aiSamples.emptyTitle}
+                </span>
+                <p className="mx-auto mt-4 max-w-[54ch] text-[17px] leading-relaxed text-white/80">
+                  {d.aiSamples.emptyBody}
+                </p>
+                <a
+                  href="#book"
+                  className="mt-6 inline-flex min-h-12 items-center justify-center rounded-full bg-white px-7 font-[family-name:var(--font-display)] text-[16px] font-bold text-ink transition hover:bg-[var(--color-lemon)]"
+                >
+                  Request a test frame or scope <span aria-hidden className="ml-1.5">→</span>
+                </a>
+              </div>
+            )}
+
+            {d.aiSamples.services && d.aiSamples.services.length > 0 && (
+              <div className="mt-10">
+                <h3 className="font-[family-name:var(--font-display)] !text-[24px] !font-bold text-white">
+                  Services shown in this AI showcase
+                </h3>
+                <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                  {d.aiSamples.services.map((svc, idx) => (
+                    <li
+                      key={svc.title}
+                      className="flex flex-col rounded-[20px] border border-white/12 bg-white/[0.05] p-6"
+                    >
+                      <span className={`self-start rounded-full px-3 py-1 font-[family-name:var(--font-display)] text-[12px] font-bold text-ink ${CHIP[idx % 3]}`}>
+                        {svc.tag}
+                      </span>
+                      <h4 className="mt-3.5 font-[family-name:var(--font-display)] !text-[19px] !font-bold leading-snug text-white">
+                        {svc.title}
+                      </h4>
+                      <p className="mt-2 text-[15px] leading-relaxed text-white/75">{svc.body}</p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {d.aiSamples.note && (
+              <p className="mt-6 text-[14.5px] leading-relaxed text-white/65">{d.aiSamples.note}</p>
+            )}
           </div>
         </section>
       )}

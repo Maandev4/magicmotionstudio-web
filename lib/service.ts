@@ -28,13 +28,27 @@ export type ServiceData = {
     text: string;
     links?: { label: string; href: string; prefix?: string }[];
   };
-  /** Samples placeholder section (AI service pages, before real samples are uploaded). */
+  /** Samples showcase section (AI service pages: real AI video + services covered, or placeholder). */
   aiSamples?: {
     eyebrow: string;
     h2: Accent;
     intro: string;
-    emptyTitle: string;
-    emptyBody: string;
+    video?: {
+      src: string;
+      poster: string;
+      title: string;
+      badge: string;
+      duration: string;
+      caption: string;
+    };
+    services?: {
+      tag: string;
+      title: string;
+      body: string;
+    }[];
+    emptyTitle?: string;
+    emptyBody?: string;
+    note?: string;
   };
   pricingCategory: string;
   preselect: string;
