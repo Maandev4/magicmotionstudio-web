@@ -3,16 +3,17 @@ import { ArrowDown, Check, FileCheck2, Lock, Play, ShieldCheck, Sparkles, X } fr
 import { aiLaunch } from "@/lib/aiLaunch";
 import { aiMonthly, aiPricing, aiTiers, pricing, usd } from "@/lib/pricing";
 import { SwipeTable } from "@/components/pricing/SwipeTable";
-import { WIDE, WRAP } from "@/components/service/sections/ui";
+import { WRAP } from "@/components/service/sections/ui";
 
 const TH = "px-5 py-3.5 text-left font-[family-name:var(--font-display)] text-[15px] font-bold";
 const TD = "px-5 py-4 align-top text-[15.5px] leading-relaxed";
 
 /**
- * 6-item jump navigation bar right below the hero so buyers and crawlers can reach
- * Showcase, Pricing, Monthly Plan, AI vs 2D, Common Concerns, and FAQs in one click.
+ * 6-item jump navigation bar embedded inside the first section below the hero
+ * (dark navy video showcase on service pages; panel answer block on /ai-video-cost/)
+ * so there is no standalone white stripe between the dark hero and video section.
  */
-export function AiJumpBar() {
+export function AiJumpBar({ tone = "dark" }: { tone?: "dark" | "light" }) {
   const spot = aiTiers[0];
   const jumps: [string, string, string][] = [
     ["samples", "Showcase", "2-min AI film"],
@@ -23,48 +24,89 @@ export function AiJumpBar() {
     ["faq", "FAQs", "Straight answers"],
   ];
 
+  const dark = tone === "dark";
+
   return (
-    <nav aria-label="On this page" className="border-b border-line bg-white">
-      <div className={`${WIDE} py-6 lg:py-8`}>
-        <div className="rounded-[24px] border border-line bg-panel p-4 sm:p-5">
-          <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 px-1">
-            <p className="flex items-center gap-2.5 font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.14em] text-pink-ink">
-              <span aria-hidden className="grid size-6 place-items-center rounded-[7px] bg-pink-ink">
-                <Play className="size-3 fill-white text-white" />
-              </span>
-              Jump straight to it
-            </p>
-            <p className="hidden text-[14px] text-muted md:block">
-              Every AI package: <strong className="font-semibold text-ink">human script, SRT/VTT captions, final files + project files</strong>
-            </p>
-          </div>
-          <ul className="mt-4 grid grid-cols-2 gap-2.5 sm:gap-3 md:grid-cols-3 xl:grid-cols-6">
-            {jumps.map(([id, label, line], i) => (
-              <li key={id}>
-                <a
-                  href={`#${id}`}
-                  className="group relative block h-full min-h-[44px] rounded-[16px] border border-line bg-white p-3.5 transition-colors hover:border-ink sm:p-4"
-                >
-                  <span className="block font-[family-name:var(--font-display)] text-[13px] font-bold tabular-nums text-pink-ink">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                  <span
-                    aria-hidden
-                    className="absolute right-3 top-3 grid size-7 place-items-center rounded-full bg-[var(--color-pink-tint)] text-pink-ink transition-colors group-hover:bg-pink-ink group-hover:text-white"
-                  >
-                    <ArrowDown className="size-3.5" strokeWidth={2.5} />
-                  </span>
-                  <span className="mt-1 block font-[family-name:var(--font-display)] text-[16px] font-bold leading-tight text-ink">
-                    {label}
-                  </span>
-                  <span className="mt-1 block whitespace-nowrap text-[13px] leading-snug text-muted">
-                    {line}
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ul>
+    <nav
+      aria-label="On this page"
+      className={dark ? "mb-10 border-b border-white/10 pb-10 lg:mb-12 lg:pb-12" : "mb-8 lg:mb-10"}
+    >
+      <div
+        className={
+          dark
+            ? "rounded-[24px] border border-white/12 bg-white/[0.04] p-4 sm:p-5"
+            : "rounded-[24px] border border-line bg-white p-4 shadow-[0_8px_28px_rgb(13_13_30/0.04)] sm:p-5"
+        }
+      >
+        <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 px-1">
+          <p
+            className={`flex items-center gap-2.5 font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.14em] ${
+              dark ? "text-[var(--color-lemon)]" : "text-pink-ink"
+            }`}
+          >
+            <span
+              aria-hidden
+              className={`grid size-6 place-items-center rounded-[7px] ${
+                dark ? "bg-[var(--color-lemon)]" : "bg-pink-ink"
+              }`}
+            >
+              <Play className={`size-3 ${dark ? "fill-ink text-ink" : "fill-white text-white"}`} />
+            </span>
+            Jump straight to it
+          </p>
+          <p className={`hidden text-[14px] md:block ${dark ? "text-white/70" : "text-muted"}`}>
+            Every AI package:{" "}
+            <strong className={`font-semibold ${dark ? "text-white" : "text-ink"}`}>
+              human script, SRT/VTT captions, final files + project files
+            </strong>
+          </p>
         </div>
+        <ul className="mt-4 grid grid-cols-2 gap-2.5 sm:gap-3 md:grid-cols-3 xl:grid-cols-6">
+          {jumps.map(([id, label, line], i) => (
+            <li key={id}>
+              <a
+                href={`#${id}`}
+                className={
+                  dark
+                    ? "group relative block h-full min-h-[44px] rounded-[16px] border border-white/12 bg-white/[0.05] p-3.5 transition-colors hover:border-[var(--color-lemon)] hover:bg-white/[0.09] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-lemon)] sm:p-4"
+                    : "group relative block h-full min-h-[44px] rounded-[16px] border border-line bg-panel p-3.5 transition-colors hover:border-ink hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink sm:p-4"
+                }
+              >
+                <span
+                  className={`block font-[family-name:var(--font-display)] text-[13px] font-bold tabular-nums ${
+                    dark ? "text-[var(--color-lemon)]" : "text-pink-ink"
+                  }`}
+                >
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <span
+                  aria-hidden
+                  className={
+                    dark
+                      ? "absolute right-3 top-3 grid size-7 place-items-center rounded-full bg-white/10 text-[var(--color-lemon)] transition-colors group-hover:bg-[var(--color-lemon)] group-hover:text-ink"
+                      : "absolute right-3 top-3 grid size-7 place-items-center rounded-full bg-[var(--color-pink-tint)] text-pink-ink transition-colors group-hover:bg-pink-ink group-hover:text-white"
+                  }
+                >
+                  <ArrowDown className="size-3.5" strokeWidth={2.5} />
+                </span>
+                <span
+                  className={`mt-1 block font-[family-name:var(--font-display)] text-[16px] font-bold leading-tight ${
+                    dark ? "text-white" : "text-ink"
+                  }`}
+                >
+                  {label}
+                </span>
+                <span
+                  className={`mt-1 block whitespace-nowrap text-[13px] leading-snug ${
+                    dark ? "text-white/65" : "text-muted"
+                  }`}
+                >
+                  {line}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </nav>
   );

@@ -558,7 +558,8 @@ function AiServiceBody({ doc, data: d }: { doc: Doc; data: ServiceData }) {
 
   const samplesSection = d.aiSamples ? (
     <section id="samples" aria-labelledby="ai-samples-h" className="bg-ink text-white">
-      <div className={SECTION}>
+      <div className={priceFirst ? SECTION : `${WRAP} pb-14 pt-8 lg:pb-16 lg:pt-10`}>
+        {!priceFirst && <AiJumpBar tone="dark" />}
         <p className={INK_EYEBROW}>{d.aiSamples.eyebrow}</p>
         <div id="ai-samples-h" className={ON_INK_H2}>
           <H2 h={d.aiSamples.h2} className="mt-2" />
@@ -653,7 +654,8 @@ function AiServiceBody({ doc, data: d }: { doc: Doc; data: ServiceData }) {
 
   const answerSection = d.aiAnswer ? (
     <section id={d.aiAnswer.id} aria-labelledby={`${d.aiAnswer.id}-h`} className="border-b border-line bg-panel">
-      <div className={`${WRAP} py-10 lg:py-14`}>
+      <div className={priceFirst ? `${WRAP} pb-10 pt-8 lg:pb-14 lg:pt-10` : `${WRAP} py-10 lg:py-14`}>
+        {priceFirst && <AiJumpBar tone="light" />}
         <div className="grid gap-8 rounded-[28px] border-2 border-line bg-white p-6 shadow-[0_14px_44px_rgb(13_13_30/0.05)] sm:p-8 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.85fr)] lg:items-center lg:gap-10 lg:p-10">
           <div>
             {d.aiAnswer.eyebrow && (
@@ -818,12 +820,9 @@ function AiServiceBody({ doc, data: d }: { doc: Doc; data: ServiceData }) {
         </div>
       </section>
 
-      {/* 1b. In-page 6-item jump bar */}
-      <AiJumpBar />
-
-      {/* 2-4. Conversion-focused top sequence:
-           - Price guide (/ai-video-cost/): Direct Answer -> AI Pricing -> AI Showcase Video
-           - Service pages: AI Showcase Video -> Direct Answer -> AI Pricing */}
+      {/* 2-4. Conversion-focused top sequence (Jump Bar merged into the first section below hero):
+           - Price guide (/ai-video-cost/): Direct Answer (with jump bar) -> AI Pricing -> AI Showcase Video
+           - Service pages: AI Showcase Video (with dark jump bar) -> Direct Answer -> AI Pricing */}
       {priceFirst ? (
         <>
           {answerSection}
