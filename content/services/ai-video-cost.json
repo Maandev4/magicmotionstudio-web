@@ -50,19 +50,19 @@
     "stats": [
       {
         "value": "{{price.ai.spot}}",
-        "label": "AI Social Spot (15 sec)"
+        "label": "AI Social Spot (15s)"
       },
       {
         "value": "{{price.ai.commercial}}",
-        "label": "AI Commercial (30s + 15s)"
+        "label": "AI Commercial (30s)"
       },
       {
         "value": "{{price.ai.film}}",
-        "label": "AI Brand Film (60 sec)"
+        "label": "AI Brand Film (60s)"
       },
       {
         "value": "{{price.ai.hybrid}}",
-        "label": "Hybrid AI + 2D (60 sec)"
+        "label": "Hybrid AI + 2D (60s)"
       }
     ]
   },

@@ -55,19 +55,19 @@
     "stats": [
       {
         "value": "{{price.ai.spot}}",
-        "label": "15-second AI Social Spot"
+        "label": "15s AI Social Spot"
       },
       {
         "value": "{{price.ai.commercial}}",
-        "label": "30-second AI Commercial"
+        "label": "30s AI Commercial"
       },
       {
         "value": "7–10",
-        "label": "business days for spots"
+        "label": "business days (spots)"
       },
       {
-        "value": "1 day",
-        "label": "fixed-price scope reply"
+        "value": "1\u00a0day",
+        "label": "fixed-price scope"
       }
     ]
   },

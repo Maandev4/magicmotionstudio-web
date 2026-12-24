@@ -50,19 +50,19 @@
     "stats": [
       {
         "value": "{{price.ai.hybrid}}",
-        "label": "60s Hybrid AI + 2D Explainer"
+        "label": "Hybrid AI + 2D (60s)"
       },
       {
-        "value": "3 weeks",
-        "label": "delivery for 60 seconds"
+        "value": "3",
+        "label": "weeks for 60s"
       },
       {
         "value": "+{{price.ai.extra}}",
         "label": "per extra 30 seconds"
       },
       {
-        "value": "1 day",
-        "label": "fixed-price scope reply"
+        "value": "1\u00a0day",
+        "label": "fixed-price scope"
       }
     ]
   },
