@@ -32,45 +32,45 @@ export function AiPricingSection({
           <p className="mt-4 text-[17px] leading-relaxed text-muted">{intro}</p>
         </div>
 
-        {/* 4 fixed AI package cards */}
-        <div className="mt-10 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+        {/* 4 fixed AI package cards, aligned across every row (title, meta, price, summary, checklist, CTA) */}
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 xl:grid-cols-4 xl:gap-5">
           {aiTiers.map((t) => {
             const featured = Boolean(t.featured);
             return (
               <article
                 key={t.id}
                 aria-labelledby={`ai-plan-${t.id}`}
-                className={`relative flex flex-col rounded-[24px] border-2 p-6 ${
+                className={`relative flex flex-col rounded-[24px] border-2 p-6 pt-7 ${
                   featured ? "border-ink bg-ink text-white" : "border-line bg-panel text-ink"
                 }`}
               >
                 {t.badge && (
-                  <span className="mb-3 self-start rounded-full bg-[var(--color-lemon)] px-3 py-1 font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.06em] text-ink">
+                  <span className="absolute -top-3.5 left-6 rounded-full bg-[var(--color-lemon)] px-3.5 py-1 font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.06em] text-ink shadow-sm">
                     {t.badge}
                   </span>
                 )}
                 <h3
                   id={`ai-plan-${t.id}`}
-                  className={`font-[family-name:var(--font-display)] !text-[22px] !font-black !leading-tight ${
+                  className={`font-[family-name:var(--font-display)] !text-[22px] !font-black !leading-tight sm:min-h-[54px] ${
                     featured ? "text-white" : "text-ink"
                   }`}
                 >
                   {t.name}
                 </h3>
-                <p className={`mt-1.5 text-[14.5px] ${featured ? "text-white/75" : "text-muted"}`}>
+                <p className={`mt-1.5 text-[14.5px] leading-snug sm:min-h-[42px] ${featured ? "text-white/75" : "text-muted"}`}>
                   {t.length} · {t.turnaround}
                 </p>
                 <p
-                  className={`mt-5 font-[family-name:var(--font-display)] text-[40px] font-black leading-none tracking-[-0.03em] ${
+                  className={`mt-4 font-[family-name:var(--font-display)] text-[40px] font-black leading-none tracking-[-0.03em] tabular-nums ${
                     featured ? "text-[var(--color-lemon)]" : "text-ink"
                   }`}
                 >
                   {usd(t.price)}
                 </p>
-                <p className={`mt-3 text-[15px] leading-relaxed ${featured ? "text-white/85" : "text-ink-2"}`}>
+                <p className={`mt-4 text-[15px] leading-relaxed sm:min-h-[72px] ${featured ? "text-white/85" : "text-ink-2"}`}>
                   {t.summary}
                 </p>
-                <ul className={`mt-5 flex flex-col gap-2 text-[14px] ${featured ? "text-white/85" : "text-ink-2"}`}>
+                <ul className={`mt-5 flex flex-col gap-2.5 border-t pt-5 text-[14px] ${featured ? "border-white/15 text-white/85" : "border-line text-ink-2"}`}>
                   {aiPricing.includedEverywhere.map((item) => (
                     <li key={item} className="flex items-start gap-2">
                       <Check
