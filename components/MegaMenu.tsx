@@ -237,19 +237,21 @@ export default function MegaMenu({
       aria-label={`${active} menu`}
       onMouseEnter={onClearCloseTimer}
       onMouseLeave={onScheduleClose}
-      className="pointer-events-auto mt-2.5 w-full max-w-[960px] overflow-hidden rounded-[28px] border border-white/15 bg-[#0d0d1e]/98 p-6 text-white shadow-[0_32px_80px_rgb(5_5_18/0.62)] backdrop-blur-xl transition motion-reduce:transition-none"
+      className={`pointer-events-auto mt-2.5 w-full ${
+        active === "services" ? "max-w-[1140px]" : "max-w-[960px]"
+      } overflow-hidden rounded-[28px] border border-white/15 bg-[#0d0d1e]/98 p-6 text-white shadow-[0_32px_80px_rgb(5_5_18/0.62)] backdrop-blur-xl transition motion-reduce:transition-none`}
       style={{
         backgroundImage:
           "radial-gradient(ellipse 60% 70% at 85% 0%, rgb(245 79 133 / 0.14), transparent 65%), radial-gradient(ellipse 50% 60% at 10% 100%, rgb(96 165 245 / 0.12), transparent 65%)",
       }}
     >
       {active === "services" && (
-        <div className="grid gap-6 lg:grid-cols-12">
-          <div className="lg:col-span-7">
+        <div className="grid items-stretch gap-5 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.92fr)_minmax(0,0.88fr)]">
+          <div>
             <p className="px-2 font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.11em] text-[var(--color-lemon)]">
               Animation Services
             </p>
-            <div className="mt-3 grid gap-2 sm:grid-cols-2">
+            <div className="mt-3 grid gap-1.5 sm:grid-cols-2">
               {SERVICES.map((s) => {
                 const Icon = s.icon;
                 return (
@@ -257,69 +259,69 @@ export default function MegaMenu({
                     key={s.href}
                     href={s.href}
                     onClick={onClose}
-                    className="group flex items-start gap-3.5 rounded-[18px] border border-transparent p-3 transition hover:border-white/15 hover:bg-white/[0.06]"
+                    className="group flex items-start gap-3 rounded-[16px] border border-transparent p-2.5 transition hover:border-white/15 hover:bg-white/[0.06]"
                   >
                     <span
                       aria-hidden
-                      className={`mt-0.5 flex size-10 shrink-0 items-center justify-center rounded-[12px] bg-white/[0.07] ${s.tone} transition group-hover:scale-105 group-hover:bg-white/[0.12]`}
+                      className={`mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-[11px] bg-white/[0.07] ${s.tone} transition group-hover:scale-105 group-hover:bg-white/[0.12]`}
                     >
-                      <Icon className="size-[18px]" />
+                      <Icon className="size-[17px]" />
                     </span>
                     <span className="min-w-0">
-                      <span className="flex flex-wrap items-center gap-2">
-                        <span className="font-[family-name:var(--font-display)] text-[15px] font-bold text-white group-hover:text-[var(--color-lemon)]">
+                      <span className="flex flex-wrap items-center gap-1.5">
+                        <span className="font-[family-name:var(--font-display)] text-[14.5px] font-bold leading-snug text-white group-hover:text-[var(--color-lemon)]">
                           {s.title}
                         </span>
                         <span className="rounded-full bg-white/[0.08] px-2 py-0.5 text-[11px] font-semibold text-white/80">
                           {s.badge}
                         </span>
                       </span>
-                      <span className="mt-1 block text-[13px] leading-snug text-white/65">{s.desc}</span>
+                      <span className="mt-1 block text-[12.5px] leading-snug text-white/65">{s.desc}</span>
                     </span>
                   </Link>
                 );
               })}
             </div>
+          </div>
 
-            <div className="mt-4 border-t border-white/10 pt-4">
-              <p className="px-2 font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.11em] text-[var(--color-lemon)]">
-                AI Video
-              </p>
-              <div className="mt-2.5 grid gap-2 sm:grid-cols-2">
-                {AI_SERVICES.map((s) => {
-                  const Icon = s.icon;
-                  return (
-                    <Link
-                      key={s.href}
-                      href={s.href}
-                      onClick={onClose}
-                      className="group flex items-start gap-3.5 rounded-[18px] border border-transparent p-3 transition hover:border-white/15 hover:bg-white/[0.06]"
+          <div className="border-t border-white/10 pt-4 lg:border-l lg:border-t-0 lg:pl-5 lg:pt-0">
+            <p className="px-2 font-[family-name:var(--font-display)] text-[12px] font-bold uppercase tracking-[0.11em] text-[var(--color-lemon)]">
+              AI Video
+            </p>
+            <div className="mt-3 flex flex-col gap-1.5">
+              {AI_SERVICES.map((s) => {
+                const Icon = s.icon;
+                return (
+                  <Link
+                    key={s.href}
+                    href={s.href}
+                    onClick={onClose}
+                    className="group flex items-start gap-3 rounded-[16px] border border-transparent p-2.5 transition hover:border-white/15 hover:bg-white/[0.06]"
+                  >
+                    <span
+                      aria-hidden
+                      className={`mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-[11px] bg-white/[0.07] ${s.tone} transition group-hover:scale-105 group-hover:bg-white/[0.12]`}
                     >
-                      <span
-                        aria-hidden
-                        className={`mt-0.5 flex size-10 shrink-0 items-center justify-center rounded-[12px] bg-white/[0.07] ${s.tone} transition group-hover:scale-105 group-hover:bg-white/[0.12]`}
-                      >
-                        <Icon className="size-[18px]" />
-                      </span>
-                      <span className="min-w-0">
-                        <span className="flex flex-wrap items-center gap-2">
-                          <span className="font-[family-name:var(--font-display)] text-[15px] font-bold text-white group-hover:text-[var(--color-lemon)]">
-                            {s.title}
-                          </span>
-                          <span className="rounded-full bg-white/[0.08] px-2 py-0.5 text-[11px] font-semibold text-white/80">
-                            {s.badge}
-                          </span>
+                      <Icon className="size-[17px]" />
+                    </span>
+                    <span className="min-w-0">
+                      <span className="flex flex-wrap items-center gap-1.5">
+                        <span className="font-[family-name:var(--font-display)] text-[14.5px] font-bold leading-snug text-white group-hover:text-[var(--color-lemon)]">
+                          {s.title}
                         </span>
-                        <span className="mt-1 block text-[13px] leading-snug text-white/65">{s.desc}</span>
+                        <span className="rounded-full bg-white/[0.08] px-2 py-0.5 text-[11px] font-semibold text-white/80">
+                          {s.badge}
+                        </span>
                       </span>
-                    </Link>
-                  );
-                })}
-              </div>
+                      <span className="mt-1 block text-[12.5px] leading-snug text-white/65">{s.desc}</span>
+                    </span>
+                  </Link>
+                );
+              })}
             </div>
           </div>
 
-          <div className="flex flex-col justify-between rounded-[22px] border border-white/12 bg-white/[0.04] p-5 lg:col-span-5">
+          <div className="flex flex-col justify-between rounded-[22px] border border-white/12 bg-white/[0.04] p-4">
             <div>
               <div className="relative aspect-[16/9] overflow-hidden rounded-[14px] border border-white/10 bg-black">
                 {/* eslint-disable-next-line @next/next/no-img-element -- on-demand mega menu preview */}
@@ -330,11 +332,11 @@ export default function MegaMenu({
                   height={360}
                   className="size-full object-cover"
                 />
-                <span className="absolute left-2.5 top-2.5 rounded-full bg-ink/85 px-2.5 py-1 font-[family-name:var(--font-display)] text-[11px] font-bold text-[var(--color-lemon)] backdrop-blur-sm">
+                <span className="absolute bottom-2 left-2 rounded-full bg-ink/85 px-2.5 py-1 font-[family-name:var(--font-display)] text-[11px] font-bold text-[var(--color-lemon)] backdrop-blur-sm">
                   3–4 week delivery
                 </span>
               </div>
-              <p className="mt-4 font-[family-name:var(--font-display)] text-[22px] font-black leading-tight tracking-[-0.02em] text-white">
+              <p className="mt-3.5 font-[family-name:var(--font-display)] text-[20px] font-black leading-tight tracking-[-0.02em] text-white">
                 Fixed price in <span className="font-serif font-normal text-pink">24 hours.</span>
               </p>
               <p className="mt-1.5 text-[13px] leading-relaxed text-white/70">
