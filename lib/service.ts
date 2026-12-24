@@ -179,6 +179,19 @@ export type LiveServiceData = {
   workInitial?: number;
   /** Block key of the live CTA section merged with the form into the closing section. */
   closing?: string;
+  /** Optional structured GEO direct-answer section (rendered when "geo" is in order). */
+  geoBlock?: {
+    id: string;
+    tone?: "white" | "panel";
+    eyebrow?: string;
+    h2: string;
+    answerHtml?: string;
+    table?: { caption: string; head: string[]; rows: string[][] };
+    subBlock?: { h3: string; bodyHtml: string };
+    noteHtml?: string;
+  };
+  /** Extra FAQs appended to the page's visible FAQ and FAQPage schema (tokens filled from pricing.json). */
+  faqExtra?: { q: string; a: string }[];
   /** Pricing card heading, pattern "[Topic] explainer video pricing, published." (owner 2026-11-18). */
   pricingHeading?: { before: string; accent: string };
   /** "h2": the pricing heading is a real H2 (the pricing page's own question). */
@@ -259,7 +272,13 @@ export function liveFaq(doc: { sections: { html: string }[]; schemaLive: unknown
         })
         .map((q) => ({ q: q.name, a: q.acceptedAnswer.text }))
     : [];
-  return { head: live.head, items: [...live.items, ...fromSchema] };
+  const extra = (data.faqExtra ?? []).filter((x) => {
+    const k = normQ(x.q);
+    if (seen.has(k) || drop.has(k)) return false;
+    seen.add(k);
+    return true;
+  });
+  return { head: live.head, items: [...live.items, ...fromSchema, ...extra] };
 }
 
 /** Replace every FAQPage node in a page graph with one FAQPage that matches the visible list exactly. */
@@ -338,7 +357,7 @@ export function getLiveService(path: string, sections?: { html: string }[]): Liv
     if (lost.length) throw new Error(`${path}: live sections missing from the config order: ${lost.join(", ")}`);
     // A live process section must be placed too: it is not a block, so the check above cannot see it (step 6 pilot).
     if (out.sections.process >= 0 && !out.order.includes("process")) throw new Error(`${path}: live process section (s${out.sections.process}) missing from the config order`);
-    const known = new Set(["hero", "trust", "work", "pricing", "process", "faq", "reviews", "auLine", "changes", "band", "videoBox", ...((raw.extraBlocks as string[] | undefined) ?? []), ...Object.keys(out.blocks)]);
+    const known = new Set(["hero", "trust", "work", "pricing", "process", "faq", "reviews", "auLine", "changes", "band", "videoBox", "geo", ...((raw.extraBlocks as string[] | undefined) ?? []), ...Object.keys(out.blocks)]);
     const stale = out.order.filter((k) => !known.has(k));
     if (stale.length) throw new Error(`${path}: config order names sections that no longer exist: ${stale.join(", ")}`);
   }

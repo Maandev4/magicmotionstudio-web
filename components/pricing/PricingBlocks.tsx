@@ -130,8 +130,20 @@ function PlanNotes() {
 }
 
 function Plans() {
+  const [l, g, p] = tiers;
   return (
-    <Section key="plans" id="plans" wide eyebrow="Explainer video plans" title={<>How much does an animated explainer video <span>cost?</span></>}>
+    <Section
+      key="plans"
+      id="plans"
+      wide
+      eyebrow="Explainer video plans"
+      title={<>How much does an explainer video <span>cost?</span></>}
+      intro={
+        <p>
+          A custom 60-second animated explainer video at Magic Motion Studio costs <strong>{usd(l.price)}</strong> on the {l.name} plan, <strong>{usd(g.price)}</strong> on {g.name} and <strong>{usd(p.price)}</strong> on {p.name}. Motion graphics videos cost {usd(-motion.delta)} less on each plan. Each extra {pricing.extraLength.perSeconds} seconds adds {usd(pricing.extraLength.price)}. Every plan includes SRT/VTT captions and source files, and we confirm a fixed price within one business day.
+        </p>
+      }
+    >
       <PlanCards
         plans={planViews()}
         budgets={pricing.budgets}

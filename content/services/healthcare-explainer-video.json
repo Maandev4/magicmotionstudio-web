@@ -240,8 +240,42 @@
       "note": "Owner plan 2026-11-20 (docs/REVAMP-PLAN.md): no rush wording"
     }
   ],
+  "geoBlock": {
+    "id": "healthcare-explainer-cost",
+    "tone": "white",
+    "eyebrow": "Healthcare video pricing and use cases",
+    "h2": "How much does a healthcare explainer video cost?",
+    "answerHtml": "A healthcare explainer video from Magic Motion Studio costs <strong>{{price.launch}}</strong> on Animate Only (your script), <strong>{{price.growth}}</strong> on Growth (with our script), or <strong>{{price.premium}}</strong> on Premium for 60 seconds, with motion graphics {{price.motionDelta}} less. Every plan covers custom design, animation, voiceover, SRT/VTT captions for accessibility, and editable source files.",
+    "table": {
+      "caption": "Healthcare explainer video use cases, audiences, and approved Magic Motion Studio work",
+      "head": [
+        "Use case",
+        "Who watches",
+        "Example from our work"
+      ],
+      "rows": [
+        [
+          "Patient education",
+          "Patients and families preparing for diagnosis, treatment, or recovery",
+          "<a href=\"/cataract-patient-education-video/\">Cataract patient education series (Augenzentrum Frauenfeld)</a>"
+        ],
+        [
+          "Provider training",
+          "Clinicians, care teams, and hospital staff",
+          "<a href=\"/atrial-fibrillation-explainer-video/\">Atrial fibrillation clinical explainer</a>"
+        ],
+        [
+          "Med-tech product",
+          "Health systems, clinical buyers, and investors",
+          "Custom scope by device or platform"
+        ]
+      ]
+    },
+    "noteHtml": "According to the <a href=\"https://www.cdc.gov/health-literacy/php/about/index.html\" rel=\"noopener noreferrer\" target=\"_blank\">CDC's health literacy guidance</a>, improving health literacy depends on making health information findable, understandable, and usable for the people who need it. Building multi-module clinical or staff courses? See our <a href=\"/educational-video-production/\">educational video production</a> page."
+  },
   "order": [
     "hero",
+    "geo",
     "trust",
     "changes",
     "work",
