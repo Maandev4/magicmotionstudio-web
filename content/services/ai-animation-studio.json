@@ -1,0 +1,328 @@
+{
+  "_note": "AI animation studio / Hybrid AI + 2D page (hidden behind aiLaunch=false until owner adds real AI samples and approves launch). All AI prices come from content/pricing.json via {{price.ai.*}}.",
+  "path": "/ai-animation-studio/",
+  "pricingCategory": "ai",
+  "preselect": "Hybrid AI + 2D",
+  "breadcrumb": "AI Animation Studio",
+  "labels": {
+    "eyebrow": "AI Animation Studio",
+    "priceLine": "Hybrid AI + 2D Explainers at {{price.ai.hybrid}} (AI spots from {{price.ai.spot}})",
+    "deliveryLine": "Delivered in {{price.ai.hybridTurnaround}} · Fixed price in 1 business day",
+    "schemaName": "AI Animation Studio",
+    "serviceType": "Hybrid AI and 2D animation"
+  },
+  "hero": {
+    "h1": {
+      "before": "AI animation studio for hybrid",
+      "accent": "explainers."
+    },
+    "sub": "Our animators draw and animate your 2D characters while AI helps build the worlds around them. Fixed {{price.ai.hybrid}} for 60 seconds, with captions and project files included.",
+    "proof": [
+      "60s Hybrid AI + 2D: {{price.ai.hybrid}}",
+      "Delivered in {{price.ai.hybridTurnaround}}",
+      "Human 2D characters + AI worlds",
+      "Captions + project files included"
+    ],
+    "microcopy": "Fixed price confirmed within one business day · SRT/VTT captions and project files included",
+    "wall": []
+  },
+  "aiAnswer": {
+    "id": "ai-animation-studio-answer",
+    "eyebrow": "Direct answer",
+    "h2": "What does an AI animation studio make?",
+    "text": "Magic Motion Studio is an AI animation studio that mixes human 2D character animation with AI-made scenes. A 60-second hybrid AI + 2D explainer costs {{price.ai.hybrid}} at a fixed price. Our animators draw the characters, and AI helps build the worlds around them. Captions and project files are included.",
+    "links": [
+      {
+        "prefix": "Need 100% hand-drawn characters and backgrounds? Explore",
+        "label": "custom 2D animation",
+        "href": "/2d-animation-studio/"
+      }
+    ]
+  },
+  "inShort": "Magic Motion Studio is an AI animation studio that mixes human 2D character animation with AI-made scenes. A 60-second hybrid AI + 2D explainer costs {{price.ai.hybrid}} at a fixed price. Our animators draw the characters, and AI helps build the worlds around them. Captions and project files are included.",
+  "trust": {
+    "label": "Hybrid AI + 2D animation from a New York-led studio",
+    "heading": {
+      "before": "Consistent human characters inside rich AI",
+      "accent": "worlds."
+    },
+    "summary": "Magic Motion Studio is a distributed studio with main office in New York. Pure AI tools struggle to keep animated characters consistent. Drawing the characters by hand fixes that problem while AI builds rich environments fast.",
+    "stats": [
+      {
+        "value": "{{price.ai.hybrid}}",
+        "label": "60s Hybrid AI + 2D Explainer"
+      },
+      {
+        "value": "3 weeks",
+        "label": "delivery for 60 seconds"
+      },
+      {
+        "value": "+{{price.ai.extra}}",
+        "label": "per extra 30 seconds"
+      },
+      {
+        "value": "1 day",
+        "label": "fixed-price scope reply"
+      }
+    ]
+  },
+  "featured": {
+    "label": "Hybrid AI + 2D Animation",
+    "headline": "Samples coming soon.",
+    "story": "Real hybrid AI + 2D explainer samples animated by our team are in production now.",
+    "facts": [],
+    "video": {
+      "name": "AI animation showcase",
+      "label": "AI animation showcase",
+      "description": "Hybrid AI + 2D animation showcase",
+      "base": "/work/llc-booster/llc-booster-saas-launch",
+      "width": 1280,
+      "height": 720,
+      "duration": "PT30S",
+      "uploadDate": "2026-12-24"
+    },
+    "more": {
+      "label": "Get a fixed quote",
+      "href": "#book"
+    }
+  },
+  "work": {
+    "industryLinks": {
+      "label": "",
+      "links": []
+    },
+    "eyebrow": "Samples",
+    "h2": {
+      "before": "Hybrid AI + 2D",
+      "accent": "samples."
+    },
+    "intro": "",
+    "filters": [],
+    "items": [],
+    "more": {
+      "label": "Get a fixed quote",
+      "href": "#book"
+    }
+  },
+  "aiSamples": {
+    "eyebrow": "Hybrid AI + 2D samples",
+    "h2": {
+      "before": "Human 2D characters in AI-made",
+      "accent": "scenes."
+    },
+    "intro": "We will only show real hybrid AI + 2D explainers made by our own animators. Our first showcase pieces are in final animation and will be published here before launch.",
+    "emptyTitle": "Samples coming soon",
+    "emptyBody": "Our team is finishing our first hybrid AI + 2D explainer samples now. Share your brief below if you want to scope a hybrid video or request a custom style frame."
+  },
+  "pricing": {
+    "eyebrow": "AI animation packages",
+    "h2": {
+      "before": "Fixed pricing for hybrid AI + 2D and AI",
+      "accent": "videos."
+    },
+    "intro": "A 60-second Hybrid AI + 2D Explainer costs {{price.ai.hybrid}} and delivers in {{price.ai.hybridTurnaround}}. Need a pure AI spot instead? Choose a 15-second AI Social Spot ({{price.ai.spot}}), 30-second AI Commercial ({{price.ai.commercial}}) or 60-second AI Brand Film ({{price.ai.film}}). Each extra 30 seconds adds {{price.ai.extra}}.",
+    "short": "60-second Hybrid AI + 2D Explainer at {{price.ai.hybrid}}, delivered in {{price.ai.hybridTurnaround}}.",
+    "points": [
+      "Human-drawn 2D character animation paired with AI-made worlds",
+      "Fixed {{price.ai.hybrid}} for 60 seconds, delivered in {{price.ai.hybridTurnaround}}",
+      "SRT/VTT captions, final files and project files included",
+      "Fixed price confirmed within one business day"
+    ],
+    "planTitles": {},
+    "more": {
+      "label": "Get a fixed quote",
+      "href": "#book"
+    }
+  },
+  "types": {
+    "eyebrow": "How hybrid works",
+    "h2": {
+      "before": "The best of human 2D craft and AI",
+      "accent": "speed."
+    },
+    "intro": "Human animators control every expression and brand detail while AI helps build rich scenes around them.",
+    "items": []
+  },
+  "why": {
+    "eyebrow": "Why hybrid AI + 2D",
+    "h2": {
+      "before": "Keep your mascot consistent in every",
+      "accent": "frame."
+    },
+    "paragraphs": [],
+    "benefits": [],
+    "numbers": {
+      "eyebrow": "",
+      "h2": {
+        "before": "",
+        "accent": ""
+      },
+      "intro": "",
+      "stats": [],
+      "outperforms": {
+        "h3": "",
+        "paragraphs": []
+      },
+      "does": {
+        "h3": "",
+        "items": []
+      }
+    }
+  },
+  "compare": {
+    "eyebrow": "Pure AI video vs Hybrid AI + 2D",
+    "h2": {
+      "before": "Why human 2D characters make AI explainers",
+      "accent": "clearer."
+    },
+    "before": {
+      "title": "Pure AI character generation",
+      "subhead": "Hard to keep characters and UI on brand:",
+      "items": [
+        "Character faces, hands and outfits drift between shots",
+        "Lip-sync and subtle acting feel stiff or off",
+        "Product screens and text often warp in motion",
+        "Hard to edit one scene without breaking the rest",
+        "No clean layered character files to reuse later"
+      ]
+    },
+    "after": {
+      "title": "Magic Motion Hybrid AI + 2D",
+      "subhead": "Hand-animated characters, rich AI scenes, clean files:",
+      "items": [
+        "Real 2D animators draw and animate your brand characters",
+        "Exact lip-sync, acting and readable product visuals",
+        "AI helps build rich worlds and lighting around the characters",
+        "Fixed {{price.ai.hybrid}} for 60 seconds, delivered in {{price.ai.hybridTurnaround}}",
+        "SRT/VTT captions, final files and project files included"
+      ]
+    }
+  },
+  "process": {
+    "h2": {
+      "before": "How we make a hybrid AI + 2D",
+      "accent": "explainer."
+    },
+    "sub": "Five clear steps where your team approves the script, character art and storyboard before animation starts.",
+    "steps": [
+      {
+        "n": "01",
+        "week": "DAY 1",
+        "scene": 0,
+        "title": "Brief & fixed scope",
+        "fullTitle": "Product Brief & Fixed Quote",
+        "line": "Share your product and story. We confirm your fixed price within one business day.",
+        "caption": "We review your brand style, target audience and message to map out a clear 60-second hybrid production.",
+        "image": "/process/01-strategy-call.webp",
+        "alt": "Video call window, two speech bubbles and a bullseye target"
+      },
+      {
+        "n": "02",
+        "week": "WEEK 1",
+        "scene": 0,
+        "title": "Script & voice",
+        "fullTitle": "Human Script & Voiceover Direction",
+        "line": "A human writer drafts a plain-language explainer script for your approval.",
+        "caption": "Once you sign off on the script, we record a clean human voiceover that sets the exact timing.",
+        "image": "/process/02-script-writing.webp",
+        "alt": "Script page with highlighted lines and a pen"
+      },
+      {
+        "n": "03",
+        "week": "WEEK 1–2",
+        "scene": 1,
+        "title": "Characters & worlds",
+        "fullTitle": "2D Character Design & AI Scene Storyboard",
+        "line": "Our artists design your 2D characters and build the AI scene frames behind them.",
+        "caption": "You approve the character sheets and static storyboard frames so every scene looks cohesive before animation starts.",
+        "image": "/process/03-storyboard-design.webp",
+        "alt": "Storyboard grid of six sketched frames, one coloured in"
+      },
+      {
+        "n": "04",
+        "week": "WEEK 2–3",
+        "scene": 2,
+        "title": "2D animation & mix",
+        "fullTitle": "Human 2D Animation, Compositing & Sound",
+        "line": "We animate your 2D characters, composite them into the AI scenes and mix music.",
+        "caption": "Our animators bring the characters to life, match lighting to the AI environments and add licensed music and sound effects.",
+        "image": "/process/04-animation-sound.webp",
+        "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+      },
+      {
+        "n": "05",
+        "week": "WEEK 3",
+        "scene": 3,
+        "title": "Masters & project files",
+        "fullTitle": "Final Delivery, Captions & Project Files",
+        "line": "Final video files, SRT/VTT captions and project files delivered in {{price.ai.hybridTurnaround}}.",
+        "caption": "You get your finished masters, SRT/VTT captions and organized project files ready for future updates.",
+        "image": "/process/05-final-delivery.webp",
+        "alt": "Video file flying out of a folder, format tags and a check badge"
+      }
+    ]
+  },
+  "reviews": {
+    "h2": {
+      "before": "What clients say after we",
+      "accent": "deliver."
+    },
+    "videos": []
+  },
+  "band": {
+    "text": "60-second Hybrid AI + 2D Explainers at {{price.ai.hybrid}}.",
+    "cta": "Get a fixed quote in 24h"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "h2": {
+      "before": "Questions about our AI animation",
+      "accent": "studio."
+    },
+    "introHtml": "Want to see if a hybrid AI + 2D explainer fits your product? We confirm a fixed price within one business day.",
+    "top": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "items": [
+      {
+        "q": "How does a hybrid AI + 2D explainer work?",
+        "a": "Our 2D animators draw and animate your brand characters and key product visuals by hand, while AI helps build the worlds, environments and lighting around them. Human editors then composite every shot and mix the voiceover and music."
+      },
+      {
+        "q": "How much does a hybrid AI + 2D explainer cost?",
+        "a": "A 60-second Hybrid AI + 2D Explainer costs {{price.ai.hybrid}} at a fixed price. Each extra 30 seconds adds {{price.ai.extra}}."
+      },
+      {
+        "q": "Why mix human 2D characters with AI-made scenes?",
+        "a": "Pure AI video often changes character faces, hands or logos between shots. Hand-animated 2D characters stay 100% consistent from start to finish while AI speeds up complex backgrounds and visual scenes."
+      },
+      {
+        "q": "How long does a hybrid AI + 2D video take?",
+        "a": "A 60-second Hybrid AI + 2D Explainer takes {{price.ai.hybridTurnaround}} from approved brief to final delivery."
+      },
+      {
+        "q": "Do we get captions and editable project files?",
+        "a": "Yes. Every Hybrid AI + 2D Explainer includes SRT/VTT captions, final video files and project files, with a fixed price confirmed within one business day."
+      }
+    ]
+  },
+  "articles": [],
+  "book": {
+    "eyebrow": "Fixed price confirmed within one business day",
+    "h2": {
+      "before": "Scope your hybrid AI + 2D",
+      "accent": "explainer."
+    },
+    "sub": "Share your website, script idea or target launch date and we will reply within one business day with a clear fixed price.",
+    "stats": [
+      "{{price.ai.hybrid}} for 60 sec",
+      "{{price.ai.hybridTurnaround}} delivery",
+      "Captions + project files",
+      "Reply in 1 business day"
+    ]
+  }
+}

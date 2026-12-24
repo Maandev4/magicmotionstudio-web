@@ -1,4 +1,5 @@
-import { pricing, revisionsLine, usd as usdPrice } from "@/lib/pricing";
+import { aiPricing, aiTiers, pricing, revisionsLine, usd as usdPrice } from "@/lib/pricing";
+import { aiLaunch } from "@/lib/aiLaunch";
 import Link from "next/link";
 import * as cheerio from "cheerio";
 import type { Doc } from "@/lib/content";
@@ -10,6 +11,7 @@ import site from "@/content/site.json";
 import { RevealHeading } from "@/components/RevealHeading";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { QuotePanel } from "@/components/QuotePanel";
+import { QuoteRedirect } from "@/components/service/QuoteRedirect";
 import { StickyCta } from "@/components/StickyCta";
 import { EstimateButton, EstimateQuiz } from "@/components/EstimateQuiz";
 import { VideoLightboxButton } from "@/components/service/VideoLightboxButton";
@@ -21,6 +23,7 @@ import { ProofBand } from "@/components/home/ProofBand";
 import { type WorkRow } from "@/components/home/WorkRows";
 import { PortfolioSection } from "@/components/service/sections/PortfolioSection";
 import { PricingSection } from "@/components/service/sections/PricingSection";
+import { AiPricingSection } from "@/components/service/sections/AiPricingSection";
 import { FaqSection } from "@/components/service/sections/FaqSection";
 import { CompareChanges } from "@/components/service/sections/CompareChanges";
 import { RelatedArticles } from "@/components/service/sections/RelatedArticles";
@@ -56,10 +59,21 @@ function H2({ h, className = "" }: { h: { before: string; accent: string }; clas
 
 /** Service + Offer + FAQPage + BreadcrumbList from the facts shown on the page; other live nodes kept. */
 function schema(doc: Doc, d: ServiceData) {
-  const { plans } = servicePricing(d.pricingCategory);
+  const isAi = d.pricingCategory === "ai";
+  const { plans } = isAi ? { plans: [] } : servicePricing(d.pricingCategory);
   const url = doc.seo.canonical;
   const live = (pageSchema(doc, ["FAQPage", "Question", "Answer", "BreadcrumbList", "ListItem"])?.["@graph"] ?? []) as Record<string, unknown>[];
   const kept = live.filter((n) => ![n["@type"]].flat().includes("Service"));
+  const offers = isAi
+    ? aiTiers.map((t) => ({
+        "@type": "Offer",
+        name: t.name,
+        description: `${t.length}, ${t.turnaround}. ${t.included}.`,
+        price: t.price,
+        priceCurrency: "USD",
+        url: `${url}#pricing`,
+      }))
+    : plans.map((p) => ({ "@type": "Offer", name: `${p.name} plan`, description: `${p.headline}. ${p.who}`, price: p.price, priceCurrency: "USD", url }));
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -76,7 +90,7 @@ function schema(doc: Doc, d: ServiceData) {
           { "@type": "Country", name: "United States" },
           { "@type": "Country", name: "Australia" },
         ],
-        offers: plans.map((p) => ({ "@type": "Offer", name: `${p.name} plan`, description: `${p.headline}. ${p.who}`, price: p.price, priceCurrency: "USD", url })),
+        offers,
       },
       ...(d.hero.video
         ? [
@@ -111,6 +125,7 @@ function schema(doc: Doc, d: ServiceData) {
 }
 
 export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData }) {
+  if (d.pricingCategory === "ai") return <AiServiceBody doc={doc} data={d} />;
   const { plans } = servicePricing(d.pricingCategory);
   const workFilters = d.work.filters;
   const quizPricing = quizPricingFor(d.pricingCategory);
@@ -499,6 +514,264 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
       </section>
       <StickyCta href="#book" hideOn={["hero-ctas", "book"]} quiz />
       <EstimateQuiz pricing={quizPricing} />
+    </div>
+  );
+}
+
+/**
+ * AI video service template branch (separate from 2D so existing ServiceTemplate pages have zero byte diff).
+ * Renders: Hero -> Direct Answer Block -> AI Pricing (cards + full table) -> Samples ("Samples coming soon")
+ * -> Compare -> Process -> Reviews -> FAQ (matching FAQPage schema word for word) -> Quote Form.
+ * Zero 2D plan names, zero 2D prices, zero EstimateQuiz leakage.
+ */
+function AiServiceBody({ doc, data: d }: { doc: Doc; data: ServiceData }) {
+  const rest = d.faq.items.filter((_, i) => !d.faq.top.includes(i));
+  const faqCard = (cls: string) => (
+    <div className={`rounded-[20px] bg-ink p-7 text-white ${cls}`}>
+      <p className="font-[family-name:var(--font-display)] text-[20px] font-bold">Talk it through</p>
+      <a href={`mailto:${site.email}`} className="mt-2 block w-fit text-[17px] text-white/85 underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-lemon)]">{site.email}</a>
+      <EstimateButton location="ai-service-faq" className="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-[var(--color-lemon)] px-6 font-[family-name:var(--font-display)] text-[17px] font-bold text-ink transition hover:brightness-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-lemon)] sm:w-auto">
+        Get a price in 24h
+      </EstimateButton>
+    </div>
+  );
+  const ON_INK_H2 = "[&_h2]:text-white [&_.text-pink]:!text-[var(--color-lemon)]";
+  const INK_EYEBROW = "font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]";
+
+  return (
+    <div className="contents" style={{ "--color-yellow": "var(--color-lemon)", "--color-star": "var(--color-lemon)" } as React.CSSProperties}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema(doc, d))} />
+
+      {/* 1. Hero: Living Wall style */}
+      <section className="relative isolate -mt-[84px] flex min-h-[max(92svh,760px)] items-center justify-center overflow-hidden bg-black pb-12 pt-[124px] text-white">
+        <LivingWall columns={HOME_COLUMNS} />
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0 bg-[linear-gradient(135deg,rgb(0_0_0/0.76)_0%,rgb(10_10_12/0.72)_50%,rgb(0_0_0/0.74)_100%)]"
+        />
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_62%_46%_at_50%_52%,rgb(0_0_0/0.68)_0%,rgb(0_0_0/0.58)_45%,rgb(0_0_0/0.3)_72%,rgb(0_0_0/0)_100%)]"
+        />
+        <div className="relative z-10 mx-auto flex max-w-[1180px] flex-col items-center px-4 text-center sm:px-8">
+          <p className="mb-5 font-[family-name:var(--font-display)] text-[17px] font-bold leading-snug text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.5)] lg:text-[18px]">
+            {d.labels?.eyebrow ?? "AI Video Production Studio"}
+          </p>
+          <h1
+            className="max-w-[1060px] text-white [text-wrap:balance] lg:[text-shadow:0_2px_22px_rgb(13_13_30/0.45)]"
+            style={{
+              fontSize: "clamp(42px, min(calc(24px + 5.4vw), calc(14vh - 30px)), 90px)",
+              lineHeight: 1.08,
+              WebkitTextStroke: "1px rgb(13 13 30 / 0.55)",
+              paintOrder: "stroke fill",
+            }}
+          >
+            <span className="font-serif text-pink" style={{ lineHeight: "inherit" }}>
+              {d.hero.h1.before.split(" ")[0]}
+            </span>{" "}
+            {d.hero.h1.before.split(" ").slice(1).join(" ")}{" "}
+            <span className="relative inline-block whitespace-nowrap font-serif text-[#60a5f5]" style={{ lineHeight: "inherit" }}>
+              {d.hero.h1.accent}
+              <svg
+                aria-hidden
+                viewBox="0 0 400 24"
+                preserveAspectRatio="none"
+                className="absolute -bottom-[0.06em] left-[2%] h-[0.2em] w-[94%] overflow-visible"
+              >
+                <path
+                  d="M3 15 C 60 7, 120 19, 190 12 S 320 6, 397 13"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="5"
+                  strokeLinecap="round"
+                  pathLength={1}
+                  className="draw-on"
+                />
+              </svg>
+            </span>
+          </h1>
+          <p className="mt-6 max-w-[740px] text-[20px] leading-relaxed text-white [text-shadow:0_1px_14px_rgb(13_13_30/0.55)] lg:text-[23px]">
+            {d.hero.sub}
+          </p>
+          <div id="hero-ctas" className="mt-9 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row sm:gap-5">
+            <EstimateButton location="ai-service-hero" className="inline-flex min-h-[52px] w-full items-center justify-center whitespace-nowrap rounded-full bg-[#fff259] px-9 font-[family-name:var(--font-display)] text-[18px] font-bold text-ink transition hover:brightness-95 sm:w-auto lg:min-h-16 lg:text-[19px]">
+              Get a price in 24h
+            </EstimateButton>
+            <a
+              href="#pricing"
+              className="inline-flex min-h-[52px] w-full items-center justify-center whitespace-nowrap rounded-full border-2 border-white bg-transparent px-8 text-[18px] font-semibold text-white transition hover:bg-white/10 sm:w-auto lg:min-h-16 lg:text-[19px]"
+            >
+              See AI packages
+            </a>
+          </div>
+          <p className="mt-4 font-[family-name:var(--font-display)] text-[17px] font-bold text-white [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] lg:text-[18px]">
+            {d.labels?.priceLine ?? `AI video packages from ${usdPrice(aiTiers[0].price)}`}
+          </p>
+          <p className="mt-2 flex flex-col items-center text-[17px] text-white/85 [text-shadow:0_1px_12px_rgb(13_13_30/0.55)] sm:block lg:text-[18px]">
+            <span className="whitespace-nowrap">
+              <span aria-hidden className="text-[#fff259]">★</span> <strong className="text-white">{site.rating.value}</strong> {site.rating.label}
+            </span>
+            <span aria-hidden className="hidden sm:inline"> · </span>
+            <span className="whitespace-nowrap">
+              {d.labels?.deliveryLine ?? `Fixed price confirmed within ${aiPricing.quoteTurnaround}`}
+            </span>
+          </p>
+        </div>
+      </section>
+
+      {/* 2. Direct Answer Block directly under the hero */}
+      {d.aiAnswer && (
+        <section id={d.aiAnswer.id} aria-labelledby={`${d.aiAnswer.id}-h`} className="border-b border-line bg-white">
+          <div className={`${WRAP} py-14 lg:py-16`}>
+            {d.aiAnswer.eyebrow && <p className={EYEBROW}>{d.aiAnswer.eyebrow}</p>}
+            <h2 id={`${d.aiAnswer.id}-h`} className={`max-w-[28ch] ${d.aiAnswer.eyebrow ? "mt-3" : ""}`}>
+              {d.aiAnswer.h2}
+            </h2>
+            <p className="mt-5 max-w-[74ch] text-[19px] leading-relaxed text-ink-2">
+              {d.aiAnswer.text}
+            </p>
+            {aiLaunch && d.aiAnswer.links && d.aiAnswer.links.length > 0 && (
+              <p className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-[16px] text-ink-2">
+                {d.aiAnswer.links.map((l) => (
+                  <span key={l.href}>
+                    {l.prefix ? `${l.prefix} ` : ""}
+                    <Link href={l.href} className="inline-flex min-h-11 items-center font-semibold text-ink underline underline-offset-4 hover:text-pink-ink">
+                      {l.label}
+                    </Link>
+                  </span>
+                ))}
+              </p>
+            )}
+          </div>
+        </section>
+      )}
+
+      {/* 3. Trust Band */}
+      <ProofBand compact eyebrow={d.trust.label} heading={d.trust.heading} headingAs="h2" summary={d.trust.summary} stats={d.trust.stats} />
+
+      {/* 4. AI Pricing: 4 fixed cards + full AI price table */}
+      <AiPricingSection
+        eyebrow={d.pricing.eyebrow}
+        heading={<H2 h={d.pricing.h2} />}
+        intro={d.pricing.intro}
+      />
+
+      {/* 5. Samples: clean empty placeholder state ("Samples coming soon") until real AI samples are uploaded */}
+      {d.aiSamples && (
+        <section id="samples" aria-labelledby="ai-samples-h" className="bg-ink text-white">
+          <div className={SECTION}>
+            <p className={INK_EYEBROW}>{d.aiSamples.eyebrow}</p>
+            <div id="ai-samples-h" className={ON_INK_H2}>
+              <H2 h={d.aiSamples.h2} className="mt-2" />
+            </div>
+            <p className="mt-4 max-w-[64ch] text-lg leading-relaxed text-white/75">{d.aiSamples.intro}</p>
+            <div className="mt-8 rounded-[24px] border-2 border-dashed border-white/25 bg-white/5 p-8 text-center sm:p-12">
+              <span className="inline-block rounded-full bg-[var(--color-lemon)] px-4 py-1.5 font-[family-name:var(--font-display)] text-[13px] font-bold uppercase tracking-[0.08em] text-ink">
+                {d.aiSamples.emptyTitle}
+              </span>
+              <p className="mx-auto mt-4 max-w-[54ch] text-[17px] leading-relaxed text-white/80">
+                {d.aiSamples.emptyBody}
+              </p>
+              <a
+                href="#book"
+                className="mt-6 inline-flex min-h-12 items-center justify-center rounded-full bg-white px-7 font-[family-name:var(--font-display)] text-[16px] font-bold text-ink transition hover:bg-[var(--color-lemon)]"
+              >
+                Request a test frame or scope <span aria-hidden className="ml-1.5">→</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* 6. Compare */}
+      <CompareChanges c={d.compare} />
+
+      {/* 7. Process */}
+      <ProcessSteps
+        steps={d.process.steps}
+        heading={
+          <>
+            <H2 h={d.process.h2} />
+            <p className="mt-4 max-w-[56ch] text-lg leading-relaxed text-muted">{d.process.sub}</p>
+          </>
+        }
+        cta={
+          <EstimateButton location="ai-service-process" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--color-lemon)] px-7 font-semibold text-ink">
+            Get a fixed quote <span aria-hidden className="ml-1.5">→</span>
+          </EstimateButton>
+        }
+      />
+
+      {/* 8. Reviews */}
+      <HomeReviews
+        heading={
+          <>
+            {d.reviews.h2.before} <span className="font-serif text-[var(--color-lemon)]">{d.reviews.h2.accent}</span>
+          </>
+        }
+      />
+
+      {/* 9. Lemon CTA band */}
+      <section aria-label="Get a price" className="bg-[var(--color-lemon)] text-ink">
+        <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-5 px-4 py-9 text-center sm:flex-row sm:px-8 sm:text-left lg:py-10">
+          <p className="font-[family-name:var(--font-display)] text-[28px] font-black tracking-[-0.025em] lg:text-[36px]">{d.band.text}</p>
+          <EstimateButton location="ai-service-band" className="inline-flex min-h-[52px] w-full items-center justify-center rounded-full bg-ink px-8 font-[family-name:var(--font-display)] text-[18px] font-bold text-white transition hover:bg-ink-2 sm:w-auto">
+            {d.band.cta} <span aria-hidden className="ml-2">→</span>
+          </EstimateButton>
+        </div>
+      </section>
+
+      {/* 10. FAQ (word-for-word parity with FAQPage JSON-LD) */}
+      <FaqSection
+        eyebrow={d.faq.eyebrow}
+        heading={
+          <div id="faq">
+            <H2 h={d.faq.h2} className="mt-3 !text-[40px] xl:!text-[56px]" />
+          </div>
+        }
+        introHtml={[d.faq.introHtml]}
+        top={d.faq.top.map((i) => d.faq.items[i]).filter(Boolean)}
+        rest={rest}
+        card={faqCard}
+      />
+
+      {/* 11. Quote Form (AI needs + AI guarantees, zero 2D wording) */}
+      <section id="book" className="stage stage-glow stage-in [--gx:50%] [--gy:100%]">
+        <span id="contact" className="sr-only" />
+        <div className={`${WRAP} py-14 lg:py-16`}>
+          <p className="text-center font-[family-name:var(--font-display)] text-[15px] font-bold text-[var(--color-lemon)]">{d.book.eyebrow}</p>
+          <h2 className="mt-2 text-center text-[clamp(38px,4.4vw,64px)] tracking-[-0.04em]">
+            {d.book.h2.before} <span className="font-serif font-normal text-[var(--color-lemon)]">{d.book.h2.accent}</span>
+          </h2>
+          <p className="mx-auto mt-4 max-w-[60ch] text-center text-[17px] text-on-stage-muted">{d.book.sub}</p>
+          <ul aria-label="At a glance" className="mx-auto mt-8 grid max-w-[880px] grid-cols-2 gap-px overflow-hidden rounded-[18px] bg-white/10 text-center sm:grid-cols-4">
+            {d.book.stats.map((x) => (
+              <li key={x} className="bg-stage px-3 py-4 font-[family-name:var(--font-display)] text-[16px] font-bold text-white">
+                {/Google/.test(x) && <span aria-hidden className="mr-1 text-[var(--color-lemon)]">★</span>}
+                {x}
+              </li>
+            ))}
+          </ul>
+          <QuotePanel
+            calendly={site.calendly}
+            proof
+            preselect={d.preselect}
+            needs={["AI Social Spot", "AI Commercial", "AI Brand Film", "Hybrid AI + 2D", "Not sure"]}
+            submitLabel="Get my fixed price"
+            title="Get your AI video quote"
+            heard={false}
+            marks="ink"
+            guarantees={[
+              "Fixed price within 1 business day",
+              "SRT/VTT captions included",
+              "Final files and project files",
+              "Human direction and editing",
+            ]}
+          />
+        </div>
+      </section>
+      <StickyCta href="#book" hideOn={["hero-ctas", "book"]} />
+      <QuoteRedirect />
     </div>
   );
 }

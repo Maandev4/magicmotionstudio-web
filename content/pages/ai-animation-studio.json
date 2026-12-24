@@ -1,0 +1,31 @@
+{
+  "path": "/ai-animation-studio/",
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "AI Animation Studio | Hybrid AI + 2D From {{price.ai.hybrid}}",
+    "description": "AI animation studio mixing human 2D character animation with AI-made worlds. Fixed {{price.ai.hybrid}} for a 60-second hybrid explainer, captions and project files included.",
+    "canonical": "https://magicmotionstudio.com/ai-animation-studio/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "website",
+      "og:title": "AI Animation Studio | Hybrid AI + 2D From {{price.ai.hybrid}}",
+      "og:description": "AI animation studio mixing human 2D character animation with AI-made worlds. Fixed {{price.ai.hybrid}} for a 60-second hybrid explainer, captions and project files included.",
+      "og:url": "https://magicmotionstudio.com/ai-animation-studio/",
+      "og:site_name": "Magic Motion Studio",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "AI Animation Studio | Hybrid AI + 2D From {{price.ai.hybrid}}",
+      "twitter:description": "AI animation studio mixing human 2D character animation with AI-made worlds. Fixed {{price.ai.hybrid}} for a 60-second hybrid explainer, captions and project files included."
+    }
+  },
+  "schemaLive": [],
+  "h1": "AI animation studio for hybrid explainers.",
+  "h1Html": "AI animation studio for hybrid explainers.",
+  "title": "AI Animation Studio",
+  "sections": [],
+  "date": "2026-12-24T00:00:00Z",
+  "modified": "2026-12-24T00:00:00Z",
+  "author": "1",
+  "categories": []
+}

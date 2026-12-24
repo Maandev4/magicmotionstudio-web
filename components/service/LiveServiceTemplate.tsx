@@ -1,6 +1,7 @@
 import { VideoBox } from "@/components/post/VideoBox";
 import { SwipeTable } from "@/components/pricing/SwipeTable";
 import { revisionsLine } from "@/lib/pricing";
+import { aiLaunch } from "@/lib/aiLaunch";
 import { planWording } from "@/lib/planWording";
 import Link from "next/link";
 import type { Doc } from "@/lib/content";
@@ -246,6 +247,7 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
   // Structured GEO direct-answer block + responsive table (Wave 1, 2026-12-24), opt-in via data.geoBlock + "geo" in order.
   if (data.order.includes("geo") && data.geoBlock) {
     const g = data.geoBlock;
+    const noteHtml = aiLaunch && g.aiLaunchNoteHtml ? [g.noteHtml, g.aiLaunchNoteHtml].filter(Boolean).join(" ") : g.noteHtml;
     blocks.geo = (
       <section key="geo" id={g.id} aria-labelledby={`${g.id}-h`} data-block="added" className={`scroll-mt-24 ${g.tone === "panel" ? "bg-panel" : "bg-white"}`}>
         <div className={`${WRAP} py-14 lg:py-20`}>
@@ -303,10 +305,10 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
               />
             </div>
           )}
-          {g.noteHtml && (
+          {noteHtml && (
             <p
               className="prose-live mt-6 max-w-[74ch] text-[16px] leading-relaxed text-ink-2 [&_a]:font-semibold [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4 hover:[&_a]:text-pink-ink"
-              dangerouslySetInnerHTML={{ __html: g.noteHtml }}
+              dangerouslySetInnerHTML={{ __html: noteHtml }}
             />
           )}
         </div>
@@ -818,6 +820,7 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
                   links: [
                     { label: "Explainer video production", href: "/explainer-video-production/" },
                     ...shared.work.industryLinks.links,
+                    ...(aiLaunch && data.aiLaunchLink ? [data.aiLaunchLink] : []),
                   ],
                 }
               : undefined

@@ -314,5 +314,63 @@
     "HD and 4K master",
     "SRT/VTT caption files"
   ],
-  "promise": "Fixed price. If the scope changes, we tell you before we start, never after."
+  "promise": "Fixed price. If the scope changes, we tell you before we start, never after.",
+  "ai": {
+    "_source": "Owner-approved AI video packages (2026-12-24). Separate from 2D explainer plans; never mixed into 2D price tables.",
+    "updated": "2026-12-24",
+    "extraLength": {
+      "perSeconds": 30,
+      "price": 500
+    },
+    "quoteTurnaround": "one business day",
+    "includedEverywhere": [
+      "SRT/VTT captions",
+      "Final files and project files",
+      "Fixed price confirmed within one business day"
+    ],
+    "tiers": [
+      {
+        "id": "spot",
+        "name": "AI Social Spot",
+        "length": "15 sec",
+        "seconds": 15,
+        "price": 1500,
+        "turnaround": "7 business days",
+        "summary": "Short 15-second AI video spot for social ads and fast launches.",
+        "included": "Script, AI scenes, human direction and editing, music, SRT/VTT captions, final files and project files"
+      },
+      {
+        "id": "commercial",
+        "name": "AI Commercial",
+        "length": "30 sec + 15 sec cutdown",
+        "seconds": 30,
+        "price": 2500,
+        "turnaround": "10 business days",
+        "badge": "Most popular",
+        "featured": true,
+        "summary": "Full 30-second AI commercial plus a matching 15-second cutdown.",
+        "included": "Concept, script, storyboard, AI scenes, human direction and editing, voiceover, music, 15-sec cutdown, SRT/VTT captions, final files and project files"
+      },
+      {
+        "id": "film",
+        "name": "AI Brand Film",
+        "length": "60 sec",
+        "seconds": 60,
+        "price": 3500,
+        "turnaround": "3 weeks",
+        "summary": "Full 60-second cinematic AI brand film or product launch story.",
+        "included": "Script, storyboard, AI scenes, human direction and editing, voiceover, music, SRT/VTT captions, final files and project files"
+      },
+      {
+        "id": "hybrid",
+        "name": "Hybrid AI + 2D Explainer",
+        "length": "60 sec",
+        "seconds": 60,
+        "price": 4000,
+        "turnaround": "3 weeks",
+        "summary": "Human-drawn 2D characters set inside AI-made scenes and worlds.",
+        "included": "Script, storyboard, human 2D character animation, AI scenes, human editing, voiceover, music, SRT/VTT captions, final files and project files"
+      }
+    ]
+  }
 }

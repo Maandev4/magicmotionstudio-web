@@ -1,0 +1,333 @@
+{
+  "_note": "AI video cost and pricing guide page (hidden behind aiLaunch=false until owner adds real AI samples and approves launch). All AI prices come from content/pricing.json via {{price.ai.*}}.",
+  "path": "/ai-video-cost/",
+  "pricingCategory": "ai",
+  "preselect": "AI Brand Film",
+  "breadcrumb": "AI Video Cost",
+  "labels": {
+    "eyebrow": "AI Video Pricing Guide (2027)",
+    "priceLine": "Fixed AI video packages: {{price.ai.spot}} to {{price.ai.hybrid}}",
+    "deliveryLine": "Extra 30 seconds: +{{price.ai.extra}} · Fixed quote in 1 business day",
+    "schemaName": "AI Video Production Pricing",
+    "serviceType": "AI video production pricing"
+  },
+  "hero": {
+    "h1": {
+      "before": "AI video cost, published",
+      "accent": "upfront."
+    },
+    "sub": "Fixed prices for AI commercials, AI brand films and hybrid AI + 2D explainers. No hidden fees, no quote walls, and every package includes captions and project files.",
+    "proof": [
+      "15s spot: {{price.ai.spot}}",
+      "30s commercial: {{price.ai.commercial}}",
+      "60s brand film: {{price.ai.film}}",
+      "60s hybrid AI + 2D: {{price.ai.hybrid}}"
+    ],
+    "microcopy": "Extra length adds {{price.ai.extra}} per 30 seconds · Fixed price confirmed within one business day",
+    "wall": []
+  },
+  "aiAnswer": {
+    "id": "ai-video-cost-answer",
+    "eyebrow": "Direct answer",
+    "h2": "How much does an AI video cost?",
+    "text": "An AI video from Magic Motion Studio costs {{price.ai.spot}} for 15 seconds, {{price.ai.commercial}} for 30 seconds and {{price.ai.film}} for 60 seconds, at fixed prices. A hybrid AI + 2D explainer costs {{price.ai.hybrid}} for 60 seconds. Each extra 30 seconds adds {{price.ai.extra}}. Prices include script, human direction, editing, music, captions and project files.",
+    "links": [
+      {
+        "prefix": "Want traditional hand-drawn 2D instead? See our",
+        "label": "custom 2D explainer pricing",
+        "href": "/explainer-video-pricing/"
+      }
+    ]
+  },
+  "inShort": "An AI video from Magic Motion Studio costs {{price.ai.spot}} for 15 seconds, {{price.ai.commercial}} for 30 seconds and {{price.ai.film}} for 60 seconds, at fixed prices. A hybrid AI + 2D explainer costs {{price.ai.hybrid}} for 60 seconds. Each extra 30 seconds adds {{price.ai.extra}}. Prices include script, human direction, editing, music, captions and project files.",
+  "trust": {
+    "label": "Published AI video prices from a New York-led studio",
+    "heading": {
+      "before": "Four fixed packages, zero hidden",
+      "accent": "add-ons."
+    },
+    "summary": "Magic Motion Studio is a distributed studio with main office in New York. Every AI package below is priced upfront and confirmed in writing within one business day.",
+    "stats": [
+      {
+        "value": "{{price.ai.spot}}",
+        "label": "AI Social Spot (15 sec)"
+      },
+      {
+        "value": "{{price.ai.commercial}}",
+        "label": "AI Commercial (30s + 15s)"
+      },
+      {
+        "value": "{{price.ai.film}}",
+        "label": "AI Brand Film (60 sec)"
+      },
+      {
+        "value": "{{price.ai.hybrid}}",
+        "label": "Hybrid AI + 2D (60 sec)"
+      }
+    ]
+  },
+  "featured": {
+    "label": "AI Video Pricing",
+    "headline": "Samples coming soon.",
+    "story": "Real AI samples for each price tier are in production now.",
+    "facts": [],
+    "video": {
+      "name": "AI video cost showcase",
+      "label": "AI video cost showcase",
+      "description": "AI video production pricing showcase",
+      "base": "/work/llc-booster/llc-booster-saas-launch",
+      "width": 1280,
+      "height": 720,
+      "duration": "PT30S",
+      "uploadDate": "2026-12-24"
+    },
+    "more": {
+      "label": "Get a fixed quote",
+      "href": "#book"
+    }
+  },
+  "work": {
+    "industryLinks": {
+      "label": "",
+      "links": []
+    },
+    "eyebrow": "Samples",
+    "h2": {
+      "before": "AI video",
+      "accent": "samples."
+    },
+    "intro": "",
+    "filters": [],
+    "items": [],
+    "more": {
+      "label": "Get a fixed quote",
+      "href": "#book"
+    }
+  },
+  "aiSamples": {
+    "eyebrow": "What each package looks like",
+    "h2": {
+      "before": "AI samples for every price",
+      "accent": "tier."
+    },
+    "intro": "Before launch, we will publish real studio-made examples for each package below so you can see exactly what each budget buys.",
+    "emptyTitle": "Samples coming soon",
+    "emptyBody": "We are wrapping up our studio showcase for AI Social Spots, AI Commercials, AI Brand Films and Hybrid AI + 2D Explainers. Reach out below if you want a custom scope or test frame first."
+  },
+  "pricing": {
+    "eyebrow": "2027 AI video rate card",
+    "h2": {
+      "before": "AI video packages and price",
+      "accent": "table."
+    },
+    "intro": "Compare all four AI packages side by side. Each extra 30 seconds adds {{price.ai.extra}}. Every package includes SRT/VTT captions, final files and project files, and a fixed price confirmed within one business day.",
+    "short": "AI Social Spot {{price.ai.spot}}, AI Commercial {{price.ai.commercial}}, AI Brand Film {{price.ai.film}}, Hybrid AI + 2D Explainer {{price.ai.hybrid}}.",
+    "points": [
+      "AI Social Spot (15 sec): {{price.ai.spot}}, {{price.ai.spotTurnaround}}",
+      "AI Commercial (30 sec + 15 sec cutdown): {{price.ai.commercial}}, {{price.ai.commercialTurnaround}}",
+      "AI Brand Film (60 sec): {{price.ai.film}}, {{price.ai.filmTurnaround}}",
+      "Hybrid AI + 2D Explainer (60 sec): {{price.ai.hybrid}}, {{price.ai.hybridTurnaround}}"
+    ],
+    "planTitles": {},
+    "more": {
+      "label": "Get a fixed quote",
+      "href": "#book"
+    }
+  },
+  "types": {
+    "eyebrow": "Pricing factors",
+    "h2": {
+      "before": "What sets the price of an AI",
+      "accent": "video."
+    },
+    "intro": "Length and whether you want hand-drawn 2D characters are the only two factors that change our published price.",
+    "items": []
+  },
+  "why": {
+    "eyebrow": "Transparent pricing",
+    "h2": {
+      "before": "Know the full price before you book a",
+      "accent": "call."
+    },
+    "paragraphs": [],
+    "benefits": [],
+    "numbers": {
+      "eyebrow": "",
+      "h2": {
+        "before": "",
+        "accent": ""
+      },
+      "intro": "",
+      "stats": [],
+      "outperforms": {
+        "h3": "",
+        "paragraphs": []
+      },
+      "does": {
+        "h3": "",
+        "items": []
+      }
+    }
+  },
+  "compare": {
+    "eyebrow": "How our AI pricing compares",
+    "h2": {
+      "before": "Clear fixed pricing instead of",
+      "accent": "guesswork."
+    },
+    "before": {
+      "title": "Most AI video quotes",
+      "subhead": "Hard to budget and easy to overshoot:",
+      "items": [
+        "No prices listed until after a sales call",
+        "Monthly retainers when you only need one campaign video",
+        "Extra fees for captions, music or a 15-second ad cutdown",
+        "Project files kept locked after delivery",
+        "Unclear delivery dates"
+      ]
+    },
+    "after": {
+      "title": "Magic Motion Studio AI pricing",
+      "subhead": "One project, one fixed price, clear delivery:",
+      "items": [
+        "Four fixed packages from {{price.ai.spot}} to {{price.ai.hybrid}}",
+        "Pay per video with no monthly retainer required",
+        "15-second cutdown included in the {{price.ai.commercial}} AI Commercial",
+        "SRT/VTT captions, final files and project files included",
+        "Clear turnaround: {{price.ai.spotTurnaround}}, {{price.ai.commercialTurnaround}} or {{price.ai.filmTurnaround}}"
+      ]
+    }
+  },
+  "process": {
+    "h2": {
+      "before": "How we lock your fixed AI video",
+      "accent": "price."
+    },
+    "sub": "Five clear steps from your brief to final files, with zero surprise invoices.",
+    "steps": [
+      {
+        "n": "01",
+        "week": "1 DAY",
+        "scene": 0,
+        "title": "Pick a package",
+        "fullTitle": "Package Selection & Fixed Scope",
+        "line": "Send your goal and target runtime. We confirm your fixed price within one business day.",
+        "caption": "We confirm exact length, deliverables and turnaround in writing before work starts.",
+        "image": "/process/01-strategy-call.webp",
+        "alt": "Video call window, two speech bubbles and a bullseye target"
+      },
+      {
+        "n": "02",
+        "week": "STEP 2",
+        "scene": 0,
+        "title": "Script sign-off",
+        "fullTitle": "Human Scriptwriting & Approval",
+        "line": "Approve every word of the script before production moves forward.",
+        "caption": "Clear sign-off at the script stage keeps your video on budget and on schedule.",
+        "image": "/process/02-script-writing.webp",
+        "alt": "Script page with highlighted lines and a pen"
+      },
+      {
+        "n": "03",
+        "week": "STEP 3",
+        "scene": 1,
+        "title": "Look & storyboard",
+        "fullTitle": "Visual Frames & Shot List",
+        "line": "Review the visual style and key frames before scenes render.",
+        "caption": "Locking visual direction early avoids wasted rounds and protects brand accuracy.",
+        "image": "/process/03-storyboard-design.webp",
+        "alt": "Storyboard grid of six sketched frames, one coloured in"
+      },
+      {
+        "n": "04",
+        "week": "STEP 4",
+        "scene": 2,
+        "title": "Production & edit",
+        "fullTitle": "AI Scenes, Human Editing & Sound",
+        "line": "We produce the scenes, animate 2D characters on hybrid videos and mix audio.",
+        "caption": "Real editors cut the pacing, refine visuals and add voiceover, music and sound design.",
+        "image": "/process/04-animation-sound.webp",
+        "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+      },
+      {
+        "n": "05",
+        "week": "DELIVERY",
+        "scene": 3,
+        "title": "Files & captions",
+        "fullTitle": "Final Masters, Captions & Project Files",
+        "line": "Download final exports, SRT/VTT captions and project files.",
+        "caption": "Everything promised in your fixed scope is delivered cleanly with zero hidden buyout fees.",
+        "image": "/process/05-final-delivery.webp",
+        "alt": "Video file flying out of a folder, format tags and a check badge"
+      }
+    ]
+  },
+  "reviews": {
+    "h2": {
+      "before": "What clients say about working with",
+      "accent": "our studio."
+    },
+    "videos": []
+  },
+  "band": {
+    "text": "Get your fixed AI video scope within one business day.",
+    "cta": "Get my fixed price"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "h2": {
+      "before": "Questions about AI video",
+      "accent": "cost."
+    },
+    "introHtml": "Not sure which package fits your brief? Send us a quick note and we will confirm a fixed price within one business day.",
+    "top": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "items": [
+      {
+        "q": "How much does an AI video cost?",
+        "a": "At Magic Motion Studio, a 15-second AI Social Spot costs {{price.ai.spot}}, a 30-second AI Commercial (with a 15-second cutdown) costs {{price.ai.commercial}}, a 60-second AI Brand Film costs {{price.ai.film}} and a 60-second Hybrid AI + 2D Explainer costs {{price.ai.hybrid}}."
+      },
+      {
+        "q": "How much does extra video length add?",
+        "a": "Each extra 30 seconds adds {{price.ai.extra}} to the base package price. We confirm the exact final price in writing before production starts."
+      },
+      {
+        "q": "Are prices fixed before production starts?",
+        "a": "Yes. We send a clear fixed-price scope within one business day so you know the exact cost, length and turnaround before you approve the project."
+      },
+      {
+        "q": "What is the difference between an AI Brand Film and a Hybrid AI + 2D Explainer?",
+        "a": "An AI Brand Film ({{price.ai.film}} for 60 seconds) uses AI-generated scenes directed and edited by our team. A Hybrid AI + 2D Explainer ({{price.ai.hybrid}} for 60 seconds) pairs human-drawn 2D character animation with AI-made worlds and backgrounds."
+      },
+      {
+        "q": "How fast are AI video packages delivered?",
+        "a": "An AI Social Spot takes {{price.ai.spotTurnaround}}, an AI Commercial takes {{price.ai.commercialTurnaround}}, an AI Brand Film takes {{price.ai.filmTurnaround}} and a Hybrid AI + 2D Explainer takes {{price.ai.hybridTurnaround}}."
+      },
+      {
+        "q": "Are captions and project files included in the price?",
+        "a": "Yes. Every AI video package includes SRT/VTT captions, final video files and project files at no extra cost."
+      }
+    ]
+  },
+  "articles": [],
+  "book": {
+    "eyebrow": "Fixed price confirmed within one business day",
+    "h2": {
+      "before": "Lock in your AI video",
+      "accent": "price."
+    },
+    "sub": "Tell us which package you are looking at and your target launch date. We reply within one business day with a fixed-price scope.",
+    "stats": [
+      "From {{price.ai.spot}} fixed",
+      "+{{price.ai.extra}} per extra 30s",
+      "Captions + project files",
+      "Reply in 1 business day"
+    ]
+  }
+}

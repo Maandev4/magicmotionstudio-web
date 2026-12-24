@@ -19,7 +19,23 @@ type Card = { title: string; body: string; href?: string; tag?: string; cta?: st
 export type ServiceData = {
   path: string;
   /** Page-specific labels for template text that defaults to the explainer wording (product demo page, 2026-12-10). */
-  labels?: { eyebrow?: string; priceLine?: string; schemaName?: string; serviceType?: string; styles?: string };
+  labels?: { eyebrow?: string; priceLine?: string; deliveryLine?: string; schemaName?: string; serviceType?: string; styles?: string };
+  /** Direct answer block directly under the hero (AI service pages). */
+  aiAnswer?: {
+    id: string;
+    eyebrow?: string;
+    h2: string;
+    text: string;
+    links?: { label: string; href: string; prefix?: string }[];
+  };
+  /** Samples placeholder section (AI service pages, before real samples are uploaded). */
+  aiSamples?: {
+    eyebrow: string;
+    h2: Accent;
+    intro: string;
+    emptyTitle: string;
+    emptyBody: string;
+  };
   pricingCategory: string;
   preselect: string;
   breadcrumb: string;
@@ -80,6 +96,9 @@ const localCopy = (currency: Currency) => (currency ? (currencies[currency] as u
 
 /** Prices, plan names and revision policy for a service, all from content/pricing.json. */
 export function servicePricing(category: string, currency?: Currency) {
+  if (category === "ai") {
+    return { plans: [] as { name: string; category: string; tier: string; featured?: boolean; badge?: string; who: string; headline: string; summary: string; includes: string[]; note?: string; price: number }[], fill: (s: string) => fillPrices(s), usd };
+  }
   const local = pricesIn(category, currency);
   const base = pricing.categories.find((c) => c.id === category)!;
   const cat = local ? { ...base, starter: local.starter, pro: local.pro } : base;
@@ -189,7 +208,11 @@ export type LiveServiceData = {
     table?: { caption: string; head: string[]; rows: string[][] };
     subBlock?: { h3: string; bodyHtml: string };
     noteHtml?: string;
+    /** Extra HTML note shown only when aiLaunch === true (hidden until launch). */
+    aiLaunchNoteHtml?: string;
   };
+  /** Optional internal link added to industryLinks only when aiLaunch === true (hidden until launch). */
+  aiLaunchLink?: { label: string; href: string };
   /** Extra FAQs appended to the page's visible FAQ and FAQPage schema (tokens filled from pricing.json). */
   faqExtra?: { q: string; a: string }[];
   /** Pricing card heading, pattern "[Topic] explainer video pricing, published." (owner 2026-11-18). */
@@ -369,6 +392,9 @@ export function getService(path: string): ServiceData | null {
   if (!existsSync(file)) return null;
   const raw = JSON.parse(founding(readFileSync(file, "utf8"))) as ServiceData;
   if ((raw as unknown as { variant?: string }).variant === "live") return null;
+  if (raw.pricingCategory === "ai") {
+    return JSON.parse(fillPrices(JSON.stringify(raw))) as ServiceData;
+  }
   const { fill } = servicePricing(raw.pricingCategory);
   return JSON.parse(planWording(fillPrices(fill(JSON.stringify(raw))))) as ServiceData;
 }

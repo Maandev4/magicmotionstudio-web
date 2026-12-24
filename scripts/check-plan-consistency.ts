@@ -13,14 +13,24 @@
 import { readdirSync, readFileSync, statSync, writeFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import pricing from "../content/pricing.json";
+import { isAiPath } from "../lib/aiLaunch";
 
 type Id = "launch" | "growth" | "premium";
+type AiId = "spot" | "commercial" | "film" | "hybrid";
 type Verdict = "ok" | "FAIL" | "market" | "info";
 type Mention = { page: string; kind: string; text: string; verdict: Verdict; why?: string };
 
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 const base = pricing.baseSeconds;
 const tiers = pricing.tiers as { id: Id; name: string; price: number; revisions: number; delivery: string }[];
+const aiTiers = pricing.ai.tiers as { id: AiId; name: string; length: string; seconds: number; price: number; turnaround: string; badge?: string }[];
+const aiExtra = pricing.ai.extraLength.price;
+const aiAllowedPrices = new Set<number>([
+  ...aiTiers.flatMap((t) => [t.price, t.price + aiExtra, t.price + 2 * aiExtra]),
+  aiExtra,
+]);
+const AI_NAME_RE = new RegExp(`\\b(${aiTiers.map((t) => t.name.replace(/[+]/g, "\\+").replace(/ /g, "\\s+")).join("|")})\\b`, "g");
+const TWO_D_STRICT_RE = new RegExp(`\\b(${tiers.map((t) => t.name.replace(/ /g, "\\s+")).join("|")})\\b(?!\\s+(?:marketing|teams?|stage|strategy|quality|studios?|agenc|brands?))`, "g");
 // Plan names from content/pricing.json, plus "Launch" (the first plan's old name, owner renamed it 2026-12-12) so a
 // leftover use of the old name is caught below.
 const OLD_FIRST = "Launch";
@@ -125,7 +135,17 @@ const decode = (s: string) =>
  */
 let currentPage = "";
 function cards(raw: string, file: string) {
-  return raw.replace(/<article[^>]*aria-labelledby="plan-(launch|growth|premium)"[\s\S]*?<\/article>/g, (html, id: Id) => {
+  return raw
+    .replace(/<article[^>]*aria-labelledby="ai-plan-(spot|commercial|film|hybrid)"[\s\S]*?<\/article>/g, (html, id: AiId) => {
+      const t = aiTiers.find((x) => x.id === id)!;
+      const text = decode(html.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ");
+      const price = usd(t.price);
+      const want = [t.name, price, t.length, t.turnaround];
+      const missing = want.filter((w) => !text.includes(w));
+      add(currentPage, "ai plan card", `${t.name}: ${price}, ${t.length}, ${t.turnaround}`, missing.length ? "FAIL" : "ok", missing.length ? `AI card missing ${missing.join(", ")} (${file})` : undefined);
+      return " ";
+    })
+    .replace(/<article[^>]*aria-labelledby="plan-(launch|growth|premium)"[\s\S]*?<\/article>/g, (html, id: Id) => {
     const t = tiers.find((x) => x.id === id)!;
     const text = decode(html.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ");
     const motion = currentPage === "/motion-graphics-services/";
@@ -202,6 +222,58 @@ for (const file of files(root)) {
   if (AU.has(page)) {
     if (/\$|revision|weeks?\b|source files|\b(Launch|Growth|Premium)\b/.test(text)) add(page, "page", "AU page: AUD plans kept until the AU phase", "info", "skipped (AU)");
     continue;
+  }
+  if (isAiPath(page)) {
+    const seenAi = new Set<string>();
+    for (const s of sentences(text)) {
+      if (seenAi.has(s)) continue;
+      seenAi.add(s);
+      // 2D plan names must never appear on AI pages.
+      for (const m of s.matchAll(TWO_D_STRICT_RE)) {
+        add(page, "2d-on-ai", s, "FAIL", `2D plan name "${m[1]}" must not appear on an AI page`);
+      }
+      const market = MARKET.test(s.replace(/Magic Motion Studio/g, ""));
+      // Validate AI prices against pricing.ai.tiers.
+      for (const m of s.matchAll(/(?<![A-Z])\$(\d{1,3}(?:,\d{3})+|\d+)(?:\s*(?:k|K)\b)?/g)) {
+        const n = Number(m[1].replace(/,/g, ""));
+        const after = s.slice(m.index! + m[0].length, m.index! + m[0].length + 8);
+        const before = s.slice(Math.max(0, m.index! - 8), m.index!);
+        const ranged = /^\s*(?:to|–|-)\s*\$/.test(after) || /(?:to|–|-)\s*$/.test(before);
+        if (/^[.\d]*\s*(?:million|billion|[MBK]\b)|^\.\d/i.test(s.slice(m.index! + m[0].length))) continue;
+        if (market || ranged || n >= 10000 || /budget/i.test(s.slice(Math.max(0, m.index! - 30), m.index!)) || /^(?:Under \$|\$[\d,]+-\$|\$10,000\+)/.test(s.slice(m.index! - 6))) {
+          add(page, "ai price", s, market || ranged || n >= 10000 ? "market" : "info");
+          continue;
+        }
+        const ok = aiAllowedPrices.has(n);
+        add(page, "ai price", s, ok ? "ok" : "FAIL", ok ? undefined : `${usd(n)} is not a published AI package price`);
+      }
+      // Validate package turnaround if a single AI package name is paired with a day/week figure.
+      const aiNames = [...new Set([...s.matchAll(AI_NAME_RE)].map((m) => m[1].replace(/\s+/g, " ")))];
+      if (aiNames.length === 1 && !market) {
+        const pkg = aiTiers.find((t) => t.name === aiNames[0])!;
+        const turns = [...s.matchAll(/\b(\d+\s+business\s+days?|\d+\s+weeks?)\b/gi)]
+          .map((m) => m[1].toLowerCase())
+          .filter((x) => x !== "1 business day");
+        if (turns.length) {
+          const ok = turns.includes(pkg.turnaround.toLowerCase());
+          add(page, "ai turnaround", s, ok ? "ok" : "FAIL", ok ? undefined : `${pkg.name} turnaround is ${pkg.turnaround}`);
+        }
+      }
+    }
+    continue;
+  }
+  // On non-AI HTML pages, AI package names must never appear inside a 2D price table.
+  if (file.endsWith(".html")) {
+    const rawHtml = readFileSync(file, "utf8");
+    for (const tbl of rawHtml.matchAll(/<table\b[\s\S]*?<\/table>/gi)) {
+      const tblText = decode(tbl[0].replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ");
+      if (TWO_D_STRICT_RE.test(tblText)) {
+        TWO_D_STRICT_RE.lastIndex = 0;
+        const aiHit = tblText.match(AI_NAME_RE);
+        AI_NAME_RE.lastIndex = 0;
+        if (aiHit) add(page, "ai-in-2d-table", tblText.slice(0, 180), "FAIL", `AI package "${aiHit[0]}" appears inside a 2D price table`);
+      }
+    }
   }
   const motionPage = page === "/motion-graphics-services/";
   const seen = new Set<string>();
@@ -338,6 +410,9 @@ for (const file of files(root)) {
 for (const c of pricing.categories) {
   const want = c.id === "motion" ? tiers.map((t) => t.price + motionDelta) : tiers.map((t) => t.price);
   if (want.join() !== [c.starter, c.pro, c.premium].join()) add("content/pricing.json", "price file", `category ${c.id}`, "FAIL", `should be ${want.join("/")}`);
+}
+for (let i = 1; i < aiTiers.length; i++) {
+  if (!(aiTiers[i - 1].price < aiTiers[i].price)) add("content/pricing.json", "ai price file", `${aiTiers[i - 1].name} / ${aiTiers[i].name}`, "FAIL", "AI tier prices must rise");
 }
 
 const fails = mentions.filter((m) => m.verdict === "FAIL");

@@ -2,6 +2,18 @@
 
 Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly Standard, tier `starter`) and **Growth** (formerly Pro, tier `pro`); quoted "Before" copy keeps the old names verbatim. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
+## AI Video Pages v1 (Hidden Behind `aiLaunch = false`) · 2026-12-24 · DRAFT (owner reviewing) · BRANCH ai-pages-v1
+
+| Page / Component | Summary |
+|---|---|
+| `lib/aiLaunch.ts` | Single launch flag (`aiLaunch = false`). While `false`, all 4 `/ai-*/` pages emit `<meta name="robots" content="noindex,nofollow">`, stay out of all sitemaps, `/llms.txt`, and `/pricing.md`, and all 9 internal links stay hidden. Flipping to `true` enables indexing, sitemaps, `/llms.txt`, `/pricing.md`, and all 9 links. |
+| `content/pricing.json` (`ai`) | Added separate `"ai"` package set (AI Social Spot 15s $1,500 / 7 business days; AI Commercial 30s + 15s cutdown $2,500 / 10 business days; AI Brand Film 60s $3,500 / 3 weeks; Hybrid AI + 2D Explainer 60s $4,000 / 3 weeks; +$500 per extra 30s; captions, final + project files, fixed price in 1 business day). 2D plans untouched. |
+| `/ai-video-production/` | Hub page using `ServiceTemplate` (`pricingCategory: "ai"`), direct answer block under hero, 4 AI cards + full AI price table, `"Samples coming soon"` placeholder, process, compare, reviews, 5 FAQs + matching `FAQPage` schema, and AI quote form. |
+| `/ai-commercial-production/` | AI commercials page (`$2,500` 30s + 15s cutdown / `$1,500` 15s spot), direct answer block, AI price cards + table, `"Samples coming soon"`, 5 FAQs + matching `FAQPage` schema, AI quote form. |
+| `/ai-video-cost/` | AI pricing guide (`$1,500` / `$2,500` / `$3,500` / `$4,000`, `+$500` per extra 30s), direct answer block, full AI price table, `"Samples coming soon"`, 6 FAQs + matching `FAQPage` schema, AI quote form. |
+| `/ai-animation-studio/` | Hybrid AI + 2D page (`$4,000` for 60s), direct answer block, AI price cards + table, `"Samples coming soon"`, 5 FAQs + matching `FAQPage` schema, AI quote form. |
+| Gated links + validators | Built all 9 internal links behind `aiLaunch` (0 diff on existing pages while `false`). Extended `scripts/check-pro-price.ts` and `scripts/check-plan-consistency.ts` to validate AI and 2D sets separately and forbid cross-mixing. |
+
 ## PR A: Title & Description CTR Rewrites on 5 High-Impression Posts · 2026-12-22 · DRAFT (owner reviewing) · BRANCH ctr-rewrites-5-posts
 
 | Page | New Title (<=60ch) | New Meta Description (140-160ch) | H2 / Notes |

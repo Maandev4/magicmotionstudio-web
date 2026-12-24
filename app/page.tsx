@@ -1,4 +1,5 @@
 import { revisionsLine } from "@/lib/pricing";
+import { aiLaunch } from "@/lib/aiLaunch";
 import Link from "next/link";
 import { getHome } from "@/lib/home";
 import { toMetadata } from "@/lib/seo";
@@ -129,6 +130,11 @@ export default function Home() {
               <Link href="/explainer-video-pricing/" className="uline inline-flex min-h-11 items-center text-[15px] text-muted hover:text-ink">
                 Explainer, 2D and motion prices are published; anime and 3D are quoted per project. See pricing →
               </Link>
+              {aiLaunch ? (
+                <Link href="/ai-video-production/" className="uline inline-flex min-h-11 items-center text-[15px] font-semibold text-ink hover:text-pink-ink">
+                  AI video production
+                </Link>
+              ) : null}
             </div>
             <nav aria-label="Industries" className="mt-16 border-t border-line-3 pt-10">
               <p className="text-[clamp(24px,2.6vw,36px)] font-semibold leading-snug tracking-[-0.02em]">
