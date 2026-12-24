@@ -1,5 +1,6 @@
 import "server-only";
 import { allDocs, type Doc } from "@/lib/content";
+import { aiLaunch, isAiPath } from "@/lib/aiLaunch";
 import { SITE_URL } from "@/lib/env";
 import { allWork } from "@/lib/work";
 
@@ -7,7 +8,7 @@ const xml = (body: string) =>
   new Response(`<?xml version="1.0" encoding="UTF-8"?>\n${body}\n`, { headers: { "content-type": "application/xml; charset=utf-8" } });
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-const indexable = () => [...allDocs().values()].filter((d) => !/noindex/i.test(d.seo.robots));
+const indexable = () => [...allDocs().values()].filter((d) => !/noindex/i.test(d.seo.robots) && (aiLaunch || !isAiPath(d.path)));
 const latest = (docs: Doc[]) => docs.map((d) => d.modified).sort().at(-1);
 const CATEGORY_SITEMAP = ["anime", "explainer"] as const;
 

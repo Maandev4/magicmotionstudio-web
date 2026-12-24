@@ -1,5 +1,6 @@
 import site from "@/content/site.json";
-import { extraLine, lengths, motion, multiPct, perMinute, priceFor, pricing, revisionLine, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
+import { aiLaunch } from "@/lib/aiLaunch";
+import { aiExtraLine, aiMonthly, aiPricing, aiTiers, extraLine, lengths, motion, multiPct, perMinute, priceFor, pricing, revisionLine, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
 
 const SITE = "https://magicmotionstudio.com";
 
@@ -57,6 +58,22 @@ export function pricingMarkdown() {
     `- Cost per finished minute: ${perMinute}.`,
     `- Editable source files and full rights on every plan.`,
     `- SRT/VTT caption files included on every plan.`,
+    ...(aiLaunch
+      ? [
+          "",
+          "## AI video packages (separate from 2D explainer plans)",
+          "",
+          `Full guide: ${SITE}/ai-video-cost/`,
+          "",
+          "| Package | Length | Price | Turnaround | Included |",
+          "| --- | --- | --- | --- | --- |",
+          ...aiTiers.map((t) => `| ${t.name} | ${t.length} | ${usd(t.price)} | ${t.turnaround} | ${t.included} |`),
+          "",
+          `Monthly retainer: ${aiMonthly.name} at ${usd(aiMonthly.price)}/mo (${aiMonthly.minimum}; ${aiMonthly.billingNote}) One active video at a time, any format, 16:9 + one extra format, captions, final files and project files.`,
+          "",
+          `Extra length: ${aiExtraLine}. Every AI package includes ${aiPricing.includedEverywhere.join(", ").toLowerCase()}.`,
+        ]
+      : []),
     "",
     `Contact: ${site.email} · Book a call: ${site.calendly}`,
     "",
@@ -78,6 +95,7 @@ export function llmsText() {
     "",
     `- [Pricing summary (plain text)](${SITE}/pricing.md): plans, price by length, what's included, terms. Updated ${updatedLabel()}.`,
     `- [Explainer video pricing](${SITE}/explainer-video-pricing/)`,
+    ...(aiLaunch ? [`- [AI video cost](${SITE}/ai-video-cost/): fixed AI video packages from ${usd(aiTiers[0].price)}`] : []),
     "",
     "## Revisions and terms",
     "",
@@ -95,6 +113,13 @@ export function llmsText() {
     `- [SaaS explainer videos](${SITE}/saas-explainer-video/)`,
     `- [Healthcare explainer videos](${SITE}/healthcare-explainer-video/)`,
     `- [Product demo videos](${SITE}/product-demo-video-production/)`,
+    ...(aiLaunch
+      ? [
+          `- [AI video production](${SITE}/ai-video-production/): fixed AI packages from ${usd(aiTiers[0].price)}`,
+          `- [AI commercial production](${SITE}/ai-commercial-production/)`,
+          `- [AI animation studio](${SITE}/ai-animation-studio/): hybrid AI + 2D explainers`,
+        ]
+      : []),
     "",
     "## Work and company",
     "",

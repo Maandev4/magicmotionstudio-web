@@ -1,0 +1,368 @@
+{
+  "_note": "AI commercial production page (hidden behind aiLaunch=false until owner adds real AI samples and approves launch). All AI prices come from content/pricing.json via {{price.ai.*}}.",
+  "path": "/ai-commercial-production/",
+  "pricingCategory": "ai",
+  "preselect": "AI Commercial",
+  "breadcrumb": "AI Commercial Production",
+  "labels": {
+    "eyebrow": "AI Commercial Production Company",
+    "priceLine": "AI commercials from {{price.ai.commercial}} (15s spots {{price.ai.spot}})",
+    "deliveryLine": "Delivered in {{price.ai.spotTurnaround}} to {{price.ai.commercialTurnaround}}",
+    "schemaName": "AI Commercial Production",
+    "serviceType": "AI commercial production"
+  },
+  "hero": {
+    "h1": {
+      "before": "AI commercial production built to",
+      "accent": "convert."
+    },
+    "sub": "30-second AI commercials with a 15-second cutdown for {{price.ai.commercial}}, or 15-second social ad spots for {{price.ai.spot}}. Written, directed and edited by people.",
+    "proof": [
+      "30s + 15s cutdown: {{price.ai.commercial}}",
+      "15s social spot: {{price.ai.spot}}",
+      "Delivered in {{price.ai.commercialTurnaround}}",
+      "Captions + project files included"
+    ],
+    "microcopy": "Fixed price confirmed within one business day · SRT/VTT captions and project files included",
+    "wall": []
+  },
+  "aiAnswer": {
+    "id": "ai-commercial-answer",
+    "eyebrow": "Direct answer",
+    "h2": "How much does an AI commercial cost?",
+    "text": "An AI commercial from Magic Motion Studio costs {{price.ai.commercial}} for 30 seconds, including a 15-second cutdown, or {{price.ai.spot}} for a 15-second social spot. Every spot is written, directed and edited by people, with AI used to make the scenes. You get captions, project files and a fixed price within one business day.",
+    "links": [
+      {
+        "prefix": "Compare all packages on",
+        "label": "AI commercial prices",
+        "href": "/ai-video-cost/"
+      }
+    ]
+  },
+  "inShort": "An AI commercial from Magic Motion Studio costs {{price.ai.commercial}} for 30 seconds, including a 15-second cutdown, or {{price.ai.spot}} for a 15-second social spot. Every spot is written, directed and edited by people, with AI used to make the scenes. You get captions, project files and a fixed price within one business day.",
+  "trust": {
+    "label": "AI video ad production from a New York-led team",
+    "heading": {
+      "before": "Commercial-grade ad spots without a film",
+      "accent": "shoot."
+    },
+    "summary": "Magic Motion Studio is a distributed studio with main office in New York. We turn product briefs into clear AI commercials for paid social, product launches and connected TV.",
+    "stats": [
+      {
+        "value": "4.9",
+        "label": "from 100+ Google reviews"
+      },
+      {
+        "value": "1,000+",
+        "label": "videos delivered",
+        "count": true
+      },
+      {
+        "value": "10+",
+        "label": "years studio team"
+      },
+      {
+        "value": "1\u00a0day",
+        "label": "fixed-price scope"
+      }
+    ]
+  },
+  "featured": {
+    "label": "AI Commercials",
+    "headline": "Samples coming soon.",
+    "story": "Real AI commercial samples made by our team are in production now.",
+    "facts": [],
+    "video": {
+      "name": "Magic Motion Studio AI Commercial & Video Showcase",
+      "label": "Magic Motion Studio AI Commercial & Video Showcase",
+      "description": "Two-minute AI-generated showcase by Magic Motion Studio featuring AI commercials, AI influencers, product promotions, 2D explainers, 3D cartoons and anime-style videos.",
+      "base": "/video/ai-studio-showcase",
+      "width": 1280,
+      "height": 720,
+      "duration": "PT1M59S",
+      "uploadDate": "2026-12-24"
+    },
+    "more": {
+      "label": "Get a fixed quote",
+      "href": "#book"
+    }
+  },
+  "work": {
+    "industryLinks": {
+      "label": "",
+      "links": []
+    },
+    "eyebrow": "Samples",
+    "h2": {
+      "before": "AI commercial",
+      "accent": "samples."
+    },
+    "intro": "",
+    "filters": [],
+    "items": [],
+    "more": {
+      "label": "Get a fixed quote",
+      "href": "#book"
+    }
+  },
+  "aiSamples": {
+    "eyebrow": "AI commercial showcase",
+    "h2": {
+      "before": "Watch our AI-generated studio",
+      "accent": "commercial."
+    },
+    "intro": "This 2-minute ad was generated through AI by Magic Motion Studio. It shows AI brand commercials, AI influencer product spots (skincare, fragrance, beverage and tech) and the full range of animation services we offer.",
+    "video": {
+      "src": "/video/ai-studio-showcase.mp4",
+      "poster": "/video/ai-studio-showcase-poster.webp",
+      "title": "Magic Motion Studio AI Commercial Showcase",
+      "badge": "100% AI-generated showcase",
+      "duration": "1:58",
+      "caption": "Featuring AI product commercials, AI influencers and our full creative lineup."
+    },
+    "services": [
+      {
+        "tag": "AI Commercials",
+        "title": "Brand commercials & marketing campaigns",
+        "body": "High-end cinematic product commercials and scroll-stopping ad spots written, directed and edited by people."
+      },
+      {
+        "tag": "AI Influencers",
+        "title": "AI models & virtual brand ambassadors",
+        "body": "Realistic AI presenters and influencer-style demos tailored for skincare, beauty, beverage, consumer tech and ecommerce products."
+      },
+      {
+        "tag": "Product Promos",
+        "title": "Social ad reels & product launches",
+        "body": "Short 15-second and 30-second product spots designed for paid social feeds, YouTube ads and conversion landing pages."
+      },
+      {
+        "tag": "2D & Motion",
+        "title": "2D animation & explainer videos",
+        "body": "Custom 2D character animation, motion graphics and product explainers that make complex offers easy to grasp."
+      },
+      {
+        "tag": "3D Animation",
+        "title": "3D cartoon & character animation",
+        "body": "Custom 3D cartoon videos and expressive characters for memorable product and brand storytelling."
+      },
+      {
+        "tag": "Anime Style",
+        "title": "Anime-style commercials & stories",
+        "body": "Original anime characters and cinematic action scenes for bold launches, gaming and entertainment campaigns."
+      }
+    ],
+    "note": "Additional client-specific 15-second and 30-second AI commercial spots will be added here before launch."
+  },
+  "pricing": {
+    "eyebrow": "AI commercial packages",
+    "h2": {
+      "before": "Clear pricing for every AI",
+      "accent": "commercial."
+    },
+    "intro": "Start with a 15-second AI Social Spot at {{price.ai.spot}} or a 30-second AI Commercial with a 15-second cutdown at {{price.ai.commercial}}. Need 60 seconds? Choose an AI Brand Film ({{price.ai.film}}) or Hybrid AI + 2D Explainer ({{price.ai.hybrid}}). Extra length adds {{price.ai.extra}} per 30 seconds.",
+    "short": "AI commercials from {{price.ai.spot}} (15s) or {{price.ai.commercial}} (30s + 15s cutdown).",
+    "points": [
+      "30-second AI Commercial includes a matching 15-second cutdown",
+      "Delivered in {{price.ai.spotTurnaround}} (15s) or {{price.ai.commercialTurnaround}} (30s)",
+      "SRT/VTT captions, final files and project files included",
+      "Fixed price confirmed within one business day"
+    ],
+    "planTitles": {},
+    "more": {
+      "label": "Get a fixed quote",
+      "href": "#book"
+    }
+  },
+  "types": {
+    "eyebrow": "Ad formats",
+    "h2": {
+      "before": "Built for paid social, web and",
+      "accent": "TV."
+    },
+    "intro": "Every AI commercial is cut around a strong opening hook and a clear call to action.",
+    "items": []
+  },
+  "why": {
+    "eyebrow": "Why AI commercials work",
+    "h2": {
+      "before": "Test fresh creative faster without crew",
+      "accent": "costs."
+    },
+    "paragraphs": [],
+    "benefits": [],
+    "numbers": {
+      "eyebrow": "",
+      "h2": {
+        "before": "",
+        "accent": ""
+      },
+      "intro": "",
+      "stats": [],
+      "outperforms": {
+        "h3": "",
+        "paragraphs": []
+      },
+      "does": {
+        "h3": "",
+        "items": []
+      }
+    }
+  },
+  "compare": {
+    "eyebrow": "Traditional ad shoot vs AI commercial",
+    "h2": {
+      "before": "Ship new ad creative in days instead of",
+      "accent": "months."
+    },
+    "before": {
+      "title": "Slow shoots or DIY AI prompts",
+      "subhead": "High costs or off-brand visuals:",
+      "items": [
+        "Booking locations, sets, cameras and travel adds weeks",
+        "Ad agency pricing stays hidden until after several calls",
+        "DIY AI tools produce shaky hands and mismatched products",
+        "Cutdowns and caption files often cost extra",
+        "No organized project files handed over after launch"
+      ]
+    },
+    "after": {
+      "title": "Magic Motion AI Commercials",
+      "subhead": "Fast turnaround, human polish, published fixed rates:",
+      "items": [
+        "30-second AI Commercial + 15-second cutdown for {{price.ai.commercial}}",
+        "15-second AI Social Spot for {{price.ai.spot}} in {{price.ai.spotTurnaround}}",
+        "Human creative direction, storyboard, editing and sound mix",
+        "SRT/VTT captions, final files and project files included",
+        "Fixed price confirmed within one business day"
+      ]
+    }
+  },
+  "process": {
+    "h2": {
+      "before": "From ad brief to ready-to-run",
+      "accent": "commercial."
+    },
+    "sub": "A clear five-step workflow so your team signs off on the hook and visuals before final rendering.",
+    "steps": [
+      {
+        "n": "01",
+        "week": "DAY 1",
+        "scene": 0,
+        "title": "Ad brief & scope",
+        "fullTitle": "Offer, Audience & Fixed Quote",
+        "line": "Tell us your product, hook and channels. We confirm a fixed price within one business day.",
+        "caption": "We align on your offer, ad channel and target length so there are no surprises after kickoff.",
+        "image": "/process/01-strategy-call.webp",
+        "alt": "Video call window, two speech bubbles and a bullseye target"
+      },
+      {
+        "n": "02",
+        "week": "STEP 2",
+        "scene": 0,
+        "title": "Hook & script",
+        "fullTitle": "Ad Script & Beat Sheet",
+        "line": "We write an attention-grabbing opening hook, clear middle and strong CTA.",
+        "caption": "Every line is written by a human copywriter and timed tightly for 15-second or 30-second ad pacing.",
+        "image": "/process/02-script-writing.webp",
+        "alt": "Script page with highlighted lines and a pen"
+      },
+      {
+        "n": "03",
+        "week": "STEP 3",
+        "scene": 1,
+        "title": "Visual storyboard",
+        "fullTitle": "Style Frames & Shot Plan",
+        "line": "Approve the visual look, scenes and product placement before motion starts.",
+        "caption": "We map each shot and visual style frame so the finished commercial matches your brand.",
+        "image": "/process/03-storyboard-design.webp",
+        "alt": "Storyboard grid of six sketched frames, one coloured in"
+      },
+      {
+        "n": "04",
+        "week": "STEP 4",
+        "scene": 2,
+        "title": "AI scenes & cut",
+        "fullTitle": "AI Generation, Human Edit & Audio",
+        "line": "We generate every scene, clean details, edit the cut and add voiceover and music.",
+        "caption": "Human editors assemble the commercial, tighten transitions, add clean typography and balance voice and music.",
+        "image": "/process/04-animation-sound.webp",
+        "alt": "Animation timeline with keyframes, a microphone and a sound waveform"
+      },
+      {
+        "n": "05",
+        "week": "DELIVERY",
+        "scene": 3,
+        "title": "Masters & cutdown",
+        "fullTitle": "Final Masters, Captions & Project Files",
+        "line": "Final spot, 15-second cutdown on 30s packages, captions and project files.",
+        "caption": "Delivered in {{price.ai.spotTurnaround}} for a 15-second spot or {{price.ai.commercialTurnaround}} for a 30-second AI Commercial with its 15-second cutdown.",
+        "image": "/process/05-final-delivery.webp",
+        "alt": "Video file flying out of a folder, format tags and a check badge"
+      }
+    ]
+  },
+  "reviews": {
+    "h2": {
+      "before": "What clients say after we",
+      "accent": "deliver."
+    },
+    "videos": []
+  },
+  "band": {
+    "text": "30-second AI commercials with a 15s cutdown for {{price.ai.commercial}}.",
+    "cta": "Get a fixed quote in 24h"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "h2": {
+      "before": "Questions about AI",
+      "accent": "commercials."
+    },
+    "introHtml": "Need an AI video ad for a launch or paid campaign? We send a fixed price within one business day.",
+    "top": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "items": [
+      {
+        "q": "How much does an AI commercial cost?",
+        "a": "An AI Commercial at Magic Motion Studio costs {{price.ai.commercial}} for a 30-second spot plus a matching 15-second cutdown. A 15-second AI Social Spot costs {{price.ai.spot}}. Each extra 30 seconds adds {{price.ai.extra}}."
+      },
+      {
+        "q": "How fast can you deliver an AI video ad?",
+        "a": "An AI Social Spot (15 sec) is delivered in {{price.ai.spotTurnaround}}. An AI Commercial (30 sec plus 15-second cutdown) is delivered in {{price.ai.commercialTurnaround}}. Longer 60-second AI Brand Films take {{price.ai.filmTurnaround}}."
+      },
+      {
+        "q": "Can we run an AI generated commercial on paid social and connected TV?",
+        "a": "Yes. We export clean masters ready for paid social feeds, YouTube ads, landing pages and connected TV placements, with SRT/VTT captions included."
+      },
+      {
+        "q": "How do you keep brand consistency across scenes?",
+        "a": "Real directors and editors control the storyboard, style frames, lighting and final edit. We lock the visual look before generating shots and refine transitions, titles and audio by hand."
+      },
+      {
+        "q": "What is included with every AI commercial package?",
+        "a": "Every package includes human scripting and direction, AI scene production, human editing, music, SRT/VTT captions, final video files and project files, with a fixed price confirmed within one business day. The 30-second AI Commercial also includes voiceover and a 15-second cutdown."
+      }
+    ]
+  },
+  "articles": [],
+  "book": {
+    "eyebrow": "Fixed price confirmed within one business day",
+    "h2": {
+      "before": "Ready to launch your AI",
+      "accent": "commercial?"
+    },
+    "sub": "Share your product, target channel and launch date. We will reply within one business day with a fixed-price scope.",
+    "stats": [
+      "{{price.ai.commercial}} for 30s + 15s",
+      "{{price.ai.spot}} for 15s spot",
+      "Captions + project files",
+      "Reply in 1 business day"
+    ]
+  }
+}

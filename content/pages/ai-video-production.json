@@ -1,0 +1,31 @@
+{
+  "path": "/ai-video-production/",
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "AI Video Production Company | Fixed Rates From {{price.ai.spot}}",
+    "description": "AI video production company in New York. Fixed prices: {{price.ai.spot}} for 15s, {{price.ai.commercial}} for 30s and {{price.ai.film}} for 60s. Captions and project files included.",
+    "canonical": "https://magicmotionstudio.com/ai-video-production/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "website",
+      "og:title": "AI Video Production Company | Fixed Rates From {{price.ai.spot}}",
+      "og:description": "AI video production company in New York. Fixed prices: {{price.ai.spot}} for 15s, {{price.ai.commercial}} for 30s and {{price.ai.film}} for 60s. Captions and project files included.",
+      "og:url": "https://magicmotionstudio.com/ai-video-production/",
+      "og:site_name": "Magic Motion Studio",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "AI Video Production Company | Fixed Rates From {{price.ai.spot}}",
+      "twitter:description": "AI video production company in New York. Fixed prices: {{price.ai.spot}} for 15s, {{price.ai.commercial}} for 30s and {{price.ai.film}} for 60s. Captions and project files included."
+    }
+  },
+  "schemaLive": [],
+  "h1": "AI video production with fixed prices.",
+  "h1Html": "AI video production with fixed prices.",
+  "title": "AI Video Production Company",
+  "sections": [],
+  "date": "2026-12-24T00:00:00Z",
+  "modified": "2026-12-24T00:00:00Z",
+  "author": "1",
+  "categories": []
+}

@@ -1,0 +1,31 @@
+{
+  "path": "/ai-video-cost/",
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "AI Video Cost (2027): Fixed Prices From {{price.ai.spot}}",
+    "description": "AI video cost at Magic Motion Studio: {{price.ai.spot}} for 15s, {{price.ai.commercial}} for 30s, {{price.ai.film}} for 60s and {{price.ai.hybrid}} for hybrid AI + 2D. Captions included.",
+    "canonical": "https://magicmotionstudio.com/ai-video-cost/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "website",
+      "og:title": "AI Video Cost (2027): Fixed Prices From {{price.ai.spot}}",
+      "og:description": "AI video cost at Magic Motion Studio: {{price.ai.spot}} for 15s, {{price.ai.commercial}} for 30s, {{price.ai.film}} for 60s and {{price.ai.hybrid}} for hybrid AI + 2D. Captions included.",
+      "og:url": "https://magicmotionstudio.com/ai-video-cost/",
+      "og:site_name": "Magic Motion Studio",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "AI Video Cost (2027): Fixed Prices From {{price.ai.spot}}",
+      "twitter:description": "AI video cost at Magic Motion Studio: {{price.ai.spot}} for 15s, {{price.ai.commercial}} for 30s, {{price.ai.film}} for 60s and {{price.ai.hybrid}} for hybrid AI + 2D. Captions included."
+    }
+  },
+  "schemaLive": [],
+  "h1": "AI video cost, published upfront.",
+  "h1Html": "AI video cost, published upfront.",
+  "title": "AI Video Cost",
+  "sections": [],
+  "date": "2026-12-24T00:00:00Z",
+  "modified": "2026-12-24T00:00:00Z",
+  "author": "1",
+  "categories": []
+}

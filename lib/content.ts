@@ -2,6 +2,7 @@ import "server-only";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fillPrices } from "@/lib/pricing";
+import { aiLaunch, isAiPath } from "@/lib/aiLaunch";
 import { hasLiveConfig, isAuPage, planWordingDeep } from "@/lib/planWording";
 import { labelAnimeRanges } from "@/lib/animeRange";
 import { foundingDeep } from "@/lib/founding";
@@ -47,6 +48,7 @@ export function allDocs(): Map<string, Doc> {
     for (const f of readdirSync(abs)) {
       const raw = readFileSync(join(abs, f), "utf8");
       const d = JSON.parse(raw.includes("{{price.") ? fillPrices(raw) : raw) as Doc;
+      if (!aiLaunch && isAiPath(d.path)) d.seo = { ...d.seo, robots: "noindex,nofollow" };
       cache.set(d.path, d);
     }
   }
@@ -75,8 +77,8 @@ export function allDocs(): Map<string, Doc> {
     const stale = list.filter((e) => !hits.has(e.find));
     if (stale.length) throw new Error(`content/edits.json ${path}: edits no longer match: ${stale.map((e) => e.find.slice(0, 60)).join(" | ")}`);
   }
-  // One plan description everywhere (lib/planWording.ts), after the page edits; AU pages keep their plans.
-  for (const [path, d] of cache) if (!isAuPage(path)) cache.set(path, planWordingDeep(d, !hasLiveConfig(path)) as Doc);
+  // One plan description everywhere (lib/planWording.ts), after the page edits; AU and AI pages keep their own plans.
+  for (const [path, d] of cache) if (!isAuPage(path) && !isAiPath(path)) cache.set(path, planWordingDeep(d, !hasLiveConfig(path)) as Doc);
   // One founding year (lib/founding.ts), after the page-scoped edits so their finds still match the live copy.
   for (const [path, d] of cache) cache.set(path, foundingDeep(d) as Doc);
   // Anime and VTuber guides: label market ranges so they are never read as our explainer prices (lib/animeRange.ts).

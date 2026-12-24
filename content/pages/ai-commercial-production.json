@@ -1,0 +1,31 @@
+{
+  "path": "/ai-commercial-production/",
+  "type": "page",
+  "template": "service",
+  "seo": {
+    "title": "AI Commercial Production | 30s Spots From {{price.ai.commercial}}",
+    "description": "AI commercial production by Magic Motion Studio. {{price.ai.commercial}} for a 30-second AI commercial plus 15s cutdown, or {{price.ai.spot}} for a 15s spot. Captions included.",
+    "canonical": "https://magicmotionstudio.com/ai-commercial-production/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "website",
+      "og:title": "AI Commercial Production | 30s Spots From {{price.ai.commercial}}",
+      "og:description": "AI commercial production by Magic Motion Studio. {{price.ai.commercial}} for a 30-second AI commercial plus 15s cutdown, or {{price.ai.spot}} for a 15s spot. Captions included.",
+      "og:url": "https://magicmotionstudio.com/ai-commercial-production/",
+      "og:site_name": "Magic Motion Studio",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "AI Commercial Production | 30s Spots From {{price.ai.commercial}}",
+      "twitter:description": "AI commercial production by Magic Motion Studio. {{price.ai.commercial}} for a 30-second AI commercial plus 15s cutdown, or {{price.ai.spot}} for a 15s spot. Captions included."
+    }
+  },
+  "schemaLive": [],
+  "h1": "AI commercial production built to convert.",
+  "h1Html": "AI commercial production built to convert.",
+  "title": "AI Commercial Production",
+  "sections": [],
+  "date": "2026-12-24T00:00:00Z",
+  "modified": "2026-12-24T00:00:00Z",
+  "author": "1",
+  "categories": []
+}

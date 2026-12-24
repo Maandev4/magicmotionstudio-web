@@ -6,10 +6,17 @@ import pricing from "@/content/pricing.json";
  */
 export type TierId = "launch" | "growth" | "premium";
 export type Tier = (typeof pricing.tiers)[number] & { id: TierId };
+export type AiTierId = "spot" | "commercial" | "film" | "hybrid";
+export type AiTier = (typeof pricing.ai.tiers)[number] & { id: AiTierId; badge?: string; featured?: boolean };
 
 export const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 export const tiers = pricing.tiers as Tier[];
 export const tier = (id: TierId) => tiers.find((t) => t.id === id)!;
+export const aiPricing = pricing.ai;
+export const aiTiers = pricing.ai.tiers as AiTier[];
+export const aiMonthly = pricing.ai.monthly;
+export const aiTier = (id: AiTierId) => aiTiers.find((t) => t.id === id)!;
+export const aiExtraLine = `+${usd(pricing.ai.extraLength.price)} per extra ${pricing.ai.extraLength.perSeconds} seconds`;
 /** The one revision sentence (pricing page, /pricing.md, /llms.txt): wording and round counts both from content/pricing.json. */
 export const revisionLine = () => {
   const n = tiers.map((t) => t.revisions);
@@ -106,15 +113,21 @@ export function startingPriceFor(category?: string) {
 
 /**
  * Price tokens for copy in content/edits.json, content/services/*.json and content/posts/*.json:
- * {{price.launch}}, {{price.growth}}, {{price.premium}}, {{price.motionLaunch}}, {{price.motionGrowth}},
- * {{price.motionPremium}}, {{price.extra}}, {{price.motionDelta}}, {{price.launch90}}, {{price.growth90}},
- * {{price.premium90}}, {{price.launch120}}, {{price.growth120}}, {{price.premium120}}.
- * Filled at load, so a hand-written page sentence still reads its numbers from the price file.
+ * 2D: {{price.launch}}, {{price.growth}}, {{price.premium}}, {{price.motionLaunch}}, {{price.motionGrowth}},
+ *     {{price.motionPremium}}, {{price.extra}}, {{price.motionDelta}}, {{price.launch90}}, {{price.growth90}},
+ *     {{price.premium90}}, {{price.launch120}}, {{price.growth120}}, {{price.premium120}}.
+ * AI: {{price.ai.spot}}, {{price.ai.commercial}}, {{price.ai.film}}, {{price.ai.hybrid}}, {{price.ai.extra}},
+ *     {{price.ai.spotTurnaround}}, {{price.ai.commercialTurnaround}}, {{price.ai.filmTurnaround}},
+ *     {{price.ai.hybridTurnaround}}, {{price.ai.spotLength}}, {{price.ai.commercialLength}},
+ *     {{price.ai.filmLength}}, {{price.ai.hybridLength}}.
+ * Filled at load, so every page reads its numbers from content/pricing.json.
  */
 export function fillPrices(text: string) {
   const t: Record<string, string> = {
     extra: usd(pricing.extraLength.price),
     motionDelta: usd(-motion.delta),
+    "ai.extra": usd(pricing.ai.extraLength.price),
+    "ai.monthly": usd(pricing.ai.monthly.price),
   };
   for (const x of tiers) {
     t[x.id] = usd(priceFor(x.id));
@@ -123,7 +136,12 @@ export function fillPrices(text: string) {
     t[`motion${x.id[0].toUpperCase()}${x.id.slice(1)}`] = usd(priceFor(x.id, pricing.baseSeconds, "motion"));
     t[`${x.id}Upfront`] = usd(upfront(priceFor(x.id)));
   }
-  return text.replace(/\{\{price\.(\w+)\}\}/g, (m, k: string) => t[k] ?? m);
+  for (const a of aiTiers) {
+    t[`ai.${a.id}`] = usd(a.price);
+    t[`ai.${a.id}Turnaround`] = a.turnaround;
+    t[`ai.${a.id}Length`] = a.length;
+  }
+  return text.replace(/\{\{price\.([\w.]+)\}\}/g, (m, k: string) => t[k] ?? m);
 }
 
 export { pricing };
