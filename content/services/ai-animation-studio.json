@@ -49,16 +49,17 @@
     "summary": "Magic Motion Studio is a distributed studio with main office in New York. Pure AI tools struggle to keep animated characters consistent. Drawing the characters by hand fixes that problem while AI builds rich environments fast.",
     "stats": [
       {
-        "value": "{{price.ai.hybrid}}",
-        "label": "Hybrid AI + 2D (60s)"
+        "value": "4.9",
+        "label": "from 100+ Google reviews"
       },
       {
-        "value": "3",
-        "label": "weeks for 60s"
+        "value": "1,000+",
+        "label": "videos delivered",
+        "count": true
       },
       {
-        "value": "+{{price.ai.extra}}",
-        "label": "per extra 30 seconds"
+        "value": "10+",
+        "label": "years studio team"
       },
       {
         "value": "1\u00a0day",

@@ -49,20 +49,21 @@
     "summary": "Magic Motion Studio is a distributed studio with main office in New York. Every AI package below is priced upfront and confirmed in writing within one business day.",
     "stats": [
       {
-        "value": "{{price.ai.spot}}",
-        "label": "AI Social Spot (15s)"
+        "value": "4.9",
+        "label": "from 100+ Google reviews"
       },
       {
-        "value": "{{price.ai.commercial}}",
-        "label": "AI Commercial (30s)"
+        "value": "1,000+",
+        "label": "videos delivered",
+        "count": true
       },
       {
-        "value": "{{price.ai.film}}",
-        "label": "AI Brand Film (60s)"
+        "value": "10+",
+        "label": "years studio team"
       },
       {
-        "value": "{{price.ai.hybrid}}",
-        "label": "Hybrid AI + 2D (60s)"
+        "value": "1\u00a0day",
+        "label": "fixed-price scope"
       }
     ]
   },

@@ -49,16 +49,17 @@
     "summary": "Magic Motion Studio is a distributed studio with main office in New York. We turn product briefs into clear AI commercials for paid social, product launches and connected TV.",
     "stats": [
       {
-        "value": "{{price.ai.commercial}}",
-        "label": "30s + 15s cutdown"
+        "value": "4.9",
+        "label": "from 100+ Google reviews"
       },
       {
-        "value": "{{price.ai.spot}}",
-        "label": "15s AI Social Spot"
+        "value": "1,000+",
+        "label": "videos delivered",
+        "count": true
       },
       {
-        "value": "10",
-        "label": "business days (30s)"
+        "value": "10+",
+        "label": "years studio team"
       },
       {
         "value": "1\u00a0day",

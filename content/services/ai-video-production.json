@@ -54,16 +54,17 @@
     "summary": "We are a distributed studio with main office in New York. Real writers, directors and editors shape every frame so your AI video looks sharp and stays on brand.",
     "stats": [
       {
-        "value": "{{price.ai.spot}}",
-        "label": "15s AI Social Spot"
+        "value": "4.9",
+        "label": "from 100+ Google reviews"
       },
       {
-        "value": "{{price.ai.commercial}}",
-        "label": "30s AI Commercial"
+        "value": "1,000+",
+        "label": "videos delivered",
+        "count": true
       },
       {
-        "value": "7–10",
-        "label": "business days (spots)"
+        "value": "10+",
+        "label": "years studio team"
       },
       {
         "value": "1\u00a0day",
