@@ -3,6 +3,7 @@
 import pricing from "@/content/pricing.json";
 
 const from = (id: string) => `From $${pricing.categories.find((c) => c.id === id)!.starter.toLocaleString("en-US")}`;
+const aiPrice = (id: string) => `$${pricing.ai.tiers.find((p) => p.id === id)!.price.toLocaleString("en-US")}`;
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
@@ -10,7 +11,8 @@ import { ArrowRight, Calendar, ChevronDown, Sparkles, X, Menu } from "lucide-rea
 import site from "@/content/site.json";
 import { track } from "@/lib/track";
 
-type Group = { title: string; links: { label: string; href: string; badge?: string }[] };
+type NavLink = { label: string; href: string; badge?: string };
+type Group = { title: string; links: NavLink[]; subgroups?: { title: string; links: NavLink[] }[] };
 
 const DRAWER_GROUPS: Group[] = [
   {
@@ -22,6 +24,17 @@ const DRAWER_GROUPS: Group[] = [
       { label: "Anime animation", href: "/anime-animation-studio/", badge: "Custom" },
       { label: "3D animation", href: "/3d-animation/", badge: "Custom" },
       { label: "Published pricing", href: "/explainer-video-pricing/" },
+    ],
+    subgroups: [
+      {
+        title: "AI Video",
+        links: [
+          { label: "AI Video Production", href: "/ai-video-production/", badge: `From ${aiPrice("spot")}` },
+          { label: "AI Commercials", href: "/ai-commercial-production/", badge: aiPrice("commercial") },
+          { label: "AI + 2D Animation", href: "/ai-animation-studio/", badge: aiPrice("hybrid") },
+          { label: "AI Video Pricing", href: "/ai-video-cost/" },
+        ],
+      },
     ],
   },
   {
@@ -154,24 +167,51 @@ export function MenuPanel({
                         />
                       </button>
                       {isOpen && (
-                        <ul className="flex flex-col gap-0.5 border-t border-white/10 px-2 py-2">
-                          {g.links.map((l) => (
-                            <li key={l.href + l.label}>
-                              <Link
-                                href={l.href}
-                                onClick={() => setOpen(false)}
-                                className="flex min-h-11 items-center justify-between gap-2 rounded-xl px-3 text-[15px] font-medium text-white/90 transition hover:bg-white/[0.08] hover:text-[var(--color-lemon)]"
-                              >
-                                <span>{l.label}</span>
-                                {l.badge && (
-                                  <span className="rounded-full bg-white/[0.08] px-2.5 py-0.5 text-[11px] font-semibold text-white/75">
-                                    {l.badge}
-                                  </span>
-                                )}
-                              </Link>
-                            </li>
+                        <div className="border-t border-white/10 px-2 py-2">
+                          <ul className="flex flex-col gap-0.5">
+                            {g.links.map((l) => (
+                              <li key={l.href + l.label}>
+                                <Link
+                                  href={l.href}
+                                  onClick={() => setOpen(false)}
+                                  className="flex min-h-11 items-center justify-between gap-2 rounded-xl px-3 text-[15px] font-medium text-white/90 transition hover:bg-white/[0.08] hover:text-[var(--color-lemon)]"
+                                >
+                                  <span>{l.label}</span>
+                                  {l.badge && (
+                                    <span className="rounded-full bg-white/[0.08] px-2.5 py-0.5 text-[11px] font-semibold text-white/75">
+                                      {l.badge}
+                                    </span>
+                                  )}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                          {g.subgroups?.map((sub) => (
+                            <div key={sub.title} className="mt-2 border-t border-white/10 pt-2.5">
+                              <p className="px-3 pb-1 font-[family-name:var(--font-display)] text-[11px] font-bold uppercase tracking-[0.11em] text-[var(--color-lemon)]">
+                                {sub.title}
+                              </p>
+                              <ul className="flex flex-col gap-0.5">
+                                {sub.links.map((l) => (
+                                  <li key={l.href + l.label}>
+                                    <Link
+                                      href={l.href}
+                                      onClick={() => setOpen(false)}
+                                      className="flex min-h-11 items-center justify-between gap-2 rounded-xl px-3 text-[15px] font-medium text-white/90 transition hover:bg-white/[0.08] hover:text-[var(--color-lemon)]"
+                                    >
+                                      <span>{l.label}</span>
+                                      {l.badge && (
+                                        <span className="rounded-full bg-white/[0.08] px-2.5 py-0.5 text-[11px] font-semibold text-white/75">
+                                          {l.badge}
+                                        </span>
+                                      )}
+                                    </Link>
+                                  </li>
+                                ))}
+                              </ul>
+                            </div>
                           ))}
-                        </ul>
+                        </div>
                       )}
                     </div>
                   );

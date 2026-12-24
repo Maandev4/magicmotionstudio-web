@@ -119,8 +119,8 @@ export function Footer() {
   const badge = "inline-flex h-14 items-center gap-2 rounded-xl bg-white px-5 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink";
   return (
     <footer className="mt-36 bg-stage text-white">
-      <div className={`${WRAP} grid grid-cols-2 gap-x-6 gap-y-10 py-14 md:grid-cols-3 lg:grid-cols-[1.5fr_repeat(3,minmax(0,0.85fr))_1.35fr] lg:gap-x-8 lg:py-16`}>
-        <div className="col-span-2 flex flex-col items-start md:col-span-3 lg:col-span-1">
+      <div className={`${WRAP} grid grid-cols-2 gap-x-6 gap-y-10 py-14 md:grid-cols-4 lg:grid-cols-[1.5fr_repeat(4,minmax(0,0.82fr))_1.28fr] lg:gap-x-6 lg:py-16`}>
+        <div className="col-span-2 flex flex-col items-start md:col-span-4 lg:col-span-1">
           <Image src="/brand/logo-white.png" alt="Magic Motion Studio" width={192} height={48} className="h-12 w-auto" />
           <p className="mt-4 max-w-[34ch] text-[15px] leading-relaxed text-white/70">Animated explainer videos that drive demos and sign-ups.</p>
           <a href={`mailto:${site.email}`} className={`mt-2 inline-flex min-h-11 items-center text-[15px] text-white hover:text-[var(--color-lemon)] ${FOCUS}`}>
@@ -155,7 +155,7 @@ export function Footer() {
         {site.footer.map((c) => (
           <Col key={c.title} {...c} />
         ))}
-        <div className="col-span-2 flex flex-col items-start self-start rounded-[20px] border border-white/15 bg-stage-2 p-5 md:col-span-3 lg:col-span-1">
+        <div className="col-span-2 flex flex-col items-start self-start rounded-[20px] border border-white/15 bg-stage-2 p-5 md:col-span-4 lg:col-span-1">
           <p className={HEADING}>Start a project</p>
           <p className="mt-2 text-[15px] leading-snug text-white/70">Price in 24h. Reply within 1 business day.</p>
           <FooterEstimate className={`mt-4 inline-flex min-h-12 w-full items-center justify-center whitespace-nowrap rounded-full bg-[var(--color-lemon)] px-3 font-[family-name:var(--font-display)] text-[15px] font-bold text-ink transition hover:brightness-95 ${FOCUS}`} />
