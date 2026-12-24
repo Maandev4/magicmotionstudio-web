@@ -2062,4 +2062,10 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - **/healthcare-explainer-video/**: added structured `geoBlock` near top ("How much does a healthcare explainer video cost?", accurate plan wording for Animate Only vs Growth/Premium, use-case table with approved `cataract-patient-education` and `atrial-fibrillation-explainer` cases, verified CDC health-literacy source logged in `content/claims-sources.md`, and Link 15 `educational video production` -> `/educational-video-production/`).
 - **/educational-video-production/**: added Link 14 (`patient education videos` -> `/healthcare-explainer-video/`) in `faq.introHtml`.
 
+## 2026-12-24 (2): Wave 2 accuracy fixes on /animation-video-cost/ (owner, branch wave2-fixes)
+- **Removed `$9,680` median stat**: came from a competitor survey (Yum Yum Videos), so removed from the `why` stat strip, FAQ #1 ("How much does a 60-second animated video cost?"), and `FAQPage` JSON-LD.
+- **Confirmed turnaround wording**: FAQ #3 ("How long does it take to produce an animated video?") already renders "Magic Motion Studio's standard turnaround is 3 to 4 weeks for approved projects" in both visible HTML and `FAQPage` JSON-LD (0 occurrences of "14 business days").
+- **Removed unconfirmed AU claim**: removed "local account management, Australian voiceover options, and GST-compliant invoicing" from the Australia FAQ (+ `FAQPage` schema) and the `why5` Australia body section while keeping the AUD market ranges.
+
+
 
