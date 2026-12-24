@@ -45,7 +45,8 @@ export function allDocs(): Map<string, Doc> {
   for (const dir of ["content/pages", "content/posts"]) {
     const abs = join(process.cwd(), dir);
     for (const f of readdirSync(abs)) {
-      const d = JSON.parse(readFileSync(join(abs, f), "utf8")) as Doc;
+      const raw = readFileSync(join(abs, f), "utf8");
+      const d = JSON.parse(raw.includes("{{price.") ? fillPrices(raw) : raw) as Doc;
       cache.set(d.path, d);
     }
   }

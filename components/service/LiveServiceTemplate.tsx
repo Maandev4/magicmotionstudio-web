@@ -1,4 +1,5 @@
 import { VideoBox } from "@/components/post/VideoBox";
+import { SwipeTable } from "@/components/pricing/SwipeTable";
 import { revisionsLine } from "@/lib/pricing";
 import { planWording } from "@/lib/planWording";
 import Link from "next/link";
@@ -242,6 +243,76 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
         <div className="mx-auto flex max-w-[1200px] justify-center px-4 py-8 sm:px-8"><VideoBox price={!custom} /></div>
       </aside>
     );
+  // Structured GEO direct-answer block + responsive table (Wave 1, 2026-12-24), opt-in via data.geoBlock + "geo" in order.
+  if (data.order.includes("geo") && data.geoBlock) {
+    const g = data.geoBlock;
+    blocks.geo = (
+      <section key="geo" id={g.id} aria-labelledby={`${g.id}-h`} data-block="added" className={`scroll-mt-24 ${g.tone === "panel" ? "bg-panel" : "bg-white"}`}>
+        <div className={`${WRAP} py-14 lg:py-20`}>
+          {g.eyebrow && <p className="font-[family-name:var(--font-display)] text-[15px] font-bold text-pink-ink">{g.eyebrow}</p>}
+          <h2 id={`${g.id}-h`} className={`max-w-[26ch] ${g.eyebrow ? "mt-3" : ""}`}>{g.h2}</h2>
+          {g.answerHtml && (
+            <p
+              className="prose-live mt-5 max-w-[74ch] text-[18px] leading-relaxed text-ink-2 [&_a]:font-semibold [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4 [&_strong]:text-ink"
+              dangerouslySetInnerHTML={{ __html: g.answerHtml }}
+            />
+          )}
+          {g.table && (
+            <div className="mt-8">
+              <SwipeTable className="bg-white">
+                <table className="w-full min-w-[540px] border-collapse text-left">
+                  <caption className="sr-only">{g.table.caption}</caption>
+                  <thead className="bg-ink text-white">
+                    <tr>
+                      {g.table.head.map((h) => (
+                        <th key={h} scope="col" className="px-5 py-3.5 font-[family-name:var(--font-display)] text-[15px] font-bold">
+                          {h}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {g.table.rows.map((row, ri) => (
+                      <tr key={ri} className={`border-t border-line ${ri % 2 === 1 ? "bg-panel/60" : "bg-white"}`}>
+                        {row.map((cell, ci) =>
+                          ci === 0 ? (
+                            <th key={ci} scope="row" className="px-5 py-3.5 align-top font-[family-name:var(--font-display)] text-[16px] font-bold text-ink">
+                              {cell}
+                            </th>
+                          ) : (
+                            <td
+                              key={ci}
+                              className="px-5 py-3.5 align-top text-[16px] text-ink-2 [&_a]:font-semibold [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4 hover:[&_a]:text-pink-ink"
+                              dangerouslySetInnerHTML={{ __html: cell }}
+                            />
+                          )
+                        )}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </SwipeTable>
+            </div>
+          )}
+          {g.subBlock && (
+            <div className="mt-10 max-w-[74ch] rounded-[20px] border border-line bg-white p-6 lg:p-7">
+              <h3 className="font-[family-name:var(--font-display)] !text-[22px] font-bold leading-snug text-ink">{g.subBlock.h3}</h3>
+              <p
+                className="prose-live mt-3 text-[17px] leading-relaxed text-ink-2 [&_a]:font-semibold [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4"
+                dangerouslySetInnerHTML={{ __html: g.subBlock.bodyHtml }}
+              />
+            </div>
+          )}
+          {g.noteHtml && (
+            <p
+              className="prose-live mt-6 max-w-[74ch] text-[16px] leading-relaxed text-ink-2 [&_a]:font-semibold [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4 hover:[&_a]:text-pink-ink"
+              dangerouslySetInnerHTML={{ __html: g.noteHtml }}
+            />
+          )}
+        </div>
+      </section>
+    );
+  }
   // The lemon CTA band of the reference page (docs/DESIGN-LOCK.md 7b), on pages that place `band` (owner 2026-12-01).
   if (data.order.includes("band") && !custom)
     blocks.band = (

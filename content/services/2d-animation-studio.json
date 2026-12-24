@@ -148,8 +148,55 @@
       "backdrop": "/video/bitbrawl-skyline-poster.webp"
     }
   },
+  "geoBlock": {
+    "id": "2d-animation-cost-summary",
+    "tone": "white",
+    "eyebrow": "Published 2D animation pricing",
+    "h2": "How much do 2D animation services cost?",
+    "answerHtml": "Magic Motion Studio is a 2D animation studio, a distributed studio with main office in New York. Custom 2D character animation costs <strong>{{price.launch}}</strong> for 60 seconds on the Animate Only plan, <strong>{{price.growth}}</strong> on Growth and <strong>{{price.premium}}</strong> on Premium. We confirm a fixed price within one business day. SRT/VTT captions and source files come with every plan.",
+    "table": {
+      "caption": "2D animation services and 60-second fixed prices at Magic Motion Studio",
+      "head": [
+        "Service",
+        "Price (60 sec)",
+        "Best for"
+      ],
+      "rows": [
+        [
+          "2D character animation",
+          "{{price.launch}} to {{price.premium}}",
+          "Explainers, brand stories, product demos, and training videos"
+        ],
+        [
+          "2D explainer video",
+          "{{price.launch}} to {{price.premium}}",
+          "Homepage explainers, SaaS launches, and sales pitches"
+        ],
+        [
+          "Motion graphics",
+          "{{price.motionLaunch}} to {{price.motionPremium}}",
+          "UI walkthroughs, data visuals, and product overviews without characters"
+        ]
+      ]
+    }
+  },
+  "faqExtra": [
+    {
+      "q": "How much do 2D animation services cost?",
+      "a": "<p>Custom 2D character animation at Magic Motion Studio costs {{price.launch}} for 60 seconds on Animate Only (with your script), {{price.growth}} on Growth (with our script), and {{price.premium}} on Premium. Motion graphics without characters cost {{price.motionDelta}} less on each plan. Each extra 30 seconds adds {{price.extra}}, and we confirm a fixed price within one business day.</p>"
+    },
+    {
+      "q": "What is included?",
+      "a": "<p>Every plan includes a full storyboard, professional voiceover, custom illustration and animation, music and sound design, SRT/VTT caption files, HD and 4K masters, editable source files with full commercial rights, and 3 to 5 revision rounds per stage. Growth and Premium also include a strategy call, scriptwriting, and ad and social cutdowns.</p>"
+    },
+    {
+      "q": "Can you match our brand style?",
+      "a": "<p>Yes. Every 2D project starts with custom illustration and a full static storyboard matched to your brand colors, fonts, and visual guidelines. Nothing moves into animation until your team approves the look and every frame.</p>"
+    }
+  ],
   "order": [
     "hero",
+    "geo",
     "trust",
     "changes",
     "content3",

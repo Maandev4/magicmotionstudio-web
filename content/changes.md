@@ -2053,3 +2053,13 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - **/explainer-video-production/**: added "explainer video creation service", "animated explainer video", and a link to `/b2b-explainer-video/` naturally inside `faq.items[1].a` (FAQPage schema synced; hero, H1, title, "How to choose" and design-lock untouched).
 - **New page `/b2b-explainer-video/`**: created using `ServiceTemplate` (`Title: B2B Explainer Videos | From $3,500`, `H1: B2B explainer videos that shorten your sales cycle.`), added to sitemap and `lib/linkClusters.ts`, linked to `/saas-explainer-video/`, `/fintech-explainer-video/`, `/corporate-explainer-video/`, `/healthcare-explainer-video/`, `/explainer-video-production/`, and `/explainer-video-pricing/`. Added one incoming link each from `/saas-explainer-video/`, `/fintech-explainer-video/`, `/corporate-explainer-video/`, and `/explainer-video-production/`.
 
+## 2026-12-24: Wave 1 GEO + cost pages + cluster links (owner, branch wave1-geo-cluster)
+- **Price tokens**: added `{{price.launch90}}`, `{{price.growth90}}`, `{{price.premium90}}`, `{{price.launch120}}`, `{{price.growth120}}`, `{{price.premium120}}`, and `{{price.motionDelta}}` to `lib/pricing.ts` and enabled `fillPrices()` for `content/posts/*.json`.
+- **/explainer-video-pricing/**: updated Plans H2 to "How much does an explainer video cost?" with the exact placeholder-driven direct answer; added "Is the price fixed?" and "What is included in every plan?" FAQs (synced to `FAQPage` schema) and Link 20 (`startup explainer video` -> `/startup-explainer-video/`).
+- **/how-much-does-an-explainer-video-really-cost-in-2026/**: updated "How much does an explainer video cost per minute?" answer and replaced its top table with the 60s / 90s / 120s length table (all via `{{price.*}}`).
+- **/2d-animation-studio/**: added structured `geoBlock` near top ("How much do 2D animation services cost?" + services table) and 3 FAQs synced to `FAQPage` schema.
+- **/animation-video-cost/**: added structured `geoBlock` with "Our prices by style" table and "How much does whiteboard animation cost?" H3 using existing page figures.
+- **/healthcare-explainer-video/**: added structured `geoBlock` near top ("How much does a healthcare explainer video cost?", accurate plan wording for Animate Only vs Growth/Premium, use-case table with approved `cataract-patient-education` and `atrial-fibrillation-explainer` cases, verified CDC health-literacy source logged in `content/claims-sources.md`, and Link 15 `educational video production` -> `/educational-video-production/`).
+- **/educational-video-production/**: added Link 14 (`patient education videos` -> `/healthcare-explainer-video/`) in `faq.introHtml`.
+
+

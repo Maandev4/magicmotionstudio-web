@@ -105,14 +105,21 @@ export function startingPriceFor(category?: string) {
 }
 
 /**
- * Price tokens for copy in content/edits.json and content/services/*.json: {{price.launch}}, {{price.growth}},
- * {{price.premium}}, {{price.motionLaunch}}, {{price.motionGrowth}}, {{price.motionPremium}}, {{price.extra}}.
+ * Price tokens for copy in content/edits.json, content/services/*.json and content/posts/*.json:
+ * {{price.launch}}, {{price.growth}}, {{price.premium}}, {{price.motionLaunch}}, {{price.motionGrowth}},
+ * {{price.motionPremium}}, {{price.extra}}, {{price.motionDelta}}, {{price.launch90}}, {{price.growth90}},
+ * {{price.premium90}}, {{price.launch120}}, {{price.growth120}}, {{price.premium120}}.
  * Filled at load, so a hand-written page sentence still reads its numbers from the price file.
  */
 export function fillPrices(text: string) {
-  const t: Record<string, string> = { extra: usd(pricing.extraLength.price) };
+  const t: Record<string, string> = {
+    extra: usd(pricing.extraLength.price),
+    motionDelta: usd(-motion.delta),
+  };
   for (const x of tiers) {
     t[x.id] = usd(priceFor(x.id));
+    t[`${x.id}90`] = usd(priceFor(x.id, 90));
+    t[`${x.id}120`] = usd(priceFor(x.id, 120));
     t[`motion${x.id[0].toUpperCase()}${x.id.slice(1)}`] = usd(priceFor(x.id, pricing.baseSeconds, "motion"));
     t[`${x.id}Upfront`] = usd(upfront(priceFor(x.id)));
   }

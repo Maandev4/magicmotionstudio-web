@@ -103,6 +103,14 @@ export function pricingFaq(): { q: string; a: string }[] {
       q: "What happens if we don't like the script?",
       a: `<p><strong>On Growth and Premium, our fresh script promise applies:</strong> if the script still isn't right after your revision rounds, we write a new one from scratch at no extra cost. Nothing is animated until you approve the script and storyboard.</p>`,
     },
+    {
+      q: "Is the price fixed?",
+      a: `<p>Yes. Every standard plan has a published fixed price, and we confirm your fixed price within one business day before production starts. There are no surprise add-ons unless you request scope changes after work begins. Planning a <a href="/startup-explainer-video/">startup explainer video</a> or product launch? Every tier follows the same fixed-price terms.</p>`,
+    },
+    {
+      q: "What is included in every plan?",
+      a: `<p>Every plan includes a full storyboard, professional voiceover, custom illustration and animation, music and sound design, SRT/VTT caption files, HD and 4K masters, editable source files with full commercial rights, and ${L.revisions} to ${P.revisions} revision rounds per stage. ${G.name} and ${P.name} also include a strategy call, scriptwriting, and ad and social cutdowns.</p>`,
+    },
   ];
 }
 
