@@ -274,6 +274,11 @@
       "find": "Every explainer video produced for Austin brands follows",
       "replace": "Every <a href=\"/explainer-video-production/\">explainer video</a> produced for Austin brands follows",
       "note": "Owner request 2026-12-11 (internal-linking): in-text link up to the national pillar (US city pages only)"
+    },
+    {
+      "find": "Published pricing. No discovery call required.",
+      "replace": "Published pricing. No discovery call required. We are a distributed <a href=\"/explainer-video-production/\">explainer video production company</a> with our main office in New York.",
+      "note": "Batch 2 (owner 2026-12-22): one intro link to the main page, anchor 'explainer video production company'."
     }
   ],
   "reviewStats": false,
@@ -282,5 +287,21 @@
   "cleanHero": true,
   "closingExtras": false,
   "closingIntro": false,
-  "heroStyle": "home"
+  "heroStyle": "home",
+  "compareHeading": {
+    "before": "How we work with",
+    "accent": "Austin teams."
+  },
+  "workHeading": {
+    "before": "Explainer work to show",
+    "accent": "Austin teams."
+  },
+  "pricingHeading": {
+    "before": "Explainer video prices for Austin,",
+    "accent": "published"
+  },
+  "reviewsHeading": {
+    "before": "Client reviews for",
+    "accent": "Austin teams."
+  }
 }

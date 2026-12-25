@@ -242,6 +242,11 @@
       "find": "14 business days.",
       "replace": "3 to 4 weeks.",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R2: same claim in the structured data"
+    },
+    {
+      "find": "professional services firms. Custom 2D animation, delivered in 3 to 4 weeks.",
+      "replace": "professional services firms. Custom 2D animation, delivered in 3 to 4 weeks. We are a distributed <a href=\"/explainer-video-production/\">explainer video production company</a> with our main office in New York.",
+      "note": "Batch 2 (owner 2026-12-22): one intro link to the main page, anchor 'explainer video production company'."
     }
   ],
   "currency": "AUD",
@@ -253,5 +258,21 @@
     "content2"
   ],
   "cleanHero": true,
-  "heroStyle": "home"
+  "heroStyle": "home",
+  "compareHeading": {
+    "before": "How we work with",
+    "accent": "Melbourne teams."
+  },
+  "workHeading": {
+    "before": "Explainer work to show",
+    "accent": "Melbourne teams."
+  },
+  "pricingHeading": {
+    "before": "Explainer video prices for Melbourne,",
+    "accent": "published"
+  },
+  "reviewsHeading": {
+    "before": "Client reviews for",
+    "accent": "Melbourne teams."
+  }
 }

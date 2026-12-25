@@ -214,6 +214,11 @@
       "find": "AU$1,500 to AU$15,000",
       "replace": "AU$3,950 to AU$7,900",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): R5: priceRange replaced with the approved Launch and Growth prices; Owner 2026-11-22 (AUD on the AU city pages): the published Australian prices are AU$3,950 (Launch) and AU$7,900 (Growth): schema priceRange"
+    },
+    {
+      "find": "Fixed price. 3 to 4 week delivery.",
+      "replace": "Fixed price. 3 to 4 week delivery. We are a distributed <a href=\"/explainer-video-production/\">explainer video production company</a> with our main office in New York.",
+      "note": "Batch 2 (owner 2026-12-22): one intro link to the main page, anchor 'explainer video production company'."
     }
   ],
   "currency": "AUD",
@@ -225,5 +230,21 @@
     "what"
   ],
   "cleanHero": true,
-  "heroStyle": "home"
+  "heroStyle": "home",
+  "compareHeading": {
+    "before": "How we work with",
+    "accent": "Adelaide teams."
+  },
+  "workHeading": {
+    "before": "Explainer work to show",
+    "accent": "Adelaide teams."
+  },
+  "pricingHeading": {
+    "before": "Explainer video prices for Adelaide,",
+    "accent": "published"
+  },
+  "reviewsHeading": {
+    "before": "Client reviews for",
+    "accent": "Adelaide teams."
+  }
 }
