@@ -219,9 +219,9 @@
       "note": "Owner 2026-12-03: \"Do not see your industry?\" box and its Ask About Your Industry link removed"
     },
     {
-      "find": "all five boroughs. Explainer video production NYC teams trust.",
-      "replace": "all five boroughs. Explainer video production NYC teams trust. We are a distributed <a href=\"/explainer-video-production/\">explainer video production company</a> with our main office in New York.",
-      "note": "Batch 2 (owner 2026-12-22): one intro link to the main page, anchor 'explainer video production company'."
+      "find": "<p>The explainer video New York businesses commission when they need clarity, speed, and results. Magic Motion Studio produces custom 2D animated explainer videos for NYC startups, <a href=\"/fintech-explainer-video/\">fintech companies</a>, SaaS brands, and enterprise clients across all five boroughs. Explainer video production NYC teams trust.</p>",
+      "replace": "<p>Magic Motion Studio is a distributed <a href=\"/explainer-video-production/\">explainer video production company</a> with its main office in New York. We make animated explainer videos for NYC startups, SaaS and <a href=\"/fintech-explainer-video/\">fintech</a> teams, from {{price.launch}}, in 3 to 4 weeks.</p>",
+      "note": "Split PR #52 (owner 2026-12-25): 36-word NY hero intro keeping /explainer-video-production/ and /fintech-explainer-video/ links; NY H1 unchanged"
     }
   ],
   "skip": [

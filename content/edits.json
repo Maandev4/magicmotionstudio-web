@@ -454,9 +454,9 @@
     },
     {
       "find": "Explainer video pricing from $2,500. Script, voiceover, animation and revisions included. No hidden fees, every price published upfront.",
-      "replace": "Fixed explainer video prices: {{price.launch}} with your script, {{price.growth}} with ours, {{price.premium}} in 2 weeks. Source files on every plan. Save 10% upfront.",
+      "replace": "How much does an explainer video cost? {{price.launch}} with your script, {{price.growth}} with ours, {{price.premium}} in 2 weeks. Fixed price in 1 business day, source files included.",
       "in": "head",
-      "note": "US GSC SEO pass 2026-12-09: upgraded description (8,370 impr, 0.13% CTR) with flat-rate, Launch/Growth prices, no hourly billing & 3 to 4 weeks (149ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+      "note": "Owner 2026-12-25 (explainer-video-pricing title test): cost-focused meta description using {{price.*}} placeholders (154ch)"
     },
     {
       "find": "Source project files are available on request for an additional fee.",
@@ -480,25 +480,25 @@
     },
     {
       "find": "Explainer Video Pricing 2026: Honest Rates From $2,500",
-      "replace": "Explainer Video Pricing 2027: Honest Rates From {{price.launch}}",
+      "replace": "Explainer Video Cost: {{price.launch}} to {{price.premium}} Fixed Price (2027)",
       "in": "head",
-      "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+      "note": "Owner 2026-12-25 (explainer-video-pricing title test): title tag targeting 'explainer video cost' using {{price.*}} placeholders (57ch); H1 unchanged"
     },
     {
       "find": "Explainer Video Pricing 2026: Honest Rates From $2,500",
-      "replace": "Explainer Video Pricing 2027: Honest Rates From {{price.launch}}",
-      "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+      "replace": "Explainer Video Cost: {{price.launch}} to {{price.premium}} Fixed Price (2027)",
+      "note": "Owner 2026-12-25 (explainer-video-pricing title test): synced schema headline/name with title tag"
     },
     {
       "find": "Explainer video pricing from $2,500. Script, voiceover, animation and revisions included. No hidden fees, every price published upfront.",
-      "replace": "Fixed explainer video prices: {{price.launch}} with your script, {{price.growth}} with ours, {{price.premium}} in 2 weeks. Source files on every plan. Save 10% upfront.",
-      "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+      "replace": "How much does an explainer video cost? {{price.launch}} with your script, {{price.growth}} with ours, {{price.premium}} in 2 weeks. Fixed price in 1 business day, source files included.",
+      "note": "Owner 2026-12-25 (explainer-video-pricing title test): synced schema description with meta description"
     },
     {
       "find": " Explainer Video Pricing Animated explainer video pricing.Fair, fixed, transparent. Full script, professional voiceover, custom 2D animation and 3 revision rounds per stage (script, storyboard, animation), starting at $2,500. No hourly rates, no surprise invoices, and no ongoing fees for your final video. Every price on this page is the",
-      "replace": "Fixed explainer video prices: {{price.launch}} with your script, {{price.growth}} with ours, {{price.premium}} in 2 weeks. Source files on every plan. Save 10% upfront.",
+      "replace": "How much does an explainer video cost? {{price.launch}} with your script, {{price.growth}} with ours, {{price.premium}} in 2 weeks. Fixed price in 1 business day, source files included.",
       "in": "head",
-      "note": "Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+      "note": "Owner 2026-12-25 (explainer-video-pricing title test): synced og:description with meta description"
     }
   ],
   "/animation-portfolio/": [
@@ -3262,9 +3262,9 @@
     },
     {
       "find": "Explainer video production for New York startups and fintech brands. Custom 2D animation with every price published upfront. No quote wall.",
-      "replace": "Fixed-price explainer videos for New York startups, SaaS and fintech teams. From {{price.launch}} with voiceover, 4K master and source files. See every price.",
+      "replace": "Explainer video company in New York: fixed prices from {{price.launch}} for NYC startups, SaaS and fintech teams, delivered in 3 to 4 weeks with source files.",
       "in": "head",
-      "note": "US GSC SEO pass 2026-12-09: added NYC, SaaS, $2,500 & 3 to 4 week delivery to NY description (145ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
+      "note": "Split PR #52 (owner 2026-12-25): NY meta description starts with Explainer video company in New York (155ch); NY H1 and /startup-explainer-video/ untouched"
     },
     {
       "find": "Enterprise packages include source files with full commercial rights transferred on delivery.",
