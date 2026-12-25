@@ -2,6 +2,15 @@
 
 Every rewrite: before/after title, H1, meta. Plan names: **Launch** (formerly Standard, tier `starter`) and **Growth** (formerly Pro, tier `pro`); quoted "Before" copy keeps the old names verbatim. Status: DRAFT (owner reviewing) · APPROVED · SHIPPED · REVERTED.
 
+## Split PR #52 (NY Meta + Intro) & Pricing Title Test · 2026-12-25 · DRAFT (owner reviewing) · BRANCH ny-intro-pricing-title
+
+| Page | Field | Before | After |
+|---|---|---|---|
+| `/explainer-video-production-new-york/` | Meta description | `Fixed-price explainer videos for New York startups, SaaS and fintech teams. From $3,500 with voiceover, 4K master and source files. See every price.` | `Explainer video company in New York: fixed prices from $3,500 for NYC startups, SaaS and fintech teams, delivered in 3 to 4 weeks with source files.` (155ch, `{{price.launch}}`) |
+| `/explainer-video-production-new-york/` | Hero intro | Original long NY hero paragraph (with PR #50 link at end) | Prepended `Magic Motion Studio is a distributed explainer video production company with its main office in New York.` (linked to `/explainer-video-production/`) to the full original NY hero paragraph; zero existing text removed or shortened; H1 & title unchanged; `/startup-explainer-video/` untouched |
+| `/explainer-video-pricing/` | Title tag | `Explainer Video Pricing 2027: Honest Rates From $3,500` | `Explainer Video Cost: $3,500 to $5,500 Fixed Price (2027)` (57ch, `{{price.launch}}` & `{{price.premium}}`; H1 unchanged) |
+| `/explainer-video-pricing/` | Meta description | `Fixed explainer video prices: $3,500 with your script, $4,000 with ours, $5,500 in 2 weeks. Source files on every plan. Save 10% upfront.` | `How much does an explainer video cost? $3,500 with your script, $4,000 with ours, $5,500 in 2 weeks. Fixed price in 1 business day, source files included.` (154ch, `{{price.launch}}`, `{{price.growth}}`, `{{price.premium}}`) |
+
 ## Site Navigation & Footer: AI Video Group · 2026-12-24 · APPROVED by owner · BRANCH ai-nav
 
 | Area | Summary |

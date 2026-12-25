@@ -219,9 +219,9 @@
       "note": "Owner 2026-12-03: \"Do not see your industry?\" box and its Ask About Your Industry link removed"
     },
     {
-      "find": "all five boroughs. Explainer video production NYC teams trust.",
-      "replace": "all five boroughs. Explainer video production NYC teams trust. We are a distributed <a href=\"/explainer-video-production/\">explainer video production company</a> with our main office in New York.",
-      "note": "Batch 2 (owner 2026-12-22): one intro link to the main page, anchor 'explainer video production company'."
+      "find": "<p>The explainer video New York businesses commission when they need clarity, speed, and results.",
+      "replace": "<p>Magic Motion Studio is a distributed <a href=\"/explainer-video-production/\">explainer video production company</a> with its main office in New York. The explainer video New York businesses commission when they need clarity, speed, and results.",
+      "note": "PR #68 (owner 2026-12-25): prepended distributed studio sentence with /explainer-video-production/ link to the full original NY hero intro; no existing text removed"
     }
   ],
   "skip": [
