@@ -2475,13 +2475,6 @@
    "reason": "Batch 2: H2s shared with /explainer-video-production/ renamed to city versions (compare, work, pricing, reviews) so the city page stops competing with the main page. Title and H1 unchanged.",
    "source": "owner brief 2026-12-22 (explainer video production company, batch 2)",
    "match": "^h2: (What changes when you work with us|Explainer videos we have produced|Every explainer video production price, published|What clients say after we deliver)"
-  },
-  {
-   "check": "text-overlap",
-   "path": "/explainer-video-production-new-york/",
-   "reason": "Split PR #52 (owner 2026-12-25): New York hero intro shortened to owner-approved 36-word copy with /explainer-video-production/ link; H1 unchanged (0.888)",
-   "source": "owner 2026-12-25 (ny-intro-pricing-title)",
-   "match": "0\\.8\\d"
   }
  ]
 }
