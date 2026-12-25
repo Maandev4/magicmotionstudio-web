@@ -268,6 +268,11 @@
       "find": "operate out of the Mission District. Explainer videos translate",
       "replace": "operate out of the Mission District. <a href=\"/explainer-video-production/\">Explainer videos</a> translate",
       "note": "Owner request 2026-12-11 (internal-linking): in-text link up to the national pillar (US city pages only)"
+    },
+    {
+      "find": "fully remote. <a href=\"/explainer-video-pricing/\">Check our pricing",
+      "replace": "fully remote. We are a distributed <a href=\"/explainer-video-production/\">explainer video production company</a> with our main office in New York. <a href=\"/explainer-video-pricing/\">Check our pricing",
+      "note": "Batch 2 (owner 2026-12-22): one intro link to the main page, anchor 'explainer video production company'."
     }
   ],
   "reviewStats": false,
@@ -278,5 +283,21 @@
   "cleanHero": true,
   "closingExtras": false,
   "closingIntro": false,
-  "heroStyle": "home"
+  "heroStyle": "home",
+  "compareHeading": {
+    "before": "How we work with",
+    "accent": "San Francisco teams."
+  },
+  "workHeading": {
+    "before": "Explainer work to show",
+    "accent": "San Francisco teams."
+  },
+  "pricingHeading": {
+    "before": "Explainer video prices for San Francisco,",
+    "accent": "published"
+  },
+  "reviewsHeading": {
+    "before": "Client reviews for",
+    "accent": "San Francisco teams."
+  }
 }

@@ -296,6 +296,11 @@
       "find": "<div><div>Don't see your industry? <span>Our explainer video production Sydney service covers 50+ sectors across Australia and New Zealand. Get in touch and we will show you relevant examples.</span></div><a href=\"/contact/\"> Ask About Your Industry <svg><path></path></svg></a></div>",
       "replace": "",
       "note": "Owner 2026-12-03: \"Do not see your industry?\" box and its Ask About Your Industry link removed"
+    },
+    {
+      "find": "fully remote. <a href=\"/explainer-video-pricing/\">Check our pricing",
+      "replace": "fully remote. We are a distributed <a href=\"/explainer-video-production/\">explainer video production company</a> with our main office in New York. <a href=\"/explainer-video-pricing/\">Check our pricing",
+      "note": "Batch 2 (owner 2026-12-22): one intro link to the main page, anchor 'explainer video production company'."
     }
   ],
   "currency": "AUD",
@@ -307,5 +312,21 @@
   "cleanHero": true,
   "closingExtras": false,
   "closingIntro": false,
-  "heroStyle": "home"
+  "heroStyle": "home",
+  "compareHeading": {
+    "before": "How we work with",
+    "accent": "Sydney teams."
+  },
+  "workHeading": {
+    "before": "Explainer work to show",
+    "accent": "Sydney teams."
+  },
+  "pricingHeading": {
+    "before": "Explainer video prices for Sydney,",
+    "accent": "published"
+  },
+  "reviewsHeading": {
+    "before": "Client reviews for",
+    "accent": "Sydney teams."
+  }
 }

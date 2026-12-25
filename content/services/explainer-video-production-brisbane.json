@@ -211,6 +211,11 @@
       "find": "guarantees 3 to 4 week delivery",
       "replace": "confirms 3 to 4 week delivery",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, explainer city pages): the no-guarantee rule"
+    },
+    {
+      "find": "tourism, tech, and professional services. Delivered in 3 to 4 weeks.",
+      "replace": "tourism, tech, and professional services. Delivered in 3 to 4 weeks. We are a distributed <a href=\"/explainer-video-production/\">explainer video production company</a> with our main office in New York.",
+      "note": "Batch 2 (owner 2026-12-22): one intro link to the main page, anchor 'explainer video production company'."
     }
   ],
   "currency": "AUD",
@@ -222,5 +227,21 @@
     "content2"
   ],
   "cleanHero": true,
-  "heroStyle": "home"
+  "heroStyle": "home",
+  "compareHeading": {
+    "before": "How we work with",
+    "accent": "Brisbane teams."
+  },
+  "workHeading": {
+    "before": "Explainer work to show",
+    "accent": "Brisbane teams."
+  },
+  "pricingHeading": {
+    "before": "Explainer video prices for Brisbane,",
+    "accent": "published"
+  },
+  "reviewsHeading": {
+    "before": "Client reviews for",
+    "accent": "Brisbane teams."
+  }
 }
