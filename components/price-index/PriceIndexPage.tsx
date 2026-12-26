@@ -136,8 +136,9 @@ export function PriceIndexPage({ doc }: { doc: Doc }) {
           <ul className={`${P} list-disc pl-6`}>
             <li>We checked {d.total} US-based studio websites from {d.checkedRange}.</li>
             <li>&quot;Publishes&quot; means a clear price for a set length.</li>
-            <li>&quot;Partial&quot; means price tiers not tied to a length, or a price not in US dollars.</li>
+            <li>&quot;Partial&quot; means price tiers not tied to a length.</li>
             <li>Studios with sites that did not work, or with no animation service, were left out.</li>
+            <li>Studios outside the US were excluded.</li>
             <li>Our own studio is not counted in the {d.total}.</li>
           </ul>
 
