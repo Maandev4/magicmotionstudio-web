@@ -22,7 +22,7 @@ function isAllowedOrigin(req: Request): boolean {
   if (!header) return true;
   try {
     const u = new URL(header);
-    return u.hostname === new URL(req.url).hostname || ALLOWED_HOSTS.has(u.hostname) || u.hostname.endsWith(".vercel.app");
+    return u.hostname === new URL(req.url).hostname || ALLOWED_HOSTS.has(u.hostname);
   } catch {
     return false;
   }

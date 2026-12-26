@@ -343,6 +343,7 @@ The importer must also fail loudly if any page contains betting/casino terms or 
 - Service pages list case studies whose `services` include the page (`casesForService`). Audit: `npx tsx scripts/link-audit.mts <base>`.
 
 ## Deploying (owner rule, 2026-12-11)
+- **Vercel is not used (owner 2026-12-26).** `vercel.json` turns off its Git deployments; no Vercel previews. Check PRs with a local production build (`SITE_ENV=production npx next start -p 3100`) and the gates.
 - **Always deploy from `main`.** Production on Hostinger builds from GitHub `main`; never upload a zip from another branch. Flow: feature branch → PR into staging → PR staging → main.
 - **Always purge the CDN cache after every deploy.** Pages are cached at the edge with `s-maxage=31536000`, so without a purge visitors can see old pages. hPanel → Websites → magicmotionstudio.com → Performance → CDN → Flush cache.
 - After the purge, check the changed URLs on the live site with a cache-busting query (`?cb=<timestamp>`).
