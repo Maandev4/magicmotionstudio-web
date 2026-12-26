@@ -72,6 +72,8 @@ export function ArchiveList({ title, posts, topics = false }: { title: string; p
                 { label: "Explainer video pricing", href: "/explainer-video-pricing/" },
                 { label: "2D animation studio", href: "/2d-animation-studio/" },
                 { label: "Anime animation studio", href: "/anime-animation-studio/" },
+                // Research page, on the blog index only (owner 2026-12-26).
+                ...(topics ? [{ label: "Price Index 2027", href: "/explainer-video-price-index-2027/" }] : []),
               ].map((l) => (
                 <Link
                   key={l.href}

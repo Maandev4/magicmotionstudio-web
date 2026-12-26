@@ -95,6 +95,7 @@ export function llmsText() {
     "",
     `- [Pricing summary (plain text)](${SITE}/pricing.md): plans, price by length, what's included, terms. Updated ${updatedLabel()}.`,
     `- [Explainer video pricing](${SITE}/explainer-video-pricing/)`,
+    `- [Explainer Video Price Index 2027](${SITE}/explainer-video-price-index-2027/): how many US explainer video studios show a price, and the published 60-second starting prices`,
     ...(aiLaunch ? [`- [AI video cost](${SITE}/ai-video-cost/): fixed AI video packages from ${usd(aiTiers[0].price)}`] : []),
     "",
     "## Revisions and terms",

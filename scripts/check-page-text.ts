@@ -3,7 +3,7 @@
  * which the live service template reuses) can change many pages at once. PR #44 changed one page on purpose and 45 by
  * accident, and no other check noticed.
  *
- * For every built page in .next/server/app this hashes:
+ * For every built page in .next/server/app this hashes, inside <main> only (site header, menu and footer are ignored):
  *   - text:   the visible text (scripts and styles removed, whitespace collapsed)
  *   - markup: the HTML without scripts, styles and hashed /_next/static asset URLs
  * and compares them with baseline/page-text.json, the snapshot of the last release.
@@ -53,7 +53,11 @@ const now: Snap = {};
 for (const f of files) {
   const path = pathOf(f);
   if (/^\/(_not-found|_global-error|404|500)\/$/.test(path)) continue;
-  const html = strip(readFileSync(f, "utf8"));
+  // Only the page's own content: <main>. The header, menu and footer are shared site chrome, so a nav or footer link
+  // would otherwise "change" every page and push PRs into a blanket "/*" approval, which hides real leaks (2026-12-26).
+  const full = readFileSync(f, "utf8");
+  const m = full.match(/<main[\s>][\s\S]*<\/main>/);
+  const html = strip(m ? m[0] : full);
   const text = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
   const markup = html.replace(/\/_next\/static\/[^"'\s)]+/g, "").replace(/\s+/g, " ");
   now[path] = { text: sha(text), markup: sha(markup) };

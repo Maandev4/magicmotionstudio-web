@@ -1,0 +1,33 @@
+{
+  "path": "/careers/",
+  "type": "page",
+  "template": "careers",
+  "seo": {
+    "title": "Careers at Magic Motion Studio | Freelance Animator Talent Pool",
+    "description": "Join our talent pool. We work with freelance 2D animators, illustrators, scriptwriters and AI video artists worldwide. Send your reel.",
+    "canonical": "https://magicmotionstudio.com/careers/",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "website",
+      "og:title": "Careers at Magic Motion Studio | Freelance Animator Talent Pool",
+      "og:description": "Join our talent pool. We work with freelance 2D animators, illustrators, scriptwriters and AI video artists worldwide. Send your reel.",
+      "og:url": "https://magicmotionstudio.com/careers/",
+      "og:site_name": "Magic Motion Studio"
+    }
+  },
+  "schemaLive": [],
+  "h1": "Join the Magic Motion Studio Talent Pool",
+  "h1Html": "Join the Magic Motion Studio Talent Pool",
+  "title": "Careers",
+  "sections": [
+    {
+      "kind": "prose",
+      "html": "<p>We are a distributed animation studio with our main office in New York. We work with talented freelancers around the world. Send us your work, and we will reach out when a project fits your skills.</p>"
+    }
+  ],
+  "date": "2026-12-26T00:00:00Z",
+  "modified": "2026-12-26T00:00:00Z",
+  "author": "1",
+  "categories": []
+}
