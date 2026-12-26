@@ -25,7 +25,6 @@ function isAllowedOrigin(req: Request): boolean {
     const u = new URL(header);
     const reqHost = new URL(req.url).hostname;
     if (u.hostname === reqHost || ALLOWED_HOSTS.has(u.hostname)) return true;
-    if (u.hostname.endsWith(".vercel.app")) return true;
     return false;
   } catch {
     return false;

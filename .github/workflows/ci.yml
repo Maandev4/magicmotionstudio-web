@@ -37,4 +37,4 @@ jobs:
         run: if npm run | grep -q " redirects:check"; then npm run redirects:check; else echo "::warning::redirects:check not built yet"; fi
       - name: URL safety (no baseline URL disappears)
         run: if npm run | grep -q " urls:check"; then npm run urls:check; else echo "::warning::urls:check not built yet"; fi
-  # SEO parity + Lighthouse run against the Vercel preview URL once Vercel is connected (deployment_status event).
+  # SEO parity + Lighthouse run against a local production build (Vercel is not used, owner 2026-12-26).
