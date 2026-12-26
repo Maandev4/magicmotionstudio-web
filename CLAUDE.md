@@ -343,6 +343,7 @@ The importer must also fail loudly if any page contains betting/casino terms or 
 - Service pages list case studies whose `services` include the page (`casesForService`). Audit: `npx tsx scripts/link-audit.mts <base>`.
 
 ## Deploying (owner rule, 2026-12-11)
+- **Vercel is not used (owner 2026-12-26).** `vercel.json` turns off its Git deployments; no Vercel previews. Check PRs with a local production build (`SITE_ENV=production npx next start -p 3100`) and the gates.
 - **Always deploy from `main`.** Production on Hostinger builds from GitHub `main`; never upload a zip from another branch. Flow: feature branch → PR into staging → PR staging → main.
 - **Always purge the CDN cache after every deploy.** Pages are cached at the edge with `s-maxage=31536000`, so without a purge visitors can see old pages. hPanel → Websites → magicmotionstudio.com → Performance → CDN → Flush cache.
 - After the purge, check the changed URLs on the live site with a cache-busting query (`?cb=<timestamp>`).
@@ -360,3 +361,9 @@ The importer must also fail loudly if any page contains betting/casino terms or 
 - Postbuild `scripts/check-page-text.ts` hashes every built page's visible text and markup and compares them with `baseline/page-text.json` (the last release). Any changed page not listed in `baseline/approved-text-changes.json` (`{path, reason, source}`, `*` suffix = prefix) fails the build.
 - Each PR lists the pages it means to change. A shared component or shared JSON (e.g. the explainer page's `trust`/`compare`, reused by LiveServiceTemplate) that changes other pages fails here.
 - Release step: after staging → main, run `npm run build && npm run page-text -- --update` on main's code and commit the new snapshot (it also empties the approvals) via a small PR.
+- Since 2026-12-26 the gate hashes only `<main>`: header, menu and footer links are shared chrome and no longer change every page. Never approve `/*`; it switches the gate off (that happened between #63 and #69).
+
+## Price index + careers (owner 2026-12-26)
+- /explainer-video-price-index-2027/: every figure comes from `price-index/data.csv` (anonymized: label, status, price, date; no studio names or URLs, repo is public). The full CSV with names stays off the repo. Postbuild `check-price-index.ts` fails on any number on the page, its title/meta or the embed that is not in the CSV or pricing.json. Never name, link or price another studio.
+- /embed/price-index-chart/: standalone noindex chart for iframes (route handler, no site chrome).
+- /careers/: talent pool, no job listings and no JobPosting schema. Form posts to `/api/talent` (same checks as /api/contact), emails careers@ (CAREERS_TO overrides). Roles/software list: `lib/careers.ts`.

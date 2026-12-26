@@ -15,6 +15,9 @@ import { ArchiveList } from "@/components/ArchiveList";
 import { archivePosts } from "@/lib/archives";
 import { LegalPage } from "@/components/LegalPage";
 import { ContactPage } from "@/components/ContactPage";
+import { CareersPage } from "@/components/careers/CareersPage";
+import { PriceIndexPage } from "@/components/price-index/PriceIndexPage";
+import { PRICE_INDEX_PATH } from "@/lib/priceIndex";
 import { enrichSchema, jsonLd, pageSchema } from "@/lib/schema";
 import { applyEdits, getLiveService, getService, liveFaq, servicePricing, withOneFaq } from "@/lib/service";
 import pricingData from "@/content/pricing.json";
@@ -148,6 +151,8 @@ function Body({ path, doc }: { path: string; doc: Doc }) {
   // Legal pages: one readable column in the new type scale, no sales blocks (step 7).
   if (doc.template === "legal") return <LegalPage doc={doc} />;
   if (path === "/contact/") return <ContactPage doc={doc} />;
+  if (path === "/careers/") return <CareersPage doc={doc} />;
+  if (path === PRICE_INDEX_PATH) return <PriceIndexPage doc={doc} />;
   if (doc.template === "service" || doc.template === "location") return <ServicePage doc={doc} />;
   if (doc.template === "post") return <PostPage doc={doc} />;
 
