@@ -296,7 +296,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
       </section>
 
       {/* 2. Trust band (homepage component, page-specific label + summary) */}
-      <ProofBand compact eyebrow={d.trust.label} heading={d.trust.pageHeading ?? d.trust.heading} headingAs="h2" summary={d.trust.pageSummary ?? d.trust.summary} stats={d.trust.stats} />
+      <ProofBand compact eyebrow={d.trust.label} heading={d.trust.pageHeading ?? d.trust.heading} headingAs="h2" summary={d.trust.pageSummary ?? d.trust.summary} summaryLink={d.trust.pageSummaryLink} stats={d.trust.stats} />
 
       {/* Typical studio vs Magic Motion Studio */}
       <CompareChanges c={d.compareTable ? { ...d.compare, table: true } : d.compare} />
@@ -328,6 +328,7 @@ export function ServiceTemplate({ doc, data: d }: { doc: Doc; data: ServiceData 
           </div>
         }
         short={d.pricing.short}
+        shortLink={d.pricing.shortLink}
         moreHref={d.pricing.more.href}
         textClass="text-muted"
         cards={{ category: d.pricingCategory, srSuffix: "production plan" }}

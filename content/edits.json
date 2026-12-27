@@ -310,13 +310,13 @@
   "/startup-explainer-video/": [
     {
       "find": "Startup Explainer Video Production in 14 Days",
-      "replace": "Startup Explainer Video | From {{price.launch}}, Ready in 2–4 Weeks",
+      "replace": "Startup Explainer Videos: Examples + Fixed Price From {{price.launch}}",
       "in": "head",
       "note": "US GSC SEO pass 2026-12-09: upgraded 47ch title (1,981 impr, 0.05% CTR @ Pos 7.7) with $2,500 anchor + plural Videos (56ch, keeping R2 3–4 weeks) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
     },
     {
       "find": "Custom 2D animated explainer videos that convert investors and early users. Built for pitch decks, product launches, and Demo Day. Pricing upfront. 14 days.",
-      "replace": "Startup explainer videos from {{price.launch}}, ready in 2–4 weeks. Fixed-price scope within one business day. Voiceover and source files included.",
+      "replace": "See startup explainer video examples from our studio and our published prices. Fixed price from {{price.launch}}, ready in 2 to 4 weeks, voiceover and source files included.",
       "in": "head",
       "note": "seo-ctr-dec17 (owner 2026-12-17): meta: price, 2–4 weeks, fixed scope in 1 business day. US SEMrush SEO pass 2026-12-09: shortened 161ch description to 139ch keeping R2 3 to 4 weeks + $2,500 | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-16 (seo-dec16): title and meta description"
     },
@@ -3285,9 +3285,9 @@
   "/explainer-video-production/": [
     {
       "find": "Custom animated explainer videos built to convert. 1,000+ videos delivered worldwide. SaaS, startups, enterprise brands. Get a free quote in 24 hours.",
-      "replace": "Custom animated explainer video production for US startups, SaaS & enterprise brands. Fixed pricing from {{price.launch}}, 1,000+ delivered in 3 to 4 weeks.",
+      "replace": "Animated explainer video production services for US startups, SaaS and enterprise teams. Fixed price from {{price.launch}}, 1,000+ videos delivered, ready in 3 to 4 weeks.",
       "in": "head",
-      "note": "US GSC SEO pass 2026-12-09: upgraded core pillar description (3,229 impr, 0.12% CTR) with US focus, $2,500 fixed pricing & 3 to 4 weeks (146ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+      "note": "US GSC SEO pass 2026-12-09: upgraded core pillar description (3,229 impr, 0.12% CTR) with US focus, $2,500 fixed pricing & 3 to 4 weeks (146ch) | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md) | Owner 2026-12-27: retarget to \"services\" (companies page owns \"company\")"
     }
   ],
   "/explainer-video-storyboard/": [
