@@ -3,10 +3,11 @@ import { ArrowDown, BadgeCheck, Play, Shapes, Timer } from "lucide-react";
 import site from "@/content/site.json";
 import { aiLaunch } from "@/lib/aiLaunch";
 import { allWork, standardSmSrc, type Work } from "@/lib/work";
-import { extraLine, planViews as sharedPlanViews, lengths, motion, multiPct, perMinute, priceFor, pricing, revisionLine, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
+import { extraLine, planViews as sharedPlanViews, lengths, motion, multiPct, priceFor, pricing, revisionLine, tiers, upfront, upfrontPct, updatedLabel, usd } from "@/lib/pricing";
 import { PRICING_PATH, bestFitLine, heroAnswerHtml, lengthRows, pricingConcerns } from "@/lib/pricingPage";
 import { WIDE, WRAP } from "@/components/service/sections/ui";
 import { SwipeTable } from "./SwipeTable";
+import { priceIndex } from "@/lib/priceIndex";
 import { Calculator, EmbedBox, PlanCards, type CalcData, type PlanView } from "./PricingClient";
 import { CHART_TITLE, chartFootnote, pricingChartEmbed, pricingChartSvg } from "@/lib/pricingChart";
 
@@ -44,7 +45,7 @@ const JUMPS: [string, string, string][] = [
   ["by-length", "By length", `+${usd(pricing.extraLength.price)} per ${pricing.extraLength.perSeconds} sec`],
   ["rush", "Rush", `${tiers[2].name}, ${tiers[2].delivery.toLowerCase()}`],
   ["included", "Included", "vs. studio add-ons"],
-  ["compare", "Compare", "Cost per minute"],
+  ["cost-per-minute", "Compare", "Cost per minute"],
   ["faq", "FAQs", "Straight answers"],
 ];
 
@@ -141,7 +142,7 @@ function Plans() {
       title={<>How much does an explainer video <span>cost?</span></>}
       intro={
         <p>
-          A custom 60-second animated explainer video at Magic Motion Studio costs <strong>{usd(l.price)}</strong> on the {l.name} plan, <strong>{usd(g.price)}</strong> on {g.name} and <strong>{usd(p.price)}</strong> on {p.name}. Motion graphics videos cost {usd(-motion.delta)} less on each plan. Each extra {pricing.extraLength.perSeconds} seconds adds {usd(pricing.extraLength.price)}. Every plan includes SRT/VTT captions and source files, and we confirm a fixed price within one business day.
+          A custom 60-second animated explainer video at Magic Motion Studio costs <strong>{usd(l.price)}</strong> on the {l.name} plan, <strong>{usd(g.price)}</strong> on {g.name} and <strong>{usd(p.price)}</strong> on {p.name}. Motion graphics videos cost {usd(-motion.delta)} less on each plan. Each extra {pricing.extraLength.perSeconds} seconds adds {usd(pricing.extraLength.price)}. Every plan includes SRT/VTT captions and source files, and we confirm a fixed price within one business day. In our <Link href="/explainer-video-price-index-2027/" className="font-semibold text-ink underline underline-offset-4">2027 Price Index</Link>, {priceIndex().none} of {priceIndex().total} US studios ({priceIndex().nonePct}%) showed no price on their website.
         </p>
       }
     >
@@ -344,47 +345,61 @@ function Included() {
   );
 }
 
+/** Cost per finished minute (owner 2026-12-27): every figure is a plan price from the by-length table divided by its minutes. */
 function PerMinute() {
-  const rows: [string, string, string, boolean?][] = [
-    ["Freelancer", "$1,000–$3,000", "Quality and reliability vary"],
-    ["Magic Motion Studio", perMinute, "Full studio team, fixed price, source files included", true],
-    ["Boutique studio", "$3,000–$7,000", "Script to delivery from one team"],
-    ["Established studio", "$5,000–$15,000", "Larger team and brand clients"],
-    ["Agency", "$15,000–$30,000+", "Campaigns, heavy 3D, live action"],
-  ];
+  const rows = lengthRows();
+  const perMin = (price: number, seconds: number) => usd(Math.round(price / (seconds / 60)));
+  const last = lengths[lengths.length - 1];
+  const low = Math.round(priceFor("launch", last.seconds) / (last.seconds / 60));
+  const high = priceFor("premium", pricing.baseSeconds);
+  const idx = priceIndex();
   return (
     <Section
       key="perMinute"
-      id="compare"
+      id="cost-per-minute"
       tone="panel"
       title={<>Explainer video cost <span>per minute</span></>}
       intro={
         <p>
-          Our videos cost <strong>{perMinute} per finished minute</strong>, or {upfrontPct} less paid upfront. Longer videos cost less per minute: Growth is {usd(priceFor("growth", 60))} for 1 minute and {usd(priceFor("growth", 180) / 3)} per minute at 3 minutes. For 30, 60, 90 second and 2 minute benchmarks, see our <Link href="/how-much-does-an-explainer-video-really-cost-in-2026/" className="font-semibold text-ink underline underline-offset-4">explainer video cost per minute breakdown</Link>. Pricing a style other than an explainer? Start with our guide <Link href="/animation-video-cost/" className="font-semibold text-ink underline underline-offset-4">comparing 2D, 3D, motion graphics and whiteboard animation costs</Link>.{aiLaunch ? <> Looking for AI spots or commercials? See our <Link href="/ai-video-cost/" className="font-semibold text-ink underline underline-offset-4">AI video pricing</Link>.</> : null}
+          Our explainer videos cost <strong>{usd(low)} to {usd(high)} per finished minute</strong>. Longer videos cost less per minute: a {last.seconds / 60}-minute video on {rows[0].name} works out to {usd(low)} a minute, while a 60-second Premium video is {usd(high)}. Pay upfront and you save {upfrontPct}. The table shows the price per minute for every plan and length.
         </p>
       }
     >
       <SwipeTable className="bg-white">
         <table className="w-full min-w-[560px] border-collapse">
+          <caption className="sr-only">Explainer video price per finished minute by plan and length, USD, 50/50 payment</caption>
           <thead className="bg-ink text-white">
             <tr>
-              <th scope="col" className={TH}>Who makes it</th>
-              <th scope="col" className={TH}>Typical cost per finished minute</th>
-              <th scope="col" className={TH}>What you get</th>
+              <th scope="col" className={TH}>Plan</th>
+              {lengths.map((l) => (
+                <th key={l.seconds} scope="col" className={TH}>{l.label}</th>
+              ))}
             </tr>
           </thead>
           <tbody>
-            {rows.map(([who, cost, get, us]) => (
-              <tr key={who} className={`border-t border-line ${us ? "bg-[var(--color-lemon)]/25" : ""}`}>
-                <th scope="row" className={`${TD} text-left font-semibold`}>{who}</th>
-                <td className={`${TD} font-[family-name:var(--font-display)] font-bold`}>{cost}</td>
-                <td className={TD}>{get}</td>
+            {rows.map((r) => (
+              <tr key={r.id} className={`border-t border-line ${r.id === "growth" ? "bg-[var(--color-lemon)]/25" : ""}`}>
+                <th scope="row" className={`${TD} text-left font-bold`}>{r.name}</th>
+                {r.cells.map((c, i) => (
+                  <td key={i} className={`${TD} font-[family-name:var(--font-display)] font-bold`}>{perMin(c, lengths[i].seconds)}/min</td>
+                ))}
               </tr>
             ))}
           </tbody>
         </table>
       </SwipeTable>
-      <p className="mt-4 text-[15px] text-muted">Typical market ranges, not quotes from any company.</p>
+      <p className="mt-4 text-[15px] text-muted">Each figure is the plan price for that length divided by its minutes, 50/50 payment. Paying upfront takes {upfrontPct} off.</p>
+      <div className="mt-8 grid max-w-[760px] gap-4 text-[17px] leading-relaxed text-ink-2">
+        <p>
+          <strong className="text-ink">Why do longer videos cost less per minute?</strong> Some work happens once, however long the video is: planning, the script outline, and the art style and characters. After that, each extra {pricing.extraLength.perSeconds} seconds adds {usd(pricing.extraLength.price)} for more animation and voiceover, so the price per minute goes down.
+        </p>
+        <p>
+          In our <Link href="/explainer-video-price-index-2027/" className="font-semibold text-ink underline underline-offset-4">2027 Price Index</Link> of {idx.total} US studios, the median published starting price for a 60-second video was {usd(idx.median)}, and {idx.none} of {idx.total} ({idx.nonePct}%) showed no price at all.
+        </p>
+        <p>
+          Pricing a style other than an explainer? Start with our guide <Link href="/animation-video-cost/" className="font-semibold text-ink underline underline-offset-4">comparing 2D, 3D, motion graphics and whiteboard animation costs</Link>.{aiLaunch ? <> Looking for AI spots or commercials? See our <Link href="/ai-video-cost/" className="font-semibold text-ink underline underline-offset-4">AI video pricing</Link>.</> : null}
+        </p>
+      </div>
     </Section>
   );
 }
