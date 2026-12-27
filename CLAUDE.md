@@ -362,6 +362,7 @@ The importer must also fail loudly if any page contains betting/casino terms or 
 - Each PR lists the pages it means to change. A shared component or shared JSON (e.g. the explainer page's `trust`/`compare`, reused by LiveServiceTemplate) that changes other pages fails here.
 - Release step: after staging → main, run `npm run build && npm run page-text -- --update` on main's code and commit the new snapshot (it also empties the approvals) via a small PR.
 - Since 2026-12-26 the gate hashes only `<main>`: header, menu and footer links are shared chrome and no longer change every page. Never approve `/*`; it switches the gate off (that happened between #63 and #69).
+- Since 2026-12-27 the markup hash ignores React's empty text separators (`<!-- -->`), which came and went between builds with no change (/anime-animation-studio/ flake). The text hash never saw them. Any real text or markup change still fails.
 
 ## Price index + careers (owner 2026-12-26)
 - /explainer-video-price-index-2027/: every figure comes from `price-index/data.csv` (anonymized: label, status, price, date; no studio names or URLs, repo is public). The full CSV with names stays off the repo. Postbuild `check-price-index.ts` fails on any number on the page, its title/meta or the embed that is not in the CSV or pricing.json. Never name, link or price another studio.

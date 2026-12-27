@@ -59,7 +59,10 @@ for (const f of files) {
   const m = full.match(/<main[\s>][\s\S]*<\/main>/);
   const html = strip(m ? m[0] : full);
   const text = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
-  const markup = html.replace(/\/_next\/static\/[^"'\s)]+/g, "").replace(/\s+/g, " ");
+  // React's empty text separators (<!-- -->) sit between adjacent text nodes and can appear or not from one build to the
+  // next with no code or content change (/anime-animation-studio/ compare table, 2026-12-27). They carry no text, and the
+  // text hash above is unaffected, so dropping them only removes build noise from the markup hash.
+  const markup = html.replace(/\/_next\/static\/[^"'\s)]+/g, "").replace(/<!-- -->/g, "").replace(/\s+/g, " ");
   now[path] = { text: sha(text), markup: sha(markup) };
 }
 
