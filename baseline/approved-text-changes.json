@@ -2,7 +2,7 @@
  "changes": [
   {
    "path": "/explainer-video-production-companies/",
-   "reason": "FIX 1: title/meta/H1, quick answer, Price Index line, services anchor, new FAQ + schema, outbound links removed",
+   "reason": "FIX 1: title/meta/H1, quick answer, Price Index line, services anchor, new FAQ + schema",
    "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
   },
   {
@@ -17,7 +17,7 @@
   },
   {
    "path": "/saas-explainer-video-cost/",
-   "reason": "FIX 4: title/meta, 54-word direct answer, Price Index stat in market section",
+   "reason": "FIX 4: title/meta, 54-word direct answer, Price Index stat in market section; follow-up: cost breakdown title/meta/H1 + link to /saas-explainer-video/",
    "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
   },
   {
@@ -84,6 +84,31 @@
    "path": "/anime-animation-studio/",
    "reason": "Markup only, text identical: React text separator (<!-- -->) in the compare table differs build to build; no code or content change",
    "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/saas-explainer-video/",
+   "reason": "One link under the pricing section to /saas-explainer-video-cost/; title, meta, H1 and pricing section unchanged",
+   "source": "owner 2026-12-27 (PR #73 follow-up)"
+  },
+  {
+   "path": "/explainer-video-production-new-york/",
+   "reason": "Companies comparison link in the intro",
+   "source": "owner 2026-12-27 (PR #73 follow-up)"
+  },
+  {
+   "path": "/explainer-video-production-los-angeles/",
+   "reason": "Companies comparison link in the intro",
+   "source": "owner 2026-12-27 (PR #73 follow-up)"
+  },
+  {
+   "path": "/explainer-video-production-san-francisco/",
+   "reason": "Companies comparison link in the intro",
+   "source": "owner 2026-12-27 (PR #73 follow-up)"
+  },
+  {
+   "path": "/explainer-video-production-chicago/",
+   "reason": "Companies comparison link in the intro",
+   "source": "owner 2026-12-27 (PR #73 follow-up)"
   }
  ]
 }

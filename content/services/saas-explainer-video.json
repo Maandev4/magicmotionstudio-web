@@ -403,6 +403,12 @@
     "accent": "published."
   },
   "pricingTitle": "SaaS explainer video cost",
+  "pricingAfterLink": {
+    "before": "Want every line item? See our ",
+    "label": "full SaaS explainer video cost breakdown",
+    "href": "/saas-explainer-video-cost/",
+    "after": "."
+  },
   "trustHeading": {
     "before": "Explainers for",
     "accent": "SaaS teams",

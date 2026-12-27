@@ -236,6 +236,8 @@ export type LiveServiceData = {
   workHeading?: { before: string; accent: string };
   /** Optional sentence with one internal link after the pricing short copy (owner 2026-12-27). */
   pricingShortLink?: { before: string; label: string; href: string; after: string };
+  /** Optional line with one internal link directly under the pricing section, outside it (owner 2026-12-27, /saas-explainer-video/). */
+  pricingAfterLink?: { before: string; label: string; href: string; after: string };
   reviewsHeading?: { before: string; accent: string };
   /** "h2": the pricing heading is a real H2 (the pricing page's own question). */
   pricingHeadingTag?: "h2";

@@ -222,6 +222,11 @@
       "find": "<p>The explainer video New York businesses commission when they need clarity, speed, and results.",
       "replace": "<p>Magic Motion Studio is a distributed <a href=\"/explainer-video-production/\">explainer video production company</a> with its main office in New York. The explainer video New York businesses commission when they need clarity, speed, and results.",
       "note": "PR #68 (owner 2026-12-25): prepended distributed studio sentence with /explainer-video-production/ link to the full original NY hero intro; no existing text removed"
+    },
+    {
+      "find": "across all five boroughs. Explainer video production NYC teams trust.</p>",
+      "replace": "across all five boroughs. Explainer video production NYC teams trust. Comparing studios across the US? See our <a href=\"/explainer-video-production-companies/\">comparison of US explainer video companies</a>.</p>",
+      "note": "Owner 2026-12-27 (PR #73): one link to the companies comparison page"
     }
   ],
   "skip": [
