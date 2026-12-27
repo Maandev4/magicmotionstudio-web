@@ -2098,3 +2098,12 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 
 
 
+
+## 2026-12-27: Explainer SEO fixes, keyword split (owner, PR #73)
+- **/explainer-video-production-companies/** owns "explainer video company / agency USA". Title "9 Best Explainer Video Companies in the USA (2027 Price Comparison)", meta fixed (was $3,000, now $3,500 to $5,500), H1 "Best Explainer Video Companies in the USA: 2027 Comparison by Price, Style and Turnaround". Quick answer, Price Index line, "explainer video production services" anchor, FAQ "What is the best explainer video company in the USA?" (+ FAQPage schema), table markdown fix, "within 1 business day".
+- **/explainer-video-production/** retargeted to "services": title "Animated Explainer Video Production Services | From $3,500", new meta, H1 "Animated explainer video production services.", trust H2 "Why teams choose our explainer video production" + companies link, Price Index line in pricing. Design lock re-baselined (owner approved).
+- **/startup-explainer-video/**: title "Startup Explainer Videos: Examples + Fixed Price From $3,500", new meta, work H2 "Startup explainer video examples.", Price Index line.
+- **/saas-explainer-video-cost/** is the cost breakdown: title "SaaS Explainer Video Cost Breakdown: What Each Plan Includes", new meta, H1 "SaaS explainer video cost breakdown: what each plan includes", 54-word direct answer, link to /saas-explainer-video/, Price Index stat ($2,700 median, 8 of 39 publish).
+- **/saas-explainer-video/** PROTECTED (pos 2.1 "saas explainer video cost"): only one link under pricing to /saas-explainer-video-cost/. Title, meta, H1, pricing section unchanged.
+- **NY, LA, SF, Chicago**: companies comparison link (LA/Chicago behind "Read more", owner OK). Heads and H1s unchanged.
+- **/explainer-video-price-index-2027/**: "or a price in another currency" removed.
