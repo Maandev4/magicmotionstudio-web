@@ -2107,3 +2107,11 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - **/saas-explainer-video/** PROTECTED (pos 2.1 "saas explainer video cost"): only one link under pricing to /saas-explainer-video-cost/. Title, meta, H1, pricing section unchanged.
 - **NY, LA, SF, Chicago**: companies comparison link (LA/Chicago behind "Read more", owner OK). Heads and H1s unchanged.
 - **/explainer-video-price-index-2027/**: "or a price in another currency" removed.
+
+## 2026-12-27 (2): /explainer-video-pricing/ owns "explainer video cost per minute" (owner, branch pricing-cost-per-minute)
+- **Title and meta unchanged** (title test running since 2026-12-25).
+- **Cost per minute section** rebuilt as `#cost-per-minute` (was `#compare`; the jump card follows): 53-word answer ($1,833 to $5,500 per finished minute, longer is cheaper per minute, 10% off upfront), per-minute table derived from the by-length prices (price / minutes, 50/50), "why longer costs less" paragraph, Price Index sentence. Removed: the unsourced market table (Freelancer / Boutique / Established / Agency) and the link to the cost-per-minute blog post. Kept: style comparison and AI pricing links.
+- **Answer block** ("How much does an explainer video cost?"): one Price Index sentence + link.
+- **FAQ** "How much does an explainer video cost per minute?" already existed: unsourced market ranges replaced with a link to `#cost-per-minute` (FAQPage schema follows).
+- **content/pricing.json** `costPerMinute.min` 1800 → 1833 ($5,500 / 3 min). Also changes /pricing.md and /llms.txt.
+- **/how-much-does-an-explainer-video-really-cost-in-2026/**: two links "explainer video cost per minute" → /explainer-video-pricing/#cost-per-minute (per-minute H2 and FAQ). No other change.

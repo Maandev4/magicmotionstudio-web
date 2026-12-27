@@ -1,3 +1,14 @@
 {
- "changes": []
+ "changes": [
+  {
+   "path": "/explainer-video-pricing/",
+   "reason": "Cost-per-minute section rebuilt (#cost-per-minute, per-minute table, Price Index data replaces the market table), Price Index line in the answer block, per-minute FAQ points to the table",
+   "source": "owner 2026-12-27 (pricing batch: cost per minute)"
+  },
+  {
+   "path": "/how-much-does-an-explainer-video-really-cost-in-2026/",
+   "reason": "Two links to /explainer-video-pricing/#cost-per-minute",
+   "source": "owner 2026-12-27 (pricing batch: cost per minute)"
+  }
+ ]
 }
