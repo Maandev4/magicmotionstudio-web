@@ -2114,4 +2114,4 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 - **Answer block** ("How much does an explainer video cost?"): one Price Index sentence + link.
 - **FAQ** "How much does an explainer video cost per minute?" already existed: unsourced market ranges replaced with a link to `#cost-per-minute` (FAQPage schema follows).
 - **content/pricing.json** `costPerMinute.min` 1800 → 1833 ($5,500 / 3 min). Also changes /pricing.md and /llms.txt.
-- **/how-much-does-an-explainer-video-really-cost-in-2026/**: two links "explainer video cost per minute" → /explainer-video-pricing/#cost-per-minute (per-minute H2 and FAQ). No other change.
+- **/how-much-does-an-explainer-video-really-cost-in-2026/**: two links "explainer video cost per minute" → /explainer-video-pricing/#cost-per-minute (per-minute H2 and FAQ).; "$1,800 to $5,500" → "$1,833 to $5,500" in the intro, the FAQ answer and its FAQPage text (owner 2026-12-27). Meta description and the comparison table row still say $1,800 (not in scope).
