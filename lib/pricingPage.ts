@@ -69,7 +69,7 @@ export function pricingFaq(): { q: string; a: string }[] {
     },
     {
       q: "How much does an explainer video cost per minute?",
-      a: `<p>Our explainers cost <strong>${perMinute} per finished minute</strong>, or ${upfrontPct} less paid upfront. Longer videos cost less per minute: Growth is ${usd(G.price)} for 1 minute and ${usd(priceFor("growth", 180) / 3)} per minute at 3 minutes. Typical market ranges run from $1,000 to $3,000 per minute with freelancers up to $15,000 to $30,000 or more with agencies.</p>`,
+      a: `<p>Our explainers cost <strong>${perMinute} per finished minute</strong>, or ${upfrontPct} less paid upfront. Longer videos cost less per minute: Growth is ${usd(G.price)} for 1 minute and ${usd(priceFor("growth", 180) / 3)} per minute at 3 minutes. See every plan and length in our <a href="#cost-per-minute">cost per minute table</a>.</p>`,
     },
     {
       q: "How much does a 90-second explainer video cost?",

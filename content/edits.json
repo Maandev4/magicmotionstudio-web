@@ -3497,6 +3497,16 @@
   ],
   "/how-much-does-an-explainer-video-really-cost-in-2026/": [
     {
+      "find": "Captions and source files are included.</p><table><thead><tr><th>Length</th>",
+      "replace": "Captions and source files are included. For the price per minute at every length and plan, see our <a href=\"/explainer-video-pricing/#cost-per-minute\">explainer video cost per minute</a> table.</p><table><thead><tr><th>Length</th>",
+      "note": "Owner 2026-12-27 (pricing batch): link to the pricing page cost-per-minute section"
+    },
+    {
+      "find": "for a 60-second explainer.</p><h3>Why does a 30-second",
+      "replace": "for a 60-second explainer. Our full <a href=\"/explainer-video-pricing/#cost-per-minute\">explainer video cost per minute</a> table shows every plan and length.</p><h3>Why does a 30-second",
+      "note": "Owner 2026-12-27 (pricing batch): link to the pricing page cost-per-minute section"
+    },
+    {
       "find": "review broader formats on our <a href=\"/animation-video-cost/\">animation video cost</a> page.",
       "replace": "review broader formats in our guide <a href=\"/animation-video-cost/\">comparing 2D, 3D, motion graphics and whiteboard animation costs</a>.",
       "note": "seo-ctr-dec17 (owner 2026-12-17): distinct anchor for /animation-video-cost/"
