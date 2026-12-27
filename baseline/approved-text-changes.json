@@ -1,3 +1,89 @@
 {
- "changes": []
+ "changes": [
+  {
+   "path": "/explainer-video-production-companies/",
+   "reason": "FIX 1: title/meta/H1, quick answer, Price Index line, services anchor, new FAQ + schema, outbound links removed",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/explainer-video-production/",
+   "reason": "FIX 2: retarget to services (title/meta/H1), trust H2 renamed + companies link, Price Index line in pricing",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/startup-explainer-video/",
+   "reason": "FIX 3: title/meta, work H2 renamed to examples, Price Index line in pricing",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/saas-explainer-video-cost/",
+   "reason": "FIX 4: title/meta, 54-word direct answer, Price Index stat in market section",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/explainer-video-price-index-2027/",
+   "reason": "FIX 5: currency clause removed in What we found",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/b2b-explainer-video/",
+   "reason": "Related-post card only: shows the new H1/meta of /explainer-video-production-companies/ or /saas-explainer-video-cost/",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/best-explainer-video-companies-in-australia/",
+   "reason": "Related-post card only: shows the new H1/meta of /explainer-video-production-companies/ or /saas-explainer-video-cost/",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/best-healthcare-video-production-companies/",
+   "reason": "Related-post card only: shows the new H1/meta of /explainer-video-production-companies/ or /saas-explainer-video-cost/",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/blogs/",
+   "reason": "Related-post card only: shows the new H1/meta of /explainer-video-production-companies/ or /saas-explainer-video-cost/",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/blogs/page/*",
+   "reason": "Related-post card only: shows the new H1/meta of /explainer-video-production-companies/ or /saas-explainer-video-cost/",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/category/explainer/",
+   "reason": "Related-post card only: shows the new H1/meta of /explainer-video-production-companies/ or /saas-explainer-video-cost/",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/category/explainer/page/*",
+   "reason": "Related-post card only: shows the new H1/meta of /explainer-video-production-companies/ or /saas-explainer-video-cost/",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/explainer-video-freelancer-vs-studio/",
+   "reason": "Related-post card only: shows the new H1/meta of /explainer-video-production-companies/ or /saas-explainer-video-cost/",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/explainer-video-source-files/",
+   "reason": "Related-post card only: shows the new H1/meta of /explainer-video-production-companies/ or /saas-explainer-video-cost/",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/how-long-does-an-explainer-video-take/",
+   "reason": "Related-post card only: shows the new H1/meta of /explainer-video-production-companies/ or /saas-explainer-video-cost/",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/explainer-video-pricing/",
+   "reason": "Link card only: shows the new meta description of /explainer-video-production/",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  },
+  {
+   "path": "/anime-animation-studio/",
+   "reason": "Markup only, text identical: React text separator (<!-- -->) in the compare table differs build to build; no code or content change",
+   "source": "owner 2026-12-27 (explainer SEO fixes, 4 pages + Price Index)"
+  }
+ ]
 }

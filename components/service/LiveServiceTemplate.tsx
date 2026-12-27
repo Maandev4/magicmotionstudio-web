@@ -193,6 +193,7 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
           </h2>
         }
         short={shared.pricing.short}
+        shortLink={data.pricingShortLink}
         moreHref={data.pricingMoreHref ?? shared.pricing.more.href}
         plans={data.currency ? toPanelPlans(plans, undefined, data.currency) : undefined}
         cards={data.currency ? undefined : { category: data.pricingCategory }}

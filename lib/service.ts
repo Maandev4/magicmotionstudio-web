@@ -55,10 +55,10 @@ export type ServiceData = {
   breadcrumb: string;
   hero: { eyebrow?: string; /** Hero grows past one screen when its copy needs it (explainer page, owner 2026-12-22). */ grow?: boolean; h1: Accent & { /** Words per fixed line (display:block spans); the accent then takes its own line. */ lines?: number[] }; sub: string; subHtml?: string; proof: string[]; video?: HeroVideoData; microcopy: string; wall: WallTile[] };
   inShort: string;
-  trust: { label: string; heading: Accent; summary: string; /** Main page only; heading/summary stay what the live pages share (owner 2026-12-22). */ pageHeading?: Accent; pageSummary?: string; stats: { value: string; label: string; count?: boolean }[] };
+  trust: { label: string; heading: Accent; summary: string; /** Main page only; heading/summary stay what the live pages share (owner 2026-12-22). */ pageHeading?: Accent; pageSummary?: string; /** Main page only (owner 2026-12-27). */ pageSummaryLink?: { lead: string; label: string; href: string }; stats: { value: string; label: string; count?: boolean }[] };
   featured: { work?: string; label: string; headline: string; story: string; facts: { value: string; label: string }[]; video: HeroVideoData; more: { label: string; href: string } };
   work: { industryLinks: { label: string; links: { label: string; href: string }[] }; eyebrow: string; h2: Accent; intro: string; filters: { id: string; label: string }[]; items: { work: string; chip: string; industry?: string; row: { headline: string; story: string; stats?: { value: string; label: string }[]; bullets?: string[] }; featured?: { label: string; headline: string; story: string; fact: { value: string; label: string } }; local?: { title: string; summary: string; video: HeroVideoData } }[]; more: { label: string; href: string } };
-  pricing: { eyebrow: string; h2: Accent; intro: string; short: string; points: string[]; planTitles: Record<string, string>; more: { label: string; href: string } };
+  pricing: { eyebrow: string; h2: Accent; intro: string; short: string; /** Main page only (owner 2026-12-27). */ shortLink?: { before: string; label: string; href: string; after: string }; points: string[]; planTitles: Record<string, string>; more: { label: string; href: string } };
   types: { eyebrow: string; h2: Accent; intro: string; items: Card[] };
   why: {
     eyebrow: string;
@@ -234,6 +234,8 @@ export type LiveServiceData = {
   /** City versions of the H2s the live pages share with the main explainer page (owner 2026-12-22, batch 2). */
   compareHeading?: { before: string; accent: string };
   workHeading?: { before: string; accent: string };
+  /** Optional sentence with one internal link after the pricing short copy (owner 2026-12-27). */
+  pricingShortLink?: { before: string; label: string; href: string; after: string };
   reviewsHeading?: { before: string; accent: string };
   /** "h2": the pricing heading is a real H2 (the pricing page's own question). */
   pricingHeadingTag?: "h2";
