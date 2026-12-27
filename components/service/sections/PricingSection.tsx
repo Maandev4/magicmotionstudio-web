@@ -34,6 +34,7 @@ export function PricingSection({
   eyebrow,
   heading,
   short,
+  shortLink,
   note,
   plans,
   moreHref,
@@ -51,6 +52,8 @@ export function PricingSection({
   eyebrow: string;
   heading: React.ReactNode;
   short: string;
+  /** Optional sentence with one internal link after the short copy (main explainer page only, owner 2026-12-27). */
+  shortLink?: { before: string; label: string; href: string; after: string };
   /** Small line under the plan card: the GST note on the Australian pages. */
   note?: string;
   plans?: PanelPlan[];
@@ -100,7 +103,19 @@ export function PricingSection({
             <div className="flex flex-col">
               <p className="self-start rounded-full border-2 border-line-3 bg-white px-4 py-1.5 font-[family-name:var(--font-display)] text-[15px] font-bold">{eyebrow}</p>
               {heading}
-              <p className={`mt-4 max-w-[46ch] text-[17px] leading-relaxed ${textClass}`}>{short}</p>
+              <p className={`mt-4 max-w-[46ch] text-[17px] leading-relaxed ${textClass}`}>
+              {short}
+              {shortLink && (
+                <>
+                  {" "}
+                  {shortLink.before}
+                  <a className="underline underline-offset-4 hover:text-ink" href={shortLink.href}>
+                    {shortLink.label}
+                  </a>
+                  {shortLink.after}
+                </>
+              )}
+            </p>
             </div>
             {linkList(`flex flex-col lg:gap-4`)}
           </div>
@@ -125,7 +140,19 @@ export function PricingSection({
           <div className="flex h-full flex-col">
             <p className="self-start rounded-full border-2 border-line-3 bg-white px-4 py-1.5 font-[family-name:var(--font-display)] text-[15px] font-bold">{eyebrow}</p>
             {heading}
-            <p className={`mt-4 max-w-[46ch] text-[17px] leading-relaxed ${textClass}`}>{short}</p>
+            <p className={`mt-4 max-w-[46ch] text-[17px] leading-relaxed ${textClass}`}>
+              {short}
+              {shortLink && (
+                <>
+                  {" "}
+                  {shortLink.before}
+                  <a className="underline underline-offset-4 hover:text-ink" href={shortLink.href}>
+                    {shortLink.label}
+                  </a>
+                  {shortLink.after}
+                </>
+              )}
+            </p>
             <ul className={`mt-6 flex flex-col lg:gap-4 ${glass ? "lg:mt-0 lg:flex-1 lg:pt-6" : "lg:mt-auto lg:pt-10"}`}>
               {links.map((c) => (
                 <li key={c.title} className={`${glass ? "lg:flex lg:flex-1" : ""} max-lg:border-b max-lg:border-line-3 max-lg:last:border-b-0`}>

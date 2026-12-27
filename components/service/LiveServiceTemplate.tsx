@@ -4,6 +4,7 @@ import { revisionsLine } from "@/lib/pricing";
 import { aiLaunch } from "@/lib/aiLaunch";
 import { planWording } from "@/lib/planWording";
 import Link from "next/link";
+import { Fragment } from "react";
 import type { Doc } from "@/lib/content";
 import { blockPieces, covers, parseBlock, parseHero, parseProcess, parseStepCarousel, parseTestimonials, parseVideos } from "@/lib/liveSections";
 import { VideosSection } from "@/components/service/sections/VideosSection";
@@ -181,25 +182,38 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
       <Raw key="process" html={S[data.sections.process]} label="process" />
     ),
     pricing: custom ? null : (
-      <PricingSection
-        key="pricing"
-        added
-        eyebrow={shared.pricing.eyebrow}
-        heading={
-          // Real H2 on every live page (owner 2026-12-03). !leading keeps the old <p> line height against the unlayered `main h2`
-          // rule; the pricing page (pricingHeadingTag, h2 since 2026-12-01) keeps its approved look.
-          <h2 className={`${H2} mt-5 font-[family-name:var(--font-display)] text-[clamp(32px,3.4vw,47px)] font-black leading-[1.05] tracking-[-0.04em] [&_span]:text-pink-ink ${data.pricingHeadingTag === "h2" ? "" : "!leading-[1.05]"}`}>
-            {(data.pricingHeading ?? shared.pricing.h2).before} <span>{(data.pricingHeading ?? shared.pricing.h2).accent}</span>
-          </h2>
-        }
-        short={shared.pricing.short}
-        moreHref={data.pricingMoreHref ?? shared.pricing.more.href}
-        plans={data.currency ? toPanelPlans(plans, undefined, data.currency) : undefined}
-        cards={data.currency ? undefined : { category: data.pricingCategory }}
-        note={pricesIn(data.pricingCategory, data.currency)?.note}
-        title={data.pricingTitle}
-        glass={data.pricingGlass}
-      />
+      <Fragment key="pricing">
+        <PricingSection
+          added
+          eyebrow={shared.pricing.eyebrow}
+          heading={
+            // Real H2 on every live page (owner 2026-12-03). !leading keeps the old <p> line height against the unlayered `main h2`
+            // rule; the pricing page (pricingHeadingTag, h2 since 2026-12-01) keeps its approved look.
+            <h2 className={`${H2} mt-5 font-[family-name:var(--font-display)] text-[clamp(32px,3.4vw,47px)] font-black leading-[1.05] tracking-[-0.04em] [&_span]:text-pink-ink ${data.pricingHeadingTag === "h2" ? "" : "!leading-[1.05]"}`}>
+              {(data.pricingHeading ?? shared.pricing.h2).before} <span>{(data.pricingHeading ?? shared.pricing.h2).accent}</span>
+            </h2>
+          }
+          short={shared.pricing.short}
+          shortLink={data.pricingShortLink}
+          moreHref={data.pricingMoreHref ?? shared.pricing.more.href}
+          plans={data.currency ? toPanelPlans(plans, undefined, data.currency) : undefined}
+          cards={data.currency ? undefined : { category: data.pricingCategory }}
+          note={pricesIn(data.pricingCategory, data.currency)?.note}
+          title={data.pricingTitle}
+          glass={data.pricingGlass}
+        />
+        {data.pricingAfterLink && (
+          <div data-block="added" className="bg-white">
+            <p className={`${WRAP} pb-10 text-[17px] leading-relaxed text-ink-2 lg:pb-14`}>
+              {data.pricingAfterLink.before}
+              <Link className="underline underline-offset-4 hover:text-ink" href={data.pricingAfterLink.href}>
+                {data.pricingAfterLink.label}
+              </Link>
+              {data.pricingAfterLink.after}
+            </p>
+          </div>
+        )}
+      </Fragment>
     ),
     faq:
       faq.head && faqItems.length ? (

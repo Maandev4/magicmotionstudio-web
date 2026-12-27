@@ -48,6 +48,7 @@ export function ProofBand({
   heading = { before: "Every frame made to earn", accent: "attention." },
   headingAs = "p",
   summary,
+  summaryLink,
   stats = STATS,
   compact = false,
 }: {
@@ -56,6 +57,8 @@ export function ProofBand({
   heading?: { before: string; accent: string; after?: string };
   headingAs?: "p" | "h2";
   summary?: string;
+  /** Optional sentence with one internal link after the summary (main explainer page only, owner 2026-12-27). */
+  summaryLink?: { lead: string; label: string; href: string };
   stats?: ProofStat[];
   /** Service template: smaller statement on phones (owner mobile rule 2026-11-18). Homepage keeps the full size. */
   compact?: boolean;
@@ -88,7 +91,21 @@ export function ProofBand({
         <Heading className={`mt-6 max-w-[1000px] font-[family-name:var(--font-display)] ${compact ? "max-sm:!text-[36px] max-sm:!leading-[1.05]" : ""} !text-[clamp(48px,6.4vw,92px)] !font-black !leading-[1.02] !tracking-[-0.035em] text-ink`}>
           {heading.before} <span className="font-serif !font-normal text-ink">{heading.accent}</span>{heading.after}
         </Heading>
-        {summary && <p className="mt-6 max-w-[64ch] text-[18px] leading-relaxed text-ink-2 lg:text-[20px]">{summary}</p>}
+        {summary && (
+          <p className="mt-6 max-w-[64ch] text-[18px] leading-relaxed text-ink-2 lg:text-[20px]">
+            {summary}
+            {summaryLink && (
+              <>
+                {" "}
+                {summaryLink.lead}{" "}
+                <a className="underline underline-offset-4 hover:text-ink" href={summaryLink.href}>
+                  {summaryLink.label}
+                </a>
+                .
+              </>
+            )}
+          </p>
+        )}
         {/* Stats: one row of 4 split by 2px ink rules (2×2 on phones), no boxes. */}
         <dl className="mt-12 grid grid-cols-2 lg:mt-14 lg:grid-cols-4">
           {stats.map((s, i) => (

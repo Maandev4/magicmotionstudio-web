@@ -2332,9 +2332,9 @@
   {
    "check": "title",
    "path": "/explainer-video-production/",
-   "reason": "Target 'explainer video production company' / 'animated explainer video production company' (Semrush US 22 Dec 2026); core keyword kept first.",
-   "source": "owner brief 2026-12-22 (explainer video production company, batch 1)",
-   "match": "Explainer Video Production Company \\| Animated, 1,000\\+ Delivered"
+   "reason": "Retarget to 'explainer video production services'; the companies page owns 'explainer video company'. Was 'Explainer Video Production Company | Animated, 1,000+ Delivered' (batch 1, 2026-12-22).",
+   "source": "owner 2026-12-27 (explainer SEO fixes, FIX 2)",
+   "match": "Animated Explainer Video Production Services \\| From \\$3,500"
   },
   {
    "check": "h1",

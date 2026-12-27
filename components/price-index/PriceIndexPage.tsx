@@ -105,7 +105,7 @@ export function PriceIndexPage({ doc }: { doc: Doc }) {
             Out of {d.total} US studios, {d.none} show no price at all. That is {d.nonePct}%. You have to fill in a form or book a call to find out what a video costs.
           </p>
           <p className={P}>
-            Only {d.published} studios ({d.publishedPct}%) publish a real price for a set length. Another {d.partial} ({d.partialPct}%) show something, like price tiers that are not tied to a video length, or a price in another currency.
+            Only {d.published} studios ({d.publishedPct}%) publish a real price for a set length. Another {d.partial} ({d.partialPct}%) show something, like price tiers that are not tied to a video length.
           </p>
           <p className={P}>
             Among the {d.published} that publish, the median starting price for a 60-second video is {money(d.median)}. The lowest is {money(d.min)} and the highest is {money(d.max)}.

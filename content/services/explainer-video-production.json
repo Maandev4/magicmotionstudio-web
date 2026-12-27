@@ -7,7 +7,7 @@
   "hero": {
     "h1": {
       "before": "Animated explainer video production",
-      "accent": "company.",
+      "accent": "services.",
       "lines": [
         2,
         2
@@ -307,7 +307,13 @@
       "label": "See the full cost breakdown",
       "href": "/explainer-video-pricing/"
     },
-    "short": "Fixed-price plans, published in full. You decide before you speak to anyone."
+    "short": "Fixed-price plans, published in full. You decide before you speak to anyone.",
+    "shortLink": {
+      "before": "In our ",
+      "label": "2027 Price Index",
+      "href": "/explainer-video-price-index-2027/",
+      "after": ", 27 of 39 US studios (69%) showed no price on their website."
+    }
   },
   "types": {
     "eyebrow": "Animation Styles",
@@ -668,10 +674,15 @@
       }
     ],
     "pageHeading": {
-      "before": "How to choose an explainer video production",
-      "accent": "company"
+      "before": "Why teams choose our explainer video",
+      "accent": "production"
     },
-    "pageSummary": "Look for four things: published prices, a fixed timeline, your approval at each stage, and owning the source files. We give you all four. Custom animated explainer videos from {{standard}} with your script, or {{pro}} with ours, delivered in about 3–4 weeks with voiceover, animation and sound included."
+    "pageSummary": "Teams pick us for four things: published prices, a fixed timeline, your approval at each stage, and you own the source files. Custom animated explainer videos from {{standard}} with your script, or {{pro}} with ours, delivered in about 3–4 weeks with voiceover, animation and sound included.",
+    "pageSummaryLink": {
+      "lead": "Comparing studios? See our",
+      "label": "comparison of US explainer video companies",
+      "href": "/explainer-video-production-companies/"
+    }
   },
   "labels": {
     "eyebrow": "Explainer Video Studio"
