@@ -7,8 +7,8 @@
   },
   {
    "path": "/2d-animation-cost/",
-   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
-   "source": "owner 2026-12-28"
+   "reason": "$1,800 -> $1,833 per minute in meta, OG/Twitter, schema description and body (intro, answer, tables, Our studio row); plus cost-per-minute post card",
+   "source": "owner 2026-12-29"
   },
   {
    "path": "/about-us/",
@@ -209,6 +209,16 @@
    "path": "/saas-explainer-video-cost/",
    "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
    "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/healthcare-animation-cost/",
+   "reason": "Our per-minute range $1,800 -> $1,833 to $5,500 in one body sentence",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/educational-video-production-companies/",
+   "reason": "Our per-minute range $1,800 -> $1,833 to $5,500 in one body sentence",
+   "source": "owner 2026-12-29"
   }
  ]
 }

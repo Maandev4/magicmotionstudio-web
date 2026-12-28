@@ -2118,3 +2118,8 @@ Pages: /animation-studio-{new-york, los-angeles, san-francisco, chicago, atlanta
 
 ## 2026-12-28: cost-per-minute post, $1,833 everywhere (owner)
 - **/how-much-does-an-explainer-video-really-cost-in-2026/**: "$1,800 to $5,500" → "$1,833 to $5,500" in the title ("Explainer Video Cost Per Minute (2027): $1,833 to $5,500"), meta description, OG/Twitter copies, schema WebPage/BlogPosting name and description, and the "Magic Motion Studio (Our studio)" table row. No other edits. URL unchanged.
+
+## 2026-12-29: /2d-animation-cost/ per-minute figure $1,833 (owner, PR #79)
+- **/2d-animation-cost/**: "$1,800 to $5,500" → "$1,833 to $5,500" (per finished minute) in the meta description, OG/Twitter copies, schema description, and the body: intro, "How much does 2D animation cost per minute?" answer and table row, style table, and the "Magic Motion Studio (Our studio)" comparison row. Only the figure changed. URL unchanged.
+- **/healthcare-animation-cost/** and **/educational-video-production-companies/**: the same figure in one body sentence each (our plans' per-minute range). Only the figure changed.
+- Left as is (not our per-minute price): /2d-animation-services-in-austin/ market ranges ($1,800 – $5,000), /anime-animation-studio-pricing-breakdown/ "$400 to $1,800 per character".
