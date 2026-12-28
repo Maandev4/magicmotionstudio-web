@@ -1,14 +1,349 @@
 {
  "changes": [
   {
-   "path": "/explainer-video-pricing/",
-   "reason": "Cost-per-minute section rebuilt (#cost-per-minute, per-minute table, Price Index data replaces the market table), Price Index line in the answer block, per-minute FAQ points to the table",
-   "source": "owner 2026-12-27 (pricing batch: cost per minute)"
+   "path": "/how-much-does-an-explainer-video-really-cost-in-2026/",
+   "reason": "$1,800 -> $1,833 in title, meta, schema name/description and the Our studio table row",
+   "source": "owner 2026-12-28"
   },
   {
-   "path": "/how-much-does-an-explainer-video-really-cost-in-2026/",
-   "reason": "Two links to /explainer-video-pricing/#cost-per-minute",
-   "source": "owner 2026-12-27 (pricing batch: cost per minute)"
+   "path": "/2d-animation-cost/",
+   "reason": "$1,800 -> $1,833 per minute in meta, OG/Twitter, schema description and body (intro, answer, tables, Our studio row); plus cost-per-minute post card",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/about-us/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/animation-studio-atlanta/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/animation-studio-austin/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/animation-studio-boston/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/animation-studio-chicago/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/animation-studio-dallas/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/animation-studio-houston/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/animation-studio-los-angeles/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/animation-studio-new-york/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/animation-studio-philadelphia/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/animation-studio-portland/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/animation-studio-san-francisco/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/animation-studio-seattle/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/animation-studio-washington-dc/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/animation-video-cost/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/b2b-explainer-video/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/blogs/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/category/explainer/page/6/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/corporate-explainer-video/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/explainer-video-cost-australia/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/explainer-video-production-adelaide/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/explainer-video-production-austin/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/explainer-video-production-brisbane/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/explainer-video-production-canberra/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/explainer-video-production-chicago/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/explainer-video-production-los-angeles/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/explainer-video-production-melbourne/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/explainer-video-production-miami/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/explainer-video-production-new-york/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/explainer-video-production-perth/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/explainer-video-production-san-francisco/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/explainer-video-production-sydney/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/explainer-video-production/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/fintech-explainer-video/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/how-to-measure-explainer-video-roi/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/how-to-use-an-explainer-video-on-a-landing-page/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/how-to-use-explainer-videos-in-a-sales-funnel/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/product-demo-video-production/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/saas-explainer-video-cost/",
+   "reason": "Card only: shows the cost-per-minute post title/meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-28"
+  },
+  {
+   "path": "/healthcare-animation-cost/",
+   "reason": "Our per-minute range $1,800 -> $1,833 to $5,500 in one body sentence",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/educational-video-production-companies/",
+   "reason": "Our per-minute range $1,800 -> $1,833 to $5,500 in one body sentence",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-for-marketing/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-services-in-adelaide/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-services-in-austin/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-services-in-brisbane/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-services-in-canberra/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-services-in-chicago/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-services-in-los-angeles/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-services-in-melbourne/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-services-in-miami/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-services-in-new-york/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-services-in-perth/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-services-in-san-francisco/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-services-in-sydney/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-studio/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-styles/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-vs-3d-animation/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/2d-animation-vs-motion-graphics/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/blogs/page/7/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/category/explainer/page/3/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/how-long-does-2d-animation-take/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/how-much-do-motion-graphics-cost/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/how-much-does-an-anime-opening-cost/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/residential-vs-commercial-real-estate-video/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/what-is-2d-animation/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
+  },
+  {
+   "path": "/what-is-frame-by-frame-animation/",
+   "reason": "Card only: shows the 2D animation cost post meta, $1,800 -> $1,833 (no other difference)",
+   "source": "owner 2026-12-29"
   }
  ]
 }
