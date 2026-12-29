@@ -344,6 +344,12 @@
       "find": "motion manga PVs ($800-$3,500), anime trailers ($2,500-$15,000), and VTuber animation.",
       "replace": "motion manga PVs, anime trailers and VTuber animation.",
       "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "A Studio&#8217;s Direct Answer (2026)",
+      "replace": "A Studio&#8217;s Direct Answer (2027)",
+      "in": "schema",
+      "note": "Owner 2026-12-30 (PR A2 item 2): schema description repeats the page title/H1 with 2026; the page says 2027. Structured data only"
     }
   ],
   "/vtuber-animation-cost/": [
@@ -564,6 +570,21 @@
       "find": "Most other studios quote 6 to 10 weeks for the same scope of work.</p>",
       "replace": "Most other studios quote 6 to 10 weeks for the same scope of work. Based in the city? See our <a href=\"/explainer-video-production-new-york/\">explainer video production in New York</a>.</p>",
       "note": "internal-links-dec17 (owner 2026-12-17): NY link"
+    },
+    {
+      "find": " Premium agencies charge $15,000 to $50,000 or more.",
+      "replace": "",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced agency price range removed (FAQ answer and its FAQ schema)"
+    },
+    {
+      "find": "Mid-market studios like Yum Yum and Vidico typically charge $7,500 to $15,000 per video. We offer the same broadcast quality at a significantly lower price point.",
+      "replace": "In our <a href=\"/explainer-video-price-index-2027/\">2027 Price Index</a>, published starting prices for a 60-second video at US studios ran from $497 to $15,000 (median $2,700).",
+      "note": "Owner 2026-12-30 (PR A2 review, item 1): named-studio price range and comparison → Price Index line (cost FAQ; FAQ schema is built from it)"
+    },
+    {
+      "find": " Most other studios quote 6 to 10 weeks for the same scope of work.",
+      "replace": "",
+      "note": "Owner 2026-12-30 (PR A2 review, item 2): unsourced studio delivery time removed; the New York link after it stays"
     }
   ],
   "/explainer-video-pricing/": [
@@ -832,6 +853,12 @@
       "find": "Best Explainer Video Examples 2026 (And Why They Work",
       "replace": "Best Explainer Video Examples 2027 (And Why They Work",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "The best explainer video examples of 2026, broken down",
+      "replace": "The best explainer video examples of 2027, broken down",
+      "in": "schema",
+      "note": "Owner 2026-12-30 (PR A2 item 2): schema description repeats the page title/H1 with 2026; the page says 2027. Structured data only (old copy of the meta description, which says 2027)"
     }
   ],
   "/2d-animation-vs-motion-graphics/": [
@@ -914,6 +941,12 @@
       "find": "How Long Should an Explainer Video Be? [2026 Guide]",
       "replace": "How Long Should an Explainer Video Be? [2027 Guide]",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "How Long Should an Explainer Video Be? (2026 Data and Platform Guide)",
+      "replace": "How Long Should an Explainer Video Be? (2027 Data and Platform Guide)",
+      "in": "schema",
+      "note": "Owner 2026-12-30 (PR A2 item 2): schema description repeats the page title/H1 with 2026; the page says 2027. Structured data only"
     }
   ],
   "/how-to-write-an-explainer-video-script/": [
@@ -1933,6 +1966,12 @@
       "find": "How to Choose an Explainer Video Company in Chicago (2026 Guide)",
       "replace": "How to Choose an Explainer Video Company in Chicago (2027 Guide)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "in Chicago: The Complete 2026 Buyer&#8217;s Guide",
+      "replace": "in Chicago: The Complete 2027 Buyer&#8217;s Guide",
+      "in": "schema",
+      "note": "Owner 2026-12-30 (PR A2 item 2): schema description repeats the page title/H1 with 2026; the page says 2027. Structured data only"
     }
   ],
   "/what-is-2d-animation/": [
@@ -2194,6 +2233,12 @@
       "find": "How to Choose an Explainer Video Company in Los Angeles (2026 Guide)",
       "replace": "How to Choose an Explainer Video Company in Los Angeles (2027 Guide)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "in Los Angeles: The Complete Buyer&#8217;s Guide (2026)",
+      "replace": "in Los Angeles: The Complete Buyer&#8217;s Guide (2027)",
+      "in": "schema",
+      "note": "Owner 2026-12-30 (PR A2 item 2): schema description repeats the page title/H1 with 2026; the page says 2027. Structured data only"
     }
   ],
   "/vtuber-animation-studio-usa/": [
@@ -2338,6 +2383,12 @@
       "find": "How to Choose an Explainer Video Company in New York (2026 Guide)",
       "replace": "How to Choose an Explainer Video Company in New York (2027 Guide)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "in New York: The Complete Buyer&#8217;s Guide (2026)",
+      "replace": "in New York: The Complete Buyer&#8217;s Guide (2027)",
+      "in": "schema",
+      "note": "Owner 2026-12-30 (PR A2 item 2): schema description repeats the page title/H1 with 2026; the page says 2027. Structured data only"
     }
   ],
   "/explainer-video-company-in-san-francisco/": [
@@ -2446,6 +2497,12 @@
       "find": "How to Choose an Explainer Video Company in San Francisco (2026 Guide)",
       "replace": "How to Choose an Explainer Video Company in San Francisco (2027 Guide)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "in San Francisco? This 2026 guide covers",
+      "replace": "in San Francisco? This 2027 guide covers",
+      "in": "schema",
+      "note": "Owner 2026-12-30 (PR A2 item 2): schema copies of the meta description still said \"This 2026 guide\"; the meta says 2027. Structured data only"
     }
   ],
   "/2d-animation-services-in-new-york/": [
@@ -3795,6 +3852,12 @@
       "find": "Best Anime Animation Studios USA: The 2026 Definitive Guide",
       "replace": "Best Anime Animation Studios USA: The 2027 Definitive Guide",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "AnimationStudios USA: The 2026 Guide",
+      "replace": "AnimationStudios USA: The 2027 Guide",
+      "in": "schema",
+      "note": "Owner 2026-12-30 (PR A2 item 2): schema description repeats the page title/H1 with 2026; the page says 2027. Structured data only"
     }
   ],
   "/explainer-videos-for-healthcare/": [
@@ -3895,6 +3958,19 @@
       "find": "every frame animated in house.</p>",
       "replace": "every frame animated in house. For sales-focused campaigns, see our <a href=\"/b2b-explainer-video/\">B2B explainer video</a> page.</p>",
       "note": "PR C (owner 2026-12-22): one internal link to new /b2b-explainer-video/ page"
+    }
+  ],
+  "/explainer-video-freelancer-vs-studio/": [
+    {
+      "find": "compare 2027 costs ($1,000–$50,000+), speed",
+      "replace": "compare 2027 costs, speed",
+      "note": "Owner 2026-12-29 (snapshot PR): unsourced range removed from schema descriptions; meta/OG/Twitter unchanged (needs owner OK)"
+    },
+    {
+      "find": "compare 2027 costs ($1,000–$50,000+), speed",
+      "replace": "compare 2027 costs, speed",
+      "in": "head",
+      "note": "Owner 2026-12-30 (PR A2 item 1): unsourced range removed from the meta description, OG and Twitter (owner-approved text)"
     }
   ]
 }

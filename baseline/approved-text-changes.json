@@ -1,369 +1,49 @@
 {
  "changes": [
   {
-   "path": "/2d-animation-cost/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
+   "path": "/",
+   "reason": "Item 4: \"Premium agencies charge $15,000 to $50,000 or more.\" removed from the cost FAQ answer (and its FAQ schema).",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
   },
   {
-   "path": "/2d-animation-for-marketing/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
+   "path": "/explainer-video-production-new-york/",
+   "reason": "Item 4: NYC agency \"$10,000 to $50,000\" claims → Price Index line (compare intro) or removed (FAQ), with the agency delivery time beside them; compare table agency delivery, agency price and freelancer price cells → Varies.",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
   },
   {
-   "path": "/2d-animation-services-in-adelaide/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/2d-animation-services-in-austin/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/2d-animation-services-in-brisbane/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/2d-animation-services-in-canberra/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/2d-animation-services-in-chicago/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/2d-animation-services-in-los-angeles/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/2d-animation-services-in-melbourne/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/2d-animation-services-in-miami/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/2d-animation-services-in-new-york/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/2d-animation-services-in-perth/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/2d-animation-services-in-san-francisco/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/2d-animation-services-in-sydney/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/2d-animation-studio/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/2d-animation-styles/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/2d-animation-vs-3d-animation/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/2d-animation-vs-motion-graphics/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/3d-animation/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/animation-video-cost/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/anime-animation-studio-pricing-breakdown/",
-   "reason": "Claims cleanup batch 1 (owner review 2026-12-29): anime price ranges removed; only our custom-quote starting prices kept (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/anime-style-video-for-brands/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/anime-vs-2d-animation/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/anime-vs-cartoon-animation/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/atrial-fibrillation-patient-education-video/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/best-anime-animation-studios-usa/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/best-training-video-production-companies/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
+   "path": "/explainer-video-production-san-francisco/",
+   "reason": "Item 4: \"$15,000/$10,000 to $50,000\" claims → Price Index line (compare intro, cost FAQ); every price, timeline or pricing claim about Sandwich Video, Thinkmojo or Lemonlight removed; compare column \"Sandwich Video / Thinkmojo\" → \"Typical SF Studio\" with its price/timeline/pricing cells → Varies; freelancer price cell → Varies.",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
   },
   {
    "path": "/blogs/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
+   "reason": "Post card only: shows the new /explainer-video-freelancer-vs-studio/ meta description (item 1). Verified: with the old text put back, text and markup hashes equal the release snapshot.",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
   },
   {
    "path": "/blogs/page/11/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/blogs/page/2/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/blogs/page/3/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/blogs/page/5/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/blogs/page/7/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/category/anime/page/2/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
+   "reason": "Post card only: shows the new /explainer-video-freelancer-vs-studio/ meta description (item 1). Verified: with the old text put back, text and markup hashes equal the release snapshot.",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
   },
   {
    "path": "/category/explainer/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
+   "reason": "Post card only: shows the new /explainer-video-freelancer-vs-studio/ meta description (item 1). Verified: with the old text put back, text and markup hashes equal the release snapshot.",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
   },
   {
-   "path": "/category/explainer/page/3/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/category/explainer/page/4/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/category/explainer/page/5/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/category/explainer/page/6/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/educational-video-production-companies/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/explainer-video-company-in-austin/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/explainer-video-company-in-miami/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/explainer-video-company-in-san-francisco/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/explainer-video-cost-australia/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/explainer-video-freelancer-vs-studio/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/healthcare-animation-cost/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
+   "path": "/explainer-video-source-files/",
+   "reason": "Post card only: shows the new /explainer-video-freelancer-vs-studio/ meta description (item 1). Verified: with the old text put back, text and markup hashes equal the release snapshot.",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
   },
   {
    "path": "/hiring-a-healthcare-animation-studio/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
+   "reason": "Post card only: shows the new /explainer-video-freelancer-vs-studio/ meta description (item 1). Verified: with the old text put back, text and markup hashes equal the release snapshot.",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
   },
   {
-   "path": "/how-long-does-2d-animation-take/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/how-long-does-anime-animation-take/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/how-much-do-motion-graphics-cost/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/how-much-does-an-anime-opening-cost/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/how-much-does-an-explainer-video-really-cost-in-2026/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/how-much-does-anime-animation-cost/",
-   "reason": "Claims cleanup batch 1 (owner review 2026-12-29): anime price ranges removed; only our custom-quote starting prices kept (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/how-to-brief-an-anime-studio/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/how-to-commission-anime-animation/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/how-to-get-a-vtuber-model-made/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/how-to-get-your-manga-animated/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/how-to-make-an-anime-pilot/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/how-to-measure-explainer-video-roi/",
-   "reason": "Card only: cost-per-minute post card shows its new meta description (Price Index median) after claims cleanup batch 1",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/how-to-use-an-explainer-video-on-a-landing-page/",
-   "reason": "Card only: cost-per-minute post card shows its new meta description (Price Index median) after claims cleanup batch 1",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/how-to-use-explainer-videos-in-a-sales-funnel/",
-   "reason": "Card only: cost-per-minute post card shows its new meta description (Price Index median) after claims cleanup batch 1",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/medical-device-explainer-videos/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/motion-manga-pv-vs-full-anime-trailer-cost/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/residential-vs-commercial-real-estate-video/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/saas-explainer-video-cost/",
-   "reason": "Card only: cost-per-minute post card shows its new meta description (Price Index median) after claims cleanup batch 1",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/toon-boom-harmony-vs-clip-studio-paint/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/vtuber-animation-cost/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/vtuber-animation-studio-usa/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/what-is-2d-animation/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/what-is-an-explainer-video/",
-   "reason": "Claims cleanup batch 1: unsourced market price ranges replaced with the 2027 Price Index figure or removed (content/changes.md 2026-12-29 (2))",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/what-is-anime-animation/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/what-is-frame-by-frame-animation/",
-   "reason": "Card only: \"min read\" on post cards changed because edited posts got shorter (verified: every other line identical)",
-   "source": "owner 2026-12-29"
-  },
-  {
-   "path": "/what-software-do-anime-studios-use/",
-   "reason": "Card only: lower min-read on anime cost guide cards after claims cleanup batch 1 (checked line by line)",
-   "source": "owner 2026-12-29"
+   "path": "/how-long-does-an-explainer-video-take/",
+   "reason": "Post card only: shows the new /explainer-video-freelancer-vs-studio/ meta description (item 1). Verified: with the old text put back, text and markup hashes equal the release snapshot.",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
   }
  ]
 }
