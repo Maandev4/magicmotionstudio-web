@@ -183,9 +183,9 @@
     },
     {
       "find": "How Much Does Anime Animation Cost? motion manga PVs ($800–$3,500), anime trailers ($2,500–$12,000). Real data from a New York anime studio.",
-      "replace": "Estimated anime prices: motion manga PVs $800 to $3,500, trailers $2,500 to $12,000. Compare studio vs freelancer costs in our per-project table.",
+      "replace": "Anime animation cost at our studio is a custom quote: from {{price.anime.rigged}} per 60 seconds for rigged or puppet anime, from {{price.anime.frameByFrame}} frame by frame.",
       "in": "head",
-      "note": "PR A (owner 2026-12-22): CTR description rewrite (145ch), removed Not our explainer pricing"
+      "note": "PR A (owner 2026-12-22): CTR description rewrite (145ch), removed Not our explainer pricing; owner 2026-12-29 (#82 decisions): ranges replaced with our two starting prices"
     },
     {
       "find": "How Much Does Anime Animation Cost? (2026 Pricing Guide)",
@@ -201,9 +201,9 @@
     },
     {
       "find": " How Much Does Anime Animation Cost? A Studio's Direct Answer (2026) Quick Answer Anime animation cost ranges from $800 to $3,500 for a professional motion manga PV (60-90 seconds) and $2,500 to $12,000 for a 30-second frame-by-frame anime promotional trailer, depending on the production tool and",
-      "replace": " How Much Does Anime Animation Cost? A Studio's Direct Answer (2027) Quick Answer Anime animation cost ranges from $800 to $3,500 for a professional motion manga PV (60-90 seconds) and $2,500 to $12,000 for a 30-second frame-by-frame anime promotional trailer, depending on the production tool and",
+      "replace": "Anime animation cost at our studio is a custom quote: from {{price.anime.rigged}} per 60 seconds for rigged or puppet anime, from {{price.anime.frameByFrame}} frame by frame.",
       "in": "head",
-      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+      "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged; owner 2026-12-29 (#82 decisions): OG/Twitter ranges replaced with our two starting prices"
     },
     {
       "find": "How Much Does Anime Animation Cost in 2026? A Studio's Direct Answer",
@@ -1405,9 +1405,9 @@
     },
     {
       "find": "Transparent anime animation studio pricing by stage: pre-production, key animation, compositing, and sound. Real cost ranges from Magic Motion Studio.",
-      "replace": "Anime animation studio pricing by stage: pre-production, key animation, compositing and sound. Typical market ranges, with a custom quote for your project.",
+      "replace": "Anime animation studio pricing by stage, from pre-production to sound. Custom quote, from {{price.anime.rigged}} per 60 seconds rigged or {{price.anime.frameByFrame}} frame by frame.",
       "in": "head",
-      "note": "Owner 2026-12-16 (seo-dec16, round 2)"
+      "note": "Owner 2026-12-16 (seo-dec16, round 2); owner 2026-12-29 (#82 decisions): 'Typical market ranges' replaced with our two starting prices"
     },
     {
       "find": "<div>Published rates</div><h2>Anime animation studio pricing, published in full</h2><p>Three pipelines, three ranges, all published. Treat",
@@ -1504,6 +1504,11 @@
       "find": "Typical market ranges for anime animation: Moho, Clip Studio Paint and Toon Boom Harmony per finished minute,",
       "replace": "Anime animation studio pricing as a custom quote, with our starting prices for Moho, Clip Studio Paint and Toon Boom Harmony work,",
       "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; schema description no longer says market ranges"
+    },
+    {
+      "find": "<div>Most chosen</div><div>Clip Studio Paint</div>",
+      "replace": "<div>Clip Studio Paint</div>",
+      "note": "Owner 2026-12-29 (#82 decisions): unsourced 'Most chosen' badge removed"
     }
   ],
   "/motion-manga-pv-vs-full-anime-trailer-cost/": [
