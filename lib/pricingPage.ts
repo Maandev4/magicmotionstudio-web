@@ -1,3 +1,4 @@
+import { money, PRICE_INDEX_PATH, priceIndex } from "@/lib/priceIndex";
 import { extraLine, lengths, multiPct, perMinute, priceFor, pricing, tier, tiers, upfront, upfrontPct, usd } from "@/lib/pricing";
 
 /**
@@ -9,6 +10,9 @@ export const PRICING_PATH = "/explainer-video-pricing/";
 const L = tier("launch");
 const G = tier("growth");
 const P = tier("premium");
+/** Owner 2026-12-29 (claims cleanup): market figures come only from our 2027 Price Index (price-index/data.csv). */
+const PI = priceIndex();
+const piRange = `published 60-second starting prices at US studios ran from ${money(PI.min)} to ${money(PI.max)} (median ${money(PI.median)})`;
 const at = (id: "launch" | "growth" | "premium", s: number) => usd(priceFor(id, s));
 
 /**
@@ -22,11 +26,11 @@ export const heroAnswerHtml = () =>
   `<span class="block">A custom 60-second animated explainer from Magic Motion Studio costs </span>` +
   `<span class="mt-3.5 flex flex-wrap justify-center gap-2.5">${chip(L.price, "with your script")}<span class="sr-only">, </span>${chip(G.price, "if we write it")}<span class="sr-only">, or </span>${chip(P.price, `delivered in ${P.delivery.toLowerCase()}`)}<span class="sr-only">. </span></span>` +
   `<span class="mx-auto mt-4 block max-w-[700px] text-[16px] text-white/80 lg:text-[17px]">Every plan includes voiceover, SRT/VTT caption files, a 4K master and editable source files. </span>` +
-  `<span class="mx-auto mt-2 block max-w-[700px] text-[15px] text-white/75">Extra length is ${usd(pricing.extraLength.price)} per ${pricing.extraLength.perSeconds} seconds, and paying upfront saves ${upfrontPct}. Across the industry, explainers range from about $1,000 with freelancers to $50,000+ at large agencies.</span>`;
+  `<span class="mx-auto mt-2 block max-w-[700px] text-[15px] text-white/75">Extra length is ${usd(pricing.extraLength.price)} per ${pricing.extraLength.perSeconds} seconds, and paying upfront saves ${upfrontPct}. In our 2027 Price Index, ${piRange}.</span>`;
 
 /** Direct answer under the H1 of /animation-video-cost/ (owner 2026-12-16): two sentences and a link, prices from pricing.json. */
 export const costAnswerHtml = () =>
-  `<span class="block rounded-[18px] bg-white/[0.12] px-5 py-4 ring-1 ring-white/25 backdrop-blur-sm">A custom 60-second animated video from Magic Motion Studio costs <strong>${usd(L.price)}</strong> with your script, <strong>${usd(G.price)}</strong> if we write it, or <strong>${usd(P.price)}</strong> delivered in ${P.delivery.toLowerCase()}. Motion graphics without characters start at <strong>${usd(priceFor("launch", 60, "motion"))}</strong>, and across the industry the same length runs from about $1,000 with freelancers to $50,000+ at large agencies. <a href="/explainer-video-pricing/">See our fixed explainer video pricing</a> or <a href="/explainer-video-price-index-2027/">what other US studios charge in 2027</a>.</span>`;
+  `<span class="block rounded-[18px] bg-white/[0.12] px-5 py-4 ring-1 ring-white/25 backdrop-blur-sm">A custom 60-second animated video from Magic Motion Studio costs <strong>${usd(L.price)}</strong> with your script, <strong>${usd(G.price)}</strong> if we write it, or <strong>${usd(P.price)}</strong> delivered in ${P.delivery.toLowerCase()}. Motion graphics without characters start at <strong>${usd(priceFor("launch", 60, "motion"))}</strong>. In our 2027 Price Index, ${piRange}. <a href="/explainer-video-pricing/">See our fixed explainer video pricing</a> or <a href="/explainer-video-price-index-2027/">what other US studios charge in 2027</a>.</span>`;
 
 export const bestFitLine = () => `Best fit: healthcare, SaaS and education teams with a budget from ${usd(L.price)}.`;
 
@@ -37,7 +41,7 @@ export function pricingFaq(): { q: string; a: string }[] {
   return [
     {
       q: "How much does an animated explainer video cost in 2027?",
-      a: `<p>A 60-second animated explainer from Magic Motion Studio costs <strong>${usd(L.price)}</strong> with your script, <strong>${usd(G.price)}</strong> with ours, or <strong>${usd(P.price)}</strong> in about 2 weeks. Longer videos add ${usd(pricing.extraLength.price)} per ${pricing.extraLength.perSeconds} seconds, and paying upfront saves ${upfrontPct}. The market range runs from about $1,000 with a freelancer to $50,000 or more with a large agency; most brands working with a reliable boutique studio spend between $2,000 and $10,000.</p>`,
+      a: `<p>A 60-second animated explainer from Magic Motion Studio costs <strong>${usd(L.price)}</strong> with your script, <strong>${usd(G.price)}</strong> with ours, or <strong>${usd(P.price)}</strong> in about 2 weeks. Longer videos add ${usd(pricing.extraLength.price)} per ${pricing.extraLength.perSeconds} seconds, and paying upfront saves ${upfrontPct}. In our <a href="${PRICE_INDEX_PATH}">2027 Price Index</a>, ${piRange}.</p>`,
     },
     {
       q: `What is included in the ${L.name} plan at ${usd(L.price)}?`,

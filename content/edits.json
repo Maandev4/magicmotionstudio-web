@@ -67,7 +67,7 @@
     },
     {
       "find": "<div><div>$<b>9,680</b></div><div>Median quote for a 60-sec animated explainer (2026 survey)</div></div><div><div><b>7</b> wks</div><div>Median production timeline for a professional video</div></div><div><div>$<b>2.5K</b></div><div>Entry-level professional studio starting rate</div></div><div><div>$<b>150K</b>+</div><div>Premium broadcast and global campaign ceiling</div></div>",
-      "replace": "<div><div><span>7</span> wks</div><div>Median production timeline for a professional video</div></div><div><div>$<span>2.5K</span></div><div>Entry-level professional studio starting rate</div></div><div><div>$<span>150K</span>+</div><div>Premium broadcast and global campaign ceiling</div></div>",
+      "replace": "<div><div><span>7</span> wks</div><div>Median production timeline for a professional video</div></div>",
       "note": "Wave 2 (2026-12-24): removed $9,680 stat card (sourced from competitor Yum Yum Videos survey, cannot credit under Rule 5); kept <span> on remaining 3 stat tiles"
     },
     {
@@ -2401,7 +2401,7 @@
     },
     {
       "find": "Austin represents one of the best-value professional animation markets in the country.",
-      "replace": "Austin represents one of the best-value professional animation markets in the country. The prices and timelines in the table below are typical market ranges.",
+      "replace": "Austin represents one of the best-value professional animation markets in the country. The timelines in the table below are typical market ranges.",
       "note": "Owner rules R1-R11 2026-11-22 (step 6, 2D city posts): R3: the style table's production times are framed as typical market ranges"
     },
     {

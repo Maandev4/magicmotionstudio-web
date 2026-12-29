@@ -2475,6 +2475,25 @@
    "reason": "Batch 2: H2s shared with /explainer-video-production/ renamed to city versions (compare, work, pricing, reviews) so the city page stops competing with the main page. Title and H1 unchanged.",
    "source": "owner brief 2026-12-22 (explainer video production company, batch 2)",
    "match": "^h2: (What changes when you work with us|Explainer videos we have produced|Every explainer video production price, published|What clients say after we deliver)"
+  },
+  {
+   "path": "/2d-animation-services-in-austin/",
+   "check": "text-overlap",
+   "reason": "Claims cleanup batch 1: unsourced market price cards, price table columns, competitor-named source lines and price callouts removed under the never-invent-stats rule (0.934). Logged in content/changes.md 2026-12-29 (2).",
+   "source": "owner 2026-12-29 (claims cleanup batch 1)"
+  },
+  {
+   "path": "/2d-animation-services-in-miami/",
+   "check": "text-overlap",
+   "reason": "Claims cleanup batch 1: unsourced market price cards, price table columns, competitor-named source lines and price callouts removed under the never-invent-stats rule (0.935). Logged in content/changes.md 2026-12-29 (2).",
+   "source": "owner 2026-12-29 (claims cleanup batch 1)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/2d-animation-services-in-miami/",
+   "reason": "Claims cleanup batch 1: the table lost its unsourced price columns, so H3 \"Pricing by Animation Style\" became \"Timeline by Animation Style\". H1 and title unchanged.",
+   "source": "owner 2026-12-29 (claims cleanup batch 1)",
+   "match": "^h3: Pricing by Animation Style"
   }
  ]
 }
