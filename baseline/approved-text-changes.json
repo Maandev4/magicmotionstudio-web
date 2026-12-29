@@ -1,3 +1,49 @@
 {
- "changes": []
+ "changes": [
+  {
+   "path": "/",
+   "reason": "Item 4: \"Premium agencies charge $15,000 to $50,000 or more.\" removed from the cost FAQ answer (and its FAQ schema).",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-production-new-york/",
+   "reason": "Item 4: NYC agency \"$10,000 to $50,000\" claims → Price Index line (compare intro) or removed (FAQ), with the agency delivery time beside them; compare table agency delivery, agency price and freelancer price cells → Varies.",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-production-san-francisco/",
+   "reason": "Item 4: \"$15,000/$10,000 to $50,000\" claims → Price Index line (compare intro, cost FAQ); every price, timeline or pricing claim about Sandwich Video, Thinkmojo or Lemonlight removed; compare column \"Sandwich Video / Thinkmojo\" → \"Typical SF Studio\" with its price/timeline/pricing cells → Varies; freelancer price cell → Varies.",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
+  },
+  {
+   "path": "/blogs/",
+   "reason": "Post card only: shows the new /explainer-video-freelancer-vs-studio/ meta description (item 1). Verified: with the old text put back, text and markup hashes equal the release snapshot.",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
+  },
+  {
+   "path": "/blogs/page/11/",
+   "reason": "Post card only: shows the new /explainer-video-freelancer-vs-studio/ meta description (item 1). Verified: with the old text put back, text and markup hashes equal the release snapshot.",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
+  },
+  {
+   "path": "/category/explainer/",
+   "reason": "Post card only: shows the new /explainer-video-freelancer-vs-studio/ meta description (item 1). Verified: with the old text put back, text and markup hashes equal the release snapshot.",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-source-files/",
+   "reason": "Post card only: shows the new /explainer-video-freelancer-vs-studio/ meta description (item 1). Verified: with the old text put back, text and markup hashes equal the release snapshot.",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
+  },
+  {
+   "path": "/hiring-a-healthcare-animation-studio/",
+   "reason": "Post card only: shows the new /explainer-video-freelancer-vs-studio/ meta description (item 1). Verified: with the old text put back, text and markup hashes equal the release snapshot.",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
+  },
+  {
+   "path": "/how-long-does-an-explainer-video-take/",
+   "reason": "Post card only: shows the new /explainer-video-freelancer-vs-studio/ meta description (item 1). Verified: with the old text put back, text and markup hashes equal the release snapshot.",
+   "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
+  }
+ ]
 }

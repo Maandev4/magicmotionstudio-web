@@ -1,0 +1,23 @@
+{
+  "_about": "Owner 2026-12-30 (PR A2): these pages' OG and Twitter descriptions were a scraped page excerpt that began with an 'Updated <date>' line, and earlier year edits turned that date into a future one (e.g. 'Updated August 2027'). lib/content.ts sets og:description and twitter:description to the page's own meta description, and replaces any structured-data description that is the same scraped excerpt. Logged in content/changes.md.",
+  "paths": [
+    "/2d-animation-services-in-austin/",
+    "/2d-animation-services-in-miami/",
+    "/2d-animation-services-in-san-francisco/",
+    "/explainer-video-company-in-austin/",
+    "/explainer-video-company-in-miami/",
+    "/explainer-video-company-in-san-francisco/",
+    "/animation-video-cost/",
+    "/anime-animation-studio-pricing-breakdown/",
+    "/what-is-anime-animation/",
+    "/what-is-an-explainer-video/",
+    "/explainer-video-storyboard/",
+    "/how-to-measure-explainer-video-roi/",
+    "/how-to-use-explainer-videos-in-a-sales-funnel/",
+    "/explainer-videos-for-fintech-and-financial-services/",
+    "/explainer-videos-for-government-and-education/",
+    "/explainer-videos-for-healthcare/",
+    "/explainer-videos-for-saas-companies/",
+    "/explainer-videos-for-startups-and-investors/"
+  ]
+}
