@@ -2494,6 +2494,27 @@
    "reason": "Claims cleanup batch 1: the table lost its unsourced price columns, so H3 \"Pricing by Animation Style\" became \"Timeline by Animation Style\". H1 and title unchanged.",
    "source": "owner 2026-12-29 (claims cleanup batch 1)",
    "match": "^h3: Pricing by Animation Style"
+  },
+  {
+   "path": "/2d-animation-services-in-austin/",
+   "check": "description",
+   "match": "^Looking for 2D animation services in Austin\\? This guide covers every style, verified Austin pricing",
+   "reason": "Owner review 2026-12-29: the \"verified Austin pricing\" promise removed from the meta description; the rest of the wording kept. Logged in content/changes.md 2026-12-29 (2).",
+   "source": "owner 2026-12-29 (claims cleanup batch 1, review)"
+  },
+  {
+   "path": "/how-much-does-anime-animation-cost/",
+   "check": "heading-missing",
+   "match": "^h3: (Template and AI Tools|Independent Studios|Professional Anime Animation Studios) \\(\\$",
+   "reason": "Owner review 2026-12-29: anime price ranges removed from the \"who you hire\" H3s; heading words otherwise unchanged. Logged in content/changes.md 2026-12-29 (2).",
+   "source": "owner 2026-12-29 (claims cleanup batch 1, review)"
+  },
+  {
+   "path": "/anime-animation-studio-pricing-breakdown/",
+   "check": "text-overlap",
+   "match": "^0\\.98 0\\.8[4-6]",
+   "reason": "Owner review 2026-12-29: every anime price range removed (line-item phase prices and totals, per-minute ranges, add-on ranges); only our custom-quote starting prices kept (0.848). Logged in content/changes.md 2026-12-29 (2).",
+   "source": "owner 2026-12-29 (claims cleanup batch 1, review)"
   }
  ]
 }

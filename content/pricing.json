@@ -1,5 +1,5 @@
 {
-  "_source": "Owner pricing, 2026-12-11 (docs/pricing/pricing-page-spec.md + owner prompt 2026-12-12). Every plan is priced on 60 seconds; extra length +$500 per 30 seconds, pro-rated, first 10 extra seconds free. Upfront payment saves 10%. Anime and 3D: custom quote, no prices. AU pages keep their published AUD prices until the AU phase (owner 2026-12-12).",
+  "_source": "Owner pricing, 2026-12-11 (docs/pricing/pricing-page-spec.md + owner prompt 2026-12-12). Every plan is priced on 60 seconds; extra length +$500 per 30 seconds, pro-rated, first 10 extra seconds free. Upfront payment saves 10%. Anime and 3D: custom quote (anime starting-from figures in animeFrom, owner 2026-12-29). AU pages keep their published AUD prices until the AU phase (owner 2026-12-12).",
   "updated": "2026-12-16",
   "owner": {
     "name": "Usman Masood",
@@ -286,6 +286,12 @@
     "Over 3 minutes",
     "A series of videos"
   ],
+  "animeFrom": {
+    "_source": "Owner 2026-12-29: anime stays a custom quote; these are the 'starting from' figures from our real quotes (Magic Motion Studio quote, Dec 2026, content/claims-sources.md). Used only on /how-much-does-anime-animation-cost/ and /anime-animation-studio-pricing-breakdown/.",
+    "perSeconds": 60,
+    "rigged": 4500,
+    "frameByFrame": 8000
+  },
   "budgets": [
     "Under $3,500",
     "$3,500-$5,000",

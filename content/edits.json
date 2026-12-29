@@ -219,6 +219,131 @@
       "find": "Toon Boom costs more due to the more rigorous production pipeline and the software's higher licensing cost.</p></div>",
       "replace": "Toon Boom costs more due to the more rigorous production pipeline and the software's higher licensing cost.</p><h2>Anime cost per episode and motion comic cost</h2><p>A standard 24-minute TV anime episode costs an estimated $160,000 to $320,000 at a Japanese studio, and high-profile streaming shows regularly exceed $500,000 per episode. Motion comics, also called motion manga, are priced per project: a 60 to 90 second motion manga PV runs an estimated $800 to $3,500.</p></div>",
       "note": "PR #51 Fix 1 (owner 2026-12-22): exact owner-approved paragraph under per-episode / motion comic H2"
+    },
+    {
+      "find": "<p>Anime animation cost is an estimated <strong>$800 to $3,500</strong> for a professional motion manga PV (60-90 seconds) and <strong>$2,500 to $12,000</strong> for a 30-second frame-by-frame anime promotional trailer, depending on the production tool and studio tier. Full TV anime episodes cost $160,000 to $320,000 per episode at Japanese studios. This guide breaks down every project type with real numbers. The prices in this guide are estimates: your exact price is confirmed in your quote.</p>",
+      "replace": "<p>Anime animation at Magic Motion Studio is a custom quote, starting from <strong>{{price.anime.rigged}} per 60 seconds</strong> for rigged or puppet anime (Moho or Toon Boom Harmony) and from <strong>{{price.anime.frameByFrame}} per 60 seconds</strong> for frame-by-frame anime. This guide breaks down every project type and what moves the price. Your exact price is confirmed in your quote.</p>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "anime animation projects we produce and what you can expect to pay at each level.</p>",
+      "replace": "anime animation projects we produce and how long each one runs.</p>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "<table><thead><tr><th>Project Type</th><th>Length</th><th>Cost Range (estimated)</th></tr></thead><tbody><tr><td>Motion Manga PV</td><td>60-90 seconds</td><td>$800 – $3,500</td></tr><tr><td><a href=\"/anime-trailer-production/\">Anime Trailer</a> (Clip Studio Paint)</td><td>30 seconds</td><td>$2,500 – $6,000</td></tr><tr><td>Anime Trailer (Toon Boom Harmony)</td><td>30 seconds</td><td>$5,000 – $12,000</td></tr><tr><td>VTuber Debut Animation</td><td>60-90 seconds</td><td>$1,200 – $4,000</td></tr><tr><td>Anime Character Animation (standalone)</td><td>15-30 seconds</td><td>$600 – $2,500</td></tr><tr><td>Indie Game Cutscene</td><td>30-60 seconds</td><td>$2,000 – $7,000</td></tr><tr><td>Full TV Anime Episode (context only)</td><td>24 minutes</td><td>$160,000 – $320,000+</td></tr></tbody></table>",
+      "replace": "<table><thead><tr><th>Project Type</th><th>Length</th></tr></thead><tbody><tr><td>Motion Manga PV</td><td>60-90 seconds</td></tr><tr><td><a href=\"/anime-trailer-production/\">Anime Trailer</a> (Clip Studio Paint)</td><td>30 seconds</td></tr><tr><td>Anime Trailer (Toon Boom Harmony)</td><td>30 seconds</td></tr><tr><td>VTuber Debut Animation</td><td>60-90 seconds</td></tr><tr><td>Anime Character Animation (standalone)</td><td>15-30 seconds</td></tr><tr><td>Indie Game Cutscene</td><td>30-60 seconds</td></tr><tr><td>Full TV Anime Episode (context only)</td><td>24 minutes</td></tr></tbody></table>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "<p>These ranges represent professional studio production. For the TV anime episode figure, this reflects <a href=\"https://www.animenewsnetwork.com/answerman/2015-09-08/.92622\" target=\"_blank\" rel=\"noopener noreferrer\">Anime News Network's verified production cost data</a> for Japanese studio output, with 2025-2026 productions reaching 300 million yen per episode at top-tier studios.</p>",
+      "replace": "<p>Every project on this list is a custom quote. Rigged or puppet anime starts from {{price.anime.rigged}} per 60 seconds, and frame-by-frame anime starts from {{price.anime.frameByFrame}} per 60 seconds.</p>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "<p>A standard 24-minute TV anime episode costs an estimated $160,000 to $320,000 at a Japanese studio, and high-profile streaming shows regularly exceed $500,000 per episode. Motion comics, also called motion manga, are priced per project: a 60 to 90 second motion manga PV runs an estimated $800 to $3,500.</p>",
+      "replace": "<p>A standard 24-minute TV anime episode is a full-series production, made by a large studio team on a budget far above any promotional project. Motion comics, also called motion manga, are priced per project as a custom quote.</p>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "<h3>Template and AI Tools ($0 to $200)</h3>",
+      "replace": "<h3>Template and AI Tools</h3>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "<h3>Freelancers ($200 to $1,500)</h3>",
+      "replace": "<h3>Freelancers</h3>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "<h3>Independent Studios ($1,500 to $6,000)</h3>",
+      "replace": "<h3>Independent Studios</h3>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "<h3>Professional Anime Animation Studios ($5,000 to $15,000)</h3>",
+      "replace": "<h3>Professional Anime Animation Studios</h3>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "<p>Freelance anime animation cost starts at a few hundred dollars for very short clips. Quality varies enormously.",
+      "replace": "<p>Freelance anime animation quality varies enormously.",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "At $800 to $1,500, you can find genuine frame-by-frame animators",
+      "replace": "At the higher end, you can find genuine frame-by-frame animators",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "Small animation studios with an anime specialization typically charge in this range for a 30-second frame-by-frame trailer.",
+      "replace": "Small animation studios with an anime specialization are the next step up for a 30-second frame-by-frame trailer.",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "Character design typically adds $300 to $1,500 per character depending on complexity.",
+      "replace": "Character design is priced per character, depending on complexity.",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": " Budget $400 to $2,000 per unique background environment.",
+      "replace": "",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "Professional voiceover casting and direction can add $300 to $2,000 depending on",
+      "replace": "Professional voiceover casting and direction add to the cost, depending on",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "<p>A motion manga PV at $1,500 to $2,500 that generates 200,000 views before a Kickstarter launch has a cost per view of under a cent. A 30-second anime promotional trailer at $4,000 that drives a publisher pitch to completion has a cost equivalent to one or two months of a freelance editor's salary. The anime animation cost question is not \"how little can I spend\" but \"what does this video need to accomplish, and is the production quality sufficient to do that job.\"</p>",
+      "replace": "<p>A motion manga PV that generates 200,000 views before a Kickstarter launch costs very little per view. A 30-second anime promotional trailer that drives a publisher pitch to completion is best judged by that result, not by its production cost alone. The anime animation cost question is not \"how little can I spend\" but \"what does this video need to accomplish, and is the production quality sufficient to do that job.\"</p>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "trailer costs an estimated $2,500 to $6,000 when produced in Clip Studio Paint, and an estimated $5,000 to $12,000 when produced in Toon Boom Harmony.",
+      "replace": "trailer is a custom quote. Frame-by-frame anime at Magic Motion Studio starts from {{price.anime.frameByFrame}} per 60 seconds, and rigged or puppet anime (Moho or Toon Boom Harmony) starts from {{price.anime.rigged}} per 60 seconds.",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "from a professional studio costs between $800 and $3,500, with the timeline confirmed in your quote.",
+      "replace": "from a professional studio is a custom quote, with the price and timeline confirmed in your quote.",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "A standard 24-minute TV anime episode costs between $160,000 and $320,000 to produce at a Japanese studio. High-profile productions targeting international streaming platforms regularly exceed $500,000 per episode. These figures apply to full-series production",
+      "replace": "A standard 24-minute TV anime episode is produced by a large team at a Japanese studio, on a budget far above any promotional project, and high-profile productions for international streaming platforms cost more again. Those budgets apply to full-series production",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "costs between $1,200 and $4,000 from a dedicated studio.",
+      "replace": "is a custom quote from a dedicated studio.",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "Standalone emote animation packages start lower at $300 to $800 depending on",
+      "replace": "Standalone emote animation packages cost less, depending on",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "and (5) background art, which adds $400 to $2,000 per unique environment.",
+      "replace": "and (5) background art, which is priced per unique environment.",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "How Much Does Anime Animation Cost? motion manga PVs ($800–$3,500), anime trailers ($2,500–$12,000).",
+      "replace": "How Much Does Anime Animation Cost? Motion manga PVs, anime trailers and more, as custom quotes.",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "Anime animation cost ranges from $800 to $3,500 for a professional motion manga PV (60-90 seconds) and&hellip;",
+      "replace": "Anime animation at Magic Motion Studio is a custom quote, starting from {{price.anime.rigged}} per 60 seconds&hellip;",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "motion manga PVs ($800-$3,500), anime trailers ($2,500-$15,000), and VTuber animation.",
+      "replace": "motion manga PVs, anime trailers and VTuber animation.",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
     }
   ],
   "/vtuber-animation-cost/": [
@@ -538,8 +663,8 @@
       "note": "owner SEO/design update 2026-12-01: internal link to /2d-animation-studio/ (anchor \"2D animation services\")"
     },
     {
-      "find": "Every major 2D animation styles explained: flat design, frame-by-frame, cutout, motion graphics, whiteboard and more. Includes cost tiers and timelines.",
-      "replace": "Every major 2D animation style explained: flat design, frame-by-frame, cutout, motion graphics, whiteboard and more. Includes cost tiers and timelines.",
+      "find": "Every major 2D animation styles explained: flat design, frame-by-frame, cutout, motion graphics, whiteboard and more. Includes timelines.",
+      "replace": "Every major 2D animation style explained: flat design, frame-by-frame, cutout, motion graphics, whiteboard and more. Includes timelines.",
       "in": "head",
       "note": "US GSC SEO pass 2026-12-09: fixed live grammar typo 'Every major 2D animation styles explained' -> 'style' on 12,814-impression Page 1 post (151ch)"
     },
@@ -1299,6 +1424,86 @@
       "replace": " MMS Magic Motion Studio · Updated 11 October 2027 · 11 min read Anime Animation Studio Pricing: where every dollar goes Anime animation studio pricing is driven by three",
       "in": "head",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "<div>Market ranges</div><h2>Anime animation studio pricing: typical market ranges</h2><p>Three pipelines, three typical ranges. Our own anime work is always a custom quote. Treat every range as an estimate rather than a fixed quote. Runtime, character count, action density, background count and whether we design your characters from scratch can move the final number lower or higher, and the rest of this guide explains exactly how.</p>",
+      "replace": "<div>Starting prices</div><h2>Anime animation studio pricing: custom quotes and starting prices</h2><p>Three pipelines, two starting prices. Every anime project is a custom quote: rigged or puppet anime (Moho or Toon Boom Harmony) starts from {{price.anime.rigged}} per 60 seconds, and frame-by-frame anime starts from {{price.anime.frameByFrame}} per 60 seconds. Runtime, character count, action density, background count and whether we design your characters from scratch move the final number up from there, and the rest of this guide explains exactly how.</p>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "<div>$4,000 to $6,000</div><div>estimated, per finished minute</div>",
+      "replace": "<div>From {{price.anime.rigged}}</div><div>custom quote, per 60 seconds</div>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "<div>$6,500 to $10,000</div><div>estimated, per finished minute</div>",
+      "replace": "<div>From {{price.anime.frameByFrame}}</div><div>custom quote, per 60 seconds</div>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "<div>$12,000 to $18,000</div><div>estimated, per finished minute</div>",
+      "replace": "<div>From {{price.anime.rigged}}</div><div>custom quote, per 60 seconds rigged, or from {{price.anime.frameByFrame}} frame by frame</div>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "<p>Frame by frame on a broadcast pipeline. Multiplane",
+      "replace": "<p>Rigged or frame by frame on a broadcast pipeline. Multiplane",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "<strong>These are estimates, not quotes.</strong> A short, dialogue led piece with character sheets already approved can land below the rate shown. A dense action build",
+      "replace": "<strong>These are starting prices, not quotes.</strong> A dense action build",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "you may receive estimates from $500 to $15,000 for what looks like the same project.",
+      "replace": "you may receive very different estimates for what looks like the same project.",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": " A Harmony build costs close to double a Clip Studio Paint build of the same length.</p>",
+      "replace": "</p>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": " A single unique environment adds $400 to $1,200 to the total.</p>",
+      "replace": " Each unique environment adds to the total.</p>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "<div><p>Here is what those phases look like as line items for a typical 30 second Clip Studio Paint trailer. These are representative ranges, not fixed prices. Your exact quote depends on character count, action density and background requirements.</p></div><div><div><span>Storyboard and animatic</span><span>$375 to $525</span></div><div><span>Key animation, 1 character, 30 seconds</span><span>$875 to $1,150</span></div><div><span>In-betweening</span><span>$375 to $575</span></div><div><span>Cleanup and ink</span><span>$275 to $400</span></div><div><span>Colour and shading</span><span>$275 to $450</span></div><div><span>Background art, 1 to 2 environments</span><span>$500 to $900</span></div><div><span>Compositing and motion effects</span><span>$225 to $375</span></div><div><span>Sound design and licensed music</span><span>$200 to $375</span></div><div><span>Titles, colour grade, multi-format export</span><span>$150 to $250</span></div></div><div><p>Totalled, those line items run $3,250 for a straightforward build and $5,000 for a dense one. That matches the typical market range of $6,500 to $10,000 per finished minute for Clip Studio Paint work, across 30 seconds. Every figure in it is earned, not arbitrary.</p></div>",
+      "replace": "<div><p>Your quote lists these phases for your project, with one fixed total.</p></div>",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "Here is what each one costs per finished minute, and what the money buys.",
+      "replace": "Here is how each one is priced, and what the money buys.",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "That adds $400 to $1,800 per character, depending on",
+      "replace": "That adds to the cost per character, depending on",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "Typical market ranges per finished minute are: Moho at 4,000 to 6,000 US dollars, Clip Studio Paint at 6,500 to 10,000 US dollars and Toon Boom Harmony at 12,000 to 18,000 US dollars per finished minute. Where a project lands inside its range depends on",
+      "replace": "Every anime project is a custom quote. Rigged or puppet anime in Moho or Toon Boom Harmony starts from {{price.anime.rigged}} per 60 seconds, and frame-by-frame anime, such as Clip Studio Paint work, starts from {{price.anime.frameByFrame}} per 60 seconds. Where a project lands above its starting price depends on",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": " studio wide asset management, which is why it costs close to double Clip Studio Paint.",
+      "replace": " studio wide asset management.",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": " A VTuber debut animation at a professional studio typically runs 1,200 to 4,000 US dollars. An anime promotional trailer for an original IP at the same studio runs 2,500 to 12,000 US dollars depending on production software and complexity.",
+      "replace": " Both are custom quotes, priced from your brief.",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; only our custom-quote starting prices kept (rigged/puppet from $4,500, frame-by-frame from $8,000 per 60 seconds; content/claims-sources.md)"
+    },
+    {
+      "find": "Typical market ranges for anime animation: Moho, Clip Studio Paint and Toon Boom Harmony per finished minute,",
+      "replace": "Anime animation studio pricing as a custom quote, with our starting prices for Moho, Clip Studio Paint and Toon Boom Harmony work,",
+      "note": "Owner 2026-12-29 (claims cleanup batch 1): anime price ranges removed; schema description no longer says market ranges"
     }
   ],
   "/motion-manga-pv-vs-full-anime-trailer-cost/": [
@@ -2809,7 +3014,7 @@
       "note": "Owner 2026-12-16 (seo-dec16): title and meta description"
     },
     {
-      "find": "Looking for 2D animation services in Miami? This guide covers every animation style, verified pricing, the full production process, and exactly how to choose the right studio.",
+      "find": "Looking for 2D animation services in Miami? This guide covers every animation style, the full production process, and exactly how to choose the right studio.",
       "replace": "2D animation services in Miami from {{price.launch}}, fixed before work starts. Compare styles, real prices and timelines, and get a quote in 24 hours.",
       "in": "head",
       "note": "Owner 2026-12-16 (seo-dec16): title and meta description"
