@@ -227,6 +227,26 @@
       "find": "across all five boroughs. Explainer video production NYC teams trust.</p>",
       "replace": "across all five boroughs. Explainer video production NYC teams trust. Comparing studios across the US? See our <a href=\"/explainer-video-production-companies/\">comparison of US explainer video companies</a>.</p>",
       "note": "Owner 2026-12-27 (PR #73): one link to the companies comparison page"
+    },
+    {
+      "find": "<p>The average New York City explainer video agency charges $10,000 to $50,000 and takes 6 to 10 weeks to deliver. Magic Motion Studio gives",
+      "replace": "<p>In our <a href=\"/explainer-video-price-index-2027/\">2027 Price Index</a>, published starting prices for a 60-second video at US studios ran from $497 to $15,000 (median $2,700). Magic Motion Studio gives",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced NYC agency/freelancer price claim and agency delivery time → Price Index line"
+    },
+    {
+      "find": "<td>6 to 10 weeks</td><td>4 to 8 weeks, often slips</td>",
+      "replace": "<td>Varies</td><td>4 to 8 weeks, often slips</td>",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced NYC agency/freelancer price claim: agency delivery time in the compare table (beside the price cell) → Varies"
+    },
+    {
+      "find": "<td>$10,000 to $50,000+</td><td>$500 to $3,000 (but re-costs)</td>",
+      "replace": "<td>Varies</td><td>Varies</td>",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced NYC agency/freelancer price claim: agency and freelancer price cells → Varies"
+    },
+    {
+      "find": " The average NYC agency charges $10,000 to $50,000 and takes 6 to 10 weeks.",
+      "replace": "",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced NYC agency/freelancer price claim and agency delivery time removed from the FAQ answer (and its FAQ schema)"
     }
   ],
   "skip": [

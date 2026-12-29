@@ -2179,3 +2179,70 @@ Rule: an unsourced market or competitor price range is replaced with our 2027 Pr
   - Market ranges that match the visible page and meta (labelled "Typical market range"), kept: /motion-manga-pv-vs-full-anime-trailer-cost/, /vtuber-animation-cost/.
   - Year only, not changed (listed for the owner): schema says 2026 while the title or H1 says 2027 on /2d-animation-styles/, /best-anime-animation-studios-usa/, /best-explainer-video-examples-2026/, /explainer-video-company-in-chicago/, /explainer-video-company-in-los-angeles/, /explainer-video-company-in-new-york/, /explainer-video-company-in-san-francisco/, /how-long-should-an-explainer-video-be/, /how-much-does-anime-animation-cost/. AU pages still say 2026 on the page too (AU phase).
 - Still open (needs owner OK, meta rule): /explainer-video-freelancer-vs-studio/ meta, OG and Twitter description still say "($1,000–$50,000+)".
+
+## 2026-12-30: PR A2 cleanup (owner, branch cleanup-a2)
+
+No title or H1 changes and no URL changes. Protected pages (/explainer-video-pricing/, /explainer-video-production/, /explainer-video-production-companies/, /startup-explainer-video/, /saas-explainer-video-cost/, /saas-explainer-video/): 0 page-text changes, and title, meta, OG, Twitter and JSON-LD identical to the live site.
+
+**1. /explainer-video-freelancer-vs-studio/ meta, OG and Twitter description** (content/edits.json, `in: head`; the schema copy was already fixed in #84):
+
+| Before | After |
+|---|---|
+| Explainer video freelancer vs studio vs agency: compare 2027 costs ($1,000–$50,000+), speed, risk, revisions, and source files to choose cleanly. | Explainer video freelancer vs studio vs agency: compare 2027 costs, speed, risk, revisions, and source files to choose cleanly. |
+
+Its post card shows the new text on /blogs/, /blogs/page/11/, /category/explainer/, /explainer-video-source-files/, /hiring-a-healthcare-animation-studio/ and /how-long-does-an-explainer-video-take/ (card only, checked against the release snapshot).
+
+**2. Year mismatch, structured data only** (content/edits.json, new `in: schema` scope in lib/content.ts: the edit applies to the JSON-LD and never to visible copy). 2026 → 2027 only where a schema description repeats the page title or H1:
+
+| Page | Field | Before | After |
+|---|---|---|---|
+| /best-anime-animation-studios-usa/ | BlogPosting description | …Best Anime AnimationStudios USA: The 2026 Guide… | …The 2027 Guide… |
+| /best-explainer-video-examples-2026/ | BlogPosting description | The best explainer video examples of 2026, broken down… | …of 2027… (old copy of the meta, which says 2027) |
+| /explainer-video-company-in-chicago/ | BlogPosting description | …in Chicago: The Complete 2026 Buyer's Guide… | …The Complete 2027 Buyer's Guide… |
+| /explainer-video-company-in-los-angeles/ | BlogPosting description | …The Complete Buyer's Guide (2026)… | …(2027)… |
+| /explainer-video-company-in-new-york/ | BlogPosting description | …The Complete Buyer's Guide (2026)… | …(2027)… |
+| /explainer-video-company-in-san-francisco/ | BlogPosting descriptions (2) | Looking for an explainer video company in San Francisco? This 2026 guide covers… | …This 2027 guide covers… (copies of the meta, which says 2027; its third, scraped description is replaced under item 3) |
+| /how-long-should-an-explainer-video-be/ | BlogPosting description | How Long Should an Explainer Video Be? (2026 Data and Platform Guide)… | …(2027 Data and Platform Guide)… |
+| /how-much-does-anime-animation-cost/ | BlogPosting description | …A Studio's Direct Answer (2026)… | …(2027)… |
+
+Left as 2026 on purpose: /2d-animation-styles/ (only the date "📅 August 2026" and an FAQ question; nothing repeats the title), /best-anime-animation-studios-usa/ "Studio Guide 2026" (the eyebrow says this on the page) and its Article description "for 2026" (not the title), /how-long-should-an-explainer-video-be/ Article description "Full 2026 breakdown" (not the title).
+
+**3. Future "Updated … 2027" dates in OG/Twitter** (content/social-descriptions.json, applied in lib/content.ts): on 18 pages the og:description was a scraped page excerpt starting "Updated <month> 2026", which earlier year edits had turned into a 2027 date. og:description and twitter:description now repeat the page's own meta description, and every JSON-LD description that was the same scraped "Updated / read time" excerpt is replaced with the meta description too. Pages: /2d-animation-services-in-austin/, /2d-animation-services-in-miami/, /2d-animation-services-in-san-francisco/, /explainer-video-company-in-austin/, /explainer-video-company-in-miami/, /explainer-video-company-in-san-francisco/, /animation-video-cost/, /anime-animation-studio-pricing-breakdown/, /what-is-anime-animation/, /what-is-an-explainer-video/, /explainer-video-storyboard/, /how-to-measure-explainer-video-roi/, /how-to-use-explainer-videos-in-a-sales-funnel/, /explainer-videos-for-fintech-and-financial-services/, /explainer-videos-for-government-and-education/, /explainer-videos-for-healthcare/, /explainer-videos-for-saas-companies/, /explainer-videos-for-startups-and-investors/. The "Updated" dates shown on the pages are unchanged.
+- New postbuild gate `scripts/check-updated-dates.ts` (`npm run updated-dates`): fails the build when any built page (text, head, JSON-LD, flight data) shows an "Updated" date later than the build date.
+
+**4. Unsourced prices** (visible text and FAQ schema; Price Index line = "In our 2027 Price Index, published starting prices for a 60-second video at US studios ran from $497 to $15,000 (median $2,700).", linked to /explainer-video-price-index-2027/ in visible text):
+
+| Page | Where | Before | After |
+|---|---|---|---|
+| / | Cost FAQ answer + FAQ schema (content/edits.json) | Mid-market studios like Yum Yum and Vidico typically charge $7,500 to $15,000 per video. Premium agencies charge $15,000 to $50,000 or more. We offer the same broadcast quality at a significantly lower price point. | Mid-market studios like Yum Yum and Vidico typically charge $7,500 to $15,000 per video. We offer the same broadcast quality at a significantly lower price point. |
+| /explainer-video-production-new-york/ | Compare intro (content/services) | The average New York City explainer video agency charges $10,000 to $50,000 and takes 6 to 10 weeks to deliver. Magic Motion Studio gives NYC businesses… | [Price Index line] Magic Motion Studio gives NYC businesses… |
+| same | Compare table, Typical NYC Agency / NYC Freelancer | Delivery timeline: 6 to 10 weeks / 4 to 8 weeks, often slips; Starting price: $10,000 to $50,000+ / $500 to $3,000 (but re-costs) | Delivery timeline: Varies / 4 to 8 weeks, often slips; Starting price: Varies / Varies |
+| same | Cost FAQ answer + FAQ schema | …for a 60-second custom 2D animated video. The average NYC agency charges $10,000 to $50,000 and takes 6 to 10 weeks. Magic Motion Studio starts from… | …for a 60-second custom 2D animated video. Magic Motion Studio starts from… |
+| /explainer-video-production-san-francisco/ | Compare intro | Every studio offering explainer video production San Francisco charges $15,000 to $50,000 and quotes 8 to 12 weeks. Sandwich Video and Thinkmojo are the market leaders at that price point. Magic Motion Studio publishes full pricing upfront… | [Price Index line] Magic Motion Studio publishes full pricing upfront… |
+| same | Compare table column | Sandwich Video / Thinkmojo: 8 to 12 weeks standard; $15,000 to $50,000+; Hidden, contact required; Yes (at premium price); Usually charged extra (social cuts); Too slow for Demo Day sprint | Typical SF Studio: Varies; Varies; Varies; Yes; Varies; Varies (script and portfolio rows unchanged) |
+| same | Compare table, SF Freelancer price | $1,000 to $5,000 (re-costs) | Varies |
+| same | Card 01 "Published pricing, no quote wall" | Sandwich Video, Thinkmojo, and Lemonlight all operate behind a contact form. Magic Motion Studio publishes pricing at… | Magic Motion Studio publishes pricing at… |
+| same | Card 02 "3 to 4 weeks, no SoMa or Mission District overhead" | Sandwich Video operates a full production house in San Francisco. Thinkmojo runs an SF studio. All of that overhead (expensive real estate, large teams, long approval chains) lands directly on client invoices. Magic Motion Studio carries less overhead… | Magic Motion Studio carries less overhead… |
+| same | FAQ "How much does an explainer video cost in San Francisco?" + schema | Most explainer video production San Francisco studios charge between $10,000 and $50,000 for a 60-second animated video. Sandwich Video and Thinkmojo, both SF-based, operate at the premium end and require 8 to 12 weeks. Magic Motion Studio produces… | [Price Index line] Magic Motion Studio produces… |
+| same | FAQ "How long does it take…?" + schema | A typical San Francisco explainer video studio takes 8 to 12 weeks. Sandwich Video and Thinkmojo have publicly quoted this range. Magic Motion Studio delivers in 3 to 4 weeks… | Magic Motion Studio delivers in 3 to 4 weeks… |
+| same | FAQ "…ready for Y Combinator Demo Day?" + schema | …for the YC Demo Day window. Most SF studios (Sandwich Video, Thinkmojo) take 8 to 12 weeks and charge $15,000 to $50,000, making them unusable for founders in a Demo Day sprint. Magic Motion Studio delivers… | …for the YC Demo Day window. Magic Motion Studio delivers… |
+| same | FAQ "How do I choose…?" + schema | …clear revision policies. Most SF studios (Sandwich Video, Thinkmojo, Lemonlight) hide pricing and give no timeline upfront. Magic Motion Studio publishes… | …clear revision policies. Magic Motion Studio publishes… |
+
+- seo:parity text overlap after these removals: /explainer-video-production-new-york/ 0.885, /explainer-video-production-san-francisco/ 0.825 (allowances added to baseline/approved-diffs.json). Headings and internal links unchanged.
+
+**5. Listed, not changed (batch 2 after about 8 Feb):** other "typical market range" lines found in visible text (non-AU pages):
+- /: "Mid-market studios like Yum Yum and Vidico typically charge $7,500 to $15,000 per video." (names and prices two studios)
+- /explainer-video-production-new-york/: "typically costs between $3,000 and $10,000 for a 60-second custom 2D animated video" (cost FAQ); compare table "Source files: Often $500 to $2,000 extra" (agency column)
+- /explainer-video-production-chicago/, /explainer-video-production-los-angeles/, /explainer-video-production-miami/: "Most explainer video production {city} studios charge between $5,000 and $30,000 for a 60-second animated video" (+ 6 to 8 or 4 to 6 weeks)
+- /explainer-video-company-in-los-angeles/: "Local production agencies in Los Angeles typically charge between $5,000 and $30,000…"
+- /explainer-video-production/ (protected): "mid-market studio typically runs from $3,000 to $15,000"
+- /explainer-video-pricing/ (protected): "about $1,000 with a freelancer to $50,000 or more… between $2,000 and $10,000"
+- /explainer-video-production-companies/ (protected): freelancer $1,000 to $4,000, boutique $4,000 to $15,000+, agency $15,000 to $50,000+ (typical market range)
+- /saas-explainer-video-cost/ (protected): 4 "typical market range" lines ($1,000 to $4,000, $4,000 to $15,000+, $15,000 to $50,000+, per-minute boutique range)
+- /best-product-demo-video-agencies/, /how-to-choose-an-explainer-video-company/, /animated-product-demo-vs-screen-recording/, /best-healthcare-video-production-companies/: boutique $4,000 to $15,000+ (and agency $15,000 to $50,000+) typical market ranges
+- /best-explainer-video-examples-2026/: "most high-performing explainer videos are produced in the $1,500 to $10,000 range"
+- /what-are-motion-graphics/: "$1,500 to $5,000 for 60 seconds from a freelancer or budget studio"
+- Anime and VTuber guides (labelled estimates or typical ranges): /how-much-does-an-anime-opening-cost/ (8 lines), /how-to-make-an-anime-pilot/, /motion-manga-pv-vs-full-anime-trailer-cost/ (2), /vtuber-animation-cost/ (rigger $500 to $3,000+; also its /blogs/ card), /how-to-get-a-vtuber-model-made/ (PNG set $40 to $200)
+- Unsourced studio delivery times not next to a price (kept): / "Most other studios quote 6 to 10 weeks"; /explainer-video-production-new-york/ stat tile "vs 6 to 10 weeks at the average NYC agency" and FAQ "Most explainer video New York studios take 6 to 10 weeks"; /explainer-video-production-san-francisco/ stat tile "vs. 6 to 10 weeks at a typical SF studio" and card 03 "No SF studio quotes a timeline that fits it."
+- Our own delivery as a day count ("14-business-day", against standing rule R2) still on 16 pages, 4 of them on /explainer-video-production-san-francisco/ (incl. the Demo Day FAQ answer, which also says 3 to 4 weeks). Separate fix.
+- AU pages (10) also carry market ranges; left for the AU phase.

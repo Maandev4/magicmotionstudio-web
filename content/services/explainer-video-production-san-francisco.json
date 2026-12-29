@@ -278,6 +278,76 @@
       "find": "with our main office in New York. <a href=\"/explainer-video-pricing/\">Check our pricing",
       "replace": "with our main office in New York. Comparing studios across the US? See our <a href=\"/explainer-video-production-companies/\">comparison of US explainer video companies</a>. <a href=\"/explainer-video-pricing/\">Check our pricing",
       "note": "Owner 2026-12-27 (PR #73): one link to the companies comparison page"
+    },
+    {
+      "find": "<p>Every studio offering explainer video production San Francisco charges $15,000 to $50,000 and quotes 8 to 12 weeks. Sandwich Video and Thinkmojo are the market leaders at that price point. Magic Motion Studio",
+      "replace": "<p>In our <a href=\"/explainer-video-price-index-2027/\">2027 Price Index</a>, published starting prices for a 60-second video at US studios ran from $497 to $15,000 (median $2,700). Magic Motion Studio",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced SF price range, and price/timeline/pricing claims about named studios: compare intro → Price Index line"
+    },
+    {
+      "find": "<th>Sandwich Video / Thinkmojo</th>",
+      "replace": "<th>Typical SF Studio</th>",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced SF price range, and price/timeline/pricing claims about named studios: compare column no longer names studios (matches the eyebrow \"Magic Motion Studio vs Typical SF Studio\")"
+    },
+    {
+      "find": "<td>8 to 12 weeks standard</td>",
+      "replace": "<td>Varies</td>",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced SF price range, and price/timeline/pricing claims about named studios: timeline cell"
+    },
+    {
+      "find": "<td>$15,000 to $50,000+</td><td>$1,000 to $5,000 (re-costs)</td>",
+      "replace": "<td>Varies</td><td>Varies</td>",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced SF price range, and price/timeline/pricing claims about named studios: studio and freelancer price cells"
+    },
+    {
+      "find": "<td>Hidden, contact required</td>",
+      "replace": "<td>Varies</td>",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced SF price range, and price/timeline/pricing claims about named studios: pricing cell"
+    },
+    {
+      "find": "<td>Yes (at premium price)</td>",
+      "replace": "<td>Yes</td>",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced SF price range, and price/timeline/pricing claims about named studios: price qualifier"
+    },
+    {
+      "find": "<td>Usually charged extra</td><td>Usually charged extra</td>",
+      "replace": "<td>Varies</td><td>Usually charged extra</td>",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced SF price range, and price/timeline/pricing claims about named studios: pricing cell (studio column only)"
+    },
+    {
+      "find": "<td>Too slow for Demo Day sprint</td>",
+      "replace": "<td>Varies</td>",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced SF price range, and price/timeline/pricing claims about named studios: timeline cell"
+    },
+    {
+      "find": "<p>Sandwich Video, Thinkmojo, and Lemonlight all operate behind a contact form. Magic Motion Studio publishes pricing at",
+      "replace": "<p>Magic Motion Studio publishes pricing at",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced SF price range, and price/timeline/pricing claims about named studios: pricing claim"
+    },
+    {
+      "find": "<p>Sandwich Video operates a full production house in San Francisco. Thinkmojo runs an SF studio. All of that overhead (expensive real estate, large teams, long approval chains) lands directly on client invoices. Magic Motion Studio carries less overhead",
+      "replace": "<p>Magic Motion Studio carries less overhead",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced SF price range, and price/timeline/pricing claims about named studios: pricing claim (their overhead on client invoices)"
+    },
+    {
+      "find": "<div>Most explainer video production San Francisco studios charge between $10,000 and $50,000 for a 60-second animated video. Sandwich Video and Thinkmojo, both SF-based, operate at the premium end and require 8 to 12 weeks. Magic Motion Studio produces",
+      "replace": "<div>In our <a href=\"/explainer-video-price-index-2027/\">2027 Price Index</a>, published starting prices for a 60-second video at US studios ran from $497 to $15,000 (median $2,700). Magic Motion Studio produces",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced SF price range, and price/timeline/pricing claims about named studios: FAQ answer → Price Index line (visible, with link)"
+    },
+    {
+      "find": "A typical San Francisco explainer video studio takes 8 to 12 weeks. Sandwich Video and Thinkmojo have publicly quoted this range. Magic Motion Studio delivers in 3 to 4 weeks",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced SF price range, and price/timeline/pricing claims about named studios: timeline claim and the unsourced studio timeline beside it (FAQ answer and schema)"
+    },
+    {
+      "find": " Most SF studios (Sandwich Video, Thinkmojo) take 8 to 12 weeks and charge $15,000 to $50,000, making them unusable for founders in a Demo Day sprint.",
+      "replace": "",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced SF price range, and price/timeline/pricing claims about named studios: FAQ answer and schema"
+    },
+    {
+      "find": " Most SF studios (Sandwich Video, Thinkmojo, Lemonlight) hide pricing and give no timeline upfront.",
+      "replace": "",
+      "note": "Owner 2026-12-30 (PR A2 item 4): unsourced SF price range, and price/timeline/pricing claims about named studios: FAQ answer and schema"
     }
   ],
   "reviewStats": false,

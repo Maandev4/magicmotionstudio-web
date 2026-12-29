@@ -53,8 +53,9 @@ export function allDocs(): Map<string, Doc> {
     }
   }
   // Owner-approved page-scoped edits (content/edits.json): exact match, applied to copy and structured data, or with
-  // "in": "head" to the head tags only (title, description, OG/Twitter). The build fails if an edit stops matching.
-  type Edit = { find: string; replace: string; in?: "head" | "h1" };
+  // "in": "head" to the head tags only (title, description, OG/Twitter), or "in": "schema" to the structured data only
+  // (owner 2026-12-30, PR A2: schema-only year fixes). The build fails if an edit stops matching.
+  type Edit = { find: string; replace: string; in?: "head" | "h1" | "schema" };
   const edits = JSON.parse(fillPrices(readFileSync(join(process.cwd(), "content/edits.json"), "utf8"))) as Record<string, Edit[] | string>;
   for (const [path, list] of Object.entries(edits)) {
     if (typeof list === "string") continue;
@@ -71,9 +72,10 @@ export function allDocs(): Map<string, Doc> {
       typeof n === "string" ? f(n) : Array.isArray(n) ? n.map(walk(f)) : n && typeof n === "object" ? Object.fromEntries(Object.entries(n).map(([k, v]) => [k, walk(f)(v)])) : n;
     const head = run(list.filter((e) => e.in === "head"));
     const body = run(list.filter((e) => !e.in));
+    const schema = run(list.filter((e) => !e.in || e.in === "schema"));
     // "in": "h1" rewrites the page H1 (owner SEO pass 2026-12-01).
     const h1 = run(list.filter((e) => e.in === "h1"));
-    cache.set(path, { ...d, h1: list.some((e) => e.in === "h1") ? h1(d.h1Html).replace(/<[^>]+>/g, "") : d.h1, h1Html: h1(d.h1Html), seo: walk(head)(d.seo) as Doc["seo"], sections: d.sections.map((x) => ({ ...x, html: body(x.html) })), schemaLive: walk(body)(d.schemaLive) as unknown[] });
+    cache.set(path, { ...d, h1: list.some((e) => e.in === "h1") ? h1(d.h1Html).replace(/<[^>]+>/g, "") : d.h1, h1Html: h1(d.h1Html), seo: walk(head)(d.seo) as Doc["seo"], sections: d.sections.map((x) => ({ ...x, html: body(x.html) })), schemaLive: walk(schema)(d.schemaLive) as unknown[] });
     const stale = list.filter((e) => !hits.has(e.find));
     if (stale.length) throw new Error(`content/edits.json ${path}: edits no longer match: ${stale.map((e) => e.find.slice(0, 60)).join(" | ")}`);
   }
@@ -89,6 +91,22 @@ export function allDocs(): Map<string, Doc> {
   for (const [path, d] of cache) {
     const h1Html = spaced(`<h1>${d.h1Html}</h1>`).slice(4, -5);
     cache.set(path, { ...d, h1Html, sections: d.sections.map((x) => ({ ...x, html: spaced(x.html) })) });
+  }
+  // Social descriptions (owner 2026-12-30, PR A2): on the pages listed in content/social-descriptions.json the OG and
+  // Twitter descriptions repeat the page's own meta description instead of a scraped page excerpt ("Updated <date>,
+  // read time"), and so does any structured-data description that is that same excerpt.
+  const social = JSON.parse(readFileSync(join(process.cwd(), "content/social-descriptions.json"), "utf8")) as { paths: string[] };
+  const scraped = (t: string) => /\bUpdated\b/.test(t.replace(/&[a-z0-9#]+;/gi, " ").slice(0, 100));
+  for (const path of social.paths) {
+    const d = cache.get(path);
+    if (!d) throw new Error(`content/social-descriptions.json: no page ${path}`);
+    const meta = d.seo.description;
+    const fix = (n: unknown, key?: string): unknown =>
+      typeof n === "string"
+        ? key === "description" && scraped(n) ? meta : n
+        : Array.isArray(n) ? n.map((x) => fix(x)) : n && typeof n === "object" ? Object.fromEntries(Object.entries(n).map(([k, v]) => [k, fix(v, k)])) : n;
+    const og = { ...d.seo.og, "og:description": meta, "twitter:description": meta };
+    cache.set(path, { ...d, seo: { ...d.seo, og }, schemaLive: fix(d.schemaLive) as unknown[] });
   }
   return cache;
 }
