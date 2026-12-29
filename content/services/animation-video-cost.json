@@ -223,6 +223,11 @@
       "find": "Animate Only and Growth plans</a> cover the first two tiers above. The Animate Only plan includes script, storyboard, animation, voiceover, and sound. Both include full source files; the Growth plan adds custom character design and additional revision rounds. Both are fixed-price with no hidden extras.",
       "replace": "Animate Only, Growth and Premium plans</a> start at {{price.launch}} for character animation, or {{price.motionLaunch}} for motion graphics without characters. Animate Only turns your approved script into a finished video with storyboard, animation, voiceover and sound; Growth ({{price.growth}}) adds the script, ad cutdowns and square and vertical versions; Premium ({{price.premium}}) delivers in about 2 weeks. Every plan includes full source files and a fixed price with no hidden extras.",
       "note": "Owner 2026-12-12 (new pricing): three plans, Launch is your script, source files on every plan (applies after the 2026-11-23 renames above)"
+    },
+    {
+      "find": "How much does animation video cost? From {{price.motionLaunch}} motion graphics to $50,000+ custom 2D animation. Full 2026 pricing by style, length, and studio type.",
+      "replace": "Compare 2027 animated video costs in one guide: 2D from {{price.launch}} for 60 seconds, motion graphics from {{price.motionLaunch}}, plus whiteboard and 3D prices by length and style.",
+      "note": "Owner 2026-12-29 (snapshot PR): Article + VideoObject schema description now uses only our prices and 2027, matching the meta"
     }
   ],
   "videosAsRows": true,
