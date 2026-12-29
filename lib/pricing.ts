@@ -128,6 +128,9 @@ export function fillPrices(text: string) {
     motionDelta: usd(-motion.delta),
     "ai.extra": usd(pricing.ai.extraLength.price),
     "ai.monthly": usd(pricing.ai.monthly.price),
+    // Anime is a custom quote; these are the owner's "starting from" figures (pricing.json animeFrom, 2026-12-29).
+    "anime.rigged": usd(pricing.animeFrom.rigged),
+    "anime.frameByFrame": usd(pricing.animeFrom.frameByFrame),
   };
   for (const x of tiers) {
     t[x.id] = usd(priceFor(x.id));

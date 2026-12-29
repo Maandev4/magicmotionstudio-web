@@ -54,6 +54,9 @@ const planAmounts = (t: (typeof tiers)[number], lengths: boolean, style: "any" |
   return new Set(secs.flatMap((s) => deltas.flatMap((d) => [at(t.price + d, s), up(at(t.price + d, s))])));
 };
 const anyPlan = new Set(tiers.flatMap((t) => [...planAmounts(t, true, "any")]));
+/** Anime is a custom quote; the owner's "starting from" figures (pricing.json animeFrom, 2026-12-29) are ours only in a sentence about anime. */
+const ANIME_FROM = new Set([pricing.animeFrom.rigged, pricing.animeFrom.frameByFrame]);
+const ANIME_RE = /\b(anime|frame[- ]by[- ]frame|Moho|Toon Boom|rigged|puppet)\b/i;
 anyPlan.add(pricing.extraLength.price);
 anyPlan.add(-motionDelta);
 // Per-minute guide on the pricing page ("$1,833–$5,500 per finished minute").
@@ -325,6 +328,7 @@ for (const file of files(root)) {
         const direct = s.match(new RegExp(`\\b${plans[0]}\\b(?: plan)?(?: is| at| costs?| for| starts at| from)*:?\\s*\\(?\\$([\\d,]+)`));
         if (direct) ok = planAmounts(byName[plans[0]], lengths, motionPage ? "motion" : "any").has(Number(direct[1].replace(/,/g, "")));
       } else ok = anyPlan.has(n);
+      if (!ok && ANIME_FROM.has(n) && ANIME_RE.test(s)) ok = true;
       add(page, "price", s, ok ? "ok" : "FAIL", ok ? undefined : `${usd(n)} is not a published plan price`);
     }
 

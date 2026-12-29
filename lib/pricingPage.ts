@@ -1,3 +1,4 @@
+import { money, priceIndex } from "@/lib/priceIndex";
 import { extraLine, lengths, multiPct, perMinute, priceFor, pricing, tier, tiers, upfront, upfrontPct, usd } from "@/lib/pricing";
 
 /**
@@ -9,6 +10,9 @@ export const PRICING_PATH = "/explainer-video-pricing/";
 const L = tier("launch");
 const G = tier("growth");
 const P = tier("premium");
+/** Owner 2026-12-29 (claims cleanup): market figures come only from our 2027 Price Index (price-index/data.csv). */
+const PI = priceIndex();
+const piRange = `published 60-second starting prices at US studios ran from ${money(PI.min)} to ${money(PI.max)} (median ${money(PI.median)})`;
 const at = (id: "launch" | "growth" | "premium", s: number) => usd(priceFor(id, s));
 
 /**
@@ -26,7 +30,7 @@ export const heroAnswerHtml = () =>
 
 /** Direct answer under the H1 of /animation-video-cost/ (owner 2026-12-16): two sentences and a link, prices from pricing.json. */
 export const costAnswerHtml = () =>
-  `<span class="block rounded-[18px] bg-white/[0.12] px-5 py-4 ring-1 ring-white/25 backdrop-blur-sm">A custom 60-second animated video from Magic Motion Studio costs <strong>${usd(L.price)}</strong> with your script, <strong>${usd(G.price)}</strong> if we write it, or <strong>${usd(P.price)}</strong> delivered in ${P.delivery.toLowerCase()}. Motion graphics without characters start at <strong>${usd(priceFor("launch", 60, "motion"))}</strong>, and across the industry the same length runs from about $1,000 with freelancers to $50,000+ at large agencies. <a href="/explainer-video-pricing/">See our fixed explainer video pricing</a> or <a href="/explainer-video-price-index-2027/">what other US studios charge in 2027</a>.</span>`;
+  `<span class="block rounded-[18px] bg-white/[0.12] px-5 py-4 ring-1 ring-white/25 backdrop-blur-sm">A custom 60-second animated video from Magic Motion Studio costs <strong>${usd(L.price)}</strong> with your script, <strong>${usd(G.price)}</strong> if we write it, or <strong>${usd(P.price)}</strong> delivered in ${P.delivery.toLowerCase()}. Motion graphics without characters start at <strong>${usd(priceFor("launch", 60, "motion"))}</strong>. In our 2027 Price Index, ${piRange}. <a href="/explainer-video-pricing/">See our fixed explainer video pricing</a> or <a href="/explainer-video-price-index-2027/">what other US studios charge in 2027</a>.</span>`;
 
 export const bestFitLine = () => `Best fit: healthcare, SaaS and education teams with a budget from ${usd(L.price)}.`;
 

@@ -29,7 +29,8 @@ import { TocSpy } from "@/components/post/TocSpy";
 import { WRAP, H2_LIVE as H2 } from "@/components/service/sections/ui";
 
 // Owner decision 2026-11-02: these posts keep their prices as labeled industry education, with an anime quote CTA.
-const ANIME_PRICE_POSTS = ["/how-much-does-anime-animation-cost/", "/anime-animation-studio-pricing-breakdown/", "/vtuber-animation-cost/"];
+/** Market-range banner; the two anime cost guides now show only our own starting prices (owner 2026-12-29). */
+const ANIME_PRICE_POSTS = ["/vtuber-animation-cost/"];
 const fmt = (iso: string) => new Date(iso).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 
 /** Below-the-fold media in live copy load lazily (same elements, same src/alt). */
