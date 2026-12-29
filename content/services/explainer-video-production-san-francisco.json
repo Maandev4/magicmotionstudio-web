@@ -368,6 +368,21 @@
       "find": "the 3 to 4 week turnaround is the only timeline that actually fits",
       "replace": "the 3 to 4 week turnaround is built to fit",
       "note": "Owner 2026-12-30 (PR A2 review, item 10): unprovable \"only\" claim (FAQ answer and its FAQ schema)"
+    },
+    {
+      "find": "Magic Motion Studio's 14-business-day timeline is a production window",
+      "replace": "Magic Motion Studio's 3 to 4 week timeline is a production window",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2): YC use-case card"
+    },
+    {
+      "find": "Magic Motion Studio's 14-business-day production runs inside",
+      "replace": "Magic Motion Studio's 3 to 4 week production runs inside",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2): card 03"
+    },
+    {
+      "find": "Magic Motion Studio's 14-business-day production timeline is built precisely for the YC Demo Day window. Magic Motion Studio delivers from brief to final file in 3 to 4 weeks",
+      "replace": "Magic Motion Studio's production timeline is built precisely for the YC Demo Day window. We deliver from brief to final file in 3 to 4 weeks",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2): Demo Day FAQ answer and its FAQ schema, reworded so it says 3 to 4 weeks once"
     }
   ],
   "reviewStats": false,

@@ -44,6 +44,91 @@
    "path": "/how-long-does-an-explainer-video-take/",
    "reason": "Post card only: shows the new /explainer-video-freelancer-vs-studio/ meta description (item 1). Verified: with the old text put back, text and markup hashes equal the release snapshot.",
    "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
+  },
+  {
+   "path": "/2d-animation-services-in-austin/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/2d-animation-services-in-chicago/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/2d-animation-services-in-los-angeles/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/2d-animation-services-in-melbourne/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/2d-animation-services-in-miami/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/2d-animation-services-in-new-york/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/2d-animation-services-in-san-francisco/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-austin/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-brisbane/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-melbourne/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-miami/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-san-francisco/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-sydney/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-production-san-francisco/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/explainer-videos-for-fintech-and-financial-services/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/explainer-videos-for-government-and-education/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/what-is-an-explainer-video/",
+   "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
+   "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
   }
  ]
 }
