@@ -1219,6 +1219,17 @@
       "replace": "Explainer Video Company in Brisbane: How to Choose (2026)",
       "in": "head",
       "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
+    },
+    {
+      "find": "dedicated animation pipelines deliver in 14 business days without reducing production quality",
+      "replace": "dedicated animation pipelines deliver in 3 to 4 weeks without reducing production quality",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "producing custom 2D animation in 14 business days.",
+      "replace": "producing custom 2D animation in 3 to 4 weeks.",
+      "in": "schema",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2) (structured data only: schema description)"
     }
   ],
   "/explainer-video-company-in-melbourne/": [
@@ -1268,6 +1279,11 @@
       "replace": "Explainer Video Company in Melbourne: How to Choose (2026)",
       "in": "head",
       "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
+    },
+    {
+      "find": "dedicated production capacity can deliver in 14 business days without sacrificing quality",
+      "replace": "dedicated production capacity can deliver in 3 to 4 weeks without sacrificing quality",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
     }
   ],
   "/explainer-video-company-in-sydney/": [
@@ -1322,6 +1338,11 @@
       "replace": "Explainer Video Company in Sydney: How to Choose (2026)",
       "in": "head",
       "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
+    },
+    {
+      "find": "dedicated production capacity can deliver in 14 business days without sacrificing quality",
+      "replace": "dedicated production capacity can deliver in 3 to 4 weeks without sacrificing quality",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
     }
   ],
   "/explainer-video-company-in-perth/": [
@@ -1792,6 +1813,11 @@
       "find": "How to Choose an Explainer Video Company in Miami (2026 Guide)",
       "replace": "How to Choose an Explainer Video Company in Miami (2027 Guide)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "Fast-turnaround studios deliver in 14 business days.",
+      "replace": "Fast-turnaround studios deliver in 3 to 4 weeks.",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
     }
   ],
   "/explainer-video-company-in-austin/": [
@@ -1874,6 +1900,11 @@
       "find": "How to Choose an Explainer Video Company in Austin (2026 Guide)",
       "replace": "How to Choose an Explainer Video Company in Austin (2027 Guide)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "Fast-turnaround specialist studios can deliver in 14 business days.",
+      "replace": "Fast-turnaround specialist studios can deliver in 3 to 4 weeks.",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
     }
   ],
   "/explainer-video-company-in-chicago/": [
@@ -2503,6 +2534,16 @@
       "replace": "in San Francisco? This 2027 guide covers",
       "in": "schema",
       "note": "Owner 2026-12-30 (PR A2 item 2): schema copies of the meta description still said \"This 2026 guide\"; the meta says 2027. Structured data only"
+    },
+    {
+      "find": "The fastest professional studios deliver in 14 business days without cutting corners",
+      "replace": "The fastest professional studios deliver in 3 to 4 weeks without cutting corners",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "60 to 90-second video in 14 business days without reducing revision rounds",
+      "replace": "60 to 90-second video in 3 to 4 weeks without reducing revision rounds",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
     }
   ],
   "/2d-animation-services-in-new-york/": [
@@ -2580,6 +2621,11 @@
       "find": "<span>Days 12–14</span>",
       "replace": "",
       "note": "Owner rules R1-R11 2026-11-22 (step 6 New York pilot): R2: process step day label"
+    },
+    {
+      "find": "with 14-business-day delivery and voiceover",
+      "replace": "with 3 to 4 week delivery and voiceover",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
     }
   ],
   "/2d-animation-services-in-adelaide/": [
@@ -2724,6 +2770,16 @@
       "find": "2D Animation Services in Austin: The Complete 2026 Guide",
       "replace": "2D Animation Services in Austin: The Complete 2027 Guide",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "animated video in 14 business days covering all eight production phases",
+      "replace": "animated video in 3 to 4 weeks, covering all eight production phases",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "launch dates, 3 to 4 week delivery is achievable at full professional quality",
+      "replace": "launch dates, that timeline is achievable at full professional quality",
+      "note": "Owner 2026-12-30 (PR A3): the answer now gives \"3 to 4 weeks\" in the sentence before, so this one says \"that timeline\" (no repeat)"
     }
   ],
   "/2d-animation-services-in-brisbane/": [
@@ -2872,6 +2928,16 @@
       "find": "2D Animation Services in Chicago: The Complete 2026 Guide",
       "replace": "2D Animation Services in Chicago: The Complete 2027 Guide",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "Get Professional 2D Animation Delivered in 14 Business Days",
+      "replace": "Get Professional 2D Animation Delivered in 3 to 4 Weeks",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "<div><div>14</div><div>Business Day Delivery</div></div>",
+      "replace": "<div><div>3 to 4</div><div>Week Delivery</div></div>",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2): hero stat tile"
     }
   ],
   "/2d-animation-services-in-los-angeles/": [
@@ -2952,6 +3018,16 @@
       "find": "2D Animation Services in Los Angeles: The Complete 2026 Guide",
       "replace": "2D Animation Services in Los Angeles: The Complete 2027 Guide",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "Get Custom 2D Animation in 14 Business Days",
+      "replace": "Get Custom 2D Animation in 3 to 4 Weeks",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "<div><div>14</div><div>Business Day Delivery</div></div>",
+      "replace": "<div><div>3 to 4</div><div>Week Delivery</div></div>",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2): hero stat tile"
     }
   ],
   "/2d-animation-services-in-melbourne/": [
@@ -3020,6 +3096,11 @@
       "replace": "2D Animation Services in Melbourne: What to Know Before You Hire in 2026",
       "in": "h1",
       "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    },
+    {
+      "find": "dedicated production pipelines deliver in 14 business days.",
+      "replace": "dedicated production pipelines deliver in 3 to 4 weeks.",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
     }
   ],
   "/2d-animation-services-in-miami/": [
@@ -3097,6 +3178,11 @@
       "find": "2D Animation Services in Miami: The Complete 2026 Guide",
       "replace": "2D Animation Services in Miami: The Complete 2027 Guide",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "animated explainer in 14 business days covering all eight production phases",
+      "replace": "animated explainer in 3 to 4 weeks, covering all eight production phases",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
     }
   ],
   "/2d-animation-services-in-san-francisco/": [
@@ -3148,6 +3234,16 @@
       "find": "2D Animation Services in San Francisco: The Complete 2026 Guide",
       "replace": "2D Animation Services in San Francisco: The Complete 2027 Guide",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "animated video in 14 business days, covering all eight",
+      "replace": "animated video in 3 to 4 weeks, covering all eight",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "launch deadlines, 3 to 4 week delivery is achievable without quality compromise",
+      "replace": "launch deadlines, that timeline is achievable without quality compromise",
+      "note": "Owner 2026-12-30 (PR A3): the answer now gives \"3 to 4 weeks\" in the sentence before, so this one says \"that timeline\" (no repeat)"
     }
   ],
   "/2d-animation-services-in-sydney/": [
@@ -3760,6 +3856,21 @@
       "find": "What Is an Explainer Video? Types, Styles and Examples (2026 Guide)",
       "replace": "What Is an Explainer Video? Types, Styles and Examples (2027 Guide)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "can deliver within 14 business days for standard brief types",
+      "replace": "can deliver within 3 to 4 weeks for standard brief types",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "14-business-day turnaround · All production in-house",
+      "replace": "3 to 4 week turnaround · All production in-house",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "can deliver within 14 business days for standard briefs.",
+      "replace": "can deliver within 3 to 4 weeks for standard briefs.",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
     }
   ],
   "/how-much-does-an-explainer-video-really-cost-in-2026/": [
@@ -3906,6 +4017,16 @@
       "replace": " By Magic Motion Studio Updated: August 2027 Read time: 15 min Category: Explainer Video Production Explainer Videos for Fintech and Financial Services: The Complete Guide Quick Answer Explainer videos for fintech and financial services",
       "in": "head",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "Fixed-price packages, 14-business-day delivery, source files included.",
+      "replace": "Fixed-price packages, 3 to 4 week delivery, source files included.",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "Fixed pricing, 14-business-day delivery, source files included as standard.",
+      "replace": "Fixed pricing, 3 to 4 week delivery, source files included as standard.",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
     }
   ],
   "/explainer-videos-for-government-and-education/": [
@@ -3914,6 +4035,16 @@
       "replace": " By Magic Motion Studio Updated: August 2027 Read time: 15 min Category: Explainer Video Production Explainer Videos for Fintech and Financial Services: The Complete Guide Quick Answer Explainer videos for fintech and financial services",
       "in": "head",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "Fixed-price packages, 14-business-day delivery, source files included.",
+      "replace": "Fixed-price packages, 3 to 4 week delivery, source files included.",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "Fixed pricing, 14-business-day delivery, source files included as standard.",
+      "replace": "Fixed pricing, 3 to 4 week delivery, source files included as standard.",
+      "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
     }
   ],
   "/blogs/": [
