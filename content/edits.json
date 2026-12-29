@@ -3896,5 +3896,12 @@
       "replace": "every frame animated in house. For sales-focused campaigns, see our <a href=\"/b2b-explainer-video/\">B2B explainer video</a> page.</p>",
       "note": "PR C (owner 2026-12-22): one internal link to new /b2b-explainer-video/ page"
     }
+  ],
+  "/explainer-video-freelancer-vs-studio/": [
+    {
+      "find": "compare 2027 costs ($1,000–$50,000+), speed",
+      "replace": "compare 2027 costs, speed",
+      "note": "Owner 2026-12-29 (snapshot PR): unsourced range removed from schema descriptions; meta/OG/Twitter unchanged (needs owner OK)"
+    }
   ]
 }

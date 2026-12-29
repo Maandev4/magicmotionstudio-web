@@ -2163,3 +2163,19 @@ Rule: an unsourced market or competitor price range is replaced with our 2027 Pr
 
 - /anime-animation-studio-pricing-breakdown/: unsourced "Most chosen" badge removed from the Clip Studio Paint card (owner 2026-12-29, #82 decisions). Toon Boom card wording approved as is.
 - Not changed: /saas-explainer-video-cost/ and /explainer-video-pricing/ (CTR waiting period until about 8 Feb, batch 2; the pricing page's lib/pricingPage.ts lines were reverted, so it matches the last release). /saas-explainer-video-cost/ only shows the cost-per-minute post card with its new meta. Left for a later batch: percentage modifiers ("adds 15 to 25%") and competitor names in /best-training-video-production-companies/.
+
+## 2026-12-29 (3): Schema descriptions vs visible page (owner, branch snapshot-refresh-99450c4)
+
+- Page-text snapshot refreshed from release 99450c4 (approvals cleared).
+- Structured data only. No title, meta, H1, body or URL changes.
+
+| Page | Field | Before | After |
+|---|---|---|---|
+| /animation-video-cost/ | Article + VideoObject schema description | How much does animation video cost? From $3,000 motion graphics to $50,000+ custom 2D animation. Full 2026 pricing by style, length, and studio type. | Compare 2027 animated video costs in one guide: 2D from $3,500 for 60 seconds, motion graphics from $3,000, plus whiteboard and 3D prices by length and style. (prices from content/pricing.json tokens; rule in content/services/animation-video-cost.json edits) |
+| /explainer-video-freelancer-vs-studio/ | Schema description | …compare 2027 costs ($1,000–$50,000+), speed, risk… | …compare 2027 costs, speed, risk… (unsourced range; the page body no longer shows it) |
+
+- Sweep of every JSON-LD block on the site (price ranges and "2026" that do not match the visible page):
+  - Our own prices, consistent with pricing.json, kept: /animated-product-demo-vs-screen-recording/, /educational-video-production-companies/, /explainer-video-production-companies/, /healthcare-animation-cost/, /medical-device-explainer-videos/, /patient-education-videos-animated-vs-live-action/.
+  - Market ranges that match the visible page and meta (labelled "Typical market range"), kept: /motion-manga-pv-vs-full-anime-trailer-cost/, /vtuber-animation-cost/.
+  - Year only, not changed (listed for the owner): schema says 2026 while the title or H1 says 2027 on /2d-animation-styles/, /best-anime-animation-studios-usa/, /best-explainer-video-examples-2026/, /explainer-video-company-in-chicago/, /explainer-video-company-in-los-angeles/, /explainer-video-company-in-new-york/, /explainer-video-company-in-san-francisco/, /how-long-should-an-explainer-video-be/, /how-much-does-anime-animation-cost/. AU pages still say 2026 on the page too (AU phase).
+- Still open (needs owner OK, meta rule): /explainer-video-freelancer-vs-studio/ meta, OG and Twitter description still say "($1,000–$50,000+)".
