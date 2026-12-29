@@ -56,7 +56,7 @@ const planAmounts = (t: (typeof tiers)[number], lengths: boolean, style: "any" |
 const anyPlan = new Set(tiers.flatMap((t) => [...planAmounts(t, true, "any")]));
 anyPlan.add(pricing.extraLength.price);
 anyPlan.add(-motionDelta);
-// Per-minute guide on the pricing page ("$1,800–$5,500 per finished minute").
+// Per-minute guide on the pricing page ("$1,833–$5,500 per finished minute").
 anyPlan.add(pricing.costPerMinute.min);
 anyPlan.add(pricing.costPerMinute.max);
 // "…and $2,000 per minute at 3 minutes": each plan's price per finished minute at each listed length.
