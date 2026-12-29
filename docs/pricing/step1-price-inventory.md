@@ -13,7 +13,7 @@ Source: production build of main, 166 sitemap pages plus the homepage, compared 
 | `revisions` | "3 revision rounds per stage" | 3 / 4 / 5 rounds per stage by plan | Plan cards, FAQs | ✓ |
 | `includedInEvery` | includes "Scriptwriting", "3–4 week delivery" | script only on Growth/Premium; delivery by plan | Plan cards | ✓ |
 | `custom.from` | 8000 | no price; "Get a custom quote" for anime-style, 2.5D, medical, 3D, over 3 min, series | Custom-quote banner | ✓ dropped, banner shows no price (owner decision 4) |
-| New fields | none | length table (60/90/120/180 s), +$500 per 30 s, first 10 s free, payment terms, multi-video 10%, fresh script promise, cost per minute $1,800–$5,500, budget options, `updated` date | Pricing page, calculator, schema, /pricing.md | ✓ |
+| New fields | none | length table (60/90/120/180 s), +$500 per 30 s, first 10 s free, payment terms, multi-video 10%, fresh script promise, cost per minute $1,833–$5,500, budget options, `updated` date | Pricing page, calculator, schema, /pricing.md | ✓ |
 | `packs`, `subscription` | $8,950 / $12,450 / $17,950 packs, $4,750 a month | **Decision needed** (not shown on any page today) | none | ✓ removed (owner decision 2) |
 | `currencies.AUD` | AU$3,950 / AU$7,900 | **Decision needed**: keep for the AU phase (6 AU city pages) | 6 AU explainer production pages | ✓ kept unchanged for the AU phase (owner decision 3); AU pages also keep their old plan copy |
 

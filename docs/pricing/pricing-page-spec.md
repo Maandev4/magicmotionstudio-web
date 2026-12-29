@@ -115,12 +115,12 @@ Under the table: "Prices are for 2D animation and motion graphics. Heavy 3D, liv
 
 ### Cost per finished minute
 
-Short answer for the search "explainer video cost per minute" (about 1,000 US searches a month): our videos cost **$1,800–$5,500 per finished minute**, or 10% less paid upfront. Longer videos cost less per minute: Growth is $4,000 for 1 minute and $2,000 per minute at 3 minutes.
+Short answer for the search "explainer video cost per minute" (about 1,000 US searches a month): our videos cost **$1,833–$5,500 per finished minute**, or 10% less paid upfront. Longer videos cost less per minute: Growth is $4,000 for 1 minute and $2,000 per minute at 3 minutes.
 
 | Who makes it | Typical cost per finished minute | What you get |
 | --- | --- | --- |
 | Freelancer | $1,000–$3,000 | Quality and reliability vary |
-| Magic Motion Studio | $1,800–$5,500 | Full studio team, fixed price, source files included |
+| Magic Motion Studio | $1,833–$5,500 | Full studio team, fixed price, source files included |
 | Boutique studio | $3,000–$7,000 | Script to delivery from one team |
 | Established studio | $5,000–$15,000 | Larger team and brand clients |
 | Agency | $15,000–$30,000+ | Campaigns, heavy 3D, live action |
@@ -295,7 +295,7 @@ first 10 extra seconds free.
 - Terms: 50% to start, 50% on delivery, or pay upfront and save 10%.
   10% off 3+ videos ordered together. No money-back guarantee. Never
   "unlimited revisions". Fresh script promise on Growth and Premium.
-  Cost per finished minute: $1,800-$5,500.
+  Cost per finished minute: $1,833-$5,500.
 
 STEP 3: REBUILD /explainer-video-pricing/ from the doc "Explainer video
 pricing page rebuild".
