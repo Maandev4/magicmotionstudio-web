@@ -575,6 +575,16 @@
       "find": " Premium agencies charge $15,000 to $50,000 or more.",
       "replace": "",
       "note": "Owner 2026-12-30 (PR A2 item 4): unsourced agency price range removed (FAQ answer and its FAQ schema)"
+    },
+    {
+      "find": "Mid-market studios like Yum Yum and Vidico typically charge $7,500 to $15,000 per video. We offer the same broadcast quality at a significantly lower price point.",
+      "replace": "In our <a href=\"/explainer-video-price-index-2027/\">2027 Price Index</a>, published starting prices for a 60-second video at US studios ran from $497 to $15,000 (median $2,700).",
+      "note": "Owner 2026-12-30 (PR A2 review, item 1): named-studio price range and comparison → Price Index line (cost FAQ; FAQ schema is built from it)"
+    },
+    {
+      "find": " Most other studios quote 6 to 10 weeks for the same scope of work.",
+      "replace": "",
+      "note": "Owner 2026-12-30 (PR A2 review, item 2): unsourced studio delivery time removed; the New York link after it stays"
     }
   ],
   "/explainer-video-pricing/": [

@@ -2228,12 +2228,25 @@ Left as 2026 on purpose: /2d-animation-styles/ (only the date "📅 August 2026"
 | same | FAQ "…ready for Y Combinator Demo Day?" + schema | …for the YC Demo Day window. Most SF studios (Sandwich Video, Thinkmojo) take 8 to 12 weeks and charge $15,000 to $50,000, making them unusable for founders in a Demo Day sprint. Magic Motion Studio delivers… | …for the YC Demo Day window. Magic Motion Studio delivers… |
 | same | FAQ "How do I choose…?" + schema | …clear revision policies. Most SF studios (Sandwich Video, Thinkmojo, Lemonlight) hide pricing and give no timeline upfront. Magic Motion Studio publishes… | …clear revision policies. Magic Motion Studio publishes… |
 
-- seo:parity text overlap after these removals: /explainer-video-production-new-york/ 0.885, /explainer-video-production-san-francisco/ 0.825 (allowances added to baseline/approved-diffs.json). Headings and internal links unchanged.
+- seo:parity text overlap after these removals and the owner-review fixes below: /explainer-video-production-new-york/ 0.877, /explainer-video-production-san-francisco/ 0.821 (allowances in baseline/approved-diffs.json). No headings, titles, metas or links lost; the homepage gains a link to /explainer-video-price-index-2027/.
+
+**Owner review of #85 (2026-12-30)**: the "Typical SF Studio" column and the San Francisco "2027 guide" schema approved. Further fixes, visible text and the FAQ schema built from it:
+
+| Page | Where | Before | After |
+|---|---|---|---|
+| / | Cost FAQ + schema | Mid-market studios like Yum Yum and Vidico typically charge $7,500 to $15,000 per video. We offer the same broadcast quality at a significantly lower price point. | [Price Index line] |
+| / | Timeline FAQ + schema | …from approved brief to final file delivery. Most other studios quote 6 to 10 weeks for the same scope of work. Based in the city? See our… | …from approved brief to final file delivery. Based in the city? See our… (New York link kept) |
+| /explainer-video-production-new-york/ | Cost FAQ + schema | Professional explainer video production in New York typically costs between $3,000 and $10,000 for a 60-second custom 2D animated video. | [Price Index line] |
+| same | Stat tile | from brief to final delivery, vs 6 to 10 weeks at the average NYC agency | from brief to final delivery |
+| same | Timeline FAQ + schema | Most explainer video New York studios take 6 to 10 weeks from contract to final delivery. Magic Motion Studio delivers… | Magic Motion Studio delivers… |
+| same | Compare table, agency column | Source files: Often $500 to $2,000 extra; Custom animation: Yes (at premium price) | Source files: Varies; Custom animation: Yes |
+| /explainer-video-production-san-francisco/ | Stat tile | MMS delivery vs. 6 to 10 weeks at a typical SF studio | MMS delivery |
+| same | Card 03 "Built for YC Demo Day timelines" | …Founders in the batch have a defined window. No SF studio quotes a timeline that fits it. Magic Motion Studio's… | …Founders in the batch have a defined window. Magic Motion Studio's… |
+| same | YC use-case card | …14-business-day timeline is the only production window that fits Demo Day… | …14-business-day timeline is a production window that fits Demo Day… |
+| same | Timeline FAQ + schema | …the 3 to 4 week turnaround is the only timeline that actually fits. | …the 3 to 4 week turnaround is built to fit. |
 
 **5. Listed, not changed (batch 2 after about 8 Feb):** other "typical market range" lines found in visible text (non-AU pages):
-- /: "Mid-market studios like Yum Yum and Vidico typically charge $7,500 to $15,000 per video." (names and prices two studios)
-- /explainer-video-production-new-york/: "typically costs between $3,000 and $10,000 for a 60-second custom 2D animated video" (cost FAQ); compare table "Source files: Often $500 to $2,000 extra" (agency column)
-- /explainer-video-production-chicago/, /explainer-video-production-los-angeles/, /explainer-video-production-miami/: "Most explainer video production {city} studios charge between $5,000 and $30,000 for a 60-second animated video" (+ 6 to 8 or 4 to 6 weeks)
+- /explainer-video-production-chicago/, /explainer-video-production-los-angeles/, /explainer-video-production-miami/: "Most explainer video production {city} studios charge between $5,000 and $30,000 for a 60-second animated video", and the studio delivery times beside them ("6 to 8 weeks", "4 to 6 weeks") (owner 2026-12-30: batch 2)
 - /explainer-video-company-in-los-angeles/: "Local production agencies in Los Angeles typically charge between $5,000 and $30,000…"
 - /explainer-video-production/ (protected): "mid-market studio typically runs from $3,000 to $15,000"
 - /explainer-video-pricing/ (protected): "about $1,000 with a freelancer to $50,000 or more… between $2,000 and $10,000"
@@ -2243,6 +2256,5 @@ Left as 2026 on purpose: /2d-animation-styles/ (only the date "📅 August 2026"
 - /best-explainer-video-examples-2026/: "most high-performing explainer videos are produced in the $1,500 to $10,000 range"
 - /what-are-motion-graphics/: "$1,500 to $5,000 for 60 seconds from a freelancer or budget studio"
 - Anime and VTuber guides (labelled estimates or typical ranges): /how-much-does-an-anime-opening-cost/ (8 lines), /how-to-make-an-anime-pilot/, /motion-manga-pv-vs-full-anime-trailer-cost/ (2), /vtuber-animation-cost/ (rigger $500 to $3,000+; also its /blogs/ card), /how-to-get-a-vtuber-model-made/ (PNG set $40 to $200)
-- Unsourced studio delivery times not next to a price (kept): / "Most other studios quote 6 to 10 weeks"; /explainer-video-production-new-york/ stat tile "vs 6 to 10 weeks at the average NYC agency" and FAQ "Most explainer video New York studios take 6 to 10 weeks"; /explainer-video-production-san-francisco/ stat tile "vs. 6 to 10 weeks at a typical SF studio" and card 03 "No SF studio quotes a timeline that fits it."
-- Our own delivery as a day count ("14-business-day", against standing rule R2) still on 16 pages, 4 of them on /explainer-video-production-san-francisco/ (incl. the Demo Day FAQ answer, which also says 3 to 4 weeks). Separate fix.
+- Our own delivery as a day count ("14-business-day", against standing rule R2): separate PR A3.
 - AU pages (10) also carry market ranges; left for the AU phase.

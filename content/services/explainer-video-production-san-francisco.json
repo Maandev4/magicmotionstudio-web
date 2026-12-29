@@ -348,6 +348,26 @@
       "find": " Most SF studios (Sandwich Video, Thinkmojo, Lemonlight) hide pricing and give no timeline upfront.",
       "replace": "",
       "note": "Owner 2026-12-30 (PR A2 item 4): unsourced SF price range, and price/timeline/pricing claims about named studios: FAQ answer and schema"
+    },
+    {
+      "find": "MMS delivery vs. 6 to 10 weeks at a typical SF studio",
+      "replace": "MMS delivery",
+      "note": "Owner 2026-12-30 (PR A2 review, item 7): unsourced studio delivery time removed from the stat tile"
+    },
+    {
+      "find": " No SF studio quotes a timeline that fits it.",
+      "replace": "",
+      "note": "Owner 2026-12-30 (PR A2 review, item 8): unsourced claim about SF studio timelines removed"
+    },
+    {
+      "find": "is the only production window that fits",
+      "replace": "is a production window that fits",
+      "note": "Owner 2026-12-30 (PR A2 review, item 9): unprovable \"only\" claim"
+    },
+    {
+      "find": "the 3 to 4 week turnaround is the only timeline that actually fits",
+      "replace": "the 3 to 4 week turnaround is built to fit",
+      "note": "Owner 2026-12-30 (PR A2 review, item 10): unprovable \"only\" claim (FAQ answer and its FAQ schema)"
     }
   ],
   "reviewStats": false,
