@@ -2544,6 +2544,16 @@
       "find": "60 to 90-second video in 14 business days without reducing revision rounds",
       "replace": "60 to 90-second video in 3 to 4 weeks without reducing revision rounds",
       "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "The fastest professional studios deliver in 3 to 4 weeks without cutting corners on revision rounds.",
+      "replace": "Magic Motion Studio delivers in 3 to 4 weeks, with revision rounds included.",
+      "note": "Owner 2026-12-30 (#87 review): sentence made about us; \"the fastest professional studios\" no longer fits 3 to 4 weeks (FAQ answer and its FAQ schema)"
+    },
+    {
+      "find": "The fastest professional animated explainer studios deliver a complete 60 to 90-second video in 3 to 4 weeks without reducing revision rounds or output quality.",
+      "replace": "Magic Motion Studio delivers a complete 60 to 90-second video in 3 to 4 weeks, with revision rounds included.",
+      "note": "Owner 2026-12-30 (#87 review): sentence made about us; \"the fastest professional studios\" no longer fits 3 to 4 weeks (FAQ answer and its FAQ schema)"
     }
   ],
   "/2d-animation-services-in-new-york/": [
@@ -2780,6 +2790,11 @@
       "find": "launch dates, 3 to 4 week delivery is achievable at full professional quality",
       "replace": "launch dates, that timeline is achievable at full professional quality",
       "note": "Owner 2026-12-30 (PR A3): the answer now gives \"3 to 4 weeks\" in the sentence before, so this one says \"that timeline\" (no repeat)"
+    },
+    {
+      "find": "The fastest professional studios serving Austin deliver a complete",
+      "replace": "Magic Motion Studio delivers a complete",
+      "note": "Owner 2026-12-30 (#87 review): sentence made about us; \"the fastest professional studios\" no longer fits 3 to 4 weeks (FAQ answer and its FAQ schema)"
     }
   ],
   "/2d-animation-services-in-brisbane/": [
@@ -3244,6 +3259,11 @@
       "find": "launch deadlines, 3 to 4 week delivery is achievable without quality compromise",
       "replace": "launch deadlines, that timeline is achievable without quality compromise",
       "note": "Owner 2026-12-30 (PR A3): the answer now gives \"3 to 4 weeks\" in the sentence before, so this one says \"that timeline\" (no repeat)"
+    },
+    {
+      "find": "The fastest professional studios serving the San Francisco market deliver a complete",
+      "replace": "Magic Motion Studio delivers a complete",
+      "note": "Owner 2026-12-30 (#87 review): sentence made about us; \"the fastest professional studios\" no longer fits 3 to 4 weeks (FAQ answer and its FAQ schema)"
     }
   ],
   "/2d-animation-services-in-sydney/": [
