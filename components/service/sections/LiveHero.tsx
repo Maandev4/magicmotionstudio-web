@@ -8,8 +8,8 @@ import type { parseHero } from "@/lib/liveSections";
 import { fixHeadingOrder } from "@/lib/render";
 import { WRAP, EYEBROW } from "./ui";
 
-const W = "/wall";
-const tile = (img: string, shape: LivingTile["shape"], tone: string): LivingTile => ({ img: `${W}/${img}`, shape, tone });
+// File stems under public/wall/; LivingWall adds the folder (keeps "/wall/<name>" paths out of the RSC payload).
+const tile = (img: string, shape: LivingTile["shape"], tone: string): LivingTile => ({ img, shape, tone });
 const HOME_TILES: LivingTile[] = [
   tile("bitzer", "wide", "#cfe3ee"),
   tile("bitbrawl", "portrait", "#c87850"),
@@ -175,7 +175,7 @@ export function LiveHero({
                 {hero.ctas
                   .filter((c) => c.href !== "/contact/")
                   .map((c) => (
-                    <a key={c.href} href={c.href} className="inline-flex min-h-12 items-center justify-center px-2 text-[17px] font-semibold text-white underline underline-offset-4 hover:text-[var(--color-lemon)]">
+                    <a key={`cta-${c.text}`} href={c.href} className="inline-flex min-h-12 items-center justify-center px-2 text-[17px] font-semibold text-white underline underline-offset-4 hover:text-[var(--color-lemon)]">
                       {c.text}
                     </a>
                   ))}
@@ -222,7 +222,7 @@ export function LiveHero({
               {hero.links.length > 0 && (
                 <p className="mt-5 flex flex-wrap gap-x-5">
                   {hero.links.map((l, i) => (
-                    <a key={`${l.href}${l.text}${i}`} href={l.href} className="inline-flex min-h-11 items-center text-[15px] font-semibold text-[var(--color-lemon)] underline underline-offset-4">
+                    <a key={`link-${i}`} href={l.href} className="inline-flex min-h-11 items-center text-[15px] font-semibold text-[var(--color-lemon)] underline underline-offset-4">
                       {l.text}
                     </a>
                   ))}

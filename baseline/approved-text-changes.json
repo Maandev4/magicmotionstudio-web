@@ -129,6 +129,41 @@
    "path": "/what-is-an-explainer-video/",
    "reason": "PR A3: \"14 business days\" / \"14-business-day\" → \"3 to 4 weeks\" / \"3 to 4 week\" in the sentence (standing rule R2), nothing else.",
    "source": "owner 2026-12-30 (PR A3 day counts); content/changes.md"
+  },
+  {
+   "path": "/2d-animation-vs-motion-graphics/",
+   "reason": "PR B item 2: width/height attributes added to the in-text image(s) that shift the page when they load late. Markup only; visible text unchanged.",
+   "source": "owner 2026-12-30 (PR B, item 2 approved); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-canberra/",
+   "reason": "PR B item 2: width/height attributes added to the in-text image(s) that shift the page when they load late. Markup only; visible text unchanged.",
+   "source": "owner 2026-12-30 (PR B, item 2 approved); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-new-york/",
+   "reason": "PR B item 2: width/height attributes added to the in-text image(s) that shift the page when they load late. Markup only; visible text unchanged.",
+   "source": "owner 2026-12-30 (PR B, item 2 approved); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-cost-australia/",
+   "reason": "PR B item 2: width/height attributes added to the in-text image(s) that shift the page when they load late. Markup only; visible text unchanged.",
+   "source": "owner 2026-12-30 (PR B, item 2 approved); content/changes.md"
+  },
+  {
+   "path": "/explainer-videos-for-property-developers/",
+   "reason": "PR B item 2: width/height attributes added to the in-text image(s) that shift the page when they load late. Markup only; visible text unchanged.",
+   "source": "owner 2026-12-30 (PR B, item 2 approved); content/changes.md"
+  },
+  {
+   "path": "/internal-comms-video-animated-vs-talking-head/",
+   "reason": "PR B item 2: width/height attributes added to the in-text image(s) that shift the page when they load late. Markup only; visible text unchanged.",
+   "source": "owner 2026-12-30 (PR B, item 2 approved); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-examples-that-convert/",
+   "reason": "PR B item 2: width/height attributes added to the in-text image(s) that shift the page when they load late. Markup only; visible text unchanged.",
+   "source": "owner 2026-12-30 (PR B, item 2 approved); content/changes.md"
   }
  ]
 }

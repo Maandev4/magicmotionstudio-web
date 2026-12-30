@@ -128,6 +128,21 @@
       "find": "Magic Motion Studio delivers in 14 business days from script approval, with structured milestones at Day 3 (script), Day 6 (storyboard), Day 12 (draft animation), and Day 14 (final delivery). If your project has a fixed deadline, such as a product launch, an ASX announcement, or a tender submission, work backwards from Day 14 to set your brief submission date.",
       "replace": "Magic Motion Studio delivers in 3 to 4 weeks from script approval, with structured milestones for script, storyboard, draft animation and final delivery. If your project has a fixed deadline, such as a product launch, an ASX announcement, or a tender submission, tell us your deadline on the form and we'll confirm what's possible.",
       "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R1, R2: no day counts as our delivery (body + FAQ schema)"
+    },
+    {
+      "find": "alt=\"Animation Style Cost Comparison 1 scaled 1\" width=\"820\"",
+      "replace": "alt=\"Animation Style Cost Comparison 1 scaled 1\" width=\"820\" height=\"548\"",
+      "note": "Owner 2026-12-30 (PR B item 2): width/height so the image box is reserved before the file arrives. Measured: when this image loads after it is on screen it pushes the text below it (late-load CLS 0.19). Displayed size, src, alt and title unchanged (.post-prose img has height:auto)."
+    },
+    {
+      "find": "alt=\"Austrailian City Cost Comparison 1 scaled 1\" width=\"820\"",
+      "replace": "alt=\"Austrailian City Cost Comparison 1 scaled 1\" width=\"820\" height=\"548\"",
+      "note": "Owner 2026-12-30 (PR B item 2): width/height so the image box is reserved before the file arrives. Measured: when this image loads after it is on screen it pushes the text below it (late-load CLS 0.19). Displayed size, src, alt and title unchanged (.post-prose img has height:auto)."
+    },
+    {
+      "find": "alt=\"Austrailian City Explainer Video 1 scaled 1\" width=\"820\"",
+      "replace": "alt=\"Austrailian City Explainer Video 1 scaled 1\" width=\"820\" height=\"548\"",
+      "note": "Owner 2026-12-30 (PR B item 2): width/height so the image box is reserved before the file arrives. Measured: when this image loads after it is on screen it pushes the text below it (late-load CLS 0.19). Displayed size, src, alt and title unchanged (.post-prose img has height:auto)."
     }
   ],
   "/how-much-does-anime-animation-cost/": [
@@ -886,6 +901,11 @@
       "find": "from approved brief to final delivery, with no rush fee",
       "replace": "from approved brief to final delivery; tell us your deadline on the form and we'll confirm what's possible",
       "note": "Batch 5c (owner rules R1-R6, 2026-11-21): R1 consistency (body + FAQ schema)"
+    },
+    {
+      "find": "src=\"/wp-content/uploads/2026/07/2d-animation-motion-graphics-portfolio-examples.jpg\" alt=\"2d animation motion graphics portfolio\" width=\"1200\"",
+      "replace": "src=\"/wp-content/uploads/2026/07/2d-animation-motion-graphics-portfolio-examples.jpg\" alt=\"2d animation motion graphics portfolio\" width=\"1200\" height=\"800\"",
+      "note": "Owner 2026-12-30 (PR B item 2): width/height so the image box is reserved before the file arrives. Measured: when this image loads after it is on screen it pushes the text below it (late-load CLS 0.19). Displayed size, src, alt and title unchanged (.post-prose img has height:auto)."
     }
   ],
   "/how-long-should-an-explainer-video-be/": [
@@ -1111,6 +1131,11 @@
       "find": "Explainer Video Examples That Convert (2026 Guide)",
       "replace": "Explainer Video Examples That Convert (2027 Guide)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "/hqdefault.jpg\" loading=\"lazy\" alt=\"Play video\">",
+      "replace": "/hqdefault.jpg\" width=\"480\" height=\"360\" loading=\"lazy\" alt=\"Play video\">",
+      "note": "Owner 2026-12-30 (PR B item 2): width/height so the image box is reserved before the file arrives. Measured: when this image loads after it is on screen it pushes the text below it (late-load CLS 0.22 each, 6 YouTube thumbnails (480x360)). Displayed size, src, alt and title unchanged (.post-prose img has height:auto)."
     }
   ],
   "/how-to-commission-anime-animation/": [
@@ -2172,6 +2197,11 @@
       "replace": "Explainer Video Company in Canberra: How to Choose (2026)",
       "in": "head",
       "note": "SEO_FIXES §5 (2026-12-10): title was over 70 characters (Semrush); new pattern, no brand suffix; og:title"
+    },
+    {
+      "find": "<img src=\"/wp-content/uploads/2026/08/explainer-video-industries-canberra.jpg\"",
+      "replace": "<img src=\"/wp-content/uploads/2026/08/explainer-video-industries-canberra.jpg\" width=\"1200\" height=\"800\"",
+      "note": "Owner 2026-12-30 (PR B item 2): width/height so the image box is reserved before the file arrives. Measured: when this image loads after it is on screen it pushes the text below it (late-load CLS 0.15). Displayed size, src, alt and title unchanged (.post-prose img has height:auto)."
     }
   ],
   "/explainer-video-company-in-los-angeles/": [
@@ -2420,6 +2450,11 @@
       "replace": "in New York: The Complete Buyer&#8217;s Guide (2027)",
       "in": "schema",
       "note": "Owner 2026-12-30 (PR A2 item 2): schema description repeats the page title/H1 with 2026; the page says 2027. Structured data only"
+    },
+    {
+      "find": "<img src=\"/wp-content/uploads/2026/07/explainer-video-new-york-animation-styles.jpg\"",
+      "replace": "<img src=\"/wp-content/uploads/2026/07/explainer-video-new-york-animation-styles.jpg\" width=\"1200\" height=\"800\"",
+      "note": "Owner 2026-12-30 (PR B item 2): width/height so the image box is reserved before the file arrives. Measured: when this image loads after it is on screen it pushes the text below it (late-load CLS 0.16). Displayed size, src, alt and title unchanged (.post-prose img has height:auto)."
     }
   ],
   "/explainer-video-company-in-san-francisco/": [
@@ -4122,6 +4157,20 @@
       "replace": "compare 2027 costs, speed",
       "in": "head",
       "note": "Owner 2026-12-30 (PR A2 item 1): unsourced range removed from the meta description, OG and Twitter (owner-approved text)"
+    }
+  ],
+  "/explainer-videos-for-property-developers/": [
+    {
+      "find": "<img src=\"/wp-content/uploads/2026/09/property-developer-presale-funnel.jpg\"",
+      "replace": "<img src=\"/wp-content/uploads/2026/09/property-developer-presale-funnel.jpg\" width=\"1200\" height=\"800\"",
+      "note": "Owner 2026-12-30 (PR B item 2): width/height so the image box is reserved before the file arrives. Measured: when this image loads after it is on screen it pushes the text below it (late-load CLS 0.19). Displayed size, src, alt and title unchanged (.post-prose img has height:auto)."
+    }
+  ],
+  "/internal-comms-video-animated-vs-talking-head/": [
+    {
+      "find": "<img src=\"/wp-content/uploads/2026/09/internal-comms-video-decision-framework.jpg\"",
+      "replace": "<img src=\"/wp-content/uploads/2026/09/internal-comms-video-decision-framework.jpg\" width=\"1200\" height=\"719\"",
+      "note": "Owner 2026-12-30 (PR B item 2): width/height so the image box is reserved before the file arrives. Measured: when this image loads after it is on screen it pushes the text below it (late-load CLS 0.18). Displayed size, src, alt and title unchanged (.post-prose img has height:auto)."
     }
   ]
 }
