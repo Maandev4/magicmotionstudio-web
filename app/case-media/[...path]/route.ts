@@ -11,16 +11,38 @@ export const dynamic = "force-dynamic";
 
 const ROOT = join(process.cwd(), "private-media");
 const TYPES: Record<string, string> = { webp: "image/webp", mp4: "video/mp4", vtt: "text/vtt; charset=utf-8", jpg: "image/jpeg", png: "image/png" };
-const notFound = () => new Response("Not found", { status: 404, headers: { "X-Robots-Tag": "noindex, nofollow" } });
+const NOT_FOUND = "Not found";
+const notFoundHeaders = { "Content-Type": "text/plain;charset=UTF-8", "X-Robots-Tag": "noindex, nofollow" };
+/** 404. For HEAD: the same headers as GET's 404, with no body. */
+const notFound = (head = false) =>
+  head
+    ? new Response(null, { status: 404, headers: { ...notFoundHeaders, "Content-Length": String(NOT_FOUND.length) } })
+    : new Response(NOT_FOUND, { status: 404, headers: notFoundHeaders });
+type Params = { params: Promise<{ path: string[] }> };
 
-export async function GET(req: Request, { params }: { params: Promise<{ path: string[] }> }) {
-  if (!casePreview) return notFound();
+/** The file a request names, or null (no preview, outside private-media/, or missing). */
+async function lookup({ params }: Params) {
+  if (!casePreview) return null;
   const rel = normalize((await params).path.join("/"));
   const file = join(ROOT, rel);
-  if (!file.startsWith(ROOT + sep) || !existsSync(file)) return notFound();
+  if (!file.startsWith(ROOT + sep) || !existsSync(file)) return null;
   const size = statSync(file).size;
   const type = TYPES[file.split(".").pop() ?? ""] ?? "application/octet-stream";
   const headers = { "Content-Type": type, "Accept-Ranges": "bytes", "Cache-Control": "no-store", "X-Robots-Tag": "noindex, nofollow" };
+  return { file, size, headers };
+}
+
+/** Same status and headers as GET, no body, and the file is never opened (owner 2026-12-30). */
+export async function HEAD(_req: Request, ctx: Params) {
+  const found = await lookup(ctx);
+  if (!found) return notFound(true);
+  return new Response(null, { headers: { ...found.headers, "Content-Length": String(found.size) } });
+}
+
+export async function GET(req: Request, ctx: Params) {
+  const found = await lookup(ctx);
+  if (!found) return notFound();
+  const { file, size, headers } = found;
   // Byte ranges, so the browser can seek a film without downloading all of it.
   const range = req.headers.get("range")?.match(/bytes=(\d*)-(\d*)/);
   if (range) {
