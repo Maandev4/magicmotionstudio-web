@@ -2348,3 +2348,25 @@ Site median 21% (range 19 to 22%) at both widths. Never used on any of the 208 p
 | /what-is-anime-animation/ | 1.44 s / 0 / 424 ms / 689 KB | 1.42 s / 0 / 422 ms / 689 KB |
 
 Speed on these four pages is unchanged, as expected with inlineCss kept on. The gains in this PR are crawl and stability fixes: no fake URLs, the new 301s, and no late image shifts.
+
+## 2026-12-30: Guide year labels (owner, branch guide-year-labels)
+
+Related-guide link labels "… The Complete 2026 Buyer's Guide" now say 2027 where the page they link to has 2027 in its own title. Only the year in the link label changed; no title, meta, H1 or other text. Labels pointing to AU guides stay 2026. Labels pointing to /2d-animation-services-in-miami/ and /2d-animation-services-in-new-york/ also stay 2026, because those two titles carry no year. No such labels were found on the six protected pages. Archive cards (/blogs/, /category/…) already show the 2027 titles; their "2026" is the publish date, so they were left alone.
+
+28 links on 13 pages:
+
+| Page with the link | Links | Targets (title says 2027) |
+|---|---|---|
+| /2d-animation-services-in-austin/ | 1 | /explainer-video-company-in-austin/ |
+| /2d-animation-services-in-chicago/ | 1 | /explainer-video-company-in-chicago/ |
+| /2d-animation-services-in-los-angeles/ | 1 | /explainer-video-company-in-los-angeles/ |
+| /2d-animation-services-in-melbourne/ | 2 | /2d-animation-services-in-austin/, /2d-animation-services-in-san-francisco/ |
+| /2d-animation-services-in-new-york/ | 1 | /explainer-video-company-in-new-york/ |
+| /explainer-video-company-in-austin/ | 4 | /2d-animation-services-in-austin/, /explainer-video-company-in-miami/, /explainer-video-company-in-new-york/, /explainer-video-company-in-san-francisco/ |
+| /explainer-video-company-in-chicago/ | 3 | /2d-animation-services-in-chicago/, /explainer-video-company-in-los-angeles/, /explainer-video-company-in-new-york/ |
+| /explainer-video-company-in-los-angeles/ | 3 | /2d-animation-services-in-los-angeles/, /explainer-video-company-in-new-york/, /explainer-video-company-in-san-francisco/ |
+| /explainer-video-company-in-melbourne/ | 3 | /explainer-video-company-in-austin/, /explainer-video-company-in-miami/, /explainer-video-company-in-san-francisco/ |
+| /explainer-video-company-in-miami/ | 3 | /explainer-video-company-in-chicago/, /explainer-video-company-in-los-angeles/, /explainer-video-company-in-new-york/ |
+| /explainer-video-company-in-new-york/ | 2 | /explainer-video-company-in-chicago/, /explainer-video-company-in-los-angeles/ |
+| /explainer-video-company-in-san-francisco/ | 1 | /2d-animation-services-in-san-francisco/ |
+| /explainer-video-company-in-sydney/ | 3 | /explainer-video-company-in-austin/, /explainer-video-company-in-miami/, /explainer-video-company-in-san-francisco/ |
