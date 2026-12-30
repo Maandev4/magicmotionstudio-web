@@ -269,6 +269,11 @@
    "path": "/what-is-an-explainer-video/",
    "reason": "PR C internal links: one sentence with an in-text link to /explainer-video-price-index-2027/ (anchor \"2027 Explainer Video Price Index\") added to a relevant paragraph. Nothing else.",
    "source": "owner 2026-12-30 (PR C brief); content/changes.md"
+  },
+  {
+   "path": "/product-demo-video-production/",
+   "reason": "Third \"Why\" benefit (\"Where each one works\"): the last sentence showed a raw <a> tag as visible text; now plain text: \"Our SaaS explainer videos page covers the explainer side.\"",
+   "source": "owner 2026-12-30, fix-visible-html"
   }
  ]
 }

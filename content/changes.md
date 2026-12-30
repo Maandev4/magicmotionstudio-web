@@ -2389,3 +2389,13 @@ One in-text link per page, added as one new sentence (or clause) in a relevant p
 `SITE_ENV=production npx tsx scripts/link-audit.mts` before → after (pages linking in): /explainer-video-production-companies/ in-text 5 → 10, all 13 → 17; /saas-explainer-video-cost/ in-text 5 → 6, all 6 → 8; /explainer-video-price-index-2027/ in-text 20 → 21, all 23 → 24. The product demo link sits in an FAQ answer, which the audit counts as a template link: FaqList renders answers in a `<div>`, and the audit counts only links inside p, li, td, dd or blockquote. 0 links to redirects or 404s, 0 nofollow.
 
 Found, not fixed (shared template, design lock): on /product-demo-video-production/ the third "Why" benefit shows raw HTML as visible text ("Our <a href="/saas-explainer-video/">SaaS explainer videos</a> page covers the explainer side."), because ServiceTemplate renders `why.benefits[].body` as plain text.
+
+## 2026-12-30: Raw HTML shown as text, fix + gate (owner, branch fix-visible-html)
+
+/product-demo-video-production/, third "Why" benefit ("Where each one works"): the last sentence printed a raw `<a>` tag as visible text, because `why.benefits[].body` is rendered as plain text by the shared template. In content/services/product-demo-video-production.json it is now plain text, with no HTML. The template is not changed.
+
+| Before (visible text) | After |
+|---|---|
+| Our <a href="/saas-explainer-video/">SaaS explainer videos</a> page covers the explainer side. | Our SaaS explainer videos page covers the explainer side. |
+
+New postbuild gate `scripts/check-visible-html.ts`: fails the build when an escaped HTML tag (`&lt;tag`) appears in a page's visible text. It skips scripts, styles, noscript and comments. Allowed: the read-only embed code textareas on /explainer-video-price-index-2027/ and /explainer-video-pricing/, and only on those two pages. Before the fix it found 2 hits, both in this sentence. With the allowlist removed it also flags the two embed boxes, so the allowlist is what lets them pass.
