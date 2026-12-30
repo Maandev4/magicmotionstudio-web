@@ -2,7 +2,10 @@
 
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 
+/** `img` is the file stem under public/wall/ (e.g. "noir"). The folder is added here, not by the server components, so
+ * no bare "/wall/<name>" path (which 404s) ends up in the RSC payload where crawlers pick it up as a URL. */
 export type WallTile = { img: string; shape: "wide" | "portrait"; tone: string };
+const wallSrc = (img: string) => `/wall/${img}`;
 
 const RATIO = { wide: 1.56, portrait: 0.72 };
 // Desktop px/s per column (alternating up/down, slightly different speeds). Mobile runs at 65%.
@@ -109,10 +112,10 @@ export function LivingWall({ columns }: { columns: WallTile[][] }) {
                   {c < shown && (ready || i < 2) && (
                     // Decorative, pre-sized AVIF/WebP pair (not next/image, which would route through the optimizer).
                     <picture>
-                      <source type="image/avif" srcSet={`${t.img}-240.avif 240w, ${t.img}-360.avif 360w, ${t.img}-720.avif 720w`} sizes="(min-width: 1536px) 20vw, (min-width: 1024px) 25vw, 33vw" />
+                      <source type="image/avif" srcSet={`${wallSrc(t.img)}-240.avif 240w, ${wallSrc(t.img)}-360.avif 360w, ${wallSrc(t.img)}-720.avif 720w`} sizes="(min-width: 1536px) 20vw, (min-width: 1024px) 25vw, 33vw" />
                       <img
-                        src={`${t.img}-360.webp`}
-                        srcSet={`${t.img}-240.webp 240w, ${t.img}-360.webp 360w, ${t.img}-720.webp 720w`}
+                        src={`${wallSrc(t.img)}-360.webp`}
+                        srcSet={`${wallSrc(t.img)}-240.webp 240w, ${wallSrc(t.img)}-360.webp 360w, ${wallSrc(t.img)}-720.webp 720w`}
                         sizes="(min-width: 1536px) 20vw, (min-width: 1024px) 25vw, 33vw"
                         alt=""
                         loading={i < 2 ? undefined : "lazy"}

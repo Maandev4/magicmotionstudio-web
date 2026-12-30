@@ -7,8 +7,8 @@ import copy from "@/content/copy/home.json";
 
 // Hero, "Living Wall": a full-screen wall of our work drifting in columns behind the floating nav, under one
 // continuous brand gradient (CSS only). The text is the first paint (LCP); the wall's images load after window load.
-const W = "/wall";
-const t = (img: string, shape: WallTile["shape"], tone: string): WallTile => ({ img: `${W}/${img}`, shape, tone });
+// File stems under public/wall/; LivingWall adds the folder (keeps "/wall/<name>" paths out of the RSC payload).
+const t = (img: string, shape: WallTile["shape"], tone: string): WallTile => ({ img, shape, tone });
 // Alternating wide / portrait; our own work only, no close-ups, no third-party IP.
 const L: WallTile[] = [
   t("bitzer", "wide", "#cfe3ee"),

@@ -35,8 +35,8 @@ const EYEBROW = "font-[family-name:var(--font-display)] text-[15px] font-bold te
 const CHIP = ["bg-[var(--color-lemon)]", "bg-pink", "bg-[#78d8d8]"];
 const plain = (html: string) => cheerio.load(html, null, false).root().text().replace(/\s+/g, " ").trim();
 
-const W = "/wall";
-const tile = (img: string, shape: LivingTile["shape"], tone: string): LivingTile => ({ img: `${W}/${img}`, shape, tone });
+// File stems under public/wall/; LivingWall adds the folder (keeps "/wall/<name>" paths out of the RSC payload).
+const tile = (img: string, shape: LivingTile["shape"], tone: string): LivingTile => ({ img, shape, tone });
 const HOME_TILES: LivingTile[] = [
   tile("bitzer", "wide", "#cfe3ee"),
   tile("bitbrawl", "portrait", "#c87850"),
