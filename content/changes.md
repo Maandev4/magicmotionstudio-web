@@ -2399,3 +2399,11 @@ Found, not fixed (shared template, design lock): on /product-demo-video-producti
 | Our <a href="/saas-explainer-video/">SaaS explainer videos</a> page covers the explainer side. | Our SaaS explainer videos page covers the explainer side. |
 
 New postbuild gate `scripts/check-visible-html.ts`: fails the build when an escaped HTML tag (`&lt;tag`) appears in a page's visible text. It skips scripts, styles, noscript and comments. Allowed: the read-only embed code textareas on /explainer-video-price-index-2027/ and /explainer-video-pricing/, and only on those two pages. Before the fix it found 2 hits, both in this sentence. With the allowlist removed it also flags the two embed boxes, so the allowlist is what lets them pass.
+
+## 2026-12-30: Security update, Next.js 16.5.3 (owner, branch security-next-16-5)
+
+No page changes. All 210 pages are identical to staging in visible text, head, JSON-LD, links, headings, images and markup.
+
+- `next` and `eslint-config-next` 16.4.6 → 16.5.3 (latest 16.5.x patch). Brings `@next/swc-*`, `@next/env` 16.5.3, `sharp` 0.35.6 (and its `semver` 7.8.6), `@swc/helpers` 0.5.24 and the new `@next/safe-image-optimization` 0.0.5.
+- Indirect, lockfile only: `undici` 6.29.2, `js-yaml` 4.3.3, `flatted` 3.5.0. `domutils` and `parse5` stay on cheerio's majors (3.x, 7.x).
+- `app/case-media/[...path]/route.ts`: explicit HEAD handler. Same status and headers as GET, no body, and the file is never opened. The route is still a 404 everywhere except the local case-study preview.
