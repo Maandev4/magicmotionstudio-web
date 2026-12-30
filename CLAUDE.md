@@ -364,6 +364,10 @@ The importer must also fail loudly if any page contains betting/casino terms or 
 - Since 2026-12-26 the gate hashes only `<main>`: header, menu and footer links are shared chrome and no longer change every page. Never approve `/*`; it switches the gate off (that happened between #63 and #69).
 - Since 2026-12-27 the markup hash ignores React's empty text separators (`<!-- -->`), which came and went between builds with no change (/anime-animation-studio/ flake). The text hash never saw them. Any real text or markup change still fails.
 
+## Visible HTML gate (owner 2026-12-30)
+- Postbuild `scripts/check-visible-html.ts` fails the build when a raw HTML tag shows as visible text (an escaped `&lt;tag` outside scripts, styles and noscript). Cause seen: HTML put in a content field that a template prints as text (e.g. `why.benefits[].body` on the service template). Write such fields as plain text.
+- Allowed only on /explainer-video-price-index-2027/ and /explainer-video-pricing/: their read-only embed code textareas. Never widen the allowlist to pass a build; fix the content.
+
 ## Price index + careers (owner 2026-12-26)
 - /explainer-video-price-index-2027/: every figure comes from `price-index/data.csv` (anonymized: label, status, price, date; no studio names or URLs, repo is public). The full CSV with names stays off the repo. Postbuild `check-price-index.ts` fails on any number on the page, its title/meta or the embed that is not in the CSV or pricing.json. Never name, link or price another studio.
 - /embed/price-index-chart/: standalone noindex chart for iframes (route handler, no site chrome).
