@@ -164,6 +164,71 @@
    "path": "/explainer-video-examples-that-convert/",
    "reason": "PR B item 2: width/height attributes added to the in-text image(s) that shift the page when they load late. Markup only; visible text unchanged.",
    "source": "owner 2026-12-30 (PR B, item 2 approved); content/changes.md"
+  },
+  {
+   "path": "/2d-animation-services-in-austin/",
+   "reason": "Guide year labels: 1 related-guide link label(s) \"The Complete 2026 Buyer's Guide\" -> \"The Complete 2027 Buyer's Guide\" (targets titled 2027: /explainer-video-company-in-austin/). Nothing else.",
+   "source": "owner 2026-12-30 (guide year labels PR); content/changes.md"
+  },
+  {
+   "path": "/2d-animation-services-in-chicago/",
+   "reason": "Guide year labels: 1 related-guide link label(s) \"The Complete 2026 Buyer's Guide\" -> \"The Complete 2027 Buyer's Guide\" (targets titled 2027: /explainer-video-company-in-chicago/). Nothing else.",
+   "source": "owner 2026-12-30 (guide year labels PR); content/changes.md"
+  },
+  {
+   "path": "/2d-animation-services-in-los-angeles/",
+   "reason": "Guide year labels: 1 related-guide link label(s) \"The Complete 2026 Buyer's Guide\" -> \"The Complete 2027 Buyer's Guide\" (targets titled 2027: /explainer-video-company-in-los-angeles/). Nothing else.",
+   "source": "owner 2026-12-30 (guide year labels PR); content/changes.md"
+  },
+  {
+   "path": "/2d-animation-services-in-melbourne/",
+   "reason": "Guide year labels: 2 related-guide link label(s) \"The Complete 2026 Buyer's Guide\" -> \"The Complete 2027 Buyer's Guide\" (targets titled 2027: /2d-animation-services-in-austin/, /2d-animation-services-in-san-francisco/). Nothing else.",
+   "source": "owner 2026-12-30 (guide year labels PR); content/changes.md"
+  },
+  {
+   "path": "/2d-animation-services-in-new-york/",
+   "reason": "Guide year labels: 1 related-guide link label(s) \"The Complete 2026 Buyer's Guide\" -> \"The Complete 2027 Buyer's Guide\" (targets titled 2027: /explainer-video-company-in-new-york/). Nothing else.",
+   "source": "owner 2026-12-30 (guide year labels PR); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-austin/",
+   "reason": "Guide year labels: 4 related-guide link label(s) \"The Complete 2026 Buyer's Guide\" -> \"The Complete 2027 Buyer's Guide\" (targets titled 2027: /2d-animation-services-in-austin/, /explainer-video-company-in-miami/, /explainer-video-company-in-new-york/, /explainer-video-company-in-san-francisco/). Nothing else.",
+   "source": "owner 2026-12-30 (guide year labels PR); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-chicago/",
+   "reason": "Guide year labels: 3 related-guide link label(s) \"The Complete 2026 Buyer's Guide\" -> \"The Complete 2027 Buyer's Guide\" (targets titled 2027: /2d-animation-services-in-chicago/, /explainer-video-company-in-los-angeles/, /explainer-video-company-in-new-york/). Nothing else.",
+   "source": "owner 2026-12-30 (guide year labels PR); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-los-angeles/",
+   "reason": "Guide year labels: 3 related-guide link label(s) \"The Complete 2026 Buyer's Guide\" -> \"The Complete 2027 Buyer's Guide\" (targets titled 2027: /2d-animation-services-in-los-angeles/, /explainer-video-company-in-new-york/, /explainer-video-company-in-san-francisco/). Nothing else.",
+   "source": "owner 2026-12-30 (guide year labels PR); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-melbourne/",
+   "reason": "Guide year labels: 3 related-guide link label(s) \"The Complete 2026 Buyer's Guide\" -> \"The Complete 2027 Buyer's Guide\" (targets titled 2027: /explainer-video-company-in-austin/, /explainer-video-company-in-miami/, /explainer-video-company-in-san-francisco/). Nothing else.",
+   "source": "owner 2026-12-30 (guide year labels PR); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-miami/",
+   "reason": "Guide year labels: 3 related-guide link label(s) \"The Complete 2026 Buyer's Guide\" -> \"The Complete 2027 Buyer's Guide\" (targets titled 2027: /explainer-video-company-in-chicago/, /explainer-video-company-in-los-angeles/, /explainer-video-company-in-new-york/). Nothing else.",
+   "source": "owner 2026-12-30 (guide year labels PR); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-new-york/",
+   "reason": "Guide year labels: 2 related-guide link label(s) \"The Complete 2026 Buyer's Guide\" -> \"The Complete 2027 Buyer's Guide\" (targets titled 2027: /explainer-video-company-in-chicago/, /explainer-video-company-in-los-angeles/). Nothing else.",
+   "source": "owner 2026-12-30 (guide year labels PR); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-san-francisco/",
+   "reason": "Guide year labels: 1 related-guide link label(s) \"The Complete 2026 Buyer's Guide\" -> \"The Complete 2027 Buyer's Guide\" (targets titled 2027: /2d-animation-services-in-san-francisco/). Nothing else.",
+   "source": "owner 2026-12-30 (guide year labels PR); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-sydney/",
+   "reason": "Guide year labels: 3 related-guide link label(s) \"The Complete 2026 Buyer's Guide\" -> \"The Complete 2027 Buyer's Guide\" (targets titled 2027: /explainer-video-company-in-austin/, /explainer-video-company-in-miami/, /explainer-video-company-in-san-francisco/). Nothing else.",
+   "source": "owner 2026-12-30 (guide year labels PR); content/changes.md"
   }
  ]
 }

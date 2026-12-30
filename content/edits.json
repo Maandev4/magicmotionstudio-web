@@ -1309,6 +1309,21 @@
       "find": "dedicated production capacity can deliver in 14 business days without sacrificing quality",
       "replace": "dedicated production capacity can deliver in 3 to 4 weeks without sacrificing quality",
       "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-austin/\">Explainer Video Company in Austin: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-austin/\">Explainer Video Company in Austin: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-miami/\">Explainer Video Company in Miami: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-miami/\">Explainer Video Company in Miami: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-san-francisco/\">Explainer Video Company in San Francisco: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-san-francisco/\">Explainer Video Company in San Francisco: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
     }
   ],
   "/explainer-video-company-in-sydney/": [
@@ -1368,6 +1383,21 @@
       "find": "dedicated production capacity can deliver in 14 business days without sacrificing quality",
       "replace": "dedicated production capacity can deliver in 3 to 4 weeks without sacrificing quality",
       "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-austin/\">Explainer Video Company in Austin: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-austin/\">Explainer Video Company in Austin: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-miami/\">Explainer Video Company in Miami: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-miami/\">Explainer Video Company in Miami: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-san-francisco/\">Explainer Video Company in San Francisco: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-san-francisco/\">Explainer Video Company in San Francisco: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
     }
   ],
   "/explainer-video-company-in-perth/": [
@@ -1843,6 +1873,21 @@
       "find": "Fast-turnaround studios deliver in 14 business days.",
       "replace": "Fast-turnaround studios deliver in 3 to 4 weeks.",
       "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-chicago/\">Explainer Video Company in Chicago: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-chicago/\">Explainer Video Company in Chicago: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-los-angeles/\">Explainer Video Company in Los Angeles: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-los-angeles/\">Explainer Video Company in Los Angeles: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-new-york/\">Explainer Video Company in New York: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-new-york/\">Explainer Video Company in New York: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
     }
   ],
   "/explainer-video-company-in-austin/": [
@@ -1930,6 +1975,26 @@
       "find": "Fast-turnaround specialist studios can deliver in 14 business days.",
       "replace": "Fast-turnaround specialist studios can deliver in 3 to 4 weeks.",
       "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "href=\"/2d-animation-services-in-austin/\">2D Animation Services in Austin: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/2d-animation-services-in-austin/\">2D Animation Services in Austin: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-miami/\">Explainer Video Company in Miami: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-miami/\">Explainer Video Company in Miami: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-new-york/\">Explainer Video Company in New York: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-new-york/\">Explainer Video Company in New York: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-san-francisco/\">Explainer Video Company in San Francisco: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-san-francisco/\">Explainer Video Company in San Francisco: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
     }
   ],
   "/explainer-video-company-in-chicago/": [
@@ -2028,6 +2093,21 @@
       "replace": "in Chicago: The Complete 2027 Buyer&#8217;s Guide",
       "in": "schema",
       "note": "Owner 2026-12-30 (PR A2 item 2): schema description repeats the page title/H1 with 2026; the page says 2027. Structured data only"
+    },
+    {
+      "find": "href=\"/2d-animation-services-in-chicago/\">2D Animation Services in Chicago: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/2d-animation-services-in-chicago/\">2D Animation Services in Chicago: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-los-angeles/\">Explainer Video Company in Los Angeles: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-los-angeles/\">Explainer Video Company in Los Angeles: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-new-york/\">Explainer Video Company in New York: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-new-york/\">Explainer Video Company in New York: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
     }
   ],
   "/what-is-2d-animation/": [
@@ -2300,6 +2380,21 @@
       "replace": "in Los Angeles: The Complete Buyer&#8217;s Guide (2027)",
       "in": "schema",
       "note": "Owner 2026-12-30 (PR A2 item 2): schema description repeats the page title/H1 with 2026; the page says 2027. Structured data only"
+    },
+    {
+      "find": "href=\"/2d-animation-services-in-los-angeles/\">2D Animation Services in Los Angeles: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/2d-animation-services-in-los-angeles/\">2D Animation Services in Los Angeles: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-new-york/\">Explainer Video Company in New York: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-new-york/\">Explainer Video Company in New York: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-san-francisco/\">Explainer Video Company in San Francisco: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-san-francisco/\">Explainer Video Company in San Francisco: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
     }
   ],
   "/vtuber-animation-studio-usa/": [
@@ -2455,6 +2550,16 @@
       "find": "<img src=\"/wp-content/uploads/2026/07/explainer-video-new-york-animation-styles.jpg\"",
       "replace": "<img src=\"/wp-content/uploads/2026/07/explainer-video-new-york-animation-styles.jpg\" width=\"1200\" height=\"800\"",
       "note": "Owner 2026-12-30 (PR B item 2): width/height so the image box is reserved before the file arrives. Measured: when this image loads after it is on screen it pushes the text below it (late-load CLS 0.16). Displayed size, src, alt and title unchanged (.post-prose img has height:auto)."
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-chicago/\">Explainer Video Company in Chicago: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-chicago/\">Explainer Video Company in Chicago: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-los-angeles/\">Explainer Video Company in Los Angeles: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-los-angeles/\">Explainer Video Company in Los Angeles: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
     }
   ],
   "/explainer-video-company-in-san-francisco/": [
@@ -2589,6 +2694,11 @@
       "find": "The fastest professional animated explainer studios deliver a complete 60 to 90-second video in 3 to 4 weeks without reducing revision rounds or output quality.",
       "replace": "Magic Motion Studio delivers a complete 60 to 90-second video in 3 to 4 weeks, with revision rounds included.",
       "note": "Owner 2026-12-30 (#87 review): sentence made about us; \"the fastest professional studios\" no longer fits 3 to 4 weeks (FAQ answer and its FAQ schema)"
+    },
+    {
+      "find": "href=\"/2d-animation-services-in-san-francisco/\">2D Animation Services in San Francisco: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/2d-animation-services-in-san-francisco/\">2D Animation Services in San Francisco: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
     }
   ],
   "/2d-animation-services-in-new-york/": [
@@ -2671,6 +2781,11 @@
       "find": "with 14-business-day delivery and voiceover",
       "replace": "with 3 to 4 week delivery and voiceover",
       "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-new-york/\">Explainer Video Company in New York: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-new-york/\">Explainer Video Company in New York: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
     }
   ],
   "/2d-animation-services-in-adelaide/": [
@@ -2830,6 +2945,11 @@
       "find": "The fastest professional studios serving Austin deliver a complete",
       "replace": "Magic Motion Studio delivers a complete",
       "note": "Owner 2026-12-30 (#87 review): sentence made about us; \"the fastest professional studios\" no longer fits 3 to 4 weeks (FAQ answer and its FAQ schema)"
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-austin/\">Explainer Video Company in Austin: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-austin/\">Explainer Video Company in Austin: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
     }
   ],
   "/2d-animation-services-in-brisbane/": [
@@ -2988,6 +3108,11 @@
       "find": "<div><div>14</div><div>Business Day Delivery</div></div>",
       "replace": "<div><div>3 to 4</div><div>Week Delivery</div></div>",
       "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2): hero stat tile"
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-chicago/\">Explainer Video Company in Chicago: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-chicago/\">Explainer Video Company in Chicago: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
     }
   ],
   "/2d-animation-services-in-los-angeles/": [
@@ -3078,6 +3203,11 @@
       "find": "<div><div>14</div><div>Business Day Delivery</div></div>",
       "replace": "<div><div>3 to 4</div><div>Week Delivery</div></div>",
       "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2): hero stat tile"
+    },
+    {
+      "find": "href=\"/explainer-video-company-in-los-angeles/\">Explainer Video Company in Los Angeles: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/explainer-video-company-in-los-angeles/\">Explainer Video Company in Los Angeles: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
     }
   ],
   "/2d-animation-services-in-melbourne/": [
@@ -3151,6 +3281,16 @@
       "find": "dedicated production pipelines deliver in 14 business days.",
       "replace": "dedicated production pipelines deliver in 3 to 4 weeks.",
       "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "href=\"/2d-animation-services-in-austin/\">2D Animation Services in Austin: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/2d-animation-services-in-austin/\">2D Animation Services in Austin: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "href=\"/2d-animation-services-in-san-francisco/\">2D Animation Services in San Francisco: The Complete 2026 Buyer's Guide</a>",
+      "replace": "href=\"/2d-animation-services-in-san-francisco/\">2D Animation Services in San Francisco: The Complete 2027 Buyer's Guide</a>",
+      "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
     }
   ],
   "/2d-animation-services-in-miami/": [
