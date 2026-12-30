@@ -2370,3 +2370,22 @@ Related-guide link labels "… The Complete 2026 Buyer's Guide" now say 2027 whe
 | /explainer-video-company-in-new-york/ | 2 | /explainer-video-company-in-chicago/, /explainer-video-company-in-los-angeles/ |
 | /explainer-video-company-in-san-francisco/ | 1 | /2d-animation-services-in-san-francisco/ |
 | /explainer-video-company-in-sydney/ | 3 | /explainer-video-company-in-austin/, /explainer-video-company-in-miami/, /explainer-video-company-in-san-francisco/ |
+
+## 2026-12-30: PR C, internal links (owner, branch internal-links-c)
+
+One in-text link per page, added as one new sentence (or clause) in a relevant paragraph. Nothing else on these pages changed: no title, meta, H1 or heading. Six protected pages untouched (they are only link targets).
+
+| Page | Link to | Anchor | Added text |
+|---|---|---|---|
+| /how-to-choose-an-explainer-video-company/ | /explainer-video-production-companies/ | compare explainer video companies by price | "…deliverable list, then compare explainer video companies by price on the same scope." (billing paragraph) |
+| /explainer-video-company-in-new-york/ | /explainer-video-production-companies/ | explainer video companies in the USA | "Comparing us with studios across the country? See our guide to explainer video companies in the USA." (Why Magic Motion Studio section) |
+| /explainer-video-company-in-chicago/ | /explainer-video-production-companies/ | best explainer video companies | "If you are also looking outside Chicago, our list of the best explainer video companies in the US compares how each one prices its work." (How to choose section) |
+| /explainer-video-company-in-austin/ | /explainer-video-production-companies/ | US explainer video companies compared | "For a national view, see US explainer video companies compared by price." (intro) |
+| /explainer-video-freelancer-vs-studio/ | /explainer-video-production-companies/ | explainer video production companies | "To build a shortlist, compare the leading explainer video production companies in the US and how each one prices its work." (when to choose a studio) |
+| /explainer-videos-for-saas-companies/ | /saas-explainer-video-cost/ | SaaS video cost breakdown | "Our SaaS video cost breakdown shows what each plan includes, so you can price the gaps." (funnel-stage paragraph) |
+| /product-demo-video-production/ | /saas-explainer-video-cost/ | what SaaS videos cost by plan (owner wording "by type" changed: the target is organised by plan) | "Planning a SaaS explainer as well? See what SaaS videos cost by plan." (cost FAQ answer; FAQ schema follows the visible answer) |
+| /what-is-an-explainer-video/ | /explainer-video-price-index-2027/ | 2027 Explainer Video Price Index | "Our 2027 Explainer Video Price Index shows the starting prices US studios publish." (types intro) |
+
+`SITE_ENV=production npx tsx scripts/link-audit.mts` before → after (pages linking in): /explainer-video-production-companies/ in-text 5 → 10, all 13 → 17; /saas-explainer-video-cost/ in-text 5 → 6, all 6 → 8; /explainer-video-price-index-2027/ in-text 20 → 21, all 23 → 24. The product demo link sits in an FAQ answer, which the audit counts as a template link: FaqList renders answers in a `<div>`, and the audit counts only links inside p, li, td, dd or blockquote. 0 links to redirects or 404s, 0 nofollow.
+
+Found, not fixed (shared template, design lock): on /product-demo-video-production/ the third "Why" benefit shows raw HTML as visible text ("Our <a href="/saas-explainer-video/">SaaS explainer videos</a> page covers the explainer side."), because ServiceTemplate renders `why.benefits[].body` as plain text.
