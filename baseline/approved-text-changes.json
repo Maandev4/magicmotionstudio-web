@@ -229,6 +229,46 @@
    "path": "/explainer-video-company-in-sydney/",
    "reason": "Guide year labels: 3 related-guide link label(s) \"The Complete 2026 Buyer's Guide\" -> \"The Complete 2027 Buyer's Guide\" (targets titled 2027: /explainer-video-company-in-austin/, /explainer-video-company-in-miami/, /explainer-video-company-in-san-francisco/). Nothing else.",
    "source": "owner 2026-12-30 (guide year labels PR); content/changes.md"
+  },
+  {
+   "path": "/how-to-choose-an-explainer-video-company/",
+   "reason": "PR C internal links: one sentence with an in-text link to /explainer-video-production-companies/ (anchor \"compare explainer video companies by price\") added to a relevant paragraph. Nothing else.",
+   "source": "owner 2026-12-30 (PR C brief); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-new-york/",
+   "reason": "PR C internal links: one sentence with an in-text link to /explainer-video-production-companies/ (anchor \"explainer video companies in the USA\") added to a relevant paragraph. Nothing else.",
+   "source": "owner 2026-12-30 (PR C brief); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-chicago/",
+   "reason": "PR C internal links: one sentence with an in-text link to /explainer-video-production-companies/ (anchor \"best explainer video companies\") added to a relevant paragraph. Nothing else.",
+   "source": "owner 2026-12-30 (PR C brief); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-company-in-austin/",
+   "reason": "PR C internal links: one sentence with an in-text link to /explainer-video-production-companies/ (anchor \"US explainer video companies compared\") added to a relevant paragraph. Nothing else.",
+   "source": "owner 2026-12-30 (PR C brief); content/changes.md"
+  },
+  {
+   "path": "/explainer-video-freelancer-vs-studio/",
+   "reason": "PR C internal links: one sentence with an in-text link to /explainer-video-production-companies/ (anchor \"explainer video production companies\") added to a relevant paragraph. Nothing else.",
+   "source": "owner 2026-12-30 (PR C brief); content/changes.md"
+  },
+  {
+   "path": "/explainer-videos-for-saas-companies/",
+   "reason": "PR C internal links: one sentence with an in-text link to /saas-explainer-video-cost/ (anchor \"SaaS video cost breakdown\") added to a relevant paragraph. Nothing else.",
+   "source": "owner 2026-12-30 (PR C brief); content/changes.md"
+  },
+  {
+   "path": "/product-demo-video-production/",
+   "reason": "PR C internal links: one sentence with an in-text link to /saas-explainer-video-cost/ (anchor \"what SaaS videos cost by plan\") added to a relevant paragraph. Nothing else.",
+   "source": "owner 2026-12-30 (PR C brief); content/changes.md"
+  },
+  {
+   "path": "/what-is-an-explainer-video/",
+   "reason": "PR C internal links: one sentence with an in-text link to /explainer-video-price-index-2027/ (anchor \"2027 Explainer Video Price Index\") added to a relevant paragraph. Nothing else.",
+   "source": "owner 2026-12-30 (PR C brief); content/changes.md"
   }
  ]
 }

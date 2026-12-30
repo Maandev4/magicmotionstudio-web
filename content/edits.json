@@ -1995,6 +1995,11 @@
       "find": "href=\"/explainer-video-company-in-san-francisco/\">Explainer Video Company in San Francisco: The Complete 2026 Buyer's Guide</a>",
       "replace": "href=\"/explainer-video-company-in-san-francisco/\">Explainer Video Company in San Francisco: The Complete 2027 Buyer's Guide</a>",
       "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "This guide gives you everything you need to evaluate, compare, and hire the right production partner.</p>",
+      "replace": "This guide gives you everything you need to evaluate, compare, and hire the right production partner. For a national view, see <a href=\"/explainer-video-production-companies/\">US explainer video companies compared</a> by price.</p>",
+      "note": "Owner 2026-12-30 (PR C internal links): one in-text link, anchor from the owner brief."
     }
   ],
   "/explainer-video-company-in-chicago/": [
@@ -2108,6 +2113,11 @@
       "find": "href=\"/explainer-video-company-in-new-york/\">Explainer Video Company in New York: The Complete 2026 Buyer's Guide</a>",
       "replace": "href=\"/explainer-video-company-in-new-york/\">Explainer Video Company in New York: The Complete 2027 Buyer's Guide</a>",
       "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "These five criteria separate studios that can serve an enterprise Chicago buyer from those that cannot.</p>",
+      "replace": "These five criteria separate studios that can serve an enterprise Chicago buyer from those that cannot. If you are also looking outside Chicago, our list of the <a href=\"/explainer-video-production-companies/\">best explainer video companies</a> in the US compares how each one prices its work.</p>",
+      "note": "Owner 2026-12-30 (PR C internal links): one in-text link, anchor from the owner brief."
     }
   ],
   "/what-is-2d-animation/": [
@@ -2560,6 +2570,11 @@
       "find": "href=\"/explainer-video-company-in-los-angeles/\">Explainer Video Company in Los Angeles: The Complete 2026 Buyer's Guide</a>",
       "replace": "href=\"/explainer-video-company-in-los-angeles/\">Explainer Video Company in Los Angeles: The Complete 2027 Buyer's Guide</a>",
       "note": "Owner 2026-12-30 (guide year labels): link label year 2026 -> 2027 because the target page's own title says 2027. Labels to AU guides stay 2026."
+    },
+    {
+      "find": "Canada, Australia, and the UAE.</p>",
+      "replace": "Canada, Australia, and the UAE. Comparing us with studios across the country? See our guide to <a href=\"/explainer-video-production-companies/\">explainer video companies in the USA</a>.</p>",
+      "note": "Owner 2026-12-30 (PR C internal links): one in-text link, anchor from the owner brief."
     }
   ],
   "/explainer-video-company-in-san-francisco/": [
@@ -3902,6 +3917,11 @@
       "find": "Explainer Videos for SaaS Companies: The Complete Guide (2026)",
       "replace": "Explainer Videos for SaaS Companies: The Complete Guide (2027)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "which makes the case for filling them a budget conversation rather than a creative one.</p>",
+      "replace": "which makes the case for filling them a budget conversation rather than a creative one. Our <a href=\"/saas-explainer-video-cost/\">SaaS video cost breakdown</a> shows what each plan includes, so you can price the gaps.</p>",
+      "note": "Owner 2026-12-30 (PR C internal links): one in-text link, anchor from the owner brief."
     }
   ],
   "/explainer-videos-for-startups-and-investors/": [
@@ -4066,6 +4086,11 @@
       "find": "can deliver within 14 business days for standard briefs.",
       "replace": "can deliver within 3 to 4 weeks for standard briefs.",
       "note": "Owner 2026-12-30 (PR A3): \"14 business days\" day count → \"3 to 4 weeks\" (standing rule R2)"
+    },
+    {
+      "find": "Each has specific strengths, cost implications, production timelines, and ideal use cases.",
+      "replace": "Each has specific strengths, cost implications, production timelines, and ideal use cases. Our <a href=\"/explainer-video-price-index-2027/\">2027 Explainer Video Price Index</a> shows the starting prices US studios publish.",
+      "note": "Owner 2026-12-30 (PR C internal links): one in-text link, anchor from the owner brief."
     }
   ],
   "/how-much-does-an-explainer-video-really-cost-in-2026/": [
@@ -4097,6 +4122,11 @@
       "find": "with our main office in New York;",
       "replace": "with our main office in New York (see <a href=\"/explainer-video-production-new-york/\">explainer video production in New York</a>);",
       "note": "internal-links-dec17 (owner 2026-12-17): NY link"
+    },
+    {
+      "find": "Look for a written fixed price tied to a clear runtime and deliverable list. Our prices",
+      "replace": "Look for a written fixed price tied to a clear runtime and deliverable list, then <a href=\"/explainer-video-production-companies/\">compare explainer video companies by price</a> on the same scope. Our prices",
+      "note": "Owner 2026-12-30 (PR C internal links): one in-text link, anchor from the owner brief."
     }
   ],
   "/how-to-explain-a-complex-saas-product/": [
@@ -4297,6 +4327,11 @@
       "replace": "compare 2027 costs, speed",
       "in": "head",
       "note": "Owner 2026-12-30 (PR A2 item 1): unsourced range removed from the meta description, OG and Twitter (owner-approved text)"
+    },
+    {
+      "find": "and needs both messaging clarity and visual polish without agency bloat.</p>",
+      "replace": "and needs both messaging clarity and visual polish without agency bloat. To build a shortlist, compare the leading <a href=\"/explainer-video-production-companies/\">explainer video production companies</a> in the US and how each one prices its work.</p>",
+      "note": "Owner 2026-12-30 (PR C internal links): one in-text link, anchor from the owner brief."
     }
   ],
   "/explainer-videos-for-property-developers/": [
