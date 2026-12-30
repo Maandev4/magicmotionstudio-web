@@ -128,6 +128,9 @@ const manual: Record<string, [string, string]> = {
   "/magicmotionstudio.com/how-much-does-anime-animation-cost/": ["/how-much-does-anime-animation-cost/", "malformed self-domain path → same post"],
   "/explainer-video-cost-usa/": ["/how-much-does-an-explainer-video-really-cost-in-2026/", "owner 2026-12-16: US cost post merged into the main explainer cost guide"],
   "/google-workspace-security-video/": ["/cybersecurity-explainer-video/", "owner 2026-12-11: case study renamed (Google was not the client)"],
+  "/home/": ["/", "owner 2026-12-30 (PR B): old WordPress home slug → home"],
+  "/portfolio/dolan-christmas-animation/": ["/dolan-christmas-animation/", "owner 2026-12-30 (PR B): old portfolio URL → case study"],
+  "/portfolio/bitbrawl-adult-animated-fight-scene/": ["/bitbrawl/", "owner 2026-12-30 (PR B): old portfolio URL → case study"],
 };
 for (const [src, [to, why]] of Object.entries(manual)) {
   const l = live.get(src) ?? live.get(src.replace(/\/$/, ""));

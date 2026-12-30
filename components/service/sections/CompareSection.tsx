@@ -188,7 +188,7 @@ export function CompareSection({ b, accent, label, button = true, noTop, tone = 
         {b.links.length > 0 && (
           <p className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
             {b.links.map((l, i) => (
-              <a key={`${l.href}${l.text}${i}`} href={l.href} className="inline-flex min-h-11 items-center font-[family-name:var(--font-display)] font-bold text-ink underline underline-offset-4">
+              <a key={`link-${i}`} href={l.href} className="inline-flex min-h-11 items-center font-[family-name:var(--font-display)] font-bold text-ink underline underline-offset-4">
                 {l.text}
               </a>
             ))}

@@ -2258,3 +2258,144 @@ Left as 2026 on purpose: /2d-animation-styles/ (only the date "📅 August 2026"
 - Anime and VTuber guides (labelled estimates or typical ranges): /how-much-does-an-anime-opening-cost/ (8 lines), /how-to-make-an-anime-pilot/, /motion-manga-pv-vs-full-anime-trailer-cost/ (2), /vtuber-animation-cost/ (rigger $500 to $3,000+; also its /blogs/ card), /how-to-get-a-vtuber-model-made/ (PNG set $40 to $200)
 - Our own delivery as a day count ("14-business-day", against standing rule R2): separate PR A3.
 - AU pages (10) also carry market ranges; left for the AU phase.
+- Added by owner 2026-12-30 (batch 2): /animation-video-cost/ FAQ "A professional animated video takes 6 to 14 business weeks from brief to final delivery." (odd wording, no source).
+- Added by owner 2026-12-30 (batch 2): unsourced studio timelines on city and company pages (24 lines on 14 pages in the 2026-12-30 build), e.g. "Most agencies and production companies quote 6 to 12 weeks from brief to delivery" (/explainer-video-company-in-austin/), "Most 2D studios in LA quote 4 to 8 weeks" (/2d-animation-services-in-los-angeles/), "Every agency offering explainer video production {city} hides their pricing and quotes 6 to 8 weeks" (/explainer-video-production-chicago/, -los-angeles/ "4 to 6 weeks", -miami/, -sydney/). US: /explainer-video-company-in-austin/ (3), /explainer-video-company-in-miami/ (2), /2d-animation-services-in-los-angeles/, /explainer-video-production-chicago/, /explainer-video-production-los-angeles/, /explainer-video-production-miami/. AU: /explainer-video-company-in-brisbane/ (2), -melbourne/ (3), -sydney/ (3), /explainer-video-production-sydney/, /2d-animation-services-in-brisbane/ and -sydney/ (turnaround table rows).
+
+## 2026-12-30: PR A3, delivery day counts (owner, branch day-count-a3)
+
+Standing rule R2: delivery stated as a day count ("14 business days", "14-business-day") becomes "3 to 4 weeks". Searched visible text, metas and JSON-LD on every built page, with and without hyphens: 18 pages carry it in visible text, 0 in titles or metas, 0 on the six protected pages. Each sentence is reworded so it reads naturally and says "3 to 4 weeks" once. FAQ schema follows the visible answers. No title, meta, H1, heading or URL changes.
+
+| Page | Where | Before | After |
+|---|---|---|---|
+| /2d-animation-services-in-austin/ | FAQ + schema | …deliver a complete 60 to 90-second animated video in 14 business days covering all eight production phases with included revision rounds. For Austin companies working against SXSW appearances, investor meetings, or launch dates, 3 to 4 week delivery is achievable at full professional quality. | Magic Motion Studio delivers a complete 60 to 90-second animated video in 3 to 4 weeks, covering all eight production phases with included revision rounds. For Austin companies working against SXSW appearances, investor meetings, or launch dates, that timeline is achievable at full professional quality. |
+| /2d-animation-services-in-chicago/ and /2d-animation-services-in-los-angeles/ | Hero stat tile | 14 / Business Day Delivery | 3 to 4 / Week Delivery |
+| /2d-animation-services-in-chicago/ | CTA band | Get Professional 2D Animation Delivered in 14 Business Days | Get Professional 2D Animation Delivered in 3 to 4 Weeks |
+| /2d-animation-services-in-los-angeles/ | CTA band | Get Custom 2D Animation in 14 Business Days | Get Custom 2D Animation in 3 to 4 Weeks |
+| /2d-animation-services-in-melbourne/ (AU) | FAQ + schema | Specialist boutique studios with dedicated production pipelines deliver in 14 business days. | …deliver in 3 to 4 weeks. |
+| /2d-animation-services-in-miami/ | FAQ + schema | …delivers a 60 to 90-second animated explainer in 14 business days covering all eight production phases… | …in 3 to 4 weeks, covering all eight production phases… |
+| /2d-animation-services-in-new-york/ | Body | …using Toon Boom Harmony with 14-business-day delivery and voiceover in 20+ languages. | …with 3 to 4 week delivery and voiceover in 20+ languages. |
+| /2d-animation-services-in-san-francisco/ | FAQ + schema | …deliver a complete 60 to 90-second animated video in 14 business days, covering all eight production phases with included revision rounds. For SF companies working against Demo Day, board meeting, or product launch deadlines, 3 to 4 week delivery is achievable without quality compromise. | Magic Motion Studio delivers a complete 60 to 90-second animated video in 3 to 4 weeks, covering all eight production phases with included revision rounds. For SF companies working against Demo Day, board meeting, or product launch deadlines, that timeline is achievable without quality compromise. |
+| /explainer-video-company-in-austin/ | FAQ + schema | Fast-turnaround specialist studios can deliver in 14 business days. | …can deliver in 3 to 4 weeks. |
+| /explainer-video-company-in-brisbane/ (AU) | FAQ + schema | Specialist boutique studios with dedicated animation pipelines deliver in 14 business days without reducing production quality. | …deliver in 3 to 4 weeks without reducing production quality. |
+| same | Schema description only | Brisbane explainer video company producing custom 2D animation in 14 business days. … | …producing custom 2D animation in 3 to 4 weeks. … |
+| /explainer-video-company-in-melbourne/ (AU) | FAQ + schema | Specialist studios with dedicated production capacity can deliver in 14 business days without sacrificing quality. | …can deliver in 3 to 4 weeks without sacrificing quality. |
+| /explainer-video-company-in-sydney/ (AU) | FAQ + schema | Specialist boutique studios with dedicated production capacity can deliver in 14 business days without sacrificing quality. | …can deliver in 3 to 4 weeks without sacrificing quality. |
+| /explainer-video-company-in-miami/ | FAQ + schema | Fast-turnaround studios deliver in 14 business days. | …deliver in 3 to 4 weeks. |
+| /explainer-video-company-in-san-francisco/ | FAQ + schema | The fastest professional studios deliver in 14 business days without cutting corners on revision rounds. | Magic Motion Studio delivers in 3 to 4 weeks, with revision rounds included. |
+| same | FAQ + schema | …deliver a complete 60 to 90-second video in 14 business days without reducing revision rounds or output quality. | Magic Motion Studio delivers a complete 60 to 90-second video in 3 to 4 weeks, with revision rounds included. |
+| /explainer-video-production-san-francisco/ | YC use-case card | Magic Motion Studio's 14-business-day timeline is a production window that fits Demo Day… | Magic Motion Studio's 3 to 4 week timeline is a production window that fits Demo Day… |
+| same | Card 03 | Magic Motion Studio's 14-business-day production runs inside the Demo Day sprint… | Magic Motion Studio's 3 to 4 week production runs inside the Demo Day sprint… |
+| same | Demo Day FAQ + schema | Yes. Magic Motion Studio's 14-business-day production timeline is built precisely for the YC Demo Day window. Magic Motion Studio delivers from brief to final file in 3 to 4 weeks, … | Yes. Magic Motion Studio's production timeline is built precisely for the YC Demo Day window. We deliver from brief to final file in 3 to 4 weeks, … |
+| /explainer-videos-for-fintech-and-financial-services/ and /explainer-videos-for-government-and-education/ | Fintech callout | Fixed-price packages, 14-business-day delivery, source files included. | Fixed-price packages, 3 to 4 week delivery, source files included. |
+| same two pages | Closing band | Fixed pricing, 14-business-day delivery, source files included as standard. | Fixed pricing, 3 to 4 week delivery, source files included as standard. |
+| /what-is-an-explainer-video/ | Body | Specialist studios with streamlined in-house processes can deliver within 14 business days for standard brief types. | …can deliver within 3 to 4 weeks for standard brief types. |
+| same | CTA strip | 14-business-day turnaround · All production in-house · … | 3 to 4 week turnaround · All production in-house · … |
+| same | FAQ + schema | Specialist in-house studios can deliver within 14 business days for standard briefs. | …can deliver within 3 to 4 weeks for standard briefs. |
+
+- Owner review of #87 (2026-12-30): the four "fastest professional studios" sentences above (2D Austin, 2D San Francisco, two on /explainer-video-company-in-san-francisco/) are now about Magic Motion Studio.
+- Not changed (owner 2026-12-30: leave as is): /how-long-does-2d-animation-take/ "10–14 business days" (table, 30-second fast-track column) and "the fastest realistic timeline for a 30-second flat design animation is 10 to 14 business days" (FAQ). It is a market range for 30-second videos, not our delivery, and the same table gives 60-second fast-track as 3–4 weeks; "3 to 4 weeks" here would contradict the table and repeat the next sentence ("Magic Motion Studio's standard delivery for 60-second animations is 3 to 4 weeks").
+
+## 2026-12-30: PR B, speed and technical (owner, branch speed-b)
+
+No title, meta, H1 or visible text changes on any page. Compared with a staging build: visible text, head, JSON-LD, links and headings are identical on all 210 pages. Markup changed only on the 7 pages in item 2, and only by the added width/height attributes. The six protected pages are unchanged.
+
+Measured on a local production build: mobile Lighthouse, devtools throttling, median of 3 runs, empty cache on every run.
+
+**Item 1, `experimental.inlineCss`: kept on.** Turning it off makes HTML much smaller, but first paint and LCP are more than 1 s slower, because the stylesheet becomes an extra request before the page can paint. With it off, the stylesheet finished before first paint in all 24 runs, so there was no flash of unstyled content; it is simply slower.
+
+| Page | On: FCP / LCP | Off: FCP / LCP | Off is slower by | +1.3 s TTFB, on | +1.3 s TTFB, off | Off is slower by |
+|---|---|---|---|---|---|---|
+| / | 1.46 / 1.46 s | 2.59 / 2.59 s | 1.13 s | 1.82 / 1.92 s | 3.39 / 3.39 s | 1.47 s |
+| /explainer-video-production/ | 1.50 / 1.50 s | 2.68 / 2.68 s | 1.18 s | 1.73 / 1.73 s | 3.25 / 3.25 s | 1.52 s |
+| /explainer-video-pricing/ | 1.48 / 1.48 s | 2.56 / 2.56 s | 1.08 s | 1.81 / 1.81 s | 3.35 / 3.35 s | 1.54 s |
+| /what-is-anime-animation/ | 1.30 / 1.30 s | 2.46 / 2.46 s | 1.16 s | 1.79 / 1.79 s | 3.20 / 3.20 s | 1.41 s |
+
+HTML raw / gzip, on vs off: / 667 / 105 KB vs 279 / 44 KB; /explainer-video-production/ 762 / 125 vs 374 / 64; /explainer-video-pricing/ 833 / 128 vs 445 / 67; /what-is-anime-animation/ 689 / 121 vs 301 / 60. The "+1.3 s" runs hold every HTML response back 1.3 s (measured TTFB 1.32 s); CSS, JS and images get no extra delay.
+
+**Unused CSS (report only, nothing removed).** One global stylesheet of 190.9 KB (179.2 KB main + 11.7 KB font declarations). Chrome coverage at 390 and 1440 px, scrolled to the bottom:
+
+| Page | Mobile (390 px) unused | Desktop (1440 px) unused |
+|---|---|---|
+| / | 40.4 KB (21%) | 40.4 KB (21%) |
+| /explainer-video-production/ | 40.4 KB (21%) | 40.4 KB (21%) |
+| /explainer-video-pricing/ | 40.5 KB (21%) | 40.6 KB (21%) |
+| /what-is-anime-animation/ | 37.9 KB (20%) | 37.7 KB (20%) |
+
+Site median 21% (range 19 to 22%) at both widths. Never used on any of the 208 pages at either width: 31.5 KB (16%). Of that:
+- Looks safe to remove later (1.2 KB): `.col-up`, `.col-down`, `.grid-intro`, `.grid-outro`. No source file uses them.
+- Probably safe after a content check (9.0 KB): rules for elements inside the old imported-content wrappers (`.cs-live img`, `.cs-live iframe`, `.cs-live details.faq`, `.cs-snapshot`, `.cs-showcase`, `.cs-editorial`). The wrappers are used, but nothing inside them matches today. A future content edit could rely on them.
+- Not safe (21.3 KB): font declarations generated by next/font (11.3 KB), Tailwind variables (4.7 KB), hover/focus/open states the test does not trigger (1.9 KB), other screen widths (1.9 KB), and keyframes, reduced-motion and print rules (0.7 KB).
+
+**Item 2, images.** A mobile scroll test on the 37 pages with in-text images without width/height (slow 4G, 4x CPU) showed no shift on any page. A second test held each image back until it was on screen, then released it. 14 images on 7 pages had no reserved space and pushed the text below them by 0.15 to 0.22 CLS each. Only those got width/height (content/edits.json; real file size; `.post-prose img` keeps `height: auto`, so the shown size is unchanged at 390 and 1440 px):
+- /2d-animation-vs-motion-graphics/ (1), /explainer-video-company-in-new-york/ (1), /explainer-videos-for-property-developers/ (1), /internal-comms-video-animated-vs-talking-head/ (1), /explainer-video-examples-that-convert/ (6 YouTube thumbnails, 480x360).
+- AU pages, technical fix only: /explainer-video-company-in-canberra/ (1), /explainer-video-cost-australia/ (3).
+- Left alone: 10 images on /bitbrawl/ and /larry-n-leonard-adult-animated-comedy-pilot/. They sit inside fixed-size frames, so they never move anything.
+- After the fix: 0 shift on all 7 pages; the box is reserved before the file arrives.
+
+**Items 3, 4, 5, 6 and 9: no change (owner).** Videos already show an image under every poster-less video. /_next/image stays. The Google tag loading stays. CDN headers stay. GA4 already has the page path.
+
+**Item 7, 301s (single hop, 301):** /home/ → /; /portfolio/dolan-christmas-animation/ → /dolan-christmas-animation/; /portfolio/bitbrawl-adult-animated-fight-scene/ → /bitbrawl/. /blog/{slug}/ → /{slug}/ only when that page exists (content/page-paths.json, generated by `npm run page-paths`); the existing exact /blog/ rules still win; any other /blog/ URL stays 404. /404-2/, /animation-3/, /industries/ and /wall/* stay 404. `npm run redirects:check` now tests each of these.
+
+**Item 8, fake URLs.** React keys in the RSC payload no longer start with a URL: VideosSection, ClosingSection (2), CompareSection, LiveHero (2), ContentSection (3), GuideSection, plus MenuPanel and WorkRows. Before: 81 distinct fake keys on 209 pages (e.g. "/contact/Discuss Your Project →0"). After: none; the only remaining key that starts with "/" is the real /sitemap.xml route. The hero wall tiles now pass only the file name ("noir"), and LivingWall adds the /wall/ folder itself. Before: 13 bare "/wall/<name>" strings on 62 pages. After: none. Image URLs on the page are unchanged.
+
+**Before / after** (same conditions as the morning baseline on main 862ef31; TBT varies 150 to 250 ms between runs on this Mac):
+
+| Page | Before LCP / CLS / TBT / HTML | After LCP / CLS / TBT / HTML |
+|---|---|---|
+| / | 1.37 s / 0 / 660 ms / 667 KB | 1.50 s / 0 / 539 ms / 667 KB |
+| /explainer-video-production/ | 1.61 s / 0 / 584 ms / 762 KB | 1.43 s / 0 / 613 ms / 762 KB |
+| /explainer-video-pricing/ | 1.53 s / 0 / 655 ms / 833 KB | 1.47 s / 0 / 709 ms / 833 KB |
+| /what-is-anime-animation/ | 1.44 s / 0 / 424 ms / 689 KB | 1.42 s / 0 / 422 ms / 689 KB |
+
+Speed on these four pages is unchanged, as expected with inlineCss kept on. The gains in this PR are crawl and stability fixes: no fake URLs, the new 301s, and no late image shifts.
+
+## 2026-12-30: Guide year labels (owner, branch guide-year-labels)
+
+Related-guide link labels "… The Complete 2026 Buyer's Guide" now say 2027 where the page they link to has 2027 in its own title. Only the year in the link label changed; no title, meta, H1 or other text. Labels pointing to AU guides stay 2026. Labels pointing to /2d-animation-services-in-miami/ and /2d-animation-services-in-new-york/ also stay 2026, because those two titles carry no year. No such labels were found on the six protected pages. Archive cards (/blogs/, /category/…) already show the 2027 titles; their "2026" is the publish date, so they were left alone.
+
+28 links on 13 pages:
+
+| Page with the link | Links | Targets (title says 2027) |
+|---|---|---|
+| /2d-animation-services-in-austin/ | 1 | /explainer-video-company-in-austin/ |
+| /2d-animation-services-in-chicago/ | 1 | /explainer-video-company-in-chicago/ |
+| /2d-animation-services-in-los-angeles/ | 1 | /explainer-video-company-in-los-angeles/ |
+| /2d-animation-services-in-melbourne/ | 2 | /2d-animation-services-in-austin/, /2d-animation-services-in-san-francisco/ |
+| /2d-animation-services-in-new-york/ | 1 | /explainer-video-company-in-new-york/ |
+| /explainer-video-company-in-austin/ | 4 | /2d-animation-services-in-austin/, /explainer-video-company-in-miami/, /explainer-video-company-in-new-york/, /explainer-video-company-in-san-francisco/ |
+| /explainer-video-company-in-chicago/ | 3 | /2d-animation-services-in-chicago/, /explainer-video-company-in-los-angeles/, /explainer-video-company-in-new-york/ |
+| /explainer-video-company-in-los-angeles/ | 3 | /2d-animation-services-in-los-angeles/, /explainer-video-company-in-new-york/, /explainer-video-company-in-san-francisco/ |
+| /explainer-video-company-in-melbourne/ | 3 | /explainer-video-company-in-austin/, /explainer-video-company-in-miami/, /explainer-video-company-in-san-francisco/ |
+| /explainer-video-company-in-miami/ | 3 | /explainer-video-company-in-chicago/, /explainer-video-company-in-los-angeles/, /explainer-video-company-in-new-york/ |
+| /explainer-video-company-in-new-york/ | 2 | /explainer-video-company-in-chicago/, /explainer-video-company-in-los-angeles/ |
+| /explainer-video-company-in-san-francisco/ | 1 | /2d-animation-services-in-san-francisco/ |
+| /explainer-video-company-in-sydney/ | 3 | /explainer-video-company-in-austin/, /explainer-video-company-in-miami/, /explainer-video-company-in-san-francisco/ |
+
+## 2026-12-30: PR C, internal links (owner, branch internal-links-c)
+
+One in-text link per page, added as one new sentence (or clause) in a relevant paragraph. Nothing else on these pages changed: no title, meta, H1 or heading. Six protected pages untouched (they are only link targets).
+
+| Page | Link to | Anchor | Added text |
+|---|---|---|---|
+| /how-to-choose-an-explainer-video-company/ | /explainer-video-production-companies/ | compare explainer video companies by price | "…deliverable list, then compare explainer video companies by price on the same scope." (billing paragraph) |
+| /explainer-video-company-in-new-york/ | /explainer-video-production-companies/ | explainer video companies in the USA | "Comparing us with studios across the country? See our guide to explainer video companies in the USA." (Why Magic Motion Studio section) |
+| /explainer-video-company-in-chicago/ | /explainer-video-production-companies/ | best explainer video companies | "If you are also looking outside Chicago, our list of the best explainer video companies in the US compares how each one prices its work." (How to choose section) |
+| /explainer-video-company-in-austin/ | /explainer-video-production-companies/ | US explainer video companies compared | "For a national view, see US explainer video companies compared by price." (intro) |
+| /explainer-video-freelancer-vs-studio/ | /explainer-video-production-companies/ | explainer video production companies | "To build a shortlist, compare the leading explainer video production companies in the US and how each one prices its work." (when to choose a studio) |
+| /explainer-videos-for-saas-companies/ | /saas-explainer-video-cost/ | SaaS video cost breakdown | "Our SaaS video cost breakdown shows what each plan includes, so you can price the gaps." (funnel-stage paragraph) |
+| /product-demo-video-production/ | /saas-explainer-video-cost/ | what SaaS videos cost by plan (owner wording "by type" changed: the target is organised by plan) | "Planning a SaaS explainer as well? See what SaaS videos cost by plan." (cost FAQ answer; FAQ schema follows the visible answer) |
+| /what-is-an-explainer-video/ | /explainer-video-price-index-2027/ | 2027 Explainer Video Price Index | "Our 2027 Explainer Video Price Index shows the starting prices US studios publish." (types intro) |
+
+`SITE_ENV=production npx tsx scripts/link-audit.mts` before → after (pages linking in): /explainer-video-production-companies/ in-text 5 → 10, all 13 → 17; /saas-explainer-video-cost/ in-text 5 → 6, all 6 → 8; /explainer-video-price-index-2027/ in-text 20 → 21, all 23 → 24. The product demo link sits in an FAQ answer, which the audit counts as a template link: FaqList renders answers in a `<div>`, and the audit counts only links inside p, li, td, dd or blockquote. 0 links to redirects or 404s, 0 nofollow.
+
+Found, not fixed (shared template, design lock): on /product-demo-video-production/ the third "Why" benefit shows raw HTML as visible text ("Our <a href="/saas-explainer-video/">SaaS explainer videos</a> page covers the explainer side."), because ServiceTemplate renders `why.benefits[].body` as plain text.
+
+## 2026-12-30: Raw HTML shown as text, fix + gate (owner, branch fix-visible-html)
+
+/product-demo-video-production/, third "Why" benefit ("Where each one works"): the last sentence printed a raw `<a>` tag as visible text, because `why.benefits[].body` is rendered as plain text by the shared template. In content/services/product-demo-video-production.json it is now plain text, with no HTML. The template is not changed.
+
+| Before (visible text) | After |
+|---|---|
+| Our <a href="/saas-explainer-video/">SaaS explainer videos</a> page covers the explainer side. | Our SaaS explainer videos page covers the explainer side. |
+
+New postbuild gate `scripts/check-visible-html.ts`: fails the build when an escaped HTML tag (`&lt;tag`) appears in a page's visible text. It skips scripts, styles, noscript and comments. Allowed: the read-only embed code textareas on /explainer-video-price-index-2027/ and /explainer-video-pricing/, and only on those two pages. Before the fix it found 2 hits, both in this sentence. With the allowlist removed it also flags the two embed boxes, so the allowlist is what lets them pass.

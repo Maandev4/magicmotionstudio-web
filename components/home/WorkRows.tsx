@@ -218,7 +218,7 @@ export function WorkRows({
           const shown = reduce || i === 0 || seen.has(i);
           return (
             <article
-              key={r.href + r.name}
+              key={`${r.name}-${r.href}`}
               data-i={i}
               hidden={!visible(r)}
               ref={(el) => {

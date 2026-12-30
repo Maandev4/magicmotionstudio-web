@@ -81,7 +81,7 @@ export function ClosingSection({ b, form, decor, extras = true, intro = true }: 
                 </EstimateButton>
               </span>
               {h.links.map((l, i) => (
-                <a key={`${l.href}${l.text}${i}`} href={l.href} className="inline-flex min-h-12 items-center px-2 text-[17px] font-semibold text-white underline underline-offset-4 hover:text-[var(--color-lemon)]">
+                <a key={`link-${i}`} href={l.href} className="inline-flex min-h-12 items-center px-2 text-[17px] font-semibold text-white underline underline-offset-4 hover:text-[var(--color-lemon)]">
                   {l.text}
                 </a>
               ))}
@@ -97,7 +97,7 @@ export function ClosingSection({ b, form, decor, extras = true, intro = true }: 
                 ))}
                 {ci === 0 &&
                   b.links.map((l, i) => (
-                    <a key={`${l.href}${l.text}${i}`} href={l.href} className="mt-4 inline-flex min-h-11 items-center font-[family-name:var(--font-display)] font-bold text-[var(--color-lemon)] underline underline-offset-4">
+                    <a key={`link-${i}`} href={l.href} className="mt-4 inline-flex min-h-11 items-center font-[family-name:var(--font-display)] font-bold text-[var(--color-lemon)] underline underline-offset-4">
                       {l.text} <span aria-hidden className="ml-1.5">→</span>
                     </a>
                   ))}

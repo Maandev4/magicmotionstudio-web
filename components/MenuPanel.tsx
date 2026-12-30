@@ -170,7 +170,7 @@ export function MenuPanel({
                         <div className="border-t border-white/10 px-2 py-2">
                           <ul className="flex flex-col gap-0.5">
                             {g.links.map((l) => (
-                              <li key={l.href + l.label}>
+                              <li key={`${l.label}-${l.href}`}>
                                 <Link
                                   href={l.href}
                                   onClick={() => setOpen(false)}
@@ -193,7 +193,7 @@ export function MenuPanel({
                               </p>
                               <ul className="flex flex-col gap-0.5">
                                 {sub.links.map((l) => (
-                                  <li key={l.href + l.label}>
+                                  <li key={`${l.label}-${l.href}`}>
                                     <Link
                                       href={l.href}
                                       onClick={() => setOpen(false)}

@@ -43,7 +43,7 @@ export function LinkCards({ title, links, dark, className = "mt-12" }: { title?:
       {title && <h3 className={`!text-[clamp(20px,2vw,26px)] !font-black !tracking-[-0.02em] ${dark ? "text-white" : "text-ink"}`}>{title}</h3>}
       <ul className="mt-5 grid gap-4 sm:grid-cols-2">
         {links.map((l) => (
-          <li key={l.href + l.text}>
+          <li key={`guide-${l.text}`}>
             <a
               href={l.href}
               className={`group flex min-h-16 items-center justify-between gap-4 rounded-[18px] border-2 px-5 py-4 font-[family-name:var(--font-display)] text-[17px] font-bold transition ${dark ? "border-white/20 text-white hover:border-[var(--color-lemon)]" : "border-line-2 text-ink hover:border-ink"}`}
