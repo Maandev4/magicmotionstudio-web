@@ -725,6 +725,11 @@
       "find": "2D Animation Styles: 8 Types With Examples (2026)",
       "replace": "2D Animation Styles: 8 Types With Examples (2027)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "IT managers, and procurement teams) evaluates products.</p>",
+      "replace": "IT managers, and procurement teams) evaluates products. For a security product example, see our <a href=\"/cybersecurity-explainer-video/\">cybersecurity explainer video</a>.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /cybersecurity-explainer-video/."
     }
   ],
   "/how-long-does-2d-animation-take/": [
@@ -874,6 +879,11 @@
       "replace": "The best explainer video examples of 2027, broken down",
       "in": "schema",
       "note": "Owner 2026-12-30 (PR A2 item 2): schema description repeats the page title/H1 with 2026; the page says 2027. Structured data only (old copy of the meta description, which says 2027)"
+    },
+    {
+      "find": "one of the most referenced startup explainer video examples for its script structure.",
+      "replace": "one of the most referenced <a href=\"/startup-explainer-video-examples/\">startup explainer video examples</a> for its script structure.",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /startup-explainer-video-examples/."
     }
   ],
   "/2d-animation-vs-motion-graphics/": [
@@ -906,6 +916,11 @@
       "find": "src=\"/wp-content/uploads/2026/07/2d-animation-motion-graphics-portfolio-examples.jpg\" alt=\"2d animation motion graphics portfolio\" width=\"1200\"",
       "replace": "src=\"/wp-content/uploads/2026/07/2d-animation-motion-graphics-portfolio-examples.jpg\" alt=\"2d animation motion graphics portfolio\" width=\"1200\" height=\"800\"",
       "note": "Owner 2026-12-30 (PR B item 2): width/height so the image box is reserved before the file arrives. Measured: when this image loads after it is on screen it pushes the text below it (late-load CLS 0.19). Displayed size, src, alt and title unchanged (.post-prose img has height:auto)."
+    },
+    {
+      "find": "<p>In-app onboarding videos need to demonstrate",
+      "replace": "<p><a href=\"/saas-onboarding-vs-explainer-video/\">In-app onboarding videos</a> need to demonstrate",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /saas-onboarding-vs-explainer-video/."
     }
   ],
   "/how-long-should-an-explainer-video-be/": [
@@ -995,6 +1010,11 @@
       "replace": "How to Write an Explainer Video Script: A Practical Guide With Template",
       "in": "h1",
       "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    },
+    {
+      "find": "<p>Voiceover narration in English lands at roughly 130-150 words per minute",
+      "replace": "<p><a href=\"/voiceover-for-explainer-videos/\">Voiceover narration</a> in English lands at roughly 130-150 words per minute",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /voiceover-for-explainer-videos/."
     }
   ],
   "/how-to-get-a-vtuber-model-made/": [
@@ -1618,6 +1638,16 @@
       "find": "<div>Most chosen</div><div>Clip Studio Paint</div>",
       "replace": "<div>Clip Studio Paint</div>",
       "note": "Owner 2026-12-29 (#82 decisions): unsourced 'Most chosen' badge removed"
+    },
+    {
+      "find": "Toon Boom Harmony adds a broadcast pipeline on top of frame by frame work.</p>",
+      "replace": "Toon Boom Harmony adds a broadcast pipeline on top of frame by frame work. Our <a href=\"/toon-boom-harmony-vs-clip-studio-paint/\">Toon Boom Harmony vs Clip Studio Paint</a> comparison covers the trade-offs in detail.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /toon-boom-harmony-vs-clip-studio-paint/."
+    },
+    {
+      "find": "the higher anime animation studio pricing of a Harmony production is justified by the standard it meets.</p>",
+      "replace": "the higher anime animation studio pricing of a Harmony production is justified by the standard it meets. If you are adapting a manga, see how our <a href=\"/manga-animation-studio/\">manga animation studio</a> works.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /manga-animation-studio/."
     }
   ],
   "/motion-manga-pv-vs-full-anime-trailer-cost/": [
@@ -2162,6 +2192,11 @@
       "find": "What Is 2D Animation? A Complete Guide for Businesses (2026)",
       "replace": "What Is 2D Animation? A Complete Guide for Businesses (2027)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "with practical production timelines and proven conversion results.</p>",
+      "replace": "with practical production timelines and proven conversion results. For one example, see our <a href=\"/bitzer-ag-animated-explainer-video/\">character-led 2D explainer for Bitzer AG</a>, made in German.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /bitzer-ag-animated-explainer-video/."
     }
   ],
   "/startup-explainer-video-examples/": [
@@ -3743,6 +3778,11 @@
       "replace": "The <span class=\"acc\">2D animation studio</span> built for your brand.",
       "in": "h1",
       "note": "owner SEO/design update 2026-12-01: H1"
+    },
+    {
+      "find": "The go-to 2D animation format for SaaS product demos",
+      "replace": "The go-to 2D animation format for <a href=\"/product-demo-video-production/\">SaaS product demos</a>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /product-demo-video-production/."
     }
   ],
   "/2d-animation-vs-3d-animation/": [
@@ -3761,6 +3801,16 @@
       "find": "Abstract services, software, financial products, healthcare services, and value propositions: lean toward 2D.",
       "replace": "Abstract services, software, financial products, <a href=\"/healthcare-explainer-video/\">healthcare services</a>, and value propositions: lean toward 2D.",
       "note": "Owner request 2026-12-10 (case-studies branch): natural internal link to the healthcare explainer page"
+    },
+    {
+      "find": "Each rendered frame is essentially a digital photograph of a virtual three-dimensional environment.</p>",
+      "replace": "Each rendered frame is essentially a digital photograph of a virtual three-dimensional environment. Our <a href=\"/work/3d-character-animation-reel/\">3D character animation reel</a> shows shots from the blocking pass to finished, lit scenes.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /work/3d-character-animation-reel/."
+    },
+    {
+      "find": "where the goal is comprehension and retention, not visual spectacle.</p>",
+      "replace": "where the goal is comprehension and retention, not visual spectacle. See our <a href=\"/educational-video-production/\">educational video production</a> service for course and training content.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /educational-video-production/."
     }
   ],
   "/saas-explainer-video/": [
@@ -3804,6 +3854,11 @@
       "replace": "3D animation studio producing character reels, product visualizations & commercials for US brands. Modelled, rigged & rendered in-house. Quote in 24h.",
       "in": "head",
       "note": "US SEMrush SEO pass 2026-12-09: shortened 175ch description to 150ch (R7 compliant)"
+    },
+    {
+      "find": "Modelled, rigged, lit and rendered in-house, with full commercial rights and source files included.</p>",
+      "replace": "Modelled, rigged, lit and rendered in-house, with full commercial rights and source files included. See examples in our <a href=\"/work/3d-character-animation-reel/\">character animation reel</a>.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /work/3d-character-animation-reel/."
     }
   ],
   "/what-is-anime-animation/": [
@@ -3886,6 +3941,16 @@
       "find": "Explainer Video Storyboard: What to Expect at Every Stage (2026)",
       "replace": "Explainer Video Storyboard: What to Expect at Every Stage (2027)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "Dividing by 12 to 15 words per frame gives 10 to 12 frames for a standard 60-second video.</p>",
+      "replace": "Dividing by 12 to 15 words per frame gives 10 to 12 frames for a standard 60-second video. Our guide on <a href=\"/how-to-write-an-explainer-video-script/\">how to write an explainer video script</a> shows how to fit a message into that word count.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /how-to-write-an-explainer-video-script/."
+    },
+    {
+      "find": "storyboard frames timed to the actual voiceover recording. Rather than",
+      "replace": "storyboard frames timed to the actual <a href=\"/voiceover-for-explainer-videos/\">voiceover recording</a>. Rather than",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /voiceover-for-explainer-videos/."
     }
   ],
   "/explainer-videos-for-saas-companies/": [
@@ -3922,6 +3987,16 @@
       "find": "which makes the case for filling them a budget conversation rather than a creative one.</p>",
       "replace": "which makes the case for filling them a budget conversation rather than a creative one. Our <a href=\"/saas-explainer-video-cost/\">SaaS video cost breakdown</a> shows what each plan includes, so you can price the gaps.</p>",
       "note": "Owner 2026-12-30 (PR C internal links): one in-text link, anchor from the owner brief."
+    },
+    {
+      "find": "without needing a live demo or a sales call to understand what the product actually does.",
+      "replace": "without needing a live demo or a sales call to understand what the product actually does. Our <a href=\"/cybersecurity-explainer-video/\">cybersecurity explainer</a> does this for end-to-end encryption and zero trust controls.",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /cybersecurity-explainer-video/."
+    },
+    {
+      "find": "using the same characters, colour palette, and visual language already approved for the homepage.",
+      "replace": "using the same characters, colour palette, and visual language already approved for the homepage. Our guide to <a href=\"/saas-onboarding-vs-explainer-video/\">SaaS onboarding videos</a> covers what to make and what it costs.",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /saas-onboarding-vs-explainer-video/."
     }
   ],
   "/explainer-videos-for-startups-and-investors/": [
@@ -4091,6 +4166,11 @@
       "find": "Each has specific strengths, cost implications, production timelines, and ideal use cases.",
       "replace": "Each has specific strengths, cost implications, production timelines, and ideal use cases. Our <a href=\"/explainer-video-price-index-2027/\">2027 Explainer Video Price Index</a> shows the starting prices US studios publish.",
       "note": "Owner 2026-12-30 (PR C internal links): one in-text link, anchor from the owner brief."
+    },
+    {
+      "find": "Beyond 2 minutes, the format should be restructured as a multi-chapter series rather than a single continuous piece.</p>",
+      "replace": "Beyond 2 minutes, the format should be restructured as a multi-chapter series rather than a single continuous piece. For a step-by-step method, see our <a href=\"/how-to-write-an-explainer-video-script/\">explainer video script guide</a>.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /how-to-write-an-explainer-video-script/."
     }
   ],
   "/how-much-does-an-explainer-video-really-cost-in-2026/": [
@@ -4127,6 +4207,16 @@
       "find": "Look for a written fixed price tied to a clear runtime and deliverable list. Our prices",
       "replace": "Look for a written fixed price tied to a clear runtime and deliverable list, then <a href=\"/explainer-video-production-companies/\">compare explainer video companies by price</a> on the same scope. Our prices",
       "note": "Owner 2026-12-30 (PR C internal links): one in-text link, anchor from the owner brief."
+    },
+    {
+      "find": "or whether you will get billed extra for raw project files. Use the 12 questions below",
+      "replace": "or whether you will get billed extra for raw project files. To see what strong scripts look like in finished work, start with our <a href=\"/best-explainer-video-examples-2026/\">best explainer video examples</a>. Use the 12 questions below",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /best-explainer-video-examples-2026/."
+    },
+    {
+      "find": "owning editable source files lets you update",
+      "replace": "owning <a href=\"/explainer-video-source-files/\">editable source files</a> lets you update",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /explainer-video-source-files/."
     }
   ],
   "/how-to-explain-a-complex-saas-product/": [
@@ -4148,6 +4238,11 @@
       "find": "takeaway you can apply to your own video.</p>",
       "replace": "takeaway you can apply to your own video. If you are a young company planning your first one, see how we approach <a href=\"/startup-explainer-video/\">explainer videos for startups</a>.</p>",
       "note": "internal-links-dec17 (owner 2026-12-17): startup link"
+    },
+    {
+      "find": "Watching great software explainers is the fastest way to write a sharper brief.",
+      "replace": "Watching great software explainers is the fastest way to <a href=\"/product-demo-video-brief/\">write a sharper brief</a>.",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /product-demo-video-brief/."
     }
   ],
   "/saas-explainer-video-cost/": [
@@ -4234,6 +4329,16 @@
       "find": "2D Animation for Marketing: Does It Still Work in 2026?",
       "replace": "2D Animation for Marketing: Does It Still Work in 2027?",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "On-screen text combined with expressive animation covers both sound-on and sound-off viewing without compromising either experience.</p>",
+      "replace": "On-screen text combined with expressive animation covers both sound-on and sound-off viewing without compromising either experience. For a short made to be shared on X, Telegram and Discord, see our <a href=\"/dolan-christmas-animation/\">Dolan Christmas animation</a>.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /dolan-christmas-animation/."
+    },
+    {
+      "find": "2D animation for marketing is consistently more effective than screen recordings.",
+      "replace": "2D animation for marketing is consistently more effective than screen recordings. Our <a href=\"/product-demo-video-production/\">product demo video production</a> service is built for this kind of UI walkthrough.",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /product-demo-video-production/."
     }
   ],
   "/explainer-videos-for-fintech-and-financial-services/": [
@@ -4307,6 +4412,11 @@
       "find": "Used by: Ufotable, MAPPA, and studios with heavy CGI sequences",
       "replace": "Used by studios with heavy CGI sequences",
       "note": "PR #51 fix (owner 2026-12-22): removed unsourced MAPPA and Ufotable names from Autodesk Maya entry"
+    },
+    {
+      "find": "is operating a production-grade pipeline comparable to international broadcast standards.",
+      "replace": "is operating a production-grade pipeline comparable to international broadcast standards. For how the two drawing tools compare, see <a href=\"/toon-boom-harmony-vs-clip-studio-paint/\">Harmony vs Clip Studio Paint</a>.",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /toon-boom-harmony-vs-clip-studio-paint/."
     }
   ],
   "/corporate-explainer-video/": [
@@ -4346,6 +4456,48 @@
       "find": "<img src=\"/wp-content/uploads/2026/09/internal-comms-video-decision-framework.jpg\"",
       "replace": "<img src=\"/wp-content/uploads/2026/09/internal-comms-video-decision-framework.jpg\" width=\"1200\" height=\"719\"",
       "note": "Owner 2026-12-30 (PR B item 2): width/height so the image box is reserved before the file arrives. Measured: when this image loads after it is on screen it pushes the text below it (late-load CLS 0.18). Displayed size, src, alt and title unchanged (.post-prose img has height:auto)."
+    }
+  ],
+  "/healthcare-animation-cost/": [
+    {
+      "find": "identify 1 to 5 minutes as the engagement sweet spot for educational videos.</p>",
+      "replace": "identify 1 to 5 minutes as the engagement sweet spot for educational videos. For a worked example, read <a href=\"/atrial-fibrillation-patient-education-video/\">how we made an atrial fibrillation patient education video</a>.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /atrial-fibrillation-patient-education-video/."
+    }
+  ],
+  "/2d-animation-cost/": [
+    {
+      "find": "HD + 4K master files, and <strong>editable source files with full commercial rights</strong>.</p>",
+      "replace": "HD + 4K master files, and <strong>editable source files with full commercial rights</strong>. Our guide to <a href=\"/explainer-video-source-files/\">explainer video source files</a> explains what you receive and why it matters.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /explainer-video-source-files/."
+    }
+  ],
+  "/how-to-brief-an-anime-studio/": [
+    {
+      "find": "because it may allow for a phased approach that produces better creative output than a compressed timeline.</p>",
+      "replace": "because it may allow for a phased approach that produces better creative output than a compressed timeline. Our guide to <a href=\"/how-long-does-anime-animation-take/\">how long anime animation takes</a> explains what drives the schedule.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /how-long-does-anime-animation-take/."
+    }
+  ],
+  "/anime-vs-cartoon-animation/": [
+    {
+      "find": "through the genga, douga, and shiage pipeline.",
+      "replace": "through the genga, douga, and shiage pipeline. Our breakdown of <a href=\"/how-long-does-anime-animation-take/\">anime production timelines</a> shows where that time goes.",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /how-long-does-anime-animation-take/."
+    }
+  ],
+  "/animated-real-estate-video/": [
+    {
+      "find": "particularly for commercial tenants assessing fit out potential.</p>",
+      "replace": "particularly for commercial tenants assessing fit out potential. Our comparison of <a href=\"/residential-vs-commercial-real-estate-video/\">residential and commercial real estate video</a> covers how the two briefs differ.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /residential-vs-commercial-real-estate-video/."
+    }
+  ],
+  "/explainer-videos-for-employee-onboarding/": [
+    {
+      "find": "it needs to report back to your learning system, and that has to be specified before production.</p>",
+      "replace": "it needs to report back to your learning system, and that has to be specified before production. Our <a href=\"/educational-video-production/\">education and training video</a> service delivers LMS-ready video modules with SRT/VTT captions.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /educational-video-production/."
     }
   ]
 }
