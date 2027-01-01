@@ -2407,3 +2407,90 @@ No page changes. All 210 pages are identical to staging in visible text, head, J
 - `next` and `eslint-config-next` 16.4.6 → 16.5.3 (latest 16.5.x patch). Brings `@next/swc-*`, `@next/env` 16.5.3, `sharp` 0.35.6 (and its `semver` 7.8.6), `@swc/helpers` 0.5.24 and the new `@next/safe-image-optimization` 0.0.5.
 - Indirect, lockfile only: `undici` 6.29.2, `js-yaml` 4.3.3, `flatted` 3.5.0. `domutils` and `parse5` stay on cheerio's majors (3.x, 7.x).
 - `app/case-media/[...path]/route.ts`: explicit HEAD handler. Same status and headers as GET, no body, and the file is never opened. The route is still a 404 everywhere except the local case-study preview.
+
+## 2026-12-31: PR E, internal links (owner, branch pr-e-internal-links)
+
+Owner brief: 1 or 2 natural in-text links to each of 18 pages with few or no in-text links: the 10 guides with 0, three case studies (Bitzer, Dolan, 3D character reel) and five service or guide pages. At most 2 new links per source page, varied wording. All 28 links are page-scoped entries in content/edits.json, inside a paragraph or list item. No title, meta, H1, heading, URL or schema changed.
+
+Not used as source pages: the six protected pages, the five unindexed company pages (/explainer-video-company-in-new-york/, -los-angeles/, -austin/, -canberra/, -san-francisco/), every city page, the homepage, the ServiceTemplate pages (edits do not render there), /explainer-videos-for-government-and-education/ (PR D) and the PR F pages (/vtuber-animation-cost/, /motion-manga-pv-vs-full-anime-trailer-cost/, /how-to-get-a-vtuber-model-made/, /blogs/). No links to city pages.
+
+| Page | Link to | Anchor | Added text |
+|---|---|---|---|
+| /healthcare-animation-cost/ | /atrial-fibrillation-patient-education-video/ | how we made an atrial fibrillation patient education video | "For a worked example, read how we made an atrial fibrillation patient education video." |
+| /how-to-choose-an-explainer-video-company/ | /best-explainer-video-examples-2026/ | best explainer video examples | "To see what strong scripts look like in finished work, start with our best explainer video examples." |
+| /how-to-choose-an-explainer-video-company/ | /explainer-video-source-files/ | editable source files | (existing words linked, no new text) |
+| /2d-animation-cost/ | /explainer-video-source-files/ | explainer video source files | "Our guide to explainer video source files explains what you receive and why it matters." |
+| /how-to-brief-an-anime-studio/ | /how-long-does-anime-animation-take/ | how long anime animation takes | "Our guide to how long anime animation takes explains what drives the schedule." |
+| /anime-vs-cartoon-animation/ | /how-long-does-anime-animation-take/ | anime production timelines | "Our breakdown of anime production timelines shows where that time goes." |
+| /explainer-video-storyboard/ | /how-to-write-an-explainer-video-script/ | how to write an explainer video script | "Our guide on how to write an explainer video script shows how to fit a message into that word count." |
+| /what-is-an-explainer-video/ | /how-to-write-an-explainer-video-script/ | explainer video script guide | "For a step-by-step method, see our explainer video script guide." |
+| /best-saas-explainer-videos/ | /product-demo-video-brief/ | write a sharper brief | (existing words linked, no new text) |
+| /animated-real-estate-video/ | /residential-vs-commercial-real-estate-video/ | residential and commercial real estate video | "Our comparison of residential and commercial real estate video covers how the two briefs differ." |
+| /best-explainer-video-examples-2026/ | /startup-explainer-video-examples/ | startup explainer video examples | (existing words linked, no new text) |
+| /anime-animation-studio-pricing-breakdown/ | /toon-boom-harmony-vs-clip-studio-paint/ | Toon Boom Harmony vs Clip Studio Paint | "Our Toon Boom Harmony vs Clip Studio Paint comparison covers the trade-offs in detail." |
+| /what-software-do-anime-studios-use/ | /toon-boom-harmony-vs-clip-studio-paint/ | Harmony vs Clip Studio Paint | "For how the two drawing tools compare, see Harmony vs Clip Studio Paint." |
+| /anime-animation-studio-pricing-breakdown/ | /manga-animation-studio/ | manga animation studio | "If you are adapting a manga, see how our manga animation studio works." |
+| /how-to-write-an-explainer-video-script/ | /voiceover-for-explainer-videos/ | Voiceover narration | (existing words linked, no new text) |
+| /explainer-video-storyboard/ | /voiceover-for-explainer-videos/ | voiceover recording | (existing words linked, no new text) |
+| /2d-animation-for-marketing/ | /dolan-christmas-animation/ | Dolan Christmas animation | "For a short made to be shared on X, Telegram and Discord, see our Dolan Christmas animation." |
+| /2d-animation-vs-3d-animation/ | /work/3d-character-animation-reel/ | 3D character animation reel | "Our 3D character animation reel shows shots from the blocking pass to finished, lit scenes." |
+| /3d-animation/ | /work/3d-character-animation-reel/ | character animation reel | "See examples in our character animation reel." |
+| /2d-animation-for-marketing/ | /product-demo-video-production/ | product demo video production | "Our product demo video production service is built for this kind of UI walkthrough." |
+| /2d-animation-studio/ | /product-demo-video-production/ | SaaS product demos | (existing words linked, no new text) |
+| /2d-animation-vs-3d-animation/ | /educational-video-production/ | educational video production | "See our educational video production service for course and training content." |
+| /explainer-videos-for-employee-onboarding/ | /educational-video-production/ | education and training video | "Our education and training video service delivers LMS-ready video modules with SRT/VTT captions." |
+| /2d-animation-styles/ | /cybersecurity-explainer-video/ | cybersecurity explainer video | "For a security product example, see our cybersecurity explainer video." |
+| /explainer-videos-for-saas-companies/ | /cybersecurity-explainer-video/ | cybersecurity explainer | "Our cybersecurity explainer does this for end-to-end encryption and zero trust controls." |
+| /2d-animation-vs-motion-graphics/ | /saas-onboarding-vs-explainer-video/ | In-app onboarding videos | (existing words linked, no new text) |
+| /explainer-videos-for-saas-companies/ | /saas-onboarding-vs-explainer-video/ | SaaS onboarding videos | "Our guide to SaaS onboarding videos covers what to make and what it costs." |
+| /what-is-2d-animation/ | /bitzer-ag-animated-explainer-video/ | character-led 2D explainer for Bitzer AG | "For one example, see our character-led 2D explainer for Bitzer AG, made in German." |
+
+In-text links (other pages linking from running text, link-audit on a local production build, main 71d5c6b before):
+
+| Page | Before | After |
+|---|---|---|
+| /atrial-fibrillation-patient-education-video/ | 0 | 1 |
+| /best-explainer-video-examples-2026/ | 0 | 1 |
+| /explainer-video-source-files/ | 0 | 2 |
+| /how-long-does-anime-animation-take/ | 0 | 2 |
+| /how-to-write-an-explainer-video-script/ | 0 | 2 |
+| /product-demo-video-brief/ | 0 | 1 |
+| /residential-vs-commercial-real-estate-video/ | 0 | 1 |
+| /startup-explainer-video-examples/ | 0 | 1 |
+| /toon-boom-harmony-vs-clip-studio-paint/ | 0 | 2 |
+| /manga-animation-studio/ | 6 | 7 |
+| /voiceover-for-explainer-videos/ | 0 | 2 |
+| /dolan-christmas-animation/ | 0 | 1 |
+| /work/3d-character-animation-reel/ | 0 | 2 |
+| /product-demo-video-production/ | 8 | 10 |
+| /educational-video-production/ | 4 | 6 |
+| /cybersecurity-explainer-video/ | 5 | 7 |
+| /saas-onboarding-vs-explainer-video/ | 5 | 7 |
+| /bitzer-ag-animated-explainer-video/ | 0 | 1 |
+
+Link audit: 192 pages, 0 links to redirects or 404s, 0 nofollow. No other page's in-text count changed. Template counts fell by 1 on three pages only because a page that already linked them from a card now also links from text.
+
+Notes:
+- A Bitzer link added first on /2d-animation-studio/ did not render: that block on the page is drawn from content/services/2d-animation-studio.json, not from the page copy. It was removed and the link moved to /what-is-2d-animation/.
+- One sentence on /explainer-videos-for-employee-onboarding/ was corrected before commit: /educational-video-production/ delivers LMS-ready video files and says it does not build SCORM courseware, so the sentence says "LMS-ready video modules".
+- Side effect, approved in baseline/approved-text-changes.json: post cards show a reading time from word count. /healthcare-animation-cost/ went from 5 to 6 min and /what-is-an-explainer-video/ from 24 to 25 min, which changes their cards on /blogs/, /blogs/page/5/, /blogs/page/11/, /category/explainer/, /category/explainer/page/4/, /atrial-fibrillation-patient-education-video/, /hiring-a-healthcare-animation-studio/ and /medical-device-explainer-videos/. Nothing else changed on those pages.
+
+### Batch 2 list additions (owner 2026-12-31)
+
+Owner decision on Report 2: every line found outside the batch 2 list joins batch 2 (release after about 8 Feb). Exact text and suggested replacements are in Report 2 (Desktop, MMS Reports 2026-12-31). Added:
+
+- /saas-explainer-video-cost/ (protected): "A 2026 study of 110 studio quotes found US studios averaged about $12,700 for a 60-second explainer." No source on the page or in claims-sources.md. Remove. "Outside rows below reflect typical market ranges, not formal quotes from any company." goes with the rows if they are removed.
+- /explainer-video-production/ (protected): "Most of our competitors quote 6 to 12 weeks for the same process." (FAQ and FAQ schema). Remove.
+- The "Typical studio" compare row "No fixed timeline, often 6–8 weeks": shared data from /explainer-video-production/, shown on 35 pages. Change to "No fixed timeline".
+- /explainer-video-pricing/ (protected): "…why one animated explainer video costs $2,000 and another costs $20,000." Drop the two numbers.
+- /explainer-video-production-chicago/ and /explainer-video-production-los-angeles/: compare table, Source files row, "Often $500 to $2,000 extra". Change to "Varies", as done for New York in #85.
+- /explainer-video-company-in-los-angeles/: "Most explainer video companies in Los Angeles quote 4 to 8 weeks…" (FAQ and schema). Remove; the next sentence gives our 3 to 4 weeks.
+- /best-explainer-video-examples-2026/: "Crazy Egg's conversion-driving video cost an estimated $10,000." (FAQ). Remove unless a dated public source is added.
+- /what-are-motion-graphics/: "A 60-second explainer video takes 6 to 8 weeks at standard studio pace." (FAQ and schema) and "Standard studio timelines for 60-second motion graphics run 6 to 8 weeks." Remove both.
+- /animation-video-cost/: the stage-by-stage timeline sentence ("1 to 2 weeks for script and storyboard … 3 to 5 weeks for full animation …") and the provider table's Timeline column. Remove.
+- /2d-animation-services-in-sydney/: 2D vs 3D table, "14–21 business days for a 60-90 second video with a specialist studio" (a day count, rule R2). Change to "3 to 4 weeks".
+- /explainer-video-production-sydney/: the timeline clause "with production taking 6 to 8 weeks" in the FAQ answer.
+- AU market price lines ("Freelancers and marketplace … $2,000 to $5,000", "Boutique … $5,000 to $15,000", "Full-service agencies … $15,000 and above") on /explainer-video-company-in-brisbane/, -melbourne/ and -sydney/, /2d-animation-services-in-brisbane/ and -sydney/, and the "$5,000 to $25,000" FAQ line and Starting price row on /explainer-video-production-sydney/. The Price Index is US-only, so the replacement (remove, or our AU$3,950) is to be confirmed when batch 2 is prepared.
+- /how-long-does-an-explainer-video-take/: meta description (also its /blogs/ card) ends "vs 4–8 weeks typical across US studios." Remove the clause.
+- /best-training-video-production-companies/: the percentage modifiers and competitor names that the earlier changes.md note left "for a later batch".
+- The PR F pages' lines (/vtuber-animation-cost/, /motion-manga-pv-vs-full-anime-trailer-cost/, /how-to-get-a-vtuber-model-made/ and the /blogs/ VTuber card) are handled in PR F, not batch 2.

@@ -1,3 +1,154 @@
 {
- "changes": []
+  "changes": [
+    {
+      "path": "/healthcare-animation-cost/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/how-to-choose-an-explainer-video-company/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/2d-animation-cost/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/how-to-brief-an-anime-studio/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/anime-vs-cartoon-animation/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/explainer-video-storyboard/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/what-is-an-explainer-video/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/best-saas-explainer-videos/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/animated-real-estate-video/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/best-explainer-video-examples-2026/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/anime-animation-studio-pricing-breakdown/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/what-software-do-anime-studios-use/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/how-to-write-an-explainer-video-script/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/2d-animation-studio/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/2d-animation-for-marketing/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/2d-animation-vs-3d-animation/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/3d-animation/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/explainer-videos-for-employee-onboarding/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/2d-animation-styles/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/explainer-videos-for-saas-companies/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/2d-animation-vs-motion-graphics/",
+      "reason": "PR E: 1 or 2 new in-text internal links (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/atrial-fibrillation-patient-education-video/",
+      "reason": "PR E side effect: post card reading time for /healthcare-animation-cost/ 5 to 6 min (1 new sentence); no other change",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/hiring-a-healthcare-animation-studio/",
+      "reason": "PR E side effect: post card reading time for /healthcare-animation-cost/ 5 to 6 min (1 new sentence); no other change",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/medical-device-explainer-videos/",
+      "reason": "PR E side effect: post card reading time for /healthcare-animation-cost/ 5 to 6 min (1 new sentence); no other change",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/blogs/page/11/",
+      "reason": "PR E side effect: post card reading time for /healthcare-animation-cost/ 5 to 6 min (1 new sentence); no other change",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/category/explainer/",
+      "reason": "PR E side effect: post card reading time for /healthcare-animation-cost/ 5 to 6 min (1 new sentence); no other change",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/blogs/page/5/",
+      "reason": "PR E side effect: post card reading time for /what-is-an-explainer-video/ 24 to 25 min (1 new sentence); no other change",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/category/explainer/page/4/",
+      "reason": "PR E side effect: post card reading time for /what-is-an-explainer-video/ 24 to 25 min (1 new sentence); no other change",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/blogs/",
+      "reason": "PR E side effect: post card reading times for /healthcare-animation-cost/ (5 to 6 min) and /what-is-an-explainer-video/ (24 to 25 min); no other change",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/what-is-2d-animation/",
+      "reason": "PR E: 1 new in-text internal link (content/edits.json)",
+      "source": "owner 2026-12-31"
+    }
+  ]
 }
