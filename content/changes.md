@@ -2586,3 +2586,21 @@ Where: page = visible text (and the FAQ, whose FAQPage schema is built from it);
 - MM: Kickstarter thresholds ($30,000, $50,000) kept; they are campaign goals, not prices.
 
 **Checks:** build (placeholders 0, price check 0 problems, plan consistency 0 mismatches, price index OK, dates OK, page-text 38 approved/new and 0 unapproved, visible-html 0), gates all PASS (seo:parity 0 failing; design lock 1440 0.0100%, 390 0.0249%), validate 0 errors, redirects 0 failures, tsc OK. No internal links added or removed.
+
+### PR F review round (owner 2027-01-01)
+
+Owner confirmed the four decisions above. Lines changed:
+
+| Page | Before | After |
+|---|---|---|
+| /vtuber-animation-cost/ (notice under the title, from components/PostPage.tsx and components/post/PostTemplate.tsx) | "Typical industry ranges. Figures on this page describe the wider animation market, not a Magic Motion Studio quote. For your project, get a custom anime quote." | (removed; the code listed only this page, so no other page changes. /motion-manga-pv-vs-full-anime-trailer-cost/ never showed it) |
+| /vtuber-animation-cost/ (FAQ and FAQ schema) | "Independent VTubers who commission professional debut animations report stronger initial subscriber growth and higher clip and short video performance in the first 30 days after debut." | (removed) |
+| /how-to-get-a-vtuber-model-made/ intro | "the four paths available, what each costs, where to find artists and riggers" | "the four paths available, the model formats and tiers, where to find artists and riggers" |
+| /how-to-get-a-vtuber-model-made/ formats | "It is the format used by Hololive and Nijisanji talents, the two agencies whose combined audience represents more than 60% of total VTuber views on YouTube." | "It is the format used by Hololive and Nijisanji talents." (not confirmed: Streams Charts Q1 2026 gives NIJISANJI 17.1% and Hololive 14.3% of total hours watched) |
+| /vtuber-animation-studio-usa/ indie creators card | "Independent VTubers earned 50.4% of all VTuber watch time globally in Q1 2026, the first time independent creators have outpaced agency talent on this measure." | "Independent VTubers earned 50.4% of all VTuber watch time globally in Q1 2026." (50.4% confirmed; the source does not say "first time") |
+
+Confirmed and kept (logged in content/claims-sources.md with source, country and date): "$3.13B" (Mordor Intelligence, global, 2026) and "50.4%" (Streams Charts Q1 2026 report, 24 Apr 2026, global) on /how-to-get-a-vtuber-model-made/, /vtuber-animation-studio-usa/ and /anime-animation-studio-new-york/.
+
+Booth.pm and VGen: names kept, no links (none existed).
+
+Flagged, not changed: /anime-animation-studio-new-york/ "the global VTuber market, which reached $7.26 billion in 2026" (no source found; Mordor gives $3.13 billion). /vtuber-animation-studio-usa/ stat tile "4–12 wks Estimated production timeline from brief to delivery" (R2: anime is custom quote, timeline confirmed in your quote). Model page CTA "model production": still to confirm.

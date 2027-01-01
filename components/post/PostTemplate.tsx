@@ -30,7 +30,6 @@ import { WRAP, H2_LIVE as H2 } from "@/components/service/sections/ui";
 
 // Owner decision 2026-11-02: these posts keep their prices as labeled industry education, with an anime quote CTA.
 /** Market-range banner; the two anime cost guides now show only our own starting prices (owner 2026-12-29). */
-const ANIME_PRICE_POSTS = ["/vtuber-animation-cost/"];
 const fmt = (iso: string) => new Date(iso).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 
 /** Below-the-fold media in live copy load lazily (same elements, same src/alt). */
@@ -115,7 +114,6 @@ export function PostTemplate({ doc }: { doc: Doc }) {
   const serviceDoc = getDoc(svc.href);
   const startPrice = startingPriceFor(svc.category);
   const catMeta = categoryMetaFor(doc);
-  const priceEducation = ANIME_PRICE_POSTS.includes(doc.path);
   const faqAt = faqChunkIndex(chunks);
   const firstImgAt = [0, 1].find((i) => /<img\b/.test(chunks[i] ?? "")) ?? -1;
 
@@ -346,11 +344,6 @@ export function PostTemplate({ doc }: { doc: Doc }) {
               </span>
             </div>
 
-            {priceEducation && (
-              <p className="mx-auto mt-6 max-w-[70ch] rounded-2xl border border-white/15 bg-white/10 px-5 py-3.5 text-[14.5px] text-white/90">
-                <strong className="text-white">Typical industry ranges.</strong> Figures on this page describe the wider animation market, not a Magic Motion Studio quote. For your project, get a custom anime quote.
-              </p>
-            )}
           </div>
 
           <BlogHeroMedia doc={doc} category={catMeta} />

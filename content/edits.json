@@ -580,6 +580,11 @@
       "find": "A VTuber debut animation (60 to 90 seconds) takes 2 to 4 weeks at a professional studio. A VTuber lore trailer (30 seconds, frame-by-frame) takes 4 to 5 weeks. Animated emote packs take 1 to 2 weeks depending on the number of expressions. These are estimates: your exact timeline is confirmed in your quote.",
       "replace": "Timelines depend on length, style and the number of expressions. Your exact timeline is confirmed in your quote.",
       "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): FAQ timeline."
+    },
+    {
+      "find": " Independent VTubers who commission professional debut animations report stronger initial subscriber growth and higher clip and short video performance in the first 30 days after debut.",
+      "replace": "",
+      "note": "Owner 2027-01-01 (PR F review): unsourced subscriber-growth claim removed (page and FAQ schema)."
     }
   ],
   "/startup-explainer-video/": [
@@ -1283,6 +1288,16 @@
       "find": "These tools cost in the range of $8 for a one-time download. ",
       "replace": "",
       "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): AI selfie-tool price removed (no source)."
+    },
+    {
+      "find": "the four paths available, what each costs, where to find artists and riggers",
+      "replace": "the four paths available, the model formats and tiers, where to find artists and riggers",
+      "note": "Owner 2027-01-01 (PR F review): intro no longer promises costs; the page now covers formats and tiers."
+    },
+    {
+      "find": "It is the format used by Hololive and Nijisanji talents, the two agencies whose combined audience represents more than 60% of total VTuber views on YouTube.",
+      "replace": "It is the format used by Hololive and Nijisanji talents.",
+      "note": "Owner 2027-01-01 (PR F review): 'more than 60%' claim removed: not confirmed; Streams Charts Q1 2026 gives NIJISANJI 17.1% and Hololive 14.3% of total VTuber hours watched."
     }
   ],
   "/how-to-get-your-manga-animated/": [
@@ -2777,6 +2792,11 @@
       "find": "can take 10 to 12 weeks.",
       "replace": "can take 10 to 12 weeks. Your exact timeline is confirmed in your quote.",
       "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7: quote line (FAQ body + schema)"
+    },
+    {
+      "find": "in Q1 2026, the first time independent creators have outpaced agency talent on this measure.",
+      "replace": "in Q1 2026.",
+      "note": "Owner 2027-01-01 (PR F review): 50.4% confirmed (Streams Charts Q1 2026 report, content/claims-sources.md); the 'first time' clause is not in the source and was removed."
     }
   ],
   "/explainer-video-company-in-new-york/": [

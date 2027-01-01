@@ -10,7 +10,6 @@ import site from "@/content/site.json";
 
 // Owner decision 2026-11-02: these posts keep their prices as labeled industry education, with an anime quote CTA.
 /** Market-range banner; the two anime cost guides now show only our own starting prices (owner 2026-12-29). */
-const ANIME_PRICE_POSTS = ["/vtuber-animation-cost/"];
 
 const fmt = (iso: string) => new Date(iso).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 
@@ -24,7 +23,6 @@ export function PostPage({ doc }: { doc: Doc }) {
       .map((e) => cheerio.load(e, null, false).root().text().replace(/\s+/g, " ").trim()),
   );
   const anime = /anime|vtuber|manga/.test(doc.path);
-  const priceEducation = ANIME_PRICE_POSTS.includes(doc.path);
   const cut = Math.max(1, Math.round(html.length * 0.4));
   const Cta = () => (
     <aside className="not-prose my-12 rounded-[24px] border border-line bg-yellow-tint p-6 sm:p-8">
@@ -53,11 +51,6 @@ export function PostPage({ doc }: { doc: Doc }) {
           <span aria-hidden>·</span>
           <span>{readMinutes(doc)} min read</span>
         </p>
-        {priceEducation && (
-          <p className="mt-6 rounded-2xl border border-line bg-panel px-5 py-4 text-sm text-ink-2">
-            <strong>Typical industry ranges.</strong> Figures on this page describe the wider animation market, not a Magic Motion Studio quote. For your project, get a custom anime quote.
-          </p>
-        )}
         {doc.featuredImage?.src.startsWith("/blog/") && (
           <Image src={doc.featuredImage.src} alt={doc.featuredImage.alt} width={1600} height={900} priority sizes="(min-width: 1100px) 1036px, 100vw" className="mt-8 w-full rounded-[20px]" />
         )}
