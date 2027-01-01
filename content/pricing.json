@@ -287,7 +287,7 @@
     "A series of videos"
   ],
   "animeFrom": {
-    "_source": "Owner 2026-12-29: anime stays a custom quote; these are the 'starting from' figures from our real quotes (Magic Motion Studio quote, Dec 2026, content/claims-sources.md). Used only on /how-much-does-anime-animation-cost/ and /anime-animation-studio-pricing-breakdown/.",
+    "_source": "Owner 2026-12-29: anime stays a custom quote; these are the 'starting from' figures from our real quotes (Magic Motion Studio quote, Dec 2026, content/claims-sources.md). Used on /how-much-does-anime-animation-cost/ and /anime-animation-studio-pricing-breakdown/, and (owner 2026-12-31, PR F) on /motion-manga-pv-vs-full-anime-trailer-cost/ and /vtuber-animation-cost/. Never as a VTuber model or rigging price.",
     "perSeconds": 60,
     "rigged": 4500,
     "frameByFrame": 8000

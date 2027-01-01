@@ -451,6 +451,140 @@
       "find": "VTuber Animation Cost in 2026: Every Project Type Explained",
       "replace": "VTuber Animation Cost in 2027: Every Project Type Explained",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "Typical market range for VTuber animation: debuts $1,200–$4,000, lore trailers $2,500–$7,000, emote packs $400–$1,200. Not our explainer pricing.",
+      "replace": "VTuber debuts, lore trailers, emotes and idle loops explained. Ours are a custom quote, from {{price.anime.rigged}} rigged or {{price.anime.frameByFrame}} frame by frame per 60 seconds.",
+      "in": "head",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): meta and Twitter description (also the /blogs/ card)."
+    },
+    {
+      "find": " VTuber Animation Cost in 2027: Every Project Type Explained Quick Answer VTuber animation cost starts at an estimated $400 to $1,200 for an animated emote pack, $1,200 to $4,000 for a debut animation (60-90 seconds), and $2,500 to $7,000 for a full lore trailer (30 seconds, frame-by-frame). These",
+      "replace": "VTuber debuts, lore trailers, emotes and idle loops explained. Ours are a custom quote, from {{price.anime.rigged}} rigged or {{price.anime.frameByFrame}} frame by frame per 60 seconds.",
+      "in": "head",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): OG description."
+    },
+    {
+      "find": "VTuber animation cost by project type: debut animations ($1,200–$4,000), lore trailers ($2,500–$7,000), emote packs ($400–$1,200). Professional studio.",
+      "replace": "VTuber debuts, lore trailers, emotes and idle loops explained. Ours are a custom quote, from {{price.anime.rigged}} rigged or {{price.anime.frameByFrame}} frame by frame per 60 seconds.",
+      "in": "schema",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): schema description."
+    },
+    {
+      "find": "VTuber Animation Cost in 2027: Every Project Type Explained Quick Answer VTuber animation cost starts at $400 to $1,200 for an animated emote pack, $1,200 to $4,000 for a debut&hellip;",
+      "replace": "VTuber debuts, lore trailers, emotes and idle loops explained. Ours are a custom quote, from {{price.anime.rigged}} rigged or {{price.anime.frameByFrame}} frame by frame per 60 seconds.",
+      "in": "schema",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): schema description."
+    },
+    {
+      "find": "VTuber animation cost starts at an estimated <strong>$400 to $1,200</strong> for an animated emote pack, <strong>$1,200 to $4,000</strong> for a debut animation (60-90 seconds), and <strong>$2,500 to $7,000</strong> for a full lore trailer (30 seconds, frame-by-frame). These ranges cover professional studio production. Estimated timeline is 1-2 weeks for emotes, 2-4 weeks for debut animations, and 4-6 weeks for lore trailers. Your exact price and timeline are confirmed in your quote.",
+      "replace": "VTuber animation at our studio is a custom quote. Debut animations start from <strong>{{price.anime.rigged}} per 60 seconds</strong> for rigged or puppet animation, or <strong>{{price.anime.frameByFrame}} per 60 seconds</strong> frame by frame. Lore trailers are drawn frame by frame, from <strong>{{price.anime.frameByFrame}} per 60 seconds</strong>. Emote packs are priced per expression and idle loops by length. Your exact price and timeline are confirmed in your quote.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): quick answer."
+    },
+    {
+      "find": "Prices and timelines below are estimates; your exact price and timeline are confirmed in your quote.",
+      "replace": "Your exact price and timeline are confirmed in your quote.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): map intro."
+    },
+    {
+      "find": "<div>$1,200 – $4,000</div><div>60-90 seconds · 2-4 weeks</div>",
+      "replace": "<div>From {{price.anime.rigged}} per 60 seconds</div><div>60-90 seconds · frame by frame from {{price.anime.frameByFrame}}</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): box: debut."
+    },
+    {
+      "find": "<div>$2,500 – $7,000</div><div>30 seconds · 4-6 weeks</div>",
+      "replace": "<div>From {{price.anime.frameByFrame}} per 60 seconds</div><div>30 seconds · frame by frame</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): box: lore trailer."
+    },
+    {
+      "find": "<div>$400 – $1,200</div><div>6-8 emotes · 1-2 weeks</div>",
+      "replace": "<div>Priced per expression</div><div>6-8 emotes</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): box: emote pack."
+    },
+    {
+      "find": "<div>$400 – $1,000</div><div>10-30 seconds loop · 1-2 weeks</div>",
+      "replace": "<div>Priced by loop length</div><div>10-30 seconds loop</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): box: idle loop."
+    },
+    {
+      "find": " A rigger typically charges $500 to $3,000+ depending on the complexity of the model and the expressiveness of the rigging.",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): rigger price removed."
+    },
+    {
+      "find": "VTuber debut animation cost ranges from $1,200 to $4,000 at a professional frame-by-frame studio. Here is what that range buys at each level:",
+      "replace": "At our studio a debut animation is a custom quote, from {{price.anime.rigged}} per 60 seconds for rigged or puppet animation, or {{price.anime.frameByFrame}} frame by frame. Here is what changes at each level:",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): debut intro."
+    },
+    {
+      "find": "<h3>Entry Level ($1,200 to $2,000)</h3>",
+      "replace": "<h3>Entry Level</h3>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): H3."
+    },
+    {
+      "find": "<h3>Mid Tier ($2,000 to $3,000)</h3>",
+      "replace": "<h3>Mid Tier</h3>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): H3."
+    },
+    {
+      "find": "<h3>Premium ($3,000 to $4,000)</h3>",
+      "replace": "<h3>Premium</h3>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): H3."
+    },
+    {
+      "find": "VTuber animation cost for a lore trailer runs $2,500 to $7,000, reflecting",
+      "replace": "Ours start from {{price.anime.frameByFrame}} per 60 seconds, reflecting",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): lore trailer."
+    },
+    {
+      "find": "VTuber animation cost for an emote pack starts at $400 for a basic pack of 6 emotes and reaches $1,200 for a pack of 8 with more complex expression animation.",
+      "replace": "A pack is usually 6 to 8 emotes, and more complex expression animation takes more work.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): emotes."
+    },
+    {
+      "find": "<th>Debut Animation</th><th>Lore Trailer</th>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table header."
+    },
+    {
+      "find": "<td>$200 – $800</td><td>$500 – $2,000</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price cells removed."
+    },
+    {
+      "find": "<td>$600 – $1,500</td><td>$1,500 – $3,500</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price cells removed."
+    },
+    {
+      "find": "<td>$1,200 – $4,000</td><td>$2,500 – $7,000</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price cells removed."
+    },
+    {
+      "find": "<td>$4,000 – $12,000+</td><td>$8,000 – $25,000+</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price cells removed."
+    },
+    {
+      "find": " Used by <a href=\"https://hololivepro.com/en/\" target=\"_blank\" rel=\"noopener noreferrer\">Hololive</a>, Nijisanji agencies for major debuts.",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): unsourced agency claim removed."
+    },
+    {
+      "find": "A professional debut animation (60 to 90 seconds, frame-by-frame) costs $1,200 to $4,000. A VTuber lore trailer (30 seconds, frame-by-frame) costs $2,500 to $7,000. An animated emote pack (6 to 8 emotes) costs $400 to $1,200. An idle animation loop costs $400 to $1,000. These ranges apply to professional studio production. They are estimates: your exact price is confirmed in your quote.",
+      "replace": "At our studio it is a custom quote: debut animations from {{price.anime.rigged}} per 60 seconds for rigged or puppet animation or {{price.anime.frameByFrame}} frame by frame, and lore trailers from {{price.anime.frameByFrame}} per 60 seconds. Emote packs are priced per expression and idle loops by length. Your exact price is confirmed in your quote.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): FAQ cost."
+    },
+    {
+      "find": "A VTuber debut animation (60 to 90 seconds) takes 2 to 4 weeks at a professional studio. A VTuber lore trailer (30 seconds, frame-by-frame) takes 4 to 5 weeks. Animated emote packs take 1 to 2 weeks depending on the number of expressions. These are estimates: your exact timeline is confirmed in your quote.",
+      "replace": "Timelines depend on length, style and the number of expressions. Your exact timeline is confirmed in your quote.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): FAQ timeline."
+    },
+    {
+      "find": " Independent VTubers who commission professional debut animations report stronger initial subscriber growth and higher clip and short video performance in the first 30 days after debut.",
+      "replace": "",
+      "note": "Owner 2027-01-01 (PR F review): unsourced subscriber-growth claim removed (page and FAQ schema)."
     }
   ],
   "/startup-explainer-video/": [
@@ -1032,6 +1166,138 @@
       "find": "Fiverr (a general freelance marketplace with a large VTuber section)",
       "replace": "general freelance marketplaces (with large VTuber sections)",
       "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 1 / R6 (body + FAQ schema)"
+    },
+    {
+      "find": "Covers pricing tiers",
+      "replace": "Covers model tiers",
+      "in": "head",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): meta and Twitter description."
+    },
+    {
+      "find": "pricing tiers",
+      "replace": "model tiers",
+      "in": "schema",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): schema descriptions."
+    },
+    {
+      "find": "<div><div>$200</div><div>Entry price for a basic 2D Live2D commission in 2026</div></div>",
+      "replace": "<div><div>4</div><div>Paths to a model: commission, DIY, AI-generated or pre-made</div></div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): stat tile."
+    },
+    {
+      "find": "<div><div>2–12 wks</div><div>Production timeline from commission to delivery</div></div>",
+      "replace": "<div><div>3</div><div>Model formats: PNG Tuber, 2D Live2D and 3D VRM</div></div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): stat tile."
+    },
+    {
+      "find": "<span>$200 to $5,000+</span>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): format card price."
+    },
+    {
+      "find": "<span>$1,000 to $15,000+</span>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): format card price."
+    },
+    {
+      "find": "<span>$40 to $200</span>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): format card price."
+    },
+    {
+      "find": ", and a commissioned PNG set typically costs $40 to $200 from a character artist.",
+      "replace": ".",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): PNG set price."
+    },
+    {
+      "find": "<div>Cost</div><div>$200 – $5,000+</div>",
+      "replace": "<div>Cost</div><div>Varies by artist</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): path card."
+    },
+    {
+      "find": "<div>Timeline</div><div>4 – 12 weeks</div>",
+      "replace": "<div>Timeline</div><div>Varies by artist</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): path card."
+    },
+    {
+      "find": "<div>Cost</div><div>Free to $150</div>",
+      "replace": "<div>Cost</div><div>Free tools available</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): path card."
+    },
+    {
+      "find": "<div>Cost</div><div>$0 – $15</div>",
+      "replace": "<div>Cost</div><div>Varies by tool</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): path card."
+    },
+    {
+      "find": "<div>Cost</div><div>$30 – $300</div>",
+      "replace": "<div>Cost</div><div>Varies by artist</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): path card."
+    },
+    {
+      "find": "<h2>VTuber Model Pricing by Tier</h2><p>Pricing for 2D Live2D VTuber models reflects two separate costs: the illustrator's fee and the rigger's fee. The table below covers the 2026 market across both 2D and 3D formats. Note that illustrator and rigger pricing are additive for custom 2D commissions.</p>",
+      "replace": "<h2>VTuber Model Tiers: What Each Includes</h2><p>Custom 2D Live2D models involve two separate fees: the illustrator's and the rigger's. The table below shows what each tier usually includes, in 2D and 3D.</p>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): pricing section H2 and intro."
+    },
+    {
+      "find": "<th>2D Price Range</th><th>3D Price Range</th><th>Timeline</th>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table header."
+    },
+    {
+      "find": "<td>$40 – $200</td><td>N/A</td><td>1 – 2 weeks</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price and time cells removed."
+    },
+    {
+      "find": "<td>$200 – $500</td><td>$1,000 – $3,000</td><td>2 – 4 weeks</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price and time cells removed."
+    },
+    {
+      "find": "<td>$500 – $1,500</td><td>$3,000 – $7,000</td><td>4 – 8 weeks</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price and time cells removed."
+    },
+    {
+      "find": "<td>$2,000 – $5,000+</td><td>$7,000 – $15,000+</td><td>8 – 12 weeks</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price and time cells removed."
+    },
+    {
+      "find": "<td>$5,000+</td><td>$15,000+</td><td>12+ weeks</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price and time cells removed."
+    },
+    {
+      "find": " A mid-tier commission might cost $400 to $600 for the illustration and $300 to $500 for the rigging, totalling $700 to $1,100 combined.",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): cost note figures."
+    },
+    {
+      "find": "A standard 2D Live2D commission takes 2 to 3 weeks once the artist starts work. Premium commissions with detailed art and advanced rigging run 4 to 8 weeks. Pro-tier models with full physics, outfit toggles, and expression sets typically take 8 to 12 weeks.",
+      "replace": "It depends on the artist, the level of detail and the rig.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): FAQ timeline."
+    },
+    {
+      "find": "A basic 2D Live2D VTuber model costs between $200 and $500. Mid-tier commissions with full expression sets and physics run $500 to $1,500. Pro-tier 2D models cost $2,000 to $5,000 or more. 3D VRM models start at $1,000 and can exceed $15,000 for premium full-body rigs.",
+      "replace": "It depends on the format (a PNG set, a 2D Live2D model or a 3D VRM model), the level of art detail and the complexity of the rig.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): FAQ cost."
+    },
+    {
+      "find": "These tools cost in the range of $8 for a one-time download. ",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): AI selfie-tool price removed (no source)."
+    },
+    {
+      "find": "the four paths available, what each costs, where to find artists and riggers",
+      "replace": "the four paths available, the model formats and tiers, where to find artists and riggers",
+      "note": "Owner 2027-01-01 (PR F review): intro no longer promises costs; the page now covers formats and tiers."
+    },
+    {
+      "find": "It is the format used by Hololive and Nijisanji talents, the two agencies whose combined audience represents more than 60% of total VTuber views on YouTube.",
+      "replace": "It is the format used by Hololive and Nijisanji talents.",
+      "note": "Owner 2027-01-01 (PR F review): 'more than 60%' claim removed: not confirmed; Streams Charts Q1 2026 gives NIJISANJI 17.1% and Hololive 14.3% of total VTuber hours watched."
     }
   ],
   "/how-to-get-your-manga-animated/": [
@@ -1742,6 +2008,75 @@
       "find": "The motion manga PV typically costs $1,500 to $2,500 at this stage",
       "replace": "The motion manga PV typically costs an estimated $1,500 to $2,500 at this stage",
       "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\""
+    },
+    {
+      "find": "Motion manga PV ($800–$3,500) or full anime trailer ($2,500–$12,000)? Typical market range for anime-style animation, not our explainer pricing.",
+      "replace": "Motion manga PV or full anime trailer? What each is and when to use it. Ours are a custom quote, from {{price.anime.rigged}} rigged or {{price.anime.frameByFrame}} frame by frame per 60 seconds.",
+      "in": "head",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): meta and Twitter description."
+    },
+    {
+      "find": " Motion Manga PV vs Full Anime Trailer: Which One Does Your IP Need? The Short Answer A motion manga PV (60-90 seconds) costs $800 to $3,500. A full anime trailer (30 seconds, frame-by-frame) costs $2,500 to $12,000 and takes",
+      "replace": "Motion manga PV or full anime trailer? What each is and when to use it. Ours are a custom quote, from {{price.anime.rigged}} rigged or {{price.anime.frameByFrame}} frame by frame per 60 seconds.",
+      "in": "head",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): OG description."
+    },
+    {
+      "find": "Motion manga PV costs $800–$3,500 and delivers in 7–14 days. Full anime trailer costs $2,500–$12,000 in 4–6 weeks. Which format is right for your IP stage?",
+      "replace": "Motion manga PV or full anime trailer? What each is and when to use it. Ours are a custom quote, from {{price.anime.rigged}} rigged or {{price.anime.frameByFrame}} frame by frame per 60 seconds.",
+      "in": "schema",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): schema description."
+    },
+    {
+      "find": "Motion Manga PV vs Full Anime Trailer: Which One Does Your IP Need? The Short Answer A motion manga PV (60-90 seconds) costs $800 to $3,500 and delivers in 7&hellip;",
+      "replace": "Motion manga PV or full anime trailer? What each is and when to use it. Ours are a custom quote, from {{price.anime.rigged}} rigged or {{price.anime.frameByFrame}} frame by frame per 60 seconds.",
+      "in": "schema",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): schema description."
+    },
+    {
+      "find": "A motion manga PV (60-90 seconds) costs an estimated <strong>$800 to $3,500</strong>. A full anime trailer (30 seconds, frame-by-frame) costs an estimated <strong>$2,500 to $12,000</strong>.",
+      "replace": "At our studio both are a custom quote. A motion manga PV is rigged or puppet animation, from <strong>{{price.anime.rigged}} per 60 seconds</strong>. A full anime trailer is drawn frame by frame, from <strong>{{price.anime.frameByFrame}} per 60 seconds</strong>.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): short answer."
+    },
+    {
+      "find": "<div>$800 – $3,500</div><div>60-90 seconds</div>",
+      "replace": "<div>From {{price.anime.rigged}} per 60 seconds</div><div>60-90 seconds, rigged or puppet animation</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): price box A."
+    },
+    {
+      "find": "<div>$2,500 – $12,000</div><div>30 seconds</div>",
+      "replace": "<div>From {{price.anime.frameByFrame}} per 60 seconds</div><div>30 seconds, frame by frame</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): price box B."
+    },
+    {
+      "find": "<tr><td>Starting price (estimated)</td><td>$800</td><td>$2,500</td></tr>",
+      "replace": "<tr><td>Our starting price</td><td>From {{price.anime.rigged}} per 60 seconds (rigged)</td><td>From {{price.anime.frameByFrame}} per 60 seconds (frame by frame)</td></tr>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table starting price."
+    },
+    {
+      "find": "<tr><td>Professional studio range (estimated)</td><td>$1,500 – $3,500</td><td>$3,500 – $12,000</td></tr>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table range row removed."
+    },
+    {
+      "find": "The cost difference between a motion manga PV and a full anime trailer is 40 to 80 percent, depending on the trailer tier. The timeline difference is 3 to 4 times longer for the full trailer. Both figures reflect the fundamental difference in labor:",
+      "replace": "Our starting prices are {{price.anime.rigged}} per 60 seconds for a motion manga PV, which is rigged or puppet animation, and {{price.anime.frameByFrame}} per 60 seconds for a frame-by-frame trailer. The difference reflects the labor involved:",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): cost difference paragraph."
+    },
+    {
+      "find": "The motion manga PV costs 40 to 70 percent less.",
+      "replace": "The motion manga PV costs less: ours start at {{price.anime.rigged}} per 60 seconds for rigged or puppet animation, against {{price.anime.frameByFrame}} for a frame-by-frame trailer.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): FAQ difference."
+    },
+    {
+      "find": "The motion manga PV typically costs an estimated $1,500 to $2,500 at this stage and generates",
+      "replace": "At this stage a motion manga PV generates",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): stage advice."
+    },
+    {
+      "find": "A professional motion manga PV (60 to 90 seconds) from a dedicated studio costs an estimated $800 to $3,500.",
+      "replace": "At our studio a motion manga PV is a custom quote, from {{price.anime.rigged}} per 60 seconds for rigged or puppet animation.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): FAQ cost."
     }
   ],
   "/how-long-does-anime-animation-take/": [
@@ -2457,6 +2792,11 @@
       "find": "can take 10 to 12 weeks.",
       "replace": "can take 10 to 12 weeks. Your exact timeline is confirmed in your quote.",
       "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7: quote line (FAQ body + schema)"
+    },
+    {
+      "find": "in Q1 2026, the first time independent creators have outpaced agency talent on this measure.",
+      "replace": "in Q1 2026.",
+      "note": "Owner 2027-01-01 (PR F review): 50.4% confirmed (Streams Charts Q1 2026 report, content/claims-sources.md); the 'first time' clause is not in the source and was removed."
     }
   ],
   "/explainer-video-company-in-new-york/": [

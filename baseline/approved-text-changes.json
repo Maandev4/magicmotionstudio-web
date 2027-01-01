@@ -149,6 +149,56 @@
       "path": "/what-is-2d-animation/",
       "reason": "PR E: 1 new in-text internal link (content/edits.json)",
       "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/motion-manga-pv-vs-full-anime-trailer-cost/",
+      "reason": "PR F: unsourced market prices replaced by our anime from-prices (content/edits.json)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/vtuber-animation-cost/",
+      "reason": "PR F: unsourced market prices and timelines removed; our anime from-prices for debuts and lore trailers",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/how-to-get-a-vtuber-model-made/",
+      "reason": "PR F: third-party model commission prices and timelines removed (we publish no model or rigging price)",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/blogs/",
+      "reason": "PR F: /vtuber-animation-cost/ card shows its new meta description",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/blogs/page/2/",
+      "reason": "PR F side effect: /vtuber-animation-cost/ featured card shows its new meta description; no other change",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/category/anime/page/2/",
+      "reason": "PR F side effect: cards for /vtuber-animation-cost/ and /motion-manga-pv-vs-full-anime-trailer-cost/ show their new meta descriptions; no other change",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/blogs/page/8/",
+      "reason": "PR F side effect: /how-to-get-a-vtuber-model-made/ card reading time 18 to 17 min (148 words of prices removed); no other change",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/category/anime/",
+      "reason": "PR F side effect: /how-to-get-a-vtuber-model-made/ card reading time 18 to 17 min; no other change",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/how-to-get-your-manga-animated/",
+      "reason": "PR F side effect: related cards for /motion-manga-pv-vs-full-anime-trailer-cost/ (new description) and /how-to-get-a-vtuber-model-made/ (18 to 17 min read); no other change",
+      "source": "owner 2026-12-31"
+    },
+    {
+      "path": "/vtuber-animation-studio-usa/",
+      "reason": "Owner 2027-01-01 (PR F review): 50.4% confirmed against Streams Charts Q1 2026 and logged; the unsourced 'first time independent creators have outpaced agency talent' clause removed.",
+      "source": "owner 2027-01-01; content/claims-sources.md"
     }
   ]
 }
