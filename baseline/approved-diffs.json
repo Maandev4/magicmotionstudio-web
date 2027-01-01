@@ -499,8 +499,8 @@
   {
    "check": "text-overlap",
    "path": "/vtuber-animation-cost/",
-   "match": "^0\\.98 0\\.(89[5-9]|9[0-3])",
-   "reason": "Owner 2026-11-19: no Fiverr/Upwork mentions (4 phrases). Updated 2026-12-16: market-range labels and description (0.899).",
+   "match": "^0\\.98 0\\.(8[0-2]|89[5-9]|9[0-3])",
+   "reason": "Owner 2026-11-19: no Fiverr/Upwork mentions (4 phrases). Updated 2026-12-16: market-range labels and description (0.899). Updated 2027-01-01 (PR F): unsourced market prices, the tier ranges in the H3s and the hire-table price columns removed; our from-prices added (0.813).",
    "source": "owner brief 2026-11-19"
   },
   {
@@ -2529,6 +2529,34 @@
    "match": "^0\\.98 0\\.82",
    "reason": "PR A2 item 4: unsourced SF price ranges replaced by the 2027 Price Index line, and every price, timeline or pricing claim about Sandwich Video, Thinkmojo or Lemonlight removed (intro, compare column, cards 01 and 02, four FAQ answers), on top of the changes approved above. Overlap 0.825; 0.821 after the owner review of #85 (2026-12-30: stat-tile delivery time, card 03 claim and two \"only\" claims).",
    "source": "owner 2026-12-30 (PR A2 cleanup); content/changes.md"
+  },
+  {
+   "check": "description",
+   "path": "/how-to-get-a-vtuber-model-made/",
+   "match": "Covers model tiers",
+   "reason": "Owner 2026-12-31 (PR F): the page no longer lists market prices, so 'pricing tiers' became 'model tiers'.",
+   "source": "owner 2026-12-31 (PR F, no unsourced market prices); content/changes.md"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/how-to-get-a-vtuber-model-made/",
+   "match": "^h2: VTuber Model Pricing by Tier",
+   "reason": "Owner 2026-12-31 (PR F): H2 renamed 'VTuber Model Tiers: What Each Includes' once the unsourced price columns were removed.",
+   "source": "owner 2026-12-31 (PR F, no unsourced market prices); content/changes.md"
+  },
+  {
+   "check": "text-overlap",
+   "path": "/how-to-get-a-vtuber-model-made/",
+   "match": "^0\\.98 0\\.9[0-3]",
+   "reason": "Owner 2026-12-31 (PR F): unsourced market prices removed (stat tiles, format and path card costs, the tier table's 2D, 3D and timeline columns, two FAQ answers, the AI tool price). Overlap 0.924.",
+   "source": "owner 2026-12-31 (PR F, no unsourced market prices); content/changes.md"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/vtuber-animation-cost/",
+   "match": "^h3: (Entry Level|Mid Tier|Premium) \\(\\$",
+   "reason": "Owner 2026-12-31 (PR F): unsourced price ranges removed from the three tier H3s ('Entry Level', 'Mid Tier', 'Premium').",
+   "source": "owner 2026-12-31 (PR F, no unsourced market prices); content/changes.md"
   }
  ]
 }
