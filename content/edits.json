@@ -451,6 +451,140 @@
       "find": "VTuber Animation Cost in 2026: Every Project Type Explained",
       "replace": "VTuber Animation Cost in 2027: Every Project Type Explained",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "Typical market range for VTuber animation: debuts $1,200–$4,000, lore trailers $2,500–$7,000, emote packs $400–$1,200. Not our explainer pricing.",
+      "replace": "VTuber debuts, lore trailers, emotes and idle loops explained. Ours are a custom quote, from {{price.anime.rigged}} rigged or {{price.anime.frameByFrame}} frame by frame per 60 seconds.",
+      "in": "head",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): meta and Twitter description (also the /blogs/ card)."
+    },
+    {
+      "find": " VTuber Animation Cost in 2027: Every Project Type Explained Quick Answer VTuber animation cost starts at an estimated $400 to $1,200 for an animated emote pack, $1,200 to $4,000 for a debut animation (60-90 seconds), and $2,500 to $7,000 for a full lore trailer (30 seconds, frame-by-frame). These",
+      "replace": "VTuber debuts, lore trailers, emotes and idle loops explained. Ours are a custom quote, from {{price.anime.rigged}} rigged or {{price.anime.frameByFrame}} frame by frame per 60 seconds.",
+      "in": "head",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): OG description."
+    },
+    {
+      "find": "VTuber animation cost by project type: debut animations ($1,200–$4,000), lore trailers ($2,500–$7,000), emote packs ($400–$1,200). Professional studio.",
+      "replace": "VTuber debuts, lore trailers, emotes and idle loops explained. Ours are a custom quote, from {{price.anime.rigged}} rigged or {{price.anime.frameByFrame}} frame by frame per 60 seconds.",
+      "in": "schema",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): schema description."
+    },
+    {
+      "find": "VTuber Animation Cost in 2027: Every Project Type Explained Quick Answer VTuber animation cost starts at $400 to $1,200 for an animated emote pack, $1,200 to $4,000 for a debut&hellip;",
+      "replace": "VTuber debuts, lore trailers, emotes and idle loops explained. Ours are a custom quote, from {{price.anime.rigged}} rigged or {{price.anime.frameByFrame}} frame by frame per 60 seconds.",
+      "in": "schema",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): schema description."
+    },
+    {
+      "find": "VTuber animation cost starts at an estimated <strong>$400 to $1,200</strong> for an animated emote pack, <strong>$1,200 to $4,000</strong> for a debut animation (60-90 seconds), and <strong>$2,500 to $7,000</strong> for a full lore trailer (30 seconds, frame-by-frame). These ranges cover professional studio production. Estimated timeline is 1-2 weeks for emotes, 2-4 weeks for debut animations, and 4-6 weeks for lore trailers. Your exact price and timeline are confirmed in your quote.",
+      "replace": "VTuber animation at our studio is a custom quote. Debut animations start from <strong>{{price.anime.rigged}} per 60 seconds</strong> for rigged or puppet animation, or <strong>{{price.anime.frameByFrame}} per 60 seconds</strong> frame by frame. Lore trailers are drawn frame by frame, from <strong>{{price.anime.frameByFrame}} per 60 seconds</strong>. Emote packs are priced per expression and idle loops by length. Your exact price and timeline are confirmed in your quote.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): quick answer."
+    },
+    {
+      "find": "Prices and timelines below are estimates; your exact price and timeline are confirmed in your quote.",
+      "replace": "Your exact price and timeline are confirmed in your quote.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): map intro."
+    },
+    {
+      "find": "<div>$1,200 – $4,000</div><div>60-90 seconds · 2-4 weeks</div>",
+      "replace": "<div>From {{price.anime.rigged}} per 60 seconds</div><div>60-90 seconds · frame by frame from {{price.anime.frameByFrame}}</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): box: debut."
+    },
+    {
+      "find": "<div>$2,500 – $7,000</div><div>30 seconds · 4-6 weeks</div>",
+      "replace": "<div>From {{price.anime.frameByFrame}} per 60 seconds</div><div>30 seconds · frame by frame</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): box: lore trailer."
+    },
+    {
+      "find": "<div>$400 – $1,200</div><div>6-8 emotes · 1-2 weeks</div>",
+      "replace": "<div>Priced per expression</div><div>6-8 emotes</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): box: emote pack."
+    },
+    {
+      "find": "<div>$400 – $1,000</div><div>10-30 seconds loop · 1-2 weeks</div>",
+      "replace": "<div>Priced by loop length</div><div>10-30 seconds loop</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): box: idle loop."
+    },
+    {
+      "find": " A rigger typically charges $500 to $3,000+ depending on the complexity of the model and the expressiveness of the rigging.",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): rigger price removed."
+    },
+    {
+      "find": "VTuber debut animation cost ranges from $1,200 to $4,000 at a professional frame-by-frame studio. Here is what that range buys at each level:",
+      "replace": "At our studio a debut animation is a custom quote, from {{price.anime.rigged}} per 60 seconds for rigged or puppet animation, or {{price.anime.frameByFrame}} frame by frame. Here is what changes at each level:",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): debut intro."
+    },
+    {
+      "find": "<h3>Entry Level ($1,200 to $2,000)</h3>",
+      "replace": "<h3>Entry Level</h3>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): H3."
+    },
+    {
+      "find": "<h3>Mid Tier ($2,000 to $3,000)</h3>",
+      "replace": "<h3>Mid Tier</h3>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): H3."
+    },
+    {
+      "find": "<h3>Premium ($3,000 to $4,000)</h3>",
+      "replace": "<h3>Premium</h3>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): H3."
+    },
+    {
+      "find": "VTuber animation cost for a lore trailer runs $2,500 to $7,000, reflecting",
+      "replace": "Ours start from {{price.anime.frameByFrame}} per 60 seconds, reflecting",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): lore trailer."
+    },
+    {
+      "find": "VTuber animation cost for an emote pack starts at $400 for a basic pack of 6 emotes and reaches $1,200 for a pack of 8 with more complex expression animation.",
+      "replace": "A pack is usually 6 to 8 emotes, and more complex expression animation takes more work.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): emotes."
+    },
+    {
+      "find": "<th>Debut Animation</th><th>Lore Trailer</th>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table header."
+    },
+    {
+      "find": "<td>$200 – $800</td><td>$500 – $2,000</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price cells removed."
+    },
+    {
+      "find": "<td>$600 – $1,500</td><td>$1,500 – $3,500</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price cells removed."
+    },
+    {
+      "find": "<td>$1,200 – $4,000</td><td>$2,500 – $7,000</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price cells removed."
+    },
+    {
+      "find": "<td>$4,000 – $12,000+</td><td>$8,000 – $25,000+</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price cells removed."
+    },
+    {
+      "find": " Used by <a href=\"https://hololivepro.com/en/\" target=\"_blank\" rel=\"noopener noreferrer\">Hololive</a>, Nijisanji agencies for major debuts.",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): unsourced agency claim removed."
+    },
+    {
+      "find": "A professional debut animation (60 to 90 seconds, frame-by-frame) costs $1,200 to $4,000. A VTuber lore trailer (30 seconds, frame-by-frame) costs $2,500 to $7,000. An animated emote pack (6 to 8 emotes) costs $400 to $1,200. An idle animation loop costs $400 to $1,000. These ranges apply to professional studio production. They are estimates: your exact price is confirmed in your quote.",
+      "replace": "At our studio it is a custom quote: debut animations from {{price.anime.rigged}} per 60 seconds for rigged or puppet animation or {{price.anime.frameByFrame}} frame by frame, and lore trailers from {{price.anime.frameByFrame}} per 60 seconds. Emote packs are priced per expression and idle loops by length. Your exact price is confirmed in your quote.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): FAQ cost."
+    },
+    {
+      "find": "A VTuber debut animation (60 to 90 seconds) takes 2 to 4 weeks at a professional studio. A VTuber lore trailer (30 seconds, frame-by-frame) takes 4 to 5 weeks. Animated emote packs take 1 to 2 weeks depending on the number of expressions. These are estimates: your exact timeline is confirmed in your quote.",
+      "replace": "Timelines depend on length, style and the number of expressions. Your exact timeline is confirmed in your quote.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): FAQ timeline."
+    },
+    {
+      "find": " Independent VTubers who commission professional debut animations report stronger initial subscriber growth and higher clip and short video performance in the first 30 days after debut.",
+      "replace": "",
+      "note": "Owner 2027-01-01 (PR F review): unsourced subscriber-growth claim removed (page and FAQ schema)."
     }
   ],
   "/startup-explainer-video/": [
@@ -725,6 +859,11 @@
       "find": "2D Animation Styles: 8 Types With Examples (2026)",
       "replace": "2D Animation Styles: 8 Types With Examples (2027)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "IT managers, and procurement teams) evaluates products.</p>",
+      "replace": "IT managers, and procurement teams) evaluates products. For a security product example, see our <a href=\"/cybersecurity-explainer-video/\">cybersecurity explainer video</a>.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /cybersecurity-explainer-video/."
     }
   ],
   "/how-long-does-2d-animation-take/": [
@@ -874,6 +1013,11 @@
       "replace": "The best explainer video examples of 2027, broken down",
       "in": "schema",
       "note": "Owner 2026-12-30 (PR A2 item 2): schema description repeats the page title/H1 with 2026; the page says 2027. Structured data only (old copy of the meta description, which says 2027)"
+    },
+    {
+      "find": "one of the most referenced startup explainer video examples for its script structure.",
+      "replace": "one of the most referenced <a href=\"/startup-explainer-video-examples/\">startup explainer video examples</a> for its script structure.",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /startup-explainer-video-examples/."
     }
   ],
   "/2d-animation-vs-motion-graphics/": [
@@ -906,6 +1050,11 @@
       "find": "src=\"/wp-content/uploads/2026/07/2d-animation-motion-graphics-portfolio-examples.jpg\" alt=\"2d animation motion graphics portfolio\" width=\"1200\"",
       "replace": "src=\"/wp-content/uploads/2026/07/2d-animation-motion-graphics-portfolio-examples.jpg\" alt=\"2d animation motion graphics portfolio\" width=\"1200\" height=\"800\"",
       "note": "Owner 2026-12-30 (PR B item 2): width/height so the image box is reserved before the file arrives. Measured: when this image loads after it is on screen it pushes the text below it (late-load CLS 0.19). Displayed size, src, alt and title unchanged (.post-prose img has height:auto)."
+    },
+    {
+      "find": "<p>In-app onboarding videos need to demonstrate",
+      "replace": "<p><a href=\"/saas-onboarding-vs-explainer-video/\">In-app onboarding videos</a> need to demonstrate",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /saas-onboarding-vs-explainer-video/."
     }
   ],
   "/how-long-should-an-explainer-video-be/": [
@@ -995,6 +1144,11 @@
       "replace": "How to Write an Explainer Video Script: A Practical Guide With Template",
       "in": "h1",
       "note": "SEO_FIXES §10 (2026-12-10): H1 matched the title exactly (Semrush); keyword phrase kept first, title unchanged"
+    },
+    {
+      "find": "<p>Voiceover narration in English lands at roughly 130-150 words per minute",
+      "replace": "<p><a href=\"/voiceover-for-explainer-videos/\">Voiceover narration</a> in English lands at roughly 130-150 words per minute",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /voiceover-for-explainer-videos/."
     }
   ],
   "/how-to-get-a-vtuber-model-made/": [
@@ -1012,6 +1166,138 @@
       "find": "Fiverr (a general freelance marketplace with a large VTuber section)",
       "replace": "general freelance marketplaces (with large VTuber sections)",
       "note": "5a+5b follow-ups (owner decisions, 2026-11-21): 5b decision 1 / R6 (body + FAQ schema)"
+    },
+    {
+      "find": "Covers pricing tiers",
+      "replace": "Covers model tiers",
+      "in": "head",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): meta and Twitter description."
+    },
+    {
+      "find": "pricing tiers",
+      "replace": "model tiers",
+      "in": "schema",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): schema descriptions."
+    },
+    {
+      "find": "<div><div>$200</div><div>Entry price for a basic 2D Live2D commission in 2026</div></div>",
+      "replace": "<div><div>4</div><div>Paths to a model: commission, DIY, AI-generated or pre-made</div></div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): stat tile."
+    },
+    {
+      "find": "<div><div>2–12 wks</div><div>Production timeline from commission to delivery</div></div>",
+      "replace": "<div><div>3</div><div>Model formats: PNG Tuber, 2D Live2D and 3D VRM</div></div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): stat tile."
+    },
+    {
+      "find": "<span>$200 to $5,000+</span>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): format card price."
+    },
+    {
+      "find": "<span>$1,000 to $15,000+</span>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): format card price."
+    },
+    {
+      "find": "<span>$40 to $200</span>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): format card price."
+    },
+    {
+      "find": ", and a commissioned PNG set typically costs $40 to $200 from a character artist.",
+      "replace": ".",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): PNG set price."
+    },
+    {
+      "find": "<div>Cost</div><div>$200 – $5,000+</div>",
+      "replace": "<div>Cost</div><div>Varies by artist</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): path card."
+    },
+    {
+      "find": "<div>Timeline</div><div>4 – 12 weeks</div>",
+      "replace": "<div>Timeline</div><div>Varies by artist</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): path card."
+    },
+    {
+      "find": "<div>Cost</div><div>Free to $150</div>",
+      "replace": "<div>Cost</div><div>Free tools available</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): path card."
+    },
+    {
+      "find": "<div>Cost</div><div>$0 – $15</div>",
+      "replace": "<div>Cost</div><div>Varies by tool</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): path card."
+    },
+    {
+      "find": "<div>Cost</div><div>$30 – $300</div>",
+      "replace": "<div>Cost</div><div>Varies by artist</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): path card."
+    },
+    {
+      "find": "<h2>VTuber Model Pricing by Tier</h2><p>Pricing for 2D Live2D VTuber models reflects two separate costs: the illustrator's fee and the rigger's fee. The table below covers the 2026 market across both 2D and 3D formats. Note that illustrator and rigger pricing are additive for custom 2D commissions.</p>",
+      "replace": "<h2>VTuber Model Tiers: What Each Includes</h2><p>Custom 2D Live2D models involve two separate fees: the illustrator's and the rigger's. The table below shows what each tier usually includes, in 2D and 3D.</p>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): pricing section H2 and intro."
+    },
+    {
+      "find": "<th>2D Price Range</th><th>3D Price Range</th><th>Timeline</th>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table header."
+    },
+    {
+      "find": "<td>$40 – $200</td><td>N/A</td><td>1 – 2 weeks</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price and time cells removed."
+    },
+    {
+      "find": "<td>$200 – $500</td><td>$1,000 – $3,000</td><td>2 – 4 weeks</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price and time cells removed."
+    },
+    {
+      "find": "<td>$500 – $1,500</td><td>$3,000 – $7,000</td><td>4 – 8 weeks</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price and time cells removed."
+    },
+    {
+      "find": "<td>$2,000 – $5,000+</td><td>$7,000 – $15,000+</td><td>8 – 12 weeks</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price and time cells removed."
+    },
+    {
+      "find": "<td>$5,000+</td><td>$15,000+</td><td>12+ weeks</td>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table price and time cells removed."
+    },
+    {
+      "find": " A mid-tier commission might cost $400 to $600 for the illustration and $300 to $500 for the rigging, totalling $700 to $1,100 combined.",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): cost note figures."
+    },
+    {
+      "find": "A standard 2D Live2D commission takes 2 to 3 weeks once the artist starts work. Premium commissions with detailed art and advanced rigging run 4 to 8 weeks. Pro-tier models with full physics, outfit toggles, and expression sets typically take 8 to 12 weeks.",
+      "replace": "It depends on the artist, the level of detail and the rig.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): FAQ timeline."
+    },
+    {
+      "find": "A basic 2D Live2D VTuber model costs between $200 and $500. Mid-tier commissions with full expression sets and physics run $500 to $1,500. Pro-tier 2D models cost $2,000 to $5,000 or more. 3D VRM models start at $1,000 and can exceed $15,000 for premium full-body rigs.",
+      "replace": "It depends on the format (a PNG set, a 2D Live2D model or a 3D VRM model), the level of art detail and the complexity of the rig.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): FAQ cost."
+    },
+    {
+      "find": "These tools cost in the range of $8 for a one-time download. ",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): AI selfie-tool price removed (no source)."
+    },
+    {
+      "find": "the four paths available, what each costs, where to find artists and riggers",
+      "replace": "the four paths available, the model formats and tiers, where to find artists and riggers",
+      "note": "Owner 2027-01-01 (PR F review): intro no longer promises costs; the page now covers formats and tiers."
+    },
+    {
+      "find": "It is the format used by Hololive and Nijisanji talents, the two agencies whose combined audience represents more than 60% of total VTuber views on YouTube.",
+      "replace": "It is the format used by Hololive and Nijisanji talents.",
+      "note": "Owner 2027-01-01 (PR F review): 'more than 60%' claim removed: not confirmed; Streams Charts Q1 2026 gives NIJISANJI 17.1% and Hololive 14.3% of total VTuber hours watched."
     }
   ],
   "/how-to-get-your-manga-animated/": [
@@ -1618,6 +1904,16 @@
       "find": "<div>Most chosen</div><div>Clip Studio Paint</div>",
       "replace": "<div>Clip Studio Paint</div>",
       "note": "Owner 2026-12-29 (#82 decisions): unsourced 'Most chosen' badge removed"
+    },
+    {
+      "find": "Toon Boom Harmony adds a broadcast pipeline on top of frame by frame work.</p>",
+      "replace": "Toon Boom Harmony adds a broadcast pipeline on top of frame by frame work. Our <a href=\"/toon-boom-harmony-vs-clip-studio-paint/\">Toon Boom Harmony vs Clip Studio Paint</a> comparison covers the trade-offs in detail.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /toon-boom-harmony-vs-clip-studio-paint/."
+    },
+    {
+      "find": "the higher anime animation studio pricing of a Harmony production is justified by the standard it meets.</p>",
+      "replace": "the higher anime animation studio pricing of a Harmony production is justified by the standard it meets. If you are adapting a manga, see how our <a href=\"/manga-animation-studio/\">manga animation studio</a> works.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /manga-animation-studio/."
     }
   ],
   "/motion-manga-pv-vs-full-anime-trailer-cost/": [
@@ -1712,6 +2008,75 @@
       "find": "The motion manga PV typically costs $1,500 to $2,500 at this stage",
       "replace": "The motion manga PV typically costs an estimated $1,500 to $2,500 at this stage",
       "note": "Owner 2026-11-22 (step 5 open questions, Q1): R7 on the four earlier anime price posts: prices labelled estimated plus \"your exact price is confirmed in your quote\""
+    },
+    {
+      "find": "Motion manga PV ($800–$3,500) or full anime trailer ($2,500–$12,000)? Typical market range for anime-style animation, not our explainer pricing.",
+      "replace": "Motion manga PV or full anime trailer? What each is and when to use it. Ours are a custom quote, from {{price.anime.rigged}} rigged or {{price.anime.frameByFrame}} frame by frame per 60 seconds.",
+      "in": "head",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): meta and Twitter description."
+    },
+    {
+      "find": " Motion Manga PV vs Full Anime Trailer: Which One Does Your IP Need? The Short Answer A motion manga PV (60-90 seconds) costs $800 to $3,500. A full anime trailer (30 seconds, frame-by-frame) costs $2,500 to $12,000 and takes",
+      "replace": "Motion manga PV or full anime trailer? What each is and when to use it. Ours are a custom quote, from {{price.anime.rigged}} rigged or {{price.anime.frameByFrame}} frame by frame per 60 seconds.",
+      "in": "head",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): OG description."
+    },
+    {
+      "find": "Motion manga PV costs $800–$3,500 and delivers in 7–14 days. Full anime trailer costs $2,500–$12,000 in 4–6 weeks. Which format is right for your IP stage?",
+      "replace": "Motion manga PV or full anime trailer? What each is and when to use it. Ours are a custom quote, from {{price.anime.rigged}} rigged or {{price.anime.frameByFrame}} frame by frame per 60 seconds.",
+      "in": "schema",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): schema description."
+    },
+    {
+      "find": "Motion Manga PV vs Full Anime Trailer: Which One Does Your IP Need? The Short Answer A motion manga PV (60-90 seconds) costs $800 to $3,500 and delivers in 7&hellip;",
+      "replace": "Motion manga PV or full anime trailer? What each is and when to use it. Ours are a custom quote, from {{price.anime.rigged}} rigged or {{price.anime.frameByFrame}} frame by frame per 60 seconds.",
+      "in": "schema",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): schema description."
+    },
+    {
+      "find": "A motion manga PV (60-90 seconds) costs an estimated <strong>$800 to $3,500</strong>. A full anime trailer (30 seconds, frame-by-frame) costs an estimated <strong>$2,500 to $12,000</strong>.",
+      "replace": "At our studio both are a custom quote. A motion manga PV is rigged or puppet animation, from <strong>{{price.anime.rigged}} per 60 seconds</strong>. A full anime trailer is drawn frame by frame, from <strong>{{price.anime.frameByFrame}} per 60 seconds</strong>.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): short answer."
+    },
+    {
+      "find": "<div>$800 – $3,500</div><div>60-90 seconds</div>",
+      "replace": "<div>From {{price.anime.rigged}} per 60 seconds</div><div>60-90 seconds, rigged or puppet animation</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): price box A."
+    },
+    {
+      "find": "<div>$2,500 – $12,000</div><div>30 seconds</div>",
+      "replace": "<div>From {{price.anime.frameByFrame}} per 60 seconds</div><div>30 seconds, frame by frame</div>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): price box B."
+    },
+    {
+      "find": "<tr><td>Starting price (estimated)</td><td>$800</td><td>$2,500</td></tr>",
+      "replace": "<tr><td>Our starting price</td><td>From {{price.anime.rigged}} per 60 seconds (rigged)</td><td>From {{price.anime.frameByFrame}} per 60 seconds (frame by frame)</td></tr>",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table starting price."
+    },
+    {
+      "find": "<tr><td>Professional studio range (estimated)</td><td>$1,500 – $3,500</td><td>$3,500 – $12,000</td></tr>",
+      "replace": "",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): table range row removed."
+    },
+    {
+      "find": "The cost difference between a motion manga PV and a full anime trailer is 40 to 80 percent, depending on the trailer tier. The timeline difference is 3 to 4 times longer for the full trailer. Both figures reflect the fundamental difference in labor:",
+      "replace": "Our starting prices are {{price.anime.rigged}} per 60 seconds for a motion manga PV, which is rigged or puppet animation, and {{price.anime.frameByFrame}} per 60 seconds for a frame-by-frame trailer. The difference reflects the labor involved:",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): cost difference paragraph."
+    },
+    {
+      "find": "The motion manga PV costs 40 to 70 percent less.",
+      "replace": "The motion manga PV costs less: ours start at {{price.anime.rigged}} per 60 seconds for rigged or puppet animation, against {{price.anime.frameByFrame}} for a frame-by-frame trailer.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): FAQ difference."
+    },
+    {
+      "find": "The motion manga PV typically costs an estimated $1,500 to $2,500 at this stage and generates",
+      "replace": "At this stage a motion manga PV generates",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): stage advice."
+    },
+    {
+      "find": "A professional motion manga PV (60 to 90 seconds) from a dedicated studio costs an estimated $800 to $3,500.",
+      "replace": "At our studio a motion manga PV is a custom quote, from {{price.anime.rigged}} per 60 seconds for rigged or puppet animation.",
+      "note": "Owner 2026-12-31 (PR F, no unsourced market prices; our anime from-prices only): FAQ cost."
     }
   ],
   "/how-long-does-anime-animation-take/": [
@@ -2162,6 +2527,11 @@
       "find": "What Is 2D Animation? A Complete Guide for Businesses (2026)",
       "replace": "What Is 2D Animation? A Complete Guide for Businesses (2027)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "with practical production timelines and proven conversion results.</p>",
+      "replace": "with practical production timelines and proven conversion results. For one example, see our <a href=\"/bitzer-ag-animated-explainer-video/\">character-led 2D explainer for Bitzer AG</a>, made in German.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /bitzer-ag-animated-explainer-video/."
     }
   ],
   "/startup-explainer-video-examples/": [
@@ -2422,6 +2792,11 @@
       "find": "can take 10 to 12 weeks.",
       "replace": "can take 10 to 12 weeks. Your exact timeline is confirmed in your quote.",
       "note": "Batch 5h (owner rules R1-R7, 2026-11-22): R7: quote line (FAQ body + schema)"
+    },
+    {
+      "find": "in Q1 2026, the first time independent creators have outpaced agency talent on this measure.",
+      "replace": "in Q1 2026.",
+      "note": "Owner 2027-01-01 (PR F review): 50.4% confirmed (Streams Charts Q1 2026 report, content/claims-sources.md); the 'first time' clause is not in the source and was removed."
     }
   ],
   "/explainer-video-company-in-new-york/": [
@@ -3743,6 +4118,11 @@
       "replace": "The <span class=\"acc\">2D animation studio</span> built for your brand.",
       "in": "h1",
       "note": "owner SEO/design update 2026-12-01: H1"
+    },
+    {
+      "find": "The go-to 2D animation format for SaaS product demos",
+      "replace": "The go-to 2D animation format for <a href=\"/product-demo-video-production/\">SaaS product demos</a>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /product-demo-video-production/."
     }
   ],
   "/2d-animation-vs-3d-animation/": [
@@ -3761,6 +4141,16 @@
       "find": "Abstract services, software, financial products, healthcare services, and value propositions: lean toward 2D.",
       "replace": "Abstract services, software, financial products, <a href=\"/healthcare-explainer-video/\">healthcare services</a>, and value propositions: lean toward 2D.",
       "note": "Owner request 2026-12-10 (case-studies branch): natural internal link to the healthcare explainer page"
+    },
+    {
+      "find": "Each rendered frame is essentially a digital photograph of a virtual three-dimensional environment.</p>",
+      "replace": "Each rendered frame is essentially a digital photograph of a virtual three-dimensional environment. Our <a href=\"/work/3d-character-animation-reel/\">3D character animation reel</a> shows shots from the blocking pass to finished, lit scenes.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /work/3d-character-animation-reel/."
+    },
+    {
+      "find": "where the goal is comprehension and retention, not visual spectacle.</p>",
+      "replace": "where the goal is comprehension and retention, not visual spectacle. See our <a href=\"/educational-video-production/\">educational video production</a> service for course and training content.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /educational-video-production/."
     }
   ],
   "/saas-explainer-video/": [
@@ -3804,6 +4194,11 @@
       "replace": "3D animation studio producing character reels, product visualizations & commercials for US brands. Modelled, rigged & rendered in-house. Quote in 24h.",
       "in": "head",
       "note": "US SEMrush SEO pass 2026-12-09: shortened 175ch description to 150ch (R7 compliant)"
+    },
+    {
+      "find": "Modelled, rigged, lit and rendered in-house, with full commercial rights and source files included.</p>",
+      "replace": "Modelled, rigged, lit and rendered in-house, with full commercial rights and source files included. See examples in our <a href=\"/work/3d-character-animation-reel/\">character animation reel</a>.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /work/3d-character-animation-reel/."
     }
   ],
   "/what-is-anime-animation/": [
@@ -3886,6 +4281,16 @@
       "find": "Explainer Video Storyboard: What to Expect at Every Stage (2026)",
       "replace": "Explainer Video Storyboard: What to Expect at Every Stage (2027)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "Dividing by 12 to 15 words per frame gives 10 to 12 frames for a standard 60-second video.</p>",
+      "replace": "Dividing by 12 to 15 words per frame gives 10 to 12 frames for a standard 60-second video. Our guide on <a href=\"/how-to-write-an-explainer-video-script/\">how to write an explainer video script</a> shows how to fit a message into that word count.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /how-to-write-an-explainer-video-script/."
+    },
+    {
+      "find": "storyboard frames timed to the actual voiceover recording. Rather than",
+      "replace": "storyboard frames timed to the actual <a href=\"/voiceover-for-explainer-videos/\">voiceover recording</a>. Rather than",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /voiceover-for-explainer-videos/."
     }
   ],
   "/explainer-videos-for-saas-companies/": [
@@ -3922,6 +4327,16 @@
       "find": "which makes the case for filling them a budget conversation rather than a creative one.</p>",
       "replace": "which makes the case for filling them a budget conversation rather than a creative one. Our <a href=\"/saas-explainer-video-cost/\">SaaS video cost breakdown</a> shows what each plan includes, so you can price the gaps.</p>",
       "note": "Owner 2026-12-30 (PR C internal links): one in-text link, anchor from the owner brief."
+    },
+    {
+      "find": "without needing a live demo or a sales call to understand what the product actually does.",
+      "replace": "without needing a live demo or a sales call to understand what the product actually does. Our <a href=\"/cybersecurity-explainer-video/\">cybersecurity explainer</a> does this for end-to-end encryption and zero trust controls.",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /cybersecurity-explainer-video/."
+    },
+    {
+      "find": "using the same characters, colour palette, and visual language already approved for the homepage.",
+      "replace": "using the same characters, colour palette, and visual language already approved for the homepage. Our guide to <a href=\"/saas-onboarding-vs-explainer-video/\">SaaS onboarding videos</a> covers what to make and what it costs.",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /saas-onboarding-vs-explainer-video/."
     }
   ],
   "/explainer-videos-for-startups-and-investors/": [
@@ -4091,6 +4506,11 @@
       "find": "Each has specific strengths, cost implications, production timelines, and ideal use cases.",
       "replace": "Each has specific strengths, cost implications, production timelines, and ideal use cases. Our <a href=\"/explainer-video-price-index-2027/\">2027 Explainer Video Price Index</a> shows the starting prices US studios publish.",
       "note": "Owner 2026-12-30 (PR C internal links): one in-text link, anchor from the owner brief."
+    },
+    {
+      "find": "Beyond 2 minutes, the format should be restructured as a multi-chapter series rather than a single continuous piece.</p>",
+      "replace": "Beyond 2 minutes, the format should be restructured as a multi-chapter series rather than a single continuous piece. For a step-by-step method, see our <a href=\"/how-to-write-an-explainer-video-script/\">explainer video script guide</a>.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /how-to-write-an-explainer-video-script/."
     }
   ],
   "/how-much-does-an-explainer-video-really-cost-in-2026/": [
@@ -4127,6 +4547,16 @@
       "find": "Look for a written fixed price tied to a clear runtime and deliverable list. Our prices",
       "replace": "Look for a written fixed price tied to a clear runtime and deliverable list, then <a href=\"/explainer-video-production-companies/\">compare explainer video companies by price</a> on the same scope. Our prices",
       "note": "Owner 2026-12-30 (PR C internal links): one in-text link, anchor from the owner brief."
+    },
+    {
+      "find": "or whether you will get billed extra for raw project files. Use the 12 questions below",
+      "replace": "or whether you will get billed extra for raw project files. To see what strong scripts look like in finished work, start with our <a href=\"/best-explainer-video-examples-2026/\">best explainer video examples</a>. Use the 12 questions below",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /best-explainer-video-examples-2026/."
+    },
+    {
+      "find": "owning editable source files lets you update",
+      "replace": "owning <a href=\"/explainer-video-source-files/\">editable source files</a> lets you update",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /explainer-video-source-files/."
     }
   ],
   "/how-to-explain-a-complex-saas-product/": [
@@ -4148,6 +4578,11 @@
       "find": "takeaway you can apply to your own video.</p>",
       "replace": "takeaway you can apply to your own video. If you are a young company planning your first one, see how we approach <a href=\"/startup-explainer-video/\">explainer videos for startups</a>.</p>",
       "note": "internal-links-dec17 (owner 2026-12-17): startup link"
+    },
+    {
+      "find": "Watching great software explainers is the fastest way to write a sharper brief.",
+      "replace": "Watching great software explainers is the fastest way to <a href=\"/product-demo-video-brief/\">write a sharper brief</a>.",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /product-demo-video-brief/."
     }
   ],
   "/saas-explainer-video-cost/": [
@@ -4234,6 +4669,16 @@
       "find": "2D Animation for Marketing: Does It Still Work in 2026?",
       "replace": "2D Animation for Marketing: Does It Still Work in 2027?",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "On-screen text combined with expressive animation covers both sound-on and sound-off viewing without compromising either experience.</p>",
+      "replace": "On-screen text combined with expressive animation covers both sound-on and sound-off viewing without compromising either experience. For a short made to be shared on X, Telegram and Discord, see our <a href=\"/dolan-christmas-animation/\">Dolan Christmas animation</a>.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /dolan-christmas-animation/."
+    },
+    {
+      "find": "2D animation for marketing is consistently more effective than screen recordings.",
+      "replace": "2D animation for marketing is consistently more effective than screen recordings. Our <a href=\"/product-demo-video-production/\">product demo video production</a> service is built for this kind of UI walkthrough.",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /product-demo-video-production/."
     }
   ],
   "/explainer-videos-for-fintech-and-financial-services/": [
@@ -4307,6 +4752,11 @@
       "find": "Used by: Ufotable, MAPPA, and studios with heavy CGI sequences",
       "replace": "Used by studios with heavy CGI sequences",
       "note": "PR #51 fix (owner 2026-12-22): removed unsourced MAPPA and Ufotable names from Autodesk Maya entry"
+    },
+    {
+      "find": "is operating a production-grade pipeline comparable to international broadcast standards.",
+      "replace": "is operating a production-grade pipeline comparable to international broadcast standards. For how the two drawing tools compare, see <a href=\"/toon-boom-harmony-vs-clip-studio-paint/\">Harmony vs Clip Studio Paint</a>.",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /toon-boom-harmony-vs-clip-studio-paint/."
     }
   ],
   "/corporate-explainer-video/": [
@@ -4346,6 +4796,48 @@
       "find": "<img src=\"/wp-content/uploads/2026/09/internal-comms-video-decision-framework.jpg\"",
       "replace": "<img src=\"/wp-content/uploads/2026/09/internal-comms-video-decision-framework.jpg\" width=\"1200\" height=\"719\"",
       "note": "Owner 2026-12-30 (PR B item 2): width/height so the image box is reserved before the file arrives. Measured: when this image loads after it is on screen it pushes the text below it (late-load CLS 0.18). Displayed size, src, alt and title unchanged (.post-prose img has height:auto)."
+    }
+  ],
+  "/healthcare-animation-cost/": [
+    {
+      "find": "identify 1 to 5 minutes as the engagement sweet spot for educational videos.</p>",
+      "replace": "identify 1 to 5 minutes as the engagement sweet spot for educational videos. For a worked example, read <a href=\"/atrial-fibrillation-patient-education-video/\">how we made an atrial fibrillation patient education video</a>.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /atrial-fibrillation-patient-education-video/."
+    }
+  ],
+  "/2d-animation-cost/": [
+    {
+      "find": "HD + 4K master files, and <strong>editable source files with full commercial rights</strong>.</p>",
+      "replace": "HD + 4K master files, and <strong>editable source files with full commercial rights</strong>. Our guide to <a href=\"/explainer-video-source-files/\">explainer video source files</a> explains what you receive and why it matters.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /explainer-video-source-files/."
+    }
+  ],
+  "/how-to-brief-an-anime-studio/": [
+    {
+      "find": "because it may allow for a phased approach that produces better creative output than a compressed timeline.</p>",
+      "replace": "because it may allow for a phased approach that produces better creative output than a compressed timeline. Our guide to <a href=\"/how-long-does-anime-animation-take/\">how long anime animation takes</a> explains what drives the schedule.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /how-long-does-anime-animation-take/."
+    }
+  ],
+  "/anime-vs-cartoon-animation/": [
+    {
+      "find": "through the genga, douga, and shiage pipeline.",
+      "replace": "through the genga, douga, and shiage pipeline. Our breakdown of <a href=\"/how-long-does-anime-animation-take/\">anime production timelines</a> shows where that time goes.",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /how-long-does-anime-animation-take/."
+    }
+  ],
+  "/animated-real-estate-video/": [
+    {
+      "find": "particularly for commercial tenants assessing fit out potential.</p>",
+      "replace": "particularly for commercial tenants assessing fit out potential. Our comparison of <a href=\"/residential-vs-commercial-real-estate-video/\">residential and commercial real estate video</a> covers how the two briefs differ.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /residential-vs-commercial-real-estate-video/."
+    }
+  ],
+  "/explainer-videos-for-employee-onboarding/": [
+    {
+      "find": "it needs to report back to your learning system, and that has to be specified before production.</p>",
+      "replace": "it needs to report back to your learning system, and that has to be specified before production. Our <a href=\"/educational-video-production/\">education and training video</a> service delivers LMS-ready video modules with SRT/VTT captions.</p>",
+      "note": "Owner 2026-12-31 (PR E internal links): in-text link to /educational-video-production/."
     }
   ]
 }

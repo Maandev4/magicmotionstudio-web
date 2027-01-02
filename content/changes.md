@@ -2407,3 +2407,200 @@ No page changes. All 210 pages are identical to staging in visible text, head, J
 - `next` and `eslint-config-next` 16.4.6 → 16.5.3 (latest 16.5.x patch). Brings `@next/swc-*`, `@next/env` 16.5.3, `sharp` 0.35.6 (and its `semver` 7.8.6), `@swc/helpers` 0.5.24 and the new `@next/safe-image-optimization` 0.0.5.
 - Indirect, lockfile only: `undici` 6.29.2, `js-yaml` 4.3.3, `flatted` 3.5.0. `domutils` and `parse5` stay on cheerio's majors (3.x, 7.x).
 - `app/case-media/[...path]/route.ts`: explicit HEAD handler. Same status and headers as GET, no body, and the file is never opened. The route is still a 404 everywhere except the local case-study preview.
+
+## 2026-12-31: PR E, internal links (owner, branch pr-e-internal-links)
+
+Owner brief: 1 or 2 natural in-text links to each of 18 pages with few or no in-text links: the 10 guides with 0, three case studies (Bitzer, Dolan, 3D character reel) and five service or guide pages. At most 2 new links per source page, varied wording. All 28 links are page-scoped entries in content/edits.json, inside a paragraph or list item. No title, meta, H1, heading, URL or schema changed.
+
+Not used as source pages: the six protected pages, the five unindexed company pages (/explainer-video-company-in-new-york/, -los-angeles/, -austin/, -canberra/, -san-francisco/), every city page, the homepage, the ServiceTemplate pages (edits do not render there), /explainer-videos-for-government-and-education/ (PR D) and the PR F pages (/vtuber-animation-cost/, /motion-manga-pv-vs-full-anime-trailer-cost/, /how-to-get-a-vtuber-model-made/, /blogs/). No links to city pages.
+
+| Page | Link to | Anchor | Added text |
+|---|---|---|---|
+| /healthcare-animation-cost/ | /atrial-fibrillation-patient-education-video/ | how we made an atrial fibrillation patient education video | "For a worked example, read how we made an atrial fibrillation patient education video." |
+| /how-to-choose-an-explainer-video-company/ | /best-explainer-video-examples-2026/ | best explainer video examples | "To see what strong scripts look like in finished work, start with our best explainer video examples." |
+| /how-to-choose-an-explainer-video-company/ | /explainer-video-source-files/ | editable source files | (existing words linked, no new text) |
+| /2d-animation-cost/ | /explainer-video-source-files/ | explainer video source files | "Our guide to explainer video source files explains what you receive and why it matters." |
+| /how-to-brief-an-anime-studio/ | /how-long-does-anime-animation-take/ | how long anime animation takes | "Our guide to how long anime animation takes explains what drives the schedule." |
+| /anime-vs-cartoon-animation/ | /how-long-does-anime-animation-take/ | anime production timelines | "Our breakdown of anime production timelines shows where that time goes." |
+| /explainer-video-storyboard/ | /how-to-write-an-explainer-video-script/ | how to write an explainer video script | "Our guide on how to write an explainer video script shows how to fit a message into that word count." |
+| /what-is-an-explainer-video/ | /how-to-write-an-explainer-video-script/ | explainer video script guide | "For a step-by-step method, see our explainer video script guide." |
+| /best-saas-explainer-videos/ | /product-demo-video-brief/ | write a sharper brief | (existing words linked, no new text) |
+| /animated-real-estate-video/ | /residential-vs-commercial-real-estate-video/ | residential and commercial real estate video | "Our comparison of residential and commercial real estate video covers how the two briefs differ." |
+| /best-explainer-video-examples-2026/ | /startup-explainer-video-examples/ | startup explainer video examples | (existing words linked, no new text) |
+| /anime-animation-studio-pricing-breakdown/ | /toon-boom-harmony-vs-clip-studio-paint/ | Toon Boom Harmony vs Clip Studio Paint | "Our Toon Boom Harmony vs Clip Studio Paint comparison covers the trade-offs in detail." |
+| /what-software-do-anime-studios-use/ | /toon-boom-harmony-vs-clip-studio-paint/ | Harmony vs Clip Studio Paint | "For how the two drawing tools compare, see Harmony vs Clip Studio Paint." |
+| /anime-animation-studio-pricing-breakdown/ | /manga-animation-studio/ | manga animation studio | "If you are adapting a manga, see how our manga animation studio works." |
+| /how-to-write-an-explainer-video-script/ | /voiceover-for-explainer-videos/ | Voiceover narration | (existing words linked, no new text) |
+| /explainer-video-storyboard/ | /voiceover-for-explainer-videos/ | voiceover recording | (existing words linked, no new text) |
+| /2d-animation-for-marketing/ | /dolan-christmas-animation/ | Dolan Christmas animation | "For a short made to be shared on X, Telegram and Discord, see our Dolan Christmas animation." |
+| /2d-animation-vs-3d-animation/ | /work/3d-character-animation-reel/ | 3D character animation reel | "Our 3D character animation reel shows shots from the blocking pass to finished, lit scenes." |
+| /3d-animation/ | /work/3d-character-animation-reel/ | character animation reel | "See examples in our character animation reel." |
+| /2d-animation-for-marketing/ | /product-demo-video-production/ | product demo video production | "Our product demo video production service is built for this kind of UI walkthrough." |
+| /2d-animation-studio/ | /product-demo-video-production/ | SaaS product demos | (existing words linked, no new text) |
+| /2d-animation-vs-3d-animation/ | /educational-video-production/ | educational video production | "See our educational video production service for course and training content." |
+| /explainer-videos-for-employee-onboarding/ | /educational-video-production/ | education and training video | "Our education and training video service delivers LMS-ready video modules with SRT/VTT captions." |
+| /2d-animation-styles/ | /cybersecurity-explainer-video/ | cybersecurity explainer video | "For a security product example, see our cybersecurity explainer video." |
+| /explainer-videos-for-saas-companies/ | /cybersecurity-explainer-video/ | cybersecurity explainer | "Our cybersecurity explainer does this for end-to-end encryption and zero trust controls." |
+| /2d-animation-vs-motion-graphics/ | /saas-onboarding-vs-explainer-video/ | In-app onboarding videos | (existing words linked, no new text) |
+| /explainer-videos-for-saas-companies/ | /saas-onboarding-vs-explainer-video/ | SaaS onboarding videos | "Our guide to SaaS onboarding videos covers what to make and what it costs." |
+| /what-is-2d-animation/ | /bitzer-ag-animated-explainer-video/ | character-led 2D explainer for Bitzer AG | "For one example, see our character-led 2D explainer for Bitzer AG, made in German." |
+
+In-text links (other pages linking from running text, link-audit on a local production build, main 71d5c6b before):
+
+| Page | Before | After |
+|---|---|---|
+| /atrial-fibrillation-patient-education-video/ | 0 | 1 |
+| /best-explainer-video-examples-2026/ | 0 | 1 |
+| /explainer-video-source-files/ | 0 | 2 |
+| /how-long-does-anime-animation-take/ | 0 | 2 |
+| /how-to-write-an-explainer-video-script/ | 0 | 2 |
+| /product-demo-video-brief/ | 0 | 1 |
+| /residential-vs-commercial-real-estate-video/ | 0 | 1 |
+| /startup-explainer-video-examples/ | 0 | 1 |
+| /toon-boom-harmony-vs-clip-studio-paint/ | 0 | 2 |
+| /manga-animation-studio/ | 6 | 7 |
+| /voiceover-for-explainer-videos/ | 0 | 2 |
+| /dolan-christmas-animation/ | 0 | 1 |
+| /work/3d-character-animation-reel/ | 0 | 2 |
+| /product-demo-video-production/ | 8 | 10 |
+| /educational-video-production/ | 4 | 6 |
+| /cybersecurity-explainer-video/ | 5 | 7 |
+| /saas-onboarding-vs-explainer-video/ | 5 | 7 |
+| /bitzer-ag-animated-explainer-video/ | 0 | 1 |
+
+Link audit: 192 pages, 0 links to redirects or 404s, 0 nofollow. No other page's in-text count changed. Template counts fell by 1 on three pages only because a page that already linked them from a card now also links from text.
+
+Notes:
+- A Bitzer link added first on /2d-animation-studio/ did not render: that block on the page is drawn from content/services/2d-animation-studio.json, not from the page copy. It was removed and the link moved to /what-is-2d-animation/.
+- One sentence on /explainer-videos-for-employee-onboarding/ was corrected before commit: /educational-video-production/ delivers LMS-ready video files and says it does not build SCORM courseware, so the sentence says "LMS-ready video modules".
+- Side effect, approved in baseline/approved-text-changes.json: post cards show a reading time from word count. /healthcare-animation-cost/ went from 5 to 6 min and /what-is-an-explainer-video/ from 24 to 25 min, which changes their cards on /blogs/, /blogs/page/5/, /blogs/page/11/, /category/explainer/, /category/explainer/page/4/, /atrial-fibrillation-patient-education-video/, /hiring-a-healthcare-animation-studio/ and /medical-device-explainer-videos/. Nothing else changed on those pages.
+
+### Batch 2 list additions (owner 2026-12-31)
+
+Owner decision on Report 2: every line found outside the batch 2 list joins batch 2 (release after about 8 Feb). Exact text and suggested replacements are in Report 2 (Desktop, MMS Reports 2026-12-31). Added:
+
+- /saas-explainer-video-cost/ (protected): "A 2026 study of 110 studio quotes found US studios averaged about $12,700 for a 60-second explainer." No source on the page or in claims-sources.md. Remove. "Outside rows below reflect typical market ranges, not formal quotes from any company." goes with the rows if they are removed.
+- /explainer-video-production/ (protected): "Most of our competitors quote 6 to 12 weeks for the same process." (FAQ and FAQ schema). Remove.
+- The "Typical studio" compare row "No fixed timeline, often 6–8 weeks": shared data from /explainer-video-production/, shown on 35 pages. Change to "No fixed timeline".
+- /explainer-video-pricing/ (protected): "…why one animated explainer video costs $2,000 and another costs $20,000." Drop the two numbers.
+- /explainer-video-production-chicago/ and /explainer-video-production-los-angeles/: compare table, Source files row, "Often $500 to $2,000 extra". Change to "Varies", as done for New York in #85.
+- /explainer-video-company-in-los-angeles/: "Most explainer video companies in Los Angeles quote 4 to 8 weeks…" (FAQ and schema). Remove; the next sentence gives our 3 to 4 weeks.
+- /best-explainer-video-examples-2026/: "Crazy Egg's conversion-driving video cost an estimated $10,000." (FAQ). Remove unless a dated public source is added.
+- /what-are-motion-graphics/: "A 60-second explainer video takes 6 to 8 weeks at standard studio pace." (FAQ and schema) and "Standard studio timelines for 60-second motion graphics run 6 to 8 weeks." Remove both.
+- /animation-video-cost/: the stage-by-stage timeline sentence ("1 to 2 weeks for script and storyboard … 3 to 5 weeks for full animation …") and the provider table's Timeline column. Remove.
+- /2d-animation-services-in-sydney/: 2D vs 3D table, "14–21 business days for a 60-90 second video with a specialist studio" (a day count, rule R2). Change to "3 to 4 weeks".
+- /explainer-video-production-sydney/: the timeline clause "with production taking 6 to 8 weeks" in the FAQ answer.
+- AU market price lines ("Freelancers and marketplace … $2,000 to $5,000", "Boutique … $5,000 to $15,000", "Full-service agencies … $15,000 and above") on /explainer-video-company-in-brisbane/, -melbourne/ and -sydney/, /2d-animation-services-in-brisbane/ and -sydney/, and the "$5,000 to $25,000" FAQ line and Starting price row on /explainer-video-production-sydney/. The Price Index is US-only, so the replacement (remove, or our AU$3,950) is to be confirmed when batch 2 is prepared.
+- /how-long-does-an-explainer-video-take/: meta description (also its /blogs/ card) ends "vs 4–8 weeks typical across US studios." Remove the clause.
+- /best-training-video-production-companies/: the percentage modifiers and competitor names that the earlier changes.md note left "for a later batch".
+- The PR F pages' lines (/vtuber-animation-cost/, /motion-manga-pv-vs-full-anime-trailer-cost/, /how-to-get-a-vtuber-model-made/ and the /blogs/ VTuber card) are handled in PR F, not batch 2.
+
+## 2026-12-31: PR F, no unsourced market prices on the anime and VTuber pages (owner, branch pr-f-anime-vtuber-prices) · DRAFT (owner reviewing)
+
+Pages: /vtuber-animation-cost/ (VT), /motion-manga-pv-vs-full-anime-trailer-cost/ (MM), /how-to-get-a-vtuber-model-made/ (Model), and the VTuber card on /blogs/. No URL changes, no protected page touched, titles and H1s unchanged.
+
+Rule used: every market price without a source is removed. The only prices left are ours from content/pricing.json (animeFrom): custom quote, rigged or puppet animation from $4,500 per 60 seconds, frame by frame from $8,000 per 60 seconds. On the Model page no price of ours is used, because a VTuber model or rig is a different product. Timelines: day and week counts removed; "confirmed in your quote" (R2). The "Tell us your deadline" sentence stays.
+
+Where: page = visible text (and the FAQ, whose FAQPage schema is built from it); head = meta, OG and Twitter description; schema = BlogPosting description. Before text is shown with tags stripped (em dashes in the old source shown as " - ").
+
+| # | Page | Where | Before | After |
+|---|---|---|---|---|
+| 1 | VT | head | Typical market range for VTuber animation: debuts $1,200–$4,000, lore trailers $2,500–$7,000, emote packs $400–$1,200. Not our explainer pricing. | VTuber debuts, lore trailers, emotes and idle loops explained. Ours are a custom quote, from $4,500 rigged or $8,000 frame by frame per 60 seconds. |
+| 2 | VT | head | VTuber Animation Cost in 2027: Every Project Type Explained Quick Answer VTuber animation cost starts at an estimated $400 to $1,200 for an animated emote pack, $1,200 to $4,000 for a debut animation (60-90 seconds), and $2,500 to $7,000 for a full lore trailer (30 seconds, frame-by-frame). These | VTuber debuts, lore trailers, emotes and idle loops explained. Ours are a custom quote, from $4,500 rigged or $8,000 frame by frame per 60 seconds. |
+| 3 | VT | schema | VTuber animation cost by project type: debut animations ($1,200–$4,000), lore trailers ($2,500–$7,000), emote packs ($400–$1,200). Professional studio. | VTuber debuts, lore trailers, emotes and idle loops explained. Ours are a custom quote, from $4,500 rigged or $8,000 frame by frame per 60 seconds. |
+| 4 | VT | schema | VTuber Animation Cost in 2027: Every Project Type Explained Quick Answer VTuber animation cost starts at $400 to $1,200 for an animated emote pack, $1,200 to $4,000 for a debut… | VTuber debuts, lore trailers, emotes and idle loops explained. Ours are a custom quote, from $4,500 rigged or $8,000 frame by frame per 60 seconds. |
+| 5 | VT | page | VTuber animation cost starts at an estimated $400 to $1,200 for an animated emote pack, $1,200 to $4,000 for a debut animation (60-90 seconds), and $2,500 to $7,000 for a full lore trailer (30 seconds, frame-by-frame). These ranges cover professional studio production. Estimated timeline is 1-2 weeks for emotes, 2-4 weeks for debut animations, and 4-6 weeks for lore trailers. Your exact price and timeline are confirmed in your quote. | VTuber animation at our studio is a custom quote. Debut animations start from $4,500 per 60 seconds for rigged or puppet animation, or $8,000 per 60 seconds frame by frame. Lore trailers are drawn frame by frame, from $8,000 per 60 seconds . Emote packs are priced per expression and idle loops by length. Your exact price and timeline are confirmed in your quote. |
+| 6 | VT | page | Prices and timelines below are estimates; your exact price and timeline are confirmed in your quote. | Your exact price and timeline are confirmed in your quote. |
+| 7 | VT | page | $1,200 – $4,000 60-90 seconds · 2-4 weeks | From $4,500 per 60 seconds 60-90 seconds · frame by frame from $8,000 |
+| 8 | VT | page | $2,500 – $7,000 30 seconds · 4-6 weeks | From $8,000 per 60 seconds 30 seconds · frame by frame |
+| 9 | VT | page | $400 – $1,200 6-8 emotes · 1-2 weeks | Priced per expression 6-8 emotes |
+| 10 | VT | page | $400 – $1,000 10-30 seconds loop · 1-2 weeks | Priced by loop length 10-30 seconds loop |
+| 11 | VT | page | A rigger typically charges $500 to $3,000+ depending on the complexity of the model and the expressiveness of the rigging. | (removed) |
+| 12 | VT | page | VTuber debut animation cost ranges from $1,200 to $4,000 at a professional frame-by-frame studio. Here is what that range buys at each level: | At our studio a debut animation is a custom quote, from $4,500 per 60 seconds for rigged or puppet animation, or $8,000 frame by frame. Here is what changes at each level: |
+| 13 | VT | page | Entry Level ($1,200 to $2,000) | Entry Level |
+| 14 | VT | page | Mid Tier ($2,000 to $3,000) | Mid Tier |
+| 15 | VT | page | Premium ($3,000 to $4,000) | Premium |
+| 16 | VT | page | VTuber animation cost for a lore trailer runs $2,500 to $7,000, reflecting | Ours start from $8,000 per 60 seconds, reflecting |
+| 17 | VT | page | VTuber animation cost for an emote pack starts at $400 for a basic pack of 6 emotes and reaches $1,200 for a pack of 8 with more complex expression animation. | A pack is usually 6 to 8 emotes, and more complex expression animation takes more work. |
+| 18 | VT | page | Debut Animation / Lore Trailer | (removed) |
+| 19 | VT | page | $200 – $800 / $500 – $2,000 | (removed) |
+| 20 | VT | page | $600 – $1,500 / $1,500 – $3,500 | (removed) |
+| 21 | VT | page | $1,200 – $4,000 / $2,500 – $7,000 | (removed) |
+| 22 | VT | page | $4,000 – $12,000+ / $8,000 – $25,000+ | (removed) |
+| 23 | VT | page | Used by Hololive , Nijisanji agencies for major debuts. | (removed) |
+| 24 | VT | page | A professional debut animation (60 to 90 seconds, frame-by-frame) costs $1,200 to $4,000. A VTuber lore trailer (30 seconds, frame-by-frame) costs $2,500 to $7,000. An animated emote pack (6 to 8 emotes) costs $400 to $1,200. An idle animation loop costs $400 to $1,000. These ranges apply to professional studio production. They are estimates: your exact price is confirmed in your quote. | At our studio it is a custom quote: debut animations from $4,500 per 60 seconds for rigged or puppet animation or $8,000 frame by frame, and lore trailers from $8,000 per 60 seconds. Emote packs are priced per expression and idle loops by length. Your exact price is confirmed in your quote. |
+| 25 | VT | page | A VTuber debut animation (60 to 90 seconds) takes 2 to 4 weeks at a professional studio. A VTuber lore trailer (30 seconds, frame-by-frame) takes 4 to 5 weeks. Animated emote packs take 1 to 2 weeks depending on the number of expressions. These are estimates: your exact timeline is confirmed in your quote. | Timelines depend on length, style and the number of expressions. Your exact timeline is confirmed in your quote. |
+| 26 | Model | head | Covers pricing tiers | Covers model tiers |
+| 27 | Model | schema | pricing tiers | model tiers |
+| 28 | Model | page | $200 Entry price for a basic 2D Live2D commission in 2026 | 4 Paths to a model: commission, DIY, AI-generated or pre-made |
+| 29 | Model | page | 2–12 wks Production timeline from commission to delivery | 3 Model formats: PNG Tuber, 2D Live2D and 3D VRM |
+| 30 | Model | page | $200 to $5,000+ | (removed) |
+| 31 | Model | page | $1,000 to $15,000+ | (removed) |
+| 32 | Model | page | $40 to $200 | (removed) |
+| 33 | Model | page | , and a commissioned PNG set typically costs $40 to $200 from a character artist. | . |
+| 34 | Model | page | Cost $200 – $5,000+ | Cost Varies by artist |
+| 35 | Model | page | Timeline 4 – 12 weeks | Timeline Varies by artist |
+| 36 | Model | page | Cost Free to $150 | Cost Free tools available |
+| 37 | Model | page | Cost $0 – $15 | Cost Varies by tool |
+| 38 | Model | page | Cost $30 – $300 | Cost Varies by artist |
+| 39 | Model | page | VTuber Model Pricing by Tier Pricing for 2D Live2D VTuber models reflects two separate costs: the illustrator's fee and the rigger's fee. The table below covers the 2026 market across both 2D and 3D formats. Note that illustrator and rigger pricing are additive for custom 2D commissions. | VTuber Model Tiers: What Each Includes Custom 2D Live2D models involve two separate fees: the illustrator's and the rigger's. The table below shows what each tier usually includes, in 2D and 3D. |
+| 40 | Model | page | 2D Price Range / 3D Price Range / Timeline | (removed) |
+| 41 | Model | page | $40 – $200 / N/A / 1 – 2 weeks | (removed) |
+| 42 | Model | page | $200 – $500 / $1,000 – $3,000 / 2 – 4 weeks | (removed) |
+| 43 | Model | page | $500 – $1,500 / $3,000 – $7,000 / 4 – 8 weeks | (removed) |
+| 44 | Model | page | $2,000 – $5,000+ / $7,000 – $15,000+ / 8 – 12 weeks | (removed) |
+| 45 | Model | page | $5,000+ / $15,000+ / 12+ weeks | (removed) |
+| 46 | Model | page | A mid-tier commission might cost $400 to $600 for the illustration and $300 to $500 for the rigging, totalling $700 to $1,100 combined. | (removed) |
+| 47 | Model | page | A standard 2D Live2D commission takes 2 to 3 weeks once the artist starts work. Premium commissions with detailed art and advanced rigging run 4 to 8 weeks. Pro-tier models with full physics, outfit toggles, and expression sets typically take 8 to 12 weeks. | It depends on the artist, the level of detail and the rig. |
+| 48 | Model | page | A basic 2D Live2D VTuber model costs between $200 and $500. Mid-tier commissions with full expression sets and physics run $500 to $1,500. Pro-tier 2D models cost $2,000 to $5,000 or more. 3D VRM models start at $1,000 and can exceed $15,000 for premium full-body rigs. | It depends on the format (a PNG set, a 2D Live2D model or a 3D VRM model), the level of art detail and the complexity of the rig. |
+| 49 | Model | page | These tools cost in the range of $8 for a one-time download. | (removed) |
+| 50 | MM | head | Motion manga PV ($800–$3,500) or full anime trailer ($2,500–$12,000)? Typical market range for anime-style animation, not our explainer pricing. | Motion manga PV or full anime trailer? What each is and when to use it. Ours are a custom quote, from $4,500 rigged or $8,000 frame by frame per 60 seconds. |
+| 51 | MM | head | Motion Manga PV vs Full Anime Trailer: Which One Does Your IP Need? The Short Answer A motion manga PV (60-90 seconds) costs $800 to $3,500. A full anime trailer (30 seconds, frame-by-frame) costs $2,500 to $12,000 and takes | Motion manga PV or full anime trailer? What each is and when to use it. Ours are a custom quote, from $4,500 rigged or $8,000 frame by frame per 60 seconds. |
+| 52 | MM | schema | Motion manga PV costs $800–$3,500 and delivers in 7–14 days. Full anime trailer costs $2,500–$12,000 in 4–6 weeks. Which format is right for your IP stage? | Motion manga PV or full anime trailer? What each is and when to use it. Ours are a custom quote, from $4,500 rigged or $8,000 frame by frame per 60 seconds. |
+| 53 | MM | schema | Motion Manga PV vs Full Anime Trailer: Which One Does Your IP Need? The Short Answer A motion manga PV (60-90 seconds) costs $800 to $3,500 and delivers in 7… | Motion manga PV or full anime trailer? What each is and when to use it. Ours are a custom quote, from $4,500 rigged or $8,000 frame by frame per 60 seconds. |
+| 54 | MM | page | A motion manga PV (60-90 seconds) costs an estimated $800 to $3,500 . A full anime trailer (30 seconds, frame-by-frame) costs an estimated $2,500 to $12,000 . | At our studio both are a custom quote. A motion manga PV is rigged or puppet animation, from $4,500 per 60 seconds . A full anime trailer is drawn frame by frame, from $8,000 per 60 seconds . |
+| 55 | MM | page | $800 – $3,500 60-90 seconds | From $4,500 per 60 seconds 60-90 seconds, rigged or puppet animation |
+| 56 | MM | page | $2,500 – $12,000 30 seconds | From $8,000 per 60 seconds 30 seconds, frame by frame |
+| 57 | MM | page | Starting price (estimated) / $800 / $2,500 | Our starting price / From $4,500 per 60 seconds (rigged) / From $8,000 per 60 seconds (frame by frame) |
+| 58 | MM | page | Professional studio range (estimated) / $1,500 – $3,500 / $3,500 – $12,000 | (removed) |
+| 59 | MM | page | The cost difference between a motion manga PV and a full anime trailer is 40 to 80 percent, depending on the trailer tier. The timeline difference is 3 to 4 times longer for the full trailer. Both figures reflect the fundamental difference in labor: | Our starting prices are $4,500 per 60 seconds for a motion manga PV, which is rigged or puppet animation, and $8,000 per 60 seconds for a frame-by-frame trailer. The difference reflects the labor involved: |
+| 60 | MM | page | The motion manga PV costs 40 to 70 percent less. | The motion manga PV costs less: ours start at $4,500 per 60 seconds for rigged or puppet animation, against $8,000 for a frame-by-frame trailer. |
+| 61 | MM | page | The motion manga PV typically costs an estimated $1,500 to $2,500 at this stage and generates | At this stage a motion manga PV generates |
+| 62 | MM | page | A professional motion manga PV (60 to 90 seconds) from a dedicated studio costs an estimated $800 to $3,500. | At our studio a motion manga PV is a custom quote, from $4,500 per 60 seconds for rigged or puppet animation. |
+
+**Card side effects (approved in baseline/approved-text-changes.json):** /blogs/ (VTuber card), /blogs/page/2/ (VTuber featured card), /category/anime/page/2/ (VTuber and MM card descriptions), /blogs/page/8/ and /category/anime/ (Model card 18 to 17 min read), /how-to-get-your-manga-animated/ (related cards). MM and VT reading times unchanged (12 and 9 min).
+
+**Parity approvals (baseline/approved-diffs.json):** Model description ("model tiers"), Model H2 "VTuber Model Pricing by Tier", Model text overlap 0.924, VT tier H3s without ranges, VT text overlap widened to 0.813.
+
+**Decisions taken without an owner answer (please confirm):**
+1. A motion manga PV is priced at the rigged tier ($4,500). /anime-animation-studio-pricing-breakdown/ already lists motion manga PVs and VTuber debut videos under rigged.
+2. Emote packs and idle loops are described as "priced per expression" and "priced by loop length", with no price and no new claim.
+3. VT "VTuber Animation Cost by Who You Hire" H2 and intro kept; the price columns and the Hololive/Nijisanji "Used by" sentence (external link) removed.
+4. Model page: the tier table is kept as descriptions (H2 renamed "VTuber Model Tiers: What Each Includes").
+
+**Flagged, not changed (no price, but unverified or rule issues):**
+- Model: "$3.13B VTuber market size in 2026 (Mordor Intelligence)" and "50.4% VTuber watch time earned by independent creators, Q1 2026" stat tiles (not prices, source not checked).
+- Model: "platforms like Booth.pm and VGen" names marketplaces (R6).
+- Model: the closing CTA mentions "model production". Do we make VTuber models?
+- VT: "Independent VTubers … report stronger initial subscriber growth" (no source).
+- MM: Kickstarter thresholds ($30,000, $50,000) kept; they are campaign goals, not prices.
+
+**Checks:** build (placeholders 0, price check 0 problems, plan consistency 0 mismatches, price index OK, dates OK, page-text 38 approved/new and 0 unapproved, visible-html 0), gates all PASS (seo:parity 0 failing; design lock 1440 0.0100%, 390 0.0249%), validate 0 errors, redirects 0 failures, tsc OK. No internal links added or removed.
+
+### PR F review round (owner 2027-01-01)
+
+Owner confirmed the four decisions above. Lines changed:
+
+| Page | Before | After |
+|---|---|---|
+| /vtuber-animation-cost/ (notice under the title, from components/PostPage.tsx and components/post/PostTemplate.tsx) | "Typical industry ranges. Figures on this page describe the wider animation market, not a Magic Motion Studio quote. For your project, get a custom anime quote." | (removed; the code listed only this page, so no other page changes. /motion-manga-pv-vs-full-anime-trailer-cost/ never showed it) |
+| /vtuber-animation-cost/ (FAQ and FAQ schema) | "Independent VTubers who commission professional debut animations report stronger initial subscriber growth and higher clip and short video performance in the first 30 days after debut." | (removed) |
+| /how-to-get-a-vtuber-model-made/ intro | "the four paths available, what each costs, where to find artists and riggers" | "the four paths available, the model formats and tiers, where to find artists and riggers" |
+| /how-to-get-a-vtuber-model-made/ formats | "It is the format used by Hololive and Nijisanji talents, the two agencies whose combined audience represents more than 60% of total VTuber views on YouTube." | "It is the format used by Hololive and Nijisanji talents." (not confirmed: Streams Charts Q1 2026 gives NIJISANJI 17.1% and Hololive 14.3% of total hours watched) |
+| /vtuber-animation-studio-usa/ indie creators card | "Independent VTubers earned 50.4% of all VTuber watch time globally in Q1 2026, the first time independent creators have outpaced agency talent on this measure." | "Independent VTubers earned 50.4% of all VTuber watch time globally in Q1 2026." (50.4% confirmed; the source does not say "first time") |
+
+Confirmed and kept (logged in content/claims-sources.md with source, country and date): "$3.13B" (Mordor Intelligence, global, 2026) and "50.4%" (Streams Charts Q1 2026 report, 24 Apr 2026, global) on /how-to-get-a-vtuber-model-made/, /vtuber-animation-studio-usa/ and /anime-animation-studio-new-york/.
+
+Booth.pm and VGen: names kept, no links (none existed).
+
+Flagged, not changed: /anime-animation-studio-new-york/ "the global VTuber market, which reached $7.26 billion in 2026" (no source found; Mordor gives $3.13 billion). /vtuber-animation-studio-usa/ stat tile "4–12 wks Estimated production timeline from brief to delivery" (R2: anime is custom quote, timeline confirmed in your quote). Model page CTA "model production": still to confirm.
