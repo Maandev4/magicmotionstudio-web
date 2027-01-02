@@ -199,6 +199,26 @@
       "path": "/vtuber-animation-studio-usa/",
       "reason": "Owner 2027-01-01 (PR F review): 50.4% confirmed against Streams Charts Q1 2026 and logged; the unsourced 'first time independent creators have outpaced agency talent' clause removed.",
       "source": "owner 2027-01-01; content/claims-sources.md"
+    },
+    {
+      "path": "/anime-animation-studio-new-york/",
+      "reason": "PR H: VTuber market figure now $3.13 billion (Mordor Intelligence), was $7.26 billion with no source.",
+      "source": "owner 2027-01-02 (PR H)"
+    },
+    {
+      "path": "/vtuber-animation-studio-usa/",
+      "reason": "PR H: \"4–12 wks\" timeline tile removed.",
+      "source": "owner 2027-01-02 (PR H)"
+    },
+    {
+      "path": "/explainer-video-freelancer-vs-studio/",
+      "reason": "PR H: our delivery \"2 to 4 weeks\" → \"3 to 4 weeks\" (table cell and Growth plan line).",
+      "source": "owner 2027-01-02 (PR H)"
+    },
+    {
+      "path": "/what-is-2d-animation/",
+      "reason": "PR H: \"Most commercial studios use template software at this price point. We do not.\" removed; tools line now \"We are a Toon Boom Harmony studio and also use After Effects, Animate and Moho.\"",
+      "source": "owner 2027-01-02 (PR H)"
     }
   ]
 }

@@ -2532,6 +2532,16 @@
       "find": "with practical production timelines and proven conversion results.</p>",
       "replace": "with practical production timelines and proven conversion results. For one example, see our <a href=\"/bitzer-ag-animated-explainer-video/\">character-led 2D explainer for Bitzer AG</a>, made in German.</p>",
       "note": "Owner 2026-12-31 (PR E internal links): in-text link to /bitzer-ag-animated-explainer-video/."
+    },
+    {
+      "find": " Most commercial studios use template software at this price point. We do not.</p>",
+      "replace": "</p>",
+      "note": "Owner 2027-01-02 (PR H): unsourced claim about other studios removed (with its \"We do not.\")."
+    },
+    {
+      "find": "Every project is produced using Toon Boom Harmony, the industry-standard platform used by broadcast studios and streaming services.",
+      "replace": "We are a Toon Boom Harmony studio and also use After Effects, Animate and Moho.",
+      "note": "Owner 2027-01-02 (PR H): tools line matched to the /2d-animation-studio/ rebuild (PR G)."
     }
   ],
   "/startup-explainer-video-examples/": [
@@ -2797,6 +2807,11 @@
       "find": "in Q1 2026, the first time independent creators have outpaced agency talent on this measure.",
       "replace": "in Q1 2026.",
       "note": "Owner 2027-01-01 (PR F review): 50.4% confirmed (Streams Charts Q1 2026 report, content/claims-sources.md); the 'first time' clause is not in the source and was removed."
+    },
+    {
+      "find": "<div><div>4–12 wks</div><div>Estimated production timeline from brief to delivery</div></div>",
+      "replace": "",
+      "note": "Owner 2027-01-02 (PR H): \"4–12 wks\" timeline tile removed (R2: anime and VTuber timelines are confirmed in the quote)."
     }
   ],
   "/explainer-video-company-in-new-york/": [
@@ -4782,6 +4797,16 @@
       "find": "and needs both messaging clarity and visual polish without agency bloat.</p>",
       "replace": "and needs both messaging clarity and visual polish without agency bloat. To build a shortlist, compare the leading <a href=\"/explainer-video-production-companies/\">explainer video production companies</a> in the US and how each one prices its work.</p>",
       "note": "Owner 2026-12-30 (PR C internal links): one in-text link, anchor from the owner brief."
+    },
+    {
+      "find": "<td><strong>2 to 4 weeks</strong> (about 2 wks on Premium)</td>",
+      "replace": "<td><strong>3 to 4 weeks</strong> (about 2 wks on Premium)</td>",
+      "note": "Owner 2027-01-02 (PR H): our turnaround in the comparison table: \"2 to 4 weeks\" → \"3 to 4 weeks\" (our own delivery)."
+    },
+    {
+      "find": "paid-ad cutdowns in 2 to 4 weeks?</strong> A specialized fixed-price studio like our",
+      "replace": "paid-ad cutdowns in 3 to 4 weeks?</strong> A specialized fixed-price studio like our",
+      "note": "Owner 2027-01-02 (PR H): \"2 to 4 weeks\" → \"3 to 4 weeks\" (describes our Growth plan delivery)."
     }
   ],
   "/explainer-videos-for-property-developers/": [
@@ -4838,6 +4863,13 @@
       "find": "it needs to report back to your learning system, and that has to be specified before production.</p>",
       "replace": "it needs to report back to your learning system, and that has to be specified before production. Our <a href=\"/educational-video-production/\">education and training video</a> service delivers LMS-ready video modules with SRT/VTT captions.</p>",
       "note": "Owner 2026-12-31 (PR E internal links): in-text link to /educational-video-production/."
+    }
+  ],
+  "/anime-animation-studio-new-york/": [
+    {
+      "find": "the global VTuber market, which reached $7.26 billion in 2026.",
+      "replace": "the global VTuber market, valued at $3.13 billion in 2026 (Mordor Intelligence).",
+      "note": "Owner 2027-01-02 (PR H): VTuber market figure \"$7.26 billion\" (no source) replaced by the logged Mordor Intelligence figure (content/claims-sources.md)."
     }
   ]
 }
