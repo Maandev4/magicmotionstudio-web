@@ -36,7 +36,7 @@ import { CostSection, DimensionSection, PerformSection, StackSection } from "@/c
 import { ProcessHead } from "@/components/service/sections/ProcessHead";
 import { CorpCards, ExplainedSection, IntroHead, More } from "@/components/service/sections/Corporate";
 import { type WorkRow } from "@/components/home/WorkRows";
-import { homeWorkRows } from "@/lib/homeWork";
+import { homeWorkRows, workRowsFor } from "@/lib/homeWork";
 import { StackCard } from "@/components/service/StackCard";
 import { RelatedArticles } from "@/components/service/sections/RelatedArticles";
 import { AreaBand, cleanHeroHtml, parseArea } from "@/components/service/sections/AreaBand";
@@ -572,11 +572,13 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
     }
     // Portfolio rows from the page config (3D page, owner 2026-12-02): the live section's heading, then one row per
     // project with its live name, description and category, and the still from public/. No film where none is uploaded.
-    if (cfg.rows) {
+    // Or rows for named case studies (`work`: slugs, 2D page 2027-01-02), built from each case study's own copy.
+    const cfgRows = cfg.rows ?? (cfg.work ? workRowsFor(cfg.work) : undefined);
+    if (cfgRows) {
       const hb = parseBlock(S[cfg.section]);
       blocks[key] = (
         <div key={key} data-block="live" data-live={key}>
-          <PortfolioSection heading={<div className="text-center">{hb.head && <SectionHead h={hb.head} dark center />}</div>} rows={cfg.rows} currentPath={doc.path} />
+          <PortfolioSection heading={<div className="text-center">{hb.head && <SectionHead h={hb.head} dark center />}</div>} rows={cfgRows} currentPath={doc.path} />
         </div>
       );
       if (cfg.id) blocks[key] = <div key={key} id={cfg.id} className="scroll-mt-24">{blocks[key]}</div>;
@@ -865,7 +867,9 @@ export function LiveServiceTemplate({ doc, data, shared, extras }: { doc: Doc; d
   }
   // Case studies for this service (2026-12-11, internal-linking): published work whose own `services` list names this page,
   // minus any already shown in the rows. Unapproved or held work never appears (allWork). City pages match nothing.
-  const caseLinks = casesForService(doc.path, rows.map((r) => r.href)).slice(0, 4);
+  // Case studies already shown as config rows (`work`, 2D page) are left out too.
+  const workShown = Object.values(data.blocks).flatMap((b) => (b.work ? workRowsFor(b.work).map((r) => r.href) : []));
+  const caseLinks = casesForService(doc.path, [...rows.map((r) => r.href), ...workShown]).slice(0, 4);
   if (caseLinks.length)
     blocks.caseLinks = (
       <section key="caseLinks" data-block="added" aria-labelledby="case-links" className="border-t border-line bg-white">

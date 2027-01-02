@@ -1098,9 +1098,13 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
                       <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-pink-ink">
                         Our Approach
                       </p>
-                      <p className="mt-3 text-[17px] leading-[1.65] text-ink-2">
-                        {work.approach}
-                      </p>
+                      {work.approachHtml ? (
+                        <p className="mt-3 text-[17px] leading-[1.65] text-ink-2 [&_a]:font-semibold [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4" dangerouslySetInnerHTML={{ __html: work.approachHtml }} />
+                      ) : (
+                        <p className="mt-3 text-[17px] leading-[1.65] text-ink-2">
+                          {work.approach}
+                        </p>
+                      )}
                     </div>
                   </Reveal>
                 </div>
@@ -1340,7 +1344,11 @@ export function CaseStudy({ work, doc }: { work: Work; doc?: Doc }) {
                       <p className="font-[family-name:var(--font-display)] text-xs font-bold uppercase tracking-[0.1em] text-pink-ink">
                         Approach
                       </p>
-                      <p className="mt-3 text-[18px] leading-relaxed text-ink-2">{work.approach}</p>
+                      {work.approachHtml ? (
+                        <p className="mt-3 text-[18px] leading-relaxed text-ink-2 [&_a]:font-semibold [&_a]:text-ink [&_a]:underline [&_a]:underline-offset-4" dangerouslySetInnerHTML={{ __html: work.approachHtml }} />
+                      ) : (
+                        <p className="mt-3 text-[18px] leading-relaxed text-ink-2">{work.approach}</p>
+                      )}
                     </div>
                   )}
                   {work.result && (

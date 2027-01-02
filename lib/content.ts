@@ -21,6 +21,8 @@ export type Doc = {
   type: "page" | "post";
   template: string;
   seo: { title: string; description: string; canonical: string; robots: string; og: Record<string, string> };
+  /** Text for this page's related-service cards on other pages, when it must not follow the meta description (PR G: the protected /explainer-video-pricing/ card). */
+  cardDescription?: string;
   schemaLive: unknown[];
   h1: string;
   h1Html: string;

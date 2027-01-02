@@ -1,4 +1,5 @@
 {
+  "_note": "2D page rebuild (PR G, owner 2027-01-02): copy in content/pages/2d-animation-studio.json sections, approved draft ~/Desktop/MMS Reports 2026-12-31/pr-g-2d-animation-studio-draft.md. Prices are tokens from content/pricing.json.",
   "variant": "live",
   "pricingCategory": "2d",
   "preselect": "2D animation",
@@ -96,27 +97,23 @@
   "sections": {
     "hero": 0,
     "process": -1,
-    "faq": 18,
+    "faq": 10,
     "decor": []
   },
   "blocks": {
-    "content3": {
-      "section": 4,
+    "what": {
+      "section": 1,
       "tone": "ink",
-      "layout": "videos",
-      "homeWork": true
-    },
-    "content4": {
-      "section": 6,
-      "tone": "white",
-      "carousel": true,
-      "teaser": 2,
-      "stack": "blue"
-    },
-    "why2": {
-      "section": 13,
-      "tone": "white",
-      "layout": "process"
+      "work": [
+        "larry-n-leonard",
+        "hyper-episode-2",
+        "young-lyre-animated-series",
+        "bee-bot",
+        "bitzer-ag",
+        "sweden-rock-festival",
+        "bitbrawl",
+        "dolan-christmas-animation"
+      ]
     },
     "why": {
       "section": 2,
@@ -126,206 +123,94 @@
       "teaser": 2,
       "stack": "panel"
     },
-    "content11": {
-      "section": 15,
-      "tone": "white",
-      "carousel": true,
-      "teaser": 2,
-      "collapse": true,
-      "stack": "panel"
+    "content2": {
+      "section": 3,
+      "tone": "white"
     },
-    "content12": {
-      "section": 16,
-      "tone": "white",
-      "carousel": true,
-      "teaser": 2,
-      "collapse": true,
-      "stack": "panel"
+    "content3": {
+      "section": 4,
+      "tone": "white"
     },
-    "content13": {
-      "section": 17,
-      "tone": "ink",
-      "backdrop": "/video/bitbrawl-skyline-poster.webp"
+    "content4": {
+      "section": 5,
+      "tone": "white"
+    },
+    "content5": {
+      "section": 6,
+      "tone": "white"
+    },
+    "why2": {
+      "section": 7,
+      "tone": "white",
+      "layout": "process"
+    },
+    "content6": {
+      "section": 9,
+      "tone": "white"
     }
   },
   "geoBlock": {
     "id": "2d-animation-cost-summary",
     "tone": "white",
     "eyebrow": "Published 2D animation pricing",
-    "h2": "How much do 2D animation services cost?",
-    "answerHtml": "Magic Motion Studio is a 2D animation studio, a distributed studio with main office in New York. Custom 2D character animation costs <strong>{{price.launch}}</strong> for 60 seconds on the Animate Only plan, <strong>{{price.growth}}</strong> on Growth and <strong>{{price.premium}}</strong> on Premium. We confirm a fixed price within one business day. SRT/VTT captions and source files come with every plan.",
+    "h2": "Our 2D animation prices",
+    "answerHtml": "Fixed prices for 60 seconds, set before we start. Every plan includes a full storyboard, professional voiceover, custom illustration and animation, music and sound design, editable source files and full rights, an HD and 4K master, and SRT/VTT caption files.",
     "table": {
-      "caption": "2D animation services and 60-second fixed prices at Magic Motion Studio",
+      "caption": "2D animation prices for 60 seconds at Magic Motion Studio, by plan",
       "head": [
-        "Service",
-        "Price (60 sec)",
-        "Best for"
+        "Plan",
+        "2D character animation",
+        "Motion graphics",
+        "Script",
+        "Revision rounds per stage"
       ],
       "rows": [
         [
-          "2D character animation",
-          "{{price.launch}} to {{price.premium}}",
-          "Explainers, brand stories, product demos, and training videos"
+          "Animate Only",
+          "{{price.launch}}",
+          "{{price.motionLaunch}}",
+          "You bring it",
+          "3"
         ],
         [
-          "2D explainer video",
-          "{{price.launch}} to {{price.premium}}",
-          "Homepage explainers, SaaS launches, and sales pitches"
+          "Growth",
+          "{{price.growth}}",
+          "{{price.motionGrowth}}",
+          "Strategy call, script written for you",
+          "4"
         ],
         [
-          "Motion graphics",
-          "{{price.motionLaunch}} to {{price.motionPremium}}",
-          "UI walkthroughs, data visuals, and product overviews without characters"
+          "Premium",
+          "{{price.premium}}",
+          "{{price.motionPremium}}",
+          "Strategy call, script, dedicated team",
+          "5"
         ]
       ]
     },
+    "noteHtml": "<strong>Longer videos:</strong> {{price.extra}} for each extra 30 seconds. <strong>Payment:</strong> pay upfront and save 10%, or pay 50% to start and 50% on delivery. Order 3 or more videos and save 10%. <strong>Timeline:</strong> 3 to 4 weeks for 60 seconds. Tell us your deadline on the form and we’ll confirm what’s possible. <strong>Custom quote:</strong> anime-style, 2.5D, medical visuals, 3D, videos over 3 minutes, and series. Anime-style work starts from {{price.anime.rigged}} per 60 seconds rigged and from {{price.anime.frameByFrame}} per 60 seconds frame by frame. See every plan and length on our <a href=\"/explainer-video-pricing/\">pricing page</a>.",
     "aiLaunchNoteHtml": "Want to mix human 2D characters with AI scenes? Explore our <a href=\"/ai-animation-studio/\">hybrid AI + 2D animation</a> service."
   },
-  "faqExtra": [
-    {
-      "q": "How much do 2D animation services cost?",
-      "a": "<p>Custom 2D character animation at Magic Motion Studio costs {{price.launch}} for 60 seconds on Animate Only (with your script), {{price.growth}} on Growth (with our script), and {{price.premium}} on Premium. Motion graphics without characters cost {{price.motionDelta}} less on each plan. Each extra 30 seconds adds {{price.extra}}, and we confirm a fixed price within one business day.</p>"
-    },
-    {
-      "q": "What is included?",
-      "a": "<p>Every plan includes a full storyboard, professional voiceover, custom illustration and animation, music and sound design, SRT/VTT caption files, HD and 4K masters, editable source files with full commercial rights, and 3 to 5 revision rounds per stage. Growth and Premium also include a strategy call, scriptwriting, and ad and social cutdowns.</p>"
-    },
-    {
-      "q": "Can you match our brand style?",
-      "a": "<p>Yes. Every 2D project starts with custom illustration and a full static storyboard matched to your brand colors, fonts, and visual guidelines. Nothing moves into animation until your team approves the look and every frame.</p>"
-    }
-  ],
   "order": [
     "hero",
     "geo",
     "trust",
-    "changes",
-    "content3",
+    "what",
+    "why",
     "pricing",
+    "content2",
+    "content3",
+    "content4",
+    "content5",
     "why2",
     "reviews",
     "band",
-    "why",
-    "content4",
-    "content11",
-    "content12",
-    "content13",
+    "content6",
     "faq"
   ],
-  "skip": [
-    "content10",
-    "content2",
-    "content5",
-    "content6",
-    "content7",
-    "content8",
-    "content9",
-    "what"
-  ],
-  "closing": "content14",
-  "edits": [
-    {
-      "find": "The Pro package includes source files as standard.",
-      "replace": "Every package includes full source files as standard.",
-      "note": "Owner 2026-11-23 (step 7): the approved plan names are Launch and Growth; the live copy still used the old Starter, Pro and Premium names for our plans"
-    },
-    {
-      "find": "for approval with two revision rounds before",
-      "replace": "for approval with up to 3 revision rounds per stage before",
-      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
-    },
-    {
-      "find": "with two revision rounds for approval",
-      "replace": "with up to 3 revision rounds per stage for approval",
-      "note": "Owner 2026-12-01 (review of 259f0d4, answer 5): accuracy rule, up to 3 revision rounds per stage"
-    },
-    {
-      "find": "<h2>Six styles of 2D animation. One company.</h2>",
-      "replace": "<h2>Six styles of 2D animation services. One company.</h2>",
-      "note": "owner SEO/design update 2026-12-01: six-styles H2 carries \"2D animation services\""
-    },
-    {
-      "find": "<h3>2D Character Animation</h3>",
-      "replace": "<h3>2D character animation services</h3>",
-      "note": "owner SEO/design update 2026-12-01: character card heading"
-    },
-    {
-      "find": "<span></span> Professional 2D Animation Studio </div>",
-      "replace": "<span></span> Professional 2D Animation </div>",
-      "note": "owner SEO/design update 2026-12-01: hero eyebrow trimmed so \"2D animation studio\" appears once in the first 100 words (the H1 now carries it)"
-    },
-    {
-      "find": "contact us for a custom proposal.</p>",
-      "replace": "contact us for a custom proposal. For typical budgets by project type, see our <a href=\"/2d-animation-cost/\">2D animation cost guide</a>.</p>",
-      "note": "owner SEO/design update 2026-12-01: FAQ \"How much does 2D animation cost?\" links to /2d-animation-cost/"
-    },
-    {
-      "find": "<div><section><div><div><div><p>The Craft</p><h2>What is 2D animation and why does it work?</h2><p><strong>2D animation</strong> is the art of creating movement through digitally illustrated characters, environments, and motion design in a two-dimensional plane. Every element, from how a character turns their head to how a product slides into frame, is crafted frame by frame or through digital rigging to produce the illusion of life. </p><p> It is the most widely used commercial animation format in the world, which is why most brands looking for animated video end up briefing a 2D animation company rather than a live-action crew. 2D animation combines the warmth of human storytelling with the precision of great visual design. A 60-second 2D animated video can communicate what a landing page takes 10 minutes to read, and it does it in a format that viewers actually finish. </p><p> Unlike live action video, <strong>2D animation has no limits</strong>. It can show a product that does not yet exist, visualize a process that is invisible to the naked eye, simplify a concept that is impossible to film, and adapt a character to speak any language for any market. This is why SaaS companies, healthcare brands, fintech platforms, and enterprise businesses consistently choose 2D animation over live action for their core marketing and educational content. </p><p> As a 2D animation company, every project we take on starts with a strategy conversation, not a style conversation. We identify what your audience needs to understand, what they need to feel, and what action you need them to take. The animation style, character design, and motion approach all flow from that foundation. The result is not just a video that looks good. It is a video that works. <a href=\"/explainer-video-production/\">See how we approach explainer video production</a>. </p><div><div>72%</div><div>of marketers say video content has directly increased their sales, according to Wyzowl's 2026 State of Video Marketing report. 2D animation is the most cost-effective video format at scale.</div></div><p> 2D animation is also the most versatile format across business size and budget. An early-stage startup can produce a high-quality 2D explainer video for the same investment a larger company might spend on a single day of live action filming. And because the source files are digital, updating a 2D animated video as your product evolves costs a fraction of reshooting live action footage. </p><button type=\"button\">Read more about 2D animation</button></div><div><div><div><svg width=\"20\" height=\"20\"><path></path></svg></div><div><div>No physical limits</div><div>Show products, processes, and concepts that cannot be filmed. Visualize the inside of a machine, a chemical reaction, or a future state of your software.</div></div></div><div><div><svg width=\"20\" height=\"20\"><circle></circle><path></path></svg></div><div><div>Faster than live action</div><div>No sets, no crews, no scheduling. A complete 60-second 2D animated video is produced and delivered in 3 to 4 weeks from approved script.</div></div></div><div><div><svg width=\"20\" height=\"20\"><path></path></svg></div><div><div>Scalable across markets</div><div>Swap voiceover for any language and localize on-screen text without reshooting. One production, every market.</div></div></div><div><div><svg width=\"20\" height=\"20\"><rect width=\"14\" height=\"10\"></rect><path></path></svg></div><div><div>Works on every platform</div><div>Every delivery includes 16:9 web, 1:1 social, and 9:16 vertical cuts ready for YouTube, LinkedIn, Instagram, TikTok, and paid ads.</div></div></div><div><div><svg width=\"20\" height=\"20\"><path></path></svg></div><div><div>100% original assets</div><div>No stock libraries, no recycled templates. Every character, environment, and motion element is built from scratch for your brand and owned by you after delivery.</div></div></div><div><div><svg width=\"20\" height=\"20\"><path></path></svg></div><div><div>Updateable over time</div><div>When your product changes, updating a 2D animated video costs a fraction of reshooting live action. Digital source files make future edits fast and affordable.</div></div></div></div></div></div></section></div>",
-      "replace": "<div><section><div><div><div><p>The Craft</p><h2>What is 2D animation and why does it work?</h2><p><strong>2D animation</strong> is the art of creating movement through digitally illustrated characters, environments, and motion design in a two-dimensional plane. Every element, from how a character turns their head to how a product slides into frame, is crafted frame by frame or through digital rigging to produce the illusion of life.</p><p><a href=\"/what-is-2d-animation/\">Read the full guide: what 2D animation is and why it works</a></p></div></div></div></section></div>",
-      "note": "owner SEO/design update 2026-12-01 (hide-text spec): \"What is 2D animation\" moved to /what-is-2d-animation/ (section \"Where 2D animation beats live action\"); the first lines and a link stay here"
-    },
-    {
-      "find": "</div></details><details><summary>What 2D animation styles do you produce?",
-      "replace": "</div></details><details><summary>What's the difference between a 2D animation studio and a freelancer?</summary><div><p>A 2D animation studio puts a specialist team on your project: a strategist for script, an art director for visual style, professional animators for the motion, a voice artist, and a sound designer. With one freelancer, or at most budget studios, one or two people cover every one of those roles.</p></div></details><details><summary>What 2D animation styles do you produce?",
-      "note": "owner SEO/design update 2026-12-01 (hide-text spec): FAQ added, answer built only from the \"A specialist team, not one freelancer\" card"
-    }
-  ],
-  "videosAsRows": true,
-  "mergeCards": {
-    "content4": [
-      "content5",
-      "content6",
-      "content7",
-      "content8",
-      "content9"
-    ]
-  },
+  "closing": "content7",
+  "edits": [],
   "heroExtras": false,
-  "changes": {
-    "eyebrow": "Why Magic Motion Studio",
-    "h2": {
-      "before": "What makes us different from every other",
-      "accent": "2D animation company"
-    },
-    "intro": [
-      "There are hundreds of 2D animation studios online. Most offer the same thing: stock templates, generic characters, and a 6 to 12-week turnaround. Here is what we do differently, and why it matters for your results."
-    ],
-    "before": {
-      "title": "Most studios",
-      "subhead": "",
-      "items": [
-        "Adobe Animate, After Effects templates, or Vyond",
-        "6 to 12 weeks for comparable quality",
-        "Stock character libraries and reused asset packs",
-        "\"Contact us for a quote\" with no timeline or transparency",
-        "One generalist handling script, design, animation and audio",
-        "English only, or limited languages requiring full re-production"
-      ]
-    },
-    "after": {
-      "title": "Magic Motion Studio",
-      "subhead": "",
-      "items": [
-        "Toon Boom Harmony, the professional standard",
-        "3 to 4 week delivery, not 6 to 12 weeks",
-        "100% original assets, no templates",
-        "Published pricing, no quote wall",
-        "A specialist team, not one freelancer",
-        "Voiceover in 20+ languages, one production"
-      ],
-      "details": [
-        "Every project is produced in Toon Boom Harmony, the same software used by Netflix, Disney, Cartoon Network and Nickelodeon. The software sets the ceiling on animation quality, and it is what our animators use daily.",
-        "We deliver in 3 to 4 weeks from approved brief, through a parallel workflow where scripting, character design and storyboarding run at the same time rather than in sequence. A structural advantage, not a marketing claim.",
-        "Every character, environment and prop is built from scratch for your brand. Audiences recognise stock characters across different brands, which undermines recall. Nothing in your video has appeared in anyone else's.",
-        "Most studios hide pricing behind a form, a 48-hour wait, a discovery call and a quote a week later that was never in your range. Our 2D animation prices are on this page: Animate Only {{standard}}, Growth {{pro}}. Other formats get a fixed-price quote within 24 hours. You see it, decide, and start.",
-        "A strategist for script, an art director for visual style, professional animators for the motion, a voice artist, and a sound designer. At most budget studios one or two people cover every one of those roles.",
-        "Multilingual versions come from the same source file. We swap the voiceover, update on-screen text and re-export. No redesign, no re-animation, so one order can serve US, UK, EU, MENA and APAC markets."
-      ]
-    }
-  },
-  "reviewsMerge": [
-    "reviews2"
-  ],
   "schemaDrop": [
     "Article",
     "Person"
@@ -344,7 +229,7 @@
   },
   "closingExtras": false,
   "closingIntro": false,
-  "faqVisible": 8,
+  "faqVisible": 6,
   "relatedHeading": "Related articles",
   "trustLabel": "",
   "formTimeline": false,

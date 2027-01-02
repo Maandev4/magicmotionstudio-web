@@ -199,6 +199,121 @@
       "path": "/vtuber-animation-studio-usa/",
       "reason": "Owner 2027-01-01 (PR F review): 50.4% confirmed against Streams Charts Q1 2026 and logged; the unsourced 'first time independent creators have outpaced agency talent' clause removed.",
       "source": "owner 2027-01-01; content/claims-sources.md"
+    },
+    {
+      "path": "/2d-animation-studio/",
+      "reason": "PR G rebuild from the approved draft: new copy, 8 case-study rows, price table from pricing.json, 7 homepage reviews (James L., Sarah K. and Marcus R. left out), 10 FAQs, new title and meta.",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/what-is-an-explainer-video/",
+      "reason": "PR G: one new in-text link to /2d-animation-studio/ (a link next to punctuation changes the text hash).",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/animated-training-videos/",
+      "reason": "PR G: one new in-text link to /2d-animation-studio/ (a link next to punctuation changes the text hash).",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/3d-animation/",
+      "reason": "PR G: one new in-text link to /2d-animation-studio/ (a link next to punctuation changes the text hash).",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/what-are-motion-graphics/",
+      "reason": "PR G: one new in-text link to /2d-animation-studio/ (a link next to punctuation changes the text hash).",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/how-much-do-motion-graphics-cost/",
+      "reason": "PR G: one new in-text link to /2d-animation-studio/ (a link next to punctuation changes the text hash).",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/motion-graphics-services/",
+      "reason": "PR G: one new in-text link to /2d-animation-studio/ (a link next to punctuation changes the text hash).",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/explainer-video-freelancer-vs-studio/",
+      "reason": "PR G: one new in-text link to /2d-animation-studio/ (a link next to punctuation changes the text hash).",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/work/young-lyre-animated-series/",
+      "reason": "PR G: one new in-text link to /2d-animation-studio/ (a link next to punctuation changes the text hash).",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/dolan-christmas-animation/",
+      "reason": "PR G: one new in-text link to /2d-animation-studio/ (a link next to punctuation changes the text hash).",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/3d-animation/",
+      "reason": "PR G: words added to carry the link (\"which our 2D character animation studio produces at fixed prices\").",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/2d-animation-cost/",
+      "reason": "PR G: anchor change on the link to /2d-animation-studio/, now \"2D animation company\".",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/2d-animation-for-marketing/",
+      "reason": "PR G: anchor change on the link to /2d-animation-studio/, now \"2D animation company\".",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/what-is-2d-animation/",
+      "reason": "PR G: anchor change on the link to /2d-animation-studio/, now \"2D animation services\" (callout).",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/anime-style-video-for-brands/",
+      "reason": "PR G: the \"motion graphics\" link now goes to /motion-graphics-services/ instead of /2d-animation-studio/.",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/anime-vs-2d-animation/",
+      "reason": "PR G: the \"motion graphics\" link now goes to /motion-graphics-services/ instead of /2d-animation-studio/.",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/best-explainer-video-companies-in-australia/",
+      "reason": "PR G: the \"motion graphics\" link now goes to /motion-graphics-services/ instead of /2d-animation-studio/.",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/explainer-video-examples-that-convert/",
+      "reason": "PR G: the \"motion graphics\" link now goes to /motion-graphics-services/ instead of /2d-animation-studio/.",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/explainer-video-storyboard/",
+      "reason": "PR G: the \"motion graphics\" link now goes to /motion-graphics-services/ instead of /2d-animation-studio/.",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/how-much-does-an-anime-opening-cost/",
+      "reason": "PR G: the \"motion graphics\" link now goes to /motion-graphics-services/ instead of /2d-animation-studio/.",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/how-to-brief-an-anime-studio/",
+      "reason": "PR G: the \"motion graphics\" link now goes to /motion-graphics-services/ instead of /2d-animation-studio/.",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/startup-explainer-video-examples/",
+      "reason": "PR G: the \"motion graphics\" link now goes to /motion-graphics-services/ instead of /2d-animation-studio/.",
+      "source": "owner 2027-01-02 (PR G)"
+    },
+    {
+      "path": "/what-is-frame-by-frame-animation/",
+      "reason": "PR G: the \"motion graphics\" link now goes to /motion-graphics-services/ instead of /2d-animation-studio/.",
+      "source": "owner 2027-01-02 (PR G)"
     }
   ]
 }
