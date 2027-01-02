@@ -227,7 +227,8 @@ const POSTS: Record<string, { cluster: ClusterId; service?: Link; /** Fixed anch
   "/2d-animation-services-in-san-francisco/": { cluster: "twoDCity" },
   "/2d-animation-cost/": { cluster: "twoD" },
   "/how-long-does-2d-animation-take/": { cluster: "twoD" },
-  "/what-is-2d-animation/": { cluster: "twoD" },
+  // Owner 2027-01-02 (PR G): this guide's callout uses the anchor "2D animation services" (was "2D animation team").
+  "/what-is-2d-animation/": { cluster: "twoD", service: { href: "/2d-animation-studio/", anchors: ["2D animation services"] } },
   "/2d-animation-for-marketing/": { cluster: "twoD" },
   "/2d-animation-styles/": { cluster: "twoD" },
   "/what-is-frame-by-frame-animation/": { cluster: "twoD" },

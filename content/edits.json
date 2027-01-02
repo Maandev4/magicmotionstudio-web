@@ -814,6 +814,11 @@
       "replace": "Custom motion graphics video production for US SaaS, finance & tech brands. Storyboard, voiceover & animation from $3,000, delivered in 3 to 4 weeks.",
       "in": "head",
       "note": "US SEMrush SEO pass 2026-12-09: shortened 183ch truncated description to 145ch keeping R2 + Growth-only social cuts accuracy | Owner 2026-12-12 (new pricing, docs/pricing/step1-price-inventory.md)"
+    },
+    {
+      "find": "Unlike character animation, there are no characters with storylines or emotions.",
+      "replace": "Unlike <a href=\"/2d-animation-studio/\">character animation</a>, there are no characters with storylines or emotions.",
+      "note": "Owner 2027-01-02 (PR G): in-text link to /2d-animation-studio/."
     }
   ],
   "/2d-animation-styles/": [
@@ -1422,6 +1427,11 @@
       "find": "/hqdefault.jpg\" loading=\"lazy\" alt=\"Play video\">",
       "replace": "/hqdefault.jpg\" width=\"480\" height=\"360\" loading=\"lazy\" alt=\"Play video\">",
       "note": "Owner 2026-12-30 (PR B item 2): width/height so the image box is reserved before the file arrives. Measured: when this image loads after it is on screen it pushes the text below it (late-load CLS 0.22 each, 6 YouTube thumbnails (480x360)). Displayed size, src, alt and title unchanged (.post-prose img has height:auto)."
+    },
+    {
+      "find": "<a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a>",
+      "replace": "<a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a>",
+      "note": "Owner 2027-01-02 (PR G): \"motion graphics\" now links to /motion-graphics-services/ instead of /2d-animation-studio/."
     }
   ],
   "/how-to-commission-anime-animation/": [
@@ -1453,6 +1463,11 @@
       "replace": " Cost Guide 2027 How Much Does an Anime Opening Cost? An anime opening is the most animation-dense format in the entire anime production catalogue. Ninety seconds. Hundreds of cuts. Thousands of drawings. Understanding anime opening cost means understanding why every second of that sequence costs more to produce",
       "in": "head",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged"
+    },
+    {
+      "find": "<a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a>",
+      "replace": "<a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a>",
+      "note": "Owner 2027-01-02 (PR G): \"motion graphics\" now links to /motion-graphics-services/ instead of /2d-animation-studio/."
     }
   ],
   "/voiceover-for-explainer-videos/": [
@@ -1467,6 +1482,11 @@
       "find": "A 60 to 90 second anime style brand video with full character design and frame-by-frame animation typically takes 8 to 14 weeks from brief to delivery.",
       "replace": "Across the market, a 60 to 90 second anime style brand video with full character design and frame-by-frame animation typically takes 8 to 14 weeks from brief to delivery.",
       "note": "Batch 5d (owner rules R1-R6, 2026-11-21): R3: market timeline framed as market (body + FAQ schema)"
+    },
+    {
+      "find": "<a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a>",
+      "replace": "<a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a>",
+      "note": "Owner 2027-01-02 (PR G): \"motion graphics\" now links to /motion-graphics-services/ instead of /2d-animation-studio/."
     }
   ],
   "/explainer-video-production-austin/": [
@@ -1760,6 +1780,11 @@
       "find": "What Are Motion Graphics? Complete Guide for Businesses (2026)",
       "replace": "What Are Motion Graphics? Complete Guide for Businesses (2027)",
       "note": "Year freshness sweep 2026-12-19: 2026 to 2027 for January searches; wording otherwise unchanged, URL unchanged (schema headline)"
+    },
+    {
+      "find": "Live video excels at building trust with real people. Character animation bridges both.",
+      "replace": "Live video excels at building trust with real people. <a href=\"/2d-animation-studio/\">Character animation</a> bridges both.",
+      "note": "Owner 2027-01-02 (PR G): in-text link to /2d-animation-studio/."
     }
   ],
   "/anime-animation-studio-pricing-breakdown/": [
@@ -2589,6 +2614,11 @@
       "find": "<a href=\"https://www.youtube.com/watch?v=uGKnc6zVluw\" target=\"_blank\" rel=\"noopener noreferrer\"><div></div></a>",
       "replace": "",
       "note": "Batch 5f (2026-11-22): accessibility: empty thumbnail link (no text, no image) removed; the card's \"Play ▶\" link to the same video stays"
+    },
+    {
+      "find": "<a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a>",
+      "replace": "<a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a>",
+      "note": "Owner 2027-01-02 (PR G): \"motion graphics\" now links to /motion-graphics-services/ instead of /2d-animation-studio/."
     }
   ],
   "/explainer-video-company-in-adelaide/": [
@@ -4066,6 +4096,11 @@
       "find": "our studios in <a href=\"/explainer-video-company-in-melbourne/\">Melbourne</a> and our US project teams serving clients in <a href=\"/explainer-video-company-in-new-york/\">New York</a> and across the country handle the market-specific considerations that make a video accurate and effective in both contexts.",
       "replace": "our New York studio handles both, and our guides for <a href=\"/explainer-video-company-in-melbourne/\">Melbourne</a> and <a href=\"/explainer-video-company-in-new-york/\">New York</a> cover the market-specific considerations that make a video accurate and effective in each place.",
       "note": "Owner 2026-12-16 (seo-dec16, round 2)"
+    },
+    {
+      "find": "<a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a>",
+      "replace": "<a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a>",
+      "note": "Owner 2027-01-02 (PR G): \"motion graphics\" now links to /motion-graphics-services/ instead of /2d-animation-studio/."
     }
   ],
   "/about-us/": [
@@ -4091,27 +4126,27 @@
   "/2d-animation-studio/": [
     {
       "find": "2D Animation Studio | Character Animation & Video Production | Magic Motion Studio",
-      "replace": "2D Animation Studio | Custom Explainers From {{price.launch}} | Magic Motion",
+      "replace": "2D Animation Studio & Services, From {{price.launch}} | Magic Motion",
       "in": "head",
-      "note": "owner SEO/design update 2026-12-01: title (also twitter:title) | Owner 2026-12-16 (seo-dec16): title and meta description"
+      "note": "owner SEO/design update 2026-12-01: title (also twitter:title) | Owner 2026-12-16 (seo-dec16): title and meta description | Owner 2027-01-02 (PR G): new title and meta description"
     },
     {
       "find": "Professional 2D animation studio delivering character animation, explainer videos, and brand stories. Toon Boom Harmony studio. Free quote in 24 hours.",
-      "replace": "2D animation studio for brands. Custom 60-second explainers from {{price.launch}}, with voiceover, 4K master and editable source files on every plan.",
+      "replace": "2D animation company for brands: custom character animation from {{price.launch}} per 60 seconds. Fixed prices, voiceover, source files and 4K master on every plan.",
       "in": "head",
-      "note": "owner SEO/design update 2026-12-01: meta description (also twitter:description) | Owner 2026-12-16 (seo-dec16): title and meta description"
+      "note": "owner SEO/design update 2026-12-01: meta description (also twitter:description) | Owner 2026-12-16 (seo-dec16): title and meta description | Owner 2027-01-02 (PR G): new title and meta description"
     },
     {
       "find": "2d Animation",
-      "replace": "2D Animation Studio | Custom Explainers From {{price.launch}} | Magic Motion",
+      "replace": "2D Animation Studio & Services, From {{price.launch}} | Magic Motion",
       "in": "head",
-      "note": "owner SEO/design update 2026-12-01: og:title matched to the title | Owner 2026-12-16 (seo-dec16): title and meta description"
+      "note": "owner SEO/design update 2026-12-01: og:title matched to the title | Owner 2026-12-16 (seo-dec16): title and meta description | Owner 2027-01-02 (PR G): new title and meta description"
     },
     {
       "find": " Professional 2D Animation Studio 2D animation company built for your brand. Magic Motion Studio is a 2D animation company producing custom animated video with original characters, hand-crafted environments",
-      "replace": "2D animation studio for brands. Custom 60-second explainers from {{price.launch}}, with voiceover, 4K master and editable source files on every plan.",
+      "replace": "2D animation company for brands: custom character animation from {{price.launch}} per 60 seconds. Fixed prices, voiceover, source files and 4K master on every plan.",
       "in": "head",
-      "note": "owner SEO/design update 2026-12-01: og:description matched to the meta description | Owner 2026-12-16 (seo-dec16): title and meta description"
+      "note": "owner SEO/design update 2026-12-01: og:description matched to the meta description | Owner 2026-12-16 (seo-dec16): title and meta description | Owner 2027-01-02 (PR G): new title and meta description"
     },
     {
       "find": "<span class=\"acc\">2D animation company</span> built for your brand.",
@@ -4123,6 +4158,12 @@
       "find": "The go-to 2D animation format for SaaS product demos",
       "replace": "The go-to 2D animation format for <a href=\"/product-demo-video-production/\">SaaS product demos</a>",
       "note": "Owner 2026-12-31 (PR E internal links): in-text link to /product-demo-video-production/."
+    },
+    {
+      "find": "2D Animation Studio | Character Animation &amp; Video Production | Magic Motion Studio",
+      "replace": "2D Animation Studio & Services, From {{price.launch}} | Magic Motion",
+      "in": "schema",
+      "note": "Owner 2027-01-02 (PR G): WebPage schema name matched to the new title (it still carried the old WordPress title)."
     }
   ],
   "/2d-animation-vs-3d-animation/": [
@@ -4199,6 +4240,11 @@
       "find": "Modelled, rigged, lit and rendered in-house, with full commercial rights and source files included.</p>",
       "replace": "Modelled, rigged, lit and rendered in-house, with full commercial rights and source files included. See examples in our <a href=\"/work/3d-character-animation-reel/\">character animation reel</a>.</p>",
       "note": "Owner 2026-12-31 (PR E internal links): in-text link to /work/3d-character-animation-reel/."
+    },
+    {
+      "find": "Most explainer video should be 2D. It is faster",
+      "replace": "Most explainer video should be 2D, which our <a href=\"/2d-animation-studio/\">2D character animation studio</a> produces at fixed prices. It is faster",
+      "note": "Owner 2027-01-02 (PR G): in-text link to /2d-animation-studio/ (words added to carry it)."
     }
   ],
   "/what-is-anime-animation/": [
@@ -4291,6 +4337,11 @@
       "find": "storyboard frames timed to the actual voiceover recording. Rather than",
       "replace": "storyboard frames timed to the actual <a href=\"/voiceover-for-explainer-videos/\">voiceover recording</a>. Rather than",
       "note": "Owner 2026-12-31 (PR E internal links): in-text link to /voiceover-for-explainer-videos/."
+    },
+    {
+      "find": "<a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a>",
+      "replace": "<a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a>",
+      "note": "Owner 2027-01-02 (PR G): \"motion graphics\" now links to /motion-graphics-services/ instead of /2d-animation-studio/."
     }
   ],
   "/explainer-videos-for-saas-companies/": [
@@ -4511,6 +4562,11 @@
       "find": "Beyond 2 minutes, the format should be restructured as a multi-chapter series rather than a single continuous piece.</p>",
       "replace": "Beyond 2 minutes, the format should be restructured as a multi-chapter series rather than a single continuous piece. For a step-by-step method, see our <a href=\"/how-to-write-an-explainer-video-script/\">explainer video script guide</a>.</p>",
       "note": "Owner 2026-12-31 (PR E internal links): in-text link to /how-to-write-an-explainer-video-script/."
+    },
+    {
+      "find": "<p>Professional 2D animation uses software such as",
+      "replace": "<p><a href=\"/2d-animation-studio/\">Professional 2D animation</a> uses software such as",
+      "note": "Owner 2027-01-02 (PR G): in-text link to /2d-animation-studio/."
     }
   ],
   "/how-much-does-an-explainer-video-really-cost-in-2026/": [
@@ -4604,6 +4660,11 @@
       "find": "and you will not be surprised by the number when it arrives.</p>",
       "replace": "and you will not be surprised by the number when it arrives. For our own figures, see our <a href=\"/explainer-video-pricing/\">fixed motion graphics and explainer video prices</a>.</p>",
       "note": "internal-links-dec17 (owner 2026-12-17): pricing link"
+    },
+    {
+      "find": "before you cross into full character animation.</p>",
+      "replace": "before you cross into <a href=\"/2d-animation-studio/\">full character animation</a>.</p>",
+      "note": "Owner 2027-01-02 (PR G): in-text link to /2d-animation-studio/."
     }
   ],
   "/best-anime-animation-studios-usa/": [
@@ -4679,6 +4740,11 @@
       "find": "2D animation for marketing is consistently more effective than screen recordings.",
       "replace": "2D animation for marketing is consistently more effective than screen recordings. Our <a href=\"/product-demo-video-production/\">product demo video production</a> service is built for this kind of UI walkthrough.",
       "note": "Owner 2026-12-31 (PR E internal links): in-text link to /product-demo-video-production/."
+    },
+    {
+      "find": "The <a href=\"/2d-animation-studio/\">2D animation for marketing studio page</a> covers",
+      "replace": "Our <a href=\"/2d-animation-studio/\">2D animation company</a> page covers",
+      "note": "Owner 2027-01-02 (PR G): anchor \"2D animation for marketing studio page\" changed to \"2D animation company\"."
     }
   ],
   "/explainer-videos-for-fintech-and-financial-services/": [
@@ -4782,6 +4848,11 @@
       "find": "and needs both messaging clarity and visual polish without agency bloat.</p>",
       "replace": "and needs both messaging clarity and visual polish without agency bloat. To build a shortlist, compare the leading <a href=\"/explainer-video-production-companies/\">explainer video production companies</a> in the US and how each one prices its work.</p>",
       "note": "Owner 2026-12-30 (PR C internal links): one in-text link, anchor from the owner brief."
+    },
+    {
+      "find": "scriptwriting, custom 2D animation, and paid-ad cutdowns",
+      "replace": "scriptwriting, <a href=\"/2d-animation-studio/\">custom 2D animation</a>, and paid-ad cutdowns",
+      "note": "Owner 2027-01-02 (PR G): in-text link to /2d-animation-studio/."
     }
   ],
   "/explainer-videos-for-property-developers/": [
@@ -4810,6 +4881,11 @@
       "find": "HD + 4K master files, and <strong>editable source files with full commercial rights</strong>.</p>",
       "replace": "HD + 4K master files, and <strong>editable source files with full commercial rights</strong>. Our guide to <a href=\"/explainer-video-source-files/\">explainer video source files</a> explains what you receive and why it matters.</p>",
       "note": "Owner 2026-12-31 (PR E internal links): in-text link to /explainer-video-source-files/."
+    },
+    {
+      "find": "<td>Dedicated specialists in a distributed studio with our main office in New York;",
+      "replace": "<td>Dedicated specialists at our <a href=\"/2d-animation-studio/\">2D animation company</a>, a distributed studio with our main office in New York;",
+      "note": "Owner 2027-01-02 (PR G): in-text link to /2d-animation-studio/ with the anchor \"2D animation company\"."
     }
   ],
   "/how-to-brief-an-anime-studio/": [
@@ -4817,6 +4893,11 @@
       "find": "because it may allow for a phased approach that produces better creative output than a compressed timeline.</p>",
       "replace": "because it may allow for a phased approach that produces better creative output than a compressed timeline. Our guide to <a href=\"/how-long-does-anime-animation-take/\">how long anime animation takes</a> explains what drives the schedule.</p>",
       "note": "Owner 2026-12-31 (PR E internal links): in-text link to /how-long-does-anime-animation-take/."
+    },
+    {
+      "find": "<a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a>",
+      "replace": "<a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a>",
+      "note": "Owner 2027-01-02 (PR G): \"motion graphics\" now links to /motion-graphics-services/ instead of /2d-animation-studio/."
     }
   ],
   "/anime-vs-cartoon-animation/": [
@@ -4838,6 +4919,34 @@
       "find": "it needs to report back to your learning system, and that has to be specified before production.</p>",
       "replace": "it needs to report back to your learning system, and that has to be specified before production. Our <a href=\"/educational-video-production/\">education and training video</a> service delivers LMS-ready video modules with SRT/VTT captions.</p>",
       "note": "Owner 2026-12-31 (PR E internal links): in-text link to /educational-video-production/."
+    }
+  ],
+  "/animated-training-videos/": [
+    {
+      "find": "<strong>Format:</strong> Narrative 2D character animation for soft-skills",
+      "replace": "<strong>Format:</strong> Narrative <a href=\"/2d-animation-studio/\">2D character animation</a> for soft-skills",
+      "note": "Owner 2027-01-02 (PR G): in-text link to /2d-animation-studio/."
+    }
+  ],
+  "/dolan-christmas-animation/": [
+    {
+      "find": "<p>Bold flat 2D animation built in the meme-native visual style.",
+      "replace": "<p>Bold <a href=\"/2d-animation-studio/\">flat 2D animation</a> built in the meme-native visual style.",
+      "note": "Owner 2027-01-02 (PR G): in-text link to /2d-animation-studio/."
+    }
+  ],
+  "/anime-vs-2d-animation/": [
+    {
+      "find": "<a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a>",
+      "replace": "<a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a>",
+      "note": "Owner 2027-01-02 (PR G): \"motion graphics\" now links to /motion-graphics-services/ instead of /2d-animation-studio/."
+    }
+  ],
+  "/what-is-frame-by-frame-animation/": [
+    {
+      "find": "<a href=\"/2d-animation-studio/\" title=\"motion graphics\">motion graphics</a>",
+      "replace": "<a href=\"/motion-graphics-services/\" title=\"motion graphics\">motion graphics</a>",
+      "note": "Owner 2027-01-02 (PR G): \"motion graphics\" now links to /motion-graphics-services/ instead of /2d-animation-studio/."
     }
   ]
 }

@@ -2557,6 +2557,55 @@
    "match": "^h3: (Entry Level|Mid Tier|Premium) \\(\\$",
    "reason": "Owner 2026-12-31 (PR F): unsourced price ranges removed from the three tier H3s ('Entry Level', 'Mid Tier', 'Premium').",
    "source": "owner 2026-12-31 (PR F, no unsourced market prices); content/changes.md"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/2d-animation-studio/",
+   "match": "^h2: 2D animation services in action\\. Over 1,000 videos\\.",
+   "reason": "PR G rebuild: the work section is now \"Real 2D animation projects from our studio.\" with 8 case-study rows.",
+   "source": "owner 2027-01-02 (PR G, approved draft)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/2d-animation-studio/",
+   "match": "^h2: What makes us different from every other 2D animation company",
+   "reason": "PR G rebuild: replaced by \"Why brands choose our 2D animation company.\" (the \"Most studios\" comparison made unsourced claims about other studios).",
+   "source": "owner 2027-01-02 (PR G, approved draft)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/2d-animation-studio/",
+   "match": "^h2: Where a 2D animation company delivers the highest ROI|^h3: (Homepage and Landing Page Hero Video|B2B Paid Advertising and LinkedIn Campaigns|Product Onboarding and App Tutorial Videos|Internal Training and Corporate Communications|Investor Pitch Decks and Fundraising)",
+   "reason": "PR G rebuild: the ROI use-case section is removed (approved draft: length without proof).",
+   "source": "owner 2027-01-02 (PR G, approved draft)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/2d-animation-studio/",
+   "match": "^h2: A 2D animation company working across every industry",
+   "reason": "PR G rebuild: the industry section is removed (it listed fintech, where we have no project); a short line now links the healthcare, SaaS and educational video pages, and the 8 city links moved to \"Who we are.\"",
+   "source": "owner 2027-01-02 (PR G, approved draft)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/2d-animation-studio/",
+   "match": "^h2: The professional 2D animation software stack|^h3: (Toon Boom Harmony|Adobe After Effects|Adobe Animate|Moho Pro|Clip Studio Paint|Why Toon Boom Harmony matters for your project)",
+   "reason": "PR G rebuild: the software section is removed; the tools are one line in \"Why brands choose our 2D animation company.\"",
+   "source": "owner 2027-01-02 (PR G, approved draft)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/2d-animation-studio/",
+   "match": "^h2: What is 2D animation and why does it work\\?",
+   "reason": "PR G rebuild: the explainer section is removed; the page links the /what-is-2d-animation/ guide instead.",
+   "source": "owner 2027-01-02 (PR G, approved draft)"
+  },
+  {
+   "check": "heading-missing",
+   "path": "/2d-animation-studio/",
+   "match": "^h3: Vector and Flat Design Animation",
+   "reason": "PR G rebuild: the services carousel has the 7 services in the approved draft.",
+   "source": "owner 2027-01-02 (PR G, approved draft)"
   }
  ]
 }

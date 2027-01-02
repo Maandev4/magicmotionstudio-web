@@ -61,3 +61,29 @@ export function homeWorkRows(): WorkRow[] {
     }),
   ];
 }
+
+/**
+ * Rows for named case studies, in the given order (owner 2027-01-02, 2D page rebuild). Each row is the case study's own
+ * confirmed copy: title, summary, metrics, first two facts, quote and film. Nothing is written here.
+ */
+export function workRowsFor(slugs: string[]): WorkRow[] {
+  const works = allWork();
+  return slugs.map((slug) => {
+    const w = works.find((x) => x.slug === slug);
+    if (!w) throw new Error(`workRowsFor: no case study "${slug}"`);
+    return {
+      name: w.client || w.title,
+      href: w.path,
+      headline: w.title,
+      story: w.summary,
+      stats: w.metrics ?? [],
+      bullets: (w.facts ?? []).slice(0, 2),
+      quote: w.quote ? { text: w.quote.text, who: w.quote.who } : undefined,
+      poster: w.video.poster,
+      posterAlt: `${w.title} animation still: ${w.summary}`,
+      youtube: w.video.youtube || undefined,
+      preview: w.video.preview || undefined,
+      tag: w.industry,
+    };
+  });
+}

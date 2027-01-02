@@ -20,6 +20,8 @@ export type Work = {
   source: string;
   challenge?: string;
   approach?: string;
+  /** Same text as `approach` with in-text links, for display only (PR G, owner 2027-01-02); `approach` stays plain for every other use. */
+  approachHtml?: string;
   result?: string;
   metrics: { value: string; label: string }[];
   quote?: { text: string; who: string; source: string };
