@@ -2604,3 +2604,17 @@ Confirmed and kept (logged in content/claims-sources.md with source, country and
 Booth.pm and VGen: names kept, no links (none existed).
 
 Flagged, not changed: /anime-animation-studio-new-york/ "the global VTuber market, which reached $7.26 billion in 2026" (no source found; Mordor gives $3.13 billion). /vtuber-animation-studio-usa/ stat tile "4–12 wks Estimated production timeline from brief to delivery" (R2: anime is custom quote, timeline confirmed in your quote). Model page CTA "model production": still to confirm.
+
+## 2027-01-02: PR H, four claim fixes (owner, branch pr-h-claims-fixes)
+
+All edits in content/edits.json, approvals in baseline/approved-text-changes.json.
+
+| Page | Before | After |
+|---|---|---|
+| /anime-animation-studio-new-york/ | "the global VTuber market, which reached $7.26 billion in 2026." (no source) | "the global VTuber market, valued at $3.13 billion in 2026 (Mordor Intelligence)." (logged in content/claims-sources.md) |
+| /vtuber-animation-studio-usa/ | hero stat tile "4–12 wks: Estimated production timeline from brief to delivery" | tile removed (R2: VTuber timelines are confirmed in the quote); three tiles remain |
+| /explainer-video-freelancer-vs-studio/ | our delivery "2 to 4 weeks" in the comparison table and the Growth plan line | "3 to 4 weeks" in both (both describe our own delivery) |
+| /what-is-2d-animation/ | "Most commercial studios use template software at this price point. We do not." | removed (unsourced claim about other studios) |
+| /what-is-2d-animation/ | "Every project is produced using Toon Boom Harmony, the industry-standard platform used by broadcast studios and streaming services." | "We are a Toon Boom Harmony studio and also use After Effects, Animate and Moho." (same tools as PR G) |
+
+Founding year (report only, nothing changed): every place that says 2014, 2016 or 2020, schema included, is listed for the owner in the Reports folder (pr-h-founding-year-list.md). Built pages all show 2016 today, because lib/founding.ts and lib/schema.ts rewrite 2014 at build time; several source files still say 2014 and about-us.json has foundingDate "2020".
